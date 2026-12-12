@@ -20,7 +20,7 @@ function PermissionRow(display) {
   const overwrite = display.overwrite;
   ({ onChange: importDefault, onRemove: dependencyMap } = display);
   ({ guild, commandId, hasAccessToMutatePermissions } = display);
-  const commandPermissionEntryRestrictions = overwrite(20679).getCommandPermissionEntryRestrictions({
+  const commandPermissionEntryRestrictions = overwrite(20724).getCommandPermissionEntryRestrictions({
     overwrite,
     guildId: guild.id,
     commandId,
@@ -51,13 +51,13 @@ function PermissionRow(display) {
     obj5.onPress = function onPress() {
       return dependencyMap(overwrite);
     };
-    tmp4Result = closure_4(tmp(8100).IconButton, obj5);
+    tmp4Result = closure_4(tmp(8105).IconButton, obj5);
   }
   items = [tmp4Result];
   const obj6 = { permissionTitle: label, value: null, states: null, disabled: null, onValueChange: null };
-  const obj = overwrite(20679);
+  const obj = overwrite(20724);
   const obj2 = { overwrite, guildId: guild.id, commandId, hasAccessToMutatePermissions };
-  const tmpResult = overwrite(5179);
+  const tmpResult = overwrite(5181);
   obj6.value = overwrite.permission ? tmpResult.ALLOW : tmpResult.DENY;
   obj6.states = items;
   obj6.disabled = isUpdateRestricted;
@@ -70,7 +70,7 @@ function PermissionRow(display) {
   items[1] = closure_4(ChannelSettingsPermissionsOverrideCheckboxDefault, obj6);
   obj4.children = items;
   obj3.trailing = closure_5(overwrite(5761).Stack, obj4);
-  return closure_4(overwrite(6856).TableRow, obj3);
+  return closure_4(overwrite(6857).TableRow, obj3);
 }
 function ChannelRow(guild) {
   const channelEntryDisplay = useCommandPermissionEntryDisplay.useChannelEntryDisplay(guild.guild, guild.overwrite.id);
@@ -138,7 +138,7 @@ function Section(guild) {
     spacing: nativeDefault.space.PX_8,
     children: null,
   };
-  items = [c4(guild(6947).TableRowGroupTitle, { title, style: tmp.sectionTitle })];
+  items = [c4(guild(6948).TableRowGroupTitle, { title, style: tmp.sectionTitle })];
   const obj4 = {
     accessibilityRole: "button",
     accessibilityState: { disabled: null != addDisabledReason },
@@ -151,7 +151,7 @@ function Section(guild) {
     str = "text-muted";
   }
   obj4.children = c4(guild(5762).Text, { variant: "body-sm/medium", color: str, children: addText });
-  items[1] = c4(guild(6865).PressableOpacity, obj4);
+  items[1] = c4(guild(6866).PressableOpacity, obj4);
   obj2.children = items;
   const items1 = [closure_5(guild(5761).Stack, obj2), ,];
   if (sortedOverwrites.length > 0) {
@@ -165,7 +165,7 @@ function Section(guild) {
         ),
       ),
     };
-    let tmp8Result = tmp8(tmp7(6947).TableRowGroup, obj5);
+    let tmp8Result = tmp8(tmp7(6948).TableRowGroup, obj5);
   } else {
     const obj6 = { text: noneSelectedText };
     tmp8Result = tmp8(GuildSettingsModalIntegrationEmptyCardDefault, obj6);
@@ -182,8 +182,8 @@ function Section(guild) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-let items = [fn(5179).DENY, fn(5179).ALLOW];
-const createStyles = fn(5242);
+let items = [fn(5181).DENY, fn(5181).ALLOW];
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({
   bannerText: { flexShrink: 1 },
   sectionTitle: { flexShrink: 1, marginBottom: 0 },
@@ -249,7 +249,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
       obj9.text = intl3.string(guildId(tmp3[11]).t["HO/oXl"]);
       obj9.onPress = function onPress() {
         return ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(20690, dependencyMap.paths),
+          asyncRequireImpl(20735, dependencyMap.paths),
           "DefaultMemberPermissions",
           { defaultMemberPermissions, guildId },
         );
@@ -308,7 +308,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
       obj2.search = useAddCommandPermissions.useCommandPermissionMemberRoleSearch;
       obj2.searchPlaceholder = stringResult1;
       obj2.selectedPermissionCount = selectedPermissionCount;
-      obj.openLazy(asyncRequireImpl(20685, dependencyMap.paths), "AddCommandPermissions", obj2);
+      obj.openLazy(asyncRequireImpl(20730, dependencyMap.paths), "AddCommandPermissions", obj2);
     };
     items2[2] = editPermissions(Section, obj10);
     const obj11 = {
@@ -360,7 +360,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
       obj2.search = useAddCommandPermissions.useCommandPermissionChannelSearch;
       obj2.searchPlaceholder = stringResult1;
       obj2.selectedPermissionCount = selectedPermissionCount;
-      obj.openLazy(asyncRequireImpl(20685, dependencyMap.paths), "AddCommandPermissions", obj2);
+      obj.openLazy(asyncRequireImpl(20730, dependencyMap.paths), "AddCommandPermissions", obj2);
     };
     items2[3] = editPermissions(Section, obj11);
     obj12.children = items2;

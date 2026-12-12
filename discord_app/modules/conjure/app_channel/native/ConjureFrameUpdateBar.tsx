@@ -30,10 +30,10 @@ class ConjureFrameUpdateBarContent {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(19508).useConjureFrameUpdateAvailable;
+let closure_6 = fn(19551).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1 }, bar: null, text: null };
 const rect = {
   position: "absolute",

@@ -4,7 +4,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../../stores/GuildStore.tsx";
 
 const require = fn;
-const isGuildNSFW = fn(5109).isGuildNSFW;
+const isGuildNSFW = fn(5111).isGuildNSFW;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const size = fn(2);

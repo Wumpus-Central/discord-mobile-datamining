@@ -6,7 +6,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   attachmentPills: { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 },
   attachmentPill: null,
@@ -54,7 +54,7 @@ export default function ConjureAttachmentPills(projectId) {
             children: id.name,
           });
           let tmp12 = jsx(
-            projectId(6858).Card,
+            projectId(6859).Card,
             {
               style: closure_1.attachmentPill,
               onPress() {

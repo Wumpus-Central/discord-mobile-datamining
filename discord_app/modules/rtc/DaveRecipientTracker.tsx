@@ -34,7 +34,7 @@ class DaveRecipientTracker {
       lingerCount: 0,
       lingerTotalDuration: 0,
       lingerMaxDuration: 0,
-      lingerMaxCause: "assign",
+      lingerMaxCause: "backgroundColor",
     };
     set = new Set();
     merged[4] = set;
@@ -70,7 +70,7 @@ prototype["mlsMessageSubmitted"] = function mlsMessageSubmitted(arg0) {
   const submitted = this.submitted;
   submitted.push(arg0);
 };
-prototype["mlsMessageProcessed"] = function mlsMessageProcessed(arg0, arg1, protocolVersion, items) {
+prototype["mlsMessageProcessed"] = function mlsMessageProcessed(arg0, arg1, arg2, items) {
   const self = this;
   ({ submitted, submitted: submitted2 } = this);
   submitted2.splice(0, submitted.indexOf(arg0) + 1);
@@ -79,7 +79,7 @@ prototype["mlsMessageProcessed"] = function mlsMessageProcessed(arg0, arg1, prot
     const _Set = Set;
     set = new Set(items);
     self.newestRoster = set;
-    self.prepare(arg0, protocolVersion);
+    self.prepare(arg0, arg2);
     if (0 === arg0) {
       self.execute(arg0, false);
     } else {
@@ -95,7 +95,7 @@ prototype["mlsMessageProcessed"] = function mlsMessageProcessed(arg0, arg1, prot
     self.update();
   }
 };
-prototype["transitionPrepared"] = function transitionPrepared(arg0, protocolVersion) {
+prototype["transitionPrepared"] = function transitionPrepared(arg0, arg1) {
   const self = this;
   if (0 === arg0) {
     const prepared = self.prepared;
@@ -104,7 +104,7 @@ prototype["transitionPrepared"] = function transitionPrepared(arg0, protocolVers
       return true;
     });
   }
-  self.prepare(arg0, protocolVersion);
+  self.prepare(arg0, arg1);
   if (0 === arg0) {
     self.execute(arg0, false);
   }

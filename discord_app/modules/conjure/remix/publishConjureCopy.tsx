@@ -1,11 +1,11 @@
 // discord_app/modules/conjure/remix/publishConjureCopy.tsx
-import router_utils from "../../routing/router_utils.tsx";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
-import transitionToGuild from "../../routing/transitionToGuild.native.tsx";
-import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup.tsx";
 import conjurePreviewModes from "../preview/conjurePreviewModes.tsx";
-import ConjureServerWidgetActionCreators from "../server_widgets/ConjureServerWidgetActionCreators.tsx";
+import pickPrimaryRemixDestination from "../destinations/pickPrimaryRemixDestination.tsx";
+import openConjureDestination from "../destinations/openConjureDestination.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
+import GuildStore from "../../../stores/GuildStore.tsx";
+import PermissionStore from "../../../stores/PermissionStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 require = fn;
@@ -47,7 +47,7 @@ function needsInstallConsent(arg0) {
 }
 function allowConjureRemixPermissions() {
   const self = this;
-  const apply = closure_8.apply;
+  const apply = closure_10.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -55,7 +55,7 @@ function allowConjureRemixPermissions() {
   }
   return applyArgumentsResult;
 }
-let closure_8 = async function _allowConjureRemixPermissions(arg0) {
+let closure_10 = async function _allowConjureRemixPermissions(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -66,7 +66,7 @@ let closure_8 = async function _allowConjureRemixPermissions(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -108,16 +108,16 @@ let closure_8 = async function _allowConjureRemixPermissions(arg0) {
             const obj8 = { value, done: true };
             return obj8;
           } else {
-            closure_130_2 = closure_131_0(closure_131_2[5]).conjurePendingBotPermissions(
-              closure_131_4.getIntegrationStatus(closure_130_0),
+            closure_130_2 = closure_131_0(closure_131_2[7]).conjurePendingBotPermissions(
+              closure_131_6.getIntegrationStatus(closure_130_0),
             );
-            closure_130_3 = closure_131_1(closure_131_2[6])(closure_130_1);
+            closure_130_3 = closure_131_1(closure_131_2[8])(closure_130_1);
             let result = null;
             if (null != closure_130_2) {
               result = null;
               if (null != closure_130_3) {
-                result = closure_131_0(closure_131_2[5]).conjureBotPermissionsWithin(closure_130_2, closure_130_3);
-                const obj2 = closure_131_0(closure_131_2[5]);
+                result = closure_131_0(closure_131_2[7]).conjureBotPermissionsWithin(closure_130_2, closure_130_3);
+                const obj2 = closure_131_0(closure_131_2[7]);
               }
             }
             closure_130_4 = result;
@@ -125,12 +125,12 @@ let closure_8 = async function _allowConjureRemixPermissions(arg0) {
               c5 = 3;
               c6 = 1;
               const obj9 = {
-                value: closure_131_0(closure_131_2[4]).approveConjureBotPermissions(closure_130_0, closure_130_4),
+                value: closure_131_0(closure_131_2[6]).approveConjureBotPermissions(closure_130_0, closure_130_4),
                 done: false,
               };
               return obj9;
             }
-            const obj10 = closure_131_0(closure_131_2[5]);
+            const obj10 = closure_131_0(closure_131_2[7]);
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -155,7 +155,7 @@ let closure_8 = async function _allowConjureRemixPermissions(arg0) {
     }
   }
 };
-let closure_9 = async function _publishConjureCopy(arg0) {
+let closure_11 = async function _publishConjureCopy(arg0) {
   if (c9 === 2) {
     c9 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -166,7 +166,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -211,25 +211,25 @@ let closure_9 = async function _publishConjureCopy(arg0) {
             const obj6 = { value, done: true };
             return obj6;
           } else if (value) {
-            if (null != obj11.conjurePendingBotPermissions(closure_133_4.getIntegrationStatus(closure_132_0))) {
+            if (null != obj11.conjurePendingBotPermissions(closure_133_6.getIntegrationStatus(closure_132_0))) {
               c9 = 3;
               return { value: null, done: true };
             } else {
-              if (!obj20.approvesConjureProjectPermissions(closure_133_4.getIntegrationStatus(closure_132_0))) {
-                if (closure_133_6(closure_132_0)) {
+              if (!obj20.approvesConjureProjectPermissions(closure_133_6.getIntegrationStatus(closure_132_0))) {
+                if (closure_133_8(closure_132_0)) {
                   c6 = 1;
                   c8 = 4;
                   c9 = 1;
                   const obj8 = {
-                    value: closure_133_0(closure_133_2[7]).requestConjureInstallConsent(closure_132_0, closure_132_1),
+                    value: closure_133_0(closure_133_2[9]).requestConjureInstallConsent(closure_132_0, closure_132_1),
                     done: false,
                   };
                   return obj8;
                 }
               }
-              obj20 = closure_133_0(closure_133_2[5]);
+              obj20 = closure_133_0(closure_133_2[7]);
             }
-            obj11 = closure_133_0(closure_133_2[5]);
+            obj11 = closure_133_0(closure_133_2[7]);
           } else {
             c9 = 3;
             return { value: null, done: true };
@@ -245,8 +245,8 @@ let closure_9 = async function _publishConjureCopy(arg0) {
           if (closure_132_4 instanceof Error) {
             let message = closure_132_4.message;
           } else {
-            const intl = closure_133_0(closure_133_2[10]).intl;
-            message = intl.string(closure_133_1(closure_133_2[11]).gMWZeG);
+            const intl = closure_133_0(closure_133_2[12]).intl;
+            message = intl.string(closure_133_1(closure_133_2[13]).gMWZeG);
           }
           closure_132_2 = message;
         } else if (4 === tmp9) {
@@ -264,7 +264,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
             return { value: null, done: true };
           } else {
             c6 = 0;
-            if (closure_133_6(closure_132_0)) {
+            if (closure_133_8(closure_132_0)) {
               c9 = 3;
               return { value: null, done: true };
             }
@@ -282,7 +282,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
             closure_132_3 = value;
             let tmp21 = null;
             if (true !== closure_132_3.ok) {
-              tmp21 = closure_133_1(closure_133_2[9])(closure_132_3);
+              tmp21 = closure_133_1(closure_133_2[11])(closure_132_3);
             }
             closure_132_2 = tmp21;
             c6 = 0;
@@ -292,7 +292,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
                 projectId: closure_132_0,
                 message: closure_132_2,
               };
-              closure_133_1(closure_133_2[12]).dispatch(obj15);
+              closure_133_1(closure_133_2[14]).dispatch(obj15);
               c9 = 3;
               return { value: null, done: true };
             } else {
@@ -300,7 +300,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
               c8 = 8;
               c9 = 1;
               const obj16 = {
-                value: closure_133_0(closure_133_2[13]).refreshPublishedProject(closure_132_0, { isPreview: false }),
+                value: closure_133_0(closure_133_2[15]).refreshPublishedProject(closure_132_0, { isPreview: false }),
                 done: false,
               };
               return obj16;
@@ -310,10 +310,10 @@ let closure_9 = async function _publishConjureCopy(arg0) {
           if (6 === tmp9) {
             c6 = 0;
             value = {};
-            closure_133_0(closure_133_2[7]).waitForAppChannel(closure_132_0, closure_132_1);
+            closure_133_0(closure_133_2[9]).waitForAppChannel(closure_132_0, closure_132_1);
             c8 = 7;
             c9 = 1;
-            const obj4 = closure_133_0(closure_133_2[7]);
+            const obj4 = closure_133_0(closure_133_2[9]);
           } else if (7 === tmp9) {
             if (arg0 === 1) {
               c9 = 3;
@@ -342,7 +342,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
         c6 = 2;
         c8 = 5;
         c9 = 1;
-        const obj19 = { value: closure_133_0(closure_133_2[8]).publishProject(closure_132_0), done: false };
+        const obj19 = { value: closure_133_0(closure_133_2[10]).publishProject(closure_132_0), done: false };
         return obj19;
       }
     } catch (tmp81) {
@@ -360,14 +360,14 @@ let closure_9 = async function _publishConjureCopy(arg0) {
     }
   }
 };
-const Routes = fn(1071).Routes;
+const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/remix/publishConjureCopy.tsx");
 
 export { allowConjureRemixPermissions };
 export function publishConjureCopy() {
   const self = this;
-  const apply = closure_9.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -375,16 +375,31 @@ export function publishConjureCopy() {
   }
   return applyArgumentsResult;
 }
-export function openConjureCopy(projectId, guildId, appChannelId, openOwnProfileWidgets) {
-  if (null != appChannelId) {
-    router_utils.transitionTo(Routes.CHANNEL(guildId, appChannelId));
-  } else {
-    transitionToGuild.transitionToGuild(guildId);
-    if (obj2.hasProfileWidget(ConjureProjectStore.getProject(projectId))) {
-      const conjureServerProfileWidgets = ConjureServerWidgetActionCreators.fetchConjureServerProfileWidgets();
-      openOwnProfileWidgets(guildId);
-      const tmp2Result = ConjureServerWidgetActionCreators;
-    }
-    obj2 = useConjureCopyWidgetSetup;
+export function openConjureCopy(projectId, guildId) {
+  let tmp = appChannelId;
+  if (appChannelId === undefined) {
+    tmp = null;
   }
+  let guild = null;
+  const project = ConjureProjectStore.getProject(projectId);
+  if (null != guildId) {
+    guild = GuildStore.getGuild(guildId);
+  }
+  let canResult = null != guild;
+  if (canResult) {
+    canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
+  }
+  const result = pickPrimaryRemixDestination.pickPrimaryRemixDestination({
+    project,
+    guildId,
+    appChannelId: tmp,
+    canManageGuild: canResult,
+  });
+  let flag = null != result;
+  if (flag) {
+    const result1 = openConjureDestination.openConjureDestination(result, { transitionToGuildFirst: true });
+    flag = true;
+    const tmp8Result = openConjureDestination;
+  }
+  return flag;
 }

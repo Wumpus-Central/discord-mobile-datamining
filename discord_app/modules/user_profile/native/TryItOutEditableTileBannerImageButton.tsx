@@ -35,7 +35,7 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   const tryItOutBanner = stateFromStoresObject.tryItOutBanner;
   const obj2 = { displayProfile: tmp, bannerChange: tryItOutBanner, accessibilityValue: null, onPress: null };
   let obj = user(504);
-  obj2.accessibilityValue = user(16586).getBannerAccessibleValue(
+  obj2.accessibilityValue = user(16615).getBannerAccessibleValue(
     tryItOutBanner,
     stateFromStoresObject.currentProfileBanner,
   );

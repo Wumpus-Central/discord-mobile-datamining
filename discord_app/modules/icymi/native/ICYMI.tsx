@@ -40,10 +40,10 @@ import ICYMIStore from "../ICYMIStore.tsx";
 const require = globalThis.__r;
 
 const util = LeftBackIconWithBadge(1113);
-const Pressables = LeftBackIconWithBadge(6865);
-const XSmallIcon = LeftBackIconWithBadge(6940);
-const BackIconWithBadge = LeftBackIconWithBadge(16574);
-const notifications_Notifications = LeftBackIconWithBadge(18835);
+const Pressables = LeftBackIconWithBadge(6866);
+const XSmallIcon = LeftBackIconWithBadge(6941);
+const BackIconWithBadge = LeftBackIconWithBadge(16603);
+const notifications_Notifications = LeftBackIconWithBadge(18875);
 require = fn;
 function SettingsButton() {
   return gesture(IconButton.IconButton, {
@@ -185,7 +185,7 @@ function ICYMI(inNestedNavigator) {
       hasOpenedEnoughTimesResult = ICYMIStore.hasOpenedEnoughTimes();
     }
     if (hasOpenedEnoughTimesResult) {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18909, dependencyMap.paths), "ICYMIFeedbackSheet", {});
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18949, dependencyMap.paths), "ICYMIFeedbackSheet", {});
     }
   }, items6);
   const ref = handleOnRefresh.useRef(null);
@@ -231,7 +231,7 @@ function ICYMI(inNestedNavigator) {
     } else {
       let obj = {
         scrollToTop() {
-          isFocused(11586).showForLaterModal(isFocused(11587).SavedMessageSortTypes.BOOKMARK);
+          isFocused(11601).showForLaterModal(isFocused(11602).SavedMessageSortTypes.BOOKMARK);
         },
       };
       ref1.current = obj;
@@ -421,11 +421,11 @@ function keyExtractor(id) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, RefreshControl: closure_6 } = get_ActivityIndicator);
-let closure_12 = fn(18885).NUM_GUILDS_EXTENDED_ONBOARDING;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+let closure_12 = fn(18925).NUM_GUILDS_EXTENDED_ONBOARDING;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_17 = createStyles.createStyles((paddingTop) => {
   const obj = {
     containerOuterTablet: {
@@ -438,7 +438,7 @@ let closure_17 = createStyles.createStyles((paddingTop) => {
   };
   return obj;
 });
-const createICYMIStyles = fn(18886);
+const createICYMIStyles = fn(18926);
 let closure_18 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = {
     container: { flex: 1, flexShrink: 1, flexGrow: 1 },

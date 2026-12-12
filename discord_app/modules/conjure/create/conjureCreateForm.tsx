@@ -3,7 +3,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/create/conjureCreateForm.tsx");
 
-export function isConjureEligibleGuild(arr, guildId) {
+export function isConjureEligibleGuild(tmpResult11, guildId) {
   closure_0 = guildId;
-  return arr.some((id) => id.id === closure_0);
+  return tmpResult11.some((id) => id.id === closure_0);
 }

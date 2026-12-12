@@ -1,12 +1,12 @@
 // discord_app/polyfillsNative.tsx
 import q from "../_runtime/01250_q.js";
 import Buffer from "../_runtime/01269_Buffer.js";
-import _mod16329 from "../_runtime/metro/16329__.js";
+import _mod16357 from "../_runtime/metro/16357__.js";
 import Logger from "modules/debug/Logger.tsx";
-import 16235__ from "../_runtime/metro/16235__.js";
-import get_ActivityIndicator from "../_runtime/metro/16305__.js";
-import _typeof from "../_runtime/metro/16323__.js";
-import GetOption from "../_runtime/metro/16326__.js";
+import 16263__ from "../_runtime/metro/16263__.js";
+import get_ActivityIndicator from "../_runtime/metro/16333__.js";
+import _typeof from "../_runtime/metro/16351__.js";
+import GetOption from "../_runtime/metro/16354__.js";
 import size from "../_runtime/metro/00002__.js";
 
 if (typeof process === "undefined") {
@@ -21,7 +21,7 @@ if (!global.self) {
   global.self = global;
 }
 if (null == window.crypto) {
-  const _module5 = _mod16329;
+  const _module5 = _mod16357;
   const _window = window;
   window.crypto = global.crypto;
 }

@@ -46,7 +46,7 @@ let closure_16 = async function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -126,8 +126,8 @@ const Constants = fn(1071);
 } = Constants);
 let obj2 = new LoggerDefault("VoiceEngineStreamingManager");
 obj2.enableNativeLogger(true);
-const timeout = new fn(5085).Timeout();
-const timeout1 = new fn(5085).Timeout();
+const timeout = new fn(5087).Timeout();
+const timeout1 = new fn(5087).Timeout();
 let closure_14 = [];
 const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
 class VoiceEngineStreamingManager extends tmp6 {
@@ -168,7 +168,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12007).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12023).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5805);
@@ -194,7 +194,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp9Result = tmp9(5823);
       }
-      obj2 = currentUserActiveStream(12007);
+      obj2 = currentUserActiveStream(12023);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1113).intl;

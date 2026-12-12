@@ -2,8 +2,8 @@
 import util from "../../../intl/index.native.tsx";
 import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import conjureBotPermissions from "conjureBotPermissions.tsx";
-import conjurePreviewModes from "../preview/conjurePreviewModes.tsx";
 import ConjurePublishTypes from "ConjurePublishTypes.tsx";
+import conjurePreviewModes from "../preview/conjurePreviewModes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 function resolveConjurePublishAction(input) {
@@ -84,24 +84,44 @@ function resolveConjurePublishAction(input) {
     result1 = conjurePreviewModes.requiresPermissionReview(obj7);
     const tmp17Result = conjurePreviewModes;
   }
+  let tmp24 = tmp9;
+  if (!tmp9) {
+    tmp24 = "user" === installScope && input.ownerInstallMissing;
+    const tmp25 = "user" === installScope && input.ownerInstallMissing;
+  }
+  const tmp26 = ConjurePublishTypes.isConjureLive(tmp.publishState) && !tmp24;
+  const intl2 = util.intl;
+  const string = intl2.string;
+  if (tmp26) {
+    let stringResult = string(_modDef4381["120EFN"]);
+    let tmp27 = importDefault;
+  } else {
+    if ("guild" === installScope) {
+      let HC4Z7C = _modDef4381.eayJhs;
+      tmp27 = importDefault;
+    } else {
+      tmp27 = importDefault;
+      HC4Z7C = _modDef4381.HC4Z7C;
+    }
+    stringResult = string(HC4Z7C);
+  }
   const obj8 = {
-    label: null,
+    label: stringResult,
     intent: null,
     permissionsChanged: null,
     isUpdate: null,
+    adds: null,
     upToDate: null,
     disabledReason: null,
     confirmReason: null,
     missingSurface: null,
     pendingBotPermissions: null,
   };
-  const intl2 = util.intl;
-  obj8.label = intl2.string(_modDef4381["120EFN"]);
-  let str4 = "publish";
+  let str5 = "publish";
   if (result1) {
-    str4 = "consent_then_publish";
+    str5 = "consent_then_publish";
   }
-  obj8.intent = str4;
+  obj8.intent = str5;
   if (result1) {
     let prop2;
     if (integrationStatus != null) {
@@ -110,49 +130,50 @@ function resolveConjurePublishAction(input) {
     result1 = true === prop2;
   }
   obj8.permissionsChanged = result1;
-  obj8.isUpdate = "live_outdated" === tmp.publishState && !tmp9;
-  let tmp26 = "live_current" === tmp.publishState;
-  if (!tmp26) {
-    tmp26 = "live_auto_synced" === tmp.publishState;
+  obj8.isUpdate = "live_outdated" === tmp.publishState && !tmp24;
+  obj8.adds = !tmp26;
+  let tmp32 = "live_current" === tmp.publishState;
+  if (!tmp32) {
+    tmp32 = "live_auto_synced" === tmp.publishState;
   }
-  if (tmp26) {
-    tmp26 = !tmp9;
+  if (tmp32) {
+    tmp32 = !tmp24;
   }
-  obj8.upToDate = tmp26;
+  obj8.upToDate = tmp32;
   obj8.disabledReason = formatResult;
-  let tmp27 = null;
+  let tmp33 = null;
   if (null == formatResult) {
-    let str6 = input.guildName;
+    let str7 = input.guildName;
     let formatResult1 = null;
     if ("guild" === input.installScope) {
       formatResult1 = null;
-      if (tmp29) {
+      if (tmp35) {
         formatResult1 = null;
-        if (false === tmp28) {
+        if (false === tmp34) {
           const intl3 = util.intl;
-          if (str6 == null) {
-            str6 = "";
+          if (str7 == null) {
+            str7 = "";
           }
-          const obj9 = { server: str6 };
-          formatResult1 = intl3.format(_modDef4381.eHYXFg, obj9);
+          const obj9 = { server: str7 };
+          formatResult1 = intl3.format(tmp27(4381).eHYXFg, obj9);
         }
       }
     }
-    tmp27 = formatResult1;
+    tmp33 = formatResult1;
   }
-  obj8.confirmReason = tmp27;
-  let tmp31 = null;
+  obj8.confirmReason = tmp33;
+  let tmp37 = null;
   if (tmp9) {
-    let str9 = "bot";
+    let str10 = "bot";
     if ("activity" === tmp.surface) {
-      str9 = "bot";
+      str10 = "bot";
       if (false !== input.botInGuild) {
-        str9 = "channel";
+        str10 = "channel";
       }
     }
-    tmp31 = str9;
+    tmp37 = str10;
   }
-  obj8.missingSurface = tmp31;
+  obj8.missingSurface = tmp37;
   let prop3 = null;
   if ("guild" === installScope) {
     prop3 = input.allowableBotPermissions;
@@ -162,6 +183,21 @@ function resolveConjurePublishAction(input) {
 }
 let result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishAction.tsx");
 
+export function conjurePublishActionLabel(arg0, arg1) {
+  const intl = util.intl;
+  const string = intl.string;
+  if (arg1) {
+    let stringResult = string(_modDef4381["120EFN"]);
+  } else {
+    if ("guild" === arg0) {
+      let HC4Z7C = _modDef4381.eayJhs;
+    } else {
+      HC4Z7C = _modDef4381.HC4Z7C;
+    }
+    stringResult = string(HC4Z7C);
+  }
+  return stringResult;
+}
 export { resolveConjurePublishAction };
 export function conjurePublishButtonState(memo, canPublish) {
   const status = memo.status;
@@ -183,14 +219,11 @@ export function conjurePublishButtonState(memo, canPublish) {
                 if (null == tmp4) {
                   str2 = "action_needed";
                   if (!canPublish.awaitingApproval) {
-                    str2 = "action_needed";
-                    if (!canPublish.ownerInstallMissing) {
-                      let str3 = "up_to_date";
-                      if ("live_auto_synced" === publishState) {
-                        str3 = "auto_synced";
-                      }
-                      str2 = str3;
+                    let str3 = "up_to_date";
+                    if ("live_auto_synced" === publishState) {
+                      str3 = "auto_synced";
                     }
+                    str2 = str3;
                   }
                 }
               }

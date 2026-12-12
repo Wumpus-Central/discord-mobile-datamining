@@ -47,7 +47,7 @@ function GuildPowerupsCoachmark(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     marginVertical: fn(5799).CHANNEL_MARGIN_VERTICAL,
@@ -63,7 +63,7 @@ export default function GuildPowerupsChannelRow(guildId) {
   guildId = guildId.guildId;
   let dismissNewBadgeIfShown;
   const ref = noop.useRef(null);
-  const tmp5 = dismissNewBadgeIfShown(13501)(guildId);
+  const tmp5 = dismissNewBadgeIfShown(13517)(guildId);
   let indicator;
   const tmp = closure_8();
   if (tmp5 != null) {
@@ -77,13 +77,13 @@ export default function GuildPowerupsChannelRow(guildId) {
     }
     tmp8 = null != popout;
   }
-  const tmp6Result = dismissNewBadgeIfShown(13516)(guildId, tmp8);
+  const tmp6Result = dismissNewBadgeIfShown(13532)(guildId, tmp8);
   dismissNewBadgeIfShown = tmp6Result.dismissNewBadgeIfShown;
   let showUnread;
   if (tmp5 != null) {
     showUnread = tmp5.showUnread;
   }
-  const ChannelModes = guildId(13362).ChannelModes;
+  const ChannelModes = guildId(13378).ChannelModes;
   if (true === showUnread) {
     let DEFAULT = ChannelModes.UNREAD_IMPORTANT;
     let tmp14 = tmp13;
@@ -117,7 +117,7 @@ export default function GuildPowerupsChannelRow(guildId) {
     icon: null,
     channelInfo: null,
   };
-  const tmp6 = dismissNewBadgeIfShown(13516);
+  const tmp6 = dismissNewBadgeIfShown(13532);
   const intl = tmp14(1113).intl;
   obj4.accessibilityLabel = intl.string(dismissNewBadgeIfShown(2913).yv3DJJ);
   obj4.accessibilityState = { selected: false };
@@ -125,11 +125,11 @@ export default function GuildPowerupsChannelRow(guildId) {
   const intl2 = tmp14(1113).intl;
   obj5.name = intl2.string(dismissNewBadgeIfShown(2913).yv3DJJ);
   obj5.mode = DEFAULT;
-  obj4.name = closure_5(tmp14(13362).BaseChannelName, obj5);
-  const tmp3Result = dismissNewBadgeIfShown(13362);
-  obj4.icon = closure_5(tmp14(13362).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18471).BoostTier2Icon });
+  obj4.name = closure_5(tmp14(13378).BaseChannelName, obj5);
+  const tmp3Result = dismissNewBadgeIfShown(13378);
+  obj4.icon = closure_5(tmp14(13378).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18511).BoostTier2Icon });
   if (tmp6Result.showNewBadgeOnRow) {
-    let tmp16Result = closure_5(tmp14(13259).NewBadge, {});
+    let tmp16Result = closure_5(tmp14(13274).NewBadge, {});
   } else {
     let indicator1;
     if (tmp5 != null) {
@@ -143,5 +143,5 @@ export default function GuildPowerupsChannelRow(guildId) {
   items1[1] = closure_5(tmp3Result, obj4);
   obj2.children = items1;
   obj8.children = closure_6(View, obj2);
-  return closure_5(tmp14(7660).LayerScope, obj8);
+  return closure_5(tmp14(7661).LayerScope, obj8);
 }

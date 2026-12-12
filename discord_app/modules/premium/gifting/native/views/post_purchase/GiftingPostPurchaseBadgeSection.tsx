@@ -5,7 +5,7 @@ import _modDef2977 from "../../../GiftingBadge.messages.js";
 import _modDef2983 from "../../../GiftingPostPurchase.messages.js";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../../../design/components/Button/native/Button.native.tsx";
-import _modDef8649 from "../../../../../../../_runtime/metro/08649__.js";
+import _modDef8654 from "../../../../../../../_runtime/metro/08654__.js";
 import GiftingBadgeIconDefault from "../GiftingBadgeIcon.tsx";
 import GiftingPostPurchaseSection from "GiftingPostPurchaseSection.tsx";
 import useGiftingPostPurchaseBadge from "../../../hooks/useGiftingPostPurchaseBadge.tsx";
@@ -120,7 +120,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(13980).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(13997).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {
@@ -160,10 +160,10 @@ function GiftingBadgeTierTrack(tiers) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(8901).getSingleRequirementThreshold;
+let closure_7 = fn(8906).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   tiers: { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 },
   tier: { alignItems: "center" },
@@ -269,7 +269,7 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     let tmp9Result = null != isExpanded;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: null };
-      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8649, text: null, onPress: null };
+      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8654, text: null, onPress: null };
       const intl = util.intl;
       obj9.text = intl.string(_modDef2983.pDCIPB);
       obj9.onPress = onSendGift;

@@ -21,14 +21,14 @@ function compareUserItems(user, user2) {
   return compareResult;
 }
 const View = fn(17).View;
-const UserRowModes = fn(9023).UserRowModes;
+const UserRowModes = fn(9028).UserRowModes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, AnalyticsSections: closure_11, RelationshipTypes: closure_12 } = Constants);
-let closure_13 = fn(10621).MINIMUM_PENDING_INCOMING_COUNT_FOR_CLEAR_ALL;
+let closure_13 = fn(10629).MINIMUM_PENDING_INCOMING_COUNT_FOR_CLEAR_ALL;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 let Outgoing = { Incoming: 0, [0]: "Incoming", Outgoing: 1, [1]: "Outgoing" };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { flex: 1 },
   noResultsContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 },
@@ -84,8 +84,8 @@ let result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/scr
 export default function FriendRequestsScreen() {
   let tmp = onPress();
   let WumpusCouchSpotIllustration = dependencyMap;
-  const analyticsLocations = first(7666)(first(7693).FRIEND_REQUESTS).analyticsLocations;
-  let tmp3 = first(7666);
+  const analyticsLocations = first(7667)(first(7694).FRIEND_REQUESTS).analyticsLocations;
+  let tmp3 = first(7667);
   items = [pendingOutgoingIds];
   const stateFromStoresArray = analyticsLocations(563).useStateFromStoresArray(items, () => {
     const localItems = pendingOutgoingIds.localItems;
@@ -101,7 +101,7 @@ export default function FriendRequestsScreen() {
     });
   });
   closure_129_0 = stateFromStoresArray;
-  const NotificationCenterAckedBeforeId = analyticsLocations(5066).NotificationCenterAckedBeforeId;
+  const NotificationCenterAckedBeforeId = analyticsLocations(5068).NotificationCenterAckedBeforeId;
   const setting = NotificationCenterAckedBeforeId.useSetting();
   closure_129_1 = setting;
   let items1 = [stateFromStoresArray, setting];
@@ -131,9 +131,9 @@ export default function FriendRequestsScreen() {
   first = tmp9[0];
   dependencyMap = tmp11;
   let obj2 = analyticsLocations(563);
-  gameRelationshipsByType = analyticsLocations(15844).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
-  let obj3 = analyticsLocations(15844);
-  gameRelationshipsByType1 = analyticsLocations(15844).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
+  gameRelationshipsByType = analyticsLocations(15871).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
+  let obj3 = analyticsLocations(15871);
+  gameRelationshipsByType1 = analyticsLocations(15871).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
   const items3 = [gameRelationshipsByType, gameRelationshipsByType1];
   const memo = gameRelationshipsByType1.useMemo(() => {
     set = new Set();
@@ -145,7 +145,7 @@ export default function FriendRequestsScreen() {
     });
     return Array.from(set);
   }, items3);
-  first(7672)(memo);
+  first(7673)(memo);
   const items4 = [first, tmp9[1]];
   const memo1 = gameRelationshipsByType1.useMemo(
     () => getPendingRelationshipIds.getPendingRelationshipIds(first, closure_2),
@@ -155,7 +155,7 @@ export default function FriendRequestsScreen() {
   pendingOutgoingIds = memo1.pendingOutgoingIds;
   spamIds = memo1.spamIds;
   const ignoredUserIds = memo1.ignoredUserIds;
-  let obj4 = analyticsLocations(15844);
+  let obj4 = analyticsLocations(15871);
   const items5 = [ignoredUserIds];
   const items6 = [
     ignoredUserIds,
@@ -363,15 +363,15 @@ export default function FriendRequestsScreen() {
   obj9.label = intl2.string(analyticsLocations(1113).t.tWqcIF);
   items10[1] = obj9;
   obj7.items = items10;
-  const segmentedControlState = analyticsLocations(9281).useSegmentedControlState(obj7);
+  const segmentedControlState = analyticsLocations(9286).useSegmentedControlState(obj7);
   const obj10 = { value: analyticsLocations, children: null };
-  const items11 = [outgoingData(first(10613), { absolute: true })];
+  const items11 = [outgoingData(first(10621), { absolute: true })];
   const obj11 = { style: tmp.container, children: null };
-  const tmp4Result = analyticsLocations(9281);
+  const tmp4Result = analyticsLocations(9286);
   const items12 = [
     outgoingData(pendingIncomingIds, {
       style: tmp.tabs,
-      children: outgoingData(analyticsLocations(9282).SegmentedControl, { state: segmentedControlState }),
+      children: outgoingData(analyticsLocations(9287).SegmentedControl, { state: segmentedControlState }),
     }),
     ,
   ];
@@ -393,7 +393,7 @@ export default function FriendRequestsScreen() {
     const intl3 = tmp4(1113).intl;
     obj15.children = intl3.string(tmp4(1113).t.O8k7O4);
     obj14.children = tmp32(tmp4(5762).Text, obj15);
-    obj13.children = tmp32(tmp4(6865).PressableOpacity, obj14);
+    obj13.children = tmp32(tmp4(6866).PressableOpacity, obj14);
     tmp32Result = tmp32(tmp33, obj13);
   }
   items12[1] = tmp32Result;
@@ -407,20 +407,20 @@ export default function FriendRequestsScreen() {
       stringResult = intl4.string(tmp4(1113).t["yvzX/Z"]);
     }
     const obj17 = { title: stringResult, illustration: null, disableBackgroundOverlay: true };
-    WumpusCouchSpotIllustration = tmp4(17226).WumpusCouchSpotIllustration;
+    WumpusCouchSpotIllustration = tmp4(17257).WumpusCouchSpotIllustration;
     obj17.illustration = WumpusCouchSpotIllustration;
-    obj16.children = tmp32(tmp2(13342), obj17);
+    obj16.children = tmp32(tmp2(13358), obj17);
     tmp32(tmp33, obj16);
-    const tmp2Result = tmp2(13342);
+    const tmp2Result = tmp2(13358);
   } else {
     if (first1 === tmp25.Incoming) {
       outgoingSection = incomingSection;
     }
     const obj18 = { sections: outgoingSection, getItemProps: callback2, getSectionProps: callback1 };
-    items12[2] = tmp32(tmp4(10610).UsersFastList, obj18);
+    items12[2] = tmp32(tmp4(10618).UsersFastList, obj18);
     obj11.children = items12;
     items11[1] = tmp31(tmp33, obj11);
     obj10.children = items11;
-    return tmp31(tmp4(7666).AnalyticsLocationProvider, obj10);
+    return tmp31(tmp4(7667).AnalyticsLocationProvider, obj10);
   }
 }

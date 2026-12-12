@@ -174,7 +174,7 @@ const SUBTITLE_OPACITY_NORMAL = fn(5799).SUBTITLE_OPACITY_NORMAL;
 const UnreadSetting = fn(6101).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let PlatformUtils = fn(1381);
 let num = -1;
 if (PlatformUtils.isIOS()) {

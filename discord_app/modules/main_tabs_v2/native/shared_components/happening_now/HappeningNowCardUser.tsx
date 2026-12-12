@@ -7,11 +7,11 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(17439).HappeningNowCardTrackingType;
+let closure_7 = fn(17477).HappeningNowCardTrackingType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
 const LARGE = fn(1188).AvatarSizes.LARGE;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles({ content: { flex: 1, display: "flex", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting(

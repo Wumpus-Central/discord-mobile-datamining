@@ -13,7 +13,7 @@ import LinkIcon from "../../../../design/components/Icon/native/redesign/generat
 import PlatformsDefault from "../../../../lib/Platforms.tsx";
 import ExperimentalGameControllerLinkIcon from "../../../../design/components/Icon/native/redesign/generated/ExperimentalGameControllerLinkIcon.tsx";
 import WaterwheelsSectionLabelDefault from "../../cards/native/WaterwheelsSectionLabel.tsx";
-import _mod18572 from "../../../../../_runtime/metro/18572__.js";
+import _mod18612 from "../../../../../_runtime/metro/18612__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -21,7 +21,7 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio, Platform, StyleSheet, View: c3 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   shadow: null,
   section: null,
@@ -190,7 +190,7 @@ export default function DiscoverConnectionCard(onPress) {
   items6[2] = { backgroundColor: color };
   const obj20 = { accessible: false, source: null, style: null };
   const alphaResult = _modDef671(token2).alpha(0);
-  obj20.source = _mod18572;
+  obj20.source = _mod18612;
   obj20.style = tmp.steamIcon;
   obj19.children = React4(FastImageDefault, obj20);
   items5[1] = React4(React3, obj19);

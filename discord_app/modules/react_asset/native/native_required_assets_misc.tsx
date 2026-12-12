@@ -13,13 +13,13 @@ import _modDef1441 from "../../../../_runtime/metro/01441__.js";
 import _modDef1442 from "../../../../_runtime/metro/01442__.js";
 import _modDef1443 from "../../../../_runtime/metro/01443__.js";
 import _modDef1444 from "../../../../_runtime/metro/01444__.js";
-import _modDef21070 from "../../../../_runtime/metro/21070__.js";
-import _modDef21071 from "../../../../_runtime/metro/21071__.js";
-import _modDef21072 from "../../../../_runtime/metro/21072__.js";
-import _modDef21073 from "../../../../_runtime/metro/21073__.js";
-import _modDef21074 from "../../../../_runtime/metro/21074__.js";
-import _modDef21075 from "../../../../_runtime/metro/21075__.js";
-import _modDef21076 from "../../../../_runtime/metro/21076__.js";
+import _modDef21116 from "../../../../_runtime/metro/21116__.js";
+import _modDef21117 from "../../../../_runtime/metro/21117__.js";
+import _modDef21118 from "../../../../_runtime/metro/21118__.js";
+import _modDef21119 from "../../../../_runtime/metro/21119__.js";
+import _modDef21120 from "../../../../_runtime/metro/21120__.js";
+import _modDef21121 from "../../../../_runtime/metro/21121__.js";
+import _modDef21122 from "../../../../_runtime/metro/21122__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_misc.tsx");
@@ -39,11 +39,11 @@ export const NATIVE_REQUIRED_ASSETS_MISC = {
   DefaultGroup5: _modDef1442,
   DefaultGroup6: _modDef1443,
   DefaultGroup7: _modDef1444,
-  PoopDark: _modDef21070,
-  PoopLight: _modDef21071,
-  RoleSubscriptionBadge: _modDef21072,
-  RoleSubscriptionLanyard: _modDef21073,
-  RoleSubscriptionPurchaseCard: _modDef21074,
-  SummaryIndicatorEnd: _modDef21075,
-  SummaryIndicatorStart: _modDef21076,
+  PoopDark: _modDef21116,
+  PoopLight: _modDef21117,
+  RoleSubscriptionBadge: _modDef21118,
+  RoleSubscriptionLanyard: _modDef21119,
+  RoleSubscriptionPurchaseCard: _modDef21120,
+  SummaryIndicatorEnd: _modDef21121,
+  SummaryIndicatorStart: _modDef21122,
 };

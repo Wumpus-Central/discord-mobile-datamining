@@ -24,11 +24,11 @@ const prototype = function PushNotificationCacheManager() {
   applyArgumentsResult.handleUserUpdate = function handleUserUpdate() {
     currentUser = currentUser.getCurrentUser();
     if (null != currentUser) {
-      applyArgumentsResult(13399).setCurrentUser(currentUser.username, currentUser.id);
-      const obj2 = applyArgumentsResult(13399);
+      applyArgumentsResult(13415).setCurrentUser(currentUser.username, currentUser.id);
+      const obj2 = applyArgumentsResult(13415);
     } else {
-      applyArgumentsResult(13399).setCurrentUser(null, null);
-      const obj = applyArgumentsResult(13399);
+      applyArgumentsResult(13415).setCurrentUser(null, null);
+      const obj = applyArgumentsResult(13415);
     }
   };
   applyArgumentsResult.syncMultiAccountUsers = function syncMultiAccountUsers() {
@@ -40,15 +40,15 @@ const prototype = function PushNotificationCacheManager() {
       } else {
         obj4 = {};
         const item = validUsers.forEach((id) => {
-          obj4[id.id] = applyArgumentsResult(5297).getUserTag(id, { identifiable: "always" });
+          obj4[id.id] = applyArgumentsResult(5299).getUserTag(id, { identifiable: "always" });
         });
         obj3 = obj4;
       }
     } else {
       obj3 = {};
     }
-    obj4(13399).setMultiAccountUsers(obj3);
-    const obj = obj4(13399);
+    obj4(13415).setMultiAccountUsers(obj3);
+    const obj = obj4(13415);
   };
   applyArgumentsResult.handleLogout = function handleLogout() {
     const result = PushNotificationDefault.clearPushNotificationLogs();

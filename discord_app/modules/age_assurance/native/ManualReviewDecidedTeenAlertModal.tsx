@@ -21,7 +21,7 @@ export default function ManualReviewDecidedTeenAlertModal(teenAgeRange) {
         variant: "body-md/normal",
         color: "text-link",
         onPress() {
-          const obj = closure_1_1(8034);
+          const obj = closure_1_1(8039);
           const intl = closure_1_0(1113).intl;
           return obj.openUrl(closure_1_1(2195).getArticleURL(intl.string(closure_1_1(3699).agiNYw)));
         },

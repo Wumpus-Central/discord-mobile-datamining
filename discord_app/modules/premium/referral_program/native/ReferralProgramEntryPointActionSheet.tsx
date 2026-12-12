@@ -3,15 +3,15 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import _modDef8616 from "../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
+import _modDef8621 from "../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     display: "flex",
@@ -59,7 +59,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = noop.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(14067, dependencyMap.paths),
+      asyncRequireImpl(14084, dependencyMap.paths),
       "referral-program-share-action-sheet",
     );
   }, items);
@@ -69,7 +69,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const obj = { onDismiss: callback1, children: null };
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef8616 };
+  const obj4 = { uri: _modDef8621 };
   obj3.source = obj4;
   obj3.style = tmp.image;
   const items2 = [closure_6(FastImageDefault, obj3), , ,];
@@ -95,5 +95,5 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   items2[3] = closure_6(View, obj7);
   obj2.children = items2;
   obj.children = closure_7(View, obj2);
-  return closure_6(markAsDismissed(7652).BottomSheet, obj);
+  return closure_6(markAsDismissed(7653).BottomSheet, obj);
 }

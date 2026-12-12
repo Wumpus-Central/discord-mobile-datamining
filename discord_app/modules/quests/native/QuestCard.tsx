@@ -36,7 +36,7 @@ const Constants = fn(1082);
 ({ NOOP: closure_10, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let result = createStyles.experimental_createToken((theme) => {
   theme = theme.theme;
   const internal = nativeDefault.internal;
@@ -48,7 +48,7 @@ let result = createStyles.experimental_createToken((theme) => {
   const isThemeDarkResult = design_shared.isThemeDark(theme);
   return ColorUtils.hexOpacityToRgba(semanticColor, 0);
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let result1 = createStyles.experimental_createToken((theme) => {
   theme = theme.theme;
   const isThemeDarkResult = design_shared.isThemeDark(theme);
@@ -64,13 +64,13 @@ let result1 = createStyles.experimental_createToken((theme) => {
   }
   return ColorUtils.hexOpacityToRgba(semanticColor, num);
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let result2 = createStyles.experimental_createToken((theme) => {
   colors = nativeDefault.colors;
   return design_shared.isThemeDark(theme.theme) ? colors.BACKGROUND_SURFACE_HIGH : colors.BLACK;
 });
 let PX_16 = nativeDefault.space.PX_16;
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj = {
   container: {
     position: "relative",
@@ -204,7 +204,7 @@ obj.buttonContainers = {
 };
 obj.equalWidthContainer = { flexBasis: 0, flexGrow: 1, flexShrink: 1 };
 let closure_15 = createStyles.createStyles(obj);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_16 = createStyles.createStyleProperties({
   gradientStart: result,
   gradientMid: result1,
@@ -224,7 +224,33 @@ let result3 = size.fileFinishedImporting("modules/quests/native/QuestCard.tsx");
 export const ESTIMATED_CARD_HEIGHT = 348;
 export const QuestCard = noop.memo(function QuestCard(questContent) {
   function showQuestBottomSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17234, dependencyMap.paths), "QuestBottomSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17265, dependencyMap.paths), "QuestBottomSheet", {
+      questId: quest.id,
+      questContentPosition,
+      sourceQuestContent,
+    });
+  }
+  function handleViewRequirements() {
+    const obj = captureAdUserAction;
+    obj.captureAdUserAction({
+      type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL,
+      adCreativeType: AdCreativeType.AdCreativeType.QUEST,
+      adCreativeId: quest.id,
+      questContentCTA: AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS,
+      surfaceId: QUEST_HOME_MOBILE,
+      sourceQuestContent,
+      impressionId: getQuestImpressionId(),
+    });
+    const obj2 = {
+      type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL,
+      adCreativeType: AdCreativeType.AdCreativeType.QUEST,
+      adCreativeId: quest.id,
+      questContentCTA: AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS,
+      surfaceId: QUEST_HOME_MOBILE,
+      sourceQuestContent,
+      impressionId: getQuestImpressionId(),
+    };
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17265, dependencyMap.paths), "QuestBottomSheet", {
       questId: quest.id,
       questContentPosition,
       sourceQuestContent,
@@ -283,7 +309,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
   const tmp12 = PX_16;
   const tmp3Result = tmp3(tmp4[17]);
   const questGameLogotypeAssetUrl = tmp3(tmp4[20]).useQuestGameLogotypeAssetUrl(quest);
-  const tmp3Result41 = tmp3(tmp4[20]);
+  const tmp3Result42 = tmp3(tmp4[20]);
   ({ gradientEnd, gradientStart, gradientMid } = closure_16());
   const tmp17 = closure_16();
   let items1 = [quest.id];
@@ -308,12 +334,12 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
       obj.increment(obj2);
     }
   }, items3);
-  const tmp3Result42 = tmp3(tmp4[21]);
+  const tmp3Result43 = tmp3(tmp4[21]);
   const items4 = [authStore];
   const stateFromStores = tmp3(tmp4[25]).useStateFromStores(items4, () => authStore.getCurrentUser());
-  const tmp3Result43 = tmp3(tmp4[25]);
+  const tmp3Result44 = tmp3(tmp4[25]);
   const defaultRewardNameWithArticle = tmp3(tmp4[26]).getDefaultRewardNameWithArticle(quest.config, stateFromStores);
-  const tmp3Result44 = tmp3(tmp4[26]);
+  const tmp3Result45 = tmp3(tmp4[26]);
   const items5 = [QuestStore];
   const stateFromStoresObject = tmp3(tmp4[25]).useStateFromStoresObject(items5, () => ({
     reward: QuestStore.getRewards(quest.id),
@@ -323,7 +349,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
     questEnrollmentBlockedUntil: QuestStore.questEnrollmentBlockedUntil,
   }));
   ({ isFetchingRewardCode, isClaimingReward, questEnrollmentBlockedUntil } = stateFromStoresObject);
-  const tmp3Result45 = tmp3(tmp4[25]);
+  const tmp3Result46 = tmp3(tmp4[25]);
   const userStatus2 = quest.userStatus;
   let completedAt;
   if (userStatus2 != null) {
@@ -334,10 +360,10 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
     month: "long",
     day: "numeric",
   });
-  const tmp3Result46 = tmp3(tmp4[16]);
+  const tmp3Result47 = tmp3(tmp4[16]);
   const hasWatchVideoTasksResult = tmp3(tmp4[27]).hasWatchVideoTasks(quest);
   PX_16 = hasWatchVideoTasksResult;
-  const tmp3Result47 = tmp3(tmp4[27]);
+  const tmp3Result48 = tmp3(tmp4[27]);
   hasWatchVideoOnMobileTasks = tmp3(tmp4[20]).useHasWatchVideoOnMobileTasks(quest.config);
   const userStatus3 = quest.userStatus;
   let enrolledAt1;
@@ -356,28 +382,28 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
     claimedAt = userStatus5.claimedAt;
   }
   closure_16 = tmp36;
-  const tmp3Result48 = tmp3(tmp4[20]);
+  const tmp3Result49 = tmp3(tmp4[20]);
   const isQuestExpiredResult = tmp3(tmp4[28]).isQuestExpired(quest);
-  const tmp3Result49 = tmp3(tmp4[28]);
+  const tmp3Result50 = tmp3(tmp4[28]);
   const isQuestExpiredButWithinThirtyDayLookback = tmp3(tmp4[29]).getIsQuestExpiredButWithinThirtyDayLookback(quest);
-  const tmp3Result50 = tmp3(tmp4[29]);
-  const tmp3Result51 = tmp3(tmp4[30]);
+  const tmp3Result51 = tmp3(tmp4[29]);
+  const tmp3Result52 = tmp3(tmp4[30]);
   const tmp39 = quest(tmp4[31])();
   const isThemeDarkResult = tmp3(tmp4[11]).isThemeDark(tmp39);
-  const tmp3Result52 = tmp3(tmp4[11]);
+  const tmp3Result53 = tmp3(tmp4[11]);
   const result1 = tmp3(tmp4[26]).hasCollectiblesQuestReward(quest.config);
-  const tmp3Result53 = tmp3(tmp4[26]);
+  const tmp3Result54 = tmp3(tmp4[26]);
   let skuId = null;
   if (result1) {
     skuId = null;
     if (tmp100Result10) {
-      skuId = tmp3Result51.getDefaultReward(quest.config).skuId;
+      skuId = tmp3Result52.getDefaultReward(quest.config).skuId;
     }
   }
   const fetchCollectiblesProduct = tmp3(tmp4[32]).useFetchCollectiblesProduct(skuId);
   const product = fetchCollectiblesProduct.product;
   const isFetching = fetchCollectiblesProduct.isFetching;
-  const tmp3Result54 = tmp3(tmp4[32]);
+  const tmp3Result55 = tmp3(tmp4[32]);
   const items6 = [authStore];
   const currentUserHasVerifiedEmailOrPhone = tmp3(tmp4[25]).useStateFromStores(items6, () => {
     const currentUser = authStore.getCurrentUser();
@@ -387,7 +413,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
     }
     return result;
   });
-  const tmp3Result55 = tmp3(tmp4[25]);
+  const tmp3Result56 = tmp3(tmp4[25]);
   const items7 = [authStore];
   const currentUserHasVerifiedEmail = tmp3(tmp4[25]).useStateFromStores(items7, () => {
     const currentUser = authStore.getCurrentUser();
@@ -397,15 +423,15 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
     }
     return verified;
   });
-  const tmp3Result56 = tmp3(tmp4[25]);
+  const tmp3Result57 = tmp3(tmp4[25]);
   const mobileActivityQuest = tmp3(tmp4[20]).useMobileActivityQuest(quest);
   const isMobileActivityQuest = mobileActivityQuest.isMobileActivityQuest;
   const launchMobileActivity = mobileActivityQuest.launchMobileActivity;
-  const tmp3Result57 = tmp3(tmp4[20]);
+  const tmp3Result58 = tmp3(tmp4[20]);
   const token = tmp3(tmp4[33]).useToken(quest(tmp4[9]).colors.BACKGROUND_BASE_LOWER);
-  const tmp3Result58 = tmp3(tmp4[33]);
-  const token1 = tmp3(tmp4[33]).useToken(quest(tmp4[9]).colors.BACKGROUND_BASE_LOW);
   const tmp3Result59 = tmp3(tmp4[33]);
+  const token1 = tmp3(tmp4[33]).useToken(quest(tmp4[9]).colors.BACKGROUND_BASE_LOW);
+  const tmp3Result60 = tmp3(tmp4[33]);
   let tmp48 = null != questEnrollmentBlockedUntil;
   const token2 = tmp3(tmp4[33]).useToken(quest(tmp4[9]).colors.BACKGROUND_BASE_LOWEST);
   if (tmp48) {
@@ -417,7 +443,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
   if (tmp48) {
     tmp48 = !tmp36;
   }
-  const tmp3Result60 = tmp3(tmp4[33]);
+  const tmp3Result61 = tmp3(tmp4[33]);
   const isQuestAccessSuspended = tmp3(tmp4[16]).useIsQuestAccessSuspended();
   let obj6 = {
     disabled: true,
@@ -431,12 +457,12 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
       openQuestAccessSuspendedBottomSheetDefault();
     },
   };
-  const tmp3Result61 = tmp3(tmp4[16]);
+  const tmp3Result62 = tmp3(tmp4[16]);
   const questFormattedDate1 = tmp3(tmp4[16]).useQuestFormattedDate(quest.config.expiresAt, {
     month: "numeric",
     day: "numeric",
   });
-  const tmp3Result62 = tmp3(tmp4[16]);
+  const tmp3Result63 = tmp3(tmp4[16]);
   const getQuestImpressionId = tmp3(tmp4[35]).useGetQuestImpressionId();
   const items8 = [quest, QUEST_HOME_MOBILE, getQuestImpressionId, sourceQuestContent];
   const callback1 = obj7.useCallback(() => {
@@ -448,13 +474,13 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
       sourceQuestContent,
     });
   }, items8);
-  const tmp3Result63 = tmp3(tmp4[35]);
+  const tmp3Result64 = tmp3(tmp4[35]);
   const primaryCtaCopy = tmp3(tmp4[43]).usePrimaryCtaCopy({
     quest,
     application: mobileActivityQuest.questApplication,
     shortText: true,
   });
-  const tmp3Result64 = tmp3(tmp4[43]);
+  const tmp3Result65 = tmp3(tmp4[43]);
   _require = undefined;
   const ctaLink = tmp3(tmp4[30]).getCtaLink(quest.config);
   if (null != product) {
@@ -488,8 +514,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
     let obj9 = { location: tmp5.QUEST_HOME_MOBILE };
     if (!MobileQuestRewardButtonToSecondaryButtonExperiment.getConfig(obj9).enabled) {
       let obj10 = { text: null, loading: null, onPress: null };
-      let intl4 = tmp3(tmp4[46]).intl;
-      obj10.text = intl4.string(tmp3(tmp4[46]).t.vTgCWx);
+      const intl5 = tmp3(tmp4[46]).intl;
+      obj10.text = intl5.string(tmp3(tmp4[46]).t.vTgCWx);
       obj10.loading = isFetching;
       obj10.onPress = function onPress() {
         const obj = captureAdUserAction;
@@ -531,13 +557,13 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
   } else {
     if (tmp100Result10) {
       if (isQuestExpiredResult) {
-        const intl5 = tmp3(tmp4[46]).intl;
+        const intl6 = tmp3(tmp4[46]).intl;
         let obj12 = { questName: quest.config.messages.questName };
-        const formatToPlainStringResult = intl5.formatToPlainString(tmp3(tmp4[46]).t.EAYZAr, obj12);
+        const formatToPlainStringResult = intl6.formatToPlainString(tmp3(tmp4[46]).t.EAYZAr, obj12);
         const result2 = tmp3(tmp4[26]).hasVirtualCurrencyReward(quest.config);
-        const tmp3Result66 = tmp3(tmp4[26]);
+        const tmp3Result67 = tmp3(tmp4[26]);
         const questOrbMultiplierEligibility = tmp3(tmp4[51]).useQuestOrbMultiplierEligibility();
-        const tmp3Result67 = tmp3(tmp4[51]);
+        const tmp3Result68 = tmp3(tmp4[51]);
         let shouldShowBonusOrbsUX = tmp3(tmp4[16]).useShouldShowBonusOrbsUX(quest, questOrbMultiplierEligibility);
         let tmp82 = shouldShowBonusOrbsUX;
         if (shouldShowBonusOrbsUX) {
@@ -550,22 +576,22 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         }
         if (orbQuantityClaimed == null) {
           orbQuantityClaimed = tmp3(tmp4[26]).getVirtualCurrencyRewardOrbQuantity(quest.config);
-          const tmp3Result69 = tmp3(tmp4[26]);
+          const tmp3Result70 = tmp3(tmp4[26]);
         }
-        const tmp3Result68 = tmp3(tmp4[16]);
+        const tmp3Result69 = tmp3(tmp4[16]);
         const questOrbRewardQuantityForUser = tmp3(tmp4[26]).getQuestOrbRewardQuantityForUser(
           quest.config,
           stateFromStores,
         );
-        const tmp3Result70 = tmp3(tmp4[26]);
-        const defaultRewardName = tmp3(tmp4[26]).getDefaultRewardName(quest.config, stateFromStores);
         const tmp3Result71 = tmp3(tmp4[26]);
+        const defaultRewardName = tmp3(tmp4[26]).getDefaultRewardName(quest.config, stateFromStores);
+        const tmp3Result72 = tmp3(tmp4[26]);
         const fontScale = tmp3(tmp4[53]).useFontScale();
-        const tmp3Result72 = tmp3(tmp4[53]);
+        const tmp3Result73 = tmp3(tmp4[53]);
         const scaledTextLineHeight = tmp3(tmp4[54]).useScaledTextLineHeight("body-md/semibold");
-        const tmp3Result74 = tmp3(tmp4[43]);
+        const tmp3Result75 = tmp3(tmp4[43]);
         const _Math = Math;
-        const questDescription = tmp3Result74.useQuestDescription(
+        const questDescription = tmp3Result75.useQuestDescription(
           quest,
           sourceQuestContent,
           tmp5.QUEST_HOME_MOBILE,
@@ -684,9 +710,9 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         }
         let formatToPlainStringResult1 = questDescription;
         if (tmp95) {
-          const intl6 = tmp3(tmp4[46]).intl;
+          const intl7 = tmp3(tmp4[46]).intl;
           let obj13 = { date: questFormattedDate };
-          formatToPlainStringResult1 = intl6.formatToPlainString(tmp3(tmp4[46]).t["l1jCM/"], obj13);
+          formatToPlainStringResult1 = intl7.formatToPlainString(tmp3(tmp4[46]).t["l1jCM/"], obj13);
         }
         const items11 = [quest.id, sourceQuestContent];
         const callback2 = obj7.useCallback(() => {
@@ -710,7 +736,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -739,7 +765,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
                   return obj;
                 } else {
                   v3 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp9) {
                 v3 = tmp;
@@ -765,7 +791,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         let obj18 = { minHeight: result, backgroundColor: gradientEnd };
         items14[1] = obj18;
         obj17.style = items14;
-        const tmp3Result73 = tmp3(tmp4[54]);
+        const tmp3Result74 = tmp3(tmp4[54]);
         let obj19 = {
           source: null,
           style: null,
@@ -796,8 +822,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             style: tmp9.previewBadgeText,
             children: null,
           };
-          const intl7 = tmp3(tmp4[46]).intl;
-          obj23.children = intl7.string(tmp3(tmp4[46]).t.SKNnqq);
+          const intl8 = tmp3(tmp4[46]).intl;
+          obj23.children = intl8.string(tmp3(tmp4[46]).t.SKNnqq);
           obj22.children = tmp100(tmp3(tmp4[58]).Text, obj23);
           preview = tmp100(tmp103, obj22);
         }
@@ -813,8 +839,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
           str3 = "text-muted";
         }
         const obj28 = { variant: "body-xs/medium", color: str3, style: tmp9.shrinkableText, children: null };
-        const intl8 = tmp3(tmp4[46]).intl;
-        obj28.children = intl8.string(tmp3(tmp4[46]).t.VAbKhK);
+        const intl9 = tmp3(tmp4[46]).intl;
+        obj28.children = intl9.string(tmp3(tmp4[46]).t.VAbKhK);
         const items18 = [closure_11(tmp3(tmp4[58]).Text, obj28), ,];
         const obj29 = {
           source: null,
@@ -826,8 +852,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         const tmp11Result3 = quest(tmp4[63]);
         obj29.source = quest(tmp4[66]);
         obj29.style = { height: 16, width: 16 };
-        const intl9 = tmp3(tmp4[46]).intl;
-        obj29.accessibilityLabel = intl9.string(tmp3(tmp4[46]).t.OfMjx9);
+        const intl10 = tmp3(tmp4[46]).intl;
+        obj29.accessibilityLabel = intl10.string(tmp3(tmp4[46]).t.OfMjx9);
         items18[1] = closure_11(quest(tmp4[62]), obj29);
         const obj30 = {
           variant: "body-xs/medium",
@@ -849,9 +875,9 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             str2 = "text-default";
           }
           const obj31 = { variant: "body-xs/medium", color: str2, style: tmp9.shrinkableText, children: null };
-          const intl10 = tmp3(tmp4[46]).intl;
+          const intl11 = tmp3(tmp4[46]).intl;
           const obj32 = { expiryDate: questFormattedDate1 };
-          obj31.children = intl10.format(tmp3(tmp4[46]).t["7D8r4F"], obj32);
+          obj31.children = intl11.format(tmp3(tmp4[46]).t["7D8r4F"], obj32);
           tmp100Result = tmp100(tmp3(tmp4[58]).Text, obj31);
         }
         items19[1] = tmp100Result;
@@ -918,13 +944,13 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         const obj44 = { children: null };
         if (tmp48) {
           const obj45 = { grow: true, onPress, variant: "secondary", disabled: true, text: null };
-          const intl11 = tmp3(tmp4[46]).intl;
-          obj45.text = intl11.string(tmp3(tmp4[46]).t.V293qn);
+          const intl12 = tmp3(tmp4[46]).intl;
+          obj45.text = intl12.string(tmp3(tmp4[46]).t.V293qn);
           const items25 = [tmp100(tmp3(tmp4[71]).Button, obj45)];
           const obj46 = {
             onPress: function showQuestEnrollmentBlockedBottomSheet() {
               ActionSheetActionCreatorsDefault.openLazy(
-                asyncRequireImpl(17281, dependencyMap.paths),
+                asyncRequireImpl(17318, dependencyMap.paths),
                 "QuestEnrollmentBlockedBottomSheet",
                 { questId: quest.id, questEnrollmentBlockedUntil, sourceQuestContent },
               );
@@ -932,8 +958,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             variant: "tertiary",
             text: null,
           };
-          const intl12 = tmp3(tmp4[46]).intl;
-          obj46.text = intl12.string(tmp3(tmp4[46]).t.vY9GgG);
+          const intl13 = tmp3(tmp4[46]).intl;
+          obj46.text = intl13.string(tmp3(tmp4[46]).t.vY9GgG);
           items25[1] = tmp100(tmp3(tmp4[71]).Button, obj46);
           obj44.children = items25;
           let tmp113 = obj44;
@@ -960,12 +986,12 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             };
             obj47.children = tmp100(tmp3(tmp4[71]).Button, obj48);
             tmp100Result8 = tmp100(tmp103, obj47);
-            const tmp3Result75 = tmp3(tmp4[30]);
+            const tmp3Result76 = tmp3(tmp4[30]);
           }
           const items26 = [tmp100Result8];
           const obj49 = { style: tmp9.equalWidthContainer, children: null };
           const obj50 = { grow: true };
-          let merged = Object.assign(obj59);
+          let merged = Object.assign(obj60);
           obj49.children = tmp100(tmp3(tmp4[71]).Button, obj50);
           items26[1] = tmp100(tmp103, obj49);
           obj44.children = items26;
@@ -981,8 +1007,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         }
         if (tmp100Result9) {
           const obj51 = { accessibilityLabel: null, icon: null, onPress: null, variant: "secondary" };
-          const intl13 = tmp3(tmp4[46]).intl;
-          obj51.accessibilityLabel = intl13.string(tmp3(tmp4[46]).t.YsCuyF);
+          const intl14 = tmp3(tmp4[46]).intl;
+          obj51.accessibilityLabel = intl14.string(tmp3(tmp4[46]).t.YsCuyF);
           obj51.icon = quest(tmp4[74]);
           obj51.onPress = callback2;
           tmp100Result9 = tmp100(tmp3(tmp4[73]).IconButton, obj51);
@@ -993,8 +1019,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         }
         if (tmp100Result10) {
           const obj52 = { accessibilityLabel: null, icon: null, onPress: null, variant: "secondary" };
-          const intl14 = tmp3(tmp4[46]).intl;
-          obj52.accessibilityLabel = intl14.string(tmp3(tmp4[46]).t.CkUzLd);
+          const intl15 = tmp3(tmp4[46]).intl;
+          obj52.accessibilityLabel = intl15.string(tmp3(tmp4[46]).t.CkUzLd);
           obj52.icon = quest(tmp4[74]);
           obj52.onPress = callback3;
           tmp100Result10 = tmp100(tmp3(tmp4[73]).IconButton, obj52);
@@ -1009,8 +1035,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         return closure_11(tmp3(tmp4[60]).Card, obj14);
       }
       const obj54 = { text: null, loading: null, onPress: null };
-      let intl3 = tmp3(tmp4[46]).intl;
-      obj54.text = intl3.string(tmp3(tmp4[46]).t.cfY4PE);
+      let intl4 = tmp3(tmp4[46]).intl;
+      obj54.text = intl4.string(tmp3(tmp4[46]).t.cfY4PE);
       if (!isClaimingReward) {
         isClaimingReward = isFetchingRewardCode;
       }
@@ -1053,13 +1079,13 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         tmp73 = obj6;
       }
       let merged1 = Object.assign(tmp73);
-      obj59 = obj54;
+      obj60 = obj54;
     }
     if (isQuestExpiredResult) {
       const obj55 = { text: null, loading: null, disabled: true, variant: "secondary", onPress: null };
-      let intl2 = tmp3(tmp4[46]).intl;
+      let intl3 = tmp3(tmp4[46]).intl;
       const obj56 = { expiryDate: questFormattedDate1 };
-      obj55.text = intl2.formatToPlainString(tmp3(tmp4[46]).t["6p8BZx"], obj56);
+      obj55.text = intl3.formatToPlainString(tmp3(tmp4[46]).t["6p8BZx"], obj56);
       let tmp71 = isClaimingReward;
       if (!isClaimingReward) {
         tmp71 = isFetchingRewardCode;
@@ -1069,19 +1095,29 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
       }
       obj55.loading = tmp71;
       obj55.onPress = onPress;
-      obj59 = obj55;
+      obj60 = obj55;
     } else {
       if (tmp32) {
+        if (tmp3Result77.hasAchievementInPlatformTask(quest)) {
+          const obj57 = { text: null, onPress: null };
+          let intl2 = tmp3(tmp4[46]).intl;
+          obj57.text = intl2.string(tmp3(tmp4[46]).t.bnuYkB);
+          obj57.onPress = handleViewRequirements;
+          obj60 = obj57;
+        }
+        tmp3Result77 = tmp3(tmp4[27]);
+      }
+      if (tmp32) {
         if (hasWatchVideoTasksResult) {
-          const obj57 = {
+          const obj58 = {
             text: tmp3(tmp4[48]).getVideoQuestWatchCtaText(questTaskDetails),
             accessibilityLabel: null,
             disabled: false,
             onPress: null,
           };
-          const tmp3Result76 = tmp3(tmp4[48]);
-          obj57.accessibilityLabel = tmp3(tmp4[48]).getVideoQuestWatchCtaAccessibilityLabel(questTaskDetails);
-          obj57.onPress = function onPress() {
+          const tmp3Result78 = tmp3(tmp4[48]);
+          obj58.accessibilityLabel = tmp3(tmp4[48]).getVideoQuestWatchCtaAccessibilityLabel(questTaskDetails);
+          obj58.onPress = function onPress() {
             logger.log("Navigating to video quest bottom sheet");
             const obj = captureAdUserAction;
             obj.captureAdUserAction({
@@ -1099,7 +1135,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             } else {
               const obj5 = { questId: quest.id, questContentPosition, sourceQuestContent };
               ActionSheetActionCreatorsDefault.openLazy(
-                asyncRequireImpl(17234, dependencyMap.paths),
+                asyncRequireImpl(17265, dependencyMap.paths),
                 "QuestBottomSheet",
                 obj5,
               );
@@ -1119,13 +1155,13 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             tmp67 = obj6;
           }
           let merged2 = Object.assign(tmp67);
-          obj59 = obj57;
-          const tmp3Result77 = tmp3(tmp4[48]);
+          obj60 = obj58;
+          const tmp3Result79 = tmp3(tmp4[48]);
         }
       }
       if (tmp32) {
         if (isMobileActivityQuest) {
-          const obj58 = {
+          const obj59 = {
             text: primaryCtaCopy,
             icon: tmp3(tmp4[47]).getPrimaryCtaIcon(quest),
             disabled: false,
@@ -1148,47 +1184,24 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             tmp63 = obj6;
           }
           let merged3 = Object.assign(tmp63);
-          obj59 = obj58;
-          const tmp3Result78 = tmp3(tmp4[47]);
+          obj60 = obj59;
+          const tmp3Result80 = tmp3(tmp4[47]);
         }
       }
       if (tmp32) {
         if (!hasWatchVideoTasksResult) {
           if (!isMobileActivityQuest) {
-            obj59 = { text: null, variant: "secondary", disabled: false, onPress: null };
+            obj60 = { text: null, variant: "secondary", disabled: false, onPress: null };
             let intl = tmp3(tmp4[46]).intl;
-            obj59.text = intl.string(tmp3(tmp4[46]).t.JiosAn);
-            obj59.onPress = function onPress() {
+            obj60.text = intl.string(tmp3(tmp4[46]).t.JiosAn);
+            obj60.onPress = function onPress() {
               logger.log("Navigating to console connection action sheet");
-              const obj = captureAdUserAction;
-              obj.captureAdUserAction({
-                type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL,
-                adCreativeType: AdCreativeType.AdCreativeType.QUEST,
-                adCreativeId: quest.id,
-                questContentCTA: AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS,
-                surfaceId: QUEST_HOME_MOBILE,
-                sourceQuestContent,
-                impressionId: getQuestImpressionId(),
-              });
-              const obj2 = {
-                type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL,
-                adCreativeType: AdCreativeType.AdCreativeType.QUEST,
-                adCreativeId: quest.id,
-                questContentCTA: AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS,
-                surfaceId: QUEST_HOME_MOBILE,
-                sourceQuestContent,
-                impressionId: getQuestImpressionId(),
-              };
-              ActionSheetActionCreatorsDefault.openLazy(
-                asyncRequireImpl(17234, dependencyMap.paths),
-                "QuestBottomSheet",
-                { questId: quest.id, questContentPosition, sourceQuestContent },
-              );
+              handleViewRequirements();
             };
           }
         }
       }
-      const obj60 = {
+      const obj61 = {
         text: primaryCtaCopy,
         disabled: false,
         loading: stateFromStoresObject.isEnrolling,
@@ -1199,15 +1212,15 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
       let videoQuestWatchCtaAccessibilityLabel;
       if (hasWatchVideoTasksResult) {
         videoQuestWatchCtaAccessibilityLabel = tmp3(tmp4[48]).getVideoQuestWatchCtaAccessibilityLabel(questTaskDetails);
-        const tmp3Result79 = tmp3(tmp4[48]);
+        const tmp3Result81 = tmp3(tmp4[48]);
       }
-      obj60.accessibilityLabel = videoQuestWatchCtaAccessibilityLabel;
+      obj61.accessibilityLabel = videoQuestWatchCtaAccessibilityLabel;
       let primaryCtaIcon;
       if (isMobileActivityQuest) {
         primaryCtaIcon = tmp3(tmp4[47]).getPrimaryCtaIcon(quest);
-        const tmp3Result80 = tmp3(tmp4[47]);
+        const tmp3Result82 = tmp3(tmp4[47]);
       }
-      obj60.icon = primaryCtaIcon;
+      obj61.icon = primaryCtaIcon;
       _require = asyncGeneratorStep(async () => {
         if (questContent === 2) {
           questContent = 3;
@@ -1219,7 +1232,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -1274,7 +1287,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
           }
         }
       });
-      obj60.onPress = function onPress() {
+      obj61.onPress = function onPress() {
         const self = this;
         const apply = closure_0.apply;
         if (typeof apply === "unknown") {
@@ -1289,8 +1302,8 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
         tmp59 = obj6;
       }
       let merged4 = Object.assign(tmp59);
-      obj59 = obj60;
+      obj60 = obj61;
     }
   }
-  const tmp3Result65 = tmp3(tmp4[30]);
+  const tmp3Result66 = tmp3(tmp4[30]);
 });

@@ -19,51 +19,116 @@ function fetchCollectionsWithProducts() {
   }
   return applyArgumentsResult;
 }
-let closure_9 = async function _fetchCollectionsWithProducts() {
-  closure_3 = tmp3;
-  closure_2 = tmp2;
-  ({ collectionIds: closure_130_0, includeUnpublishedProducts } = _require);
-  if (includeUnpublishedProducts === undefined) {
-    includeUnpublishedProducts = false;
+let closure_9 = async function _fetchCollectionsWithProducts(arg0) {
+  if (c5 === 2) {
+    c5 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp5 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c5 = 2;
+      if (0 === c4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_3 = tmp3;
+          closure_2 = tmp2;
+          closure_130_0 = undefined;
+          closure_130_1 = undefined;
+          closure_130_2 = undefined;
+          closure_130_3 = undefined;
+          closure_130_4 = undefined;
+          closure_130_5 = undefined;
+          ({ collectionIds: closure_130_0, includeUnpublishedProducts } = _require);
+          if (includeUnpublishedProducts === undefined) {
+            includeUnpublishedProducts = false;
+          }
+          closure_130_1 = includeUnpublishedProducts;
+          let flag = _require.includeUnpublishedCollections;
+          if (flag === undefined) {
+            flag = false;
+          }
+          closure_130_2 = flag;
+          let flag2 = _require.ignoreCache;
+          if (flag2 === undefined) {
+            flag2 = false;
+          }
+          closure_130_3 = flag2;
+          let flag3 = _require.includePricing;
+          if (flag3 === undefined) {
+            flag3 = false;
+          }
+          closure_130_4 = flag3;
+          let storefrontNativeStoreQuery = closure_1;
+          if (closure_1 === undefined) {
+            storefrontNativeStoreQuery = getStorefrontNativeStoreQuery.getStorefrontNativeStoreQuery();
+          }
+          closure_130_5 = storefrontNativeStoreQuery;
+          c4 = 1;
+          c5 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp6) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          const request = {
+            url: closure_131_7.STOREFRONT_COLLECTIONS_WITH_PRODUCTS,
+            query: null,
+            rejectWithError: true,
+          };
+          const obj6 = {};
+          const merged = Object.assign(closure_130_5);
+          obj6.collection_ids = closure_130_0;
+          obj6.locale = closure_131_4.locale;
+          obj6.with_bundled_skus = true;
+          obj6.include_pricing = closure_130_4;
+          obj6.include_google_sku_ids = true;
+          obj6.include_unpublished_products = closure_130_1;
+          obj6.include_unpublished_collections = closure_130_2;
+          obj6.ignore_cache = closure_130_3;
+          request.query = obj6;
+          c4 = 2;
+          c5 = 1;
+          const obj7 = { value: closure_131_0(closure_131_2[6]).httpGetWithCountryCodeQuery(request), done: false };
+          return obj7;
+        }
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        const obj9 = { value, done: true };
+        return obj9;
+      } else {
+        const collections = value.body.collections;
+        c5 = 3;
+        const obj = { value: collections.map(closure_131_6.fromServer), done: true };
+        return obj;
+      }
+    } catch (tmp12) {
+      c5 = tmp;
+      throw tmp12;
+    }
   }
-  closure_130_1 = includeUnpublishedProducts;
-  let flag = _require.includeUnpublishedCollections;
-  if (flag === undefined) {
-    flag = false;
-  }
-  closure_130_2 = flag;
-  let flag2 = _require.ignoreCache;
-  if (flag2 === undefined) {
-    flag2 = false;
-  }
-  closure_130_3 = flag2;
-  let flag3 = _require.includePricing;
-  if (flag3 === undefined) {
-    flag3 = false;
-  }
-  closure_130_4 = flag3;
-  let storefrontNativeStoreQuery = closure_1;
-  if (closure_1 === undefined) {
-    storefrontNativeStoreQuery = getStorefrontNativeStoreQuery.getStorefrontNativeStoreQuery();
-    getStorefrontNativeStoreQuery;
-  }
-  closure_130_5 = storefrontNativeStoreQuery;
-  await "format";
-  const request = { url: closure_131_7.STOREFRONT_COLLECTIONS_WITH_PRODUCTS, query: null, rejectWithError: true };
-  const obj6 = {};
-  const merged = Object.assign(closure_130_5);
-  obj6.collection_ids = closure_130_0;
-  obj6.locale = closure_131_4.locale;
-  obj6.with_bundled_skus = true;
-  obj6.include_pricing = closure_130_4;
-  obj6.include_google_sku_ids = true;
-  obj6.include_unpublished_products = closure_130_1;
-  obj6.include_unpublished_collections = closure_130_2;
-  obj6.ignore_cache = closure_130_3;
-  request.query = obj6;
-  await closure_131_0(closure_131_2[6]).httpGetWithCountryCodeQuery(request);
-  const collections = value.body.collections;
-  return collections.map(closure_131_6.fromServer);
 };
 let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
   if (c7 === 2) {
@@ -76,7 +141,7 @@ let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -133,7 +198,7 @@ let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
           closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -320,7 +385,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -368,7 +433,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
           closure_130_20 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -431,7 +496,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
                       const _Date = Date;
                       if (Date.now() - collectionPageFetchedAt <= closure_130_19) {
                         c7 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: "JSON" };
                       }
                     }
                   }
@@ -552,7 +617,7 @@ let closure_15 = async function _maybeFetchCollectionsAfter(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -604,7 +669,7 @@ let closure_15 = async function _maybeFetchCollectionsAfter(arg0) {
                       const _Date = Date;
                       if (Date.now() - collectionsAfterFetchedAt <= TWELVE_HOURS_MS) {
                         c6 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: "JSON" };
                       }
                     }
                   }
@@ -697,7 +762,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -746,7 +811,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -779,7 +844,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
                       }
                     }
                     c6 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
                 c4 = 1;

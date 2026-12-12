@@ -7,8 +7,8 @@ import CheckpointScreenDefault from "../../CheckpointScreen.tsx";
 import CheckpointTextDefault from "../../CheckpointText.tsx";
 import CheckpointApngPlayerDefault from "../../CheckpointApngPlayer.tsx";
 import useIsCheckpointWideDefault from "../../../useIsCheckpointWide.tsx";
-import _modDef12883 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_400w.png.js";
-import _modDef12884 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_halfres_static.png.js";
+import _modDef12898 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_400w.png.js";
+import _modDef12899 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_halfres_static.png.js";
 import CheckpointGlobalStatNumberDefault from "../../CheckpointGlobalStatNumber.tsx";
 import CheckpointCountUpStatNumberDefault from "../../CheckpointCountUpStatNumber.tsx";
 import CheckpointEmphasisDefault from "../../CheckpointEmphasis.tsx";
@@ -21,7 +21,7 @@ get_ActivityIndicator = fn(17);
 const CHECKPOINT_PRIMARY = fn(6173).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { width: "100%", flexGrow: 1, gap: nativeDefault.space.PX_40, paddingBottom: nativeDefault.space.PX_64 },
   title: null,
@@ -125,8 +125,8 @@ export default function CheckpointVoiceStatsScreen() {
   }
   const obj4 = { animatedUri: null, staticUri: null, style: null };
   const tmp4Result = stateFromStores1(6544);
-  obj4.animatedUri = _modDef12883;
-  obj4.staticUri = _modDef12884;
+  obj4.animatedUri = _modDef12898;
+  obj4.staticUri = _modDef12899;
   const items3 = [tmp.image];
   let tmp16 = wideText;
   if (wideText) {
@@ -161,7 +161,7 @@ export default function CheckpointVoiceStatsScreen() {
   }
   const obj11 = { style: items7, children: null };
   items7[1] = wideTitle;
-  const items8 = [closure_7(stateFromStores1(12647).MicrophoneIcon, { size: "xs", color: CHECKPOINT_PRIMARY })];
+  const items8 = [closure_7(stateFromStores1(12662).MicrophoneIcon, { size: "xs", color: CHECKPOINT_PRIMARY })];
   const obj13 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
   const obj12 = { size: "xs", color: CHECKPOINT_PRIMARY };
   const tmp2Result6 = CheckpointScreenDefault;

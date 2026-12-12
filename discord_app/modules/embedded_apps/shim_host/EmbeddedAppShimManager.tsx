@@ -98,7 +98,7 @@ function handleShimPipeOpen(iframeId) {
         }
       },
     };
-    obj2.host = obj2(20322).createEmbeddedAppShimHost(obj3);
+    obj2.host = obj2(20369).createEmbeddedAppShimHost(obj3);
     let muted = FramesStore.getFrameByIframeId(iframeId);
     if (null != muted) {
       let obj5 = { muted: null };
@@ -114,7 +114,7 @@ function handleShimPipeOpen(iframeId) {
     map = new Map();
     obj2.launchTimingsRequests = map;
     let result = obj.set(iframeId, obj2);
-    let obj4 = obj2(20322);
+    let obj4 = obj2(20369);
   }
 }
 function handleIFrameUnmount(id) {

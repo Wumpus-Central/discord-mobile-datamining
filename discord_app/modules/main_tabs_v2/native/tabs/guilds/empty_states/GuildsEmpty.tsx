@@ -82,12 +82,12 @@ class GuildsEmptyContent {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const isGuildLurker = fn(5109).isGuildLurker;
+const isGuildLurker = fn(5111).isGuildLurker;
 const Constants = fn(1071);
 ({ ME: closure_11, MOBILE_GUILD_UPSELL_LIST: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   scrollView: { borderTopLeftRadius: nativeDefault.radii.xxl, borderTopRightRadius: nativeDefault.radii.sm },
   header: null,
@@ -232,8 +232,8 @@ export default noop.memo(function GuildsEmpty(arg0) {
     }
   }, items1);
   const tmp7 = selectedGuildId(5769);
-  const isScreenLandscape = navigation(9959).useIsScreenLandscape();
-  navigation(17210);
+  const isScreenLandscape = navigation(9966).useIsScreenLandscape();
+  navigation(17241);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: null, children: null };

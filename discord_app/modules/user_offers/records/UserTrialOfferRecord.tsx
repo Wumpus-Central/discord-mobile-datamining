@@ -32,6 +32,11 @@ class UserTrialOfferRecord extends tmp2 {
       redeemedAt = null;
     }
     tmp.redeemedAt = redeemedAt;
+    flag = global.isGeneric;
+    if (flag == null) {
+      flag = false;
+    }
+    tmp.isGeneric = flag;
     return tmp;
   }
 }
@@ -53,14 +58,18 @@ UserTrialOfferRecord["createFromServer"] = function createFromServer(expires_at)
   }
   let fromServer = null;
   if (null != expires_at.subscription_trial) {
-    let _Date2 = SubscriptionTrialRecord;
+    let tmp10 = SubscriptionTrialRecord;
     fromServer = SubscriptionTrialRecord.createFromServer(expires_at.subscription_trial);
   }
   let date1 = null;
   if (null != expires_at.redeemed_at) {
-    _Date2 = Date;
+    tmp10 = new.target;
+    const _Date2 = Date;
     date1 = new Date(expires_at.redeemed_at);
-    const tmp10 = new.target;
+  }
+  let flag = expires_at.is_generic;
+  if (flag == null) {
+    flag = false;
   }
   if (typeof UserTrialOfferRecord === "function") {
     const tmp17 = new UserTrialOfferRecord(
@@ -75,6 +84,7 @@ UserTrialOfferRecord["createFromServer"] = function createFromServer(expires_at)
       date,
       referrer_id,
       referrer,
+      fromServer,
     );
     tmp17.id = id;
     tmp17.userId = user_id;
@@ -99,6 +109,10 @@ UserTrialOfferRecord["createFromServer"] = function createFromServer(expires_at)
       date1 = null;
     }
     tmp17.redeemedAt = date1;
+    if (flag == null) {
+      flag = false;
+    }
+    tmp17.isGeneric = flag;
     return tmp17;
   } else {
     throw new TypeError("Trying to call a non-function");

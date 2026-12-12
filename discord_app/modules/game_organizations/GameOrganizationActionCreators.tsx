@@ -20,7 +20,7 @@ let closure_6 = async function _fetchGameOrganization() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -117,7 +117,7 @@ let closure_7 = async function _fetchLinkableGameOrganizations(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -198,7 +198,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -227,7 +227,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
           let body;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -311,7 +311,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -332,7 +332,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
           ({ gameOrganizationId: closure_129_0, applicationId: closure_129_1 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -373,7 +373,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
       } else {
         c4 = 0;
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp21) {
       closure_3 = tmp21;
@@ -387,8 +387,8 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationApplicationConfigStore = fn(11570);
-const GameOrganizationGameStore = fn(11827);
+const GameOrganizationApplicationConfigStore = fn(11585);
+const GameOrganizationGameStore = fn(11840);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationActionCreators.tsx");
 

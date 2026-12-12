@@ -26,7 +26,7 @@ let closure_13 = async function _importIntoProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -180,7 +180,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
       }
       obj.IconComponent = BellSlashIcon;
       obj.action = function action() {
-        return closure_2_0(7819).setConjureProjectMuted(project.id, !muted);
+        return closure_2_0(7821).setConjureProjectMuted(project.id, !muted);
       };
       items.push(obj);
       if (closure_10(project)) {
@@ -239,7 +239,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
       obj6.label = intl6.string(project(muted[9]).t.WqhZss);
       obj6.IconComponent = project(muted[26]).LinkIcon;
       obj6.action = function action() {
-        const obj = closure_2_0(7700);
+        const obj = closure_2_0(7701);
         obj.copy(closure_2_0(5849).getChannelPermalink(closure_1_1, constants.CONJURE_PROJECT, project.id));
         const obj2 = closure_2_0(5849);
         closure_2_0(5952).presentLinkCopied();
@@ -250,8 +250,8 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
       obj7.label = intl7.string(tmp8(muted[10])["nm/zuU"]);
       obj7.IconComponent = project(muted[27]).IdIcon;
       obj7.action = function action() {
-        closure_2_0(7700).copy(project.id);
-        const obj = closure_2_0(7700);
+        closure_2_0(7701).copy(project.id);
+        const obj = closure_2_0(7701);
         const obj3 = { text: null, icon: null };
         const intl = closure_2_0(1113).intl;
         obj3.text = intl.string(closure_2_1(4381).CmfaZG);
@@ -290,7 +290,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj9.label = intl9.string(tmp8(muted[10]).jYAR58);
         obj9.IconComponent = tmp3(muted[29]).EyeSlashIcon;
         obj9.action = function action() {
-          return closure_2_1(19088)(project);
+          return closure_2_1(19130)(project);
         };
         items.push(obj9);
       }
@@ -302,7 +302,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj10.label = intl10.string(tmp8(muted[10]).mS61Dm);
         obj10.IconComponent = tmp3(muted[29]).EyeSlashIcon;
         obj10.action = function action() {
-          return closure_2_1(19183)({ project, target, action: "remove" });
+          return closure_2_1(19230)({ project, target, action: "remove" });
         };
         items.push(obj10);
       }
@@ -320,12 +320,12 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
     })(obj);
   })();
 };
-let ConjureConnectionStore = fn(7858);
+let ConjureConnectionStore = fn(7863);
 ({ ensureConnection: hasOwnProperty, sendUserMessage: closure_6 } = ConjureConnectionStore);
 let ConjureConnectionStore = ConjureConnectionStore_mod;
-const ConjureProjectStore = fn(5425);
+const ConjureProjectStore = fn(5423);
 ({ canPublishProject: closure_9, canRemixProject: closure_10, isProjectOwner: closure_11 } = ConjureProjectStore);
-const StaticChannelRoute = fn(5098).StaticChannelRoute;
+const StaticChannelRoute = fn(5100).StaticChannelRoute;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/conjureProjectActions.tsx");
 

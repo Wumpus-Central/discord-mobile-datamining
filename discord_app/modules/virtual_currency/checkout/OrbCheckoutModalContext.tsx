@@ -1,6 +1,6 @@
 // discord_app/modules/virtual_currency/checkout/OrbCheckoutModalContext.tsx
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
-import OrderConstraintUtils from "../../payments/OrderConstraintUtils.tsx";
+import util from "../../../intl/index.native.tsx";
 import OrbCheckoutUtils from "OrbCheckoutUtils.tsx";
 import OrbCheckoutHooks from "OrbCheckoutHooks.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -14,16 +14,16 @@ let obj = {
   skuId: "123",
   skuProductLine: null,
   skuApplicationId: "isArray",
-  loadId: "formatToPlainString",
+  loadId: "String",
   analyticsLocations: null,
   analyticsSourceLocation: null,
-  isRedeeming: null,
+  isRedeeming: false,
   isCreatingOrder: null,
   orbRedemptionError: null,
   orbCheckoutErrorMessage: null,
-  blockingConstraintReasonCode: "radiogroup",
+  isRedeemingBlocked: false,
   orbProductContext: null,
-  orbChargeAmount: "handled",
+  orbChargeAmount: false,
   onRedeemVirtualCurrency: null,
 };
 obj.loadId = v1.v4();
@@ -75,7 +75,8 @@ export function OrbCheckoutModalContextProvider(children) {
   skuProductLine = undefined;
   skuApplicationId = undefined;
   let total;
-  let blockingConstraintReasonCode;
+  let isRedeemingBlocked;
+  let blockingConstraintMessage;
   let orbCheckoutErrorMessage;
   let orbProductContext = skuId(loadId[4]).useOrbProductContext({ skuId, shouldCaptureExceptions: true });
   ({ skuProductLine, skuApplicationId } = orbProductContext);
@@ -115,26 +116,29 @@ export function OrbCheckoutModalContextProvider(children) {
   }
   const items2 = [obj3];
   const tmp4Result3 = analyticsLocations(() => {
-    blockingConstraintReasonCode = null;
-    if (null != obj3) {
-      blockingConstraintReasonCode = obj3.getBlockingConstraintReasonCode();
+    if (null == obj3) {
+      let obj2 = { isRedeemingBlocked: false, blockingConstraintMessage: null };
+    } else {
+      obj2 = { isRedeemingBlocked: null != obj3.getBlockingConstraint(), blockingConstraintMessage: null };
+      const intl = util.intl;
+      obj2.blockingConstraintMessage = obj3.getBlockingConstraintMessage(intl.string(util.t.fqJZ11));
     }
-    return blockingConstraintReasonCode;
+    return obj2;
   }, items2);
-  blockingConstraintReasonCode = tmp4Result3;
-  const items3 = [orbRedemptionError, createOrderError, tmp4Result3];
+  isRedeemingBlocked = tmp4Result3.isRedeemingBlocked;
+  blockingConstraintMessage = tmp4Result3.blockingConstraintMessage;
+  const items3 = [orbRedemptionError, createOrderError, blockingConstraintMessage];
   const tmp4Result4 = analyticsLocations(() => {
     let tmp = createOrderError;
     if (createOrderError == null) {
       tmp = orbRedemptionError;
     }
-    if (null == tmp) {
-      if (null != closure_16) {
-        let orbConstraintMessage = OrderConstraintUtils.getOrbConstraintMessage(tmp2);
-      }
-      return orbConstraintMessage;
+    if (null != tmp) {
+      orbCheckoutErrorMessage = OrbCheckoutUtils.resolveOrbCheckoutErrorMessage(tmp, blockingConstraintMessage);
+    } else {
+      orbCheckoutErrorMessage = blockingConstraintMessage;
     }
-    orbConstraintMessage = OrbCheckoutUtils.resolveOrbCheckoutErrorMessage(tmp, closure_16);
+    return orbCheckoutErrorMessage;
   }, items3);
   orbCheckoutErrorMessage = tmp4Result4;
   const items4 = [
@@ -151,7 +155,7 @@ export function OrbCheckoutModalContextProvider(children) {
     flag,
     orbRedemptionError,
     tmp4Result4,
-    tmp4Result3,
+    isRedeemingBlocked,
   ];
   let obj2 = skuId(loadId[4]);
   return flag(createOrderError.Provider, {
@@ -170,7 +174,7 @@ export function OrbCheckoutModalContextProvider(children) {
         isCreatingOrder: null,
         orbRedemptionError: null,
         orbCheckoutErrorMessage: null,
-        blockingConstraintReasonCode: null,
+        isRedeemingBlocked: null,
       };
       items = analyticsLocations;
       if (analyticsLocations == null) {
@@ -185,7 +189,7 @@ export function OrbCheckoutModalContextProvider(children) {
       obj.isCreatingOrder = flag;
       obj.orbRedemptionError = orbRedemptionError;
       obj.orbCheckoutErrorMessage = orbCheckoutErrorMessage;
-      obj.blockingConstraintReasonCode = blockingConstraintReasonCode;
+      obj.isRedeemingBlocked = isRedeemingBlocked;
       return obj;
     }, items4),
     children: children.children,

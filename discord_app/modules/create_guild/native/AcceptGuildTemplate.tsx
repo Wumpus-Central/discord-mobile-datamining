@@ -9,12 +9,12 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import GuildRoleRecordUtilsAll from "../../../utils/GuildRoleRecordUtils.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
 import FormDividerDefault from "../../../design/void/Form/native/FormDivider.tsx";
-import _modDef9176 from "../../../../_runtime/metro/09176__.js";
+import _modDef9181 from "../../../../_runtime/metro/09181__.js";
 import RolePillDefault from "../../../components_native/common/RolePill.tsx";
 import InvalidLink from "../../../design/components/Illustration/native/redesign/generated/InvalidLink.tsx";
 import GuildIconUploaderDefault from "../../guild/native/GuildIconUploader.tsx";
-import _modDef12324 from "../../../../_runtime/metro/12324__.js";
-import _modDef12325 from "../../../../_runtime/metro/12325__.js";
+import _modDef12339 from "../../../../_runtime/metro/12339__.js";
+import _modDef12340 from "../../../../_runtime/metro/12340__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import TextStyles_mod from "../../rebrand/native/TextStyles.tsx";
 
@@ -88,7 +88,7 @@ function GuildTemplateResolved(guildTemplate) {
   obj5.errorMessage = name1;
   obj5.value = name;
   obj5.onChange = setName;
-  items1[3] = closure_11(guildTemplate(6969).TextInput, obj5);
+  items1[3] = closure_11(guildTemplate(6970).TextInput, obj5);
   const obj6 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
   const intl3 = tmp10(1113).intl;
   obj6.children = intl3.format(guildTemplate(1113).t["2bprXx"], { guidelinesURL: constants.GUIDELINES });
@@ -195,11 +195,11 @@ function Channels(channels) {
         items[1] = channelCategoryIcon;
         const type = children.type;
         if (isGuildVocalChannelType(type)) {
-          let tmp10Result = _modDef9176;
+          let tmp10Result = _modDef9181;
         } else if (type === constants2.GUILD_CATEGORY) {
-          tmp10Result = _modDef12324;
+          tmp10Result = _modDef12339;
         } else {
-          tmp10Result = _modDef12325;
+          tmp10Result = _modDef12340;
         }
         obj2.source = tmp10Result;
         const items1 = [closure_2_11(native.Icon, obj2)];
@@ -243,14 +243,14 @@ function Roles(roles) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const isGuildVocalChannelType = fn(5095).isGuildVocalChannelType;
-const isEveryoneRole = fn(5149).isEveryoneRole;
+const isGuildVocalChannelType = fn(5097).isGuildVocalChannelType;
+const isEveryoneRole = fn(5151).isEveryoneRole;
 const Constants = fn(1071);
 ({ MarketingURLs: closure_8, Fonts, ChannelTypes: closure_9 } = Constants);
 const GuildTemplateStates = fn(6067).GuildTemplateStates;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, padding: 16 },
   header: null,

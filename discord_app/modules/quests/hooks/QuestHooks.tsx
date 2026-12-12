@@ -78,7 +78,7 @@ function useQuests(arg0) {
   const isFetchingCurrentQuests = stateFromStoresObject.isFetchingCurrentQuests;
   lastFetchedCurrentQuests = stateFromStoresObject.lastFetchedCurrentQuests;
   const obj4 = obj(504);
-  isEligibleForQuests = obj(9721).getIsEligibleForQuests();
+  isEligibleForQuests = obj(9727).getIsEligibleForQuests();
   const items3 = [
     obj.fetchPolicy,
     isEligibleForQuests,
@@ -935,7 +935,7 @@ function useQuestHomeBountiesData(enabled) {
     items3,
   );
 }
-const useConsoleQuestUIStore = fn(9697).useConsoleQuestUIStore;
+const useConsoleQuestUIStore = fn(9703).useConsoleQuestUIStore;
 const QuestConstants = fn(6106);
 ({
   QuestTaskPlatform: closure_14,
@@ -1405,7 +1405,7 @@ export function useConnectedConsoleLinkOnClick(quest) {
   let obj = quest(504);
   const tmp = quest;
   const tmp5 = useIsQuestProgressing(quest);
-  let isConsoleQuestResult = quest(9743).isConsoleQuest(quest);
+  let isConsoleQuestResult = quest(9749).isConsoleQuest(quest);
   if (isConsoleQuestResult) {
     isConsoleQuestResult = 0 === memo.xboxAndPlaystationAccounts.length;
   }
@@ -1413,8 +1413,8 @@ export function useConnectedConsoleLinkOnClick(quest) {
     isConsoleQuestResult = !tmp5;
   }
   c3 = isConsoleQuestResult;
-  obj2 = quest(9743);
-  closure_4 = tmp(9869).useGetQuestImpressionId();
+  obj2 = quest(9749);
+  closure_4 = tmp(9876).useGetQuestImpressionId();
   return () => {
     const obj = QuestPlatformUtils;
     if (c3) {
@@ -1474,7 +1474,7 @@ export function useQuestForMemberListSocialEntryPoint(arg0) {
     }
     return Array.from(set);
   }, items1);
-  const items2 = [arg0, stateFromStores, stateFromStores(7672)(memo)];
+  const items2 = [arg0, stateFromStores, stateFromStores(7673)(memo)];
   const memo1 = noop.useMemo(() => {
     const result = utils_QuestUtils.filterQuestsForSocialEntrypoints(stateFromStores, closure_2_16);
     return QuestMatchingUtils.getQuestsFromActivities(result, closure_0);
@@ -1507,23 +1507,23 @@ export function useQuestPreviewActions(id) {
   return noop.useMemo(
     () => ({
       handleComplete() {
-        return closure_0(9732).completeQuestPreview(id);
+        return closure_0(9738).completeQuestPreview(id);
       },
       handleProgress(random) {
-        return closure_0(9732).completeQuestPreview(id, random);
+        return closure_0(9738).completeQuestPreview(id, random);
       },
       handleResetStatusClick() {
-        return closure_0(9732).resetQuestPreviewStatus(id);
+        return closure_0(9738).resetQuestPreviewStatus(id);
       },
       handleResetDismissibilityClick() {
-        return closure_0(9732).resetQuestDismissibilityStatus(id);
+        return closure_0(9738).resetQuestDismissibilityStatus(id);
       },
       handleOverridePreviewClick(ContextMenu) {
-        return closure_0(9732).overrideQuestForPlacement(ContextMenu, id);
+        return closure_0(9738).overrideQuestForPlacement(ContextMenu, id);
       },
       handleResetHasBeenSeenClick() {
         items = [id];
-        return closure_0(9732).markAdContentUnseen(closure_0(6113).AdCreativeType.QUEST, items);
+        return closure_0(9738).markAdContentUnseen(closure_0(6113).AdCreativeType.QUEST, items);
       },
     }),
     items,
@@ -1587,7 +1587,7 @@ export function useManuallyStartConsoleQuest(questId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1679,7 +1679,7 @@ export function useWaitingForConsoleConnection(quest) {
   ({ xboxAccounts, playstationAccounts } = memo);
   const obj = accounts(504);
   const tmp3 = useIsQuestProgressing(quest);
-  let isConsoleQuestResult = accounts(9743).isConsoleQuest(quest);
+  let isConsoleQuestResult = accounts(9749).isConsoleQuest(quest);
   if (isConsoleQuestResult) {
     isConsoleQuestResult = 0 === memo.xboxAndPlaystationAccounts.length;
   }
@@ -2003,8 +2003,8 @@ export function useQuestWarningTips(userStatus) {
     tmp19 = null != completedAt;
     let tmp22 = require("PlatformUtils").isWeb() && tmp17;
     if (tmp22) {
-      tmp22 = !tmp11(9871).isQuestSupportedOnWeb(userStatus);
-      const tmp11Result3 = tmp11(9871);
+      tmp22 = !tmp11(9878).isQuestSupportedOnWeb(userStatus);
+      const tmp11Result3 = tmp11(9878);
     }
     const tmp11Result = require("PlatformUtils");
     let isMacResult = require("PlatformUtils").isMac();
@@ -2583,7 +2583,7 @@ export function useFetchQuestHomeBounties(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2623,7 +2623,7 @@ export function useFetchQuestHomeBounties(arg0) {
             c3 = 0;
             closure_128_6(true);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           if (tmp4 === c3) {
@@ -2670,7 +2670,7 @@ export function useFetchQuestHomeBounties(arg0) {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2690,7 +2690,7 @@ export function useFetchQuestHomeBounties(arg0) {
               c3 = 1;
               if (null != closure_0) {
                 if (arr.length > 0) {
-                  const fetchBountyPreview = previewAdCreativeIds(14582).fetchBountyPreview;
+                  const fetchBountyPreview = previewAdCreativeIds(14599).fetchBountyPreview;
                   const VIDEO_MODAL_MOBILE = previewAdCreativeIds(6109).AdPlacement.VIDEO_MODAL_MOBILE;
                   if (closure_2) {
                     c1 = 4;
@@ -2703,13 +2703,13 @@ export function useFetchQuestHomeBounties(arg0) {
                     const obj6 = { value: fetchBountyPreview(arr, VIDEO_MODAL_MOBILE), done: false };
                     return obj6;
                   }
-                  const tmp35 = previewAdCreativeIds(14582);
+                  const tmp35 = previewAdCreativeIds(14599);
                 }
               }
               c1 = 2;
               v3 = 1;
               const obj7 = {
-                value: previewAdCreativeIds(14582).fetchQuestHomeBounties(
+                value: previewAdCreativeIds(14599).fetchQuestHomeBounties(
                   previewAdCreativeIds(6109).AdPlacement.VIDEO_MODAL_MOBILE,
                 ),
                 done: false,
@@ -2766,7 +2766,7 @@ export function useFetchQuestHomeBounties(arg0) {
               v3(false);
             }
             v3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp38) {
           closure_2 = tmp38;

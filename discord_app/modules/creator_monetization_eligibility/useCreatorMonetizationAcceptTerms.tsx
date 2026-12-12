@@ -8,7 +8,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(5109).isGuildOwner;
+const isGuildOwner = fn(5111).isGuildOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/creator_monetization_eligibility/useCreatorMonetizationAcceptTerms.tsx",
@@ -57,7 +57,7 @@ export default function useCreateCreatorMonetizationAcceptTermsRequest(arg0, arg
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -79,12 +79,12 @@ export default function useCreateCreatorMonetizationAcceptTermsRequest(arg0, arg
                 if (null != tmp4) {
                   c4 = 4;
                   c5 = 1;
-                  const obj6 = { value: tmp47(20815).acceptCreatorMonetizationTerms(tmp55, tmp42), done: false };
+                  const obj6 = { value: tmp47(20860).acceptCreatorMonetizationTerms(tmp55, tmp42), done: false };
                   return obj6;
                 } else {
                   c4 = 3;
                   c5 = 1;
-                  const obj7 = { value: tmp47(20815).acceptCreatorMonetizationTermsV2(tmp55), done: false };
+                  const obj7 = { value: tmp47(20860).acceptCreatorMonetizationTermsV2(tmp55), done: false };
                   return obj7;
                 }
               }

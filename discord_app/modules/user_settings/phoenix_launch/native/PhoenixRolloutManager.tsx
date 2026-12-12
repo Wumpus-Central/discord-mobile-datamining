@@ -33,7 +33,7 @@ let closure_10 = async function _withTimeout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -163,7 +163,7 @@ let closure_15 = async function _applyReevaluation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -229,167 +229,116 @@ let closure_15 = async function _applyReevaluation(arg0) {
   }
 };
 let closure_16 = async function _applyPhoenixRollout(arg0) {
-  if (c4 === 2) {
-    c4 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  if (1 === tmp5) {
     if (arg0 === 1) {
+      c4 = 3;
       throw value;
     } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
-    } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      c4 = 3;
+      return { value, done: true };
+    } else if (closure_130_13(closure_129_0)) {
+      c3 = 2;
+      c4 = 1;
+      return {
+        value: closure_130_9(closure_130_0(closure_130_2[5]).refreshPhoenixLaunchState(), "getState"),
+        done: false,
+      };
     }
-  } else {
-    try {
-      c4 = 2;
-      if (0 === c3) {
-        if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          closure_2 = tmp2;
-          closure_1 = tmp5;
-          closure_129_0 = undefined;
-          closure_129_1 = undefined;
-          closure_129_2 = undefined;
-          ({ userId: closure_129_0, forcedClient: closure_129_1, v: closure_129_2 } = closure_0);
-          closure_129_3 = undefined;
-          closure_129_4 = undefined;
-          closure_129_5 = undefined;
-          c3 = 1;
-          c4 = 1;
-          return { value: "format", done: null };
-        }
-      } else {
-        if (1 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else if (closure_130_13(closure_129_0)) {
-            c3 = 2;
+  } else if (2 === tmp5) {
+    if (arg0 === 1) {
+      c4 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c4 = 3;
+      return { value, done: true };
+    } else {
+      closure_129_3 = value;
+      if (null != closure_129_3) {
+        if (closure_129_3.hasPhoenix) {
+          if (closure_130_13(closure_129_0)) {
+            closure_130_14(closure_129_0, closure_129_1);
+            c3 = 3;
             c4 = 1;
-            const obj7 = {
-              value: closure_130_9(closure_130_0(closure_130_2[5]).refreshPhoenixLaunchState(), "getState"),
+            return {
+              value: (function applyReevaluation() {
+                const self = this;
+                const apply = closure_1_15.apply;
+                if (typeof apply === "unknown") {
+                  let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                } else {
+                  applyArgumentsResult = apply(self, arguments);
+                }
+                return applyArgumentsResult;
+              })(closure_129_3.rollout, closure_129_2),
               done: false,
             };
-            return obj7;
           }
-        } else if (2 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
-          } else {
-            closure_129_3 = value;
-            if (null != closure_129_3) {
-              if (closure_129_3.hasPhoenix) {
-                if (closure_130_13(closure_129_0)) {
-                  closure_130_14(closure_129_0, closure_129_1);
-                  c3 = 3;
-                  c4 = 1;
-                  const obj9 = {
-                    value: (function applyReevaluation() {
-                      const self = this;
-                      const apply = closure_1_15.apply;
-                      if (typeof apply === "unknown") {
-                        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                      } else {
-                        applyArgumentsResult = apply(self, arguments);
-                      }
-                      return applyArgumentsResult;
-                    })(closure_129_3.rollout, closure_129_2),
-                    done: false,
-                  };
-                  return obj9;
-                }
-              }
-            }
-          }
-        } else if (3 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj11 = { value, done: true };
-            return obj11;
-          } else {
-            closure_129_4 = value;
-            if (closure_130_13(closure_129_0)) {
-              const obj4 = closure_130_0(closure_130_2[7]);
-              if (
-                obj4.shouldStoreRollout(
-                  closure_129_4,
-                  closure_129_0,
-                  closure_129_1,
-                  closure_130_0(closure_130_2[8]).hasRolloutOwnerLeft,
-                )
-              ) {
-                let tmp24 = null;
-                if (null != closure_129_1) {
-                  tmp24 = null;
-                  if (closure_129_1 !== closure_129_3.client) {
-                    tmp24 = closure_129_1;
-                  }
-                }
-                closure_129_5 = tmp24;
-                c3 = 4;
-                c4 = 1;
-                const obj12 = {
-                  value: closure_130_9(
-                    closure_130_0(closure_130_2[5]).storePhoenixRollout(closure_129_0, closure_129_1, closure_129_5),
-                    "setRollout",
-                  ),
-                  done: false,
-                };
-                return obj12;
-              }
-            }
-          }
-        } else if (4 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj13 = { value, done: true };
-            return obj13;
-          } else if (!value) {
-            closure_130_6.error("The rollout owner was not stored");
-            c3 = 5;
-            c4 = 1;
-            const obj14 = { value: closure_130_11(), done: false };
-            return obj14;
-          }
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 3;
-          const obj = { value, done: true };
-          return obj;
         }
-        c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
       }
-    } catch (tmp58) {
-      c4 = tmp;
-      throw tmp58;
     }
+  } else if (3 === tmp5) {
+    if (arg0 === 1) {
+      c4 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c4 = 3;
+      return { value, done: true };
+    } else {
+      closure_129_4 = value;
+      if (closure_130_13(closure_129_0)) {
+        if (
+          obj4.shouldStoreRollout(
+            closure_129_4,
+            closure_129_0,
+            closure_129_1,
+            closure_130_0(closure_130_2[8]).hasRolloutOwnerLeft,
+          )
+        ) {
+          let tmp24 = null;
+          if (null != closure_129_1) {
+            tmp24 = null;
+            if (closure_129_1 !== closure_129_3.client) {
+              tmp24 = closure_129_1;
+            }
+          }
+          closure_129_5 = tmp24;
+          c3 = 4;
+          c4 = 1;
+          return {
+            value: closure_130_9(
+              closure_130_0(closure_130_2[5]).storePhoenixRollout(closure_129_0, closure_129_1, closure_129_5),
+              "setRollout",
+            ),
+            done: false,
+          };
+        }
+        obj4 = closure_130_0(closure_130_2[7]);
+      }
+    }
+  } else if (4 === tmp5) {
+    if (arg0 === 1) {
+      c4 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c4 = 3;
+      return { value, done: true };
+    } else if (!value) {
+      closure_130_6.error("The rollout owner was not stored");
+      c3 = 5;
+      c4 = 1;
+      return { value: closure_130_11(), done: false };
+    }
+  } else if (arg0 === 1) {
+    c4 = 3;
+    throw value;
+  } else if (arg0 === 2) {
+    c4 = 3;
+    return { value, done: true };
   }
+  await "JSON";
+  closure_2 = tmp2;
+  ({ userId: closure_129_0, forcedClient: closure_129_1, v: closure_129_2 } = closure_0);
+  return "formatToPlainString";
 };
 let closure_18 = async function _applyAfter() {
   closure_1 = arg1;
@@ -460,7 +409,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(17916).LaunchClient.LEGACY;
+let LEGACY = fn(17954).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

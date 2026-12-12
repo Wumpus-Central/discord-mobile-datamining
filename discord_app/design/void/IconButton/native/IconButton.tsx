@@ -93,7 +93,7 @@ class CircularIconButton {
 }
 const jsx = fn(21).jsx;
 const Sizes = { SMALL_24: 24, [24]: "SMALL_24", MEDIUM_32: 32, [32]: "MEDIUM_32", LARGE_40: 40, [40]: "LARGE_40" };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj3 = {
   container: {
     borderRadius: nativeDefault.radii.xs,

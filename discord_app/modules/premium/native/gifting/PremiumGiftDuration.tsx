@@ -78,7 +78,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let items = [,];
 ({ YEAR: arr[0], MONTH: arr[1] } = SubscriptionIntervalTypes);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = {
   container: { marginTop: nativeDefault.space.PX_8 },
   containerSelected: null,
@@ -100,7 +100,7 @@ obj2.labelPromo = {
   borderRadius: nativeDefault.radii.round,
 };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 const obj7 = { durationContainer: null, durationTitle: null };
 let obj5 = {
   marginStart: nativeDefault.space.PX_8,
@@ -117,7 +117,7 @@ const result = size.fileFinishedImporting("modules/premium/native/gifting/Premiu
 
 export default function PremiumGiftDuration() {
   const tmp = closure_11();
-  planInterval = planInterval(10473).useNativeGiftContext().planInterval;
+  planInterval = planInterval(10481).useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: null };
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: null };
   const intl = planInterval(1113).intl;

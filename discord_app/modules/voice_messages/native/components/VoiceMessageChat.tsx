@@ -228,8 +228,8 @@ function DurationLabel(durationMillis) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(12967).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(12968);
+const useVoiceMessagesUIStore = fn(12982).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(12983);
 ({
   VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8,
   VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9,
@@ -240,7 +240,7 @@ const VoiceMessageConstants = fn(12968);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 let closure_16 = module_1659.createAnimatedComponent(ActivityIndicator);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   container: {
     height: "100%",

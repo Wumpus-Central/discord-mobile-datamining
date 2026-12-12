@@ -4,7 +4,7 @@ import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators.
 import GuildMemberStore from "../../stores/GuildMemberStore.tsx";
 
 require = fn;
-const GuildMemberFlags = fn(5160).GuildMemberFlags;
+const GuildMemberFlags = fn(5162).GuildMemberFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_onboarding/doGuildOnboardingHelpers.tsx");
 

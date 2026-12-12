@@ -53,8 +53,8 @@ function AccountStatusNotice(arg0) {
       const intl2 = tmp2(1113).intl;
       obj7.accessibilityLabel = intl2.string(tmp2(1113).t.WAI6xu);
       obj7.onPress = tmp7;
-      obj7.children = closure_8(tmp2(6940).XSmallIcon, { size: "sm", color: "icon-strong" });
-      items[2] = closure_8(tmp2(6865).PressableOpacity, obj7);
+      obj7.children = closure_8(tmp2(6941).XSmallIcon, { size: "sm", color: "icon-strong" });
+      items[2] = closure_8(tmp2(6866).PressableOpacity, obj7);
       obj3.children = items;
       tmp8 = closure_9(View, obj3);
     }
@@ -110,10 +110,10 @@ function AgeGroupCallToAction(ageGroup) {
 }
 const View = fn(17).View;
 const AGE_NOTICE_BLOG_URL = fn(5907).AGE_NOTICE_BLOG_URL;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   header: { gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_24 },
   notice: null,
@@ -148,7 +148,7 @@ let obj4 = {
 };
 obj2.description = { gap: nativeDefault.space.PX_8 };
 let closure_10 = createStyles.createStyles(obj2);
-let items = [fn(5074).DismissibleContent.TINY_BRONCO_NOTICE];
+let items = [fn(5076).DismissibleContent.TINY_BRONCO_NOTICE];
 let closure_12 = [];
 let obj6 = {};
 obj6[fn(5931).AgeGroup.ADULT] = _modDef3635["8TWztV"];

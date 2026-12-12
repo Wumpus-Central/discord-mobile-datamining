@@ -103,7 +103,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "body-md/semibold";
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = {
   previewSection: {
     marginBottom: nativeDefault.space.PX_24,
@@ -169,12 +169,12 @@ obj2.chatUsername = { flexShrink: 1, minWidth: 0 };
 obj2.chatTimestamp = { marginTop: -8, flexShrink: 0 };
 obj2.chatMessageText = {};
 let closure_10 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((minHeight) => {
   const obj = { chatHeaderStable: { minHeight } };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_12 = createStyles.createStyles((scale) => {
   const obj = { appIconTilted: null };
   const rect = {

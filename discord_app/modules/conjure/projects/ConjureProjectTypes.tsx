@@ -11,7 +11,7 @@ const frozen = Object.freeze({
   OVERLAY: 7,
   ACTIVITY: 8,
 });
-const frozen1 = Object.freeze({ GUILD_COLLABORATION: 1, PUBLIC: 2 });
+const frozen1 = Object.freeze({ GUILD_COLLABORATION: 1, PUBLIC: 2, EXTERNAL_APP: 8 });
 const result = size.fileFinishedImporting("modules/conjure/projects/ConjureProjectTypes.tsx");
 
 export const ConjureSupportedSurface = frozen;
@@ -32,6 +32,13 @@ export function isFullConjureProjectRecord(project) {
 }
 export function usesPreviewApp(project) {
   return null == project.preview_application_id || project.preview_application_id !== project.application_id;
+}
+export function isExternalAppProject(flags) {
+  let num = flags.flags;
+  if (num == null) {
+    num = 0;
+  }
+  return num & frozen1.EXTERNAL_APP;
 }
 export function isProjectPublic(flags) {
   let num = flags.flags;

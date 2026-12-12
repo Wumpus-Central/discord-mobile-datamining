@@ -79,7 +79,7 @@ function ChangeLogParagraph(state) {
   if (Paragraph == null) {
     Paragraph = output(5762).Text;
   }
-  const result = output(8578).splitParagraphAtImages(node.content);
+  const result = output(8583).splitParagraphAtImages(node.content);
   if (true !== state.changelogImagesDisabled) {
     if (tmp5Result.hasImageSegment(result)) {
       let obj2 = {
@@ -117,7 +117,7 @@ function ChangeLogParagraph(state) {
     }
     return tmp7;
   }
-  let obj = output(8578);
+  let obj = output(8583);
   tmp7 = <Paragraph key={state.key} variant="body-sm/normal" style={tmp.text}>{output(node.content, state)}</Paragraph>;
   let obj3 = { variant: "body-sm/normal", style: tmp.text, children: output(node.content, state) };
 }
@@ -149,7 +149,7 @@ function ChangeLogBlockQuote(state) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_6 = createStyles.createStyles((arg0) => {
   const link = { color: nativeDefault.colors.TEXT_LINK, textDecorationLine: null };
   let str = "none";
@@ -159,7 +159,7 @@ let closure_6 = createStyles.createStyles((arg0) => {
   link.textDecorationLine = str;
   return { link };
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6103).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
 const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6103).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
 obj3.text = { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED };

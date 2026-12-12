@@ -5,12 +5,12 @@ import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
-import SendMessageIcon from "../../../../design/components/Icon/native/redesign/generated/SendMessageIcon.tsx";
 import WarningIcon from "../../../../design/components/Icon/native/redesign/generated/WarningIcon.tsx";
 import PlusLargeIcon from "../../../../design/components/Icon/native/redesign/generated/PlusLargeIcon.tsx";
 import MusicIcon from "../../../../design/components/Icon/native/redesign/generated/MusicIcon.tsx";
 import ImageCarousel from "../../../../components_native/chat/ImageCarousel.tsx";
 import ChatArrowRightIcon from "../../../../design/components/Icon/native/redesign/generated/ChatArrowRightIcon.tsx";
+import ArrowLargeUpIcon from "../../../../design/components/Icon/native/redesign/generated/ArrowLargeUpIcon.tsx";
 import FileUpIcon from "../../../../design/components/Icon/native/redesign/generated/FileUpIcon.tsx";
 import ChatInputParser from "../../../chat_input/native/ChatInputParser.tsx";
 import ChatInputNativeCommandsDefault from "../../../chat_input/native/ChatInputNativeCommands.tsx";
@@ -107,7 +107,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = {
   pill: {
     backgroundColor: nativeDefault.colors.MENTION_BACKGROUND,
@@ -116,7 +116,7 @@ let obj2 = {
   },
 };
 let closure_15 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj5 = {
   container: null,
   containerFlushTop: null,
@@ -132,6 +132,7 @@ let obj5 = {
   draftOverlay: null,
   trailingButton: null,
   trailingSlot: null,
+  sendButton: null,
   sendButtonActive: null,
   sendIconActive: null,
   sendingButton: null,
@@ -214,7 +215,7 @@ let obj11 = {
 obj5.input = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
 let obj12 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
 obj5.inputStacked = { paddingHorizontal: nativeDefault.space.PX_4 };
-obj5.draftCarousel = { marginTop: -fn(11468).IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 };
+obj5.draftCarousel = { marginTop: -fn(11481).IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 };
 let obj14 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj14.alignItems = "center";
@@ -228,14 +229,16 @@ let size = {
 obj5.trailingButton = size;
 obj5.trailingSlot = { alignItems: "center", justifyContent: "center" };
 let obj13 = { paddingHorizontal: nativeDefault.space.PX_4 };
+obj5.sendButton = { borderRadius: nativeDefault.radii.round };
+let obj15 = { borderRadius: nativeDefault.radii.round };
 obj5.sendButtonActive = { backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND };
-let obj15 = { backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND };
+let obj16 = { backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND };
 obj5.sendIconActive = { tintColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT };
-let obj16 = { tintColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT };
+let obj17 = { tintColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT };
 obj5.sendingButton = {
   alignItems: "center",
   justifyContent: "center",
-  borderRadius: nativeDefault.radii.sm,
+  borderRadius: nativeDefault.radii.round,
   backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND,
 };
 let closure_16 = createStyles.createStyles(obj5);
@@ -265,7 +268,7 @@ export default function ConjureNativeComposer(projectId) {
     sending = false;
   }
   const focusRequest = projectId.focusRequest;
-  const blurRequest = projectId.blurRequest;
+  const onFocusChange = projectId.onFocusChange;
   canSend = undefined;
   closure_12 = undefined;
   let str;
@@ -431,19 +434,13 @@ export default function ConjureNativeComposer(projectId) {
       callback2();
     }
   }, items7);
-  const items8 = [blurRequest];
-  const effect5 = obj.useEffect(() => {
-    if (null != blurRequest) {
-      ChatInputNativeCommandsDefault.blur(ref.current);
-    }
-  }, items8);
   const callback3 = obj.useCallback((nativeEvent) => {
     _undefined(nativeEvent.nativeEvent.height);
   }, []);
   const tmp2Result6 = onDraftHasTextChange(flag.useState(null), 2);
   first2 = tmp2Result6[0];
   closure_30 = tmp2Result6[1];
-  const items9 = [getItemKey, str, callback1];
+  const items8 = [getItemKey, str, callback1];
   const callback4 = obj.useCallback((nativeEvent) => {
     nativeEvent = nativeEvent.nativeEvent;
     if (nativeEvent.text !== str) {
@@ -455,10 +452,10 @@ export default function ConjureNativeComposer(projectId) {
       end = nativeEvent.end;
     }
     closure_30(end);
-  }, items9);
+  }, items8);
   const tmp2Result5 = onDraftHasTextChange(flag.useState(null), 2);
   conjureStoredAttachments = require("conjureStoredAttachments").useConjureStoredAttachments(projectId);
-  const items10 = [str, first2, canSend, flag, null != onSendFiles];
+  const items9 = [str, first2, canSend, flag, null != onSendFiles];
   memo1 = obj.useMemo(() => {
     let result = null;
     if (null != first2) {
@@ -474,7 +471,7 @@ export default function ConjureNativeComposer(projectId) {
       }
     }
     return result;
-  }, items10);
+  }, items9);
   let text;
   const tmp5Result9 = require("conjureStoredAttachments");
   if (memo1 != null) {
@@ -483,15 +480,15 @@ export default function ConjureNativeComposer(projectId) {
   if (text == null) {
     text = null;
   }
-  const tmp37Result = running(onSend[25])(projectId, text);
-  closure_33 = tmp37Result;
-  let tmp37 = running(onSend[25]);
+  const tmp36Result = running(onSend[25])(projectId, text);
+  closure_33 = tmp36Result;
+  const tmp36 = running(onSend[25]);
   let str2 = null;
   if (str.includes("@")) {
     str2 = "";
   }
-  const tmp36ResultResult = running(onSend[25])(projectId, str2, false);
-  closure_34 = tmp36ResultResult;
+  const tmp35ResultResult = running(onSend[25])(projectId, str2, false);
+  closure_34 = tmp35ResultResult;
   start = undefined;
   if (memo1 != null) {
     start = memo1.start;
@@ -499,13 +496,13 @@ export default function ConjureNativeComposer(projectId) {
   if (start == null) {
     start = null;
   }
-  const items11 = [start, projectId];
-  const effect6 = obj.useEffect(() => {
+  const items10 = [start, projectId];
+  const effect5 = obj.useEffect(() => {
     if (null != start) {
       conjureStoredAttachments = conjureStoredAttachments2.fetchConjureStoredAttachments(closure_0);
     }
-  }, items11);
-  const items12 = [memo1, tmp37Result, conjureStoredAttachments];
+  }, items10);
+  const items11 = [memo1, tmp36Result, conjureStoredAttachments];
   const memo2 = obj.useMemo(() => {
     if (null == memo1) {
       items = [];
@@ -513,8 +510,8 @@ export default function ConjureNativeComposer(projectId) {
       items = conjureMentions.filterConjureMentionCandidates(closure_33, conjureStoredAttachments, tmp.text);
     }
     return items;
-  }, items12);
-  const items13 = [memo1, getItemKey, str, callback1, projectId];
+  }, items11);
+  const items12 = [memo1, getItemKey, str, callback1, projectId];
   const callback5 = obj.useCallback((kind) => {
     if (null != memo1) {
       const current = closure_15.current;
@@ -574,18 +571,18 @@ export default function ConjureNativeComposer(projectId) {
       }
       const obj6 = running(onSend[20]);
     }
-  }, items13);
-  const tmp36Result = running(onSend[25]);
-  const token = require("useToken").useToken(tmp36(tmp6[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_SIZE);
+  }, items12);
+  const tmp35Result = running(onSend[25]);
+  const token = require("useToken").useToken(tmp35(tmp6[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_SIZE);
   const tmp5Result10 = require("useToken");
-  const token1 = require("useToken").useToken(tmp36(tmp6[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_HEIGHT);
+  const token1 = require("useToken").useToken(tmp35(tmp6[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_HEIGHT);
   const tmp5Result11 = require("useToken");
-  const token2 = require("useToken").useToken(tmp36(tmp6[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_WIDTH);
+  const token2 = require("useToken").useToken(tmp35(tmp6[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_WIDTH);
   const tmp5Result12 = require("useToken");
-  const token3 = require("useToken").useToken(tmp36(tmp6[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_MARGIN);
+  const token3 = require("useToken").useToken(tmp35(tmp6[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_MARGIN);
   const tmp5Result13 = require("useToken");
-  const items14 = [focusRequest];
-  const stateFromStores = require("initialize").useStateFromStores(items14, () => focusRequest.useReducedMotion);
+  const items13 = [focusRequest];
+  const stateFromStores = require("initialize").useStateFromStores(items13, () => focusRequest.useReducedMotion);
   const bound = Math.max(0, (token1 - token) / 2);
   const bound1 = Math.min(closure_14, Math.max(0, (token - 20) / 2));
   const bound2 = Math.min(120, Math.max(token, num2));
@@ -593,9 +590,9 @@ export default function ConjureNativeComposer(projectId) {
     num = 2;
   }
   const bound3 = Math.max(Math.min(120, 20 * num + 2 * bound1), bound2);
-  const tmp55 = ref();
-  closure_36 = tmp55;
-  const items15 = [projectId, null != onSendFiles, first1.length];
+  const tmp54 = ref();
+  closure_36 = tmp54;
+  const items14 = [projectId, null != onSendFiles, first1.length];
   callback6 = obj.useCallback((arr) => {
     if (0 !== arr.length) {
       if (closure_12) {
@@ -667,8 +664,8 @@ export default function ConjureNativeComposer(projectId) {
         let obj3 = projectId(onSend[22]);
       }
     }
-  }, items15);
-  const items16 = [projectId, null != onSendFiles];
+  }, items14);
+  const items15 = [projectId, null != onSendFiles];
   onRemove = obj.useCallback((id) => {
     closure_0 = id;
     if (closure_12) {
@@ -676,8 +673,8 @@ export default function ConjureNativeComposer(projectId) {
     } else {
       const result = conjureAttachmentDrafts.removeConjureAttachmentDraft(closure_0, "chat", id);
     }
-  }, items16);
-  const items17 = [callback6];
+  }, items15);
+  const items16 = [callback6];
   callback7 = obj.useCallback(
     onInterrupt(function* () {
       if (dependencyMap === 2) {
@@ -690,7 +687,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -708,9 +705,9 @@ export default function ConjureNativeComposer(projectId) {
               c1 = 1;
               dependencyMap = 1;
               const obj5 = {
-                value: projectId(19396).pickConjurePhotos(
+                value: projectId(19439).pickConjurePhotos(
                   "mixed",
-                  projectId(19073).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE,
+                  projectId(19115).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE,
                 ),
                 done: false,
               };
@@ -726,7 +723,7 @@ export default function ConjureNativeComposer(projectId) {
           } else {
             projectId(value);
             dependencyMap = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           dependencyMap = tmp;
@@ -734,9 +731,9 @@ export default function ConjureNativeComposer(projectId) {
         }
       }
     }),
-    items17,
+    items16,
   );
-  const items18 = [callback6, canSend];
+  const items17 = [callback6, canSend];
   const callback8 = obj.useCallback((nativeEvent) => {
     ({ url, type } = nativeEvent.nativeEvent);
     if (canSend) {
@@ -748,7 +745,7 @@ export default function ConjureNativeComposer(projectId) {
       items = [obj];
       callback6(items);
     }
-  }, items18);
+  }, items17);
   _require = onInterrupt((types) => {
     c3 = 0;
     c4 = 0;
@@ -763,7 +760,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -819,7 +816,7 @@ export default function ConjureNativeComposer(projectId) {
               );
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c4 = tmp;
@@ -828,7 +825,7 @@ export default function ConjureNativeComposer(projectId) {
       }
     })();
   });
-  const items19 = [callback6];
+  const items18 = [callback6];
   callback9 = obj.useCallback(function () {
     const self = this;
     const apply = closure_0.apply;
@@ -838,8 +835,8 @@ export default function ConjureNativeComposer(projectId) {
       applyArgumentsResult = apply(self, arguments);
     }
     return applyArgumentsResult;
-  }, items19);
-  const items20 = [onSendToOtherProjects, getItemKey];
+  }, items18);
+  const items19 = [onSendToOtherProjects, getItemKey];
   callback10 = obj.useCallback(() => {
     const current = ref.current;
     if (onSendToOtherProjects != null) {
@@ -855,8 +852,8 @@ export default function ConjureNativeComposer(projectId) {
       });
       const obj2 = projectId(onSend[16]);
     }
-  }, items20);
-  const items21 = [callback7, callback9, onSendToOtherProjects, callback10];
+  }, items19);
+  const items20 = [callback7, callback9, onSendToOtherProjects, callback10];
   const memo3 = obj.useMemo(() => {
     const obj = { label: null, IconComponent: null, action: null };
     const intl = util.intl;
@@ -894,27 +891,27 @@ export default function ConjureNativeComposer(projectId) {
     }
     HermesBuiltin.arraySpread(items2, 3);
     return items;
-  }, items21);
-  const tmp57 = onInterrupt;
+  }, items20);
+  const tmp56 = onInterrupt;
   const tmp5Result14 = require("initialize");
-  let tmp64 = "" !== str.trim();
-  if (!tmp64) {
-    let tmp65 = !tmp;
+  let tmp63 = "" !== str.trim();
+  if (!tmp63) {
+    let tmp64 = !tmp;
     if (!tmp) {
-      tmp65 = memo.length > 0;
+      tmp64 = memo.length > 0;
     }
-    tmp64 = tmp65;
+    tmp63 = tmp64;
   }
-  closure_42 = tmp64;
-  let tmp66 = canSend;
+  closure_42 = tmp63;
+  let tmp65 = canSend;
   if (canSend) {
-    tmp66 = tmp64;
+    tmp65 = tmp63;
   }
-  if (tmp66) {
-    tmp66 = everyResult;
+  if (tmp65) {
+    tmp65 = everyResult;
   }
-  c43 = tmp66;
-  const items22 = [getItemKey];
+  c43 = tmp65;
+  const items21 = [getItemKey];
   callback11 = obj.useCallback(() => {
     closure_15.current = new Map();
     callback("");
@@ -922,10 +919,27 @@ export default function ConjureNativeComposer(projectId) {
     ChatInputNativeCommandsDefault.setText(ref.current, "");
     _undefined3(null);
     _undefined(null);
-  }, items22);
-  const items23 = [onSend, onSendFiles, first1, projectId, tmp66, str, tmp36ResultResult, callback11];
+  }, items21);
+  const items22 = [callback2, getItemKey];
+  const imperativeHandle = obj.useImperativeHandle(
+    projectId.ref,
+    () => ({
+      blur() {
+        return running(onSend[20]).blur(ref.current);
+      },
+      replaceText(arg0) {
+        closure_1_15.current = new Map();
+        getItemKey(arg0);
+        const map = new Map();
+        running(onSend[20]).setText(ref.current, arg0);
+        callback2();
+      },
+    }),
+    items22,
+  );
+  const items23 = [onSend, onSendFiles, first1, projectId, tmp65, str, tmp35ResultResult, callback11];
   callback12 = obj.useCallback(
-    tmp57(function* () {
+    tmp56(function* () {
       if (dependencyMap === 2) {
         dependencyMap = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -936,7 +950,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -951,13 +965,13 @@ export default function ConjureNativeComposer(projectId) {
               return obj5;
             } else {
               if (c43) {
-                const obj2 = tmp4(19271);
+                const obj2 = tmp4(19318);
                 const conjureTypedMentions = obj2.resolveConjureTypedMentions(
-                  tmp4(19428).encodeConjurePills(str, ref.current),
+                  tmp4(19471).encodeConjurePills(str, ref.current),
                   closure_34,
                 );
                 if (null == onSendFiles) {
-                  const result = tmp4(19231).takeConjureAttachmentRefs(tmp4, "chat");
+                  const result = tmp4(19278).takeConjureAttachmentRefs(tmp4, "chat");
                   if (onSend != null) {
                     let tmp21;
                     if (result.length > 0) {
@@ -966,7 +980,7 @@ export default function ConjureNativeComposer(projectId) {
                     tmp20(conjureTypedMentions, tmp21);
                   }
                   callback11();
-                  const tmp10Result = tmp4(19231);
+                  const tmp10Result = tmp4(19278);
                 } else {
                   c1 = 1;
                   dependencyMap = 1;
@@ -979,7 +993,7 @@ export default function ConjureNativeComposer(projectId) {
                   };
                   return obj6;
                 }
-                const obj3 = tmp4(19428);
+                const obj3 = tmp4(19471);
               }
               dependencyMap = 3;
             }
@@ -1004,7 +1018,7 @@ export default function ConjureNativeComposer(projectId) {
     items23,
   );
   everyResult = memo.every((status) => "ready" === status.status);
-  const items24 = [blurRequest];
+  const items24 = [onFocusChange];
   const items25 = [projectId];
   stateFromStores1 = require("initialize").useStateFromStores(
     items24,
@@ -1020,8 +1034,8 @@ export default function ConjureNativeComposer(projectId) {
     ActionSheetActionCreators.showActionSheet(obj2);
   }, items26);
   const tmp5Result15 = require("initialize");
-  token4 = require("useToken").useToken(tmp36(tmp6[9]).colors.CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT);
-  const items27 = [sending, tmp64, running, stateFromStores1, tmp66];
+  token4 = require("useToken").useToken(tmp35(tmp6[9]).colors.CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT);
+  const items27 = [sending, tmp63, running, stateFromStores1, tmp65];
   const memo4 = obj.useMemo(() => {
     str = "sending";
     if (!sending) {
@@ -1042,7 +1056,7 @@ export default function ConjureNativeComposer(projectId) {
     items = [{ key: str, sendable }];
     return items;
   }, items27);
-  const items28 = [tmp55, token4, canSend, onInterrupt, callback13, callback12];
+  const items28 = [tmp54, token4, canSend, onInterrupt, callback13, callback12];
   callback14 = obj.useCallback((key) => {
     if ("sending" === key.key) {
       const obj2 = { style: null, accessibilityState: null, children: null };
@@ -1086,14 +1100,13 @@ export default function ConjureNativeComposer(projectId) {
         onPress: null,
         disabled: null,
       };
-      ({
-        trailingButton: obj5.style,
-        sendButtonActive: obj5.activeStyle,
-        sendIconActive: obj5.activeIconStyle,
-      } = closure_36);
-      obj9.IconComponent = SendMessageIcon.SendMessageIcon;
+      const items1 = [,];
+      ({ trailingButton: arr2[0], sendButton: arr2[1] } = closure_36);
+      obj9.style = items1;
+      ({ sendButtonActive: obj5.activeStyle, sendIconActive: obj5.activeIconStyle } = closure_36);
+      obj9.IconComponent = ArrowLargeUpIcon.ArrowLargeUpIcon;
       const intl3 = util.intl;
-      obj9.accessibilityLabel = intl3.string(util.t.TXNS7S);
+      obj9.accessibilityLabel = intl3.string(util.t.geKm7t);
       obj9.onPress = callback12;
       obj9.disabled = !key.sendable;
       tmp14 = application_id(ChatInputActionButtonDefault, obj9);
@@ -1101,13 +1114,25 @@ export default function ConjureNativeComposer(projectId) {
     return tmp14;
   }, items28);
   const items29 = [callback14];
+  const items30 = [onFocusChange];
   const callback15 = obj.useCallback((arg0, arg1, state, cleanup) => {
     const obj = { state, cleanup, withBounce: true, children: callback14(arg1) };
     return application_id(ChatInputActionButtonTransitionItemDefault, obj, arg0);
   }, items29);
-  const callback16 = obj.useCallback(() => _undefined2(true), []);
+  const items31 = [onFocusChange];
+  const callback16 = obj.useCallback(() => {
+    _undefined2(true);
+    if (onFocusChange != null) {
+      onFocusChange(true);
+    }
+  }, items30);
   let tmp77 = null != tmp26;
-  const callback17 = obj.useCallback(() => _undefined2(false), []);
+  const callback17 = obj.useCallback(() => {
+    _undefined2(false);
+    if (onFocusChange != null) {
+      onFocusChange(false);
+    }
+  }, items31);
   if (!tmp77) {
     tmp77 = memo.length > 0;
   }
@@ -1143,13 +1168,13 @@ export default function ConjureNativeComposer(projectId) {
     }),
   };
   const tmp78Result = closure_12(sending, obj3);
-  const items30 = [undefined !== stackedAccessory ? tmp55.inputStacked : tmp55.input];
+  const items32 = [undefined !== stackedAccessory ? tmp54.inputStacked : tmp54.input];
   let num4 = 0;
   if (undefined === stackedAccessory) {
     num4 = bound;
   }
-  let obj5 = { style: items30, onPress: callback2, disabled: bound2 >= bound3, accessible: false, children: null };
-  items30[1] = { marginBottom: num4, height: bound3 };
+  let obj5 = { style: items32, onPress: callback2, disabled: bound2 >= bound3, accessible: false, children: null };
+  items32[1] = { marginBottom: num4, height: bound3 };
   let obj6 = { style: { height: bound2 }, children: null };
   let obj7 = {
     ref,
@@ -1168,7 +1193,7 @@ export default function ConjureNativeComposer(projectId) {
   if (placeholder != null) {
     obj7.placeholder = placeholder;
     let intl2 = tmp5(tmp6[11]).intl;
-    obj7.accessibilityLabel = intl2.string(tmp36(tmp6[12]).ldNl9x);
+    obj7.accessibilityLabel = intl2.string(tmp35(tmp6[12]).ldNl9x);
     obj7.onBeginFocus = callback16;
     obj7.onEndBlur = callback17;
     obj7.onChangeContentSize = callback3;
@@ -1178,10 +1203,10 @@ export default function ConjureNativeComposer(projectId) {
     obj5.children = tmp78(tmp79, obj6);
     const tmp78Result5 = tmp78(onSendFiles, obj5);
     const obj8 = { style: null, children: null };
-    const items31 = [tmp55.trailingSlot];
+    const items33 = [tmp54.trailingSlot];
     let size = { width: token2 + 2 * token3, height: token1 };
-    items31[1] = size;
-    obj8.style = items31;
+    items33[1] = size;
+    obj8.style = items33;
     if (stateFromStores) {
       let callback14Result = callback14(memo4[0]);
     } else {
@@ -1190,26 +1215,26 @@ export default function ConjureNativeComposer(projectId) {
     }
     obj8.children = callback14Result;
     const tmp78Result6 = tmp78(tmp79, obj8);
-    const items32 = [tmp55.container];
-    let containerFlushTop = tmp52;
-    if (tmp52) {
+    const items34 = [tmp54.container];
+    let containerFlushTop = tmp51;
+    if (tmp51) {
       containerFlushTop = !tmp77;
     }
     if (containerFlushTop) {
-      containerFlushTop = tmp55.containerFlushTop;
+      containerFlushTop = tmp54.containerFlushTop;
     }
     const obj10 = { style: null, children: null };
-    items32[1] = containerFlushTop;
-    obj10.style = items32;
+    items34[1] = containerFlushTop;
+    obj10.style = items34;
     const obj11 = { projectId, suggestions: memo2, onSelect: callback5 };
-    const items33 = [tmp78(tmp36(tmp6[47]), obj11), , , ,];
+    const items35 = [tmp78(tmp35(tmp6[47]), obj11), , , ,];
     let tmp78Result7 = null;
     if (null != tmp26) {
       const obj12 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp26 };
       tmp78Result7 = tmp78(tmp5(tmp6[48]).Text, obj12);
     }
-    items33[1] = tmp78Result7;
-    items33[2] = memo.map((errorText) => {
+    items35[1] = tmp78Result7;
+    items35[2] = memo.map((errorText) => {
       let tmp = null;
       if (null != errorText.errorText) {
         const obj = { variant: "body-xs/normal", color: "text-feedback-critical", lineClamp: 2, children: null };
@@ -1225,49 +1250,49 @@ export default function ConjureNativeComposer(projectId) {
     if (memo.length > 0) {
       const obj13 = {
         visible: true,
-        style: tmp55.draftCarousel,
+        style: tmp54.draftCarousel,
         children: memo.map((draft) => application_id(ConjureNativeDraftTile, { draft, onRemove }, draft.localId)),
       };
       tmp78Result8 = tmp78(tmp5(tmp6[14]).ImageCarouselRow, obj13);
     }
-    items33[3] = tmp78Result8;
-    const items34 = [tmp55.box];
+    items35[3] = tmp78Result8;
+    const items36 = [tmp54.box];
     if (boxFocused) {
-      boxFocused = tmp55.boxFocused;
+      boxFocused = tmp54.boxFocused;
     }
     const obj14 = { style: null, children: null };
-    items34[1] = boxFocused;
-    obj14.style = items34;
+    items36[1] = boxFocused;
+    obj14.style = items36;
     const obj15 = { style: null, children: null };
-    if (tmp52) {
-      obj15.style = tmp55.boxContentsStacked;
-      const items35 = [tmp78Result5];
-      const obj16 = { style: tmp55.actionsRow, children: null };
-      const items36 = [tmp78Result, ,];
-      const obj17 = { style: tmp55.actionsAccessory, children: stackedAccessory };
-      items36[1] = tmp78(tmp79, obj17);
-      items36[2] = tmp78Result6;
-      obj16.children = items36;
-      items35[1] = tmp90(tmp79, obj16);
-      obj15.children = items35;
+    if (tmp51) {
+      obj15.style = tmp54.boxContentsStacked;
+      const items37 = [tmp78Result5];
+      const obj16 = { style: tmp54.actionsRow, children: null };
+      const items38 = [tmp78Result, ,];
+      const obj17 = { style: tmp54.actionsAccessory, children: stackedAccessory };
+      items38[1] = tmp78(tmp79, obj17);
+      items38[2] = tmp78Result6;
+      obj16.children = items38;
+      items37[1] = tmp90(tmp79, obj16);
+      obj15.children = items37;
       let tmp93 = obj15;
     } else {
-      obj15.style = tmp55.boxContents;
-      const items37 = [tmp78Result, tmp78Result5, tmp78Result6];
-      obj15.children = items37;
+      obj15.style = tmp54.boxContents;
+      const items39 = [tmp78Result, tmp78Result5, tmp78Result6];
+      obj15.children = items39;
       tmp93 = obj15;
     }
     obj14.children = str(tmp79, tmp93);
-    items33[4] = tmp78(tmp79, obj14);
-    obj10.children = items33;
+    items35[4] = tmp78(tmp79, obj14);
+    obj10.children = items35;
     return str(tmp79, obj10);
   } else {
     let intl = tmp5(tmp6[11]).intl;
-    const tmp36Result2 = tmp36(tmp6[12]);
+    const tmp35Result2 = tmp35(tmp6[12]);
     if (aiPaused) {
-      let zZ9NgM = tmp36Result2.Z0hyNL;
+      let zZ9NgM = tmp35Result2.Z0hyNL;
     } else if (!canSend) {
-      zZ9NgM = tmp36Result2.zZ9NgM;
+      zZ9NgM = tmp35Result2.zZ9NgM;
     }
     intl.string(zZ9NgM);
   }

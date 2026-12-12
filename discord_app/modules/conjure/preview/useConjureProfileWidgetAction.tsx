@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/conjure/preview/useConjurePro
 
 export default function useConjureProfileWidgetAction(install_scope, arg1) {
   _require = install_scope;
-  let tmp2 = stateFromStores(13888)(install_scope);
+  let tmp2 = stateFromStores(13905)(install_scope);
   items = [AuthenticationStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => id.getId());
   let tmp5 = arg1;
@@ -28,7 +28,7 @@ export default function useConjureProfileWidgetAction(install_scope, arg1) {
     const supported_surfaces = install_scope.supported_surfaces;
     let hasItem;
     if (supported_surfaces != null) {
-      hasItem = supported_surfaces.includes(tmp3(5426).ConjureSupportedSurface.PROFILE_WIDGET);
+      hasItem = supported_surfaces.includes(tmp3(5424).ConjureSupportedSurface.PROFILE_WIDGET);
     }
     tmp7 = true === hasItem;
   }

@@ -43,7 +43,7 @@ let closure_11 = async function _runLookup(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -242,7 +242,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -295,7 +295,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
                   const pendingLookupKeys = closure_128_3.pendingLookupKeys;
                   pendingLookupKeys.delete(closure_128_2);
                   c4 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp25) {
                 closure_2 = tmp25;

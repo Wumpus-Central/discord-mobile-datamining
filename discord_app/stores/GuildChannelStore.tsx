@@ -73,7 +73,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  obj2 = obj(5116);
+  obj2 = obj(5118);
   const item = id(12).forEach(tmp7, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -192,8 +192,8 @@ function hasElevatedPermissions(user, context) {
 function handleFavoritesUpdate() {
   rebuildGuildChannels(closure_1_17);
 }
-let closure_6 = fn(5173).createFavoritesGuildChannelRecord;
-const ChannelRecord = fn(5095);
+let closure_6 = fn(5175).createFavoritesGuildChannelRecord;
+const ChannelRecord = fn(5097);
 ({
   isGuildSelectableChannelType: metroImportDefault,
   GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_8,
@@ -307,8 +307,8 @@ prototype["getSFWDefaultChannel"] = function getSFWDefaultChannel(id) {
 prototype["getSelectableChannelIds"] = function getSelectableChannelIds(guildId) {
   return this.getChannels(guildId)[SELECTABLE].map((channel) => channel.channel.id);
 };
-prototype["getSelectableChannels"] = function getSelectableChannels(id) {
-  return this.getChannels(id)[SELECTABLE];
+prototype["getSelectableChannels"] = function getSelectableChannels(arg0) {
+  return this.getChannels(arg0)[SELECTABLE];
 };
 prototype["getVocalChannelIds"] = function getVocalChannelIds(set) {
   return this.getChannels(set)[VOCAL].map((channel) => channel.channel.id);

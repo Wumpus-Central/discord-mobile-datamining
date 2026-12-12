@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = fn;
 const jsx = fn(21).jsx;
 const hitSlop = { top: 8, bottom: 8, left: 4, right: 8 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   label: {
     alignSelf: "flex-start",
@@ -64,7 +64,7 @@ export function PinotChannelDetailsLabel(channel) {
       style: tmp.text,
       children: stringResult,
     });
-    return jsx(tmp2(6865).PressableOpacity, {
+    return jsx(tmp2(6866).PressableOpacity, {
       onPress: function handlePress() {
         ToastActionCreatorsDefault.open("PINOT_CHANNEL_DETAILS_LABEL", { text: stringResult1 });
       },
@@ -78,5 +78,5 @@ export function PinotChannelDetailsLabel(channel) {
   } else {
     return null;
   }
-  obj = stringResult1(11781);
+  obj = stringResult1(11794);
 }

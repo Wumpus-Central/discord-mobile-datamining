@@ -10,7 +10,7 @@ const View = fn(17).View;
 const constants = fn(1071).PriceSetAssignmentPurchaseTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = {
   container: {
     flexDirection: "row",
@@ -53,9 +53,9 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
   sku = sku.sku;
   let getOrFetchApplication;
   const tmp = closure_8();
-  getOrFetchApplication = getOrFetchApplication(7672).useGetOrFetchApplication(sku.applicationId);
-  let obj = getOrFetchApplication(7672);
-  const userPrice = getOrFetchApplication(10551).useFormattedSKUPrice({
+  getOrFetchApplication = getOrFetchApplication(7673).useGetOrFetchApplication(sku.applicationId);
+  let obj = getOrFetchApplication(7673);
+  const userPrice = getOrFetchApplication(10559).useFormattedSKUPrice({
     sku,
     priceSetAssignmentPurchaseType: constants.GIFT,
   }).userPrice;

@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles({
   container: { flex: 1, padding: 16, alignItems: "center", justifyContent: "center" },
   image: { height: 190, width: 220, resizeMode: "contain" },
@@ -42,7 +42,7 @@ export default function ConfirmEmailChangeStart() {
     const obj5 = { style: tmp.container, children: null };
     let obj6 = { style: tmp.image, source: null };
     const formatResult = intl.format(tmp2(1113).t.oMFSgi, obj3);
-    obj6.source = navigation(6965);
+    obj6.source = navigation(6966);
     const items1 = [closure_9(navigation(5958), obj6), , ,];
     let obj7 = {
       style: tmp.title,

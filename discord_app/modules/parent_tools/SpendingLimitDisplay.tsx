@@ -8,40 +8,51 @@ import SpendingLimitUtils from "SpendingLimitUtils.tsx";
 import FamilyCenterStore from "FamilyCenterStore.tsx";
 
 require = fn;
-function getSpendingLimitDisplayState(amount, arg1) {
-  if (null == amount) {
+function getSpendingLimitDisplayState(currency, arg1) {
+  if (null == currency) {
     return { kind: "off" };
-  } else if (0 === amount.amount) {
-    return { kind: "blocked" };
   } else {
-    const currency = amount.currency;
-    const obj6 = PriceUtils;
-    const formatRateResult = obj6.formatRate(
-      PriceUtils.formatPrice(amount.amount, currency),
+    currency = currency.currency;
+    let num = utils_PriceUtils.CurrencyExponents[currency.currency];
+    if (num == null) {
+      num = 2;
+    }
+    const amount = currency.amount;
+    const tmp7Result = PriceUtils;
+    let obj;
+    if (amount % 10 ** num === 0) {
+      obj = { maximumFractionDigits: 0 };
+    }
+    const formatRateResult = tmp7Result.formatRate(
+      PriceUtils.formatPrice(amount, currency, obj),
       SubscriptionIntervalTypes.MONTH,
       1,
     );
-    if (arg1 >= amount.amount) {
-      const obj2 = { kind: "spent", monthlyText: formatRateResult };
+    if (0 === currency.amount) {
+      const obj2 = { kind: "blocked", monthlyText: formatRateResult };
       return obj2;
+    } else if (arg1 >= currency.amount) {
+      const obj3 = { kind: "spent", monthlyText: formatRateResult };
+      return obj3;
     } else {
-      let num = utils_PriceUtils.CurrencyExponents[amount.currency];
-      if (num == null) {
-        num = 2;
-      }
-      const diff = amount.amount - arg1;
-      if (diff <= 10 * 10 ** num) {
-        const obj3 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: null };
+      const diff = currency.amount - arg1;
+      if (diff <= 10 * 10 ** tmp2) {
+        const obj4 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: null };
         const intl = util.intl;
-        const obj4 = { amount: PriceUtils.formatPrice(diff, currency) };
-        obj3.remainingText = intl.formatToPlainString(_modDef2881["+Q+bU1"], obj4);
-        let obj = obj3;
-        const tmp5Result = PriceUtils;
+        let obj5;
+        if (diff % 10 ** tmp2 === 0) {
+          obj5 = { maximumFractionDigits: 0 };
+        }
+        const obj6 = { amount: PriceUtils.formatPrice(diff, currency, obj5) };
+        obj4.remainingText = intl.formatToPlainString(_modDef2881["+Q+bU1"], obj6);
+        let obj7 = obj4;
+        const tmp7Result4 = PriceUtils;
       } else {
-        obj = { kind: "on", monthlyText: formatRateResult };
+        obj7 = { kind: "on", monthlyText: formatRateResult };
       }
-      return obj;
+      return obj7;
     }
+    const tmp7Result3 = PriceUtils;
   }
 }
 const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;

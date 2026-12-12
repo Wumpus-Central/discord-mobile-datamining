@@ -9,7 +9,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   channelItemContainer: {
     flexDirection: "row",

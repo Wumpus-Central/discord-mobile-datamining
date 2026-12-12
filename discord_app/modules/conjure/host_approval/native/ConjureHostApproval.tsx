@@ -77,7 +77,7 @@ function ConjureHostApprovalCard(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { cards: { paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 }, card: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 };
 obj2.card = {
@@ -92,7 +92,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  const conjureHostApprovals = projectId(7881).useConjureHostApprovals(projectId);
+  const conjureHostApprovals = projectId(7886).useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
     const obj2 = {
@@ -109,7 +109,7 @@ export function ConjureAllowedHostsSetting(projectId) {
   projectId = projectId.projectId;
   let intl = projectId;
   let stringResult = dependencyMap;
-  const conjureAllowedHosts = projectId(7881).useConjureAllowedHosts(projectId);
+  const conjureAllowedHosts = projectId(7886).useConjureAllowedHosts(projectId);
   if (null == conjureAllowedHosts) {
     return null;
   } else {
@@ -123,7 +123,7 @@ export function ConjureAllowedHostsSetting(projectId) {
       intl = intl(1113).intl;
       stringResult = intl.string(_modDef4381.AweHIi);
       obj3.label = stringResult;
-      let mapped = closure_4(intl(6856).TableRow, obj3);
+      let mapped = closure_4(intl(6857).TableRow, obj3);
     } else {
       mapped = conjureAllowedHosts.map((label) => {
         closure_0 = label;
@@ -137,11 +137,11 @@ export function ConjureAllowedHostsSetting(projectId) {
           return ConjureHostApproval.removeAllowedHost(projectId, closure_0);
         };
         obj.trailing = closure_1_4(projectId(5776).Button, obj2);
-        return closure_1_4(projectId(6856).TableRow, obj, label);
+        return closure_1_4(projectId(6857).TableRow, obj, label);
       });
     }
     obj2.children = mapped;
-    closure_4(intl(6947).TableRowGroup, obj2);
+    closure_4(intl(6948).TableRowGroup, obj2);
   }
-  let obj = projectId(7881);
+  let obj = projectId(7886);
 }

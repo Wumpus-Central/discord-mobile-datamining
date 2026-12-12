@@ -36,7 +36,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -100,7 +100,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
           return obj;
         } else {
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         c6 = tmp;
@@ -146,10 +146,10 @@ export function importProjectArchive() {
   }
   return applyArgumentsResult;
 }
-export function describeImportFailure(status) {
-  status = null;
-  if (status instanceof prototype2) {
-    status = status.status;
+export function describeImportFailure(importError) {
+  let status = null;
+  if (importError instanceof prototype2) {
+    status = importError.status;
   }
   if (409 === status) {
     const intl3 = util.intl;

@@ -21,8 +21,8 @@ export function isSpendingLimitError(billingError) {
   return tmp3;
 }
 export function showSpendingLimitReachedAlert() {
-  activeLinkUserIds = activeLinkUserIds(8340).getActiveLinkUserIds();
-  const obj = activeLinkUserIds(8340);
+  activeLinkUserIds = activeLinkUserIds(8345).getActiveLinkUserIds();
+  const obj = activeLinkUserIds(8345);
   const obj3 = { title: null, body: null, isDismissable: true };
   let intl = activeLinkUserIds(1113).intl;
   obj3.title = intl.string(activeLinkUserIds(1113).t.QJKKrT);

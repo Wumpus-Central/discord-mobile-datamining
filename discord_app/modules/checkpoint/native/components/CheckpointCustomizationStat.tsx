@@ -24,7 +24,7 @@ const View = fn(17).View;
 const CHECKPOINT_PRIMARY = fn(6173).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   stat: { maxWidth: 144, alignItems: "flex-start" },
   label: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 },

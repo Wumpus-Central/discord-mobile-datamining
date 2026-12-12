@@ -95,7 +95,7 @@ function StaticEffect(useThumbnail) {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6 } = get_ActivityIndicator);
 let jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles({
   profileEffects: {
     position: "absolute",
@@ -146,7 +146,7 @@ function ProfileEffect(profileEffect) {
       }
     }
   }, []);
-  jsx = noop.useRef(-memo(8828).PROFILE_EFFECT_INTRO_DELAY);
+  jsx = noop.useRef(-memo(8833).PROFILE_EFFECT_INTRO_DELAY);
   [c10, c11] = ref(noop.useState([]), 2);
   noop.useRef([]);
   noop.useRef(false);
@@ -162,7 +162,7 @@ function ProfileEffect(profileEffect) {
   }, items3);
   const items4 = [ref];
   const tmp7 = ref(noop.useState([]), 2);
-  const tmp9Result = memo1(8831)(
+  const tmp9Result = memo1(8836)(
     noop.useCallback((arg0) => {
       if (ref.current) {
         if (!ref3.current) {
@@ -190,7 +190,7 @@ function ProfileEffect(profileEffect) {
   );
   const stop = tmp9Result.stop;
   const reset = tmp9Result.reset;
-  const tmp9 = memo1(8831);
+  const tmp9 = memo1(8836);
   const items5 = [onLoad];
   const stateFromStores = memo(504).useStateFromStores(items5, () => onLoad.getState());
   noop.useRef(null);

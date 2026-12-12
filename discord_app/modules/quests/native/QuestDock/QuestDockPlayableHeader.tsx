@@ -9,12 +9,12 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const QuestDockMode = fn(6106).QuestDockMode;
-const QuestDockConstants = fn(17204);
+const QuestDockConstants = fn(17235);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6 } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   wrapper: {
     alignItems: "center",

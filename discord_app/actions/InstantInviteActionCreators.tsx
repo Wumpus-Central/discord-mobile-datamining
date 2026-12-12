@@ -448,7 +448,7 @@ let closure_46 = async function _transitionToGuildFromEventInvite(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -482,7 +482,7 @@ let closure_46 = async function _transitionToGuildFromEventInvite(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp12) {
       c1 = tmp;
       throw tmp12;
@@ -501,12 +501,12 @@ function trackInviteServerClicked(id3, accept, items1) {
 let closure_4 = ["invite_instance_id"];
 fn(5814).addPostConnectionCallback;
 const inviteCode = fn(5872).isGuildScheduledEventActive;
-const ChannelRecord = fn(5095);
+const ChannelRecord = fn(5097);
 ({ isGuildTextChannelType: closure_10, isGuildVocalChannelOrVocalThreadType: closure_11, createChannelRecord: closure_12, ChannelRecordBase: map1, getAccessPermissions: closure_14 } = ChannelRecord);
 const Constants = fn(1071);
 ({ Endpoints: closure_26, InviteStates: closure_27, ChannelTypes: closure_28, Routes: closure_29, ME: closure_30, RPCCommands: closure_31, GuildFeatures: closure_32, AnalyticEvents: items, UserFlags: closure_34, Permissions: closure_35, AbortCodes: closure_36 } = Constants);
 const AgeGateSource = fn(1096).AgeGateSource;
-const StaticChannelRoute = fn(5098).StaticChannelRoute;
+const StaticChannelRoute = fn(5100).StaticChannelRoute;
 const StreamTypes = fn(5819).StreamTypes;
 const STAGE_INVITE_STATE_KEY = fn(6077).STAGE_INVITE_STATE_KEY;
 let invite = "invite";
@@ -550,13 +550,13 @@ export default {
                     closure_2 = closure_1_2;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F94307 */ function() { ... });
+                      let nextPromise = resolved.then(/* F94571 */ function() { ... });
                     } else {
                       let obj2 = { type: "INVITE_RESOLVE", code: closure_1_0 };
                       closure_2_1(closure_2_3[40]).dispatch(obj2);
                       let invite = closure_2_21.getInvite(closure_1_0);
                       let tmp4Result = closure_2_1(closure_2_3[40]);
-                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F94308 */ function() { ... });
+                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F94572 */ function() { ... });
                       let promise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2);
                     }
                     return nextPromise;
@@ -650,7 +650,7 @@ export default {
       tmp(572).dispatch(obj2);
       dependencyMap = InviteStore.getInvite(code);
       const tmpResult = tmp(572);
-      return tmp(15127)(code, arg1, arg2).then((result) => {
+      return tmp(15146)(code, arg1, arg2).then((result) => {
         ({ invite, code, cancelled, status, rateLimitedLocally } = result);
         if (cancelled) {
           if (closure_2_21.getInvite(code) === closure_3) {
@@ -720,7 +720,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -827,7 +827,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1060,7 +1060,7 @@ export default {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -1914,27 +1914,27 @@ export default {
         hasItem = features.includes(constants3.HUB);
       }
       if (hasItem) {
-        obj(15131).onOpenHubInvite(flags);
-        const obj6 = obj(15131);
+        obj(15150).onOpenHubInvite(flags);
+        const obj6 = obj(15150);
       }
     }
     let num = flags.flags;
     if (num == null) {
       num = 0;
     }
-    let hasFlagResult = dMFromUserId(1407).hasFlag(num, dMFromUserId(7997).GuildInviteFlags.IS_GUEST_INVITE);
+    let hasFlagResult = dMFromUserId(1407).hasFlag(num, dMFromUserId(8002).GuildInviteFlags.IS_GUEST_INVITE);
     if (!hasFlagResult) {
-      hasFlagResult = tmp6(1407).hasFlag(num, tmp6(7997).GuildInviteFlags.IS_APPLICATION_BYPASS);
+      hasFlagResult = tmp6(1407).hasFlag(num, tmp6(8002).GuildInviteFlags.IS_APPLICATION_BYPASS);
       const tmp6Result = tmp6(1407);
     }
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const result1 = tmp6(15132).openVerificationModalOrTransitionToApplication(guild.id);
-            const tmp6Result4 = tmp6(15132);
+            const result1 = tmp6(15151).openVerificationModalOrTransitionToApplication(guild.id);
+            const tmp6Result4 = tmp6(15151);
           }
-          tmp6Result3 = tmp6(15132);
+          tmp6Result3 = tmp6(15151);
         }
       }
     }
@@ -2398,9 +2398,9 @@ export default {
       const obj4 = require("DynamicLinkTemplates");
     }
     let obj3 = { type: "INVITE_APP_OPENING", code };
-    const attemptId = tmp18(15134).generateAttemptId();
+    const attemptId = tmp18(15153).generateAttemptId();
     inviteType = undefined;
-    const tmp18Result = tmp18(15134);
+    const tmp18Result = tmp18(15153);
     if (inviteType != null) {
       inviteType = inviteType.inviteType;
     }

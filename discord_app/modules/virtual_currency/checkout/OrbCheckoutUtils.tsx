@@ -51,34 +51,34 @@ export function getOrbCheckoutDisclaimerMessage(skuId) {
   items = [intl.format(util.t["5qdUrO"], obj), " ", stringResult];
   return items;
 }
-export function resolveOrbCheckoutErrorMessage(orbRedemptionError, reason_code) {
+export function resolveOrbCheckoutErrorMessage(orbRedemptionError, blockingConstraintMessage) {
   if (null == orbRedemptionError) {
     return null;
   } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION) {
-    return orbRedemptionError.message;
+    let message = orbRedemptionError.message;
+  } else if (orbRedemptionError instanceof payments_OrderActionCreators.OrderSigningFailedWithConstraintsError) {
+    let userFacingMessage = blockingConstraintMessage;
+    if (null == blockingConstraintMessage) {
+      const obj = { fallbackMessage: null };
+      const intl6 = util.intl;
+      obj.fallbackMessage = intl6.string(util.t.fqJZ11);
+      userFacingMessage = orbRedemptionError.getUserFacingMessage(obj);
+    }
+    message = userFacingMessage;
+  } else if (orbRedemptionError instanceof payments_OrderActionCreators.OrderProcessingPendingError) {
+    const intl5 = util.intl;
+    message = intl5.string(util.t["ZF+8W4"]);
+  } else if (orbRedemptionError.code === BillingError.ErrorCodes.VIRTUAL_CURRENCY_INSUFFICIENT_BALANCE) {
+    const intl4 = util.intl;
+    message = intl4.string(util.t.keFvXM);
+  } else if (orbRedemptionError.code === BillingError.ErrorCodes.ALREADY_PURCHASED) {
+    const intl3 = util.intl;
+    message = intl3.string(util.t.m371Mx);
+  } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_ORDER_NOT_SIGNABLE) {
+    const intl2 = util.intl;
+    message = intl2.string(util.t.ZHgEG7);
   } else {
-    if (orbRedemptionError instanceof payments_OrderActionCreators.OrderSigningFailedWithConstraintsError) {
-      const orbCheckoutErrorMessage = orbRedemptionError.getOrbCheckoutErrorMessage(reason_code);
-      if (null != orbCheckoutErrorMessage) {
-        return orbCheckoutErrorMessage;
-      }
-    }
-    if (orbRedemptionError instanceof payments_OrderActionCreators.OrderProcessingPendingError) {
-      const intl5 = util.intl;
-      let stringResult = intl5.string(util.t["ZF+8W4"]);
-    } else if (orbRedemptionError.code === BillingError.ErrorCodes.VIRTUAL_CURRENCY_INSUFFICIENT_BALANCE) {
-      const intl4 = util.intl;
-      stringResult = intl4.string(util.t.keFvXM);
-    } else if (orbRedemptionError.code === BillingError.ErrorCodes.ALREADY_PURCHASED) {
-      const intl3 = util.intl;
-      stringResult = intl3.string(util.t.m371Mx);
-    } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_ORDER_NOT_SIGNABLE) {
-      const intl2 = util.intl;
-      stringResult = intl2.string(util.t.ZHgEG7);
-    } else {
-      const intl = util.intl;
-      stringResult = intl.string(util.t.fqJZ11);
-    }
-    return stringResult;
+    const intl = util.intl;
+    message = intl.string(util.t.fqJZ11);
   }
 }

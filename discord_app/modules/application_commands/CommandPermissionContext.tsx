@@ -57,8 +57,8 @@ function computePermissions(isPrivate, arg1) {
   obj2.computedPermissions = deserializer.deserialize(0);
   return obj2;
 }
-const ChannelRecordBase = fn(5095).ChannelRecordBase;
-const isGuildNSFW = fn(5109).isGuildNSFW;
+const ChannelRecordBase = fn(5097).ChannelRecordBase;
+const isGuildNSFW = fn(5111).isGuildNSFW;
 const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
 const size = fn(2);

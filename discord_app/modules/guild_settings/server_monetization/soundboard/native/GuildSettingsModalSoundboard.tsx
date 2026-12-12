@@ -24,7 +24,7 @@ function SoundboardSoundRow(arg0) {
   const obj2 = { style: tmp.soundEmoji, children: null };
   if (null == sound.emojiId) {
     if (null == sound.emojiName) {
-      let tmp5Result = closure_11(sound(6811).ImageIcon, { size: "lg", color: "icon-subtle" });
+      let tmp5Result = closure_11(sound(6812).ImageIcon, { size: "lg", color: "icon-subtle" });
     }
     const obj3 = { icon: null, label: null, trailing: null, onPress: null };
     obj2.children = tmp5Result;
@@ -51,7 +51,7 @@ function SoundboardSoundRow(arg0) {
     obj3.label = closure_12(closure_6, obj8);
     let tmp5Result2;
     if (canManage) {
-      tmp5Result2 = closure_11(sound(6869).TableRowArrow, {});
+      tmp5Result2 = closure_11(sound(6870).TableRowArrow, {});
     }
     obj3.trailing = tmp5Result2;
     obj3.onPress = onPress;
@@ -86,7 +86,7 @@ get_ActivityIndicator = fn(17);
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = {
     container: { padding: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 + arg0 },
@@ -96,10 +96,10 @@ let closure_13 = createStyles.createStyles((arg0) => {
   obj.label = { marginBottom: nativeDefault.space.PX_8 };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj = { addSoundButton: { marginTop: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_16 } };
 let closure_14 = createStyles.createStyles(obj);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj5 = { soundEmoji: null, soundEmojiImage: null, soundEmojiText: null, name: null, userRow: null };
 let size = {
   width: nativeDefault.space.PX_48,

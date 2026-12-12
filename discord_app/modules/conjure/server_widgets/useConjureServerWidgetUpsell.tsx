@@ -2,8 +2,8 @@
 import Storage4 from "../../../../discord_common/js/packages/storage/Storage.tsx";
 import preloaded_user_settings from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/preloaded_user_settings.tsx";
 import utils_FunctionUtils from "../../../../discord_common/js/shared/utils/FunctionUtils.tsx";
-import useConjureCopyWidgetSetup from "../remix/useConjureCopyWidgetSetup.tsx";
 import ApplicationWidgetConfigActions from "../../application_widget/ApplicationWidgetConfigActions.tsx";
+import useConjureCopyWidgetSetup from "../remix/useConjureCopyWidgetSetup.tsx";
 import useUserProfileWidgetsDefault from "../../user_profile/hooks/useUserProfileWidgets.tsx";
 import useConjureServerWidgetOffers from "useConjureServerWidgetOffers.tsx";
 import useIsWidgetLimitReachedDefault from "../../user_profile/hooks/useIsWidgetLimitReached.tsx";
@@ -57,7 +57,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -121,7 +121,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
             }
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (arg0 === 1) {
         c4 = 3;
@@ -159,7 +159,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
     }
   }
 };
-const FetchState = fn(10835).FetchState;
+const FetchState = fn(7815).FetchState;
 const conjureServerWidgetUpsellDismissals = "conjureServerWidgetUpsellDismissals";
 let closure_14 = [];
 const size = fn(2);
@@ -260,7 +260,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -293,7 +293,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 } else {
                   closure_1_6(getLegacyDismissedGuildIds(stateFromStores1));
                   c2 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp14) {
                 c2 = tmp;
@@ -391,7 +391,7 @@ export function useConjureCopyWidgetUpsellOffers() {
     if (!closure_1) {
       if (0 !== set.length) {
         const _Set = Set;
-        const found = dependencyMap.filter((item) => item instanceof set(7851).ApplicationWidget);
+        const found = dependencyMap.filter((item) => item instanceof set(7856).ApplicationWidget);
         set = new Set(found.map((applicationId) => applicationId.applicationId));
         const found1 = arr.filter((item) => {
           const hasItem = set.has(item);
@@ -402,7 +402,7 @@ export function useConjureCopyWidgetUpsellOffers() {
           return result;
         });
         return found1.map((applicationId) => {
-          const applicationWidget = new set(7851).ApplicationWidget({ applicationId });
+          const applicationWidget = new set(7856).ApplicationWidget({ applicationId });
           return applicationWidget;
         });
       }
@@ -443,7 +443,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -474,7 +474,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
               closure_128_2();
             }
             dismiss = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           dismiss = tmp;
@@ -527,8 +527,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(11913).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15084)(userId, applicationId);
+  const messageAuthorUser = tmp(11926).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15103)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

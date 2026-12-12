@@ -34,9 +34,9 @@ function FamilyCenterActivityBannerButton() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_6 = createStyles.createStyles({ container: { width: "100%" } });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj3 = {
   container: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
@@ -87,7 +87,7 @@ export default function FamilyCenterActivityBanner() {
   const formatResult = intl3.format(_modDef2881.MXjDSv, {
     articleLink: "https://support.discord.com/hc/articles/14155060633623",
   });
-  obj5.source = importDefault(tmp3 ? 16927 : 16928);
+  obj5.source = importDefault(tmp3 ? 16956 : 16957);
   obj5.style = tmp4.art;
   items = [
     React4(FastImageDefault, obj5),

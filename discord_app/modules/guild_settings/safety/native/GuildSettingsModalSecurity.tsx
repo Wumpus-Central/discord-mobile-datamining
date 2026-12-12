@@ -9,12 +9,12 @@ import GuildSettingsStore from "../../GuildSettingsStore.tsx";
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(5109).isGuildOwnerWithRequiredMfaLevel;
+let closure_6 = fn(5111).isGuildOwnerWithRequiredMfaLevel;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, MFALevels: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   wrapper: { flexGrow: 1, justifyContent: "space-between", paddingTop: 99 },
   center: {
@@ -109,7 +109,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   const obj10 = { style: tmp.center, children: null };
   const obj11 = { source: null, style: null, resizeMode: "contain" };
   let obj2 = guildId(504);
-  obj11.source = stateFromStores(16798);
+  obj11.source = stateFromStores(16827);
   obj11.style = tmp.image;
   const items6 = [closure_12(stateFromStores(5958), obj11)];
   const obj12 = { style: tmp.infoWrapper, children: null };
@@ -121,7 +121,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   obj10.children = items6;
   items5[1] = closure_13(closure_4, obj10);
   obj3.children = items5;
-  const items7 = [closure_13(closure_5, obj3), closure_12(guildId(7409).NavScrim, {})];
+  const items7 = [closure_13(closure_5, obj3), closure_12(guildId(7410).NavScrim, {})];
   obj9.children = items7;
   return closure_13(closure_14, obj9);
 }

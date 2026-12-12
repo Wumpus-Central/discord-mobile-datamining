@@ -22,9 +22,9 @@ function OptionDescription(option) {
             style: subscribeLink.subscribeLink,
             onPress() {
               const obj = { analyticsLocations: null };
-              items = [closure_1_1(7693).CHECKPOINT, closure_1_1(7693).CHECKPOINT_TRAIT];
+              items = [closure_1_1(7694).CHECKPOINT, closure_1_1(7694).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
-              return closure_1_1(10245)(obj);
+              return closure_1_1(10252)(obj);
             },
             accessibilityRole: "link",
             children,
@@ -49,7 +49,7 @@ function OptionDescription(option) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   titleRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 },
   title: { textTransform: "capitalize" },

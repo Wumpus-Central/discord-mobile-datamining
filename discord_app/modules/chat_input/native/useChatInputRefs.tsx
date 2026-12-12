@@ -17,11 +17,11 @@ import SlowmodeStore from "../../../stores/SlowmodeStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-const DraftType = fn(8276).DraftType;
-let closure_11 = fn(9937).updateChatInputContainerHeight;
+const DraftType = fn(8281).DraftType;
+let closure_11 = fn(9944).updateChatInputContainerHeight;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const COMMAND_SENTINEL = fn(6730).COMMAND_SENTINEL;
-const MessageSendLocation = fn(5247).MessageSendLocation;
+const COMMAND_SENTINEL = fn(6731).COMMAND_SENTINEL;
+const MessageSendLocation = fn(5249).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/useChatInputRefs.tsx");
 
@@ -39,7 +39,7 @@ export default function useChatInputRefs(chatInputProps) {
   const chatInputNative = noop.useRef(null);
   const chatInputSendButton = noop.useRef(null);
   const chatInputTextFlushedResponses = noop.useRef(new Map());
-  const tmp2 = chatInputTextFieldHeight(6718)(() =>
+  const tmp2 = chatInputTextFieldHeight(6719)(() =>
     ChatInputUtils.createInputRefTracker(chatInputProps.channel.id, chatInputProps.screenIndex),
   );
   closure_12 = tmp2;
@@ -68,7 +68,7 @@ export default function useChatInputRefs(chatInputProps) {
     };
   }, items2);
   state = noop.useRef(
-    chatInputTextFieldHeight(6718)(() => ({
+    chatInputTextFieldHeight(6719)(() => ({
       editId: null,
       focused: false,
       selectionStart: 0,
@@ -413,7 +413,7 @@ export default function useChatInputRefs(chatInputProps) {
                   const merged = Object.assign(ref.current);
                   obj4.chatInputRef = chatInputRef;
                   obj2.params = obj4;
-                  const result = threadCreationCallback(12440).chatInputSendApplicationCommand(obj2);
+                  const result = threadCreationCallback(12455).chatInputSendApplicationCommand(obj2);
                 },
               );
             }
@@ -444,8 +444,8 @@ export default function useChatInputRefs(chatInputProps) {
                       const merged = Object.assign(tmp.current);
                       obj4.chatInputRef = chatInputRef;
                       obj.params = obj4;
-                      const result1 = chatInputProps(12440).chatInputHandleSendText(obj);
-                      const obj3 = chatInputProps(12440);
+                      const result1 = chatInputProps(12455).chatInputHandleSendText(obj);
+                      const obj3 = chatInputProps(12455);
                     }
                   }
                   const keyboardType = chatInputProps(5829).getKeyboardType();

@@ -84,6 +84,7 @@ import LocationMetadataStore from "../location_metadata/stores/LocationMetadataS
 import LurkingStore from "../lurker_mode/LurkingStore.tsx";
 import MediaPostEmbedStore from "../media_channel/MediaPostEmbedStore.tsx";
 import MediaPostSharePromptStore from "../media_channel/MediaPostSharePromptStore.tsx";
+import MentionBadgeColorStore from "../mention_badge_colors/MentionBadgeColorStore.tsx";
 import MessagePreviewStore from "../message_previews/MessagePreviewStore.tsx";
 import MessageRequestPreviewStore from "../message_request/MessageRequestPreviewStore.tsx";
 import MessageRequestStore from "../message_request/MessageRequestStore.tsx";

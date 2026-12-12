@@ -1,12 +1,13 @@
 // discord_app/modules/premium/promotions/PromotionsHooks.tsx
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import PromotionUtils from "PromotionUtils.tsx";
-import PromotionsActionCreatorsDefault from "PromotionsActionCreators.tsx";
+import PromotionsActionCreators from "PromotionsActionCreators.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 import PromotionsStore from "PromotionsStore.tsx";
 
 const require = globalThis.__r;
+const PromotionsActionCreatorsDefault = PromotionsActionCreators;
 
 require = fn;
 function useEligibleActiveOutboundPromotions(arg0) {
@@ -189,14 +190,9 @@ export function useUnseenOutboundPromotions() {
   }, items1);
   return memo.filter((item) => stateFromStores(dependencyMap[5]).shouldShowOutboundPromotionOnPlatform(item));
 }
-export function useIsInPromotion(arg0) {
-  _require = arg0;
-  items = [PromotionsStore];
-  return require("initialize").useStateFromStores(items, () => PromotionsStore.hasPromotion(closure_0));
-}
 export function useHasActiveBogoPromotion() {
   const effect = noop.useEffect(() => {
-    const result = require("PromotionsActionCreators").maybeFetchActivePromotions();
+    const result = PromotionsActionCreators.maybeFetchActivePromotions();
   }, []);
   items = [PromotionsStore];
   return initialize.useStateFromStores(items, () => PromotionsStore.hasActiveBogoRewardPromotion());

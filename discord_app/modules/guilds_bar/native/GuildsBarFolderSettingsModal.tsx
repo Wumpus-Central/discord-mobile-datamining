@@ -32,14 +32,14 @@ function GuildFolderSettingsScene(color) {
     if (color == null) {
       tmp3 = defaultColor;
     }
-    obj.openLazy(asyncRequireImpl(18627, dependencyMap.paths), "RoleColorPicker", {
+    obj.openLazy(asyncRequireImpl(18667, dependencyMap.paths), "RoleColorPicker", {
       color: tmp3,
       defaultColor,
       onSelect: onColorChange,
     });
   }, items);
   obj2.padding = onColorChange(575).space.PX_16;
-  obj2.paddingBottom = 38 + onColorChange(7352)().insets.bottom;
+  obj2.paddingBottom = 38 + onColorChange(7353)().insets.bottom;
   obj.contentContainerStyle = obj2;
   const obj3 = { spacing: onColorChange(575).space.PX_16, children: null };
   const obj4 = {
@@ -57,7 +57,7 @@ function GuildFolderSettingsScene(color) {
   obj4.placeholder = intl2.string(color(1113).t.xV9hVh);
   obj4.value = name;
   obj4.onChange = onNameChange;
-  const items1 = [closure_10(color(6969).TextInput, obj4)];
+  const items1 = [closure_10(color(6970).TextInput, obj4)];
   const obj5 = { label: null, subLabel: null, onPress: null, arrow: true, trailing: null };
   const intl3 = color(1113).intl;
   obj5.label = intl3.string(color(1113).t.xpurRF);
@@ -75,20 +75,20 @@ function GuildFolderSettingsScene(color) {
     tmp11 = closure_8;
   }
   const obj6 = { hasIcons: false, children: null };
-  obj5.trailing = closure_10(onColorChange(12492), { color: tmp11, style: tmp.colorBlock });
-  obj6.children = closure_10(color(6856).TableRow, obj5);
-  items1[1] = closure_10(color(6947).TableRowGroup, obj6);
+  obj5.trailing = closure_10(onColorChange(12507), { color: tmp11, style: tmp.colorBlock });
+  obj6.children = closure_10(color(6857).TableRow, obj5);
+  items1[1] = closure_10(color(6948).TableRowGroup, obj6);
   obj3.children = items1;
   obj.children = closure_11(color(5761).Stack, obj3);
   return closure_10(closure_6, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const GuildsBarConstants = fn(18626);
+const GuildsBarConstants = fn(18666);
 ({ DEFAULT_FOLDER_COLOR: closure_8, normalizeFolderColor: closure_9 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_12 = createStyles.createStyles({
   scrollView: { flex: 1 },
   colorBlock: { marginHorizontal: 0, marginVertical: 0, minWidth: 24, height: 24, borderRadius: 3 },
@@ -183,5 +183,5 @@ export default function GuildFolderSettingsModal(folderId) {
     obj2.headerRight = fn;
     return { [c14]: obj2 };
   }, items3);
-  return closure_10(folderId(7368).Navigator, { screens: memo, initialRouteName });
+  return closure_10(folderId(7369).Navigator, { screens: memo, initialRouteName });
 }

@@ -41,7 +41,7 @@ function BountiesScrollPromptFooterContent(zIndex) {
   if (stateFromStores) {
     str = "halt";
   }
-  obj3.children = closure_7(zIndex(5368).BountiesScrollGradientRive, {
+  obj3.children = closure_7(zIndex(5370).BountiesScrollGradientRive, {
     stateMachine: "State Machine 1",
     fit: "fill",
     alignment: "bottom-center",
@@ -59,7 +59,7 @@ const StyleSheet = fn(17).StyleSheet;
 const QuestsExperimentLocations = fn(6106).QuestsExperimentLocations;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles(() => {
   const obj = {
     root: { position: "absolute", bottom: 0, left: 0, right: 0 },
@@ -81,7 +81,7 @@ let items = [
     code: "(function BountiesScrollPromptFooterTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})",
   },
   fn(5788).withTiming,
-  fn(6695).timingStandard,
+  fn(6696).timingStandard,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -101,7 +101,7 @@ let items2 = [
     code: "(function BountiesScrollPromptFooterTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})",
   },
   fn(5788).withTiming,
-  fn(6695).timingStandard,
+  fn(6696).timingStandard,
 ];
 let closure_130_0;
 let closure_130_1;

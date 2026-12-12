@@ -7,12 +7,12 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
 import _modDef5972 from "../../../../../_runtime/metro/05972__.js";
-import _modDef6870 from "../../../../../_runtime/metro/06870__.js";
+import _modDef6871 from "../../../../../_runtime/metro/06871__.js";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import _modDef7422 from "../../../../../_runtime/metro/07422__.js";
+import _modDef7423 from "../../../../../_runtime/metro/07423__.js";
 import RowButton from "../../../../design/components/TableRow/native/RowButton.native.tsx";
 import native2 from "../../../../design/components/experimental/native.tsx";
-import _modDef10743 from "../../../../../_runtime/metro/10743__.js";
+import _modDef10751 from "../../../../../_runtime/metro/10751__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -56,7 +56,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   obj8.children = timestampProducer(native2.HeaderButton, {
     onPress() {},
     text: "Channel Name",
-    icon: _modDef6870,
+    icon: _modDef6871,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6,
@@ -73,7 +73,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   const obj10 = {
     onPress() {},
     text: "Channel Name",
-    icon: _modDef6870,
+    icon: _modDef6871,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6,
@@ -83,7 +83,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
       onPress() {},
       size: "lg",
       text: "Search",
-      icon: _modDef7422,
+      icon: _modDef7423,
       round: true,
     }),
   ];
@@ -91,7 +91,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     onPress() {},
     size: "lg",
     text: "Search",
-    icon: _modDef7422,
+    icon: _modDef7423,
     round: true,
   };
   items1[1] = timestampProducer(native2.InputButton, {
@@ -189,7 +189,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   };
   const tmp3 = LinearGradientDefault;
   obj25.children = timestampProducer(RowButton.RowButton, {
-    icon: _modDef10743,
+    icon: _modDef10751,
     label: "Row Button",
     subLabel: "With a blur background",
     experimental_withBlurBackground: true,
@@ -198,7 +198,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   obj24.children = timestampProducer(tmp3, obj25);
   items[5] = timestampProducer(native.ThemeContextProvider, obj24);
   const obj26 = {
-    icon: _modDef10743,
+    icon: _modDef10751,
     label: "Row Button",
     subLabel: "With a blur background",
     experimental_withBlurBackground: true,
@@ -222,7 +222,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     children: timestampProducer(React3, { style: { padding: 48 } }),
   };
   items3[1] = timestampProducer(native2.CollapsibleFloatingActionButton, {
-    icon: _modDef10743,
+    icon: _modDef10751,
     onPress() {},
     positionBottom: 32,
     text: "Floating Action Button",

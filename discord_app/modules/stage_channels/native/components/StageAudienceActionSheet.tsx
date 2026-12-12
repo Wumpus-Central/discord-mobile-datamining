@@ -70,7 +70,7 @@ function StageAudienceActionSheetContent(channel) {
   const sortedRequestToSpeakParticipants = channel(6090).useSortedRequestToSpeakParticipants(channel.id);
   closure_129_1 = sortedRequestToSpeakParticipants;
   let obj3 = channel(6090);
-  const throttledStageAudience = channel(14416).useThrottledStageAudience(channel.id);
+  const throttledStageAudience = channel(14433).useThrottledStageAudience(channel.id);
   closure_129_2 = throttledStageAudience;
   items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = noop.useMemo(() => {
@@ -107,8 +107,8 @@ function StageAudienceActionSheetContent(channel) {
   let intl2 = channel(1113).intl;
   obj6.title = intl2.string(channel(1113).t.suRApw);
   obj6.subtitle = tmp2;
-  obj5.header = closure_8(channel(7651).BottomSheetTitleHeader, obj6);
-  obj5.children = closure_8(channel(7626).BottomSheetFlashList, {
+  obj5.header = closure_8(channel(7652).BottomSheetTitleHeader, obj6);
+  obj5.children = closure_8(channel(7627).BottomSheetFlashList, {
     contentContainerStyle: tmp.list,
     data: memo,
     renderItem(item) {
@@ -142,12 +142,12 @@ function StageAudienceActionSheetContent(channel) {
     },
     getItemType,
   });
-  return closure_8(channel(7708).ActionSheet, obj5);
+  return closure_8(channel(7709).ActionSheet, obj5);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { list: { paddingBottom: nativeDefault.space.PX_16 }, sectionHeader: null, emptyState: null, centered: null };
 let obj3 = { paddingBottom: nativeDefault.space.PX_16 };
 obj.sectionHeader = { paddingTop: nativeDefault.space.PX_24 };
@@ -309,7 +309,7 @@ export default function StageAudienceActionSheet(channelId) {
     const obj2 = { value: tmp2(AnalyticsLocationDefault.AUDIENCE_SHEET).analyticsLocations, children: null };
     const obj3 = { channel: stateFromStores };
     obj2.children = closure_8(StageAudienceActionSheetContent, obj3);
-    tmp5 = closure_8(tmp3(7666).AnalyticsLocationProvider, obj2);
+    tmp5 = closure_8(tmp3(7667).AnalyticsLocationProvider, obj2);
   }
   return tmp5;
 }

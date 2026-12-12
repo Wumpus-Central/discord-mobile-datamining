@@ -6,7 +6,7 @@ import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import ExternalPipDefault from "../../../external_pip/ExternalPip.android.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07023_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07024_LegacyBaseButton.js";
 import ContextMenu from "../../../../design/components/ContextMenu/native/ContextMenu.native.tsx";
 import ContextMenuConstants from "../../../../design/components/ContextMenu/native/ContextMenuConstants.native.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -88,7 +88,7 @@ function DockPressTargetGuard(arg0) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  channelId(11697);
+  channelId(11710);
   if (null == stateFromStores) {
     return null;
   } else if (tmp5) {
@@ -116,8 +116,8 @@ function DockPressTargetGuard(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelModes = fn(11671).VoicePanelModes;
-const VoicePanelDockConstants = fn(11695);
+const VoicePanelModes = fn(11684).VoicePanelModes;
+const VoicePanelDockConstants = fn(11708);
 ({
   DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: closure_8,
   DOCK_PULL_SNAP_DISTANCE: closure_9,
@@ -130,7 +130,7 @@ const VoicePanelDockConstants = fn(11695);
   DOCK_PADDING_TOP,
   DOCK_ROW_HEIGHT,
 } = VoicePanelDockConstants);
-const GestureConstants = fn(11696);
+const GestureConstants = fn(11709);
 ({
   FLING_MIN_DISTANCE: map1,
   FLING_MIN_VELOCITY: closure_14,
@@ -141,7 +141,7 @@ const GestureConstants = fn(11696);
 } = GestureConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   dock: { position: "absolute", top: 0, left: 0, paddingTop: DOCK_PADDING_TOP, zIndex: 10 },
   pressTarget: { position: "absolute", top: 0, left: 0, right: 0 },
@@ -988,14 +988,14 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   if (null != dockedSessionId) {
     const obj9 = { children: null };
     const obj10 = { channelId, sessionId: dockedSessionId, onExpand: callback, onContextMenuOpen: callback4 };
-    const items26 = [closure_19(tmp5(18801).CallTransferRemoteControls, obj10)];
+    const items26 = [closure_19(tmp5(18841).CallTransferRemoteControls, obj10)];
     const obj11 = { channelId, sessionId: dockedSessionId };
-    items26[1] = closure_19(tmp5(18778).CallTransferButton, obj11);
+    items26[1] = closure_19(tmp5(18818).CallTransferButton, obj11);
     obj9.children = items26;
     let tmp72Result = closure_21(closure_20, obj9);
   } else {
     const obj12 = { measureGlowOffset };
-    tmp72Result = closure_19(tmp2(18825), obj12);
+    tmp72Result = closure_19(tmp2(18865), obj12);
   }
   items25[1] = tmp72Result;
   obj7.children = items25;

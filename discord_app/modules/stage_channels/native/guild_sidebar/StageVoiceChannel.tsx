@@ -21,11 +21,11 @@ import StageInstanceStore from "../../StageInstanceStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5452).NO_VOICE_STATES;
+const NO_VOICE_STATES = fn(5450).NO_VOICE_STATES;
 const Constants = fn(1071);
 ({ MAX_STAGE_VOICE_USER_LIMIT: map1, Permissions: closure_14 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   voiceStates: { marginLeft: 36, marginBottom: 8 },
   container: {
@@ -102,11 +102,11 @@ export default noop.memo(function StageVoiceChannel(channel) {
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
   const tmp2Result = channel(6090);
-  const isConnectedToVoiceChannel = channel(9922).useIsConnectedToVoiceChannel(channel);
+  const isConnectedToVoiceChannel = channel(9929).useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     const topic = stageInstance.topic;
   }
-  const tmp2Result2 = channel(9922);
+  const tmp2Result2 = channel(9929);
   const intl = tmp2(1113).intl;
   const tmp5Result = ChannelItemDefault;
   if (null != channel.userLimit) {

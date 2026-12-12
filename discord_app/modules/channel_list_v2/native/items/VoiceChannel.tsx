@@ -31,12 +31,12 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
     }
     await require("asyncRequireImpl")(paths[15], paths.paths);
     value.openGuildVoiceModal(closure_129_0, "Channel List");
-    await "IconComponent";
+    await "JSON";
     return value.openMemberVerificationModal(closure_129_1);
   })();
 };
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5452).NO_VOICE_STATES;
+const NO_VOICE_STATES = fn(5450).NO_VOICE_STATES;
 const RedesignChannelListConstants = fn(5799);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: closure_12, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Constants = fn(1071);

@@ -7,10 +7,10 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   sheet: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   container: null,
@@ -75,7 +75,7 @@ export default function GiftCardMobileConsumptionActionSheet(markAsDismissed) {
   const items3 = [
     closure_6(View, {
       style: tmp.illustration,
-      children: closure_6(markAsDismissed(14092).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }),
+      children: closure_6(markAsDismissed(14109).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }),
     }),
     ,
   ];
@@ -93,5 +93,5 @@ export default function GiftCardMobileConsumptionActionSheet(markAsDismissed) {
   obj3.children = items3;
   obj2.children = closure_7(markAsDismissed(5761).Stack, obj3);
   obj.children = closure_6(View, obj2);
-  return closure_6(markAsDismissed(7652).BottomSheet, obj);
+  return closure_6(markAsDismissed(7653).BottomSheet, obj);
 }

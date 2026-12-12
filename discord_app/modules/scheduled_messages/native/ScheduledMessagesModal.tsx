@@ -145,11 +145,11 @@ function ScheduledMessageNitroUpsellBar(isAtLimit) {
 const View = fn(17).View;
 const AnalyticsPages = fn(1071).AnalyticsPages;
 const PremiumTypes = fn(1391).PremiumTypes;
-const premiumMax = fn(10026).MAX_SCHEDULED_MESSAGES_PER_USER;
+const premiumMax = fn(10033).MAX_SCHEDULED_MESSAGES_PER_USER;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let items = [AnalyticsLocationDefault.SCHEDULED_MESSAGES_LIST];
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   modal: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
@@ -235,7 +235,7 @@ export default function ScheduledMessagesModal() {
   tmp4Result = require("PlatformUtils");
   obj5.headerLeft = require("NavigatorHeader").getHeaderCloseButton(sharedValue(5809).pop);
   ({ headerLeftContainer: obj4.headerLeftContainerStyle, headerRightContainer: obj4.headerRightContainerStyle } = tmp);
-  const items3 = [closure_10(require("../../../../_runtime/metro/06891__.js").Header, obj5), ,];
+  const items3 = [closure_10(require("../../../../_runtime/metro/06892__.js").Header, obj5), ,];
   const obj6 = { style: null };
   const items4 = [tmp.headerBorder, animatedStyle];
   obj6.style = items4;

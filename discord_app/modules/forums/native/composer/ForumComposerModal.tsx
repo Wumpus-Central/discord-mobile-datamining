@@ -16,9 +16,9 @@ import ForumPostMessagesStore from "../../ForumPostMessagesStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const DraftType = fn(8276).DraftType;
+const DraftType = fn(8281).DraftType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -68,22 +68,22 @@ export default function ForumComposerModal(parentChannelId) {
           }
           let obj2 = {
             onConfirm() {
-              const result = parentChannelId(8275).maybeTrackForumNewPostDraftCreated({
+              const result = parentChannelId(8280).maybeTrackForumNewPostDraftCreated({
                 guildId: stateFromStores.guild_id,
                 channelId: stateFromStores.id,
               });
-              const obj = parentChannelId(8275);
+              const obj = parentChannelId(8280);
               const obj2 = { guildId: stateFromStores.guild_id, channelId: stateFromStores.id };
-              const result1 = parentChannelId(11043).closeCreateForumPostModal();
+              const result1 = parentChannelId(11056).closeCreateForumPostModal();
             },
             onCancel() {
-              const result = parentChannelId(11043).closeCreateForumPostModal();
-              const obj = parentChannelId(11043);
-              threadId(8299).clearDraft(closure_1_0, DraftType.ThreadSettings);
-              const obj2 = threadId(8299);
-              threadId(8299).clearDraft(closure_1_0, DraftType.ChannelMessage);
-              const obj3 = threadId(8299);
-              threadId(9981).clearAll(closure_1_0, DraftType.ChannelMessage);
+              const result = parentChannelId(11056).closeCreateForumPostModal();
+              const obj = parentChannelId(11056);
+              threadId(8304).clearDraft(closure_1_0, DraftType.ThreadSettings);
+              const obj2 = threadId(8304);
+              threadId(8304).clearDraft(closure_1_0, DraftType.ChannelMessage);
+              const obj3 = threadId(8304);
+              threadId(9988).clearAll(closure_1_0, DraftType.ChannelMessage);
             },
           };
           showForumComposerCloseAlertDefault(obj2);
@@ -111,7 +111,7 @@ export default function ForumComposerModal(parentChannelId) {
     items3,
   );
   let obj3 = parentChannelId(504);
-  const tmp6 = threadId(11045)(parentChannelId);
+  const tmp6 = threadId(11058)(parentChannelId);
   const items4 = [ForumPostMessagesStore];
   const stateFromStores2 = parentChannelId(504).useStateFromStores(items4, () => {
     let firstMessage = null;
@@ -127,7 +127,7 @@ export default function ForumComposerModal(parentChannelId) {
   const items5 = [stateFromStores];
   const stateFromStores3 = parentChannelId(504).useStateFromStores(items5, () => stateFromStores.isOpen());
   const obj5 = parentChannelId(504);
-  parentChannelId(6890).useNavigatorBackPressHandler(() => {
+  parentChannelId(6891).useNavigatorBackPressHandler(() => {
     handleClose(false);
     return true;
   });
@@ -137,7 +137,7 @@ export default function ForumComposerModal(parentChannelId) {
     if (stateFromStores.isForumLikeChannel()) {
       if (isEdit) {
         if (!isEdit) {
-          let obj2 = { value: threadId(7666)(parentChannelId.analyticsLocations).analyticsLocations, children: null };
+          let obj2 = { value: threadId(7667)(parentChannelId.analyticsLocations).analyticsLocations, children: null };
           let obj7 = { style: tmp.container, importantForAccessibility: null, children: null };
           let str;
           if (stateFromStores3) {
@@ -152,7 +152,7 @@ export default function ForumComposerModal(parentChannelId) {
             onClose: handleClose,
             isEdit,
           };
-          obj7.children = jsx(tmp2(11047), {
+          obj7.children = jsx(tmp2(11060), {
             parentChannel: stateFromStores,
             thread: stateFromStores1,
             message: stateFromStores2,
@@ -165,8 +165,8 @@ export default function ForumComposerModal(parentChannelId) {
               {null}
             </isEdit>
           );
-          tmp11Result = jsx(tmp4(7666).AnalyticsLocationProvider, {
-            value: threadId(7666)(parentChannelId.analyticsLocations).analyticsLocations,
+          tmp11Result = jsx(tmp4(7667).AnalyticsLocationProvider, {
+            value: threadId(7667)(parentChannelId.analyticsLocations).analyticsLocations,
             children: null,
           });
         } else {

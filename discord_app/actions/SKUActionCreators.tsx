@@ -26,7 +26,7 @@ let closure_8 = async function _fetchSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -108,7 +108,7 @@ let closure_9 = async function _fetchPublicSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -192,7 +192,7 @@ let closure_10 = async function _fetchPublishedSKU(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -289,30 +289,90 @@ let closure_10 = async function _fetchPublishedSKU(arg0) {
     }
   })();
 };
-let closure_11 = async function _fetchTestSKUsForApplication() {
-  closure_2 = tmp2;
-  closure_130_0 = closure_0;
-  let flag = closure_1;
-  if (closure_1 === undefined) {
-    flag = true;
-  }
-  closure_130_1 = flag;
-  await "format";
-  if (!obj12.isTestModeForApplication(closure_130_0)) {
-    if (closure_130_1) {
-      const _Error = Error;
-      const error = new Error("this should only be used in test mode");
-      throw error;
+let closure_11 = async function _fetchTestSKUsForApplication(arg0) {
+  if (c5 === 2) {
+    c5 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c5 = 2;
+      if (0 === c4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_3 = tmp5;
+          closure_2 = tmp2;
+          closure_130_1 = undefined;
+          closure_130_0 = closure_0;
+          let flag = closure_1;
+          if (closure_1 === undefined) {
+            flag = true;
+          }
+          closure_130_1 = flag;
+          let body;
+          c4 = 1;
+          c5 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          if (!obj12.isTestModeForApplication(closure_130_0)) {
+            if (closure_130_1) {
+              const _Error = Error;
+              const error = new Error("this should only be used in test mode");
+              throw error;
+            }
+          }
+          obj12 = closure_131_0(closure_131_2[8]);
+          const obj6 = { url: closure_131_7.APPLICATION_SKUS(closure_130_0), rejectWithError: null };
+          const obj5 = closure_131_0(closure_131_2[5]);
+          obj6.rejectWithError = closure_131_0(closure_131_2[6]).rejectWithMigratedError();
+          c4 = 2;
+          c5 = 1;
+          const obj8 = { value: obj5.httpGetWithCountryCodeQuery(obj6), done: false };
+          return obj8;
+        }
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        const obj9 = { value, done: true };
+        return obj9;
+      } else {
+        body = value.body;
+        const obj10 = { type: "SKUS_FETCH_SUCCESS", skus: body };
+        closure_131_1(closure_131_2[4]).dispatch(obj10);
+        c5 = 3;
+        const obj11 = { value: body, done: true };
+        return obj11;
+      }
+    } catch (tmp28) {
+      c5 = tmp;
+      throw tmp28;
     }
   }
-  const obj6 = {
-    url: closure_131_7.APPLICATION_SKUS(closure_130_0),
-    rejectWithError: closure_131_0(closure_131_2[6]).rejectWithMigratedError(),
-  };
-  await closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery(obj6);
-  const body = value.body;
-  closure_131_1(closure_131_2[4]).dispatch({ type: "SKUS_FETCH_SUCCESS", skus: body });
-  return body;
 };
 let closure_12 = async function _previewPurchaseSku(arg0) {
   if (c6 === 2) {
@@ -325,7 +385,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -362,7 +422,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -462,7 +522,7 @@ let closure_13 = async function _grantChannelBranchEntitlement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -561,7 +621,7 @@ let closure_15 = async function _orderSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -678,7 +738,7 @@ let closure_16 = async function _purchaseSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -964,7 +1024,7 @@ let closure_18 = async function _resendPaymentVerificationEmail() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

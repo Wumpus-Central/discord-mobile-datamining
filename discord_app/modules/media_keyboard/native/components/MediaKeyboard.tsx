@@ -18,13 +18,13 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../../../stores/UploadAttachmentStore.tsx";
 
 require = fn;
-const DraftType = fn(8276).DraftType;
+const DraftType = fn(8281).DraftType;
 const MediaKeyboardConstants = fn(1630);
 ({ MediaKeyboardTarget: closure_6, MediaPickerActionSheetEngagedActions: metroImportDefault } = MediaKeyboardConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, ChatInputComponentViewedTypes: closure_9 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const KEYBOARD_ANIMATION_CONFIG = fn(13006).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13021).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const size = fn(2);
@@ -246,20 +246,26 @@ export default noop.memo(function MediaKeyboard(channel) {
           onRemove = () => MediaKeyboardUtils.handleSelectKeyboardItem(channelId, item, isIncluded, false);
         }
         const obj2 = {
-          channelId,
-          disableAddDescription: null == upload,
-          disableSpoiler: null == upload,
+          type: "channel",
+          source: null,
+          channelId: null,
+          disableAddDescription: null,
+          disableSpoiler: null,
           upload: null,
           onAdd: null,
           onEdit: null,
           onRemove: null,
         };
-        let tmp8 = upload;
         const obj = channel(ref[18]);
+        obj2.source = channel(ref[25]).MediaDraftActionsSource.MEDIA_KEYBOARD;
+        obj2.channelId = channelId;
+        obj2.disableAddDescription = null == upload;
+        obj2.disableSpoiler = null == upload;
+        let tmp9 = upload;
         if (upload == null) {
-          tmp8 = cloudUpload;
+          tmp9 = cloudUpload;
         }
-        obj2.upload = tmp8;
+        obj2.upload = tmp9;
         let fn2;
         if (null == upload) {
           fn2 = () => onSelectItem({ channelId, item, isIncluded });
@@ -274,7 +280,7 @@ export default noop.memo(function MediaKeyboard(channel) {
         };
         obj2.onRemove = onRemove;
         chatInputRef(ref[24])(obj2);
-        const tmp7 = chatInputRef(ref[24]);
+        const tmp8 = chatInputRef(ref[24]);
       },
       onPollsPress() {
         AnalyticsUtilsDefault.track(constants.CHAT_INPUT_COMPONENT_VIEWED, {
@@ -424,7 +430,7 @@ export default noop.memo(function MediaKeyboard(channel) {
     children: null,
   };
   const obj7 = channel(ref[17]);
-  obj8.children = memo(chatInputRef(ref[37]), {
+  obj8.children = memo(chatInputRef(ref[38]), {
     channel,
     draftType: tmp8.draftType,
     onPressCamera: memo.onPressCamera,
@@ -440,5 +446,5 @@ export default noop.memo(function MediaKeyboard(channel) {
     uploadLimit: tmp8.uploadLimit,
     disableWhenReachedLimit: tmp8.disableWhenReachedLimit,
   });
-  return memo(chatInputRef(ref[36]), obj8);
+  return memo(chatInputRef(ref[37]), obj8);
 });

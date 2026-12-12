@@ -15,7 +15,7 @@ import timingPresets from "../../../design/animation/reanimated/timing/timingPre
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import EyeSlashIcon2 from "../../../design/components/Icon/native/redesign/generated/EyeSlashIcon.tsx";
 import EyeIcon from "../../../design/components/Icon/native/redesign/generated/EyeIcon.tsx";
-import LegacyBaseButton from "../../../../_runtime/07023_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07024_LegacyBaseButton.js";
 import useStableCallbackDefault from "../../../hooks/useStableCallback.tsx";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
 import UserProfileAnalyticsUtils from "../../user_profile/UserProfileAnalyticsUtils.tsx";
@@ -27,8 +27,8 @@ import ContextMenuState from "../../../design/components/ContextMenu/native/Cont
 import PremiumFeaturesCards from "../../user_settings/premium/native/PremiumFeaturesCards.tsx";
 import openPremiumModalDefault from "../../premium/native/openPremiumModal.tsx";
 import roundToNearestPixelDefault from "../../voice_panel/native/utils/roundToNearestPixel.tsx";
-import BadgeUtils from "../BadgeUtils.tsx";
 import BadgeCatalogIconDefault from "BadgeCatalogIcon.tsx";
+import BadgeUtils from "../BadgeUtils.tsx";
 import PendingBadgeSettings from "../PendingBadgeSettings.tsx";
 import BadgeGrid from "BadgeGrid.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -132,11 +132,11 @@ const Constants = fn(1071);
   AnalyticsPages: closure_10,
   AnalyticsSections: closure_11,
 } = Constants);
-const constants3 = fn(7653).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+const constants3 = fn(7654).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj = {
   gridInset: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 },
   grid: null,
@@ -168,7 +168,7 @@ obj.message = {
 };
 obj.messageText = { textAlign: "center" };
 let closure_16 = createStyles.createStyles(obj);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj10 = {
   position: { position: "absolute" },
   fill: { flex: 1 },
@@ -210,8 +210,8 @@ let items = [
   {
     code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})",
   },
-  fn(16612).BADGE_GRID_COLUMNS,
-  fn(16612).BADGE_GRID_GAP,
+  fn(16641).BADGE_GRID_COLUMNS,
+  fn(16641).BADGE_GRID_GAP,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -429,7 +429,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
       sharedValue,
       sharedValue2,
       tmp2(5788).withTiming,
-      tmp2(6695).timingStandard,
+      tmp2(6696).timingStandard,
       sharedValue3,
     ];
     _require = undefined;
@@ -480,13 +480,13 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
       items15,
       orderShared,
       tileSize,
-      tmp2(16612).BADGE_GRID_GAP,
+      tmp2(16641).BADGE_GRID_GAP,
       tmp2(1659).clamp,
       sharedValue2,
-      tmp2(16612).BADGE_GRID_COLUMNS,
+      tmp2(16641).BADGE_GRID_COLUMNS,
       sharedValue3,
       slotOffset,
-      tmp2(15911).moveBadgeInDisplayOrder,
+      tmp2(15938).moveBadgeInDisplayOrder,
       badge_id,
       tmp2(1712).scheduleOnRN,
       tmp2(5673).triggerHapticFeedback,
@@ -1107,10 +1107,10 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   }
   analyticsLocations = useAnalyticsLocationsDefault(
     analyticsLocations1,
-    tmp2(7693).BADGES_REORDER_ACTION_SHEET,
+    tmp2(7694).BADGES_REORDER_ACTION_SHEET,
   ).analyticsLocations;
   dependencyMap = analyticsLocations;
-  const context = noop.useContext(tmp2(7655));
+  const context = noop.useContext(tmp2(7656));
   noop = context;
   const items2 = [context, analyticsLocations];
   const callback = noop.useCallback(() => {
@@ -1206,7 +1206,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   memo2 = noop.useMemo(() => reorderableBadges.map((badge_id) => badge_id.badge_id), items12);
   const tmp5Result14 = require("initialize");
   sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(memo2);
-  onCommitOrder = tmp2(7344)((arr) => {
+  onCommitOrder = tmp2(7345)((arr) => {
     const result = _undefined(_undefined2[28]).setPendingBadgeDisplayOrder(arr);
   });
   const tmp5Result15 = require("../../../../_runtime/metro/01659__.js");
@@ -1217,7 +1217,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       const result = sharedValue.set(memo2);
     }
   }, items13);
-  closure_16 = tmp2(7344)((badgeId) => {
+  closure_16 = tmp2(7345)((badgeId) => {
     const obj = PendingBadgeSettings;
     const result = obj.setPendingBadgeVisibility({
       badgeId: badgeId.badge_id,
@@ -1230,7 +1230,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
     const intl = util.intl;
     AccessibilityAnnouncer.announce(intl.formatToPlainString(util.t.mehuPg, { badgeName: badgeId.name }));
   });
-  onPress = tmp2(7344)((badge_id) => {
+  onPress = tmp2(7345)((badge_id) => {
     if (hiddenBadges.some((badge_id) => badge_id.badge_id === badge_id.badge_id)) {
       closure_16(badge_id);
     } else {
@@ -1247,7 +1247,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       }
     }
   });
-  closure_18 = tmp2(7344)((badgeId) => {
+  closure_18 = tmp2(7345)((badgeId) => {
     const obj = PendingBadgeSettings;
     const result = obj.setPendingBadgeVisibility({
       badgeId: badgeId.badge_id,
@@ -1260,7 +1260,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
     const intl = util.intl;
     AccessibilityAnnouncer.announce(intl.formatToPlainString(util.t.q3t0Ht, { count: 1 }));
   });
-  onSetHidden = tmp2(7344)((arg0, arg1) => {
+  onSetHidden = tmp2(7345)((arg0, arg1) => {
     if (arg1) {
       closure_18(arg0);
     } else {
@@ -1272,12 +1272,12 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   const tmp5Result17 = require("Sheet/BottomSheet");
   badgeTileSize = require("BadgeGrid").getBadgeTileSize(bottomSheetWidth);
   const sum1 = fixedBadges.length + reorderableBadges.length + hiddenBadges.length;
-  const rounded = Math.ceil(sum1 / tmp5(16612).BADGE_GRID_COLUMNS);
+  const rounded = Math.ceil(sum1 / tmp5(16641).BADGE_GRID_COLUMNS);
   let num = 0;
   if (rounded > 0) {
     let result = rounded * badgeTileSize;
     const diff = rounded - 1;
-    num = result + diff * tmp5(16612).BADGE_GRID_GAP;
+    num = result + diff * tmp5(16641).BADGE_GRID_GAP;
   }
   const tmp5Result18 = require("BadgeGrid");
   animatedRef = require("../../../../_runtime/metro/01659__.js").useAnimatedRef();
@@ -1417,8 +1417,8 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       const intl3 = tmp5(1113).intl;
       obj6.children = intl3.string(tmp5(1113).t.JrOki0);
       obj5.children = onCommitOrder(tmp5(5762).Text, obj6);
-      tmp56 = onCommitOrder(tmp2(16613), obj5);
-      const tmp2Result = tmp2(16613);
+      tmp56 = onCommitOrder(tmp2(16642), obj5);
+      const tmp2Result = tmp2(16642);
     }
     const items21 = [tmp56];
     const obj7 = { accessibilityRole: "list", style: null, children: null };
@@ -1510,7 +1510,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       obj9.children = tmp51(tmp5(5762).Text, obj10);
       let obj11 = obj9;
     } else {
-      obj11 = { style: tmp.message, children: tmp51(tmp5(6701).ActivityIndicator, { animating: true, size: "large" }) };
+      obj11 = { style: tmp.message, children: tmp51(tmp5(6702).ActivityIndicator, { animating: true, size: "large" }) };
     }
     tmp51Result = tmp51(c4, obj11);
   }

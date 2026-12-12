@@ -37,17 +37,17 @@ function startRemix(id, guildId, arg2, onReserved) {
           return {
             value: (function acceptOnOlderServer(id) {
               if (closure_8 == null) {
-                const obj2 = c0(10818);
+                const obj2 = c0(10826);
                 let tmp;
                 if (null != closure_1_3) {
                   const obj = { share_ticket: tmp7 };
                   tmp = obj;
                 }
-                const obj3 = c0(7822);
+                const obj3 = c0(7824);
                 closure_8 = obj2
-                  .acceptRemix(c0(7822).mintRemixTicket(v0.id, tmp), id, closure_1_1)
+                  .acceptRemix(c0(7824).mintRemixTicket(v0.id, tmp), id, closure_1_1)
                   .catch(() => "rejected");
-                const acceptRemixResult = obj2.acceptRemix(c0(7822).mintRemixTicket(v0.id, tmp), id, closure_1_1);
+                const acceptRemixResult = obj2.acceptRemix(c0(7824).mintRemixTicket(v0.id, tmp), id, closure_1_1);
               }
               return closure_8;
             })(closure_128_0.id),
@@ -114,7 +114,7 @@ function startRemix(id, guildId, arg2, onReserved) {
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp7 = guildId;
       }
-      tmpResult = tmp(7736);
+      tmpResult = tmp(7737);
     }
     tmp4 = tmp7;
   }
@@ -228,7 +228,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     },
   };
 }
-const ConjureConnectionStore = fn(7858);
+const ConjureConnectionStore = fn(7863);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();
@@ -267,7 +267,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -294,7 +294,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

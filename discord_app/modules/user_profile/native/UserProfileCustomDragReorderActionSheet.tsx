@@ -6,7 +6,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   content: {
     gap: nativeDefault.space.PX_16,
@@ -35,6 +35,6 @@ export default function UserProfileCustomDragReorderActionSheet(returnFocusRef) 
   obj3.children = intl.string(returnFocusRef(1113).t["S7X7/T"]);
   const items2 = [closure_4(returnFocusRef(5762).Text, obj3), children];
   obj2.children = items2;
-  obj.children = closure_5(returnFocusRef(6995).BottomSheetScrollView, obj2);
-  return closure_4(returnFocusRef(7652).BottomSheet, obj);
+  obj.children = closure_5(returnFocusRef(6996).BottomSheetScrollView, obj2);
+  return closure_4(returnFocusRef(7653).BottomSheet, obj);
 }

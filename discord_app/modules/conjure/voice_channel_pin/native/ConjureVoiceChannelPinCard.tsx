@@ -16,7 +16,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   channels = undefined;
   dependencyMap = undefined;
   const tmp = closure_10();
-  const conjureVoiceChannelPinForm = channels(19289).useConjureVoiceChannelPinForm(projectId.projectId);
+  const conjureVoiceChannelPinForm = channels(19336).useConjureVoiceChannelPinForm(projectId.projectId);
   ({ guildId, channels } = conjureVoiceChannelPinForm);
   const selected = conjureVoiceChannelPinForm.selected;
   ({ setPicked: c2, pinning } = conjureVoiceChannelPinForm);
@@ -27,8 +27,8 @@ function ConjureVoiceChannelPinForm(projectId) {
   }
   let channelIconWithGuild = null;
   if (null != selected) {
-    channelIconWithGuild = tmp2(6754).getChannelIconWithGuild(selected, guild);
-    const tmp2Result = tmp2(6754);
+    channelIconWithGuild = tmp2(6755).getChannelIconWithGuild(selected, guild);
+    const tmp2Result = tmp2(6755);
   }
   let obj2 = { variant: "body-sm/normal", color: "text-default", children: null };
   let intl = tmp2(1113).intl;
@@ -47,7 +47,7 @@ function ConjureVoiceChannelPinForm(projectId) {
     let tmp10Result;
     if (null != channelIconWithGuild) {
       const obj5 = { source: channelIconWithGuild };
-      tmp10Result = closure_7(tmp2(6868).TableRowIcon, obj5);
+      tmp10Result = closure_7(tmp2(6869).TableRowIcon, obj5);
     }
     obj4.icon = tmp10Result;
     obj4.disabled = pinning;
@@ -68,8 +68,8 @@ function ConjureVoiceChannelPinForm(projectId) {
       obj2.content = metroImportDefault(ChannelPickerActionSheetDefault, obj3);
       obj.showActionSheet(obj2);
     };
-    obj3.children = closure_7(tmp2(6856).TableRow, obj4);
-    let tmp10Result4 = closure_7(tmp2(6947).TableRowGroup, obj3);
+    obj3.children = closure_7(tmp2(6857).TableRow, obj4);
+    let tmp10Result4 = closure_7(tmp2(6948).TableRowGroup, obj3);
   } else {
     const obj6 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl2 = tmp2(1113).intl;
@@ -112,7 +112,7 @@ function ConjureVoiceChannelPinForm(projectId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, actions: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.actions = { flexDirection: "row", justifyContent: "flex-end", gap: nativeDefault.space.PX_8 };

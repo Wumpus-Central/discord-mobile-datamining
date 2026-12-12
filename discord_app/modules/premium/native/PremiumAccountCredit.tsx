@@ -109,7 +109,7 @@ const View = fn(17).View;
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   title: { marginBottom: 12 },
   creditList: { borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH },
@@ -123,8 +123,8 @@ let obj2 = {
   creditDescription: null,
 };
 let size = {
-  width: fn(7676).GameIconImageSize[fn(undefined, 7676).GameIconSizes.SMALL],
-  height: fn(7676).GameIconImageSize[fn(undefined, 7676).GameIconSizes.SMALL],
+  width: fn(7677).GameIconImageSize[fn(undefined, 7677).GameIconSizes.SMALL],
+  height: fn(7677).GameIconImageSize[fn(undefined, 7677).GameIconSizes.SMALL],
   alignItems: "center",
   justifyContent: "center",
 };

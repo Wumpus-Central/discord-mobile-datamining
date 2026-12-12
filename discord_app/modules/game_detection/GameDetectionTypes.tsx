@@ -23,7 +23,6 @@ class DetectableGameRecord extends tmp2 {
     tmp3.overlay = global.overlay || false;
     tmp3.overlayWarn = global.overlayWarn || false;
     tmp3.overlayCompatibilityHook = global.overlayCompatibilityHook || false;
-    tmp3.hook = global.hook || false;
     tmp3.supportsOutOfProcessOverlay = global.supportsOutOfProcessOverlay || false;
     tmp3.thirdPartySkus = global.thirdPartySkus || [];
     tmp3.themes = global.themes || [];

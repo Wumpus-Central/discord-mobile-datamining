@@ -240,11 +240,12 @@ function trackChannelTabOpened(activeTab, arg1) {
   const merged1 = Object.assign(obj6);
   AppAnalyticsUtilsDefault.trackWithMetadata(constants.CHANNEL_TAB_OPENED, obj2);
 }
-function dispatchOpenTab(location, method) {
+function dispatchOpenTab(location, reopen_closed_tab) {
   let tmp = prop;
   if (prop === undefined) {
     tmp = null;
   }
+  let tabs2;
   if (null == ChannelTabsStore.getActiveTab()) {
     const _location = location.location;
     const obj2 = {};
@@ -272,20 +273,22 @@ function dispatchOpenTab(location, method) {
     }
     return null;
   } else {
+    tabs2 = ChannelTabsStore.getTabs();
     DispatcherDefault.dispatch(location);
     const tabs = ChannelTabsStore.getTabs();
-    if (tabs.length <= ChannelTabsStore.getTabs().length) {
-      return null;
-    } else {
+    const found = tabs.find((item) => !closure_0.includes(item));
+    let tmp5 = null;
+    if (null != found) {
       const obj6 = {
-        method,
+        method: reopen_closed_tab,
         isNewTab: true,
-        focused: ChannelTabsStore.getActiveTabId() === tabs[tabs.length - 1].id,
+        focused: ChannelTabsStore.getActiveTabId() === found.id,
         newTabPickerSelection: tmp,
       };
-      trackChannelTabOpened(tabs[tabs.length - 1], obj6);
-      return tabs[tabs.length - 1];
+      trackChannelTabOpened(found, obj6);
+      tmp5 = found;
     }
+    return tmp5;
   }
 }
 function selectChannelTab(id, keyboard_cycle, arg2) {
@@ -388,7 +391,7 @@ export function showCallViewOnJoin(id) {
   }
 }
 export { trackChannelTabOpened };
-export function openChannelTab(channelId, guildId, method) {
+export function openChannelTab(channelId, guildId, reopen_closed_tab) {
   let activeTabId = arg3;
   if (arg3 === undefined) {
     activeTabId = ChannelTabsStore.getActiveTabId();
@@ -400,7 +403,7 @@ export function openChannelTab(channelId, guildId, method) {
       background: true,
       sourceTabId: activeTabId,
     },
-    method,
+    reopen_closed_tab,
   );
   const obj = {
     type: "CHANNEL_TABS_OPEN",
@@ -409,7 +412,7 @@ export function openChannelTab(channelId, guildId, method) {
     sourceTabId: activeTabId,
   };
 }
-export function openChannelTabActive(id, guildId, method, arg3) {
+export function openChannelTabActive(id, guildId, reopen_closed_tab, arg3) {
   let obj = arg3;
   if (arg3 === undefined) {
     obj = {};
@@ -426,7 +429,7 @@ export function openChannelTabActive(id, guildId, method, arg3) {
     null !=
     dispatchOpenTab(
       { type: "CHANNEL_TABS_OPEN", location: { kind: "channel", channelId: id, guildId }, sourceTabId },
-      method,
+      reopen_closed_tab,
       prop,
     );
   if (tmp3) {
@@ -437,18 +440,58 @@ export function openChannelTabActive(id, guildId, method, arg3) {
   }
   const obj2 = { type: "CHANNEL_TABS_OPEN", location: { kind: "channel", channelId: id, guildId }, sourceTabId };
 }
-export function openTabWithoutHistory(tabLocationForPath, method) {
+export function openTabWithoutHistory(tabLocationForPath, reopen_closed_tab) {
   let tmp = prop;
   if (prop === undefined) {
     tmp = null;
   }
   return (
-    null != dispatchOpenTab({ type: "CHANNEL_TABS_OPEN", location: tabLocationForPath, sourceTabId: null }, method, tmp)
+    null !=
+    dispatchOpenTab(
+      { type: "CHANNEL_TABS_OPEN", location: tabLocationForPath, sourceTabId: null },
+      reopen_closed_tab,
+      tmp,
+    )
   );
 }
-export function openFriendsTabActive(method) {
+export function reopenClosedChannelTab() {
+  const first = ChannelTabsStore.getRecentlyClosed()[0];
+  let tmp2 = null != first;
+  if (tmp2) {
+    const obj = { type: "CHANNEL_TABS_OPEN", location: null, index: null, pinned: null, sourceTabId: null };
+    ({ location: obj.location, index: obj.index, pinned: obj.pinned } = first);
+    tmp2 = null != dispatchOpenTab(obj, "reopen_closed_tab");
+  }
+  if (tmp2) {
+    const _location = first.location;
+    const obj2 = {};
+    if ("route" === _location.kind) {
+      const isTabSwitch = obj2.isTabSwitch;
+      const transitionExtras = obj2.transitionExtras;
+      let tmp9 = transitionExtras;
+      if (tmp6) {
+        const obj4 = {};
+        const merged = Object.assign(transitionExtras);
+        state = undefined;
+        if (transitionExtras != null) {
+          state = transitionExtras.state;
+        }
+        const obj5 = {};
+        const merged1 = Object.assign(state);
+        obj5.restoreSavedScroll = true;
+        obj4.state = obj5;
+        tmp9 = obj4;
+      }
+      router_utils.transitionTo(_location.routePath, tmp9);
+      tmp6 = undefined !== isTabSwitch && isTabSwitch;
+    } else {
+      navigateTabToChannel(_location.channelId, _location.guildId, obj2);
+    }
+  }
+}
+export function openFriendsTabActive(reopen_closed_tab) {
   const obj = { type: "CHANNEL_TABS_OPEN", location: ChannelTabRoutes.getFriendsTabLocation() };
-  let tmp3 = null != dispatchOpenTab(obj, method);
+  let tmp3 = null != dispatchOpenTab(obj, reopen_closed_tab);
   if (tmp3) {
     tmp3 = router_utils.getHistory().location.pathname !== application_id.FRIENDS;
     const tmpResult = router_utils;
@@ -546,14 +589,14 @@ export function navigateActiveTabHistory(arg0) {
               const uRL = new URL(tmp11);
               ({ pathname, search, hash } = uRL);
               const _HermesInternal = HermesInternal;
-              const tabLocationForPath = tmp(13864).getTabLocationForPath("" + pathname + search + hash);
+              const tabLocationForPath = tmp(13880).getTabLocationForPath("" + pathname + search + hash);
               let isSameTabLocationResult = null != tabLocationForPath;
               if (isSameTabLocationResult) {
-                isSameTabLocationResult = tmp(13864).isSameTabLocation(tabLocationForPath, tmp30);
-                const tmpResult2 = tmp(13864);
+                isSameTabLocationResult = tmp(13880).isSameTabLocation(tabLocationForPath, tmp30);
+                const tmpResult2 = tmp(13880);
               }
               flag = isSameTabLocationResult;
-              const tmpResult = tmp(13864);
+              const tmpResult = tmp(13880);
             }
           }
           if (!flag) {

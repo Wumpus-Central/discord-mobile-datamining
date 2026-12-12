@@ -76,7 +76,7 @@ function SelectionHeader(renderIcon) {
     tmp5Result = closure_8(tmp6(5776).Button, obj3);
   }
   obj.trailing = tmp5Result;
-  const children = [closure_8(renderIcon(7651).BottomSheetTitleHeader, obj)];
+  const children = [closure_8(renderIcon(7652).BottomSheetTitleHeader, obj)];
   let tmp5Result4 = null;
   if (null != onQueryChange) {
     tmp5Result4 = null;
@@ -117,8 +117,8 @@ function SelectionHeader(renderIcon) {
         }
         onQueryChange(arg0);
       };
-      tmp5Result4 = closure_8(selectedOptions(9233), obj4);
-      const tmp13 = selectedOptions(9233);
+      tmp5Result4 = closure_8(selectedOptions(9238), obj4);
+      const tmp13 = selectedOptions(9238);
     }
   }
   children[1] = tmp5Result4;
@@ -212,10 +212,10 @@ function SelectionOptionItem(item) {
   return React5(TableRow.TableRow, obj2);
 }
 const View = fn(17).View;
-let closure_7 = fn(7653).ACTION_SHEET_START_HEIGHT_RATIO;
+let closure_7 = fn(7654).ACTION_SHEET_START_HEIGHT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   selectionOptionItemIconWrapper: { width: nativeDefault.space.PX_32, alignItems: "center" },
   tagListIconWrapper: null,

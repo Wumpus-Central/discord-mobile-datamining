@@ -126,7 +126,7 @@ export function convertRouteToNavigation(pathname) {
                     guildId,
                     messageId,
                     subRouteId: tmp15,
-                    replaceChannelAndFixRoot: "getGuild",
+                    replaceChannelAndFixRoot: "globalThis",
                   };
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;

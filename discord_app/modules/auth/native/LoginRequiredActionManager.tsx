@@ -32,8 +32,8 @@ LoginRequiredActionManager.prototype["handleConnectionOpen"] = function handleCo
             }
           },
         };
-        currentUser(8268).openUserSettings(obj3);
-        const obj2 = currentUser(8268);
+        currentUser(8273).openUserSettings(obj3);
+        const obj2 = currentUser(8273);
       }
     }
     if (result1) {

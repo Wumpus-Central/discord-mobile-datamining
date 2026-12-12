@@ -9,7 +9,7 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 import GuildScheduledEventStore from "../GuildScheduledEventStore.tsx";
 
 require = fn;
-const GuildScheduledEventsConstants = fn(5097);
+const GuildScheduledEventsConstants = fn(5099);
 ({ GuildScheduledEventUserResponses: hasOwnProperty, GuildScheduledEventStatusDone: closure_6 } =
   GuildScheduledEventsConstants);
 const ResponseOptions = { SERIES: 0, [0]: "SERIES", RECURRENCE: 1, [1]: "RECURRENCE" };

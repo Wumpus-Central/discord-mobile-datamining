@@ -80,7 +80,7 @@ function ChangeSpendingLimitScreen(teenId) {
     obj6.leadingText = tmp21;
     const intl5 = tmp2(1113).intl;
     obj6.placeholder = intl5.string(_modDef2881.DjSv82);
-    const items2 = [closure_7(tmp2(6969).TextInput, obj6)];
+    const items2 = [closure_7(tmp2(6970).TextInput, obj6)];
     let tmp18Result = null;
     if (isOverspending) {
       let obj7 = { style: formatToPlainStringResult.warningOverlay, pointerEvents: "none" };
@@ -107,7 +107,7 @@ function ChangeSpendingLimitScreen(teenId) {
       items[1] = closure_8(tmp2(5761).Stack, obj4);
       obj2.children = items;
       obj9.children = closure_8(tmp2(5761).Stack, obj2);
-      const items3 = [closure_7(tmp2(8044).ModalContent, obj9)];
+      const items3 = [closure_7(tmp2(8049).ModalContent, obj9)];
       if (tmp8) {
         const obj10 = { variant: "destructive", text: null, onPress: null, disabled: null, loading: null };
         const intl9 = tmp2(1113).intl;
@@ -139,13 +139,13 @@ function ChangeSpendingLimitScreen(teenId) {
       items4[1] = closure_7(tmp2(5776).Button, obj15);
       obj14.children = items4;
       obj13.children = closure_8(tmp2(6092).ButtonGroup, obj14);
-      items3[1] = closure_7(tmp2(12349).ModalFooter, obj13);
+      items3[1] = closure_7(tmp2(12364).ModalFooter, obj13);
       obj12.children = items3;
-      return closure_8(tmp2(8042).ModalScreen, obj12);
+      return closure_8(tmp2(8047).ModalScreen, obj12);
     } else if (isOverspending) {
       const obj16 = { style: formatToPlainStringResult.warningRow, children: null };
       const obj17 = { size: "xs", color: tmp19(575).colors.ICON_FEEDBACK_WARNING };
-      const items5 = [closure_7(tmp2(8098).WarningIcon, obj17)];
+      const items5 = [closure_7(tmp2(8103).WarningIcon, obj17)];
       const obj18 = { variant: "body-sm/normal", style: formatToPlainStringResult.warningText, children: null };
       const intl7 = tmp2(1113).intl;
       const obj19 = { amount: formatPriceResult, date: tmp9 };
@@ -165,27 +165,27 @@ function ChangeSpendingLimitScreen(teenId) {
   } else {
     const obj22 = { children: null };
     const obj23 = { children: null };
-    const obj24 = { style: formatToPlainStringResult.loading, children: closure_7(tmp2(6701).ActivityIndicator, {}) };
+    const obj24 = { style: formatToPlainStringResult.loading, children: closure_7(tmp2(6702).ActivityIndicator, {}) };
     obj23.children = closure_7(closure_5, obj24);
-    const items6 = [closure_7(tmp2(8044).ModalContent, obj23)];
+    const items6 = [closure_7(tmp2(8049).ModalContent, obj23)];
     const obj25 = { children: null };
     const obj26 = { variant: "tertiary", text: null, onPress: null };
     let intl = tmp2(1113).intl;
     obj26.text = intl.string(tmp2(1113).t["ETE/oC"]);
     obj26.onPress = ModalActionCreatorsDefault.pop;
     obj25.children = closure_7(tmp2(5776).Button, obj26);
-    items6[1] = closure_7(tmp2(12349).ModalFooter, obj25);
+    items6[1] = closure_7(tmp2(12364).ModalFooter, obj25);
     obj22.children = items6;
-    return closure_8(tmp2(8042).ModalScreen, obj22);
+    return closure_8(tmp2(8047).ModalScreen, obj22);
   }
   const obj = require("ChangeSpendingLimitFormState");
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(8342).CHANGE_SPENDING_LIMIT_MODAL_KEY;
+let closure_6 = fn(8347).CHANGE_SPENDING_LIMIT_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { warningOverlay: null, warningRow: null, warningText: null, loading: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -227,5 +227,5 @@ export default function ChangeSpendingLimitModal(teenId) {
   let obj = { initialRouteName: "CHANGE_SPENDING_LIMIT", screens: memo, headerBackTitle: null };
   let intl = teenId(1113).intl;
   obj.headerBackTitle = intl.string(teenId(1113).t["13/7kX"]);
-  return closure_7(teenId(12145).Modal, obj);
+  return closure_7(teenId(12161).Modal, obj);
 }

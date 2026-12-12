@@ -18,7 +18,7 @@ function createRTCConnection(guildId, channelId, createdTime) {
   } else {
     const id = AuthenticationStore.getId();
     let obj = { userId: id, sessionId, guildId, channelId, joinVoiceId, createdTime };
-    _default = new _default(5455).default(obj);
+    _default = new _default(5453).default(obj);
     _default.on(_default(5567).RTCConnectionEvent.State, (state, arg1, arg2) => {
       const merged = Object.assign(arg1);
       const merged1 = Object.assign(arg2);
@@ -153,7 +153,7 @@ function handleRtcAction() {
 }
 const Constants = fn(1071);
 ({ RTCConnectionStates: closure_8, AppStates: closure_9, RTCConnectionQuality: closure_10 } = Constants);
-const MediaEngineContextTypes = fn(5453).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5451).MediaEngineContextTypes;
 let closure_12 = new LoggerDefault("RTCConnectionStore");
 let closure_13 = [];
 let c14 = null;

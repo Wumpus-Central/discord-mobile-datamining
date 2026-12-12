@@ -18,10 +18,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7858).sendUserMessage;
+const sendUserMessage = fn(7863).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((paddingBottom) => {
   const obj = {
     container: { gap: nativeDefault.space.PX_24, paddingBottom },
@@ -91,7 +91,7 @@ export default function ConjureSecretsSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -206,7 +206,7 @@ export default function ConjureSecretsSheet(arg0) {
       }
     }
   };
-  const tmp3 = request(8872)();
+  const tmp3 = request(8877)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -412,7 +412,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp19Result3 = null;
     if ("" !== request.note) {
       let obj12 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp19Result3 = tmp19(request(19099), obj12);
+      tmp19Result3 = tmp19(request(19141), obj12);
     }
   }
   const items2 = [tmp19Result3, , ,];
@@ -503,7 +503,7 @@ export default function ConjureSecretsSheet(arg0) {
   } else {
     ekefN9 = request(4381)["xEfQj/"];
   }
-  const tmpResult = request(19117);
+  const tmpResult = request(19164);
   items2[2] = loading(tmpResult, { title: intl6.string(ekefN9), children: mapped1 });
   let tmp19Result4 = null;
   if (tmp13) {

@@ -8,13 +8,13 @@ import ApexExperimentStore from "../../../experiments/apex/ApexExperimentStore.t
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11869);
+const SettingBuilders = fn(11882);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "Experiments Overrides Active";
   },
   parent: null,
-  IconComponent: fn(17742).BeakerIcon,
+  IconComponent: fn(17780).BeakerIcon,
   useDescription: function useExperimentOverrideActiveDescription() {
     items = [ExperimentStore];
     const stateFromStores = initialize.useStateFromStores(

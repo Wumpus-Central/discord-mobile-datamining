@@ -53,7 +53,7 @@ const SKUProductLines = fn(1071).SKUProductLines;
 const isFractionalPremiumSku = fn(1073).isFractionalPremiumSku;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   topRowWrapper: { width: "100%", marginBottom: 10 },
   rowWrapper: { width: "100%", marginVertical: 10 },
@@ -125,7 +125,7 @@ export function OrbCheckoutOrderSummary(skuId) {
     tmp7 = isFractionalPremiumSku(skuId);
   }
   const obj2 = skuId(563);
-  const mobileCheckoutFlow = skuId(14850).getMobileCheckoutFlow({
+  const mobileCheckoutFlow = skuId(14869).getMobileCheckoutFlow({
     sku: stateFromStores,
     product: stateFromStores1,
     usesCollectiblesDetails: tmp7,
@@ -199,7 +199,7 @@ export function OrbCheckoutPaymentSourceDetails(orbBalance) {
   return closure_1_11(React4, obj2);
 }
 export function OrbCheckoutLegalFinePrint() {
-  skuId = skuId(14847).useOrbCheckoutModalContext().skuId;
+  skuId = skuId(14866).useOrbCheckoutModalContext().skuId;
   items = [skuId];
   const children = noop.useMemo(() => OrbCheckoutUtils.getOrbCheckoutDisclaimerMessage(skuId), items);
   return closure_10(skuId(5762).Text, { variant: "footnote/normal", color: "text-muted", children });
@@ -207,7 +207,7 @@ export function OrbCheckoutLegalFinePrint() {
 export function OrbCheckoutPurchaseButton(onPress) {
   const tmp2 = useThemeDefault();
   const orbCheckoutModalContext = OrbCheckoutModalContext.useOrbCheckoutModalContext();
-  ({ isRedeeming, orbChargeAmount, isCreatingOrder, blockingConstraintReasonCode } = orbCheckoutModalContext);
+  ({ isRedeeming, orbChargeAmount, isCreatingOrder, isRedeemingBlocked } = orbCheckoutModalContext);
   const virtualCurrencyBalance = useVirtualCurrencyBalance.useVirtualCurrencyBalance();
   if (!isRedeeming) {
     isRedeeming = isCreatingOrder;
@@ -246,7 +246,7 @@ export function OrbCheckoutPurchaseButton(onPress) {
     isRedeeming = virtualCurrencyBalance < orbChargeAmount;
   }
   if (!isRedeeming) {
-    isRedeeming = null != blockingConstraintReasonCode;
+    isRedeeming = isRedeemingBlocked;
   }
   obj3.disabled = isRedeeming;
   return refs(components_Button_Button.Button, obj3);

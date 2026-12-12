@@ -35,7 +35,7 @@ let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -63,7 +63,7 @@ let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
           closure_131_4 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -76,12 +76,7 @@ let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
         } else {
           c6 = 1;
           const HTTP = closure_132_0(closure_132_2[12]).HTTP;
-          const request = {
-            url: closure_132_16.QUEST_ON_CONSOLE_START(closure_131_0),
-            query: null,
-            failImmediatelyWhenRateLimited: true,
-            rejectWithError: false,
-          };
+          const request = { url: closure_132_16.QUEST_ON_CONSOLE_START(closure_131_0), query: null, failImmediatelyWhenRateLimited: true, rejectWithError: false };
           let tmp48;
           if (closure_131_1) {
             const obj6 = { preview: closure_131_1 };
@@ -100,12 +95,7 @@ let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
         closure_131_3 = tmp25;
         if (429 === closure_131_3.status) {
           const obj8 = { errorHints: null };
-          const obj9 = {
-            type: closure_132_0(closure_132_2[11]).QuestConsoleStartErrorLocal.RATE_LIMITED,
-            message: null,
-            connected_account_id: "",
-            connected_account_type: "",
-          };
+          const obj9 = { type: closure_132_0(closure_132_2[11]).QuestConsoleStartErrorLocal.RATE_LIMITED, message: null, connected_account_id: "", connected_account_type: "" };
           const intl2 = closure_132_0(closure_132_2[15]).intl;
           obj9.message = intl2.string(closure_132_0(closure_132_2[15]).t.Whhv4w);
           items = [obj9];
@@ -122,12 +112,7 @@ let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
           }
           closure_131_4 = closure_2;
           const obj11 = { errorHints: null };
-          const obj12 = {
-            type: closure_132_0(closure_132_2[11]).QuestConsoleStartErrorLocal.GENERIC,
-            message: closure_131_4,
-            connected_account_id: "",
-            connected_account_type: "",
-          };
+          const obj12 = { type: closure_132_0(closure_132_2[11]).QuestConsoleStartErrorLocal.GENERIC, message: closure_131_4, connected_account_id: "", connected_account_type: "" };
           const items1 = [obj12];
           obj11.errorHints = items1;
           c8 = 3;
@@ -187,7 +172,7 @@ let closure_20 = async function _manualStopConsoleQuest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -217,7 +202,7 @@ let closure_20 = async function _manualStopConsoleQuest(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -236,7 +221,7 @@ let closure_21 = async function _resetRecentQuestCompletions() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -266,7 +251,7 @@ let closure_21 = async function _resetRecentQuestCompletions() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp8) {
       c0 = tmp;
@@ -295,7 +280,7 @@ let closure_23 = async function _fetchCurrentQuests() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -356,8 +341,8 @@ let closure_23 = async function _fetchCurrentQuests() {
         } else if (arg0 !== 2) {
           closure_129_1 = value;
           quests2 = closure_129_1.body.quests;
-          const found = quests2.filter((item) => closure_1_0(9705).isQuestWithKnownConfigVersion(item));
-          closure_129_3 = found.map((item) => closure_1_0(9705).questWithUserStatusFromServer(item));
+          const found = quests2.filter((item) => closure_1_0(9711).isQuestWithKnownConfigVersion(item));
+          closure_129_3 = found.map((item) => closure_1_0(9711).questWithUserStatusFromServer(item));
           closure_129_4 = closure_129_1.body.quest_enrollment_blocked_until;
           closure_129_5 = closure_129_1.body.quest_access_suspended_until;
           closure_129_6 = closure_129_3.filter((userStatus) => {
@@ -379,28 +364,13 @@ let closure_23 = async function _fetchCurrentQuests() {
           closure_129_11 = closure_129_8.filter((item) => !closure_1_10.includes(item));
           closure_129_12 = closure_129_0.filter((item) => !closure_1_10.includes(item));
           const obj10 = { category: "quests.fetch", message: "fetchCurrentQuests completed", data: null };
-          const obj11 = {
-            rawCount: closure_129_7.length,
-            rawIds: closure_129_7,
-            validCount: closure_129_10.length,
-            validIds: closure_129_10,
-            prevQuestIds: closure_129_0,
-            droppedByConfigVersion: closure_129_9,
-            droppedByPlatformFilter: closure_129_11,
-            removedFromStore: closure_129_12,
-          };
+          const obj11 = { rawCount: closure_129_7.length, rawIds: closure_129_7, validCount: closure_129_10.length, validIds: closure_129_10, prevQuestIds: closure_129_0, droppedByConfigVersion: closure_129_9, droppedByPlatformFilter: closure_129_11, removedFromStore: closure_129_12 };
           obj10.data = obj11;
           closure_130_1(closure_130_2[17]).addBreadcrumb(obj10);
           const excluded_quests = closure_129_1.body.excluded_quests;
-          closure_129_13 = excluded_quests.map((item) => closure_1_0(9705).excludedQuestFromServer(item));
+          closure_129_13 = excluded_quests.map((item) => closure_1_0(9711).excludedQuestFromServer(item));
           const obj9 = closure_130_1(closure_130_2[17]);
-          const obj13 = {
-            type: "QUESTS_FETCH_CURRENT_QUESTS_SUCCESS",
-            quests: closure_129_6,
-            excludedQuests: closure_129_13,
-            questEnrollmentBlockedUntil: closure_129_4,
-            questAccessSuspendedUntil: closure_129_5,
-          };
+          const obj13 = { type: "QUESTS_FETCH_CURRENT_QUESTS_SUCCESS", quests: closure_129_6, excludedQuests: closure_129_13, questEnrollmentBlockedUntil: closure_129_4, questAccessSuspendedUntil: closure_129_5 };
           closure_130_1(closure_130_2[13]).dispatch(obj13);
           c4 = 0;
           const obj12 = closure_130_1(closure_130_2[13]);
@@ -423,72 +393,120 @@ let closure_23 = async function _fetchCurrentQuests() {
   }
 };
 let closure_24 = async function _sendHeartbeat(arg0) {
-  closure_3 = tmp3;
-  ({ questId: closure_130_0, streamKey: closure_130_1, applicationId: closure_130_2, terminal } = closure_0);
-  if (terminal === undefined) {
-    terminal = false;
-  }
-  closure_130_3 = terminal;
-  ({ executablePath: closure_130_4, executableFingerprint: closure_130_5 } = closure_0);
-  await "format";
-  const request = {
-    url: closure_131_16.QUESTS_HEARTBEAT(closure_130_0),
-    body: {
-      stream_key: closure_130_1,
-      application_id: closure_130_2,
-      terminal: closure_130_3,
-      executable_path: closure_130_4,
-      executable_fingerprint: closure_130_5,
-    },
-    trackedActionData: null,
-    rejectWithError: false,
-  };
-  const obj8 = { event: closure_131_0(closure_131_2[19]).NetworkActionNames.QUEST_HEARTBEAT, properties: null };
-  const obj9 = {
-    quest_id: closure_130_0,
-    application_id: closure_130_2,
-    terminal: closure_130_3,
-    is_overlay: false,
-    stack_trace: null,
-    is_playtime_eligible: true,
-  };
-  const _Error = Error;
-  const error = new Error();
-  const stack = error.stack;
-  let stack_trace = stack;
-  if (stack == null) {
-    stack_trace = "";
-  }
-  obj9.stack_trace = stack_trace;
-  obj8.properties = obj9;
-  request.trackedActionData = obj8;
-  await closure_131_1(closure_131_2[18]).post(request);
-  if (2 === tmp7) {
-    c5 = 0;
-    closure_130_7 = closure_4;
-    const obj12 = { type: "QUESTS_SEND_HEARTBEAT_FAILURE", error: null, questId: null, streamKey: null };
-    obj12.error = new closure_131_1(closure_131_2[14])(closure_130_7);
-    obj12.questId = closure_130_0;
-    obj12.streamKey = closure_130_1;
-    closure_131_1(closure_131_2[13]).dispatch(obj12);
+  if (c7 === 2) {
     c7 = 3;
-    closure_131_1(closure_131_2[13]);
-    new closure_131_1(closure_131_2[14])(closure_130_7);
-  } else if (arg0 === 1) {
-    c7 = 3;
-    throw value;
-  } else if (arg0 !== 2) {
-    closure_130_6 = value;
-    const obj13 = { type: "QUESTS_SEND_HEARTBEAT_SUCCESS", userStatus: null, questId: null, streamKey: null };
-    obj13.userStatus = closure_131_0(closure_131_2[16]).questUserStatusFromServer(closure_130_6.body);
-    obj13.questId = closure_130_0;
-    obj13.streamKey = closure_130_1;
-    closure_131_1(closure_131_2[13]).dispatch(obj13);
-    c5 = 0;
-    closure_131_0(closure_131_2[16]);
-    closure_131_1(closure_131_2[13]);
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp6 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c7 = 2;
+      if (0 === c6) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          closure_3 = tmp3;
+          closure_2 = tmp7;
+          closure_130_0 = undefined;
+          closure_130_1 = undefined;
+          closure_130_2 = undefined;
+          closure_130_3 = undefined;
+          closure_130_4 = undefined;
+          closure_130_5 = undefined;
+          ({ questId: closure_130_0, streamKey: closure_130_1, applicationId: closure_130_2, terminal } = closure_0);
+          if (terminal === undefined) {
+            terminal = false;
+          }
+          closure_130_3 = terminal;
+          ({ executablePath: closure_130_4, executableFingerprint: closure_130_5 } = closure_0);
+          closure_130_6 = undefined;
+          c6 = 1;
+          c7 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp7) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          const obj6 = { value, done: true };
+          return obj6;
+        } else {
+          c5 = 1;
+          const request = { url: closure_131_16.QUESTS_HEARTBEAT(closure_130_0), body: null, trackedActionData: null, rejectWithError: false };
+          const obj7 = { stream_key: closure_130_1, application_id: closure_130_2, terminal: closure_130_3, executable_path: closure_130_4, executable_fingerprint: closure_130_5 };
+          request.body = obj7;
+          const obj8 = { event: closure_131_0(closure_131_2[19]).NetworkActionNames.QUEST_HEARTBEAT, properties: null };
+          const obj9 = { quest_id: closure_130_0, application_id: closure_130_2, terminal: closure_130_3, is_overlay: false, stack_trace: null, is_playtime_eligible: true };
+          const _Error = Error;
+          const error = new Error();
+          const stack = error.stack;
+          let stack_trace = stack;
+          if (stack == null) {
+            stack_trace = "";
+          }
+          obj9.stack_trace = stack_trace;
+          obj8.properties = obj9;
+          request.trackedActionData = obj8;
+          c6 = 3;
+          c7 = 1;
+          const obj10 = { value: closure_131_1(closure_131_2[18]).post(request), done: false };
+          return obj10;
+        }
+      } else {
+        if (2 === tmp7) {
+          c5 = 0;
+          closure_130_7 = closure_4;
+          const obj12 = { type: "QUESTS_SEND_HEARTBEAT_FAILURE", error: null, questId: null, streamKey: null };
+          const tmp29 = new closure_131_1(closure_131_2[14])(closure_130_7);
+          obj12.error = tmp29;
+          obj12.questId = closure_130_0;
+          obj12.streamKey = closure_130_1;
+          closure_131_1(closure_131_2[13]).dispatch(obj12);
+          c7 = 3;
+          const obj5 = closure_131_1(closure_131_2[13]);
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 !== 2) {
+          closure_130_6 = value;
+          const obj13 = { type: "QUESTS_SEND_HEARTBEAT_SUCCESS", userStatus: null, questId: null, streamKey: null };
+          const obj = closure_131_1(closure_131_2[13]);
+          obj13.userStatus = closure_131_0(closure_131_2[16]).questUserStatusFromServer(closure_130_6.body);
+          obj13.questId = closure_130_0;
+          obj13.streamKey = closure_130_1;
+          obj.dispatch(obj13);
+          c5 = 0;
+          const obj3 = closure_131_0(closure_131_2[16]);
+        }
+        c5 = 0;
+        c7 = 3;
+        const obj14 = { value, done: true };
+        return obj14;
+      }
+    } catch (tmp35) {
+      closure_4 = tmp35;
+      if (tmp4 === c5) {
+        c7 = tmp2;
+        throw tmp35;
+      } else {
+        c6 = tmp;
+      }
+    }
   }
-  return value;
 };
 let closure_26 = async function _enrollInQuest(arg0, arg1) {
   closure_0 = arg0;
@@ -507,7 +525,7 @@ let closure_26 = async function _enrollInQuest(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -527,22 +545,8 @@ let closure_26 = async function _enrollInQuest(arg0, arg1) {
             closure_130_1 = undefined;
             closure_130_2 = undefined;
             if (null != questContentCTA.questContentCTA) {
-              const obj5 = {
-                type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL,
-                adCreativeType: AdCreativeType.AdCreativeType.QUEST,
-                adCreativeId: questId,
-                questContentCTA: questContentCTA.questContentCTA,
-                surfaceId: null,
-                sourceQuestContent: null,
-                questContentPosition: null,
-                questContentRowIndex: null,
-              };
-              ({
-                questContent: obj25.surfaceId,
-                sourceQuestContent: obj25.sourceQuestContent,
-                questContentPosition: obj25.questContentPosition,
-                questContentRowIndex: obj25.questContentRowIndex,
-              } = questContentCTA);
+              const obj5 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: questId, questContentCTA: questContentCTA.questContentCTA, surfaceId: null, sourceQuestContent: null, questContentPosition: null, questContentRowIndex: null };
+              ({ questContent: obj25.surfaceId, sourceQuestContent: obj25.sourceQuestContent, questContentPosition: obj25.questContentPosition, questContentRowIndex: obj25.questContentRowIndex } = questContentCTA);
               captureAdUserAction.captureAdUserAction(obj5);
             }
             if (questId === closure_2_13) {
@@ -558,10 +562,7 @@ let closure_26 = async function _enrollInQuest(arg0, arg1) {
               DispatcherDefault.dispatch(obj12);
               c4 = 1;
               const adMetadataSealed = QuestDataUtils.getAdMetadataSealed(questContentCTA.questContent);
-              const adTrafficMetadataSealed = QuestDataUtils.getAdTrafficMetadataSealed(
-                questContentCTA.questContent,
-                questId,
-              );
+              const adTrafficMetadataSealed = QuestDataUtils.getAdTrafficMetadataSealed(questContentCTA.questContent, questId);
               const HTTP = HTTPUtils.HTTP;
               const request = { url: closure_2_16.QUESTS_ENROLL(questId), body: null, rejectWithError: true };
               const obj13 = { location: questContentCTA.questContent };
@@ -663,7 +664,7 @@ let closure_30 = async function _trackClaimQuestReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -685,16 +686,16 @@ let closure_30 = async function _trackClaimQuestReward(arg0) {
           c8 = 1;
           const obj4 = {
             value: (function performClaimQuestReward() {
-              const self = this;
-              const apply = closure_1_31.apply;
-              if (typeof apply === "unknown") {
-                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-              } else {
-                applyArgumentsResult = apply(self, arguments);
-              }
-              return applyArgumentsResult;
-            })(closure_0, closure_1, closure_2),
-            done: false,
+                      const self = this;
+                      const apply = closure_1_31.apply;
+                      if (typeof apply === "unknown") {
+                        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                      } else {
+                        applyArgumentsResult = apply(self, arguments);
+                      }
+                      return applyArgumentsResult;
+                    })(closure_0, closure_1, closure_2),
+            done: false
           };
           return obj4;
         }
@@ -744,7 +745,7 @@ let closure_31 = async function _performClaimQuestReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -848,7 +849,7 @@ let closure_32 = async function _fetchQuestRewardCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -932,7 +933,7 @@ let closure_33 = async function _dismissQuestContent() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -974,11 +975,7 @@ let closure_33 = async function _dismissQuestContent() {
                 }
                 obj11.traffic_metadata_sealed = tmp60;
                 closure_131_4 = obj11;
-                const obj12 = {
-                  decisionData: obj8,
-                  metadataSealed: null,
-                  trafficMetadataSealed: obj11.traffic_metadata_sealed,
-                };
+                const obj12 = { decisionData: obj8, metadataSealed: null, trafficMetadataSealed: obj11.traffic_metadata_sealed };
                 closure_131_2 = obj12;
                 c6 = 2;
                 if (adDecisionData !== closure_2_12) {
@@ -991,11 +988,7 @@ let closure_33 = async function _dismissQuestContent() {
                 }
                 c6 = 1;
                 const HTTP = closure_132_0(closure_132_2[12]).HTTP;
-                const request = {
-                  url: closure_132_16.QUESTS_DISMISS_CONTENT(closure_131_0, closure_131_1),
-                  body: closure_131_4,
-                  rejectWithError: false,
-                };
+                const request = { url: closure_132_16.QUESTS_DISMISS_CONTENT(closure_131_0, closure_131_1), body: closure_131_4, rejectWithError: false };
                 HTTP.post(request);
                 c7 = 3;
                 c8 = 1;
@@ -1025,16 +1018,11 @@ let closure_33 = async function _dismissQuestContent() {
               closure_131_3 = true;
               const obj15 = { type: "QUESTS_DISMISS_CONTENT_SUCCESS", dismissedQuestUserStatus: null };
               const obj18 = closure_132_1(closure_132_2[13]);
-              obj15.dismissedQuestUserStatus = closure_132_0(closure_132_2[16]).questUserStatusFromServer(
-                closure_131_5.body,
-              );
+              obj15.dismissedQuestUserStatus = closure_132_0(closure_132_2[16]).questUserStatusFromServer(closure_131_5.body);
               obj18.dispatch(obj15);
               if (closure_132_18.has(closure_131_1)) {
                 const obj16 = { quest_id: closure_131_0 };
-                closure_132_0(closure_132_2[25]).fireSurveyAction(
-                  closure_132_0(closure_132_2[26]).SurveyActionTypes.QUEST_DISMISSED,
-                  obj16,
-                );
+                closure_132_0(closure_132_2[25]).fireSurveyAction(closure_132_0(closure_132_2[26]).SurveyActionTypes.QUEST_DISMISSED, obj16);
                 const obj2 = closure_132_0(closure_132_2[25]);
               }
               c6 = 0;
@@ -1054,12 +1042,7 @@ let closure_33 = async function _dismissQuestContent() {
           if (null != closure_131_2) {
             c6 = 3;
             const obj21 = closure_132_0(closure_132_2[27]);
-            obj21.createDismissContentFailureReporter(
-              closure_131_0,
-              closure_132_0(closure_132_2[22]).AdCreativeType.QUEST,
-              closure_131_1,
-              closure_131_2,
-            )(closure_131_6);
+            obj21.createDismissContentFailureReporter(closure_131_0, closure_132_0(closure_132_2[22]).AdCreativeType.QUEST, closure_131_1, closure_131_2)(closure_131_6);
             c6 = 0;
           }
         }
@@ -1083,44 +1066,101 @@ let closure_33 = async function _dismissQuestContent() {
   })();
 };
 let closure_34 = async function _completeQuestPreview(arg0) {
-  closure_3 = tmp3;
-  closure_130_0 = closure_0;
-  let num7 = closure_1;
-  if (closure_1 === undefined) {
-    num7 = 1;
-  }
-  closure_130_1 = num7;
-  await "format";
-  const HTTP = closure_131_0(closure_131_2[12]).HTTP;
-  const request = {
-    url: closure_131_16.QUESTS_PREVIEW_COMPLETE(closure_130_0),
-    body: { percent: closure_130_1 },
-    rejectWithError: false,
-  };
-  await HTTP.post(request);
-  if (2 === tmp7) {
-    c5 = 0;
-    closure_130_3 = closure_4;
-    const obj9 = { type: "QUESTS_PREVIEW_UPDATE_FAILURE", error: null, questId: null };
-    obj9.error = new closure_131_1(closure_131_2[14])(closure_130_3);
-    obj9.questId = closure_130_0;
-    closure_131_1(closure_131_2[13]).dispatch(obj9);
+  if (c7 === 2) {
     c7 = 3;
-    closure_131_1(closure_131_2[13]);
-    new closure_131_1(closure_131_2[14])(closure_130_3);
-  } else if (arg0 === 1) {
-    c7 = 3;
-    throw value;
-  } else if (arg0 !== 2) {
-    closure_130_2 = value;
-    const obj10 = { type: "QUESTS_PREVIEW_UPDATE_SUCCESS", previewQuestUserStatus: null };
-    obj10.previewQuestUserStatus = closure_131_0(closure_131_2[16]).questUserStatusFromServer(closure_130_2.body);
-    closure_131_1(closure_131_2[13]).dispatch(obj10);
-    c5 = 0;
-    closure_131_0(closure_131_2[16]);
-    closure_131_1(closure_131_2[13]);
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp6 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c7 = 2;
+      if (0 === c6) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          closure_3 = tmp3;
+          closure_2 = tmp7;
+          closure_130_1 = undefined;
+          closure_130_0 = closure_0;
+          let num7 = closure_1;
+          if (closure_1 === undefined) {
+            num7 = 1;
+          }
+          closure_130_1 = num7;
+          closure_130_2 = undefined;
+          c6 = 1;
+          c7 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp7) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          const obj6 = { value, done: true };
+          return obj6;
+        } else {
+          c5 = 1;
+          const HTTP = closure_131_0(closure_131_2[12]).HTTP;
+          const request = { url: closure_131_16.QUESTS_PREVIEW_COMPLETE(closure_130_0), body: null, rejectWithError: false };
+          const obj7 = { percent: closure_130_1 };
+          request.body = obj7;
+          c6 = 3;
+          c7 = 1;
+          const obj8 = { value: HTTP.post(request), done: false };
+          return obj8;
+        }
+      } else {
+        if (2 === tmp7) {
+          c5 = 0;
+          closure_130_3 = closure_4;
+          const obj9 = { type: "QUESTS_PREVIEW_UPDATE_FAILURE", error: null, questId: null };
+          const tmp27 = new closure_131_1(closure_131_2[14])(closure_130_3);
+          obj9.error = tmp27;
+          obj9.questId = closure_130_0;
+          closure_131_1(closure_131_2[13]).dispatch(obj9);
+          c7 = 3;
+          const obj5 = closure_131_1(closure_131_2[13]);
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 !== 2) {
+          closure_130_2 = value;
+          const obj10 = { type: "QUESTS_PREVIEW_UPDATE_SUCCESS", previewQuestUserStatus: null };
+          const obj = closure_131_1(closure_131_2[13]);
+          obj10.previewQuestUserStatus = closure_131_0(closure_131_2[16]).questUserStatusFromServer(closure_130_2.body);
+          obj.dispatch(obj10);
+          c5 = 0;
+          const obj3 = closure_131_0(closure_131_2[16]);
+        }
+        c5 = 0;
+        c7 = 3;
+        const obj11 = { value, done: true };
+        return obj11;
+      }
+    } catch (tmp32) {
+      closure_4 = tmp32;
+      if (tmp4 === c5) {
+        c7 = tmp2;
+        throw tmp32;
+      } else {
+        c6 = tmp;
+      }
+    }
   }
-  return value;
 };
 let closure_35 = async function _resetQuestPreviewStatus(arg0) {
   closure_2 = tmp3;
@@ -1163,7 +1203,7 @@ let closure_36 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1195,7 +1235,7 @@ let closure_36 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp5) {
       c1 = tmp;
@@ -1203,36 +1243,41 @@ let closure_36 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
     }
   }
 };
-let closure_37 = async function _resetQuestDismissibilityStatus(arg0) {
-  closure_2 = tmp3;
-  closure_129_0 = closure_0;
-  DispatcherDefault.dispatch({ type: "QUESTS_DOCK_RESET_SOFT_DISMISSAL" });
-  const HTTP = HTTPUtils.HTTP;
-  const request = { url: value.QUESTS_PREVIEW_DISMISSIBILITY(closure_0), body: {}, rejectWithError: false };
-  await HTTP.del(request);
-  if (1 === tmp7) {
-    c4 = 0;
-    closure_129_2 = closure_3;
-    const obj7 = { type: "QUESTS_PREVIEW_UPDATE_FAILURE", error: null, questId: null };
-    obj7.error = new closure_130_1(closure_130_2[14])(closure_129_2);
-    obj7.questId = closure_129_0;
-    closure_130_1(closure_130_2[13]).dispatch(obj7);
-    c6 = 3;
-    closure_130_1(closure_130_2[13]);
-    new closure_130_1(closure_130_2[14])(closure_129_2);
-  } else if (arg0 === 1) {
-    c6 = 3;
-    throw value;
-  } else if (arg0 !== 2) {
-    closure_129_1 = value;
-    const obj8 = { type: "QUESTS_PREVIEW_UPDATE_SUCCESS", previewQuestUserStatus: null };
-    obj8.previewQuestUserStatus = closure_130_0(closure_130_2[16]).questUserStatusFromServer(closure_129_1.body);
-    closure_130_1(closure_130_2[13]).dispatch(obj8);
-    c4 = 0;
-    closure_130_0(closure_130_2[16]);
-    closure_130_1(closure_130_2[13]);
-  }
-  return value;
+let closure_37 = async function _resetQuestDismissibilityStatus() {
+  c5 = 0;
+  c6 = 0;
+  c4 = 0;
+  return (async (arg0) => {
+    closure_2 = tmp3;
+    closure_129_0 = creativeId;
+    DispatcherDefault.dispatch({ type: "QUESTS_DOCK_RESET_SOFT_DISMISSAL", creativeId });
+    const HTTP = HTTPUtils.HTTP;
+    const request = { url: closure_2_16.QUESTS_PREVIEW_DISMISSIBILITY(creativeId), body: {}, rejectWithError: false };
+    await HTTP.del(request);
+    if (1 === tmp7) {
+      c4 = 0;
+      closure_129_2 = closure_3;
+      const obj8 = { type: "QUESTS_PREVIEW_UPDATE_FAILURE", error: null, questId: null };
+      obj8.error = new closure_130_1(closure_130_2[14])(closure_129_2);
+      obj8.questId = closure_129_0;
+      closure_130_1(closure_130_2[13]).dispatch(obj8);
+      c6 = 3;
+      closure_130_1(closure_130_2[13]);
+      new closure_130_1(closure_130_2[14])(closure_129_2);
+    } else if (arg0 === 1) {
+      c6 = 3;
+      throw value;
+    } else if (arg0 !== 2) {
+      closure_129_1 = value;
+      const obj9 = { type: "QUESTS_PREVIEW_UPDATE_SUCCESS", previewQuestUserStatus: null };
+      obj9.previewQuestUserStatus = closure_130_0(closure_130_2[16]).questUserStatusFromServer(closure_129_1.body);
+      closure_130_1(closure_130_2[13]).dispatch(obj9);
+      c4 = 0;
+      closure_130_0(closure_130_2[16]);
+      closure_130_1(closure_130_2[13]);
+    }
+    return value;
+  })();
 };
 let closure_38 = async function _fetchClaimedQuests() {
   if (c5 === 2) {
@@ -1245,7 +1290,7 @@ let closure_38 = async function _fetchClaimedQuests() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1287,9 +1332,7 @@ let closure_38 = async function _fetchClaimedQuests() {
           throw value;
         } else if (arg0 !== 2) {
           const quests = value.body.quests;
-          closure_128_0 = quests.map((item) =>
-            closure_1_0(closure_1_2[16]).getClaimedQuestWithUserStatusFromServer(item),
-          );
+          closure_128_0 = quests.map((item) => closure_1_0(closure_1_2[16]).getClaimedQuestWithUserStatusFromServer(item));
           const obj9 = { type: "QUESTS_FETCH_CLAIMED_QUESTS_SUCCESS", quests: closure_128_0 };
           closure_129_1(closure_129_2[13]).dispatch(obj9);
           c3 = 0;
@@ -1313,477 +1356,341 @@ let closure_38 = async function _fetchClaimedQuests() {
   }
 };
 let closure_39 = async function _fetchQuestToDeliver(arg0) {
-  if (c10 === 2) {
+  const _Date = Date;
+  closure_133_3 = Date.now();
+  closure_133_4 = closure_134_1(closure_134_2[28]).recordQuestRequestAttempt("/quests/decision", closure_133_1, closure_133_0);
+  closure_134_1(closure_134_2[28]);
+  closure_134_1(closure_134_2[13]).dispatch({ type: "QUESTS_FETCH_QUEST_TO_DELIVER_BEGIN", placement: closure_133_0 });
+  closure_134_1(closure_134_2[13]);
+  await closure_134_0(closure_134_2[29]).getSession();
+  if (2 === tmp7) {
+    c8 = 0;
+    closure_133_25 = closure_7;
+    const result = closure_134_1(closure_134_2[28]).recordQuestRequestApiResponse(closure_133_4, { wasSuccessful: false, currentFetchedAt: closure_133_3 });
+    closure_134_1(closure_134_2[28]);
+    const obj13 = {};
+    const merged = Object.assign(closure_134_1(closure_134_2[38])());
+    let message;
+    if (closure_133_25 != null) {
+      message = closure_133_25.message;
+    }
+    let reason = message;
+    if (message == null) {
+      reason = null;
+    }
+    obj13.reason = reason;
+    obj13.api_error = new closure_134_1(closure_134_2[14])(closure_133_25).getAnyErrorMessage();
+    obj13.caller_source = closure_133_1;
+    closure_134_1(closure_134_2[37]).track(closure_134_15.QUEST_DECISION_ROUNDTRIP_ERROR, obj13);
+    closure_134_1(closure_134_2[37]);
+    const obj17 = { type: "QUESTS_FETCH_QUEST_TO_DELIVER_FAILURE", error: null, placement: null };
+    new closure_134_1(closure_134_2[14])(closure_133_25);
+    obj17.error = new closure_134_1(closure_134_2[14])(closure_133_25);
+    obj17.placement = closure_133_0;
+    closure_134_1(closure_134_2[13]).dispatch(obj17);
     c10 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp6 === 3) {
+    closure_134_1(closure_134_2[13]);
+    new closure_134_1(closure_134_2[14])(closure_133_25);
+  } else if (3 === tmp7) {
     if (arg0 === 1) {
+      c10 = 3;
       throw value;
     } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
+      c8 = 0;
+      c10 = 3;
+      return { value, done: true };
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      closure_133_5 = value;
+      c9 = 4;
+      c10 = 1;
+      return { value: closure_134_0(closure_134_2[30]).getOrRefreshAdSession(), done: false };
+    }
+  } else if (4 === tmp7) {
+    if (arg0 === 1) {
+      c10 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c8 = 0;
+      c10 = 3;
+      return { value, done: true };
+    } else {
+      closure_133_6 = value;
+      closure_133_7 = closure_134_5();
+      if (null != closure_133_7) {
+        items = closure_133_7();
+      } else {
+        items = [];
+      }
+      closure_133_8 = items;
+      const guildsTree = closure_134_8.getGuildsTree();
+      const found = closure_133_8.filter((item) => {
+        if (obj.isPseudoGuildId(item)) {
+          return false;
+        } else {
+          node = node.getNode(item);
+          let parentId;
+          if (node != null) {
+            parentId = node.parentId;
+          }
+          let isFolderExpandedResult = null == parentId;
+          if (!isFolderExpandedResult) {
+            isFolderExpandedResult = folderExpanded.isFolderExpanded(node.parentId);
+          }
+          return isFolderExpandedResult;
+        }
+        obj = closure_0(closure_2[31]);
+      });
+      closure_133_10 = found.slice(0, closure_134_0(closure_134_2[32]).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+      const _URLSearchParams = URLSearchParams;
+      const obj21 = { placement: null };
+      const _String3 = String;
+      obj21.placement = String(closure_133_0);
+      const uRLSearchParams = new URLSearchParams(obj21);
+      closure_133_11 = uRLSearchParams;
+      let uuid;
+      if (closure_133_5 != null) {
+        uuid = closure_133_5.uuid;
+      }
+      if (null != uuid) {
+        closure_133_11.append("client_heartbeat_session_id", closure_133_5.uuid);
+      }
+      if (null != closure_133_6.uuid) {
+        closure_133_11.append("client_ad_session_id", closure_133_6.uuid);
+      }
+      const item = closure_133_10.forEach((item) => closure_1_11.append("visible_guild_ids", item));
+      const HTTP = closure_134_0(closure_134_2[12]).HTTP;
+      const obj22 = { url: null, rejectWithError: false, context: null };
+      const _HermesInternal = HermesInternal;
+      obj22.url = "" + closure_134_16.QUEST_FETCH_QUEST_TO_DELIVER + "?" + closure_133_11.toString();
+      obj22.context = { connection_type: closure_134_7.getType() };
+      c9 = 5;
+      c10 = 1;
+      { connection_type: closure_134_7.getType() };
+      return { value: HTTP.get(obj22), done: false };
     }
   } else {
-    try {
-      c10 = 2;
-      if (0 === c9) {
-        if (arg0 === 1) {
-          c10 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c10 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          const folderExpanded = tmp3;
-          closure_5 = tmp7;
-          closure_133_2 = undefined;
-          closure_133_0 = closure_0;
-          closure_133_1 = closure_1;
-          let flag = closure_2;
-          if (closure_2 === undefined) {
-            flag = false;
-          }
-          closure_133_2 = flag;
-          closure_133_3 = undefined;
-          closure_133_4 = undefined;
-          closure_133_5 = undefined;
-          closure_133_6 = undefined;
-          closure_133_7 = undefined;
-          closure_133_8 = undefined;
-          let guildsTree;
-          closure_133_10 = undefined;
-          closure_133_11 = undefined;
-          closure_133_12 = undefined;
-          closure_133_13 = undefined;
-          let body;
-          closure_133_15 = undefined;
-          closure_133_16 = undefined;
-          closure_133_17 = undefined;
-          closure_133_18 = undefined;
-          let creative_content2;
-          let id;
-          let user_status;
-          closure_133_22 = undefined;
-          let quest;
-          let deliveredAdCreativeId;
-          c9 = 1;
-          c10 = 1;
-          return { value: "format", done: null };
-        }
-      } else if (1 === tmp7) {
-        if (arg0 === 1) {
-          c10 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c10 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
-        } else {
-          const _Date = Date;
-          closure_133_3 = Date.now();
-          closure_133_4 = closure_134_1(closure_134_2[28]).recordQuestRequestAttempt(
-            "/quests/decision",
-            closure_133_1,
-            closure_133_0,
-          );
-          const obj41 = closure_134_1(closure_134_2[28]);
-          const obj8 = { type: "QUESTS_FETCH_QUEST_TO_DELIVER_BEGIN", placement: closure_133_0 };
-          closure_134_1(closure_134_2[13]).dispatch(obj8);
-          c8 = 1;
-          const obj42 = closure_134_1(closure_134_2[13]);
-          c9 = 3;
-          c10 = 1;
-          const obj10 = { value: closure_134_0(closure_134_2[29]).getSession(), done: false };
-          return obj10;
-        }
-      } else {
-        if (2 === tmp7) {
-          c8 = 0;
-          closure_133_25 = closure_7;
-          const obj11 = { wasSuccessful: false, currentFetchedAt: closure_133_3 };
-          const result = closure_134_1(closure_134_2[28]).recordQuestRequestApiResponse(closure_133_4, obj11);
-          const obj28 = closure_134_1(closure_134_2[28]);
-          const obj13 = {};
-          const merged = Object.assign(closure_134_1(closure_134_2[38])());
-          let message;
-          if (closure_133_25 != null) {
-            message = closure_133_25.message;
-          }
-          let reason = message;
-          if (message == null) {
-            reason = null;
-          }
-          obj13.reason = reason;
-          const obj32 = new closure_134_1(closure_134_2[14])(closure_133_25);
-          obj13.api_error = obj32.getAnyErrorMessage();
-          obj13.caller_source = closure_133_1;
-          closure_134_1(closure_134_2[37]).track(closure_134_15.QUEST_DECISION_ROUNDTRIP_ERROR, obj13);
-          const obj30 = closure_134_1(closure_134_2[37]);
-          const obj17 = { type: "QUESTS_FETCH_QUEST_TO_DELIVER_FAILURE", error: null, placement: null };
-          const tmp237 = new closure_134_1(closure_134_2[14])(closure_133_25);
-          obj17.error = tmp237;
-          obj17.placement = closure_133_0;
-          closure_134_1(closure_134_2[13]).dispatch(obj17);
-          c10 = 3;
-          const obj33 = closure_134_1(closure_134_2[13]);
-        } else if (3 === tmp7) {
-          if (arg0 === 1) {
-            c10 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c8 = 0;
-            c10 = 3;
-            const obj18 = { value, done: true };
-            return obj18;
-          } else {
-            closure_133_5 = value;
-            c9 = 4;
-            c10 = 1;
-            const obj19 = { value: closure_134_0(closure_134_2[30]).getOrRefreshAdSession(), done: false };
-            return obj19;
-          }
-        } else if (4 === tmp7) {
-          if (arg0 === 1) {
-            c10 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c8 = 0;
-            c10 = 3;
-            const obj20 = { value, done: true };
-            return obj20;
-          } else {
-            closure_133_6 = value;
-            closure_133_7 = closure_134_5();
-            if (null != closure_133_7) {
-              items = closure_133_7();
-            } else {
-              items = [];
-            }
-            closure_133_8 = items;
-            guildsTree = closure_134_8.getGuildsTree();
-            const found = closure_133_8.filter((item) => {
-              if (obj.isPseudoGuildId(item)) {
-                return false;
-              } else {
-                node = node.getNode(item);
-                let parentId;
-                if (node != null) {
-                  parentId = node.parentId;
-                }
-                let isFolderExpandedResult = null == parentId;
-                if (!isFolderExpandedResult) {
-                  isFolderExpandedResult = folderExpanded.isFolderExpanded(node.parentId);
-                }
-                return isFolderExpandedResult;
-              }
-              obj = closure_0(closure_2[31]);
-            });
-            closure_133_10 = found.slice(0, closure_134_0(closure_134_2[32]).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
-            const _URLSearchParams = URLSearchParams;
-            const obj21 = { placement: null };
-            const _String3 = String;
-            obj21.placement = String(closure_133_0);
-            const uRLSearchParams = new URLSearchParams(obj21);
-            closure_133_11 = uRLSearchParams;
-            let uuid;
-            if (closure_133_5 != null) {
-              uuid = closure_133_5.uuid;
-            }
-            if (null != uuid) {
-              closure_133_11.append("client_heartbeat_session_id", closure_133_5.uuid);
-            }
-            if (null != closure_133_6.uuid) {
-              closure_133_11.append("client_ad_session_id", closure_133_6.uuid);
-            }
-            const item = closure_133_10.forEach((item) => closure_1_11.append("visible_guild_ids", item));
-            const HTTP = closure_134_0(closure_134_2[12]).HTTP;
-            const obj22 = { url: null, rejectWithError: false, context: null };
-            const _HermesInternal = HermesInternal;
-            obj22.url = "" + closure_134_16.QUEST_FETCH_QUEST_TO_DELIVER + "?" + closure_133_11.toString();
-            const obj23 = { connection_type: closure_134_7.getType() };
-            obj22.context = obj23;
-            c9 = 5;
-            c10 = 1;
-            const obj24 = { value: HTTP.get(obj22), done: false };
-            return obj24;
-          }
-        } else {
-          if (5 === tmp7) {
-            if (arg0 === 1) {
-              c10 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c8 = 0;
-              c10 = 3;
-              const obj26 = { value, done: true };
-              return obj26;
-            } else {
-              body = value.body;
-              let tmp16 = closure_133_0 === closure_134_0(closure_134_2[11]).AdPlacement.MOBILE_HOME_DOCK_AREA;
-              if (!tmp16) {
-                let enabled = closure_133_0 === closure_134_0(closure_134_2[11]).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-                if (enabled) {
-                  const BountiesDesktopQuestBarExperiment = closure_134_0(
-                    closure_134_2[33],
-                  ).BountiesDesktopQuestBarExperiment;
-                  enabled = BountiesDesktopQuestBarExperiment.getConfig({
-                    location: "QuestActionCreators.fetchQuestToDeliver",
-                  }).enabled;
-                }
-                tmp16 = enabled;
-              }
-              closure_133_15 = tmp16;
-              const creative = body.creative;
-              let creative_type1;
-              if (creative != null) {
-                creative_type1 = creative.creative_type;
-              }
-              if (creative_type1 !== closure_134_0(closure_134_2[22]).AdCreativeType.BOUNTY) {
-                let creative1 = body.creative;
-              } else {
-                creative1 = null;
-              }
-              closure_133_16 = creative1;
-              closure_133_17 = null;
-              closure_133_18 = null;
-              if (null != closure_133_16) {
-                const creative_type = closure_133_16.creative_type;
-                if (closure_134_0(closure_134_2[22]).AdCreativeType.QUEST === creative_type) {
-                  creative_content2 = closure_133_16.creative_content;
-                  id = creative_content2.id;
-                  user_status = body.user_status;
-                  let tmp53 = null != user_status;
-                  if (tmp53) {
-                    tmp53 = user_status.quest_id !== id;
-                  }
-                  closure_133_22 = tmp53;
-                  if (closure_133_2) {
-                    if (undefined !== user_status) {
-                      if (!closure_133_22) {
-                        const obj27 = {
-                          id,
-                          config: creative_content2,
-                          user_status,
-                          targeted_content: [],
-                          preview: false,
-                          traffic_metadata_sealed: body.traffic_metadata_sealed,
-                        };
-                        const result1 = closure_134_0(closure_134_2[16]).questWithUserStatusFromServer(obj27);
-                        closure_133_13 = result1;
-                        let config = result1.config;
-                        const obj5 = closure_134_0(closure_134_2[16]);
-                      }
-                      closure_133_12 = config;
-                      const obj29 = {
-                        type: closure_134_0(closure_134_2[22]).AdCreativeType.QUEST,
-                        questId: closure_133_12.id,
-                      };
-                      closure_133_17 = obj29;
-                      let tmp78 = closure_133_2;
-                      if (closure_133_2) {
-                        let tmp81 = undefined === user_status;
-                        if (!tmp81) {
-                          tmp81 = closure_133_22;
-                        }
-                        tmp78 = tmp81;
-                      }
-                      if (tmp78) {
-                        c9 = 6;
-                        c10 = 1;
-                        const obj31 = { value: closure_134_22(), done: false };
-                        return obj31;
-                      }
-                    }
-                  }
-                  config = closure_134_0(closure_134_2[16]).questConfigFromServer(creative_content2);
-                  const obj7 = closure_134_0(closure_134_2[16]);
-                } else {
-                  if (closure_134_0(closure_134_2[22]).AdCreativeType.BOUNTY !== creative_type) {
-                    if (closure_134_0(closure_134_2[22]).AdCreativeType.PLAYABLE !== creative_type) {
-                      if (closure_134_0(closure_134_2[22]).AdCreativeType.NO_FILL === creative_type) {
-                        const creative_content = closure_133_16.creative_content;
-                        let ad_content_id;
-                        if (creative_content != null) {
-                          ad_content_id = creative_content.ad_content_id;
-                        }
-                        c4 = ad_content_id;
-                        if (ad_content_id == null) {
-                          c4 = null;
-                        }
-                        closure_133_18 = c4;
-                      }
-                    }
-                  }
-                  closure_133_17 = closure_134_0(closure_134_2[34]).adCreativeFromServer(closure_133_16);
-                  const obj4 = closure_134_0(closure_134_2[34]);
-                }
-              } else {
-                quest = body.quest;
-                if (null != quest) {
-                  closure_133_12 = closure_134_0(closure_134_2[16]).questConfigFromServer(quest);
-                  const obj34 = {
-                    type: closure_134_0(closure_134_2[22]).AdCreativeType.QUEST,
-                    questId: closure_133_12.id,
-                  };
-                  closure_133_17 = obj34;
-                  if (closure_133_2) {
-                    c9 = 7;
-                    c10 = 1;
-                    const obj35 = { value: closure_134_22(), done: false };
-                    return obj35;
-                  }
-                  const obj39 = closure_134_0(closure_134_2[16]);
-                }
-              }
-            }
-          } else if (6 === tmp7) {
-            if (arg0 === 1) {
-              c10 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c8 = 0;
-              c10 = 3;
-              const obj36 = { value, done: true };
-              return obj36;
-            }
-          } else if (arg0 === 1) {
-            c10 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c8 = 0;
-            c10 = 3;
-            let obj = { value, done: true };
-            return obj;
-          }
-          const obj37 = {
-            type: "QUESTS_FETCH_QUEST_TO_DELIVER_SUCCESS",
-            questWithUserStatus: closure_133_13,
-            quest: closure_133_12,
-            creative: closure_133_17,
-            isNoFill: null,
-            noFillAdContentId: null,
-            adDecisionData: null,
-            metadataSealed: null,
-            trafficMetadataSealed: null,
-            provenanceMetadataSealed: null,
-            adContext: null,
-            responseTtlSeconds: null,
-            placement: null,
-            fetchedAt: null,
-          };
-          let creative_type2;
-          if (closure_133_16 != null) {
-            creative_type2 = closure_133_16.creative_type;
-          }
-          obj37.isNoFill = creative_type2 === closure_134_0(closure_134_2[22]).AdCreativeType.NO_FILL;
-          obj37.noFillAdContentId = closure_133_18;
-          const ad_identifiers = body.ad_identifiers;
-          let ad_id;
-          if (ad_identifiers != null) {
-            ad_id = ad_identifiers.ad_id;
-          }
-          const obj38 = {
-            ad_id,
-            adset_id: null,
-            ad_set_id: null,
-            campaign_id: null,
-            creative_id: null,
-            creative_type: null,
-            decision_id: null,
-            is_targeted: null,
-          };
-          const ad_identifiers2 = body.ad_identifiers;
-          let adset_id;
-          if (ad_identifiers2 != null) {
-            adset_id = ad_identifiers2.adset_id;
-          }
-          obj38.adset_id = adset_id;
-          const ad_identifiers3 = body.ad_identifiers;
-          let ad_set_id;
-          if (ad_identifiers3 != null) {
-            ad_set_id = ad_identifiers3.ad_set_id;
-          }
-          obj38.ad_set_id = ad_set_id;
-          const ad_identifiers4 = body.ad_identifiers;
-          let campaign_id;
-          if (ad_identifiers4 != null) {
-            campaign_id = ad_identifiers4.campaign_id;
-          }
-          obj38.campaign_id = campaign_id;
-          const ad_identifiers5 = body.ad_identifiers;
-          let creative_id;
-          if (ad_identifiers5 != null) {
-            creative_id = ad_identifiers5.creative_id;
-          }
-          obj38.creative_id = creative_id;
-          const ad_identifiers6 = body.ad_identifiers;
-          let creative_type3;
-          if (ad_identifiers6 != null) {
-            creative_type3 = ad_identifiers6.creative_type;
-          }
-          obj38.creative_type = creative_type3;
-          obj38.decision_id = body.request_id;
-          obj38.is_targeted = null != body.ad_identifiers;
-          obj37.adDecisionData = obj38;
-          obj37.metadataSealed = body.metadata_sealed;
-          obj37.trafficMetadataSealed = body.traffic_metadata_sealed;
-          obj37.provenanceMetadataSealed = body.provenance_metadata_sealed;
-          obj37.adContext = body.ad_context;
-          obj37.responseTtlSeconds = body.response_ttl_seconds;
-          obj37.placement = closure_133_0;
-          obj37.fetchedAt = closure_133_3;
-          closure_134_1(closure_134_2[13]).dispatch(obj37);
-          const obj9 = closure_134_1(closure_134_2[13]);
-          const obj40 = { wasSuccessful: true, adRequestId: null, currentCreative: null, currentFetchedAt: null };
-          const _String = String;
-          obj40.adRequestId = String(body.request_id);
-          obj40.currentCreative = closure_133_17;
-          obj40.currentFetchedAt = closure_133_3;
-          const result2 = closure_134_1(closure_134_2[28]).recordQuestRequestApiResponse(closure_133_4, obj40);
-          const obj12 = closure_134_1(closure_134_2[28]);
-          deliveredAdCreativeId = closure_134_0(closure_134_2[35]).getDeliveredAdCreativeId(closure_133_17);
-          if (null != closure_133_17) {
-            if (null != deliveredAdCreativeId) {
-              if (closure_133_0 === closure_134_0(closure_134_2[11]).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA) {
-                closure_134_1(closure_134_2[36]).startTracking(deliveredAdCreativeId, closure_133_17.type);
-                const obj15 = closure_134_1(closure_134_2[36]);
-              }
-              const obj43 = {};
-              const merged1 = Object.assign(closure_134_1(closure_134_2[38])());
-              let tmp154 = null;
-              if (closure_133_17.type === closure_134_0(closure_134_2[22]).AdCreativeType.QUEST) {
-                tmp154 = deliveredAdCreativeId;
-              }
-              obj43.quest_id = tmp154;
-              obj43.ad_content_id = deliveredAdCreativeId;
-              obj43.creative_type = closure_133_17.type;
-              obj43.caller_source = closure_133_1;
-              const _String2 = String;
-              obj43.ad_request_id = String(body.request_id);
-              closure_134_1(closure_134_2[37]).track(closure_134_15.QUEST_DECISION_RECEIVED, obj43);
-              c8 = 0;
-              const obj16 = closure_134_1(closure_134_2[37]);
-            }
-          }
-          const obj14 = closure_134_0(closure_134_2[35]);
-        }
+    if (5 === tmp7) {
+      if (arg0 === 1) {
+        c10 = 3;
+        throw value;
+      } else if (arg0 === 2) {
         c8 = 0;
         c10 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
-      }
-    } catch (tmp241) {
-      closure_7 = tmp241;
-      if (tmp4 === c8) {
-        c10 = tmp2;
-        throw tmp241;
+        return { value, done: true };
       } else {
-        c9 = tmp;
+        const body = value.body;
+        let tmp16 = closure_133_0 === closure_134_0(closure_134_2[11]).AdPlacement.MOBILE_HOME_DOCK_AREA;
+        if (!tmp16) {
+          let enabled = closure_133_0 === closure_134_0(closure_134_2[11]).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+          if (enabled) {
+            const BountiesDesktopQuestBarExperiment = closure_134_0(closure_134_2[33]).BountiesDesktopQuestBarExperiment;
+            enabled = BountiesDesktopQuestBarExperiment.getConfig({ location: "QuestActionCreators.fetchQuestToDeliver" }).enabled;
+          }
+          tmp16 = enabled;
+        }
+        closure_133_15 = tmp16;
+        const creative = body.creative;
+        let creative_type1;
+        if (creative != null) {
+          creative_type1 = creative.creative_type;
+        }
+        if (creative_type1 !== closure_134_0(closure_134_2[22]).AdCreativeType.BOUNTY) {
+          let creative1 = body.creative;
+        } else {
+          creative1 = null;
+        }
+        closure_133_16 = creative1;
+        closure_133_17 = null;
+        closure_133_18 = null;
+        if (null != closure_133_16) {
+          const creative_type = closure_133_16.creative_type;
+          if (closure_134_0(closure_134_2[22]).AdCreativeType.QUEST === creative_type) {
+            const creative_content2 = closure_133_16.creative_content;
+            const id = creative_content2.id;
+            const user_status = body.user_status;
+            let tmp53 = null != user_status;
+            if (tmp53) {
+              tmp53 = user_status.quest_id !== id;
+            }
+            closure_133_22 = tmp53;
+            if (closure_133_2) {
+              if (undefined !== user_status) {
+                if (!closure_133_22) {
+                  const result1 = closure_134_0(closure_134_2[16]).questWithUserStatusFromServer({ id, config: creative_content2, user_status, targeted_content: [], preview: false, traffic_metadata_sealed: body.traffic_metadata_sealed });
+                  closure_133_13 = result1;
+                  let config = result1.config;
+                  closure_134_0(closure_134_2[16]);
+                }
+                closure_133_12 = config;
+                closure_133_17 = { type: closure_134_0(closure_134_2[22]).AdCreativeType.QUEST, questId: closure_133_12.id };
+                let tmp78 = closure_133_2;
+                if (closure_133_2) {
+                  let tmp81 = undefined === user_status;
+                  if (!tmp81) {
+                    tmp81 = closure_133_22;
+                  }
+                  tmp78 = tmp81;
+                }
+                if (tmp78) {
+                  c9 = 6;
+                  c10 = 1;
+                  return { value: closure_134_22(), done: false };
+                }
+                { type: closure_134_0(closure_134_2[22]).AdCreativeType.QUEST, questId: closure_133_12.id };
+              }
+            }
+            config = closure_134_0(closure_134_2[16]).questConfigFromServer(creative_content2);
+            closure_134_0(closure_134_2[16]);
+          } else {
+            if (closure_134_0(closure_134_2[22]).AdCreativeType.BOUNTY !== creative_type) {
+              if (closure_134_0(closure_134_2[22]).AdCreativeType.PLAYABLE !== creative_type) {
+                if (closure_134_0(closure_134_2[22]).AdCreativeType.NO_FILL === creative_type) {
+                  const creative_content = closure_133_16.creative_content;
+                  let ad_content_id;
+                  if (creative_content != null) {
+                    ad_content_id = creative_content.ad_content_id;
+                  }
+                  c4 = ad_content_id;
+                  if (ad_content_id == null) {
+                    c4 = null;
+                  }
+                  closure_133_18 = c4;
+                }
+              }
+            }
+            closure_133_17 = closure_134_0(closure_134_2[34]).adCreativeFromServer(closure_133_16);
+            closure_134_0(closure_134_2[34]);
+          }
+        } else {
+          const quest = body.quest;
+          if (null != quest) {
+            closure_133_12 = closure_134_0(closure_134_2[16]).questConfigFromServer(quest);
+            closure_133_17 = { type: closure_134_0(closure_134_2[22]).AdCreativeType.QUEST, questId: closure_133_12.id };
+            if (closure_133_2) {
+              c9 = 7;
+              c10 = 1;
+              return { value: closure_134_22(), done: false };
+            }
+            closure_134_0(closure_134_2[16]);
+            { type: closure_134_0(closure_134_2[22]).AdCreativeType.QUEST, questId: closure_133_12.id };
+          }
+        }
+      }
+    } else if (6 === tmp7) {
+      if (arg0 === 1) {
+        c10 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c8 = 0;
+        c10 = 3;
+        return { value, done: true };
+      }
+    } else if (arg0 === 1) {
+      c10 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c8 = 0;
+      c10 = 3;
+      return { value, done: true };
+    }
+    const obj37 = { type: "QUESTS_FETCH_QUEST_TO_DELIVER_SUCCESS", questWithUserStatus: closure_133_13, quest: closure_133_12, creative: closure_133_17, isNoFill: null, noFillAdContentId: null, adDecisionData: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null, adContext: null, responseTtlSeconds: null, placement: null, fetchedAt: null };
+    let creative_type2;
+    if (closure_133_16 != null) {
+      creative_type2 = closure_133_16.creative_type;
+    }
+    obj37.isNoFill = creative_type2 === closure_134_0(closure_134_2[22]).AdCreativeType.NO_FILL;
+    obj37.noFillAdContentId = closure_133_18;
+    const ad_identifiers = body.ad_identifiers;
+    let ad_id;
+    if (ad_identifiers != null) {
+      ad_id = ad_identifiers.ad_id;
+    }
+    const obj38 = { ad_id, adset_id: null, ad_set_id: null, campaign_id: null, creative_id: null, creative_type: null, decision_id: null, is_targeted: null };
+    const ad_identifiers2 = body.ad_identifiers;
+    let adset_id;
+    if (ad_identifiers2 != null) {
+      adset_id = ad_identifiers2.adset_id;
+    }
+    obj38.adset_id = adset_id;
+    const ad_identifiers3 = body.ad_identifiers;
+    let ad_set_id;
+    if (ad_identifiers3 != null) {
+      ad_set_id = ad_identifiers3.ad_set_id;
+    }
+    obj38.ad_set_id = ad_set_id;
+    const ad_identifiers4 = body.ad_identifiers;
+    let campaign_id;
+    if (ad_identifiers4 != null) {
+      campaign_id = ad_identifiers4.campaign_id;
+    }
+    obj38.campaign_id = campaign_id;
+    const ad_identifiers5 = body.ad_identifiers;
+    let creative_id;
+    if (ad_identifiers5 != null) {
+      creative_id = ad_identifiers5.creative_id;
+    }
+    obj38.creative_id = creative_id;
+    const ad_identifiers6 = body.ad_identifiers;
+    let creative_type3;
+    if (ad_identifiers6 != null) {
+      creative_type3 = ad_identifiers6.creative_type;
+    }
+    obj38.creative_type = creative_type3;
+    obj38.decision_id = body.request_id;
+    obj38.is_targeted = null != body.ad_identifiers;
+    obj37.adDecisionData = obj38;
+    obj37.metadataSealed = body.metadata_sealed;
+    obj37.trafficMetadataSealed = body.traffic_metadata_sealed;
+    obj37.provenanceMetadataSealed = body.provenance_metadata_sealed;
+    obj37.adContext = body.ad_context;
+    obj37.responseTtlSeconds = body.response_ttl_seconds;
+    obj37.placement = closure_133_0;
+    obj37.fetchedAt = closure_133_3;
+    closure_134_1(closure_134_2[13]).dispatch(obj37);
+    closure_134_1(closure_134_2[13]);
+    const obj40 = { wasSuccessful: true, adRequestId: null, currentCreative: null, currentFetchedAt: null };
+    const _String = String;
+    obj40.adRequestId = String(body.request_id);
+    obj40.currentCreative = closure_133_17;
+    obj40.currentFetchedAt = closure_133_3;
+    const result2 = closure_134_1(closure_134_2[28]).recordQuestRequestApiResponse(closure_133_4, obj40);
+    closure_134_1(closure_134_2[28]);
+    const deliveredAdCreativeId = closure_134_0(closure_134_2[35]).getDeliveredAdCreativeId(closure_133_17);
+    if (null != closure_133_17) {
+      if (null != deliveredAdCreativeId) {
+        if (closure_133_0 === closure_134_0(closure_134_2[11]).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA) {
+          closure_134_1(closure_134_2[36]).startTracking(deliveredAdCreativeId, closure_133_17.type);
+          closure_134_1(closure_134_2[36]);
+        }
+        const obj43 = {};
+        const merged1 = Object.assign(closure_134_1(closure_134_2[38])());
+        let tmp154 = null;
+        if (closure_133_17.type === closure_134_0(closure_134_2[22]).AdCreativeType.QUEST) {
+          tmp154 = deliveredAdCreativeId;
+        }
+        obj43.quest_id = tmp154;
+        obj43.ad_content_id = deliveredAdCreativeId;
+        obj43.creative_type = closure_133_17.type;
+        obj43.caller_source = closure_133_1;
+        const _String2 = String;
+        obj43.ad_request_id = String(body.request_id);
+        closure_134_1(closure_134_2[37]).track(closure_134_15.QUEST_DECISION_RECEIVED, obj43);
+        c8 = 0;
+        closure_134_1(closure_134_2[37]);
       }
     }
+    closure_134_0(closure_134_2[35]);
   }
+  await "JSON";
+  const folderExpanded = tmp3;
+  closure_133_0 = closure_0;
+  closure_133_1 = closure_1;
+  let flag = closure_2;
+  if (closure_2 === undefined) {
+    flag = false;
+  }
+  closure_133_2 = flag;
+  return "formatToPlainString";
 };
 let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
   closure_0 = arg0;
@@ -1802,7 +1709,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1842,7 +1749,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (content != null) {
                   value = content.get(item);
                 }
-                return !closure_0(9740).earnedDecisionIsValid(value);
+                return !closure_0(9746).earnedDecisionIsValid(value);
               });
               closure_132_2 = found;
               if (0 !== found.length) {
@@ -1889,10 +1796,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
               if (closure_132_5 != null) {
                 uuid = closure_132_5.uuid;
               }
-              const obj11 = {
-                url: closure_133_16.QUEST_EARNED_DECISION(closure_132_6, closure_132_0, uuid),
-                rejectWithError: false,
-              };
+              const obj11 = { url: closure_133_16.QUEST_EARNED_DECISION(closure_132_6, closure_132_0, uuid), rejectWithError: false };
               c8 = 3;
               c9 = 1;
               const obj12 = { value: HTTP.get(obj11), done: false };
@@ -1906,33 +1810,25 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
             quests = closure_132_7.body.quests;
             response_ttl_seconds = closure_132_7.body.response_ttl_seconds;
             const _Map = Map;
-            map = new Map(
-              closure_132_2.map((item) => {
-                let tmp;
-                if (closure_1_8 != null) {
-                  tmp = closure_1_8[item];
+            map = new Map(closure_132_2.map((item) => {
+              let tmp;
+              if (closure_1_8 != null) {
+                tmp = closure_1_8[item];
+              }
+              items = [item, ];
+              let tmp2 = null;
+              if (null != tmp) {
+                tmp2 = null;
+                if (obj.isQuestWithKnownConfigVersion(tmp)) {
+                  tmp2 = tmp;
                 }
-                items = [item];
-                let tmp2 = null;
-                if (null != tmp) {
-                  tmp2 = null;
-                  if (obj.isQuestWithKnownConfigVersion(tmp)) {
-                    tmp2 = tmp;
-                  }
-                  obj = closure_0(9705);
-                }
-                items[1] = tmp2;
-                return items;
-              }),
-            );
+                obj = closure_0(9711);
+              }
+              items[1] = tmp2;
+              return items;
+            }));
             closure_132_10 = map;
-            const obj14 = {
-              type: "QUESTS_FETCH_EARNED_QUEST_TO_DELIVER_SUCCESS",
-              serverQuests: closure_132_10,
-              content: closure_132_0,
-              fetchedAt: closure_132_3,
-              responseTtlSeconds: response_ttl_seconds,
-            };
+            const obj14 = { type: "QUESTS_FETCH_EARNED_QUEST_TO_DELIVER_SUCCESS", serverQuests: closure_132_10, content: closure_132_0, fetchedAt: closure_132_3, responseTtlSeconds: response_ttl_seconds };
             closure_133_1(closure_133_2[13]).dispatch(obj14);
             const obj13 = closure_133_1(closure_133_2[13]);
             const request_id = closure_132_7.body.request_id;
@@ -1977,7 +1873,7 @@ let closure_41 = async function _updateVideoProgress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1991,18 +1887,10 @@ let closure_41 = async function _updateVideoProgress() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const request = {
-              url: closure_2_16.QUESTS_VIDEO_PROGRESS(quest_id),
-              body: null,
-              trackedActionData: null,
-              rejectWithError: false,
-            };
+            const request = { url: closure_2_16.QUESTS_VIDEO_PROGRESS(quest_id), body: null, trackedActionData: null, rejectWithError: false };
             const obj4 = { timestamp };
             request.body = obj4;
-            const obj6 = {
-              event: discord_common_AnalyticsUtils.NetworkActionNames.QUEST_VIDEO_PROGRESS,
-              properties: null,
-            };
+            const obj6 = { event: discord_common_AnalyticsUtils.NetworkActionNames.QUEST_VIDEO_PROGRESS, properties: null };
             const obj7 = { quest_id, timestamp_sec: timestamp.toString(), stack_trace: null };
             const _Error = Error;
             const error = new Error();
@@ -2028,7 +1916,7 @@ let closure_41 = async function _updateVideoProgress() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp6) {
         c3 = tmp;
@@ -2048,7 +1936,7 @@ let closure_42 = async function _fetchVideoTranscript(arg0) {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2075,7 +1963,7 @@ let closure_42 = async function _fetchVideoTranscript(arg0) {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -2088,12 +1976,7 @@ let closure_42 = async function _fetchVideoTranscript(arg0) {
             return obj3;
           } else {
             const obj15 = closure_131_0(closure_131_2[40]);
-            questAsset = obj15.getQuestAsset(
-              closure_130_0,
-              closure_131_0(closure_131_2[40]).QuestAssetType.VIDEO_PLAYER_TRANSCRIPT,
-              undefined,
-              closure_130_1,
-            );
+            questAsset = obj15.getQuestAsset(closure_130_0, closure_131_0(closure_131_2[40]).QuestAssetType.VIDEO_PLAYER_TRANSCRIPT, undefined, closure_130_1);
             if (null != questAsset) {
               state = closure_131_10.getState();
               const obj4 = { questId: closure_130_0.id, fetchStatus: closure_131_11.FETCHING };
@@ -2123,12 +2006,7 @@ let closure_42 = async function _fetchVideoTranscript(arg0) {
           } else if (arg0 !== 2) {
             closure_130_3 = value;
             const state3 = closure_131_10.getState();
-            const obj9 = {
-              questId: closure_130_0.id,
-              fetchStatus: closure_131_11.SUCCESS,
-              text: closure_130_3.text,
-              url: questAsset.url,
-            };
+            const obj9 = { questId: closure_130_0.id, fetchStatus: closure_131_11.SUCCESS, text: closure_130_3.text, url: questAsset.url };
             state3.setTranscriptAsset(obj9);
             c5 = 0;
           }
@@ -2173,7 +2051,7 @@ let closure_44 = async function _fetchQuestPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2253,7 +2131,7 @@ let closure_46 = async function _fetchQuestHomeHero() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2282,22 +2160,21 @@ let closure_46 = async function _fetchQuestHomeHero() {
           closure_130_0 = QUEST_HOME_BANNER_DESKTOP;
           if (!fetchingAdToDeliverByPlacement.isFetchingAdToDeliverByPlacement(QUEST_HOME_BANNER_DESKTOP)) {
             if (fetchingAdToDeliverByPlacement.canRefreshAd(QUEST_HOME_BANNER_DESKTOP)) {
-              const QuestHomeHeroSharedAdRefreshExperiment =
-                QuestHomeHeroSharedAdRefreshExperiment2.QuestHomeHeroSharedAdRefreshExperiment;
+              const QuestHomeHeroSharedAdRefreshExperiment = QuestHomeHeroSharedAdRefreshExperiment2.QuestHomeHeroSharedAdRefreshExperiment;
               const obj5 = { location: constants.QUEST_HOME_HERO };
               if (QuestHomeHeroSharedAdRefreshExperiment.getConfig(obj5, { autoTrackExposure: false }).enabled) {
                 if ("focused" === obj16.getState()) {
                   AdDecisionUtils;
                 }
                 c7 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const lastFetchedQuestHomeHero = fetchingAdToDeliverByPlacement.getLastFetchedQuestHomeHero();
                 if (null != lastFetchedQuestHomeHero) {
                   const _Date2 = Date;
                   if (Date.now() - lastFetchedQuestHomeHero <= closure_2_45) {
                     c7 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
               }
@@ -2410,18 +2287,7 @@ let closure_46 = async function _fetchQuestHomeHero() {
           closure_130_8 = closure_131_0(closure_131_2[44]).questHomeHeroFromServer(closure_130_7);
           const obj = closure_131_0(closure_131_2[44]);
         }
-        const obj21 = {
-          type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS",
-          questHomeHero: closure_130_8,
-          adDecisionData: null,
-          metadataSealed: null,
-          trafficMetadataSealed: null,
-          provenanceMetadataSealed: null,
-          adContext: null,
-          responseTtlSeconds: null,
-          placement: null,
-          fetchedAt: null,
-        };
+        const obj21 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS", questHomeHero: closure_130_8, adDecisionData: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null, adContext: null, responseTtlSeconds: null, placement: null, fetchedAt: null };
         let ad_id;
         if (closure_130_6 != null) {
           const ad_identifiers = closure_130_6.ad_identifiers;
@@ -2429,15 +2295,7 @@ let closure_46 = async function _fetchQuestHomeHero() {
             ad_id = ad_identifiers.ad_id;
           }
         }
-        const obj22 = {
-          ad_id,
-          ad_set_id: null,
-          campaign_id: null,
-          creative_id: null,
-          creative_type: null,
-          decision_id: null,
-          is_targeted: null,
-        };
+        const obj22 = { ad_id, ad_set_id: null, campaign_id: null, creative_id: null, creative_type: null, decision_id: null, is_targeted: null };
         let ad_set_id;
         if (closure_130_6 != null) {
           const ad_identifiers2 = closure_130_6.ad_identifiers;
@@ -2534,7 +2392,7 @@ let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2565,7 +2423,7 @@ let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
           c6 = 1;
           const _URLSearchParams = URLSearchParams;
           items = ["ad_creative_ids", closure_0];
-          const items1 = [items];
+          const items1 = [items, ];
           const _String = String;
           const items2 = ["placement", String(QUEST_HOME_BANNER_DESKTOP)];
           items1[1] = items2;
@@ -2626,18 +2484,7 @@ let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
           closure_131_5 = closure_132_0(closure_132_2[44]).questHomeHeroFromServer(closure_131_4);
           const obj = closure_132_0(closure_132_2[44]);
         }
-        const obj12 = {
-          type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS",
-          questHomeHero: closure_131_5,
-          adDecisionData: null,
-          metadataSealed: null,
-          trafficMetadataSealed: null,
-          provenanceMetadataSealed: null,
-          adContext: null,
-          responseTtlSeconds: null,
-          placement: null,
-          fetchedAt: null,
-        };
+        const obj12 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS", questHomeHero: closure_131_5, adDecisionData: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null, adContext: null, responseTtlSeconds: null, placement: null, fetchedAt: null };
         let ad_id;
         if (closure_131_3 != null) {
           const ad_identifiers = closure_131_3.ad_identifiers;
@@ -2645,15 +2492,7 @@ let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
             ad_id = ad_identifiers.ad_id;
           }
         }
-        const obj13 = {
-          ad_id,
-          ad_set_id: null,
-          campaign_id: null,
-          creative_id: null,
-          creative_type: null,
-          decision_id: null,
-          is_targeted: null,
-        };
+        const obj13 = { ad_id, ad_set_id: null, campaign_id: null, creative_id: null, creative_type: null, decision_id: null, is_targeted: null };
         let ad_set_id;
         if (closure_131_3 != null) {
           const ad_identifiers2 = closure_131_3.ad_identifiers;
@@ -2723,7 +2562,7 @@ let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
         closure_132_1(closure_132_2[13]).dispatch(obj12);
         c6 = 0;
         c8 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp74) {
       closure_5 = tmp74;
@@ -2780,7 +2619,7 @@ let closure_51 = async function _trackClaimQuestSeriesReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2802,16 +2641,16 @@ let closure_51 = async function _trackClaimQuestSeriesReward(arg0) {
           c7 = 1;
           const obj4 = {
             value: (function performClaimQuestSeriesReward() {
-              const self = this;
-              const apply = closure_1_52.apply;
-              if (typeof apply === "unknown") {
-                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-              } else {
-                applyArgumentsResult = apply(self, arguments);
-              }
-              return applyArgumentsResult;
-            })(closure_0, closure_1),
-            done: false,
+                      const self = this;
+                      const apply = closure_1_52.apply;
+                      if (typeof apply === "unknown") {
+                        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                      } else {
+                        applyArgumentsResult = apply(self, arguments);
+                      }
+                      return applyArgumentsResult;
+                    })(closure_0, closure_1),
+            done: false
           };
           return obj4;
         }
@@ -2862,7 +2701,7 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2918,24 +2757,10 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
             const obj14 = closure_131_0(closure_131_2[30]);
             adMetadataSealed = closure_131_0(closure_131_2[24]).getAdMetadataSealed(closure_130_1, closure_130_0);
             const obj15 = closure_131_0(closure_131_2[24]);
-            adTrafficMetadataSealed = closure_131_0(closure_131_2[24]).getAdTrafficMetadataSealed(
-              closure_130_1,
-              undefined,
-              closure_130_0,
-            );
+            adTrafficMetadataSealed = closure_131_0(closure_131_2[24]).getAdTrafficMetadataSealed(closure_130_1, undefined, closure_130_0);
             const HTTP = closure_131_0(closure_131_2[12]).HTTP;
-            const request = {
-              url: closure_131_16.QUESTS_CREATIVES_CLAIM_REWARD(closure_130_0),
-              body: null,
-              rejectWithError: false,
-            };
-            const obj10 = {
-              ad_creative_type: closure_131_0(closure_131_2[22]).AdCreativeType.QUEST_HOME_HERO,
-              decision_metadata_sealed: null,
-              traffic_metadata_sealed: null,
-              client_ad_session_id: null,
-              client_heartbeat_session_id: null,
-            };
+            const request = { url: closure_131_16.QUESTS_CREATIVES_CLAIM_REWARD(closure_130_0), body: null, rejectWithError: false };
+            const obj10 = { ad_creative_type: closure_131_0(closure_131_2[22]).AdCreativeType.QUEST_HOME_HERO, decision_metadata_sealed: null, traffic_metadata_sealed: null, client_ad_session_id: null, client_heartbeat_session_id: null };
             let tmp25 = null;
             if (null != adMetadataSealed) {
               tmp25 = adMetadataSealed;
@@ -2970,19 +2795,11 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
           closure_130_6 = value;
           closure_130_7 = closure_131_0(closure_131_2[16]).questsEntitlementsFromServer(closure_130_6.body);
           if (0 === closure_130_7.errors.length) {
-            const obj17 = {
-              type: "QUEST_SERIES_CLAIM_REWARD_SUCCESS",
-              heroId: closure_130_0,
-              entitlements: closure_130_7,
-            };
+            const obj17 = { type: "QUEST_SERIES_CLAIM_REWARD_SUCCESS", heroId: closure_130_0, entitlements: closure_130_7 };
             closure_131_1(closure_131_2[13]).dispatch(obj17);
             const obj3 = closure_131_1(closure_131_2[13]);
           } else {
-            const obj18 = {
-              type: "QUEST_SERIES_CLAIM_REWARD_FAILURE",
-              heroId: closure_130_0,
-              error: closure_130_7.errors,
-            };
+            const obj18 = { type: "QUEST_SERIES_CLAIM_REWARD_FAILURE", heroId: closure_130_0, error: closure_130_7.errors };
             closure_131_1(closure_131_2[13]).dispatch(obj18);
             const obj = closure_131_1(closure_131_2[13]);
           }
@@ -3002,28 +2819,16 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
     }
   })();
 };
-const getVisibleGuildIdsMethod = fn(9733).getVisibleGuildIdsMethod;
-const FetchStatus = fn(9698).FetchStatus;
+const getVisibleGuildIdsMethod = fn(9739).getVisibleGuildIdsMethod;
+const FetchStatus = fn(9704).FetchStatus;
 const QuestConstants = fn(6106);
-({
-  EMPTY_AD_DECISION_DATA: closure_12,
-  ORBS_INTRO_QUEST_ID: map1,
-  QuestsExperimentLocations: closure_14,
-} = QuestConstants);
+({ EMPTY_AD_DECISION_DATA: closure_12, ORBS_INTRO_QUEST_ID: map1, QuestsExperimentLocations: closure_14 } = QuestConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, Endpoints: closure_16 } = Constants);
 let closure_17 = new LoggerDefault("QuestActionCreators");
-let items = [
-  fn(6109).QuestContent.QUEST_BAR,
-  fn(6109).QuestContent.QUEST_BAR_V2,
-  fn(6109).QuestContent.QUEST_BAR_MOBILE,
-];
+let items = [fn(6109).QuestContent.QUEST_BAR, fn(6109).QuestContent.QUEST_BAR_V2, fn(6109).QuestContent.QUEST_BAR_MOBILE];
 const set = new Set(items);
-const QuestEnrollmentResultType = {
-  SUCCESS: "success",
-  UNKNOWN_ERROR: "unknown_error",
-  PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request",
-};
+const QuestEnrollmentResultType = { SUCCESS: "success", UNKNOWN_ERROR: "unknown_error", PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request" };
 let map = new Map();
 let closure_45 = 5 * DurationsDefault.Millis.MINUTE;
 map1 = new Map();
@@ -3177,12 +2982,7 @@ export function fetchClaimedQuests() {
   return applyArgumentsResult;
 }
 export function updateOptimisticProgress(id, taskType, currentTime) {
-  DispatcherDefault.dispatch({
-    type: "QUESTS_UPDATE_OPTIMISTIC_PROGRESS",
-    questId: id,
-    taskEventName: taskType,
-    progress: currentTime,
-  });
+  DispatcherDefault.dispatch({ type: "QUESTS_UPDATE_OPTIMISTIC_PROGRESS", questId: id, taskEventName: taskType, progress: currentTime });
 }
 export function resetOptimisticProgress(questId) {
   DispatcherDefault.dispatch({ type: "QUESTS_RESET_OPTIMISTIC_PROGRESS", questId });
@@ -3197,7 +2997,7 @@ export function fetchQuestToDeliver() {
   }
   return applyArgumentsResult;
 }
-export const clearQuestAdDecision = fn(9865).clearQuestAdDecision;
+export const clearQuestAdDecision = fn(9872).clearQuestAdDecision;
 export function fetchEarnedQuestToDeliver() {
   const self = this;
   const apply = closure_40.apply;
@@ -3208,8 +3008,8 @@ export function fetchEarnedQuestToDeliver() {
   }
   return applyArgumentsResult;
 }
-export function updatePrevRestingQuestDockMode(mode) {
-  DispatcherDefault.dispatch({ type: "QUESTS_PREV_RESTING_QUEST_DOCK_MODE_UPDATE", mode });
+export function updatePrevRestingQuestDockMode(mode, creativeId) {
+  DispatcherDefault.dispatch({ type: "QUESTS_PREV_RESTING_QUEST_DOCK_MODE_UPDATE", mode, creativeId });
 }
 export function updateVideoProgress() {
   const self = this;
@@ -3232,16 +3032,10 @@ export function fetchVideoTranscript() {
   return applyArgumentsResult;
 }
 export function updateQuestDockVisibilityEligibility(isEligibleToBeVisible) {
-  DispatcherDefault.dispatch({
-    type: "QUESTS_DOCK_VISIBILITY_ELIGIBILITY_UPDATE",
-    isEligibleToBeVisible: isEligibleToBeVisible.isEligibleToBeVisible,
-  });
+  DispatcherDefault.dispatch({ type: "QUESTS_DOCK_VISIBILITY_ELIGIBILITY_UPDATE", isEligibleToBeVisible: isEligibleToBeVisible.isEligibleToBeVisible });
 }
 export function updateQuestDockExpandedOnScreen(isExpandedOnScreen) {
-  DispatcherDefault.dispatch({
-    type: "QUESTS_DOCK_EXPANDED_ON_SCREEN_UPDATE",
-    isExpandedOnScreen: isExpandedOnScreen.isExpandedOnScreen,
-  });
+  DispatcherDefault.dispatch({ type: "QUESTS_DOCK_EXPANDED_ON_SCREEN_UPDATE", isExpandedOnScreen: isExpandedOnScreen.isExpandedOnScreen });
 }
 export function fetchQuest() {
   const self = this;

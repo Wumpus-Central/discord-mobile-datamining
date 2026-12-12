@@ -9,7 +9,7 @@ const ScrollView = fn(17).ScrollView;
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   flex: { flex: 1 },
   contentContainer: {
@@ -83,7 +83,7 @@ export default function CreateGuild(arg0) {
   }
   obj4.children = customDescription;
   items1[1] = closure_7(isScreenReaderEnabled(5762).Text, obj4);
-  items1[2] = closure_7(ref(12319), {
+  items1[2] = closure_7(ref(12334), {
     iconBackgroundColor: tmp.contentContainer.backgroundColor,
     style: tmp.iconUploader,
     onPress: onIconPress,
@@ -113,7 +113,7 @@ export default function CreateGuild(arg0) {
   }
   let tmp9Result = !!isStaffResult;
   obj6.autoFocus = autoFocus;
-  items1[3] = closure_7(isScreenReaderEnabled(6969).TextInput, obj6);
+  items1[3] = closure_7(isScreenReaderEnabled(6970).TextInput, obj6);
   if (tmp9Result) {
     const obj7 = {
       onValueChange: onStaffOnlyChange,
@@ -125,7 +125,7 @@ export default function CreateGuild(arg0) {
     };
     const intl4 = tmp4(1113).intl;
     obj7.subLabel = intl4.string(tmp4(1113).t.edQ5va);
-    tmp9Result = closure_7(tmp4(7711).TableSwitchRow, obj7);
+    tmp9Result = closure_7(tmp4(7712).TableSwitchRow, obj7);
   }
   items1[4] = tmp9Result;
   const obj8 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
@@ -164,8 +164,8 @@ export default function CreateGuild(arg0) {
           message2 = error.message;
         }
         const obj11 = { children: message2 };
-        tmp9Result2 = closure_7(ref(7321), obj11);
-        const tmp12Result = ref(7321);
+        tmp9Result2 = closure_7(ref(7322), obj11);
+        const tmp12Result = ref(7322);
       }
     }
   }

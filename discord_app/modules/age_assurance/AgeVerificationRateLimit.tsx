@@ -197,11 +197,11 @@ export function setAgeVerificationRateLimited(rateLimitRetryAfterSeconds) {
                       clearTimeout(timeout);
                       timeout = null;
                     }
-                    let item = closure_1_7.forEach(/* F94547 */ function() { ... });
+                    let item = closure_1_7.forEach(/* F94811 */ function() { ... });
                     flag = true;
                   }
                   if (flag) {
-                    let item1 = closure_1_6.forEach(/* F94546 */ function() { ... });
+                    let item1 = closure_1_6.forEach(/* F94810 */ function() { ... });
                   } else if (0 !== closure_1_4) {
                     if (null != timeout) {
                       let _clearTimeout2 = clearTimeout;
@@ -210,7 +210,7 @@ export function setAgeVerificationRateLimited(rateLimitRetryAfterSeconds) {
                     let _setTimeout = setTimeout;
                     let _Math = Math;
                     let _Date2 = Date;
-                    timeout = setTimeout(/* F94548 */ function() { ... }, Math.max(0, closure_1_4 - Date.now()));
+                    timeout = setTimeout(/* F94812 */ function() { ... }, Math.max(0, closure_1_4 - Date.now()));
                   }
                 }, Math.max(0, closure_1_4 - Date.now()));
               }

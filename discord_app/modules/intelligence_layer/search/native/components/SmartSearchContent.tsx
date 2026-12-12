@@ -1,8 +1,8 @@
 // discord_app/modules/intelligence_layer/search/native/components/SmartSearchContent.tsx
 import SmartSearchTypes from "../../SmartSearchTypes.tsx";
-import SuggestedSearchListDefault from "SuggestedSearchList.tsx";
 import SmartSearchSkeletonDefault from "SmartSearchSkeleton.tsx";
 import SmartSearchResults from "SmartSearchResults.tsx";
+import SuggestedSearchListDefault from "SuggestedSearchList.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;

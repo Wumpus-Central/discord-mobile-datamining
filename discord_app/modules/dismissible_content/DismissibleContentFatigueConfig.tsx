@@ -126,6 +126,7 @@ const items = [
   dismissible_content.DismissibleContent.ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE,
   dismissible_content.DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK,
   dismissible_content.DismissibleContent.DEFAULT_NITRO_SOUNDS_CAROUSEL_PREVIEW,
+  dismissible_content.DismissibleContent.CLIPS_PROFILE_WIDGET_NUX_BADGE,
 ];
 const set = new Set(items);
 const result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentFatigueConfig.tsx");

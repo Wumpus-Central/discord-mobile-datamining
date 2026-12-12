@@ -11,7 +11,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { width: "100%" },
   card: {
@@ -102,19 +102,19 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj2.analyticsPage = analyticsPage;
   obj2.onPaymentSuccess = onPaymentSuccess;
   obj2.onPaymentDismiss = onPaymentDismiss;
-  const obj = helpArticleLinkProps(10418);
+  const obj = helpArticleLinkProps(10425);
   const obj3 = { type: null, name: null, properties: null };
-  const buttonActionHandler = helpArticleLinkProps(10418).getButtonActionHandler(obj2);
+  const buttonActionHandler = helpArticleLinkProps(10425).getButtonActionHandler(obj2);
   obj3.type = helpArticleLinkProps(1266).ImpressionTypes.VIEW;
   obj3.name = helpArticleLinkProps(1266).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13989).useFormatStringWithCommonPremiumParams(
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14041).useFormatStringWithCommonPremiumParams(
     bannerFields.body,
   );
-  const tmp4Result = helpArticleLinkProps(13989);
-  helpArticleLinkProps = helpArticleLinkProps(13989).getHelpArticleLinkProps(
+  const tmp4Result = helpArticleLinkProps(14041);
+  helpArticleLinkProps = helpArticleLinkProps(14041).getHelpArticleLinkProps(
     bannerFields.helpArticle,
     bannerFields.helpArticleId,
   );

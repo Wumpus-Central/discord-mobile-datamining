@@ -2,6 +2,7 @@
 import util from "../../../intl/index.native.tsx";
 import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import useChannelName from "../../channel/useChannelName.tsx";
+import conjureChatTurns from "../chat/conjureChatTurns.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import RelationshipStore from "../../../stores/RelationshipStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
@@ -86,11 +87,21 @@ export function liveClarification(memo) {
     let sum = diff + 1;
     if (sum < memo.length) {
       while (true) {
-        if ("user" === memo[sum].role) {
+        let tmp5 = memo[sum];
+        if ("user" === tmp5.role) {
           if (null == settled_at) {
             break;
-          } else if (memo[sum].created_at > settled_at) {
+          } else if (tmp5.created_at > settled_at) {
             break;
+          }
+        }
+        if ("assistant" === tmp5.role) {
+          obj = conjureChatTurns;
+          if (!obj.isOutsideTurn(tmp5)) {
+            if (null == tmp5.in_reply_to) {
+              let tmp7Result = conjureChatTurns;
+              return null;
+            }
           }
         }
         sum = sum + 1;

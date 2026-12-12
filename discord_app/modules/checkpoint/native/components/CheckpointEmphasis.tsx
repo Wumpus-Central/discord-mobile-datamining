@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useFontScale from "../../../screen/native/useFontScale.tsx";
 import useScaledTextLineHeight from "../../../screen/native/useScaledTextLineHeight.android.tsx";
-import inlineStyles from "../../../../../_runtime/08103_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08108_inlineStyles.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const inlineStylesDefault = inlineStyles;
@@ -17,7 +17,7 @@ const jsxProd = fn(21);
 const PlatformUtils = fn(1361);
 const CheckpointCustomizationUtils = fn(6541);
 const points = CheckpointCustomizationUtils.getChamferedRectPoints(75, 22, 5.5);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj4 = {
   container: { paddingHorizontal: nativeDefault.space.PX_6 },
   emphasis: { flexDirection: "row", alignItems: "center" },

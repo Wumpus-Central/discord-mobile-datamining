@@ -20,15 +20,15 @@ const GameProfileCommunitiesLocaleFilterActionSheetDefault = GameProfileCommunit
 require = fn;
 const View = fn(17).View;
 const JoinGuildSources = fn(1071).JoinGuildSources;
-const isStaticChannelRoute = fn(5098).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5100).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   container: {
     marginTop: nativeDefault.modules.mobile.SHEET_HANDLE_HEIGHT,
     padding: nativeDefault.space.PX_16,
-    maxWidth: fn(9438).MOBILE_GAME_PROFILE_MAX_WIDTH,
+    maxWidth: fn(9443).MOBILE_GAME_PROFILE_MAX_WIDTH,
     alignSelf: "center",
     width: "100%",
     gap: nativeDefault.space.PX_8,
@@ -40,7 +40,7 @@ let obj = {
 let obj3 = {
   marginTop: nativeDefault.modules.mobile.SHEET_HANDLE_HEIGHT,
   padding: nativeDefault.space.PX_16,
-  maxWidth: fn(9438).MOBILE_GAME_PROFILE_MAX_WIDTH,
+  maxWidth: fn(9443).MOBILE_GAME_PROFILE_MAX_WIDTH,
   alignSelf: "center",
   width: "100%",
   gap: nativeDefault.space.PX_8,
@@ -112,7 +112,7 @@ let closure_14 = noop.memo(function GameProfileCommunityCard(gameId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ let closure_14 = noop.memo(function GameProfileCommunityCard(gameId) {
               closure_130_7(currentlySelectedChannelId2, closure_129_0);
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp63) {
           if (tmp4 === c4) {
@@ -291,14 +291,14 @@ export default function GameProfileCommunities(game) {
     const obj4 = {
       size: "sm",
       variant: "secondary",
-      icon: closure_11(tmp12(9623).LanguageIcon, { size: "sm" }),
+      icon: closure_11(tmp12(9628).LanguageIcon, { size: "sm" }),
       accessibilityLabel: null,
       onPress: null,
     };
     const intl2 = tmp12(1113).intl;
     obj4.accessibilityLabel = intl2.string(tmp12(1113).t.OlOHDH);
     obj4.onPress = callback;
-    showLocaleFilter = closure_11(tmp12(8100).IconButton, obj4);
+    showLocaleFilter = closure_11(tmp12(8105).IconButton, obj4);
   }
   items1[1] = showLocaleFilter;
   obj2.children = items1;

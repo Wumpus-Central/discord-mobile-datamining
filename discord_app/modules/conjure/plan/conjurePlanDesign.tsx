@@ -5,19 +5,19 @@ import conjurePlanTags from "conjurePlanTags.tsx";
 
 require = fn;
 const CONJURE_PLAN_DESIGN_ALTS = {};
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.APP_CHANNEL] = _modDef4381["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.VOICE_CHANNEL] = _modDef4381["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.ACTIVITY] = _modDef4381["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.OVERLAY] = _modDef4381["rPpf5/"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.PROFILE_WIDGET] = null;
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.AUTOMOD] = null;
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.BOT] = null;
-CONJURE_PLAN_DESIGN_ALTS[fn(5426).ConjureSupportedSurface.APPLICATION_COMMANDS] = null;
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.APP_CHANNEL] = _modDef4381["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.VOICE_CHANNEL] = _modDef4381["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.ACTIVITY] = _modDef4381["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.OVERLAY] = _modDef4381["rPpf5/"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.PROFILE_WIDGET] = null;
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.AUTOMOD] = null;
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.BOT] = null;
+CONJURE_PLAN_DESIGN_ALTS[fn(5424).ConjureSupportedSurface.APPLICATION_COMMANDS] = null;
 const items = [
-  fn(5426).ConjureSupportedSurface.ACTIVITY,
-  fn(5426).ConjureSupportedSurface.APP_CHANNEL,
-  fn(5426).ConjureSupportedSurface.VOICE_CHANNEL,
-  fn(5426).ConjureSupportedSurface.OVERLAY,
+  fn(5424).ConjureSupportedSurface.ACTIVITY,
+  fn(5424).ConjureSupportedSurface.APP_CHANNEL,
+  fn(5424).ConjureSupportedSurface.VOICE_CHANNEL,
+  fn(5424).ConjureSupportedSurface.OVERLAY,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanDesign.tsx");

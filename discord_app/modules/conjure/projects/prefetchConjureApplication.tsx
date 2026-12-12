@@ -14,31 +14,51 @@ function fetchBatch() {
   return applyArgumentsResult;
 }
 let closure_7 = async function _fetchBatch(arg0) {
+  closure_2 = tmp3;
+  closure_129_0 = closure_0;
   await ApplicationActionCreatorsDefault.fetchApplications(closure_0, false);
-  if (1 === tmp6) {
+  if (1 === tmp7) {
     c3 = 0;
-    c1 = 3;
+    closure_130_0(closure_130_1[3]).dispatch({
+      type: "APPLICATIONS_FETCH_FAIL",
+      applicationIds: closure_129_0,
+      isTransient: true,
+    });
+    c5 = 3;
+    closure_130_0(closure_130_1[3]);
   } else if (arg0 === 1) {
-    c1 = 3;
+    c5 = 3;
     throw value;
   } else if (arg0 !== 2) {
     c3 = 0;
   }
   return value;
 };
+function shouldFetch(application_id) {
+  const isHydratedResult = ApplicationStore.isHydrated(application_id);
+  let tmp2 = !isHydratedResult;
+  if (!isHydratedResult) {
+    tmp2 = !ApplicationStore.isFetchingApplication(application_id);
+  }
+  if (tmp2) {
+    tmp2 = !ApplicationStore.didFetchingApplicationFail(application_id);
+  }
+  return tmp2;
+}
 function flush() {
   let length;
   let sum;
   closure_5 = null;
   items = [...set];
   let num = 0;
+  const found = items.filter(shouldFetch);
   set.clear();
-  if (0 < items.length) {
+  if (0 < found.length) {
     do {
       sum = num + 50;
-      let tmp4 = fetchBatch(items.slice(num, sum));
+      let tmp4 = fetchBatch(found.slice(num, sum));
       num = sum;
-      length = items.length;
+      length = found.length;
     } while (sum < length);
   }
 }
@@ -48,17 +68,19 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/projects/prefetchConjureApplication.tsx");
 
 export default function prefetchConjureApplication(application_id) {
-  let isHydratedResult = null == application_id;
-  if (!isHydratedResult) {
-    isHydratedResult = ApplicationStore.isHydrated(application_id);
+  let tmp = null != application_id;
+  if (tmp) {
+    const isHydratedResult = ApplicationStore.isHydrated(application_id);
+    let tmp3 = !isHydratedResult;
+    if (!isHydratedResult) {
+      tmp3 = !ApplicationStore.isFetchingApplication(application_id);
+    }
+    if (tmp3) {
+      tmp3 = !ApplicationStore.didFetchingApplicationFail(application_id);
+    }
+    tmp = tmp3;
   }
-  if (!isHydratedResult) {
-    isHydratedResult = ApplicationStore.isFetchingApplication(application_id);
-  }
-  if (!isHydratedResult) {
-    isHydratedResult = ApplicationStore.didFetchingApplicationFail(application_id);
-  }
-  if (!isHydratedResult) {
+  if (tmp) {
     set.add(application_id);
     if (timeout == null) {
       const _setTimeout = setTimeout;

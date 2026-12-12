@@ -49,7 +49,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const rect = { top: nativeDefault.space.PX_4, bottom: nativeDefault.space.PX_4 };
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_9 = createStyles.createStyles((arg0, backgroundColor, borderColor) => {
   const obj = { wrap: null, scrim: null, bar: null };
   const obj2 = {};
@@ -73,9 +73,9 @@ let closure_9 = createStyles.createStyles((arg0, backgroundColor, borderColor) =
   };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_10 = createStyles.createStyles({ tabList: { flexDirection: "row", flexShrink: 1 } });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = {
     width: 72,

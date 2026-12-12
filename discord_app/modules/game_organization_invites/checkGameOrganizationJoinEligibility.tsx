@@ -18,7 +18,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -93,7 +93,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
     }
   }
 };
-const GameOrganizationInviteConstants = fn(11567);
+const GameOrganizationInviteConstants = fn(11582);
 ({
   GameOrganizationCharacterMode: closure_8,
   GameOrganizationCantJoinReasons: closure_9,

@@ -5,10 +5,10 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: 24 },
   topContainer: null,
@@ -100,7 +100,7 @@ export default function MediaPostThumbnailActionSheet(markAsDismissed) {
   };
   items2[5] = closure_5(markAsDismissed(5776).Button, obj9);
   obj3.children = items2;
-  obj2.children = closure_6(markAsDismissed(6995).BottomSheetScrollView, obj3);
+  obj2.children = closure_6(markAsDismissed(6996).BottomSheetScrollView, obj3);
   obj.children = closure_5(View, obj2);
-  return closure_5(markAsDismissed(7652).BottomSheet, obj);
+  return closure_5(markAsDismissed(7653).BottomSheet, obj);
 }

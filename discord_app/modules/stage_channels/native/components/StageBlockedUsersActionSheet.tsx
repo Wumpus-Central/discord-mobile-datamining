@@ -45,7 +45,7 @@ function RestrictedUser(guildId) {
   ];
   if (speaker) {
     const obj6 = { style: tmp.iconContainer, children: null };
-    const obj7 = { style: tmp.icon, source: user(8244), color: user(575).unsafe_rawColors.WHITE };
+    const obj7 = { style: tmp.icon, source: user(8249), color: user(575).unsafe_rawColors.WHITE };
     obj6.children = closure_9(native.Icon, obj7);
     speaker = closure_9(View, obj6);
   }
@@ -165,7 +165,7 @@ const View = fn(17).View;
 let closure_8 = fn(6077).STAGE_BLOCKED_USERS_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { paddingHorizontal: 16 },
   header: { padding: 16 },
@@ -229,9 +229,9 @@ export default function StageBlockedUsersActionSheet(channel) {
   const tmp = closure_11();
   const tmp2 = items1(noop.useState(0), 2);
   dependencyMap = tmp2[1];
-  const stageBlockedUsers = channel(8245).useStageBlockedUsers(channel.id);
-  const obj = channel(8245);
-  const stageIgnoredUsers = channel(8245).useStageIgnoredUsers(channel.id);
+  const stageBlockedUsers = channel(8250).useStageBlockedUsers(channel.id);
+  const obj = channel(8250);
+  const stageIgnoredUsers = channel(8250).useStageIgnoredUsers(channel.id);
   const callback = noop.useCallback((nativeEvent) => {
     dependencyMap(nativeEvent.nativeEvent.layout.height);
   }, []);
@@ -253,7 +253,7 @@ export default function StageBlockedUsersActionSheet(channel) {
   items[1] = closure_9(channel(5776).Button, obj5);
   obj3.children = items;
   items1 = [];
-  const obj2 = channel(8245);
+  const obj2 = channel(8250);
   HermesBuiltin.arraySpread(stageIgnoredUsers, HermesBuiltin.arraySpread(stageBlockedUsers, 0));
   const obj6 = {
     scrollable: true,
@@ -261,7 +261,7 @@ export default function StageBlockedUsersActionSheet(channel) {
       blockedUserCount: stageBlockedUsers.length,
       ignoredUserCount: stageIgnoredUsers.length,
     }),
-    footer: closure_10(channel(7624).SafeAreaPaddingView, obj3),
+    footer: closure_10(channel(7625).SafeAreaPaddingView, obj3),
     children: null,
   };
   const obj7 = {
@@ -272,7 +272,7 @@ export default function StageBlockedUsersActionSheet(channel) {
     renderItem: null,
     itemSize: null,
   };
-  const tmp4 = closure_10(channel(7624).SafeAreaPaddingView, obj3);
+  const tmp4 = closure_10(channel(7625).SafeAreaPaddingView, obj3);
   const intl3 = channel(1113).intl;
   obj7.accessibilityLabel = intl3.string(channel(1113).t["3VoRLH"]);
   const items2 = [items1.length];
@@ -283,7 +283,7 @@ export default function StageBlockedUsersActionSheet(channel) {
   obj7.itemSize = function getRowHeight() {
     return 48;
   };
-  const items3 = [closure_9(onAccept(7442), obj7), closure_9(View, { style: { height: tmp2[0] } })];
+  const items3 = [closure_9(onAccept(7443), obj7), closure_9(View, { style: { height: tmp2[0] } })];
   obj6.children = items3;
-  return closure_10(channel(7652).BottomSheet, obj6);
+  return closure_10(channel(7653).BottomSheet, obj6);
 }

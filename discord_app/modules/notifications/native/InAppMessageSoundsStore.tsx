@@ -1,6 +1,6 @@
 // discord_app/modules/notifications/native/InAppMessageSoundsStore.tsx
 import Storage2 from "../../../../discord_common/js/packages/storage/Storage.tsx";
-import _mod5157 from "../../../../_runtime/metro/05157__.js";
+import _mod5159 from "../../../../_runtime/metro/05159__.js";
 import identity from "../../../../_runtime/metro/01260__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -24,5 +24,5 @@ export function setInAppMessageSoundsEnabled(isEnabled) {
   closure_3.setState({ isEnabled });
 }
 export function useInAppMessageSoundsEnabled() {
-  return closure_3((isEnabled) => isEnabled.isEnabled, _mod5157.shallow);
+  return closure_3((isEnabled) => isEnabled.isEnabled, _mod5159.shallow);
 }

@@ -23,7 +23,7 @@ let closure_16 = async function _upload2(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_132_10 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {
@@ -76,9 +76,9 @@ let closure_16 = async function _upload2(arg0) {
             dependencyMap(true);
           });
           closure_132_5.on("progress", (currentSize) => {
-            const maxFileSizeResult = closure_0(6576).maxFileSize(id.id);
-            const obj = closure_0(6576);
-            const effectiveUploadLimit = closure_0(6605).getEffectiveUploadLimit(maxFileSizeResult);
+            const maxFileSizeResult = closure_0(6577).maxFileSize(id.id);
+            const obj = closure_0(6577);
+            const effectiveUploadLimit = closure_0(6606).getEffectiveUploadLimit(maxFileSizeResult);
             if (currentSize.currentSize > effectiveUploadLimit) {
               closure_1_5.cancel();
               dependencyMap(false);
@@ -90,10 +90,10 @@ let closure_16 = async function _upload2(arg0) {
                 guildId: id.id,
                 analyticsLocations,
               };
-              closure_1(9984)(obj4);
+              closure_1(9991)(obj4);
               const obj3 = closure_1(5671);
             }
-            const obj2 = closure_0(6605);
+            const obj2 = closure_0(6606);
           });
           closure_132_5.on("error", () => {
             dependencyMap(false);
@@ -101,8 +101,8 @@ let closure_16 = async function _upload2(arg0) {
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(9981).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(9981);
+            closure_1(9988).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(9988);
             closure_1(5671).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);
@@ -258,12 +258,12 @@ let closure_16 = async function _upload2(arg0) {
   }
 };
 const View = fn(17).View;
-const DraftType = fn(8276).DraftType;
+const DraftType = fn(8281).DraftType;
 const Constants = fn(1071);
 ({ AbortCodes: closure_11, Endpoints: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { paddingHorizontal: 16, paddingTop: 24 },
   post: {

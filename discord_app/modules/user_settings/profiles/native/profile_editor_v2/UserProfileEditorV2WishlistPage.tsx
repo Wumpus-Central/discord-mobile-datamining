@@ -23,19 +23,19 @@ function WishlistContent(userId) {
   let tmp = closure_15();
   dependencyMap = tmp;
   let obj = dependencyMap;
-  const analyticsLocations = editingDisabled(7666)().analyticsLocations;
-  ({ width, ref, onLayout } = editingDisabled(8872)());
+  const analyticsLocations = editingDisabled(7667)().analyticsLocations;
+  ({ width, ref, onLayout } = editingDisabled(8877)());
   let tmp5;
   const tmp2 = editingDisabled;
-  let tmp3 = editingDisabled(8872)();
+  let tmp3 = editingDisabled(8877)();
   if (null != width) {
     let obj2 = { containerWidth: width, sidePadding: 0 };
     tmp5 = obj2;
   }
-  const tmp4 = editingDisabled(15757);
-  ({ cardWidth: c4, rowWidth } = editingDisabled(15757)(tmp5));
+  const tmp4 = editingDisabled(15784);
+  ({ cardWidth: c4, rowWidth } = editingDisabled(15784)(tmp5));
   let WishlistEmptyState = _require;
-  const tmp4Result = editingDisabled(15757)(tmp5);
+  const tmp4Result = editingDisabled(15784)(tmp5);
   items = [wishlist];
   let items1 = [userId];
   stateFromStores = require("initialize").useStateFromStores(
@@ -106,7 +106,7 @@ function WishlistContent(userId) {
       const result = UserProfileAnalyticsUtils.trackUserProfileWishlistAction(obj2);
       const obj4 = { wishlistId: stateFromStores, analyticsLocations, isUserProfileEditingRefresh: true };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(15938, dependencyMap.paths),
+        asyncRequireImpl(15966, dependencyMap.paths),
         "EditWishlistActionSheet",
         obj4,
       );
@@ -123,7 +123,7 @@ function WishlistContent(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ function WishlistContent(userId) {
               c3 = 1;
               c2 = 2;
               c4 = 1;
-              const obj6 = { value: editingDisabled(8799).removeSkuFromWishlist(tmp25, tmp24, c3), done: false };
+              const obj6 = { value: editingDisabled(8804).removeSkuFromWishlist(tmp25, tmp24, c3), done: false };
               return obj6;
             }
           }
@@ -158,7 +158,7 @@ function WishlistContent(userId) {
             c4 = 3;
             throw value;
           } else if (arg0 !== 2) {
-            const AccessibilityAnnouncer = userId(5249).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = userId(5251).AccessibilityAnnouncer;
             const intl = userId(1113).intl;
             AccessibilityAnnouncer.announce(intl.string(userId(1113).t.DSXOiP));
             c3 = 0;
@@ -220,12 +220,12 @@ function WishlistContent(userId) {
       accessibilityLabel: null,
     };
     const obj11 = { size: "sm", color: tmp2(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-    obj10.icon = closure_12(WishlistEmptyState(13137).ArrowsUpDownIcon, obj11);
+    obj10.icon = closure_12(WishlistEmptyState(13152).ArrowsUpDownIcon, obj11);
     obj10.onPress = callback1;
     obj10.disabled = editingDisabled;
     const intl3 = WishlistEmptyState(1113).intl;
     obj10.accessibilityLabel = intl3.string(WishlistEmptyState(1113).t["OEgx/4"]);
-    tmp13Result = closure_12(WishlistEmptyState(8100).IconButton, obj10);
+    tmp13Result = closure_12(WishlistEmptyState(8105).IconButton, obj10);
   }
   items7[1] = tmp13Result;
   obj8.children = items7;
@@ -241,7 +241,7 @@ function WishlistContent(userId) {
     }
   }
   if (0 === memo.length) {
-    WishlistEmptyState = WishlistEmptyState(15930).WishlistEmptyState;
+    WishlistEmptyState = WishlistEmptyState(15957).WishlistEmptyState;
     obj = {};
     closure_12(WishlistEmptyState, obj);
   } else {
@@ -305,13 +305,13 @@ function WishlistContent(userId) {
   let obj7 = { count: memo.length };
 }
 const View = fn(17).View;
-const getWishlistProductLines = fn(8793).getWishlistProductLines;
+const getWishlistProductLines = fn(8798).getWishlistProductLines;
 const SKUProductLines = fn(1071).SKUProductLines;
 let closure_10 = fn(1073).CollectiblesMobileShopScreen;
-let closure_11 = fn(8785).TrackUserProfileWishlistActions;
+let closure_11 = fn(8790).TrackUserProfileWishlistActions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
   headerButtons: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 },

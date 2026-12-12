@@ -1,11 +1,10 @@
 // discord_app/modules/user_settings/privacy_and_safety/native/UserSettingsNativeBridgeManager.tsx
-import _mod17 from "../../../../../_runtime/metro/00017__.js";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
+import NativeUserDefaultsModuleDefault from "../../../../../discord_common/js/packages/rtn-codegen/js/NativeUserDefaultsModule.tsx";
 import UserSettingsProtoStore from "../../UserSettingsProtoStore.tsx";
 import AutomaticLifecycleManager from "../../../../lib/AutomaticLifecycleManager.tsx";
-import size from "../../../../../_runtime/metro/00002__.js";
 
-const NativeModules = _mod17.NativeModules;
+require = fn;
 const prototype = function UserSettingsNativeBridgeManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.saveExplicitContentSettingsToDisk = PlatformUtils.isIOS()
@@ -17,12 +16,14 @@ const prototype = function UserSettingsNativeBridgeManager() {
             const explicitContentSettings = textAndImages.explicitContentSettings;
           }
         }
-        NSUserDefaultsBridge = NSUserDefaultsBridge.NSUserDefaultsBridge;
-        if (NSUserDefaultsBridge != null) {
+        const obj = NativeUserDefaultsModuleDefault;
+        if (obj != null) {
           const _JSON = JSON;
-          const result = NSUserDefaultsBridge.setExplicitContentSettingsJSONString(
-            JSON.stringify(explicitContentSettings),
-          );
+          let json = JSON.stringify(explicitContentSettings);
+          if (json == null) {
+            json = null;
+          }
+          const result = obj.setExplicitContentSettingsJSONString(json);
         }
       }
     : () => {};
@@ -34,6 +35,7 @@ const prototype = function UserSettingsNativeBridgeManager() {
 }.prototype;
 class prototype extends tmp2 {}
 const prototype1 = new prototype();
+const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/user_settings/privacy_and_safety/native/UserSettingsNativeBridgeManager.tsx",
 );

@@ -26,7 +26,7 @@ function LoggedEvent(arg0) {
   let tmp6Result2 = dependencyMap;
   let obj = {
     arrow: !tmp2,
-    icon: closure_8(fingerprint(11202).AnalyticsIcon, {}),
+    icon: closure_8(fingerprint(11215).AnalyticsIcon, {}),
     label: event,
     subLabel: null,
     onPress: null,
@@ -50,7 +50,7 @@ function LoggedEvent(arg0) {
   };
   obj.start = start;
   obj.end = end;
-  items = [closure_8(fingerprint(6856).TableRow, obj)];
+  items = [closure_8(fingerprint(6857).TableRow, obj)];
   if (!tmp2) {
     let obj2 = { collapsable: false, children: null };
     items[1] = tmp2;
@@ -71,7 +71,7 @@ function LoggedEvent(arg0) {
     if (tmp6Result) {
       const obj8 = { name: "User ", children: null };
       const obj9 = { user };
-      obj8.children = closure_8(tmp10(9295), obj9);
+      obj8.children = closure_8(tmp10(9300), obj9);
       tmp6Result = closure_8(CommonProperty, obj8);
     }
     items1[1] = tmp6Result;
@@ -94,7 +94,7 @@ function LoggedEvent(arg0) {
       tmp6Result2 = closure_8(CopyIcon, { size: "sm" });
       items3[1] = tmp6Result2;
       obj10.children = items3;
-      let tmp6Result3 = closure_9(CopyIcon(6865).PressableOpacity, obj10);
+      let tmp6Result3 = closure_9(CopyIcon(6866).PressableOpacity, obj10);
     } else {
       const obj12 = { variant: "body-sm/medium", color: "text-muted", style: map.monospace, children: "null" };
       tmp6Result3 = closure_8(CopyIcon(5762).Text, obj12);
@@ -146,7 +146,7 @@ const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   analyticsContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 },
   contentContainer: null,
@@ -221,48 +221,48 @@ export default function DevToolsAnalyticsScreen() {
   const obj3 = { title: "Actions", hasIcons: true, children: null };
   const str2 = str.toLowerCase();
   const items2 = [
-    closure_8(trimmed(7711).TableSwitchRow, {
-      icon: closure_8(trimmed(13137).ArrowsUpDownIcon, {}),
+    closure_8(trimmed(7712).TableSwitchRow, {
+      icon: closure_8(trimmed(13152).ArrowsUpDownIcon, {}),
       label: "Reverse Events",
       value: first,
       onValueChange: tmp5[1],
     }),
   ];
   const obj4 = {
-    icon: closure_8(trimmed(13137).ArrowsUpDownIcon, {}),
+    icon: closure_8(trimmed(13152).ArrowsUpDownIcon, {}),
     label: "Reverse Events",
     value: first,
     onValueChange: tmp5[1],
   };
-  items2[1] = closure_8(trimmed(6856).TableRow, {
+  items2[1] = closure_8(trimmed(6857).TableRow, {
     arrow: true,
     variant: "danger",
     icon: closure_8(trimmed(5978).TrashIcon, { color: "text-feedback-critical" }),
     label: "Clear Analytics Log",
-    onPress: trimmed(17735).clearAnalyticsLog,
+    onPress: trimmed(17773).clearAnalyticsLog,
   });
   obj3.children = items2;
-  const items3 = [closure_9(trimmed(6947).TableRowGroup, obj3), ,];
+  const items3 = [closure_9(trimmed(6948).TableRowGroup, obj3), ,];
   const obj5 = {
     arrow: true,
     variant: "danger",
     icon: closure_8(trimmed(5978).TrashIcon, { color: "text-feedback-critical" }),
     label: "Clear Analytics Log",
-    onPress: trimmed(17735).clearAnalyticsLog,
+    onPress: trimmed(17773).clearAnalyticsLog,
   };
   items3[1] = closure_8(View, {
     style: tmp.searchFieldContainer,
-    children: closure_8(trimmed(7420).SearchBar, { placeholder: "Search by event name", onChange: tmp8 }),
+    children: closure_8(trimmed(7421).SearchBar, { placeholder: "Search by event name", onChange: tmp8 }),
   });
   if (0 === loggedEvents.length) {
-    let tmp11Result = closure_8(tmp2(6856).TableRow, { label: "No events logged." });
+    let tmp11Result = closure_8(tmp2(6857).TableRow, { label: "No events logged." });
   } else {
     tmp11Result = null;
     if (0 === found.length) {
       const obj7 = { label: null };
       const _HermesInternal = HermesInternal;
       obj7.label = 'No events match "' + str + '"';
-      tmp11Result = closure_8(tmp2(6856).TableRow, obj7);
+      tmp11Result = closure_8(tmp2(6857).TableRow, obj7);
     }
   }
   const obj8 = {
@@ -273,7 +273,7 @@ export default function DevToolsAnalyticsScreen() {
     renderItem: null,
   };
   const obj9 = { spacing: 16, children: null };
-  items3[2] = closure_8(trimmed(6947).TableRowGroup, {
+  items3[2] = closure_8(trimmed(6948).TableRowGroup, {
     title: "Analytics Events",
     hasIcons: false,
     children: tmp11Result,
@@ -294,6 +294,6 @@ export default function DevToolsAnalyticsScreen() {
       fingerprint: item.fingerprint,
     });
   };
-  obj2.children = closure_8(trimmed(7626).FlashList, obj8);
+  obj2.children = closure_8(trimmed(7627).FlashList, obj8);
   return closure_8(View, obj2);
 }

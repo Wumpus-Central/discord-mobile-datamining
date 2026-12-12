@@ -241,7 +241,7 @@ function transformAvailableForumTagChange(newValue) {
   }
   return newValue;
 }
-const AuditLogChange = fn(20581).AuditLogChange;
+const AuditLogChange = fn(20628).AuditLogChange;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 const AuditLogChangeKeys = Constants.AuditLogChangeKeys;
@@ -260,17 +260,17 @@ const AuditLogTargetTypes = Constants.AuditLogTargetTypes;
   SystemChannelFlags: closure_28,
   AuditLogActionTypes: closure_29,
 } = Constants);
-const ChannelFlags = fn(5098).ChannelFlags;
-const AutomodTriggerType = fn(12541).AutomodTriggerType;
-const GuildOnboardingMode = fn(7469).GuildOnboardingMode;
-const GuildScheduledEventsConstants = fn(5097);
+const ChannelFlags = fn(5100).ChannelFlags;
+const AutomodTriggerType = fn(12556).AutomodTriggerType;
+const GuildOnboardingMode = fn(7470).GuildOnboardingMode;
+const GuildScheduledEventsConstants = fn(5099);
 ({
   GuildScheduledEventEntityTypes: items,
   GuildScheduledEventStatus: closure_34,
   GuildScheduledEventPrivacyLevel: closure_35,
 } = GuildScheduledEventsConstants);
 let closure_36 = new LoggerDefault("AuditLogUtils");
-items = [fn(5457).TimeUnits.DAYS, fn(5457).TimeUnits.HOURS, fn(5457).TimeUnits.MINUTES, fn(5457).TimeUnits.SECONDS];
+items = [fn(5455).TimeUnits.DAYS, fn(5455).TimeUnits.HOURS, fn(5455).TimeUnits.MINUTES, fn(5455).TimeUnits.SECONDS];
 let closure_38 = {
   [AuditLogTargetTypes.CHANNEL]: { [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.PERMISSION_OVERWRITES]: true },
   [AuditLogTargetTypes.CHANNEL_OVERWRITE]: {
@@ -654,19 +654,19 @@ class ACTION_FILTER_ITEMS {
   }
 }
 let obj = {
-  [fn(5457).TimeUnits.SECONDS]: (seconds) => {
+  [fn(5455).TimeUnits.SECONDS]: (seconds) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.geSp4K, { seconds });
   },
-  [fn(5457).TimeUnits.MINUTES]: (minutes) => {
+  [fn(5455).TimeUnits.MINUTES]: (minutes) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.iXLF9W, { minutes });
   },
-  [fn(5457).TimeUnits.HOURS]: (hours) => {
+  [fn(5455).TimeUnits.HOURS]: (hours) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.xCjYxK, { hours });
   },
-  [fn(5457).TimeUnits.DAYS]: (days) => {
+  [fn(5455).TimeUnits.DAYS]: (days) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t["k2UNz+"], { days });
   },
@@ -927,7 +927,7 @@ export function getChangeStrings(targetType) {
           __3TkD = __3TkD(1113).t.MWp6H7;
           obj20[AuditLogChangeKeys.TEMPORARY] = (newValue) => (newValue.newValue ? __3TkD : _5kDYS3);
           const obj23 = {};
-          obj23[__3TkD(7997).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
+          obj23[__3TkD(8002).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
           __3TkD = obj23;
           obj20[AuditLogChangeKeys.FLAGS] = (arg0) => __3TkD[arg0.newValue];
           obj20[AuditLogChangeKeys.ROLE_IDS] = () => __3TkD(1113).t.gb1Owj;
@@ -2813,8 +2813,8 @@ export function transformLogs(arr, arg1) {
             user = authStore.getUser(id);
           }
           if (tmp225) {
-            id = items(5297).getUserTag(user);
-            let obj4 = items(5297);
+            id = items(5299).getUserTag(user);
+            let obj4 = items(5299);
           }
           obj.subtarget = id;
           tmp225 = null != user && true;
@@ -2888,7 +2888,7 @@ export function transformLogs(arr, arg1) {
               (event_exception_id) => event_exception_id.event_exception_id === result3.options.event_exception_id,
             );
           }
-          let obj5 = closure_0(5063);
+          let obj5 = closure_0(5065);
           const tmp245 = items(2175);
           let str5;
           if (found20 != null) {

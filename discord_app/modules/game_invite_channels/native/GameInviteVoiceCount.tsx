@@ -7,7 +7,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({
   container: { flexDirection: "row", alignItems: "center", gap: 4, marginLeft: 8 },
 });
@@ -28,7 +28,7 @@ export default function GameInviteVoiceCount(channel) {
   if (0 !== stateFromStores) {
     const obj2 = { style: tmp.container, children: null };
     const obj3 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const items2 = [closure_5(tmp2(6825).VoiceNormalIcon, obj3)];
+    const items2 = [closure_5(tmp2(6826).VoiceNormalIcon, obj3)];
     const obj4 = { variant: "body-sm/medium", color: "text-feedback-positive", children: stateFromStores };
     items2[1] = closure_5(tmp2(5762).Text, obj4);
     obj2.children = items2;

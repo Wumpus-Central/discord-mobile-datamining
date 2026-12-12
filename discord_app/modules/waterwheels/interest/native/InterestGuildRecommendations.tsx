@@ -104,9 +104,9 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, GuildFeatures: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const NavigatorHeader = fn(6884);
+const NavigatorHeader = fn(6885);
 const headerBackButton = NavigatorHeader.getHeaderBackButton();
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_13 = createStyles.createStyles(() => {
   let PX_64 = arg0;
   if (arg0 === undefined) {
@@ -324,7 +324,7 @@ let closure_15 = noop.memo(function InterestGuildRow(guild) {
   obj9.style = items;
   const obj11 = { icon: guildIconURL, value: guild.name, size: null, selected: false, style: null };
   const tmp11 = ClipViewDefault;
-  obj11.size = guild(6707).GuildIconSizes.NORMAL;
+  obj11.size = guild(6708).GuildIconSizes.NORMAL;
   obj11.style = tmp.guildIconImage;
   obj9.children = closure_9(GuildIconDefault, obj11);
   const items1 = [closure_9(tmp11, obj9)];
@@ -354,13 +354,13 @@ let closure_15 = noop.memo(function InterestGuildRow(guild) {
     const _Set = Set;
     set = new Set(guild.features);
     obj16.features = set;
-    obj15.guild = tmp2(5105).constructFromPartialGuildRecord(obj16);
+    obj15.guild = tmp2(5107).constructFromPartialGuildRecord(obj16);
     obj15.style = tmp.badge;
     hasItem = closure_9(tmp4Result, obj15);
-    const tmp2Result = tmp2(5105);
+    const tmp2Result = tmp2(5107);
   }
   items2[1] = hasItem;
-  items2[2] = closure_9(guild(7719).ChevronSmallRightIcon, { size: "xxs", accessible: false });
+  items2[2] = closure_9(guild(7720).ChevronSmallRightIcon, { size: "xxs", accessible: false });
   obj13.children = items2;
   const items3 = [closure_10(View, obj13)];
   const obj18 = { style: tmp.online, children: null };
@@ -387,7 +387,7 @@ let closure_15 = noop.memo(function InterestGuildRow(guild) {
   }
   items6[1] = tmp10Result;
   obj6.children = items6;
-  const items7 = [closure_10(guild(6865).PressableHighlight, obj6)];
+  const items7 = [closure_10(guild(6866).PressableHighlight, obj6)];
   const obj24 = {
     style: tmp.joinTarget,
     children: closure_9(InterestGuildJoinButtonDefault, {

@@ -55,7 +55,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   contentWrapper: { paddingHorizontal: 43.5, paddingVertical: 12 },
   centeredText: { textAlign: "center" },

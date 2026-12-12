@@ -9,7 +9,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   footer: {
     marginTop: nativeDefault.space.PX_16,
@@ -39,7 +39,7 @@ export default function ConjureAppProfileCreator(creator) {
   creator = creator.creator;
   ({ guildId, onClose: importDefault } = creator);
   const tmp = closure_7();
-  const name = creator(5297).getName(creator);
+  const name = creator(5299).getName(creator);
   const obj2 = { style: tmp.footer, children: null };
   const obj3 = {
     style: tmp.creator,
@@ -58,7 +58,7 @@ export default function ConjureAppProfileCreator(creator) {
   items = [closure_5(creator(1188).Avatar, obj4)];
   const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: null };
   const intl2 = tmp2(1113).intl;
-  const obj = creator(5297);
+  const obj = creator(5299);
   obj5.children = intl2.format(_modDef4381.ThorDA, {
     name: closure_5(creator(5762).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name"),
   });

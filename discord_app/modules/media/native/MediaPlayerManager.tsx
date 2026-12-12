@@ -32,19 +32,19 @@ let closure_16 = new LoggerDefault("MediaPlayerManager");
 const useMediaPlayerManagerStore = module_560.create((arg0) => {
   closure_0 = arg0;
   const obj = {
-    activeMediaPlayerSource: "IconComponent",
-    mediaSourceMessage: "formatToPlainString",
-    canAccessMedia: "fileBytes",
+    activeMediaPlayerSource: "JSON",
+    mediaSourceMessage: "String",
+    canAccessMedia: "fileFinishedImporting",
     isPlaying: false,
     wasPipClosedByUser: null,
     progress: null,
-    rate: "format",
-    showPip: "maxDeltaX",
+    rate: "formatToPlainString",
+    showPip: "#B7D19F",
     closePip() {
       ReactBatchUpdates.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 6
+    currentlyDisplayedChannelId: null
   };
   return obj;
 });
@@ -284,7 +284,7 @@ prototype["handleMediaPlayerPlaybackSourceChanged"] = function handleMediaPlayer
     closure_16.verbose("Playback source changed: " + id);
     const activeMediaPlayerSource = state.activeMediaPlayerSource;
     if (!tmp6(activeMediaPlayerSource, source)) {
-      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "getOptions" };
+      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "USER_APPLICATION_UPDATE" };
       let orFetchMediaSourceMessage;
       if (null != source) {
         orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(source);

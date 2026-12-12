@@ -24,7 +24,7 @@ export function showSharePreparingModal(onCancel) {
       },
     };
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(9015, dependencyMap.paths),
+      asyncRequireImpl(9020, dependencyMap.paths),
       {
         onCancel() {
           if (!_true) {

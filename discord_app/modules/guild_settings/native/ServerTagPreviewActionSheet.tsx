@@ -7,10 +7,10 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const GuildProfileFetchStatus = fn(9216).GuildProfileFetchStatus;
+const GuildProfileFetchStatus = fn(9221).GuildProfileFetchStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   error: { paddingVertical: nativeDefault.space.PX_24, alignItems: "center", rowGap: nativeDefault.space.PX_12 },
 };
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/native/ServerT
 export default function ServerTagPreviewActionSheet(guildId) {
   guildId = guildId.guildId;
   const tmp = closure_8();
-  const guildProfile1 = guildId(9217).useGuildProfile(guildId);
+  const guildProfile1 = guildId(9222).useGuildProfile(guildId);
   let guildProfile = guildProfile1.guildProfile;
   items = [guildId];
   const effect = noop.useEffect(() => {
@@ -66,14 +66,14 @@ export default function ServerTagPreviewActionSheet(guildId) {
     tmp7 = closure_7(View, obj3);
     tmp8 = closure_6;
   } else {
-    tmp7 = closure_6(tmp2(7408).SceneLoadingIndicator, {});
+    tmp7 = closure_6(tmp2(7409).SceneLoadingIndicator, {});
     tmp8 = closure_6;
   }
   const obj7 = { children: null };
   const obj13 = { title: null };
   const intl3 = tmp2(1113).intl;
   obj13.title = intl3.string(guildId(1113).t["2QmKZ2"]);
-  const items2 = [tmp8(guildId(7651).BottomSheetTitleHeader, obj13), tmp7];
+  const items2 = [tmp8(guildId(7652).BottomSheetTitleHeader, obj13), tmp7];
   obj7.children = items2;
-  return closure_7(guildId(7708).ActionSheet, obj7);
+  return closure_7(guildId(7709).ActionSheet, obj7);
 }

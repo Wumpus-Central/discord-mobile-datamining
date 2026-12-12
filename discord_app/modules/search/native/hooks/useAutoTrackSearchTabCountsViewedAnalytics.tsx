@@ -2,7 +2,7 @@
 import TrackingDefault from "../tracking/Tracking.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const SearchTabs = fn(9106).SearchTabs;
+const SearchTabs = fn(9111).SearchTabs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoTrackSearchTabCountsViewedAnalytics.tsx");
 

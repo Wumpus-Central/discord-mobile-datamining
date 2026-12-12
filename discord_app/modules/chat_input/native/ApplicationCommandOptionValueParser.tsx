@@ -77,8 +77,8 @@ function getChannels(getGuildId, arr) {
     });
   }
 }
-let closure_6 = fn(5095).isGuildSelectableChannelType;
-const ChannelAutocompleteConstants = fn(6730);
+let closure_6 = fn(5097).isGuildSelectableChannelType;
+const ChannelAutocompleteConstants = fn(6731);
 ({ MENTION_SENTINEL: closure_12, CHANNEL_SENTINEL: map1 } = ChannelAutocompleteConstants);
 function matchPrefix(arg0, arg1, arg2) {}
 const prototype = function ApplicationCommandOptionValueParser(channel) {

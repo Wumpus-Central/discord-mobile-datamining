@@ -7,91 +7,210 @@ import conjureChatTurns from "conjureChatTurns.tsx";
 import conjureStepTimeline from "conjureStepTimeline.tsx";
 import conjureChatHistory from "conjureChatHistory.tsx";
 import conjureAgentReaction from "conjureAgentReaction.tsx";
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 require = fn;
+function withoutDisposition(disposition) {
+  if (null == disposition.disposition) {
+    return disposition;
+  } else {
+    disposition = disposition.disposition;
+    return _objectWithoutProperties(disposition, closure_3);
+  }
+}
+function releaseQueued(projectId, arg1) {
+  let obj = arg1;
+  if (arg1 === undefined) {
+    obj = {};
+  }
+  ({ at, keepTags } = obj);
+  if (keepTags === undefined) {
+    keepTags = false;
+  }
+  value = map7.get(projectId);
+  if (null == value) {
+    return false;
+  } else {
+    map7.delete(projectId);
+    map8.delete(projectId);
+    let value2 = map.get(projectId);
+    if (value2 == null) {
+      value2 = [];
+    }
+    if (at == null) {
+      const findLastIndexResult = value2.findLastIndex((role) => {
+        let tmp = "assistant" !== role.role;
+        if (!tmp) {
+          tmp = !conjureChatTurns.isOutsideTurn(role);
+        }
+        return tmp;
+      });
+      let num = -1;
+      if (-1 !== findLastIndexResult) {
+        let everyResult = null != tmp19;
+        if (everyResult) {
+          everyResult = "assistant" === tmp19.role;
+        }
+        if (everyResult) {
+          everyResult = null == tmp19.turn_id;
+        }
+        if (everyResult) {
+          const steps = tmp19.steps;
+          everyResult = steps.every((kind) => "preview_ready" === kind.kind);
+        }
+        if (everyResult) {
+          everyResult = !conjureChatTurns.isOutsideTurn(tmp19);
+        }
+        if (everyResult) {
+          everyResult = !conjureChatTurns.turnSettled(tmp19);
+        }
+        num = -1;
+        if (everyResult) {
+          num = findLastIndexResult;
+        }
+      }
+      at = num;
+    }
+    if (-1 === at) {
+      at = value2.length;
+    }
+    let mapped = value;
+    if (!keepTags) {
+      mapped = value.map(withoutDisposition);
+    }
+    items = [];
+    HermesBuiltin.arraySpread(
+      value2.slice(at),
+      HermesBuiltin.arraySpread(mapped, HermesBuiltin.arraySpread(value2.slice(0, at), 0)),
+    );
+    const result = map.set(projectId, items);
+    return true;
+  }
+}
 function patchTurn(projectId, turnId, fn) {
   value = map.get(projectId);
   if (null != value) {
     const turnIndex = conjureChatTurns.resolveTurnIndex(value, turnId);
+    let hasItem = null != turnId;
+    if (hasItem) {
+      hasItem = map7.has(projectId);
+    }
+    if (hasItem) {
+      hasItem = map8.get(projectId) !== turnId;
+    }
     if (-1 !== turnIndex) {
-      let tmp7 = tmp6;
+      let tmp13 = tmp12;
       if (null != turnId) {
-        tmp7 = tmp6;
-        if (null == tmp6.turn_id) {
-          tmp7 = tmp6;
-          if (!tmp15Result.isSegmentOfTurn(tmp6, turnId)) {
+        tmp13 = tmp12;
+        if (null == tmp12.turn_id) {
+          tmp13 = tmp12;
+          if (!tmp23Result.isSegmentOfTurn(tmp12, turnId)) {
             const obj2 = {};
-            const merged = Object.assign(tmp6);
+            const merged = Object.assign(tmp12);
             obj2.turn_id = turnId;
-            tmp7 = obj2;
+            tmp13 = obj2;
           }
-          tmp15Result = conjureChatTurns;
+          tmp23Result = conjureChatTurns;
         }
       }
-      const tmp11 = fn(tmp7);
-      if (tmp11 !== value[turnIndex]) {
-        const result = map.set(projectId, conjureChatTurns.replaceAt(value, turnIndex, tmp11));
-        const tmp15Result3 = conjureChatTurns;
+      if (tmp13 !== value[turnIndex]) {
+        if (hasItem) {
+          const obj3 = { at: turnIndex };
+          releaseQueued(projectId, obj3);
+          let value3 = map.get(projectId);
+          if (value3 == null) {
+            value3 = value;
+          }
+          const diff = turnIndex + value3.length - value.length;
+          const result = map.set(projectId, conjureChatTurns.replaceAt(value3, diff, fn(tmp13)));
+          const tmp23Result4 = conjureChatTurns;
+        }
+      }
+      const tmp17 = fn(tmp13);
+      if (tmp17 !== value[turnIndex]) {
+        const result1 = map.set(projectId, conjureChatTurns.replaceAt(value, turnIndex, tmp17));
+        const tmp23Result5 = conjureChatTurns;
       }
     } else {
-      items = [];
-      const arraySpreadResult = HermesBuiltin.arraySpread(value, 0);
-      if (null != turnId) {
-        const obj3 = { turnId };
-        let obj4 = obj3;
-      } else {
-        obj4 = {};
+      if (hasItem) {
+        releaseQueued(projectId, { at: -1 });
       }
-      items[arraySpreadResult] = fn(conjureChatHistory.newMessage("assistant", "", obj4));
-      const result1 = map.set(projectId, items);
-      const tmp15Result4 = conjureChatHistory;
+      let value4 = map.get(projectId);
+      if (value4 == null) {
+        value4 = value;
+      }
+      items = [];
+      const arraySpreadResult = HermesBuiltin.arraySpread(value4, 0);
+      if (null != turnId) {
+        const obj4 = { turnId };
+        let obj5 = obj4;
+      } else {
+        obj5 = {};
+      }
+      items[arraySpreadResult] = fn(conjureChatHistory.newMessage("assistant", "", obj5));
+      const result2 = map.set(projectId, items);
+      const tmp23Result6 = conjureChatHistory;
     }
   }
 }
 function recordThinkingTransition(projectId) {
+  let hasItem = map7.has(projectId);
+  if (hasItem) {
+    let hasOpenTurnResult = conjureChatTurns.hasOpenTurn(map.get(projectId));
+    if (!hasOpenTurnResult) {
+      hasOpenTurnResult = set1.has(projectId);
+    }
+    if (!hasOpenTurnResult) {
+      hasOpenTurnResult = map5.has(projectId);
+    }
+    hasItem = !hasOpenTurnResult;
+  }
+  if (hasItem) {
+    releaseQueued(projectId);
+  }
   let flag = map2.get(projectId);
   if (flag == null) {
     flag = false;
   }
-  const hasOpenTurnResult = conjureChatTurns.hasOpenTurn(map.get(projectId));
-  if (flag !== hasOpenTurnResult) {
-    const result = map2.set(projectId, hasOpenTurnResult);
-    const index = closure_13.indexOf(projectId);
+  const hasOpenTurnResult1 = conjureChatTurns.hasOpenTurn(map.get(projectId));
+  if (flag !== hasOpenTurnResult1) {
+    const result = map2.set(projectId, hasOpenTurnResult1);
+    const index = closure_14.indexOf(projectId);
     if (-1 !== index) {
-      closure_13.splice(index, 1);
+      closure_14.splice(index, 1);
     }
-    closure_13.unshift(projectId);
-    if (hasOpenTurnResult) {
+    closure_14.unshift(projectId);
+    if (hasOpenTurnResult1) {
       map1.delete(projectId);
     } else {
       value = map.get(projectId);
-      let tmp4 = null;
+      let tmp13 = null;
       if (null != value) {
         let diff = value.length - 1;
-        tmp4 = null;
+        tmp13 = null;
         if (0 <= diff) {
           while (true) {
             if ("assistant" === value[diff].role) {
-              let obj4 = conjureChatTurns;
-              if (!obj4.isOutsideTurn(value[diff])) {
+              let obj5 = conjureChatTurns;
+              if (!obj5.isOutsideTurn(value[diff])) {
                 break;
               }
             }
             diff = diff - 1;
-            tmp4 = null;
+            tmp13 = null;
           }
-          tmp4 = value[diff];
+          tmp13 = value[diff];
         }
       }
-      let tmp9 = null != tmp4;
-      if (tmp9) {
+      let tmp18 = null != tmp13;
+      if (tmp18) {
         let someResult =
-          "" !== tmp4.content.trim() || null != tmp4.proposal || null != tmp4.clarification || null != tmp4.intake;
+          "" !== tmp13.content.trim() || null != tmp13.proposal || null != tmp13.clarification || null != tmp13.intake;
         if (!someResult) {
-          const steps = tmp4.steps;
+          const steps = tmp13.steps;
           someResult = steps.some((kind) => {
             const TERMINAL_STEP_KINDS = conjureStepTimeline.TERMINAL_STEP_KINDS;
             let hasItem = TERMINAL_STEP_KINDS.has(kind.kind);
@@ -101,9 +220,9 @@ function recordThinkingTransition(projectId) {
             return hasItem;
           });
         }
-        tmp9 = someResult;
+        tmp18 = someResult;
       }
-      if (tmp9) {
+      if (tmp18) {
         const _Date = Date;
         const result1 = map1.set(projectId, Date.now());
       } else {
@@ -117,18 +236,18 @@ function recordThinkingTransition(projectId) {
             diff1 = diff1 - 1;
           }
           if (null == value2[diff1].finished_at) {
-            if (obj7.turnSettled(tmp15)) {
+            if (obj8.turnSettled(tmp24)) {
               items = [];
               const arraySpreadResult = HermesBuiltin.arraySpread(value2.slice(0, diff1), 0);
-              const obj6 = {};
-              const merged = Object.assign(tmp15);
+              const obj7 = {};
+              const merged = Object.assign(tmp24);
               const _Date2 = Date;
-              obj6.finished_at = Date.now();
-              items[arraySpreadResult] = obj6;
+              obj7.finished_at = Date.now();
+              items[arraySpreadResult] = obj7;
               HermesBuiltin.arraySpread(value2.slice(diff1 + 1), arraySpreadResult + 1);
               const result2 = map.set(projectId, items);
             }
-            obj7 = conjureChatTurns;
+            obj8 = conjureChatTurns;
           }
         }
       }
@@ -137,16 +256,23 @@ function recordThinkingTransition(projectId) {
 }
 function purgeProject(projectId) {
   let deleteResult = map.delete(projectId);
-  const deleteResult1 = map5.delete(projectId);
+  const deleteResult1 = map9.delete(projectId);
   const deleteResult2 = set2.delete(projectId);
   const deleteResult3 = map1.delete(projectId);
   const deleteResult4 = map2.delete(projectId);
   const deleteResult5 = map3.delete(projectId);
   const deleteResult6 = map4.delete(projectId);
   const deleteResult7 = set.delete(projectId);
-  const index = closure_13.indexOf(projectId);
+  const deleteResult8 = set1.delete(projectId);
+  map6.delete(projectId);
+  const deleteResult9 = map5.delete(projectId);
+  map8.delete(projectId);
+  const index = closure_14.indexOf(projectId);
   if (-1 !== index) {
-    closure_13.splice(index, 1);
+    closure_14.splice(index, 1);
+  }
+  if (!deleteResult) {
+    deleteResult = deleteResult11;
   }
   if (!deleteResult) {
     deleteResult = deleteResult1;
@@ -173,7 +299,10 @@ function purgeProject(projectId) {
     deleteResult = deleteResult8;
   }
   if (!deleteResult) {
-    deleteResult = tmp11;
+    deleteResult = deleteResult9;
+  }
+  if (!deleteResult) {
+    deleteResult = tmp15;
   }
   return deleteResult;
 }
@@ -187,7 +316,7 @@ function applyAgentReactions(items) {
       for (const item10022 of steps) {
         if ("reaction" === item10022.kind) {
           if (null != item10022.message_id) {
-            let obj2 = map(7810);
+            let obj2 = map(7811);
             let result = obj2.agentReactionFromStep(item10022);
             if (null != result) {
               let result1 = map.set(item10022.message_id, tmp10);
@@ -222,19 +351,64 @@ function applyAgentReactions(items) {
   }
   return mapped;
 }
+function nextTurnPlaceholder(value5, findIndexResult) {
+  let sum = findIndexResult + 1;
+  if (sum < value5.length) {
+    do {
+      if ("user" !== value5[sum].role) {
+        let obj3 = conjureChatTurns;
+        if (!obj3.isOutsideTurn(value5[sum])) {
+          let tmp3 = value5[sum];
+          let everyResult = null != tmp3;
+          if (everyResult) {
+            let str = "assistant";
+            everyResult = "assistant" === tmp3.role;
+          }
+          if (everyResult) {
+            everyResult = null == tmp3.turn_id;
+          }
+          if (everyResult) {
+            let steps = tmp3.steps;
+            everyResult = steps.every((kind) => "preview_ready" === kind.kind);
+          }
+          if (everyResult) {
+            let tmp6Result = conjureChatTurns;
+            everyResult = !tmp6Result.isOutsideTurn(tmp3);
+          }
+          if (everyResult) {
+            let tmp6Result2 = conjureChatTurns;
+            everyResult = !tmp6Result2.turnSettled(tmp3);
+          }
+          let num = -1;
+          if (everyResult) {
+            num = sum;
+          }
+          return num;
+        }
+      }
+      sum = sum + 1;
+    } while (sum < value5.length);
+  }
+  return -1;
+}
 let closure_3 = ["disposition"];
 let closure_4 = ["disposition"];
-let closure_5 = ["finished", "finished_at", "settledAsIdle"];
-let closure_6 = ["disposition"];
+let closure_5 = ["disposition"];
+let closure_6 = ["finished", "finished_at", "settledAsIdle"];
+let closure_7 = ["disposition"];
 let map = new Map();
 const map1 = new Map();
 const map2 = new Map();
-let closure_13 = [];
+let closure_14 = [];
 const map3 = new Map();
 const map4 = new Map();
 let set = new Set();
 const set1 = new Set();
-let closure_18 = [];
+const map5 = new Map();
+const map6 = new Map();
+const map7 = new Map();
+const map8 = new Map();
+let closure_23 = [];
 const Store = initializeDefault.Store;
 class ConjureChatStore extends Store {}
 const prototype = ConjureChatStore.prototype;
@@ -244,7 +418,14 @@ prototype["initialize"] = function initialize() {
 prototype["getMessages"] = function getMessages(arg0) {
   value = map.get(arg0);
   if (value == null) {
-    value = closure_18;
+    value = closure_23;
+  }
+  return value;
+};
+prototype["getQueuedMessages"] = function getQueuedMessages(arg0) {
+  value = map7.get(arg0);
+  if (value == null) {
+    value = closure_23;
   }
   return value;
 };
@@ -263,7 +444,7 @@ prototype["isThinking"] = function isThinking(id) {
   return conjureChatTurns.hasOpenTurn(map.get(id));
 };
 prototype["hasLoadedHistory"] = function hasLoadedHistory(projectId) {
-  return map5.has(projectId);
+  return map9.has(projectId);
 };
 prototype["isHistoryUnavailable"] = function isHistoryUnavailable(projectId) {
   return set2.has(projectId);
@@ -297,12 +478,16 @@ prototype["isCompacting"] = function isCompacting(projectId) {
   return set.has(projectId);
 };
 prototype["isSaving"] = function isSaving(arg0) {
-  return set1.has(arg0);
+  let hasItem = set1.has(arg0);
+  if (!hasItem) {
+    hasItem = map5.has(arg0);
+  }
+  return hasItem;
 };
 prototype["getActivityOrderedProjectIds"] = function getActivityOrderedProjectIds() {
-  return closure_13.slice();
+  return closure_14.slice();
 };
-const map5 = new Map();
+const map9 = new Map();
 const set2 = new Set();
 const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
   LOGOUT: function handleLogout() {
@@ -313,10 +498,12 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             if (0 === map4.size) {
               if (0 === set.size) {
                 if (0 === set1.size) {
-                  if (0 === map5.size) {
+                  if (0 === map9.size) {
                     if (0 === set2.size) {
-                      if (0 === closure_13.length) {
-                        return false;
+                      if (0 === map7.size) {
+                        if (0 === closure_14.length) {
+                          return false;
+                        }
                       }
                     }
                   }
@@ -335,16 +522,20 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     set.clear();
     set1.clear();
     map5.clear();
+    map6.clear();
+    map9.clear();
     set2.clear();
-    closure_13.length = 0;
+    map7.clear();
+    map8.clear();
+    closure_14.length = 0;
   },
   CONJURE_CHAT_HISTORY_SET: function handleChatHistorySet(arg0) {
     ({ projectId, entries, cursor, degraded } = arg0);
     set = undefined;
     c1 = undefined;
     let num;
-    value = map5.get(projectId);
-    if (map5.has(projectId)) {
+    value = map9.get(projectId);
+    if (map9.has(projectId)) {
       let value2 = map.get(projectId);
       if (value2 == null) {
         value2 = [];
@@ -357,7 +548,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (cursor == null) {
       tmp4 = null;
     }
-    const result = map5.set(projectId, tmp4);
+    const result = map9.set(projectId, tmp4);
     if (true === degraded) {
       set2.add(projectId);
     } else {
@@ -366,6 +557,9 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     map4.delete(projectId);
     set.delete(projectId);
     set1.delete(projectId);
+    map5.delete(projectId);
+    map7.delete(projectId);
+    map8.delete(projectId);
     set = new Set();
     const found = entries.filter((id) => {
       let tmp = null == id.id;
@@ -397,25 +591,25 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       if (value == null) {
         value = null;
       }
-      const result1 = map5.set(projectId, value);
+      const result1 = map9.set(projectId, value);
     }
-    let tmp18 = messagesFromHistoryResult;
+    let tmp21 = messagesFromHistoryResult;
     if (-1 !== num2) {
       const items1 = [];
       HermesBuiltin.arraySpread(
         messagesFromHistoryResult.slice(num),
         HermesBuiltin.arraySpread(items.slice(0, num2), 0),
       );
-      tmp18 = items1;
+      tmp21 = items1;
       const arraySpreadResult = HermesBuiltin.arraySpread(items.slice(0, num2), 0);
     }
-    const result2 = map.set(projectId, applyAgentReactions(tmp18));
+    const result2 = map.set(projectId, applyAgentReactions(tmp21));
     recordThinkingTransition(projectId);
   },
   CONJURE_CHAT_HISTORY_PREPEND: function handleChatHistoryPrepend(cursor) {
     ({ projectId, entries } = cursor);
     set = undefined;
-    const result = map5.set(projectId, cursor.cursor);
+    const result = map9.set(projectId, cursor.cursor);
     if (0 !== entries.length) {
       let items1 = map.get(projectId);
       if (items1 == null) {
@@ -461,68 +655,165 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (items2.some((id) => id.id === id)) {
       return false;
     } else {
-      const obj3 = { ts: timestamp, id, userId, attachments };
-      const newMessageResult = id(7809).newMessage("user", content, obj3);
-      let num2 = -1;
-      if (null != optimisticId) {
-        num2 = items2.findIndex((id) => id.id === optimisticId);
+      const value2 = map7.get(projectId);
+      let someResult;
+      if (value2 != null) {
+        someResult = value2.some((id) => id.id === id);
       }
-      if (-1 !== num2) {
-        newMessageResult.render_id = items2[num2].render_id;
-        items = [];
-        const arraySpreadResult = HermesBuiltin.arraySpread(items2.slice(0, num2), 0);
-        items[arraySpreadResult] = newMessageResult;
-        HermesBuiltin.arraySpread(items2.slice(num2 + 1), arraySpreadResult + 1);
-        const result = map.set(projectId, items);
-        recordThinkingTransition(projectId);
+      if (true === someResult) {
+        return false;
       } else {
-        const items1 = [];
-        items1[HermesBuiltin.arraySpread(items2, 0)] = newMessageResult;
-        let result1 = id(7811).isConjureAgentHiddenMessage(content);
-        if (!result1) {
-          result1 = id(7807).hasOpenTurn(items1);
-          const tmpResult3 = id(7807);
+        const obj2 = { ts: timestamp, id, userId, attachments };
+        const newMessageResult = conjureChatHistory.newMessage("user", content, obj2);
+        let num = -1;
+        if (null != optimisticId) {
+          num = items2.findIndex((id) => id.id === optimisticId);
         }
-        let tmp5 = items1;
-        if (!result1) {
-          let mapped = items1;
-          if (items1.some((disposition) => "queued" === disposition.disposition)) {
-            mapped = items1.map((disposition) => {
-              if ("queued" !== disposition.disposition) {
-                return disposition;
-              } else {
-                disposition = disposition.disposition;
-                return _objectWithoutProperties(disposition, closure_1_3);
-              }
-            });
+        if (-1 !== num) {
+          newMessageResult.render_id = items2[num].render_id;
+          items = [];
+          const arraySpreadResult = HermesBuiltin.arraySpread(items2.slice(0, num), 0);
+          items[arraySpreadResult] = newMessageResult;
+          HermesBuiltin.arraySpread(items2.slice(num + 1), arraySpreadResult + 1);
+          const result = map.set(projectId, items);
+          recordThinkingTransition(projectId);
+        } else {
+          const items1 = [];
+          items1[HermesBuiltin.arraySpread(items2, 0)] = newMessageResult;
+          let result1 = conjureAgentHiddenMessages.isConjureAgentHiddenMessage(content);
+          if (!result1) {
+            let hasOpenTurnResult = conjureChatTurns.hasOpenTurn(map.get(projectId));
+            if (!hasOpenTurnResult) {
+              hasOpenTurnResult = set1.has(projectId);
+            }
+            if (!hasOpenTurnResult) {
+              hasOpenTurnResult = map5.has(projectId);
+            }
+            result1 = hasOpenTurnResult;
+            const tmp19Result3 = conjureChatTurns;
           }
-          mapped.push(id(7809).newMessage("assistant", ""));
-          tmp5 = mapped;
-          const tmpResult4 = id(7809);
+          let tmp7 = items1;
+          if (!result1) {
+            let mapped = items1;
+            if (items1.some((disposition) => "queued" === disposition.disposition)) {
+              mapped = items1.map((disposition) => {
+                if ("queued" !== disposition.disposition) {
+                  return disposition;
+                } else {
+                  disposition = disposition.disposition;
+                  return _objectWithoutProperties(disposition, closure_1_4);
+                }
+              });
+            }
+            mapped.push(conjureChatHistory.newMessage("assistant", ""));
+            tmp7 = mapped;
+            const tmp19Result4 = conjureChatHistory;
+          }
+          const result2 = map.set(projectId, tmp7);
+          recordThinkingTransition(projectId);
+          const tmp19Result = conjureAgentHiddenMessages;
         }
-        const result2 = map.set(projectId, tmp5);
-        recordThinkingTransition(projectId);
-        const tmpResult = id(7811);
       }
-      const obj2 = id(7809);
     }
   },
   CONJURE_CHAT_MESSAGE_DISPOSITION: function handleChatMessageDisposition(arg0) {
     ({ projectId, id: require, activeTurnId, disposition } = arg0);
-    c1 = undefined;
-    value = map.get(projectId);
-    if (null == value) {
+    c2 = undefined;
+    value = map7.get(projectId);
+    let found;
+    if (value != null) {
+      found = value.find((id) => id.id === require);
+    }
+    if (null != value) {
+      if (null != found) {
+        if ("queued" === disposition) {
+          return false;
+        } else {
+          const found1 = value.filter((item) => item !== found);
+          if (0 === found1.length) {
+            map7.delete(projectId);
+            map8.delete(projectId);
+          } else {
+            const result = map7.set(projectId, found1);
+          }
+          let value4 = map.get(projectId);
+          if (value4 == null) {
+            value4 = [];
+          }
+          items = [];
+          items[HermesBuiltin.arraySpread(value4, 0)] = found;
+          const result1 = map.set(projectId, items);
+        }
+      }
+    }
+    const value5 = map.get(projectId);
+    if (null == value5) {
       return false;
     } else {
-      const findIndexResult = value.findIndex((id) => id.id === require);
-      c1 = findIndexResult;
+      const findIndexResult = value5.findIndex((id) => id.id === require);
+      c2 = findIndexResult;
       if (-1 === findIndexResult) {
         return false;
       } else {
-        let found = value;
+        if ("queued" === disposition) {
+          const findTurnSegmentResult = conjureChatTurns.findTurnSegment(value5, activeTurnId);
+          let turnSettledResult = -1 !== findTurnSegmentResult;
+          if (turnSettledResult) {
+            turnSettledResult = conjureChatTurns.turnSettled(value5[findTurnSegmentResult]);
+            const tmp79Result = conjureChatTurns;
+          }
+          if (turnSettledResult) {
+            turnSettledResult = -1 !== nextTurnPlaceholder(value5, findIndexResult);
+          }
+          if (turnSettledResult) {
+            return false;
+          } else {
+            const tmp13 = nextTurnPlaceholder(value5, findIndexResult);
+            const findOpenTurnResult = conjureChatTurns.findOpenTurn(value5);
+            let tmp15 = null != findOpenTurnResult && findOpenTurnResult !== value5[tmp13];
+            if (!tmp15) {
+              let tmp16 = -1 === tmp13;
+              if (tmp16) {
+                let hasOpenTurnResult = conjureChatTurns.hasOpenTurn(map.get(projectId));
+                if (!hasOpenTurnResult) {
+                  hasOpenTurnResult = set1.has(projectId);
+                }
+                if (!hasOpenTurnResult) {
+                  hasOpenTurnResult = map5.has(projectId);
+                }
+                tmp16 = hasOpenTurnResult;
+                const tmp79Result4 = conjureChatTurns;
+              }
+              tmp15 = tmp16;
+            }
+            if (tmp15) {
+              const items1 = [];
+              HermesBuiltin.arraySpread(
+                value5.slice(findIndexResult + 1),
+                HermesBuiltin.arraySpread(value5.slice(0, findIndexResult), 0),
+              );
+              const result2 = map.set(projectId, items1);
+              let value6 = map7.get(projectId);
+              if (value6 == null) {
+                value6 = [];
+              }
+              const items2 = [];
+              const obj3 = {};
+              const arraySpreadResult = HermesBuiltin.arraySpread(value5.slice(0, findIndexResult), 0);
+              const merged = Object.assign(tmp63);
+              obj3.disposition = disposition;
+              items2[HermesBuiltin.arraySpread(value6, 0)] = obj3;
+              const result3 = map7.set(projectId, items2);
+              const result4 = map8.set(projectId, activeTurnId);
+              const arraySpreadResult14 = HermesBuiltin.arraySpread(value6, 0);
+            }
+            const tmp79Result3 = conjureChatTurns;
+          }
+        }
+        let found2 = value5;
         if ("steered" === disposition) {
-          found = value.filter((in_reply_to, index) => {
-            let tmp = index <= c1;
+          found2 = value5.filter((in_reply_to, index) => {
+            let tmp = index <= c2;
             if (!tmp) {
               tmp = in_reply_to.in_reply_to !== require;
             }
@@ -532,115 +823,115 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             return tmp;
           });
         }
-        let arr3 = found;
-        if (found[findIndexResult].disposition !== disposition) {
-          items = [];
-          const arraySpreadResult = HermesBuiltin.arraySpread(found.slice(0, findIndexResult), 0);
-          const obj2 = {};
-          const merged = Object.assign(found[findIndexResult]);
-          obj2.disposition = disposition;
-          items[arraySpreadResult] = obj2;
-          HermesBuiltin.arraySpread(found.slice(findIndexResult + 1), arraySpreadResult + 1);
-          arr3 = items;
+        let arr6 = found2;
+        if (found2[findIndexResult].disposition !== disposition) {
+          const items3 = [];
+          const arraySpreadResult15 = HermesBuiltin.arraySpread(found2.slice(0, findIndexResult), 0);
+          const obj4 = {};
+          const merged1 = Object.assign(found2[findIndexResult]);
+          obj4.disposition = disposition;
+          items3[arraySpreadResult15] = obj4;
+          HermesBuiltin.arraySpread(found2.slice(findIndexResult + 1), arraySpreadResult15 + 1);
+          arr6 = items3;
         }
-        let num4 = -1;
+        let num7 = -1;
         if ("steered" === disposition) {
-          num4 = conjureChatTurns.findTurnSegment(arr3, activeTurnId);
+          num7 = conjureChatTurns.findTurnSegment(arr6, activeTurnId);
         }
-        let tmp9 = num4;
-        let arr5 = arr3;
+        let tmp29 = num7;
+        let arr8 = arr6;
         if ("steered" === disposition) {
-          tmp9 = num4;
-          arr5 = arr3;
-          if (-1 === num4) {
-            tmp9 = num4;
-            arr5 = arr3;
+          tmp29 = num7;
+          arr8 = arr6;
+          if (-1 === num7) {
+            tmp29 = num7;
+            arr8 = arr6;
             if (null != activeTurnId) {
-              const turnIndex = conjureChatTurns.resolveTurnIndex(arr3, activeTurnId);
-              tmp9 = num4;
-              arr5 = arr3;
+              const turnIndex = conjureChatTurns.resolveTurnIndex(arr6, activeTurnId);
+              tmp29 = num7;
+              arr8 = arr6;
               if (-1 !== turnIndex) {
-                tmp9 = num4;
-                arr5 = arr3;
+                tmp29 = num7;
+                arr8 = arr6;
                 if (turnIndex < findIndexResult) {
-                  const obj4 = {};
-                  const merged1 = Object.assign(arr3[turnIndex]);
-                  obj4.turn_id = activeTurnId;
-                  if (0 === obj4.steps.length) {
-                    const items1 = [];
-                    const arraySpreadResult12 = HermesBuiltin.arraySpread(
-                      arr3.slice(turnIndex + 1, findIndexResult + 1),
-                      HermesBuiltin.arraySpread(arr3.slice(0, turnIndex), 0),
+                  const obj5 = {};
+                  const merged2 = Object.assign(arr6[turnIndex]);
+                  obj5.turn_id = activeTurnId;
+                  if (0 === obj5.steps.length) {
+                    const items4 = [];
+                    const arraySpreadResult18 = HermesBuiltin.arraySpread(
+                      arr6.slice(turnIndex + 1, findIndexResult + 1),
+                      HermesBuiltin.arraySpread(arr6.slice(0, turnIndex), 0),
                     );
-                    items1[arraySpreadResult12] = obj4;
-                    HermesBuiltin.arraySpread(arr3.slice(findIndexResult + 1), arraySpreadResult12 + 1);
-                    const result = map.set(projectId, items1);
+                    items4[arraySpreadResult18] = obj5;
+                    HermesBuiltin.arraySpread(arr6.slice(findIndexResult + 1), arraySpreadResult18 + 1);
+                    const result5 = map.set(projectId, items4);
                     recordThinkingTransition(projectId);
-                    const arraySpreadResult11 = HermesBuiltin.arraySpread(arr3.slice(0, turnIndex), 0);
+                    const arraySpreadResult17 = HermesBuiltin.arraySpread(arr6.slice(0, turnIndex), 0);
                   } else {
-                    const items2 = [];
-                    const arraySpreadResult14 = HermesBuiltin.arraySpread(arr3.slice(0, turnIndex), 0);
-                    items2[arraySpreadResult14] = obj4;
-                    HermesBuiltin.arraySpread(arr3.slice(turnIndex + 1), arraySpreadResult14 + 1);
-                    tmp9 = turnIndex;
-                    arr5 = items2;
+                    const items5 = [];
+                    const arraySpreadResult20 = HermesBuiltin.arraySpread(arr6.slice(0, turnIndex), 0);
+                    items5[arraySpreadResult20] = obj5;
+                    HermesBuiltin.arraySpread(arr6.slice(turnIndex + 1), arraySpreadResult20 + 1);
+                    tmp29 = turnIndex;
+                    arr8 = items5;
                   }
                 }
               }
             }
           }
         }
-        if (-1 !== tmp9) {
-          if (tmp9 <= findIndexResult) {
-            let everyResult = null != tmp52;
+        if (-1 !== tmp29) {
+          if (tmp29 <= findIndexResult) {
+            let everyResult = null != tmp89;
             if (everyResult) {
-              everyResult = "assistant" === tmp52.role;
+              everyResult = "assistant" === tmp89.role;
             }
             if (everyResult) {
-              everyResult = null == tmp52.turn_id;
+              everyResult = null == tmp89.turn_id;
             }
             if (everyResult) {
-              const steps = tmp52.steps;
+              const steps = tmp89.steps;
               everyResult = steps.every((kind) => "preview_ready" === kind.kind);
             }
             if (everyResult) {
-              everyResult = !conjureChatTurns.isOutsideTurn(tmp52);
+              everyResult = !conjureChatTurns.isOutsideTurn(tmp89);
             }
             if (everyResult) {
-              everyResult = !conjureChatTurns.turnSettled(tmp52);
+              everyResult = !conjureChatTurns.turnSettled(tmp89);
             }
             if (everyResult) {
               let sum = findIndexResult + 2;
             } else {
               sum = findIndexResult + 1;
             }
-            const items3 = [,];
-            const arraySpreadResult16 = HermesBuiltin.arraySpread(arr5.slice(0, tmp9), 0);
-            const obj7 = {};
-            const merged2 = Object.assign(arr5[tmp9]);
-            obj7.continued = true;
-            let finished_at = arr5[tmp9].finished_at;
+            const items6 = [,];
+            const arraySpreadResult22 = HermesBuiltin.arraySpread(arr8.slice(0, tmp29), 0);
+            const obj6 = {};
+            const merged3 = Object.assign(arr8[tmp29]);
+            obj6.continued = true;
+            let finished_at = arr8[tmp29].finished_at;
             if (finished_at == null) {
               const _Date = Date;
               finished_at = Date.now();
             }
-            obj7.finished_at = finished_at;
-            items3[arraySpreadResult16] = obj7;
-            const arraySpreadResult17 = HermesBuiltin.arraySpread(
-              arr5.slice(tmp9 + 1, findIndexResult + 1),
-              arraySpreadResult16 + 1,
+            obj6.finished_at = finished_at;
+            items6[arraySpreadResult22] = obj6;
+            const arraySpreadResult23 = HermesBuiltin.arraySpread(
+              arr8.slice(tmp29 + 1, findIndexResult + 1),
+              arraySpreadResult22 + 1,
             );
-            const obj9 = { turnId: activeTurnId };
-            items3[arraySpreadResult17] = conjureChatHistory.newMessage("assistant", "", obj9);
-            HermesBuiltin.arraySpread(arr5.slice(sum), arraySpreadResult17 + 1);
-            const result1 = map.set(projectId, items3);
+            const obj8 = { turnId: activeTurnId };
+            items6[arraySpreadResult23] = conjureChatHistory.newMessage("assistant", "", obj8);
+            HermesBuiltin.arraySpread(arr8.slice(sum), arraySpreadResult23 + 1);
+            const result6 = map.set(projectId, items6);
             recordThinkingTransition(projectId);
           }
         }
-        if (arr5 !== value) {
-          const result2 = map.set(projectId, arr5);
+        if (arr8 !== value5) {
+          const result7 = map.set(projectId, arr8);
         }
-        return arr5 !== value;
+        return arr8 !== value5;
       }
     }
   },
@@ -673,41 +964,54 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
   CONJURE_CHAT_MESSAGE_CANCELLED: function handleChatMessageCancelled(withdrawn) {
     ({ projectId, id: require } = withdrawn);
     let id;
-    value = map.get(projectId);
-    if (null == value) {
-      return false;
+    value = map7.get(projectId);
+    let found;
+    if (value != null) {
+      found = value.filter((id) => id.id !== require);
+    }
+    if (null != value && null != found && found.length !== value.length) {
+      if (0 === found.length) {
+        map7.delete(projectId);
+        map8.delete(projectId);
+      } else {
+        const result = map7.set(projectId, found);
+      }
+    }
+    const value2 = map.get(projectId);
+    if (null == value2) {
+      return tmp2 && undefined;
     } else {
-      let tmp;
+      let tmp7;
       if (true === withdrawn.withdrawn) {
-        tmp = value[value.findIndex(value, (id) => id.id === require) + 1];
+        tmp7 = value2[value2.findIndex(value2, (id) => id.id === require) + 1];
       }
       id = null;
-      if (null != tmp) {
+      if (null != tmp7) {
         id = null;
-        if ("assistant" === tmp.role) {
+        if ("assistant" === tmp7.role) {
           id = null;
-          if ("" === tmp.content) {
+          if ("" === tmp7.content) {
             id = null;
-            if (null == tmp.turn_id) {
+            if (null == tmp7.turn_id) {
               id = null;
-              if (0 === tmp.steps.length) {
-                id = tmp.id;
+              if (0 === tmp7.steps.length) {
+                id = tmp7.id;
               }
             }
           }
         }
       }
-      const found = value.filter((id) => {
+      const found1 = value2.filter((id) => {
         let tmp2 = id.id !== require && id.in_reply_to !== tmp;
         if (tmp2) {
           tmp2 = id.id !== id;
         }
         return tmp2;
       });
-      if (found.length === value.length) {
-        return false;
+      if (found1.length === value2.length) {
+        return tmp2 && undefined;
       } else {
-        const result = map.set(projectId, found);
+        const result1 = map.set(projectId, found1);
         if (null != id) {
           recordThinkingTransition(projectId);
         }
@@ -724,71 +1028,80 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     } else if (value.some((id) => id.id === id)) {
       return false;
     } else {
-      const obj3 = { ts: timestamp, id, attachments };
-      const newMessageResult = id(7809).newMessage("assistant", content, obj3);
-      newMessageResult.kind = "side_reply";
-      newMessageResult.in_reply_to = inReplyTo;
-      const findIndexResult = value.findIndex((id) => id.id === inReplyTo);
-      if (-1 !== findIndexResult) {
-        const disposition = value[findIndexResult].disposition;
-        if (null != disposition) {
-          newMessageResult.acknowledges = disposition;
-        }
-        let tmp9 = tmp8;
-        if ("answered" === disposition) {
-          let everyResult = null != tmp10 && "assistant" === tmp10.role && null == tmp10.turn_id;
-          if (everyResult) {
-            const steps = tmp10.steps;
-            everyResult = steps.every((kind) => "preview_ready" === kind.kind);
+      const value2 = map7.get(projectId);
+      let someResult;
+      if (value2 != null) {
+        someResult = value2.some((id) => id.id === inReplyTo);
+      }
+      if (true === someResult) {
+        return false;
+      } else {
+        const obj2 = { ts: timestamp, id, attachments };
+        const newMessageResult = id(7810).newMessage("assistant", content, obj2);
+        newMessageResult.kind = "side_reply";
+        newMessageResult.in_reply_to = inReplyTo;
+        const findIndexResult = value.findIndex((id) => id.id === inReplyTo);
+        if (-1 !== findIndexResult) {
+          const disposition = value[findIndexResult].disposition;
+          if (null != disposition) {
+            newMessageResult.acknowledges = disposition;
           }
-          if (everyResult) {
-            everyResult = !id(7807).isOutsideTurn(tmp10);
-            const tmpResult = id(7807);
+          let tmp7 = tmp6;
+          if ("answered" === disposition) {
+            let everyResult = null != tmp8 && "assistant" === tmp8.role && null == tmp8.turn_id;
+            if (everyResult) {
+              const steps = tmp8.steps;
+              everyResult = steps.every((kind) => "preview_ready" === kind.kind);
+            }
+            if (everyResult) {
+              everyResult = !id(7808).isOutsideTurn(tmp8);
+              const tmp22Result = id(7808);
+            }
+            if (everyResult) {
+              everyResult = !id(7808).turnSettled(tmp8);
+              const tmp22Result3 = id(7808);
+            }
+            tmp7 = everyResult;
           }
-          if (everyResult) {
-            everyResult = !id(7807).turnSettled(tmp10);
-            const tmpResult3 = id(7807);
+          items = [];
+          const arraySpreadResult = HermesBuiltin.arraySpread(value.slice(0, findIndexResult + 1), 0);
+          items[arraySpreadResult] = newMessageResult;
+          if (tmp7) {
+            let sum = findIndexResult + 2;
+          } else {
+            sum = findIndexResult + 1;
           }
-          tmp9 = everyResult;
-        }
-        items = [];
-        const arraySpreadResult = HermesBuiltin.arraySpread(value.slice(0, findIndexResult + 1), 0);
-        items[arraySpreadResult] = newMessageResult;
-        if (tmp9) {
-          let sum = findIndexResult + 2;
-        } else {
-          sum = findIndexResult + 1;
-        }
-        const sum1 = arraySpreadResult + 1;
-        HermesBuiltin.arraySpread(value.slice(sum), sum1);
-        const findLastIndexResult = items.findLastIndex((role) => {
-          let tmp = "assistant" === role.role;
-          if (tmp) {
-            tmp = !id(dependencyMap[3]).isOutsideTurn(role);
-            const obj = id(dependencyMap[3]);
-          }
-          return tmp;
-        });
-        if ("answered" === disposition) {
-          if (-1 !== findLastIndexResult) {
-            if (findLastIndexResult < findIndexResult) {
-              if (!tmpResult4.turnSettled(items[findLastIndexResult])) {
-                items.splice(findIndexResult + 1, 0, _slicedToArray(items.splice(findLastIndexResult, 1), 1)[0]);
+          const sum1 = arraySpreadResult + 1;
+          HermesBuiltin.arraySpread(value.slice(sum), sum1);
+          const findLastIndexResult = items.findLastIndex((role) => {
+            let tmp = "assistant" === role.role;
+            if (tmp) {
+              tmp = !id(dependencyMap[3]).isOutsideTurn(role);
+              const obj = id(dependencyMap[3]);
+            }
+            return tmp;
+          });
+          if ("answered" === disposition) {
+            if (-1 !== findLastIndexResult) {
+              if (findLastIndexResult < findIndexResult) {
+                if (!tmp22Result4.turnSettled(items[findLastIndexResult])) {
+                  items.splice(findIndexResult + 1, 0, _slicedToArray(items.splice(findLastIndexResult, 1), 1)[0]);
+                }
+                tmp22Result4 = id(7808);
               }
-              tmpResult4 = id(7807);
             }
           }
+          const result = map.set(projectId, items);
+          if (tmp7) {
+            recordThinkingTransition(projectId);
+          }
+        } else {
+          const items1 = [];
+          items1[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
+          const result1 = map.set(projectId, items1);
         }
-        const result = map.set(projectId, items);
-        if (tmp9) {
-          recordThinkingTransition(projectId);
-        }
-      } else {
-        const items1 = [];
-        items1[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
-        const result1 = map.set(projectId, items1);
+        const obj6 = id(7810);
       }
-      const obj2 = id(7809);
     }
   },
   CONJURE_CHAT_PUBLISH_NOTICE: function handleChatPublishNotice(arg0) {
@@ -801,7 +1114,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id };
-      const newMessageResult = id(7809).newMessage("assistant", content, obj3);
+      const newMessageResult = id(7810).newMessage("assistant", content, obj3);
       newMessageResult.kind = "publish_notice";
       newMessageResult.publishNotice = publishNotice;
       newMessageResult.finished = true;
@@ -819,7 +1132,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         if (!tmpResult.turnSettled(value[findLastIndexResult])) {
           turn_id = value[findLastIndexResult];
         }
-        tmpResult = id(7807);
+        tmpResult = id(7808);
       }
       if (null != turn_id) {
         if (0 !== turn_id.steps.length) {
@@ -849,9 +1162,9 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             obj6 = {};
           }
           arraySpreadResult4 = arraySpreadResult4 + 1;
-          items[arraySpreadResult4] = id(7809).newMessage("assistant", "", obj6);
+          items[arraySpreadResult4] = id(7810).newMessage("assistant", "", obj6);
           items = map.set(projectId, items);
-          const tmpResult2 = id(7809);
+          const tmpResult2 = id(7810);
         } else {
           const items1 = [,];
           const arraySpreadResult6 = HermesBuiltin.arraySpread(
@@ -868,7 +1181,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         items2[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
         const result1 = map.set(projectId, items2);
       }
-      const obj2 = id(7809);
+      const obj2 = id(7810);
     }
   },
   CONJURE_CHAT_PROJECT_EVENT: function handleChatProjectEvent(arg0) {
@@ -901,8 +1214,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (!tmp2) {
       let tmp5 = null != value;
       if (tmp5) {
-        tmp5 = -1 !== step(7807).resolveTurnIndex(value, undefined);
-        let obj2 = step(7807);
+        tmp5 = -1 !== step(7808).resolveTurnIndex(value, undefined);
+        let obj2 = step(7808);
       }
       tmp2 = tmp5;
     }
@@ -926,8 +1239,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     }
     return tmp2;
   },
-  CONJURE_CHAT_TURN_FINISHED: function handleChatTurnFinished(turnId) {
-    ({ projectId, summary: require } = turnId);
+  CONJURE_CHAT_TURN_FINISHED: function handleChatTurnFinished(awaitsRelease) {
+    ({ projectId, summary: require, turnId } = awaitsRelease);
     value = map.get(projectId);
     let someResult = null != value;
     if (someResult) {
@@ -940,13 +1253,20 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
           if (null == disposition.disposition) {
             return disposition;
           } else {
-            disposition = disposition.disposition;
-            return _objectWithoutProperties(disposition, closure_1_4);
+            const tmp3 = _objectWithoutProperties(disposition, closure_1_5);
+            let tmp4 = tmp3;
+            if ("queued" !== disposition.disposition) {
+              const obj = {};
+              const merged = Object.assign(tmp3);
+              obj.handledMidTurn = true;
+              tmp4 = obj;
+            }
+            return tmp4;
           }
         }),
       );
     }
-    patchTurn(projectId, turnId.turnId, (content) => {
+    patchTurn(projectId, turnId, (content) => {
       const obj = {};
       const merged = Object.assign(content);
       obj.finished = true;
@@ -969,8 +1289,138 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       set.delete(projectId);
     }
     set1.delete(projectId);
+    if (tmp11) {
+      const value3 = map.get(projectId);
+      if (null != value3) {
+        const value4 = map5.get(projectId);
+        let turnId1;
+        if (value4 != null) {
+          turnId1 = value4.turnId;
+        }
+        if (turnId1 !== turnId) {
+          if (map6.get(projectId) !== turnId) {
+            const findTurnSegmentResult = conjureChatTurns.findTurnSegment(value3, turnId);
+            let tmp16 = -1 === findTurnSegmentResult;
+            if (!tmp16) {
+              tmp16 = !conjureChatTurns.turnSettled(value3[findTurnSegmentResult]);
+              const tmp4Result2 = conjureChatTurns;
+            }
+            if (!tmp16) {
+              const obj3 = { turnId, replayed: false };
+              const result1 = map5.set(projectId, obj3);
+            }
+            const tmp4Result = conjureChatTurns;
+          }
+        }
+      }
+    }
     recordThinkingTransition(projectId);
     obj2 = conjureChatTurns;
+    tmp11 = true === awaitsRelease.awaitsRelease && null != turnId;
+  },
+  CONJURE_CHAT_TURN_FINISHING: function handleChatTurnFinishing(arg0) {
+    ({ projectId, turnId, replayed } = arg0);
+    if (replayed === undefined) {
+      replayed = false;
+    }
+    value = map.get(projectId);
+    let flag = false;
+    if (null != value) {
+      const value2 = map5.get(projectId);
+      let turnId1;
+      if (value2 != null) {
+        turnId1 = value2.turnId;
+      }
+      flag = false;
+      if (turnId1 !== turnId) {
+        flag = false;
+        if (map6.get(projectId) !== turnId) {
+          const findTurnSegmentResult = conjureChatTurns.findTurnSegment(value, turnId);
+          let tmp7 = -1 === findTurnSegmentResult;
+          if (!tmp7) {
+            tmp7 = !conjureChatTurns.turnSettled(value[findTurnSegmentResult]);
+            const tmp4Result = conjureChatTurns;
+          }
+          let flag2 = !tmp7;
+          if (!tmp7) {
+            const obj3 = { turnId, replayed };
+            const result = map5.set(projectId, obj3);
+            flag2 = true;
+          }
+          flag = flag2;
+        }
+      }
+    }
+    return flag && undefined;
+  },
+  CONJURE_CHAT_TURN_RELEASED: function handleChatTurnReleased(arg0) {
+    ({ projectId, turnId } = arg0);
+    const result = map6.set(projectId, turnId);
+    value = map5.get(projectId);
+    let turnId1;
+    if (value != null) {
+      turnId1 = value.turnId;
+    }
+    if (turnId1 !== turnId) {
+      return false;
+    } else {
+      map5.delete(projectId);
+      releaseQueued(projectId, { keepTags: true });
+      const value2 = map.get(projectId);
+      if (null != value2) {
+        const replayed = value.replayed;
+        let diff = value2.length - 1;
+        let flag = false;
+        if (0 <= diff) {
+          let str = value2[diff];
+          while ("user" !== str.role) {
+            let obj2 = conjureChatTurns;
+            flag = false;
+            if (obj2.isOutsideTurn(str)) {
+              diff = diff - 1;
+              flag = false;
+            }
+          }
+          if (null != str.disposition) {
+            str = "queued";
+            let tmp8 = "queued" === str.disposition;
+          } else {
+            tmp8 = !replayed;
+            if (!replayed) {
+              tmp8 = true !== `queued`.handledMidTurn;
+            }
+            if (tmp8) {
+              tmp8 = !conjureAgentHiddenMessages.isConjureAgentHiddenMessage(str.content);
+            }
+          }
+        }
+        let mapped = value2;
+        if (value2.some((disposition) => "queued" === disposition.disposition)) {
+          mapped = value2.map((disposition) => {
+            if ("queued" !== disposition.disposition) {
+              return disposition;
+            } else {
+              disposition = disposition.disposition;
+              return _objectWithoutProperties(disposition, closure_1_4);
+            }
+          });
+        }
+        if (flag) {
+          mapped.push(conjureChatHistory.newMessage("assistant", ""));
+        }
+        if (tmp15) {
+          let tmp16 = mapped;
+          if (mapped === value2) {
+            items = [];
+            HermesBuiltin.arraySpread(mapped, 0);
+            tmp16 = items;
+          }
+          const result1 = map.set(projectId, tmp16);
+          recordThinkingTransition(projectId);
+        }
+        tmp15 = mapped !== value2 || flag;
+      }
+    }
   },
   CONJURE_CHAT_INTERRUPTED: function handleChatInterrupted(projectId) {
     projectId = projectId.projectId;
@@ -989,18 +1439,22 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     }
   },
   CONJURE_CHAT_RUNNING_TURN_SET: function handleChatRunningTurnSet(arg0) {
-    ({ projectId, turnId: require } = arg0);
-    value = map.get(projectId);
-    c1 = value;
-    if (null == value) {
-      return false;
+    ({ projectId, turnId } = arg0);
+    let value2;
+    value = map5.get(projectId);
+    if (null != turnId && null != value && value.turnId !== turnId) {
+      map5.delete(projectId);
+    }
+    value2 = map.get(projectId);
+    if (null == value2) {
+      return tmp2 && undefined;
     } else {
-      const mapped = value.map((settledAsIdle, index) => {
-        if (null != closure_1_0) {
+      const mapped = value2.map((settledAsIdle, index) => {
+        if (null != turnId) {
           if (true === settledAsIdle.settledAsIdle) {
-            if (obj.isSegmentOfTurn(settledAsIdle, closure_1_0)) {
+            if (obj.isSegmentOfTurn(settledAsIdle, turnId)) {
               ({ finished, finished_at, settledAsIdle } = settledAsIdle);
-              return _objectWithoutProperties(settledAsIdle, closure_5);
+              return _objectWithoutProperties(settledAsIdle, closure_6);
             }
             obj = conjureChatTurns;
           }
@@ -1011,19 +1465,19 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
           if (!obj6.isOutsideTurn(settledAsIdle)) {
             tmp4 = settledAsIdle;
             if (!obj2.turnSettled(settledAsIdle)) {
-              if (null == closure_1_0) {
+              if (null == turnId) {
                 let flag2 = false;
-                if (null == _undefined[index].turn_id) {
+                if (null == value2[index].turn_id) {
                   flag2 = false;
                   if (tmp11.steps.length <= 0) {
                     let diff = index - 1;
                     flag2 = false;
                     if (0 <= diff) {
                       flag2 = true;
-                      while ("user" !== _undefined[diff].role) {
+                      while ("user" !== value2[diff].role) {
                         let obj4 = conjureChatTurns;
                         flag2 = false;
-                        if (!obj4.isOutsideTurn(_undefined[diff])) {
+                        if (!obj4.isOutsideTurn(value2[diff])) {
                           break;
                         } else {
                           diff = diff - 1;
@@ -1058,8 +1512,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         }
         return tmp4;
       });
-      if (mapped.every((item, index) => item === _undefined[index])) {
-        return false;
+      if (mapped.every((item, index) => item === value2[index])) {
+        return tmp2 && undefined;
       } else {
         const result = map.set(projectId, mapped);
         recordThinkingTransition(projectId);
@@ -1202,8 +1656,10 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         return false;
       }
     }
+    let tmp = releaseQueued(projectId);
     const deleteResult = set.delete(projectId);
-    let deleteResult2 = map4.delete(projectId);
+    const deleteResult1 = set1.delete(projectId);
+    let deleteResult3 = map4.delete(projectId);
     value = map.get(projectId);
     if (null != value) {
       if (
@@ -1220,7 +1676,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
           value.map((disposition) => {
             if (null != disposition.disposition) {
               disposition = disposition.disposition;
-              return _objectWithoutProperties(disposition, closure_1_6);
+              return _objectWithoutProperties(disposition, closure_1_7);
             } else {
               let tmp7 = disposition;
               if ("assistant" === disposition.role) {
@@ -1247,20 +1703,26 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         recordThinkingTransition(projectId);
       }
     }
-    if (!deleteResult2) {
-      deleteResult2 = deleteResult;
+    if (!deleteResult3) {
+      deleteResult3 = deleteResult;
     }
-    if (!deleteResult2) {
-      deleteResult2 = deleteResult1;
+    if (!deleteResult3) {
+      deleteResult3 = deleteResult1;
     }
-    return deleteResult2 && undefined;
+    if (!deleteResult3) {
+      deleteResult3 = deleteResult2;
+    }
+    if (!deleteResult3) {
+      deleteResult3 = tmp;
+    }
+    return deleteResult3 && undefined;
   },
   CONJURE_PROJECT_CREATE_SUCCESS: function handleProjectCreateSuccess(project) {
     project = project.project;
-    if (map5.has(project.id)) {
+    if (map9.has(project.id)) {
       return false;
     } else {
-      const result = map5.set(project.id, null);
+      const result = map9.set(project.id, null);
     }
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
@@ -1269,7 +1731,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     }
   },
   CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess() {
-    items = [...map.keys(), ...map5.keys(), ...map1.keys(), ...map2.keys(), ...map3.keys()];
+    items = [...map.keys(), ...map9.keys(), ...map1.keys(), ...map2.keys(), ...map3.keys()];
     let flag = false;
     const iter = new Set(items)[Symbol.iterator]();
     const nextResult = iter.next();
@@ -1292,7 +1754,7 @@ let result = size.fileFinishedImporting("modules/conjure/chat/ConjureChatStore.t
 
 export default conjureChatStore;
 export function getOlderHistoryCursor(arg0) {
-  value = map5.get(arg0);
+  value = map9.get(arg0);
   if (value == null) {
     value = null;
   }

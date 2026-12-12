@@ -24,7 +24,7 @@ let closure_49 = async function _migrateDefaultStorage() {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -301,7 +301,7 @@ const ClipsConstants = fn(6574);
 } = ClipsConstants);
 const Constants = fn(1071);
 ({ MessageAttachmentFlags: closure_15, MessageReferenceTypes: closure_16, VoiceFlags: closure_17 } = Constants);
-const StreamSettingsConstants = fn(5548);
+const StreamSettingsConstants = fn(5546);
 const ApplicationStreamFPS = StreamSettingsConstants.ApplicationStreamFPS;
 let c19 = "default";
 let c20 = "Discord Clips";
@@ -344,7 +344,7 @@ let clipsSettings = {
   maxAutoClips: 20,
   clipSignals: { enableDistributedSignals: true, enableGameSignals: true },
   debugTooltipsEnabled: false,
-  enableAutoclipping: "formatToPlainString",
+  enableAutoclipping: "String",
   showPovClipsInGallery: null,
   autoDeleteEnabled: null,
   autoDeleteScope: ClipsAutoDeleteScope.AUTO,
@@ -355,7 +355,7 @@ obj2 = {
   clipsSettings,
   hardwareClassification: null,
   hardwareClassificationVersion: 0,
-  clipsDefaultSettingsState: fn(15991).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE,
+  clipsDefaultSettingsState: fn(16019).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE,
   hasAutoEnabledClipsForHardware: false,
   newClipIds: [],
   hasClips: false,
@@ -527,9 +527,9 @@ prototype["isClipsEnabledForUser"] = function isClipsEnabledForUser(userId) {
   }
   return flag;
 };
-prototype["isVoiceRecordingAllowedForUser"] = function isVoiceRecordingAllowedForUser(id) {
+prototype["isVoiceRecordingAllowedForUser"] = function isVoiceRecordingAllowedForUser(arg0) {
   let flag;
-  if (dependencyMap2[id] != null) {
+  if (dependencyMap2[arg0] != null) {
     flag = tmp.allowVoiceRecording;
   }
   if (flag == null) {
@@ -1047,7 +1047,7 @@ const clipsStoreClass = new ClipsStoreClass(DispatcherDefault, {
     sum = sum + 1;
     map.delete(id.id);
     for (const item10017 of tmp6) {
-      let removeClipResult = item10017.removeClip(arg0.id);
+      let removeClipResult = item10017.removeClip(arg0.id, arg0.source);
       continue;
     }
     delete tmp3[tmp2];

@@ -91,7 +91,7 @@ export function useHandleUseNow(product) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -109,7 +109,7 @@ export function useHandleUseNow(product) {
               closure_130_0 = undefined;
               if (!memo) {
                 c7 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 tmp4(true);
                 const obj5 = {};

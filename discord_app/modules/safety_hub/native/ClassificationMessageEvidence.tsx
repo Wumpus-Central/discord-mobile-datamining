@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
   Image: metroImportDefault,
   ActivityIndicator: closure_8,
 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(8040);
+const SafetyHubConstants = fn(8045);
 ({
   DEFAULT_MEDIA_MAX_WIDTH: closure_12,
   DEFAULT_MEDIA_MAX_HEIGHT: map1,
@@ -27,7 +27,7 @@ const MessageTypes = fn(1071).MessageTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const rowGenerator = new RowGeneratorDefault();
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_21 = createStyles.createStyles({ dummyVideoAttachments: { width: 0, height: 0 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/ClassificationMessageEvidence.tsx");
@@ -47,11 +47,11 @@ export default function ClassificationEvidence(arg0) {
   let tmp5 = first1;
   const items1 = [id];
   const resolveAssetSource = first3.resolveAssetSource;
-  if (obj3.useStateFromStores(items1, () => ref(5249).isThemeLight(id.theme))) {
-    let assetSource = resolveAssetSource(tmp11(12570));
+  if (obj3.useStateFromStores(items1, () => ref(5251).isThemeLight(id.theme))) {
+    let assetSource = resolveAssetSource(tmp11(12585));
     let tmp13 = tmp11;
   } else {
-    assetSource = resolveAssetSource(tmp11(12571));
+    assetSource = resolveAssetSource(tmp11(12586));
     tmp13 = tmp11;
   }
   let first2 = arg0.flaggedContent[0];
@@ -73,10 +73,10 @@ export default function ClassificationEvidence(arg0) {
         str = "";
       }
       obj.filename = str;
-      obj.flags = ref(8039).getSpoilerFlagsForAttachment(filename);
+      obj.flags = ref(8044).getSpoilerFlagsForAttachment(filename);
       obj.size = 0;
       obj.proxy_url = filename.url;
-      const obj2 = ref(8039);
+      const obj2 = ref(8044);
       if (obj3.isImageFile(filename.filename)) {
         const obj4 = {};
         const merged1 = Object.assign(obj);
@@ -234,7 +234,7 @@ export default function ClassificationEvidence(arg0) {
     obj5.children = first2.map((uri, index) => {
       closure_0 = uri;
       return closure_1_18(
-        first(8949),
+        first(8954),
         {
           source: { uri: uri.url },
           onLoad(arg0) {
@@ -260,9 +260,9 @@ export default function ClassificationEvidence(arg0) {
     let obj10 = obj4;
   } else {
     const obj6 = { ref, onTapImage: callback, inverted: false };
-    const items9 = [closure_18(tmp13(12209), obj6)];
+    const items9 = [closure_18(tmp13(12225), obj6)];
     const obj7 = { rowGenerator, message: null, modifyRow: null, pointerEvents: "none" };
-    const tmp13Result = tmp13(10053);
+    const tmp13Result = tmp13(10060);
     const obj8 = {
       id: first2.id,
       timestamp: null,

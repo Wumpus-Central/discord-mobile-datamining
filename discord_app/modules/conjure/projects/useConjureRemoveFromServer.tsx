@@ -75,7 +75,7 @@ export default function useConjureRemoveFromServer(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -105,7 +105,7 @@ export default function useConjureRemoveFromServer(arg0) {
               obj4.alsoRemovePreviewBot = alsoRemovePreviewBot;
               c3 = 2;
               c4 = 1;
-              const obj5 = { value: closure_0(10851).unpublishProject(projectId, obj4), done: false };
+              const obj5 = { value: closure_0(10858).unpublishProject(projectId, obj4), done: false };
               return obj5;
             }
           } else {

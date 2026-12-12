@@ -72,6 +72,8 @@ const obj = {
   [38]: "NITRO_HOME_SECTION_HEADER",
   ORBS_CONFIRMATION_MODAL: 39,
   [39]: "ORBS_CONFIRMATION_MODAL",
+  SHOP_GIFT_ICON: 40,
+  [40]: "SHOP_GIFT_ICON",
 };
 const items = [, , , , ,];
 ({
@@ -121,6 +123,7 @@ export const MarketingSurfaceTypeByKind = {
   announcementModalTwoPanel: obj.ANNOUNCEMENT_MODAL_TWO_PANEL,
   nitroHomeSectionHeader: obj.NITRO_HOME_SECTION_HEADER,
   orbsConfirmationModal: obj.ORBS_CONFIRMATION_MODAL,
+  shopGiftIcon: obj.SHOP_GIFT_ICON,
 };
 export const MarketingSurfaceKindByType = {
   [obj.ANNOUNCEMENT_MODAL_VARIANT_1]: "announcementModalVariant1",
@@ -158,5 +161,6 @@ export const MarketingSurfaceKindByType = {
   [obj.ANNOUNCEMENT_MODAL_TWO_PANEL]: "announcementModalTwoPanel",
   [obj.NITRO_HOME_SECTION_HEADER]: "nitroHomeSectionHeader",
   [obj.ORBS_CONFIRMATION_MODAL]: "orbsConfirmationModal",
+  [obj.SHOP_GIFT_ICON]: "shopGiftIcon",
 };
 export const MARKETING_SURFACE_TYPES_WITH_LOCALIZED_STRING_VARIABLES = new Set(items);

@@ -90,8 +90,8 @@ function syncStickers(id, stickers, setPartition) {
     }
   }
 }
-const TypeTag = fn(5107).TypeTag;
-const LibdiscoreStore = fn(5114).LibdiscoreStore;
+const TypeTag = fn(5109).TypeTag;
+const LibdiscoreStore = fn(5116).LibdiscoreStore;
 class GuildStickersStore extends LibdiscoreStore {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -137,7 +137,7 @@ prototype["stateWrapper"] = function stateWrapper() {
   return this.database;
 };
 GuildStickersStore.displayName = "GuildStickersStore";
-const LibdiscoreBatchStoreRefactorExperiment = fn(5117).LibdiscoreBatchStoreRefactorExperiment;
+const LibdiscoreBatchStoreRefactorExperiment = fn(5119).LibdiscoreBatchStoreRefactorExperiment;
 const guildStickersStore = new GuildStickersStore(
   {
     LOGOUT(arg0, clear) {

@@ -108,7 +108,7 @@ const CheckpointConstants = fn(6173);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   scroll: { flexGrow: 0 },
   scrollContent: { paddingHorizontal: PX_16 },
@@ -373,7 +373,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
         } else if (closure_8) {
           const obj = { selectedOption: activeCustomizationOption, onSelectOption };
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(12937, dependencyMap.paths),
+            asyncRequireImpl(12952, dependencyMap.paths),
             "CheckpointFinalizeTraitPicker",
             obj,
           );
@@ -386,7 +386,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
       handleTabLayout("more", nativeEvent);
     };
     const obj6 = { color: tmp15, size: "xs" };
-    obj3.trailing = str(tmp2(12938).ChevronSmallDownIcon, obj6);
+    obj3.trailing = str(tmp2(12953).ChevronSmallDownIcon, obj6);
     items2[1] = str(ref2, obj3);
     obj2.children = items2;
     obj.children = tmp20(tmp21, obj2);

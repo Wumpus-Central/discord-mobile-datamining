@@ -1,7 +1,7 @@
 // discord_app/design/components/DragAndDrop/native/SortableGestureDetector.native.tsx
 import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import NativeViewDefault from "../../../../modules/core/native/NativeView.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07023_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07024_LegacyBaseButton.js";
 import roundToNearestPixelDefault from "../../../../modules/voice_panel/native/utils/roundToNearestPixel.tsx";
 import SortableAnnouncements from "SortableAnnouncements.native.tsx";
 import SortableHaptics from "SortableHaptics.native.tsx";

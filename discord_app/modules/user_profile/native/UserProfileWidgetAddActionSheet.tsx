@@ -6,7 +6,7 @@ import _modDef4381 from "../../conjure/intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import BottomSheetModal from "../../../../_runtime/06995_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/06996_BottomSheetModal.js";
 import BottomSheetTitleHeader from "../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import SegmentedControlState from "../../../design/components/SegmentedControl/native/SegmentedControlState.native.tsx";
@@ -101,7 +101,7 @@ function hideSheet() {
 }
 function ServerWidgetOptionRow(widget) {
   widget = widget.widget;
-  const getOrFetchApplication = widget(7672).useGetOrFetchApplication(widget.applicationId);
+  const getOrFetchApplication = widget(7673).useGetOrFetchApplication(widget.applicationId);
   let str;
   if (getOrFetchApplication != null) {
     str = getOrFetchApplication.name;
@@ -110,15 +110,15 @@ function ServerWidgetOptionRow(widget) {
     str = "";
   }
   const obj2 = { icon: null, label: null, subLabel: null, onPress: null };
-  const obj = widget(7672);
-  obj2.icon = closure_6(widget(6856).TableRow.Icon, { IconComponent: widget(13114).CirclePlusIcon });
+  const obj = widget(7673);
+  obj2.icon = closure_6(widget(6857).TableRow.Icon, { IconComponent: widget(13129).CirclePlusIcon });
   obj2.label = str;
   const intl = tmp(1113).intl;
   obj2.subLabel = intl.formatToPlainString(_modDef4381.ZZywee, { applicationName: str });
   obj2.onPress = function onPress() {
     return turnOnConjureServerWidgetDefault(widget.applicationId, hideSheet);
   };
-  return closure_6(widget(6856).TableRow, obj2);
+  return closure_6(widget(6857).TableRow, obj2);
 }
 function ServerWidgetsOptionsPage(offers) {
   offers = offers.offers;
@@ -149,7 +149,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const UserProfileWidgetAddActionSheet = "UserProfileWidgetAddActionSheet";
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { flex: 1, gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 },
   tabs: null,

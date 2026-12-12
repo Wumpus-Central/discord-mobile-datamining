@@ -65,14 +65,14 @@ function answerFor(cmd) {
       if (obj2.hasConjurePreviewGameCapture(applicationId)) {
         if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(15169);
+          obj = obj(15189);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
         } else {
           obj4 = { result: null, answered: "screen capture allowed for the selected game capture" };
           const obj5 = { permissions: null };
-          const prop = obj(10844).CONJURE_DEVICE_PERMISSION_NAMES;
+          const prop = obj(10851).CONJURE_DEVICE_PERMISSION_NAMES;
           obj5.permissions = prop.map((permission) => {
             if ("screen_capture" === permission) {
               const obj2 = { permission, state: "granted" };
@@ -247,6 +247,14 @@ let obj = {
     result: { status: "permission_denied" },
     answered: "denied; an agent may not read local clips",
   }),
+  [RPCCommands.CREATE_LOCAL_CLIP]: () => ({
+    result: { status: "permission_denied" },
+    answered: "denied; an agent may not save a clip for the user",
+  }),
+  [RPCCommands.END_LOCAL_CLIPS_SESSION]: () => ({
+    result: { status: "permission_denied" },
+    answered: "denied; an agent may not end a Clips session for the user",
+  }),
   [RPCCommands.SELECT_VOICE_CHANNEL]: (args) => {
     const channel_id = args.args.channel_id;
     let subject;
@@ -264,14 +272,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({
-    result: "code",
-    answered: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004431135675436169,
-  }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({
-    result: "code",
-    answered: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004431135675436169,
-  }),
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "color", answered: "test" }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "color", answered: "test" }),
 };
 let closure_7 = {
   drain() {
@@ -308,7 +310,7 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
     } else {
       tmp9 = null;
     }
-    let result = obj2(7795).setRpcCommandInterceptor(tmp9);
+    let result = obj2(7796).setRpcCommandInterceptor(tmp9);
     const obj3 = {
       iframeId,
       drain() {

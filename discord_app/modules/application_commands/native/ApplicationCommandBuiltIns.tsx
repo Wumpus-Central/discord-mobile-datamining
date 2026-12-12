@@ -10,8 +10,8 @@ let obj = {
   untranslatedName: "leave",
   displayName: "leave",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8310).ApplicationCommandInputType.BUILT_IN,
-  applicationId: fn(6729).BuiltInSectionId.BUILT_IN,
+  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  applicationId: fn(6730).BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
@@ -71,8 +71,8 @@ obj.execute = function execute(arg0, channel) {
         MessageActionCreatorsDefault.sendBotMessage(channel.id, intl.string(require("util").t["YOsuT/"]));
       }
     };
-    const result = channel(9975).openLeaveGroupDMConfirmationAlert(obj6);
-    const tmp4Result = channel(9975);
+    const result = channel(9982).openLeaveGroupDMConfirmationAlert(obj6);
+    const tmp4Result = channel(9982);
   }
 };
 const items = [obj];

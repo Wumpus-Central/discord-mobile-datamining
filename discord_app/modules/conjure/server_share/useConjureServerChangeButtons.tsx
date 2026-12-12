@@ -7,7 +7,7 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isProjectOwner = fn(5425).isProjectOwner;
+const isProjectOwner = fn(5423).isProjectOwner;
 let obj = {
   add_to_server: _modDef4381["7SD3ul"],
   remove_from_server: _modDef4381.ErhKil,

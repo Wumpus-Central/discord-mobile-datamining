@@ -102,6 +102,13 @@ let obj = {
       nonce: body.nonce,
     });
   },
+  turn_released(turnId, projectId) {
+    DispatcherDefault.dispatch({
+      type: "CONJURE_CHAT_TURN_RELEASED",
+      projectId: projectId.projectId,
+      turnId: turnId.turn_id,
+    });
+  },
   provisional_todo(turnId, projectId) {
     DispatcherDefault.dispatch({
       type: "CONJURE_CHAT_PROVISIONAL_TODO",

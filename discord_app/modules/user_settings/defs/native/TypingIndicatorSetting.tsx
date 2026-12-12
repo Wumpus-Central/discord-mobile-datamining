@@ -9,30 +9,30 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let DismissibleBadgeUtils = fn(16754);
+let DismissibleBadgeUtils = fn(16783);
 let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
-  fn(5074).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
+  fn(5076).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
   function useCanShowLaunchBadge() {
     return !CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting")
       .enabled;
   },
 );
-DismissibleBadgeUtils = fn(16754);
+DismissibleBadgeUtils = fn(16783);
 let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
-  fn(5074).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
+  fn(5076).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
   function useCanShowNewPresetsBadge() {
     return CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting")
       .enabled;
   },
 );
-const SettingBuilders = fn(11869);
+const SettingBuilders = fn(11882);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(_modDef4383["pT+BVM"]);
   },
   parent: null,
-  IconComponent: fn(17504).ChatDotsIcon,
+  IconComponent: fn(17542).ChatDotsIcon,
   useTrailing() {
     const obj = CustomTypingIndicatorNewPresetsExperiment;
     const DismissibleContent = dismissible_content.DismissibleContent;
@@ -48,7 +48,7 @@ const route = SettingBuilders.createRoute({
     );
   },
   usePreNavigationAction() {
-    enabled = enabled(17503).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
+    enabled = enabled(17541).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     const tmp = closure_5();
     closure_1 = tmp;
     const tmp2 = closure_6();

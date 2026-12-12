@@ -33,7 +33,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   loadingContainer: {
     flex: 1,
@@ -394,9 +394,9 @@ export default function GameProfileScreen(hideClaim) {
   const items20 = [gameId, source, sourceUserId, viewId];
   const effect4 = obj2.useEffect(
     () => () => {
-      const guildIdAndVerifiedFromInvite = c0(9408).getGuildIdAndVerifiedFromInvite(ref2.current);
+      const guildIdAndVerifiedFromInvite = c0(9413).getGuildIdAndVerifiedFromInvite(ref2.current);
       ({ guildId, isVerified } = guildIdAndVerifiedFromInvite);
-      const obj = c0(9408);
+      const obj = c0(9413);
       const obj3 = {
         viewId,
         gameId,
@@ -421,8 +421,8 @@ export default function GameProfileScreen(hideClaim) {
       obj3.similarGames = similarGames;
       obj3.guildId = guildId;
       obj3.isVerified = isVerified;
-      const result = c0(9408).trackGameProfileClose(obj3);
-      const obj2 = c0(9408);
+      const result = c0(9413).trackGameProfileClose(obj3);
+      const obj2 = c0(9413);
     },
     items20,
   );
@@ -465,7 +465,7 @@ export default function GameProfileScreen(hideClaim) {
         children: null,
       };
       const obj6 = { obscured: tmp12, children: null };
-      let tmp76Result = selectedTab === tmp2(9433).GameProfileNavTab.OVERVIEW;
+      let tmp76Result = selectedTab === tmp2(9438).GameProfileNavTab.OVERVIEW;
       if (tmp76Result) {
         const obj7 = {
           hideClaim: flag,
@@ -488,11 +488,11 @@ export default function GameProfileScreen(hideClaim) {
         obj7.websiteButtons = memo;
         obj7.onStoreLinksMeasured = callback5;
         obj7.onHeaderHeightMeasured = callback4;
-        tmp76Result = tmp76(tmp5(9437), obj7);
-        const tmp5Result5 = tmp5(9437);
+        tmp76Result = tmp76(tmp5(9442), obj7);
+        const tmp5Result5 = tmp5(9442);
       }
       const items24 = [tmp76Result];
-      let tmp76Result4 = selectedTab === tmp2(9433).GameProfileNavTab.COMMUNITIES;
+      let tmp76Result4 = selectedTab === tmp2(9438).GameProfileNavTab.COMMUNITIES;
       if (tmp76Result4) {
         const obj8 = {
           game: data,
@@ -501,14 +501,14 @@ export default function GameProfileScreen(hideClaim) {
           trackAction: callback1,
           closeModal: tmp5(5671).hideAllActionSheets,
         };
-        tmp76Result4 = tmp76(tmp5(9615), obj8);
-        const tmp5Result6 = tmp5(9615);
+        tmp76Result4 = tmp76(tmp5(9620), obj8);
+        const tmp5Result6 = tmp5(9620);
       }
       items24[1] = tmp76Result4;
       obj6.children = items24;
-      obj5.children = tmp69(tmp5(9435), obj6);
-      let tmp76Result5 = tmp76(tmp2(6995).BottomSheetScrollView, obj5);
-      const tmp5Result4 = tmp5(9435);
+      obj5.children = tmp69(tmp5(9440), obj6);
+      let tmp76Result5 = tmp76(tmp2(6996).BottomSheetScrollView, obj5);
+      const tmp5Result4 = tmp5(9440);
     }
     const items25 = [tmp76Result5, , ,];
     const obj9 = {
@@ -532,7 +532,7 @@ export default function GameProfileScreen(hideClaim) {
     }
     obj9.importantForAccessibility = str2;
     const obj10 = { game: data, headerRight: memo2 };
-    obj9.children = tmp76(tmp5(9625), obj10);
+    obj9.children = tmp76(tmp5(9630), obj10);
     items25[1] = tmp76(tmp5(1659).View, obj9);
     let tmp76Result6 = !isLoading;
     if (!isLoading) {
@@ -540,11 +540,11 @@ export default function GameProfileScreen(hideClaim) {
     }
     if (tmp76Result6) {
       const obj11 = { game: data, navigation, onLayout: callback2 };
-      tmp76Result6 = tmp76(tmp5(9626), obj11);
+      tmp76Result6 = tmp76(tmp5(9631), obj11);
     }
     items25[2] = tmp76Result6;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };
-    items25[3] = tmp76(tmp2(7657).ActionSheetHeaderBar, obj12);
+    items25[3] = tmp76(tmp2(7658).ActionSheetHeaderBar, obj12);
     obj4.children = items25;
     return tmp69(tmp70, obj4);
   }

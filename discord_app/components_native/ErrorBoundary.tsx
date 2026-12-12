@@ -68,7 +68,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createLegacyClassComponentStyles({
   buttons: { position: "absolute", right: 32, bottom: 32, left: 32, gap: 12 },
   debugLogsContainer: {
@@ -179,7 +179,7 @@ prototype["render"] = function render() {
   }
   return children;
 };
-ErrorBoundary.contextType = fn(5302).ThemeContext;
+ErrorBoundary.contextType = fn(5304).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/ErrorBoundary.tsx");
 

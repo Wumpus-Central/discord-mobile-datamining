@@ -48,8 +48,8 @@ function shouldTrackVoiceInviteEmbed(state) {
 }
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, GuildFeatures: closure_11, InviteStates: closure_12, MessageFlags: map1 } = Constants);
-const LinkType = fn(11571).LinkType;
-let closure_15 = fn(11567).GameOrganizationInviteStates;
+const LinkType = fn(11586).LinkType;
+let closure_15 = fn(11582).GameOrganizationInviteStates;
 const InviteTypes = fn(5873).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
@@ -440,7 +440,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
     });
     const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(
       items,
-      tmp(11572).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
+      tmp(11587).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
     );
   }
   tmp = _require;

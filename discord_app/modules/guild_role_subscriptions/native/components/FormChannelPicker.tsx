@@ -19,13 +19,13 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    let TextIcon = tmp(17380).getChannelIconComponentOrDefault(stateFromStores);
-    const tmpResult = tmp(17380);
+    let TextIcon = tmp(17418).getChannelIconComponentOrDefault(stateFromStores);
+    const tmpResult = tmp(17418);
   } else {
-    TextIcon = tmp(6804).TextIcon;
+    TextIcon = tmp(6805).TextIcon;
   }
   let obj2 = {
-    icon: jsx(channelId(6856).TableRow.Icon, { IconComponent: TextIcon }),
+    icon: jsx(channelId(6857).TableRow.Icon, { IconComponent: TextIcon }),
     label: null,
     arrow: true,
     onPress: null,
@@ -46,10 +46,10 @@ export default function FormChannelPicker(channelId) {
     }
     obj2.selectedChannelId = id;
     obj2.onChannelSelected = onChannelSelected;
-    obj.openLazy(asyncRequireImpl(20908, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(20953, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
   };
-  return jsx(channelId(6856).TableRow, {
-    icon: jsx(channelId(6856).TableRow.Icon, { IconComponent: TextIcon }),
+  return jsx(channelId(6857).TableRow, {
+    icon: jsx(channelId(6857).TableRow.Icon, { IconComponent: TextIcon }),
     label: null,
     arrow: true,
     onPress: null,

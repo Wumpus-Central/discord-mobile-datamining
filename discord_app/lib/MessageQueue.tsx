@@ -13,7 +13,7 @@ let closure_3 = ["channelId", "analyticsLocation"];
 let closure_4 = ["channelId", "analyticsLocation"];
 const Constants = fn(1071);
 ({ AbortCodes: closure_9, Endpoints: closure_10, AnalyticEvents: closure_11 } = Constants);
-let closure_12 = fn(5247).MESSAGE_HTTP_TIMEOUT_RETRY_OPTIONS;
+let closure_12 = fn(5249).MESSAGE_HTTP_TIMEOUT_RETRY_OPTIONS;
 const MessageDataType = {
   SEND: 0,
   [0]: "SEND",

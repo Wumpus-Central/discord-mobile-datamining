@@ -13,14 +13,14 @@ import SearchQueryStore from "../../../../stores/SearchQueryStore.tsx";
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
 
 require = fn;
-const SearchConstants = fn(9106);
+const SearchConstants = fn(9111);
 ({
   SearchListItemTypes: closure_8,
   MEDIA_NUM_COLUMNS: closure_9,
   MEDIA_ITEM_GAP_WIDTH: closure_10,
   SearchMediaTypes: closure_11,
 } = SearchConstants);
-const EMPTY_MEDIA_RESULTS = fn(13324).EMPTY_MEDIA_RESULTS;
+const EMPTY_MEDIA_RESULTS = fn(13339).EMPTY_MEDIA_RESULTS;
 const MEDIA_MODAL_KEY = fn(1071).MEDIA_MODAL_KEY;
 const jsx = fn(21).jsx;
 let closure_15 = [];
@@ -33,12 +33,12 @@ export default noop.memo(function MediaScreen(searchContext) {
   let placeholderCount;
   let memo;
   ({ isFocused, width } = searchContext);
-  const contentContainerStyles = searchContext(19611).useContentContainerStyles();
-  let tmp2 = tab(19550)(width);
+  const contentContainerStyles = searchContext(19654).useContentContainerStyles();
+  let tmp2 = tab(19589)(width);
   dependencyMap = tmp2;
-  let obj = searchContext(19611);
-  const searchMessages = searchContext(19618).useSearchMessages(searchContext, tab);
-  let obj2 = searchContext(19618);
+  let obj = searchContext(19654);
+  const searchMessages = searchContext(19661).useSearchMessages(searchContext, tab);
+  let obj2 = searchContext(19661);
   items = [placeholderCount, memo];
   const items1 = [searchMessages];
   const stateFromStoresArray = searchContext(504).useStateFromStoresArray(
@@ -71,7 +71,7 @@ export default noop.memo(function MediaScreen(searchContext) {
     items1,
   );
   let obj3 = searchContext(504);
-  const searchMessagesLoadingState = searchContext(19619).useSearchMessagesLoadingState({
+  const searchMessagesLoadingState = searchContext(19662).useSearchMessagesLoadingState({
     searchContext,
     tab,
     placeholderHeight: tmp2,
@@ -115,9 +115,9 @@ export default noop.memo(function MediaScreen(searchContext) {
       obj = searchContext(dependencyMap[15]);
     });
   }, items3);
-  let obj4 = searchContext(19619);
+  let obj4 = searchContext(19662);
   let obj5 = { searchContext, tab, placeholderHeight: tmp2, numColumns };
-  const onPressMediaItem = searchContext(19547).useOnPressMediaItem({
+  const onPressMediaItem = searchContext(19584).useOnPressMediaItem({
     searchContext,
     allMediaResults: memo,
     onEndReached: callback,
@@ -194,12 +194,12 @@ export default noop.memo(function MediaScreen(searchContext) {
     isFirstPageLoading: null,
     isNextPageLoading: null,
   };
-  const obj6 = searchContext(19547);
-  obj7.ItemSeparatorComponent = searchContext(19554).MediaVerticalSeparator;
+  const obj6 = searchContext(19584);
+  obj7.ItemSeparatorComponent = searchContext(19593).MediaVerticalSeparator;
   obj7.numColumns = numColumns;
   obj7.isFirstPageLoading = isFirstPageLoading;
   obj7.isNextPageLoading = isNextPageLoading;
-  return jsx(tab(19620), {
+  return jsx(tab(19663), {
     data: memo1,
     searchContext,
     tab,

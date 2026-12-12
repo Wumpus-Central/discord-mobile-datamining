@@ -31,9 +31,9 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   const obj2 = { children: null };
   const obj = rewards(504);
   const items2 = [
-    closure_9(rewards(13636).Pile, {
+    closure_9(rewards(13652).Pile, {
       "aria-label": memo,
-      shape: rewards(8837).CutoutShape.Circle,
+      shape: rewards(8842).CutoutShape.Circle,
       size: v50,
       gap: 2,
       depthX: 0.28,
@@ -136,7 +136,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 let c12 = 50;
 let items = [nativeDefault.unsafe_rawColors.TRANSPARENT, "rgba(16, 142, 77, 0.5)"];
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = {
   rewardShelf: {
     flexDirection: "row",
@@ -178,7 +178,7 @@ let items2 = [{ scaleX: -1 }];
 obj5.transform = items2;
 obj2.chestLogoMirrored = obj5;
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_17 = createStyles.createStyles((width) => ({
   nitroCoin: { width, height: width, alignItems: "center", justifyContent: "center" },
 }));

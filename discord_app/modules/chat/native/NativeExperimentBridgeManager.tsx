@@ -4,6 +4,7 @@ import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import IOSAnchoredChatScrollerExperiment from "../../messages/native/IOSAnchoredChatScrollerExperiment.tsx";
+import NativeUserDefaultsModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeUserDefaultsModule.tsx";
 import YYTextReplacementExperiment from "../../messages/YYTextReplacementExperiment.tsx";
 import NotificationLoadMessagesExperimentDefault from "../../cache/NotificationLoadMessagesExperiment.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -16,18 +17,14 @@ require = fn;
 function syncYYTextReplacementExperiment() {
   if (obj.isIOS()) {
     if (c9) {
-      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
       result = YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" });
-      let prop;
-      if (NSUserDefaultsBridge != null) {
-        prop = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
+      let tmp7 = null != NativeUserDefaultsModuleDefault;
+      if (tmp7) {
+        tmp7 = result !== result;
       }
-      let tmp8 = null != prop;
-      if (tmp8) {
-        tmp8 = result !== result;
-      }
-      if (tmp8) {
-        const result1 = NSUserDefaultsBridge.setShouldEnableYYTextReplacement(result);
+      if (tmp7) {
+        const result1 = NativeUserDefaultsModuleDefault.setShouldEnableYYTextReplacement(result);
+        const tmp5Result = NativeUserDefaultsModuleDefault;
       }
       const tmpResult = YYTextReplacementExperiment;
     }
@@ -45,7 +42,7 @@ let closure_11 = async function _initializeExperiments() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -76,7 +73,7 @@ let closure_11 = async function _initializeExperiments() {
         closure_128_9 = true;
         closure_128_10();
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp10) {
       c2 = tmp;
@@ -87,33 +84,24 @@ let closure_11 = async function _initializeExperiments() {
 function updateIOSExperiments() {
   if (obj.isIOS()) {
     if (c9) {
-      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
       result = YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" });
-      let prop;
-      if (NSUserDefaultsBridge != null) {
-        prop = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
+      let tmp7 = null != NativeUserDefaultsModuleDefault;
+      if (tmp7) {
+        tmp7 = result !== result;
       }
-      let tmp8 = null != prop;
-      if (tmp8) {
-        tmp8 = result !== result;
-      }
-      if (tmp8) {
-        const result1 = NSUserDefaultsBridge.setShouldEnableYYTextReplacement(result);
+      if (tmp7) {
+        const result1 = NativeUserDefaultsModuleDefault.setShouldEnableYYTextReplacement(result);
+        const tmp5Result = NativeUserDefaultsModuleDefault;
       }
       const tmpResult = YYTextReplacementExperiment;
     }
   }
-  const NSUserDefaultsBridge2 = NativeModules.NSUserDefaultsBridge;
-  if (NSUserDefaultsBridge2 != null) {
-    const setShouldUseAnchoredChatScroller = NSUserDefaultsBridge2.setShouldUseAnchoredChatScroller;
-    if (setShouldUseAnchoredChatScroller != null) {
-      const result2 = setShouldUseAnchoredChatScroller(
-        IOSAnchoredChatScrollerExperiment.shouldUseIOSAnchoredChatScroller({
-          location: "NativeExperimentBridgeManager",
-        }),
-      );
-      const tmpResult2 = IOSAnchoredChatScrollerExperiment;
-    }
+  const obj4 = NativeUserDefaultsModuleDefault;
+  if (obj4 != null) {
+    const result2 = obj4.setShouldUseAnchoredChatScroller(
+      IOSAnchoredChatScrollerExperiment.shouldUseIOSAnchoredChatScroller({ location: "NativeExperimentBridgeManager" }),
+    );
+    const tmpResult2 = IOSAnchoredChatScrollerExperiment;
   }
   const RNVVideo = NativeModules.RNVVideo;
   if (RNVVideo != null) {
@@ -153,7 +141,7 @@ function updateAndroidExperiments() {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let MediaPlaybackExperiment = fn(8950);
+let MediaPlaybackExperiment = fn(8955);
 MediaPlaybackExperiment = MediaPlaybackExperiment.initializeMediaPlaybackExperiment();
 let c9 = false;
 !(function initializeExperiments() {

@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import SuggestedSearchStore from "../SuggestedSearchStore.tsx";
 
 require = fn;
-const SearchListItemTypes = fn(9106).SearchListItemTypes;
+const SearchListItemTypes = fn(9111).SearchListItemTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchMessages.tsx");
 
@@ -45,7 +45,7 @@ export function useSmartSearchMessages(searchContext) {
     },
     items2,
   );
-  const obj4 = { item: null, status: smartSearchStatus };
+  const obj4 = { item: null, status: null };
   const items3 = [
     hasKeywordResults,
     stateFromStores,
@@ -78,5 +78,13 @@ export function useSmartSearchMessages(searchContext) {
     }
     return tmp2;
   }, items3);
+  let tmp8 = null;
+  if (isNlpSearchEnabled) {
+    tmp8 = null;
+    if (null != memo) {
+      tmp8 = smartSearchStatus;
+    }
+  }
+  obj4.status = tmp8;
   return obj4;
 }

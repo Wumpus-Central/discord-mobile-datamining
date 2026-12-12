@@ -13,7 +13,7 @@ const View = fn(17).View;
 SmartSearchResultsStoreDefault;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = {
   feedbackContainer: {
     flexDirection: "row",
@@ -62,7 +62,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
     if (tmp7Result) {
       const obj5 = { style: tmp.buttonContainer, children: null };
       const obj6 = {
-        IconComponent: tmp2(11985).ThumbsUpIcon,
+        IconComponent: tmp2(12001).ThumbsUpIcon,
         onPress() {
           const obj = SmartSearchActionCreators;
           obj.setResultFeedback({
@@ -77,7 +77,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
       obj6.accessibilityLabel = intl2.string(_modDef4605["x/H32X"]);
       const items4 = [closure_6(IconActionButtonDefault, obj6)];
       const obj7 = { IconComponent: null, noMargin: true, onPress: null, accessibilityLabel: null };
-      obj7.IconComponent = tmp2(11987).ThumbsDownIcon;
+      obj7.IconComponent = tmp2(12003).ThumbsDownIcon;
       obj7.onPress = function onPress() {
         const obj = SmartSearchActionCreators;
         obj.setResultFeedback({

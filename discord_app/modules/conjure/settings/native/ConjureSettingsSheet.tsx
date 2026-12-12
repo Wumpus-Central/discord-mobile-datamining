@@ -229,7 +229,7 @@ class ConjureSettingsSheet {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -599,7 +599,7 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(5425);
+let ConjureProjectStore = fn(5423);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
@@ -614,7 +614,7 @@ let obj = {
   linked: _modDef4381.fBEHdq,
   experimental: _modDef4381["0Pe9uw"],
 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

@@ -161,8 +161,8 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7850).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(14980).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7855).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(14999).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 
@@ -445,7 +445,7 @@ export function updateUnsavedClipThumbnailInClipsGalleryWidget(arg0, thumbnail) 
     }
   }
 }
-export function commitUploadedClipInClipsGalleryWidget(arg0, uploadFilename) {
+export function commitUploadedClipInClipsGalleryWidget(arg0, uploadFilename, previewVideoURL) {
   closure_0 = arg0;
   if (WidgetStore.hasPendingChanges()) {
     let pendingWidgets = WidgetStore.getPendingWidgets();
@@ -491,6 +491,7 @@ export function commitUploadedClipInClipsGalleryWidget(arg0, uploadFilename) {
           const merged = Object.assign(found1);
           obj.status = "pending";
           obj.uploadFilename = uploadFilename;
+          obj.previewVideoURL = previewVideoURL;
           tmp = obj;
         }
         return tmp;

@@ -2,16 +2,16 @@
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import transitionToGuild from "../../../routing/transitionToGuild.native.tsx";
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet.tsx";
+import useConjurePatchNotesLink from "../useConjurePatchNotesLink.tsx";
 import useConjurePublishedAppNameDefault from "../useConjurePublishedAppName.tsx";
 import useConjurePublishedServerNameDefault from "../useConjurePublishedServerName.tsx";
 import useConjureAutomodSettingsLinkDefault from "../useConjureAutomodSettingsLink.tsx";
-import useConjurePatchNotesLink from "../useConjurePatchNotesLink.tsx";
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 const ConjurePublishNotesSheetDefault = ConjurePublishNotesSheet;
+const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 
 const _modDef4381 = items(4381);
 require = fn;
@@ -107,7 +107,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [intl.format(require("conjurePublishCard").publishNoticeMessage(notice, name, tmp4.automod), obj2)];
   if (null != tmp4.guildId) {
     const obj3 = { guildId: tmp4.guildId, update: notice.update };
-    let tmp9 = closure_3(tmp6(19297).ConjureAutomodSettingsLink, obj3);
+    let tmp9 = closure_3(tmp6(19344).ConjureAutomodSettingsLink, obj3);
   } else {
     tmp9 = null;
     if (!tmp4.automod) {

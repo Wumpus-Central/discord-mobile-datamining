@@ -13,7 +13,7 @@ let closure_5 = async function _createConjureProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -31,12 +31,11 @@ let closure_5 = async function _createConjureProject(arg0) {
           closure_2 = tmp2;
           closure_130_0 = undefined;
           closure_130_1 = undefined;
+          ({ guildId: closure_130_0, modelSettings: closure_130_1 } = closure_0);
           closure_130_2 = undefined;
-          ({ guildId: closure_130_0, modelSettings: closure_130_1, templateId: closure_130_2 } = closure_0);
-          closure_130_3 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -66,16 +65,15 @@ let closure_5 = async function _createConjureProject(arg0) {
         const obj8 = { value, done: true };
         return obj8;
       } else {
-        closure_130_3 = value;
-        const obj9 = { templateId: closure_130_2 };
-        closure_131_3(closure_130_3, obj9);
+        closure_130_2 = value;
+        closure_131_3(closure_130_2);
         closure_1 = closure_130_1;
         if (closure_130_1 == null) {
           closure_1 = closure_131_0(closure_131_1[3]).CONJURE_DEFAULT_TIER_SETTINGS;
         }
-        closure_131_4(closure_130_3, closure_1);
+        closure_131_4(closure_130_2, closure_1);
         c5 = 3;
-        const obj = { value: closure_130_3, done: true };
+        const obj = { value: closure_130_2, done: true };
         return obj;
       }
     } catch (tmp22) {
@@ -84,7 +82,7 @@ let closure_5 = async function _createConjureProject(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(7858);
+const ConjureConnectionStore = fn(7863);
 ({ ensureConnection: c3, stageModelSettings: closure_4 } = ConjureConnectionStore);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/create/createConjureProject.tsx");

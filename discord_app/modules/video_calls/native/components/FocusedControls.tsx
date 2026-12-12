@@ -4,7 +4,7 @@ import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.nati
 import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import common_SafeAreaView from "../../../../components_native/common/SafeAreaView.tsx";
-import inlineStyles from "../../../../../_runtime/08103_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08108_inlineStyles.js";
 import useIsInvitedToSpeakDefault from "../../../stage_channels/useIsInvitedToSpeak.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -94,7 +94,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({
   backgroundGradient: { position: "absolute", left: 0, right: 0, top: 0, height: 130 },
   headerContainer: { position: "relative", height: 54 },
@@ -136,7 +136,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
     require("GlobalStatusIndicator").useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
   let obj2 = require("GlobalStatusIndicator");
   let reveal = noop.useContext(require("RevealProvider").RevealContext).reveal;
-  const tmp6 = analyticsLocations(11627)();
+  const tmp6 = analyticsLocations(11642)();
   const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   if (!reveal) {
     reveal = forceReveal;
@@ -201,8 +201,8 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   FocusedControlsTsx5.__initData = tmp15;
   const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(FocusedControlsTsx5);
   const tmpResult4 = require("../../../../../_runtime/metro/01659__.js");
-  analyticsLocations = analyticsLocations(7666)(tmp5(7693).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13031)();
+  analyticsLocations = analyticsLocations(7667)(tmp5(7694).FOCUSED_VOICE_CONTROLS).analyticsLocations;
+  dependencyMap = tmp5(13046)();
   if (containerStyle == null) {
     containerStyle = absoluteFill.absoluteFill;
   }
@@ -253,7 +253,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
         reveal,
         children,
       };
-      tmp27Result = closure_7(tmp5(14389), obj5);
+      tmp27Result = closure_7(tmp5(14406), obj5);
     }
   }
   items7[2] = tmp27Result;

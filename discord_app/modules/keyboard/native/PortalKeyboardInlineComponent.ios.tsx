@@ -14,7 +14,7 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
   const id = noop.useId();
   const tmp2 = id(5829)();
   dependencyMap = tmp2;
-  let tmp4 = id(6993)({ includeCustomKeyboard: false });
+  let tmp4 = id(6994)({ includeCustomKeyboard: false });
   noop = tmp4;
   let tmp3 = id(2027)();
   const keyboardContextForType = messagesRef(5829).useKeyboardContextForType(messagesRef(1632).KeyboardTypes.SYSTEM);
@@ -58,11 +58,11 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
                 const DCDChatManager3 = keyboardContextForType.DCDChatManager;
                 const result1 = DCDChatManager3.customKeyboardWillShow(
                   tmp38,
-                  messagesRef(11705).getKeyboardActionSheetHeight().minimum,
+                  messagesRef(11718).getKeyboardActionSheetHeight().minimum,
                   0.25,
                   7,
                 );
-                const obj3 = messagesRef(11705);
+                const obj3 = messagesRef(11718);
               }
             }
           }

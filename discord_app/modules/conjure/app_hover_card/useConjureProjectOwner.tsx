@@ -33,7 +33,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
               v1(closure_129_0);
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c4 = tmp;

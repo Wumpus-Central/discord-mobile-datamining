@@ -9,7 +9,7 @@ const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const EligibilityActionSheet = "EligibilityActionSheet";
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({
   container: { flex: 1, paddingHorizontal: 0 },
   title: { marginHorizontal: 24, marginTop: 16 },
@@ -29,9 +29,9 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
         onEnableMFAClick() {
           closure_1_1(5671).hideActionSheet(closure_1_7);
           const obj = closure_1_1(5671);
-          closure_1_1(9246).close();
-          const obj2 = closure_1_1(9246);
-          onRequireModeratorMFAClick(8268).openUserSettings({ screen: constants.ACCOUNT });
+          closure_1_1(9251).close();
+          const obj2 = closure_1_1(9251);
+          onRequireModeratorMFAClick(8273).openUserSettings({ screen: constants.ACCOUNT });
         },
         onRequireModeratorMFAClick() {
           ActionSheetActionCreatorsDefault.hideActionSheet(EligibilityActionSheet);
@@ -53,6 +53,6 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
     items: useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo),
   });
   obj.children = items1;
-  return closure_6(onRequireModeratorMFAClick(7652).BottomSheet, obj);
+  return closure_6(onRequireModeratorMFAClick(7653).BottomSheet, obj);
 }
 export const ELIGIBILITY_ACTION_SHEET_KEY = "EligibilityActionSheet";

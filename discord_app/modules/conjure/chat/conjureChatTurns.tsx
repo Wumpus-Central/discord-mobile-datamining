@@ -154,18 +154,18 @@ export function isSegmentOfTurn(value, turnId) {
   }
   return tmp;
 }
-export function findTurnSegment(arr3, activeTurnId) {
-  if (null == activeTurnId) {
+export function findTurnSegment(value, turnId) {
+  if (null == turnId) {
     return -1;
   } else {
-    let diff = arr3.length - 1;
+    let diff = value.length - 1;
     if (0 <= diff) {
       while (true) {
-        let tmp4 = arr3[diff];
-        let tmp5 = tmp4.turn_id === activeTurnId;
+        let tmp4 = value[diff];
+        let tmp5 = tmp4.turn_id === turnId;
         if (!tmp5) {
           let _HermesInternal = HermesInternal;
-          tmp5 = tmp4.id === "" + conjureChatHistory.TURN_ENTRY_PREFIX + activeTurnId;
+          tmp5 = tmp4.id === "" + conjureChatHistory.TURN_ENTRY_PREFIX + turnId;
         }
         if (tmp5) {
           break;
@@ -236,9 +236,9 @@ export function resolveTurnIndex(value, activeTurnId) {
     return -1;
   }
 }
-export function replaceAt(value, findIndexResult, arg2) {
+export function replaceAt(value, diff, arg2) {
   const substr = value.slice();
-  substr[findIndexResult] = arg2;
+  substr[diff] = arg2;
   return substr;
 }
 export function isOutsideTurn(value) {

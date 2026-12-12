@@ -21,7 +21,7 @@ function ConjureUnpublishUserAppAlert(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -39,7 +39,7 @@ function ConjureUnpublishUserAppAlert(project) {
             importDefault(null);
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp2(10851).unpublishLiveApp(project), done: false };
+            const obj4 = { value: tmp2(10858).unpublishLiveApp(project), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -56,7 +56,7 @@ function ConjureUnpublishUserAppAlert(project) {
           obj7.text = intl2.formatToPlainString(tmp5(4381).b8LN7N, obj8);
           tmp5(5953).open("CONJURE_USER_APP_UNPUBLISHED", obj7);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } else {
           const intl = tmp2(1113).intl;
           closure_128_0 = intl.string(tmp5(4381)["rE/0SD"]);

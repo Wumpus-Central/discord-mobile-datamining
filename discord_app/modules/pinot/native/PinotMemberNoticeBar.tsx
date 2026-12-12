@@ -12,7 +12,7 @@ const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const hitSlop = { top: 8, bottom: 8, left: 8, right: 8 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   underlay: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER },
   bar: null,
@@ -26,7 +26,7 @@ obj2.bar = {
   gap: nativeDefault.space.PX_12,
   paddingVertical: nativeDefault.space.PX_12,
   paddingHorizontal: nativeDefault.space.PX_16,
-  borderBottomWidth: fn(11807).PINOT_MEMBER_NOTICE_BORDER_WIDTH,
+  borderBottomWidth: fn(11820).PINOT_MEMBER_NOTICE_BORDER_WIDTH,
   borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO,
   backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO,
 };
@@ -80,8 +80,8 @@ export function PinotMemberNoticeBar(channel) {
     const result = PinotAnalytics.trackPinotNoticeAction({ noticeType: "member_channel", channel }, "dismiss");
     onDismiss();
   };
-  obj5.children = closure_6(channel(6940).XSmallIcon, { size: "sm", color: "icon-muted" });
-  items1[1] = closure_6(channel(6865).PressableOpacity, obj5);
+  obj5.children = closure_6(channel(6941).XSmallIcon, { size: "sm", color: "icon-muted" });
+  items1[1] = closure_6(channel(6866).PressableOpacity, obj5);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
   return closure_6(View, obj);

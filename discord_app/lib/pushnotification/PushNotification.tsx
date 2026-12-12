@@ -1,7 +1,8 @@
 // discord_app/lib/pushnotification/PushNotification.tsx
 import PlatformUtils from "../../utils/PlatformUtils.tsx";
+import NativeUserDefaultsModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativeUserDefaultsModule.tsx";
 import NativePushNotificationMonitorModule from "../../../discord_common/js/packages/rtn-codegen/js/NativePushNotificationMonitorModule.tsx";
-import RNCPushNotificationIOSDefault from "../../../_runtime/13400_RNCPushNotificationIOS.js";
+import RNCPushNotificationIOSDefault from "../../../_runtime/13416_RNCPushNotificationIOS.js";
 import NativeNotificationManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativeNotificationManagerModule.tsx";
 import openNotificationSettingsDefault from "../../modules/native_permissions/mobile/openNotificationSettings.native.tsx";
 import get_ActivityIndicator from "../../../_runtime/metro/00017__.js";
@@ -15,7 +16,7 @@ let tmp32 = null;
 if (null != PushNotificationAndroid) {
   tmp32 = new tmp3(NativeModules.PushNotificationAndroid);
 }
-let closure_5 = tmp32;
+let closure_4 = tmp32;
 let result = size.fileFinishedImporting("lib/pushnotification/PushNotification.tsx");
 
 export default {
@@ -95,12 +96,9 @@ export default {
         }
       }
     } else {
-      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
-      if (NSUserDefaultsBridge != null) {
-        const setMultiAccountUsersJSONString = NSUserDefaultsBridge.setMultiAccountUsersJSONString;
-        if (setMultiAccountUsersJSONString != null) {
-          const result1 = setMultiAccountUsersJSONString(json);
-        }
+      const obj2 = NativeUserDefaultsModuleDefault;
+      if (obj2 != null) {
+        const result1 = obj2.setMultiAccountUsersJSONString(json);
       }
     }
     obj = PlatformUtils;
@@ -197,7 +195,7 @@ export default {
     _require = handleLocalNotification;
     if (obj.isAndroid()) {
       if ("notification" === localNotification) {
-        closure_5.addListener("notification", (arg0) => {
+        closure_4.addListener("notification", (arg0) => {
           handleLocalNotification = arg0;
           let tmp = null;
           if (null != arg0) {
@@ -250,7 +248,7 @@ export default {
         });
       }
       if ("localNotification" === localNotification) {
-        closure_5.addListener("localNotification", (arg0) => {
+        closure_4.addListener("localNotification", (arg0) => {
           handleLocalNotification = arg0;
           let tmp = null;
           if (null != arg0) {
@@ -310,7 +308,7 @@ export default {
   },
   addRegisterEventListener(handleToken) {
     if (obj.isAndroid()) {
-      closure_5.addListener("register", (token) => {
+      closure_4.addListener("register", (token) => {
         handleToken(token.token);
       });
       const result = PushNotificationAndroid.registerEventListener("register");

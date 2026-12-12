@@ -44,7 +44,7 @@ const importDefaultResultResult = _slicedToArray(createFaceTransforms(items, ite
 [tmp7, tmp8] = createFaceTransforms(items1, items2, items4);
 const importDefaultResultResult1 = _slicedToArray(createFaceTransforms(items1, items2, items4), 2);
 [tmp10, tmp11] = createFaceTransforms(items, items2, items1);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { position: "relative", width: 200, height: 200 },
   face: { position: "absolute", top: 0, left: 0, width: 200, height: 200 },

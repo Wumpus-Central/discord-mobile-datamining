@@ -7,7 +7,7 @@ import CheckpointStore from "../../../../CheckpointStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const CheckpointTransitionConstants = fn(12633);
+const CheckpointTransitionConstants = fn(12648);
 ({
   CHECKPOINT_FRIENDS_CONTENT_FADE_OUT: closure_8,
   CHECKPOINT_SIDEKICK_CONTENT_FADE_IN: closure_9,
@@ -16,7 +16,7 @@ const CheckpointTransitionConstants = fn(12633);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { width: "100%", flexGrow: 1, justifyContent: "flex-end", paddingBottom: nativeDefault.space.PX_64 },
   animation: null,
@@ -41,7 +41,7 @@ obj2.wideContainer = {
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(12865).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(12880).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 obj2.wideScenePane = {
   width: "50%",
@@ -387,7 +387,7 @@ export default function CheckpointFriendsStatsScreen(arg0) {
         secondUser: null,
         twoFriends: null,
         isReducedMotion: null,
-        artboardFrame: "fileBytes",
+        artboardFrame: "fileFinishedImporting",
       };
       let user3;
       if (stateFromStores1 != null) {

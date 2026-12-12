@@ -157,7 +157,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
               targetLive: null,
               targetHasPreview: null,
               callerHasPreview: null,
-              callerLiveOnVibeyard: false,
+              callerHostedExternally: false,
             };
             if (tmp.caller === closure_0) {
               name2 = name;

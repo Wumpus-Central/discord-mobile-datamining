@@ -23,7 +23,7 @@ export default function SettingsAgeGroupResetAlert() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -63,7 +63,7 @@ export default function SettingsAgeGroupResetAlert() {
           closure_128_0.goBack();
           dependencyMap = 0;
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp29) {
         if (tmp4 === dependencyMap) {

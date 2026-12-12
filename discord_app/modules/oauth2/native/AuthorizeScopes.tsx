@@ -32,10 +32,10 @@ function Scope(arg0) {
   };
   if (isFake) {
     const obj3 = { style: tmp.fakeScopeIcon, color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    let tmp10Result = React4(tmp6(6979).CircleXIcon, obj3);
+    let tmp10Result = React4(tmp6(6980).CircleXIcon, obj3);
   } else {
     const obj4 = { color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    tmp10Result = React4(tmp6(7682).CircleCheckIcon, obj4);
+    tmp10Result = React4(tmp6(7683).CircleCheckIcon, obj4);
   }
   obj2.children = tmp10Result;
   items = [React4(View, obj2)];
@@ -59,7 +59,7 @@ function Scope(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles({
   scopesContainer: { flexDirection: "column", gap: 16 },
   scopes: { flexDirection: "column", gap: 16 },
@@ -90,7 +90,7 @@ export default function AuthorizeScopes(accountScopes) {
       PZpY9c = t["1Hz+Sl"];
       tmp5 = tmp15;
     }
-    let hasItem = integrationType === tmp5(7891).ApplicationIntegrationType.USER_INSTALL;
+    let hasItem = integrationType === tmp5(7896).ApplicationIntegrationType.USER_INSTALL;
     if (hasItem) {
       hasItem = requestedScopes.includes(tmp5(5878).OAuth2Scopes.APPLICATIONS_COMMANDS);
     }

@@ -18,7 +18,7 @@ const CheckpointConstants = fn(6173);
 } = CheckpointConstants);
 const jsx = fn(21).jsx;
 const PX_24 = nativeDefault.space.PX_24;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_12 = createStyles.createStyles({
   container: { height: "100%", width: "100%" },
   scroll: { width: "100%" },

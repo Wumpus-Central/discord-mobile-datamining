@@ -25,7 +25,7 @@ const CheckpointConstants = fn(6173);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     flexGrow: 1,
@@ -162,7 +162,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp20Result = !tmp8;
   if (!tmp8) {
     const obj8 = { style: tmp.globe };
-    tmp20Result = closure_11(tmp2(12858), obj8);
+    tmp20Result = closure_11(tmp2(12873), obj8);
   }
   items6[1] = tmp20Result;
   obj7.children = items6;
@@ -186,8 +186,8 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
     const obj11 = { variant: "heading-lg/medium", children: null };
     const intl2 = tmp9(1113).intl;
     obj11.children = intl2.string(tmp2(3599)["2GRr6H"]);
-    tmp20Result2 = closure_11(tmp2(12857), obj11);
-    const tmp2Result6 = tmp2(12857);
+    tmp20Result2 = closure_11(tmp2(12872), obj11);
+    const tmp2Result6 = tmp2(12872);
   }
   items9[1] = tmp20Result2;
   obj9.children = items9;

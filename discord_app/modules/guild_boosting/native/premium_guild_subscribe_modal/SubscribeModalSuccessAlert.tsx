@@ -10,7 +10,7 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import BoostingActionCreators from "../../../../actions/native/BoostingActionCreators.tsx";
 import SequencedLottieAnimationViewDefault from "../../../../components_native/common/SequencedLottieAnimationView.tsx";
-import _mod15258 from "../../../../../_runtime/metro/15258__.js";
+import _mod15278 from "../../../../../_runtime/metro/15278__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../../stores/GuildStore.tsx";
@@ -30,7 +30,7 @@ const View = fn(17).View;
 const Gradients = fn(6043).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   wrapper: { paddingHorizontal: 24, paddingBottom: 16, paddingTop: 4, alignItems: "stretch" },
   animation: { width: "auto", height: 112, alignSelf: "center" },
@@ -125,9 +125,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const tmp14 = LinearGradientDefault;
   const tmp15 = FastImageDefault;
   if (tmp2Result.isThemeLight(tmp9)) {
-    let tmp8Result = tmp8(15259);
+    let tmp8Result = tmp8(15279);
   } else {
-    tmp8Result = tmp8(15260);
+    tmp8Result = tmp8(15280);
   }
   obj6.source = tmp8Result;
   obj5.children = closure_8(tmp15, obj6);

@@ -223,12 +223,12 @@ export default function GuildPowerupsMultiPerkBottomSheet(guildId) {
     const obj3 = { paddingBottom: useSafeAreaInsetsDefault().bottom };
     obj2.contentContainerStyle = obj3;
     ({ title: obj4.title, description: obj4.description } = tmp4);
-    items = [closure_4(tmp2(13563), { title: null, description: null }), ,];
+    items = [closure_4(tmp2(13579), { title: null, description: null }), ,];
     let tmp6Result = null != tmp4.disabledReason;
     if (tmp6Result) {
       const obj6 = { style: tmp.disabledReasonContainer, children: null };
       const obj7 = { text: tmp4.disabledReason };
-      obj6.children = closure_4(tmp2(13556), obj7);
+      obj6.children = closure_4(tmp2(13572), obj7);
       tmp6Result = closure_4(View, obj6);
     }
     items[1] = tmp6Result;
@@ -243,8 +243,8 @@ export default function GuildPowerupsMultiPerkBottomSheet(guildId) {
     );
     items[2] = closure_4(View, obj13);
     obj2.children = items;
-    obj.children = closure_5(guildId(6995).BottomSheetScrollView, obj2);
-    tmp6Result2 = closure_4(guildId(7652).BottomSheet, obj);
+    obj.children = closure_5(guildId(6996).BottomSheetScrollView, obj2);
+    tmp6Result2 = closure_4(guildId(7653).BottomSheet, obj);
     const obj5 = { title: null, description: null };
   }
   return tmp6Result2;

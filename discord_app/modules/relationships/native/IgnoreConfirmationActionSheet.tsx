@@ -12,7 +12,7 @@ import TableRowGroup from "../../../design/components/TableRow/native/TableRowGr
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import RelationshipActionCreatorsDefault from "../../../actions/RelationshipActionCreators.tsx";
-import _modDef11746 from "../../../../_runtime/metro/11746__.js";
+import _modDef11759 from "../../../../_runtime/metro/11759__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -37,15 +37,15 @@ function IgnoredInformationTable() {
   });
 }
 const View = fn(17).View;
-const UserRemediationAction = fn(8016).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(11744);
+const UserRemediationAction = fn(8021).UserRemediationAction;
+const RestrictionConfirmationConstants = fn(11757);
 ({ BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_9, RESTRICTION_CONFIRMATION_ACTION_SHEET_HEIGHT: closure_10 } =
   RestrictionConfirmationConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, HelpdeskArticles: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   button: { alignContent: "center", textAlign: "center" },
   tableContainer: { marginBottom: nativeDefault.space.PX_16 },
@@ -86,7 +86,7 @@ let closure_15 = createStyles.createStyles(obj);
 let obj9 = { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
 let items = [
   {
-    icon: _modDef11746,
+    icon: _modDef11759,
     text() {
       const intl = util.intl;
       return intl.string(util.t.ruhGkg);
@@ -103,7 +103,7 @@ let items = [
   ,
 ];
 let obj10 = {
-  icon: _modDef11746,
+  icon: _modDef11759,
   text() {
     const intl = util.intl;
     return intl.string(util.t.ruhGkg);
@@ -118,7 +118,7 @@ let obj10 = {
   },
 };
 items[1] = {
-  icon: _modDef11746,
+  icon: _modDef11759,
   text() {
     const intl = util.intl;
     return intl.string(util.t.N9v3eq);
@@ -133,7 +133,7 @@ items[1] = {
   },
 };
 let obj11 = {
-  icon: _modDef11746,
+  icon: _modDef11759,
   text() {
     const intl = util.intl;
     return intl.string(util.t.N9v3eq);
@@ -189,8 +189,8 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
   [tmp3, c5] = noop.useState(false);
   const bottom = channelId(1634)().bottom;
   let tmp2 = _slicedToArray(noop.useState(false), 2);
-  items = [channelId(7693).IGNORE_CONFIRMATION_ACTION_SHEET];
-  const tmp6 = channelId(7666);
+  items = [channelId(7694).IGNORE_CONFIRMATION_ACTION_SHEET];
+  const tmp6 = channelId(7667);
   const items1 = [UserStore];
   const items2 = [userId];
   const stateFromStores = userId(504).useStateFromStores(items1, () => UserStore.getUser(userId), items2);
@@ -243,7 +243,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
     };
     const items6 = [closure_13(tmp7(1188).Avatar, obj9)];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(6984) };
+    const obj11 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(6985) };
     obj10.children = closure_13(tmp7(1188).Icon, obj11);
     items6[1] = closure_13(c5, obj10);
     obj7.children = items6;
@@ -286,7 +286,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
       onPress: null,
       arrow: true,
     };
-    const obj19 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(11747), color: tmp.destructiveIcon.color };
+    const obj19 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(11760), color: tmp.destructiveIcon.color };
     obj18.icon = closure_13(tmp7(1188).Icon, obj19);
     const intl4 = tmp7(1113).intl;
     obj18.label = intl4.string(tmp7(1113).t.bwxY30);
@@ -303,7 +303,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
       });
       const obj2 = { action: UserRemediationAction.GOTO_BLOCK, location: "user-profile-context-menu" };
       const obj3 = ActionSheetActionCreatorsDefault;
-      const tmp2 = asyncRequireImpl(11745, dependencyMap.paths);
+      const tmp2 = asyncRequireImpl(11758, dependencyMap.paths);
       obj3.openLazy(
         tmp2,
         React6,
@@ -318,8 +318,8 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
         "replaceTopSheet",
       );
     };
-    obj17.children = closure_13(tmp7(6856).TableRow, obj18);
-    obj16.children = closure_13(tmp7(6947).TableRowGroup, obj17);
+    obj17.children = closure_13(tmp7(6857).TableRow, obj18);
+    obj16.children = closure_13(tmp7(6948).TableRowGroup, obj17);
     items8[2] = closure_13(c5, obj16);
     const obj21 = { style: tmp.button, children: null };
     const obj22 = { size: "lg", text: null, onPress: null, disabled: null, loading: null };
@@ -375,9 +375,9 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
     obj21.children = items9;
     items8[3] = closure_14(c5, obj21);
     obj8.children = items8;
-    obj4.children = closure_14(tmp7(6995).BottomSheetScrollView, obj8);
-    obj3.children = closure_13(tmp7(7652).BottomSheet, obj4);
-    tmp12Result = closure_13(tmp7(7666).AnalyticsLocationProvider, obj3);
+    obj4.children = closure_14(tmp7(6996).BottomSheetScrollView, obj8);
+    obj3.children = closure_13(tmp7(7653).BottomSheet, obj4);
+    tmp12Result = closure_13(tmp7(7667).AnalyticsLocationProvider, obj3);
     const tmp4Result = tmp4(5857);
   }
   return tmp12Result;

@@ -80,7 +80,7 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -98,11 +98,11 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
               closure_129_0 = closure_0;
               let id;
               id = stateFromStores1.getId();
-              const obj5 = projectId(5361);
+              const obj5 = projectId(5363);
               v1 = 1;
               c4 = 1;
               const obj4 = {
-                value: obj5.ignoreErrors(projectId(10834).fetchWidgetConfigs(closure_0, { force: true })),
+                value: obj5.ignoreErrors(projectId(7845).fetchWidgetConfigs(closure_0, { force: true })),
                 done: false,
               };
               return obj4;
@@ -125,7 +125,7 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
               v1();
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c4 = tmp;
@@ -136,7 +136,7 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
     if (closure_1) {
       if (null != stateFromStores1) {
         c0 = false;
-        projectId(5361).ignoreErrors(
+        projectId(5363).ignoreErrors(
           (function finish(arg0) {
             const self = this;
             const apply = closure_1.apply;

@@ -6,8 +6,8 @@ import StringUtils from "../../../utils/StringUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import BadgeId from "../../../../discord_common/js/shared/shared-constants/BadgeId.tsx";
-import BadgeUtils from "../BadgeUtils.tsx";
 import BadgeArtImageDefault from "BadgeArtImage.tsx";
+import BadgeUtils from "../BadgeUtils.tsx";
 import BadgeUnit from "../../../../discord_common/js/shared/shared-constants/BadgeUnit.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
@@ -140,9 +140,9 @@ function EligibleBadgeSocialComparison(arg0) {
         }
       }
       tmp11 =
-        badge_id === tmp2(8786).BadgeId.GAME_VARIETY ||
-        badge_id === tmp2(8786).BadgeId.STREAMING ||
-        badge_id === tmp2(8786).BadgeId.GAME_TIME;
+        badge_id === tmp2(8791).BadgeId.GAME_VARIETY ||
+        badge_id === tmp2(8791).BadgeId.STREAMING ||
+        badge_id === tmp2(8791).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;
@@ -150,7 +150,7 @@ function EligibleBadgeSocialComparison(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   wrapper: { marginBottom: -nativeDefault.space.PX_12 },
   comparison: null,

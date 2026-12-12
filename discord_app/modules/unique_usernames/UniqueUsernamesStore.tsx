@@ -4,14 +4,14 @@ import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import privDefault from "../../../_runtime/01457_priv.js";
 
-let closure_2 = { taken: null, error: "IconComponent", rateLimited: null };
+let closure_2 = { taken: null, error: "JSON", rateLimited: null };
 let obj = {
   validations: new privDefault({ max: 100, maxAge: 60000 }),
   currentUsernameInvalid: false,
   retryAfterTime: null,
   suggestions: {
-    migration: { suggestion: { username: "fileFinishedImporting" }, fetched: false, usernameSuggestionLoading: false },
-    registration: { suggestion: { username: "fileFinishedImporting" }, source: "format", fetched: null },
+    migration: { suggestion: { username: "fill" }, fetched: false, usernameSuggestionLoading: false },
+    registration: { suggestion: { username: "fill" }, source: "formatToPlainString", fetched: null },
   },
 };
 const Store = initializeDefault.Store;
@@ -85,16 +85,8 @@ const uniqueUsernamesStore = new UniqueUsernamesStore(DispatcherDefault, {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = {
-      suggestion: { username: "fileFinishedImporting" },
-      fetched: false,
-      usernameSuggestionLoading: false,
-    };
-    obj.suggestions.registration = {
-      suggestion: { username: "fileFinishedImporting" },
-      source: "format",
-      fetched: null,
-    };
+    obj.suggestions.migration = { suggestion: { username: "fill" }, fetched: false, usernameSuggestionLoading: false };
+    obj.suggestions.registration = { suggestion: { username: "fill" }, source: "formatToPlainString", fetched: null };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

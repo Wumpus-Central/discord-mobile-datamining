@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 const Constants = fn(1071);
 ({ NOOP: closure_8, Permissions: closure_9 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((arg0, arg1) => {
   const obj = {
     borderRadius: nativeDefault.radii.xxl,
@@ -76,12 +76,12 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     small = false;
   }
   let VJlc0S = dependencyMap;
-  const tmp = voiceStates(9101)();
+  const tmp = voiceStates(9106)();
   const tmp2 = voiceStates(6050)();
-  let joinButtonText = closure_11(tmp, channel(5249).isThemeLight(tmp2));
-  const obj = channel(5249);
-  const isConnectedToVoiceChannel = channel(9922).useIsConnectedToVoiceChannel(channel);
-  const obj2 = channel(9922);
+  let joinButtonText = closure_11(tmp, channel(5251).isThemeLight(tmp2));
+  const obj = channel(5251);
+  const isConnectedToVoiceChannel = channel(9929).useIsConnectedToVoiceChannel(channel);
+  const obj2 = channel(9929);
   items = [PermissionStore];
   const stateFromStores = channel(563).useStateFromStores(
     items,
@@ -112,9 +112,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13262).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13262);
-  let connectedUserLimitFormatted = channel(13262).useConnectedUserLimitFormatted({
+  const connectedUserLimit = channel(13277).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13277);
+  let connectedUserLimitFormatted = channel(13277).useConnectedUserLimitFormatted({
     channel,
     video: tmp12,
     userCount: sum,
@@ -201,9 +201,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
         }
         const items3 = [joinButtonIconActive, { marginRight: 3, marginLeft: -1 }];
         if (isGuildStageVoiceResult) {
-          let VoiceNormalIcon = tmp3(6821).StageIcon;
+          let VoiceNormalIcon = tmp3(6822).StageIcon;
         } else {
-          VoiceNormalIcon = tmp3(6825).VoiceNormalIcon;
+          VoiceNormalIcon = tmp3(6826).VoiceNormalIcon;
         }
         const obj10 = { size: "xs", style: items3 };
         <VoiceNormalIcon size="xs" style={items3} />;
@@ -242,5 +242,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13262);
+  const tmp3Result4 = channel(13277);
 });

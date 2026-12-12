@@ -29,7 +29,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   form: { paddingTop: nativeDefault.space.PX_16 },
   trailingWrapper: { flexDirection: "row", alignItems: "center" },
@@ -279,7 +279,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     items3[1] = closure_11(tmp(5762).Text, obj11);
     obj8.children = items3;
     obj7.children = closure_12(tmp(5761).Stack, obj8);
-    const items4 = [closure_11(tmp(8247).Form, obj7), closure_11(tmp(7409).NavScrim, {})];
+    const items4 = [closure_11(tmp(8252).Form, obj7), closure_11(tmp(7410).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

@@ -43,7 +43,7 @@ export function useOrbCheckoutOrder(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -99,10 +99,10 @@ export function useOrbCheckoutOrder(skuId) {
               const _String2 = String;
               obj10.paymentGateway = String(constants2.VIRTUAL_CURRENCY);
               obj9.extra = obj10;
-              const result = skuId(5054).captureBillingException(error, obj9);
-              const obj6 = skuId(5054);
+              const result = skuId(5056).captureBillingException(error, obj9);
+              const obj6 = skuId(5056);
             }
-            obj5 = skuId(5054);
+            obj5 = skuId(5056);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
@@ -122,7 +122,7 @@ export function useOrbCheckoutOrder(skuId) {
               c5 = 3;
             }
             const obj13 = { checkoutSucceeded: false, order: closure_128_0 };
-            skuId(10556).discardDraftOrder(obj13);
+            skuId(10564).discardDraftOrder(obj13);
             c3 = 0;
             tmp66(false);
             c5 = 3;

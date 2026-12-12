@@ -21,11 +21,11 @@ let obj = {
   CONTEXT_MENU_OPENED: "number_context_menu_opened",
 };
 let obj2 = {
-  guildId: "fileBytes",
+  guildId: "fileFinishedImporting",
   channelId: "AnalyticEvents",
   channelType: "AnalyticEvents",
   numMediaItems: "t",
-  hasMediaOptions: "code",
+  hasMediaOptions: "color",
   source: false,
   incrementableActions: false,
 };

@@ -133,6 +133,7 @@ export const WebUserSettings = {
   DISABLE_ALL_NOTIFICATION_SOUNDS: "disable_all_notification_sounds",
   NOTIFICATIONS_BADGES_CATEGORY: "notifications_badges_category",
   ENABLE_UNREAD_MESSAGE_BADGE: "enable_unread_message_badge",
+  CONTEXTUAL_MENTION_BADGE_COLORS: "contextual_mention_badge_colors",
   TASK_BAR_FLASHING: "task_bar_flashing",
   SCREEN_DOWNTIME_REMINDER: "screen_downtime_reminder",
   SCREEN_DOWNTIME_SCHEDULE: "screen_downtime_schedule",

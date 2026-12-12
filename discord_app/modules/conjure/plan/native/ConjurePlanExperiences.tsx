@@ -268,14 +268,14 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
-  frame: fn(7919).GameControllerIcon,
-  overlay_widget: fn(13894).WindowTopIcon,
-  user_widget: fn(10678).UserCircleIcon,
-  bot: fn(12125).RobotIcon,
-  commands: fn(12125).RobotIcon,
-  automod: fn(10873).ShieldIcon,
+  frame: fn(7924).GameControllerIcon,
+  overlay_widget: fn(13911).WindowTopIcon,
+  user_widget: fn(10686).UserCircleIcon,
+  bot: fn(12141).RobotIcon,
+  commands: fn(12141).RobotIcon,
+  automod: fn(10886).ShieldIcon,
 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = {
   intro: { gap: nativeDefault.space.PX_8 },
   divider: null,

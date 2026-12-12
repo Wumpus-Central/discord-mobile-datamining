@@ -90,7 +90,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   applicationCommandBar: {
     flexDirection: "column",
@@ -488,9 +488,9 @@ export default function _default(command) {
   obj3.children = items5;
   const items8 = [
     c10(closure_6, obj3),
-    ref(command(8247).FormDivider, { style: tmp.applicationDescriptionDivider }),
+    ref(command(8252).FormDivider, { style: tmp.applicationDescriptionDivider }),
     ref(stateFromStores, { command, option: currentOption, optionState: tmp17 }),
-    ref(command(8247).FormDivider, { style: tmp.applicationDescriptionDivider }),
+    ref(command(8252).FormDivider, { style: tmp.applicationDescriptionDivider }),
   ];
   obj2.children = items8;
   return c10(onPressOption, obj2);

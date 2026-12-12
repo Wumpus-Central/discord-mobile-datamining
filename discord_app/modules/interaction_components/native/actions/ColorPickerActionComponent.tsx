@@ -21,7 +21,7 @@ obj.easing = Easing.inOut(fn(1659).Easing.ease);
 let obj2 = { duration: 250, easing: null };
 const Easing2 = fn(1659).Easing;
 obj2.easing = Easing2.inOut(fn(1659).Easing.ease);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = {
   field: {
     flexDirection: "row",
@@ -262,7 +262,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       const obj10 = {
         size: "sm",
         variant: "tertiary",
-        icon: closure_5(tmp(6940).XSmallIcon, { size: "sm" }),
+        icon: closure_5(tmp(6941).XSmallIcon, { size: "sm" }),
         accessibilityLabel: null,
         onPress: null,
       };
@@ -280,7 +280,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       obj10.onPress = function onPress() {
         return importDefault({ type, value: null });
       };
-      closure_5(tmp(8100).IconButton, obj10);
+      closure_5(tmp(8105).IconButton, obj10);
     }
   }
   items5[1] = tmp27;

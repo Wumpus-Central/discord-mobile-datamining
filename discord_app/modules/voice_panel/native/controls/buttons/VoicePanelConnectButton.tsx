@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   connectButton: {
     backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360,
@@ -29,7 +29,7 @@ export default function ConnectButton(props) {
   _slicedToArray = undefined;
   const tmp = closure_8();
   _require = tmp;
-  channelId = noop.useContext(channelId(11670)).channelId;
+  channelId = noop.useContext(channelId(11683)).channelId;
   items = [ChannelStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj2 = require("initialize");
@@ -41,9 +41,9 @@ export default function ConnectButton(props) {
   if (!isHeldElsewhere) {
     if (tmp7) {
       _slicedToArray = stringResult;
-      const tmp2Result = tmp2(18791);
+      const tmp2Result = tmp2(18831);
       const element = {
-        onPress: tmp2(18791)(
+        onPress: tmp2(18831)(
           channelId,
           noop.useCallback(() => _undefined(true), []),
         ),
@@ -53,7 +53,7 @@ export default function ConnectButton(props) {
         children: null,
       };
       const items2 = [stringResult, tmp.connectText];
-      const tmp2ResultResult = tmp2(18791)(
+      const tmp2ResultResult = tmp2(18831)(
         channelId,
         noop.useCallback(() => _undefined(true), []),
       );
@@ -67,8 +67,8 @@ export default function ConnectButton(props) {
           }),
         items2,
       );
-      return jsx(tmp2(20176), {
-        onPress: tmp2(18791)(
+      return jsx(tmp2(20223), {
+        onPress: tmp2(18831)(
           channelId,
           noop.useCallback(() => _undefined(true), []),
         ),

@@ -142,14 +142,14 @@ function NullComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const REMEDIATION_ELEMENT_TYPES = fn(8327).REMEDIATION_ELEMENT_TYPES;
-const IN_APP_REPORTS_NODE = fn(8325).IN_APP_REPORTS_NODE;
+const REMEDIATION_ELEMENT_TYPES = fn(8332).REMEDIATION_ELEMENT_TYPES;
+const IN_APP_REPORTS_NODE = fn(8330).IN_APP_REPORTS_NODE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, ChannelTypes: closure_14 } = Constants);
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     flex: 1,
@@ -493,6 +493,9 @@ export default function NodeView(node) {
   items8[3] = tmp33Result;
   let tmp33Result18 = null != found2;
   if (tmp33Result18) {
+    tmp33Result18 = "voice_call" !== reportType.name;
+  }
+  if (tmp33Result18) {
     const obj7 = { element: found2 };
     tmp33Result18 = tmp33(tmp34(tmp3[33]), obj7);
   }
@@ -787,7 +790,14 @@ export default function NodeView(node) {
   items8[20] = tmp33Result34;
   obj4.children = items8;
   const items10 = [closure_17(tmp32, obj4)];
-  const obj30 = { isModeratorReport: hasItem, disabled: null, button: null, hasError: null, onPress: null };
+  const obj30 = {
+    isModeratorReport: hasItem,
+    disabled: null,
+    button: null,
+    description: null,
+    hasError: null,
+    onPress: null,
+  };
   const obj28 = {
     element: found,
     state: first1,
@@ -816,6 +826,17 @@ export default function NodeView(node) {
   }
   obj30.disabled = tmp14;
   obj30.button = node.button;
+  let body;
+  if ("voice_call" === reportType.name) {
+    let is_localized;
+    if (found2 != null) {
+      is_localized = found2.data.is_localized;
+    }
+    if (is_localized) {
+      body = found2.data.body;
+    }
+  }
+  obj30.description = body;
   obj30.onPress = function onPress(type) {
     type = type.type;
     if ("done" !== type) {

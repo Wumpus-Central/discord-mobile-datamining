@@ -9,7 +9,7 @@ const require = fn;
 function IgnoredUserRow(userRecord) {
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7666)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7667)().analyticsLocations;
   const intl = userRecord(1113).intl;
   let username = userRecord.globalName;
   if (username == null) {
@@ -44,7 +44,7 @@ function IgnoredUserRow(userRecord) {
   };
   items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];
   obj3.accessibilityActions = items;
-  obj.label = jsx(userRecord(16841).RestrictedUserRowLabel, {
+  obj.label = jsx(userRecord(16870).RestrictedUserRowLabel, {
     userRecord,
     accessibilityActions: null,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {
@@ -71,7 +71,7 @@ function IgnoredUserRow(userRecord) {
     accessibilityLabel: null,
     onPress: null,
   });
-  return jsx(userRecord(6856).TableRow, {
+  return jsx(userRecord(6857).TableRow, {
     accessible: false,
     icon: jsx(userRecord(1188).Avatar, {
       source: userRecord.getAvatarSource(undefined),
@@ -103,7 +103,7 @@ export default function ConnectedIgnoredUserRow(userId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -126,7 +126,7 @@ export default function ConnectedIgnoredUserRow(userId) {
           } else if (1 === tmp6) {
             c2 = 0;
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } else if (arg0 === 1) {
             c0 = 3;
             throw value;
@@ -138,7 +138,7 @@ export default function ConnectedIgnoredUserRow(userId) {
           } else {
             c2 = 0;
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           if (tmp3 === c2) {

@@ -105,6 +105,12 @@ export function getButtonActionHandler(giftModalDestination) {
               CollectiblesActionCreators.openCollectiblesShop(obj);
             }
           };
+        } else if (cta_button.ButtonAction.OPEN_BADGE_DIRECTORY === buttonAction) {
+          return () => require("openBadgeDirectoryScreen").openBadgeDirectoryScreen();
+        } else if (cta_button.ButtonAction.OPEN_EDIT_PROFILE === buttonAction) {
+          return () => require("openProfileSettings").openProfileSettings({ isWYSIWYGEnabled: false });
+        } else if (cta_button.ButtonAction.OPEN_SETTINGS_PHOENIX === buttonAction) {
+          return () => require("openUserSettings").openUserSettings();
         } else {
           const OPEN_MARKETING_PAGE = cta_button.ButtonAction.OPEN_MARKETING_PAGE;
           return () => require("openUserSettings").openUserSettings({ screen: constants2.PREMIUM });

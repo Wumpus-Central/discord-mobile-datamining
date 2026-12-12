@@ -21,7 +21,7 @@ let items = [
   fn(2123).ApplicationCommandOptionType.NUMBER,
 ];
 const set = new Set(items);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   optionDescription: { marginTop: 4 },
   optionErrorContainer: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4, marginTop: 4 },
@@ -64,7 +64,7 @@ export default function CommandOptionView(option) {
   const ReduceMotion = option(1659).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
   const obj = option(504);
-  const optionEnteringAnimation = option(13147).useOptionEnteringAnimation();
+  const optionEnteringAnimation = option(13162).useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   if (set.has(option.type)) {
     if (option.required || isPreSelectedOption) {
@@ -94,8 +94,8 @@ export default function CommandOptionView(option) {
     const obj5 = {
       collapsable: false,
       entering: optionEnteringAnimation.EnteringAnimation,
-      exiting: tmp2(13147).ExitingAnimation,
-      layout: tmp2(13147).LayoutAnimation,
+      exiting: tmp2(13162).ExitingAnimation,
+      layout: tmp2(13162).LayoutAnimation,
       onLayout(arg0) {
         importDefault(arg0, option);
       },
@@ -149,7 +149,7 @@ export default function CommandOptionView(option) {
         style: tmp.optionErrorContainer,
         children: null,
       };
-      const items3 = [closure_5(tmp2(6973).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" })];
+      const items3 = [closure_5(tmp2(6974).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" })];
       const obj11 = {
         variant: "body-xs/medium",
         color: "text-feedback-critical",
@@ -163,10 +163,10 @@ export default function CommandOptionView(option) {
     obj6.children = items2;
     obj5.children = closure_6(View, obj6);
     obj4.children = closure_5(_modDef1659.View, obj5);
-    obj3.children = closure_5(tmp2(13148).AwaitAnimationContext, obj4);
+    obj3.children = closure_5(tmp2(13163).AwaitAnimationContext, obj4);
     return closure_5(tmp2(1659).LayoutAnimationConfig, obj3);
   } else {
     return null;
   }
-  const tmp2Result = option(13147);
+  const tmp2Result = option(13162);
 }

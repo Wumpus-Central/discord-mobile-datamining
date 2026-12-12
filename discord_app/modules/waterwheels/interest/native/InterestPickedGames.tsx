@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const PX_24 = nativeDefault.space.PX_24;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { alignItems: "center", paddingVertical: nativeDefault.space.PX_8 },
   icon: null,

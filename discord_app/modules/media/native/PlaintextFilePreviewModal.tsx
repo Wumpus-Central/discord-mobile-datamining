@@ -16,16 +16,16 @@ function closeModal() {
 function PlaintextFilePreviewContent(wordWrap) {
   ({ url, fileName, renderMarkdown } = wordWrap);
   const tmp = closure_11();
-  const downloadedFile = fileContents(12133).useDownloadedFile(url, undefined);
+  const downloadedFile = fileContents(12149).useDownloadedFile(url, undefined);
   ({ fileContents, hadError } = downloadedFile);
   let tmp5 = !renderMarkdown;
   if (!renderMarkdown) {
     tmp5 = !hadError;
   }
-  const obj = fileContents(12133);
+  const obj = fileContents(12149);
   const parts = fileName.split(".");
   let tmp7 = null;
-  const tmp2Result = fileContents(8567);
+  const tmp2Result = fileContents(8572);
   if (tmp5) {
     tmp7 = fileContents;
   }
@@ -41,7 +41,7 @@ function PlaintextFilePreviewContent(wordWrap) {
     closure_1 = async function _highlightContents(arg0) {
       closure_130_0 = closure_0;
       closure_130_1 = closure_1;
-      await closure_2_0(8567).loadMobileGrammars();
+      await closure_2_0(8572).loadMobileGrammars();
       if (1 === tmp5) {
         if (arg0 === 1) {
           c5 = 3;
@@ -56,11 +56,11 @@ function PlaintextFilePreviewContent(wordWrap) {
                 c4 = 2;
                 c5 = 1;
                 return {
-                  value: fileContents(8567).highlightMobileCodeAsync(closure_130_0, closure_130_1),
+                  value: fileContents(8572).highlightMobileCodeAsync(closure_130_0, closure_130_1),
                   done: false,
                 };
               }
-              obj3 = fileContents(8567);
+              obj3 = fileContents(8572);
             }
           }
           c5 = 3;
@@ -111,10 +111,10 @@ function PlaintextFilePreviewContent(wordWrap) {
     obj2.children = closure_8(fileContents(5762).Text, obj3);
     return closure_8(closure_7, obj2);
   } else if (null == fileContents) {
-    const obj4 = { style: tmp.loadingContainer, children: closure_8(fileContents(6701).ActivityIndicator, {}) };
+    const obj4 = { style: tmp.loadingContainer, children: closure_8(fileContents(6702).ActivityIndicator, {}) };
     return closure_8(closure_7, obj4);
   } else {
-    const bytesLeftNotice = fileContents(12133).getBytesLeftNotice(downloadedFile.bytesLeft);
+    const bytesLeftNotice = fileContents(12149).getBytesLeftNotice(downloadedFile.bytesLeft);
     const obj5 = {
       variant: "body-sm/normal",
       color: "text-default",
@@ -125,7 +125,7 @@ function PlaintextFilePreviewContent(wordWrap) {
     let tmp14 = fileContents;
     if (null != spans) {
       const obj6 = { text: fileContents, spans, maxRuns: 8192 };
-      tmp14 = closure_8(fileContents(12134).HighlightedCodeText, obj6);
+      tmp14 = closure_8(fileContents(12150).HighlightedCodeText, obj6);
     }
     const items1 = [tmp14];
     let combined = null;
@@ -153,9 +153,9 @@ function PlaintextFilePreviewContent(wordWrap) {
       const obj13 = { style: null, contentContainerStyle: null, children: null };
       ({ scroller: obj9.style, scrollerContent: obj9.contentContainerStyle } = tmp);
       const obj14 = { text: fileContents, notice: bytesLeftNotice };
-      obj13.children = closure_8(linearHighlightLanguage(12136), obj14);
+      obj13.children = closure_8(linearHighlightLanguage(12152), obj14);
       obj12.children = closure_8(closure_6, obj13);
-      tmp18Result2 = closure_8(fileContents(12135).ErrorBoundary, obj12, url);
+      tmp18Result2 = closure_8(fileContents(12151).ErrorBoundary, obj12, url);
     }
     return tmp18Result2;
   }
@@ -166,7 +166,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const constants = { PREVIEW: "PREVIEW" };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   loadingContainer: { flex: 1, alignItems: "center", justifyContent: "center" },
@@ -194,7 +194,7 @@ export default function PlaintextFilePreviewModal(url) {
   const tmp = closure_11();
   dependencyMap = tmp;
   [first, _slicedToArray] = hasItem.useState(true);
-  const MARKDOWN_LANGUAGES = url(12144).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12160).MARKDOWN_LANGUAGES;
   const parts = str.split(".");
   hasItem = MARKDOWN_LANGUAGES.has(parts.slice(-1)[0]);
   const tmp7 = _slicedToArray(hasItem.useState(true), 2);
@@ -266,12 +266,12 @@ export default function PlaintextFilePreviewModal(url) {
           items,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { IconComponent: url(7908).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
+            const obj = { IconComponent: url(7913).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
             const intl = url(1113).intl;
             obj.accessibilityLabel = intl.string(url(1113).t.PdRCRg);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return items(url(7914).HeaderActionButton, obj);
+            return items(url(7919).HeaderActionButton, obj);
           },
         });
       },
@@ -286,5 +286,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj[constants.PREVIEW] = obj2;
     return obj;
   }, items1);
-  return memo(url(12145).Modal, { screens: memo1, initialRouteName: constants.PREVIEW });
+  return memo(url(12161).Modal, { screens: memo1, initialRouteName: constants.PREVIEW });
 }

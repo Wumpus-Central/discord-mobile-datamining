@@ -351,7 +351,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: metroImportDefault, InstantInviteSources: closure_8, Permissions: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   content: { paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 },
   centered: { textAlign: "center" },
@@ -382,9 +382,9 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_10(ConjureAppChannelSheetContent, obj6);
     obj4.children = closure_10(tmp2(5761).Stack, obj5);
-    obj3.children = closure_10(tmp2(7624).SafeAreaPaddingView, obj4);
-    obj2.children = closure_10(tmp2(6995).BottomSheetScrollView, obj3);
-    tmp6 = closure_10(tmp2(7652).BottomSheet, obj2);
+    obj3.children = closure_10(tmp2(7625).SafeAreaPaddingView, obj4);
+    obj2.children = closure_10(tmp2(6996).BottomSheetScrollView, obj3);
+    tmp6 = closure_10(tmp2(7653).BottomSheet, obj2);
   }
   return tmp6;
 });

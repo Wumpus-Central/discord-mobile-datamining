@@ -13,6 +13,7 @@ const obj = {
     "report_to_mod_message",
     "stage_channel",
     "user",
+    "voice_call",
     "widget",
   ]),
   REPORT_TO_MOD: null,
@@ -30,6 +31,7 @@ const set = new Set([
   "report_to_mod_message",
   "stage_channel",
   "user",
+  "voice_call",
   "widget",
 ]);
 obj.REPORT_TO_MOD = new Set(["report_to_mod_message"]);
@@ -47,6 +49,7 @@ export const ReportMenuType = {
   guild_discovery: "guild_discovery",
   user: "user",
   stage_channel: "stage_channel",
+  voice_call: "voice_call",
   guild_scheduled_event: "guild_scheduled_event",
   application: "application",
   widget: "widget",

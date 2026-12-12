@@ -6,7 +6,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   section: { gap: nativeDefault.space.PX_16 },
   grid: null,
@@ -67,8 +67,8 @@ export default function BadgeTierGrid(badge) {
   if (tiers == null) {
     tiers = [];
   }
-  const tmp9 = isViewingOtherUser(11157);
-  obj4.children = isViewingOtherUser(11157)(tiers, 3).map((arr) =>
+  const tmp9 = isViewingOtherUser(11170);
+  obj4.children = isViewingOtherUser(11170)(tiers, 3).map((arr) =>
     React4(
       View,
       {
@@ -84,7 +84,7 @@ export default function BadgeTierGrid(badge) {
           if (complex_icon_static_url == null) {
             complex_icon_static_url = owned.complex_icon_static_url;
           }
-          const tierRowSubtitle = badge(14024).getTierRowSubtitle({
+          const tierRowSubtitle = badge(14011).getTierRowSubtitle({
             tier: owned,
             isUnlocked: owned,
             isViewingOtherUser,
@@ -110,8 +110,8 @@ export default function BadgeTierGrid(badge) {
             }
             items1[1] = dimmedIcon;
             obj4.style = items1;
-            tmp9Result = closure_2_4(isViewingOtherUser(14044), obj4);
-            const tmp11 = isViewingOtherUser(14044);
+            tmp9Result = closure_2_4(isViewingOtherUser(14010), obj4);
+            const tmp11 = isViewingOtherUser(14010);
           }
           const items2 = [tmp9Result, ,];
           let tmp13Result = null != owned.name;
@@ -130,7 +130,7 @@ export default function BadgeTierGrid(badge) {
             let tmp15 = !owned;
             if (!owned) {
               const obj7 = { size: "xxs", color: isViewingOtherUser(575).colors.ICON_MUTED };
-              tmp15 = closure_2_4(badge(6819).LockIcon, obj7);
+              tmp15 = closure_2_4(badge(6820).LockIcon, obj7);
             }
             const items3 = [tmp15];
             let str2 = "text-muted";

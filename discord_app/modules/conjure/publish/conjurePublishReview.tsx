@@ -117,7 +117,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
         str = "adds_surfaces";
       }
       tmp = str2;
-      obj = set(10856);
+      obj = set(10836);
     }
   }
   return tmp;

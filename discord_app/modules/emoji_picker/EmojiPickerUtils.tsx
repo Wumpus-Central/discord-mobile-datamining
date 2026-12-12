@@ -704,25 +704,44 @@ export function getStringForEmojiCategory(PREMIUM_UPSELL, guildName) {
     return tmp3;
   }
 }
-export function useEmojiSearchResults(arg0, channel, intention, showOnlyUnicode) {
+export function useEmojiSearchResults(arg0, channel, intention) {
   _require = arg0;
   dependencyMap = intention;
-  noop = showOnlyUnicode;
-  const effect = noop.useEffect(() => {
+  let obj = arg3;
+  if (arg3 === undefined) {
+    obj = {};
+  }
+  let flag = obj.showOnlyUnicode;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let flag2 = obj.bypassPremiumEmojiEntitlement;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  const effect = flag.useEffect(() => {
     const FrecencyUserSettingsActionCreators = closure_0(intention[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   const tmp2 = closure_16(intention);
   const includeExternalGuilds = tmp2;
-  items = [includeExternalGuilds];
-  const items1 = [arg0, channel, intention, tmp2, showOnlyUnicode];
+  items = [flag2];
+  const items1 = [arg0, channel, intention, tmp2, flag, flag2];
   return require("initialize").useStateFromStores(
     items,
     () => {
       const replaced = closure_0.replace(/^:/, "").replace(/:$/, "");
       let result = null;
       if ("" !== replaced) {
-        const obj = { channel, query: replaced, count: 0, intention, includeExternalGuilds, showOnlyUnicode };
+        const obj = {
+          channel,
+          query: replaced,
+          count: 0,
+          intention,
+          includeExternalGuilds,
+          showOnlyUnicode: flag,
+          bypassPremiumEmojiEntitlement: flag2,
+        };
         result = EmojiStore.searchWithoutFetchingLatest(obj);
       }
       return result;

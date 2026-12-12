@@ -19,7 +19,7 @@ function ConjureProjectServerSheet(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -57,15 +57,15 @@ function ConjureProjectServerSheet(projectId) {
             const obj2 = tmp5(5953);
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp18) {
+      } catch (tmp15) {
         c3 = tmp;
-        throw tmp18;
+        throw tmp15;
       }
     }
   };
-  const tmp4 = pending(19141)(projectId.projectId);
+  const tmp4 = pending(19188)(projectId.projectId);
   _require = tmp4;
   ({ moving, guilds, guild, rows, pending } = tmp4);
   const error = tmp4.error;
@@ -87,13 +87,13 @@ function ConjureProjectServerSheet(projectId) {
     obj4.children = guilds.map((id) =>
       hasOwnProperty(TableRadioRow.TableRadioRow, { value: id.id, label: id.name, disabled: pending }, id.id),
     );
-    tmp5Result = closure_5(tmp6(6945).TableRadioGroup, obj4);
+    tmp5Result = closure_5(tmp6(6946).TableRadioGroup, obj4);
   }
   items = [tmp5Result, , , ,];
   let tmp5Result3 = null;
   if (rows.length > 0) {
     let obj5 = { rows };
-    tmp5Result3 = closure_5(tmp2(19412), obj5);
+    tmp5Result3 = closure_5(tmp2(19455), obj5);
   }
   items[1] = tmp5Result3;
   let tmp5Result4 = null;
@@ -142,7 +142,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 ConjureProjectServerSheet = "ConjureProjectServerSheet";
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

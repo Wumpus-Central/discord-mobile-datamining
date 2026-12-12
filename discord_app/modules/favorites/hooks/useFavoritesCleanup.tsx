@@ -23,7 +23,7 @@ export default function useFavoritesCleanup(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -43,12 +43,12 @@ export default function useFavoritesCleanup(arg0) {
                 metroImportDefault(true);
                 React5(false);
                 c3 = 2;
-                const result = tmp4(10794).setFavoritesAutoAddJoinedThreads(autoAdd);
-                const obj2 = tmp4(10794);
+                const result = tmp4(10802).setFavoritesAutoAddJoinedThreads(autoAdd);
+                const obj2 = tmp4(10802);
                 dependencyMap = 3;
                 c4 = 1;
                 const obj6 = {
-                  value: tmp4(10794).setFavoritesPruneInactiveThreads(first1, first2, first3),
+                  value: tmp4(10802).setFavoritesPruneInactiveThreads(first1, first2, first3),
                   done: false,
                 };
                 return obj6;

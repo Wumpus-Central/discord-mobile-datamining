@@ -104,8 +104,8 @@ function canWatchStream(basicChannel1, VoiceStateStore, GuildStore, PermissionSt
     return items1;
   }
 }
-const ChannelRecordBase = fn(5095).ChannelRecordBase;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5172).GUILD_VOCAL_CHANNELS_KEY;
+const ChannelRecordBase = fn(5097).ChannelRecordBase;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5174).GUILD_VOCAL_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const StreamUnavailableReasons = {
   REMOTE_MODE: 0,

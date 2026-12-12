@@ -74,19 +74,11 @@ for (const key10082 in require("OmnibuttonCoachmarkRive")) {
   arg5[key10082] = require("OmnibuttonCoachmarkRive")[key10082];
   continue;
 }
-for (const key10086 in require("OrbsIllustration_HandsRive")) {
-  arg5[key10086] = require("OrbsIllustration_HandsRive")[key10086];
+for (const key10086 in require("TeenScreenTimeRive")) {
+  arg5[key10086] = require("TeenScreenTimeRive")[key10086];
   continue;
 }
-for (const key10090 in require("QuestBar_2DOrbsRive")) {
-  arg5[key10090] = require("QuestBar_2DOrbsRive")[key10090];
-  continue;
-}
-for (const key10094 in require("TeenScreenTimeRive")) {
-  arg5[key10094] = require("TeenScreenTimeRive")[key10094];
-  continue;
-}
-for (const key10098 in require("ThemeAwareNitroWishlistingWumpusRive")) {
-  arg5[key10098] = require("ThemeAwareNitroWishlistingWumpusRive")[key10098];
+for (const key10090 in require("ThemeAwareNitroWishlistingWumpusRive")) {
+  arg5[key10090] = require("ThemeAwareNitroWishlistingWumpusRive")[key10090];
   continue;
 }

@@ -189,7 +189,7 @@ function GuildChannelDetailsTopic(channel) {
   if (null == memo) {
     let PressableOpacity = c5;
   } else {
-    PressableOpacity = tmp2(6865).PressableOpacity;
+    PressableOpacity = tmp2(6866).PressableOpacity;
   }
   const obj7 = {
     style: tmp.hidden,
@@ -339,12 +339,12 @@ function GroupDMChannelDetailsTopic(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const ChannelDetailsConstants = fn(10677);
+const ChannelDetailsConstants = fn(10685);
 ({ CHANNEL_TOPIC_LINE_CLAMP: closure_8, SPRING_CHANNEL_DETAILS: closure_9 } = ChannelDetailsConstants);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 },
   topic: { overflow: "hidden" },
@@ -355,7 +355,7 @@ let obj = {
 const PlatformUtils = fn(1381);
 let obj3 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj3 = { lineHeight: "fileFinishedImporting" };
+  obj3 = { lineHeight: "fill" };
 }
 let merged = Object.assign(obj3);
 obj.topicText = { paddingVertical: 5 };

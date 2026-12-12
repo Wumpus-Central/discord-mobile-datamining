@@ -5,10 +5,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   image: { width: "100%" },
   content: { paddingHorizontal: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_16 },
@@ -26,7 +26,7 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
   markAsDismissed = markAsDismissed.markAsDismissed;
   ({ imageSource, header, body, onCTAPress, cta } = markAsDismissed);
   const tmp = closure_7();
-  const bottomSheetRef1 = markAsDismissed(8721).useBottomSheetRef();
+  const bottomSheetRef1 = markAsDismissed(8726).useBottomSheetRef();
   ({ bottomSheetRef, bottomSheetClose } = bottomSheetRef1);
   const obj2 = {
     ref: bottomSheetRef,
@@ -41,7 +41,7 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
   const obj3 = { children: null };
   items = [
     closure_5(FastImageDefault, { source: imageSource, style: tmp.image }),
-    closure_5(markAsDismissed(7657).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose }),
+    closure_5(markAsDismissed(7658).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose }),
   ];
   obj3.children = items;
   obj2.header = closure_6(View, obj3);
@@ -64,5 +64,5 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
   ];
   obj5.children = items1;
   obj2.children = closure_6(View, obj5);
-  return closure_5(markAsDismissed(7652).BottomSheet, obj2);
+  return closure_5(markAsDismissed(7653).BottomSheet, obj2);
 }

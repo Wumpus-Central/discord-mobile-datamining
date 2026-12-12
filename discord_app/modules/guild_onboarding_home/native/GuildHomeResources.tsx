@@ -5,8 +5,8 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import MessageActionCreatorsDefault from "../../../actions/MessageActionCreators.tsx";
 import GuildOnboardingHomeActionCreators from "../GuildOnboardingHomeActionCreators.tsx";
 import useResourceChannelsDefault from "../useResourceChannels.tsx";
-import _modDef19008 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
-import _modDef19009 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
+import _modDef19048 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
+import _modDef19049 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildChannelStore from "../../../stores/GuildChannelStore.tsx";
@@ -16,7 +16,7 @@ import PermissionStore from "../../../stores/PermissionStore.tsx";
 require = fn;
 function ResourceChannelRow(channelId) {
   channelId = channelId.channelId;
-  ({ icon, description } = channelId);
+  ({ title, icon, description } = channelId);
   dependencyMap = undefined;
   const tmp = closure_14();
   items = [ChannelStore];
@@ -31,10 +31,10 @@ function ResourceChannelRow(channelId) {
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => MessageStore.getMessages(channelId));
   const firstResult = stateFromStores2.first();
   const obj3 = channelId(504);
-  const forumPostMediaProperties = channelId(9002).useForumPostMediaProperties(firstResult, false);
-  const obj5 = channelId(9002);
+  const forumPostMediaProperties = channelId(9007).useForumPostMediaProperties(firstResult, false);
+  const obj5 = channelId(9007);
   let length;
-  const firstMediaIsEmbed = channelId(9002).useFirstMediaIsEmbed(firstResult, false);
+  const firstMediaIsEmbed = channelId(9007).useFirstMediaIsEmbed(firstResult, false);
   if (forumPostMediaProperties != null) {
     length = forumPostMediaProperties.length;
   }
@@ -42,9 +42,9 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const obj6 = channelId(9002);
-  let flag = channelId(12456).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19010)(firstResult);
+  const obj6 = channelId(9007);
+  let flag = channelId(12471).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
+  const tmp11 = stateFromStores(19050)(firstResult);
   const tmp12 =
     null != stateFromStores &&
     null == stateFromStores2.first() &&
@@ -66,7 +66,7 @@ function ResourceChannelRow(channelId) {
       const resourceChannelIconURL = tmp10(1416).getResourceChannelIconURL(obj4);
       const obj7 = { onPress: tmp14, style: tmp.channelContainer, children: null };
       const obj8 = { style: tmp.textContent, children: null };
-      const obj9 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: channelId.title };
+      const obj9 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: title };
       const items4 = [closure_11(tmp2(5762).Text, obj9), ,];
       let tmp19Result = tmp16;
       if (null == description || 0 === description.length) {
@@ -82,10 +82,10 @@ function ResourceChannelRow(channelId) {
           children: null,
         };
         ({ guild_id: obj15.guildId, id: obj15.channelId } = stateFromStores);
-        obj10.children = tmp10(6723).parse(tmp11, true, { guildId: null, channelId: null });
+        obj10.children = tmp10(6724).parse(tmp11, true, { guildId: null, channelId: null });
         tmp19Result = closure_11(tmp2(5762).Text, obj10);
         const obj11 = { guildId: null, channelId: null };
-        const tmp10Result3 = tmp10(6723);
+        const tmp10Result4 = tmp10(6724);
       }
       items4[1] = tmp19Result;
       let tmp19Result4 = !tmp16;
@@ -99,10 +99,10 @@ function ResourceChannelRow(channelId) {
           children: null,
         };
         ({ guild_id: obj18.guildId, id: obj18.channelId } = stateFromStores);
-        obj12.children = tmp10(6723).parse(description, true, { guildId: null, channelId: null });
+        obj12.children = tmp10(6724).parse(description, true, { guildId: null, channelId: null });
         tmp19Result4 = closure_11(tmp2(5762).Text, obj12);
         const obj13 = { guildId: null, channelId: null };
-        const tmp10Result4 = tmp10(6723);
+        const tmp10Result5 = tmp10(6724);
       }
       items4[2] = tmp19Result4;
       obj8.children = items4;
@@ -111,11 +111,15 @@ function ResourceChannelRow(channelId) {
       if (null != icon) {
         tmp19Result5 = null;
         if (null != resourceChannelIconURL) {
-          const obj14 = { source: null, style: null };
-          const obj16 = { uri: resourceChannelIconURL };
-          obj14.source = obj16;
+          const obj14 = { accessible: false, accessibilityLabel: null, source: null, style: null };
+          const intl = tmp2(1113).intl;
+          const obj16 = { name: title };
+          obj14.accessibilityLabel = intl.formatToPlainString(tmp2(1113).t.j0PnmZ, obj16);
+          const obj17 = { uri: resourceChannelIconURL };
+          obj14.source = obj17;
           obj14.style = tmp.icon;
           tmp19Result5 = closure_11(tmp10(5958), obj14);
+          const tmp10Result6 = tmp10(5958);
         }
       }
       items5[1] = tmp19Result5;
@@ -131,7 +135,7 @@ function ResourceChannelRow(channelId) {
           if (!blocked) {
             tmp19Result6 = null;
             if (null != first) {
-              const obj17 = {
+              const obj19 = {
                 channel: stateFromStores,
                 media: first,
                 isEmbed: firstMediaIsEmbed,
@@ -142,22 +146,22 @@ function ResourceChannelRow(channelId) {
               if (flag == null) {
                 flag = false;
               }
-              obj17.embedLeftBorderColor = tmp2(9002).getEmbedColor(firstResult, flag);
+              obj19.embedLeftBorderColor = tmp2(9007).getEmbedColor(firstResult, flag);
               let id;
               if (firstResult != null) {
                 id = firstResult.id;
               }
-              obj17.firstMessageId = id;
-              obj17.containerStyle = tmp.thumbnail;
-              tmp19Result6 = closure_11(tmp2(12456).ForumPostMediaThumbnail, obj17);
-              const tmp2Result2 = tmp2(9002);
+              obj19.firstMessageId = id;
+              obj19.containerStyle = tmp.thumbnail;
+              tmp19Result6 = closure_11(tmp2(12471).ForumPostMediaThumbnail, obj19);
+              const tmp2Result2 = tmp2(9007);
             }
           }
         }
       }
       items5[2] = tmp19Result6;
       obj7.children = items5;
-      return closure_12(tmp2(6865).PressableOpacity, obj7);
+      return closure_12(tmp2(6866).PressableOpacity, obj7);
     }
   }
   return null;
@@ -167,12 +171,12 @@ const Constants = fn(1071);
 ({ Permissions: closure_9, Routes: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef19008 }, 3: null };
-let obj2 = { uri: _modDef19008 };
-obj[2] = { uri: _modDef19008 };
-let obj3 = { uri: _modDef19008 };
-obj[3] = { uri: _modDef19009 };
-const createStyles = fn(5242);
+let obj = { 1: null, 2: { uri: _modDef19048 }, 3: null };
+let obj2 = { uri: _modDef19048 };
+obj[2] = { uri: _modDef19048 };
+let obj3 = { uri: _modDef19048 };
+obj[3] = { uri: _modDef19049 };
+const createStyles = fn(5244);
 let obj6 = {
   container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" },
   emptyStateContainer: { padding: 20, display: "flex", flexDirection: "column", alignItems: "center" },
@@ -183,7 +187,7 @@ let obj6 = {
   emptyStateImage: null,
   icon: null,
 };
-let obj4 = { uri: _modDef19009 };
+let obj4 = { uri: _modDef19049 };
 obj6.channelContainer = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   marginBottom: 8,
@@ -211,10 +215,10 @@ export default function GuildHomeResources(guildId) {
     const obj3 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = guildId(1113).intl;
     obj3.children = intl.string(guildId(1113).t.owvC9U);
-    items = [closure_11(guildId(5762).Text, obj3), ,];
+    items = [closure_11(guildId(5762).Heading, obj3), ,];
     const obj4 = { style: tmp.emptyStateImage, source: null };
     const tmp2Result = FastImageDefault;
-    obj4.source = guildId(6956).getAssetSource(obj);
+    obj4.source = guildId(6957).getAssetSource(obj);
     items[1] = closure_11(tmp2Result, obj4);
     const obj6 = {
       onPress() {
@@ -230,7 +234,7 @@ export default function GuildHomeResources(guildId) {
     items[2] = closure_11(guildId(5776).Button, obj6);
     obj2.children = items;
     let tmp6 = closure_12(View, obj2);
-    const obj5 = guildId(6956);
+    const obj5 = guildId(6957);
   } else {
     obj = {
       style: tmp.container,

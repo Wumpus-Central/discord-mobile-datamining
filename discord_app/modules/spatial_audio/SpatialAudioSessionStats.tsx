@@ -38,7 +38,7 @@ let closure_20 = async function _readNativeStats() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -151,7 +151,7 @@ function takeSnapshot(isSpatial, arg1) {
   }
 }
 const React6 = fn(5604).SpatialAudioOverrideSource;
-const Constants = fn(5453);
+const Constants = fn(5451);
 ({ DEFAULT_DEVICE_ID: closure_10, Features: closure_11, SpatialAudioStatus: closure_12 } = Constants);
 let obj = {
   OFF_UNSUPPORTED: "off_unsupported",

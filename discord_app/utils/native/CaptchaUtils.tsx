@@ -5,7 +5,7 @@ import ModalActionCreatorsDefault from "../../actions/ModalActionCreators.tsx";
 import SharedCaptchaUtils from "../../modules/captcha/SharedCaptchaUtils.tsx";
 import MonitoringAgentDefault from "../../modules/monitoring/MonitoringAgent.tsx";
 import MetricEvents from "../../../discord_common/js/shared/shared-constants/MetricEvents.tsx";
-import siteKeyDefault from "../../../_runtime/20246_siteKey.js";
+import siteKeyDefault from "../../../_runtime/20293_siteKey.js";
 import NativeCaptchaManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativeCaptchaManagerModule.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 import LocaleStore from "../../modules/user_settings/LocaleStore.tsx";

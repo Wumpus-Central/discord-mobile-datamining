@@ -22,7 +22,7 @@ const Constants = fn(1071);
 let closure_11 = fn(1242).BACKGROUND_GRADIENT_PRESETS_MOBILE;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     padding: 24,
@@ -239,13 +239,13 @@ export default function OneTimeLoginModal(token) {
     angleOverride: 0,
     mixAmount: null,
   };
-  let obj3 = { dark: token(5411).OverlayOpacity.LEVEL_1 };
+  let obj3 = { dark: token(5409).OverlayOpacity.LEVEL_1 };
   obj2.mixAmount = obj3;
   const items6 = [closure_12(ThemedGradientDefault, obj2)];
   let obj4 = { style: tmp.container, children: null };
   let obj5 = { style: tmp.centerContent, children: null };
   const obj6 = { source: null, style: null };
-  obj6.source = token(15307);
+  obj6.source = token(15329);
   obj6.style = tmp.logo;
   const items7 = [closure_12(FastImageDefault, obj6)];
   const obj7 = { style: tmp.loadingContainer, children: null };
@@ -268,7 +268,7 @@ export default function OneTimeLoginModal(token) {
   obj11.text = intl3.string(token(1113).t.FIEwfG);
   obj11.onPress = onPress;
   obj11.textStyle = tmp.link;
-  items10[1] = closure_12(token(7322).LinkButton, obj11);
+  items10[1] = closure_12(token(7323).LinkButton, obj11);
   obj9.children = items10;
   items9[1] = closure_13(callback1, obj9);
   obj4.children = items9;

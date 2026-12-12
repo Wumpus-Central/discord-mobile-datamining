@@ -35,10 +35,10 @@ export function useSettingSearchResults() {
         scoredSearchResults = scoredSearchResults.getScoredSearchResults(arg0);
         const found = scoredSearchResults.filter((setting) => {
           setting = setting.setting;
-          const isBlockedResult = scoredSearchResults(16722).isBlocked(setting, closure_0);
+          const isBlockedResult = scoredSearchResults(16751).isBlocked(setting, closure_0);
           let tmp3 = !isBlockedResult;
           if (!isBlockedResult) {
-            tmp3 = !stateFromStores(16533).SETTING_RENDERER_CONFIG[setting].unsearchable;
+            tmp3 = !stateFromStores(16562).SETTING_RENDERER_CONFIG[setting].unsearchable;
           }
           return tmp3;
         });

@@ -180,15 +180,15 @@ export function useRequestConjureMentionedUsers(text) {
   );
 }
 export function withConjureMentionNames(body) {
-  const f118970 = (arg0) => user.getUser(arg0);
-  const f118971 = (arg0) => attachment.getAttachment(arg0);
+  const f119320 = (arg0) => user.getUser(arg0);
+  const f119321 = (arg0) => attachment.getAttachment(arg0);
   return body.replace(closure_6, (arg0, arg1, arg2) => {
     if (null == arg1) {
       let str2 = arg2;
       if (arg2 == null) {
         str2 = "";
       }
-      const tmp7Result = f137247(str2);
+      const tmp7Result = f137646(str2);
       let name;
       if (tmp7Result != null) {
         name = tmp7Result.name;
@@ -201,11 +201,11 @@ export function withConjureMentionNames(body) {
       return "@" + name;
     } else {
       let combined = arg0;
-      const tmp3 = f137246(arg1);
+      const tmp3 = f137645(arg1);
       if (null != tmp3) {
         const _HermesInternal = HermesInternal;
-        combined = "@" + closure_0(5297).getName(tmp3);
-        const obj = closure_0(5297);
+        combined = "@" + closure_0(5299).getName(tmp3);
+        const obj = closure_0(5299);
       }
       return combined;
     }
@@ -218,15 +218,15 @@ export function useConjureMentionNames(trimmed) {
   return require("initialize").useStateFromStores(
     items,
     () => {
-      const f137246 = (arg0) => user.getUser(arg0);
-      const f137247 = (arg0) => attachment.getAttachment(arg0);
+      const f137645 = (arg0) => user.getUser(arg0);
+      const f137646 = (arg0) => attachment.getAttachment(arg0);
       return trimmed.replace(re6, (arg0, arg1, arg2) => {
         if (null == arg1) {
           let str2 = arg2;
           if (arg2 == null) {
             str2 = "";
           }
-          const tmp7Result = f137247(str2);
+          const tmp7Result = f137646(str2);
           let name;
           if (tmp7Result != null) {
             name = tmp7Result.name;
@@ -239,11 +239,11 @@ export function useConjureMentionNames(trimmed) {
           return "@" + name;
         } else {
           let combined = arg0;
-          const tmp3 = f137246(arg1);
+          const tmp3 = f137645(arg1);
           if (null != tmp3) {
             const _HermesInternal = HermesInternal;
-            combined = "@" + closure_0(5297).getName(tmp3);
-            const obj = closure_0(5297);
+            combined = "@" + closure_0(5299).getName(tmp3);
+            const obj = closure_0(5299);
           }
           return combined;
         }

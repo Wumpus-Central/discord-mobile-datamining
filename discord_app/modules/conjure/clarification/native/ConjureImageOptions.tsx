@@ -241,7 +241,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   row: { flexDirection: "row", gap: nativeDefault.space.PX_8 },
   own: null,
@@ -533,7 +533,7 @@ export default function ConjureImageOptions(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -552,7 +552,7 @@ export default function ConjureImageOptions(projectId) {
               closure_128_1 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp2(19396).pickConjurePhotos("photo", 1), done: false };
+              const obj5 = { value: tmp2(19439).pickConjurePhotos("photo", 1), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -566,11 +566,11 @@ export default function ConjureImageOptions(projectId) {
             closure_128_0 = value;
             closure_128_1 = own(closure_128_0, 1)[0];
             if (null != closure_128_1) {
-              closure_129_4.onUpload(tmp2(19396).uploadConjurePickedFile(closure_129_0, closure_128_1));
-              const obj = tmp2(19396);
+              closure_129_4.onUpload(tmp2(19439).uploadConjurePickedFile(closure_129_0, closure_128_1));
+              const obj = tmp2(19439);
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c3 = tmp;

@@ -13,7 +13,7 @@ const View = fn(17).View;
 const isNoneSubscription = fn(2177).isNoneSubscription;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     padding: 10,

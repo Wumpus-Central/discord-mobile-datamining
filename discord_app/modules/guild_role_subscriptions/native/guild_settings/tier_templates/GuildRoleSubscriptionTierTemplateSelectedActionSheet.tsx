@@ -4,10 +4,10 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   content: {
     paddingHorizontal: nativeDefault.space.PX_24,
@@ -52,5 +52,5 @@ export default function GuildRoleSubscriptionTierTemplateSelectedActionSheet(mar
   items1[1] = closure_5(markAsDismissed(5776).Button, obj6);
   obj2.children = items1;
   obj.children = closure_6(View, obj2);
-  return closure_5(markAsDismissed(7652).BottomSheet, obj);
+  return closure_5(markAsDismissed(7653).BottomSheet, obj);
 }

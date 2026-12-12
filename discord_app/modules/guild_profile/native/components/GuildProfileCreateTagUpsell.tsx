@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles({
   upsell: { minHeight: 44, alignItems: "center", justifyContent: "center" },
 });
@@ -20,9 +20,9 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(14648).useGuildTagCreationUpsell(
+  const guildTagCreationUpsell = guildId(14665).useGuildTagCreationUpsell(
     GuildProfileCreateTagUpsell,
-    creatableGuilds(14650),
+    creatableGuilds(14667),
   );
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;

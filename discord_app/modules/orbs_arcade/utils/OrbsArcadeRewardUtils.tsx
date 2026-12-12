@@ -108,18 +108,18 @@ export function isOrbsArcadeEnrollmentOver(gameState) {
   }
   return tmp;
 }
-export function mustClaimOrbsArcadeRewardsToPlay(gameStateForGame) {
-  let someResult = null != gameStateForGame.expiresAt;
+export function mustClaimOrbsArcadeRewardsToPlay(stateFromStores) {
+  let someResult = null != stateFromStores.expiresAt;
   if (someResult) {
     const _Date = Date;
     const _Date2 = Date;
-    const parsed = Date.parse(gameStateForGame.expiresAt);
+    const parsed = Date.parse(stateFromStores.expiresAt);
     someResult = parsed <= Date.now();
   }
   if (someResult) {
     let rewardGrants;
-    if (gameStateForGame != null) {
-      rewardGrants = gameStateForGame.rewardGrants;
+    if (stateFromStores != null) {
+      rewardGrants = stateFromStores.rewardGrants;
     }
     if (rewardGrants == null) {
       rewardGrants = {};

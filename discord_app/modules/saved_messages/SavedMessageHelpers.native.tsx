@@ -18,7 +18,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -43,7 +43,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
             closure_129_4 = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -90,8 +90,8 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                     const intl5 = tmp9(1113).intl;
                     obj3.cancelText = intl5.string(closure_0(1113).t.ZGbTcy);
                     obj3.onCancel = function onCancel() {
-                      const SavedMessageSortTypes = displayToast(11587).SavedMessageSortTypes;
-                      return displayToast(11586).showForLaterModal(
+                      const SavedMessageSortTypes = displayToast(11602).SavedMessageSortTypes;
+                      return displayToast(11601).showForLaterModal(
                         closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK,
                       );
                     };
@@ -175,7 +175,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -200,7 +200,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
           closure_129_4 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -287,7 +287,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
   }
 };
 const AbortCodes = fn(1071).AbortCodes;
-const SavedMessagesConstants = fn(11598);
+const SavedMessagesConstants = fn(11613);
 ({ SAVED_BOOKMARKS_MAX: closure_6, SAVED_REMINDERS_MAX: metroImportDefault } = SavedMessagesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageHelpers.native.tsx");

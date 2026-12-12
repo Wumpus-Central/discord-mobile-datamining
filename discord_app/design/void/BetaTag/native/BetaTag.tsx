@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const Gradients = fn(6043).Gradients;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BRAND,

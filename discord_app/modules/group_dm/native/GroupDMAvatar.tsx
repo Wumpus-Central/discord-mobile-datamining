@@ -87,7 +87,7 @@ class FacepileGroupDMAvatar {
       style: tmp.secondFace,
       size: pileSizeOverride,
       guildId: "t",
-      animate: 4,
+      animate: "flex",
     };
     obj12.animate = animate;
     if (null == users) {
@@ -116,7 +116,7 @@ obj[fn(1188).AvatarSizes.REFRESH_MEDIUM_32] = fn(1188).AvatarSizes.XSMALL_20;
 obj[fn(1188).AvatarSizes.XSMALL] = fn(1188).AvatarSizes.SIZE_16;
 obj[fn(1188).AvatarSizes.SIZE_16] = fn(1188).AvatarSizes.XXSMALL_10;
 obj[fn(1188).AvatarSizes.NORMAL] = fn(1188).AvatarSizes.XSMALL;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const React5 = createStyles.createStyles({
   firstFace: { position: "absolute", top: 0, left: 0 },
   secondFace: { position: "absolute", bottom: 0, right: 0 },

@@ -1,12 +1,12 @@
 // discord_app/modules/guilds_bar/native/GuildsBarGeoRestrictedBadge.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef17011 from "../../../../_runtime/metro/17011__.js";
+import _modDef17042 from "../../../../_runtime/metro/17042__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { badgeImageContainer: null, badgeImage: null };
 let size = {
   position: "absolute",
@@ -34,8 +34,8 @@ export default noop.memo(function GuildsBarGeoRestrictedBadge(style) {
   const obj = { style: null, pointerEvents: "none", children: null };
   items = [tmp.badgeImageContainer, style.style];
   obj.style = items;
-  const obj2 = { source: _modDef17011, style: tmp.badgeImage };
-  obj.children = jsx(FastImageDefault, { source: _modDef17011, style: tmp.badgeImage });
+  const obj2 = { source: _modDef17042, style: tmp.badgeImage };
+  obj.children = jsx(FastImageDefault, { source: _modDef17042, style: tmp.badgeImage });
   return (
     <View style={null} pointerEvents="none">
       {null}

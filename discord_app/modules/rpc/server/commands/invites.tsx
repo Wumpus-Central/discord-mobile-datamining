@@ -8,7 +8,7 @@ const InstantInviteSources = fn(1071).InstantInviteSources;
 const Constants = fn(1082);
 ({ RPCCommands, RPCErrors: closure_6 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16379);
+const CONTEXT_MENU_ICON_NAMES = fn(16407);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(5878).OAuth2Scopes.DM_CHANNELS_MESSAGES_WRITE, fn(5878).OAuth2Scopes.ACTIVITIES_INVITES_WRITE];
@@ -28,7 +28,7 @@ obj3.handler = function handler(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -45,36 +45,36 @@ obj3.handler = function handler(arg0) {
             const id = application.application.id;
             if (null == id) {
               const obj4 = { errorCode: constants2.INVALID_COMMAND };
-              const rPCError = new tmp3(7791).RPCError(obj4, "No application.");
+              const rPCError = new tmp3(7792).RPCError(obj4, "No application.");
               throw rPCError;
             } else {
               connectedActivityLocation = connectedActivityLocation.getConnectedActivityLocation();
               if (null == connectedActivityLocation) {
                 const obj7 = { errorCode: constants2.NO_ELIGIBLE_ACTIVITY };
-                const rPCError1 = new tmp3(7791).RPCError(
+                const rPCError1 = new tmp3(7792).RPCError(
                   obj7,
                   "No eligible activity for application. Ensure an activity was set using setActivity.",
                 );
                 throw rPCError1;
               } else {
                 const kind = connectedActivityLocation.kind;
-                if (tmp3(12274).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
-                  if (tmp3(12274).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
-                    if (tmp3(12274).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
-                      if (tmp3(12274).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
+                if (tmp3(12290).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
+                  if (tmp3(12290).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
+                    if (tmp3(12290).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
+                      if (tmp3(12290).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
                         const obj8 = { errorCode: constants2.NO_ELIGIBLE_ACTIVITY };
-                        const rPCError2 = new tmp3(7791).RPCError(obj8, "Unsupported activity location");
+                        const rPCError2 = new tmp3(7792).RPCError(obj8, "Unsupported activity location");
                         throw rPCError2;
                       }
                     }
                     channel = channel.getChannel(connectedActivityLocation.channel_id);
                     if (null == channel) {
                       const obj9 = { errorCode: constants2.INVALID_CHANNEL };
-                      const rPCError3 = new tmp3(7791).RPCError(obj9, "Invalid channel");
+                      const rPCError3 = new tmp3(7792).RPCError(obj9, "Invalid channel");
                       throw rPCError3;
                     } else if (channel.type === tmp3(1092).ChannelTypes.DM) {
                       const obj10 = { errorCode: constants2.INVALID_CHANNEL };
-                      const rPCError4 = new tmp3(7791).RPCError(obj10, "Cannot send invite to a DM");
+                      const rPCError4 = new tmp3(7792).RPCError(obj10, "Cannot send invite to a DM");
                       throw rPCError4;
                     }
                   }
@@ -91,18 +91,18 @@ obj3.handler = function handler(arg0) {
                   obj11.inviteAnalyticsMetadata = obj12;
                   dependencyMap = 2;
                   connectedActivityLocation = 1;
-                  const obj13 = { value: tmp3(9963).sendEmbeddedActivityInviteUser(obj11), done: false };
+                  const obj13 = { value: tmp3(9970).sendEmbeddedActivityInviteUser(obj11), done: false };
                   return obj13;
                 }
-                channel = tmp3(16406).validateOpenInviteDialog(tmp68).channel;
-                const obj5 = tmp3(16406);
+                channel = tmp3(16434).validateOpenInviteDialog(tmp68).channel;
+                const obj5 = tmp3(16434);
               }
             }
           }
         } else if (1 === tmp7) {
           c2 = 0;
           const obj14 = { errorCode: constants2.UNKNOWN_ERROR };
-          const rPCError5 = new tmp3(7791).RPCError(obj14, "Failed to invite user");
+          const rPCError5 = new tmp3(7792).RPCError(obj14, "Failed to invite user");
           throw rPCError5;
         } else if (arg0 === 1) {
           connectedActivityLocation = 3;
@@ -115,7 +115,7 @@ obj3.handler = function handler(arg0) {
         } else {
           c2 = 0;
           connectedActivityLocation = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp61) {
         if (tmp4 === c2) {

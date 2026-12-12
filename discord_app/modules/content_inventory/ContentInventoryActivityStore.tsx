@@ -22,7 +22,7 @@ function getMatchingActivity(author_type) {
   if (!obj.isEntryExpired(author_type)) {
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(9001).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(9006).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           if (type.type === ActivityTypes.ActivityTypes.PLAYING) {
@@ -46,7 +46,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8700);
+    tmpResult = tmp(8705);
   }
   return tmp3;
 }
@@ -153,7 +153,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8696).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8701).ContentInventoryEntryType.LISTENED_SESSION];
 new Set(items);
 const map = new Map();
 let set = new Set();

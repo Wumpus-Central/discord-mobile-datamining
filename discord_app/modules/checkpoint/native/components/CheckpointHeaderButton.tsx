@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const Pressable = fn(17).Pressable;
 const CHECKPOINT_PRIMARY = fn(6173).CHECKPOINT_PRIMARY;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles({
   button: { width: 32, height: 32, alignItems: "center", justifyContent: "center", borderWidth: 1 },
 });

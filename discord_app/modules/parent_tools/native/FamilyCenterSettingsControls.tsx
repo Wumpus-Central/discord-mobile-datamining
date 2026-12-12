@@ -8,6 +8,7 @@ import useUserLinks from "../hooks/useUserLinks.tsx";
 import FamilyCenterActionCreatorsDefault from "../FamilyCenterActionCreators.tsx";
 import LayerActionCreators from "../../../actions/LayerActionCreators.tsx";
 import openLinkedUsersChannelDefault from "../openLinkedUsersChannel.tsx";
+import useSubscriptionParentalConsentEnabledDefault from "../hooks/useSubscriptionParentalConsentEnabled.tsx";
 import useUserIsTeenAgeGroupDefault from "../hooks/useUserIsTeenAgeGroup.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -19,23 +20,24 @@ function SpendingLimitRow(teenId) {
     flag = true;
   }
   const tmp = closure_10();
-  const spendingLimitDisplayState = teenId(16954).useSpendingLimitDisplayState(teenId.cap);
+  const spendingLimitDisplayState = teenId(16983).useSpendingLimitDisplayState(teenId.cap);
+  const tmp6 = useSubscriptionParentalConsentEnabledDefault();
   const kind = spendingLimitDisplayState.kind;
   if ("off" === kind) {
     const obj2 = { trailing: null };
-    const intl2 = tmp2(1113).intl;
-    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef2881.YEnpaj) };
+    const intl5 = tmp2(1113).intl;
+    const obj3 = { variant: "body-sm/normal", color: "text-subtle", children: intl5.string(_modDef2881.YEnpaj) };
     obj2.trailing = closure_8(tmp2(5762).Text, obj3);
-    let tmp8 = obj2;
-    const stringResult = intl2.string(_modDef2881.YEnpaj);
+    let tmp13 = obj2;
+    const stringResult = intl5.string(_modDef2881.YEnpaj);
   } else if ("on" === kind) {
     const obj4 = { trailing: null };
-    const obj5 = { variant: "body-sm/normal", color: "text-muted", children: spendingLimitDisplayState.monthlyText };
+    const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: spendingLimitDisplayState.monthlyText };
     obj4.trailing = closure_8(tmp2(5762).Text, obj5);
-    tmp8 = obj4;
+    tmp13 = obj4;
   } else if ("close-to-limit" === kind) {
     const obj6 = { trailing: null, subLabel: null };
-    const obj7 = { variant: "body-sm/normal", color: "text-muted", children: spendingLimitDisplayState.monthlyText };
+    const obj7 = { variant: "body-sm/normal", color: "text-subtle", children: spendingLimitDisplayState.monthlyText };
     obj6.trailing = closure_8(tmp2(5762).Text, obj7);
     const obj8 = {
       variant: "body-sm/normal",
@@ -43,69 +45,101 @@ function SpendingLimitRow(teenId) {
       children: spendingLimitDisplayState.remainingText,
     };
     obj6.subLabel = closure_8(tmp2(5762).Text, obj8);
-    tmp8 = obj6;
+    tmp13 = obj6;
   } else if ("spent" === kind) {
     const obj9 = { trailing: null, subLabel: null };
-    const obj10 = { variant: "body-sm/normal", color: "text-muted", children: spendingLimitDisplayState.monthlyText };
+    const obj10 = { variant: "body-sm/normal", color: "text-subtle", children: spendingLimitDisplayState.monthlyText };
     obj9.trailing = closure_8(tmp2(5762).Text, obj10);
-    const intl = tmp2(1113).intl;
-    const obj11 = { variant: "body-sm/normal", style: tmp.subLabelCritical, children: intl.string(_modDef2881.Q2msVQ) };
-    obj9.subLabel = closure_8(tmp2(5762).Text, obj11);
-    tmp8 = obj9;
-    const stringResult1 = intl.string(_modDef2881.Q2msVQ);
-  } else if ("blocked" === kind) {
-    const obj12 = { trailing: null, subLabel: null };
     const intl4 = tmp2(1113).intl;
-    const obj13 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(_modDef2881.kGFuGn) };
-    obj12.trailing = closure_8(tmp2(5762).Text, obj13);
-    const intl5 = tmp2(1113).intl;
-    const stringResult2 = intl4.string(_modDef2881.kGFuGn);
-    const obj14 = {
+    const obj11 = {
       variant: "body-sm/normal",
       style: tmp.subLabelCritical,
-      children: intl5.string(_modDef2881.FUu2b0),
+      children: intl4.string(_modDef2881.Q2msVQ),
     };
-    obj12.subLabel = closure_8(tmp2(5762).Text, obj14);
-    tmp8 = obj12;
-    const stringResult3 = intl5.string(_modDef2881.FUu2b0);
+    obj9.subLabel = closure_8(tmp2(5762).Text, obj11);
+    tmp13 = obj9;
+    const stringResult1 = intl4.string(_modDef2881.Q2msVQ);
+  } else if ("blocked" === kind) {
+    const obj12 = { trailing: null, subLabel: null };
+    if (tmp6) {
+      const obj13 = {
+        variant: "body-sm/normal",
+        color: "text-subtle",
+        children: spendingLimitDisplayState.monthlyText,
+      };
+      obj12.trailing = closure_8(tmp2(5762).Text, obj13);
+      const intl3 = tmp2(1113).intl;
+      const obj14 = {
+        variant: "body-sm/normal",
+        style: tmp.subLabelCritical,
+        children: intl3.string(_modDef2881["04rD6m"]),
+      };
+      obj12.subLabel = closure_8(tmp2(5762).Text, obj14);
+      let tmp10 = obj12;
+      const stringResult2 = intl3.string(_modDef2881["04rD6m"]);
+    } else {
+      const intl = tmp2(1113).intl;
+      const obj15 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(_modDef2881.kGFuGn) };
+      obj12.trailing = closure_8(tmp2(5762).Text, obj15);
+      const intl2 = tmp2(1113).intl;
+      const stringResult3 = intl.string(_modDef2881.kGFuGn);
+      const obj16 = {
+        variant: "body-sm/normal",
+        style: tmp.subLabelCritical,
+        children: intl2.string(_modDef2881.FUu2b0),
+      };
+      obj12.subLabel = closure_8(tmp2(5762).Text, obj16);
+      tmp10 = obj12;
+      const stringResult4 = intl2.string(_modDef2881.FUu2b0);
+    }
+    tmp13 = tmp10;
   }
-  ({ trailing, subLabel } = tmp8);
-  const obj15 = { label: null, trailing: null, subLabel: null, onPress: null, arrow: null, disabled: null };
-  const intl3 = tmp2(1113).intl;
-  obj15.label = intl3.string(_modDef2881.gMeekL);
-  let tmp16;
+  let subLabel;
   if (flag) {
-    tmp16 = trailing;
+    subLabel = tmp13.subLabel;
   }
-  obj15.trailing = tmp16;
-  let tmp17;
+  const obj17 = { label: null, trailing: null, subLabel: null, onPress: null, arrow: null, disabled: null };
+  const intl6 = tmp2(1113).intl;
+  obj17.label = intl6.string(_modDef2881.gMeekL);
+  let trailing;
   if (flag) {
-    tmp17 = subLabel;
+    trailing = tmp13.trailing;
   }
-  obj15.subLabel = tmp17;
+  obj17.trailing = trailing;
+  let tmp24 = subLabel;
+  if (tmp6) {
+    const obj18 = { spacing: nativeDefault.space.PX_4, children: null };
+    const obj19 = { variant: "body-xs/medium", color: "text-muted", children: null };
+    const intl7 = tmp2(1113).intl;
+    obj19.children = intl7.string(_modDef2881.SOZoha);
+    items = [closure_8(tmp2(5762).Text, obj19), subLabel];
+    obj18.children = items;
+    tmp24 = closure_9(tmp2(5761).Stack, obj18);
+  }
+  obj17.subLabel = tmp24;
   let fn;
   if (null != teenId) {
     fn = () => {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16951, dependencyMap.paths), { teenId }, hasOwnProperty, {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16980, dependencyMap.paths), { teenId }, hasOwnProperty, {
         animation: "slide_from_right",
       });
     };
   }
-  obj15.onPress = fn;
-  obj15.arrow = null != teenId;
-  obj15.disabled = null == teenId;
-  return closure_8(teenId(6856).TableRow, obj15);
+  obj17.onPress = fn;
+  obj17.arrow = null != teenId;
+  obj17.disabled = null == teenId;
+  return closure_8(teenId(6857).TableRow, obj17);
 }
 function FamilyCenterSettingsTeenControls() {
   function handleOpenSettings() {
     navigation.navigate(UserSettingsSections.CONTENT_AND_SOCIAL);
   }
   const tmp = closure_10();
-  activeLinkUserIds = activeLinkUserIds(handleOpenSettings[15]).useActiveLinkUserIds();
-  const obj = activeLinkUserIds(handleOpenSettings[15]);
-  const selectedTeenUser = activeLinkUserIds(handleOpenSettings[16]).useSelectedTeenUser();
-  const obj2 = activeLinkUserIds(handleOpenSettings[16]);
-  importDefault = activeLinkUserIds(handleOpenSettings[17]).useNavigation();
+  activeLinkUserIds = activeLinkUserIds(handleOpenSettings[17]).useActiveLinkUserIds();
+  const obj = activeLinkUserIds(handleOpenSettings[17]);
+  const selectedTeenUser = activeLinkUserIds(handleOpenSettings[18]).useSelectedTeenUser();
+  const obj2 = activeLinkUserIds(handleOpenSettings[18]);
+  importDefault = activeLinkUserIds(handleOpenSettings[19]).useNavigation();
   let rules;
   if (selectedTeenUser != null) {
     const restrictedSchedule = selectedTeenUser.restrictedSchedule;
@@ -116,13 +150,13 @@ function FamilyCenterSettingsTeenControls() {
   if (rules == null) {
     rules = [];
   }
-  const obj3 = activeLinkUserIds(handleOpenSettings[17]);
+  const obj3 = activeLinkUserIds(handleOpenSettings[19]);
   const teenSpendingLimit = activeLinkUserIds(handleOpenSettings[13]).useTeenSpendingLimit();
   const tmp2Result = activeLinkUserIds(handleOpenSettings[13]);
   let showTeenSubscriptionPurchasesRow = activeLinkUserIds(
-    handleOpenSettings[18],
+    handleOpenSettings[20],
   ).useShowTeenSubscriptionPurchasesRow();
-  const tmp2Result2 = activeLinkUserIds(handleOpenSettings[18]);
+  const tmp2Result2 = activeLinkUserIds(handleOpenSettings[20]);
   ({ subLabel, trailing } = require("useScheduleTimeControlsRowProps")(rules));
   const obj4 = { style: tmp.teenControlsContainer, children: null };
   const obj5 = { style: tmp.controlledSettingsHeader, children: null };
@@ -143,11 +177,11 @@ function FamilyCenterSettingsTeenControls() {
   });
   items[1] = closure_8(activeLinkUserIds(handleOpenSettings[7]).Text, obj7);
   obj5.children = items;
-  const items1 = [closure_9(activeLinkUserIds(handleOpenSettings[20]).Stack, obj5), ,];
+  const items1 = [closure_9(activeLinkUserIds(handleOpenSettings[16]).Stack, obj5), ,];
   const obj9 = { style: tmp.controlsGroup, children: null };
   const items2 = [closure_8(SpendingLimitRow, { cap: teenSpendingLimit }), ,];
   if (showTeenSubscriptionPurchasesRow) {
-    showTeenSubscriptionPurchasesRow = closure_8(tmp7(tmp3[18]), {});
+    showTeenSubscriptionPurchasesRow = closure_8(tmp7(tmp3[20]), {});
   }
   items2[1] = showTeenSubscriptionPurchasesRow;
   const obj10 = { label: null, subLabel: null, trailing: null, onPress: null, arrow: null };
@@ -166,9 +200,9 @@ function FamilyCenterSettingsTeenControls() {
   const obj11 = { hasIcons: false, children: null };
   obj10.onPress = handleTimeControlsPress;
   obj10.arrow = rules.length > 0;
-  items2[2] = closure_8(activeLinkUserIds(handleOpenSettings[14]).TableRow, obj10);
+  items2[2] = closure_8(activeLinkUserIds(handleOpenSettings[15]).TableRow, obj10);
   obj11.children = items2;
-  obj9.children = closure_9(activeLinkUserIds(handleOpenSettings[21]).TableRowGroup, obj11);
+  obj9.children = closure_9(activeLinkUserIds(handleOpenSettings[22]).TableRowGroup, obj11);
   items1[1] = closure_8(View, obj9);
   const obj12 = { text: null, onPress: null, shrink: true, grow: false, variant: "secondary", size: "sm" };
   const intl4 = tmp2(tmp3[8]).intl;
@@ -178,21 +212,21 @@ function FamilyCenterSettingsTeenControls() {
   obj12.onPress = function handleMessageParentClick() {
     openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
       const intl = activeLinkUserIds(handleOpenSettings[8]).intl;
-      return activeLinkUserIds(handleOpenSettings[25]).presentFailedToast(
+      return activeLinkUserIds(handleOpenSettings[26]).presentFailedToast(
         intl.formatToPlainString(closure_1(handleOpenSettings[9]).D1BwNC, { count: length.length }),
       );
     });
   };
-  items1[2] = closure_8(activeLinkUserIds(handleOpenSettings[22]).Button, obj12);
+  items1[2] = closure_8(activeLinkUserIds(handleOpenSettings[23]).Button, obj12);
   obj4.children = items1;
-  return closure_9(activeLinkUserIds(handleOpenSettings[20]).Stack, obj4);
+  return closure_9(activeLinkUserIds(handleOpenSettings[16]).Stack, obj4);
 }
 function FamilyCenterSettingsParentalControls() {
   const tmp = closure_10();
-  selectedTeenUser = selectedTeenUser(16937).useSelectedTeenUser();
-  let obj = selectedTeenUser(16937);
-  const shouldLoadSettingsForSelectedTeenUser = selectedTeenUser(16937).useShouldLoadSettingsForSelectedTeenUser();
-  const obj2 = selectedTeenUser(16937);
+  selectedTeenUser = selectedTeenUser(16966).useSelectedTeenUser();
+  let obj = selectedTeenUser(16966);
+  const shouldLoadSettingsForSelectedTeenUser = selectedTeenUser(16966).useShouldLoadSettingsForSelectedTeenUser();
+  const obj2 = selectedTeenUser(16966);
   dependencyMap = selectedTeenUser(1506).useNavigation();
   let rules;
   if (selectedTeenUser != null) {
@@ -204,7 +238,7 @@ function FamilyCenterSettingsParentalControls() {
   if (rules == null) {
     rules = [];
   }
-  const ParentalControlledSpendingLimit = tmp2(16856).ParentalControlledSpendingLimit;
+  const ParentalControlledSpendingLimit = tmp2(16885).ParentalControlledSpendingLimit;
   let id;
   if (selectedTeenUser != null) {
     id = selectedTeenUser.id;
@@ -215,14 +249,14 @@ function FamilyCenterSettingsParentalControls() {
   if (selectedTeenUser != null) {
     id1 = selectedTeenUser.id;
   }
-  const showSubscriptionPurchasesRow = selectedTeenUser(16957).useShowSubscriptionPurchasesRow(id1);
-  const tmp2Result = selectedTeenUser(16957);
+  const showSubscriptionPurchasesRow = selectedTeenUser(16988).useShowSubscriptionPurchasesRow(id1);
+  const tmp2Result = selectedTeenUser(16988);
   let id2;
   if (selectedTeenUser != null) {
     id2 = selectedTeenUser.id;
   }
   let id3;
-  const hasLoadedSettingsForTeen = selectedTeenUser(16937).useHasLoadedSettingsForTeen(id2);
+  const hasLoadedSettingsForTeen = selectedTeenUser(16966).useHasLoadedSettingsForTeen(id2);
   if (selectedTeenUser != null) {
     id3 = selectedTeenUser.id;
   }
@@ -239,8 +273,8 @@ function FamilyCenterSettingsParentalControls() {
     }
     tmp3 = null != id && shouldLoadSettingsForSelectedTeenUser;
   }, items);
-  const tmp2Result2 = selectedTeenUser(16937);
-  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(16956)(rules));
+  const tmp2Result2 = selectedTeenUser(16966);
+  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(16987)(rules));
   const obj4 = { style: tmp.parentalControlsContainer, children: null };
   const obj5 = { variant: "body-sm/semibold", children: null };
   const intl = tmp2(1113).intl;
@@ -259,7 +293,7 @@ function FamilyCenterSettingsParentalControls() {
       selectedSubPage: constants.CONTENT_AND_SOCIAL,
     });
   };
-  const items2 = [closure_8(selectedTeenUser(6856).TableRow, obj8), , , ,];
+  const items2 = [closure_8(selectedTeenUser(6857).TableRow, obj8), , , ,];
   const obj9 = { label: null, onPress: null, arrow: true };
   const intl4 = tmp2(1113).intl;
   obj9.label = intl4.string(selectedTeenUser(1113).t.OAuOHD);
@@ -268,7 +302,7 @@ function FamilyCenterSettingsParentalControls() {
       selectedSubPage: constants.DATA_AND_PRIVACY,
     });
   };
-  items2[1] = closure_8(selectedTeenUser(6856).TableRow, obj9);
+  items2[1] = closure_8(selectedTeenUser(6857).TableRow, obj9);
   let id4;
   if (selectedTeenUser != null) {
     id4 = selectedTeenUser.id;
@@ -286,7 +320,7 @@ function FamilyCenterSettingsParentalControls() {
   let tmp18Result3 = null != id5 && showSubscriptionPurchasesRow;
   if (tmp18Result3) {
     const obj11 = { teenId: selectedTeenUser.id };
-    tmp18Result3 = closure_8(tmp15(16957), obj11);
+    tmp18Result3 = closure_8(tmp15(16988), obj11);
   }
   items2[3] = tmp18Result3;
   let id6;
@@ -313,21 +347,21 @@ function FamilyCenterSettingsParentalControls() {
       obj.autoOpenCreate = tmp2;
       navigation.navigate(UserSettingsSections.FAMILY_CENTER_PARENTAL_CONTROLS, obj);
     };
-    tmp18Result4 = closure_8(tmp2(6856).TableRow, obj12);
+    tmp18Result4 = closure_8(tmp2(6857).TableRow, obj12);
   }
   items2[4] = tmp18Result4;
-  obj7.children = closure_9(selectedTeenUser(6947).TableRowGroup, { hasIcons: false, children: items2 });
+  obj7.children = closure_9(selectedTeenUser(6948).TableRowGroup, { hasIcons: false, children: items2 });
   items1[2] = closure_8(View, obj7);
   obj4.children = items1;
   return closure_9(selectedTeenUser(5761).Stack, obj4);
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8342);
+const FamilyCenterConstants = fn(8347);
 ({ CHANGE_SPENDING_LIMIT_MODAL_KEY: hasOwnProperty, FamilyCenterSubPages: closure_6 } = FamilyCenterConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   teenControlsContainer: { gap: nativeDefault.space.PX_16 },
   controlledSettingsHeader: null,

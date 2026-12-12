@@ -185,7 +185,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsxs: metroImportDefault, jsx: closure_8, Fragment: closure_9 } = jsxProd);
 let closure_10 = ["time_start", "first_paint", "first_contentful_paint"];
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   outline: null,
   includedOutline: null,
@@ -283,20 +283,20 @@ export function NavigationTTIRegionDebugOverlay(name) {
   noop = undefined;
   closure_5 = undefined;
   const tmp = closure_11();
-  const navTTISurface = name(12211).useNavTTISurface();
-  let obj = name(12211);
+  const navTTISurface = name(12227).useNavTTISurface();
+  let obj = name(12227);
   const tmp2 = name;
   [tmp6, c2] = noop.useState(false);
   const syncExternalStore = noop.useSyncExternalStore(
-    name(12214).subscribeNavigationTTIDebugFreezeTarget,
-    name(12214).getNavigationTTIDebugFreezeTarget,
-    name(12214).getNavigationTTIDebugFreezeTarget,
+    name(12230).subscribeNavigationTTIDebugFreezeTarget,
+    name(12230).getNavigationTTIDebugFreezeTarget,
+    name(12230).getNavigationTTIDebugFreezeTarget,
   );
   closure_129_0 = name;
   closure_129_1 = regionId;
   closure_129_2 = tracking;
   const tmp5 = _slicedToArray(noop.useState(false), 2);
-  const navTTISurface1 = name(12211).useNavTTISurface();
+  const navTTISurface1 = name(12227).useNavTTISurface();
   closure_129_3 = navTTISurface1;
   items = [name, regionId, navTTISurface1, tracking];
   const callback = noop.useCallback((arg0) => {
@@ -607,5 +607,5 @@ export function NavigationTTIRegionDebugOverlay(name) {
     return closure_7(closure_6, obj3);
   }
   str21 = " \u00B7 " + combined;
-  let obj2 = name(12211);
+  let obj2 = name(12227);
 }

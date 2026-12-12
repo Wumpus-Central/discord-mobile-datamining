@@ -54,7 +54,7 @@ let closure_6 = async function _confirmCardPayment(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_6 = async function _confirmCardPayment(arg0) {
           throw error;
         } else {
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       }
     } catch (tmp14) {
@@ -97,147 +97,70 @@ let closure_6 = async function _confirmCardPayment(arg0) {
     }
   }
 };
-let closure_7 = async function _authenticateStripePaymentIntent(arg0) {
-  if (c5 === 2) {
-    c5 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
+let closure_7 = async function _authenticateStripePaymentIntent() {
+  if (null == closure_130_0) {
+    const _Error2 = Error;
+    const error = new Error("Stripe 3DS context has no client secret");
+    throw error;
+  }
+  await closure_131_3(closure_130_2);
+  closure_130_3 = value;
+  await (function retrievePaymentIntent() {
+    const self = this;
+    const apply = closure_1_5.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      applyArgumentsResult = apply(self, arguments);
     }
-  } else {
-    try {
-      c5 = 2;
-      if (0 === c4) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          closure_3 = tmp5;
-          closure_2 = tmp2;
-          closure_130_0 = undefined;
-          closure_130_1 = undefined;
-          closure_130_2 = undefined;
-          ({ client_secret: closure_130_0, payment_method_id: closure_130_1 } = closure_0);
-          closure_130_2 = closure_1;
-          closure_130_3 = undefined;
-          closure_130_4 = undefined;
-          c4 = 1;
-          c5 = 1;
-          return { value: "format", done: null };
-        }
-      } else if (1 === tmp5) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
-        } else if (null == closure_130_0) {
-          const _Error2 = Error;
-          const error = new Error("Stripe 3DS context has no client secret");
-          throw error;
-        } else {
-          c4 = 2;
-          c5 = 1;
-          const obj5 = { value: closure_131_3(closure_130_2), done: false };
-          return obj5;
-        }
-      } else if (2 === tmp5) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
-        } else {
-          closure_130_3 = value;
-          c4 = 3;
-          c5 = 1;
-          const obj7 = {
-            value: (function retrievePaymentIntent() {
-              const self = this;
-              const apply = closure_1_5.apply;
-              if (typeof apply === "unknown") {
-                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-              } else {
-                applyArgumentsResult = apply(self, arguments);
-              }
-              return applyArgumentsResult;
-            })(closure_130_3, closure_130_0),
-            done: false,
-          };
-          return obj7;
-        }
-      } else if (arg0 === 1) {
-        c5 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c5 = 3;
-        const obj8 = { value, done: true };
-        return obj8;
-      } else {
-        closure_130_4 = value;
-        const status = closure_130_4.status;
-        if ("succeeded" !== status) {
-          if ("processing" !== status) {
-            if ("requires_payment_method" !== status) {
-              if ("requires_confirmation" !== status) {
-                if ("requires_action" !== status) {
-                  const _Error = Error;
-                  const _HermesInternal = HermesInternal;
-                  const error1 = new Error("Unexpected payment intent status: " + closure_130_4.status);
-                  throw error1;
-                }
-              }
-            }
-            c5 = 3;
-            let obj = {
-              value: (function confirmCardPayment() {
-                const self = this;
-                const apply = closure_1_6.apply;
-                if (typeof apply === "unknown") {
-                  let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                } else {
-                  applyArgumentsResult = apply(self, arguments);
-                }
-                return applyArgumentsResult;
-              })(
-                closure_130_3,
-                closure_130_0,
-                (function getConfirmCardPaymentData(status, payment_method) {
-                  if ("requires_payment_method" === status.status) {
-                    if (null != payment_method) {
-                      const obj = { payment_method };
-                      return obj;
-                    }
-                  }
-                })(closure_130_4, closure_130_1),
-              ),
-              done: true,
-            };
-            return obj;
+    return applyArgumentsResult;
+  })(closure_130_3, closure_130_0);
+  closure_130_4 = value;
+  const status = closure_130_4.status;
+  if ("succeeded" !== status) {
+    if ("processing" !== status) {
+      if ("requires_payment_method" !== status) {
+        if ("requires_confirmation" !== status) {
+          if ("requires_action" !== status) {
+            const _Error = Error;
+            const _HermesInternal = HermesInternal;
+            const error1 = new Error("Unexpected payment intent status: " + closure_130_4.status);
+            throw error1;
           }
         }
-        c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
       }
-    } catch (tmp35) {
-      c5 = tmp;
-      throw tmp35;
+      c5 = 3;
+      return {
+        value: (function confirmCardPayment() {
+          const self = this;
+          const apply = closure_1_6.apply;
+          if (typeof apply === "unknown") {
+            let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+          } else {
+            applyArgumentsResult = apply(self, arguments);
+          }
+          return applyArgumentsResult;
+        })(
+          closure_130_3,
+          closure_130_0,
+          (function getConfirmCardPaymentData(status, payment_method) {
+            if ("requires_payment_method" === status.status) {
+              if (null != payment_method) {
+                const obj = { payment_method };
+                return obj;
+              }
+            }
+          })(closure_130_4, closure_130_1),
+        ),
+        done: true,
+      };
     }
   }
+  await "JSON";
+  closure_2 = tmp2;
+  ({ client_secret: closure_130_0, payment_method_id: closure_130_1 } = closure_0);
+  closure_130_2 = closure_1;
+  return "formatToPlainString";
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/payments/Stripe3DSChallenge.tsx");

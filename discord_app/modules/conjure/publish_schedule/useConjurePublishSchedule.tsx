@@ -9,7 +9,7 @@ import ConjureConnectionStore from "../connection/ConjureConnectionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ensureConnection = fn(7858).ensureConnection;
+const ensureConnection = fn(7863).ensureConnection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishSchedule.tsx");
 
@@ -101,7 +101,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -171,7 +171,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                     closure_129_7(false);
                   }
                   c5 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   closure_129_3(closure_128_1);
                   const intl = tmp6(tmp80[6]).intl;

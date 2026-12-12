@@ -15,9 +15,9 @@ const AppLauncherNativeConstants = fn(1505);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const sum = fn(13110).BACK_BUTTON_SIZE + 2 * DEFAULT_CONTENT_PADDING + 36 + 4;
+const sum = fn(13125).BACK_BUTTON_SIZE + 2 * DEFAULT_CONTENT_PADDING + 36 + 4;
 let closure_8 = sum - 56;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   headerContainer: {
     alignItems: "center",
@@ -39,7 +39,7 @@ let obj2 = {
   icon: null,
   headerBannerOverlay: null,
 };
-let size = { width: fn(13110).BACK_BUTTON_SIZE, height: fn(13110).BACK_BUTTON_SIZE };
+let size = { width: fn(13125).BACK_BUTTON_SIZE, height: fn(13125).BACK_BUTTON_SIZE };
 obj2.overflowMenuContainer = size;
 const rect = {
   position: "absolute",

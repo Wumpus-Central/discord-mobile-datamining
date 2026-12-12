@@ -23,11 +23,11 @@ export default function StickerOptionsActionSheet(stickerUrl) {
   const intl = stickerUrl(1113).intl;
   obj3.label = intl.string(stickerUrl(1113).t.B1ubHx);
   obj3.onPress = callback;
-  obj2.children = jsx(stickerUrl(6856).TableRow, {
+  obj2.children = jsx(stickerUrl(6857).TableRow, {
     icon: jsx(stickerUrl(5967).LinkIcon, {}),
     label: null,
     onPress: null,
   });
-  obj.children = jsx(stickerUrl(6947).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(stickerUrl(7708).ActionSheet, { children: null });
+  obj.children = jsx(stickerUrl(6948).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(stickerUrl(7709).ActionSheet, { children: null });
 }

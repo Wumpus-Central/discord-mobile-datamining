@@ -24,14 +24,14 @@ export function getQuestDockQuest(type) {
   }
   return quest;
 }
-export function getQuestDockAdCreativeId(type) {
-  type = type.type;
+export function getQuestDockAdCreativeId(questDockCreative) {
+  const type = questDockCreative.type;
   if (AdCreativeType.AdCreativeType.QUEST === type) {
-    return type.quest.id;
+    return questDockCreative.quest.id;
   } else if (AdCreativeType.AdCreativeType.BOUNTY === type) {
-    return type.bounty.id;
+    return questDockCreative.bounty.id;
   } else if (AdCreativeType.AdCreativeType.PLAYABLE === type) {
-    return type.playable.id;
+    return questDockCreative.playable.id;
   } else if (AdCreativeType.AdCreativeType.NO_FILL === type) {
     return null;
   }

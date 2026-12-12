@@ -17,7 +17,7 @@ let closure_7 = async function _fetchEmailSettings() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -188,7 +188,7 @@ let closure_10 = async function _updateMarketingEmailSettings() {
   }
   return value;
 };
-const MarketingEmailCategories = fn(17646).MarketingEmailCategories;
+const MarketingEmailCategories = fn(17684).MarketingEmailCategories;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/notifications/EmailSettingsActionCreators.tsx");

@@ -26,12 +26,12 @@ class OrSeparator {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const CreateGuildConstants = fn(7351);
+const CreateGuildConstants = fn(7352);
 ({ CREATE_GUILD_SMALL_SCREEN_MAX_HEIGHT: closure_6, CreateGuildModalStates: metroImportDefault } =
   CreateGuildConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   growSpacing: { flexGrow: 2, minHeight: nativeDefault.space.PX_24 },
   container: null,
@@ -123,7 +123,7 @@ export default function JoinServer(arg0) {
   const intl4 = tmp3(1113).intl;
   obj8.accessibilityLabel = intl4.string(navigation(1113).t.qreV25);
   obj8.onSubmitEditing = onDone;
-  items3[1] = closure_8(navigation(6969).TextInput, obj8);
+  items3[1] = closure_8(navigation(6970).TextInput, obj8);
   const obj9 = { style: tmp.exampleText, variant: "body-sm/medium", color: "text-muted", children: null };
   const intl5 = tmp3(1113).intl;
   obj9.children = intl5.format(navigation(1113).t.vwWaTe, {

@@ -1,6 +1,6 @@
 // discord_app/modules/application_widget/hooks/useUserApplicationWidgetData.tsx
-import maybeFetchUserProfileDefault from "../../user_profile/maybeFetchUserProfile.tsx";
 import UserApplicationIdentityActionCreatorsDefault from "../../user_application_identity/UserApplicationIdentityActionCreators.tsx";
+import maybeFetchUserProfileDefault from "../../user_profile/maybeFetchUserProfile.tsx";
 import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -12,8 +12,8 @@ import ApplicationWidgetConfigStore from "../ApplicationWidgetConfigStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-fn(10854).FetchState;
-const FetchState = fn(10835).FetchState;
+fn(7847).FetchState;
+const FetchState = fn(7815).FetchState;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_widget/hooks/useUserApplicationWidgetData.tsx");
 

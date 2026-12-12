@@ -1110,7 +1110,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp178 = null;
     if (tmp41) {
       const obj13 = { orbAmount: stateFromStores };
-      tmp178 = callback2(tmp5(17118).BountiesScrollRecapFooter, obj13);
+      tmp178 = callback2(tmp5(17149).BountiesScrollRecapFooter, obj13);
     }
     const obj14 = { value: memo3, children: null };
     const obj15 = { style: tmp.root, children: null };
@@ -1138,7 +1138,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
           });
         },
       };
-      obj16.children = tmp179(tmp5(14592).QuestContentImpressionTrackerNative, obj17);
+      obj16.children = tmp179(tmp5(14609).QuestContentImpressionTrackerNative, obj17);
       tmp179Result = tmp179(tmp2(1659).View, obj16);
     }
     const items70 = [tmp179Result, , , , ,];
@@ -1164,7 +1164,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
       scrollEnabled: !tmp17,
       contentContainerStyle: memo9,
     };
-    obj18.children = callback2(tmp5(7626).AnimatedFlashList, obj19);
+    obj18.children = callback2(tmp5(7627).AnimatedFlashList, obj19);
     items70[1] = callback2(tmp2(1659).View, obj18);
     let tmp179Result4 = null;
     if (null != tmp16) {
@@ -1182,7 +1182,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
         onOverlaySurfaceClick: obj32.onOverlaySurfaceClick,
         onCarouselScroll: obj32.onCarouselScroll,
       } = tmp16);
-      tmp179Result4 = tmp179(tmp2(17123), obj20);
+      tmp179Result4 = tmp179(tmp2(17154), obj20);
     }
     items70[2] = tmp179Result4;
     let tmp179Result5 = null;
@@ -1209,7 +1209,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp179Result6 = null;
     if (tmp38) {
       const obj24 = { onPress: callback5 };
-      tmp179Result6 = tmp179(tmp2(17124), obj24);
+      tmp179Result6 = tmp179(tmp2(17155), obj24);
     }
     obj23.children = tmp179Result6;
     items70[4] = callback2(tmp2(1659).View, obj23);
@@ -1220,10 +1220,10 @@ function BountiesModalContentScrollInner(initialBountyId) {
       opacityStyle: animatedStyle3,
       children: tmp178,
     };
-    items70[5] = callback2(tmp2(17072), obj25);
+    items70[5] = callback2(tmp2(17103), obj25);
     obj15.children = items70;
     obj14.children = hasRecurringSwipeUpNux(questHomeBounties, obj15);
-    return callback2(tmp5(17081).BountyVideoEndAppStoreProvider, obj14);
+    return callback2(tmp5(17112).BountyVideoEndAppStoreProvider, obj14);
   }
   const tmp5Result22 = require("../../../../../_runtime/metro/01659__.js");
 }
@@ -1231,7 +1231,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const QuestConstants = fn(6106);
 ({ BOUNTY_ORB_AMOUNT: closure_8, DEFAULT_PLACEHOLDER_ENTRYPOINT_BOUNTY_ID: closure_9 } = QuestConstants);
-const BountiesModalConstants = fn(17071);
+const BountiesModalConstants = fn(17102);
 ({
   getBountyVideoEndAppStoreSheetHeight: closure_10,
   getBountyVideoEndPeekClipHeight: closure_11,
@@ -1240,7 +1240,7 @@ const BountiesModalConstants = fn(17071);
 } = BountiesModalConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, ComponentActions: closure_15 } = Constants);
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 const PlatformUtils = fn(1361);
@@ -1263,7 +1263,7 @@ function isScrollEventInBounds(contentOffset) {
 }
 isScrollEventInBounds.__workletHash = 3579964422615;
 isScrollEventInBounds.__initData = tmp7;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_30 = createStyles.createStyles(() => {
   const obj = {
     root: { flex: 1 },

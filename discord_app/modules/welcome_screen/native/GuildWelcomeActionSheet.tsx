@@ -124,15 +124,15 @@ class WelcomeChannelRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const NO_WELCOME_SCREEN = fn(13677).NO_WELCOME_SCREEN;
-const WELCOME_SCREEN_TYPE = fn(13681).WELCOME_SCREEN_TYPE;
+const NO_WELCOME_SCREEN = fn(13693).NO_WELCOME_SCREEN;
+const WELCOME_SCREEN_TYPE = fn(13697).WELCOME_SCREEN_TYPE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Fonts, Routes: closure_14 } = Constants);
 const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     alignItems: "center",
@@ -284,8 +284,8 @@ export default function GuildWelcomeActionSheet(guildId) {
     if (null != welcomeScreen) {
       const obj3 = { startExpanded: true, children: null };
       const obj4 = { contentContainerStyle: tmp.container, children: null };
-      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13682).Sizes.MEDIUM, textScale: 2 };
-      const items9 = [closure_17(onHide(13682), obj5), , , ,];
+      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13698).Sizes.MEDIUM, textScale: 2 };
+      const items9 = [closure_17(onHide(13698), obj5), , , ,];
       const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: null };
       const intl = tmp2(1113).intl;
       const obj7 = {
@@ -314,7 +314,7 @@ export default function GuildWelcomeActionSheet(guildId) {
       items9[2] = closure_17(tmp2(5762).Text, obj8);
       const obj9 = { style: tmp.channelsTitle, variant: "body-sm/medium", color: "text-default", children: null };
       const intl2 = tmp2(1113).intl;
-      const tmp17 = onHide(13682);
+      const tmp17 = onHide(13698);
       obj9.children = intl2.string(tmp2(1113).t["haj5+i"]).toUpperCase();
       items9[3] = closure_17(tmp2(5762).Text, obj9);
       let welcome_channels = welcomeScreen.welcome_channels;
@@ -333,7 +333,7 @@ export default function GuildWelcomeActionSheet(guildId) {
       });
       obj4.children = items9;
       obj3.children = closure_18(hasError, obj4);
-      tmp12 = closure_17(tmp2(7708).ActionSheet, obj3);
+      tmp12 = closure_17(tmp2(7709).ActionSheet, obj3);
       const str = intl2.string(tmp2(1113).t["haj5+i"]);
     }
   }

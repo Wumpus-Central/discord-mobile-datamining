@@ -25,7 +25,7 @@ function getStickerExtensionFromFormatType(PNG) {
     throw error;
   }
 }
-const StickersConstants = fn(5069);
+const StickersConstants = fn(5071);
 ({ DEFAULT_STICKER_DIMENSIONS: closure_4, STICKER_APPLICATION_ID: hasOwnProperty, StickerAnimationSettings: closure_6 } = StickersConstants);
 const Endpoints = fn(1071).Endpoints;
 const API_ENDPOINT = GLOBAL_ENV.API_ENDPOINT;

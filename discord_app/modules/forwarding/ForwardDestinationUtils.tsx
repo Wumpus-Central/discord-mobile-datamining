@@ -14,7 +14,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ChannelRecord = fn(5095);
+const ChannelRecord = fn(5097);
 ({
   ChannelRecordBase: hasOwnProperty,
   isGuildChannelType: closure_6,
@@ -26,7 +26,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/forwarding/ForwardDestinationUtils.tsx");
 
 export function useSelectedDestinationChannel(selectedDestinations) {
-  const mapped = selectedDestinations.map(found(9024).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(9029).getChannelIdFromDestinationId);
   found = mapped.find(found(1257).isNotNullish);
   items = [ChannelStore];
   const items1 = [found];
@@ -214,8 +214,8 @@ export function useSelectedDestinationNames(arg0) {
           if (null != user) {
             nickname = nickname.getNickname(user.id);
             if (nickname == null) {
-              nickname = closure_1_1(5297).getName(user);
-              const obj2 = closure_1_1(5297);
+              nickname = closure_1_1(5299).getName(user);
+              const obj2 = closure_1_1(5299);
             }
             tmp13 = nickname;
           }

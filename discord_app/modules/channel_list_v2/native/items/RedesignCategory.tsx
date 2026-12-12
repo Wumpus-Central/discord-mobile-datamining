@@ -63,7 +63,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(13817).PlusMediumIcon;
+    Icon = trailingAction(13833).PlusMediumIcon;
   }
   if (null == trailingAction) {
     const items1 = [tmp35Result, ,];
@@ -146,7 +146,7 @@ function renderCategoryItem(muted) {
       }
       obj11.style = items;
       obj11.children = tmp16Result;
-      tmp30Result = closure_12(trailingAction(6865).PressableHighlight, obj11);
+      tmp30Result = closure_12(trailingAction(6866).PressableHighlight, obj11);
     } else {
       const obj12 = { style: "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper, children: note };
       closure_12(View, obj12);
@@ -168,7 +168,7 @@ function renderCategoryItem(muted) {
     const obj27 = { accessible: false, size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
     colors = closure_12(Icon, obj27);
     obj14.children = colors;
-    obj14 = closure_12(trailingAction(6865).PressableOpacity, obj14);
+    obj14 = closure_12(trailingAction(6866).PressableOpacity, obj14);
     obj13.children = obj14;
     closure_12(View, obj13);
   }
@@ -184,7 +184,7 @@ const RedesignChannelListConstants = fn(5799);
 } = RedesignChannelListConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const styles = createStyles.createStyles(() => {
   const obj = {
     categoryWrapper: {
@@ -333,7 +333,7 @@ export function CategoryChannel(channel) {
   colors = nativeDefault.colors;
   const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj7.icon = closure_12(channel(12938).ChevronSmallDownIcon, {
+  obj7.icon = closure_12(channel(12953).ChevronSmallDownIcon, {
     size: "xxs",
     color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE,
     style: collapsed2 ? obj3 : obj4,
@@ -366,7 +366,7 @@ export function RecentlyActiveCategory(guildId) {
   colors = stateFromStores(575).colors;
   obj3 = {};
   const merged1 = Object.assign(merged);
-  obj3.icon = closure_12(tmp2(12938).ChevronSmallDownIcon, {
+  obj3.icon = closure_12(tmp2(12953).ChevronSmallDownIcon, {
     size: "xxs",
     color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE,
     style: collapsed ? obj3 : obj4,

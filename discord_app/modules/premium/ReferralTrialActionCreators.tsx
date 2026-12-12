@@ -56,7 +56,7 @@ let closure_14 = async function _maybeFetchRecipientEligibility(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -153,7 +153,7 @@ let closure_15 = async function _createReferralTrials(arg0) {
         obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -253,7 +253,7 @@ let closure_16 = async function _createReferralTrial() {
       closure_130_1(closure_130_2[10]);
     }
   }
-  await "IconComponent";
+  await "JSON";
   closure_129_0 = value;
   let fromServer = null;
   if (null != closure_129_0.body) {
@@ -275,7 +275,7 @@ let closure_17 = async function _resolveReferralTrialOffer() {
   const HTTP = HTTPUtils.HTTP;
   await HTTP.get({ url: constants.REFERRAL_OFFER_ID_RESOLVE(closure_0), oldFormErrors: true, rejectWithError: false });
   closure_131_1(closure_131_2[8]).dispatch({ type: "BILLING_REFERRAL_RESOLVE_FAIL", userTrialOfferId: closure_130_0 });
-  await "IconComponent";
+  await "JSON";
   closure_130_1 = value;
   let fromServer = null;
   if (null != closure_130_1.body) {

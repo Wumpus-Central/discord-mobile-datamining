@@ -118,7 +118,7 @@ function CardBody(isTrial) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -134,13 +134,13 @@ function CardBody(isTrial) {
           } else {
             closure_128_0 = undefined;
             const _Date = Date;
-            const resubscribeAction = tmp5(17351).getResubscribeAction(subscription, isTrial, Date.now());
-            if (resubscribeAction !== tmp5(17351).ResubscribeAction.TRIAL_ALERT) {
-              if (resubscribeAction !== tmp5(17351).ResubscribeAction.PURCHASE_PAGE) {
+            const resubscribeAction = tmp5(17388).getResubscribeAction(subscription, isTrial, Date.now());
+            if (resubscribeAction !== tmp5(17388).ResubscribeAction.TRIAL_ALERT) {
+              if (resubscribeAction !== tmp5(17388).ResubscribeAction.PURCHASE_PAGE) {
                 dependencyMap = 1;
                 _slicedToArray(true);
                 closure_128_0 = false;
-                if (resubscribeAction === tmp5(17351).ResubscribeAction.NATIVE_PURCHASE) {
+                if (resubscribeAction === tmp5(17388).ResubscribeAction.NATIVE_PURCHASE) {
                   c4 = 3;
                   c5 = 1;
                   const obj5 = { value: resubscribeSubscription(), done: false };
@@ -155,7 +155,7 @@ function CardBody(isTrial) {
                   return obj6;
                 }
               } else {
-                tmp3(17357)(guildId);
+                tmp3(17394)(guildId);
               }
             } else {
               const obj7 = { body: null, confirmText: null, isDismissable: true };
@@ -167,7 +167,7 @@ function CardBody(isTrial) {
               const obj9 = tmp3(5670);
             }
             c5 = 3;
-            const obj8 = tmp5(17351);
+            const obj8 = tmp5(17388);
           }
         } else if (1 === tmp8) {
           dependencyMap = 0;
@@ -357,10 +357,10 @@ function CardBody(isTrial) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ Routes: closure_8, UserSettingsSections: closure_9 } = Constants);
-const StaticChannelRoute = fn(5098).StaticChannelRoute;
+const StaticChannelRoute = fn(5100).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { padding: 0 },
   cardContent: { padding: 16 },
@@ -455,7 +455,7 @@ export default function ManageSubscriptionCard(subscription) {
         }
         items[1] = expanded;
         obj2.children = items;
-        tmp6Result = closure_12(tmp4(6858).Card, obj2);
+        tmp6Result = closure_12(tmp4(6859).Card, obj2);
       }
     }
   }

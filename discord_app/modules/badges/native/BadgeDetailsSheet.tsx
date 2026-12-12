@@ -6,10 +6,10 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import CircleInformationIcon from "../../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
 import BadgeDirectoryActionCreators from "../BadgeDirectoryActionCreators.tsx";
-import openBadgeDetailsSheet from "openBadgeDetailsSheet.tsx";
 import BadgeUtils from "../BadgeUtils.tsx";
-import trackBadgeDirectoryActionDefault from "../trackBadgeDirectoryAction.tsx";
 import useBadgeDirectoryBadgeIndicators from "../useBadgeDirectoryBadgeIndicators.tsx";
+import openBadgeDetailsSheet from "openBadgeDetailsSheet.tsx";
+import trackBadgeDirectoryActionDefault from "../trackBadgeDirectoryAction.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -674,10 +674,10 @@ function BadgeDetailsPage(badgeId) {
 get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_6 } = get_ActivityIndicator);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-let closure_12 = fn(7653).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_12 = fn(7654).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   content: { flexGrow: 1 },
   page: { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 },
@@ -931,7 +931,7 @@ export default function BadgeDetailsSheet(badgeId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -961,7 +961,7 @@ export default function BadgeDetailsSheet(badgeId) {
           } else {
             closure_1_6(true);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c2 = tmp;

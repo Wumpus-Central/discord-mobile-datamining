@@ -67,7 +67,7 @@ function CommandPermissions(guildId) {
     id2(function* () {
       _undefined(null);
       closure_10(true);
-      yield tmp26(20675).saveCommandPermissions({
+      yield tmp26(20720).saveCommandPermissions({
         applicationId: id,
         command,
         editedPermissions: editedTargetPermissions,
@@ -180,7 +180,7 @@ function CommandPermissions(guildId) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER },
   formContent: null,

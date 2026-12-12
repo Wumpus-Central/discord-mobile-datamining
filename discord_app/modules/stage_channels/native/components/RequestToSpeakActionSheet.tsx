@@ -11,7 +11,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import ChannelStore from "../../../../stores/ChannelStore.tsx";
 
-const _modDef14413 = tmp4(14413);
+const _modDef14430 = tmp4(14430);
 require = fn;
 function ManageSelfSpeakerRow(channel) {
   channel = channel.channel;
@@ -35,9 +35,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    let MicrophoneArrowRightIcon = tmp(14409).GroupArrowDownIcon;
+    let MicrophoneArrowRightIcon = tmp(14426).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(14411).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(14428).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -59,14 +59,14 @@ function ManageSelfSpeakerRow(channel) {
     trailing: null,
   };
   const tmp5Result = useAudienceRequestToSpeakStateDefault(stateFromStores, id);
-  obj2.trailing = closure_9(channel(1188).Icon, { source: _modDef14413 });
-  return closure_9(channel(6856).TableRow, obj2);
+  obj2.trailing = closure_9(channel(1188).Icon, { source: _modDef14430 });
+  return closure_9(channel(6857).TableRow, obj2);
 }
 const View = fn(17).View;
 let closure_8 = fn(6077).REQUEST_TO_SPEAK_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -82,8 +82,8 @@ export default function RequestToSpeakActionSheet(channelId) {
   const tmp3 = first;
   items = [];
   const tmp5 = closure_11();
-  const tmp6 = first(7666);
-  items[HermesBuiltin.arraySpread(channelId.analyticsLocations, 0)] = first(7693).REQUEST_TO_SPEAK;
+  const tmp6 = first(7667);
+  items[HermesBuiltin.arraySpread(channelId.analyticsLocations, 0)] = first(7694).REQUEST_TO_SPEAK;
   const arraySpreadResult = HermesBuiltin.arraySpread(channelId.analyticsLocations, 0);
   const items1 = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
@@ -133,11 +133,11 @@ export default function RequestToSpeakActionSheet(channelId) {
     };
     const obj9 = { hasIcons: true, children: null };
     const obj10 = { channel: stateFromStores };
-    const items2 = [closure_9(tmp(14414).RequestToSpeakSwitchRow, obj10)];
+    const items2 = [closure_9(tmp(14431).RequestToSpeakSwitchRow, obj10)];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     obj9.children = items2;
-    const items3 = [closure_10(tmp(6947).TableRowGroup, obj9)];
+    const items3 = [closure_10(tmp(6948).TableRowGroup, obj9)];
     const obj12 = { style: null, children: null };
     const obj13 = { paddingHorizontal: token };
     obj12.style = obj13;
@@ -154,13 +154,13 @@ export default function RequestToSpeakActionSheet(channelId) {
     const obj16 = { channel: stateFromStores, height: null };
     const _Math = Math;
     obj16.height = Math.max(first1 - first - 8, 0);
-    items4[1] = closure_9(tmp3(14419), obj16);
+    items4[1] = closure_9(tmp3(14436), obj16);
     obj7.children = items4;
     obj6.children = closure_10(tmp(5761).Stack, obj7);
-    obj5.children = closure_9(tmp(6995).BottomSheetScrollView, obj6);
-    obj4.children = closure_9(tmp(7652).BottomSheet, obj5);
-    tmp14 = closure_9(tmp(7666).AnalyticsLocationProvider, obj4);
-    const tmp3Result = tmp3(14419);
+    obj5.children = closure_9(tmp(6996).BottomSheetScrollView, obj6);
+    obj4.children = closure_9(tmp(7653).BottomSheet, obj5);
+    tmp14 = closure_9(tmp(7667).AnalyticsLocationProvider, obj4);
+    const tmp3Result = tmp3(14436);
   }
   return tmp14;
 }

@@ -94,7 +94,7 @@ function BenefitsCarousel(cardWidth) {
     children: null,
   };
   const tmp14 = _slicedToArray(noop.useState(0), 2);
-  const prop = cardWidth(12363).GAME_ORGANIZATION_BENEFITS;
+  const prop = cardWidth(12378).GAME_ORGANIZATION_BENEFITS;
   obj5.children = prop.map((key, index) => {
     const obj = { cardWidth, text: null, Illustration: null, isLast: null };
     const intl = util.intl;
@@ -103,7 +103,7 @@ function BenefitsCarousel(cardWidth) {
     obj.isLast = index === GameOrganizationBenefits.GAME_ORGANIZATION_BENEFITS.length - 1;
     return timestampProducer(BenefitCard, obj, key.key);
   });
-  items = [c6(displayNoun(10120), obj5), ,];
+  items = [c6(displayNoun(10127), obj5), ,];
   if (tmp18Result) {
     const obj6 = { colors: null, start: null, end: null, style: null, pointerEvents: "none" };
     const items1 = [token, hexResult];
@@ -134,14 +134,14 @@ function BenefitsCarousel(cardWidth) {
   obj4.children = items;
   const items5 = [c7(closure_5, obj4)];
   let tmp18Result4 = null;
-  if (cardWidth(12363).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12378).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp18Result4 = null;
     if (tmp13 > 0) {
       tmp18Result4 = null;
       if (tmp15 > tmp13) {
         const obj8 = {
           containerStyle: tmp2.pagination,
-          numberOfItems: tmp7(12363).GAME_ORGANIZATION_BENEFITS.length,
+          numberOfItems: tmp7(12378).GAME_ORGANIZATION_BENEFITS.length,
           currentIndex: tmp3[0],
         };
         tmp18Result4 = tmp18(tmp7(1188).CarouselPagination, obj8);
@@ -157,7 +157,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles((width) => {
   const obj = {
     container: { paddingBottom: nativeDefault.space.PX_24 },

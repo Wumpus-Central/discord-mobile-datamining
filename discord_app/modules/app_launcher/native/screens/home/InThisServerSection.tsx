@@ -13,7 +13,7 @@ function AppInThisServer(onAppSelected) {
   onAppSelected = onAppSelected.onAppSelected;
   const tmp = closure_7();
   const application = onAppSelected.appItem.application;
-  const appLauncherIconSource = onAppSelected(13021).getAppLauncherIconSource(application);
+  const appLauncherIconSource = onAppSelected(13036).getAppLauncherIconSource(application);
   const obj2 = {
     accessible: true,
     accessibilityLabel: application.name,
@@ -34,7 +34,7 @@ function AppInThisServer(onAppSelected) {
   let tmp6 = null;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(13026), obj3);
+    tmp6 = closure_5(application(13041), obj3);
   }
   items = [
     tmp6,
@@ -46,13 +46,13 @@ function AppInThisServer(onAppSelected) {
     }),
   ];
   obj2.children = items;
-  return closure_6(onAppSelected(9163).PressableScale, obj2, application.id);
+  return closure_6(onAppSelected(9168).PressableScale, obj2, application.id);
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { marginBottom: 16 },
   headerContainer: { justifyContent: "center" },

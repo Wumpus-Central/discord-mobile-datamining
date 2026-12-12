@@ -15,7 +15,7 @@ const EmojiConstants = fn(1392);
 ({ EMOJI_URL_BASE_SIZE: closure_8, EmojiIntention: closure_9 } = EmojiConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { display: "flex", flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER },
   sections: null,
@@ -226,7 +226,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       };
       setOptions(obj);
     } else {
-      setOptions({ headerRight: "fileFinishedImporting" });
+      setOptions({ headerRight: "fill" });
     }
   }, items5);
   const obj5 = { style: tmp.container, children: null };
@@ -270,17 +270,17 @@ export default function ChannelSettingsEditForumTag(channelId) {
             closure_6(null);
             closure_8("");
           },
-          children: tmp27(tmp3(6979).CircleXIcon, { size: "xs" }),
+          children: tmp27(tmp3(6980).CircleXIcon, { size: "xs" }),
         };
-        let tmp27Result = tmp27(tmp3(6865).PressableOpacity, obj12);
+        let tmp27Result = tmp27(tmp3(6866).PressableOpacity, obj12);
       } else {
         tmp27Result = null;
       }
       const obj13 = { children: null };
       const obj14 = { hasIcons: true, children: null };
       obj8.trailing = tmp27Result;
-      obj14.children = tmp27(tmp3(6856).TableRow, obj8);
-      const items6 = [tmp27(tmp3(6947).TableRowGroup, obj14)];
+      obj14.children = tmp27(tmp3(6857).TableRow, obj8);
+      const items6 = [tmp27(tmp3(6948).TableRowGroup, obj14)];
       const obj15 = { style: tmp.hint, children: null };
       const obj16 = { variant: "body-sm/medium", color: "text-muted", children: null };
       let intl2 = tmp3(1113).intl;
@@ -309,8 +309,8 @@ export default function ChannelSettingsEditForumTag(channelId) {
         }
         closure_10(tmp2);
       };
-      obj18.children = tmp27(tmp3(7711).TableSwitchRow, obj17);
-      items7[1] = tmp27(tmp3(6947).TableRowGroup, obj18);
+      obj18.children = tmp27(tmp3(7712).TableSwitchRow, obj17);
+      items7[1] = tmp27(tmp3(6948).TableRowGroup, obj18);
       let tmp27Result3 = null;
       if (!tmp2) {
         const obj19 = { hasIcons: false, children: null };
@@ -336,8 +336,8 @@ export default function ChannelSettingsEditForumTag(channelId) {
           };
           actions_AlertActionCreatorsDefault.show(obj2);
         };
-        obj19.children = tmp27(tmp3(6856).TableRow, obj20);
-        tmp27Result3 = tmp27(tmp3(6947).TableRowGroup, obj19);
+        obj19.children = tmp27(tmp3(6857).TableRow, obj20);
+        tmp27Result3 = tmp27(tmp3(6948).TableRowGroup, obj19);
       }
       items7[2] = tmp27Result3;
       obj6.children = items7;
@@ -363,9 +363,9 @@ export default function ChannelSettingsEditForumTag(channelId) {
       str2 = "";
     }
     obj21.name = str2;
-    tmp27Result4 = tmp27(tag(7632), obj21);
+    tmp27Result4 = tmp27(tag(7633), obj21);
     tmp31 = tag;
-    const tmp32 = tag(7632);
+    const tmp32 = tag(7633);
   }
-  tmp27Result4 = tmp27(tmp3(9523).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9528).ReactionIcon, {});
 }

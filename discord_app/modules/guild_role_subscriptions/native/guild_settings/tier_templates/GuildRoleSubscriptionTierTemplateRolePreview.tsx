@@ -8,6 +8,7 @@ import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import NicknameUtilsDefault from "../../../../../utils/NicknameUtils.tsx";
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import RoleIconDefault from "../../../../roles/native/RoleIcon.tsx";
+import getGuildRoleSubscriptionPreviewTimeDefault from "../../../getGuildRoleSubscriptionPreviewTime.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../../stores/UserStore.tsx";
 
@@ -15,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     flexDirection: "row",
@@ -74,8 +75,12 @@ export function GuildRoleSubscriptionRolePreview(content) {
     timestampProducer(native.Spacer, { size: 4 }),
     timestampProducer(RoleIconDefault, { name: roleName, src: roleImage, size: 16 }),
     timestampProducer(native.Spacer, { size: 8 }),
-    timestampProducer(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", children: "4:20 PM" }),
   ];
+  items3[4] = timestampProducer(Text_Text.Text, {
+    variant: "body-xs/medium",
+    color: "text-muted",
+    children: getGuildRoleSubscriptionPreviewTimeDefault(),
+  });
   obj6.children = items3;
   const items4 = [
     metroImportDefault(View, obj6),

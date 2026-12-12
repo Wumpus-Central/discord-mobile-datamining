@@ -445,7 +445,7 @@ let str = "android";
 if (PlatformUtils.isIOS()) {
   str = "ios";
 }
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_15 = createStyles.createStyles({ container: { overflow: "hidden" }, media: { position: "absolute" } });
 let closure_16 = { crop: "cover", pad: "contain" };
 let closure_17 = Math.min(PixelRatio.get(), 2);

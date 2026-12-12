@@ -127,11 +127,11 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp15 = guild_id(8603)(first);
+    const tmp15 = guild_id(8608)(first);
     let result = stringResult;
     if (null != tmp15) {
-      result = tmp2(8449).formatPollResultNotificationCenterText(tmp15);
-      const tmp2Result = tmp2(8449);
+      result = tmp2(8454).formatPollResultNotificationCenterText(tmp15);
+      const tmp2Result = tmp2(8454);
     }
   } else if (stickers.length > 0) {
     const intl6 = tmp2(1113).intl;
@@ -246,7 +246,7 @@ function ForYouMessagePreviewV2(item) {
   if (acked) {
     str2 = "text-muted";
   }
-  const items5 = [item(8587).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 })];
+  const items5 = [item(8592).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 })];
   if (null == ATTACHMENT) {
     items5[1] = tmp26;
     obj5.children = items5;
@@ -256,7 +256,7 @@ function ForYouMessagePreviewV2(item) {
   } else {
     let obj7 = { style: messagePreviewIconV2.messagePreviewIconV2Container, children: null };
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      let tmp30 = guild_id(11511);
+      let tmp30 = guild_id(11526);
       const obj8 = { children: null };
       const obj9 = { source: tmp30, size: null, style: null };
       SMALL = tmp2(1188).IconSizes.SMALL;
@@ -271,12 +271,12 @@ function ForYouMessagePreviewV2(item) {
     } else if (constants4.STICKER !== ATTACHMENT) {
       tmp30 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {
-        tmp30 = guild_id(8244);
+        tmp30 = guild_id(8249);
       }
     }
-    tmp30 = guild_id(11241);
+    tmp30 = guild_id(11254);
   }
-  const tmp2Result10 = item(8587);
+  const tmp2Result10 = item(8592);
 }
 function ApplicationName(applicationId) {
   applicationId = applicationId.applicationId;
@@ -334,32 +334,32 @@ const NotificationTypes = fn(5913).NotificationTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
 const viewabilityConfig = { waitForInteraction: false, viewAreaCoveragePercentThreshold: 100, minimumViewTime: 1000 };
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj = { strong: null };
 let obj3 = {};
 const merged = Object.assign(fn(5762).TextStyleSheet["body-md/medium"]);
 obj3.color = nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY;
 obj.strong = obj3;
 let closure_25 = createStyles.createStyles(obj);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj4 = { strong: null };
 let obj6 = {};
 const merged1 = Object.assign(fn(5762).TextStyleSheet["body-md/medium"]);
 obj6.color = nativeDefault.colors.TEXT_MUTED;
 obj4.strong = obj6;
 let closure_26 = createStyles.createStyles(obj4);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj7 = {
   mention: { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND },
 };
 let closure_27 = createStyles.createStyles(obj7);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj10 = { mention: null };
 let obj9 = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND };
 obj10.mention = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: "transparent" };
 let closure_28 = createStyles.createStyles(obj10);
 let closure_29 = { channelMentionText: "heading-sm/medium" };
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj13 = {
   container: { flex: 1 },
   row: null,
@@ -616,7 +616,7 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function* () {
-        yield tmp3(18846).deleteNotificationCenterItem(tmp3);
+        yield tmp3(18886).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };
@@ -629,7 +629,7 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
           c4 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          const AccessibilityAnnouncer = tmp3(5251).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = tmp3(5253).AccessibilityAnnouncer;
           const intl = tmp3(1113).intl;
           AccessibilityAnnouncer.announce(intl.string(tmp3(1113).t["4ZT33b"]));
           c3 = 0;

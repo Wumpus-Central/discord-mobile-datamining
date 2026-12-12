@@ -41,7 +41,7 @@ let closure_14 = async function _fetchOrbsArcadeGames() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -147,7 +147,7 @@ let closure_15 = async function _resetOrbsArcadeGame(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -186,7 +186,7 @@ let closure_15 = async function _resetOrbsArcadeGame(arg0) {
           return obj6;
         } else {
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (arg0 === 1) {
         c6 = 3;
@@ -225,7 +225,7 @@ let closure_16 = async function _ensureOrbsArcadeEnrollment(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -276,7 +276,7 @@ let closure_16 = async function _ensureOrbsArcadeEnrollment(arg0) {
         const obj7 = { type: "ORBS_ARCADE_GAME_STATE_UPDATE", game_id: closure_129_0.id, game_state: body };
         closure_130_1(closure_130_2[6]).dispatch(obj7);
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp27) {
       closure_3 = tmp27;
@@ -418,7 +418,7 @@ let closure_20 = async function _claimOrbsArcadeRewards() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

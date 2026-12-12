@@ -42,7 +42,7 @@ function rebuild(arr, arg1, arg2, arg3) {
           fn(type.emoji, false);
         }
         if ("emoticon" === type.type) {
-          const result = obj(5188).translateSurrogatesToInlineEmoji(type.content);
+          const result = obj(5190).translateSurrogatesToInlineEmoji(type.content);
           let match = regex.exec(result);
           if (null !== match) {
             while (true) {
@@ -63,11 +63,11 @@ function rebuild(arr, arg1, arg2, arg3) {
                   }
                 }
               }
-              let obj2 = obj(5188);
+              let obj2 = obj(5190);
               byId = obj2.getByName(match[2]);
             }
           }
-          obj = obj(5188);
+          obj = obj(5190);
         }
       }
     })(isNotification, content, dependencyMap);
@@ -300,7 +300,7 @@ function unparseWithMeta(content1, id, isNotification) {
   if (isNotification) {
     translateSurrogatesToInlineEmoji = NOOP;
   } else {
-    translateSurrogatesToInlineEmoji = translateSurrogatesToInlineEmoji(5188).translateSurrogatesToInlineEmoji;
+    translateSurrogatesToInlineEmoji = translateSurrogatesToInlineEmoji(5190).translateSurrogatesToInlineEmoji;
   }
   const obj = { inline: true, guild, channelId: id, isNotification };
   const obj4 = translateSurrogatesToInlineEmoji(2074);
@@ -316,7 +316,7 @@ function unparseWithMeta(content1, id, isNotification) {
             fn(type.emoji, false);
           }
           if ("emoticon" === type.type) {
-            const result = obj(5188).translateSurrogatesToInlineEmoji(type.content);
+            const result = obj(5190).translateSurrogatesToInlineEmoji(type.content);
             let match = regex.exec(result);
             if (null !== match) {
               while (true) {
@@ -337,11 +337,11 @@ function unparseWithMeta(content1, id, isNotification) {
                     }
                   }
                 }
-                let obj2 = obj(5188);
+                let obj2 = obj(5190);
                 byId = obj2.getByName(match[2]);
               }
             }
-            obj = obj(5188);
+            obj = obj(5190);
           }
         }
       })(isNotification, content, dependencyMap);
@@ -389,10 +389,10 @@ function unparseWithMeta(content1, id, isNotification) {
     });
   return { content, emoji: items };
 }
-let closure_7 = fn(5172).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5174).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ Permissions: closure_15, MARKDOWN_SPOILER_REGEXP, MARKDOWN_STATIC_ROUTE_NAME_REGEXP } = Constants);
-const GAME_MENTION_SENTINEL = fn(6730).GAME_MENTION_SENTINEL;
+const GAME_MENTION_SENTINEL = fn(6731).GAME_MENTION_SENTINEL;
 const EmojiIntention = fn(1392).EmojiIntention;
 let tmp3 = /^<@!?(\d+)>/;
 const tmp4 = /^<@&(\d+)>/;
@@ -1053,7 +1053,7 @@ obj12.parse = function parse(arg0, arg1, guild) {
 obj8.emoji = obj12;
 const obj13 = { match: null, parse: null };
 let t = t_mod;
-obj13.match = t.anyScopeRegex(fn(6741).soundmojiRawFormatRegex);
+obj13.match = t.anyScopeRegex(fn(6742).soundmojiRawFormatRegex);
 obj13.parse = function parse(arg0) {
   [, tmp, tmp2] = arg0;
   return { content: "<sound:" + tmp + ":" + tmp2 + ">" };
@@ -1130,7 +1130,7 @@ export default {
     obj = { content, tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
     arr = closure_21(obj.content, tmp);
     closure_129_0 = tmp;
-    closure_129_1 = obj(5188).translateInlineEmojiToSurrogates;
+    closure_129_1 = obj(5190).translateInlineEmojiToSurrogates;
     closure_129_2 = (emoji, arg1) => {
       obj = EmojiUtilsDefault;
       if (obj.isEmojiPremiumLocked(obj2)) {
@@ -1150,7 +1150,7 @@ export default {
             fn(type.emoji, false);
           }
           if ("emoticon" === type.type) {
-            const result = obj(5188).translateSurrogatesToInlineEmoji(type.content);
+            const result = obj(5190).translateSurrogatesToInlineEmoji(type.content);
             let match = regex.exec(result);
             if (null !== match) {
               while (true) {
@@ -1171,11 +1171,11 @@ export default {
                     }
                   }
                 }
-                let obj2 = obj(5188);
+                let obj2 = obj(5190);
                 byId = obj2.getByName(match[2]);
               }
             }
-            obj = obj(5188);
+            obj = obj(5190);
           }
         }
       })(isNotification, content, dependencyMap);
@@ -1245,7 +1245,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
           fn(type.emoji, false);
         }
         if ("emoticon" === type.type) {
-          const result = obj(5188).translateSurrogatesToInlineEmoji(type.content);
+          const result = obj(5190).translateSurrogatesToInlineEmoji(type.content);
           let match = regex.exec(result);
           if (null !== match) {
             while (true) {
@@ -1266,11 +1266,11 @@ export function parseAndRebuild(arg0, arg1, arg2) {
                   }
                 }
               }
-              let obj2 = obj(5188);
+              let obj2 = obj(5190);
               byId = obj2.getByName(match[2]);
             }
           }
-          obj = obj(5188);
+          obj = obj(5190);
         }
       }
     })(isNotification, content, dependencyMap);

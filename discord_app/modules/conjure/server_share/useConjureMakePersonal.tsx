@@ -115,7 +115,7 @@ export default function useConjureMakePersonal(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -135,17 +135,17 @@ export default function useConjureMakePersonal(id) {
               dependencyMap(null);
               const obj5 = { target: conjureRemoveTarget, hasPreviewBuild: stateFromStores };
               noop(obj5);
-              const result = user(10828).startConjureMoveSettling(user.id);
+              const result = user(10837).startConjureMoveSettling(user.id);
               dependencyMap = 1;
-              const obj8 = user(10828);
+              const obj8 = user(10837);
               c3 = 2;
               c4 = 1;
-              const obj6 = { value: user(7813).makeConjureProjectPersonal(user.id), done: false };
+              const obj6 = { value: user(7814).makeConjureProjectPersonal(user.id), done: false };
               return obj6;
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;
-            const result1 = user(10828).cancelConjureMoveSettling(closure_129_0.id);
+            const result1 = user(10837).cancelConjureMoveSettling(closure_129_0.id);
             const intl2 = user(1113).intl;
             closure_129_2(intl2.string(tmp3(4381)["d+wTRF"]));
             closure_129_5(null);
@@ -163,7 +163,7 @@ export default function useConjureMakePersonal(id) {
           } else {
             dependencyMap = 0;
             closure_129_1(false);
-            tmp3(10824)(closure_129_0, "removed");
+            tmp3(10832)(closure_129_0, "removed");
             integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
             let prop;
             if (integrationStatus != null) {
@@ -199,8 +199,8 @@ export default function useConjureMakePersonal(id) {
   obj4.destructive = tmp13;
   let result = null;
   if (null != target) {
-    result = tmp4(12527).conjureRemoveAppKeptChannels(target);
-    const tmp4Result = tmp4(12527);
+    result = tmp4(12542).conjureRemoveAppKeptChannels(target);
+    const tmp4Result = tmp4(12542);
   }
   obj4.keptChannels = result;
   obj4.pending = tmp[0];

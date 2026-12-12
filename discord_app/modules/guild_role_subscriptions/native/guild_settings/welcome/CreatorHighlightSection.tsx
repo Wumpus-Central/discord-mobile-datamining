@@ -4,8 +4,8 @@ import util from "../../../../../intl/index.native.tsx";
 import native from "../../../../../design/void/native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import LinkingDefault from "../../../../../lib/native/Linking.tsx";
-import _mod7626 from "../../../../../../discord_common/js/packages/flash-list/index.js";
-import _modDef11109 from "../../../../../../_runtime/metro/11109__.js";
+import _mod7627 from "../../../../../../discord_common/js/packages/flash-list/index.js";
+import _modDef11122 from "../../../../../../_runtime/metro/11122__.js";
 import EmojiIconDefault from "../../components/EmojiIcon.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -29,7 +29,7 @@ function GuildServerSubscriberCount(arg0) {
       size: native.Icon.Sizes.SMALL,
       color: nativeDefault.unsafe_rawColors.WHITE,
       style: tmp.subscriberCountIcon,
-      source: _modDef11109,
+      source: _modDef11122,
     }),
   ];
   const obj4 = { variant: "body-sm/normal", color: "text-overlay-light", children: null };
@@ -46,12 +46,12 @@ function CreatorGuildCard(highlightedCreatorGuild) {
   const guild_id = highlightedCreatorGuild.guild_id;
   let quote_attribution_title = highlightedCreatorGuild.quote_attribution_title;
   ({ quote, quote_attribution } = highlightedCreatorGuild);
-  const tmp4 = guild_id(20861)(guild_id, 3, 60);
+  const tmp4 = guild_id(20906)(guild_id, 3, 60);
   dependencyMap = tmp4;
   const hasAllImperativeDetails = tmp4.hasAllImperativeDetails;
   items = [hasAllImperativeDetails, tmp4];
   if (tmp4.isLoading) {
-    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20810), {}) };
+    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20855), {}) };
     return closure_5(View, obj2);
   } else if (hasAllImperativeDetails) {
     const details = tmp4.details;
@@ -156,7 +156,7 @@ function CreatorGuildCard(highlightedCreatorGuild) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   horizontalContainer: { flexDirection: "row" },
   serverSubscriberCount: { marginTop: 8 },
@@ -245,7 +245,7 @@ const result = size.fileFinishedImporting(
 );
 
 export default function CreatorHighlightSection(data) {
-  return hasOwnProperty(_mod7626.FlashList, {
+  return hasOwnProperty(_mod7627.FlashList, {
     data: data.highlightedCreators,
     horizontal: true,
     keyExtractor(guild_id) {

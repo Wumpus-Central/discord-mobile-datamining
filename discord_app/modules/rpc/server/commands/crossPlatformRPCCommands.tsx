@@ -33,7 +33,8 @@ import questsDefault from "quests.tsx";
 import voiceChannelChatDefault from "voiceChannelChat.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
-({ GET_LOCAL_CLIPS, REQUEST_LOCAL_CLIPS_ACCESS, READ_LOCAL_CLIP_VIDEO } = Constants.RPCCommands);
+({ GET_LOCAL_CLIPS, REQUEST_LOCAL_CLIPS_ACCESS, READ_LOCAL_CLIP_VIDEO, CREATE_LOCAL_CLIP, END_LOCAL_CLIPS_SESSION } =
+  Constants.RPCCommands);
 const application = Object.assign(applicationDefault);
 const certifiedDevices = Object.assign(certifiedDevicesDefault);
 const channels = Object.assign(channelsDefault);
@@ -70,4 +71,6 @@ export const crossPlatformCommands = {
   [GET_LOCAL_CLIPS]: unavailableCommand.unsupportedCommand,
   [REQUEST_LOCAL_CLIPS_ACCESS]: unavailableCommand.unsupportedCommand,
   [READ_LOCAL_CLIP_VIDEO]: unavailableCommand.unsupportedCommand,
+  [CREATE_LOCAL_CLIP]: unavailableCommand.unsupportedCommand,
+  [END_LOCAL_CLIPS_SESSION]: unavailableCommand.unsupportedCommand,
 };

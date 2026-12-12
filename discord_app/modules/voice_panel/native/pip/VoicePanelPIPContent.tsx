@@ -532,7 +532,7 @@ function User(participantId) {
     let tmp46Result = null;
     if (null != user1) {
       const obj8 = {
-        source: tmp3(8864).getCachedSourceFromURI(user1.getAvatarURL(guildId, 80, false)),
+        source: tmp3(8869).getCachedSourceFromURI(user1.getAvatarURL(guildId, 80, false)),
         size: null,
         avatarDecoration: null,
       };
@@ -544,10 +544,10 @@ function User(participantId) {
       }
       obj8.avatarDecoration = userAvatarDecoration;
       tmp46Result = closure_21(tmp3(1188).Avatar, obj8);
-      const tmp3Result12 = tmp3(8864);
+      const tmp3Result12 = tmp3(8869);
     }
     obj7.children = tmp46Result;
-    items18[1] = closure_21(tmp6(6710), obj7);
+    items18[1] = closure_21(tmp6(6711), obj7);
     const obj9 = { style: tmp.userOpacity };
     items18[2] = closure_21(InnerStroke, obj9);
     let tmp46Result2 = null;
@@ -555,16 +555,16 @@ function User(participantId) {
       tmp46Result2 = null;
       if (consumedRequestToRespondToSeriousThermalState) {
         const obj10 = { style: tmp.thermalAlertIconContainer, children: null };
-        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(12500), color: tmp.thermalAlertIcon.color };
+        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(12515), color: tmp.thermalAlertIcon.color };
         obj10.children = closure_21(tmp3(1188).Icon, obj11);
-        tmp46Result2 = closure_21(tmp6(6710), obj10);
-        const tmp6Result6 = tmp6(6710);
+        tmp46Result2 = closure_21(tmp6(6711), obj10);
+        const tmp6Result6 = tmp6(6711);
       }
     }
     items18[3] = tmp46Result2;
     obj3.children = items18;
     tmp53 = obj3;
-    const tmp6Result5 = tmp6(6710);
+    const tmp6Result5 = tmp6(6711);
   }
   return closure_22(NativeViewDefault, tmp53);
 }
@@ -611,7 +611,7 @@ function Stream(participantId) {
   let callback2;
   ({ layoutTransition, onStreamReady } = participantId);
   let tmp = closure_23();
-  const mode = participantId(11681).usePIPState().mode;
+  const mode = participantId(11694).usePIPState().mode;
   closure_129_0 = transitionState;
   closure_129_1 = transitionCleanUp;
   items = [transitionState, transitionCleanUp];
@@ -644,10 +644,10 @@ function Stream(participantId) {
       };
     }
   }, items);
-  let tmp5 = transitionState === participantId(5302).TransitionStates.YEETED ? tmp.onTop : tmp.onBottom;
-  const context = obj2.useContext(mode(11670));
+  let tmp5 = transitionState === participantId(5304).TransitionStates.YEETED ? tmp.onTop : tmp.onBottom;
+  const context = obj2.useContext(mode(11683));
   ({ channelId: c2, layoutManager } = context);
-  let obj = participantId(11681);
+  let obj = participantId(11694);
   const items1 = [callback2];
   const stateFromStoresObject = participantId(563).useStateFromStoresObject(items1, () => {
     const participant = ChannelRTCStore.getParticipant(c2, participantId);
@@ -748,7 +748,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    let tmp23 = closure_21(tmp2(20154).StreamEnded, obj3);
+    let tmp23 = closure_21(tmp2(20201).StreamEnded, obj3);
   } else {
     tmp23 = null;
     if (stateFromStores !== tmp17.FAILED) {
@@ -810,16 +810,16 @@ function areParticipantsEqual(arg0, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelModes = fn(11671).VoicePanelModes;
-const VoicePanelPIPModes = fn(20001).VoicePanelPIPModes;
+const VoicePanelModes = fn(11684).VoicePanelModes;
+const VoicePanelPIPModes = fn(20048).VoicePanelPIPModes;
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_16, ComponentActions: closure_17 } = Constants);
-const CallConstants = fn(5449);
+const CallConstants = fn(5447);
 ({ ParticipantTypes: closure_18, isActivityParticipant: closure_19 } = CallConstants);
-const ActivityLayoutMode = fn(12263).ActivityLayoutMode;
+const ActivityLayoutMode = fn(12279).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   contentWrapper: {
     position: "absolute",
@@ -907,7 +907,7 @@ let closure_39 = noop.memo(function EmptyPIP(transitionState) {
     }
   }, items);
   const tmp = closure_23();
-  return closure_21(transitionCleanUp(6710), { style: closure_23().emptyPip });
+  return closure_21(transitionCleanUp(6711), { style: closure_23().emptyPip });
 });
 size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/pip/VoicePanelPIPContent.tsx");

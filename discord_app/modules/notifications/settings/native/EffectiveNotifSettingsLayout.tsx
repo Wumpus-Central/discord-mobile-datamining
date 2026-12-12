@@ -35,7 +35,7 @@ function EffectiveSettingsHeader() {
     obj3.onPress = callback;
     obj3.loading = loading;
     obj2.action = obj3;
-    obj.children = closure_7(loading(8097).InlineNotice, obj2);
+    obj.children = closure_7(loading(8102).InlineNotice, obj2);
     tmp8 = closure_7(loading(5761).Stack, obj);
   }
   children[1] = tmp8;
@@ -43,7 +43,7 @@ function EffectiveSettingsHeader() {
 }
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { notice: { paddingTop: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj);
 const redux = noop.createContext({ unavailable: false, loading: false });

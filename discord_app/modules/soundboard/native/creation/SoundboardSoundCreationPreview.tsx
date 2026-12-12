@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import _modDef8954 from "../../../../../_runtime/metro/08954__.js";
+import _modDef8959 from "../../../../../_runtime/metro/08959__.js";
 import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -46,12 +46,12 @@ function PlayheadLine(arg0) {
   return refs(_modDef1659.View, obj3);
 }
 const View = fn(17).View;
-const MAX_SOUND_LENGTH_SECONDS = fn(6744).MAX_SOUND_LENGTH_SECONDS;
+const MAX_SOUND_LENGTH_SECONDS = fn(6745).MAX_SOUND_LENGTH_SECONDS;
 const SoundOutputChannel = fn(5608).SoundOutputChannel;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   waveformRow: {
     flexDirection: "row",
@@ -87,15 +87,15 @@ let obj3 = {
 };
 obj2.waveformCard = {
   flex: 1,
-  borderRadius: fn(20648).OUTER_RADIUS,
-  paddingVertical: fn(20648).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(20648).SIDE_BORDER_WIDTH,
+  borderRadius: fn(20693).OUTER_RADIUS,
+  paddingVertical: fn(20693).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(20693).SIDE_BORDER_WIDTH,
 };
 let obj4 = {
   flex: 1,
-  borderRadius: fn(20648).OUTER_RADIUS,
-  paddingVertical: fn(20648).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(20648).SIDE_BORDER_WIDTH,
+  borderRadius: fn(20693).OUTER_RADIUS,
+  paddingVertical: fn(20693).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(20693).SIDE_BORDER_WIDTH,
 };
 obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
@@ -114,7 +114,7 @@ let closure_17 = PlatformUtils.isIOS()
       onLoad = onLoad.onLoad;
       ({ uri, volume, onEnd, onError } = onLoad);
       const tmp = closure_14();
-      return refs(_modDef8954, {
+      return refs(_modDef8959, {
         source: { uri },
         audioOnly: true,
         paused: false,
@@ -132,11 +132,11 @@ let closure_17 = PlatformUtils.isIOS()
       uri = uri.uri;
       let volume = uri.volume;
       ({ onLoad, onEnd, onError } = uri);
-      const tmp = volume(7344)(onLoad);
+      const tmp = volume(7345)(onLoad);
       dependencyMap = tmp;
-      const tmp2 = volume(7344)(onEnd);
+      const tmp2 = volume(7345)(onEnd);
       closure_3 = tmp2;
-      const tmp3 = volume(7344)(onError);
+      const tmp3 = volume(7345)(onError);
       closure_4 = tmp3;
       items = [uri, volume, tmp, tmp2, tmp3];
       const effect = noop.useEffect(() => {
@@ -231,7 +231,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20640).loadSoundboardAudioPreview(c4, closure_2_0(20640).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20685).loadSoundboardAudioPreview(c4, closure_2_0(20685).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {
@@ -367,7 +367,7 @@ export default function SoundboardSoundCreationPreview(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -464,7 +464,7 @@ export default function SoundboardSoundCreationPreview(source) {
                   closure_129_12(false);
                 }
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             }
             c3 = 0;

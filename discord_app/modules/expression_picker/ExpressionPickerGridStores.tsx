@@ -35,7 +35,7 @@ let store = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -85,7 +85,7 @@ const store1 = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -135,7 +135,7 @@ const store2 = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -186,7 +186,7 @@ const store3 = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -239,7 +239,7 @@ export default function createStore() {
           inspectedExpressionPosition: {
             rowIndex: 0,
             columnIndex: 0,
-            source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
+            source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS,
           },
         };
         return state.setState(obj);

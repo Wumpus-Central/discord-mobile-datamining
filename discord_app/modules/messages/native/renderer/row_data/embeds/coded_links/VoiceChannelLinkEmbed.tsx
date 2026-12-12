@@ -14,7 +14,7 @@ import UserStore from "../../../../../../../stores/UserStore.tsx";
 
 require = fn;
 const Image = fn(17).Image;
-const getGuildAcronym = fn(5109).getGuildAcronym;
+const getGuildAcronym = fn(5111).getGuildAcronym;
 const Permissions = fn(1071).Permissions;
 const InviteTypes = fn(5873).InviteTypes;
 const size = fn(2);

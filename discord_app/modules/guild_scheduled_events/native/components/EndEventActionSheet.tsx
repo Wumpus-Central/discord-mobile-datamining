@@ -7,10 +7,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(5097).EXPLICIT_END_EVENT_SHEET_KEY;
+let closure_4 = fn(5099).EXPLICIT_END_EVENT_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { paddingVertical: 24, paddingHorizontal: 16, alignItems: "center" },
   title: {
@@ -30,7 +30,7 @@ const result = size.fileFinishedImporting("modules/guild_scheduled_events/native
 export default function EndEventActionSheet(channel) {
   channel = channel.channel;
   const tmp = closure_7();
-  const activeEvent = channel(9138).useActiveEvent(channel.id);
+  const activeEvent = channel(9143).useActiveEvent(channel.id);
   if (null == activeEvent) {
     return null;
   } else {
@@ -70,7 +70,7 @@ export default function EndEventActionSheet(channel) {
     items[3] = closure_5(View, obj8);
     obj3.children = items;
     obj2.children = closure_6(View, obj3);
-    return closure_5(activeEvent(14660), obj2);
+    return closure_5(activeEvent(14677), obj2);
   }
-  let obj = channel(9138);
+  let obj = channel(9143);
 }

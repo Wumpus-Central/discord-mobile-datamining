@@ -3,18 +3,18 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import PremiumUtilsDefault from "../../../utils/PremiumUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef10071 from "../../../../_runtime/metro/10071__.js";
+import _modDef10078 from "../../../../_runtime/metro/10078__.js";
 import AppIconUtils from "AppIconUtils.tsx";
-import _modDef19882 from "../../../../_runtime/metro/19882__.js";
+import _modDef19929 from "../../../../_runtime/metro/19929__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { padding: nativeDefault.space.PX_16, paddingBottom: 0 },
   info: { alignItems: "center" },
@@ -53,13 +53,13 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const obj4 = { style: tmp.info, children: null };
   const obj5 = { source: null, style: null };
   const isPremiumResult = PremiumUtilsDefault.isPremium(stateFromStores);
-  obj5.source = _modDef19882;
+  obj5.source = _modDef19929;
   obj5.style = tmp.image;
   const items2 = [closure_7(FastImageDefault, obj5), ,];
   const obj6 = { style: tmp.titleContainer, children: null };
   const items3 = [
     closure_7(markAsDismissed(1188).Icon, {
-      source: _modDef10071,
+      source: _modDef10078,
       size: markAsDismissed(1188).IconSizes.MEDIUM,
       style: tmp.nitroWheel,
       disableColor: true,
@@ -104,5 +104,5 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   obj10.children = items5;
   items4[1] = closure_8(View, obj10);
   obj3.children = items4;
-  return closure_8(markAsDismissed(7652).BottomSheet, obj3);
+  return closure_8(markAsDismissed(7653).BottomSheet, obj3);
 }

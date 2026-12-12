@@ -8,7 +8,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17207);
+const YouBarConstants = fn(17238);
 ({
   YOU_BAR_SPRING_CONFIG: closure_6,
   YOU_BAR_LARGE_AVATAR_NAME_MARGIN: metroImportDefault,
@@ -16,7 +16,7 @@ const YouBarConstants = fn(17207);
 } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   youButton: {
     flexDirection: "row",
@@ -78,24 +78,24 @@ export default noop.memo(function YouBarUser(isCondensed) {
   YouBarUserTsx1.__initData = tmp8;
   const animatedStyle = tmp2(1659).useAnimatedStyle(YouBarUserTsx1);
   const tmp2Result = tmp2(1659);
-  const name = sharedValue(5297).useName(stateFromStores);
+  const name = sharedValue(5299).useName(stateFromStores);
   if (null != stateFromStores) {
     if (null != name) {
       let obj3 = { style: tmp.youButton, children: null };
       const obj5 = { isLargeAvatar: tmp5, onPress: onAvatarPress, coachmarkAnchorRef: avatarCoachmarkAnchorRef };
-      const items4 = [closure_9(tmp11(18728), obj5)];
+      const items4 = [closure_9(tmp11(18768), obj5)];
       const obj6 = { style: null, children: null };
       const items5 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
       obj6.style = items5;
       const obj7 = { userId: stateFromStores.id, username: name };
-      obj6.children = closure_9(tmp11(18729), obj7);
+      obj6.children = closure_9(tmp11(18769), obj7);
       items4[1] = closure_9(tmp11(1659).View, obj6);
       obj3.children = items4;
     }
     return tmp13(View, obj3);
   }
   const obj8 = { style: tmp.youButton, children: null };
-  const items6 = [closure_9(sharedValue(18727), { isLarge: !isCondensed })];
+  const items6 = [closure_9(sharedValue(18767), { isLarge: !isCondensed })];
   const obj9 = { style: null, children: closure_9(View, { style: tmp.placeholder }) };
   const items7 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
   obj9.style = items7;
@@ -103,5 +103,5 @@ export default noop.memo(function YouBarUser(isCondensed) {
   obj8.children = items6;
   obj3 = obj8;
   const obj10 = { style: tmp.placeholder };
-  const obj4 = sharedValue(5297);
+  const obj4 = sharedValue(5299);
 });

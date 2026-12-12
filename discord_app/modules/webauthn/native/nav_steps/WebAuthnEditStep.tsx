@@ -8,7 +8,7 @@ require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { inputField: { marginBottom: nativeDefault.space.PX_16 }, form: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_16 };
 obj2.form = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -17,9 +17,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/webauthn/native/nav_steps/WebAuthnEditStep.tsx");
 
 export default function WebAuthnEditStep() {
-  credential = credential(7363).useSettingNavigationRoute().params.credential;
+  credential = credential(7364).useSettingNavigationRoute().params.credential;
   const tmp3 = closure_8();
-  let obj = credential(7363);
+  let obj = credential(7364);
   closure_1 = credential(1506).useNavigation();
   let obj2 = credential(1506);
   [tmp5, dependencyMap] = value(noop.useState(false), 2);
@@ -48,7 +48,7 @@ export default function WebAuthnEditStep() {
   obj4.placeholder = credential.name;
   obj4.disabled = tmp5;
   obj4.clearButtonVisibility = credential(1188).ClearButtonVisibility.WITH_CONTENT;
-  items = [closure_6(credential(8247).FormInput, obj4), closure_6(credential(8247).FormDivider, {})];
+  items = [closure_6(credential(8252).FormInput, obj4), closure_6(credential(8252).FormDivider, {})];
   const obj5 = {
     onPress() {
       dependencyMap(true);
@@ -92,5 +92,5 @@ export default function WebAuthnEditStep() {
   obj5.text = intl2.string(credential(1113).t["7asiR3"]);
   items[2] = closure_6(credential(5776).Button, obj5);
   obj3.children = items;
-  return closure_7(credential(8247).Form, obj3);
+  return closure_7(credential(8252).Form, obj3);
 }

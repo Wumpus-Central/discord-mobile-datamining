@@ -71,7 +71,7 @@ function isGuildEventInvitable(guildEvent) {
   }
 }
 const isGuildEventEnded = fn(5872).isGuildEventEnded;
-const constants = fn(5097).GuildScheduledEventEntityTypes;
+const constants = fn(5099).GuildScheduledEventEntityTypes;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useCanInviteForGuildEvent.tsx");

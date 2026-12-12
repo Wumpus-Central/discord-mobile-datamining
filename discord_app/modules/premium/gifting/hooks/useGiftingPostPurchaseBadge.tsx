@@ -5,8 +5,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import BadgeDirectoryStore from "../../../badges/BadgeDirectoryStore.tsx";
 
 require = fn;
-let closure_5 = fn(8901).getSingleRequirementThreshold;
-const GiftingBadgeConstants = fn(13950);
+let closure_5 = fn(8906).getSingleRequirementThreshold;
+const GiftingBadgeConstants = fn(13967);
 ({
   getNextTierForProgress: closure_6,
   getRemainingGiftsToNextTier: metroImportDefault,
@@ -234,7 +234,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
     }
     obj5.subtitle = formatToPlainStringResult;
     obj5.tiers = memo1;
-    const obj7 = { percent: tmp(10497).getGiftingBadgeProgressPercent(sum, tmp9, tmp10), iconUrl: null };
+    const obj7 = { percent: tmp(10505).getGiftingBadgeProgressPercent(sum, tmp9, tmp10), iconUrl: null };
     if (tmp9 == null) {
       tmp9 = tmp10;
     }
@@ -248,7 +248,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
     obj7.iconUrl = simple_icon_url1;
     obj5.progressRing = obj7;
     tmp19 = obj5;
-    const tmpResult4 = tmp(10497);
+    const tmpResult4 = tmp(10505);
   }
   return tmp19;
 }

@@ -36,13 +36,14 @@ import announcement_modal_video_led from "announcement_modal_video_led.tsx";
 import announcement_modal_two_panel from "announcement_modal_two_panel.tsx";
 import nitro_home_section_header from "nitro_home_section_header.tsx";
 import orbs_confirmation_modal from "orbs_confirmation_modal.tsx";
+import shop_gift_icon from "shop_gift_icon.tsx";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
 
 require = fn;
 const MessageType = fn(1198).MessageType;
 class PremiumMarketingComponentProperties$Type extends MessageType {
   constructor() {
-    items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,];
+    items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,];
     items[0] = { no: 1, name: "placeholder", kind: "scalar", oneof: "properties", T: 9 };
     items[1] = {
       no: 2,
@@ -350,32 +351,41 @@ class PremiumMarketingComponentProperties$Type extends MessageType {
         return require("announcement_modal_two_panel").AnnouncementModalTwoPanel;
       },
     };
-    obj = { no: 38, name: "nitro_home_section_header", kind: "message", oneof: "properties", T: null };
-    class T {
-      constructor() {
-        return closure_1_0(closure_1_1[36]).NitroHomeSectionHeader;
-      }
-    }
-    obj.T = T;
-    items[35] = obj;
-    items[36] = {
-      no: 39,
-      name: "orbs_confirmation_modal",
+    items[35] = {
+      no: 38,
+      name: "nitro_home_section_header",
       kind: "message",
       oneof: "properties",
       T() {
-        return require("orbs_confirmation_modal").OrbsConfirmationModal;
+        return require("nitro_home_section_header").NitroHomeSectionHeader;
       },
     };
-    items[37] = { no: 3, name: "content_identifier", kind: "scalar", T: 9 };
-    items[38] = { no: 18, name: "is_default_base", kind: "scalar", T: 8 };
+    obj = { no: 39, name: "orbs_confirmation_modal", kind: "message", oneof: "properties", T: null };
+    class T {
+      constructor() {
+        return closure_1_0(closure_1_1[37]).OrbsConfirmationModal;
+      }
+    }
+    obj.T = T;
+    items[36] = obj;
+    items[37] = {
+      no: 40,
+      name: "shop_gift_icon",
+      kind: "message",
+      oneof: "properties",
+      T() {
+        return require("shop_gift_icon").ShopGiftIcon;
+      },
+    };
+    items[38] = { no: 3, name: "content_identifier", kind: "scalar", T: 9 };
+    items[39] = { no: 18, name: "is_default_base", kind: "scalar", T: 8 };
     tmp1 = new tmp("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties", items, T);
     return tmp1;
   }
 }
 const prototype = PremiumMarketingComponentProperties$Type.prototype;
 prototype["create"] = function create(partialSettings) {
-  const obj = { properties: { oneofKind: "fileFinishedImporting" }, contentIdentifier: "", isDefaultBase: false };
+  const obj = { properties: { oneofKind: "fill" }, contentIdentifier: "", isDefaultBase: false };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -906,13 +916,27 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(properties, tag,
       writeUnknownFields,
     );
   }
+  if ("shopGiftIcon" === properties.properties.oneofKind) {
+    const ShopGiftIcon = shop_gift_icon.ShopGiftIcon;
+    const tagResult37 = tag.tag(40, _mod1198.WireType.LengthDelimited);
+    const joined36 = ShopGiftIcon.internalBinaryWrite(
+      properties.properties.shopGiftIcon,
+      tag.tag(40, _mod1198.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    ).join();
+    const internalBinaryWriteResult36 = ShopGiftIcon.internalBinaryWrite(
+      properties.properties.shopGiftIcon,
+      tag.tag(40, _mod1198.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    );
+  }
   if ("" !== properties.contentIdentifier) {
     tag.tag(3, _mod1198.WireType.LengthDelimited).string(properties.contentIdentifier);
-    const tagResult37 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+    const tagResult38 = tag.tag(3, _mod1198.WireType.LengthDelimited);
   }
   if (false !== properties.isDefaultBase) {
     tag.tag(18, _mod1198.WireType.Varint).bool(properties.isDefaultBase);
-    const tagResult38 = tag.tag(18, _mod1198.WireType.Varint);
+    const tagResult39 = tag.tag(18, _mod1198.WireType.Varint);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {

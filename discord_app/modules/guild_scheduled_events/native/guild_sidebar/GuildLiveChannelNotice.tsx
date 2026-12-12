@@ -85,8 +85,8 @@ function UserSummaryRow(arg0) {
       const items2 = [,];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       obj3.style = items2;
-      let obj4 = { size: "custom", style: max(10947).makeSizeStyle(14) };
-      const items3 = [closure_13(max(13538).HeadphonesIcon, obj4)];
+      let obj4 = { size: "custom", style: max(10960).makeSizeStyle(14) };
+      const items3 = [closure_13(max(13554).HeadphonesIcon, obj4)];
       let obj6 = {
         variant: "body-xs/semibold",
         style: { marginLeft: 4 },
@@ -97,7 +97,7 @@ function UserSummaryRow(arg0) {
       obj3.children = items3;
       obj2.children = closure_14(View, obj3);
       tmp8Result = closure_13(View, obj2);
-      let obj5 = max(10947);
+      let obj5 = max(10960);
       const tmp9 = users.length > 0 && { marginLeft: 4 };
     }
     items[1] = tmp8Result;
@@ -121,7 +121,7 @@ function JoinChannelButton(label) {
   const tmp = closure_29();
   let isChannelContentGated;
   const tmp2 = isChannelContentGated(6050)();
-  const tmp3 = isChannelContentGated(9101)();
+  const tmp3 = isChannelContentGated(9106)();
   isChannelContentGated = channel(5904).useIsChannelContentGated(channel);
   items = [channel, isChannelContentGated];
   const obj2 = { style: tmp.button, children: null };
@@ -184,8 +184,8 @@ function GuildVoiceEventNotice(channel) {
   obj4.topic = channel.guildEvent.name;
   obj4.location = tmp2;
   const obj3 = channel(504);
-  obj4.LocationIcon = channel(6754).getChannelIconComponent(channel);
-  obj4.LiveIcon = channel(9273).CalendarIcon;
+  obj4.LocationIcon = channel(6755).getChannelIconComponent(channel);
+  obj4.LiveIcon = channel(9278).CalendarIcon;
   obj4.voiceUsers = closure_13(UserSummaryRow, {
     guildId: channel.guild_id,
     users: stateFromStoresArray,
@@ -266,7 +266,7 @@ function GuildLiveStageNotice(channel) {
   const obj3 = channel(504);
   const stageHasStream = channel(6079).useStageHasStream(channel.id);
   const obj4 = channel(6079);
-  const guildActiveEvent = channel(9138).useGuildActiveEvent(channel.guild_id);
+  const guildActiveEvent = channel(9143).useGuildActiveEvent(channel.guild_id);
   const obj6 = {
     heading: null,
     location: null,
@@ -281,14 +281,14 @@ function GuildLiveStageNotice(channel) {
   obj6.location = tmp2;
   let channelIconComponent;
   if (null != guildActiveEvent) {
-    channelIconComponent = tmp3(6754).getChannelIconComponent(channel);
-    const tmp3Result = tmp3(6754);
+    channelIconComponent = tmp3(6755).getChannelIconComponent(channel);
+    const tmp3Result = tmp3(6755);
   }
   obj6.LocationIcon = channelIconComponent;
   if (null != guildActiveEvent) {
-    let StageIcon = tmp3(9273).CalendarIcon;
+    let StageIcon = tmp3(9278).CalendarIcon;
   } else {
-    StageIcon = tmp3(6821).StageIcon;
+    StageIcon = tmp3(6822).StageIcon;
   }
   obj6.LiveIcon = StageIcon;
   obj6.topic = channel.stageInstance.topic;
@@ -309,7 +309,7 @@ function GuildLiveStageNotice(channel) {
   return closure_13(closure_31, obj6);
 }
 const View = fn(17).View;
-const constants = fn(5097).GuildScheduledEventEntityTypes;
+const constants = fn(5099).GuildScheduledEventEntityTypes;
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
@@ -328,7 +328,7 @@ let obj = {};
 const merged = Object.assign(guildEventRules);
 let obj2 = {};
 const merged1 = Object.assign(guildEventRules.channelMention);
-obj2.react = fn(10957).inlineChannelMentionReact;
+obj2.react = fn(10970).inlineChannelMentionReact;
 obj.channelMention = obj2;
 obj.guild = {
   react(content, output, state) {
@@ -340,9 +340,9 @@ obj.guild = {
     return content;
   },
 };
-obj.channel = { react: fn(10957).inlineChannelReact };
+obj.channel = { react: fn(10970).inlineChannelReact };
 let closure_26 = MarkupUtils.reactParserFor(obj);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_27 = createStyles.createStyles((height) => {
   const obj = {
     container: { flexDirection: "row", alignItems: "center", marginTop: PX_82 },
@@ -400,7 +400,7 @@ let closure_27 = createStyles.createStyles((height) => {
   obj.audienceBadge = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj4 = {
   card: { padding: PX_122 },
   row: { flexDirection: "row", alignItems: "center" },
@@ -511,7 +511,7 @@ let closure_31 = noop.memo(function GuildNoticeBody(arg0) {
   obj11.children = items2;
   return gesture(View, obj11);
 });
-let obj3 = { react: fn(10957).inlineChannelReact };
+let obj3 = { react: fn(10970).inlineChannelReact };
 size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/guild_scheduled_events/native/guild_sidebar/GuildLiveChannelNotice.tsx",
@@ -522,12 +522,12 @@ export default noop.memo(function GuildLiveChannelNotice(guild) {
   let activeEventOrStageInstanceChannel;
   const tmp = closure_29();
   const tmp2 = activeEventOrStageInstanceChannel;
-  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18438).useActiveEventOrStageInstanceChannel(
+  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18478).useActiveEventOrStageInstanceChannel(
     guild.id,
   );
-  let obj = activeEventOrStageInstanceChannel(18438);
-  const guildActiveEvent = activeEventOrStageInstanceChannel(9138).useGuildActiveEvent(guild.id);
-  let obj2 = activeEventOrStageInstanceChannel(9138);
+  let obj = activeEventOrStageInstanceChannel(18478);
+  const guildActiveEvent = activeEventOrStageInstanceChannel(9143).useGuildActiveEvent(guild.id);
+  let obj2 = activeEventOrStageInstanceChannel(9143);
   items = [StageInstanceStore];
   const items1 = [activeEventOrStageInstanceChannel];
   const stateFromStores = activeEventOrStageInstanceChannel(504).useStateFromStores(
@@ -609,7 +609,7 @@ export default noop.memo(function GuildLiveChannelNotice(guild) {
     obj8.onPress = callback;
     obj8.onLongPress = callback1;
     obj8.children = tmp14;
-    tmp21 = closure_13(tmp2(6858).Card, obj8);
+    tmp21 = closure_13(tmp2(6859).Card, obj8);
   }
   return tmp21;
 });

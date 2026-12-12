@@ -33,7 +33,7 @@ export default function LeaveVoiceCallElement(channel) {
   const intl2 = tmp5(1113).intl;
   obj3.children = intl2.formatToPlainString(channel(1113).t["TUtm8/"], { channelName: tmp2 });
   obj2.subLabel = jsx(channel(5762).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
-  obj2.icon = jsx(channel(9112).PhoneHangUpIcon, { color: "text-feedback-critical" });
+  obj2.icon = jsx(channel(9117).PhoneHangUpIcon, { color: "text-feedback-critical" });
   obj2.disabled = tmp4;
   obj2.onPress = function leaveCall() {
     let tmp = closure_3;
@@ -48,7 +48,7 @@ export default function LeaveVoiceCallElement(channel) {
       _undefined(true);
     }
   };
-  return jsx(channel(6856).TableRow, {
+  return jsx(channel(6857).TableRow, {
     label: null,
     subLabel: null,
     icon: null,

@@ -14,7 +14,7 @@ const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
 const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   disclaimer: { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_16 },
   title: null,
@@ -37,9 +37,9 @@ let result = size.fileFinishedImporting("modules/premium/native/gifting/PremiumG
 export default function PremiumGiftSuccessBody(giftCodeRecord) {
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   const tmp = closure_11();
-  const nativeGiftContext = giftCodeRecord(10473).useNativeGiftContext();
+  const nativeGiftContext = giftCodeRecord(10481).useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
-  let obj = giftCodeRecord(10473);
+  let obj = giftCodeRecord(10481);
   const giftCodeURL = giftCodeRecord(5990).getGiftCodeURL(giftCodeRecord.code);
   if (null != giftCodeRecord.giftStyle) {
     giftStyle = giftCodeRecord.giftStyle;
@@ -64,7 +64,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
     ClipboardUtils.copy(giftCodeURL);
     const result = ToastUtils.presentCopiedToClipboard();
   }, items);
-  obj3.children = closure_8(giftCodeURL(10573), { giftStyle });
+  obj3.children = closure_8(giftCodeURL(10581), { giftStyle });
   const items1 = [closure_8(View, obj3), , , ,];
   const obj6 = { style: tmp.title, variant: "heading-lg/semibold", children: null };
   const intl = tmp2(1113).intl;
@@ -86,7 +86,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   obj10.children = intl3.string(giftCodeRecord(1113).t["qS+yMo"]);
   const items2 = [closure_8(giftCodeRecord(5762).Text, obj10)];
   obj5 = giftCodeURL(2180);
-  items2[1] = closure_8(giftCodeRecord(9163).InputButton, {
+  items2[1] = closure_8(giftCodeRecord(9168).InputButton, {
     text: giftCodeURL,
     icon: tmp6(5972),
     iconPosition: "end",

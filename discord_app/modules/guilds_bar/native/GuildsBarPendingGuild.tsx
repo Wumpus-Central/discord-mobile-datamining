@@ -8,10 +8,10 @@ import SelectedGuildStore from "../../../stores/SelectedGuildStore.tsx";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 
 require = fn;
-const GuildRecord = fn(5109);
+const GuildRecord = fn(5111);
 ({ getGuildIconSource: hasOwnProperty, getGuildIconURL: closure_6 } = GuildRecord);
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { guildIcon: null };
 let size = {
   width: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE,
@@ -153,14 +153,14 @@ export default noop.memo(function GuildsBarPendingGuild(guildId) {
     selected: stateFromStores,
     sharedId: sharedValue,
     circle: !stateFromStores,
-    overState: "format",
+    overState: "formatToPlainString",
     unread: null,
     label: null,
     config: null,
     styles: null,
     externalChildren: null,
     expandedChildren: null,
-    children: "absolute",
+    children: "user",
   };
   let str = guildName;
   const tmp2Result2 = guildId(stateFromStores[19]);
@@ -199,13 +199,13 @@ export default noop.memo(function GuildsBarPendingGuild(guildId) {
     selected: stateFromStores,
     sharedId: sharedValue,
     circle: !stateFromStores,
-    overState: "format",
+    overState: "formatToPlainString",
     unread: null,
     label: null,
     config: null,
     styles: null,
     externalChildren: null,
     expandedChildren: null,
-    children: "absolute",
+    children: "user",
   });
 });

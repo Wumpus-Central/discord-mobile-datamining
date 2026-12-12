@@ -5,8 +5,8 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11671).VoicePanelModes;
-const VoicePanelControlsModes = fn(11669).VoicePanelControlsModes;
+const VoicePanelModes = fn(11684).VoicePanelModes;
+const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
 const map = new Map();
 let items = [
   {

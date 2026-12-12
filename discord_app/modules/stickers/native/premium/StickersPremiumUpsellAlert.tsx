@@ -6,9 +6,9 @@ import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import openPremiumModalDefault from "../../../premium/native/openPremiumModal.tsx";
-import _modDef11229 from "../../../../../_runtime/metro/11229__.js";
-import _modDef11230 from "../../../../../_runtime/metro/11230__.js";
-import _modDef11231 from "../../../../../_runtime/metro/11231__.js";
+import _modDef11242 from "../../../../../_runtime/metro/11242__.js";
+import _modDef11243 from "../../../../../_runtime/metro/11243__.js";
+import _modDef11244 from "../../../../../_runtime/metro/11244__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import IAPStore from "../../../../stores/native/IAPStore.android.tsx";
 
@@ -49,7 +49,7 @@ const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [
   {
-    icon: _modDef11229,
+    icon: _modDef11242,
     description() {
       const intl = util.intl;
       return intl.string(util.t.uAfKTe);
@@ -59,7 +59,7 @@ let items = [
   ,
 ];
 let obj = {
-  icon: _modDef11229,
+  icon: _modDef11242,
   description() {
     const intl = util.intl;
     return intl.string(util.t.uAfKTe);
@@ -67,28 +67,28 @@ let obj = {
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE,
 };
 items[1] = {
-  icon: _modDef11230,
+  icon: _modDef11243,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 let obj2 = {
-  icon: _modDef11230,
+  icon: _modDef11243,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   },
 };
 items[2] = {
-  icon: _modDef11231,
+  icon: _modDef11244,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
   },
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_GREEN,
 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj5 = {
   alert: { paddingTop: 18 },
   shortHeightAlert: { height: 500 },
@@ -103,7 +103,7 @@ let obj5 = {
   imageHeader: null,
 };
 let obj3 = {
-  icon: _modDef11231,
+  icon: _modDef11244,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -153,12 +153,12 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const obj = analyticsLocations(dependencyMap[14]);
     }
   }, []);
-  const tmp5 = analyticsLocations(10124)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(10131)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
   }
-  analyticsLocations = tmp3(7666)().analyticsLocations;
+  analyticsLocations = tmp3(7667)().analyticsLocations;
   let obj = {
     cancelText: null,
     confirmColor: null,
@@ -196,7 +196,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
   let obj2 = { style: tmp.closeContainer, children: null };
   let obj3 = { accessibilityRole: "button", accessibilityLabel: "close", onPress: onClose, children: null };
   const tmp3Result = analyticsLocations(5794);
-  obj3.children = closure_13(native.Icon, { source: analyticsLocations(7915) });
+  obj3.children = closure_13(native.Icon, { source: analyticsLocations(7920) });
   obj2.children = closure_13(Pressables.PressableOpacity, obj3);
   const items1 = [closure_13(closure_4, obj2)];
   const obj5 = {
@@ -207,8 +207,8 @@ export default function StickersPremiumUpsellAlert(arg0) {
     children: null,
   };
   const obj6 = { source: null, style: null };
-  const obj4 = { source: analyticsLocations(7915) };
-  obj6.source = analyticsLocations(11232);
+  const obj4 = { source: analyticsLocations(7920) };
+  obj6.source = analyticsLocations(11245);
   obj6.style = tmp.imageHeader;
   const items2 = [closure_13(analyticsLocations(5958), obj6), ,];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };

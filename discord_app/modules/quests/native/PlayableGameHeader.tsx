@@ -3,7 +3,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
-import _mod9551 from "../../virtual_currency/hooks/index.tsx";
+import _mod9556 from "../../virtual_currency/hooks/index.tsx";
 import virtual_currency_BalanceWidgetPill from "../../virtual_currency/native/BalanceWidgetPill.tsx";
 import BountiesModalTimerDefault from "BountiesModal/BountiesModalTimer.tsx";
 import usePlayableRewardProgressDefault from "usePlayableRewardProgress.tsx";
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   header: {
     height: 56,
@@ -61,7 +61,7 @@ export default function PlayableGameHeader(playable) {
   items = [
     React4(View, obj4),
     React4(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, {
-      balance: _mod9551.useFetchVirtualCurrencyBalance().balance,
+      balance: _mod9556.useFetchVirtualCurrencyBalance().balance,
     }),
   ];
   obj3.children = items;

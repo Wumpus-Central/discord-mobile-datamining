@@ -16,10 +16,10 @@ require = fn;
 function DevToolsPersistedStoresActionSheet(store) {
   store = store.store;
   const close = store.close;
-  const obj = { header: jsx(store(7651).BottomSheetTitleHeader, { title: store.getName() }), children: null };
+  const obj = { header: jsx(store(7652).BottomSheetTitleHeader, { title: store.getName() }), children: null };
   const obj3 = {
     hasIcons: false,
-    children: jsx(store(7710).ActionSheetRow, {
+    children: jsx(store(7711).ActionSheetRow, {
       variant: "danger",
       label: "Clear persisted store",
       subLabel: "App restart required to re-init the cleared store",
@@ -32,9 +32,9 @@ function DevToolsPersistedStoresActionSheet(store) {
       },
     }),
   };
-  obj.children = jsx(store(7710).ActionSheetRow.Group, {
+  obj.children = jsx(store(7711).ActionSheetRow.Group, {
     hasIcons: false,
-    children: jsx(store(7710).ActionSheetRow, {
+    children: jsx(store(7711).ActionSheetRow, {
       variant: "danger",
       label: "Clear persisted store",
       subLabel: "App restart required to re-init the cleared store",
@@ -47,15 +47,15 @@ function DevToolsPersistedStoresActionSheet(store) {
       },
     }),
   });
-  return jsx(store(7708).ActionSheet, {
-    header: jsx(store(7651).BottomSheetTitleHeader, { title: store.getName() }),
+  return jsx(store(7709).ActionSheet, {
+    header: jsx(store(7652).BottomSheetTitleHeader, { title: store.getName() }),
     children: null,
   });
 }
 const View = fn(17).View;
 let PersistedStore = fn(505).PersistedStore;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   container: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,

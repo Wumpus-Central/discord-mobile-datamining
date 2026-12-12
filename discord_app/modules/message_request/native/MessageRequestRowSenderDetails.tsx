@@ -11,7 +11,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = {
   avatar: {
     borderRadius: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.NORMAL] / 2,
@@ -57,7 +57,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     return tmp2;
   });
   let obj = otherUser(504);
-  const messageRequestRelativeTimestampText = otherUser(19811).useMessageRequestRelativeTimestampText(channel);
+  const messageRequestRelativeTimestampText = otherUser(19858).useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const rounded = Math.floor(random * utils_AvatarUtilsDefault.DEFAULT_AVATARS.length);
   const obj3 = { style: tmp.avatarContainer, children: null };
@@ -65,9 +65,9 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     const obj4 = {
       avatarStyle: tmp.avatar,
       user: otherUser,
-      guildId: "IconComponent",
+      guildId: "JSON",
       disablePlaceholder: null,
-      avatarDecoration: "experimental_Large",
+      avatarDecoration: "bottom",
     };
     let avatarDecoration;
     if (otherUser != null) {
@@ -112,10 +112,10 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
   let tmp9Result = null != stateFromStores;
   if (tmp9Result) {
     const obj10 = { variant: "body-md/medium", color: "text-muted", children: null };
-    const items3 = [" ", otherUser(5297).getUserTag(otherUser)];
+    const items3 = [" ", otherUser(5299).getUserTag(otherUser)];
     obj10.children = items3;
     tmp9Result = closure_6(otherUser(5762).Text, obj10);
-    const tmp2Result = otherUser(5297);
+    const tmp2Result = otherUser(5299);
   }
   items2[1] = tmp9Result;
   obj8.children = items2;

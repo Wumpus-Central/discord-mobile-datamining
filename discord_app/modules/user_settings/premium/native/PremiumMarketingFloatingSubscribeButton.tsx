@@ -17,7 +17,7 @@ const View = fn(17).View;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { position: "absolute", left: 0, right: 0, bottom: 0, zIndex: 1 },
   gradient: { position: "absolute", left: 0, right: 0, bottom: 0, top: -64 },

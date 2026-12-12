@@ -51,8 +51,8 @@ export function useMessageRequestRelativeTimestampText(channel) {
     }
     let str = "";
     if (null != extractTimestampResult) {
-      str = tmp(8311).getTimestampString(extractTimestampResult);
-      const tmpResult = tmp(8311);
+      str = tmp(8316).getTimestampString(extractTimestampResult);
+      const tmpResult = tmp(8316);
     }
     return str;
   }

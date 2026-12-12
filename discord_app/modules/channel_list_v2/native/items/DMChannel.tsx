@@ -12,7 +12,7 @@ import UserGuildSettingsStore from "../../../../stores/UserGuildSettingsStore.ts
 require = fn;
 const UnreadSetting = fn(6101).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   container: {
     marginVertical: fn(5799).CHANNEL_MARGIN_VERTICAL,

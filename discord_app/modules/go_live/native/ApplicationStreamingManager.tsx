@@ -7,8 +7,8 @@ import ApplicationStreamingSettingsStore from "../../../stores/ApplicationStream
 import ApplicationStreamingManager from "../ApplicationStreamingManager.tsx";
 
 const require = fn;
-const ApplicationStreamPresets = fn(5548).ApplicationStreamPresets;
-const MediaEngineContextTypes = fn(5453).MediaEngineContextTypes;
+const ApplicationStreamPresets = fn(5546).ApplicationStreamPresets;
+const MediaEngineContextTypes = fn(5451).MediaEngineContextTypes;
 const jsx = fn(21).jsx;
 let obj = new LoggerDefault("ApplicationStreamingManager");
 obj.enableNativeLogger(true);

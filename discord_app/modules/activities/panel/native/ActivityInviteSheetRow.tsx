@@ -11,7 +11,7 @@ const require = fn;
 const View = fn(17).View;
 const InviteSendStates = fn(5873).InviteSendStates;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { acronym: null };
 let size = {
   width: 32,

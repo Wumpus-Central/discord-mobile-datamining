@@ -14,7 +14,7 @@ const View = fn(17).View;
 const JoinGuildSources = fn(1071).JoinGuildSources;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   container: { flexDirection: "row", padding: 16, marginVertical: 6, marginHorizontal: 8 },
   guildInfoContainer: { flexDirection: "column", flex: 1 },
@@ -66,7 +66,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -136,7 +136,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
                 closure_129_3(false);
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               let guildId;
               if (channel2 != null) {
@@ -156,7 +156,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
             closure_129_3(false);
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp67) {
         if (tmp5 === c3) {
@@ -179,13 +179,13 @@ export default noop.memo(function GuildDirectoryRow(entry) {
   let obj = entry(504);
   const items1 = [entry.guildId];
   const tmp5 = _slicedToArray(
-    entry(7626).useRecyclingState(false, items1, () => {
+    entry(7627).useRecyclingState(false, items1, () => {
       ref.current = ref.current + 1;
     }),
     2,
   );
   closure_3 = tmp5[1];
-  let obj2 = entry(7626);
+  let obj2 = entry(7627);
   const guildIconURL = AvatarUtilsDefault.getGuildIconURL({ id: entry.guildId, icon: entry.icon, size: 40 });
   const intl = tmp2(1113).intl;
   let stringResult = intl.string(tmp2(1113).t.VJlc0S);
@@ -201,8 +201,8 @@ export default noop.memo(function GuildDirectoryRow(entry) {
   let result;
   let obj4 = { id: entry.guildId, icon: entry.icon, size: 40 };
   if (null == guildIconURL) {
-    result = tmp2(5105).fromGuildDirectoryEntry(entry);
-    const tmp2Result = tmp2(5105);
+    result = tmp2(5107).fromGuildDirectoryEntry(entry);
+    const tmp2Result = tmp2(5107);
   }
   obj9.guild = result;
   const items2 = [closure_10(GuildIconDefault, obj9)];
@@ -294,5 +294,5 @@ export default noop.memo(function GuildDirectoryRow(entry) {
   items8[3] = closure_10(entry(5776).Button, obj23);
   obj6.children = items8;
   obj5.children = closure_12(View, obj6);
-  return closure_10(entry(6858).Card, obj5);
+  return closure_10(entry(6859).Card, obj5);
 });

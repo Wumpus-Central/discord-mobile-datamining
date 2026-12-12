@@ -18,7 +18,7 @@ import ArrowLargeLeftIcon from "../../../../design/components/Icon/native/redesi
 import UserSettingsModalActionCreatorsDefault from "../../../../actions/UserSettingsModalActionCreators.tsx";
 import UserSettingsUtils from "../../../../utils/UserSettingsUtils.tsx";
 import useFractionalPremiumInfoDefault from "../../../billing/hooks/useFractionalPremiumInfo.tsx";
-import _modDef8612 from "../../../../../_runtime/metro/08612__.js";
+import _modDef8617 from "../../../../../_runtime/metro/08617__.js";
 import PremiumFeaturesCardDefault from "PremiumFeaturesCard.tsx";
 import PremiumSubscriptionDetails from "../../../premium/native/PremiumSubscriptionDetails.tsx";
 import PremiumManagementUtils from "../../../premium/native/utils/PremiumManagementUtils.tsx";
@@ -427,7 +427,7 @@ function SubscriptionAndBillingInfo(subscription) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -465,7 +465,7 @@ function SubscriptionAndBillingInfo(subscription) {
               c3 = 0;
               closure_128_8(false);
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp24) {
             if (tmp4 === c3) {
@@ -547,7 +547,7 @@ function FractionalPremiumCredits(durationText) {
   const tmp11 = LinearGradientDefault;
   obj12.children = closure_1_28(native.Icon, {
     color: nativeDefault.unsafe_rawColors.WHITE,
-    source: _modDef8612,
+    source: _modDef8617,
     size: native.IconSizes.LARGE,
   });
   obj10.children = closure_1_28(metroImportDefault, obj12);
@@ -627,7 +627,7 @@ function FractionalPremiumCredits(durationText) {
   const intl4 = util.intl;
   obj31.children = intl4.string(util.t["B66Z+f"]);
   tmp8Result = closure_1_28(Text_Text.Text, obj31);
-  const obj13 = { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8612, size: native.IconSizes.LARGE };
+  const obj13 = { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8617, size: native.IconSizes.LARGE };
 }
 get_ActivityIndicator = fn(17);
 ({
@@ -636,7 +636,7 @@ get_ActivityIndicator = fn(17);
   ScrollView: closure_8,
   ActivityIndicator: closure_9,
 } = get_ActivityIndicator);
-const TABLE_DIVIDER_WIDTH = fn(6854).TABLE_DIVIDER_WIDTH;
+const TABLE_DIVIDER_WIDTH = fn(6855).TABLE_DIVIDER_WIDTH;
 const isNoneSubscription = fn(2177).isNoneSubscription;
 const Constants = fn(1071);
 ({
@@ -656,7 +656,7 @@ const PremiumConstants = fn(1391);
 const jsxProd = fn(21);
 ({ jsx: closure_28, jsxs: closure_29 } = jsxProd);
 let closure_30 = new LoggerDefault("PremiumManagePlan");
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = {
   background: null,
   container: null,
@@ -684,7 +684,7 @@ obj2.featuresTable = { paddingTop: 16 };
 obj2.subscriptionHeader = { marginTop: 20, width: "100%" };
 obj2.billingInfo = { marginTop: 20, width: "100%" };
 let closure_31 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj7 = {
   headerContainer: {
     display: "flex",
@@ -705,7 +705,7 @@ let size = {
 };
 obj7.backButtonWrapper = size;
 let closure_32 = createStyles.createStyles(obj7);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_34 = createStyles.createStyles(() => {
   const obj = {
     container: { display: "flex", flexDirection: "column", gap: 12 },
@@ -874,8 +874,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(14096).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(14096);
+  const youBarSettingsOutsideSafeAreaTop = navigation(14113).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(14113);
   navigation = navigation(1506).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -913,15 +913,15 @@ export default function PremiumManagePlan() {
       const obj = navigation(5993);
     }
     if (!tmp5) {
-      const premiumSubscriptionPlans = navigation(7745).fetchPremiumSubscriptionPlans();
-      const obj3 = navigation(7745);
+      const premiumSubscriptionPlans = navigation(7746).fetchPremiumSubscriptionPlans();
+      const obj3 = navigation(7746);
     }
     tmp5 = SubscriptionPlanStore.isLoadedForPremiumSKUs() || SubscriptionPlanStore.isFetchingForPremiumSKUs();
   });
   const obj6 = navigation(504);
-  let isInReverseTrial = navigation(8626).useIsInReverseTrial();
-  const obj8 = navigation(8626);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14098).CountDownMessageTypes.SHORT_TIME);
+  let isInReverseTrial = navigation(8631).useIsInReverseTrial();
+  const obj8 = navigation(8631);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14115).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString =
     navigation(2180).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
@@ -951,7 +951,7 @@ export default function PremiumManagePlan() {
       }),
     [],
   );
-  const tmp4Result = navigation(5302);
+  const tmp4Result = navigation(5304);
   const items4 = [EntitlementStore];
   let tmp23 = null != tmp10;
   const stateFromStores2 = navigation(504).useStateFromStores(
@@ -965,7 +965,7 @@ export default function PremiumManagePlan() {
       return forApplication;
     },
     [],
-    tmp4(5108).areSetsEqual,
+    tmp4(5110).areSetsEqual,
   );
   if (tmp23) {
     tmp23 = !tmp10.isBoostOnly;
@@ -1024,7 +1024,7 @@ export default function PremiumManagePlan() {
   items9[1] = tmp29Result;
   if (isInReverseTrial) {
     const obj13 = { premiumType: closure_26.TIER_2, forFractionalPremium: true, hideButton: true };
-    isInReverseTrial = closure_28(tmp2(10123), obj13);
+    isInReverseTrial = closure_28(tmp2(10130), obj13);
   }
   items9[2] = isInReverseTrial;
   let tmp29Result3 = result;
@@ -1039,7 +1039,7 @@ export default function PremiumManagePlan() {
       isPremiumGroup: true,
       premiumGroupRole,
     };
-    tmp29Result3 = closure_28(tmp2(10123), obj14);
+    tmp29Result3 = closure_28(tmp2(10130), obj14);
   }
   items9[3] = tmp29Result3;
   if (tmp29Result4) {
@@ -1072,9 +1072,9 @@ export default function PremiumManagePlan() {
       },
       subscription: tmp10,
     };
-    const items10 = [closure_28(tmp2(10306), obj17)];
+    const items10 = [closure_28(tmp2(10313), obj17)];
     const obj18 = { style: tmp.billingInfo, subscription: tmp10 };
-    items10[1] = closure_28(tmp2(10346), obj18);
+    items10[1] = closure_28(tmp2(10353), obj18);
     obj16.children = items10;
     tmp27Result = closure_29(closure_7, obj16);
   }

@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   content: { gap: nativeDefault.space.PX_16 },
   section: null,
@@ -41,7 +41,7 @@ export default function ConjureConnectToolSheet(projectId) {
   let connection;
   mint = undefined;
   const tmp = closure_7();
-  const mcpConnectionPanel = connection(19146).useMcpConnectionPanel(projectId.projectId);
+  const mcpConnectionPanel = connection(19193).useMcpConnectionPanel(projectId.projectId);
   connection = mcpConnectionPanel.connection;
   ({ loading, mint } = mcpConnectionPanel);
   items = [connection];
@@ -75,7 +75,7 @@ export default function ConjureConnectToolSheet(projectId) {
   const obj3 = { title: null };
   let intl = connection(1113).intl;
   obj3.title = intl.string(mint(4381)["7937yd"]);
-  obj2.header = closure_5(connection(7651).BottomSheetTitleHeader, obj3);
+  obj2.header = closure_5(connection(7652).BottomSheetTitleHeader, obj3);
   const obj4 = { style: tmp.content, children: null };
   const obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
   let intl2 = connection(1113).intl;
@@ -90,7 +90,7 @@ export default function ConjureConnectToolSheet(projectId) {
     const obj8 = { variant: "primary", children: null };
     const obj9 = { variant: "body-sm/normal", color: "text-default", selectable: true, children: connection.url };
     obj8.children = closure_5(tmp2(5762).Text, obj9);
-    items3[1] = closure_5(tmp2(6858).Card, obj8);
+    items3[1] = closure_5(tmp2(6859).Card, obj8);
     const obj10 = { style: tmp.actions, children: null };
     const obj11 = { style: tmp.action, children: null };
     const obj12 = { variant: "primary", size: "md", text: null, onPress: null };
@@ -111,12 +111,12 @@ export default function ConjureConnectToolSheet(projectId) {
     items3[2] = closure_6(View, obj10);
     const obj15 = { variant: "body-xs/normal", color: "text-muted", children: null };
     const intl7 = tmp2(1113).intl;
-    const obj16 = { time: tmp2(19147).formatMcpConnectionExpiry(connection) };
+    const obj16 = { time: tmp2(19194).formatMcpConnectionExpiry(connection) };
     obj15.children = intl7.format(tmp8(4381).EQ8k1i, obj16);
     items3[3] = closure_5(tmp2(5762).Text, obj15);
     obj6.children = items3;
     let tmp7Result = closure_6(View, obj6);
-    const tmp2Result = tmp2(19147);
+    const tmp2Result = tmp2(19194);
   } else {
     tmp7Result = null;
     if (loading) {
@@ -150,6 +150,6 @@ export default function ConjureConnectToolSheet(projectId) {
   items2[2] = tmp9Result2;
   obj4.children = items2;
   obj2.children = closure_6(View, obj4);
-  return closure_5(connection(7708).ActionSheet, obj2);
+  return closure_5(connection(7709).ActionSheet, obj2);
 }
 export const CONJURE_CONNECT_TOOL_SHEET_KEY = "ConjureConnectToolSheet";

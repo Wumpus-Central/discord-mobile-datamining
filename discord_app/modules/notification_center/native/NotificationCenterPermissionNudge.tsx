@@ -19,7 +19,7 @@ function NotificationCenterBannerImpl(onDismiss) {
   let obj = { style: tmp.container, children: null };
   const obj2 = {
     style: tmp.iconContainer,
-    children: closure_14(onDismiss(10892).BellSlashIcon, { size: "md", color: nativeDefault.colors.ICON_STRONG }),
+    children: closure_14(onDismiss(10905).BellSlashIcon, { size: "md", color: nativeDefault.colors.ICON_STRONG }),
   };
   items = [closure_14(View, obj2), ,];
   const obj4 = { style: tmp.contentContainer, children: null };
@@ -38,12 +38,12 @@ function NotificationCenterBannerImpl(onDismiss) {
   const intl3 = onDismiss(1113).intl;
   obj9.text = intl3.string(onDismiss(1113).t.a4bgO0);
   obj9.onPress = function handlePress() {
-    const pushNotificationPermission = onDismiss(13404).requestPushNotificationPermission(
+    const pushNotificationPermission = onDismiss(13420).requestPushNotificationPermission(
       constants2.ALLOW_TO_REQUEST,
       constants3.NOTIFICATION_CENTER,
       closure_1_8,
     );
-    const obj = onDismiss(13404);
+    const obj = onDismiss(13420);
     AnalyticsUtilsDefault.track(constants.CONTEXTUAL_REMINDER_ACTION, {
       action: constants4.ACCEPT,
       prompt_type: constants5.NOTIFICATION_CENTER_BANNER,
@@ -68,8 +68,8 @@ function NotificationCenterBannerImpl(onDismiss) {
   };
   const intl4 = onDismiss(1113).intl;
   obj10.accessibilityLabel = intl4.string(onDismiss(1113).t.WAI6xu);
-  obj10.children = closure_14(onDismiss(6940).XSmallIcon, { size: "sm", color: "icon-strong" });
-  items[2] = closure_14(onDismiss(6865).PressableHighlight, obj10);
+  obj10.children = closure_14(onDismiss(6941).XSmallIcon, { size: "sm", color: "icon-strong" });
+  items[2] = closure_14(onDismiss(6866).PressableHighlight, obj10);
   obj.children = items;
   return closure_15(View, obj);
 }
@@ -78,8 +78,8 @@ const noop = fn(19);
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, NOOP: closure_8 } = Constants);
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
-const NotificationPermissionConstants = fn(13403);
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
+const NotificationPermissionConstants = fn(13419);
 ({
   EventActionType: closure_10,
   EventActionLocation: closure_11,
@@ -88,7 +88,7 @@ const NotificationPermissionConstants = fn(13403);
 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: {
     flexDirection: "row",
@@ -138,7 +138,7 @@ export default function NotificationCenterPermissionNudge() {
   if (!obj.useConfig({ location: "NotificationCenterPermissionNudge" }).inHoldout) {
     prop = null;
     if (canSeePushNotificationNudge) {
-      prop = tmp2(5074).DismissibleContent.NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER;
+      prop = tmp2(5076).DismissibleContent.NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER;
     }
   }
   const tmp5 = _slicedToArray(

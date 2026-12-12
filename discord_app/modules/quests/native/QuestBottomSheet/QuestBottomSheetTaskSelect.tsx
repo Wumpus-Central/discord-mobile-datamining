@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestBottomShee
 export default function QuestBottomSheetTaskSelect(onTaskSelect) {
   onTaskSelect = onTaskSelect.onTaskSelect;
   const obj = { hasIcons: true, children: null };
-  const obj2 = { arrow: true, icon: closure_3(onTaskSelect(9585).ScreenIcon, {}), label: null, onPress: null };
+  const obj2 = { arrow: true, icon: closure_3(onTaskSelect(9590).ScreenIcon, {}), label: null, onPress: null };
   const intl = onTaskSelect(1113).intl;
   obj2.label = intl.string(onTaskSelect(1113).t["QXc01+"]);
   obj2.onPress = function onPress() {
@@ -21,8 +21,8 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
     }
     return tmpResult;
   };
-  items = [closure_3(onTaskSelect(6856).TableRow, obj2)];
-  const obj3 = { arrow: true, icon: closure_3(onTaskSelect(7919).GameControllerIcon, {}), label: null, onPress: null };
+  items = [closure_3(onTaskSelect(6857).TableRow, obj2)];
+  const obj3 = { arrow: true, icon: closure_3(onTaskSelect(7924).GameControllerIcon, {}), label: null, onPress: null };
   const intl2 = onTaskSelect(1113).intl;
   obj3.label = intl2.string(onTaskSelect(1113).t["8lAfuB"]);
   obj3.onPress = function onPress() {
@@ -32,7 +32,7 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
     }
     return tmpResult;
   };
-  items[1] = closure_3(onTaskSelect(6856).TableRow, obj3);
+  items[1] = closure_3(onTaskSelect(6857).TableRow, obj3);
   obj.children = items;
-  return closure_4(onTaskSelect(6947).TableRowGroup, obj);
+  return closure_4(onTaskSelect(6948).TableRowGroup, obj);
 }

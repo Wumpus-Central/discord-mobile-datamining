@@ -23,7 +23,7 @@ export default function EmojiOptionsActionSheet(emojiSrc) {
   const intl = emojiSrc(1113).intl;
   obj3.label = intl.string(emojiSrc(1113).t.cIoudn);
   obj3.onPress = callback;
-  obj2.children = jsx(emojiSrc(6856).TableRow, { icon: jsx(emojiSrc(5967).LinkIcon, {}), label: null, onPress: null });
-  obj.children = jsx(emojiSrc(6947).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(emojiSrc(7708).ActionSheet, { children: null });
+  obj2.children = jsx(emojiSrc(6857).TableRow, { icon: jsx(emojiSrc(5967).LinkIcon, {}), label: null, onPress: null });
+  obj.children = jsx(emojiSrc(6948).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(emojiSrc(7709).ActionSheet, { children: null });
 }

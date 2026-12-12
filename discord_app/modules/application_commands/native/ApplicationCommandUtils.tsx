@@ -6,10 +6,12 @@ import DraftStore from "../../../stores/DraftStore.tsx";
 import ApplicationCommandTypes from "../ApplicationCommandTypes.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../../actions/UploadAttachmentActionCreators.tsx";
 import showUploadPreviewActionSheetDefault from "../../media_uploads/native/showUploadPreviewActionSheet.tsx";
-import _modDef13205 from "../../../../_runtime/metro/13205__.js";
-import _modDef13206 from "../../../../_runtime/metro/13206__.js";
+import _modDef13220 from "../../../../_runtime/metro/13220__.js";
+import _modDef13221 from "../../../../_runtime/metro/13221__.js";
 import UploadAttachmentStore from "../../../stores/UploadAttachmentStore.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
+
+const require = globalThis.__r;
 
 const DraftType = DraftStore.DraftType;
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
@@ -21,9 +23,9 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   } else {
     const id = section.id;
     if (BuiltInSectionId.BUILT_IN === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13205);
+      return AvatarUtilsDefault.makeSource(_modDef13220);
     } else if (tmp10.FRECENCY === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13206);
+      return AvatarUtilsDefault.makeSource(_modDef13221);
     } else {
       if (section.type === ApplicationCommandTypes.ApplicationCommandSectionType.APPLICATION) {
         const obj5 = { id: null, icon: null, bot: null, botIconFirst: true, guildMember: null };
@@ -43,11 +45,14 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   }
 }
 export function openCommandAttachmentPreview(applicationCommandManager, channelId, name, fn) {
+  _require = applicationCommandManager;
   importDefault = channelId;
   dependencyMap = name;
   upload = UploadAttachmentStore.getUpload(channelId, name, upload.SlashCommand);
   if (null != upload) {
     let obj = {
+      type: "channel",
+      source: require("trackMediaDraftActionsOpened").MediaDraftActionsSource.APPLICATION_COMMAND,
       channelId,
       disableSpoiler: true,
       onClose: fn,

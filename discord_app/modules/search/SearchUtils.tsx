@@ -20,7 +20,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(9106).SearchTabs;
+const SearchTabs = fn(9111).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({
@@ -409,8 +409,8 @@ export function getQueryContentString(searchQueryFromTokens) {
     content = searchQueryFromTokens.content;
   }
 }
-export function getNonTokenQuery(tokenizeQueryResult) {
-  const mapped = tokenizeQueryResult.map((type) => {
+export function getNonTokenQuery(items) {
+  const mapped = items.map((type) => {
     let str = "";
     if (type.type === QueryTokenizerDefault.NON_TOKEN_TYPE) {
       str = type.getFullMatch();

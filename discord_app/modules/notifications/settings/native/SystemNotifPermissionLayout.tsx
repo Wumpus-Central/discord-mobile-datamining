@@ -127,8 +127,8 @@ function SystemNotifPermissionHeader() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, NOOP: closure_9 } = Constants);
-let closure_10 = fn(6581).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13403);
+let closure_10 = fn(6582).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13419);
 ({
   EventActionLocation: closure_11,
   EventActionType: closure_12,
@@ -150,7 +150,7 @@ let obj2 = {
   "444_other": _modDef3279.XJ1gEw,
 };
 const redux = noop.createContext(undefined);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = {
   container: { paddingTop: nativeDefault.space.PX_16 },
   card: null,
@@ -186,7 +186,7 @@ export default function SystemNotifPermissionLayout(node) {
   const effect = noop.useEffect(() => {
     closure_1 = async function _loadPermissionStatus() {
       closure_1 = tmp3;
-      await closure_2_1(6595).getNotificationAuthorizationStatus();
+      await closure_2_1(6596).getNotificationAuthorizationStatus();
       if (1 === tmp7) {
         c2 = 0;
         if (closure_129_0) {
@@ -200,15 +200,15 @@ export default function SystemNotifPermissionLayout(node) {
         closure_128_0 = value;
         if (closure_129_0) {
           if (null != closure_128_0) {
-            const result = node(13405).updateNotificationAuthorizationStatus(closure_128_0);
-            node(13405);
+            const result = node(13421).updateNotificationAuthorizationStatus(closure_128_0);
+            node(13421);
           }
           v2(true);
           c2 = 0;
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       }
       return value;

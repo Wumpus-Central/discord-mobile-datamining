@@ -23,7 +23,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const start = { x: 0, y: 0 };
 const end = { x: 1, y: 0 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   fullGradientContainer: {
     borderRadius: nativeDefault.radii.round,

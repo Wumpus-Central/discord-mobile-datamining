@@ -5,7 +5,7 @@ import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
-import _modDef6924 from "../../../../../_runtime/metro/06924__.js";
+import _modDef6925 from "../../../../../_runtime/metro/06925__.js";
 import useQuestDockAnimatedBorderRadiusDefault from "../../../quests/native/QuestDock/useQuestDockAnimatedBorderRadius.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -57,7 +57,7 @@ function YouBarMaskedBackground(barWidth) {
       backgroundColor: "black",
     },
   };
-  const tmp3 = _modDef6924;
+  const tmp3 = _modDef6925;
   const tmp4 = LinearGradientDefault;
   const obj9 = _modDef671("#000000");
   const items1 = [_modDef671("#000000").alpha(0).hex(), "#000000"];
@@ -133,12 +133,12 @@ function YouBarAnimatedBackground(arg0) {
   return timestampProducer(_modDef1659.View, obj3);
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17207);
+const YouBarConstants = fn(17238);
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   youRowFloating: {
     borderWidth: 1,

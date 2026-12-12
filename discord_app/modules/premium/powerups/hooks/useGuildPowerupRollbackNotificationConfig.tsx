@@ -20,7 +20,7 @@ export default function useGuildPowerupRollbackNotificationConfig(arg0, arg1) {
     GuildPowerupsStore.getStateForGuild(closure_0),
   );
   if (stateFromStores != null) {
-    const tmp4 = stateFromStores.allPowerups[tmp(undefined, 8439).GUILD_POWERUP_GUILD_THEME_SKU_ID];
+    const tmp4 = stateFromStores.allPowerups[tmp(undefined, 8444).GUILD_POWERUP_GUILD_THEME_SKU_ID];
   }
   const obj = require("initialize");
   let tmp5 = null;
@@ -34,7 +34,7 @@ export default function useGuildPowerupRollbackNotificationConfig(arg0, arg1) {
       if (null != storeRemovalDate) {
         const tmp8 = getGuildPowerupFormattedDateStringDefault(storeRemovalDate);
         const obj2 = {
-          dismissibleContent: tmp(5074).DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION,
+          dismissibleContent: tmp(5076).DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_NOTIFICATION,
           title: null,
           description: null,
         };

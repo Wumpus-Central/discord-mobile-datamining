@@ -59,11 +59,11 @@ const prototype = SmartSearchAnalyticsManager.prototype;
 prototype["setIsRowViewable"] = function setIsRowViewable(someResult, getSessionId) {
   this.updateVisibility({ isRowViewable: someResult }, getSessionId);
 };
-prototype["setIsTabActive"] = function setIsTabActive(isTabActive, getSessionId) {
-  this.updateVisibility({ isTabActive }, getSessionId);
+prototype["setIsTabActive"] = function setIsTabActive(isFocused, getSessionId) {
+  this.updateVisibility({ isTabActive: isFocused }, getSessionId);
 };
-prototype["setIsNavigationFocused"] = function setIsNavigationFocused(stateFromStores, getSessionId) {
-  this.updateVisibility({ isNavigationFocused: stateFromStores }, getSessionId);
+prototype["setIsNavigationFocused"] = function setIsNavigationFocused(isNavigationFocused, getSessionId) {
+  this.updateVisibility({ isNavigationFocused }, getSessionId);
 };
 prototype["setIsAppActive"] = function setIsAppActive(stateFromStores, getSessionId) {
   this.updateVisibility({ isAppActive: stateFromStores }, getSessionId);
@@ -140,24 +140,21 @@ prototype["getContextualProperties"] = function getContextualProperties(smartSea
     channel_id: SearchUtils.getChannelIdFromSearchContext(smartSearchQuery.searchContext),
     filter_channel_ids: smartSearchQuery.channelIds,
     num_filter_channels: smartSearchQuery.channelIds.length,
-    parent_suggested_search_id: null,
+    parent_suggested_search_id: this.getParentSuggestedSearchId(smartSearchQuery.queryText),
   };
+  return obj;
+};
+prototype["getParentSuggestedSearchId"] = function getParentSuggestedSearchId(nonTokenQuery) {
   const parentSuggestedSearch = this.parentSuggestedSearch;
   let suggestedSearchText;
   if (parentSuggestedSearch != null) {
     suggestedSearchText = parentSuggestedSearch.suggestedSearchText;
   }
-  let tmp2 = null;
-  if (smartSearchQuery.queryText === suggestedSearchText) {
-    const parentSuggestedSearch2 = this.parentSuggestedSearch;
-    let suggestionId;
-    if (parentSuggestedSearch2 != null) {
-      suggestionId = parentSuggestedSearch2.suggestionId;
-    }
-    tmp2 = suggestionId;
+  let suggestionId = null;
+  if (nonTokenQuery === suggestedSearchText) {
+    suggestionId = this.parentSuggestedSearch.suggestionId;
   }
-  obj.parent_suggested_search_id = tmp2;
-  return obj;
+  return suggestionId;
 };
 prototype["trackSmartSearchAnswerReturned"] = function trackSmartSearchAnswerReturned(arg0) {
   ({ smartSearchQuery, answerText, citations } = arg0);
@@ -280,10 +277,13 @@ prototype["trackSmartSearchAnswerShownDeduped"] = function trackSmartSearchAnswe
 };
 prototype["trackSmartSearchAnswerDwelled"] = function trackSmartSearchAnswerDwelled(arg0) {
   ({ contextualProperties, dwellDurationMs } = arg0);
-  const obj2 = {};
-  const merged = Object.assign(contextualProperties);
-  obj2.dwell_duration_ms = Math.round(dwellDurationMs);
-  AppAnalyticsUtilsDefault.trackWithMetadata(AnalyticEvents.SMART_SEARCH_ANSWER_DWELLED, obj2);
+  if (dwellDurationMs >= 500) {
+    const obj2 = {};
+    const merged = Object.assign(contextualProperties);
+    const _Math = Math;
+    obj2.dwell_duration_ms = Math.round(dwellDurationMs);
+    AppAnalyticsUtilsDefault.trackWithMetadata(AnalyticEvents.SMART_SEARCH_ANSWER_DWELLED, obj2);
+  }
 };
 prototype["trackSmartSearchFeedbackGiven"] = function trackSmartSearchFeedbackGiven(
   arg0,

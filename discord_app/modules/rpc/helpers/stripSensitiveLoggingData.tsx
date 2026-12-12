@@ -2,8 +2,16 @@
 import Constants from "../../../Constants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
-const RPCCommands = Constants.RPCCommands;
+({ RPCCommands: closure_0, RPCEvents } = Constants);
 let c1 = "<removed>";
+const items = [, , ,];
+({
+  LOCAL_CLIPS_SESSION_UPDATE: arr[0],
+  LOCAL_CLIPS_GAME_EVENT: arr[1],
+  LOCAL_CLIPS_AUDIO_EVENT: arr[2],
+  LOCAL_CLIPS_LIBRARY_UPDATE: arr[3],
+} = RPCEvents);
+const set = new Set(items);
 const result = size.fileFinishedImporting("modules/rpc/helpers/stripSensitiveLoggingData.tsx");
 
 export default function stripSensitiveLoggingData(arg0) {
@@ -14,51 +22,60 @@ export default function stripSensitiveLoggingData(arg0) {
   if (typeof args === "object") {
     tmp2 = typeof obj.cmd === "string";
   }
-  let merged4 = obj;
+  let merged1 = obj;
   if (!tmp2) {
-    const data = merged4.data;
+    const data = merged1.data;
     let tmp13 = typeof data === "object";
     if (typeof data === "object") {
-      tmp13 = typeof merged4.cmd === "string";
+      tmp13 = typeof merged1.cmd === "string";
     }
     if (!tmp13) {
-      return merged4;
+      return merged1;
     } else {
-      const cmd2 = merged4.cmd;
-      if (RPCCommands.GET_LOCAL_CLIPS !== cmd2) {
-        if (RPCCommands.READ_LOCAL_CLIP_VIDEO !== cmd2) {
-          if (RPCCommands.AUTHENTICATE !== cmd2) {
-            if (RPCCommands.GET_PROVIDER_ACCESS_TOKEN !== cmd2) {
-              const obj2 = {};
-              const merged1 = Object.assign(merged4);
+      if (merged1.cmd === constants.DISPATCH) {
+        if (null != merged1.evt) {
+          if (set.has(merged1.evt)) {
+            const obj2 = {};
+            merged1 = Object.assign(merged1);
+            obj2.data = removed;
+          }
+          const obj3 = {};
+          const merged2 = Object.assign(merged1);
+          const obj4 = {};
+          const merged3 = Object.assign(merged1.data);
+          obj4.access_token = removed;
+          obj3.data = obj4;
+        }
+      }
+      const cmd2 = merged1.cmd;
+      if (constants.GET_LOCAL_CLIPS !== cmd2) {
+        if (constants.READ_LOCAL_CLIP_VIDEO !== cmd2) {
+          if (constants.AUTHENTICATE !== cmd2) {
+            if (constants.GET_PROVIDER_ACCESS_TOKEN !== cmd2) {
+              const obj5 = {};
+              const merged4 = Object.assign(merged1);
             }
           }
         }
-        const obj3 = {};
-        const merged2 = Object.assign(merged4);
-        const obj4 = {};
-        const merged3 = Object.assign(merged4.data);
-        obj4.access_token = removed;
-        obj3.data = obj4;
       }
-      const obj5 = {};
-      merged4 = Object.assign(merged4);
-      obj5.data = removed;
+      const obj6 = {};
+      const merged5 = Object.assign(merged1);
+      obj6.data = removed;
     }
   } else {
     const cmd = obj.cmd;
-    if (RPCCommands.AUTHENTICATE !== cmd) {
-      if (RPCCommands.GET_PROVIDER_ACCESS_TOKEN !== cmd) {
-        const obj6 = {};
-        const merged5 = Object.assign(obj);
+    if (constants.AUTHENTICATE !== cmd) {
+      if (constants.GET_PROVIDER_ACCESS_TOKEN !== cmd) {
+        const obj7 = {};
+        const merged6 = Object.assign(obj);
       }
     }
-    const obj7 = {};
-    const merged6 = Object.assign(obj);
     const obj8 = {};
-    const merged7 = Object.assign(obj.args);
+    const merged7 = Object.assign(obj);
+    const obj9 = {};
+    const merged8 = Object.assign(obj.args);
     obj = removed;
-    obj8.access_token = removed;
-    obj7.args = obj8;
+    obj9.access_token = removed;
+    obj8.args = obj9;
   }
 }

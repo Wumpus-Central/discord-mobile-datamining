@@ -21,6 +21,11 @@ class UserDiscountOfferRecord extends tmp2 {
       expiresAt = null;
     }
     tmp.expiresAt = expiresAt;
+    flag = global.isGeneric;
+    if (flag == null) {
+      flag = false;
+    }
+    tmp.isGeneric = flag;
     return tmp;
   }
 }
@@ -31,26 +36,29 @@ UserDiscountOfferRecord["createFromServer"] = function createFromServer(discount
   const user_id = discount.user_id;
   let date = null;
   if (null != discount.applied_at) {
-    let _Date = Date;
+    const _Date = Date;
     date = new Date(discount.applied_at);
   }
   let date1 = null;
   if (null != discount.deleted_at) {
     let _Date2 = Date;
-    _Date = new.target;
     date1 = new Date(discount.deleted_at);
   }
   let date2 = null;
   if (null != discount.expires_at) {
-    _Date2 = Date;
-    _Date = new.target;
+    _Date2 = new.target;
+    const _Date3 = Date;
     date2 = new Date(discount.expires_at);
   }
+  let flag = discount.is_generic;
+  if (flag == null) {
+    flag = false;
+  }
   if (typeof UserDiscountOfferRecord === "function") {
-    const tmp17 = new UserDiscountOfferRecord(
+    const tmp18 = new UserDiscountOfferRecord(
       tmp5,
+      _Date3,
       _Date2,
-      _Date,
       UserDiscountOfferRecord,
       new.target,
       id,
@@ -58,24 +66,29 @@ UserDiscountOfferRecord["createFromServer"] = function createFromServer(discount
       fromServer,
       user_id,
       date,
+      date1,
     );
-    tmp17.id = id;
-    tmp17.discountId = discount_id;
-    tmp17.discount = fromServer;
-    tmp17.userId = user_id;
+    tmp18.id = id;
+    tmp18.discountId = discount_id;
+    tmp18.discount = fromServer;
+    tmp18.userId = user_id;
     if (date == null) {
       date = null;
     }
-    tmp17.appliedAt = date;
+    tmp18.appliedAt = date;
     if (date1 == null) {
       date1 = null;
     }
-    tmp17.deletedAt = date1;
+    tmp18.deletedAt = date1;
     if (date2 == null) {
       date2 = null;
     }
-    tmp17.expiresAt = date2;
-    return tmp17;
+    tmp18.expiresAt = date2;
+    if (flag == null) {
+      flag = false;
+    }
+    tmp18.isGeneric = flag;
+    return tmp18;
   } else {
     throw new TypeError("Trying to call a non-function");
   }

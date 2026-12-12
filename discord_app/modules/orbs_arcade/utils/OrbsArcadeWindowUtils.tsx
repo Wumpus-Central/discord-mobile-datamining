@@ -4,8 +4,8 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/orbs_arcade/utils/OrbsArcadeWindowUtils.tsx");
 
-export function formatOrbsArcadeTimeUntil(timeUntilNextRound) {
-  ({ days, hours } = timeUntilNextRound);
+export function formatOrbsArcadeTimeUntil(surface) {
+  ({ days, hours } = surface);
   if (days > 0) {
     const intl3 = util.intl;
     const obj2 = { days };

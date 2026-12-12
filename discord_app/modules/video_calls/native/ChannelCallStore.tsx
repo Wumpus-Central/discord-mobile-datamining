@@ -13,10 +13,10 @@ import apply from "../../../../_runtime/00012_apply.js";
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(9919);
+const ChannelCallConstants = fn(9926);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5449).ParticipantTypes;
-const timeout = new fn(5085).Timeout();
+const ParticipantTypes = fn(5447).ParticipantTypes;
+const timeout = new fn(5087).Timeout();
 let obj = {
   focus: true,
   pipFocus: false,
@@ -27,24 +27,24 @@ let obj = {
 let obj2 = {};
 let size = {
   x: "t",
-  y: "String",
-  width: "assign",
-  height: "construct",
-  screenOrientation: fn(8978).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: null,
-  isInitialized: null,
-  isVisible: null,
+  y: "Symbol",
+  width: "color",
+  height: "__packager_asset",
+  screenOrientation: fn(8983).OrientationType.PORTRAIT,
+  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
+  isInitialized: "<string:1070512209>",
+  isVisible: "fill",
 };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
-  y: "String",
-  width: "assign",
-  height: "construct",
-  screenOrientation: fn(8978).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: null,
-  isInitialized: null,
-  isVisible: null,
+  y: "Symbol",
+  width: "color",
+  height: "__packager_asset",
+  screenOrientation: fn(8983).OrientationType.PORTRAIT,
+  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
+  isInitialized: "<string:1070512209>",
+  isVisible: "fill",
 };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;

@@ -23,7 +23,7 @@ function getDefaultWants(wantsLevel) {
   return obj3;
 }
 const VideoToggleState = fn(1071).VideoToggleState;
-const SimulcastOverrideQuality = fn(5453).SimulcastOverrideQuality;
+const SimulcastOverrideQuality = fn(5451).SimulcastOverrideQuality;
 let c7 = 100;
 const DEFAULT_WANTS_DISABLED = { any: 0 };
 let closure_9 = 30 * DurationsDefault.Millis.SECOND;

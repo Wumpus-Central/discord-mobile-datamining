@@ -20,8 +20,8 @@ import PermissionStore from "../../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(5185).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5247).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(5187).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5249).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({
   AnalyticEvents: map1,

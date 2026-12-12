@@ -237,43 +237,47 @@ class BillingError extends tmp4 {
       intl4 = closure_0(closure_1[2]).intl;
       tmp1.message = intl4.string(closure_0(closure_1[2]).t.Zr0Z4K);
     } else {
-      num2 = 429;
+      num3 = 429;
       if (429 === tmp1.status) {
         tmp15 = closure_0;
         tmp16 = closure_1;
         intl3 = closure_0(closure_1[2]).intl;
         tmp1.message = intl3.string(closure_0(closure_1[2]).t.sUWxgR);
-      } else if (tmp1.code === tmp9.UNKNOWN) {
+      } else {
+        if (tmp1.code !== tmp9.UNKNOWN) {
+          if (null != tmp1.status) {
+            num = 500;
+          }
+          num2 = 400;
+          tmp10 = 400 === tmp1.status && null != tmp1.fields.captcha_key;
+          if (tmp10) {
+            tmp11 = closure_0;
+            tmp12 = closure_1;
+            intl = closure_0(closure_1[2]).intl;
+            tmp1.message = intl.string(closure_0(closure_1[2]).t["3s/vDN"]);
+          }
+        }
         tmp13 = closure_0;
         tmp14 = closure_1;
         intl2 = closure_0(closure_1[2]).intl;
         tmp1.message = intl2.string(closure_0(closure_1[2]).t["5mlOCW"]);
-      } else {
-        num = 400;
-        tmp10 = 400 === tmp1.status && null != tmp1.fields.captcha_key;
-        if (tmp10) {
-          tmp11 = closure_0;
-          tmp12 = closure_1;
-          intl = closure_0(closure_1[2]).intl;
-          tmp1.message = intl.string(closure_0(closure_1[2]).t["3s/vDN"]);
-        }
       }
     }
-    for (const key10213 in tmp1.fields) {
-      tmp49 = key10213;
+    for (const key10215 in tmp1.fields) {
+      tmp49 = key10215;
       tmp50 = closure_3;
-      tmp46 = closure_3[key10213];
+      tmp46 = closure_3[key10215];
       if (tmp46) {
       } else {
         tmp45 = closure_4;
-        tmp46 = closure_4[key10213];
+        tmp46 = closure_4[key10215];
       }
       if (null == tmp46) {
         continue;
       } else {
         fields = tmp1.fields;
         delete tmp3[tmp6];
-        tmp1.fields[tmp46] = tmp1.fields[key10213];
+        tmp1.fields[tmp46] = tmp1.fields[key10215];
         continue;
       }
       continue;

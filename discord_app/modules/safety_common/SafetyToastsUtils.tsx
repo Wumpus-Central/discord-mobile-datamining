@@ -11,7 +11,7 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 
 require = fn;
-const SafetyToastType = fn(8005).SafetyToastType;
+const SafetyToastType = fn(8010).SafetyToastType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_common/SafetyToastsUtils.tsx");
 

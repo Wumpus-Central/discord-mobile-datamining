@@ -6,7 +6,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
 import GuildsBarAnimatedItemWrapperDefault from "../../../guilds_bar/native/GuildsBarAnimatedItemWrapper.tsx";
 import HomeDrawerShared from "../../../home_drawer/native/HomeDrawerShared.tsx";
-import _modDef18677 from "../../../../../_runtime/metro/18677__.js";
+import _modDef18717 from "../../../../../_runtime/metro/18717__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildsBarDnDStore from "../../../guilds_bar/native/GuildsBarDnDStore.tsx";
 
@@ -24,8 +24,8 @@ function ExpandedChildren() {
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const CHECKPOINT_PRIMARY = fn(6173).CHECKPOINT_PRIMARY;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
-const GUILD_ITEM_INSET_LEFT = fn(18618).GUILD_ITEM_INSET_LEFT;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
+const GUILD_ITEM_INSET_LEFT = fn(18658).GUILD_ITEM_INSET_LEFT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const colors = ["#000000", "rgba(0, 0, 0, 0.5)", "#000000"];
@@ -37,7 +37,7 @@ let closure_15 = {
 let closure_16 = {
   code: "(function CheckpointGuildsBarEntrypointTsx2(current){let[dismissed,initialScrollPosition,DISMISS_SCROLL_DISTANCE,scheduleOnRN,onScroll]=this.__closure;if(dismissed.get())return;const initial=initialScrollPosition.get();if(initial==null){initialScrollPosition.set(current);return;}if(Math.abs(current-initial)>=DISMISS_SCROLL_DISTANCE){dismissed.set(true);scheduleOnRN(onScroll);}})",
 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_17 = createStyles.createStyles((width) => {
   const obj = {
     container: { position: "relative" },
@@ -172,7 +172,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     const intl2 = util.intl;
     obj.description = intl2.string(_modDef3599.BFc4lY);
     obj.visible = !isModalOpen;
-    obj.graphic = { type: "image", src: _modDef18677, aspectRatio: "16/9" };
+    obj.graphic = { type: "image", src: _modDef18717, aspectRatio: "16/9" };
     obj.onDismiss = function onDismiss() {
       return _undefined(constants.USER_DISMISS);
     };
@@ -197,8 +197,8 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     overState: "y",
     config: memo1,
     label: null,
-    expandedChildren: "\u{1F972}",
-    children: 13,
+    expandedChildren: false,
+    children: null,
   };
   const tmpResult2 = require("useCoachmark");
   let intl = tmp(1113).intl;

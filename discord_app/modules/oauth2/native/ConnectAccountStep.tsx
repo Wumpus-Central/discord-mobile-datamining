@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { flexDirection: "column", gap: 16, width: "100%" },
   header: { flexDirection: "column", alignItems: "center", gap: 8, marginBottom: 8 },
@@ -105,7 +105,7 @@ export default function ConnectAccountStep(clientId) {
     return currentUser;
   });
   const obj2 = clientId(504);
-  value = platformType(7477).get(platformType);
+  value = platformType(7478).get(platformType);
   if (null == value) {
     let applicationIconSource;
     if (null != stateFromStores) {
@@ -136,7 +136,7 @@ export default function ConnectAccountStep(clientId) {
     const obj9 = { source: applicationIconSource, size: tmp5(1188).AvatarSizes.XLARGE };
     const items4 = [closure_8(tmp5(1188).Avatar, obj9), ,];
     const obj10 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT, size: "md" };
-    items4[1] = closure_8(tmp5(7908).MoreHorizontalIcon, obj10);
+    items4[1] = closure_8(tmp5(7913).MoreHorizontalIcon, obj10);
     const obj11 = { source: userAvatarSource, size: tmp5(1188).AvatarSizes.XLARGE };
     items4[2] = closure_8(tmp5(1188).Avatar, obj11);
     obj8.children = items4;
@@ -191,10 +191,10 @@ export default function ConnectAccountStep(clientId) {
   } else {
     const tmp5Result = tmp5(1416);
     const icon = value.icon;
-    const source = tmp5Result.makeSource(tmp5(5249).isThemeLight(tmp4) ? icon.lightPNG : icon.darkPNG);
-    const tmp5Result2 = tmp5(5249);
+    const source = tmp5Result.makeSource(tmp5(5251).isThemeLight(tmp4) ? icon.lightPNG : icon.darkPNG);
+    const tmp5Result2 = tmp5(5251);
   }
-  const obj3 = platformType(7477);
+  const obj3 = platformType(7478);
 }
 export function ConnectedAccountCard(arg0) {
   ({ platformName, connectedAccount } = arg0);

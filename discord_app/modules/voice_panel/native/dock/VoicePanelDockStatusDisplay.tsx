@@ -93,7 +93,7 @@ function StatusText(status) {
       }
     }
   }
-  const tmp = closure_16();
+  const tmp = closure_17();
   let num = 0;
   if (null != stringResult) {
     num = 1;
@@ -105,7 +105,7 @@ function StatusText(status) {
       const tmp2Result = _mod1659;
       let withDelayResult = tmp2Result.withDelay(70, timing_timing.withTiming(1, { duration: 175 }));
     } else {
-      withDelayResult = spring_spring.withSpring(0, closure_13);
+      withDelayResult = spring_spring.withSpring(0, closure_14);
       const tmp2Result2 = spring_spring;
     }
     const result = _undefined2.set(withDelayResult);
@@ -119,7 +119,7 @@ function StatusText(status) {
   const callback = obj.useCallback((nativeEvent) => _undefined3.set(nativeEvent.nativeEvent.layout.height), items1);
   const callback1 = obj.useCallback((nativeEvent) => _undefined4.set(nativeEvent.nativeEvent.layout.height), items2);
   const tmp32Result4 = require("../../../../../_runtime/metro/01659__.js");
-  const items3 = [closure_19, 1, sharedValue1, lineHeight, sharedValue, sharedValue2];
+  const items3 = [closure_20, 1, sharedValue1, lineHeight, sharedValue, sharedValue2];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -148,7 +148,7 @@ function StatusText(status) {
   );
   const tmp32Result5 = require("../../../../../_runtime/metro/01659__.js");
   const items5 = [
-    closure_20,
+    closure_21,
     sharedValue1,
     1,
     lineHeight,
@@ -207,9 +207,9 @@ function StatusText(status) {
       ringing = dm2.ringing;
     }
     obj6.ringing = ringing;
-    tmp59Result = closure_11(tmp32(18774).DockUserTitle, obj6);
+    tmp59Result = closure_11(tmp32(18814).DockUserTitle, obj6);
   } else {
-    tmp59Result = closure_11(tmp32(18774).DockChannelTitle, {});
+    tmp59Result = closure_11(tmp32(18814).DockChannelTitle, {});
   }
   obj4.children = tmp59Result;
   const items7 = [closure_11(c5, obj4)];
@@ -251,7 +251,7 @@ function StatusLayer(exit) {
   let sharedValue5;
   let sharedValue6;
   closure_13 = undefined;
-  const tmp = closure_16();
+  const tmp = closure_17();
   if (null != status.transfer) {
     let str2 = "held";
     if (status.transfer.moment) {
@@ -343,7 +343,7 @@ function StatusLayer(exit) {
     } else {
       tmp4 = _undefined;
       if (_undefined == null) {
-        tmp4 = closure_1_17;
+        tmp4 = closure_1_18;
       }
     }
     _undefined = tmp4;
@@ -411,7 +411,7 @@ function StatusLayer(exit) {
     let result = sharedValue6.set(tmp4.fadeStartProgress);
     if (tmp3) {
       items = [
-        closure_1_22,
+        closure_1_23,
         tmp(_undefined3[19]).scheduleOnRN,
         function finishExit() {
           closure_3();
@@ -448,7 +448,7 @@ function StatusLayer(exit) {
       }
       animateView(sharedValue1, sharedValue3, sharedValue5, textLagMs, tmp47);
     } else {
-      const items2 = [closure_1_23, tmp(_undefined3[19]).scheduleOnRN, closure_13];
+      const items2 = [closure_1_24, tmp(_undefined3[19]).scheduleOnRN, closure_13];
       _undefined = undefined;
       c1 = undefined;
       class VoicePanelDockStatusDisplayTsx3 {
@@ -481,7 +481,7 @@ function StatusLayer(exit) {
   }, items);
   const tmp3Result12 = require("../../../../../_runtime/metro/01659__.js");
   let items1 = [
-    closure_24,
+    closure_25,
     require("../../../../../_runtime/metro/01659__.js").interpolate,
     sharedValue4,
     sharedValue6,
@@ -522,7 +522,7 @@ function StatusLayer(exit) {
   );
   const tmp3Result13 = require("../../../../../_runtime/metro/01659__.js");
   let items3 = [
-    closure_25,
+    closure_26,
     require("../../../../../_runtime/metro/01659__.js").interpolate,
     sharedValue5,
     sharedValue6,
@@ -577,38 +577,43 @@ function StatusLayer(exit) {
   }
   if (moment) {
     let obj4 = { glyph: status.transfer.glyph };
-    let tmp33Result = tmp33(tmp3(18778).TransferTile, obj4);
+    let tmp31Result = tmp33(tmp3(18818).TransferTile, obj4);
   } else if ("self-joined" === status.kind) {
-    let obj5 = { size: "xs", color: tmp34(575).colors.ICON_VOICE_CONNECTED, accessible: false };
-    tmp33Result = tmp33(tmp3(18799).ArrowLargeRightIcon, obj5);
+    let obj5 = { children: null };
+    let obj6 = { size: "xs", color: tmp34(575).colors.ICON_VOICE_CONNECTED, accessible: false };
+    const items6 = [tmp33(tmp3(18839).ArrowLargeRightIcon, obj6)];
+    const obj7 = { style: tmp.selfJoinTileBorder, pointerEvents: "none" };
+    items6[1] = tmp33(tmp32, obj7);
+    obj5.children = items6;
+    tmp31Result = tmp31(closure_13, obj5);
   } else if (null != status.userId) {
-    let obj6 = { userId: status.userId, dimmed: null, entered: null };
+    const obj8 = { userId: status.userId, dimmed: null, entered: null };
     let tmp37 = "left" === status.kind;
     if (tmp37) {
       tmp37 = null == status.dm;
     }
-    obj6.dimmed = tmp37;
-    obj6.entered = tmp13[0];
-    tmp33Result = tmp33(tmp3(18774).DockFace, obj6);
+    obj8.dimmed = tmp37;
+    obj8.entered = tmp13[0];
+    tmp31Result = tmp33(tmp3(18814).DockFace, obj8);
   } else {
-    const obj7 = { streaming: status.streaming };
-    tmp33Result = tmp33(tmp3(18774).DockChannelIcon, obj7);
+    const obj9 = { streaming: status.streaming };
+    tmp31Result = tmp33(tmp3(18814).DockChannelIcon, obj9);
   }
-  obj3.children = tmp33Result;
-  const items6 = [sharedValue5(_modDef1659.View, obj3)];
-  const obj8 = { style: null, children: null };
-  const items7 = [tmp.textSlot, animatedStyle1];
-  obj8.style = items7;
+  obj3.children = tmp31Result;
+  const items7 = [sharedValue5(_modDef1659.View, obj3)];
+  const obj10 = { style: null, children: null };
+  const items8 = [tmp.textSlot, animatedStyle1];
+  obj10.style = items8;
   if (null != status.transfer) {
-    const obj9 = { status: status.transfer };
-    let tmp33Result2 = tmp33(TransferStatusText, obj9);
+    const obj11 = { status: status.transfer };
+    let tmp33Result2 = tmp33(TransferStatusText, obj11);
   } else {
-    const obj10 = { status };
-    tmp33Result2 = tmp33(StatusText, obj10);
+    const obj12 = { status };
+    tmp33Result2 = tmp33(StatusText, obj12);
   }
-  obj8.children = tmp33Result2;
-  items6[1] = sharedValue5(_modDef1659.View, obj8);
-  obj2.children = items6;
+  obj10.children = tmp33Result2;
+  items7[1] = sharedValue5(_modDef1659.View, obj10);
+  obj2.children = items7;
   return sharedValue6(c5, obj2);
 }
 function getStatusItemKey(status) {
@@ -629,22 +634,23 @@ function getStatusItemKey(status) {
   return str;
 }
 get_ActivityIndicator = fn(17);
-({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(18773);
+({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
+const VoicePanelDockStatusStore = fn(18813);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
-const VoicePanelDockConstants = fn(11695);
-({ DOCK_TILE_SIZE, DOCK_GAP, DOCK_TILE_RADIUS } = VoicePanelDockConstants);
+const VoicePanelDockConstants = fn(11708);
+({ DOCK_TILE_RADIUS, DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);
 const jsxProd = fn(21);
-({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
+({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const spring = { mass: 0.6, stiffness: 560, damping: 24 };
 fn(5762).TextStyleSheet["body-md/medium"].lineHeight;
 const lineHeight = fn(5762).TextStyleSheet["body-xs/medium"].lineHeight;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   display: { flexGrow: 1, flexShrink: 1, height: DOCK_TILE_SIZE },
   layer: null,
   tile: null,
   selfJoinTile: null,
+  selfJoinTileBorder: null,
   textSlot: null,
   subtext: null,
 };
@@ -655,10 +661,19 @@ obj3.alignItems = "center";
 obj3.gap = DOCK_GAP;
 obj.layer = obj3;
 obj.tile = { width: DOCK_TILE_SIZE, height: DOCK_TILE_SIZE, alignItems: "center", justifyContent: "center" };
-obj.selfJoinTile = { borderRadius: DOCK_TILE_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
+obj.selfJoinTile = {
+  borderRadius: DOCK_TILE_RADIUS,
+  backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
+};
+let obj5 = {};
+let merged1 = Object.assign(StyleSheet.absoluteFillObject);
+obj5.borderRadius = DOCK_TILE_RADIUS;
+obj5.borderWidth = 1;
+obj5.borderColor = nativeDefault.colors.BORDER_MUTED;
+obj.selfJoinTileBorder = obj5;
 obj.textSlot = { flexGrow: 1, flexShrink: 1, alignSelf: "stretch", justifyContent: "center" };
 obj.subtext = { position: "absolute", left: 0, right: 0, justifyContent: "center" };
-let closure_16 = createStyles.createStyles(obj);
+let closure_17 = createStyles.createStyles(obj);
 let point = {
   x: 0,
   y: 0,
@@ -674,25 +689,25 @@ let point = {
 let Easing = fn(1659).Easing;
 point.fadeEasing = Easing.inOut(fn(1659).Easing.quad);
 point.spring = { mass: 0.5, stiffness: 300, damping: 15 };
-let closure_19 = {
+let closure_20 = {
   code: "(function VoicePanelDockStatusDisplayTsx1(){let[SUBTEXT_GAP,nameHeight,NAME_LINE_HEIGHT,progress,subtextHeight]=this.__closure;const gap=SUBTEXT_GAP*nameHeight.get()/NAME_LINE_HEIGHT;return{transform:[{translateY:-progress.get()*(subtextHeight.get()+gap)/2}]};})",
 };
-let closure_20 = {
+let closure_21 = {
   code: "(function VoicePanelDockStatusDisplayTsx2(){let[nameHeight,SUBTEXT_GAP,NAME_LINE_HEIGHT,interpolate,progress,SUBTEXT_FADE_START,Extrapolation]=this.__closure;return{top:nameHeight.get()*(1+SUBTEXT_GAP/NAME_LINE_HEIGHT),opacity:interpolate(progress.get(),[SUBTEXT_FADE_START,1],[0,1],Extrapolation.CLAMP)};})",
 };
-let closure_22 = {
+let closure_23 = {
   code: "(function VoicePanelDockStatusDisplayTsx3(finished){let[scheduleOnRN,finishExit]=this.__closure;if(finished===true){scheduleOnRN(finishExit);}})",
 };
-let closure_23 = {
+let closure_24 = {
   code: "(function VoicePanelDockStatusDisplayTsx4(finished){let[scheduleOnRN,setFaceEntered]=this.__closure;if(finished===true){scheduleOnRN(setFaceEntered,true);}})",
 };
-let closure_24 = {
+let closure_25 = {
   code: "(function VoicePanelDockStatusDisplayTsx5(){let[interpolate,faceFade,fadeStartProgress,Extrapolation,faceX,faceY]=this.__closure;return{opacity:interpolate(faceFade.get(),[fadeStartProgress.get(),1],[0,1],Extrapolation.CLAMP),transform:[{translateX:faceX.get()},{translateY:faceY.get()}]};})",
 };
-let closure_25 = {
+let closure_26 = {
   code: "(function VoicePanelDockStatusDisplayTsx6(){let[interpolate,textFade,fadeStartProgress,Extrapolation,textX,textY]=this.__closure;return{opacity:interpolate(textFade.get(),[fadeStartProgress.get(),1],[0,1],Extrapolation.CLAMP),transform:[{translateX:textX.get()},{translateY:textY.get()}]};})",
 };
-let obj4 = { borderRadius: DOCK_TILE_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
+let obj4 = { borderRadius: DOCK_TILE_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockStatusDisplay.tsx");
 
@@ -700,7 +715,7 @@ export default noop.memo(function VoicePanelDockStatusDisplay() {
   const channelId = first1.useContext(stateFromStores(obj6[22])).channelId;
   obj6 = channelId;
   const tmp3 = closure_10(channelId);
-  const tmp = closure_16();
+  const tmp = closure_17();
   const tmp4 = closure_9(channelId);
   const callTransferStatus = obj6(obj6[20]).useCallTransferStatus(channelId);
   const obj2 = obj6(obj6[20]);

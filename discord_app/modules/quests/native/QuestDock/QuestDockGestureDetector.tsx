@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockGestureDetector.tsx
 import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07023_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07024_LegacyBaseButton.js";
 import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import QuestDockUtils from "QuestDockUtils.tsx";
 import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext.tsx";
@@ -11,16 +11,18 @@ require = fn;
 function useQuestDockSwipeGesture() {
   const questDockCreative = require("QuestDockCreativeContext").useQuestDockCreative();
   const obj = require("QuestDockCreativeContext");
+  const questDockAdCreativeId = require("AdCreativeUtils").getQuestDockAdCreativeId(questDockCreative);
+  _require = questDockAdCreativeId;
+  const obj2 = require("AdCreativeUtils");
   const questDockExpandHandler = require("QuestDockHooks").useQuestDockExpandHandler(questDockCreative);
-  _require = questDockExpandHandler;
   const context = noop.useContext(require("QuestDockGestureContext").QuestDockGestureContext);
+  dependencyMap = questDockWrapperSpecs;
   const activeQuestDockMode = context.activeQuestDockMode;
-  dependencyMap = activeQuestDockMode;
+  noop = activeQuestDockMode;
   const windowDimensions = context.windowDimensions;
-  noop = windowDimensions;
   const minExpandedContentHeight = context.minExpandedContentHeight;
-  const tmp6 = useSafeAreaInsetsSharedValueDefault();
-  closure_5 = tmp6;
+  const tmp7 = useSafeAreaInsetsSharedValueDefault();
+  closure_6 = tmp7;
   const context1 = noop.useContext(
     require("QuestDockExternalCoordinationContext").QuestDockExternalCoordinationContext,
   );
@@ -28,25 +30,25 @@ function useQuestDockSwipeGesture() {
   const setRestingQuestDockMode = context1.setRestingQuestDockMode;
   const questDockOffset = context1.questDockOffset;
   const isVisibleToUser = noop.useContext(QuestDockVisibilityContextDefault).isVisibleToUser;
-  const obj2 = require("QuestDockHooks");
+  let obj3 = require("QuestDockHooks");
   let point = {
     absoluteX: 0,
     absoluteY: 0,
     x: 0,
     y: 0,
     height: 0,
-    isDrawer: restingQuestDockMode.get() === minExpandedContentHeight.EXPANDED,
+    isDrawer: restingQuestDockMode.get() === windowDimensions.EXPANDED,
     active: false,
   };
   const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(point);
-  let obj3 = require("../../../../../_runtime/metro/01659__.js");
-  const tmp8 = minExpandedContentHeight;
+  const obj4 = require("../../../../../_runtime/metro/01659__.js");
+  let tmp9 = windowDimensions;
   const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj5 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(isVisibleToUser);
   const obj6 = require("../../../../../_runtime/metro/01659__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(isVisibleToUser);
+  let obj7 = require("../../../../../_runtime/metro/01659__.js");
   const youBarTotalHeight = require("useYouBarTotalHeight").useYouBarTotalHeight();
-  let obj7 = require("useYouBarTotalHeight");
+  let obj8 = require("useYouBarTotalHeight");
   const youBarHorizontalMargin = require("useYouBarMargins").useYouBarHorizontalMargin();
   items = [isVisibleToUser, sharedValue2];
   const effect = noop.useEffect(() => {
@@ -55,11 +57,12 @@ function useQuestDockSwipeGesture() {
   let items1 = [
     restingQuestDockMode,
     sharedValue,
-    tmp6,
+    tmp7,
     sharedValue1,
     windowDimensions,
     context.questDockWrapperSpecs,
     setRestingQuestDockMode,
+    questDockAdCreativeId,
     activeQuestDockMode,
     minExpandedContentHeight,
     youBarTotalHeight,
@@ -72,7 +75,7 @@ function useQuestDockSwipeGesture() {
     const PanResult = Gesture.Pan();
     const manualActivationResult = Gesture.Pan().manualActivation(false);
     let result = Gesture.Pan().manualActivation(false).maxPointers(1).shouldCancelWhenOutside(false);
-    items = [_undefined11, sharedValue1, sharedValue, c1, restingQuestDockMode, QuestDockMode];
+    items = [_undefined11, sharedValue1, sharedValue, c2, restingQuestDockMode, QuestDockMode];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -110,7 +113,7 @@ function useQuestDockSwipeGesture() {
       QuestDockMode,
       React5,
       React6,
-      c1,
+      c2,
     ];
     c0 = undefined;
     c1 = undefined;
@@ -229,15 +232,15 @@ function useQuestDockSwipeGesture() {
       closure_20,
       sharedValue,
       minExpandedContentHeight,
-      c2,
+      c3,
       QuestDockMode,
       closure_2_16,
       refs,
-      c1,
+      c2,
       youBarTotalHeight,
       QuestDockUtils.getQuestDockExpandedWidth,
-      c3,
-      _undefined6,
+      windowDimensions,
+      _undefined7,
       closure_2_11,
       timestampProducer,
       colors,
@@ -523,8 +526,9 @@ function useQuestDockSwipeGesture() {
       sharedValue,
       closure_2_11,
       _mod1712.scheduleOnRN,
-      c0,
+      c1,
       setRestingQuestDockMode,
+      c0,
     ];
     c0 = undefined;
     c1 = undefined;
@@ -534,7 +538,8 @@ function useQuestDockSwipeGesture() {
     c5 = undefined;
     c6 = undefined;
     c7 = undefined;
-    [tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58] = items6;
+    c8 = undefined;
+    [tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59] = items6;
     class QuestDockGestureDetectorTsx4 {
       constructor(arg0) {
         ({ velocityY, y } = arg0);
@@ -563,7 +568,7 @@ function useQuestDockSwipeGesture() {
             COLLAPSED = tmp5.COLLAPSED;
           } else {
             if (velocityY <= tmp3) {
-              tmp18 = closure_4;
+              tmp19 = closure_4;
             }
             COLLAPSED = tmp5.SOFT_DISMISSED;
           }
@@ -587,7 +592,8 @@ function useQuestDockSwipeGesture() {
           }
           tmp15 = closure_5;
           tmp16 = closure_7;
-          tmp17 = closure_5(closure_7, COLLAPSED);
+          tmp17 = closure_8;
+          tmp18 = closure_5(closure_7, COLLAPSED, closure_8);
           return;
         } else {
           num = 0;
@@ -598,9 +604,9 @@ function useQuestDockSwipeGesture() {
         return;
       }
     }
-    const items7 = [tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58];
+    const items7 = [tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59];
     QuestDockGestureDetectorTsx4.__closure = items7;
-    QuestDockGestureDetectorTsx4.__workletHash = 4967970078788;
+    QuestDockGestureDetectorTsx4.__workletHash = 9703168343492;
     QuestDockGestureDetectorTsx4.__initData = tmp50;
     return result
       .onTouchesDown(QuestDockGestureDetectorTsx1)
@@ -608,24 +614,24 @@ function useQuestDockSwipeGesture() {
       .onChange(QuestDockGestureDetectorTsx3)
       .onEnd(QuestDockGestureDetectorTsx4);
   }, items1);
-  let obj8 = require("useYouBarMargins");
+  let obj9 = require("useYouBarMargins");
   let items2 = [closure_22, activeQuestDockMode, sharedValue2];
   _require = undefined;
   importDefault = undefined;
-  [tmp16, tmp17, tmp18] = items2;
+  [tmp17, tmp18, tmp19] = items2;
   class QuestDockGestureDetectorTsx5 {
     constructor() {
       obj = { mode: closure_0.get(), isVisible: closure_1.get() };
       return obj;
     }
   }
-  let items3 = [tmp17, tmp18];
+  let items3 = [tmp18, tmp19];
   QuestDockGestureDetectorTsx5.__closure = items3;
   QuestDockGestureDetectorTsx5.__workletHash = 4342354480469;
-  QuestDockGestureDetectorTsx5.__initData = tmp16;
+  QuestDockGestureDetectorTsx5.__initData = tmp17;
   let items4 = [
     closure_23,
-    tmp8,
+    tmp9,
     require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
     require("HapticUtils").triggerHapticFeedback,
     require("HapticUtils").HapticFeedbackTypes,
@@ -634,7 +640,7 @@ function useQuestDockSwipeGesture() {
   importDefault = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp19, tmp20, tmp21, tmp22, tmp23] = items4;
+  [tmp20, tmp21, tmp22, tmp23, tmp24] = items4;
   class QuestDockGestureDetectorTsx6 {
     constructor(arg0, arg1) {
       mode = undefined;
@@ -666,10 +672,10 @@ function useQuestDockSwipeGesture() {
       return;
     }
   }
-  let items5 = [tmp20, tmp21, tmp22, tmp23];
+  let items5 = [tmp21, tmp22, tmp23, tmp24];
   QuestDockGestureDetectorTsx6.__closure = items5;
   QuestDockGestureDetectorTsx6.__workletHash = 6602612210534;
-  QuestDockGestureDetectorTsx6.__initData = tmp19;
+  QuestDockGestureDetectorTsx6.__initData = tmp20;
   const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     QuestDockGestureDetectorTsx5,
     QuestDockGestureDetectorTsx6,
@@ -677,7 +683,7 @@ function useQuestDockSwipeGesture() {
   return memo;
 }
 const QuestDockMode = fn(6106).QuestDockMode;
-const QuestDockConstants = fn(17204);
+const QuestDockConstants = fn(17235);
 ({
   QUEST_DOCK_COLLAPSED_HEIGHT: hasOwnProperty,
   QUEST_DOCK_CLOSED_HEIGHT: closure_6,
@@ -703,7 +709,7 @@ let closure_20 = {
   code: "(function QuestDockGestureDetectorTsx3(event){let[initialGestureOffset,minExpandedContentHeight,activeQuestDockMode,QuestDockMode,QUEST_DOCK_GESTURE_EXPANDED_EXCESS_HEIGHT_FACTOR,QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT,questDockWrapperSpecs,youBarHeight,getQuestDockExpandedWidth,windowDimensions,safeArea,QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT,QUEST_DOCK_CLOSED_HEIGHT,QUEST_DOCK_GESTURE_CLOSED_Y_OFFSET_FACTOR,getQuestDockClosedWidth,youBarHorizontalMargin,QUEST_DOCK_COLLAPSED_HEIGHT,QUEST_DOCK_GESTURE_COLLAPSED_Y_OFFSET_FACTOR,questDockOffset,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,getQuestDockCollapsedWidth]=this.__closure;const deltaY=event.absoluteY-initialGestureOffset.get().absoluteY;const expandedContentHeight=minExpandedContentHeight.get();let nextHeight=initialGestureOffset.get().height-deltaY;if(nextHeight>expandedContentHeight&&activeQuestDockMode.get()===QuestDockMode.EXPANDED){const overage=nextHeight-expandedContentHeight;const additionalHeight=overage*QUEST_DOCK_GESTURE_EXPANDED_EXCESS_HEIGHT_FACTOR;nextHeight=expandedContentHeight+additionalHeight;}const expandedModeTransitionHeight=minExpandedContentHeight.get()>0?Math.min(minExpandedContentHeight.get(),QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT):QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT;if(nextHeight>=expandedModeTransitionHeight){if(!initialGestureOffset.get().isDrawer){initialGestureOffset.set({...initialGestureOffset.get(),isDrawer:true});}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:youBarHeight>0?youBarHeight:0,width:getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right),height:Math.min(nextHeight,windowDimensions.get().height),prevDeltaY:deltaY});activeQuestDockMode.set(QuestDockMode.EXPANDED);}else if(nextHeight<QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT){if(activeQuestDockMode.get()===QuestDockMode.CLOSED){const progress=1-Math.min(nextHeight,0)/QUEST_DOCK_CLOSED_HEIGHT;const newChange=progress*(QUEST_DOCK_CLOSED_HEIGHT-nextHeight);const nextY=newChange*QUEST_DOCK_GESTURE_CLOSED_Y_OFFSET_FACTOR;const isDraggingDown=newChange>0;questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:isDraggingDown?nextY:0,width:getQuestDockClosedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right,youBarHeight>0?youBarHorizontalMargin:0),height:isDraggingDown?QUEST_DOCK_CLOSED_HEIGHT:nextHeight,prevDeltaY:deltaY});activeQuestDockMode.set(QuestDockMode.CLOSED);}}else{const progress=nextHeight/QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT;const yOffset=(nextHeight-QUEST_DOCK_COLLAPSED_HEIGHT)*-1;const newChange=yOffset*(1-progress/QUEST_DOCK_GESTURE_COLLAPSED_Y_OFFSET_FACTOR);questDockOffset.set(youBarHeight>0?-Math.min(newChange,0):0);if(initialGestureOffset.get().isDrawer){initialGestureOffset.set({...initialGestureOffset.get(),isDrawer:false});}if(QUEST_DOCK_COLLAPSED_HEIGHT!==questDockWrapperSpecs.get().height&&activeQuestDockMode.get()!==QuestDockMode.EXPANDED){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED*-1+(youBarHeight>0?Math.min(newChange,0):newChange),width:getQuestDockCollapsedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right,youBarHeight>0?youBarHorizontalMargin:0),height:QUEST_DOCK_COLLAPSED_HEIGHT,prevDeltaY:deltaY});activeQuestDockMode.set(QuestDockMode.COLLAPSED);}})",
 };
 let closure_21 = {
-  code: "(function QuestDockGestureDetectorTsx4(event){let[QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY,restingQuestDockMode,QuestDockMode,initialGestureOffset,QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT,scheduleOnRN,onExpand,setRestingQuestDockMode]=this.__closure;const{velocityY:velocityY,y:y}=event;const absoluteVelocityY=Math.abs(velocityY);const absoluteY=Math.abs(y);let resultingDockMode;if(absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&velocityY<0){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(absoluteVelocityY<QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&initialGestureOffset.get().isDrawer){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED&&(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY||y>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT)){resultingDockMode=QuestDockMode.SOFT_DISMISSED;}else if(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()!==QuestDockMode.COLLAPSED){resultingDockMode=QuestDockMode.COLLAPSED;}else if(velocityY<0&&absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.COLLAPSED;}else{if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED||restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.COLLAPSED;}}if(restingQuestDockMode.get()===QuestDockMode.CLOSED&&resultingDockMode!==QuestDockMode.EXPANDED&&y<0&&absoluteY>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT){resultingDockMode=QuestDockMode.COLLAPSED;}if(resultingDockMode===QuestDockMode.EXPANDED){scheduleOnRN(onExpand);}scheduleOnRN(setRestingQuestDockMode,resultingDockMode);})",
+  code: "(function QuestDockGestureDetectorTsx4(event){let[QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY,restingQuestDockMode,QuestDockMode,initialGestureOffset,QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT,scheduleOnRN,onExpand,setRestingQuestDockMode,creativeId]=this.__closure;const{velocityY:velocityY,y:y}=event;const absoluteVelocityY=Math.abs(velocityY);const absoluteY=Math.abs(y);let resultingDockMode;if(absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&velocityY<0){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(absoluteVelocityY<QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&initialGestureOffset.get().isDrawer){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED&&(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY||y>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT)){resultingDockMode=QuestDockMode.SOFT_DISMISSED;}else if(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()!==QuestDockMode.COLLAPSED){resultingDockMode=QuestDockMode.COLLAPSED;}else if(velocityY<0&&absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.COLLAPSED;}else{if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED||restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.COLLAPSED;}}if(restingQuestDockMode.get()===QuestDockMode.CLOSED&&resultingDockMode!==QuestDockMode.EXPANDED&&y<0&&absoluteY>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT){resultingDockMode=QuestDockMode.COLLAPSED;}if(resultingDockMode===QuestDockMode.EXPANDED){scheduleOnRN(onExpand);}scheduleOnRN(setRestingQuestDockMode,resultingDockMode,creativeId);})",
 };
 let closure_22 = {
   code: "(function QuestDockGestureDetectorTsx5(){let[activeQuestDockMode,isVisibleSharedValue]=this.__closure;return{mode:activeQuestDockMode.get(),isVisible:isVisibleSharedValue.get()};})",

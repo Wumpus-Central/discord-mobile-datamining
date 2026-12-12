@@ -11,7 +11,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const VideoEmptyTypes = { NONE: "NONE", STREAM_ENDED: "STREAM_ENDED", STREAM_FAILED: "STREAM_FAILED" };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = {
   container: {
     alignItems: "center",
@@ -72,7 +72,7 @@ export default function VideoEmptyState(style) {
     if (!removeSplashImage) {
       let obj2 = {
         style: tmp2.placeholderImage,
-        children: closure_5(stream(14266).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }),
+        children: closure_5(stream(14283).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }),
       };
       tmp10 = closure_5(View, obj2);
     }

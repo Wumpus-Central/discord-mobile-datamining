@@ -1,8 +1,7 @@
 // discord_app/modules/search/native/components/tabs/SearchTabsLayout.tsx
 import ComponentDispatchUtils from "../../../../../utils/ComponentDispatchUtils.tsx";
-import LegacyBaseButton from "../../../../../../_runtime/07023_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/07024_LegacyBaseButton.js";
 import SearchPlatformUtilsDefault from "../../SearchPlatformUtils.tsx";
-import SmartSearchUtils from "../../../../intelligence_layer/search/SmartSearchUtils.tsx";
 import SearchUtils from "../../../SearchUtils.tsx";
 import TrackingDefault from "../../tracking/Tracking.tsx";
 import SearchSessionAnalyticsManagerDefault from "../../../managers/native/SearchSessionAnalyticsManager.tsx";
@@ -17,39 +16,8 @@ import SearchQueryStore from "../../stores/SearchQueryStore.tsx";
 import SearchTabsLayoutStore from "../../stores/SearchTabsLayoutStore.tsx";
 
 require = fn;
-function NoSearchResultsScreen(searchContext) {
-  searchContext = searchContext.searchContext;
-  items = [SearchQueryStore];
-  const items1 = [searchContext];
-  const stateFromStores = searchContext(504).useStateFromStores(
-    items,
-    () => SearchQueryStore.getSearchResultsQuery(searchContext),
-    items1,
-  );
-  const items2 = [searchContext, stateFromStores];
-  const memo = noop.useMemo(() => SmartSearchUtils.getSmartSearchQuery(searchContext, stateFromStores), items2);
-  const obj = searchContext(504);
-  const items3 = [searchContext];
-  const smartSearchStatus = searchContext(19535).useSmartSearchStatus(memo);
-  const effect = noop.useEffect(() => {
-    const result = TrackingDefault.trackSearchEmptyResult({ searchContext });
-  }, items3);
-  if (null != memo) {
-    if (tmpResult.isSmartSearchEmptyOrErrored(smartSearchStatus)) {
-      const obj3 = { smartSearchQuery: memo };
-      let tmp8 = closure_12(stateFromStores(19536), obj3);
-    }
-    return tmp8;
-  }
-  const obj4 = { text: null };
-  const obj2 = searchContext(19535);
-  const intl = tmp(1113).intl;
-  obj4.text = intl.string(searchContext(1113).t.V6nAfF);
-  tmp8 = closure_12(stateFromStores(19542), obj4);
-  const tmp7 = stateFromStores(19542);
-}
 const View = fn(17).View;
-const SearchConstants = fn(9106);
+const SearchConstants = fn(9111);
 ({
   MESSAGE_SEARCH_RESULT_TABS_SET: closure_8,
   SEARCH_MESSAGE_TAB_SENTINEL: closure_9,
@@ -58,20 +26,20 @@ const SearchConstants = fn(9106);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_15 = createStyles.createStyles({ controls: { flex: 0, minHeight: 32 }, pages: { flex: 1 } });
 const apply = fn(12);
 let closure_16 = apply.debounce((searchContext) => TrackingDefault.trackSearchTabSelected({ searchContext }), 500);
-let closure_18 = {
+let closure_17 = {
   code: "(function SearchTabsLayoutTsx1({contentOffset:contentOffset}){let[isDragging,disallowMemberListGesture]=this.__closure;var _disallowMemberListGe;isDragging.set(true);(_disallowMemberListGe=disallowMemberListGesture)===null||_disallowMemberListGe===void 0||_disallowMemberListGe.set(contentOffset.x>0);})",
 };
-let closure_19 = {
+let closure_18 = {
   code: "(function SearchTabsLayoutTsx2(){let[isDragging,disallowMemberListGesture]=this.__closure;var _disallowMemberListGe;isDragging.set(false);(_disallowMemberListGe=disallowMemberListGesture)===null||_disallowMemberListGe===void 0||_disallowMemberListGe.set(false);})",
 };
-let closure_20 = {
+let closure_19 = {
   code: "(function SearchTabsLayoutTsx3({contentOffset:contentOffset}){let[isDragging,disallowMemberListGesture]=this.__closure;if(isDragging.get()){var _disallowMemberListGe;(_disallowMemberListGe=disallowMemberListGesture)===null||_disallowMemberListGe===void 0||_disallowMemberListGe.set(contentOffset.x>0);}})",
 };
-let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
+let closure_20 = noop.memo(function SearchTabsLayout(searchContext) {
   searchContext = searchContext.searchContext;
   _require = searchContext;
   const visibleTabs = searchContext.visibleTabs;
@@ -108,24 +76,20 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
   }, items);
   const callback = width.useCallback((arg0) => {
     SearchSessionAnalyticsManagerDefault.setSelectedTab(c0, arg0);
-    SmartSearchAnalyticsManagerDefault.setIsTabActive(
-      arg0 === constants.MESSAGES,
-      SearchSessionAnalyticsManagerDefault,
-    );
     closure_16(c0);
     const queryString = SearchQueryStore.getQueryString(c0);
     const searchTabFetchId = SearchUtils.getSearchTabFetchId(c0, React6, queryString);
     const isFetching = SearchMessageStore.getIsFetching(searchTabFetchId);
     const isInitialFetchComplete = SearchMessageStore.getIsInitialFetchComplete(searchTabFetchId);
     const hasItem = set.has(arg0);
-    let tmp12 = !hasItem;
+    let tmp11 = !hasItem;
     if (hasItem) {
-      tmp12 = isInitialFetchComplete;
+      tmp11 = isInitialFetchComplete;
     }
-    if (!tmp12) {
-      tmp12 = isFetching;
+    if (!tmp11) {
+      tmp11 = isFetching;
     }
-    if (!tmp12) {
+    if (!tmp11) {
       const initialMessagesDebounced = SearchPlatformUtilsDefault.fetchInitialMessagesDebounced(c0);
       const tmpResult = SearchPlatformUtilsDefault;
     }
@@ -173,7 +137,7 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
   }, items4);
   let obj3 = require("useSearchSegmentedControlState");
   const sharedValue = require("../../../../../../_runtime/metro/01659__.js").useSharedValue(false);
-  const items5 = [closure_18, sharedValue, disallowGesture];
+  const items5 = [closure_17, sharedValue, disallowGesture];
   _require = undefined;
   importDefault = undefined;
   [tmp14, tmp15, tmp16] = items5;
@@ -193,7 +157,7 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
   SearchTabsLayoutTsx1.__workletHash = 10796280126110;
   SearchTabsLayoutTsx1.__initData = tmp14;
   const items7 = [disallowGesture, sharedValue];
-  const items8 = [closure_19, sharedValue, disallowGesture];
+  const items8 = [closure_18, sharedValue, disallowGesture];
   _require = undefined;
   importDefault = undefined;
   [tmp18, tmp19, tmp20] = items8;
@@ -213,7 +177,7 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
   SearchTabsLayoutTsx2.__initData = tmp18;
   const items10 = [disallowGesture, sharedValue];
   const callback2 = obj2.useCallback(SearchTabsLayoutTsx1, items7);
-  const items11 = [closure_20, sharedValue, disallowGesture];
+  const items11 = [closure_19, sharedValue, disallowGesture];
   _require = undefined;
   importDefault = undefined;
   [tmp22, tmp23, tmp24] = items11;
@@ -261,7 +225,7 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
       }
     }
     if (null != context) {
-      let ComponentDispatch = _undefined(visibleTabCounts[30]).ComponentDispatch;
+      let ComponentDispatch = _undefined(visibleTabCounts[24]).ComponentDispatch;
       const subscription = ComponentDispatch.subscribe(callback5.CHANNEL_DETAILS_HIDDEN, handleChannelDetailsHidden);
       return () => {
         const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
@@ -273,7 +237,7 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
     let tmp33 = null;
     if (canShowNoSearchResults) {
       let obj5 = { searchContext };
-      tmp33 = closure_12(NoSearchResultsScreen, obj5);
+      tmp33 = closure_12(require("NoSearchResultsScreen"), obj5);
     }
     let tmp36Result = tmp33;
   } else {
@@ -310,8 +274,8 @@ let closure_21 = noop.memo(function SearchTabsLayout(searchContext) {
     }
     const obj12 = { children: null };
     obj11.onScrollWorklet = tmp31;
-    obj10.children = closure_12(tmp2(tmp3[33]).SegmentedControlPages, obj11);
-    obj9.children = closure_12(tmp2(tmp3[19]).SearchTabsPageContext.Provider, obj10);
+    obj10.children = closure_12(tmp2(tmp3[28]).SegmentedControlPages, obj11);
+    obj9.children = closure_12(tmp2(tmp3[13]).SearchTabsPageContext.Provider, obj10);
     items18[1] = closure_12(selectedTab, obj9);
     obj12.children = items18;
     tmp36Result = closure_13(closure_14, obj12);
@@ -339,22 +303,22 @@ export default function ConnectedSearchTabsLayout(width) {
   const items2 = [candidateTabs];
   const memo = noop.useMemo(() => new Set(candidateTabs), items2);
   const obj = searchContext(504);
-  const autoSearchGuildChannelTab = searchContext(19641).useAutoSearchGuildChannelTab(
+  const autoSearchGuildChannelTab = searchContext(19688).useAutoSearchGuildChannelTab(
     searchContext,
     !memo.has(constants.GUILD_CHANNELS),
   );
-  const obj3 = searchContext(19641);
-  const autoSearchMembersTab = searchContext(19642).useAutoSearchMembersTab(
+  const obj3 = searchContext(19688);
+  const autoSearchMembersTab = searchContext(19689).useAutoSearchMembersTab(
     searchContext,
     !memo.has(constants.MEMBERS),
   );
-  const obj4 = searchContext(19642);
-  const autoSearchPeopleTab = searchContext(19643).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj5 = searchContext(19643);
-  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19644).useAutoTrackSearchTabCountsViewedAnalytics({
+  const obj4 = searchContext(19689);
+  const autoSearchPeopleTab = searchContext(19690).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
+  const obj5 = searchContext(19690);
+  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19691).useAutoTrackSearchTabCountsViewedAnalytics({
     searchContext,
     visibleTabCounts,
     visibleTabs,
   });
-  return closure_12(closure_21, { searchContext, visibleTabs, visibleTabCounts, width: width.width });
+  return closure_12(closure_20, { searchContext, visibleTabs, visibleTabCounts, width: width.width });
 }

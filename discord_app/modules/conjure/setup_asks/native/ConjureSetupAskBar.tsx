@@ -7,7 +7,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   bar: {
     flexDirection: "row",
@@ -62,13 +62,13 @@ export default function ConjureSetupAskBar(onPress) {
   const obj7 = {
     variant: "tertiary",
     size: "sm",
-    icon: closure_5(projectId(6940).XSmallIcon, { size: "sm" }),
+    icon: closure_5(projectId(6941).XSmallIcon, { size: "sm" }),
     onPress: onPress.onDismiss,
     accessibilityLabel: null,
   };
   const intl4 = projectId(1113).intl;
   obj7.accessibilityLabel = intl4.string(ask(4381)["920tul"]);
-  items2[2] = closure_5(projectId(8100).IconButton, obj7);
+  items2[2] = closure_5(projectId(8105).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(19090), obj);
+  return closure_6(ask(19132), obj);
 }

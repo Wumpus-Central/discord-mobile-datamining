@@ -229,7 +229,14 @@ const uploadAttachmentStore = new UploadAttachmentStore(DispatcherDefault, {
         }
         obj.has_alt_text = tmp4;
         if (!tmp5) {
-          AnalyticsUtilsDefault.track(constants.MEDIA_DRAFT_EDITED, obj);
+          const obj3 = {};
+          const merged = Object.assign(obj);
+          let mimeType;
+          if ("" !== id.mimeType) {
+            mimeType = id.mimeType;
+          }
+          obj3.mime_type = mimeType;
+          AnalyticsUtilsDefault.track(constants.MEDIA_DRAFT_EDITED, obj3);
         }
         if (null != filename) {
           id.filename = filename;

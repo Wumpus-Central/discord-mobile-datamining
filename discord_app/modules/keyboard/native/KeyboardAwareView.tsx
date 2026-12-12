@@ -32,8 +32,8 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
     let keyboardType = tmp(5829).getKeyboardType();
     let num2 = 0;
     if (keyboardType !== tmp(1632).KeyboardTypes.SYSTEM) {
-      num2 = tmp(6703).getCustomKeyboardHeight();
-      const tmpResult3 = tmp(6703);
+      num2 = tmp(6704).getCustomKeyboardHeight();
+      const tmpResult3 = tmp(6704);
     }
     systemKeyboardHeight = num2;
     const tmpResult = tmp(5829);
@@ -51,8 +51,8 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
           const keyboardType = c0(5829).getKeyboardType();
           let num = 0;
           if (keyboardType !== c0(1632).KeyboardTypes.SYSTEM) {
-            num = c0(6703).getCustomKeyboardHeight();
-            const tmp2Result2 = c0(6703);
+            num = c0(6704).getCustomKeyboardHeight();
+            const tmp2Result2 = c0(6704);
           }
           systemKeyboardHeight = num;
           const tmp2Result = c0(5829);

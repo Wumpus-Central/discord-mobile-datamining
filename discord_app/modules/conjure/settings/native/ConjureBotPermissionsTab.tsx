@@ -9,7 +9,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { container: { gap: nativeDefault.space.PX_12 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -84,7 +84,7 @@ export default function ConjureBotPermissionsTab(permissions) {
         stringResult = stringResult1;
       }),
     };
-    tmp3Result = closure_4(canChange(6947).TableRowGroup, obj4);
+    tmp3Result = closure_4(canChange(6948).TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
   let tmp3Result2 = null;

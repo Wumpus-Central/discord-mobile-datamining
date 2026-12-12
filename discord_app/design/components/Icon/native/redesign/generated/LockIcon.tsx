@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/LockIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod6792 from "../../../../../../../_runtime/metro/06792__.js";
+import _mod6793 from "../../../../../../../_runtime/metro/06793__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,5 +16,5 @@ export function LockIcon(WHITE) {
   }
   const merged = Object.assign(WHITE, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6792, color: INTERACTIVE_ICON_DEFAULT, style: WHITE.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6793, color: INTERACTIVE_ICON_DEFAULT, style: WHITE.style });
 }

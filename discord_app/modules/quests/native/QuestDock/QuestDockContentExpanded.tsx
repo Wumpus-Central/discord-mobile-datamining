@@ -10,9 +10,9 @@ const _modDef1659 = _mod1659;
 
 require = fn;
 const QuestDockMode = fn(6106).QuestDockMode;
-let closure_5 = fn(17204).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_5 = fn(17235).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj = { wrapper: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);

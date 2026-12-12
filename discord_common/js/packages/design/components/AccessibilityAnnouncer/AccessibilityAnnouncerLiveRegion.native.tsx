@@ -4,8 +4,8 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, Text: closure_0 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const module_5253 = fn(5253);
-const state = module_5253.create(() => ({ message: "fileBytes", version: false }));
+const module_5255 = fn(5255);
+const state = module_5255.create(() => ({ message: "fileFinishedImporting", version: false }));
 const liveRegion = StyleSheet.create({
   liveRegion: { position: "absolute", top: 0, left: 0, width: 1, height: 1, opacity: 0 },
 });

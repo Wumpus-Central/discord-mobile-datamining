@@ -25,7 +25,7 @@ export default function useGuildBoostPurchaseHandler(arg0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -41,8 +41,8 @@ export default function useGuildBoostPurchaseHandler(arg0) {
           } else {
             let newAnalyticsLoadId = tmp2;
             newAnalyticsLoadId = undefined;
-            newAnalyticsLoadId = args(10285).getNewAnalyticsLoadId();
-            const obj7 = args(10349);
+            newAnalyticsLoadId = args(10292).getNewAnalyticsLoadId();
+            const obj7 = args(10356);
             c3 = 1;
             c4 = 1;
             const obj4 = {
@@ -88,7 +88,7 @@ export default function useGuildBoostPurchaseHandler(arg0) {
         } else {
           args(6093).closeApplyBoostModal();
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c4 = tmp;

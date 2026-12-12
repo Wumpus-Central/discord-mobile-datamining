@@ -148,11 +148,11 @@ function RuntimeEnvBlock(env) {
   let obj = { children: null };
   const obj2 = { label: null, value: null };
   let intl = env(1113).intl;
-  let obj3 = { env: env(19486).debugEnvLabel(env) };
+  let obj3 = { env: env(19529).debugEnvLabel(env) };
   obj2.label = intl.formatToPlainString(_modDef4381["92gVTm"], obj3);
-  let obj4 = env(19486);
-  obj2.value = env(19487).formatCount(runtime.connections);
-  items = [closure_4(env(19491).DebugStatRow, obj2)];
+  let obj4 = env(19529);
+  obj2.value = env(19530).formatCount(runtime.connections);
+  items = [closure_4(env(19534).DebugStatRow, obj2)];
   const schedules = runtime.schedules;
   items[1] = schedules.map((id) => {
     const obj = { label: null, value: null, hint: null };
@@ -316,15 +316,15 @@ function StorageSection(status) {
     let tmp4 = limits;
     let items1 = items;
   } else {
-    let obj = { key: "preview", label: limits(19486).debugEnvLabel("preview"), metrics: tmp };
+    let obj = { key: "preview", label: limits(19529).debugEnvLabel("preview"), metrics: tmp };
     items1 = [obj];
     let obj5 = { key: "stable", label: null, metrics: null };
-    let obj2 = limits(19486);
-    obj5.label = limits(19486).debugEnvLabel("stable");
+    let obj2 = limits(19529);
+    obj5.label = limits(19529).debugEnvLabel("stable");
     obj5.metrics = stable;
     items1[1] = obj5;
     tmp4 = limits;
-    let obj4 = limits(19486);
+    let obj4 = limits(19529);
   }
   let obj6 = { title: null, children: null };
   let intl2 = tmp4(1113).intl;
@@ -365,7 +365,7 @@ function StorageSection(status) {
     }
     return tmp18Result;
   });
-  return closure_4(tmp4(19491).DebugSection, obj6);
+  return closure_4(tmp4(19534).DebugSection, obj6);
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);

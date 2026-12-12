@@ -13,7 +13,7 @@ const View = fn(17).View;
 const VerificationModalScenes = fn(1071).VerificationModalScenes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles({
   container: { flex: 1, padding: 16, justifyContent: "center", alignItems: "center" },
   title: { marginTop: 16, textAlign: "center" },
@@ -39,9 +39,9 @@ export default function ResendEmail() {
   const items1 = [UserRequiredActionStore];
   const stateFromStores1 = navigation(504).useStateFromStores(items1, () => action.getAction());
   let obj3 = navigation(504);
-  const result = verified(6958).isEmailReverification(stateFromStores1);
+  const result = verified(6959).isEmailReverification(stateFromStores1);
   let tmp16Result = !result;
-  const obj4 = verified(6958);
+  const obj4 = verified(6959);
   [tmp10, dependencyMap] = noop.useState(false);
   _slicedToArray = noop.useRef(verified);
   const items2 = [verified];
@@ -62,7 +62,7 @@ export default function ResendEmail() {
   const callback = noop.useCallback(() => {
     navigation.push(VerificationModalScenes.ENTER_EMAIL);
   }, items3);
-  const items4 = [closure_9(navigation(6959).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , ,];
+  const items4 = [closure_9(navigation(6960).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , ,];
   const obj6 = {
     style: tmp.title,
     accessibilityRole: "header",

@@ -130,7 +130,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const colors = ["black", "black"];
 const colors2 = ["black", "transparent"];
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   card: {
     marginBottom: nativeDefault.space.PX_12,

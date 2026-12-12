@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsxs: metroImportDefault, jsx: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { margin: 16, flex: 1, alignItems: "center" },
   item: {
@@ -81,25 +81,25 @@ export default function UserSettingsDesignSystemTabs() {
     return items;
   }, items);
   const tmp13 = closure_9();
-  const segmentedControlState = first(9281).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
-  let obj = first(9281);
+  const segmentedControlState = first(9286).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
+  let obj = first(9286);
   const token = first(5753).useToken(tmp(575).colors.BACKGROUND_BASE_LOW);
   let items1 = [token];
   let obj2 = first(5753);
-  items1[1] = first(5239).hexWithOpacity(token, 0);
+  items1[1] = first(5241).hexWithOpacity(token, 0);
   const obj4 = { style: tmp13.container, ref, onLayout, children: null };
-  const items2 = [closure_8(first(13630).Tabs, { state: segmentedControlState, grow: first1 })];
+  const items2 = [closure_8(first(13646).Tabs, { state: segmentedControlState, grow: first1 })];
   let tmp19Result = first2;
   if (first2) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp19Result = closure_8(tmp(13824), obj5);
+    tmp19Result = closure_8(tmp(13840), obj5);
   }
   const obj6 = { children: null };
   const obj7 = { spacing: 24, children: null };
   items2[1] = tmp19Result;
   const items3 = [
     closure_7(closure_5, { children: items2 }),
-    closure_8(first(13633).SegmentedControlPages, { state: segmentedControlState }),
+    closure_8(first(13649).SegmentedControlPages, { state: segmentedControlState }),
     ,
   ];
   const obj8 = { spacing: 8, direction: "horizontal", children: null };
@@ -127,9 +127,9 @@ export default function UserSettingsDesignSystemTabs() {
   items3[2] = closure_7(first(5761).Stack, obj8);
   const obj11 = { children: null };
   const items5 = [
-    closure_8(first(7711).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp6[1] }),
-    closure_8(first(7711).TableSwitchRow, { label: "Enable Counts", value: tmp9, onValueChange: tmp10 }),
-    closure_8(first(7711).TableSwitchRow, {
+    closure_8(first(7712).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp6[1] }),
+    closure_8(first(7712).TableSwitchRow, { label: "Enable Counts", value: tmp9, onValueChange: tmp10 }),
+    closure_8(first(7712).TableSwitchRow, {
       end: true,
       label: "Enable Overflow Gradient",
       value: first2,

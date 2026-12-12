@@ -293,11 +293,9 @@ export function getAdDecisionData(adCreativeId, questContent) {
 export function getAdMetadataSealed(sourceQuestContent, adCreativeId) {
   if (null != obj[sourceQuestContent]) {
     const tmp4 = getQuestDeliveryDataForPlacement(tmp, adCreativeId);
-    let metadataSealed;
-    if (tmp4 != null) {
-      metadataSealed = tmp4.metadataSealed;
+    if (null != tmp4) {
+      return tmp4.metadataSealed;
     }
-    return metadataSealed;
   }
 }
 export function getAdProvenanceMetadataSealed(sourceQuestContent, item) {

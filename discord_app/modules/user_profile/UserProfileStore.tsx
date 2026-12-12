@@ -499,58 +499,61 @@ function handleProfileFetch(arg0) {
     found3 = mapped2.filter(set(tmp35[13]).isNotNullish);
   }
   obj.widgets = found3;
+  obj.widgetUpdatedAt = set(date1[21]).parseWidgetUpdatedAt(userProfile.widgets);
   obj.wishlistSettings = userProfile.wishlist_settings;
+  let obj5 = set(date1[21]);
+  const tmp34 = date;
+  const tmp45 = set;
   const value3 = map1.get(userProfile.user.id);
   let profileReadState;
   if (value3 != null) {
     profileReadState = value3.profileReadState;
   }
-  let obj5 = set(date1[21]);
-  const tmp34 = date;
-  obj.profileReadState = obj5.mergeProfileReadState(
+  let obj6 = set(date1[21]);
+  obj.profileReadState = obj6.mergeProfileReadState(
     profileReadState,
-    set(date1[21]).parseProfileReadState(userProfile.profile_read_state),
+    tmp45(date1[21]).parseProfileReadState(userProfile.profile_read_state),
   );
   obj.private = userProfile.private;
   const result5 = map1.set(userProfile.user.id, obj);
   checkUserProfileCollectiblesExpiration(userProfile.user.id);
   if (null != userProfile.guild_member_profile) {
-    let obj6 = {};
+    const obj7 = {};
     let merged1 = Object.assign(tmp34(tmp35[19])(userProfile.guild_member_profile));
-    obj6.userId = userProfile.user.id;
-    obj6.guildId = userProfile.guild_member_profile.guild_id;
-    obj6.banner = userProfile.guild_member_profile.banner;
-    obj6.accentColor = userProfile.guild_member_profile.accent_color;
+    obj7.userId = userProfile.user.id;
+    obj7.guildId = userProfile.guild_member_profile.guild_id;
+    obj7.banner = userProfile.guild_member_profile.banner;
+    obj7.accentColor = userProfile.guild_member_profile.accent_color;
     const guild_member_profile3 = userProfile.guild_member_profile;
     let theme_colors1;
     if (guild_member_profile3 != null) {
       theme_colors1 = guild_member_profile3.theme_colors;
     }
-    obj6.themeColors = theme_colors1;
+    obj7.themeColors = theme_colors1;
     const guild_member_profile2 = userProfile.guild_member_profile;
     let prop2;
     if (guild_member_profile2 != null) {
       prop2 = guild_member_profile2.popout_animation_particle_type;
     }
-    obj6.popoutAnimationParticleType = prop2;
-    obj6.bio = userProfile.guild_member_profile.bio;
-    obj6.pronouns = userProfile.guild_member_profile.pronouns;
-    obj6.badges = userProfile.guild_badges;
-    obj6.fetchStartedAt = fetchStartedAt;
-    obj6.fetchEndedAt = timestamp;
+    obj7.popoutAnimationParticleType = prop2;
+    obj7.bio = userProfile.guild_member_profile.bio;
+    obj7.pronouns = userProfile.guild_member_profile.pronouns;
+    obj7.badges = userProfile.guild_badges;
+    obj7.fetchStartedAt = fetchStartedAt;
+    obj7.fetchEndedAt = timestamp;
     const value4 = map2.get(userProfile.user.id);
     if (null != value4) {
-      const result6 = value4.set(userProfile.guild_member_profile.guild_id, obj6);
+      const result6 = value4.set(userProfile.guild_member_profile.guild_id, obj7);
     } else {
       const _Map = Map;
       map = new Map();
-      const result7 = map.set(userProfile.guild_member_profile.guild_id, obj6);
+      const result7 = map.set(userProfile.guild_member_profile.guild_id, obj7);
       const result8 = map2.set(userProfile.user.id, map);
     }
     userProfile = userProfile.guild_member_profile.guild_id;
     checkUserProfileCollectiblesExpiration(userProfile.user.id, userProfile);
   }
-  const tmp45Result = set(date1[21]);
+  const tmp45Result = tmp45(date1[21]);
 }
 function handleProfileFetchStart(withMutualFriends) {
   ({ userId, guildId } = withMutualFriends);
@@ -598,7 +601,7 @@ function handleProfileFetchFailure(arg0) {
       premiumType: null,
       fetchStartedAt: 0,
       fetchEndedAt: 0,
-      fetchError: "color",
+      fetchError: "colors",
     };
     value4 = obj;
   }
@@ -698,6 +701,7 @@ function handleWidgetsUpdateSuccess(arg0) {
     const merged = Object.assign(value);
     const mapped = widgets.map(createUserWidgetFromServer);
     obj2.widgets = mapped.filter(GlobalUtils.isNotNullish);
+    obj2.widgetUpdatedAt = ProfileReadStateUtils.parseWidgetUpdatedAt(widgets);
     const result = map1.set(userId, obj2);
   }
 }
@@ -977,6 +981,14 @@ prototype["getWishlistSettings"] = function getWishlistSettings(id, firstWishlis
     tmp2 = null;
   }
   return tmp2;
+};
+prototype["getWidgetUpdatedAt"] = function getWidgetUpdatedAt(arg0) {
+  value = map1.get(arg0);
+  let widgetUpdatedAt;
+  if (value != null) {
+    widgetUpdatedAt = value.widgetUpdatedAt;
+  }
+  return widgetUpdatedAt;
 };
 prototype["getProfileReadState"] = function getProfileReadState(id) {
   value = map1.get(id);

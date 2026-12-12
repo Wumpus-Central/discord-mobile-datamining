@@ -1,6 +1,6 @@
 // discord_app/modules/zoom_layout/ZoomLayoutGesture.native.tsx
 import _modDef1659 from "../../../_runtime/metro/01659__.js";
-import LegacyBaseButton from "../../../_runtime/07023_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../_runtime/07024_LegacyBaseButton.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -106,7 +106,7 @@ let items3 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
 releaseTranslation.__closure = items3;
 releaseTranslation.__workletHash = 13668627211373;
 releaseTranslation.__initData = tmp4;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ container: { flex: 1, overflow: "hidden" }, content: { flex: 1 } });
 let closure_10 = {
   code: "(function ZoomLayoutGestureNativeTsx4(){let[cancelAnimation,scale,translateX,translateY]=this.__closure;cancelAnimation(scale);cancelAnimation(translateX);cancelAnimation(translateY);})",

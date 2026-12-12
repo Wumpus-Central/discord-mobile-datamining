@@ -73,19 +73,14 @@ export default function useChannelMoveAction(getGuildId) {
   const tmpResult = require("initialize");
   const categoryKey = require("ChannelSortingUtils").getCategoryKey(listChannel.parent_id, categories);
   closure_129_5 = categoryKey;
-  if (listChannel.isCategory()) {
-    let _categories = categories._categories;
-    let found = _categories.filter((channel) => channel.channel.id !== NULL_STRING_CHANNEL_ID);
-  } else {
-    found = tmp(13877).getSectionSiblings(listChannel, categories);
-    const tmpResult5 = tmp(13877);
-  }
+  const tmpResult4 = require("ChannelSortingUtils");
+  const reorderSiblings = require("ChannelSortingUtils").getReorderSiblings(listChannel, categories);
   let id1 = null;
-  if (found.length > 1) {
-    const obj3 = { first: found[0], last: found[found.length - 1] };
+  if (reorderSiblings.length > 1) {
+    const obj3 = { first: reorderSiblings[0], last: reorderSiblings[reorderSiblings.length - 1] };
     id1 = obj3;
   }
-  const tmpResult4 = require("ChannelSortingUtils");
+  const tmpResult5 = require("ChannelSortingUtils");
   const items3 = [GuildCategoryStore, GuildStore, PermissionStore, UserStore, RelationshipStore];
   const items4 = [categories, isCategoryResult, categoryKey, isFavoritesGuildIdResult, guild];
   const stateFromStores1 = require("initialize").useStateFromStores(

@@ -175,7 +175,7 @@ const CheckpointConstants = fn(6173);
   NATIVE_CHARACTER_LAYER_SIZE: closure_8,
   CheckpointVersions: closure_9,
 } = CheckpointConstants);
-let items = [fn(5457).TimeUnits.HOURS, fn(5457).TimeUnits.MINUTES];
+let items = [fn(5455).TimeUnits.HOURS, fn(5455).TimeUnits.MINUTES];
 const items1 = [fn(6197).CheckpointCardTypes.DEFAULT, fn(6197).CheckpointCardTypes.CHARACTER_ONLY];
 const set = new Set(items1);
 const items2 = [fn(6197).CheckpointCardTypes.DEFAULT, fn(6197).CheckpointCardTypes.STATS_ONLY];

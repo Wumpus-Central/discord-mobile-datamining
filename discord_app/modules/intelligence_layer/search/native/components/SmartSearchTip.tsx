@@ -7,7 +7,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = {
   container: {
     marginHorizontal: nativeDefault.space.PX_16,
@@ -103,7 +103,7 @@ export default noop.memo(function SmartSearchTip(children) {
       const obj = { user, size: native.AvatarSizes.XSMALL_20, guildId };
       return hasOwnProperty(native.Avatar, obj, user.id);
     });
-    tmp4Result = closure_5(tmp5(15529).AvatarPile, obj6);
+    tmp4Result = closure_5(tmp5(15551).AvatarPile, obj6);
   }
   items2[1] = tmp4Result;
   obj2.children = items2;

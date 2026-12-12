@@ -347,7 +347,7 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -388,7 +388,7 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
           const obj = closure_130_1(closure_130_2[16]);
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp20) {
       c4 = tmp;
@@ -397,7 +397,7 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
   }
 };
 const InAppNavigationType = fn(6105).InAppNavigationType;
-const ChannelRecordBase = fn(5095).ChannelRecordBase;
+const ChannelRecordBase = fn(5097).ChannelRecordBase;
 const Constants = fn(1071);
 ({
   Layers,
@@ -408,26 +408,26 @@ const Constants = fn(1071);
   AnalyticsPages: closure_17,
   Routes: closure_18,
 } = Constants);
-const isStaticChannelRoute = fn(5098).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5100).isStaticChannelRoute;
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let obj = {};
-obj[fn(9026).AutocompleterQuerySymbols.USER] = fn(9026).AutocompleterResultTypes.USER;
-obj[fn(9026).AutocompleterQuerySymbols.TEXT_CHANNEL] = fn(9026).AutocompleterResultTypes.TEXT_CHANNEL;
-obj[fn(9026).AutocompleterQuerySymbols.VOICE_CHANNEL] = fn(9026).AutocompleterResultTypes.VOICE_CHANNEL;
-obj[fn(9026).AutocompleterQuerySymbols.GUILD] = fn(9026).AutocompleterResultTypes.GUILD;
-obj[fn(9026).AutocompleterQuerySymbols.GAME_PROFILE] = fn(9026).AutocompleterResultTypes.GAME_PROFILE;
+obj[fn(9031).AutocompleterQuerySymbols.USER] = fn(9031).AutocompleterResultTypes.USER;
+obj[fn(9031).AutocompleterQuerySymbols.TEXT_CHANNEL] = fn(9031).AutocompleterResultTypes.TEXT_CHANNEL;
+obj[fn(9031).AutocompleterQuerySymbols.VOICE_CHANNEL] = fn(9031).AutocompleterResultTypes.VOICE_CHANNEL;
+obj[fn(9031).AutocompleterQuerySymbols.GUILD] = fn(9031).AutocompleterResultTypes.GUILD;
+obj[fn(9031).AutocompleterQuerySymbols.GAME_PROFILE] = fn(9031).AutocompleterResultTypes.GAME_PROFILE;
 let closure_21 = Object.freeze(obj);
 const regExp = new RegExp(
   "^" +
-    fn(9026).AutocompleterQuerySymbols.USER +
+    fn(9031).AutocompleterQuerySymbols.USER +
     "|" +
-    fn(9026).AutocompleterQuerySymbols.TEXT_CHANNEL +
+    fn(9031).AutocompleterQuerySymbols.TEXT_CHANNEL +
     "|" +
-    fn(9026).AutocompleterQuerySymbols.VOICE_CHANNEL +
+    fn(9031).AutocompleterQuerySymbols.VOICE_CHANNEL +
     "|\\" +
-    fn(9026).AutocompleterQuerySymbols.GUILD +
+    fn(9031).AutocompleterQuerySymbols.GUILD +
     "|\\" +
-    fn(9026).AutocompleterQuerySymbols.GAME_PROFILE,
+    fn(9031).AutocompleterQuerySymbols.GAME_PROFILE,
 );
 let items = [, ,];
 ({ SETTINGS: arr[0], PLAYGROUND: arr[1], SHOP_ORBS_TAB: arr[2] } = InAppNavigationType);
@@ -526,7 +526,7 @@ export function switchToResultInNewTab(type) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -546,7 +546,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(8012).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(8017).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {
@@ -558,11 +558,11 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(13866);
+                      const obj = tmp5(13882);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp21) {
                     c3 = tmp;
@@ -581,7 +581,7 @@ export function switchToResultInNewTab(type) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -601,7 +601,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(8012).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(8017).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {
@@ -613,11 +613,11 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(13866);
+                      const obj = tmp5(13882);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp21) {
                     c3 = tmp;

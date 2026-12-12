@@ -29,10 +29,10 @@ import RTCRegionStore from "../../stores/RTCRegionStore.tsx";
 import RTCConnection from "../../lib/RTCConnection.tsx";
 
 require = fn;
-const getSystemAnalyticsInfo = fn(5468).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5466).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_14, MediaEngineHookTypes: closure_15, RTCConnectionStates: closure_16 } = Constants);
-Constants = fn(5453);
+Constants = fn(5451);
 ({ ExperimentFlags: closure_17, MediaEngineContextTypes: closure_18 } = Constants);
 let closure_19 = 5 * DurationsDefault.Millis.SECOND;
 let closure_20 = {
@@ -187,6 +187,9 @@ prototype["_getDaveVoiceStateUserIds"] = function _getDaveVoiceStateUserIds() {
     2,
   );
   return items;
+};
+prototype["_measuresDaveKeyHolderDisplay"] = function _measuresDaveKeyHolderDisplay() {
+  return false;
 };
 prototype["_isDaveStreamOwner"] = function _isDaveStreamOwner() {
   return this.isOwner;
@@ -473,14 +476,14 @@ prototype["initializeEvents"] = function initializeEvents() {
               obj3.hdr_frames_capable = hdr_frames_capable;
               obj3.hdr_frames = hdr_frames;
               const obj2 = self(1258);
-              obj3.discord_is_elevated = self(5248).getDiscordIsElevated();
+              obj3.discord_is_elevated = self(5250).getDiscordIsElevated();
               obj3.target_window_elevated = target_window_elevated;
               obj3.pipewire_frames = pipewire_frames;
               obj3.x11_frames = x11_frames;
               obj3.videohook_backend = videohook_backend;
               const merged = Object.assign(tmp);
               obj2.track(constants.SCREENSHARE_FINISHED, obj3);
-              const tmp2Result = self(5248);
+              const tmp2Result = self(5250);
             });
           },
         );
@@ -500,10 +503,10 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj2 = {};
-            const merged = Object.assign(self(15535)(desktopSource1));
+            const merged = Object.assign(self(15557)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj.track(constants.SOUNDSHARE_ATTACHED, obj2);
-            const tmp6 = self(15535);
+            const tmp6 = self(15557);
           }
         });
       }
@@ -534,14 +537,14 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj = {};
-            const merged = Object.assign(self(15535)(desktopSource1));
+            const merged = Object.assign(self(15557)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj3.track(constants.SOUNDSHARE_TRANSMITTING, obj);
             if (null != hookError.getHookError(constants2.SOUND)) {
               self(572).dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               const tmp13Result = self(572);
             }
-            const tmp16 = self(15535);
+            const tmp16 = self(15557);
           }
         });
       }
@@ -632,8 +635,8 @@ prototype["initializeEvents"] = function initializeEvents() {
               obj5.num_viewers = closure_1_1.analyticsContext.numViewers;
               obj5.time_connected_to_first_frame_delivered = closure_1_1.getDuration();
               const obj2 = self(1258);
-              const obj4 = c0(5457);
-              obj5.time_total_to_first_frame = c0(5457).now() - closure_1_1.getCreatedTime();
+              const obj4 = c0(5455);
+              obj5.time_total_to_first_frame = c0(5455).now() - closure_1_1.getCreatedTime();
               let NumberResult = null;
               if (undefined !== remoteVideoStreamCreatedTimestamp.remoteVideoStreamCreatedTimestamp) {
                 NumberResult = null;
@@ -719,7 +722,7 @@ prototype["initializeEvents"] = function initializeEvents() {
               }
               obj5.time_remote_user_to_first_frame_decrypted = NumberResult6;
               obj2.track(constants.RECEIVER_FIRST_FRAME_DELIVERED, obj5);
-              const nowResult = c0(5457).now();
+              const nowResult = c0(5455).now();
             }
           },
         );

@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -23,7 +23,7 @@ export default function ConjureGameSettingRow(def) {
   }
   ({ value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  closure_3 = def(19112).useConjureGameNameLookup();
+  closure_3 = def(19159).useConjureGameNameLookup();
   items = value;
   if (!Array.isArray(value)) {
     items = [];
@@ -35,7 +35,7 @@ export default function ConjureGameSettingRow(def) {
   if (isArray) {
     isArray = !pickingEmpty;
   }
-  const tmp5 = def.key === def(19113).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+  const tmp5 = def.key === def(19160).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   const mapped = items.map((item) => {
     let tmp = closure_3(item);
     if (tmp == null) {
@@ -81,7 +81,7 @@ export default function ConjureGameSettingRow(def) {
     };
     ActionSheetActionCreators.showActionSheet(obj2);
   };
-  const items2 = [items(def(6856).TableRow, obj4)];
+  const items2 = [items(def(6857).TableRow, obj4)];
   const intl3 = tmp2(1113).intl;
   const tmp15 = _modDef4381;
   if (tmp5) {
@@ -106,15 +106,15 @@ export default function ConjureGameSettingRow(def) {
     dependencyMap(!arg0);
     importDefault([]);
   };
-  items2[1] = items(def(6855).TableCheckboxRow, obj5);
+  items2[1] = items(def(6856).TableCheckboxRow, obj5);
   obj7.children = items2;
-  items1[1] = closure_5(def(6947).TableRowGroup, obj7);
+  items1[1] = closure_5(def(6948).TableRowGroup, obj7);
   let tmp12Result = null;
   if (!tmp5) {
     tmp12Result = null;
     if (null != hint) {
       const obj8 = { text: hint, variant: "body-xs/normal", color: "text-muted", shortLinks };
-      tmp12Result = tmp12(tmp17(19099), obj8);
+      tmp12Result = tmp12(tmp17(19141), obj8);
     }
   }
   items1[2] = tmp12Result;

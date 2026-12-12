@@ -33,10 +33,10 @@ function GuildEventCardControls(onCloseAction) {
 }
 const View = fn(17).View;
 let closure_5 = fn(5872).isGuildScheduledEventActive;
-fn(5097).AGE_VERIFICATION_STAGE_CHANNEL_TYPES;
+fn(5099).AGE_VERIFICATION_STAGE_CHANNEL_TYPES;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { actionContainer: { paddingTop: nativeDefault.space.PX_16, paddingBottom: 0 } };
 const styles = createStyles.createStyles(obj);
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingBottom: 0 };

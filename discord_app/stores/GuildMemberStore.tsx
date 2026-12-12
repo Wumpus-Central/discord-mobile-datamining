@@ -90,9 +90,9 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
     return {
       colorString: null,
       colorStrings: null,
-      colorRoleId: "assign",
-      hoistRoleId: "getGuild",
-      iconRoleId: "jsx",
+      colorRoleId: "backgroundColor",
+      hoistRoleId: "index",
+      iconRoleId: "Object",
       highestRoleId: "t",
     };
   } else {

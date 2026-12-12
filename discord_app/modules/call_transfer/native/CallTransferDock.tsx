@@ -4,7 +4,7 @@ import _modDef3535 from "../CallTransfer.messages.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import useDockBoxShadowDefault from "../../voice_panel/native/dock/useDockBoxShadow.tsx";
-import _modDef18786 from "../../../../_runtime/metro/18786__.js";
+import _modDef18826 from "../../../../_runtime/metro/18826__.js";
 import useGuardedVoiceJoinDefault from "../../voice_panel/native/hooks/useGuardedVoiceJoin.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -102,16 +102,16 @@ function useCallTransferStatus(channelId) {
   return tmp25;
 }
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11695);
+const VoicePanelDockConstants = fn(11708);
 ({ DOCK_TILE_SIZE, DOCK_TILE_RADIUS } = VoicePanelDockConstants);
 const jsx = fn(21).jsx;
 let obj = {
-  browser: fn(18779).ExperimentalBrowserTransferIcon,
-  computer: fn(18781).ExperimentalScreenTransferIcon,
-  laptop: fn(18783).ExperimentalLaptopTransferIcon,
-  phone: fn(18785).ExperimentalMobilePhoneTransferIcon,
+  browser: fn(18819).ExperimentalBrowserTransferIcon,
+  computer: fn(18821).ExperimentalScreenTransferIcon,
+  laptop: fn(18823).ExperimentalLaptopTransferIcon,
+  phone: fn(18825).ExperimentalMobilePhoneTransferIcon,
 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = { tile: null, button: null };
 let size = {
   width: DOCK_TILE_SIZE,
@@ -241,7 +241,7 @@ export function CallTransferButton(arg0) {
   const obj3 = {
     variant: "active",
     size: "sm",
-    icon: _modDef18786,
+    icon: _modDef18826,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
@@ -259,7 +259,7 @@ export function CallTransferButton(arg0) {
   obj2.children = jsx(require("IconButton").IconButton, {
     variant: "active",
     size: "sm",
-    icon: _modDef18786,
+    icon: _modDef18826,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,

@@ -15,7 +15,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = module_1659.createAnimatedComponent(fn(17).Pressable);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((arg0, arg1) => {
   let num = 5;
   if (arg0) {
@@ -265,11 +265,11 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   ChannelsUnreadBarTsx1.__initData = tmp25;
   const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(ChannelsUnreadBarTsx1);
   if (first) {
-    let ArrowSmallUpIcon = tmp7(6814).AtIcon;
+    let ArrowSmallUpIcon = tmp7(6815).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(17934).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(17972).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(17932).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(17970).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

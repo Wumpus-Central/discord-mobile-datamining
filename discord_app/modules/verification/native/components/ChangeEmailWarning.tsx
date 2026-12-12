@@ -8,11 +8,11 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const hcArticle = fn(6944).COMMON_SCAMS_EDUCATION_HC_ARTICLE;
+const hcArticle = fn(6945).COMMON_SCAMS_EDUCATION_HC_ARTICLE;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = {
   container: { flex: 1, padding: nativeDefault.space.PX_16, alignItems: "center", justifyContent: "center" },
   title: null,
@@ -41,7 +41,7 @@ export default function ChangeEmailWarning(changeEmailReason) {
   if (null != stateFromStores) {
     const obj3 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
     const obj4 = { style: tmp.container, children: null };
-    const items2 = [closure_9(tmp2(6952).TrafficConeSpotIllustration, {}), , ,];
+    const items2 = [closure_9(tmp2(6953).TrafficConeSpotIllustration, {}), , ,];
     const obj5 = {
       style: tmp.title,
       accessibilityRole: "header",

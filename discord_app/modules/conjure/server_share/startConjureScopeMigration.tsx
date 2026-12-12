@@ -4,6 +4,8 @@ import retryAsyncDefault from "../../../../discord_common/js/packages/backoff/re
 import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import createNonce from "../../messages/createNonce.tsx";
 import conjureUserMessageLimit from "../chat/conjureUserMessageLimit.tsx";
+import ConjurePublishTypes from "../publish/ConjurePublishTypes.tsx";
+import conjureMoveSettling from "conjureMoveSettling.tsx";
 import openConjureProjectInBuilderDefault from "../projects/openConjureProjectInBuilder.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import ConjurePublishStatusStore from "../publish/ConjurePublishStatusStore.tsx";
@@ -30,7 +32,7 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -57,14 +59,14 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
               return 1500;
             },
             beforeRetry() {
-              return closure_0(7822).forgetEarlyTicket(closure_1_0);
+              return closure_0(7824).forgetEarlyTicket(closure_1_0);
             },
           };
           c6 = 2;
           c7 = 1;
           const obj5 = {
             value: retryAsyncDefault(
-              () => closure_0(10826).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap),
+              () => closure_0(10834).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap),
               obj4,
             ),
             done: false,
@@ -103,38 +105,16 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
   }
 };
 function sendConjureScopeMigration(id, removed) {
+  obj = ConjurePublishTypes;
   const publishStatus = ConjurePublishStatusStore.getPublishStatus(id.id);
   let publishState;
   if (publishStatus != null) {
     publishState = publishStatus.publishState;
   }
-  if (null != publishState) {
-    let tmp3 = "nothing_built" !== publishState;
-  } else {
-    const prop = id.preview_supported_surfaces;
-    let num;
-    if (prop != null) {
-      num = prop.length;
-    }
-    if (num == null) {
-      num = 0;
-    }
-    tmp3 = num > 0;
-    if (!tmp3) {
-      const supported_surfaces = id.supported_surfaces;
-      let num3;
-      if (supported_surfaces != null) {
-        num3 = supported_surfaces.length;
-      }
-      if (num3 == null) {
-        num3 = 0;
-      }
-      tmp3 = num3 > 0;
-    }
-  }
+  const result = obj.conjureProjectHasBuild(id, publishState);
   const intl = util.intl;
   const string = intl.string;
-  if (tmp3) {
+  if (result) {
     const stringResult = string(obj[removed]);
     const trim = "".trim;
     const trimmed = "".trim();
@@ -144,19 +124,17 @@ function sendConjureScopeMigration(id, removed) {
       combined = "" + stringResult + "\n\n" + trimmed;
     }
     let stringResult1 = combined;
-    let tmp9 = require;
   } else {
     stringResult1 = string(obj2[removed]);
-    tmp9 = require;
   }
-  tmp9(10828).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
-  const tmp9Result = tmp9(10828);
+  conjureMoveSettling.watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
+  const tmpResult = conjureMoveSettling;
 }
 const logger = new fn(4).Logger("startConjureScopeMigration");
 let obj = { added: _modDef4381.YXmrDJ, removed: _modDef4381.OYaecm, moved: _modDef4381.EmQX8f };
 let obj2 = { added: _modDef4381.QxOTur, removed: _modDef4381.vmlwZE, moved: _modDef4381.Ot15Gc };
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
+let result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 
 export default function startConjureScopeMigration(id, removed) {
   openConjureProjectInBuilderDefault(id);

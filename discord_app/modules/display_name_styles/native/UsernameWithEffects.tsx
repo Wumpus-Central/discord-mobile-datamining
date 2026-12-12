@@ -21,7 +21,7 @@ const dependencyMap = {
   [fn(1400).DisplayNameEffect.TOON]: 1.6,
   [fn(1400).DisplayNameEffect.POP]: 1.2,
 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_12 = createStyles.createStyles((textShadowColor, arg1) => {
   const result = 0.04 * arg1;
   const sum = 4 + 0.12 * arg1;
@@ -121,7 +121,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10463).EffectDisplayType.STATIC;
+    STATIC = userName(10471).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -144,7 +144,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp6 = num2(6547)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
   const displayNameStylesEnabled = userName(6548).useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
   const obj = userName(6548);
-  const displayNameStylesFont = userName(9366).useDisplayNameStylesFont({
+  const displayNameStylesFont = userName(9371).useDisplayNameStylesFont({
     displayNameStyles: tmp6,
     ignoreDisabledStylesSetting,
   });
@@ -166,12 +166,12 @@ export default noop.memo(function UsernameWithEffects(userName) {
     }
     tmp11 = tmp12;
   }
-  const obj2 = userName(9366);
+  const obj2 = userName(9371);
   const token = userName(5753).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
   const tmp7Result = userName(5753);
   const token1 = userName(5753).useToken(tmp4(575).colors.WHITE);
   const tmp7Result6 = userName(5753);
-  const displayNameStylesAccessibleColors = userName(10464).useDisplayNameStylesAccessibleColors({
+  const displayNameStylesAccessibleColors = userName(10472).useDisplayNameStylesAccessibleColors({
     displayNameStyles: tmp6,
     backgroundColor: token,
   });
@@ -246,15 +246,15 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp26Result = closure_12(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp6) {
-      if (STATIC !== tmp7(10463).EffectDisplayType.PLAIN) {
+      if (STATIC !== tmp7(10471).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           const items1 = [merged.style, tmp11];
           if (tmp7Result9.doesEffectImpactLayout(effectId)) {
             const layoutImpact = tmp26Result.layoutImpact;
           }
           if (effectId === tmp7(1400).DisplayNameEffect.GUMMY) {
-            const tmp4Result = tmp4(10467);
-            let str3 = tmp7(5407).getNodeText(userName);
+            const tmp4Result = tmp4(10475);
+            let str3 = tmp7(5405).getNodeText(userName);
             if (str3 == null) {
               str3 = "";
             }

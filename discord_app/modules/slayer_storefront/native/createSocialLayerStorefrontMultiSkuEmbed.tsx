@@ -9,7 +9,7 @@ import SocialLayerStorefrontStore from "../SocialLayerStorefrontStore.tsx";
 require = fn;
 const ThemeTypes = fn(1071).ThemeTypes;
 const InviteTypes = fn(5873).InviteTypes;
-const CodedLinkExtendedType = fn(12944).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12959).CodedLinkExtendedType;
 const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/slayer_storefront/native/createSocialLayerStorefrontMultiSkuEmbed.tsx",
@@ -19,9 +19,9 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
   let application;
   ({ skuIds, guildOrApplication } = arg0);
   const isEligibleForSocialLayerStorefrontMobileEmbed = application(
-    11904,
+    11917,
   ).getIsEligibleForSocialLayerStorefrontMobileEmbed({ location: "create_coded_link_embeds", autoTrackExposure: true });
-  let obj = application(11904);
+  let obj = application(11917);
   if (isEligibleForSocialLayerStorefrontMobileEmbed) {
     if (
       obj2.getIsEligibleForSocialLayerStorefrontMobileMultiSkuEmbed({
@@ -64,7 +64,7 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
               }
               const obj3 = {};
               let merged = Object.assign(getEmbedThemeColorsDefault(ThemeTypes.DARK).baseColors);
-              obj3.backgroundColor = tmp(14928).getSocialLayerStorefrontEmbedColors(ThemeTypes.DARK).backgroundColor;
+              obj3.backgroundColor = tmp(14947).getSocialLayerStorefrontEmbedColors(ThemeTypes.DARK).backgroundColor;
               obj3.extendedType = CodedLinkExtendedType.SOCIAL_LAYER_STOREFRONT_MULTI_SKU_EMBED;
               obj3.type = InviteTypes.GUILD;
               obj3.headerText = storefront.title;
@@ -74,9 +74,9 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
                 const tmpResult5 = tmp(5992);
               }
               obj3.headerLogoUrl = assetURL;
-              const tmpResult4 = tmp(14928);
+              const tmpResult4 = tmp(14947);
               const socialLayerStorefrontBackgroundImageURL =
-                tmp(7750).getSocialLayerStorefrontBackgroundImageURL(storefront);
+                tmp(7751).getSocialLayerStorefrontBackgroundImageURL(storefront);
               obj3.headerBackgroundImageUrl = socialLayerStorefrontBackgroundImageURL;
               const _HermesInternal = HermesInternal;
               obj3.headerAccessibilityLabel = "" + application.name + " " + storefront.title;

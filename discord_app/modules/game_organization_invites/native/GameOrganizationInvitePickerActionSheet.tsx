@@ -5,7 +5,7 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import useTrackImpressionDefault from "../../app_analytics/useTrackImpression.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import _modDef7680 from "../../../../_runtime/metro/07680__.js";
+import _modDef7681 from "../../../../_runtime/metro/07681__.js";
 import useGameOrganizationGameDefault from "../../game_organizations/useGameOrganizationGame.tsx";
 import getGameOrganizationGameDisplay from "../../game_organizations/getGameOrganizationGameDisplay.tsx";
 import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow.tsx";
@@ -29,7 +29,7 @@ function GameSection(arg0) {
     const obj4 = { uri: gameOrganizationGameIconURL };
     let tmp2Result = obj4;
   } else {
-    tmp2Result = _modDef7680;
+    tmp2Result = _modDef7681;
   }
   items = [closure_5(FastImageDefault, { source: tmp2Result, style: tmp.gameIcon })];
   const obj6 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-muted", children: null };
@@ -49,10 +49,10 @@ function GameSection(arg0) {
   return closure_6(Stack_Stack.Stack, obj2);
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const days = fn(11567).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11582).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   header: { paddingTop: nativeDefault.space.PX_8 },
   centeredText: { textAlign: "center" },
@@ -135,7 +135,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     const items2 = [tmp8(tmp6(5762).Heading, obj8)];
     const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: null };
     const intl5 = tmp6(1113).intl;
-    let str = tmp2(5297).getName(user);
+    let str = tmp2(5299).getName(user);
     if (str == null) {
       str = "";
     }
@@ -145,6 +145,6 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     obj7.children = items2;
     obj6.header = closure_6(tmp6(5761).Stack, obj7);
     obj6.children = tmp9;
-    return tmp8(tmp6(7708).ActionSheet, obj6);
+    return tmp8(tmp6(7709).ActionSheet, obj6);
   }
 }

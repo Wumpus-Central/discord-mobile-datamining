@@ -19,7 +19,7 @@ const Constants = fn(1071);
 ({ GuildFeatures: closure_10, JoinGuildSources: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   card: {
     backgroundColor: nativeDefault.colors.BG_SURFACE_RAISED,
@@ -59,7 +59,7 @@ obj2.bannerContainer = { height: 88, backgroundColor: nativeDefault.colors.CARD_
 obj2.banner = { flex: 1 };
 let obj4 = { height: 88, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT };
 obj2.content = {
-  flex: 1,
+  flexGrow: 1,
   justifyContent: "space-between",
   marginTop: 32,
   marginBottom: nativeDefault.space.PX_12,
@@ -69,7 +69,7 @@ obj2.guildIconContainer = { position: "absolute", top: 58, left: 16 };
 let size = { width: 56, height: 56, borderRadius: nativeDefault.radii.lg };
 obj2.guildIcon = size;
 let obj5 = {
-  flex: 1,
+  flexGrow: 1,
   justifyContent: "space-between",
   marginTop: 32,
   marginBottom: nativeDefault.space.PX_12,
@@ -198,7 +198,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -20,7 +20,7 @@ Constants = fn(1071);
   RPCErrors: closure_12,
   RPCCommands: map1,
 } = Constants);
-const asLaunched = fn(5437).asLaunched;
+const asLaunched = fn(5435).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -65,9 +65,9 @@ class PostMessageTransport extends EventEmitter {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
           const obj = closure_1_1(1258);
-          obj2.channel_id = closure_1_0(5163).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(5163);
-          obj2.guild_id = closure_1_0(5163).getEmbeddedActivityLocationGuildId(tmp2.location);
+          obj2.channel_id = closure_1_0(5165).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(5165);
+          obj2.guild_id = closure_1_0(5165).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });
@@ -163,7 +163,7 @@ class PostMessageTransport extends EventEmitter {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -347,7 +347,7 @@ class PostMessageTransport extends EventEmitter {
               logger2.info("Socket Validated: " + closure_132_7.id);
               c7 = 0;
               constants = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               const logger = closure_133_1.logger;
               const _HermesInternal = HermesInternal;
@@ -396,7 +396,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -443,7 +443,7 @@ class PostMessageTransport extends EventEmitter {
               c5 = 0;
               closure_131_1.disconnectSocket(closure_130_0, closure_130_1);
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             c5 = 0;
@@ -624,7 +624,7 @@ prototype["handleFrameTicketRefresh"] = function handleFrameTicketRefresh(
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "IconComponent", done: "IconComponent" };
+                                  return { value: "JSON", done: "JSON" };
                                 }
                               } else {
                                 try {
@@ -720,7 +720,7 @@ prototype["handleFrameTicketRefresh"] = function handleFrameTicketRefresh(
                                         const pendingTicketRefreshes2 = tmp59.pendingTicketRefreshes;
                                         pendingTicketRefreshes2.delete(source.iframeId);
                                         c5 = 3;
-                                        return { value: "IconComponent", done: "IconComponent" };
+                                        return { value: "JSON", done: "JSON" };
                                       }
                                     } else if (arg0 === 1) {
                                       c5 = 3;

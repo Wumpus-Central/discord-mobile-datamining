@@ -7,6 +7,7 @@ import hooks_QuestHooks from "../../hooks/QuestHooks.tsx";
 import QuestCopyHooks from "../../hooks/QuestCopyHooks.tsx";
 import QuestDockCreativeContext from "QuestDockCreativeContext.tsx";
 import QuestProgressIndicatorDefault from "../QuestProgressIndicator.tsx";
+import useQuestJoinServerBarCopy from "../QuestJoinServer/useQuestJoinServerBarCopy.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -17,8 +18,8 @@ const jsxProd = fn(21);
 const PX_8 = nativeDefault.space.PX_8;
 let c7 = "heading-sm/semibold";
 let c8 = "body-sm/medium";
-let closure_9 = fn(17204).QUEST_DOCK_COLLAPSED_HEIGHT - 2 * PX_8;
-const createStyles = fn(5242);
+let closure_9 = fn(17235).QUEST_DOCK_COLLAPSED_HEIGHT - 2 * PX_8;
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles({
   wrapper: {
     alignItems: "center",
@@ -55,36 +56,55 @@ export default noop.memo(function QuestDockEnrolledHeader() {
     activeScreen: _slicedToArray(obj3.useTaskPlatformScreen(questDockQuest, questTaskDetails), 1)[0],
     sourceQuestContent: QuestTypes.QuestContent.QUEST_BAR_MOBILE,
   };
+  const questJoinServerBarCopy = useQuestJoinServerBarCopy.useQuestJoinServerBarCopy(questDockQuest);
   const scaledTextLineHeight = useScaledTextLineHeight.useScaledTextLineHeight(variant);
-  const obj9 = { style: tmp4.wrapper, children: null };
-  const obj10 = { style: tmp4.progressIndicatorWrapper, children: null };
-  const scaledTextLineHeight1 = useScaledTextLineHeight.useScaledTextLineHeight(variant);
-  obj10.children = hasOwnProperty(QuestProgressIndicatorDefault, {
-    quest: questDockQuest,
-    size: "x-sm",
-    progress: questTaskDetails.percentComplete,
-    loading: false,
-    hasConfetti: true,
-  });
-  items = [hasOwnProperty(View, obj10)];
-  const obj12 = { style: tmp4.copy, children: null };
-  const items1 = [
-    hasOwnProperty(Text_Text.Text, {
-      variant,
-      color: "mobile-text-heading-primary",
-      lineClamp: 1,
-      maxFontSizeMultiplier: 2,
-      children: questBarTitle,
-    }),
-  ];
-  let tmp13Result = null;
-  if (scaledTextLineHeight + scaledTextLineHeight1 <= closure_9) {
-    const obj14 = { variant, color: "text-muted", lineClamp: 1, children: questBarSubtitle };
-    tmp13Result = hasOwnProperty(Text_Text.Text, obj14);
+  const obj10 = { style: tmp4.wrapper, children: null };
+  const obj11 = { style: tmp4.progressIndicatorWrapper, children: null };
+  const scaledTextLineHeight1 = useScaledTextLineHeight.useScaledTextLineHeight(variant2);
+  const obj12 = { quest: questDockQuest, size: "x-sm", progress: null, loading: false, hasConfetti: true };
+  let progress;
+  if (questJoinServerBarCopy != null) {
+    progress = questJoinServerBarCopy.progress;
   }
-  items1[1] = tmp13Result;
-  obj12.children = items1;
-  items[1] = timestampProducer(View, obj12);
-  obj9.children = items;
-  return timestampProducer(View, obj9);
+  if (progress == null) {
+    progress = questTaskDetails.percentComplete;
+  }
+  obj12.progress = progress;
+  obj11.children = hasOwnProperty(QuestProgressIndicatorDefault, obj12);
+  items = [hasOwnProperty(View, obj11)];
+  const obj13 = { style: tmp4.copy, children: null };
+  const obj14 = {
+    variant,
+    color: "mobile-text-heading-primary",
+    lineClamp: 1,
+    maxFontSizeMultiplier: 2,
+    children: null,
+  };
+  let title;
+  if (questJoinServerBarCopy != null) {
+    title = questJoinServerBarCopy.title;
+  }
+  if (title == null) {
+    title = questBarTitle;
+  }
+  obj14.children = title;
+  const items1 = [hasOwnProperty(Text_Text.Text, obj14)];
+  let tmp15Result = null;
+  if (scaledTextLineHeight + scaledTextLineHeight1 <= closure_9) {
+    const obj15 = { variant: variant2, color: "text-muted", lineClamp: 1, children: null };
+    let subtitle;
+    if (questJoinServerBarCopy != null) {
+      subtitle = questJoinServerBarCopy.subtitle;
+    }
+    if (subtitle == null) {
+      subtitle = questBarSubtitle;
+    }
+    obj15.children = subtitle;
+    tmp15Result = hasOwnProperty(Text_Text.Text, obj15);
+  }
+  items1[1] = tmp15Result;
+  obj13.children = items1;
+  items[1] = timestampProducer(View, obj13);
+  obj10.children = items;
+  return timestampProducer(View, obj10);
 });

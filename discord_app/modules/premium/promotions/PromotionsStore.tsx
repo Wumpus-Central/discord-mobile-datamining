@@ -412,14 +412,6 @@ prototype["getActiveMarketingComponentsBySurfaceUnprioritized"] =
     }
     obj = MarketingSurfaceTypeUtils;
   };
-prototype["hasPromotion"] = function hasPromotion(arg0) {
-  closure_0 = arg0;
-  let values = Object.values(closure_15);
-  return values.some((item) => {
-    const values = Object.values(item);
-    return values.some((promotionKey) => promotionKey.promotionKey === closure_1_0);
-  });
-};
 prototype["getPromotionsByPartner"] = function getPromotionsByPartner(arg0) {
   closure_0 = arg0;
   const obj = { oneTime: null, recurring: null };

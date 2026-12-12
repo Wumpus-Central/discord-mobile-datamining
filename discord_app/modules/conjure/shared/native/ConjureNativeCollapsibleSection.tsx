@@ -18,7 +18,7 @@ const PX_8 = nativeDefault.space.PX_8;
 let obj = {};
 const merged = Object.assign(fn(5779).SUBTLE_SPRING);
 obj.overshootClamping = true;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = {
   root: { gap: PX_8 },
   header: {
@@ -251,7 +251,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   if (flag2) {
     const obj4 = { style: animatedStyle1, children: null };
     const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    obj4.children = tmp29(obj10(7719).ChevronSmallRightIcon, obj6);
+    obj4.children = tmp29(obj10(7720).ChevronSmallRightIcon, obj6);
     tmp29Result = tmp29(_modDef1659.View, obj4);
   }
   const obj7 = { children: null };
@@ -304,7 +304,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
     obj.accessibilityState = obj10;
     obj.onPress = callback1;
     obj.children = tmp27Result;
-    let tmp29Result4 = tmp29(obj10(9163).PressableScale, obj);
+    let tmp29Result4 = tmp29(obj10(9168).PressableScale, obj);
   } else {
     const obj11 = { style: obj.header, children: tmp27Result };
     tmp29Result4 = tmp29(tmp30, obj11);

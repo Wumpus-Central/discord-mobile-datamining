@@ -56,7 +56,7 @@ let items = [
     code: "(function BountiesModalAdvertiserCtaTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})",
   },
   fn(5788).withTiming,
-  fn(6695).timingStandard,
+  fn(6696).timingStandard,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -76,7 +76,7 @@ let items2 = [
     code: "(function BountiesModalAdvertiserCtaTsx2(visible,cleanUp){let[withTiming,timingFast]=this.__closure;return{opacity:withTiming(visible,timingFast,'respect-motion-settings',cleanUp)};})",
   },
   fn(5788).withTiming,
-  fn(6695).timingFast,
+  fn(6696).timingFast,
 ];
 let closure_130_0;
 let closure_130_1;
@@ -101,10 +101,10 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17073).useIsBountiesModalTransitionsRefactorEnabled(
+  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17104).useIsBountiesModalTransitionsRefactorEnabled(
     QuestsExperimentLocations.VIDEO_MODAL_MOBILE,
   );
-  let obj = animatedStyle(17073);
+  let obj = animatedStyle(17104);
   items = [c4];
   let num = 0;
   const stateFromStores = animatedStyle(504).useStateFromStores(items, () => _undefined2.useReducedMotion);
@@ -118,8 +118,8 @@ export default function BountiesModalAdvertiserCta(visible) {
     animatedStyle(1659).interpolate,
     num,
     visible,
-    animatedStyle(6695).timingStandard,
-    animatedStyle(6695).timingFast,
+    animatedStyle(6696).timingStandard,
+    animatedStyle(6696).timingFast,
   ];
   animatedStyle = undefined;
   importDefault = undefined;
@@ -153,11 +153,11 @@ export default function BountiesModalAdvertiserCta(visible) {
     return <BountiesModalAdvertiserCtaContent />;
   }, items3);
   const tmp2Result = animatedStyle(1659);
-  const tmp2Result2 = animatedStyle(17074);
+  const tmp2Result2 = animatedStyle(17105);
   const visibilityTransition = tmp2Result2.useVisibilityTransition({
     visible,
-    entranceTiming: animatedStyle(6695).timingStandard,
-    exitTiming: animatedStyle(6695).timingFast,
+    entranceTiming: animatedStyle(6696).timingStandard,
+    exitTiming: animatedStyle(6696).timingFast,
   });
   let shouldRender = visibilityTransition.shouldRender;
   if (isBountiesModalTransitionsRefactorEnabled) {

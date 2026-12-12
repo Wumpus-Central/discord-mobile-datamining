@@ -63,7 +63,7 @@ function getCommandOptionComponents(option) {
             },
             children: null,
           };
-          items = [closure_1_21, channel(5297).getUserTag(user, { decoration: "never" })];
+          items = [closure_1_21, channel(5299).getUserTag(user, { decoration: "never" })];
           obj.children = items;
           return closure_1_23(user(1188).LegacyText, obj, "optionValue-" + user.name);
         }
@@ -724,11 +724,11 @@ function CommandActionsContainer(channelId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6729).SUB_COMMAND_KEY_SEPARATOR;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6730).SUB_COMMAND_KEY_SEPARATOR;
 const Constants = fn(1071);
 ({ MessageTypes: closure_16, WHITESPACE_RE: closure_17 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const ChannelAutocompleteConstants = fn(6730);
+const ChannelAutocompleteConstants = fn(6731);
 ({
   CHANNEL_SENTINEL: closure_19,
   COMMAND_SENTINEL: closure_20,
@@ -736,7 +736,7 @@ const ChannelAutocompleteConstants = fn(6730);
 } = ChannelAutocompleteConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { paddingVertical: 8, paddingHorizontal: 16, gap: 16 },
   activityIndicator: { padding: 16 },
@@ -798,7 +798,7 @@ export default function ExecutedCommandPopout(channelId) {
       const messageInteractionData = InteractionActionCreatorsAll.fetchMessageInteractionData(channelId, messageId);
     }
   }, items1);
-  const obj2 = { value: messageId(7666)(messageId(7693).EXECUTED_COMMAND).analyticsLocations, children: null };
+  const obj2 = { value: messageId(7667)(messageId(7694).EXECUTED_COMMAND).analyticsLocations, children: null };
   const obj3 = { startExpanded: true, bodyStyles: tmp.container, children: null };
   let interactionData1;
   if (stateFromStores != null) {
@@ -828,6 +828,6 @@ export default function ExecutedCommandPopout(channelId) {
     tmp9Result = closure_22(closure_5, obj7);
   }
   obj3.children = tmp9Result;
-  obj2.children = closure_22(channelId(7652).BottomSheet, obj3);
-  return closure_22(channelId(7666).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_22(channelId(7653).BottomSheet, obj3);
+  return closure_22(channelId(7667).AnalyticsLocationProvider, obj2);
 }

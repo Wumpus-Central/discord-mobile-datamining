@@ -15,7 +15,7 @@ let closure_8 = async function _openWaterwheelsInterestPicker() {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -41,8 +41,8 @@ let closure_8 = async function _openWaterwheelsInterestPicker() {
           closure_129_2 = undefined;
           closure_129_3 = function releaseOpenFlag() {
             if (dependencyMap === closure_2_7) {
-              const result = closure_0(18570).setInterestPickerOpen(false);
-              const obj = closure_0(18570);
+              const result = closure_0(18610).setInterestPickerOpen(false);
+              const obj = closure_0(18610);
             }
           };
           closure_129_4 = function cleanup() {
@@ -52,8 +52,8 @@ let closure_8 = async function _openWaterwheelsInterestPicker() {
           closure_129_5 = function handleAccountChange() {
             if (!assert.isValid()) {
               if (dependencyMap === closure_2_7) {
-                const result = closure_0(18570).setInterestPickerOpen(false);
-                const obj = closure_0(18570);
+                const result = closure_0(18610).setInterestPickerOpen(false);
+                const obj = closure_0(18610);
               }
               c4.removeChangeListener(closure_1_5);
               assert.dispose();
@@ -61,7 +61,7 @@ let closure_8 = async function _openWaterwheelsInterestPicker() {
           };
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp9) {
@@ -145,7 +145,7 @@ let closure_8 = async function _openWaterwheelsInterestPicker() {
     }
   }
 };
-let closure_6 = fn(18575).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
+let closure_6 = fn(18615).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
 let c7 = 0;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/openWaterwheelsInterestPicker.tsx");

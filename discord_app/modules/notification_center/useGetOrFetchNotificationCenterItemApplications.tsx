@@ -3,10 +3,10 @@ import useGetOrFetchApplicationsDefault from "../applications/useGetOrFetchAppli
 import noop from "../../../_runtime/metro/00019__.js";
 
 let items = [
-  fn(9091).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS,
-  fn(9091).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS_ACCEPTED,
-  fn(9091).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS,
-  fn(9091).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED,
+  fn(9096).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS,
+  fn(9096).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS_ACCEPTED,
+  fn(9096).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS,
+  fn(9096).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED,
 ];
 let set = new Set(items);
 const size = fn(2);

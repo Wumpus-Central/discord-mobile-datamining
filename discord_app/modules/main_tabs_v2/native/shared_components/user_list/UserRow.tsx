@@ -60,7 +60,7 @@ let closure_25 = async function _handleCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -195,14 +195,14 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(9023).UserRowModes;
+const UserRowModes = fn(9028).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const PlatformUtils = fn(1361);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "fileFinishedImporting" };
+  let obj = { lineHeight: "fill" };
 }
 let closure_20 = {
   CALL: "call",
@@ -214,7 +214,7 @@ let closure_20 = {
   IGNORE_SUGGESTION: "ignore-suggestion",
   TOGGLE: "toggle",
 };
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_21 = createStyles.createStyles({
   avatar: { flexShrink: 0, flexGrow: 0 },
   actions: { flexDirection: "row" },
@@ -225,7 +225,7 @@ let closure_21 = createStyles.createStyles({
   usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 },
   usernameLabel: { display: "flex", flexShrink: 1 },
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj3 = { activityText: { color: nativeDefault.colors.TEXT_SUBTLE }, gameContainer: null, gameIcon: null };
 let obj6 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj3.gameContainer = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
@@ -499,7 +499,7 @@ export default noop.memo(function UserRow(type) {
           const obj2 = {
             userId: closure_1_26.current.id,
             context: { location: status },
-            type: "IconComponent",
+            type: "JSON",
             fromFriendSuggestion: null,
           };
           user(NONE[22]).addRelationship(obj2);
@@ -602,7 +602,7 @@ export default noop.memo(function UserRow(type) {
       if (constants.DECLINE !== actionName) {
         if (constants.CANCEL !== actionName) {
           if (constants.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: null, type: "IconComponent", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: null, type: "JSON", fromFriendSuggestion: null };
             const obj7 = { location: Friends_v2 };
             obj4.context = obj7;
             RelationshipActionCreatorsDefault.addRelationship(obj4);

@@ -30,7 +30,7 @@ const require = globalThis.__r;
 require = fn;
 const QuestConstants = fn(6106);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
-const QuestDockConstants = fn(17204);
+const QuestDockConstants = fn(17235);
 ({
   QUEST_DOCK_CLOSED_HEIGHT: closure_8,
   QUEST_DOCK_COLLAPSED_HEIGHT: closure_9,
@@ -281,70 +281,80 @@ export function useQuestDockExternalOffset() {
 }
 export function useQuestDockDismissalReset(autoCloseEnabled) {
   autoCloseEnabled = autoCloseEnabled.autoCloseEnabled;
-  let setRestingQuestDockMode;
-  const context = noop.useContext(autoCloseEnabled(setRestingQuestDockMode[7]).QuestDockExternalCoordinationContext);
-  const restingQuestDockMode = context.restingQuestDockMode;
-  setRestingQuestDockMode = context.setRestingQuestDockMode;
-  const activeQuestDockMode = noop.useContext(
-    autoCloseEnabled(setRestingQuestDockMode[6]).QuestDockGestureContext,
+  const creativeId = autoCloseEnabled.creativeId;
+  let restingQuestDockMode;
+  let activeQuestDockMode;
+  const context = activeQuestDockMode.useContext(
+    autoCloseEnabled(restingQuestDockMode[7]).QuestDockExternalCoordinationContext,
+  );
+  restingQuestDockMode = context.restingQuestDockMode;
+  const setRestingQuestDockMode = context.setRestingQuestDockMode;
+  activeQuestDockMode = activeQuestDockMode.useContext(
+    autoCloseEnabled(restingQuestDockMode[6]).QuestDockGestureContext,
   ).activeQuestDockMode;
-  items = [setRestingQuestDockMode, restingQuestDockMode, activeQuestDockMode, autoCloseEnabled];
-  const effect = noop.useEffect(() => {
-    let tmp = !interval;
-    if (!interval) {
-      tmp = restingQuestDockMode.get() === constants.CLOSED;
-    }
-    let tmp4 = activeQuestDockMode.get() === constants.SOFT_DISMISSED;
-    if (tmp4) {
-      tmp4 = !autoCloseEnabled(setRestingQuestDockMode[14]).isSoftDismissed(QuestDockStore.questDockSoftDismissedAt);
-      let obj = autoCloseEnabled(setRestingQuestDockMode[14]);
-    }
-    if (!tmp) {
-      tmp = tmp4;
-    }
-    if (tmp) {
-      setRestingQuestDockMode(constants.COLLAPSED);
-    }
+  items = [setRestingQuestDockMode, restingQuestDockMode, activeQuestDockMode, autoCloseEnabled, creativeId];
+  const effect = activeQuestDockMode.useEffect(() => {
     function maybeReset() {
-      let tmp = !closure_0;
-      if (!closure_0) {
-        tmp = restingQuestDockMode.get() === constants.CLOSED;
+      if (obj.isSoftDismissed(questDockSoftDismissedAt.getQuestDockSoftDismissedAt(creativeId))) {
+        if (closure_1_2.get() !== constants.SOFT_DISMISSED) {
+          setRestingQuestDockMode(tmp13.SOFT_DISMISSED, creativeId);
+        }
+      } else {
+        let tmp3 = !closure_0;
+        if (!closure_0) {
+          tmp3 = closure_1_2.get() === constants.CLOSED;
+        }
+        let tmp8 = activeQuestDockMode.get() === constants.SOFT_DISMISSED;
+        if (!tmp8) {
+          tmp8 = closure_1_2.get() === constants.SOFT_DISMISSED;
+        }
+        if (!tmp3) {
+          tmp3 = tmp8;
+        }
+        if (tmp3) {
+          setRestingQuestDockMode(constants.COLLAPSED, creativeId);
+        }
       }
-      let tmp4 = activeQuestDockMode.get() === constants.SOFT_DISMISSED;
-      if (tmp4) {
-        tmp4 = !autoCloseEnabled(setRestingQuestDockMode[14]).isSoftDismissed(QuestDockStore.questDockSoftDismissedAt);
-        const obj = autoCloseEnabled(setRestingQuestDockMode[14]);
-      }
-      if (!tmp) {
-        tmp = tmp4;
-      }
-      if (tmp) {
-        closure_1_2(constants.COLLAPSED);
-      }
+      obj = autoCloseEnabled(restingQuestDockMode[14]);
     }
-    interval = setInterval(maybeReset, 5 * restingQuestDockMode(setRestingQuestDockMode[15]).Millis.MINUTE);
+    maybeReset();
+    const interval = setInterval(maybeReset, 5 * creativeId(restingQuestDockMode[15]).Millis.MINUTE);
     return () => {
       clearInterval(closure_0);
     };
   }, items);
 }
-export function useActionSheetPressHandler(questCreative) {
+export function useActionSheetPressHandler(questCreative, stack, arg2) {
   _require = questCreative;
+  closure_1 = stack;
+  let obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  let QUEST_BAR_MOBILE = obj.surfaceId;
+  if (QUEST_BAR_MOBILE === undefined) {
+    QUEST_BAR_MOBILE = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
+  }
+  let QUEST_BAR_MOBILE2 = obj.sourceQuestContent;
+  if (QUEST_BAR_MOBILE2 === undefined) {
+    QUEST_BAR_MOBILE2 = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
+  }
   const questImpressionId = require("ContentImpressionTrackerHooks").useQuestImpressionId();
-  items = [questCreative, questImpressionId];
-  return noop.useCallback(() => {
+  items = [questCreative, questImpressionId, stack, QUEST_BAR_MOBILE, QUEST_BAR_MOBILE2];
+  return questImpressionId.useCallback(() => {
     const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL };
     const obj = captureAdUserAction;
     const merged = Object.assign(AdCreativeUtils.getCreativeAnalyticsParams(creative));
     obj2.questContentCTA = AnalyticsTypes.QuestContentCTA.OPEN_CONTEXT_MENU;
-    obj2.surfaceId = QuestTypes.QuestContent.QUEST_BAR_MOBILE;
-    obj2.sourceQuestContent = QuestTypes.QuestContent.QUEST_BAR_MOBILE;
+    obj2.surfaceId = QUEST_BAR_MOBILE;
+    obj2.sourceQuestContent = QUEST_BAR_MOBILE2;
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(17213, dependencyMap.paths),
+      asyncRequireImpl(17244, dependencyMap.paths),
       "QuestDockContextMenuActionSheet",
       { creative, impressionId: questImpressionId },
+      closure_1,
     );
   }, items);
 }

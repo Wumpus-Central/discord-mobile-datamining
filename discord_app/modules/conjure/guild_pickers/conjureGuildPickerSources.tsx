@@ -59,8 +59,8 @@ export function conjureMemberUsername(id, stateFromStores1) {
 }
 export function useConjureMemberRequests(guildId) {
   closure_0 = guildId;
-  items = result;
-  if (result === undefined) {
+  items = memo;
+  if (memo === undefined) {
     items = [];
   }
   const items1 = [guildId];

@@ -8,7 +8,7 @@ const require = globalThis.__r;
 
 const AlertActionCreatorsDefault = tmp5(5669);
 require = fn;
-const constants = fn(5187).NotificationSettingsUpdateType;
+const constants = fn(5189).NotificationSettingsUpdateType;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, StatusTypes: closure_6 } = Constants);
 const size = fn(2);

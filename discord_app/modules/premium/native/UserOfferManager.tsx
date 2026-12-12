@@ -4,7 +4,6 @@ import UserOfferStore from "../../../stores/billing/UserOfferStore.tsx";
 import AutomaticLifecycleManager from "../../../lib/AutomaticLifecycleManager.tsx";
 
 let require = fn;
-const PaymentGateways = fn(1082).PaymentGateways;
 const prototype = function UserOfferManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;
@@ -15,23 +14,18 @@ const prototype = function UserOfferManager() {
   };
   applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
     currentUser = currentUser.getCurrentUser();
-    if (obj.isIOS()) {
-      const obj2 = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
-      const tmp4 = obj2;
-    }
     let isPremiumResult = null == currentUser || !currentUser.verified;
     if (!isPremiumResult) {
-      isPremiumResult = applyArgumentsResult(dependencyMap[5]).isPremium(currentUser);
-      const tmp2Result = applyArgumentsResult(dependencyMap[5]);
+      isPremiumResult = applyArgumentsResult(2114).isPremium(currentUser);
+      const obj = applyArgumentsResult(2114);
     }
     if (!isPremiumResult) {
       isPremiumResult = fetchingOffer.isFetchingOffer();
     }
     if (!isPremiumResult) {
-      const userOffer = applyArgumentsResult(dependencyMap[6]).fetchUserOffer("MobilePremiumOfferManager", true, tmp4);
-      const tmp2Result2 = applyArgumentsResult(dependencyMap[6]);
+      const userOffer = applyArgumentsResult(8629).fetchUserOffer("MobilePremiumOfferManager");
+      const obj2 = applyArgumentsResult(8629);
     }
-    obj = applyArgumentsResult(dependencyMap[4]);
   };
   return applyArgumentsResult;
 }.prototype;

@@ -16,9 +16,9 @@ import captureAdUserAction from "../../ads/analytics/captureAdUserAction.tsx";
 import captureAdUserActionTypes from "../../ads/analytics/captureAdUserActionTypes.tsx";
 import UsernameWithEffectsDefault from "../../display_name_styles/native/UsernameWithEffects.tsx";
 import types from "../../display_name_styles/types.tsx";
+import openBadgeDirectoryScreen from "../../badges/native/openBadgeDirectoryScreen.tsx";
 import BadgeUtils from "../../badges/BadgeUtils.tsx";
 import trackBadgeDirectoryActionDefault from "../../badges/trackBadgeDirectoryAction.tsx";
-import openBadgeDirectoryScreen from "../../badges/native/openBadgeDirectoryScreen.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import BadgeDirectoryStore from "../../badges/BadgeDirectoryStore.tsx";
@@ -452,7 +452,7 @@ function UnreadDotCutoutLayer(showDot) {
   const items1 = [tmp.cutoutLayerFill, showDot.style];
   obj2.style = items1;
   obj.children = closure_14(closure_6, obj2);
-  return closure_14(first(8837), obj);
+  return closure_14(first(8842), obj);
 }
 class ProfileBadgeRows {
   constructor(arg0) {
@@ -869,17 +869,17 @@ function GuildTag(primaryGuildOverride) {
 }
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const getBadgeName = fn(8785).getBadgeName;
-const Constants = fn(7718);
+const getBadgeName = fn(8790).getBadgeName;
+const Constants = fn(7719);
 ({ DIVIDER_DOT: closure_10, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const GuildTagBadgeSize = fn(8438).GuildTagBadgeSize;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8903).DEFAULT_PREMIUM_BADGE_ID;
+const GuildTagBadgeSize = fn(8443).GuildTagBadgeSize;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8908).DEFAULT_PREMIUM_BADGE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 let closure_18 = PX_6 + 4;
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = {
   container: { flexDirection: "column" },
   displayName: { flexDirection: "row", alignItems: "center", columnGap: 4 },
@@ -975,12 +975,12 @@ const nativeID2 = {
     guildTagHorizontalPadding: 6,
   },
 };
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_22 = createStyles.createStyles((minHeight) => {
   const obj = { container: { flexShrink: 1, minWidth: 0, minHeight } };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 const dependencyMap = createStyles.createStyles((arg0) => {
   let sum = arg0;
   if (obj.isIOS()) {

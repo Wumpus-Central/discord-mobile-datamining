@@ -10,7 +10,7 @@ import PermissionUtilsAll from "PermissionUtils.tsx";
 import UserUtilsDefault from "UserUtils.tsx";
 import RegexUtilsDefault from "RegexUtils.tsx";
 import StickersTypes from "../modules/stickers/StickersTypes.tsx";
-import fuzzysearchDefault from "../../_runtime/06631_fuzzysearch.js";
+import fuzzysearchDefault from "../../_runtime/06632_fuzzysearch.js";
 import autocompleter_sortByMatchScoreDefault from "../modules/autocompleter/sortByMatchScore.tsx";
 import GuildUtilsDefault from "GuildUtils.tsx";
 import isSoundValidDefault from "../modules/premium/sounds/soundmoji/utils/isSoundValid.tsx";
@@ -437,7 +437,7 @@ function getCategoryName(parent_id, arg1) {
 }
 const InAppNavigationRecord = fn(6105);
 ({ InAppNavigationRecord: hasOwnProperty, InAppNavigationType: closure_6 } = InAppNavigationRecord);
-const ChannelRecord = fn(5095);
+const ChannelRecord = fn(5097);
 ({
   ChannelRecordBase: map1,
   isGuildChannelType: closure_14,
@@ -447,26 +447,26 @@ const ChannelRecord = fn(5095);
   PrivateChannelRecord: closure_18,
   UnknownChannelRecord: closure_19,
 } = ChannelRecord);
-const isEveryoneRole = fn(5149).isEveryoneRole;
-let GuildChannelStore = fn(5172);
+const isEveryoneRole = fn(5151).isEveryoneRole;
+let GuildChannelStore = fn(5174);
 const GUILD_SELECTABLE_CHANNELS_KEY = GuildChannelStore.GUILD_SELECTABLE_CHANNELS_KEY;
 const GUILD_VOCAL_CHANNELS_KEY = GuildChannelStore.GUILD_VOCAL_CHANNELS_KEY;
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6629).AutocompleterResultTypes;
-const StaticChannelId = fn(5098).StaticChannelId;
+fn(6630).AutocompleterResultTypes;
+const StaticChannelId = fn(5100).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6630).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6630).default.MENTION_HERE;
-const MENTION_GAME = fn(6630).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6630).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6630).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6631).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6631).default.MENTION_HERE;
+const MENTION_GAME = fn(6631).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6631).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6631).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({
@@ -1884,7 +1884,7 @@ export default {
       query: channelTypes.query,
       guildId: channel.getGuildId(),
       limit: "isArray",
-      fuzzy: "IconComponent",
+      fuzzy: "JSON",
       filter(type) {
         let hasItem = null == channelTypes;
         if (!hasItem) {
@@ -1895,7 +1895,21 @@ export default {
       type,
       allowEmptyQueries: null,
     };
-    obj.channels = this.queryChannels(obj2).map((record) => record.record);
+    obj.channels = this.queryChannels({
+      query: channelTypes.query,
+      guildId: channel.getGuildId(),
+      limit: "isArray",
+      fuzzy: "JSON",
+      filter(type) {
+        let hasItem = null == channelTypes;
+        if (!hasItem) {
+          hasItem = channelTypes.includes(type.type);
+        }
+        return hasItem;
+      },
+      type,
+      allowEmptyQueries: null,
+    }).map((record) => record.record);
     return obj;
   },
   queryApplicationCommandChannelResults(limit) {
@@ -1990,7 +2004,7 @@ export default {
     new Set();
     items1 = [];
     closure_5 = items1;
-    const FrecencyUserSettingsActionCreators = flag(5071).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = flag(5073).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
     function _loop() {
       if ("" === closure_6) {
@@ -2071,7 +2085,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11207);
+              obj2 = flag(11220);
             }
           });
         });

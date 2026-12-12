@@ -1,5 +1,6 @@
 // discord_app/modules/search/native/components/layout/SearchScreenLayout.tsx
 import AppFreezerDefault from "../../../../panels/morphable/native/AppFreezer.tsx";
+import useSearchMessageResultsVisibilityDefault from "../../hooks/useSearchMessageResultsVisibility.tsx";
 import SearchTabsLayoutDefault from "../tabs/SearchTabsLayout.tsx";
 import AutocompleteScreenDefault from "autocomplete/AutocompleteScreen.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -18,7 +19,7 @@ function SearchFreezeContainer(visible) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ hidden: { opacity: 0 }, visible: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/layout/SearchScreenLayout.tsx");
@@ -33,6 +34,7 @@ export default noop.memo(function SearchScreenLayout(width) {
     () => SearchQueryStore.isAutocompleteVisible(searchContext),
     items1,
   );
+  useSearchMessageResultsVisibilityDefault(searchContext, !stateFromStores);
   const obj2 = { children: null };
   const obj = searchContext(504);
   const items2 = [

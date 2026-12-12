@@ -128,8 +128,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     found2 = null;
   }
   if (null != found2) {
-    let dismissibleContentShowing = tmp(9717).getDismissibleContentShowing(found2);
-    const tmpResult = tmp(9717);
+    let dismissibleContentShowing = tmp(9723).getDismissibleContentShowing(found2);
+    const tmpResult = tmp(9723);
   } else {
     dismissibleContentShowing = closure_12;
   }
@@ -150,7 +150,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     if (tmpResult7.isGuildScopedDismissibleContent(found2)) {
       guildId = found2.scope.guildId;
     }
-    tmpResult7 = tmp(9717);
+    tmpResult7 = tmp(9723);
   }
   let content;
   if (found2 != null) {
@@ -179,8 +179,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
   closure_130_7 = tmp13;
   let result = null != content;
   if (result) {
-    result = tmp(5075).isDismissibleContentBlockedByOverlay(content, first, tmp13);
-    const tmpResult9 = tmp(5075);
+    result = tmp(5077).isDismissibleContentBlockedByOverlay(content, first, tmp13);
+    const tmpResult9 = tmp(5077);
   }
   const tmpResult8 = require("OverlayTrackingUtils");
   const items5 = [DismissibleContentFrameworkStore];
@@ -269,7 +269,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     }, items7),
   };
 }
-const removeCandidateContent = fn(5082).removeCandidateContent;
+const removeCandidateContent = fn(5084).removeCandidateContent;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 let closure_12 = {};

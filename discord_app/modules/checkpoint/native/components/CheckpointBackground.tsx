@@ -5,7 +5,7 @@ let closure_3 = fn(6173).CHECKPOINT_BACKGROUND_GRADIENT;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ background: { position: "absolute", width: "100%", height: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/CheckpointBackground.tsx");
@@ -31,7 +31,7 @@ export default function CheckpointBackground(gradientStartColor) {
     }),
   ];
   const obj3 = { source: null, style: null, resizeMode: "cover" };
-  const obj4 = { uri: gradientStartColor(12629) };
+  const obj4 = { uri: gradientStartColor(12644) };
   obj3.source = obj4;
   obj3.style = tmp2.background;
   items1[1] = closure_5(gradientStartColor(5958), obj3);

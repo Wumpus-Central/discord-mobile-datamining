@@ -55,7 +55,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -84,7 +84,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
                       c3 = 1;
                       ref = 2;
                       v3 = 1;
-                      const obj6 = { value: memo2(10126).loadInAppSkus(differenceResult), done: false };
+                      const obj6 = { value: memo2(10133).loadInAppSkus(differenceResult), done: false };
                       return obj6;
                     }
                   }
@@ -156,8 +156,8 @@ function useLoadedGoogleSkuIds(memo1) {
   ];
   const effect = noop.useEffect(() => {
     c0 = true;
-    const obj = memo1(10126);
-    ({ settled, release: first } = memo1(10126).retainInAppSkus(c0));
+    const obj = memo1(10133);
+    ({ settled, release: first } = memo1(10133).retainInAppSkus(c0));
     settled.then(() => {
       if (c0) {
         closure_2((arg0) => {

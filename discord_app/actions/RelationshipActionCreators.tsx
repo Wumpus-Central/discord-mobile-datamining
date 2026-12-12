@@ -98,9 +98,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const SafetyToastType = fn(8005).SafetyToastType;
+const SafetyToastType = fn(8010).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8016).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8021).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -130,7 +130,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -292,18 +292,34 @@ let obj2 = {
       );
     });
   },
-  unblockUser(id, arg1, channelId) {
+  unblockUser(id, arg1, channelId, onError) {
     closure_0 = id;
     closure_1 = channelId;
-    return obj2.removeRelationship(id, arg1, function onSuccess() {
-      const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
-      AccessibilityAnnouncer.announce(
-        SafetyToastsUtils.getSafetyToastTypeContent(SafetyToastType.UNBLOCK_SUCCESS, closure_0, closure_1),
-      );
-    });
+    onError = undefined;
+    if (onError != null) {
+      onError = onError.onError;
+    }
+    return obj2.removeRelationship(
+      id,
+      arg1,
+      function onSuccess() {
+        const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
+        AccessibilityAnnouncer.announce(
+          SafetyToastsUtils.getSafetyToastTypeContent(SafetyToastType.UNBLOCK_SUCCESS, closure_0, closure_1),
+        );
+        if (onError != null) {
+          const onSuccess = onError.onSuccess;
+          if (onSuccess != null) {
+            onSuccess();
+          }
+        }
+      },
+      onError,
+    );
   },
-  removeRelationship(userId, context, arg2) {
+  removeRelationship(userId, context, arg2, arg3) {
     const _require = arg2;
+    closure_1 = arg3;
     const HTTP = require("HTTPUtils").HTTP;
     obj = {
       url: closure_8.USER_RELATIONSHIP(userId),
@@ -320,9 +336,12 @@ let obj2 = {
         }
       })
       .catch(() => {
-        const AccessibilityAnnouncer = closure_0(5249).AccessibilityAnnouncer;
-        const intl = closure_0(1113).intl;
-        AccessibilityAnnouncer.announce(intl.string(closure_0(1113).t.n6Jo3E));
+        const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
+        const intl = util.intl;
+        AccessibilityAnnouncer.announce(intl.string(util.t.n6Jo3E));
+        if (closure_1 != null) {
+          closure_1();
+        }
       });
   },
   updateRelationship(userId, c0) {
@@ -409,8 +428,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8010).showFailedToast();
-        const AccessibilityAnnouncer = userId(5249).AccessibilityAnnouncer;
+        channelId(8015).showFailedToast();
+        const AccessibilityAnnouncer = userId(5251).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
       });
@@ -437,8 +456,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8010).showFailedToast();
-        const AccessibilityAnnouncer = userId(5249).AccessibilityAnnouncer;
+        channelId(8015).showFailedToast();
+        const AccessibilityAnnouncer = userId(5251).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
       });

@@ -41,7 +41,7 @@ let obj = { byProject: {} };
 const PersistedStore = initializeDefault.PersistedStore;
 class ConjurePendingViewPlacementStore extends PersistedStore {}
 const prototype = ConjurePendingViewPlacementStore.prototype;
-prototype["initialize"] = function initialize(arg0) {};
+prototype["initialize"] = function initialize() {};
 prototype["getState"] = function getState() {
   return obj3;
 };

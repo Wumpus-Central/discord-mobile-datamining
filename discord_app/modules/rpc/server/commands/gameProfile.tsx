@@ -7,7 +7,7 @@ const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let closure_5 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16379);
+const CONTEXT_MENU_ICON_NAMES = fn(16407);
 obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_GAME_PROFILE, {
   scope: fn(5920).RPC_EMBEDDED_APP_SCOPE,
   handler(arg0) {
@@ -24,7 +24,7 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -53,19 +53,19 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
                       asyncGeneratorStep(async () => {
                         const gameId = tmp2;
                         closure_0 = tmp5;
-                        await v1(16401)({ gameId, applicationId });
+                        await v1(16429)({ gameId, applicationId });
                         closure_128_0 = value;
                         if (null != closure_128_0) {
                           if (!obj11.isGameDisabled(closure_128_0)) {
-                            closure_128_1 = iframeId(16371).tryValidateEmbeddedAppFrame(closure_0);
+                            closure_128_1 = iframeId(16399).tryValidateEmbeddedAppFrame(closure_0);
                             let appContextForIframeId = null;
                             if (null != closure_128_1) {
                               appContextForIframeId = null;
                               if (obj2.isEmbeddedAppFrameVisible(closure_128_1.frame)) {
-                                appContextForIframeId = iframeId(16402).getAppContextForIframeId(closure_129_0);
-                                iframeId(16402);
+                                appContextForIframeId = iframeId(16430).getAppContextForIframeId(closure_129_0);
+                                iframeId(16430);
                               }
-                              obj2 = iframeId(16397);
+                              obj2 = iframeId(16425);
                             }
                             closure_128_2 = appContextForIframeId;
                             if (null != closure_128_2) {
@@ -76,15 +76,15 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
                                 appContext: null,
                               };
                               obj10.gameProfileModalChecks = { shouldOpenGameProfile: true, gameId: closure_128_0.id };
-                              obj10.source = iframeId(9408).GameProfileSources.Frame;
+                              obj10.source = iframeId(9413).GameProfileSources.Frame;
                               obj10.appContext = closure_128_2;
-                              v1(9403).openGameProfileModal(obj10);
-                              v1(9403);
+                              v1(9408).openGameProfileModal(obj10);
+                              v1(9408);
                             }
                             c3 = 3;
-                            iframeId(16371);
+                            iframeId(16399);
                           }
-                          obj11 = iframeId(9400);
+                          obj11 = iframeId(9405);
                         }
                         return { opened: false };
                       }),

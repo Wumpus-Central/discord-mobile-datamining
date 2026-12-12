@@ -33,11 +33,11 @@ function readConjureRemoveTarget(project) {
   if (null != guild) {
     let tmp5 = guild.id === project.guild_id;
     if (tmp5) {
-      tmp5 = "in_server" === found(7846).readConjureAppServerPresence(project);
-      const obj = found(7846);
+      tmp5 = "in_server" === found(7851).readConjureAppServerPresence(project);
+      const obj = found(7851);
     }
     if (tmp5) {
-      const result = found(7846).findConjureAppChannels(guild.id, project.application_id);
+      const result = found(7851).findConjureAppChannels(guild.id, project.application_id);
       found = result.filter((item) => PermissionStore.can(constants.MANAGE_CHANNELS, item));
       const obj5 = {
         projectName: project.name,
@@ -80,14 +80,14 @@ function readConjureRemoveTarget(project) {
       obj5.channelNames = found.map(channelName);
       const found1 = result.filter((item) => !found.includes(item));
       obj5.keptChannelNames = found1.map(channelName);
-      const obj2 = found(7846);
-      const tmp6Result = found(7846);
-      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(7846).conjureProductionBotUserId(project));
+      const obj2 = found(7851);
+      const tmp6Result = found(7851);
+      obj5.canRemoveBot = tmp6Result.canRemoveConjureBot(guild, found(7851).conjureProductionBotUserId(project));
       let canRemoveConjureBotResult = null == project.preview_application_id;
       if (!canRemoveConjureBotResult) {
-        const tmp6Result5 = tmp6(7846);
-        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(7846).conjurePreviewBotUserId(project));
-        const tmp6Result6 = tmp6(7846);
+        const tmp6Result5 = tmp6(7851);
+        canRemoveConjureBotResult = tmp6Result5.canRemoveConjureBot(guild, tmp6(7851).conjurePreviewBotUserId(project));
+        const tmp6Result6 = tmp6(7851);
       }
       obj5.canRemovePreviewBot = canRemoveConjureBotResult;
       return obj5;
@@ -98,7 +98,7 @@ function readConjureRemoveTarget(project) {
 function channelName(channel) {
   return useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
 }
-const isProjectOwner = fn(5425).isProjectOwner;
+const isProjectOwner = fn(5423).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 let items = [
   ConjureProjectStore,

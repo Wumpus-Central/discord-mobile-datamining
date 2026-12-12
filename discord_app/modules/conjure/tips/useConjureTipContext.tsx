@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/tips/useConjureTipContext.tsx
 import conjureBotPermissions from "../publish/conjureBotPermissions.tsx";
-import useConjurePublishActionDefault from "../publish/useConjurePublishAction.tsx";
 import ConjurePublishTypes from "../publish/ConjurePublishTypes.tsx";
+import useConjurePublishActionDefault from "../publish/useConjurePublishAction.tsx";
 import conjureTipDismissals from "conjureTipDismissals.tsx";
 import conjureTipImpressions from "conjureTipImpressions.tsx";
 import conjureTipTurn from "conjureTipTurn.tsx";
@@ -15,7 +15,7 @@ import ConjureSettingsStore from "../settings/ConjureSettingsStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureRemixSettingsRequestDefault = tmp(19254);
+const useConjureRemixSettingsRequestDefault = tmp(19301);
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
@@ -36,8 +36,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const atResult = arr.at(-1);
   let entryActivityAtResult = null;
   if (null != atResult) {
-    entryActivityAtResult = tmp4(19253).entryActivityAt(atResult);
-    let tmp4Result = tmp4(19253);
+    entryActivityAtResult = tmp4(19300).entryActivityAt(atResult);
+    let tmp4Result = tmp4(19300);
   }
   let obj = require("initialize");
   const conjureChatVisitOpenedAt = require("conjurePublishEvalVisit").useConjureChatVisitOpenedAt(projectId);
@@ -177,7 +177,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
     if (!tmp4Result27.hasOpenAsk(newestSettledTurnResult)) {
       tmp22 = newestSettledTurnResult;
     }
-    tmp4Result27 = tmp4(19253);
+    tmp4Result27 = tmp4(19300);
   }
   let tmp23 = null;
   if (null != newestSettledTurnResult) {
@@ -188,7 +188,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
         tmp23 = newestSettledTurnResult;
       }
     }
-    tmp4Result28 = tmp4(19253);
+    tmp4Result28 = tmp4(19300);
   }
   let type;
   if (atResult != null) {
@@ -238,8 +238,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   if (!hasRunningTurnResult) {
     let hasOpenAskResult = null != newestSettledTurnResult;
     if (hasOpenAskResult) {
-      hasOpenAskResult = tmp4(19253).hasOpenAsk(newestSettledTurnResult);
-      const tmp4Result32 = tmp4(19253);
+      hasOpenAskResult = tmp4(19300).hasOpenAsk(newestSettledTurnResult);
+      const tmp4Result32 = tmp4(19300);
     }
     hasRunningTurnResult = hasOpenAskResult;
   }

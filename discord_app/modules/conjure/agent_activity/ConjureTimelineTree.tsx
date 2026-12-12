@@ -21,6 +21,7 @@ function buildTimelineTree(steps, arg1) {
     flag = true;
   }
   let task;
+  scanTurnColumn = undefined;
   c11 = undefined;
   c12 = undefined;
   function ensure(taskId, id, arg2, segment) {
@@ -128,8 +129,8 @@ function buildTimelineTree(steps, arg1) {
   let sum1 = 0;
   const map2 = new Map();
   const map3 = new Map();
-  const segmentOf = ensure(steps).segmentOf;
-  closure_9 = (function cancelledLaneIds(steps) {
+  const segmentOf = scanTurnColumn(steps).segmentOf;
+  scanTurnColumn = (function cancelledLaneIds(steps) {
     set = new Set();
     const iter = steps[Symbol.iterator]();
     const nextResult = iter.next();
@@ -474,6 +475,22 @@ function unkeyed(append_detail, append_detail_error, detail_driven_by) {
     return { text };
   });
 }
+function currentStep(steps) {
+  let tmp;
+  const iter = steps[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp5 = null == tmp;
+    if (!tmp5) {
+      tmp5 = tmp3.touched > tmp.touched;
+    }
+    if (tmp5) {
+      tmp = nextResult;
+    }
+    continue;
+  }
+  return tmp;
+}
 function scanTurnColumn(arr) {
   items = [];
   const segmentOf = [];
@@ -675,27 +692,59 @@ export function describeNode(currentStepResult) {
   return intl.string(t8skVB);
 }
 export { buildTimelineTree };
-export function currentStep(steps) {
-  let tmp;
-  const iter = steps[Symbol.iterator]();
-  const nextResult = iter.next();
-  while (iter !== undefined) {
-    let tmp5 = null == tmp;
-    if (!tmp5) {
-      tmp5 = tmp3.touched > tmp.touched;
-    }
-    if (tmp5) {
-      tmp = nextResult;
-    }
-    continue;
-  }
-  return tmp;
-}
+export { currentStep };
 export function streamedContent(steps) {
   return scanTurnColumn(steps).items;
 }
 export { segmentDurations };
 export { sharedTimelineTree };
+export function currentStepLine(steps) {
+  value = weakMap1.get(steps);
+  if (null == value) {
+    const obj2 = {};
+    const result = weakMap1.set(steps, obj2);
+    value = obj2;
+  }
+  let active = value.active;
+  if (active == null) {
+    const tmp4 = buildTimelineTree(steps, { turnActive: true });
+    value.active = tmp4;
+    active = tmp4;
+  }
+  const tmp5 = currentStep(active.steps);
+  if (null != tmp5) {
+    if ("running" === tmp5.status) {
+      if (null != tmp5.currentAction) {
+        if ("" !== tmp5.currentAction) {
+          const currentAction = tmp5.currentAction;
+        }
+        let labelText = tmp5.labelText;
+      }
+    }
+    if (null == tmp5.labelText) {
+      let t8skVB;
+      if (null != tmp5.labelKey) {
+        t8skVB = weakMap1[tmp5.labelKey];
+      }
+      const intl = util.intl;
+      if (t8skVB == null) {
+        t8skVB = _modDef4381.t8skVB;
+      }
+      labelText = intl.string(t8skVB);
+    }
+  } else {
+    const tasks = active.tasks;
+    const found = tasks.find((task) => null != task.task.groupLabel);
+    let groupLabel;
+    if (found != null) {
+      groupLabel = found.task.groupLabel;
+    }
+    if (groupLabel == null) {
+      groupLabel = null;
+    }
+    return groupLabel;
+  }
+}
 export function turnSegments(steps, arg1) {
   let hasItem;
   let tmp26;

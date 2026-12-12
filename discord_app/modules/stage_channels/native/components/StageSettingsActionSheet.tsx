@@ -18,7 +18,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_10, UserSettingsSections: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { marginTop: 8 },
   icon: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT },

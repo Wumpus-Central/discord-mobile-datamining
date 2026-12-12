@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import ChannelPickerActionSheetDefault from "../../../channel/native/ChannelPickerActionSheet.tsx";
 import useConjurePatchNotesComposerDefault from "../useConjurePatchNotesComposer.tsx";
+import ChannelPickerActionSheetDefault from "../../../channel/native/ChannelPickerActionSheet.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const ConjurePublishNotesSheet = "ConjurePublishNotesSheet";
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   container: { gap: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 },
   notesSection: null,
@@ -96,7 +96,7 @@ export default function ConjurePublishNotesSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -144,7 +144,7 @@ export default function ConjurePublishNotesSheet(guildId) {
   let obj2 = { title: null };
   let intl = guildId(1113).intl;
   obj2.title = intl.formatToPlainString(_modDef4381.lsYQII, { projectName });
-  obj.header = closure_10(guildId(7651).BottomSheetTitleHeader, obj2);
+  obj.header = closure_10(guildId(7652).BottomSheetTitleHeader, obj2);
   let obj3 = { style: tmp.container, children: null };
   let tmp14Result = null;
   if (channels.length > 0) {
@@ -180,7 +180,7 @@ export default function ConjurePublishNotesSheet(guildId) {
     obj5.value = str;
     obj5.onChange = callback;
     obj5.disabled = sending;
-    const items3 = [closure_10(tmp13(7454).TextArea, obj5)];
+    const items3 = [closure_10(tmp13(7455).TextArea, obj5)];
     const intl6 = tmp13(1113).intl;
     if (null != selectedChannel) {
       const _HermesInternal = HermesInternal;
@@ -220,6 +220,6 @@ export default function ConjurePublishNotesSheet(guildId) {
   items4[1] = closure_11(markEdited, obj8);
   obj3.children = items4;
   obj.children = closure_11(markEdited, obj3);
-  return closure_10(guildId(7708).ActionSheet, obj);
+  return closure_10(guildId(7709).ActionSheet, obj);
 }
 export const CONJURE_PUBLISH_NOTES_SHEET_KEY = "ConjurePublishNotesSheet";

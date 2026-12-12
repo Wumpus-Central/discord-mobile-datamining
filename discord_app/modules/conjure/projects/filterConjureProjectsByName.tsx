@@ -3,8 +3,8 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/projects/filterConjureProjectsByName.tsx");
 
-export function filterConjureProjectsByName(conjureProjectsByActivity, str) {
-  const trimmed = str.trim();
+export function filterConjureProjectsByName(conjureProjectsByActivity, first1) {
+  const trimmed = first1.trim();
   let toLocaleLowerCaseResult = trimmed.toLocaleLowerCase();
   let found = conjureProjectsByActivity;
   if ("" !== toLocaleLowerCaseResult) {

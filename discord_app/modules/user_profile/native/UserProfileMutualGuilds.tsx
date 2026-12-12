@@ -5,10 +5,10 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const UserProfileSections = fn(8785).UserProfileSections;
+const UserProfileSections = fn(8790).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({
   container: { flexDirection: "row", columnGap: 4, flexWrap: "wrap" },
   section: { flexDirection: "row", alignItems: "center", columnGap: 6 },
@@ -19,9 +19,9 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 export default function UserProfileMutualGuilds(user) {
   user = user.user;
   const tmp = closure_7();
-  const trackUserProfileAction = user(8899).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const mutualGuilds = trackUserProfileAction(11883)(user).mutualGuilds;
-  if (trackUserProfileAction(11882)(user)) {
+  const trackUserProfileAction = user(8904).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const mutualGuilds = trackUserProfileAction(11896)(user).mutualGuilds;
+  if (trackUserProfileAction(11895)(user)) {
     if (null != mutualGuilds) {
       if (0 !== mutualGuilds.length) {
         const substr = mutualGuilds.slice(0, 3);
@@ -33,14 +33,14 @@ export default function UserProfileMutualGuilds(user) {
           onPress() {
             trackUserProfileAction({ action: "PRESS_SECTION", section: UserProfileSections.MUTUAL_GUILDS });
             ActionSheetActionCreatorsDefault.openLazy(
-              asyncRequireImpl(13619, dependencyMap.paths),
+              asyncRequireImpl(13635, dependencyMap.paths),
               "UserProfileMutualGuildsActionSheet",
               {
                 user,
                 onPressMutualGuild(arg0) {
                   closure_1_1({ action: "PRESS_MUTUAL_GUILD" });
-                  user(9007).transitionToGuild(arg0);
-                  const obj = user(9007);
+                  user(9012).transitionToGuild(arg0);
+                  const obj = user(9012);
                   trackUserProfileAction(5671).hideAllActionSheets();
                 },
               },
@@ -50,23 +50,23 @@ export default function UserProfileMutualGuilds(user) {
           children: null,
         };
         const obj4 = {
-          size: tmp2(6707).GuildIconSizes.XXSMALL,
+          size: tmp2(6708).GuildIconSizes.XXSMALL,
           totalCount: mapped.length,
           names: mapped.map((name) => name.name),
           children: mapped.map((guild) => {
-            const obj = { guild, size: user(6707).GuildIconSizes.XXSMALL };
-            return closure_1_5(trackUserProfileAction(6707), obj, guild.id);
+            const obj = { guild, size: user(6708).GuildIconSizes.XXSMALL };
+            return closure_1_5(trackUserProfileAction(6708), obj, guild.id);
           }),
         };
-        items = [closure_5(tmp2(13635).GuildIconPile, obj4)];
+        items = [closure_5(tmp2(13651).GuildIconPile, obj4)];
         const obj5 = {
           variant: "body-sm/medium",
           color: "text-default",
-          children: trackUserProfileAction(11885)(mutualGuilds.length),
+          children: trackUserProfileAction(11898)(mutualGuilds.length),
         };
         items[1] = closure_5(tmp2(5762).Text, obj5);
         obj3.children = items;
-        obj2.children = closure_6(tmp2(6865).PressableOpacity, obj3);
+        obj2.children = closure_6(tmp2(6866).PressableOpacity, obj3);
         return closure_5(View, obj2);
       }
     }

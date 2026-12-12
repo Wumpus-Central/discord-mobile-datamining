@@ -15,7 +15,7 @@ const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_9 = fn(1073).CollectiblesMobileShopScreen;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   root: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   background: StyleSheet.absoluteFillObject,
@@ -94,7 +94,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
     children: null,
   };
   const callback2 = noop.useCallback(() => _undefined(true), []);
-  obj3.children = closure_10(onClose(14600).OrbsRewardBackground, { style: tmp.background, onReady: callback2 });
+  obj3.children = closure_10(onClose(14617).OrbsRewardBackground, { style: tmp.background, onReady: callback2 });
   const items2 = [closure_10(View, obj3), ,];
   let tmp14Result = !tmp12Result;
   if (!tmp12Result) {
@@ -106,10 +106,10 @@ export default function NitroOrbsDeliveredModal(arg0) {
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: null };
     const obj6 = { style: tmp.header, children: null };
     const obj7 = { onPress: onClose, variant: "overlay" };
-    obj6.children = closure_10(onClose(7709).ActionSheetCloseButton, obj7);
+    obj6.children = closure_10(onClose(7710).ActionSheetCloseButton, obj7);
     const items3 = [closure_10(View, obj6), ,];
     const obj8 = { style: tmp.body, children: null };
-    const obj9 = { source: tmp2(15295), style: tmp.orbGraphic, resizeMode: "contain" };
+    const obj9 = { source: tmp2(15317), style: tmp.orbGraphic, resizeMode: "contain" };
     const items4 = [closure_10(tmp2(5958), obj9)];
     const obj10 = { children: null };
     const obj11 = { variant: "heading-lg/semibold", color: "text-overlay-light", style: tmp.title, children: null };
@@ -140,7 +140,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
     obj15.children = items6;
     items3[2] = closure_11(View, obj15);
     rect.children = items3;
-    tmp12Result = closure_11(onClose(7624).SafeAreaPaddingView, rect);
+    tmp12Result = closure_11(onClose(7625).SafeAreaPaddingView, rect);
     const tmp2Result = tmp2(5958);
   }
   items2[2] = tmp12Result;

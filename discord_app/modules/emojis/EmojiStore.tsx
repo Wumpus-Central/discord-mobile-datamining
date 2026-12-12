@@ -67,7 +67,7 @@ let closure_39 = async function _loadSavedEmojis() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -93,7 +93,7 @@ let closure_39 = async function _loadSavedEmojis() {
               c2 = 1;
               c3 = 1;
               const obj6 = {
-                value: React(5140).tryLoadOrResetCacheGatewayAsync("EmojiStore.loadSavedEmojis", async () =>
+                value: React(5142).tryLoadOrResetCacheGatewayAsync("EmojiStore.loadSavedEmojis", async () =>
                   closure_1(10).timeAsync("\u{1F4BE}", "loadSavedEmojis", async () =>
                     closure_2_1(6122).getAsync(closure_1_0),
                   ),
@@ -341,7 +341,7 @@ function handleRoleUpdate(guildId) {
         importDefaultResult31.compute();
       }
     }
-    obj = closure_0(5164);
+    obj = closure_0(5166);
   }
   return false;
 }
@@ -408,7 +408,7 @@ prototype["isUsable"] = function isUsable(emoji) {
         return roles.includes(item);
       });
       if (!someResult) {
-        let result = emoji(5196).isPurchasableRoleSubscriptionEmoji(emoji);
+        let result = emoji(5198).isPurchasableRoleSubscriptionEmoji(emoji);
         if (result) {
           let _canSeeServerSubIAP = self._canSeeServerSubIAP;
           if (!_canSeeServerSubIAP) {
@@ -417,7 +417,7 @@ prototype["isUsable"] = function isUsable(emoji) {
           result = _canSeeServerSubIAP;
         }
         someResult = result;
-        obj = emoji(5196);
+        obj = emoji(5198);
       }
       tmp6 = someResult;
     }
@@ -903,7 +903,7 @@ prototype2["getEmojiInPriorityOrderWithoutFetchingLatest"] = function getEmojiIn
   const frequentlyUsedReactionEmojisWithoutFetchingLatest = this.getFrequentlyUsedReactionEmojisWithoutFetchingLatest();
   set = new Set();
   const favoriteEmojisWithoutFetchingLatest = this.favoriteEmojisWithoutFetchingLatest;
-  const combined = favoriteEmojisWithoutFetchingLatest.concat(frequentlyUsedReactionEmojisWithoutFetchingLatest);
+  combined = favoriteEmojisWithoutFetchingLatest.concat(frequentlyUsedReactionEmojisWithoutFetchingLatest);
   return combined.filter((item) => {
     const hasItem = set.has(item);
     let flag = !hasItem;
@@ -1028,9 +1028,9 @@ let merged = Object.assign({
   },
   afterCompute() {
     closure_0();
-    items = [...closure_23];
+    items = [...closure_2_23];
     if (!obj.some(closure_2_34, (hasUsableEmoji) => hasUsableEmoji.hasUsableEmoji())) {
-      items.splice(args.indexOf(nativeID2.CUSTOM), 1);
+      items.splice(dependencyMap.indexOf(nativeID2.CUSTOM), 1);
     }
     obj = applyDefault;
   },
@@ -1074,9 +1074,9 @@ const merged1 = Object.assign({
   },
   afterCompute() {
     closure_0();
-    items = [...closure_23];
+    items = [...closure_2_23];
     if (!obj.some(closure_2_34, (hasUsableEmoji) => hasUsableEmoji.hasUsableEmoji())) {
-      items.splice(args.indexOf(nativeID2.CUSTOM), 1);
+      items.splice(dependencyMap.indexOf(nativeID2.CUSTOM), 1);
     }
     obj = applyDefault;
   },
@@ -1358,7 +1358,7 @@ prototype3["searchWithoutFetchingLatest"] = function searchWithoutFetchingLatest
       if (!tmp5) {
         let tmp6 = _slicedToArray;
         if (_slicedToArray) {
-          tmp6 = emoji.type !== channel(5191).EmojiTypes.UNICODE;
+          tmp6 = emoji.type !== channel(5193).EmojiTypes.UNICODE;
         }
         tmp5 = tmp6;
       }

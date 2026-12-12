@@ -1,10 +1,10 @@
 // discord_app/modules/conjure/publish/ConjurePublishActionCreators.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
-import ConjureAnalytics from "../shared/ConjureAnalytics.tsx";
-import ConjurePreviewActionCreators from "../preview/ConjurePreviewActionCreators.tsx";
 import ApplicationWidgetConfigActions from "../../application_widget/ApplicationWidgetConfigActions.tsx";
 import UserApplicationIdentityActionCreatorsDefault from "../../user_application_identity/UserApplicationIdentityActionCreators.tsx";
+import ConjureAnalytics from "../shared/ConjureAnalytics.tsx";
+import ConjurePreviewActionCreators from "../preview/ConjurePreviewActionCreators.tsx";
 import conjureLiveRelaunch from "../live_reload/conjureLiveRelaunch.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import ApplicationWidgetConfigStore from "../../application_widget/ApplicationWidgetConfigStore.tsx";
@@ -35,7 +35,7 @@ let closure_11 = async function _unpublishProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_11 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -129,7 +129,7 @@ let closure_12 = async function _unpublishLiveApp(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -235,7 +235,7 @@ let closure_13 = async function _refreshPublishedProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -270,7 +270,7 @@ let closure_13 = async function _refreshPublishedProject(arg0) {
           closure_130_15 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -443,7 +443,7 @@ let closure_16 = async function _refreshPublishedApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -507,7 +507,7 @@ let closure_16 = async function _refreshPublishedApplication() {
             })(closure_131_3);
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp27) {
         c6 = tmp;

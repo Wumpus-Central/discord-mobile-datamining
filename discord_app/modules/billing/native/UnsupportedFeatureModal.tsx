@@ -14,7 +14,7 @@ export default function UnsupportedFeatureModal(onDismiss) {
   let obj2 = { Unsupported: null };
   const obj3 = {
     title: onDismiss.title,
-    headerLeft: onDismiss(6884).getHeaderCloseButton(function handleClose() {
+    headerLeft: onDismiss(6885).getHeaderCloseButton(function handleClose() {
       ModalActionCreatorsDefault.pop();
       if (onDismiss != null) {
         onDismiss();
@@ -31,5 +31,5 @@ export default function UnsupportedFeatureModal(onDismiss) {
   };
   obj2.Unsupported = obj3;
   obj.screens = obj2;
-  return jsx(onDismiss(7368).Navigator, { initialRouteName: "Unsupported", screens: null });
+  return jsx(onDismiss(7369).Navigator, { initialRouteName: "Unsupported", screens: null });
 }

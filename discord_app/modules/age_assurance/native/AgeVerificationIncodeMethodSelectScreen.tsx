@@ -8,10 +8,10 @@ const require = globalThis.__r;
 
 const require = fn;
 const VerificationMethod = fn(5897).VerificationMethod;
-let closure_8 = fn(8035).buildIncodeParamsInjection;
+let closure_8 = fn(8040).buildIncodeParamsInjection;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles({
   container: { alignSelf: "stretch" },
   header: { textAlign: "center" },
@@ -41,7 +41,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
       justify: "center",
       spacing: 16,
       style: tmp5.loadingContainer,
-      children: closure_9(tmp7(6701).ActivityIndicator, { size: "large" }),
+      children: closure_9(tmp7(6702).ActivityIndicator, { size: "large" }),
     };
     obj2.children = closure_9(tmp7(5761).Stack, obj3);
     obj.children = closure_9(ModalContent, obj2);
@@ -150,7 +150,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
   } else {
     let obj4 = { align: "stretch", spacing: 24, style: tmp5.container, children: null };
     let obj5 = { align: "center", justify: "center", spacing: 16, children: null };
-    const items1 = [closure_9(tmp7(8045).ShieldSpotIllustration, { height: 100, width: 177 })];
+    const items1 = [closure_9(tmp7(8050).ShieldSpotIllustration, { height: 100, width: 177 })];
     let obj6 = { align: "center", justify: "center", spacing: 8, children: null };
     let obj7 = {
       accessibilityRole: "header",
@@ -186,7 +186,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     obj11.onPress = function onPress() {
       closure_4(VerificationMethod.FACIAL_AGE_ESTIMATION);
     };
-    const items4 = [closure_9(tmp7(6856).TableRow, obj11)];
+    const items4 = [closure_9(tmp7(6857).TableRow, obj11)];
     const obj12 = { arrow: true, label: null, subLabel: null, onPress: null };
     const intl6 = tmp7(1113).intl;
     obj12.label = intl6.string(trustedOrigin(3603)["NeVlw/"]);
@@ -195,9 +195,9 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     obj12.onPress = function onPress() {
       closure_4(VerificationMethod.ID_VERIFICATION);
     };
-    items4[1] = closure_9(tmp7(6856).TableRow, obj12);
+    items4[1] = closure_9(tmp7(6857).TableRow, obj12);
     obj10.children = items4;
-    items3[2] = closure_10(tmp7(6947).TableRowGroup, obj10);
+    items3[2] = closure_10(tmp7(6948).TableRowGroup, obj10);
     obj4.children = items3;
     obj2.children = closure_10(tmp7(5761).Stack, obj4);
     obj.children = closure_9(ModalContent, obj2);

@@ -13,10 +13,10 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   row: {
-    height: fn(6942).NAV_BAR_HEIGHT,
+    height: fn(6943).NAV_BAR_HEIGHT,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
@@ -25,7 +25,7 @@ let obj2 = {
   logOut: null,
 };
 let obj3 = {
-  height: fn(6942).NAV_BAR_HEIGHT,
+  height: fn(6943).NAV_BAR_HEIGHT,
   flexDirection: "row",
   alignItems: "center",
   justifyContent: "center",

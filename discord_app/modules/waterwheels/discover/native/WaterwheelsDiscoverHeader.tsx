@@ -22,7 +22,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOWER = arg0;
   const obj = {
@@ -159,9 +159,9 @@ export default function WaterwheelsDiscoverHeader(status) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1113).intl;
     obj4.accessibilityLabel = intl2.string(tmp4(2689).SCFT8N);
-    obj4.icon = closure_7(tmp(7919).GameControllerIcon, { size: "sm" });
+    obj4.icon = closure_7(tmp(7924).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8100).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8105).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = {

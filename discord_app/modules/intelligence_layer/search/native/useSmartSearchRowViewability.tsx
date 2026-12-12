@@ -1,48 +1,29 @@
 // discord_app/modules/intelligence_layer/search/native/useSmartSearchRowViewability.tsx
-import useChatLayoutDefault from "../../../chat/native/useChatLayout.tsx";
 import SearchSessionAnalyticsManagerDefault from "../../../search/managers/native/SearchSessionAnalyticsManager.tsx";
 import SmartSearchAnalyticsManagerDefault from "../SmartSearchAnalyticsManager.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AppStateStore from "../../../../stores/native/AppStateStore.tsx";
+
+const require = globalThis.__r;
 
 const require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchRowViewability.tsx");
 
 export function useSmartSearchRowViewability() {
-  const currentNavigationRouteName = stateFromStores(5417).useCurrentNavigationRouteName();
-  const context = noop.useContext(stateFromStores(13428).SwipeForMemberListContext);
-  const obj = stateFromStores(5417);
-  const isFocused = stateFromStores(1507).useIsFocused();
-  let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;
-  const obj3 = stateFromStores(1507);
-  let tmp6 = null != stateFromStores(5417).coerceChannelRoute({ name: currentNavigationRouteName });
-  if (!tmp6) {
-    if (isChatLockedOpen) {
-      const obj5 = { name: currentNavigationRouteName };
-      isChatLockedOpen = null != tmp(5417).coerceGuildsRoute(obj5);
-      const tmpResult = tmp(5417);
-    }
-    tmp6 = isChatLockedOpen;
-  }
-  let tmp7 = isFocused;
-  if (null != context) {
-    tmp7 = context.isPanelActive && tmp6;
-    const tmp8 = context.isPanelActive && tmp6;
-  }
-  closure_129_0 = tmp7;
-  items = [tmp7];
+  const tmp = stateFromStores(19578)();
+  _require = tmp;
+  items = [tmp];
   const effect = noop.useEffect(() => {
     const result = SmartSearchAnalyticsManagerDefault.setIsNavigationFocused(
-      stateFromStores,
+      closure_0,
       SearchSessionAnalyticsManagerDefault,
     );
   }, items);
-  const obj4 = stateFromStores(5417);
   const items1 = [AppStateStore];
-  stateFromStores = stateFromStores(504).useStateFromStores(items1, () => {
+  stateFromStores = require("initialize").useStateFromStores(items1, () => {
     state = state.getState();
-    return state === stateFromStores(dependencyMap[9]).AppStates.ACTIVE;
+    return state === closure_0(dependencyMap[6]).AppStates.ACTIVE;
   });
   const items2 = [stateFromStores];
   const effect1 = noop.useEffect(() => {
@@ -50,9 +31,8 @@ export function useSmartSearchRowViewability() {
   }, items2);
   const effect2 = noop.useEffect(
     () => () => {
-      closure_1_1(13335).setIsRowViewable(false, closure_1_1(13330));
+      stateFromStores(13351).setIsRowViewable(false, stateFromStores(13345));
     },
     [],
   );
-  const tmpResult2 = stateFromStores(504);
 }

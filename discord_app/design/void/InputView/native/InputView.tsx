@@ -41,7 +41,7 @@ get_ActivityIndicator = fn(17);
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = {
   disabled: { opacity: 0.5 },
   topContainer: { minHeight: 16, alignItems: "center", flexDirection: "row", marginBottom: 5, flexWrap: "wrap" },
@@ -485,7 +485,7 @@ prototype["render"] = function render() {
   obj.children = refs(hasOwnProperty, obj2);
   return React6(metroImportDefault, obj);
 };
-InputView.contextType = fn(5302).ThemeContext;
+InputView.contextType = fn(5304).ThemeContext;
 InputView.defaultProps = {
   showBorder: true,
   value: "",

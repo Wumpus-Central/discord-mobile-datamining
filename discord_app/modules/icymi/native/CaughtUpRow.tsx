@@ -14,7 +14,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = module_1659.createAnimatedComponent(fn(5762).Text);
-const createICYMIStyles = fn(18886);
+const createICYMIStyles = fn(18926);
 let closure_10 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = { container: { flex: 1, display: "flex", alignItems: "center", justifyContent: "center", marginVertical: nativeDefault.space.PX_32 }, textContainer: null, recommendedGuildsContainer: null, iconWrapper: null, icon: null, headerText: null, subtitleText: null, buttonContainer: null, gradient: null };
   const obj2 = { flex: 1, display: "flex", alignItems: "center", justifyContent: "center", marginVertical: nativeDefault.space.PX_32 };
@@ -68,7 +68,7 @@ export default function ExploreServersRow(visible) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -83,14 +83,14 @@ export default function ExploreServersRow(visible) {
             return obj3;
           } else {
             dependencyMap(true);
-            v1(8993).itemInteracted("caught_up", "caught_up", "press_explore");
-            const obj5 = v1(8993);
+            v1(8998).itemInteracted("caught_up", "caught_up", "press_explore");
+            const obj5 = v1(8998);
             const obj4 = { itemId: "caught_up", itemType: "caught_up", actionParameters: { actionGestureType: "press", actionTargetElement: "browse_servers_button", actionIntentType: "open", actionDestinationType: null } };
-            v1(8993).feedItemActioned(obj4);
-            const obj6 = v1(8993);
+            v1(8998).feedItemActioned(obj4);
+            const obj6 = v1(8998);
             v1 = 1;
             dependencyMap = 1;
-            const obj7 = { value: tmp4(18903).maybeFetchGuildDiscoveryCategories(), done: false };
+            const obj7 = { value: tmp4(18943).maybeFetchGuildDiscoveryCategories(), done: false };
             return obj7;
           }
         } else if (arg0 === 1) {
@@ -109,7 +109,7 @@ export default function ExploreServersRow(visible) {
             }, 500);
           }, 100);
           dependencyMap = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         dependencyMap = tmp;
