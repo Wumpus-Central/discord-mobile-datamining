@@ -1,6 +1,6 @@
-// === Module 15840: UserProfileActivityButtons ===
+// === Module 15841: UserProfileActivityButtons ===
 
-// Module 15840 (UserProfileActivityButtons)
+// Module 15841 (UserProfileActivityButtons)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -17,9 +17,9 @@ import StageChannelModalActionCreators from "StageChannelModalActionCreators" /*
 import isStreamingDefault from "isStreaming" /* 8903 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 12278 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 15841 */;
-import getActivityJoinability from "getActivityJoinability" /* 15842 */;
-import getStreamURLDefault from "getStreamURL" /* 15843 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 15842 */;
+import getActivityJoinability from "getActivityJoinability" /* 15843 */;
+import getStreamURLDefault from "getStreamURL" /* 15844 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -357,7 +357,7 @@ export function CustomActivityButton(index) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -400,13 +400,13 @@ export function CustomActivityButton(index) {
                       if (closure_128_0.button_urls.length <= closure_129_2) {
                         c3 = 0;
                         c5 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       } else {
                         closure_128_1 = closure_128_0.button_urls[closure_129_2];
                         if (typeof closure_128_1 !== "string") {
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: null };
                         } else {
                           closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
                           let protocol;
@@ -439,7 +439,7 @@ export function CustomActivityButton(index) {
                     }
                     c3 = 0;
                     c5 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp20) {
                   if (tmp4 === c3) {
@@ -466,7 +466,7 @@ export function CustomActivityButton(index) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -509,13 +509,13 @@ export function CustomActivityButton(index) {
                       if (closure_128_0.button_urls.length <= closure_129_2) {
                         c3 = 0;
                         c5 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       } else {
                         closure_128_1 = closure_128_0.button_urls[closure_129_2];
                         if (typeof closure_128_1 !== "string") {
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: null };
                         } else {
                           closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
                           let protocol;
@@ -548,7 +548,7 @@ export function CustomActivityButton(index) {
                     }
                     c3 = 0;
                     c5 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp20) {
                   if (tmp4 === c3) {

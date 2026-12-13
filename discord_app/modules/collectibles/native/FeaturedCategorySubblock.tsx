@@ -1,11 +1,11 @@
-// === Module 18095: FeaturedCategorySubblock ===
+// === Module 18096: FeaturedCategorySubblock ===
 
-// Module 18095 (FeaturedCategorySubblock)
+// Module 18096 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 18090 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 18091 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
 
@@ -47,8 +47,8 @@ export default function _default(subblock) {
     const _Date = Date;
     date = new Date(unpublishedAt);
   }
-  let obj6 = { onChange: subblock(18086).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
-  let obj5 = subblock(18086);
+  let obj6 = { onChange: subblock(18087).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
+  let obj5 = subblock(18087);
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, activeOpacity: 0.8, androidRippleConfig: null, hitSlop: 8, onPress: null, style: null, children: null };
   const intl = tmp2(1113).intl;
   obj7.accessibilityLabel = intl.formatToPlainString(subblock(1113).t.FNtLb3, { category: subblock.name });

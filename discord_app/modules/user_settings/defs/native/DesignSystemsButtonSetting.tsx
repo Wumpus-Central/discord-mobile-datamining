@@ -1,6 +1,6 @@
-// === Module 17980: DesignSystemsButtonSetting ===
+// === Module 17981: DesignSystemsButtonSetting ===
 
-// Module 17980 (DesignSystemsButtonSetting)
+// Module 17981 (DesignSystemsButtonSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

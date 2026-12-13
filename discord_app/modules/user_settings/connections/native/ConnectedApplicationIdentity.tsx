@@ -1,6 +1,6 @@
-// === Module 17020: ConnectedApplicationIdentity ===
+// === Module 17021: ConnectedApplicationIdentity ===
 
-// Module 17020 (ConnectedApplicationIdentity)
+// Module 17021 (ConnectedApplicationIdentity)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;

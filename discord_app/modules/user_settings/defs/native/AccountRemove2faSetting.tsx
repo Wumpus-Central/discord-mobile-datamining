@@ -1,10 +1,10 @@
-// === Module 16828: AccountRemove2faSetting ===
+// === Module 16829: AccountRemove2faSetting ===
 
-// Module 16828 (AccountRemove2faSetting)
+// Module 16829 (AccountRemove2faSetting)
 import util from "util" /* 1113 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import account_MFAUtils from "account/MFAUtils" /* 16829 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 16830 */;
+import account_MFAUtils from "account/MFAUtils" /* 16830 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 16831 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -19,7 +19,7 @@ let closure_7 = async function _remove2FA() {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_7 = async function _remove2FA() {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -130,7 +130,7 @@ let closure_7 = async function _remove2FA() {
                 c3 = 0;
                 tmp3(tmp30[6]).batchUpdates(() => closure_1_6.setState({ isCheckingLastFactor: false }));
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp30) {
               tmp32 = c3;
@@ -200,8 +200,8 @@ const pressable = SettingBuilders.createPressable({
     }
     return tmp;
   },
-  useDescription: fn(16829).use2FARemoveDisableReason,
-  usePredicate: fn(16741).useIsTOTPEnabled
+  useDescription: fn(16830).use2FARemoveDisableReason,
+  usePredicate: fn(16742).useIsTOTPEnabled
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountRemove2faSetting.tsx");

@@ -1,6 +1,6 @@
-// === Module 15911: UserProfileApplicationWidgetPreview ===
+// === Module 15912: UserProfileApplicationWidgetPreview ===
 
-// Module 15911 (UserProfileApplicationWidgetPreview)
+// Module 15912 (UserProfileApplicationWidgetPreview)
 import nativeDefault from "native" /* 575 */;
 import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 15103 */;
 import _slicedToArray from "module_32" /* 32 */;

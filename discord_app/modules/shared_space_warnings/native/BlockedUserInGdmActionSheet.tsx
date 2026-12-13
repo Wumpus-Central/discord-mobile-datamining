@@ -1,6 +1,6 @@
-// === Module 20532: BlockedUserInGdmActionSheet ===
+// === Module 20540: BlockedUserInGdmActionSheet ===
 
-// Module 20532 (BlockedUserInGdmActionSheet)
+// Module 20540 (BlockedUserInGdmActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -9,7 +9,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import TableRow from "TableRow" /* 6857 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20533 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20541 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -134,7 +134,7 @@ function BlockedUserInGDMDescription(arg0) {
   }
 }
 const View = fn(17).View;
-const SharedSpaceWarningConstants = fn(15720);
+const SharedSpaceWarningConstants = fn(15721);
 ({ BlockWarningEngagements: metroImportDefault, GdmWarningMedium: closure_8 } = SharedSpaceWarningConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

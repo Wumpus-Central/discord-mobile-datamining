@@ -1,6 +1,6 @@
-// === Module 18416: VoiceUsers ===
+// === Module 18417: VoiceUsers ===
 
-// Module 18416 (VoiceUsers)
+// Module 18417 (VoiceUsers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -87,7 +87,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   obj7.sessionId = result.sessionId;
   obj7.channel = channel;
   obj7.isGuest = isGuest;
-  obj4.children = closure_6(tmp(18417), obj7, user.id);
+  obj4.children = closure_6(tmp(18418), obj7, user.id);
   return closure_6(View, obj4);
 });
 const size = fn(2);

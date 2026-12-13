@@ -1,6 +1,6 @@
-// === Module 20006: SimpleGuild ===
+// === Module 20014: SimpleGuild ===
 
-// Module 20006 (SimpleGuild)
+// Module 20014 (SimpleGuild)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;

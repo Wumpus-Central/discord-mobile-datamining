@@ -1,6 +1,6 @@
-// === Module 19679: useSmartSearchMessages ===
+// === Module 19687: useSmartSearchMessages ===
 
-// Module 19679 (useSmartSearchMessages)
+// Module 19687 (useSmartSearchMessages)
 import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
 import SmartSearchTypes from "SmartSearchTypes" /* 13327 */;
 import noop from "module_19" /* 19 */;

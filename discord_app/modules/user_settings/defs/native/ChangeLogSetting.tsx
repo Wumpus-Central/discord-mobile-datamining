@@ -1,10 +1,10 @@
-// === Module 17736: ChangeLogSetting ===
+// === Module 17737: ChangeLogSetting ===
 
-// Module 17736 (ChangeLogSetting)
+// Module 17737 (ChangeLogSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import ChangeLogModal from "ChangeLogModal" /* 17737 */;
+import ChangeLogModal from "ChangeLogModal" /* 17738 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

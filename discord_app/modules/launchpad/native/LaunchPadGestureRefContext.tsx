@@ -1,9 +1,9 @@
-// === Module 18295: LaunchPadGestureRefContext ===
+// === Module 18296: LaunchPadGestureRefContext ===
 
-// Module 18295 (LaunchPadGestureRefContext)
+// Module 18296 (LaunchPadGestureRefContext)
 import noop from "module_19" /* 19 */;
 
-const context = noop.createContext({ current: "fill" });
+const context = noop.createContext({ current: "isArray" });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/LaunchPadGestureRefContext.tsx");
 

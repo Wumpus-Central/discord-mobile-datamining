@@ -5,8 +5,8 @@ import Server from "Server" /* 2123 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import TypeUtils from "TypeUtils" /* 5105 */;
 import CollectiblesMarketingSurface from "CollectiblesMarketingSurface" /* 14654 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16010 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16011 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16011 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16012 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8366 */;
 

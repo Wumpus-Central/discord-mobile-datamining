@@ -1,10 +1,10 @@
-// === Module 17720: UserSettingsAppIcons ===
+// === Module 17721: UserSettingsAppIcons ===
 
-// Module 17720 (UserSettingsAppIcons)
+// Module 17721 (UserSettingsAppIcons)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import AppIconRowsDefault from "AppIconRows" /* 17721 */;
+import AppIconRowsDefault from "AppIconRows" /* 17722 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -40,7 +40,7 @@ export default noop.memo(function UserSettingsAppIcons() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             c5 = 1;
             c7 = 2;
             c8 = 1;
-            const obj6 = { value: stateFromStores(16593).ensureHexagonCampaignEnrollment(constants.APP_ICON), done: false };
+            const obj6 = { value: stateFromStores(16594).ensureHexagonCampaignEnrollment(constants.APP_ICON), done: false };
             return obj6;
           }
         } else if (1 === tmp7) {
@@ -79,7 +79,7 @@ export default noop.memo(function UserSettingsAppIcons() {
             const obj7 = { value, done: true };
             return obj7;
           } else if (value) {
-            const tmp51 = stateFromStores(16593);
+            const tmp51 = stateFromStores(16594);
             dependencyMap = tmp51;
             closure_1 = tmp51.saveHexagonCampaignPreviousAppIcon;
             c7 = 3;
@@ -129,20 +129,20 @@ export default noop.memo(function UserSettingsAppIcons() {
           return obj16;
         } else {
           if (value) {
-            const result = stateFromStores(16593).markHexagonCampaignPerkApplied(constants.APP_ICON);
-            const obj = stateFromStores(16593);
+            const result = stateFromStores(16594).markHexagonCampaignPerkApplied(constants.APP_ICON);
+            const obj = stateFromStores(16594);
             const obj17 = { perks: null, content: null, contentSurface: null };
             items = [constants.APP_ICON];
             obj17.perks = items;
             obj17.content = stateFromStores(6109).QuestContent.APP_ICON_SETTINGS;
-            obj17.contentSurface = stateFromStores(16594).HexagonCampaignContentSurface.APP_ICON_PICKER;
-            const result1 = stateFromStores(16594).trackHexagonCampaignPerkAction(obj17);
-            const obj2 = stateFromStores(16594);
+            obj17.contentSurface = stateFromStores(16595).HexagonCampaignContentSurface.APP_ICON_PICKER;
+            const result1 = stateFromStores(16595).trackHexagonCampaignPerkAction(obj17);
+            const obj2 = stateFromStores(16595);
           }
           c5 = 0;
           closure_132_7(null);
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp68) {
         closure_6 = tmp68;
@@ -166,7 +166,7 @@ export default noop.memo(function UserSettingsAppIcons() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

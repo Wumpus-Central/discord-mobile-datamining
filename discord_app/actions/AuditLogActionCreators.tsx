@@ -1,9 +1,9 @@
-// === Module 20632: AuditLogActionCreators ===
+// === Module 20640: AuditLogActionCreators ===
 
-// Module 20632 (AuditLogActionCreators)
+// Module 20640 (AuditLogActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20627 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20635 */;
 
 require = fn;
 function makeRequest(arg0, arg1) {

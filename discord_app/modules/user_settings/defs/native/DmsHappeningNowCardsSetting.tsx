@@ -1,6 +1,6 @@
-// === Module 17503: DmsHappeningNowCardsSetting ===
+// === Module 17504: DmsHappeningNowCardsSetting ===
 
-// Module 17503 (DmsHappeningNowCardsSetting)
+// Module 17504 (DmsHappeningNowCardsSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

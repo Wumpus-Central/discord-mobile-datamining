@@ -1,11 +1,11 @@
-// === Module 18189: NotifyServerMembersOnGoLiveSetting ===
+// === Module 18190: NotifyServerMembersOnGoLiveSetting ===
 
-// Module 18189 (NotifyServerMembersOnGoLiveSetting)
+// Module 18190 (NotifyServerMembersOnGoLiveSetting)
 import util from "util" /* 1113 */;
 import _modDef3119 from "module_3119" /* 3119 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18190 */;
+import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18191 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

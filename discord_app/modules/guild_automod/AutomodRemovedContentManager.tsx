@@ -1,7 +1,7 @@
-// === Module 20319: AutomodRemovedContentManager ===
+// === Module 20327: AutomodRemovedContentManager ===
 
-// Module 20319 (AutomodRemovedContentManager)
-import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20320 */;
+// Module 20327 (AutomodRemovedContentManager)
+import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20328 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

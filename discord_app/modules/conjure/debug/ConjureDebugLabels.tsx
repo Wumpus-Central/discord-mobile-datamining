@@ -1,9 +1,9 @@
-// === Module 19529: ConjureDebugLabels ===
+// === Module 19537: ConjureDebugLabels ===
 
-// Module 19529 (ConjureDebugLabels)
+// Module 19537 (ConjureDebugLabels)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19530 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19538 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = {
@@ -124,31 +124,35 @@ export function filterDebugLogs(stateFromStores, arg1, first1) {
 }
 export function forceCompactionStatus(forceState) {
   if ("idle" === forceState) {
-    const intl4 = util.intl;
-    return intl4.string(_modDef4381.wox6Ev);
+    const intl5 = util.intl;
+    return intl5.string(_modDef4381.wox6Ev);
   } else if ("pending" === forceState) {
-    const intl3 = util.intl;
-    return intl3.string(_modDef4381.OcPHQ1);
+    const intl4 = util.intl;
+    return intl4.string(_modDef4381.OcPHQ1);
   } else {
     const formatObservedAtResult = ConjureDebugFormat.formatObservedAt(forceState.observedAt);
     if ("compacted" === forceState.outcome) {
-      const intl2 = util.intl;
+      const intl3 = util.intl;
       const obj2 = { time: formatObservedAtResult };
-      return intl2.formatToPlainString(_modDef4381.BhRjZZ, obj2);
+      return intl3.formatToPlainString(_modDef4381.BhRjZZ, obj2);
     } else {
       if ("declined" === forceState.outcome) {
         let ZoUSVK = _modDef4381["o/FKzF"];
+        let tmp2 = importDefault;
       } else if ("busy" === forceState.outcome) {
         ZoUSVK = _modDef4381.YZb4hK;
+        tmp2 = importDefault;
       } else {
         ZoUSVK = _modDef4381.ZoUSVK;
+        tmp2 = importDefault;
       }
       const intl = util.intl;
-      let str2 = forceState.reason;
-      if (str2 == null) {
-        str2 = "no reason given";
+      let reason = forceState.reason;
+      if (reason == null) {
+        const intl2 = util.intl;
+        reason = intl2.string(tmp2(4381)["8bqZ/R"]);
       }
-      const obj = { reason: str2, time: formatObservedAtResult };
+      const obj = { reason, time: formatObservedAtResult };
       return intl.formatToPlainString(ZoUSVK, obj);
     }
   }

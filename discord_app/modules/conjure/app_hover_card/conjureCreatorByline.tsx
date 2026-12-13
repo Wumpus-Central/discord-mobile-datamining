@@ -1,6 +1,6 @@
-// === Module 15905: conjureCreatorByline ===
+// === Module 15906: conjureCreatorByline ===
 
-// Module 15905 (conjureCreatorByline)
+// Module 15906 (conjureCreatorByline)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import UserUtils from "UserUtils" /* 5299 */;

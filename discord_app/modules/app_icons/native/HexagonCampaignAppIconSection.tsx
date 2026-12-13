@@ -1,12 +1,12 @@
-// === Module 17723: HexagonCampaignAppIconSection ===
+// === Module 17724: HexagonCampaignAppIconSection ===
 
-// Module 17723 (HexagonCampaignAppIconSection)
+// Module 17724 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef4765 from "module_4765" /* 4765 */;
 import AppIconTypes from "AppIconTypes" /* 5270 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16706 */;
-import HexagonCampaignDaysLeftBadgeDefault from "HexagonCampaignDaysLeftBadge" /* 16712 */;
-import AppIconDefault from "AppIcon" /* 17539 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16707 */;
+import HexagonCampaignDaysLeftBadgeDefault from "HexagonCampaignDaysLeftBadge" /* 16713 */;
+import AppIconDefault from "AppIcon" /* 17540 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,9 +40,9 @@ export default function HexagonCampaignAppIconSection(isPending) {
   const tmp = closure_11();
   const hexagonCampaignPerkAvailability = onSelect(5273).useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
   const obj = onSelect(5273);
-  const trackHexagonCampaignContentViewed = onSelect(16594).useTrackHexagonCampaignContentViewed(onSelect(6109).QuestContent.APP_ICON_SETTINGS, onSelect(16594).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
+  const trackHexagonCampaignContentViewed = onSelect(16595).useTrackHexagonCampaignContentViewed(onSelect(6109).QuestContent.APP_ICON_SETTINGS, onSelect(16595).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
   const tmp7 = isPending.currentAppIcon === onSelect(5270).LimitedTimeAppIconIds.HEXAGON;
-  const obj2 = onSelect(16594);
+  const obj2 = onSelect(16595);
   const radioA11yNative = onSelect(5305).useRadioA11yNative({ selected: tmp7, busy: flag });
   const intl = onSelect(1113).intl;
   const stringResult = intl.string(_modDef4765.JC4Pii);
@@ -62,7 +62,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
   items[1] = tmp14Result;
   obj6.children = items;
   const items1 = [closure_10(closure_4, obj6), ];
-  const obj9 = { theme: onSelect(16705).ThemeTypes.DARK, children: null };
+  const obj9 = { theme: onSelect(16706).ThemeTypes.DARK, children: null };
   const obj10 = {
     onPress() {
       return onSelect(AppIconTypes.LimitedTimeAppIconIds.HEXAGON);
@@ -97,7 +97,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
     nonPremiumEndDate,
     premiumEndDate,
     learnMoreHook(children, arg1) {
-      return closure_1_9(onSelect(5762).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: onSelect(16708).openHexagonCampaignLearnMore, children }, arg1);
+      return closure_1_9(onSelect(5762).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: onSelect(16709).openHexagonCampaignLearnMore, children }, arg1);
     }
   });
   obj16.children = closure_9(onSelect(5762).Text, obj17);

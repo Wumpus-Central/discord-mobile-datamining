@@ -1,11 +1,11 @@
-// === Module 18445: FavoritesGuildHeaderActions ===
+// === Module 18446: FavoritesGuildHeaderActions ===
 
-// Module 18445 (FavoritesGuildHeaderActions)
+// Module 18446 (FavoritesGuildHeaderActions)
 import util from "util" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
 import IconButton from "IconButton" /* 8105 */;
 import _modDef13200 from "module_13200" /* 13200 */;
-import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 18446 */;
+import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 18447 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

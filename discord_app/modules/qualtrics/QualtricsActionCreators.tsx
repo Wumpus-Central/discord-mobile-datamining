@@ -29,7 +29,7 @@ let closure_11 = async function _fetchSurveyDetails(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -110,7 +110,7 @@ let closure_12 = async function _submitSurveyResponse(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -133,8 +133,8 @@ let closure_12 = async function _submitSurveyResponse(arg0) {
           if (displayedQuestions == null) {
             closure_2 = [];
           }
-          let tmp29 = (function parseSurveyResponses(arg0, arg1, arr) {
-            survey = survey.getSurvey(arg0);
+          let tmp29 = (function parseSurveyResponses(id, arg1, arr) {
+            survey = survey.getSurvey(id);
             if (null == survey) {
               return null;
             } else {

@@ -1,6 +1,6 @@
-// === Module 16556: ThemedStatusBar ===
+// === Module 16557: ThemedStatusBar ===
 
-// Module 16556 (ThemedStatusBar)
+// Module 16557 (ThemedStatusBar)
 import initialize from "initialize" /* 504 */;
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import shared from "shared" /* 5251 */;

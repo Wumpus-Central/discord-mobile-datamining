@@ -1,7 +1,7 @@
-// === Module 18585: useWaterwheelsCardEligibility ===
+// === Module 18586: useWaterwheelsCardEligibility ===
 
-// Module 18585 (useWaterwheelsCardEligibility)
-import WaterwheelsCard from "WaterwheelsCard" /* 18586 */;
+// Module 18586 (useWaterwheelsCardEligibility)
+import WaterwheelsCard from "WaterwheelsCard" /* 18587 */;
 import noop from "module_19" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13414 */;

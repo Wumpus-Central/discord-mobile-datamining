@@ -1,6 +1,6 @@
-// === Module 20578: GuildSettingsModalOverview ===
+// === Module 20586: GuildSettingsModalOverview ===
 
-// Module 20578 (GuildSettingsModalOverview)
+// Module 20586 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
@@ -25,7 +25,7 @@ import Form from "Form" /* 8252 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import openChannelPickerDefault from "openChannelPicker" /* 11655 */;
 import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11701 */;
-import AssetChooserDefault from "AssetChooser" /* 20582 */;
+import AssetChooserDefault from "AssetChooser" /* 20590 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
@@ -138,8 +138,8 @@ class GuildSettingsModalOverview extends PureComponent {
         }
         GuildSettingsActionCreatorsDefault.updateGuild({ systemChannelId: id });
         if (null != systemChannel !== null != id) {
-          const result = applyArgumentsResult(20579).trackServerHubToggleSetting(guild.id, applyArgumentsResult(20579).ServerHubSettingType.ALL_SYSTEM_MESSAGES, tmp);
-          const obj2 = applyArgumentsResult(20579);
+          const result = applyArgumentsResult(20587).trackServerHubToggleSetting(guild.id, applyArgumentsResult(20587).ServerHubSettingType.ALL_SYSTEM_MESSAGES, tmp);
+          const obj2 = applyArgumentsResult(20587);
         }
       };
       if (systemChannel == null) {
@@ -372,12 +372,12 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     const tmpResult14 = tmp(1407);
   }
   const tmpResult = tmp(8500);
-  let result1 = tmp(20344).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
+  let result1 = tmp(20352).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
   if (!result1) {
     result1 = tmp(1407).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     const tmpResult16 = tmp(1407);
   }
-  const tmpResult15 = tmp(20344);
+  const tmpResult15 = tmp(20352);
   let guildSpaceExperimentEnabled = tmp(10662).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
   const obj2 = { title: null, description: null, hasIcons: false, children: null };
   const intl2 = tmp(1113).intl;

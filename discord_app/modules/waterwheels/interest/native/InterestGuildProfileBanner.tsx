@@ -1,6 +1,6 @@
-// === Module 18597: InterestGuildProfileBanner ===
+// === Module 18598: InterestGuildProfileBanner ===
 
-// Module 18597 (InterestGuildProfileBanner)
+// Module 18598 (InterestGuildProfileBanner)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;

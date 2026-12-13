@@ -1,6 +1,6 @@
-// === Module 19432: allowConjurePlanPermissions ===
+// === Module 19441: allowConjurePlanPermissions ===
 
-// Module 19432 (allowConjurePlanPermissions)
+// Module 19441 (allowConjurePlanPermissions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
@@ -17,7 +17,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -51,7 +51,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                   let obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -155,7 +155,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             }
                             closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                             const str3 = bot_permissions.reduce((acc, item) => {
-                              const result = closure_2_0(19411).conjurePlanPermissionFlag(item);
+                              const result = closure_2_0(19420).conjurePlanPermissionFlag(item);
                               let addResult = acc;
                               if (null != result) {
                                 addResult = acc;

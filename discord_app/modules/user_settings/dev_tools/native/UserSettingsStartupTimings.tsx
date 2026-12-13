@@ -1,6 +1,6 @@
-// === Module 17762: UserSettingsStartupTimings ===
+// === Module 17763: UserSettingsStartupTimings ===
 
-// Module 17762 (UserSettingsStartupTimings)
+// Module 17763 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -75,7 +75,7 @@ export default function UserSettingsStartupTimings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -109,7 +109,7 @@ export default function UserSettingsStartupTimings() {
           const obj7 = { message: closure_128_1 };
           tmp2(9014).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         c3 = tmp;

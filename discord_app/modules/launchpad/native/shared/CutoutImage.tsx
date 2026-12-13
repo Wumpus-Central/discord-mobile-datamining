@@ -1,6 +1,6 @@
-// === Module 20009: CutoutImage ===
+// === Module 20017: CutoutImage ===
 
-// Module 20009 (CutoutImage)
+// Module 20017 (CutoutImage)
 import v1 from "v1" /* 1271 */;
 import inlineStylesDefault from "inlineStyles" /* 8108 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,10 +1,10 @@
-// === Module 16386: ClientNotifDenylist ===
+// === Module 16387: ClientNotifDenylist ===
 
-// Module 16386 (ClientNotifDenylist)
+// Module 16387 (ClientNotifDenylist)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import notification_settings from "notification_settings" /* 15625 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16387 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16388 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -190,7 +190,7 @@ function syncClientNotifDenylist(map) {
   }
 }
 const TurboModuleRegistry = fn(17).TurboModuleRegistry;
-let items = [fn(16384).NotifSettings.CALLS, fn(16384).NotifSettings.FRIEND_REQUESTS, fn(16384).NotifSettings.POLLS, fn(16384).NotifSettings.REACTIONS, fn(16384).NotifSettings.MISSED_MESSAGES_LOW, fn(16384).NotifSettings.MISSED_MESSAGES_DEFAULT, fn(16384).NotifSettings.VOICE_ACTIVITY_LOW, fn(16384).NotifSettings.VOICE_ACTIVITY_DEFAULT, fn(16384).NotifSettings.VOICE_CHANNEL_ACTIVITY, fn(16384).NotifSettings.GO_LIVE, fn(16384).NotifSettings.FRIENDS_GAMING_LOW, fn(16384).NotifSettings.FRIENDS_GAMING_DEFAULT, fn(16384).NotifSettings.GAMING_OTHER, fn(16384).NotifSettings.CUSTOM_STATUS_UPDATE, fn(16384).NotifSettings.PROFILE_UPDATES, fn(16384).NotifSettings.FRIEND_ONLINE, fn(16384).NotifSettings.FRIEND_REQUEST_REMINDER, fn(16384).NotifSettings.FRIEND_SUGGESTIONS, fn(16384).NotifSettings.NUDGE_NEW_FRIEND_DM, fn(16384).NotifSettings.FORUM_NOTIFICATIONS, fn(16384).NotifSettings.GUILD_EVENT_NOTIFICATIONS, fn(16384).NotifSettings.STAGE_NOTIFICATIONS, fn(16384).NotifSettings.OTHER_GUILD, fn(16384).NotifSettings.SAFETY_ALERTS, fn(16384).NotifSettings.INVITES_RECONNECTING, fn(16384).NotifSettings.TRENDING_SUGGESTIONS, fn(16384).NotifSettings.UPDATES_OFFERS];
+let items = [fn(16385).NotifSettings.CALLS, fn(16385).NotifSettings.FRIEND_REQUESTS, fn(16385).NotifSettings.POLLS, fn(16385).NotifSettings.REACTIONS, fn(16385).NotifSettings.MISSED_MESSAGES_LOW, fn(16385).NotifSettings.MISSED_MESSAGES_DEFAULT, fn(16385).NotifSettings.VOICE_ACTIVITY_LOW, fn(16385).NotifSettings.VOICE_ACTIVITY_DEFAULT, fn(16385).NotifSettings.VOICE_CHANNEL_ACTIVITY, fn(16385).NotifSettings.GO_LIVE, fn(16385).NotifSettings.FRIENDS_GAMING_LOW, fn(16385).NotifSettings.FRIENDS_GAMING_DEFAULT, fn(16385).NotifSettings.GAMING_OTHER, fn(16385).NotifSettings.CUSTOM_STATUS_UPDATE, fn(16385).NotifSettings.PROFILE_UPDATES, fn(16385).NotifSettings.FRIEND_ONLINE, fn(16385).NotifSettings.FRIEND_REQUEST_REMINDER, fn(16385).NotifSettings.FRIEND_SUGGESTIONS, fn(16385).NotifSettings.NUDGE_NEW_FRIEND_DM, fn(16385).NotifSettings.FORUM_NOTIFICATIONS, fn(16385).NotifSettings.GUILD_EVENT_NOTIFICATIONS, fn(16385).NotifSettings.STAGE_NOTIFICATIONS, fn(16385).NotifSettings.OTHER_GUILD, fn(16385).NotifSettings.SAFETY_ALERTS, fn(16385).NotifSettings.INVITES_RECONNECTING, fn(16385).NotifSettings.TRENDING_SUGGESTIONS, fn(16385).NotifSettings.UPDATES_OFFERS];
 let set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notifications/native/ClientNotifDenylist.tsx");

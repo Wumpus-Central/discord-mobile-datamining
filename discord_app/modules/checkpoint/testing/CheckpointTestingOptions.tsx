@@ -1,10 +1,10 @@
-// === Module 15955: CheckpointTestingOptions ===
+// === Module 15956: CheckpointTestingOptions ===
 
-// Module 15955 (CheckpointTestingOptions)
+// Module 15956 (CheckpointTestingOptions)
 import _modDef3601 from "module_3601" /* 3601 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-let closure_2 = fn(15953).getCheckpointMitigationMock;
+let closure_2 = fn(15954).getCheckpointMitigationMock;
 const items = [
   {
     id: "open",
@@ -33,7 +33,7 @@ let closure_3 = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -91,7 +91,7 @@ obj2.action = function action() {
   return applyArgumentsResult;
 };
 items[1] = obj2;
-fn(15954).CheckpointMocks.FAKE_DATA;
+fn(15955).CheckpointMocks.FAKE_DATA;
 items[2] = {
   id: "open-fake-data",
   label: _modDef3601.kPBZ5M,
@@ -102,7 +102,7 @@ items[2] = {
     return UNAVAILABLE(12642).openCheckpoint("qa_menu", {});
   }
 };
-fn(15954).CheckpointMocks.GLOBAL_STATS;
+fn(15955).CheckpointMocks.GLOBAL_STATS;
 items[3] = {
   id: "open-global-stats",
   label: _modDef3601.UwiUbM,
@@ -113,7 +113,7 @@ items[3] = {
     return UNAVAILABLE(12642).openCheckpoint("qa_menu", {});
   }
 };
-fn(15954).CheckpointMocks.ZERO_STATS;
+fn(15955).CheckpointMocks.ZERO_STATS;
 items[4] = {
   id: "open-zero-stats",
   label: _modDef3601.BYW9oX,
@@ -125,7 +125,7 @@ items[4] = {
   }
 };
 const items1 = [...items];
-const UNAVAILABLE = fn(15954).CheckpointMocks.UNAVAILABLE;
+const UNAVAILABLE = fn(15955).CheckpointMocks.UNAVAILABLE;
 let obj = {
   id: "open",
   label: _modDef3601.yLZjcu,

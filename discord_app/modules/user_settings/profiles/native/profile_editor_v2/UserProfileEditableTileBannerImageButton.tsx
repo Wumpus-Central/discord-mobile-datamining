@@ -1,6 +1,6 @@
-// === Module 16621: UserProfileEditableTileBannerImageButton ===
+// === Module 16622: UserProfileEditableTileBannerImageButton ===
 
-// Module 16621 (UserProfileEditableTileBannerImageButton)
+// Module 16622 (UserProfileEditableTileBannerImageButton)
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
@@ -46,14 +46,14 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     }
   }
   if (null === pendingBanner) {
-    const bannerAccessibleValue = tmp4(16615).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
+    const bannerAccessibleValue = tmp4(16616).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = { user, guildId, analyticsLocations: tmp3(guildId(7694).EDIT_BANNER).analyticsLocations, showRemoveBanner: null };
-    const tmp4Result = tmp4(16615);
-    const tmpResult = guildId(16567);
+    const tmp4Result = tmp4(16616);
+    const tmpResult = guildId(16568);
     obj3.showRemoveBanner = tmp4(8722).showRemoveBanner(pendingBanner, currentProfileBanner);
     const tmp4Result2 = tmp4(8722);
     const obj4 = { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled: disabled.disabled };
-    return jsx(guildId(16622), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled: disabled.disabled });
+    return jsx(guildId(16623), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled: disabled.disabled });
   }
   const obj2 = id(504);
 };

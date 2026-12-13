@@ -1,6 +1,6 @@
-// === Module 18358: ActiveChannelsActionCreators ===
+// === Module 18359: ActiveChannelsActionCreators ===
 
-// Module 18358 (ActiveChannelsActionCreators)
+// Module 18359 (ActiveChannelsActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_5 = async function _fetchActiveChannels(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

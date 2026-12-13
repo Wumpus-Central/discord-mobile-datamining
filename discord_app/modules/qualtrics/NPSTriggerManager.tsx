@@ -1,6 +1,6 @@
-// === Module 20490: qualtrics/NPSTriggerManager ===
+// === Module 20498: qualtrics/NPSTriggerManager ===
 
-// Module 20490 (qualtrics/NPSTriggerManager)
+// Module 20498 (qualtrics/NPSTriggerManager)
 import QualtricsActionCreators from "QualtricsActionCreators" /* 8025 */;
 import SurveyActionTypes from "SurveyActionTypes" /* 8032 */;
 import NewUserStore from "NewUserStore" /* 5815 */;

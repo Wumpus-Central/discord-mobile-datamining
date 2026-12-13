@@ -1,6 +1,6 @@
-// === Module 18280: RedesignNotificationModal ===
+// === Module 18281: RedesignNotificationModal ===
 
-// Module 18280 (RedesignNotificationModal)
+// Module 18281 (RedesignNotificationModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;

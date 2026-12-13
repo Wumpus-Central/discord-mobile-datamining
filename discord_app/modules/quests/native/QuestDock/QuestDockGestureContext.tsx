@@ -1,13 +1,13 @@
-// === Module 17236: QuestDockGestureContext ===
+// === Module 17237: QuestDockGestureContext ===
 
-// Module 17236 (QuestDockGestureContext)
+// Module 17237 (QuestDockGestureContext)
 import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13019 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17233 */;
+import QuestDockStore from "QuestDockStore" /* 17234 */;
 
 const require = fn;
 const QuestDockMode = fn(6106).QuestDockMode;
-const height = fn(17235).QUEST_DOCK_COLLAPSED_HEIGHT;
+const height = fn(17236).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
 const obj = { questDockWrapperSpecs: null, windowDimensions: null, activeQuestDockMode: null, minExpandedContentHeight: null };
 let ReanimatedHelperTypes = fn(7444);

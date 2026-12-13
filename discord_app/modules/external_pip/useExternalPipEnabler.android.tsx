@@ -1,7 +1,7 @@
-// === Module 20040: useExternalPipEnabler ===
+// === Module 20048: useExternalPipEnabler ===
 
-// Module 20040 (useExternalPipEnabler)
-import ExternalPipEnablerState from "ExternalPipEnablerState" /* 20041 */;
+// Module 20048 (useExternalPipEnabler)
+import ExternalPipEnablerState from "ExternalPipEnablerState" /* 20049 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;

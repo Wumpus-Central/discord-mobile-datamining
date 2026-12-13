@@ -1,8 +1,8 @@
-// === Module 16579: useProfileEditorBadges ===
+// === Module 16580: useProfileEditorBadges ===
 
-// Module 16579 (useProfileEditorBadges)
+// Module 16580 (useProfileEditorBadges)
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8911 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15938 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15939 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
 

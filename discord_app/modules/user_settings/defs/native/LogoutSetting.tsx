@@ -1,6 +1,6 @@
-// === Module 17750: LogoutSetting ===
+// === Module 17751: LogoutSetting ===
 
-// Module 17750 (LogoutSetting)
+// Module 17751 (LogoutSetting)
 import Storage2 from "Storage" /* 510 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;

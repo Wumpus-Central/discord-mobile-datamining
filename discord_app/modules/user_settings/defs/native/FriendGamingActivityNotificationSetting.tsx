@@ -1,10 +1,10 @@
-// === Module 17706: FriendGamingActivityNotificationSetting ===
+// === Module 17707: FriendGamingActivityNotificationSetting ===
 
-// Module 17706 (FriendGamingActivityNotificationSetting)
+// Module 17707 (FriendGamingActivityNotificationSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 17707 */;
+import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 17708 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

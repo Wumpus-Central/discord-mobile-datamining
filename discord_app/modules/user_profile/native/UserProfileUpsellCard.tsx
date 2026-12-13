@@ -1,6 +1,6 @@
-// === Module 16642: UserProfileUpsellCard ===
+// === Module 16643: UserProfileUpsellCard ===
 
-// Module 16642 (UserProfileUpsellCard)
+// Module 16643 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;

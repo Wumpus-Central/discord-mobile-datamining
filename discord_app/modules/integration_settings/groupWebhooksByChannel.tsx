@@ -1,6 +1,6 @@
-// === Module 20742: groupWebhooksByChannel ===
+// === Module 20750: groupWebhooksByChannel ===
 
-// Module 20742 (groupWebhooksByChannel)
+// Module 20750 (groupWebhooksByChannel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/integration_settings/groupWebhooksByChannel.tsx");

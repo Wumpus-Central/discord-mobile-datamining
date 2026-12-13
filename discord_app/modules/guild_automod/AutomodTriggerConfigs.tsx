@@ -1,8 +1,8 @@
-// === Module 20593: AutomodTriggerConfigs ===
+// === Module 20601: AutomodTriggerConfigs ===
 
-// Module 20593 (AutomodTriggerConfigs)
+// Module 20601 (AutomodTriggerConfigs)
 import util from "util" /* 1113 */;
-import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 19424 */;
+import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 19433 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

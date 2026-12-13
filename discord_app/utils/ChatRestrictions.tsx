@@ -51,7 +51,7 @@ const items = [
       }
     },
     analyticsType: "@Everyone Warning",
-    animation: "color"
+    animation: "backgroundColor"
   },
   {
     check(arg0) {

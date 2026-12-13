@@ -1,6 +1,6 @@
-// === Module 18844: ExpressionPickerStore ===
+// === Module 18850: ExpressionPickerStore ===
 
-// Module 18844 (ExpressionPickerStore)
+// Module 18850 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import uniqueIdDefault from "uniqueId" /* 5770 */;
 import identity_mod from "module_1260" /* 1260 */;
@@ -180,7 +180,7 @@ export function setExpressionPickerView(activeView) {
 }
 export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "isArray" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "t" }));
 }
 export function setSearchQuery(searchQuery) {
   _require = searchQuery;

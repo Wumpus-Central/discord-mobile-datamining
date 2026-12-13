@@ -1,6 +1,6 @@
-// === Module 15962: ProfileReadStateActionCreators ===
+// === Module 15963: ProfileReadStateActionCreators ===
 
-// Module 15962 (ProfileReadStateActionCreators)
+// Module 15963 (ProfileReadStateActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7860 */;
 import ProfileReadStateSection from "ProfileReadStateSection" /* 7861 */;
@@ -24,12 +24,12 @@ function canTrackProfile(arg0, arg1) {
     let obj = require;
     let profileReadStateConfigPeek = dependencyMap;
     if (ProfileReadStateSection.ProfileReadStateSection.WISHLIST === arg1) {
-      obj = obj(15933);
+      obj = obj(15934);
       profileReadStateConfigPeek = obj.getProfileReadStateConfigPeek();
       let tmp6 = null != profileReadStateConfigPeek;
     } else if (obj(7861).ProfileReadStateSection.WIDGETS === arg1) {
-      tmp6 = null != obj(15963).getProfileWidgetReadStateConfigPeek();
-      const objResult = obj(15963);
+      tmp6 = null != obj(15964).getProfileWidgetReadStateConfigPeek();
+      const objResult = obj(15964);
     }
   }
 }
@@ -54,7 +54,7 @@ let closure_11 = async function _ackProfileSection(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -173,7 +173,7 @@ let closure_12 = async function _sendAck(arg0) {
       if (id !== closure_132_1) {
         c7 = 0;
         c9 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } else {
         const obj8 = { type: "PROFILE_READ_STATE_ACK", ownerId: closure_132_0, ackedAt: null };
         const result = closure_133_0(closure_133_2[8]).parseProfileReadState(closure_132_3.body);

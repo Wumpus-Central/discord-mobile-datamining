@@ -1,6 +1,6 @@
-// === Module 19716: FriendsScreen ===
+// === Module 19724: FriendsScreen ===
 
-// Module 19716 (FriendsScreen)
+// Module 19724 (FriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
@@ -9,8 +9,8 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 58
 import SendMessageIcon from "SendMessageIcon" /* 5969 */;
 import TableRow from "TableRow" /* 6857 */;
 import NoResultsDefault from "NoResults" /* 13358 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17257 */;
-import _modDef18914 from "module_18914" /* 18914 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17258 */;
+import _modDef18920 from "module_18920" /* 18920 */;
 import noop from "module_19" /* 19 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -80,7 +80,7 @@ export default function FriendsScreen() {
     }
     items = [];
     if (tmp2) {
-      const obj = { icon: _modDef18914, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
+      const obj = { icon: _modDef18920, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
       const intl = util.intl;
       obj.label = intl.string(util.t.fyA115);
       const intl2 = util.intl;
@@ -123,7 +123,7 @@ export default function FriendsScreen() {
       let v1IEawz = require;
       let obj9 = dependencyMap;
       let obj7 = { start: true, end: true, icon: null, trailing: null, label: null, subLabel: null, onPress: null };
-      const obj8 = { source: _modDef18914 };
+      const obj8 = { source: _modDef18920 };
       obj7.icon = metroImportDefault(TableRow.TableRow.Icon, obj8);
       obj7.trailing = metroImportDefault(TableRow.TableRow.Arrow, {});
       const intl5 = util.intl;

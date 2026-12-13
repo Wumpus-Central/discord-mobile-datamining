@@ -1,13 +1,13 @@
-// === Module 16884: useParentalControlSettings ===
+// === Module 16885: useParentalControlSettings ===
 
-// Module 16884 (useParentalControlSettings)
+// Module 16885 (useParentalControlSettings)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8343 */;
 import useUserLinks from "useUserLinks" /* 8345 */;
 import useSelectedTeen from "useSelectedTeen" /* 8409 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16885 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16888 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16886 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16889 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8349 */;
@@ -111,7 +111,7 @@ export function useDefaultGuildsRestricted() {
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
   const selectedTeen = controlledSetting(8409).useSelectedTeen();
-  const ParentalControlledFriendSourceFlags = controlledSetting(16885).ParentalControlledFriendSourceFlags;
+  const ParentalControlledFriendSourceFlags = controlledSetting(16886).ParentalControlledFriendSourceFlags;
   let id;
   if (selectedTeen != null) {
     id = selectedTeen.id;
@@ -145,7 +145,7 @@ export function useParentalControlledConsent(PERSONALIZATION) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

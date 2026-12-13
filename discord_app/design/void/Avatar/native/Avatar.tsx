@@ -1,12 +1,12 @@
-// === Module 16136: Avatar ===
+// === Module 16137: Avatar ===
 
-// Module 16136 (Avatar)
+// Module 16137 (Avatar)
 import nativeDefault from "native" /* 575 */;
 import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8713 */;
 import ClipView from "ClipView" /* 8842 */;
 import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15552 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 16125 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16126 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 16126 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16127 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

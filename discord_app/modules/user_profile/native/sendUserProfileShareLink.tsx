@@ -1,6 +1,6 @@
-// === Module 15789: sendUserProfileShareLink ===
+// === Module 15790: sendUserProfileShareLink ===
 
-// Module 15789 (sendUserProfileShareLink)
+// Module 15790 (sendUserProfileShareLink)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import MessageParserDefault from "MessageParser" /* 8649 */;
 import formatResults from "formatResults" /* 9029 */;
@@ -37,7 +37,7 @@ let closure_7 = async function _sendToChannel(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

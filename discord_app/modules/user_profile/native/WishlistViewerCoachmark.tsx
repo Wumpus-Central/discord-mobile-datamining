@@ -1,9 +1,9 @@
-// === Module 15986: WishlistViewerCoachmark ===
+// === Module 15987: WishlistViewerCoachmark ===
 
-// Module 15986 (WishlistViewerCoachmark)
+// Module 15987 (WishlistViewerCoachmark)
 import util from "util" /* 1113 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef15987 from "module_15987" /* 15987 */;
+import _modDef15988 from "module_15988" /* 15988 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,7 +11,7 @@ function CoachmarkImage() {
   const tmp = closure_7();
   const obj = { style: tmp.imageContainer, children: null };
   const obj2 = { source: null, style: null };
-  const obj3 = { uri: _modDef15987 };
+  const obj3 = { uri: _modDef15988 };
   obj2.source = obj3;
   obj2.style = tmp.image;
   obj.children = jsx(FastImageDefault, { source: null, style: null });

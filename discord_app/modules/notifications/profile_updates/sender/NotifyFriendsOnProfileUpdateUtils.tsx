@@ -1,6 +1,6 @@
-// === Module 18188: NotifyFriendsOnProfileUpdateUtils ===
+// === Module 18189: NotifyFriendsOnProfileUpdateUtils ===
 
-// Module 18188 (NotifyFriendsOnProfileUpdateUtils)
+// Module 18189 (NotifyFriendsOnProfileUpdateUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5068 */;

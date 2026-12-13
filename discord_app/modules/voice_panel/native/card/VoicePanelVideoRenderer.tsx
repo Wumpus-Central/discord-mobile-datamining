@@ -1,6 +1,6 @@
-// === Module 20148: VoicePanelVideoRenderer ===
+// === Module 20156: VoicePanelVideoRenderer ===
 
-// Module 20148 (VoicePanelVideoRenderer)
+// Module 20156 (VoicePanelVideoRenderer)
 import _mod1712 from "module_1712" /* 1712 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
@@ -8,7 +8,7 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11688 */;
 import useVideoSpinnerTimerDefault from "useVideoSpinnerTimer" /* 14288 */;
 import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14295 */;
-import VideoActionCreators from "VideoActionCreators" /* 20045 */;
+import VideoActionCreators from "VideoActionCreators" /* 20053 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
@@ -21,7 +21,7 @@ const VoicePanelConstants = fn(11684);
 let VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
 const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
-const VoicePanelPIPModes = fn(20048).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(20056).VoicePanelPIPModes;
 const SCALE_PHYSICS = fn(11685).SCALE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

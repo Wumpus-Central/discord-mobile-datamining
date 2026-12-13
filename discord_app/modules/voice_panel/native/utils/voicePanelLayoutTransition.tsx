@@ -1,6 +1,6 @@
-// === Module 20123: voicePanelLayoutTransition ===
+// === Module 20131: voicePanelLayoutTransition ===
 
-// Module 20123 (voicePanelLayoutTransition)
+// Module 20131 (voicePanelLayoutTransition)
 import spring_spring from "spring/spring" /* 5773 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
 import size from "module_2" /* 2 */;

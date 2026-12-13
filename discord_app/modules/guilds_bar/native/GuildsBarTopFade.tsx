@@ -1,6 +1,6 @@
-// === Module 18728: GuildsBarTopFade ===
+// === Module 18729: GuildsBarTopFade ===
 
-// Module 18728 (GuildsBarTopFade)
+// Module 18729 (GuildsBarTopFade)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _modDef1659 from "module_1659" /* 1659 */;

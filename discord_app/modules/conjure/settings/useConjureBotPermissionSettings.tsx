@@ -1,6 +1,6 @@
-// === Module 19168: useConjureBotPermissionSettings ===
+// === Module 19175: useConjureBotPermissionSettings ===
 
-// Module 19168 (useConjureBotPermissionSettings)
+// Module 19175 (useConjureBotPermissionSettings)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import conjureAppInServer from "conjureAppInServer" /* 7851 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -195,7 +195,7 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

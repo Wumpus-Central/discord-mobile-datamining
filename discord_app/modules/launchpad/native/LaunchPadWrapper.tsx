@@ -1,11 +1,11 @@
-// === Module 19999: LaunchPadWrapper ===
+// === Module 20007: LaunchPadWrapper ===
 
-// Module 19999 (LaunchPadWrapper)
+// Module 20007 (LaunchPadWrapper)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
-import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20001 */;
+import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20009 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

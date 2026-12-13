@@ -1,6 +1,6 @@
-// === Module 17930: InappropriateConversationModal ===
+// === Module 17931: InappropriateConversationModal ===
 
-// Module 17930 (InappropriateConversationModal)
+// Module 17931 (InappropriateConversationModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -13,7 +13,7 @@ import TrafficConeSpotIllustration from "TrafficConeSpotIllustration" /* 6953 */
 import SafetyWarningUtils from "SafetyWarningUtils" /* 11740 */;
 import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11741 */;
 import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11746 */;
-import TakeActionScreenDefault from "TakeActionScreen" /* 17931 */;
+import TakeActionScreenDefault from "TakeActionScreen" /* 17932 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -96,7 +96,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   const tmp = closure_15();
   const obj = { style: tmp.container, children: null };
-  items = [closure_13(trackAnalyticsEvent(17932).SafetyChatSpotIllustration, {}), , ];
+  items = [closure_13(trackAnalyticsEvent(17933).SafetyChatSpotIllustration, {}), , ];
   const obj2 = { style: tmp.warningText, children: null };
   const obj3 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: null };
   const intl = trackAnalyticsEvent(1113).intl;

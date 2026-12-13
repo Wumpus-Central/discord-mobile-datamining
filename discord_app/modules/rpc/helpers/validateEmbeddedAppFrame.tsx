@@ -1,6 +1,6 @@
-// === Module 16399: validateEmbeddedAppFrame ===
+// === Module 16400: validateEmbeddedAppFrame ===
 
-// Module 16399 (validateEmbeddedAppFrame)
+// Module 16400 (validateEmbeddedAppFrame)
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import getSocketFrameDefault from "getSocketFrame" /* 7784 */;

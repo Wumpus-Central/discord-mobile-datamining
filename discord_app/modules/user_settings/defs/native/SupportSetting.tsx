@@ -1,9 +1,9 @@
-// === Module 17731: SupportSetting ===
+// === Module 17732: SupportSetting ===
 
-// Module 17731 (SupportSetting)
+// Module 17732 (SupportSetting)
 import util from "util" /* 1113 */;
 import CircleQuestionIcon from "CircleQuestionIcon" /* 10465 */;
-import SupportUtils from "SupportUtils" /* 17732 */;
+import SupportUtils from "SupportUtils" /* 17733 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

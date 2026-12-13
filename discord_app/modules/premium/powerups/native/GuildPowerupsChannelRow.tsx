@@ -1,6 +1,6 @@
-// === Module 18510: GuildPowerupsChannelRow ===
+// === Module 18511: GuildPowerupsChannelRow ===
 
-// Module 18510 (GuildPowerupsChannelRow)
+// Module 18511 (GuildPowerupsChannelRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
@@ -8,8 +8,8 @@ import LayerContext from "LayerContext" /* 7662 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13505 */;
 import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13521 */;
-import SidebarCoachmarkOverlay from "SidebarCoachmarkOverlay" /* 18305 */;
-import useGuildPowerupsCoachmarkDefault from "useGuildPowerupsCoachmark" /* 18461 */;
+import SidebarCoachmarkOverlay from "SidebarCoachmarkOverlay" /* 18306 */;
+import useGuildPowerupsCoachmarkDefault from "useGuildPowerupsCoachmark" /* 18462 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -112,7 +112,7 @@ export default function GuildPowerupsChannelRow(guildId) {
   obj5.mode = DEFAULT;
   obj4.name = closure_5(tmp14(13378).BaseChannelName, obj5);
   const tmp3Result = dismissNewBadgeIfShown(13378);
-  obj4.icon = closure_5(tmp14(13378).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18511).BoostTier2Icon });
+  obj4.icon = closure_5(tmp14(13378).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp14(18512).BoostTier2Icon });
   if (tmp6Result.showNewBadgeOnRow) {
     let tmp16Result = closure_5(tmp14(13274).NewBadge, {});
   } else {

@@ -1,10 +1,10 @@
-// === Module 17650: DataSavingModeSetting ===
+// === Module 17651: DataSavingModeSetting ===
 
-// Module 17650 (DataSavingModeSetting)
+// Module 17651 (DataSavingModeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
-import UserSettingsText from "UserSettingsText" /* 17648 */;
+import UserSettingsText from "UserSettingsText" /* 17649 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 19852: modal/ModalScreen ===
+// === Module 19860: modal/ModalScreen ===
 
-// Module 19852 (modal/ModalScreen)
+// Module 19860 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
@@ -36,8 +36,8 @@ export default function Modal(route) {
     isIpadOSResult = "modal" === params.presentation;
   }
   if (!isIpadOSResult) {
-    isIpadOSResult = modal(19853).shouldExcludeSafeAreaForModalKey(modal.key);
-    const obj2 = modal(19853);
+    isIpadOSResult = modal(19861).shouldExcludeSafeAreaForModalKey(modal.key);
+    const obj2 = modal(19861);
   }
   ({ insets, styles } = useAppFrameDefault({ enabled: !isIpadOSResult }));
   const tmp7 = closure_11(insets.left, insets.right);
@@ -117,7 +117,7 @@ export default function Modal(route) {
   const items4 = [closure_10(closure_6, obj7), ];
   const tmpResult = useTrackImpressionDefault;
   const tmp12Result = modal(1381);
-  items4[1] = modal(1381).isIOS() && closure_9(modal(19250).PortalKeyboardRenderer, { portal: false });
-  obj6.children = closure_10(modal(16557).SafeAreaProvider, { children: items4 });
+  items4[1] = modal(1381).isIOS() && closure_9(modal(19259).PortalKeyboardRenderer, { portal: false });
+  obj6.children = closure_10(modal(16558).SafeAreaProvider, { children: items4 });
   return closure_9(closure_6, obj6);
 };

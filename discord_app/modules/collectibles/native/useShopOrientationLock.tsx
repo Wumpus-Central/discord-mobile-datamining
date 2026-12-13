@@ -1,6 +1,6 @@
-// === Module 18062: useShopOrientationLock ===
+// === Module 18063: useShopOrientationLock ===
 
-// Module 18062 (useShopOrientationLock)
+// Module 18063 (useShopOrientationLock)
 import applyOrientationLock from "applyOrientationLock" /* 14616 */;
 import noop from "module_19" /* 19 */;
 

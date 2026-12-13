@@ -1,19 +1,19 @@
-// === Module 17229: QuestHooks ===
+// === Module 17230: QuestHooks ===
 
-// Module 17229 (QuestHooks)
+// Module 17230 (QuestHooks)
 import QuestTypes from "QuestTypes" /* 6109 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import AssetUtils from "AssetUtils" /* 9851 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17261 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17262 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import BountyStore from "BountyStore" /* 9737 */;
 import QuestStore from "QuestStore" /* 9702 */;
-import PlayableStore from "PlayableStore" /* 17230 */;
+import PlayableStore from "PlayableStore" /* 17231 */;
 
 const require = globalThis.__r;
 
@@ -279,7 +279,7 @@ export function useMobileActivityQuest(quest) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -314,7 +314,7 @@ export function useMobileActivityQuest(quest) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp12) {
           c0 = tmp;
           throw tmp12;

@@ -1,9 +1,9 @@
-// === Module 17647: ImageDescriptionsSetting ===
+// === Module 17648: ImageDescriptionsSetting ===
 
-// Module 17647 (ImageDescriptionsSetting)
+// Module 17648 (ImageDescriptionsSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
-import UserSettingsText from "UserSettingsText" /* 17648 */;
+import UserSettingsText from "UserSettingsText" /* 17649 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 
 require = fn;

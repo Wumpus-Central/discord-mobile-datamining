@@ -1,6 +1,6 @@
-// === Module 19691: useAutoTrackSearchTabCountsViewedAnalytics ===
+// === Module 19699: useAutoTrackSearchTabCountsViewedAnalytics ===
 
-// Module 19691 (useAutoTrackSearchTabCountsViewedAnalytics)
+// Module 19699 (useAutoTrackSearchTabCountsViewedAnalytics)
 import TrackingDefault from "Tracking" /* 13344 */;
 import noop from "module_19" /* 19 */;
 

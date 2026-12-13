@@ -1,6 +1,6 @@
-// === Module 15737: TwitchApplicationRecord ===
+// === Module 15738: TwitchApplicationRecord ===
 
-// Module 15737 (TwitchApplicationRecord)
+// Module 15738 (TwitchApplicationRecord)
 import util from "util" /* 1113 */;
 import PlatformsDefault from "Platforms" /* 7478 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;

@@ -1,11 +1,11 @@
-// === Module 16761: SettingSegmentedControlRenderer ===
+// === Module 16762: SettingSegmentedControlRenderer ===
 
-// Module 16761 (SettingSegmentedControlRenderer)
+// Module 16762 (SettingSegmentedControlRenderer)
 import nativeDefault from "native" /* 575 */;
-import SettingTreeManagerDefault from "SettingTreeManager" /* 16751 */;
+import SettingTreeManagerDefault from "SettingTreeManager" /* 16752 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16748 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16749 */;
 
 const require = globalThis.__r;
 
@@ -36,13 +36,13 @@ export default function SettingSegmentedControl(node) {
   const memo = noop.useMemo(() => {
     items = [];
     const item = settings.forEach((id) => {
-      const tmp = items(16562).SETTING_RENDERER_CONFIG[id];
+      const tmp = items(16563).SETTING_RENDERER_CONFIG[id];
       settings(38)(tmp.type === constants.ROUTE, "Invalid setting type for segmented control: " + id);
       const screen = tmp.screen;
       const obj = { label: null, id: null, page: null };
       const component = screen.getComponent();
       const tmp2 = settings(38);
-      obj.label = items(16750).getSettingTitle(id);
+      obj.label = items(16751).getSettingTitle(id);
       obj.id = id;
       obj.page = closure_2_8(component, {});
       items.push(obj);

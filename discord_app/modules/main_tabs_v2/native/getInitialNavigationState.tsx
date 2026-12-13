@@ -8,7 +8,7 @@ import RouteUtils from "RouteUtils" /* 5294 */;
 import useChatLayout from "useChatLayout" /* 5418 */;
 import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5421 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16003 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16004 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5280 */;

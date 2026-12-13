@@ -1,6 +1,6 @@
-// === Module 17884: UserSettingsJSError ===
+// === Module 17885: UserSettingsJSError ===
 
-// Module 17884 (UserSettingsJSError)
+// Module 17885 (UserSettingsJSError)
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 

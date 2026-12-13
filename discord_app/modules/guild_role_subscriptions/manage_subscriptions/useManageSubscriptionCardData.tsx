@@ -1,6 +1,6 @@
-// === Module 17396: useManageSubscriptionCardData ===
+// === Module 17397: useManageSubscriptionCardData ===
 
-// Module 17396 (useManageSubscriptionCardData)
+// Module 17397 (useManageSubscriptionCardData)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;

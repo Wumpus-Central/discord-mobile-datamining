@@ -1,11 +1,11 @@
-// === Module 17753: DeviceInfoSetting ===
+// === Module 17754: DeviceInfoSetting ===
 
-// Module 17753 (DeviceInfoSetting)
+// Module 17754 (DeviceInfoSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17752 */;
-import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17754 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17753 */;
+import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17755 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

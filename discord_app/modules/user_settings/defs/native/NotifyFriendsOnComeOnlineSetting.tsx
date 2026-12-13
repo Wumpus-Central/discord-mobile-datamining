@@ -1,11 +1,11 @@
-// === Module 18183: NotifyFriendsOnComeOnlineSetting ===
+// === Module 18184: NotifyFriendsOnComeOnlineSetting ===
 
-// Module 18183 (NotifyFriendsOnComeOnlineSetting)
+// Module 18184 (NotifyFriendsOnComeOnlineSetting)
 import util from "util" /* 1113 */;
 import _modDef3119 from "module_3119" /* 3119 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17705 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17706 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

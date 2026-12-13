@@ -4,7 +4,7 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15212 */;
-import OverlayTypes from "OverlayTypes" /* 16018 */;
+import OverlayTypes from "OverlayTypes" /* 16019 */;
 import GameStore from "GameStore" /* 2146 */;
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2169 */;

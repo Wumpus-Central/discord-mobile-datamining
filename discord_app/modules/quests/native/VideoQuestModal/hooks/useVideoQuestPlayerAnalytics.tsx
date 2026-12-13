@@ -1,6 +1,6 @@
-// === Module 17281: useVideoQuestPlayerAnalytics ===
+// === Module 17282: useVideoQuestPlayerAnalytics ===
 
-// Module 17281 (useVideoQuestPlayerAnalytics)
+// Module 17282 (useVideoQuestPlayerAnalytics)
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
 import MetricEvents from "MetricEvents" /* 6003 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
@@ -11,8 +11,8 @@ import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import AdDataUtils from "AdDataUtils" /* 9753 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17110 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17122 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17111 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17123 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import NetworkStore from "NetworkStore" /* 5588 */;
@@ -58,7 +58,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -154,7 +154,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
             obj13.trackQuestEvent(obj12);
             c6 = 0;
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp53) {
           closure_5 = tmp53;

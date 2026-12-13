@@ -1,6 +1,6 @@
-// === Module 19118: ConjureViewPlacementSection ===
+// === Module 19124: ConjureViewPlacementSection ===
 
-// Module 19118 (ConjureViewPlacementSection)
+// Module 19124 (ConjureViewPlacementSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -11,7 +11,7 @@ import TextInput from "TextInput" /* 6970 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 7829 */;
 import IconButton from "IconButton" /* 8105 */;
 import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15245 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19111 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19117 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

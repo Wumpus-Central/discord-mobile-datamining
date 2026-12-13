@@ -1,12 +1,12 @@
-// === Module 17644: SettingsChatScreen ===
+// === Module 17645: SettingsChatScreen ===
 
-// Module 17644 (SettingsChatScreen)
+// Module 17645 (SettingsChatScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
 import _modDef11231 from "module_11231" /* 11231 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
-import SettingLayoutDefault from "SettingLayout" /* 16746 */;
+import SettingLayoutDefault from "SettingLayout" /* 16747 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;

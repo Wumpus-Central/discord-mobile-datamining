@@ -1,6 +1,6 @@
-// === Module 17656: ShowSpoilersSetting ===
+// === Module 17657: ShowSpoilersSetting ===
 
-// Module 17656 (ShowSpoilersSetting)
+// Module 17657 (ShowSpoilersSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import noop from "module_19" /* 19 */;

@@ -1,12 +1,12 @@
-// === Module 17696: FriendAnniversaryNotificationSetting ===
+// === Module 17697: FriendAnniversaryNotificationSetting ===
 
-// Module 17696 (FriendAnniversaryNotificationSetting)
+// Module 17697 (FriendAnniversaryNotificationSetting)
 import util from "util" /* 1113 */;
 import _modDef3279 from "module_3279" /* 3279 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17674 */;
-import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17697 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17675 */;
+import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17698 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

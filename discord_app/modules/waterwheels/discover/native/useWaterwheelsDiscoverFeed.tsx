@@ -1,11 +1,11 @@
-// === Module 18584: useWaterwheelsDiscoverFeed ===
+// === Module 18585: useWaterwheelsDiscoverFeed ===
 
-// Module 18584 (useWaterwheelsDiscoverFeed)
+// Module 18585 (useWaterwheelsDiscoverFeed)
 import DiscoverRequestState from "DiscoverRequestState" /* 8995 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
-import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18585 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18590 */;
-import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18591 */;
+import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18586 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18591 */;
+import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18592 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
@@ -88,8 +88,8 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
   }
   const obj3 = { snapshot: tmp12, entries: arr3, status: null, retry: null };
   if (tmp5) {
-    let str2 = tmp(18590).getWaterwheelsDiscoverFeedStatus(tmp12, arr3.length);
-    const tmpResult = tmp(18590);
+    let str2 = tmp(18591).getWaterwheelsDiscoverFeedStatus(tmp12, arr3.length);
+    const tmpResult = tmp(18591);
   } else {
     str2 = "loading";
     if (null != first) {
@@ -163,7 +163,7 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
           if (!InterestPickerSessionStore.isPickerOpen()) {
             function requestWhenReady() {
               const obj2 = { enabled, visible, snapshot: discoverSnapshot.getDiscoverSnapshot(), hasRequestInFlight: null, isPickerOpen: null };
-              const obj = enabled(18590);
+              const obj = enabled(18591);
               obj2.hasRequestInFlight = visible(8998).hasDiscoverRequestInFlight();
               obj2.isPickerOpen = InterestPickerSessionStore.isPickerOpen();
               if (obj.shouldRequestWaterwheelsDiscover(obj2)) {

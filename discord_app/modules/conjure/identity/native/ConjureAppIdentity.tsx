@@ -1,6 +1,6 @@
-// === Module 19114: ConjureAppIdentity ===
+// === Module 19120: ConjureAppIdentity ===
 
-// Module 19114 (ConjureAppIdentity)
+// Module 19120 (ConjureAppIdentity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -9,7 +9,7 @@ import ImagePickerDefault from "ImagePicker" /* 6583 */;
 import Card from "Card" /* 6859 */;
 import UploadIcon from "UploadIcon" /* 10140 */;
 import MagicWandIcon from "MagicWandIcon" /* 10888 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 19116 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 19122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -26,7 +26,7 @@ let closure_12 = async function _pickConjureAppIcon() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -168,7 +168,7 @@ class ConjureAppIconTile {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -206,7 +206,7 @@ class ConjureAppIconTile {
           } else if (1 === tmp7) {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;

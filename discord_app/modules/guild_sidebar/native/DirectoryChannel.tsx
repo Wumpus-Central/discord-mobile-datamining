@@ -1,6 +1,6 @@
-// === Module 18500: DirectoryChannel ===
+// === Module 18501: DirectoryChannel ===
 
-// Module 18500 (DirectoryChannel)
+// Module 18501 (DirectoryChannel)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
@@ -53,8 +53,8 @@ export default noop.memo(function DirectoryChannel(guildId) {
     obj2.channel = stateFromStores;
     obj2.selected = selected;
     obj2.resolvedUnreadSetting = UnreadSetting.ONLY_MENTIONS;
-    tmp7 = jsx(id(18411), { onPress: callback, onLongPress: tmp6, style: tmp.container, accessible: true, accessibilityRole: "button", accessibilityLabel: null, accessibilityState: null, channel: null, selected: null, resolvedUnreadSetting: null });
-    const tmp10 = id(18411);
+    tmp7 = jsx(id(18412), { onPress: callback, onLongPress: tmp6, style: tmp.container, accessible: true, accessibilityRole: "button", accessibilityLabel: null, accessibilityState: null, channel: null, selected: null, resolvedUnreadSetting: null });
+    const tmp10 = id(18412);
   }
   return tmp7;
 });

@@ -1,8 +1,8 @@
-// === Module 18879: NotificationCenterActionSheet ===
+// === Module 18885: NotificationCenterActionSheet ===
 
-// Module 18879 (NotificationCenterActionSheet)
+// Module 18885 (NotificationCenterActionSheet)
 import SavedMessagesTypes from "SavedMessagesTypes" /* 11602 */;
-import MentionActionCreatorsDefault from "MentionActionCreators" /* 18880 */;
+import MentionActionCreatorsDefault from "MentionActionCreators" /* 18886 */;
 import noop from "module_19" /* 19 */;
 import RecentMentionsStore from "RecentMentionsStore" /* 9093 */;
 
@@ -71,13 +71,13 @@ export default function NotificationCenterActionSheet() {
   const intl4 = roleFilter(1113).intl;
   obj7.subLabel = intl4.string(roleFilter(1113).t.jYgZa4);
   const obj6 = { IconComponent: roleFilter(6815).AtIcon, source: everyoneFilter(13431) };
-  obj7.icon = closure_6(roleFilter(7711).ActionSheetRow.Icon, { IconComponent: roleFilter(9269).BellIcon, source: everyoneFilter(18881) });
+  obj7.icon = closure_6(roleFilter(7711).ActionSheetRow.Icon, { IconComponent: roleFilter(9269).BellIcon, source: everyoneFilter(18887) });
   items2[1] = closure_6(roleFilter(7711).ActionSheetSwitchRow, obj7);
   obj4.children = items2;
   const items3 = [closure_7(roleFilter(7711).ActionSheetRow.Group, obj4), ];
   const obj9 = { hasIcons: true, children: null };
   const obj10 = { icon: null, label: null, onPress: null, arrow: true };
-  const obj8 = { IconComponent: roleFilter(9269).BellIcon, source: everyoneFilter(18881) };
+  const obj8 = { IconComponent: roleFilter(9269).BellIcon, source: everyoneFilter(18887) };
   obj10.icon = closure_6(roleFilter(7711).ActionSheetRow.Icon, { IconComponent: roleFilter(11614).BookmarkIcon });
   const intl5 = roleFilter(1113).intl;
   obj10.label = intl5.string(roleFilter(1113).t["2pAkDA"]);

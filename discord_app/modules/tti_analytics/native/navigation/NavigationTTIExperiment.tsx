@@ -1,6 +1,6 @@
-// === Module 19005: NavigationTTIExperiment ===
+// === Module 19011: NavigationTTIExperiment ===
 
-// Module 19005 (NavigationTTIExperiment)
+// Module 19011 (NavigationTTIExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

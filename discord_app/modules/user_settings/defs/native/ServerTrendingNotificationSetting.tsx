@@ -1,10 +1,10 @@
-// === Module 17710: ServerTrendingNotificationSetting ===
+// === Module 17711: ServerTrendingNotificationSetting ===
 
-// Module 17710 (ServerTrendingNotificationSetting)
+// Module 17711 (ServerTrendingNotificationSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17711 */;
+import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17712 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

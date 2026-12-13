@@ -1,6 +1,6 @@
-// === Module 15899: UserProfileAddableWidgetTypes ===
+// === Module 15900: UserProfileAddableWidgetTypes ===
 
-// Module 15899 (UserProfileAddableWidgetTypes)
+// Module 15900 (UserProfileAddableWidgetTypes)
 import WidgetType from "WidgetType" /* 7853 */;
 import size from "module_2" /* 2 */;
 

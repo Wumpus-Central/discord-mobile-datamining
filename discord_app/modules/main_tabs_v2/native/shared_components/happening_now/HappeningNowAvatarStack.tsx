@@ -1,6 +1,6 @@
-// === Module 18379: HappeningNowAvatarStack ===
+// === Module 18380: HappeningNowAvatarStack ===
 
-// Module 18379 (HappeningNowAvatarStack)
+// Module 18380 (HappeningNowAvatarStack)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1659 from "module_1659" /* 1659 */;
@@ -247,7 +247,7 @@ export function HappeningNowAvatarStack(userLimit) {
       const items14 = [tmp3.ellipsisWrapper, animatedStyle];
       obj10.style = items14;
       const obj11 = { style: tmp3.ellipsisBorder };
-      obj10.children = tmp31(tmp6(18380).TypingIndicator, obj11);
+      obj10.children = tmp31(tmp6(18381).TypingIndicator, obj11);
       tmp31Result2 = tmp31(tmp30(1659).View, obj10);
     }
     items13[1] = tmp31Result2;

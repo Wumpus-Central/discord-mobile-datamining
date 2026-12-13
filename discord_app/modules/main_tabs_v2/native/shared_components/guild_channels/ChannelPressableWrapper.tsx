@@ -1,6 +1,6 @@
-// === Module 18910: ChannelPressableWrapper ===
+// === Module 18916: ChannelPressableWrapper ===
 
-// Module 18910 (ChannelPressableWrapper)
+// Module 18916 (ChannelPressableWrapper)
 import ChannelListLayout from "ChannelListLayout" /* 10960 */;
 import noop from "module_19" /* 19 */;
 

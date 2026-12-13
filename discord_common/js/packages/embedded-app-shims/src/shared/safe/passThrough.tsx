@@ -1,6 +1,6 @@
-// === Module 20366: passThrough ===
+// === Module 20374: passThrough ===
 
-// Module 20366 (passThrough)
+// Module 20374 (passThrough)
 import size from "module_2" /* 2 */;
 
 function passThrough(arg0) {

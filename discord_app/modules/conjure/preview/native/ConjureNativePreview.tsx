@@ -1,6 +1,6 @@
-// === Module 19236: ConjureNativePreview ===
+// === Module 19245: ConjureNativePreview ===
 
-// Module 19236 (ConjureNativePreview)
+// Module 19245 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -18,10 +18,10 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8885 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
 import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15048 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19237 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19238 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19247 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19248 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19246 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19247 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19256 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19257 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -517,7 +517,7 @@ function PreviewBot(projectId) {
     const items8 = [closure_24(previewApplicationId(11672), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_24(tmp7(19250).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_24(tmp7(19259).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -528,7 +528,7 @@ function PreviewBot(projectId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19223);
+const conjureDesignFeedbackStore = fn(19232);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_18, AnalyticsObjectTypes: closure_19, AnalyticsSections: closure_20, AppStates: closure_21, ME: closure_22 } = Constants);

@@ -1,6 +1,6 @@
-// === Module 16723: useFetchNameplate ===
+// === Module 16724: useFetchNameplate ===
 
-// Module 16723 (useFetchNameplate)
+// Module 16724 (useFetchNameplate)
 import utils from "utils" /* 2115 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11859 */;

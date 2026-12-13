@@ -1,11 +1,11 @@
-// === Module 19775: useShouldShowExpiringTrialOfferCard ===
+// === Module 19783: useShouldShowExpiringTrialOfferCard ===
 
-// Module 19775 (useShouldShowExpiringTrialOfferCard)
+// Module 19783 (useShouldShowExpiringTrialOfferCard)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import useCountdownDefault from "useCountdown" /* 6051 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
-import NoticeStore from "NoticeStore" /* 15706 */;
+import NoticeStore from "NoticeStore" /* 15707 */;
 
 require = fn;
 const NoticeTypes = fn(1071).NoticeTypes;

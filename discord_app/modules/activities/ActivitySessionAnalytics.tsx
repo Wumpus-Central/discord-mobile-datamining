@@ -1,6 +1,6 @@
-// === Module 16417: ActivitySessionAnalytics ===
+// === Module 16418: ActivitySessionAnalytics ===
 
-// Module 16417 (ActivitySessionAnalytics)
+// Module 16418 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -22,7 +22,7 @@ import QuestStore from "QuestStore" /* 9702 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16418 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16419 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 
 require = fn;
@@ -106,7 +106,7 @@ let closure_18 = async function _trackFrameSessionStartFailed(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

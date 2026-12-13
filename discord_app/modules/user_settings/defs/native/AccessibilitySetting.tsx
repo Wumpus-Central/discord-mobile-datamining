@@ -1,6 +1,6 @@
-// === Module 17508: AccessibilitySetting ===
+// === Module 17509: AccessibilitySetting ===
 
-// Module 17508 (AccessibilitySetting)
+// Module 17509 (AccessibilitySetting)
 import util from "util" /* 1113 */;
 import Badge from "Badge" /* 6873 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
@@ -18,7 +18,7 @@ const route = SettingBuilders.createRoute({
     return intl.string(util.t.G0neg7);
   },
   parent: null,
-  IconComponent: fn(17509).AccessibilityIcon,
+  IconComponent: fn(17510).AccessibilityIcon,
   useTrailing() {
     [tmp4, r10012] = useSelectedDismissibleContent.useSelectedDismissibleContent(items);
     let tmp5 = null;

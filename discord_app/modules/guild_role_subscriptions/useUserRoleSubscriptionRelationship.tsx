@@ -1,11 +1,11 @@
-// === Module 17380: useUserRoleSubscriptionRelationship ===
+// === Module 17381: useUserRoleSubscriptionRelationship ===
 
-// Module 17380 (useUserRoleSubscriptionRelationship)
+// Module 17381 (useUserRoleSubscriptionRelationship)
 import initialize from "initialize" /* 504 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5199 */;
 
 require = fn;
-const constants = fn(17379).UserGuildRoleSubscriptionRelationship;
+const constants = fn(17380).UserGuildRoleSubscriptionRelationship;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/useUserRoleSubscriptionRelationship.tsx");
 

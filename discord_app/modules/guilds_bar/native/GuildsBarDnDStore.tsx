@@ -1,6 +1,6 @@
-// === Module 18661: GuildsBarDnDStore ===
+// === Module 18662: GuildsBarDnDStore ===
 
-// Module 18661 (GuildsBarDnDStore)
+// Module 18662 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import _mod5159 from "module_5159" /* 5159 */;
@@ -80,7 +80,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fill" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {

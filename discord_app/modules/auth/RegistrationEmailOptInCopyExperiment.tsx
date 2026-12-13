@@ -1,6 +1,6 @@
-// === Module 18266: RegistrationEmailOptInCopyExperiment ===
+// === Module 18267: RegistrationEmailOptInCopyExperiment ===
 
-// Module 18266 (RegistrationEmailOptInCopyExperiment)
+// Module 18267 (RegistrationEmailOptInCopyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

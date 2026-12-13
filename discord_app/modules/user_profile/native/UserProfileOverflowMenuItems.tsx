@@ -1,6 +1,6 @@
-// === Module 15791: UserProfileOverflowMenuItems ===
+// === Module 15792: UserProfileOverflowMenuItems ===
 
-// Module 15791 (UserProfileOverflowMenuItems)
+// Module 15792 (UserProfileOverflowMenuItems)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -14,7 +14,7 @@ import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 80
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
 import ReportModals from "ReportModals" /* 8322 */;
 import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13655 */;
-import BotReportChooser from "BotReportChooser" /* 15792 */;
+import BotReportChooser from "BotReportChooser" /* 15793 */;
 import Constants from "Constants" /* 1071 */;
 import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11757 */;
 import size from "module_2" /* 2 */;
@@ -112,7 +112,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
       constants({ action: "REPORT", analyticsLocations });
       if (user.bot) {
         const obj4 = ActionSheetActionCreatorsDefault;
-        const tmp18 = asyncRequireImpl(15792, dependencyMap.paths);
+        const tmp18 = asyncRequireImpl(15793, dependencyMap.paths);
         const obj5 = { user, entrypoint, contextualGuildId, contextualChannelId };
         obj4.openLazy(tmp18, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj5, "replaceAll");
       } else {

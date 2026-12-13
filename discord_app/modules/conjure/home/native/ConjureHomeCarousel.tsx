@@ -1,17 +1,17 @@
-// === Module 19476: ConjureHomeCarousel ===
+// === Module 19485: ConjureHomeCarousel ===
 
-// Module 19476 (ConjureHomeCarousel)
+// Module 19485 (ConjureHomeCarousel)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
-import LocalSvgDefault from "LocalSvg" /* 17082 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19477 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19480 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19481 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19489 */;
+import LocalSvgDefault from "LocalSvg" /* 17083 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19486 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19489 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19490 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19498 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import AppStateStore from "AppStateStore" /* 2124 */;

@@ -1,13 +1,13 @@
-// === Module 20500: ConnectGuardianShareModal ===
+// === Module 20508: ConnectGuardianShareModal ===
 
-// Module 20500 (ConnectGuardianShareModal)
+// Module 20508 (ConnectGuardianShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import Modal from "Modal" /* 12161 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16953 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16954 */;
 import noop from "module_19" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 
@@ -54,7 +54,7 @@ function ConnectGuardianShareScreen() {
   if (null != stateFromStores) {
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      let tmp11Result = closure_6(tmp2(16954).ConnectGuardianCard, obj11);
+      let tmp11Result = closure_6(tmp2(16955).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: null };
     const obj13 = { children: null };

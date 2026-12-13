@@ -1,8 +1,8 @@
-// === Module 19274: conjureSettingsSummary ===
+// === Module 19283: conjureSettingsSummary ===
 
-// Module 19274 (conjureSettingsSummary)
+// Module 19283 (conjureSettingsSummary)
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19137 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19143 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

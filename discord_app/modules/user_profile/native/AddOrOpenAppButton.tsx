@@ -1,6 +1,6 @@
-// === Module 15801: AddOrOpenAppButton ===
+// === Module 15802: AddOrOpenAppButton ===
 
-// Module 15801 (AddOrOpenAppButton)
+// Module 15802 (AddOrOpenAppButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
@@ -77,7 +77,7 @@ function OpenAppButton(profileApplication) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

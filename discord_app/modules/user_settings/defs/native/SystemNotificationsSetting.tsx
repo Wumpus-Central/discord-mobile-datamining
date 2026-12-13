@@ -1,6 +1,6 @@
-// === Module 17675: SystemNotificationsSetting ===
+// === Module 17676: SystemNotificationsSetting ===
 
-// Module 17675 (SystemNotificationsSetting)
+// Module 17676 (SystemNotificationsSetting)
 import util from "util" /* 1113 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6596 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -17,7 +17,7 @@ let closure_8 = async function _handleEnableSystemNotification() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

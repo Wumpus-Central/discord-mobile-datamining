@@ -15,6 +15,9 @@ const result = size.fileFinishedImporting("modules/conjure/destinations/openConj
 export function canOpenConjureOverlay() {
   return false;
 }
+export function canPinConjureAppToRail() {
+  return false;
+}
 export function openOwnProfileWidgets() {
   const obj = { userId: AuthenticationStore.getId(), initialSection: UserProfileSections.WIDGETS };
   showUserProfileActionSheetDefault(obj);

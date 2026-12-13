@@ -1,6 +1,6 @@
-// === Module 16004: MobileThemesUtils ===
+// === Module 16005: MobileThemesUtils ===
 
-// Module 16004 (MobileThemesUtils)
+// Module 16005 (MobileThemesUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
@@ -10,7 +10,7 @@ import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /*
 import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10622 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
-import SavedCustomThemeStore from "SavedCustomThemeStore" /* 16005 */;
+import SavedCustomThemeStore from "SavedCustomThemeStore" /* 16006 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 
 const require = globalThis.__r;

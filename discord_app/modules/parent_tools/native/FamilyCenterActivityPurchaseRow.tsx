@@ -1,12 +1,12 @@
-// === Module 16974: FamilyCenterActivityPurchaseRow ===
+// === Module 16975: FamilyCenterActivityPurchaseRow ===
 
-// Module 16974 (FamilyCenterActivityPurchaseRow)
+// Module 16975 (FamilyCenterActivityPurchaseRow)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
 import useCollectiblesDataDefault from "useCollectiblesData" /* 8729 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16975 */;
-import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 16976 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16976 */;
+import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 16977 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

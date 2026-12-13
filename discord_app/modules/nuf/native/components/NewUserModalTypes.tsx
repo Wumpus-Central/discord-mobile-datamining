@@ -1,6 +1,6 @@
-// === Module 20468: NewUserModalTypes ===
+// === Module 20476: NewUserModalTypes ===
 
-// Module 20468 (NewUserModalTypes)
+// Module 20476 (NewUserModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/native/components/NewUserModalTypes.tsx");

@@ -1,6 +1,6 @@
-// === Module 17605: AnimateEmojiSetting ===
+// === Module 17606: AnimateEmojiSetting ===
 
-// Module 17605 (AnimateEmojiSetting)
+// Module 17606 (AnimateEmojiSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

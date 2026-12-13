@@ -1,6 +1,6 @@
-// === Module 19795: VoiceChannelAppIcon ===
+// === Module 19803: VoiceChannelAppIcon ===
 
-// Module 19795 (VoiceChannelAppIcon)
+// Module 19803 (VoiceChannelAppIcon)
 import nativeDefault from "native" /* 575 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9216 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11814 */;

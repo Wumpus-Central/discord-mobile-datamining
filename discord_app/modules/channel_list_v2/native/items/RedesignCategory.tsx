@@ -1,6 +1,6 @@
-// === Module 18401: RedesignCategory ===
+// === Module 18402: RedesignCategory ===
 
-// Module 18401 (RedesignCategory)
+// Module 18402 (RedesignCategory)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -11,8 +11,8 @@ import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
 import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 11960 */;
 import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13871 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18402 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18403 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18403 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18404 */;
 import noop from "module_19" /* 19 */;
 import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9799 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;

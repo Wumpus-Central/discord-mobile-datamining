@@ -1,6 +1,6 @@
-// === Module 19582: RecentScreen ===
+// === Module 19590: RecentScreen ===
 
-// Module 19582 (RecentScreen)
+// Module 19590 (RecentScreen)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
@@ -11,13 +11,13 @@ import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
 import SearchUtils from "SearchUtils" /* 13330 */;
 import TrackingDefault from "Tracking" /* 13344 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16894 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16895 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8309 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13354 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19583 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19591 */;
 import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 
 require = fn;
@@ -219,7 +219,7 @@ let closure_20 = noop.memo(function RecentUserScreen(searchContext) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ let closure_20 = noop.memo(function RecentUserScreen(searchContext) {
             const result = tmp2(onPressDMItem[18]).trackSuggestedSearchClicked(obj7);
             tmp5(closure_129_0, closure_129_1);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           c4 = tmp;

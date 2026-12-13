@@ -1,6 +1,6 @@
-// === Module 21010: ContentInventoryFeature ===
+// === Module 21018: ContentInventoryFeature ===
 
-// Module 21010 (ContentInventoryFeature)
+// Module 21018 (ContentInventoryFeature)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryFeature.tsx");

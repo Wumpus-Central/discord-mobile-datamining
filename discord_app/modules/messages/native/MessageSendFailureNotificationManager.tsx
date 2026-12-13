@@ -1,6 +1,6 @@
-// === Module 21015: MessageSendFailureNotificationManager ===
+// === Module 21023: MessageSendFailureNotificationManager ===
 
-// Module 21015 (MessageSendFailureNotificationManager)
+// Module 21023 (MessageSendFailureNotificationManager)
 import util from "util" /* 1113 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10935 */;
 import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10937 */;

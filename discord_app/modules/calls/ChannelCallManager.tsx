@@ -1,6 +1,6 @@
-// === Module 20337: ChannelCallManager ===
+// === Module 20345: ChannelCallManager ===
 
-// Module 20337 (ChannelCallManager)
+// Module 20345 (ChannelCallManager)
 import SoundpackStore from "SoundpackStore" /* 10944 */;
 import CallStore from "CallStore" /* 8034 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10918 */;

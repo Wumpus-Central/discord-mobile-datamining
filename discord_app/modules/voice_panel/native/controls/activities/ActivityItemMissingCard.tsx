@@ -1,6 +1,6 @@
-// === Module 20165: ActivityItemMissingCard ===
+// === Module 20173: ActivityItemMissingCard ===
 
-// Module 20165 (ActivityItemMissingCard)
+// Module 20173 (ActivityItemMissingCard)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6711 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -29,7 +29,7 @@ function ActivityItemEmptyCard(activity) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ function ActivityItemEmptyCard(activity) {
           return obj;
         } else {
           v3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp5) {
         v3 = tmp;

@@ -1,6 +1,6 @@
-// === Module 17069: defs/QuestHomeSetting ===
+// === Module 17070: defs/QuestHomeSetting ===
 
-// Module 17069 (defs/QuestHomeSetting)
+// Module 17070 (defs/QuestHomeSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import QuestContent from "QuestContent" /* 6111 */;

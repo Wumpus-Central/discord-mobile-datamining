@@ -1,6 +1,6 @@
-// === Module 20793: GuildSettingsModalInstantInvites ===
+// === Module 20801: GuildSettingsModalInstantInvites ===
 
-// Module 20793 (GuildSettingsModalInstantInvites)
+// Module 20801 (GuildSettingsModalInstantInvites)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;

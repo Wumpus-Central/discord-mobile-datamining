@@ -1,11 +1,11 @@
-// === Module 20027: useLaunchPadState ===
+// === Module 20035: useLaunchPadState ===
 
-// Module 20027 (useLaunchPadState)
+// Module 20035 (useLaunchPadState)
 import _mod1712 from "module_1712" /* 1712 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11688 */;
 import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11715 */;
 import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13018 */;
-import LaunchPadPullTabCache2 from "LaunchPadPullTabCache" /* 20001 */;
+import LaunchPadPullTabCache2 from "LaunchPadPullTabCache" /* 20009 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const LaunchPadConstants = fn(11878);
 ({ LAUNCH_PAD_PULL_TAB_MAX_POSITION: closure_4, LAUNCH_PAD_PULL_TAB_SCALE_OFFSET: hasOwnProperty } = LaunchPadConstants);
 let closure_6 = { active: false, initialLaunchPadPosition: 0, initialPullTabPosition: 0, initialTouchX: 0, initialTouchY: 0, positionOffsetX: 0, positionOffsetY: 0, startTime: -1, requiresPop: false, startShown: false };
 let obj = { position: null, scale: 1, offset: 0, minimized: false };
-const LaunchPadPullTabCache = fn(20001);
+const LaunchPadPullTabCache = fn(20009);
 obj.position = LaunchPadPullTabCache.getLaunchPadPullTabPositionCached();
 let closure_8 = { code: "(function setLaunchPadShown_useLaunchPadStateNativeTsx1(shown){let[launchPadShown]=this.__closure;launchPadShown.set(shown);})" };
 let closure_9 = { code: "(function setLaunchPadPosition_useLaunchPadStateNativeTsx2(value){let[launchPadSharedState]=this.__closure;launchPadSharedState.set(Math.max(Math.min(value,1),0));})" };

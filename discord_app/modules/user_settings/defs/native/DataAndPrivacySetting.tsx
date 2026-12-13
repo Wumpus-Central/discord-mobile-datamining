@@ -1,9 +1,9 @@
-// === Module 18136: DataAndPrivacySetting ===
+// === Module 18137: DataAndPrivacySetting ===
 
-// Module 18136 (DataAndPrivacySetting)
+// Module 18137 (DataAndPrivacySetting)
 import util from "util" /* 1113 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 16923 */;
-import RequestYourDataSetting from "RequestYourDataSetting" /* 16926 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 16924 */;
+import RequestYourDataSetting from "RequestYourDataSetting" /* 16927 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

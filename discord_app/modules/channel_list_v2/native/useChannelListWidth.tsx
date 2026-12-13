@@ -1,6 +1,6 @@
-// === Module 18314: useChannelListWidth ===
+// === Module 18315: useChannelListWidth ===
 
-// Module 18314 (useChannelListWidth)
+// Module 18315 (useChannelListWidth)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useChatLayoutDefault from "useChatLayout" /* 5418 */;

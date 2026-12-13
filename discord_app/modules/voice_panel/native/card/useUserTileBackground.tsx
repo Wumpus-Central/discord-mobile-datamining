@@ -1,6 +1,6 @@
-// === Module 20044: useUserTileBackground ===
+// === Module 20052: useUserTileBackground ===
 
-// Module 20044 (useUserTileBackground)
+// Module 20052 (useUserTileBackground)
 import DominantColorUtils from "DominantColorUtils" /* 8869 */;
 import useProfileTileGradientDefault from "useProfileTileGradient" /* 8896 */;
 import size from "module_2" /* 2 */;

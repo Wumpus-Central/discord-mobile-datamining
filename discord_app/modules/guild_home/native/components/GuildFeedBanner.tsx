@@ -1,6 +1,6 @@
-// === Module 19034: GuildFeedBanner ===
+// === Module 19040: GuildFeedBanner ===
 
-// Module 19034 (GuildFeedBanner)
+// Module 19040 (GuildFeedBanner)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -180,16 +180,16 @@ function GuildFeedBanner(guild) {
     return closure_10(View, obj3);
   } else {
     if (tmp2Result4.isThemeDark(tmp10)) {
-      let tmp8Result2 = tmp8(19037);
+      let tmp8Result2 = tmp8(19043);
     } else {
-      tmp8Result2 = tmp8(19038);
+      tmp8Result2 = tmp8(19044);
     }
     tmp2Result4 = tmp2(5251);
   }
-  tmp15 = sharedValue(19036)();
+  tmp15 = sharedValue(19042)();
 }
 const View = fn(17).View;
-const GuildFeedConstants = fn(19035);
+const GuildFeedConstants = fn(19041);
 ({ GUILD_FEED_MIN_BANNER_HEIGHT: metroImportDefault, GUILD_FEED_CARD_MARGIN_HORIZONTAL } = GuildFeedConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);

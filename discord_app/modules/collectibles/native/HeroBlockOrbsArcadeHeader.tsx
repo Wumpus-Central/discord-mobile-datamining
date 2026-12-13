@@ -1,6 +1,6 @@
-// === Module 18082: HeroBlockOrbsArcadeHeader ===
+// === Module 18083: HeroBlockOrbsArcadeHeader ===
 
-// Module 18082 (HeroBlockOrbsArcadeHeader)
+// Module 18083 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import shared from "shared" /* 5251 */;
@@ -11,7 +11,7 @@ import useThemeDefault from "useTheme" /* 6050 */;
 import QuestContent from "QuestContent" /* 6111 */;
 import inlineStyles from "inlineStyles" /* 8108 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
-import _modDef18083 from "module_18083" /* 18083 */;
+import _modDef18084 from "module_18084" /* 18084 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -219,7 +219,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
   const obj22 = { source: null, style: null, accessible: false };
   const obj23 = { uri: null };
   const tmp2Result2 = require("useFontScale");
-  obj23.uri = require("module_18084");
+  obj23.uri = require("module_18085");
   obj22.source = obj23;
   obj22.style = tmp.image;
   tmp25Result = closure_10(require("FastImage"), obj22);
@@ -235,7 +235,7 @@ const jsxProd = fn(21);
 let c13 = 289;
 const PX_16 = nativeDefault.space.PX_16;
 const AssetUtils = fn(9851);
-const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18083);
+const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18084);
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };

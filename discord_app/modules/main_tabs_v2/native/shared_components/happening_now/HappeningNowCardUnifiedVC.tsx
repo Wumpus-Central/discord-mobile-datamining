@@ -1,10 +1,10 @@
-// === Module 18369: HappeningNowCardUnifiedVC ===
+// === Module 18370: HappeningNowCardUnifiedVC ===
 
-// Module 18369 (HappeningNowCardUnifiedVC)
-import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 18360 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18370 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18382 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18383 */;
+// Module 18370 (HappeningNowCardUnifiedVC)
+import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 18361 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18371 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18383 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18384 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;

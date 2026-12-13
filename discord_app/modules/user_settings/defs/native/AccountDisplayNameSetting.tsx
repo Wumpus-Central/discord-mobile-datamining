@@ -1,6 +1,6 @@
-// === Module 16770: AccountDisplayNameSetting ===
+// === Module 16771: AccountDisplayNameSetting ===
 
-// Module 16770 (AccountDisplayNameSetting)
+// Module 16771 (AccountDisplayNameSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import UserStore from "UserStore" /* 1389 */;

@@ -1,6 +1,6 @@
-// === Module 17938: DevToolsInAppNotificationTestingScreen ===
+// === Module 17939: DevToolsInAppNotificationTestingScreen ===
 
-// Module 17938 (DevToolsInAppNotificationTestingScreen)
+// Module 17939 (DevToolsInAppNotificationTestingScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -498,7 +498,7 @@ export default function DevToolsInAppNotificationTestingScreen() {
         return closure_1_14(closure_1_0(6857).TableRow, {
           label: label.label,
           subLabel: label.subLabel,
-          icon: closure_1_14(closure_1_0(17780).BeakerIcon, {}),
+          icon: closure_1_14(closure_1_0(17781).BeakerIcon, {}),
           onPress() {
             return closure_2_0(closure_0);
           },
@@ -518,7 +518,7 @@ export default function DevToolsInAppNotificationTestingScreen() {
     children: items3.map((label) => closure_1_14(label(6857).TableRow, {
       label: label.label,
       subLabel: label.subLabel,
-      icon: closure_1_14(label(17780).BeakerIcon, {}),
+      icon: closure_1_14(label(17781).BeakerIcon, {}),
       onPress() {
         return label(label);
       },

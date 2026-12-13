@@ -1,7 +1,7 @@
-// === Module 21064: OverviewScreen ===
+// === Module 21072: OverviewScreen ===
 
-// Module 21064 (OverviewScreen)
-import SafetyFlowsUtils from "SafetyFlowsUtils" /* 21066 */;
+// Module 21072 (OverviewScreen)
+import SafetyFlowsUtils from "SafetyFlowsUtils" /* 21074 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,8 +14,8 @@ const result = size.fileFinishedImporting("modules/safety_flows/native/OverviewS
 
 export default function OverviewScreen() {
   let tmp = closure_6();
-  task = task(21065).useSafetyFlowTask().task;
-  let obj = task(21065);
+  task = task(21073).useSafetyFlowTask().task;
+  let obj = task(21073);
   const navigation = task(1506).useNavigation();
   items = [task, navigation];
   const callback = noop.useCallback(() => {
@@ -47,7 +47,7 @@ export default function OverviewScreen() {
     const tasks = flow_context.tasks;
     if (tasks != null) {
       mapped = tasks.map((task_type, index) => {
-        const obj = { tip: task(21061).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
+        const obj = { tip: task(21069).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
         return closure_1_4(navigation(11751), obj, task_type.task_type);
       });
     }
@@ -65,7 +65,7 @@ export default function OverviewScreen() {
   obj8.children = closure_5(task(5761).Stack, obj3);
   const items3 = [closure_4(task(8049).ModalContent, obj8), ];
   const obj10 = { children: null };
-  const items4 = [closure_4(navigation(21067), {}), ];
+  const items4 = [closure_4(navigation(21075), {}), ];
   const obj11 = { variant: "primary", text: null, onPress: null };
   const intl4 = tmp2(1113).intl;
   obj11.text = intl4.string(navigation(3247).Ks6opt);

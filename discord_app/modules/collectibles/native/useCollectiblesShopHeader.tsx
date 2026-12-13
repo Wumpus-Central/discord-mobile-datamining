@@ -1,6 +1,6 @@
-// === Module 18103: useCollectiblesShopHeader ===
+// === Module 18104: useCollectiblesShopHeader ===
 
-// Module 18103 (useCollectiblesShopHeader)
+// Module 18104 (useCollectiblesShopHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

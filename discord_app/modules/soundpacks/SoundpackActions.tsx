@@ -1,6 +1,6 @@
-// === Module 20411: SoundpackActions ===
+// === Module 20419: SoundpackActions ===
 
-// Module 20411 (SoundpackActions)
+// Module 20419 (SoundpackActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import SoundpackStore from "SoundpackStore" /* 10944 */;

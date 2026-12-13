@@ -1,6 +1,6 @@
-// === Module 17176: BountiesCtaHeader ===
+// === Module 17177: BountiesCtaHeader ===
 
-// Module 17176 (BountiesCtaHeader)
+// Module 17177 (BountiesCtaHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -11,12 +11,12 @@ import AdCreativeType from "AdCreativeType" /* 6113 */;
 import common_Video from "common/Video" /* 8953 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17098 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 17100 */;
-import _modDef17153 from "module_17153" /* 17153 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17163 */;
-import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17177 */;
-import _modDef17178 from "module_17178" /* 17178 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17099 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 17101 */;
+import _modDef17154 from "module_17154" /* 17154 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17164 */;
+import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17178 */;
+import _modDef17179 from "module_17179" /* 17179 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -27,7 +27,7 @@ function StarfieldBackground() {
   items = [AccessibilityStore];
   const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: null, style: null, resizeMode: "cover", muted: true, disableFocus: true, paused: null, importantForAccessibility: "no-hide-descendants" };
-  obj2.source = { uri: _modDef17153 };
+  obj2.source = { uri: _modDef17154 };
   obj2.style = timestampProducer.absoluteFillObject;
   obj2.paused = stateFromStores;
   return application_id(common_Video.VideoComponent, obj2);
@@ -99,7 +99,7 @@ function BountiesCtaHeaderInner(bounties) {
   items3[1] = headerRoundedBottom;
   const obj4 = { uri: null, style: null, children: null };
   let obj = bounties(504);
-  obj4.uri = _modDef17178;
+  obj4.uri = _modDef17179;
   const items4 = [tmp.header, , ];
   let headerWithFooter = tmp7Result;
   if (tmp7Result) {
@@ -201,7 +201,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesCtaHeader.tsx");
 
 export default noop.memo(function BountiesCtaHeader(bounties) {
-  const tmp2 = bounties(17179)();
+  const tmp2 = bounties(17180)();
   const containerRef = tmp2.containerRef;
   bounties = bounties.bounties;
   const isEmptyOrCompleted = bounties.isEmptyOrCompleted;
@@ -211,8 +211,8 @@ export default noop.memo(function BountiesCtaHeader(bounties) {
   }
   dependencyMap = _objectWithoutProperties(bounties, closure_3);
   if (!tmp3) {
-    const bountyCarouselEmptyStateAnalytics = containerRef(17180).useBountyCarouselEmptyStateAnalytics(null);
-    const obj2 = { theme: containerRef(16705).ThemeTypes.DARK, children: null };
+    const bountyCarouselEmptyStateAnalytics = containerRef(17181).useBountyCarouselEmptyStateAnalytics(null);
+    const obj2 = { theme: containerRef(16706).ThemeTypes.DARK, children: null };
     if (tmp3) {
       const obj3 = { containerRef };
       let tmp9Result = closure_12(BountiesEmptyCard, obj3);

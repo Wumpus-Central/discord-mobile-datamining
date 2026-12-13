@@ -1,6 +1,6 @@
-// === Module 17765: CacheActionsDiskUsageSection ===
+// === Module 17766: CacheActionsDiskUsageSection ===
 
-// Module 17765 (CacheActionsDiskUsageSection)
+// Module 17766 (CacheActionsDiskUsageSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -8,7 +8,7 @@ import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import Card from "Card" /* 6859 */;
-import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 17768 */;
+import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 17769 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -219,7 +219,7 @@ export function useDiskUsageMeasurement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

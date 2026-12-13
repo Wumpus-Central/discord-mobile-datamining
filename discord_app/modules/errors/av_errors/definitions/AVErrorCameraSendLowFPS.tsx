@@ -1,10 +1,10 @@
-// === Module 21048: AVErrorCameraSendLowFPS ===
+// === Module 21056: AVErrorCameraSendLowFPS ===
 
-// Module 21048 (AVErrorCameraSendLowFPS)
+// Module 21056 (AVErrorCameraSendLowFPS)
 import DurationsDefault from "Durations" /* 1088 */;
 import AVError from "AVError" /* 5648 */;
-import AVErrorContext from "AVErrorContext" /* 21031 */;
-import AVErrorUtils from "AVErrorUtils" /* 21034 */;
+import AVErrorContext from "AVErrorContext" /* 21039 */;
+import AVErrorUtils from "AVErrorUtils" /* 21042 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;

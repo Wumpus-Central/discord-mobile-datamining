@@ -1,6 +1,6 @@
-// === Module 18223: Auth ===
+// === Module 18224: Auth ===
 
-// Module 18223 (Auth)
+// Module 18224 (Auth)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -10,13 +10,13 @@ import useWideAuthViewDefault from "useWideAuthView" /* 7325 */;
 import WideAuthScrollContext from "WideAuthScrollContext" /* 7348 */;
 import Navigator from "Navigator" /* 7369 */;
 import StackNavigator from "StackNavigator" /* 7372 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18224 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18230 */;
-import RegistrationUtils from "RegistrationUtils" /* 18233 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18276 */;
-import _mod18277 from "module_18277" /* 18277 */;
-import AuthManagerDefault from "AuthManager" /* 18278 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18287 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18225 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18231 */;
+import RegistrationUtils from "RegistrationUtils" /* 18234 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18277 */;
+import _mod18278 from "module_18278" /* 18278 */;
+import AuthManagerDefault from "AuthManager" /* 18279 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18288 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import MultiAccountStore from "MultiAccountStore" /* 13422 */;
@@ -64,7 +64,7 @@ function NavigatorWithCaptchaHook() {
     closure_1(false);
   }, []);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
-  obj3.backgroundImageSource = _mod18277;
+  obj3.backgroundImageSource = _mod18278;
   const children = [closure_9(BackgroundImageDefault, obj3), , ];
   let tmp18Result = null;
   if (tmp5) {
@@ -145,7 +145,7 @@ get_ActivityIndicator = fn(17);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-let RegistrationStepsUtils = fn(18225);
+let RegistrationStepsUtils = fn(18226);
 RegistrationStepsUtils = RegistrationStepsUtils.getAllAuthScreens();
 RegistrationStepsUtils = Object.entries(RegistrationStepsUtils);
 const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {

@@ -1,6 +1,6 @@
-// === Module 18816: VoicePanelDockBadgedIcon ===
+// === Module 18822: VoicePanelDockBadgedIcon ===
 
-// Module 18816 (VoicePanelDockBadgedIcon)
+// Module 18822 (VoicePanelDockBadgedIcon)
 import _mod1712 from "module_1712" /* 1712 */;
 import native from "native" /* 5304 */;
 import timing_timing from "timing/timing" /* 5788 */;
@@ -64,7 +64,7 @@ const sum2 = fn(1188).BADGE_SIZE + 4;
 let closure_9 = sum2 / 2;
 let closure_10 = sum + fn(1188).BADGE_SIZE / 2;
 let closure_11 = sum1 + fn(1188).BADGE_SIZE / 2;
-const GuildsBarActivityIndicator = fn(18704);
+const GuildsBarActivityIndicator = fn(18705);
 const mediaIcon = GuildsBarActivityIndicator.getMediaIcon({ audio: false, video: false, screenshare: true, isCurrentUserConnected: true });
 const createStyles = fn(5244);
 let obj3 = { clip: null, badge: null, badgeIndicator: null };

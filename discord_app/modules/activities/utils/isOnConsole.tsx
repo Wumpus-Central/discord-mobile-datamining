@@ -1,8 +1,8 @@
-// === Module 15844: isOnConsole ===
+// === Module 15845: isOnConsole ===
 
-// Module 15844 (isOnConsole)
-import isOnXboxDefault from "isOnXbox" /* 15739 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15811 */;
+// Module 15845 (isOnConsole)
+import isOnXboxDefault from "isOnXbox" /* 15740 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15812 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isOnConsole.tsx");

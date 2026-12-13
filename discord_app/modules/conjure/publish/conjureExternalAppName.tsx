@@ -1,6 +1,6 @@
-// === Module 19088: conjureExternalAppName ===
+// === Module 19094: conjureExternalAppName ===
 
-// Module 19088 (conjureExternalAppName)
+// Module 19094 (conjureExternalAppName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjureExternalAppName.tsx");

@@ -1,10 +1,10 @@
-// === Module 19576: SearchScreenLayout ===
+// === Module 19584: SearchScreenLayout ===
 
-// Module 19576 (SearchScreenLayout)
-import AppFreezerDefault from "AppFreezer" /* 18995 */;
-import useSearchMessageResultsVisibilityDefault from "useSearchMessageResultsVisibility" /* 19577 */;
-import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19579 */;
-import AutocompleteScreenDefault from "AutocompleteScreen" /* 19692 */;
+// Module 19584 (SearchScreenLayout)
+import AppFreezerDefault from "AppFreezer" /* 19001 */;
+import useSearchMessageResultsVisibilityDefault from "useSearchMessageResultsVisibility" /* 19585 */;
+import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19587 */;
+import AutocompleteScreenDefault from "AutocompleteScreen" /* 19700 */;
 import noop from "module_19" /* 19 */;
 import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 

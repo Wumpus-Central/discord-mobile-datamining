@@ -1,19 +1,19 @@
-// === Module 18246: RegisterDisplayName ===
+// === Module 18247: RegisterDisplayName ===
 
-// Module 18246 (RegisterDisplayName)
+// Module 18247 (RegisterDisplayName)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16767 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16768 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const RegistrationUIStore = fn(18226);
+const RegistrationUIStore = fn(18227);
 ({ updateRegistrationOptions: closure_8, useRegistrationUIStore: closure_9 } = RegistrationUIStore);
-const RegistrationConstants = fn(18227);
+const RegistrationConstants = fn(18228);
 ({ RegisterTransitionSteps: closure_10, RegistrationTransitionActionTypes: closure_11 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -86,7 +86,7 @@ export default function RegisterDisplayName() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ export default function RegisterDisplayName() {
               }
               const result = globalName(str[15]).handleNextOrSubmitRegistration(globalName(str[16]).AuthStates.REGISTER_DISPLAY_NAME, globalName, context);
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c3 = 3;

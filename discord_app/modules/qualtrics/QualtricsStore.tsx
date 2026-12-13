@@ -8,9 +8,9 @@ const obj = { surveys: new Map() };
 const Store = initializeDefault.Store;
 class QualtricsStore extends Store {
 }
-QualtricsStore.prototype["getSurvey"] = function getSurvey(arg0) {
+QualtricsStore.prototype["getSurvey"] = function getSurvey(id) {
   const surveys = obj.surveys;
-  value = surveys.get(arg0);
+  value = surveys.get(id);
   if (value == null) {
     value = null;
   }

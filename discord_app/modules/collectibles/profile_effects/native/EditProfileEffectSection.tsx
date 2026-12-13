@@ -1,6 +1,6 @@
-// === Module 16627: EditProfileEffectSection ===
+// === Module 16628: EditProfileEffectSection ===
 
-// Module 16627 (EditProfileEffectSection)
+// Module 16628 (EditProfileEffectSection)
 import FastImageDefault from "FastImage" /* 5958 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import ProfileEffectDefault from "ProfileEffect" /* 8831 */;
@@ -8,7 +8,7 @@ import useProfileEffectDefault from "useProfileEffect" /* 8838 */;
 import _modDef8866 from "module_8866" /* 8866 */;
 import useCollectibleListLayout from "useCollectibleListLayout" /* 14890 */;
 import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14891 */;
-import useProfileEffectSections from "useProfileEffectSections" /* 16626 */;
+import useProfileEffectSections from "useProfileEffectSections" /* 16627 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

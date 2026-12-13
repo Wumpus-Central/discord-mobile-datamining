@@ -1,6 +1,6 @@
-// === Module 19746: IgnoredUserRequestsScreen ===
+// === Module 19754: IgnoredUserRequestsScreen ===
 
-// Module 19746 (IgnoredUserRequestsScreen)
+// Module 19754 (IgnoredUserRequestsScreen)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;

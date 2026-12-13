@@ -1,10 +1,10 @@
-// === Module 19317: chat/ConjureRepliedMessage ===
+// === Module 19326: chat/ConjureRepliedMessage ===
 
-// Module 19317 (chat/ConjureRepliedMessage)
+// Module 19326 (chat/ConjureRepliedMessage)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19246 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19325 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19255 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19334 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,10 +12,10 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const diff = fn(19309).MESSAGE_EDGE_INSET + fn(19309).MESSAGE_AVATAR_SIZE / 2 - 1;
-const diff1 = fn(19309).MESSAGE_CONTENT_INSET - 4 - diff;
+const diff = fn(19318).MESSAGE_EDGE_INSET + fn(19318).MESSAGE_AVATAR_SIZE / 2 - 1;
+const diff1 = fn(19318).MESSAGE_CONTENT_INSET - 4 - diff;
 const createStyles = fn(5244);
-let obj2 = { root: { marginLeft: diff - fn(19309).MESSAGE_CONTENT_INSET, paddingLeft: diff1 + 4, height: 20, flexDirection: "row", alignItems: "flex-start" }, spine: null, avatar: null, name: null, content: null };
+let obj2 = { root: { marginLeft: diff - fn(19318).MESSAGE_CONTENT_INSET, paddingLeft: diff1 + 4, height: 20, flexDirection: "row", alignItems: "flex-start" }, spine: null, avatar: null, name: null, content: null };
 const rect = { position: "absolute", left: 0, top: 9, bottom: 0, width: diff1, borderTopWidth: 2, borderLeftWidth: 2, borderColor: nativeDefault.colors.SPINE_DEFAULT, borderTopLeftRadius: Math.round(0.25 * diff1) };
 obj2.spine = rect;
 obj2.avatar = { marginRight: 4 };
@@ -45,7 +45,7 @@ export default function ConjureRepliedMessage(replied) {
   if (body == null) {
     body = replied.content;
   }
-  const tmp2Result = replied(19318);
+  const tmp2Result = replied(19327);
   const conjureMentionNames = tmp2Result.useConjureMentionNames(body.replace(/\s+/g, " ").trim());
   const obj3 = { style: tmp.root, onPress: onJump, disabled: null == onJump, accessibilityRole: "button", accessibilityLabel: null, children: null };
   const intl = tmp2(1113).intl;
@@ -55,7 +55,7 @@ export default function ConjureRepliedMessage(replied) {
   if (null != messageAuthorUser) {
     const obj5 = { style: tmp.avatar, children: null };
     const obj6 = { userId: replied.userId, size: tmp2(1188).AvatarSizes.SIZE_16 };
-    obj5.children = closure_6(tmp2(19319).ConjureUserAvatar, obj6);
+    obj5.children = closure_6(tmp2(19328).ConjureUserAvatar, obj6);
     tmp11Result = closure_6(closure_5, obj5);
   }
   items1[1] = tmp11Result;

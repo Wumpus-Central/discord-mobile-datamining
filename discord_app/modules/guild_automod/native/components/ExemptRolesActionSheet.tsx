@@ -1,6 +1,6 @@
-// === Module 20623: ExemptRolesActionSheet ===
+// === Module 20631: ExemptRolesActionSheet ===
 
-// Module 20623 (ExemptRolesActionSheet)
+// Module 20631 (ExemptRolesActionSheet)
 import RoleNameDefault from "RoleName" /* 12524 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
@@ -40,5 +40,5 @@ export default function ExemptRolesActionSheet(guildId) {
   obj2.getSearchText = getRoleName;
   obj2.renderLabel = renderRoleName;
   obj2.onSave = onSave;
-  return jsx(stateFromStores(20624), { title: null, searchPlaceholder: null, listId: "automod-exempt-roles", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, onSave: null });
+  return jsx(stateFromStores(20632), { title: null, searchPlaceholder: null, listId: "automod-exempt-roles", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, onSave: null });
 };

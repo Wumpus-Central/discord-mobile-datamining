@@ -1,11 +1,11 @@
-// === Module 19108: ConjurePublishReviewDetails ===
+// === Module 19114: ConjurePublishReviewDetails ===
 
-// Module 19108 (ConjurePublishReviewDetails)
+// Module 19114 (ConjurePublishReviewDetails)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AppsLockIcon2 from "AppsLockIcon" /* 6830 */;
 import Badge from "Badge" /* 6873 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19111 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19117 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -54,9 +54,9 @@ const jsxProd = fn(21);
 let obj = { screen_capture: fn(9590).ScreenIcon, connect_user_to_voice: fn(6826).VoiceNormalIcon };
 let obj2 = { app_channel: fn(6831).AppsIcon };
 obj2[fn(5424).ConjureSupportedSurface.BOT] = fn(12141).RobotIcon;
-obj2[fn(5424).ConjureSupportedSurface.ACTIVITY] = fn(18800).ActivitiesIcon;
+obj2[fn(5424).ConjureSupportedSurface.ACTIVITY] = fn(18806).ActivitiesIcon;
 obj2[fn(5424).ConjureSupportedSurface.VOICE_CHANNEL] = fn(6826).VoiceNormalIcon;
-obj2[fn(5424).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19109).BadgeIcon;
+obj2[fn(5424).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19115).BadgeIcon;
 obj2[fn(5424).ConjureSupportedSurface.AUTOMOD] = fn(10886).ShieldIcon;
 obj2[fn(5424).ConjureSupportedSurface.OVERLAY] = fn(13911).WindowTopIcon;
 const createStyles = fn(5244);

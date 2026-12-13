@@ -1,6 +1,6 @@
-// === Module 16531: SessionAdManager ===
+// === Module 16532: SessionAdManager ===
 
-// Module 16531 (SessionAdManager)
+// Module 16532 (SessionAdManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;

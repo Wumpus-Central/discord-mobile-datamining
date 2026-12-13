@@ -1,6 +1,6 @@
-// === Module 15967: UserProfileWishlistSuggestionsGrid ===
+// === Module 15968: UserProfileWishlistSuggestionsGrid ===
 
-// Module 15967 (UserProfileWishlistSuggestionsGrid)
+// Module 15968 (UserProfileWishlistSuggestionsGrid)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -8,9 +8,9 @@ import useInitialValueDefault from "useInitialValue" /* 6719 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import useCardGridLayoutDefault from "useCardGridLayout" /* 15784 */;
-import useWishlistSuggestionsDismissibleContentDefault from "useWishlistSuggestionsDismissibleContent" /* 15968 */;
-import AddToWishlistGridDefault from "AddToWishlistGrid" /* 15971 */;
+import useCardGridLayoutDefault from "useCardGridLayout" /* 15785 */;
+import useWishlistSuggestionsDismissibleContentDefault from "useWishlistSuggestionsDismissibleContent" /* 15969 */;
+import AddToWishlistGridDefault from "AddToWishlistGrid" /* 15972 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import WishlistStore from "WishlistStore" /* 8797 */;
@@ -82,7 +82,7 @@ function WishlistSuggestionsGridContents(arg0) {
   let obj2 = trackUserProfileWishlistAction(504);
   const obj3 = { minCardSize: 80, maxCardSize: 120, containerWidth, maxWidth, sidePadding: closure_8 + PX_16 + 1, gap };
   const tmp7 = useInitialValueDefault(() => trackUserProfileWishlistAction(dependencyMap[17]).v4());
-  let obj4 = trackUserProfileWishlistAction(15969);
+  let obj4 = trackUserProfileWishlistAction(15970);
   const items2 = obj4.useAddToWishlistGridItems({ userId, wishlist, numWishlistItemsToRecommend: 15, maxWishlistItemsToShow: 9, source: trackUserProfileWishlistAction(8803).WishlistFetchSource.USER_PROFILE }).items;
   const items3 = [trackUserProfileWishlistAction];
   const callback = noop.useCallback(() => {
@@ -157,7 +157,7 @@ function WishlistSuggestionsGridContents(arg0) {
     items6[2] = closure_12(View, obj18);
     obj10.children = items6;
     obj8.children = closure_13(_modDef1659.View, obj10);
-    tmp12Result = closure_12(tmp(15970).WishlistAnalyticsProvider, obj8);
+    tmp12Result = closure_12(tmp(15971).WishlistAnalyticsProvider, obj8);
   }
   return tmp12Result;
 }

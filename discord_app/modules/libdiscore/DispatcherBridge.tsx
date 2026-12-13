@@ -1,13 +1,13 @@
-// === Module 21123: DispatcherBridge ===
+// === Module 21131: DispatcherBridge ===
 
-// Module 21123 (DispatcherBridge)
+// Module 21131 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6119 */;
 import GuildStickersStore from "GuildStickersStore" /* 6160 */;
-import NoteStore from "NoteStore" /* 15723 */;
+import NoteStore from "NoteStore" /* 15724 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import GuildStore from "GuildStore" /* 5115 */;

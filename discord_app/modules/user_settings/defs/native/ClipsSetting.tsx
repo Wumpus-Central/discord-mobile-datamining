@@ -1,9 +1,9 @@
-// === Module 17046: ClipsSetting ===
+// === Module 17047: ClipsSetting ===
 
-// Module 17046 (ClipsSetting)
+// Module 17047 (ClipsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import ClipsIcon from "ClipsIcon" /* 17047 */;
+import ClipsIcon from "ClipsIcon" /* 17048 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

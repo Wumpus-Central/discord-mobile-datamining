@@ -1,6 +1,6 @@
-// === Module 16822: TwoFASetupScan ===
+// === Module 16823: TwoFASetupScan ===
 
-// Module 16822 (TwoFASetupScan)
+// Module 16823 (TwoFASetupScan)
 import nativeDefault from "native" /* 575 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -25,7 +25,7 @@ export default function TwoFASetupScan(totpSecret) {
     closure_1(true);
     ClipboardUtils.copy(totpSecret.replace(/[^a-zA-Z0-9]/g, ""));
   }, items);
-  const twoFASetupStyles = totpSecret(16820).useTwoFASetupStyles();
+  const twoFASetupStyles = totpSecret(16821).useTwoFASetupStyles();
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { style: null, children: null };
   const items1 = [, ];
@@ -58,5 +58,5 @@ export default function TwoFASetupScan(totpSecret) {
   items2[3] = closure_4(totpSecret(6866).PressableOpacity, obj5);
   obj2.children = items2;
   obj7.children = closure_5(totpSecret(7625).SafeAreaPaddingView, obj2);
-  return closure_4(totpSecret(16816).TwoFASetupModalScreen, obj7);
+  return closure_4(totpSecret(16817).TwoFASetupModalScreen, obj7);
 };

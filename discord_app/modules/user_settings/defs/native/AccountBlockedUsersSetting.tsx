@@ -1,6 +1,6 @@
-// === Module 16860: AccountBlockedUsersSetting ===
+// === Module 16861: AccountBlockedUsersSetting ===
 
-// Module 16860 (AccountBlockedUsersSetting)
+// Module 16861 (AccountBlockedUsersSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;

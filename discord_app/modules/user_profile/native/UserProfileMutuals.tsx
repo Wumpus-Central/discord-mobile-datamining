@@ -1,6 +1,6 @@
-// === Module 15975: UserProfileMutuals ===
+// === Module 15976: UserProfileMutuals ===
 
-// Module 15975 (UserProfileMutuals)
+// Module 15976 (UserProfileMutuals)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import noop from "module_19" /* 19 */;
@@ -74,7 +74,7 @@ export default function UserProfileMutuals(user) {
             },
         children: null
       };
-      const obj4 = { size: tmp2(1188).AvatarSizes.SIZE_16, totalCount: mapped.length, names: mapped.map((username) => username.username), children: mapped.map((user) => closure_1_6(user(_undefined[16]).Avatar, { user, size: user(_undefined[16]).AvatarSizes.SIZE_16, guildId: "t" }, user.id)) };
+      const obj4 = { size: tmp2(1188).AvatarSizes.SIZE_16, totalCount: mapped.length, names: mapped.map((username) => username.username), children: mapped.map((user) => closure_1_6(user(_undefined[16]).Avatar, { user, size: user(_undefined[16]).AvatarSizes.SIZE_16, guildId: "fileFinishedImporting" }, user.id)) };
       items = [closure_6(tmp2(15551).AvatarPile, obj4), ];
       const obj5 = { variant, color, children: tmp5(11897)(mutualFriends.length) };
       items[1] = closure_6(tmp2(5762).Text, obj5);

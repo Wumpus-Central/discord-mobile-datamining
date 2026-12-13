@@ -1,6 +1,6 @@
-// === Module 18287: useOrientationLock ===
+// === Module 18288: useOrientationLock ===
 
-// Module 18287 (useOrientationLock)
+// Module 18288 (useOrientationLock)
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
 import useWideAuthViewDefault from "useWideAuthView" /* 7325 */;

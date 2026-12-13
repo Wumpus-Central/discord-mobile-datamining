@@ -1,6 +1,6 @@
-// === Module 20952: FormChannelPicker ===
+// === Module 20960: FormChannelPicker ===
 
-// Module 20952 (FormChannelPicker)
+// Module 20960 (FormChannelPicker)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
@@ -21,8 +21,8 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    let TextIcon = tmp(17418).getChannelIconComponentOrDefault(stateFromStores);
-    const tmpResult = tmp(17418);
+    let TextIcon = tmp(17419).getChannelIconComponentOrDefault(stateFromStores);
+    const tmpResult = tmp(17419);
   } else {
     TextIcon = tmp(6805).TextIcon;
   }
@@ -43,7 +43,7 @@ export default function FormChannelPicker(channelId) {
     }
     obj2.selectedChannelId = id;
     obj2.onChannelSelected = onChannelSelected;
-    obj.openLazy(asyncRequireImpl(20953, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(20961, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
   };
   return jsx(channelId(6857).TableRow, { icon: jsx(channelId(6857).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null });
 };

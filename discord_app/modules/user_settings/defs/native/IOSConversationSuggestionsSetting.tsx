@@ -1,6 +1,6 @@
-// === Module 16917: IOSConversationSuggestionsSetting ===
+// === Module 16918: IOSConversationSuggestionsSetting ===
 
-// Module 16917 (IOSConversationSuggestionsSetting)
+// Module 16918 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

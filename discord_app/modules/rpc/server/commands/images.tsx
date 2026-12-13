@@ -1,6 +1,6 @@
-// === Module 16432: images ===
+// === Module 16433: images ===
 
-// Module 16432 (images)
+// Module 16433 (images)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageUtils from "ImageUtils" /* 1497 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;

@@ -1,15 +1,15 @@
-// === Module 18775: YouBarNotificationsButton ===
+// === Module 18776: YouBarNotificationsButton ===
 
-// Module 18775 (YouBarNotificationsButton)
+// Module 18776 (YouBarNotificationsButton)
 import nativeDefault from "native" /* 575 */;
-import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16604 */;
+import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16605 */;
 import noop from "module_19" /* 19 */;
 import SavedMessagesStore from "SavedMessagesStore" /* 11606 */;
 
 const _modDef1659 = tmp2(1659);
 const require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17238);
+const YouBarConstants = fn(17239);
 ({ YOU_BAR_SPRING_CONFIG: closure_6, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -115,7 +115,7 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   obj4.variant = str4;
   const obj6 = { style: tmp.iconContainer, children: null };
   const tmp16Result = closure_8(onLongPress(9269).BellIcon, obj2);
-  const items4 = [closure_8(onLongPress(18772).YouBarButtonIcon, { icon: closure_8(onLongPress(9269).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot }), ];
+  const items4 = [closure_8(onLongPress(18773).YouBarButtonIcon, { icon: closure_8(onLongPress(9269).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot }), ];
   const obj7 = { icon: closure_8(onLongPress(9269).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
   items4[1] = closure_8(_modDef1659.View, { style: animatedStyle, children: closure_8(onLongPress(1188).Badge, { value }) });
   obj6.children = items4;
@@ -129,5 +129,5 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   obj4.onLongPress = onLongPress;
   obj4.hitSlop = hitSlop;
   obj5.children = closure_8(onLongPress(8105).IconButton, obj4);
-  return closure_8(onLongPress(18772).YouBarButtonContainer, obj5);
+  return closure_8(onLongPress(18773).YouBarButtonContainer, obj5);
 });

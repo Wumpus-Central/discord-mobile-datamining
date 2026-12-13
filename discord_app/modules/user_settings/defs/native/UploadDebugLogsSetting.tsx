@@ -1,6 +1,6 @@
-// === Module 17733: UploadDebugLogsSetting ===
+// === Module 17734: UploadDebugLogsSetting ===
 
-// Module 17733 (UploadDebugLogsSetting)
+// Module 17734 (UploadDebugLogsSetting)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import DebugUploadManager from "DebugUploadManager" /* 11007 */;
@@ -18,7 +18,7 @@ let closure_8 = async function _handleUploadDebugLogSettingPress() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

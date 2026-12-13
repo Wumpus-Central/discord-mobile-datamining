@@ -1,6 +1,6 @@
-// === Module 20610: DefaultKeywordListTriggerFields ===
+// === Module 20618: DefaultKeywordListTriggerFields ===
 
-// Module 20610 (DefaultKeywordListTriggerFields)
+// Module 20618 (DefaultKeywordListTriggerFields)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

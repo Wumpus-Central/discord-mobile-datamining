@@ -1,6 +1,6 @@
-// === Module 17651: SaveCameraUploadsToDeviceSetting ===
+// === Module 17652: SaveCameraUploadsToDeviceSetting ===
 
-// Module 17651 (SaveCameraUploadsToDeviceSetting)
+// Module 17652 (SaveCameraUploadsToDeviceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;

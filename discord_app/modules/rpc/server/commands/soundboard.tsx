@@ -1,6 +1,6 @@
-// === Module 16465: soundboard ===
+// === Module 16466: soundboard ===
 
-// Module 16465 (soundboard)
+// Module 16466 (soundboard)
 import SoundboardActionCreators from "SoundboardActionCreators" /* 11861 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -53,7 +53,7 @@ obj4.handler = function handler(args) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -108,7 +108,7 @@ obj4.handler = function handler(args) {
                 const obj4 = tmp2(14478);
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               const obj9 = { errorCode: constants.INVALID_PERMISSIONS };
               const tmp32 = new tmp5(7791)(obj9, "Invalid Permissions.");

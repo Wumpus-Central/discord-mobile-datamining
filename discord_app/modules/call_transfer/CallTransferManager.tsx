@@ -1,12 +1,12 @@
-// === Module 20398: CallTransferManager ===
+// === Module 20406: CallTransferManager ===
 
-// Module 20398 (CallTransferManager)
+// Module 20406 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
 import CallTransferExperiment2 from "CallTransferExperiment" /* 11712 */;
 import CallTransferSession from "CallTransferSession" /* 11713 */;
 import StreamActionCreators from "StreamActionCreators" /* 12023 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18833 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 18839 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
@@ -216,7 +216,7 @@ class CallTransferManager extends tmp4 {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -319,15 +319,15 @@ class CallTransferManager extends tmp4 {
                           });
                         })(self_mute, self_deaf);
                         c7 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     }
                     c7 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DISCONNECT === type) {
                 if (isRemoteControlsEnabled()) {
                   if (null != RTCConnectionStore.getChannelId()) {
@@ -338,7 +338,7 @@ class CallTransferManager extends tmp4 {
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
                   watchedStreamCarry = closure_131_1.watchedStreamCarry;
@@ -357,10 +357,10 @@ class CallTransferManager extends tmp4 {
                     }
                   }
                   c7 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
                 c7 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (arg0 === 1) {

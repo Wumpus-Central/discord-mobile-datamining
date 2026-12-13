@@ -1,11 +1,11 @@
-// === Module 17956: PhoenixSettingsScreen ===
+// === Module 17957: PhoenixSettingsScreen ===
 
-// Module 17956 (PhoenixSettingsScreen)
+// Module 17957 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import switchToPhoenix from "switchToPhoenix" /* 17957 */;
+import switchToPhoenix from "switchToPhoenix" /* 17958 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -42,8 +42,8 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(17950).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
-  let obj2 = bottom(17950);
+  const requiresNitro = bottom(17951).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
+  let obj2 = bottom(17951);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2));
   let obj3 = require("initialize");
@@ -63,7 +63,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           v2(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;

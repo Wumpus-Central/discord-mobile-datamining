@@ -1,6 +1,6 @@
-// === Module 21076: AgeUpdateFooter ===
+// === Module 21084: AgeUpdateFooter ===
 
-// Module 21076 (AgeUpdateFooter)
+// Module 21084 (AgeUpdateFooter)
 import util from "util" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import Text_Text from "Text/Text" /* 5762 */;

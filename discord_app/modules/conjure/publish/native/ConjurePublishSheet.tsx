@@ -1,6 +1,6 @@
-// === Module 19098: ConjurePublishSheet ===
+// === Module 19104: ConjurePublishSheet ===
 
-// Module 19098 (ConjurePublishSheet)
+// Module 19104 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,7 +8,7 @@ import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import GuildIcon from "GuildIcon" /* 6708 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 10846 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19097 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19103 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -50,7 +50,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -172,7 +172,7 @@ function PublishSheetBody(project) {
             v1(entryPoint[18])(closure_128_0.id);
           }
           entryPoint = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         entryPoint = tmp;
@@ -191,7 +191,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -228,7 +228,7 @@ function PublishSheetBody(project) {
             const obj = tmp2(entryPoint[13]);
           }
           entryPoint = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         entryPoint = tmp;

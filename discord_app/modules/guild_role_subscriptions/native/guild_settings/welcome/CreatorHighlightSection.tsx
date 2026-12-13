@@ -1,6 +1,6 @@
-// === Module 20905: CreatorHighlightSection ===
+// === Module 20913: CreatorHighlightSection ===
 
-// Module 20905 (CreatorHighlightSection)
+// Module 20913 (CreatorHighlightSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import _mod7627 from "module_7627" /* 7627 */;
 import _modDef11122 from "module_11122" /* 11122 */;
-import EmojiIconDefault from "EmojiIcon" /* 17415 */;
+import EmojiIconDefault from "EmojiIcon" /* 17416 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,12 +35,12 @@ function CreatorGuildCard(highlightedCreatorGuild) {
   const guild_id = highlightedCreatorGuild.guild_id;
   let quote_attribution_title = highlightedCreatorGuild.quote_attribution_title;
   ({ quote, quote_attribution } = highlightedCreatorGuild);
-  const tmp4 = guild_id(20906)(guild_id, 3, 60);
+  const tmp4 = guild_id(20914)(guild_id, 3, 60);
   dependencyMap = tmp4;
   const hasAllImperativeDetails = tmp4.hasAllImperativeDetails;
   items = [hasAllImperativeDetails, tmp4];
   if (tmp4.isLoading) {
-    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20855), {}) };
+    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20863), {}) };
     return closure_5(View, obj2);
   } else if (hasAllImperativeDetails) {
     const details = tmp4.details;

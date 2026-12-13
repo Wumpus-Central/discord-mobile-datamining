@@ -1,6 +1,6 @@
-// === Module 19008: ChannelScreenFrameContainer ===
+// === Module 19014: ChannelScreenFrameContainer ===
 
-// Module 19008 (ChannelScreenFrameContainer)
+// Module 19014 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import useToken from "useToken" /* 5753 */;

@@ -1,6 +1,6 @@
-// === Module 17419: PremiumRestoreSubscriptionSetting ===
+// === Module 17420: PremiumRestoreSubscriptionSetting ===
 
-// Module 17419 (PremiumRestoreSubscriptionSetting)
+// Module 17420 (PremiumRestoreSubscriptionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

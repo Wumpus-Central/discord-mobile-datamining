@@ -1,8 +1,8 @@
-// === Module 18111: CollectiblesShopViewAllCategoryItemsSetting ===
+// === Module 18112: CollectiblesShopViewAllCategoryItemsSetting ===
 
-// Module 18111 (CollectiblesShopViewAllCategoryItemsSetting)
+// Module 18112 (CollectiblesShopViewAllCategoryItemsSetting)
 import Constants from "Constants" /* 1071 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16910 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16911 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

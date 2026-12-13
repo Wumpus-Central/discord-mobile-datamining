@@ -1,6 +1,6 @@
-// === Module 19681: smartSearchViewabilityConfig ===
+// === Module 19689: smartSearchViewabilityConfig ===
 
-// Module 19681 (smartSearchViewabilityConfig)
+// Module 19689 (smartSearchViewabilityConfig)
 import SearchConstants from "SearchConstants" /* 9111 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13324 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13345 */;

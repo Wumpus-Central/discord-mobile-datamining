@@ -1,9 +1,9 @@
-// === Module 20039: ExternalPipView ===
+// === Module 20047: ExternalPipView ===
 
-// Module 20039 (ExternalPipView)
+// Module 20047 (ExternalPipView)
 import ExternalPipDefault from "ExternalPip" /* 5559 */;
-import ExternalPipAutoEnterExperiment from "ExternalPipAutoEnterExperiment" /* 20042 */;
-import ExternalPipViewVideoDefault from "ExternalPipViewVideo" /* 20043 */;
+import ExternalPipAutoEnterExperiment from "ExternalPipAutoEnterExperiment" /* 20050 */;
+import ExternalPipViewVideoDefault from "ExternalPipViewVideo" /* 20051 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AppFreezeStore from "AppFreezeStore" /* 8944 */;
@@ -32,7 +32,7 @@ const result = size.fileFinishedImporting("modules/external_pip/ExternalPipView.
 
 export default function ExternalPipView() {
   let obj = { disabled: null };
-  const tmp = callback(20040);
+  const tmp = callback(20048);
   obj.disabled = !callback(5559).isSupported();
   const externalPipEnabled = tmp(obj).externalPipEnabled;
   closure_129_0 = undefined;

@@ -1,6 +1,6 @@
-// === Module 19755: ? ===
+// === Module 19763: ? ===
 
-// Module 19755
+// Module 19763
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/discovery/controller.png.js");

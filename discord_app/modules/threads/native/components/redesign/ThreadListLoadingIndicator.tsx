@@ -1,6 +1,6 @@
-// === Module 19677: ThreadListLoadingIndicator ===
+// === Module 19685: ThreadListLoadingIndicator ===
 
-// Module 19677 (ThreadListLoadingIndicator)
+// Module 19685 (ThreadListLoadingIndicator)
 import MessageLoadingSpinnerDefault from "MessageLoadingSpinner" /* 14292 */;
 import noop from "module_19" /* 19 */;
 

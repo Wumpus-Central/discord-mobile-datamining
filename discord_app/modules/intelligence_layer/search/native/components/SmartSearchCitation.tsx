@@ -1,7 +1,7 @@
-// === Module 19636: SmartSearchCitation ===
+// === Module 19644: SmartSearchCitation ===
 
-// Module 19636 (SmartSearchCitation)
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19637 */;
+// Module 19644 (SmartSearchCitation)
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19645 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -34,7 +34,7 @@ export function SmartSearchCitation(smartSearchQuery) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

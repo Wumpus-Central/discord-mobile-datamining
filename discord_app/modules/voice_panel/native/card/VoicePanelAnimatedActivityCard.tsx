@@ -1,6 +1,6 @@
-// === Module 20161: VoicePanelAnimatedActivityCard ===
+// === Module 20169: VoicePanelAnimatedActivityCard ===
 
-// Module 20161 (VoicePanelAnimatedActivityCard)
+// Module 20169 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import _mod1712 from "module_1712" /* 1712 */;
@@ -12,7 +12,7 @@ import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 99
 import fetchShelf from "fetchShelf" /* 9963 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
 import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13047 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19072 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19078 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -414,26 +414,26 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       obj6.isActivityFocused = first1;
       const obj7 = { channel: stateFromStores, layoutMode: tmp75 };
       obj6.children = closure_14(tmp4(14337), obj7, tmp3[0]);
-      const items27 = [closure_14(tmp4(20163), obj6), ];
+      const items27 = [closure_14(tmp4(20171), obj6), ];
       let tmp79Result = null;
       if (stateFromStores2) {
-        tmp79Result = closure_14(tmp4(20164), {});
+        tmp79Result = closure_14(tmp4(20172), {});
       }
       items27[1] = tmp79Result;
       obj5.children = items27;
       obj4.children = closure_15(tmp4(1659).View, obj5);
       let tmp79Result2 = closure_14(tmp8(7024).GestureDetector, obj4);
       let tmp76 = closure_14;
-      const tmp4Result2 = tmp4(20163);
+      const tmp4Result2 = tmp4(20171);
     } else if (null == activityShelfItemData) {
       const obj8 = { activity: stateFromStores1, application: first };
-      tmp79Result2 = closure_14(tmp4(20165), obj8);
+      tmp79Result2 = closure_14(tmp4(20173), obj8);
       tmp76 = closure_14;
     } else {
       tmp76 = closure_14;
       const obj10 = { gesture: memo1, children: null };
       const obj11 = { context: memo, guildId: stateFromStores.guild_id, activityItem: activityShelfItemData, locationObject: analyticsContext.location, itemDimensions: tmp2Result2[0], disableBadges: true };
-      obj10.children = closure_14(tmp4(20169), obj11);
+      obj10.children = closure_14(tmp4(20177), obj11);
       tmp79Result2 = closure_14(tmp8(7024).GestureDetector, obj10);
     }
     const obj12 = { value: tmp4Result(tmp4(7694).ACTIVITY_TILE).analyticsLocations, children: tmp79Result2 };

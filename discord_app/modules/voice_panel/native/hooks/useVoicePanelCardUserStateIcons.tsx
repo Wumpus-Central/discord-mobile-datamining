@@ -1,11 +1,11 @@
-// === Module 20130: useVoicePanelCardUserStateIcons ===
+// === Module 20138: useVoicePanelCardUserStateIcons ===
 
-// Module 20130 (useVoicePanelCardUserStateIcons)
+// Module 20138 (useVoicePanelCardUserStateIcons)
 import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
 import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14467 */;
 import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14530 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20099 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20107 */;
 import noop from "module_19" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

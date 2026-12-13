@@ -1,16 +1,16 @@
-// === Module 18285: MobileOnboardingFrictionExperiment ===
+// === Module 18286: MobileOnboardingFrictionExperiment ===
 
-// Module 18285 (MobileOnboardingFrictionExperiment)
+// Module 18286 (MobileOnboardingFrictionExperiment)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import MobileOnboardingFrictionShared from "MobileOnboardingFrictionShared" /* 18286 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18237 */;
+import MobileOnboardingFrictionShared from "MobileOnboardingFrictionShared" /* 18287 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18238 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 let closure_5 = 30 * fn(5455).MS_PER_MINUTE;
 const ApexExperiment = fn(1453);
-let obj2 = { name: "2026-10-android-mobile-onboarding-friction-negative-test", kind: "user", defaultConfig: fn(18286).CONTROL, variations: { 0: fn(18286).CONTROL, 1: fn(18286).LOW_FRICTION_V1 } };
+let obj2 = { name: "2026-10-android-mobile-onboarding-friction-negative-test", kind: "user", defaultConfig: fn(18287).CONTROL, variations: { 0: fn(18287).CONTROL, 1: fn(18287).LOW_FRICTION_V1 } };
 let closure_6 = ApexExperiment.createApexExperiment(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/nuf/native/MobileOnboardingFrictionExperiment.android.tsx");

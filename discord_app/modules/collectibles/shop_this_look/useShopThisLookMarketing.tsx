@@ -1,6 +1,6 @@
-// === Module 15778: useShopThisLookMarketing ===
+// === Module 15779: useShopThisLookMarketing ===
 
-// Module 15778 (useShopThisLookMarketing)
+// Module 15779 (useShopThisLookMarketing)
 import dismissible_content from "dismissible_content" /* 5076 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
 import useMaybeFetchEquippedCollectibleProducts from "useMaybeFetchEquippedCollectibleProducts" /* 14001 */;

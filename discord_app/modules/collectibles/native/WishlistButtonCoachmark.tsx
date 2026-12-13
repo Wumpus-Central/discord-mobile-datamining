@@ -1,6 +1,6 @@
-// === Module 18089: WishlistButtonCoachmark ===
+// === Module 18090: WishlistButtonCoachmark ===
 
-// Module 18089 (WishlistButtonCoachmark)
+// Module 18090 (WishlistButtonCoachmark)
 import util from "util" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -32,7 +32,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
   const tmp5 = tmp3[0] === hasNeverWishlisted(5076).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
   _slicedToArray = tmp5;
   const obj2 = hasNeverWishlisted(9720);
-  registerDismiss = hasNeverWishlisted(18085).useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
+  registerDismiss = hasNeverWishlisted(18086).useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
   let items1 = [tmp5, registerDismiss, tmp3[1]];
   const effect = registerDismiss.useEffect(() => {
     if (closure_2) {
@@ -52,7 +52,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
     };
     return obj;
   }, items2);
-  const obj3 = hasNeverWishlisted(18085);
+  const obj3 = hasNeverWishlisted(18086);
   const coachmark = hasNeverWishlisted(11552).useCoachmark(anchorRef.anchorRef, memo1);
   return null;
 };

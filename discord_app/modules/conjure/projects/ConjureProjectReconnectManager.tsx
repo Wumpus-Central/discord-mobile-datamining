@@ -1,6 +1,6 @@
-// === Module 20347: ConjureProjectReconnectManager ===
+// === Module 20355: ConjureProjectReconnectManager ===
 
-// Module 20347 (ConjureProjectReconnectManager)
+// Module 20355 (ConjureProjectReconnectManager)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;

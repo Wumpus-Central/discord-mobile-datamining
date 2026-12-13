@@ -1,6 +1,6 @@
-// === Module 19137: conjureSettingsRequest ===
+// === Module 19143: conjureSettingsRequest ===
 
-// Module 19137 (conjureSettingsRequest)
+// Module 19143 (conjureSettingsRequest)
 import conjureSettingValues from "conjureSettingValues" /* 15201 */;
 import size from "module_2" /* 2 */;
 

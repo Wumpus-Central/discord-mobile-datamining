@@ -1,6 +1,6 @@
-// === Module 19931: RobloxConnectionCoachmark ===
+// === Module 19939: RobloxConnectionCoachmark ===
 
-// Module 19931 (RobloxConnectionCoachmark)
+// Module 19939 (RobloxConnectionCoachmark)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -18,7 +18,7 @@ import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15693 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15694 */;
 
 require = fn;
 function RobloxIcon(theme) {
@@ -45,7 +45,7 @@ function UserIcon() {
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
   const items1 = [state(View, { style: tmp.avatarInnerBorder }), ];
   const obj3 = { style: tmp.avatarInnerBorder };
-  items1[1] = state(native.Avatar, { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" });
+  items1[1] = state(native.Avatar, { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "fileFinishedImporting" });
   obj2.children = items1;
   return gesture(View, obj2);
 }
@@ -132,7 +132,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
 };
 export function useShouldShowRobloxConnectionCoachmark() {
   items = [LocalAppDetectionStore];
-  stateFromStores = stateFromStores(504).useStateFromStores(items, () => appInstalled.isAppInstalled(stateFromStores(15694).DetectableAppNames.ROBLOX));
+  stateFromStores = stateFromStores(504).useStateFromStores(items, () => appInstalled.isAppInstalled(stateFromStores(15695).DetectableAppNames.ROBLOX));
   const tmp2 = hasRoloxAccount(noop.useState(false), 2);
   const first = tmp2[0];
   dependencyMap = tmp2[1];

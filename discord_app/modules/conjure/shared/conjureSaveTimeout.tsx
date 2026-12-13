@@ -1,6 +1,6 @@
-// === Module 19127: conjureSaveTimeout ===
+// === Module 19133: conjureSaveTimeout ===
 
-// Module 19127 (conjureSaveTimeout)
+// Module 19133 (conjureSaveTimeout)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function answered() {
@@ -34,7 +34,7 @@ let closure_3 = async function _awaitConjureSaveAnswer(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -138,7 +138,7 @@ let closure_4 = async function _handleLateConjureSave() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -164,7 +164,7 @@ let closure_4 = async function _handleLateConjureSave() {
         } else if (1 === tmp6) {
           c4 = 0;
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -178,7 +178,7 @@ let closure_4 = async function _handleLateConjureSave() {
           c4 = 0;
           closure_130_0(closure_130_1);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         if (tmp3 === c4) {

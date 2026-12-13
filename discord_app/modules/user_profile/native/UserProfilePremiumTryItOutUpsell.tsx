@@ -1,15 +1,15 @@
-// === Module 16727: UserProfilePremiumTryItOutUpsell ===
+// === Module 16728: UserProfilePremiumTryItOutUpsell ===
 
-// Module 16727 (UserProfilePremiumTryItOutUpsell)
+// Module 16728 (UserProfilePremiumTryItOutUpsell)
 import util from "util" /* 1113 */;
-import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16678 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16728 */;
+import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16679 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16729 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 const createStyles = fn(5244);
-let obj2 = { card: { marginHorizontal: fn(7719).PROFILE_SIDE_PADDING - fn(16678).GRADIENT_BORDER_WIDTH } };
+let obj2 = { card: { marginHorizontal: fn(7719).PROFILE_SIDE_PADDING - fn(16679).GRADIENT_BORDER_WIDTH } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfilePremiumTryItOutUpsell.tsx");

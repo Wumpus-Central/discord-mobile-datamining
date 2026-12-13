@@ -1,6 +1,6 @@
-// === Module 19942: GiftingBadgesCoachmarkActionSheet ===
+// === Module 19950: GiftingBadgesCoachmarkActionSheet ===
 
-// Module 19942 (GiftingBadgesCoachmarkActionSheet)
+// Module 19950 (GiftingBadgesCoachmarkActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2977 from "module_2977" /* 2977 */;
@@ -11,7 +11,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import BadgeId from "BadgeId" /* 8791 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
-import _modDef19943 from "module_19943" /* 19943 */;
+import _modDef19951 from "module_19951" /* 19951 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
 
@@ -93,7 +93,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj2 = { style: tmp.container, children: null };
   let obj3 = { style: tmp.graphicContainer, children: null };
   const obj4 = { source: null, style: null };
-  const obj5 = { uri: _modDef19943 };
+  const obj5 = { uri: _modDef19951 };
   obj4.source = obj5;
   obj4.style = tmp.newBadgeImage;
   obj3.children = closure_7(FastImageDefault, obj4);

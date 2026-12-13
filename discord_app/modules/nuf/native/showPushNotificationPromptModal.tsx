@@ -1,6 +1,6 @@
-// === Module 18279: showPushNotificationPromptModal ===
+// === Module 18280: showPushNotificationPromptModal ===
 
-// Module 18279 (showPushNotificationPromptModal)
+// Module 18280 (showPushNotificationPromptModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13414 */;
 import NUFConstants from "NUFConstants" /* 13739 */;
@@ -12,7 +12,7 @@ let result = size.fileFinishedImporting("modules/nuf/native/showPushNotification
 
 export function showPushNotificationPromptModal(onComplete) {
   onComplete = onComplete.onComplete;
-  ModalActionCreatorsDefault.pushLazy(onComplete(2125)(18280, dependencyMap.paths), {
+  ModalActionCreatorsDefault.pushLazy(onComplete(2125)(18281, dependencyMap.paths), {
     onComplete: function closeModal() {
       ModalActionCreatorsDefault.popWithKey(closure_4);
       onComplete();

@@ -1,6 +1,6 @@
-// === Module 16633: UserProfilePrimaryGuildEditButton ===
+// === Module 16634: UserProfilePrimaryGuildEditButton ===
 
-// Module 16633 (UserProfilePrimaryGuildEditButton)
+// Module 16634 (UserProfilePrimaryGuildEditButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -108,7 +108,7 @@ export default function UserProfilePrimaryGuildEditButton(containerRef) {
       combined = "" + name + ", " + tag;
     }
     function handleOpenSelectPrimaryGuild() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16635, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16636, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh });
     }
     if (isUserProfileEditingRefresh) {
       const obj4 = { ref: containerRef.containerRef, children: null };

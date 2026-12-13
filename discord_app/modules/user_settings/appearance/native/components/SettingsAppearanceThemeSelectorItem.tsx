@@ -1,6 +1,6 @@
-// === Module 17452: SettingsAppearanceThemeSelectorItem ===
+// === Module 17453: SettingsAppearanceThemeSelectorItem ===
 
-// Module 17452 (SettingsAppearanceThemeSelectorItem)
+// Module 17453 (SettingsAppearanceThemeSelectorItem)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -12,12 +12,12 @@ import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import useToken from "useToken" /* 5753 */;
 import Pressables from "Pressables" /* 6866 */;
 import ThemedGradient from "ThemedGradient" /* 10621 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16004 */;
-import _modDef17453 from "module_17453" /* 17453 */;
-import SynchronizeIconNativeDefault from "SynchronizeIconNative" /* 17454 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16005 */;
+import _modDef17454 from "module_17454" /* 17454 */;
+import SynchronizeIconNativeDefault from "SynchronizeIconNative" /* 17455 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17451 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17452 */;
 
 const ThemedGradientDefault = ThemedGradient;
 
@@ -41,7 +41,7 @@ function GradientThemeBackground(arg0) {
   obj4.mixColorOverride = isThemeDarkResult ? closure_10 : closure_11;
   const items1 = [timestampProducer(ThemedGradientDefault, obj4), ];
   if (isThemeLocked) {
-    const obj6 = { source: _modDef17453, style: tmp4.lock };
+    const obj6 = { source: _modDef17454, style: tmp4.lock };
     isThemeLocked = timestampProducer(native.Icon, obj6);
   }
   items1[1] = isThemeLocked;
@@ -93,7 +93,7 @@ function CustomThemeBackground(arg0) {
   obj4.customTheme = item;
   const items1 = [timestampProducer(ThemedGradient.CustomThemedGradient, obj4), ];
   if (isThemeLocked) {
-    const obj6 = { source: _modDef17453, style: tmp4.lock };
+    const obj6 = { source: _modDef17454, style: tmp4.lock };
     isThemeLocked = timestampProducer(native.Icon, obj6);
   }
   items1[1] = isThemeLocked;

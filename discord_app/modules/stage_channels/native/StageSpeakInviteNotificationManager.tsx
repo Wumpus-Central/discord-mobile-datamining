@@ -1,6 +1,6 @@
-// === Module 20537: StageSpeakInviteNotificationManager ===
+// === Module 20545: StageSpeakInviteNotificationManager ===
 
-// Module 20537 (StageSpeakInviteNotificationManager)
+// Module 20545 (StageSpeakInviteNotificationManager)
 import util from "util" /* 1113 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5851 */;
 import useChannelName from "useChannelName" /* 5858 */;

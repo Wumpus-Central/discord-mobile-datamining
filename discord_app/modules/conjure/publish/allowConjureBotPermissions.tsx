@@ -1,6 +1,6 @@
-// === Module 19305: allowConjureBotPermissions ===
+// === Module 19314: allowConjureBotPermissions ===
 
-// Module 19305 (allowConjureBotPermissions)
+// Module 19314 (allowConjureBotPermissions)
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -17,7 +17,7 @@ let closure_5 = async function _allowConjureBotPermissions(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_5 = async function _allowConjureBotPermissions(arg0) {
           closure_132_4(closure_133_0, intl.formatToPlainString(closure_132_1(closure_132_2[5]).vdTDw0, obj7));
         }
         c7 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp32) {
       c7 = tmp;

@@ -1,6 +1,6 @@
-// === Module 17547: CustomTypingIndicatorEmojiSlots ===
+// === Module 17548: CustomTypingIndicatorEmojiSlots ===
 
-// Module 17547 (CustomTypingIndicatorEmojiSlots)
+// Module 17548 (CustomTypingIndicatorEmojiSlots)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -118,7 +118,7 @@ function CustomTypingIndicatorEmojiSlot(index) {
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsx = fn(21).jsx;
 let c7 = 28;
-let items = [fn(17548).EmojiAngryFaceWithHornsIcon, fn(17550).EmojiColdFaceIcon, fn(17552).EmojiCowboyHatFaceIcon, fn(17554).EmojiCryingFaceIcon, fn(17556).EmojiDisguisedFaceIcon, fn(17558).EmojiFaceVomitingIcon, fn(17560).EmojiFaceWithMonocleIcon, fn(17562).EmojiFaceWithSpiralEyesIcon, fn(17564).EmojiMeltingFaceIcon, fn(17566).EmojiMoneyMouthFaceIcon, fn(17568).EmojiNerdFaceIcon, fn(17570).EmojiPartyingFaceIcon, fn(17572).EmojiSalutingFaceIcon, fn(17574).EmojiSkullIcon, fn(17576).EmojiSmilingFaceWithHornsIcon, fn(17578).EmojiSmilingFaceWithSunglassesIcon, fn(17580).EmojiSquintingFaceWithTongueIcon, fn(17582).EmojiUpsideDownFaceIcon, fn(17584).EmojiWoozyFaceIcon, fn(17586).EmojiZanyFaceIcon, fn(17588).EmojiRollingOnTheFloorLaughingIcon, fn(17590).EmojiSmilingFaceWithHeartsIcon];
+let items = [fn(17549).EmojiAngryFaceWithHornsIcon, fn(17551).EmojiColdFaceIcon, fn(17553).EmojiCowboyHatFaceIcon, fn(17555).EmojiCryingFaceIcon, fn(17557).EmojiDisguisedFaceIcon, fn(17559).EmojiFaceVomitingIcon, fn(17561).EmojiFaceWithMonocleIcon, fn(17563).EmojiFaceWithSpiralEyesIcon, fn(17565).EmojiMeltingFaceIcon, fn(17567).EmojiMoneyMouthFaceIcon, fn(17569).EmojiNerdFaceIcon, fn(17571).EmojiPartyingFaceIcon, fn(17573).EmojiSalutingFaceIcon, fn(17575).EmojiSkullIcon, fn(17577).EmojiSmilingFaceWithHornsIcon, fn(17579).EmojiSmilingFaceWithSunglassesIcon, fn(17581).EmojiSquintingFaceWithTongueIcon, fn(17583).EmojiUpsideDownFaceIcon, fn(17585).EmojiWoozyFaceIcon, fn(17587).EmojiZanyFaceIcon, fn(17589).EmojiRollingOnTheFloorLaughingIcon, fn(17591).EmojiSmilingFaceWithHeartsIcon];
 const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ slot: { flex: 1, height: 64, alignItems: "center", justifyContent: "center" } });
 let closure_11 = { code: "(function CustomTypingIndicatorEmojiSlotsTsx1(){let[withSpring,interpolate,pressed,PLACEHOLDER_EMOJI_ACTIVE_SCALE,ON_PRESS_SPRING]=this.__closure;return{transform:[{scale:withSpring(interpolate(pressed.get(),[0,1],[1,PLACEHOLDER_EMOJI_ACTIVE_SCALE]),ON_PRESS_SPRING)}]};})" };

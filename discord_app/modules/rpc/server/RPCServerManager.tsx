@@ -1,6 +1,6 @@
-// === Module 16397: RPCServerManager ===
+// === Module 16398: RPCServerManager ===
 
-// Module 16397 (RPCServerManager)
+// Module 16398 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,9 +12,9 @@ import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import RPCHelpers from "RPCHelpers" /* 14358 */;
 import transformMessage from "transformMessage" /* 14359 */;
 import getRemoteIconURLDefault from "getRemoteIconURL" /* 14360 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16398 */;
-import useThermalState from "useThermalState" /* 16404 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16406 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16399 */;
+import useThermalState from "useThermalState" /* 16405 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16407 */;
 import _slicedToArray from "module_32" /* 32 */;
 import QuestStore from "QuestStore" /* 9702 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -121,7 +121,7 @@ class RPCServerManager {
       if (0 !== obj.rpcServer.subscriptions.length) {
         const rpcServer = obj.rpcServer;
         const result = rpcServer.dispatchToSubscriptions(constants3.VOICE_CHANNEL_SELECT, {}, (socket) => {
-          obj = obj(16403);
+          obj = obj(16404);
           if (obj.isGuildVoiceSocket(socket.socket)) {
             channel = channel.getChannel(channelId);
             let type;

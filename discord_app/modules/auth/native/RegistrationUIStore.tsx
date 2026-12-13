@@ -1,6 +1,6 @@
-// === Module 18226: RegistrationUIStore ===
+// === Module 18227: RegistrationUIStore ===
 
-// Module 18226 (RegistrationUIStore)
+// Module 18227 (RegistrationUIStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

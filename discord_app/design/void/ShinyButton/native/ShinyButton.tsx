@@ -1,6 +1,6 @@
-// === Module 16108: ShinyButton/ShinyButton ===
+// === Module 16109: ShinyButton/ShinyButton ===
 
-// Module 16108 (ShinyButton/ShinyButton)
+// Module 16109 (ShinyButton/ShinyButton)
 import Button_ButtonDefault from "Button/Button" /* 1191 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import _slicedToArray from "module_32" /* 32 */;

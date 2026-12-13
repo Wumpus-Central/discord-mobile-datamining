@@ -1,6 +1,6 @@
-// === Module 18980: ContentInventoryEntryContainer ===
+// === Module 18986: ContentInventoryEntryContainer ===
 
-// Module 18980 (ContentInventoryEntryContainer)
+// Module 18986 (ContentInventoryEntryContainer)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createICYMIStyles = fn(18926);
+const createICYMIStyles = fn(18932);
 const iCYMIStyles = createICYMIStyles.createICYMIStyles((marginBottom, arg1) => {
   let num = 0;
   if (!arg1) {

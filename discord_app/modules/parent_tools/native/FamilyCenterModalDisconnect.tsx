@@ -1,6 +1,6 @@
-// === Module 17001: FamilyCenterModalDisconnect ===
+// === Module 17002: FamilyCenterModalDisconnect ===
 
-// Module 17001 (FamilyCenterModalDisconnect)
+// Module 17002 (FamilyCenterModalDisconnect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
@@ -9,7 +9,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import _modDef7920 from "module_7920" /* 7920 */;
-import FamilyCenterAvatarPairDefault from "FamilyCenterAvatarPair" /* 17002 */;
+import FamilyCenterAvatarPairDefault from "FamilyCenterAvatarPair" /* 17003 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -96,7 +96,7 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
   let tmp28Result = requiresParentalConsent;
   if (requiresParentalConsent) {
     const obj13 = { style: tmp.warning, text: ageSpecificText1 };
-    tmp28Result = closure_6(tmp3(16946), obj13);
+    tmp28Result = closure_6(tmp3(16947), obj13);
   }
   items4[1] = tmp28Result;
   items4[2] = closure_6(otherUser(5762).Text, { style: tmp.body, variant: "body-md/normal", color: "text-default", children: ageSpecificText2 });

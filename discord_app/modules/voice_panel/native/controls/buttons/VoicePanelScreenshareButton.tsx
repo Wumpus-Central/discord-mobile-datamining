@@ -1,13 +1,13 @@
-// === Module 20237: VoicePanelScreenshareButton ===
+// === Module 20245: VoicePanelScreenshareButton ===
 
-// Module 20237 (VoicePanelScreenshareButton)
+// Module 20245 (VoicePanelScreenshareButton)
 import util from "util" /* 1113 */;
 import NativeViewDefault from "NativeView" /* 6711 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18792 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20222 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20223 */;
-import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20238 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18798 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20230 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20231 */;
+import MobilePhoneDenyIcon2 from "MobilePhoneDenyIcon" /* 20246 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
@@ -61,7 +61,7 @@ const MetaQuestUtils = fn(1631);
 if (MetaQuestUtils.isMetaQuest()) {
   let MobilePhoneShareIcon = fn(13556).ScreenArrowIcon;
 } else {
-  MobilePhoneShareIcon = fn(18798).MobilePhoneShareIcon;
+  MobilePhoneShareIcon = fn(18804).MobilePhoneShareIcon;
 }
 const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({ iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" } });

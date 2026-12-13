@@ -1,6 +1,6 @@
-// === Module 20755: GuildSettingsRolesStore ===
+// === Module 20763: GuildSettingsRolesStore ===
 
-// Module 20755 (GuildSettingsRolesStore)
+// Module 20763 (GuildSettingsRolesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -12,12 +12,12 @@ import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5153 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6734 */;
 import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13425 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20750 */;
-import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20756 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20758 */;
+import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20764 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20757 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20765 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

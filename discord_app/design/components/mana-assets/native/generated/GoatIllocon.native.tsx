@@ -1,20 +1,20 @@
-// === Module 19355: GoatIllocon ===
+// === Module 19364: GoatIllocon ===
 
-// Module 19355 (GoatIllocon)
+// Module 19364 (GoatIllocon)
 import FastImageDefault from "FastImage" /* 5958 */;
 import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef19356 from "module_19356" /* 19356 */;
-import _modDef19357 from "module_19357" /* 19357 */;
-import _modDef19358 from "module_19358" /* 19358 */;
+import _modDef19365 from "module_19365" /* 19365 */;
+import _modDef19366 from "module_19366" /* 19366 */;
+import _modDef19367 from "module_19367" /* 19367 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19356 }, 3: null };
-const obj2 = { uri: _modDef19356 };
-obj[2] = { uri: _modDef19357 };
-const obj3 = { uri: _modDef19357 };
-obj[3] = { uri: _modDef19358 };
+let obj = { 1: null, 2: { uri: _modDef19365 }, 3: null };
+const obj2 = { uri: _modDef19365 };
+obj[2] = { uri: _modDef19366 };
+const obj3 = { uri: _modDef19366 };
+obj[3] = { uri: _modDef19367 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GoatIllocon.native.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 19727: AddFriendsScreen ===
+// === Module 19735: AddFriendsScreen ===
 
-// Module 19727 (AddFriendsScreen)
+// Module 19735 (AddFriendsScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -8,8 +8,8 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 58
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
 import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13709 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 13713 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 19730 */;
-import ContactSuggestionRow from "ContactSuggestionRow" /* 19732 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 19738 */;
+import ContactSuggestionRow from "ContactSuggestionRow" /* 19740 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

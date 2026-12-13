@@ -1,6 +1,6 @@
-// === Module 19930: GiftingPromotionCoachmark ===
+// === Module 19938: GiftingPromotionCoachmark ===
 
-// Module 19930 (GiftingPromotionCoachmark)
+// Module 19938 (GiftingPromotionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import usePreviousDefault from "usePrevious" /* 5902 */;

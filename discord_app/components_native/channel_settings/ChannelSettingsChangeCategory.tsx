@@ -1,6 +1,6 @@
-// === Module 19833: ChannelSettingsChangeCategory ===
+// === Module 19841: ChannelSettingsChangeCategory ===
 
-// Module 19833 (ChannelSettingsChangeCategory)
+// Module 19841 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;

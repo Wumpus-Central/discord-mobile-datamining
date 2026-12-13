@@ -1,6 +1,6 @@
-// === Module 17505: GameMentionsAutocompleteSetting ===
+// === Module 17506: GameMentionsAutocompleteSetting ===
 
-// Module 17505 (GameMentionsAutocompleteSetting)
+// Module 17506 (GameMentionsAutocompleteSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

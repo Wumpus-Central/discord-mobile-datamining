@@ -1,11 +1,11 @@
-// === Module 17055: PremiumSetting ===
+// === Module 17056: PremiumSetting ===
 
-// Module 17055 (PremiumSetting)
+// Module 17056 (PremiumSetting)
 import util from "util" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10258 */;
 import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10287 */;
-import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17056 */;
+import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17057 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;

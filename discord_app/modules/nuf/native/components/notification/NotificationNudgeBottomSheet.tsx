@@ -1,6 +1,6 @@
-// === Module 18998: NotificationNudgeBottomSheet ===
+// === Module 19004: NotificationNudgeBottomSheet ===
 
-// Module 18998 (NotificationNudgeBottomSheet)
+// Module 19004 (NotificationNudgeBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;

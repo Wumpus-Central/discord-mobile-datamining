@@ -1,9 +1,9 @@
-// === Module 17595: YouBarAvatarDecoAccessibilitySetting ===
+// === Module 17596: YouBarAvatarDecoAccessibilitySetting ===
 
-// Module 17595 (YouBarAvatarDecoAccessibilitySetting)
+// Module 17596 (YouBarAvatarDecoAccessibilitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16374 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16375 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 require = fn;

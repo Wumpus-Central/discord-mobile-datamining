@@ -1,6 +1,6 @@
-// === Module 19985: MainViewTooltipActionSheetsDisabledExperiment ===
+// === Module 19993: MainViewTooltipActionSheetsDisabledExperiment ===
 
-// Module 19985 (MainViewTooltipActionSheetsDisabledExperiment)
+// Module 19993 (MainViewTooltipActionSheetsDisabledExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

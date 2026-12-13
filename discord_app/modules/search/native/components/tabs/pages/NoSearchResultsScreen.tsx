@@ -1,6 +1,6 @@
-// === Module 19684: NoSearchResultsScreen ===
+// === Module 19692: NoSearchResultsScreen ===
 
-// Module 19684 (NoSearchResultsScreen)
+// Module 19692 (NoSearchResultsScreen)
 import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
 import TrackingDefault from "Tracking" /* 13344 */;
 import noop from "module_19" /* 19 */;
@@ -19,8 +19,8 @@ export default function NoSearchResultsScreen(searchContext) {
   const items2 = [searchContext, stateFromStores];
   const memo = noop.useMemo(() => SmartSearchUtils.getSmartSearchQuery(searchContext, stateFromStores), items2);
   const obj = searchContext(504);
-  const smartSearchStatus = searchContext(19680).useSmartSearchStatus(memo);
-  const obj3 = searchContext(19680);
+  const smartSearchStatus = searchContext(19688).useSmartSearchStatus(memo);
+  const obj3 = searchContext(19688);
   let guildId;
   if (memo != null) {
     guildId = memo.guildId;
@@ -38,7 +38,7 @@ export default function NoSearchResultsScreen(searchContext) {
     }
   }
   obj5.smartSearchStatus = tmp10;
-  stateFromStores(19664)(obj5);
+  stateFromStores(19672)(obj5);
   const items3 = [searchContext];
   const effect = noop.useEffect(() => {
     const result = TrackingDefault.trackSearchEmptyResult({ searchContext });
@@ -46,14 +46,14 @@ export default function NoSearchResultsScreen(searchContext) {
   if (null != memo) {
     if (tmpResult.isSmartSearchEmptyOrErrored(smartSearchStatus)) {
       const obj6 = { smartSearchQuery: memo };
-      let tmp14 = jsx(tmp8(19685), { smartSearchQuery: memo });
+      let tmp14 = jsx(tmp8(19693), { smartSearchQuery: memo });
     }
     return tmp14;
   }
   const obj7 = { text: null };
-  const tmp9 = stateFromStores(19664);
+  const tmp9 = stateFromStores(19672);
   const intl = tmp(1113).intl;
   obj7.text = intl.string(searchContext(1113).t.V6nAfF);
-  tmp14 = jsx(stateFromStores(19650), { text: null });
-  const tmp8Result = stateFromStores(19650);
+  tmp14 = jsx(stateFromStores(19658), { text: null });
+  const tmp8Result = stateFromStores(19658);
 };

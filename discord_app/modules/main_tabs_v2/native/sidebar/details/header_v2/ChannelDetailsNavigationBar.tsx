@@ -1,6 +1,6 @@
-// === Module 19697: ChannelDetailsNavigationBar ===
+// === Module 19705: ChannelDetailsNavigationBar ===
 
-// Module 19697 (ChannelDetailsNavigationBar)
+// Module 19705 (ChannelDetailsNavigationBar)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
@@ -12,7 +12,7 @@ import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /*
 import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12201 */;
 import useSearchContext from "useSearchContext" /* 13282 */;
 import TrackingDefault from "Tracking" /* 13344 */;
-import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19566 */;
+import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19574 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;

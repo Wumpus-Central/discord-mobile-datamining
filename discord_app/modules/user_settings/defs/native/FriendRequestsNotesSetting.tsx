@@ -1,10 +1,10 @@
-// === Module 18182: FriendRequestsNotesSetting ===
+// === Module 18183: FriendRequestsNotesSetting ===
 
-// Module 18182 (FriendRequestsNotesSetting)
+// Module 18183 (FriendRequestsNotesSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15979 */;
+import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15980 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

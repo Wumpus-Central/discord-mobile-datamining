@@ -1,6 +1,6 @@
-// === Module 15946: UserProfileConnections ===
+// === Module 15947: UserProfileConnections ===
 
-// Module 15946 (UserProfileConnections)
+// Module 15947 (UserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native2 from "native" /* 1188 */;
@@ -18,7 +18,7 @@ import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
 import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 11979 */;
 import _modDef11984 from "module_11984" /* 11984 */;
 import _modDef11985 from "module_11985" /* 11985 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15950 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15951 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import StreamerModeStore from "StreamerModeStore" /* 5300 */;
@@ -402,7 +402,7 @@ export function UserProfileAccountConnectionsCard(userId) {
   const stateFromStores = userId(504).useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
   const obj3 = userId(504);
   const tmp5 = theme;
-  ({ connections, appIdentities } = theme(15947)(userId));
+  ({ connections, appIdentities } = theme(15948)(userId));
   if (!stateFromStores) {
     const items2 = [];
     HermesBuiltin.arraySpread(appIdentities.map((application) => {

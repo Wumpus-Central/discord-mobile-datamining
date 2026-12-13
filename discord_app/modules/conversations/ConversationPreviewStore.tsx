@@ -1,6 +1,6 @@
-// === Module 20351: ConversationPreviewStore ===
+// === Module 20359: ConversationPreviewStore ===
 
-// Module 20351 (ConversationPreviewStore)
+// Module 20359 (ConversationPreviewStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1457 */;
 import ConversationConsumerStore from "ConversationConsumerStore" /* 11907 */;

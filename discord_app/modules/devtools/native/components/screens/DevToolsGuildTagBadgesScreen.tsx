@@ -1,6 +1,6 @@
-// === Module 17913: DevToolsGuildTagBadgesScreen ===
+// === Module 17914: DevToolsGuildTagBadgesScreen ===
 
-// Module 17913 (DevToolsGuildTagBadgesScreen)
+// Module 17914 (DevToolsGuildTagBadgesScreen)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import badges_GuildBadge from "badges/GuildBadge" /* 15394 */;

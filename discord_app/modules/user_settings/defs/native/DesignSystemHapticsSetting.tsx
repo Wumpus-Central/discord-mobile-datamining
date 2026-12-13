@@ -1,6 +1,6 @@
-// === Module 18037: DesignSystemHapticsSetting ===
+// === Module 18038: DesignSystemHapticsSetting ===
 
-// Module 18037 (DesignSystemHapticsSetting)
+// Module 18038 (DesignSystemHapticsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

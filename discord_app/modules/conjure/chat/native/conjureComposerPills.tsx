@@ -1,6 +1,6 @@
-// === Module 19471: conjureComposerPills ===
+// === Module 19480: conjureComposerPills ===
 
-// Module 19471 (conjureComposerPills)
+// Module 19480 (conjureComposerPills)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import UserUtils from "UserUtils" /* 5299 */;
@@ -8,7 +8,7 @@ import _modDef10978 from "module_10978" /* 10978 */;
 import ChatInputParser from "ChatInputParser" /* 12458 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19151 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19158 */;
 
 require = fn;
 const Image = fn(17).Image;
@@ -60,7 +60,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   const map = new Map();
   return {
-    text: draft.replace(map(19318).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19327).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       if (null != arg1) {
         const user = UserStore.getUser(arg1);
         let name = arg1;

@@ -1,6 +1,6 @@
-// === Module 16461: userProfile ===
+// === Module 16462: userProfile ===
 
-// Module 16461 (userProfile)
+// Module 16462 (userProfile)
 import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5813 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
@@ -27,7 +27,7 @@ export function openUserProfile(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -382,7 +382,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -433,7 +433,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
           closure_131_7 = closure_5;
           if (closure_131_1.disposed) {
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             let status;
             if (closure_131_7 != null) {
@@ -521,7 +521,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
         }
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp91) {
       closure_5 = tmp91;

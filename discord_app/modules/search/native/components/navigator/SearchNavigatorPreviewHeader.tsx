@@ -1,6 +1,6 @@
-// === Module 19840: SearchNavigatorPreviewHeader ===
+// === Module 19848: SearchNavigatorPreviewHeader ===
 
-// Module 19840 (SearchNavigatorPreviewHeader)
+// Module 19848 (SearchNavigatorPreviewHeader)
 import ChannelHeaderDefault from "ChannelHeader" /* 14737 */;
 import noop from "module_19" /* 19 */;
 

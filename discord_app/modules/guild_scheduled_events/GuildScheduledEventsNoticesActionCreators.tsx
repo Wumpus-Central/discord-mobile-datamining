@@ -1,6 +1,6 @@
-// === Module 20101: GuildScheduledEventsNoticesActionCreators ===
+// === Module 20109: GuildScheduledEventsNoticesActionCreators ===
 
-// Module 20101 (GuildScheduledEventsNoticesActionCreators)
+// Module 20109 (GuildScheduledEventsNoticesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

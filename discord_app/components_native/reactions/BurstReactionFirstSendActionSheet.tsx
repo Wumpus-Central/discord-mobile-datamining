@@ -15,7 +15,7 @@ import components_Button_Button from "components/Button/Button" /* 5776 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
 import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11566 */;
-import getDeviceSpecificString from "getDeviceSpecificString" /* 16006 */;
+import getDeviceSpecificString from "getDeviceSpecificString" /* 16007 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

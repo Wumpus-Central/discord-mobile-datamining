@@ -1,6 +1,6 @@
-// === Module 18790: useCanInviteMembers ===
+// === Module 18796: useCanInviteMembers ===
 
-// Module 18790 (useCanInviteMembers)
+// Module 18796 (useCanInviteMembers)
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 

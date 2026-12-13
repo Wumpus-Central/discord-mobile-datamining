@@ -1,6 +1,6 @@
-// === Module 18415: VoiceChannelUserLimit ===
+// === Module 18416: VoiceChannelUserLimit ===
 
-// Module 18415 (VoiceChannelUserLimit)
+// Module 18416 (VoiceChannelUserLimit)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;

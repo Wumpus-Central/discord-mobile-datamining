@@ -1,6 +1,6 @@
-// === Module 19618: MessageRow ===
+// === Module 19626: MessageRow ===
 
-// Module 19618 (MessageRow)
+// Module 19626 (MessageRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -16,9 +16,9 @@ import ChannelRowPreview from "ChannelRowPreview" /* 10955 */;
 import _modDef10988 from "module_10988" /* 10988 */;
 import _modDef11224 from "module_11224" /* 11224 */;
 import BellZIcon from "BellZIcon" /* 11624 */;
-import SearchListRow from "SearchListRow" /* 19596 */;
-import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19619 */;
-import PollBadgeDefault from "PollBadge" /* 19620 */;
+import SearchListRow from "SearchListRow" /* 19604 */;
+import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19627 */;
+import PollBadgeDefault from "PollBadge" /* 19628 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import FavoriteStore from "FavoriteStore" /* 5096 */;
@@ -86,7 +86,7 @@ function PrivateChannelMessageRowLabel(message) {
     }
     tmp = channel.isDM() || channel.isGroupDM();
   }, items1);
-  const searchMessageTimestamp = message(19619).useSearchMessageTimestamp(message, channel);
+  const searchMessageTimestamp = message(19627).useSearchMessageTimestamp(message, channel);
   const obj2 = { style: tmp.labelContainer, children: null };
   const obj3 = { style: tmp.authorRow, children: null };
   ({ timestamp, timestampAccessibilityLabel } = searchMessageTimestamp);
@@ -114,7 +114,7 @@ function PrivateChannelMessageRowLabel(message) {
   let tmp9Result2 = null;
   if (message.isPoll()) {
     const obj8 = { style: tmp.pollBadge };
-    tmp9Result2 = closure_11(channel(19620), obj8);
+    tmp9Result2 = closure_11(channel(19628), obj8);
   }
   items3[3] = tmp9Result2;
   obj2.children = items3;

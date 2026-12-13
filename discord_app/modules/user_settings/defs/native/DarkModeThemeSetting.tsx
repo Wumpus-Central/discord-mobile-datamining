@@ -1,9 +1,9 @@
-// === Module 17489: DarkModeThemeSetting ===
+// === Module 17490: DarkModeThemeSetting ===
 
-// Module 17489 (DarkModeThemeSetting)
+// Module 17490 (DarkModeThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17487 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17488 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;

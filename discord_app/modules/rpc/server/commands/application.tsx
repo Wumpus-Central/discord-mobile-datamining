@@ -1,6 +1,6 @@
-// === Module 16415: application ===
+// === Module 16416: application ===
 
-// Module 16415 (application)
+// Module 16416 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
@@ -8,8 +8,8 @@ import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
 import TestModeUtils from "TestModeUtils" /* 10310 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
 import RPCHelpers from "RPCHelpers" /* 14358 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16416 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16417 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16417 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16418 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
 require = fn;

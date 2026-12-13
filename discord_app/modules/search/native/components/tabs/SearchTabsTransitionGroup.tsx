@@ -1,6 +1,6 @@
-// === Module 19686: SearchTabsTransitionGroup ===
+// === Module 19694: SearchTabsTransitionGroup ===
 
-// Module 19686 (SearchTabsTransitionGroup)
+// Module 19694 (SearchTabsTransitionGroup)
 import _modDef1659 from "module_1659" /* 1659 */;
 import native from "native" /* 5304 */;
 import Tabs_Tabs from "Tabs/Tabs" /* 13646 */;

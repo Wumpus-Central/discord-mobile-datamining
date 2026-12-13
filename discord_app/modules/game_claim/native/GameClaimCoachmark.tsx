@@ -1,6 +1,6 @@
-// === Module 18481: GameClaimCoachmark ===
+// === Module 18482: GameClaimCoachmark ===
 
-// Module 18481 (GameClaimCoachmark)
+// Module 18482 (GameClaimCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -12,8 +12,8 @@ import Pressables from "Pressables" /* 6866 */;
 import XSmallIcon from "XSmallIcon" /* 6941 */;
 import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12502 */;
 import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15012 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18482 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18483 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18483 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18484 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -105,7 +105,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -134,7 +134,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           v3 = tmp;

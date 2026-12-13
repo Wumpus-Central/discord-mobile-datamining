@@ -1,6 +1,6 @@
-// === Module 18092: useCardLayout ===
+// === Module 18093: useCardLayout ===
 
-// Module 18092 (useCardLayout)
+// Module 18093 (useCardLayout)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -44,7 +44,7 @@ export function useCardLayout() {
     num = 2;
   }
   if (num < 2) {
-    const obj2 = { columns: num, cardWidth: "isArray", rowWidth: "backgroundColor", ref: callback, onLayout: callback1 };
+    const obj2 = { columns: num, cardWidth: "isArray", rowWidth: "JSON", ref: callback, onLayout: callback1 };
     return obj2;
   } else {
     let num2 = 2;

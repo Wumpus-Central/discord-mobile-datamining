@@ -1,10 +1,10 @@
-// === Module 19058: MembersPruneActionSheet ===
+// === Module 19064: MembersPruneActionSheet ===
 
-// Module 19058 (MembersPruneActionSheet)
+// Module 19064 (MembersPruneActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7769 */;
-import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19060 */;
+import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19066 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -97,7 +97,7 @@ function MembersPruneActionSheetContent(guild) {
   obj.children = items3;
   return closure_12(guild(days[9]).ActionSheet, obj);
 }
-const PrunePreviewStore = fn(19059);
+const PrunePreviewStore = fn(19065);
 ({ usePrunePreview: hasOwnProperty, setPrunePreview: closure_6, clearAllPrunePreviews: metroImportDefault } = PrunePreviewStore);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

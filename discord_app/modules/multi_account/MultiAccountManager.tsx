@@ -1,6 +1,6 @@
-// === Module 20446: MultiAccountManager ===
+// === Module 20454: MultiAccountManager ===
 
-// Module 20446 (MultiAccountManager)
+// Module 20454 (MultiAccountManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import GatewaySocket from "GatewaySocket" /* 15580 */;

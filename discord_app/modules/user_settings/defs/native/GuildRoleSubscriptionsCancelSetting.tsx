@@ -1,6 +1,6 @@
-// === Module 17397: GuildRoleSubscriptionsCancelSetting ===
+// === Module 17398: GuildRoleSubscriptionsCancelSetting ===
 
-// Module 17397 (GuildRoleSubscriptionsCancelSetting)
+// Module 17398 (GuildRoleSubscriptionsCancelSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

@@ -1,6 +1,6 @@
-// === Module 18000: UserSettingsDesignSystemSegmentedControl ===
+// === Module 18001: UserSettingsDesignSystemSegmentedControl ===
 
-// Module 18000 (UserSettingsDesignSystemSegmentedControl)
+// Module 18001 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import Text_Text from "Text/Text" /* 5762 */;

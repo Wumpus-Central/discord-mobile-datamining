@@ -1,18 +1,18 @@
-// === Module 20607: GuildSettingsAutomodRule ===
+// === Module 20615: GuildSettingsAutomodRule ===
 
-// Module 20607 (GuildSettingsAutomodRule)
+// Module 20615 (GuildSettingsAutomodRule)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20592 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20600 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useAutomodRulesList = fn(20589).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20591);
+const useAutomodRulesList = fn(20597).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20599);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } = GuildSettingsAutomodRuleStore);
 const MAX_RULE_NAME_LENGTH = fn(12556).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);
@@ -95,7 +95,7 @@ export default function GuildSettingsAutomodRule(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -133,7 +133,7 @@ export default function GuildSettingsAutomodRule(guildId) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp20) {
         c3 = tmp;
@@ -305,7 +305,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -352,7 +352,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                       v0(closure_130_1, closure_0);
                       closure_1.pop();
                       c6 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp41) {
                     closure_3 = tmp41;

@@ -1,6 +1,6 @@
-// === Module 18002: UserSettingsDesignSystemTabs ===
+// === Module 18003: UserSettingsDesignSystemTabs ===
 
-// Module 18002 (UserSettingsDesignSystemTabs)
+// Module 18003 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;

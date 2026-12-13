@@ -1,12 +1,12 @@
-// === Module 20492: NotificationReactivationActionSheet ===
+// === Module 20500: NotificationReactivationActionSheet ===
 
-// Module 20492 (NotificationReactivationActionSheet)
+// Module 20500 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;
-import _modDef20493 from "module_20493" /* 20493 */;
+import _modDef20501 from "module_20501" /* 20501 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,13 +39,13 @@ export default function NotificationReactivationActionSheet(location) {
     });
   }, items);
   const callback1 = noop.useCallback(() => {
-    AnalyticsUtilsDefault.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" });
-    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" };
+    AnalyticsUtilsDefault.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "fileFinishedImporting" });
+    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "fileFinishedImporting" };
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items1);
   let obj = { children: null };
   let obj2 = { style: tmp.container, children: null };
-  const obj3 = { style: tmp.image, source: _modDef20493, resizeMode: "contain" };
+  const obj3 = { style: tmp.image, source: _modDef20501, resizeMode: "contain" };
   const items2 = [closure_7(FastImageDefault, obj3), , , ];
   const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = _location(1113).intl;

@@ -1,6 +1,6 @@
-// === Module 17931: TakeActionScreen ===
+// === Module 17932: TakeActionScreen ===
 
-// Module 17931 (TakeActionScreen)
+// Module 17932 (TakeActionScreen)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
@@ -76,7 +76,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

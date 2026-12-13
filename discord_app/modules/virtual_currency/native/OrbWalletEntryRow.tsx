@@ -1,6 +1,6 @@
-// === Module 17905: OrbWalletEntryRow ===
+// === Module 17906: OrbWalletEntryRow ===
 
-// Module 17905 (OrbWalletEntryRow)
+// Module 17906 (OrbWalletEntryRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2421 from "module_2421" /* 2421 */;
@@ -28,7 +28,7 @@ function OrbWalletEntryBadge(notificationType) {
   }
 }
 const View = fn(17).View;
-const constants = fn(15725).ClientUnreadNotificationType;
+const constants = fn(15726).ClientUnreadNotificationType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5244);

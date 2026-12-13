@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "color", items: null, categorySkuId: null, categoryWillUnpublishAt: null, isCategoryReward: null, prices: null, previewAssets: null, googleSkuIds: null, eligibleOffers: null, variants: null, bundledProducts: null, isFirstParty: null };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "color", items: "FAMILY_CENTER_TEEN_ACTIVITY", categorySkuId: "as", categoryWillUnpublishAt: "A", isCategoryReward: "initializeLaunchLatch", prices: "ActionBarPrimaryButton", previewAssets: "MEDIA_VIEWER_SHARE_BUTTON_TAPPED", googleSkuIds: "new", eligibleOffers: "ICON_FEEDBACK_NOTIFICATION", variants: "rqdata", bundledProducts: "fontStyle", isFirstParty: "runesFromUsd" };
               let str;
               if (first != null) {
                 str = first.optionValue;

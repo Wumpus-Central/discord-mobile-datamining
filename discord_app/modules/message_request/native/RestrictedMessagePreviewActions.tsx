@@ -1,6 +1,6 @@
-// === Module 19881: RestrictedMessagePreviewActions ===
+// === Module 19889: RestrictedMessagePreviewActions ===
 
-// Module 19881 (RestrictedMessagePreviewActions)
+// Module 19889 (RestrictedMessagePreviewActions)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;

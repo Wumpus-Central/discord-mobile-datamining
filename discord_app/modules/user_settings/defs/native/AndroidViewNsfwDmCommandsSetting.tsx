@@ -1,6 +1,6 @@
-// === Module 16908: AndroidViewNsfwDmCommandsSetting ===
+// === Module 16909: AndroidViewNsfwDmCommandsSetting ===
 
-// Module 16908 (AndroidViewNsfwDmCommandsSetting)
+// Module 16909 (AndroidViewNsfwDmCommandsSetting)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import UserSettings from "UserSettings" /* 5068 */;

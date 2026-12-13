@@ -1,6 +1,6 @@
-// === Module 16779: AgeNoticePromoSheet ===
+// === Module 16780: AgeNoticePromoSheet ===
 
-// Module 16779 (AgeNoticePromoSheet)
+// Module 16780 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import _modDef3635 from "module_3635" /* 3635 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
 import openUserSettings from "openUserSettings" /* 8273 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16778 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16779 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   const tmp = closure_10();
   const isVerifiedTeen = dismissOnce(5888).useIsVerifiedTeen();
   let obj = dismissOnce(5888);
-  dismissOnce = dismissOnce(16780).useDismissOnce(markAsDismissed.markAsDismissed);
+  dismissOnce = dismissOnce(16781).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -82,8 +82,8 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(16780);
-  obj5.source = tmp14(16781);
+  let obj2 = dismissOnce(16781);
+  obj5.source = tmp14(16782);
   obj5.style = tmp.illustration;
   obj4.illustration = closure_8(tmp14(5958), obj5);
   const intl2 = tmp2(1113).intl;

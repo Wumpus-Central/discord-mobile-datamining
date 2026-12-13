@@ -4,7 +4,7 @@
 import noop from "module_19" /* 19 */;
 
 const NOOP = fn(1082).NOOP;
-const obj = { gap: 0, gestureState: "y", dragRegion: "color", dragSource: "Text", dropTarget: "diversity", isScrolling: "t", scrollPosition: "flags", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP, moveItem: NOOP };
+const obj = { gap: 0, gestureState: "y", dragRegion: "color", dragSource: "scales", dropTarget: "diversity", isScrolling: "t", scrollPosition: "flags", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP, moveItem: NOOP };
 const context = noop.createContext(obj);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableListContext.native.tsx");

@@ -1,8 +1,8 @@
-// === Module 15961: useProfileWishlistReadState ===
+// === Module 15962: useProfileWishlistReadState ===
 
-// Module 15961 (useProfileWishlistReadState)
+// Module 15962 (useProfileWishlistReadState)
 import ProfileReadStateSection from "ProfileReadStateSection" /* 7861 */;
-import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 15962 */;
+import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 15963 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import WishlistStore from "WishlistStore" /* 8797 */;

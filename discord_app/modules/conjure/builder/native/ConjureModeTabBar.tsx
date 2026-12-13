@@ -1,6 +1,6 @@
-// === Module 19235: ConjureModeTabBar ===
+// === Module 19244: ConjureModeTabBar ===
 
-// Module 19235 (ConjureModeTabBar)
+// Module 19244 (ConjureModeTabBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;

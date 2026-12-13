@@ -1,6 +1,6 @@
-// === Module 17897: PremiumPerksList ===
+// === Module 17898: PremiumPerksList ===
 
-// Module 17897 (PremiumPerksList)
+// Module 17898 (PremiumPerksList)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 18952: ScienceIcon ===
+// === Module 18958: ScienceIcon ===
 
-// Module 18952 (ScienceIcon)
+// Module 18958 (ScienceIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
 import _mod12408 from "module_12408" /* 12408 */;

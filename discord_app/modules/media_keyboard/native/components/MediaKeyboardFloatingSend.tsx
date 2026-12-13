@@ -1,6 +1,6 @@
-// === Module 19256: MediaKeyboardFloatingSend ===
+// === Module 19265: MediaKeyboardFloatingSend ===
 
-// Module 19256 (MediaKeyboardFloatingSend)
+// Module 19265 (MediaKeyboardFloatingSend)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;

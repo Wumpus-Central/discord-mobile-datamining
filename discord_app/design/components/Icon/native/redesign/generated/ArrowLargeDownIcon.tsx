@@ -1,6 +1,6 @@
-// === Module 20852: ArrowLargeDownIcon ===
+// === Module 20860: ArrowLargeDownIcon ===
 
-// Module 20852 (ArrowLargeDownIcon)
+// Module 20860 (ArrowLargeDownIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
 import _mod13261 from "module_13261" /* 13261 */;

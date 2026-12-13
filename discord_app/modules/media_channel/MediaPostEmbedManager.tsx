@@ -1,10 +1,10 @@
-// === Module 20997: MediaPostEmbedManager ===
+// === Module 21005: MediaPostEmbedManager ===
 
-// Module 20997 (MediaPostEmbedManager)
+// Module 21005 (MediaPostEmbedManager)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5852 */;
 import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12568 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20441 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20449 */;
 import GatedChannelStore from "GatedChannelStore" /* 5148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

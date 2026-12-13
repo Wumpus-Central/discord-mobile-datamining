@@ -1,6 +1,6 @@
-// === Module 20450: NewUserManager ===
+// === Module 20458: NewUserManager ===
 
-// Module 20450 (NewUserManager)
+// Module 20458 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import NUFActionCreators from "NUFActionCreators" /* 13738 */;
@@ -26,7 +26,7 @@ let obj2 = {
     }
     return null == avatar;
   },
-  transitionToStep: fn(20451).openAddAvatarModal
+  transitionToStep: fn(20459).openAddAvatarModal
 };
 const items = [obj2, , , , , ];
 let obj3 = {
@@ -121,7 +121,7 @@ const prototype = function NewUserManager() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

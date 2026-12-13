@@ -1,6 +1,6 @@
-// === Module 17133: VideoQuestPlayerControlButton ===
+// === Module 17134: VideoQuestPlayerControlButton ===
 
-// Module 17133 (VideoQuestPlayerControlButton)
+// Module 17134 (VideoQuestPlayerControlButton)
 import nativeDefault from "native" /* 575 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
 import Pressables from "Pressables" /* 6866 */;

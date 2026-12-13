@@ -1,13 +1,13 @@
-// === Module 20377: FeedbackManager ===
+// === Module 20385: FeedbackManager ===
 
-// Module 20377 (FeedbackManager)
+// Module 20385 (FeedbackManager)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
-import FeedbackManager from "feedback/FeedbackManager" /* 20378 */;
+import FeedbackManager from "feedback/FeedbackManager" /* 20386 */;
 
 require = fn;
 const FeedbackType = fn(12062).FeedbackType;

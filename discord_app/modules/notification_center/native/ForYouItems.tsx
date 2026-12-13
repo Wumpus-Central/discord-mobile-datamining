@@ -1,6 +1,6 @@
-// === Module 18890: ForYouItems ===
+// === Module 18896: ForYouItems ===
 
-// Module 18890 (ForYouItems)
+// Module 18896 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -12,16 +12,16 @@ import parseURLDefault from "parseURL" /* 5986 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 6022 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9096 */;
 import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13664 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18888 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18889 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18905 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18906 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18907 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18908 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18909 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 18915 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18916 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 18917 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18894 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18895 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18911 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18912 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18913 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18914 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18915 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 18921 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18922 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 18923 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18884 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18890 */;
 
 require = fn;
 function ForYouFooter(loading) {
@@ -486,7 +486,7 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function*() {
-        yield tmp3(18886).deleteNotificationCenterItem(tmp3);
+        yield tmp3(18892).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };

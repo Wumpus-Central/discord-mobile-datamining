@@ -1,10 +1,10 @@
-// === Module 18174: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting ===
+// === Module 18175: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting ===
 
-// Module 18174 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
+// Module 18175 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
 import util from "util" /* 1113 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8672 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16888 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16885 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16889 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 
 require = fn;
@@ -24,7 +24,7 @@ function useGoreContentNonFriendsDmSettingValue() {
 function onGoreContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    const obj = selectedTeenId(16888);
+    const obj = selectedTeenId(16889);
     const obj3 = { title: null, subtitle: null, handlePress: null, currentValue: null, excluded: null };
     const intl = selectedTeenId(1113).intl;
     obj3.title = intl.string(selectedTeenId(1113).t["16/3Bi"]);
@@ -36,8 +36,8 @@ function onGoreContentNonFriendsDmOnPress() {
     obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
     items = [selectedTeenId(1197).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
-    const result = selectedTeenId(16894).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(16894);
+    const result = selectedTeenId(16895).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(16895);
   }
 }
 const SettingBuilders = fn(11882);

@@ -1,10 +1,10 @@
-// === Module 19678: MessagesScreen ===
+// === Module 19686: MessagesScreen ===
 
-// Module 19678 (MessagesScreen)
+// Module 19686 (MessagesScreen)
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13345 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13351 */;
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19637 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19663 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19645 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19671 */;
 import noop from "module_19" /* 19 */;
 import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 

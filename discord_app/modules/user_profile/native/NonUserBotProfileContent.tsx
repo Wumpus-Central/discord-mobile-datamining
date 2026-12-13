@@ -1,6 +1,6 @@
-// === Module 15763: NonUserBotProfileContent ===
+// === Module 15764: NonUserBotProfileContent ===
 
-// Module 15763 (NonUserBotProfileContent)
+// Module 15764 (NonUserBotProfileContent)
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
@@ -8,8 +8,8 @@ import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import useProfileThemeDefault from "useProfileTheme" /* 8883 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8885 */;
 import useBadgesDefault from "useBadges" /* 8890 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15758 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15764 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15759 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15765 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     return null;
   } else {
     const obj3 = { user, displayProfile, bannerHeight: tmp9, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    items = [closure_7(tmp(15765), obj3), ];
+    items = [closure_7(tmp(15766), obj3), ];
     const obj4 = { style: contentAnimatedStyle, children: null };
     const obj5 = { user, guildId: null, backgroundColor: null, disableStatus: true };
     let guildId;

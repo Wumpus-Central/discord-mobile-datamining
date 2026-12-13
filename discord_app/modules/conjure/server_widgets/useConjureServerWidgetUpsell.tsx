@@ -1,14 +1,14 @@
-// === Module 15894: useConjureServerWidgetUpsell ===
+// === Module 15895: useConjureServerWidgetUpsell ===
 
-// Module 15894 (useConjureServerWidgetUpsell)
+// Module 15895 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7845 */;
 import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10842 */;
 import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14994 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15895 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15900 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15896 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15901 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -59,7 +59,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -116,7 +116,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else if (arg0 === 1) {
         c4 = 3;
@@ -245,7 +245,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -275,7 +275,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 } else {
                   closure_1_6(getLegacyDismissedGuildIds(stateFromStores1));
                   c2 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp14) {
                 c2 = tmp;
@@ -420,7 +420,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -451,7 +451,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
             closure_128_2();
           }
           dismiss = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         dismiss = tmp;

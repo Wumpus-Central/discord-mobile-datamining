@@ -1,14 +1,14 @@
-// === Module 20745: GuildSettingsModalIntegrationCommand ===
+// === Module 20753: GuildSettingsModalIntegrationCommand ===
 
-// Module 20745 (GuildSettingsModalIntegrationCommand)
+// Module 20753 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20714 */;
+import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20722 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20717 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20725 */;
 
 require = fn;
 function CommandPermissions(guildId) {
@@ -61,7 +61,7 @@ function CommandPermissions(guildId) {
   callback = originalApplicationPermissions.useCallback(id2(function*() {
     _undefined(null);
     closure_10(true);
-    yield tmp26(20720).saveCommandPermissions({ applicationId: id, command, editedPermissions: editedTargetPermissions, guildId, originalApplicationPermissions });
+    yield tmp26(20728).saveCommandPermissions({ applicationId: id, command, editedPermissions: editedTargetPermissions, guildId, originalApplicationPermissions });
     if (1 === tmp7) {
       dependencyMap = 0;
       closure_128_0 = tmp26;

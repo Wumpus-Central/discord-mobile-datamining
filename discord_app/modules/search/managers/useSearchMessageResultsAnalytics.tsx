@@ -1,6 +1,6 @@
-// === Module 19664: useSearchMessageResultsAnalytics ===
+// === Module 19672: useSearchMessageResultsAnalytics ===
 
-// Module 19664 (useSearchMessageResultsAnalytics)
+// Module 19672 (useSearchMessageResultsAnalytics)
 import SearchUtils from "SearchUtils" /* 13330 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13351 */;
 import noop from "module_19" /* 19 */;

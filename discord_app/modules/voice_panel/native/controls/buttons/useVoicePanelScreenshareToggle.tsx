@@ -1,6 +1,6 @@
-// === Module 18792: useVoicePanelScreenshareToggle ===
+// === Module 18798: useVoicePanelScreenshareToggle ===
 
-// Module 18792 (useVoicePanelScreenshareToggle)
+// Module 18798 (useVoicePanelScreenshareToggle)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useAlertStore from "useAlertStore" /* 5684 */;

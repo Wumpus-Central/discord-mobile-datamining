@@ -1,6 +1,6 @@
-// === Module 19912: BurstReactionAnimationContainer ===
+// === Module 19920: BurstReactionAnimationContainer ===
 
-// Module 19912 (BurstReactionAnimationContainer)
+// Module 19920 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5304 */;

@@ -1,6 +1,6 @@
-// === Module 17722: AppIconRow ===
+// === Module 17723: AppIconRow ===
 
-// Module 17722 (AppIconRow)
+// Module 17723 (AppIconRow)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,7 +8,7 @@ import AppIconTypes from "AppIconTypes" /* 5270 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import TableRow from "TableRow" /* 6857 */;
 import FormRadio from "FormRadio" /* 6950 */;
-import AppIconDefault from "AppIcon" /* 17539 */;
+import AppIconDefault from "AppIcon" /* 17540 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

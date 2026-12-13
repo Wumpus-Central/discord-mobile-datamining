@@ -1,6 +1,6 @@
-// === Module 16575: ProfileGIFSelectActionSheet ===
+// === Module 16576: ProfileGIFSelectActionSheet ===
 
-// Module 16575 (ProfileGIFSelectActionSheet)
+// Module 16576 (ProfileGIFSelectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
@@ -36,7 +36,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 16524: VoiceMessagesPlaybackManager ===
+// === Module 16525: VoiceMessagesPlaybackManager ===
 
-// Module 16524 (VoiceMessagesPlaybackManager)
+// Module 16525 (VoiceMessagesPlaybackManager)
 import _mod17 from "module_17" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,7 +13,7 @@ import TextVariants from "TextVariants" /* 5763 */;
 import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 11933 */;
 import NativeAudioPlayerModuleDefault from "NativeAudioPlayerModule" /* 11934 */;
 import VoiceMessageConstants from "VoiceMessageConstants" /* 12983 */;
-import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16525 */;
+import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16526 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
@@ -44,8 +44,8 @@ class VoiceMessagesPlaybackManager extends tmp2 {
         num = playbackRate;
       }
       const result = (PLAYBACK_RATES.indexOf(num) + 1) % PLAYBACK_RATES.length;
-      applyArgumentsResult(16526).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
-      const obj = applyArgumentsResult(16526);
+      applyArgumentsResult(16527).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
+      const obj = applyArgumentsResult(16527);
     };
     applyArgumentsResult.syncPlaybackRate = function syncPlaybackRate() {
       _modDef38(null != closure_13, "Playback speed typography must exist");

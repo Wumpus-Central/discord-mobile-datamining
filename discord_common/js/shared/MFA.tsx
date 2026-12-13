@@ -1,6 +1,6 @@
-// === Module 17875: MFA ===
+// === Module 17876: MFA ===
 
-// Module 17875 (MFA)
+// Module 17876 (MFA)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -25,7 +25,7 @@ let closure_4 = async function _finishMFACheck(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

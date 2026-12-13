@@ -1,8 +1,8 @@
-// === Module 17193: useTrackOrbsArcadeGameTileViewed ===
+// === Module 17194: useTrackOrbsArcadeGameTileViewed ===
 
-// Module 17193 (useTrackOrbsArcadeGameTileViewed)
+// Module 17194 (useTrackOrbsArcadeGameTileViewed)
 import useTimeoutDefault from "useTimeout" /* 14034 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17194 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17195 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
 const require = globalThis.__r;

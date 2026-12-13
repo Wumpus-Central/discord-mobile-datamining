@@ -1,18 +1,18 @@
-// === Module 20024: LaunchPadSearchResultUser ===
+// === Module 20032: LaunchPadSearchResultUser ===
 
-// Module 20024 (LaunchPadSearchResultUser)
+// Module 20032 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import isStreamingDefault from "isStreaming" /* 8903 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18715 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19607 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19608 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19610 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20013 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20014 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20015 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18716 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19615 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19616 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19618 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20021 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20022 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20023 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -98,7 +98,7 @@ function UserResult(user) {
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
   const items5 = [closure_13(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "522c3c6900c0ea1346876420fb3f7889", style: "th.messages.522c3c6900c0ea1346876420fb3f7889.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "d4de672c2fa59854f645a2a6fbae8095", style: "bg.messages.d4de672c2fa59854f645a2a6fbae8095.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;
@@ -159,7 +159,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17499)(channel, { unread });
+  obj4.lastMessage = channel(17500)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;

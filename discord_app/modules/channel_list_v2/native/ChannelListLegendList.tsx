@@ -1,8 +1,8 @@
-// === Module 18555: ChannelListLegendList ===
+// === Module 18556: ChannelListLegendList ===
 
-// Module 18555 (ChannelListLegendList)
+// Module 18556 (ChannelListLegendList)
 import FastList from "FastList" /* 7443 */;
-import useChannelListFlatDataDefault from "useChannelListFlatData" /* 18556 */;
+import useChannelListFlatDataDefault from "useChannelListFlatData" /* 18557 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

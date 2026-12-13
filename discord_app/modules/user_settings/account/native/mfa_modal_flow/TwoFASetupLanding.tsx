@@ -1,13 +1,13 @@
-// === Module 16819: TwoFASetupLanding ===
+// === Module 16820: TwoFASetupLanding ===
 
-// Module 16819 (TwoFASetupLanding)
+// Module 16820 (TwoFASetupLanding)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16816 */;
-import TwoFASetupStyles from "TwoFASetupStyles" /* 16820 */;
-import _modDef16821 from "module_16821" /* 16821 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16817 */;
+import TwoFASetupStyles from "TwoFASetupStyles" /* 16821 */;
+import _modDef16822 from "module_16822" /* 16822 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,7 +26,7 @@ export default function TwoFASetupLanding() {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { bottom: true, style: tmp.container, children: null };
   const obj5 = { source: null, style: null };
-  obj5.source = _modDef16821;
+  obj5.source = _modDef16822;
   obj5.style = tmp.authIcon;
   items = [React4(FastImageDefault, obj5), , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };

@@ -1,11 +1,11 @@
-// === Module 21028: AVErrorManager ===
+// === Module 21036: AVErrorManager ===
 
-// Module 21028 (AVErrorManager)
+// Module 21036 (AVErrorManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AVError from "AVError" /* 5648 */;
-import ErrorDefinitions from "ErrorDefinitions" /* 21029 */;
-import AVErrorAnalytics from "AVErrorAnalytics" /* 21049 */;
+import ErrorDefinitions from "ErrorDefinitions" /* 21037 */;
+import AVErrorAnalytics from "AVErrorAnalytics" /* 21057 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;

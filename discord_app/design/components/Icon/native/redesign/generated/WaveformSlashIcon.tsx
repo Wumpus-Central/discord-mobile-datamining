@@ -1,9 +1,9 @@
-// === Module 18520: WaveformSlashIcon ===
+// === Module 18521: WaveformSlashIcon ===
 
-// Module 18520 (WaveformSlashIcon)
+// Module 18521 (WaveformSlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod18521 from "module_18521" /* 18521 */;
+import _mod18522 from "module_18522" /* 18522 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WaveformSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18521, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18522, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

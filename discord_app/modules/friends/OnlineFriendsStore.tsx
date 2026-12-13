@@ -1,6 +1,6 @@
-// === Module 15673: OnlineFriendsStore ===
+// === Module 15674: OnlineFriendsStore ===
 
-// Module 15673 (OnlineFriendsStore)
+// Module 15674 (OnlineFriendsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;

@@ -1,6 +1,6 @@
-// === Module 20403: GuildRoomManager ===
+// === Module 20411: GuildRoomManager ===
 
-// Module 20403 (GuildRoomManager)
+// Module 20411 (GuildRoomManager)
 import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12026 */;
 import GuildRoomsExperiment from "GuildRoomsExperiment" /* 12051 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

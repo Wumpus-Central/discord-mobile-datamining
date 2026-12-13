@@ -1,6 +1,6 @@
-// === Module 19002: MainTabsChannelScreenStack ===
+// === Module 19008: MainTabsChannelScreenStack ===
 
-// Module 19002 (MainTabsChannelScreenStack)
+// Module 19008 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
@@ -11,13 +11,13 @@ import Suspender from "Suspender" /* 5713 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11714 */;
 import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 11910 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18290 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18292 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18293 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19006 */;
-import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19007 */;
-import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 19008 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19009 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18291 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18293 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18294 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19012 */;
+import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19013 */;
+import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 19014 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19015 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -223,7 +223,7 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19003).setVisibleChannelScreen;
+const setVisibleChannelScreen = fn(19009).setVisibleChannelScreen;
 const ONYX_BORDER_WIDTH = fn(9090).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);

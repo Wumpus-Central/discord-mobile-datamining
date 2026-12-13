@@ -1,6 +1,6 @@
-// === Module 20115: usePanelOpenState ===
+// === Module 20123: usePanelOpenState ===
 
-// Module 20115 (usePanelOpenState)
+// Module 20123 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import CallTransferDockedCall from "CallTransferDockedCall" /* 11710 */;
 import _slicedToArray from "module_32" /* 32 */;

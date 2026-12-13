@@ -1,6 +1,6 @@
-// === Module 19905: ActivityPanelNativeConstants ===
+// === Module 19913: ActivityPanelNativeConstants ===
 
-// Module 19905 (ActivityPanelNativeConstants)
+// Module 19913 (ActivityPanelNativeConstants)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
 import size from "module_2" /* 2 */;
 

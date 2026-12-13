@@ -1,6 +1,6 @@
-// === Module 17431: NoiseSuppressionKrispSetting ===
+// === Module 17432: NoiseSuppressionKrispSetting ===
 
-// Module 17431 (NoiseSuppressionKrispSetting)
+// Module 17432 (NoiseSuppressionKrispSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14488 */;

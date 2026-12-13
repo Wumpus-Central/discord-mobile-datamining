@@ -1,6 +1,6 @@
-// === Module 19707: AccountSwitcherRail ===
+// === Module 19715: AccountSwitcherRail ===
 
-// Module 19707 (AccountSwitcherRail)
+// Module 19715 (AccountSwitcherRail)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -9,7 +9,7 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import SettingsIcon from "SettingsIcon" /* 10750 */;
 import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13426 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18755 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18756 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import StreamerModeStore from "StreamerModeStore" /* 5300 */;

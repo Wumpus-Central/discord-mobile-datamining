@@ -1,6 +1,6 @@
-// === Module 17412: GuildRoleSubscriptionMemberPreview ===
+// === Module 17413: GuildRoleSubscriptionMemberPreview ===
 
-// Module 17412 (GuildRoleSubscriptionMemberPreview)
+// Module 17413 (GuildRoleSubscriptionMemberPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
@@ -12,7 +12,7 @@ import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import RoleIconUtils from "RoleIconUtils" /* 7700 */;
 import RoleIconDefault from "RoleIcon" /* 7717 */;
-import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17413 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17414 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 

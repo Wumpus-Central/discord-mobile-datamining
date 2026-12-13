@@ -1,7 +1,7 @@
-// === Module 19971: bloonsTDBattlesUpsellExperiment ===
+// === Module 19979: bloonsTDBattlesUpsellExperiment ===
 
-// Module 19971 (bloonsTDBattlesUpsellExperiment)
-import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 19972 */;
+// Module 19979 (bloonsTDBattlesUpsellExperiment)
+import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 19980 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

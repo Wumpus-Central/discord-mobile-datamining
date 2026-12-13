@@ -1,6 +1,6 @@
-// === Module 20513: PromotionsManager ===
+// === Module 20521: PromotionsManager ===
 
-// Module 20513 (PromotionsManager)
+// Module 20521 (PromotionsManager)
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
 import PromotionsActionCreators from "PromotionsActionCreators" /* 9698 */;
 import LocaleStore from "LocaleStore" /* 2196 */;

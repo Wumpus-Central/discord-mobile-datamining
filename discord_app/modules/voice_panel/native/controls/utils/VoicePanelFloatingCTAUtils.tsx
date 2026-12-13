@@ -1,6 +1,6 @@
-// === Module 20099: VoicePanelFloatingCTAUtils ===
+// === Module 20107: VoicePanelFloatingCTAUtils ===
 
-// Module 20099 (VoicePanelFloatingCTAUtils)
+// Module 20107 (VoicePanelFloatingCTAUtils)
 import util from "util" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
@@ -11,13 +11,13 @@ import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
 import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9153 */;
 import speakOnStageDefault from "speakOnStage" /* 11647 */;
 import SoundboardIcon from "SoundboardIcon" /* 13552 */;
-import getDeviceSpecificString from "getDeviceSpecificString" /* 16006 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18842 */;
-import GuildScheduledEventsNoticesActionCreators from "GuildScheduledEventsNoticesActionCreators" /* 20101 */;
+import getDeviceSpecificString from "getDeviceSpecificString" /* 16007 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18848 */;
+import GuildScheduledEventsNoticesActionCreators from "GuildScheduledEventsNoticesActionCreators" /* 20109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import EventBannerStore from "EventBannerStore" /* 20100 */;
+import EventBannerStore from "EventBannerStore" /* 20108 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ function useStageCTAProps(stateFromStores) {
   _require = stateFromStores;
   const context = noop.useContext(showControls(11683));
   showControls = context.showControls;
-  const tmp4 = showControls(18871)(context.channelId);
+  const tmp4 = showControls(18877)(context.channelId);
   const isStageUnifiedCall = require("StageChannelUnifiedCallExperiment").useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   const obj2 = require("StageChannelUnifiedCallExperiment");
   const tmp7 = showControls(11642)();
@@ -81,7 +81,7 @@ function useStageCTAProps(stateFromStores) {
   }
   closure_129_0 = stateFromStores;
   const tmp5Result = require("useStageBlockedUsersCount");
-  const tmp18 = showControls(18871)(noop.useContext(showControls(11683)).channelId);
+  const tmp18 = showControls(18877)(noop.useContext(showControls(11683)).channelId);
   const isStageUnifiedCall1 = require("StageChannelUnifiedCallExperiment").useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   const tmp5Result3 = require("StageChannelUnifiedCallExperiment");
   let id2;
@@ -132,7 +132,7 @@ function useFloatingCTAProps(stateFromStores) {
   closure_129_1 = undefined;
   closure_129_2 = undefined;
   const tmp5 = setShowFloatingCTA(6050)();
-  const tmp6 = setShowFloatingCTA(18871)(noop.useContext(setShowFloatingCTA(11683)).channelId);
+  const tmp6 = setShowFloatingCTA(18877)(noop.useContext(setShowFloatingCTA(11683)).channelId);
   let id1;
   if (stateFromStores != null) {
     id1 = stateFromStores.id;
@@ -212,7 +212,7 @@ function useFloatingCTAProps(stateFromStores) {
   const context = noop.useContext(tmp(11683));
   ({ channelId, isDockEnabled } = context);
   tmpResultResult = setShowFloatingCTA(9273)(guild_id, id2, nextRecurrenceIdInEvent);
-  const tmp27 = setShowFloatingCTA(18871)(channelId);
+  const tmp27 = setShowFloatingCTA(18877)(channelId);
   const items4 = [ChannelRTCStore];
   const stateFromStores1 = require("useStateFromStores").useStateFromStores(items4, () => {
     let id;

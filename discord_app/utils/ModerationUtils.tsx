@@ -1,11 +1,11 @@
-// === Module 16905: ModerationUtils ===
+// === Module 16906: ModerationUtils ===
 
-// Module 16905 (ModerationUtils)
+// Module 16906 (ModerationUtils)
 import shims from "shims" /* 574 */;
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import DMSafetyConstants from "DMSafetyConstants" /* 5070 */;
-import HighlightedSettingsTypes from "HighlightedSettingsTypes" /* 16906 */;
+import HighlightedSettingsTypes from "HighlightedSettingsTypes" /* 16907 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

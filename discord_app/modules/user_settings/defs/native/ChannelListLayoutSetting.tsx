@@ -1,6 +1,6 @@
-// === Module 17728: ChannelListLayoutSetting ===
+// === Module 17729: ChannelListLayoutSetting ===
 
-// Module 17728 (ChannelListLayoutSetting)
+// Module 17729 (ChannelListLayoutSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

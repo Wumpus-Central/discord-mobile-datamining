@@ -1,10 +1,10 @@
-// === Module 18345: ChannelListPanelBackdrop ===
+// === Module 18346: ChannelListPanelBackdrop ===
 
-// Module 18345 (ChannelListPanelBackdrop)
+// Module 18346 (ChannelListPanelBackdrop)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import QuestHooks from "QuestHooks" /* 17229 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18317 */;
+import QuestHooks from "QuestHooks" /* 17230 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18318 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

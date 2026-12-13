@@ -1,6 +1,6 @@
-// === Module 19136: conjureGuildPickerSources ===
+// === Module 19142: conjureGuildPickerSources ===
 
-// Module 19136 (conjureGuildPickerSources)
+// Module 19142 (conjureGuildPickerSources)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import UserUtils from "UserUtils" /* 5299 */;
 import GuildUtilsDefault from "GuildUtils" /* 6634 */;

@@ -1,12 +1,12 @@
-// === Module 16983: SpendingLimitDisplay ===
+// === Module 16984: SpendingLimitDisplay ===
 
-// Module 16983 (SpendingLimitDisplay)
+// Module 16984 (SpendingLimitDisplay)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
 import utils_PriceUtils from "utils/PriceUtils" /* 6031 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16887 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16888 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 
 require = fn;

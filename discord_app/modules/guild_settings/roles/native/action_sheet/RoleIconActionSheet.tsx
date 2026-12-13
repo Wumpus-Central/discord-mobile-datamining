@@ -1,6 +1,6 @@
-// === Module 20772: RoleIconActionSheet ===
+// === Module 20780: RoleIconActionSheet ===
 
-// Module 20772 (RoleIconActionSheet)
+// Module 20780 (RoleIconActionSheet)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -9,10 +9,10 @@ import TableRow from "TableRow" /* 6857 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
 import ActionSheet from "ActionSheet" /* 7709 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20769 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20777 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20755 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20763 */;
 
 require = fn;
 const UPLOAD_SMALL_SIZE = fn(1071).UPLOAD_SMALL_SIZE;
@@ -36,7 +36,7 @@ export default function RoleIconActionSheet(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ export default function RoleIconActionSheet(arg0) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -178,18 +178,18 @@ export default function RoleIconActionSheet(arg0) {
                   surrogates = closure_0.surrogates;
                 }
                 if (null != surrogates) {
-                  closure_0(20769).updateRoleIcon(surrogates, null, tmp26);
-                  const obj5 = closure_0(20769);
+                  closure_0(20777).updateRoleIcon(surrogates, null, tmp26);
+                  const obj5 = closure_0(20777);
                 }
               } else {
                 c6 = 1;
-                const tmp22 = closure_0(20769);
+                const tmp22 = closure_0(20777);
                 closure_4 = tmp22;
                 const updateRoleIcon = tmp22.updateRoleIcon;
                 closure_2 = surrogates;
                 c7 = 2;
                 c8 = 1;
-                const obj7 = { value: closure_0(20773).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
+                const obj7 = { value: closure_0(20781).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
                 return obj7;
               }
             }

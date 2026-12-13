@@ -1,6 +1,6 @@
-// === Module 17695: UserSettingsHighlightNotifications ===
+// === Module 17696: UserSettingsHighlightNotifications ===
 
-// Module 17695 (UserSettingsHighlightNotifications)
+// Module 17696 (UserSettingsHighlightNotifications)
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;

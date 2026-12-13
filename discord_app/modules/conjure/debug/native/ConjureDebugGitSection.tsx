@@ -1,11 +1,13 @@
-// === Module 19538: ConjureDebugGitSection ===
+// === Module 19546: ConjureDebugGitSection ===
 
-// Module 19538 (ConjureDebugGitSection)
+// Module 19546 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
+import util from "util" /* 1113 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import AlertModal from "AlertModal" /* 5688 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19532 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19545 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19540 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,7 +25,7 @@ obj2.restartAgentRow = { flexDirection: "row", flexWrap: "wrap", alignItems: "ce
 obj2.clearAlarm = { flexShrink: 1 };
 obj2.disabled = { opacity: 0.5 };
 let closure_9 = createStyles.createStyles(obj2);
-let obj5 = { checkout: fn(6799).FolderIcon, edit: fn(10051).PencilIcon, remote: fn(14621).CloudIcon, commits: fn(19539).ListNumberedIcon, calendar: fn(9278).CalendarIcon, save: fn(19541).SaveIcon, objects: fn(10799).ServerIcon, download: fn(19543).CloudDownloadIcon, size: fn(12320).SpeedometerIcon, file: fn(10977).FileIcon };
+let obj5 = { checkout: fn(6799).FolderIcon, edit: fn(10051).PencilIcon, remote: fn(14621).CloudIcon, commits: fn(19547).ListNumberedIcon, calendar: fn(9278).CalendarIcon, save: fn(19549).SaveIcon, objects: fn(10799).ServerIcon, download: fn(19551).CloudDownloadIcon, size: fn(12320).SpeedometerIcon, file: fn(10977).FileIcon };
 let obj6 = { ok: null, warning: null, error: null, ahead: null, behind: null };
 let items = [fn(7683).CircleCheckIcon, nativeDefault.colors.ICON_FEEDBACK_POSITIVE];
 obj6.ok = items;
@@ -31,9 +33,9 @@ let items1 = [fn(8103).WarningIcon, nativeDefault.colors.ICON_FEEDBACK_WARNING];
 obj6.warning = items1;
 let items2 = [fn(6980).CircleXIcon, nativeDefault.colors.ICON_FEEDBACK_CRITICAL];
 obj6.error = items2;
-let items3 = [fn(17970).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
+let items3 = [fn(17971).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
 obj6.ahead = items3;
-let items4 = [fn(17972).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
+let items4 = [fn(17973).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
 obj6.behind = items4;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/debug/native/ConjureDebugGitSection.tsx");
@@ -42,18 +44,21 @@ export function ConjureDebugGitSection(projectId) {
   const tmp = closure_9();
   state = ConjureDebugGit.useConjureDebugGitInfo(projectId.projectId).state;
   const gitInfoStatusResult = ConjureDebugGit.gitInfoStatus(state);
-  let obj3 = { style: tmp.controls, children: null };
+  let obj3 = { title: null, children: null };
+  const intl = util.intl;
+  obj3.title = intl.string(_modDef4381.yMn68a);
+  const obj4 = { style: tmp.controls, children: null };
   let tmp6Result = null;
   if ("" !== gitInfoStatusResult.line) {
     let str = "text-muted";
     if (gitInfoStatusResult.critical) {
       str = "text-feedback-critical";
     }
-    const obj4 = { variant: "body-xs/normal", accessibilityLiveRegion: "polite", color: str, children: gitInfoStatusResult.line };
-    tmp6Result = metroImportDefault(Text_Text.Text, obj4);
+    obj5 = { variant: "body-xs/normal", accessibilityLiveRegion: "polite", color: str, children: gitInfoStatusResult.line };
+    tmp6Result = metroImportDefault(Text_Text.Text, obj5);
   }
-  obj3.children = tmp6Result;
-  const children = [metroImportDefault(timestampProducer, obj3), ];
+  obj4.children = tmp6Result;
+  items = [metroImportDefault(timestampProducer, obj4), ];
   let mapped = null;
   if (null != state.info) {
     const tmp2Result = ConjureDebugGit;
@@ -78,8 +83,9 @@ export function ConjureDebugGitSection(projectId) {
     });
     const gitInfoRowsResult = ConjureDebugGit.gitInfoRows(state.info);
   }
-  children[1] = mapped;
-  return React5(ConjureDebugPrimitives.DebugSection, { title: "Git", children });
+  items[1] = mapped;
+  obj3.children = items;
+  return React5(ConjureDebugPrimitives.DebugSection, obj3);
 }
 export function ConjureDebugRestartAgent(projectId) {
   clearAlarm = undefined;
@@ -91,7 +97,7 @@ export function ConjureDebugRestartAgent(projectId) {
   ({ setClearAlarm: c1, confirmCopy } = conjureRestartAgent);
   const restart = conjureRestartAgent.restart;
   const obj = clearAlarm(confirmCopy[21]);
-  const checkboxA11yNative = clearAlarm(confirmCopy[24]).useCheckboxA11yNative({ checked: clearAlarm, disabled: busy });
+  const checkboxA11yNative = clearAlarm(confirmCopy[26]).useCheckboxA11yNative({ checked: clearAlarm, disabled: busy });
   items = [confirmCopy, restart];
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
   const obj3 = { style: tmp.controls, children: null };
@@ -114,20 +120,20 @@ export function ConjureDebugRestartAgent(projectId) {
     return _undefined(!clearAlarm);
   };
   obj6 = { direction: "horizontal", spacing: 8, align: "center", children: null };
-  const items2 = [closure_7(clearAlarm(confirmCopy[27]).FormCheckbox, { checked: clearAlarm }), ];
-  const obj2 = clearAlarm(confirmCopy[24]);
-  items2[1] = closure_7(clearAlarm(confirmCopy[23]).Text, { variant: "body-sm/medium", color: "text-default", children: clearAlarm(confirmCopy[21]).RESTART_AGENT_CLEAR_ALARM_LABEL });
+  const items2 = [closure_7(clearAlarm(confirmCopy[29]).FormCheckbox, { checked: clearAlarm }), ];
+  const obj2 = clearAlarm(confirmCopy[26]);
+  items2[1] = closure_7(clearAlarm(confirmCopy[25]).Text, { variant: "body-sm/medium", color: "text-default", children: clearAlarm(confirmCopy[21]).RESTART_AGENT_CLEAR_ALARM_LABEL });
   obj6.children = items2;
-  obj5.children = closure_8(clearAlarm(confirmCopy[26]).Stack, obj6);
+  obj5.children = closure_8(clearAlarm(confirmCopy[28]).Stack, obj6);
   const items3 = [closure_7(closure_5, obj5), ];
   const obj8 = { variant: "critical-secondary", size: "sm", icon: null, text: null, loading: null, disabled: null, onPress: null };
   const obj7 = { variant: "body-sm/medium", color: "text-default", children: clearAlarm(confirmCopy[21]).RESTART_AGENT_CLEAR_ALARM_LABEL };
-  obj8.icon = closure_7(clearAlarm(confirmCopy[29]).RetryIcon, { size: "xs", color: require("native").colors.TEXT_FEEDBACK_CRITICAL });
+  obj8.icon = closure_7(clearAlarm(confirmCopy[31]).RetryIcon, { size: "xs", color: require("native").colors.TEXT_FEEDBACK_CRITICAL });
   obj8.text = clearAlarm(confirmCopy[21]).RESTART_AGENT_LABEL;
   obj8.loading = busy;
   obj8.disabled = busy;
   obj8.onPress = callback;
-  items3[1] = closure_7(clearAlarm(confirmCopy[28]).Button, obj8);
+  items3[1] = closure_7(clearAlarm(confirmCopy[30]).Button, obj8);
   obj4.children = items3;
   const items4 = [closure_8(closure_6, obj4), ];
   let str = "text-muted";
@@ -137,7 +143,7 @@ export function ConjureDebugRestartAgent(projectId) {
   const obj10 = { variant: "body-xs/normal", accessibilityLiveRegion: "polite", color: str, children: null };
   const obj9 = { size: "xs", color: require("native").colors.TEXT_FEEDBACK_CRITICAL };
   obj10.children = clearAlarm(confirmCopy[21]).restartAgentStatusLine(state);
-  items4[1] = closure_7(clearAlarm(confirmCopy[23]).Text, obj10);
+  items4[1] = closure_7(clearAlarm(confirmCopy[25]).Text, obj10);
   obj3.children = items4;
   return closure_8(closure_6, obj3);
 }

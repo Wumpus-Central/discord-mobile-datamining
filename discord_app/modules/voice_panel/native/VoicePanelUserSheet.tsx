@@ -1,10 +1,10 @@
-// === Module 20151: VoicePanelUserSheet ===
+// === Module 20159: VoicePanelUserSheet ===
 
-// Module 20151 (VoicePanelUserSheet)
+// Module 20159 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import UserProfileActivity from "UserProfileActivity" /* 15802 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20150 */;
+import UserProfileActivity from "UserProfileActivity" /* 15803 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20158 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -176,7 +176,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj4 = channelId(504);
   const name = channelId(5857).useName(guildId, channelId, stateFromStores);
-  const live = userId(15847)(userId).live;
+  const live = userId(15848)(userId).live;
   closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -225,7 +225,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(tmp7(15850), obj12);
+        items6[2] = closure_11(tmp7(15851), obj12);
         obj2.children = items6;
         obj9.children = closure_12(closure_5, obj2);
         return closure_11(channelId(7653).BottomSheet, obj9);

@@ -1,6 +1,6 @@
-// === Module 18950: ICYMITopicsScreen ===
+// === Module 18956: ICYMITopicsScreen ===
 
-// Module 18950 (ICYMITopicsScreen)
+// Module 18956 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
@@ -16,14 +16,14 @@ import PencilSparkleIcon from "PencilSparkleIcon" /* 11519 */;
 import RobotIcon from "RobotIcon" /* 12141 */;
 import MedalIcon from "MedalIcon" /* 12421 */;
 import PiggyBankIcon from "PiggyBankIcon" /* 12615 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16369 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17438 */;
-import ScienceIcon from "ScienceIcon" /* 18952 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18953 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16370 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17439 */;
+import ScienceIcon from "ScienceIcon" /* 18958 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18959 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18944 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18950 */;
 
 require = fn;
 function WordTopic(categoryid) {
@@ -78,7 +78,7 @@ function WordTopic(categoryid) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const GuildPrimaryCategory = fn(18951).GuildPrimaryCategory;
+const GuildPrimaryCategory = fn(18957).GuildPrimaryCategory;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5244);
@@ -119,7 +119,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

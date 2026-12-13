@@ -1,6 +1,6 @@
-// === Module 18113: CollectiblesShopViewAllCategoryItems ===
+// === Module 18114: CollectiblesShopViewAllCategoryItems ===
 
-// Module 18113 (CollectiblesShopViewAllCategoryItems)
+// Module 18114 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import spring_spring from "spring/spring" /* 5773 */;
@@ -220,7 +220,7 @@ function CategoryItemsBySku(categorySkuId) {
   if (category != null) {
     logoUrl = category.logoUrl;
   }
-  const obj8 = { logoUrl, buttonColor: "t", categoryName: -1 };
+  const obj8 = { logoUrl, buttonColor: "t", categoryName: null };
   let name;
   if (category != null) {
     name = category.name;

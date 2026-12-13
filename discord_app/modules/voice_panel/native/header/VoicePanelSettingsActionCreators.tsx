@@ -1,6 +1,6 @@
-// === Module 18802: VoicePanelSettingsActionCreators ===
+// === Module 18808: VoicePanelSettingsActionCreators ===
 
-// Module 18802 (VoicePanelSettingsActionCreators)
+// Module 18808 (VoicePanelSettingsActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
@@ -13,5 +13,5 @@ export function closeVoicePanelSettingsActionSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(VoicePanelSettingsActionSheet);
 }
 export function openVoicePanelSettingsActionSheet(guildId, channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18803, dependencyMap.paths), VoicePanelSettingsActionSheet, { guildId, channelId });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18809, dependencyMap.paths), VoicePanelSettingsActionSheet, { guildId, channelId });
 }

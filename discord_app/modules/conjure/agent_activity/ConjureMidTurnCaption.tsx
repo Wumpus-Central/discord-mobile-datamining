@@ -1,6 +1,6 @@
-// === Module 19398: ConjureMidTurnCaption ===
+// === Module 19407: ConjureMidTurnCaption ===
 
-// Module 19398 (ConjureMidTurnCaption)
+// Module 19407 (ConjureMidTurnCaption)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;

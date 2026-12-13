@@ -1,6 +1,6 @@
-// === Module 21109: native_required_assets_icons ===
+// === Module 21117: native_required_assets_icons ===
 
-// Module 21109 (native_required_assets_icons)
+// Module 21117 (native_required_assets_icons)
 import _modDef5968 from "module_5968" /* 5968 */;
 import _modDef5974 from "module_5974" /* 5974 */;
 import _modDef6757 from "module_6757" /* 6757 */;
@@ -64,22 +64,22 @@ import _modDef14429 from "module_14429" /* 14429 */;
 import _modDef14714 from "module_14714" /* 14714 */;
 import _modDef14741 from "module_14741" /* 14741 */;
 import _modDef14756 from "module_14756" /* 14756 */;
-import _modDef15990 from "module_15990" /* 15990 */;
-import _modDef15992 from "module_15992" /* 15992 */;
-import _modDef17048 from "module_17048" /* 17048 */;
-import _modDef17225 from "module_17225" /* 17225 */;
-import _modDef17382 from "module_17382" /* 17382 */;
-import _modDef18378 from "module_18378" /* 18378 */;
-import _modDef18779 from "module_18779" /* 18779 */;
-import _modDef18781 from "module_18781" /* 18781 */;
-import _modDef18840 from "module_18840" /* 18840 */;
-import _modDef21110 from "module_21110" /* 21110 */;
-import _modDef21111 from "module_21111" /* 21111 */;
-import _modDef21112 from "module_21112" /* 21112 */;
-import _modDef21113 from "module_21113" /* 21113 */;
-import _modDef21114 from "module_21114" /* 21114 */;
+import _modDef15991 from "module_15991" /* 15991 */;
+import _modDef15993 from "module_15993" /* 15993 */;
+import _modDef17049 from "module_17049" /* 17049 */;
+import _modDef17226 from "module_17226" /* 17226 */;
+import _modDef17383 from "module_17383" /* 17383 */;
+import _modDef18379 from "module_18379" /* 18379 */;
+import _modDef18780 from "module_18780" /* 18780 */;
+import _modDef18782 from "module_18782" /* 18782 */;
+import _modDef18846 from "module_18846" /* 18846 */;
+import _modDef21118 from "module_21118" /* 21118 */;
+import _modDef21119 from "module_21119" /* 21119 */;
+import _modDef21120 from "module_21120" /* 21120 */;
+import _modDef21121 from "module_21121" /* 21121 */;
+import _modDef21122 from "module_21122" /* 21122 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_icons.tsx");
 
-export const NATIVE_REQUIRED_ASSETS_ICONS = { AnnouncementsIcon: _modDef6763, AppsIcon: _modDef6760, ArrowAngleLeftUpIcon: _modDef12132, ArrowAngleRightUpIcon: _modDef9087, ArrowLargeLeftIcon: _modDef6890, ArrowLargeRightIcon: _modDef18840, AttachmentIcon: _modDef10065, BellZIcon: _modDef11625, BoostGemIcon: _modDef10145, ChannelListMagnifyingGlassIcon: _modDef15992, CheckmarkLargeIcon: _modDef6881, ChatXIcon: _modDef13488, CheckmarkSmallIcon: _modDef7637, ChevronSmallDownIcon: _modDef12954, ChevronSmallRightIcon: _modDef6871, CircleErrorIcon: _modDef21110, CircleInformationIcon: _modDef21111, CircleQuestionIcon: _modDef17225, ClipsIcon: _modDef17048, ClockWarningIcon: _modDef12546, ConnectionAverageIcon: _modDef21112, ConnectionBadIcon: _modDef21113, ConnectionFineIcon: _modDef18781, ConnectionUnknownIcon: _modDef18779, DownloadIcon: _modDef5974, EyeIcon: _modDef6987, EyeSlashIcon: _modDef6985, GameControllerIcon: _modDef7925, GifIcon: _modDef8655, GroupIcon: _modDef6761, HandRequestSpeakIcon: _modDef11646, HomeIcon: _modDef14741, ImageBrokenIcon: _modDef21114, ImageIcon: _modDef6779, ImageWarningIcon: _modDef6780, LinkIcon: _modDef5968, LockIcon: _modDef6793, MagicWandIcon: _modDef10889, LockUnlockedIcon: _modDef11055, MaximizeIcon: _modDef12976, MicrophoneArrowRightIcon: _modDef14429, MicrophoneIcon: _modDef12663, MicrophoneSlashIcon: _modDef9327, MoreHorizontalIcon: _modDef7914, MusicIcon: _modDef8663, PaperIcon: _modDef14714, PauseIcon: _modDef8931, PencilIcon: _modDef8477, PhoneCallIcon: _modDef9116, PhoneHangUpIcon: _modDef9118, PinIcon: _modDef10893, PlayIcon: _modDef7967, PlaystationNeutralIcon: _modDef9593, PollsIcon: _modDef11492, ReactionIcon: _modDef9529, RefreshIcon: _modDef13928, RobotIcon: _modDef12142, ScreenIcon: _modDef9591, ShieldIcon: _modDef10887, SignPostIcon: _modDef15990, SlashBoxIcon: _modDef12238, SpotifyNeutralIcon: _modDef18378, StageIcon: _modDef6764, StickerIcon: _modDef10959, SuperReactionIcon: _modDef10143, ThreadIcon: _modDef6757, TicketIcon: _modDef17382, TopicsIcon: _modDef12250, UserCheckIcon: _modDef8642, UserCircleIcon: _modDef10687, VoiceNormalIcon: _modDef6765, VoiceXIcon: _modDef12936, WarningIcon: _modDef8104, WindowLaunchIcon: _modDef14756, WindowTopIcon: _modDef13912, XSmallIcon: _modDef6942, XboxNeutralIcon: _modDef9436 };
+export const NATIVE_REQUIRED_ASSETS_ICONS = { AnnouncementsIcon: _modDef6763, AppsIcon: _modDef6760, ArrowAngleLeftUpIcon: _modDef12132, ArrowAngleRightUpIcon: _modDef9087, ArrowLargeLeftIcon: _modDef6890, ArrowLargeRightIcon: _modDef18846, AttachmentIcon: _modDef10065, BellZIcon: _modDef11625, BoostGemIcon: _modDef10145, ChannelListMagnifyingGlassIcon: _modDef15993, CheckmarkLargeIcon: _modDef6881, ChatXIcon: _modDef13488, CheckmarkSmallIcon: _modDef7637, ChevronSmallDownIcon: _modDef12954, ChevronSmallRightIcon: _modDef6871, CircleErrorIcon: _modDef21118, CircleInformationIcon: _modDef21119, CircleQuestionIcon: _modDef17226, ClipsIcon: _modDef17049, ClockWarningIcon: _modDef12546, ConnectionAverageIcon: _modDef21120, ConnectionBadIcon: _modDef21121, ConnectionFineIcon: _modDef18782, ConnectionUnknownIcon: _modDef18780, DownloadIcon: _modDef5974, EyeIcon: _modDef6987, EyeSlashIcon: _modDef6985, GameControllerIcon: _modDef7925, GifIcon: _modDef8655, GroupIcon: _modDef6761, HandRequestSpeakIcon: _modDef11646, HomeIcon: _modDef14741, ImageBrokenIcon: _modDef21122, ImageIcon: _modDef6779, ImageWarningIcon: _modDef6780, LinkIcon: _modDef5968, LockIcon: _modDef6793, MagicWandIcon: _modDef10889, LockUnlockedIcon: _modDef11055, MaximizeIcon: _modDef12976, MicrophoneArrowRightIcon: _modDef14429, MicrophoneIcon: _modDef12663, MicrophoneSlashIcon: _modDef9327, MoreHorizontalIcon: _modDef7914, MusicIcon: _modDef8663, PaperIcon: _modDef14714, PauseIcon: _modDef8931, PencilIcon: _modDef8477, PhoneCallIcon: _modDef9116, PhoneHangUpIcon: _modDef9118, PinIcon: _modDef10893, PlayIcon: _modDef7967, PlaystationNeutralIcon: _modDef9593, PollsIcon: _modDef11492, ReactionIcon: _modDef9529, RefreshIcon: _modDef13928, RobotIcon: _modDef12142, ScreenIcon: _modDef9591, ShieldIcon: _modDef10887, SignPostIcon: _modDef15991, SlashBoxIcon: _modDef12238, SpotifyNeutralIcon: _modDef18379, StageIcon: _modDef6764, StickerIcon: _modDef10959, SuperReactionIcon: _modDef10143, ThreadIcon: _modDef6757, TicketIcon: _modDef17383, TopicsIcon: _modDef12250, UserCheckIcon: _modDef8642, UserCircleIcon: _modDef10687, VoiceNormalIcon: _modDef6765, VoiceXIcon: _modDef12936, WarningIcon: _modDef8104, WindowLaunchIcon: _modDef14756, WindowTopIcon: _modDef13912, XSmallIcon: _modDef6942, XboxNeutralIcon: _modDef9436 };

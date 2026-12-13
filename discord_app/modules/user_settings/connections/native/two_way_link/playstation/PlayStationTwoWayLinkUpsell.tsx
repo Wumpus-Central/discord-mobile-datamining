@@ -1,13 +1,13 @@
-// === Module 17026: PlayStationTwoWayLinkUpsell ===
+// === Module 17027: PlayStationTwoWayLinkUpsell ===
 
-// Module 17026 (PlayStationTwoWayLinkUpsell)
+// Module 17027 (PlayStationTwoWayLinkUpsell)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7951 */;
-import OneWayToTwoWayLinkUpsell from "OneWayToTwoWayLinkUpsell" /* 17024 */;
-import _modDef17027 from "module_17027" /* 17027 */;
+import OneWayToTwoWayLinkUpsell from "OneWayToTwoWayLinkUpsell" /* 17025 */;
+import _modDef17028 from "module_17028" /* 17028 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,7 +28,7 @@ export function PlayStationTwoWayLinkUpsell() {
   const intl2 = util.intl;
   obj2.body = intl2.format(util.t.lTZBit, { help_article: articleURL });
   const obj3 = { style: tmp.upsellImage, source: null, resizeMode: "contain" };
-  obj3.source = _modDef17027;
+  obj3.source = _modDef17028;
   obj2.img = jsx(FastImageDefault, { style: tmp.upsellImage, source: null, resizeMode: "contain" });
   obj2.newIndicatorDismissibleContent = dismissible_content.DismissibleContent.PS_ONE_WAY_RECONNECT;
   obj2.onPress = function onPress() {

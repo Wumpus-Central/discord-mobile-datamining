@@ -1,6 +1,6 @@
-// === Module 16782: DismissiblePremiumNewBadge ===
+// === Module 16783: DismissiblePremiumNewBadge ===
 
-// Module 16782 (DismissiblePremiumNewBadge)
+// Module 16783 (DismissiblePremiumNewBadge)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import native from "native" /* 1188 */;

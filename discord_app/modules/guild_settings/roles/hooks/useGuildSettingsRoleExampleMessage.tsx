@@ -1,6 +1,6 @@
-// === Module 20776: useGuildSettingsRoleExampleMessage ===
+// === Module 20784: useGuildSettingsRoleExampleMessage ===
 
-// Module 20776 (useGuildSettingsRoleExampleMessage)
+// Module 20784 (useGuildSettingsRoleExampleMessage)
 import util from "util" /* 1113 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import UserActionCreatorsAll from "UserActionCreators" /* 7862 */;

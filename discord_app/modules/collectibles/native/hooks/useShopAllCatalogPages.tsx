@@ -1,6 +1,6 @@
-// === Module 18067: useShopAllCatalogPages ===
+// === Module 18068: useShopAllCatalogPages ===
 
-// Module 18067 (useShopAllCatalogPages)
+// Module 18068 (useShopAllCatalogPages)
 import initializeDefault from "initialize" /* 504 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9585 */;
 import _slicedToArray from "module_32" /* 32 */;

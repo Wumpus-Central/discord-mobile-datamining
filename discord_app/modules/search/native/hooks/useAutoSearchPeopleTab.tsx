@@ -1,6 +1,6 @@
-// === Module 19690: useAutoSearchPeopleTab ===
+// === Module 19698: useAutoSearchPeopleTab ===
 
-// Module 19690 (useAutoSearchPeopleTab)
+// Module 19698 (useAutoSearchPeopleTab)
 import apply from "apply" /* 12 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10613 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13322 */;

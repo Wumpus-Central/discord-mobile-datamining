@@ -1,10 +1,10 @@
-// === Module 20057: useFloatConjureAppsOffScreen ===
+// === Module 20065: useFloatConjureAppsOffScreen ===
 
-// Module 20057 (useFloatConjureAppsOffScreen)
+// Module 20065 (useFloatConjureAppsOffScreen)
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16488 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16489 */;
 import noop from "module_19" /* 19 */;
-import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19003 */;
+import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19009 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 16514: EmbeddedActivitiesManager ===
+// === Module 16515: EmbeddedActivitiesManager ===
 
-// Module 16514 (EmbeddedActivitiesManager)
+// Module 16515 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -18,7 +18,7 @@ import getShelfItemDataDefault from "getShelfItemData" /* 12287 */;
 import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12304 */;
 import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13140 */;
 import pendingFrameLaunch from "pendingFrameLaunch" /* 14270 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16417 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16418 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
@@ -27,7 +27,7 @@ import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16418 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16419 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 
@@ -408,11 +408,11 @@ class EmbeddedActivitiesManager extends tmp3 {
     applyArgumentsResult.handleActivityLaunchSuccess = function handleActivityLaunchSuccess(arg0) {
       ({ applicationId: closure_0, nonce: closure_1 } = arg0);
       const timerId = setTimeout(() => {
-        const tmp6 = applyArgumentsResult(16417).awaitingAnalyticsContext[closure_0];
+        const tmp6 = applyArgumentsResult(16418).awaitingAnalyticsContext[closure_0];
         let tmp7;
         if (null != tmp6) {
           if (tmp6.nonce === nonce) {
-            const awaitingAnalyticsContext = applyArgumentsResult(16417).awaitingAnalyticsContext;
+            const awaitingAnalyticsContext = applyArgumentsResult(16418).awaitingAnalyticsContext;
             delete tmp[tmp2];
             tmp7 = tmp6;
           }
@@ -479,10 +479,10 @@ class EmbeddedActivitiesManager extends tmp3 {
     };
     applyArgumentsResult.handleActivityLaunchCancel = function handleActivityLaunchCancel(arg0) {
       ({ nonce, applicationId } = arg0);
-      const tmp5 = applyArgumentsResult(16417).awaitingAnalyticsContext[applicationId];
+      const tmp5 = applyArgumentsResult(16418).awaitingAnalyticsContext[applicationId];
       if (null != tmp5) {
         if (tmp5.nonce === nonce) {
-          const awaitingAnalyticsContext = applyArgumentsResult(16417).awaitingAnalyticsContext;
+          const awaitingAnalyticsContext = applyArgumentsResult(16418).awaitingAnalyticsContext;
           delete tmp[tmp2];
         }
       }
@@ -546,7 +546,7 @@ class EmbeddedActivitiesManager extends tmp3 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -781,7 +781,7 @@ class EmbeddedActivitiesManager extends tmp3 {
     };
     applyArgumentsResult.handleInteractionQueue = function handleInteractionQueue(arg0) {
       ({ nonce, data } = arg0);
-      if (null == applyArgumentsResult(16417).awaitingAnalyticsContext[data.applicationId]) {
+      if (null == applyArgumentsResult(16418).awaitingAnalyticsContext[data.applicationId]) {
         if (data.interactionType === applyArgumentsResult(6177).InteractionTypes.APPLICATION_COMMAND) {
           items = [AnalyticsLocationDefault.INTERACTION_APPLICATION_COMMAND];
           let tmp3 = items;
@@ -801,7 +801,7 @@ class EmbeddedActivitiesManager extends tmp3 {
         }
         if (flag) {
           const obj2 = { nonce: nonce2, locations, source };
-          applyArgumentsResult(16417).awaitingAnalyticsContext[applicationId] = obj2;
+          applyArgumentsResult(16418).awaitingAnalyticsContext[applicationId] = obj2;
           flag = true;
         }
         if (flag) {
@@ -813,7 +813,7 @@ class EmbeddedActivitiesManager extends tmp3 {
       nonce = nonce.nonce;
       if (null != nonce) {
         if (null != dependencyMap2[nonce]) {
-          const tmp6 = applyArgumentsResult(16417).awaitingAnalyticsContext[tmp3];
+          const tmp6 = applyArgumentsResult(16418).awaitingAnalyticsContext[tmp3];
           if (null != tmp6) {
             tmp6.interactionId = tmp;
           }
@@ -828,11 +828,11 @@ class EmbeddedActivitiesManager extends tmp3 {
           closure_0 = tmp4;
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => {
-            const tmp6 = applyArgumentsResult(16417).awaitingAnalyticsContext[closure_0];
+            const tmp6 = applyArgumentsResult(16418).awaitingAnalyticsContext[closure_0];
             let tmp7;
             if (null != tmp6) {
               if (tmp6.nonce === nonce) {
-                const awaitingAnalyticsContext = applyArgumentsResult(16417).awaitingAnalyticsContext;
+                const awaitingAnalyticsContext = applyArgumentsResult(16418).awaitingAnalyticsContext;
                 delete tmp[tmp2];
                 tmp7 = tmp6;
               }
@@ -847,10 +847,10 @@ class EmbeddedActivitiesManager extends tmp3 {
       if (null != nonce) {
         if (null != dependencyMap2[nonce]) {
           delete tmp3[tmp4];
-          const tmp9 = applyArgumentsResult(16417).awaitingAnalyticsContext[tmp6];
+          const tmp9 = applyArgumentsResult(16418).awaitingAnalyticsContext[tmp6];
           if (null != tmp9) {
             if (tmp9.nonce === nonce) {
-              const awaitingAnalyticsContext = applyArgumentsResult(16417).awaitingAnalyticsContext;
+              const awaitingAnalyticsContext = applyArgumentsResult(16418).awaitingAnalyticsContext;
               delete tmp[tmp2];
             }
           }

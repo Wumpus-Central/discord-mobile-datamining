@@ -1,9 +1,9 @@
-// === Module 20634: ListBulletsIcon ===
+// === Module 20642: ListBulletsIcon ===
 
-// Module 20634 (ListBulletsIcon)
+// Module 20642 (ListBulletsIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod20635 from "module_20635" /* 20635 */;
+import _mod20643 from "module_20643" /* 20643 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ListBulletsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20635, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20643, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

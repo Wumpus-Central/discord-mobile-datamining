@@ -1,6 +1,6 @@
-// === Module 19657: GroupDMNitroUpsellBanner ===
+// === Module 19665: GroupDMNitroUpsellBanner ===
 
-// Module 19657 (GroupDMNitroUpsellBanner)
+// Module 19665 (GroupDMNitroUpsellBanner)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -12,7 +12,7 @@ import _modDef8617 from "module_8617" /* 8617 */;
 import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12177 */;
 import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12182 */;
 import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12186 */;
-import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19658 */;
+import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19666 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;

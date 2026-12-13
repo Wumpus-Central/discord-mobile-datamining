@@ -1,6 +1,6 @@
-// === Module 17299: VideoQuestModalHeader ===
+// === Module 17300: VideoQuestModalHeader ===
 
-// Module 17299 (VideoQuestModalHeader)
+// Module 17300 (VideoQuestModalHeader)
 import nativeDefault from "native" /* 575 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import noop from "module_19" /* 19 */;
@@ -28,8 +28,8 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const withTextShadow = showCurrentVideoTime.withTextShadow;
   let textShadow = undefined !== withTextShadow && withTextShadow;
   const tmp2 = closure_7();
-  quest = quest(17274).useVideoQuestModalContext().quest;
-  let obj = quest(17274);
+  quest = quest(17275).useVideoQuestModalContext().quest;
+  let obj = quest(17275);
   const questTaskDetails = quest(9735).useQuestTaskDetails(quest);
   const tmp6 = useVideoQuestUIStore((arg0) => {
     let tmp = arg0.videoProgress[quest.id];
@@ -77,7 +77,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   obj7.children = gamePublisher;
   items1[1] = closure_5(quest(5762).Text, obj7);
   obj4.children = items1;
-  const items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17295), { iconColor: closeButtonIconColor, onClose })];
+  const items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17296), { iconColor: closeButtonIconColor, onClose })];
   obj3.children = items2;
   return closure_6(View, obj3);
 };

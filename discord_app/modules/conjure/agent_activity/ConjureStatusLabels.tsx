@@ -1,6 +1,6 @@
-// === Module 19288: ConjureStatusLabels ===
+// === Module 19297: ConjureStatusLabels ===
 
-// Module 19288 (ConjureStatusLabels)
+// Module 19297 (ConjureStatusLabels)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 7866 */;
@@ -139,8 +139,8 @@ export function runesUsedLabels(projectUsage) {
   const runesFromUsdResult = ConjureUsageTypes.runesFromUsd(projectUsage.cost_usd);
   const obj2 = { text: null, aria: null };
   const intl = util.intl;
-  obj2.text = intl.formatToPlainString(_modDef4381.gMuw5d, { mana: runesFromUsdResult.toLocaleString() });
+  obj2.text = intl.formatToPlainString(_modDef4381.gMuw5d, { mp: runesFromUsdResult.toLocaleString() });
   const intl2 = util.intl;
-  obj2.aria = intl2.formatToPlainString(_modDef4381.Z4LvGa, { mana: runesFromUsdResult, turns: projectUsage.turns });
+  obj2.aria = intl2.formatToPlainString(_modDef4381.Z4LvGa, { mp: runesFromUsdResult, turns: projectUsage.turns });
   return obj2;
 }

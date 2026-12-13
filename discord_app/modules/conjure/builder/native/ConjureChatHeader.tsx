@@ -1,6 +1,6 @@
-// === Module 19231: ConjureChatHeader ===
+// === Module 19240: ConjureChatHeader ===
 
-// Module 19231 (ConjureChatHeader)
+// Module 19240 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9091 */;

@@ -1,6 +1,6 @@
-// === Module 18915: ForYouShowAllRow ===
+// === Module 18921: ForYouShowAllRow ===
 
-// Module 18915 (ForYouShowAllRow)
+// Module 18921 (ForYouShowAllRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -12,8 +12,8 @@ import Pressables from "Pressables" /* 6866 */;
 import _modDef7645 from "module_7645" /* 7645 */;
 import ChannelListLayout from "ChannelListLayout" /* 10960 */;
 import AvatarDuoPile from "AvatarDuoPile" /* 15555 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18910 */;
-import ChannelWrapper from "ChannelWrapper" /* 18911 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18916 */;
+import ChannelWrapper from "ChannelWrapper" /* 18917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -104,7 +104,7 @@ export function ForYouSuggestedFriendShowAllRow(suggestedFriends) {
     children: noop.useMemo(() => {
       const substr = suggestedFriends.slice(2, 4);
       return substr.map((user) => {
-        const obj = { user: user.user, guildId: "t", size: -1 };
+        const obj = { user: user.user, guildId: "t", size: null };
         const obj2 = suggestedFriends(messagesTabLayout[6]);
         const AvatarSizes = suggestedFriends(messagesTabLayout[11]).AvatarSizes;
         obj.size = suggestedFriends(messagesTabLayout[6]).isLayoutCompact(closure_1_2) ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL;

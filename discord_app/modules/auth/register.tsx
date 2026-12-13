@@ -1,6 +1,6 @@
-// === Module 18236: auth/register ===
+// === Module 18237: auth/register ===
 
-// Module 18236 (auth/register)
+// Module 18237 (auth/register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -8,9 +8,9 @@ import _modDef2175 from "module_2175" /* 2175 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import APIErrorDefault from "APIError" /* 5916 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18238 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 18239 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18240 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18239 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 18240 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18241 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -30,7 +30,7 @@ let closure_11 = async function _scorePassword() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -104,7 +104,7 @@ let closure_12 = async function _registerPhone(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -278,7 +278,7 @@ function registerFull(giftCodeSKUId) {
     }
   });
 }
-const ParentalConsentStore = fn(18237);
+const ParentalConsentStore = fn(18238);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, AnalyticsSections: metroImportDefault, Endpoints: closure_8 } = Constants);
 const AgeGateConstants = fn(1096);

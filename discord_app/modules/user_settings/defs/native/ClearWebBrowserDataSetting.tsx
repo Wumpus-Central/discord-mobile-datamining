@@ -1,6 +1,6 @@
-// === Module 17665: ClearWebBrowserDataSetting ===
+// === Module 17666: ClearWebBrowserDataSetting ===
 
-// Module 17665 (ClearWebBrowserDataSetting)
+// Module 17666 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -35,7 +35,7 @@ const pressable = SettingBuilders.createPressable({
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ const pressable = SettingBuilders.createPressable({
             obj7.text = intl.string(tmp4(1113).t["zaEQz+"]);
             v1(5953).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp7) {
           dependencyMap = tmp;

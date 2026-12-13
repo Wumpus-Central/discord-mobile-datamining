@@ -1,6 +1,6 @@
-// === Module 17962: BugReporterSetting ===
+// === Module 17963: BugReporterSetting ===
 
-// Module 17962 (BugReporterSetting)
+// Module 17963 (BugReporterSetting)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
@@ -18,7 +18,7 @@ const pressable = SettingBuilders.createPressable({
     return intl.string(util.t["/tZh0A"]);
   },
   parent: null,
-  IconComponent: fn(17963).BugIcon,
+  IconComponent: fn(17964).BugIcon,
   onPress: function handleBugReporterSettingPress() {
     if (!BugReportStore.getField("isReportOpen")) {
       BugReportStore.setState({ isReportOpen: true });

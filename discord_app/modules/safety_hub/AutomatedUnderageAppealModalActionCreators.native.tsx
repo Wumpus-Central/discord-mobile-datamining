@@ -27,7 +27,7 @@ export default {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -80,7 +80,7 @@ export default {
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_EXPRESSIVE_MODAL_V2_VERIFICATION_SUBMITTED" });
                     const obj2 = closure_2_1(572);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_START_POLL" });
-                    const timerId = setTimeout(/* F147271 */ function() { ... }, closure_2_4);
+                    const timerId = setTimeout(/* F147360 */ function() { ... }, closure_2_4);
                   }
                 });
               }), obj8, closure_1_5);

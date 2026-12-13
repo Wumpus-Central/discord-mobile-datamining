@@ -1,6 +1,6 @@
-// === Module 20059: ActivityPanelUtils ===
+// === Module 20067: ActivityPanelUtils ===
 
-// Module 20059 (ActivityPanelUtils)
+// Module 20067 (ActivityPanelUtils)
 import initialize from "initialize" /* 504 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;

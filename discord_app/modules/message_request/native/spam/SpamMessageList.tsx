@@ -1,6 +1,6 @@
-// === Module 19875: SpamMessageList ===
+// === Module 19883: SpamMessageList ===
 
-// Module 19875 (SpamMessageList)
+// Module 19883 (SpamMessageList)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;

@@ -1,6 +1,6 @@
-// === Module 17604: AutoplayGifSetting ===
+// === Module 17605: AutoplayGifSetting ===
 
-// Module 17604 (AutoplayGifSetting)
+// Module 17605 (AutoplayGifSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

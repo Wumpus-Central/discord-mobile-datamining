@@ -1,6 +1,6 @@
-// === Module 19080: conjureAgentNeedsPreview ===
+// === Module 19086: conjureAgentNeedsPreview ===
 
-// Module 19080 (conjureAgentNeedsPreview)
+// Module 19086 (conjureAgentNeedsPreview)
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15187 */;
 import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 

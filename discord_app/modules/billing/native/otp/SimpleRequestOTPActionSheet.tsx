@@ -1,6 +1,6 @@
-// === Module 17901: SimpleRequestOTPActionSheet ===
+// === Module 17902: SimpleRequestOTPActionSheet ===
 
-// Module 17901 (SimpleRequestOTPActionSheet)
+// Module 17902 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
@@ -32,7 +32,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -175,7 +175,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

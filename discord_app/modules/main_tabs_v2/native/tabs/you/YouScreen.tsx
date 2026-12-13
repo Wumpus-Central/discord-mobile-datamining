@@ -1,6 +1,6 @@
-// === Module 19748: YouScreen ===
+// === Module 19756: YouScreen ===
 
-// Module 19748 (YouScreen)
+// Module 19756 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -11,13 +11,13 @@ import Pressables from "Pressables" /* 6866 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;
 import YouBannerDecorations from "YouBannerDecorations" /* 9632 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10776 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15768 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16603 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15769 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16604 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16748 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16749 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
 import UserStore from "UserStore" /* 1389 */;
 import module_1659_mod from "module_1659" /* 1659 */;
@@ -550,7 +550,7 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(18751);
+const YouConstants = fn(18752);
 ({ YOU_ACTION_SHEET_TOP_INSET: closure_12, YOU_AVATAR_SIZE: map1, YOU_SCREEN_ID: closure_14, YOU_SCROLL_EVENT_THROTTLE: closure_15 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;

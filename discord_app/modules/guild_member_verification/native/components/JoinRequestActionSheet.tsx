@@ -1,6 +1,6 @@
-// === Module 19063: JoinRequestActionSheet ===
+// === Module 19069: JoinRequestActionSheet ===
 
-// Module 19063 (JoinRequestActionSheet)
+// Module 19069 (JoinRequestActionSheet)
 import isChangelogUserDefault from "isChangelogUser" /* 5145 */;
 import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6656 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;

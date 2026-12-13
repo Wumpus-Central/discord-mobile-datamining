@@ -1,6 +1,6 @@
-// === Module 20698: GuildSettingsModalServerTag ===
+// === Module 20706: GuildSettingsModalServerTag ===
 
-// Module 20698 (GuildSettingsModalServerTag)
+// Module 20706 (GuildSettingsModalServerTag)
 import nativeDefault from "native" /* 575 */;
 import Powerups from "Powerups" /* 8444 */;
 import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9223 */;
@@ -155,7 +155,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -245,7 +245,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         }
       }
     }
-    navigation.setOptions({ headerRight: "fill" });
+    navigation.setOptions({ headerRight: "isArray" });
   }, items9);
   const items10 = [guildId, stateFromStores2];
   closure_13 = obj7.useCallback(() => {
@@ -392,7 +392,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           let tmp40 = obj15;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp32(tmp39(20699), obj20), tmp31Result2];
+          const items15 = [tmp32(tmp39(20707), obj20), tmp31Result2];
           obj15.children = items15;
           tmp40 = obj15;
         }

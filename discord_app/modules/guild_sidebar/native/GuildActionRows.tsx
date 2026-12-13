@@ -1,6 +1,6 @@
-// === Module 18499: GuildActionRows ===
+// === Module 18500: GuildActionRows ===
 
-// Module 18499 (GuildActionRows)
+// Module 18500 (GuildActionRows)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
@@ -78,7 +78,7 @@ export function GuildRolesAndChannelsRow(guild) {
   }
   obj5.name = jsx(guild(13378).BaseChannelName, { name: string2Result, mode: SELECTED });
   const tmp2Result = tmp2(13378);
-  obj5.icon = jsx(guild(13378).BaseChannelIcon, { mode: SELECTED, IconComponent: guild(15991).ChannelListMagnifyingGlassIcon });
+  obj5.icon = jsx(guild(13378).BaseChannelIcon, { mode: SELECTED, IconComponent: guild(15992).ChannelListMagnifyingGlassIcon });
   obj5.channelInfo = tmp11;
   return <tmp2Result onPress={callback} style={tmp.container} accessible accessibilityLabel={null} accessibilityState={null} mode={null} name={null} icon={null} channelInfo={null} />;
 }

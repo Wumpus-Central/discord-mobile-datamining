@@ -1,8 +1,8 @@
-// === Module 19330: ConjureAttachmentPills ===
+// === Module 19339: ConjureAttachmentPills ===
 
-// Module 19330 (ConjureAttachmentPills)
+// Module 19339 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19152 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19159 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

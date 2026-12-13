@@ -1,14 +1,14 @@
-// === Module 19599: GuildVoiceOrStageChannelRow ===
+// === Module 19607: GuildVoiceOrStageChannelRow ===
 
-// Module 19599 (GuildVoiceOrStageChannelRow)
+// Module 19607 (GuildVoiceOrStageChannelRow)
 import util from "util" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6090 */;
 import ChannelListLayout from "ChannelListLayout" /* 10960 */;
 import renderChannelBadge from "renderChannelBadge" /* 13274 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19600 */;
-import guild_channels_VoiceOrStageSummaryRowDefault from "guild_channels/VoiceOrStageSummaryRow" /* 19601 */;
-import GuildChannelRowDefault from "GuildChannelRow" /* 19603 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19608 */;
+import guild_channels_VoiceOrStageSummaryRowDefault from "guild_channels/VoiceOrStageSummaryRow" /* 19609 */;
+import GuildChannelRowDefault from "GuildChannelRow" /* 19611 */;
 import noop from "module_19" /* 19 */;
 import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 

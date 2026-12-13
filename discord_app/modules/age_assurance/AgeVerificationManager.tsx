@@ -1,6 +1,6 @@
-// === Module 20316: AgeVerificationManager ===
+// === Module 20324: AgeVerificationManager ===
 
-// Module 20316 (AgeVerificationManager)
+// Module 20324 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;

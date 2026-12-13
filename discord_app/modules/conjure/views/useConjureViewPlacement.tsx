@@ -1,10 +1,10 @@
-// === Module 19106: useConjureViewPlacement ===
+// === Module 19112: useConjureViewPlacement ===
 
-// Module 19106 (useConjureViewPlacement)
+// Module 19112 (useConjureViewPlacement)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 7829 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19094 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19100 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -319,14 +319,14 @@ export default function useConjureViewPlacement(install_scope, views) {
             obj6.removeAppChannel = function removeAppChannel(key) {
               closure_0 = key;
               return closure_12((appChannels) => {
-                const f144123 = () => null;
+                const f144212 = () => null;
                 const obj = {};
                 const merged = Object.assign(appChannels);
                 appChannels = appChannels.appChannels;
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f144126(key);
+                    items = f144215(key);
                     if (items == null) {
                       items = [];
                     }
@@ -341,10 +341,10 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_0 = key;
               closure_1 = arg1;
               return closure_12((appChannels) => {
-                const f144124 = (arg0) => {
+                const f144213 = (arg0) => {
                   const obj = {};
                   const merged = Object.assign(arg0);
-                  obj.name = f144124;
+                  obj.name = f144213;
                   return obj;
                 };
                 let obj = {};
@@ -353,7 +353,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f144126(key);
+                    items = f144215(key);
                     if (items == null) {
                       items = [];
                     }
@@ -368,10 +368,10 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_0 = key;
               closure_1 = arg1;
               return closure_12((appChannels) => {
-                const f144125 = (arg0) => {
+                const f144214 = (arg0) => {
                   const obj = {};
                   const merged = Object.assign(arg0);
-                  obj.view = f144125;
+                  obj.view = f144214;
                   return obj;
                 };
                 let obj = {};
@@ -380,7 +380,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f144126(key);
+                    items = f144215(key);
                     if (items == null) {
                       items = [];
                     }
@@ -400,10 +400,10 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_0 = arg0;
               closure_1 = arg1;
               return closure_12((appChannels) => {
-                const f144126 = (arg0) => {
+                const f144215 = (arg0) => {
                   const obj = {};
                   const merged = Object.assign(arg0);
-                  obj.private = f144126;
+                  obj.private = f144215;
                   return obj;
                 };
                 let obj = {};
@@ -412,7 +412,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f144126(key);
+                    items = f144215(key);
                     if (items == null) {
                       items = [];
                     }

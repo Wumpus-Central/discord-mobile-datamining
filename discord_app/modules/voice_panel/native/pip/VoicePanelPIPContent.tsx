@@ -1,6 +1,6 @@
-// === Module 20200: VoicePanelPIPContent ===
+// === Module 20208: VoicePanelPIPContent ===
 
-// Module 20200 (VoicePanelPIPContent)
+// Module 20208 (VoicePanelPIPContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
@@ -13,10 +13,10 @@ import NativeViewDefault from "NativeView" /* 6711 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
 import VoicePanelCardLayoutManager from "VoicePanelCardLayoutManager" /* 11686 */;
 import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14296 */;
-import useUserTileBackgroundDefault from "useUserTileBackground" /* 20044 */;
-import VideoActionCreators from "VideoActionCreators" /* 20045 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20047 */;
-import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20107 */;
+import useUserTileBackgroundDefault from "useUserTileBackground" /* 20052 */;
+import VideoActionCreators from "VideoActionCreators" /* 20053 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20055 */;
+import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20115 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -697,7 +697,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    let tmp23 = closure_21(tmp2(20201).StreamEnded, obj3);
+    let tmp23 = closure_21(tmp2(20209).StreamEnded, obj3);
   } else {
     tmp23 = null;
     if (stateFromStores !== tmp17.FAILED) {
@@ -753,7 +753,7 @@ function areParticipantsEqual(arg0, arg1) {
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const VoicePanelModes = fn(11684).VoicePanelModes;
-const VoicePanelPIPModes = fn(20048).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(20056).VoicePanelPIPModes;
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_16, ComponentActions: closure_17 } = Constants);
 const CallConstants = fn(5447);

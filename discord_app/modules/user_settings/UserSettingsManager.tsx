@@ -1,6 +1,6 @@
-// === Module 20550: UserSettingsManager ===
+// === Module 20558: UserSettingsManager ===
 
-// Module 20550 (UserSettingsManager)
+// Module 20558 (UserSettingsManager)
 import UserSettings from "UserSettings" /* 5068 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 

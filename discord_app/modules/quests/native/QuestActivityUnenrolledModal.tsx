@@ -1,6 +1,6 @@
-// === Module 20081: QuestActivityUnenrolledModal ===
+// === Module 20089: QuestActivityUnenrolledModal ===
 
-// Module 20081 (QuestActivityUnenrolledModal)
+// Module 20089 (QuestActivityUnenrolledModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -12,12 +12,12 @@ import _modDef7920 from "module_7920" /* 7920 */;
 import QuestActionCreators from "QuestActionCreators" /* 9738 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14609 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17263 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17264 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 9702 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20080 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20088 */;
 
 require = fn;
 function QuestActivityUnenrolledModalInner(quest) {
@@ -61,7 +61,7 @@ function QuestActivityUnenrolledModalInner(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ function QuestActivityUnenrolledModalInner(quest) {
         } else {
           v1(5809).pop();
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         dependencyMap = tmp;
@@ -105,7 +105,7 @@ function QuestActivityUnenrolledModalInner(quest) {
   const obj9 = quest(5305);
   const isQuestAccessSuspended = quest(9735).useIsQuestAccessSuspended();
   const obj10 = quest(9735);
-  trackQuestContentClickedWithImpression = quest(17180).useTrackQuestContentClickedWithImpression();
+  trackQuestContentClickedWithImpression = quest(17181).useTrackQuestContentClickedWithImpression();
   const items3 = [quest.id, trackQuestContentClickedWithImpression];
   const callback1 = noop.useCallback(() => {
     trackQuestContentClickedWithImpression({ questId: quest.id, questContent: QuestTypes.QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL, questContentCTA: AnalyticsTypes.QuestContentCTA.QUEST_ACCESS_SUSPENDED, sourceQuestContent: QuestTypes.QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL });

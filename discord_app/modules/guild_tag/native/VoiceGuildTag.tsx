@@ -1,6 +1,6 @@
-// === Module 18420: VoiceGuildTag ===
+// === Module 18421: VoiceGuildTag ===
 
-// Module 18420 (VoiceGuildTag)
+// Module 18421 (VoiceGuildTag)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;

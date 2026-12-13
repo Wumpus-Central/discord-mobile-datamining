@@ -1,6 +1,6 @@
-// === Module 18051: UserSettingsDesignSystemAnimatedAssetPicker ===
+// === Module 18052: UserSettingsDesignSystemAnimatedAssetPicker ===
 
-// Module 18051 (UserSettingsDesignSystemAnimatedAssetPicker)
+// Module 18052 (UserSettingsDesignSystemAnimatedAssetPicker)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import _slicedToArray from "module_32" /* 32 */;

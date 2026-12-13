@@ -1,6 +1,6 @@
-// === Module 20261: StreamVolumeMovedNotice ===
+// === Module 20269: StreamVolumeMovedNotice ===
 
-// Module 20261 (StreamVolumeMovedNotice)
+// Module 20269 (StreamVolumeMovedNotice)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
@@ -17,7 +17,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 const require = globalThis.__r;
 
 require = fn;
-const showStreamVolumeMovedHint = fn(15852).showStreamVolumeMovedHint;
+const showStreamVolumeMovedHint = fn(15853).showStreamVolumeMovedHint;
 const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsx = fn(21).jsx;

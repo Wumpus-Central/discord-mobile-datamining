@@ -1,6 +1,6 @@
-// === Module 18220: MainNavigator ===
+// === Module 18221: MainNavigator ===
 
-// Module 18220 (MainNavigator)
+// Module 18221 (MainNavigator)
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
@@ -9,12 +9,12 @@ import getNavigationModalPresentationDefault from "getNavigationModalPresentatio
 import StartupProfiler from "StartupProfiler" /* 11928 */;
 import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14402 */;
 import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15548 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18222 */;
-import AutoAnalytics from "AutoAnalytics" /* 19708 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19760 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 19997 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20028 */;
-import AppComponents from "AppComponents" /* 20030 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18223 */;
+import AutoAnalytics from "AutoAnalytics" /* 19716 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19768 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 20005 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20036 */;
+import AppComponents from "AppComponents" /* 20038 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -86,7 +86,7 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(18221).StackNavigationAnimationSettings;
+let closure_7 = fn(18222).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);

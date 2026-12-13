@@ -1,10 +1,10 @@
-// === Module 19682: messages/PinsScreen ===
+// === Module 19690: messages/PinsScreen ===
 
-// Module 19682 (messages/PinsScreen)
+// Module 19690 (messages/PinsScreen)
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12102 */;
 import TrackingDefault from "Tracking" /* 13344 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19678 */;
+import MessagesScreenDefault from "MessagesScreen" /* 19686 */;
 import noop from "module_19" /* 19 */;
 import ChannelPinsStore from "ChannelPinsStore" /* 12103 */;
 import SearchMessageStore from "SearchMessageStore" /* 8309 */;

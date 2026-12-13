@@ -1,6 +1,6 @@
-// === Module 17265: QuestBottomSheet ===
+// === Module 17266: QuestBottomSheet ===
 
-// Module 17265 (QuestBottomSheet)
+// Module 17266 (QuestBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -13,11 +13,11 @@ import utils_QuestUtils from "utils/QuestUtils" /* 9747 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
-import QuestHooks from "QuestHooks" /* 17229 */;
-import QuestJoinServerSheetDefault from "QuestJoinServerSheet" /* 17266 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17270 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17308 */;
-import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17310 */;
+import QuestHooks from "QuestHooks" /* 17230 */;
+import QuestJoinServerSheetDefault from "QuestJoinServerSheet" /* 17267 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17271 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17309 */;
+import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17311 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 9702 */;
@@ -105,11 +105,11 @@ function useEnrolledQuestContentProps(quest) {
   };
   const userStatus = quest.userStatus;
   let completedAt;
-  const hasWatchVideoOnMobileTasks = quest(17229).useHasWatchVideoOnMobileTasks(quest.config);
+  const hasWatchVideoOnMobileTasks = quest(17230).useHasWatchVideoOnMobileTasks(quest.config);
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
-  const obj5 = quest(17229);
+  const obj5 = quest(17230);
   const xboxAndPlaystationAccounts = quest(9735).useConnectedAccounts().xboxAndPlaystationAccounts;
   closure_129_1 = xboxAndPlaystationAccounts;
   items = [quest, xboxAndPlaystationAccounts];
@@ -194,10 +194,10 @@ function useEnrolledQuestContentProps(quest) {
   }, items3);
   closure_129_13 = memo3;
   tmp21 = 0 !== memo.length || null != completedAt || first !== quest(6109).TaskPlatformScreen.CONSOLE || first1;
-  const hasWatchVideoOnMobileTasks1 = quest(17229).useHasWatchVideoOnMobileTasks(quest.config);
+  const hasWatchVideoOnMobileTasks1 = quest(17230).useHasWatchVideoOnMobileTasks(quest.config);
   closure_129_14 = hasWatchVideoOnMobileTasks1;
-  const tmpResult10 = quest(17229);
-  const isMobileActivityQuest = quest(17229).useMobileActivityQuest(quest).isMobileActivityQuest;
+  const tmpResult10 = quest(17230);
+  const isMobileActivityQuest = quest(17230).useMobileActivityQuest(quest).isMobileActivityQuest;
   closure_129_15 = isMobileActivityQuest;
   const items4 = [tmp5Result[1], memo3, memo1, memo2, hasWatchVideoOnMobileTasks1, isMobileActivityQuest];
   const memo4 = noop.useMemo(() => {
@@ -238,7 +238,7 @@ function useEnrolledQuestContentProps(quest) {
   }
   obj6.onNext = onNext;
   items5[1] = obj6;
-  const tmpResult11 = quest(17229);
+  const tmpResult11 = quest(17230);
   closure_130_0 = quest;
   [tmp32, tmp33] = items5;
   const tmp5Result6 = _slicedToArray(items5, 2);

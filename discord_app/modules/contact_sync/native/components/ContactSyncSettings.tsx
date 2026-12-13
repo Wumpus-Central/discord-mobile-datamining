@@ -1,6 +1,6 @@
-// === Module 16912: ContactSyncSettings ===
+// === Module 16913: ContactSyncSettings ===
 
-// Module 16912 (ContactSyncSettings)
+// Module 16913 (ContactSyncSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13709 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 13713 */;
@@ -31,7 +31,7 @@ let closure_14 = async function _syncContacts(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -136,7 +136,7 @@ let closure_16 = async function _updateFriendSync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

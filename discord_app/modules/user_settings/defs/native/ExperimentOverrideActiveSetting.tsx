@@ -1,10 +1,10 @@
-// === Module 17967: ExperimentOverrideActiveSetting ===
+// === Module 17968: ExperimentOverrideActiveSetting ===
 
-// Module 17967 (ExperimentOverrideActiveSetting)
+// Module 17968 (ExperimentOverrideActiveSetting)
 import initialize from "initialize" /* 504 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16559 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16910 */;
-import DevToolsContent from "DevToolsContent" /* 17968 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 16560 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16911 */;
+import DevToolsContent from "DevToolsContent" /* 17969 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 
@@ -16,7 +16,7 @@ const pressable = SettingBuilders.createPressable({
     return "Experiments Overrides Active";
   },
   parent: null,
-  IconComponent: fn(17780).BeakerIcon,
+  IconComponent: fn(17781).BeakerIcon,
   useDescription: function useExperimentOverrideActiveDescription() {
     items = [ExperimentStore];
     const stateFromStores = initialize.useStateFromStores(items, () => Object.keys(allExperimentOverrideDescriptors.getAllExperimentOverrideDescriptors()).length);

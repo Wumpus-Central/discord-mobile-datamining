@@ -1,6 +1,6 @@
-// === Module 19526: ConjureDebugSnapshot ===
+// === Module 19534: ConjureDebugSnapshot ===
 
-// Module 19526 (ConjureDebugSnapshot)
+// Module 19534 (ConjureDebugSnapshot)
 import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7869 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 7864 */;
 

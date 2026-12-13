@@ -1,6 +1,6 @@
-// === Module 18878: NotificationCenterActionButton ===
+// === Module 18884: NotificationCenterActionButton ===
 
-// Module 18878 (NotificationCenterActionButton)
+// Module 18884 (NotificationCenterActionButton)
 import util from "util" /* 1113 */;
 import _modDef7914 from "module_7914" /* 7914 */;
 import IconButton from "IconButton" /* 8105 */;

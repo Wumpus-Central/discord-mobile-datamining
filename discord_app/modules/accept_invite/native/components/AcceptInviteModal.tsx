@@ -1,6 +1,6 @@
-// === Module 20305: AcceptInviteModal ===
+// === Module 20313: AcceptInviteModal ===
 
-// Module 20305 (AcceptInviteModal)
+// Module 20313 (AcceptInviteModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
 import AcceptInviteContainerDefault from "AcceptInviteContainer" /* 13788 */;

@@ -1,6 +1,6 @@
-// === Module 16408: definitions ===
+// === Module 16409: definitions ===
 
-// Module 16408 (definitions)
+// Module 16409 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2151 */;
@@ -12,10 +12,10 @@ import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 10645 */;
 import ActivityPlatform from "ActivityPlatform" /* 14354 */;
-import ThermalStates from "ThermalStates" /* 16405 */;
-import SKUTypes from "SKUTypes" /* 16409 */;
-import discord_common_helpers from "discord_common/helpers" /* 16410 */;
-import contextMenuIcons from "contextMenuIcons" /* 16411 */;
+import ThermalStates from "ThermalStates" /* 16406 */;
+import SKUTypes from "SKUTypes" /* 16410 */;
+import discord_common_helpers from "discord_common/helpers" /* 16411 */;
+import contextMenuIcons from "contextMenuIcons" /* 16412 */;
 import Constants from "Constants" /* 12279 */;
 import size from "module_2" /* 2 */;
 
@@ -2596,7 +2596,7 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "colors", response: "" },
+  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "color", response: "style" },
   [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: {
     embeddedAppSDK: true,
     request(string) {

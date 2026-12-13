@@ -11,7 +11,7 @@ import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 
 import isCacheEnabled from "isCacheEnabled" /* 9812 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11071 */;
 import GatewayCapabilities from "GatewayCapabilities" /* 15613 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16162 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16163 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 

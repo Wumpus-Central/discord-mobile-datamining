@@ -1,6 +1,6 @@
-// === Module 19649: SuggestedSearchSkeleton ===
+// === Module 19657: SuggestedSearchSkeleton ===
 
-// Module 19649 (SuggestedSearchSkeleton)
+// Module 19657 (SuggestedSearchSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;

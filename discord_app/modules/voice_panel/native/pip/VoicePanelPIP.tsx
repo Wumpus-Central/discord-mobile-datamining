@@ -1,6 +1,6 @@
-// === Module 20199: VoicePanelPIP ===
+// === Module 20207: VoicePanelPIP ===
 
-// Module 20199 (VoicePanelPIP)
+// Module 20207 (VoicePanelPIP)
 import util from "util" /* 1113 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
@@ -13,9 +13,9 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11688 */;
 import VoicePanelPIPHandoff from "VoicePanelPIPHandoff" /* 11692 */;
 import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11694 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20047 */;
-import VoicePanelPIPScaleCache from "VoicePanelPIPScaleCache" /* 20111 */;
-import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20119 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20055 */;
+import VoicePanelPIPScaleCache from "VoicePanelPIPScaleCache" /* 20119 */;
+import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20127 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import FramesStore from "FramesStore" /* 5434 */;
@@ -471,7 +471,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F147030 */ function() { ... });
+          found = allTouches.filter(/* F147119 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1136,7 +1136,7 @@ let StyleSheet = get_ActivityIndicator.StyleSheet;
 const VoicePanelConstants = fn(11684);
 ({ DRAWER_SPRING_PHYSICS: closure_9, VoicePanelModes: closure_10, SECONDARY_PIP_TOP_MARGIN } = VoicePanelConstants);
 const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
-const VoicePanelPIPConstants = fn(20048);
+const VoicePanelPIPConstants = fn(20056);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
 const ActivityPanelModes = fn(5437).ActivityPanelModes;
 const isLaunched = fn(5435).isLaunched;

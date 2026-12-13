@@ -1,6 +1,6 @@
-// === Module 20559: generated/VerifyPhone ===
+// === Module 20567: generated/VerifyPhone ===
 
-// Module 20559 (generated/VerifyPhone)
+// Module 20567 (generated/VerifyPhone)
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import _mod9244 from "module_9244" /* 9244 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getVerifyPhoneSource(theme) {
   return _mod9244.getIllustrationSource(theme, {
     dark() {
-      return require("module_20560");
+      return require("module_20568");
     },
     darker() {
-      return require("module_20561");
+      return require("module_20569");
     },
     light() {
-      return require("module_20562");
+      return require("module_20570");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useVerifyPhoneSource() {
   const obj = shared;
   return _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20560");
+      return require("module_20568");
     },
     darker() {
-      return require("module_20561");
+      return require("module_20569");
     },
     light() {
-      return require("module_20562");
+      return require("module_20570");
     }
   });
 }
@@ -44,25 +44,25 @@ export function VerifyPhone(arg0) {
   const obj = shared;
   const illustrationSource = _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20560");
+      return require("module_20568");
     },
     darker() {
-      return require("module_20561");
+      return require("module_20569");
     },
     light() {
-      return require("module_20562");
+      return require("module_20570");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_20560");
+      return require("module_20568");
     },
     darker() {
-      return require("module_20561");
+      return require("module_20569");
     },
     light() {
-      return require("module_20562");
+      return require("module_20570");
     }
   };
   const merged = Object.assign(arg0);

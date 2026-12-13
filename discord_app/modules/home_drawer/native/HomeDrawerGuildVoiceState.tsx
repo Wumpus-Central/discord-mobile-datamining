@@ -1,6 +1,6 @@
-// === Module 18693: HomeDrawerGuildVoiceState ===
+// === Module 18694: HomeDrawerGuildVoiceState ===
 
-// Module 18693 (HomeDrawerGuildVoiceState)
+// Module 18694 (HomeDrawerGuildVoiceState)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;

@@ -1,9 +1,9 @@
-// === Module 16874: AccountDeleteSetting ===
+// === Module 16875: AccountDeleteSetting ===
 
-// Module 16874 (AccountDeleteSetting)
+// Module 16875 (AccountDeleteSetting)
 import util from "util" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import handleDisableAccountDefault from "handleDisableAccount" /* 16875 */;
+import handleDisableAccountDefault from "handleDisableAccount" /* 16876 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

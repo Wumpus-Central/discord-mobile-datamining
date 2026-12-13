@@ -1,6 +1,6 @@
-// === Module 20286: CaptchaModal ===
+// === Module 20294: CaptchaModal ===
 
-// Module 20286 (CaptchaModal)
+// Module 20294 (CaptchaModal)
 import util from "util" /* 1113 */;
 import Link from "Link" /* 1507 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
@@ -8,16 +8,16 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import RegistrationUtils from "RegistrationUtils" /* 18233 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20288 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20292 */;
+import RegistrationUtils from "RegistrationUtils" /* 18234 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20296 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20300 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(18226).doesRegistrationHaveIdentityType;
-const RegistrationConstants = fn(18227);
+let closure_6 = fn(18227).doesRegistrationHaveIdentityType;
+const RegistrationConstants = fn(18228);
 ({ RegisterTransitionSteps: metroImportDefault, RegistrationTransitionActionTypes: closure_8 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -56,7 +56,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  closure_9 = onReject(20287)({ onReject, analyticsType: memo });
+  closure_9 = onReject(20295)({ onReject, analyticsType: memo });
   const effect = noop.useEffect(() => {
     closure_1_4.dismiss();
   }, []);

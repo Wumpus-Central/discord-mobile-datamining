@@ -1,12 +1,12 @@
-// === Module 21086: RestrictedHoursManager ===
+// === Module 21094: RestrictedHoursManager ===
 
-// Module 21086 (RestrictedHoursManager)
+// Module 21094 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import FamilyCenterModels from "FamilyCenterModels" /* 1414 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10920 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20297 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20305 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10918 */;
 import UserStore from "UserStore" /* 1389 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;

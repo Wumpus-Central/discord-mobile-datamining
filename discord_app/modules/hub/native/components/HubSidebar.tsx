@@ -1,6 +1,6 @@
-// === Module 18502: HubSidebar ===
+// === Module 18503: HubSidebar ===
 
-// Module 18502 (HubSidebar)
+// Module 18503 (HubSidebar)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
@@ -64,7 +64,7 @@ export default function HubSidebar(guild) {
     }
     return tmp2;
   });
-  guild(18503);
+  guild(18504);
   let tmp9Result = null;
   if (null != stateFromStores) {
     let row = null;
@@ -73,8 +73,8 @@ export default function HubSidebar(guild) {
     }
     const obj4 = { style: row, children: null };
     const obj5 = { guild };
-    const items4 = [closure_7(stateFromStores(18504), obj5), , , ];
-    const obj6 = { active: stateFromStores1, IconComponent: tmp(17790).CompassIcon, label: null, handleItemClick: null, unreadCount: null };
+    const items4 = [closure_7(stateFromStores(18505), obj5), , , ];
+    const obj6 = { active: stateFromStores1, IconComponent: tmp(17791).CompassIcon, label: null, handleItemClick: null, unreadCount: null };
     const intl = tmp(1113).intl;
     obj6.label = intl.string(tmp(1113).t.K50GHd);
     obj6.handleItemClick = function handleItemClick() {

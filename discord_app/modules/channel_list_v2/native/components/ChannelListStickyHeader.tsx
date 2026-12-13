@@ -1,12 +1,12 @@
-// === Module 18428: ChannelListStickyHeader ===
+// === Module 18429: ChannelListStickyHeader ===
 
-// Module 18428 (ChannelListStickyHeader)
+// Module 18429 (ChannelListStickyHeader)
 import nativeDefault from "native" /* 575 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9394 */;
 import openGuildActionSheetDefault from "openGuildActionSheet" /* 15382 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18399 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18427 */;
-import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18429 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18400 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18428 */;
+import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18430 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
 
@@ -185,7 +185,7 @@ export default function ChannelListStickyHeader(guild) {
   const items6 = [closure_7(closure_8, obj3), ];
   let tmp25Result5 = null;
   if (isFavoritesGuildIdResult) {
-    tmp25Result5 = closure_6(tmp6(18445).FavoritesGuildHeaderActionButton, {});
+    tmp25Result5 = closure_6(tmp6(18446).FavoritesGuildHeaderActionButton, {});
   }
   items6[1] = tmp25Result5;
   obj15.children = items6;
@@ -199,7 +199,7 @@ export default function ChannelListStickyHeader(guild) {
   if (tmp25Result7) {
     const obj17 = { style: tmp.joinButton, children: null };
     const obj18 = { guildId: guild.id, joinSource: JoinGuildSources.CHANNEL_LIST_STICKY_HEADER_LURKER };
-    obj17.children = closure_6(tmp2(18449), obj18);
+    obj17.children = closure_6(tmp2(18450), obj18);
     tmp25Result7 = closure_6(closure_4, obj17);
   }
   items7[2] = tmp25Result7;
@@ -207,7 +207,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result8 = null;
   if (flag3) {
     const obj20 = { targetRef: ref, guild };
-    tmp25Result8 = closure_6(tmp2(18450), obj20);
+    tmp25Result8 = closure_6(tmp2(18451), obj20);
   }
   items7[4] = tmp25Result8;
   obj14.children = items7;

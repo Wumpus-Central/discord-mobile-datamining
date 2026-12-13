@@ -1,6 +1,6 @@
-// === Module 16648: UserProfileClipsWidgetNotice ===
+// === Module 16649: UserProfileClipsWidgetNotice ===
 
-// Module 16648 (UserProfileClipsWidgetNotice)
+// Module 16649 (UserProfileClipsWidgetNotice)
 import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14994 */;
 import BoardWidgetUtils from "BoardWidgetUtils" /* 15116 */;
 import noop from "module_19" /* 19 */;

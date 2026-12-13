@@ -1,13 +1,13 @@
-// === Module 15679: GuildMediaStateStore ===
+// === Module 15680: GuildMediaStateStore ===
 
-// Module 15679 (GuildMediaStateStore)
+// Module 15680 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 15680 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 15681 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import StageInstanceStore from "StageInstanceStore" /* 5098 */;

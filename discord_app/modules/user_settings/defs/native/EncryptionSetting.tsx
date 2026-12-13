@@ -1,9 +1,9 @@
-// === Module 18117: EncryptionSetting ===
+// === Module 18118: EncryptionSetting ===
 
-// Module 18117 (EncryptionSetting)
+// Module 18118 (EncryptionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18118 */;
+import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18119 */;
 import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5465 */;
 
 require = fn;

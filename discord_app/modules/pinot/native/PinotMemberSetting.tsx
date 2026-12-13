@@ -1,6 +1,6 @@
-// === Module 18130: PinotMemberSetting ===
+// === Module 18131: PinotMemberSetting ===
 
-// Module 18130 (PinotMemberSetting)
+// Module 18131 (PinotMemberSetting)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

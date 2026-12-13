@@ -1,6 +1,6 @@
-// === Module 20068: getActivityContainerPIPStylesSpec ===
+// === Module 20076: getActivityContainerPIPStylesSpec ===
 
-// Module 20068 (getActivityContainerPIPStylesSpec)
+// Module 20076 (getActivityContainerPIPStylesSpec)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 13078 */;

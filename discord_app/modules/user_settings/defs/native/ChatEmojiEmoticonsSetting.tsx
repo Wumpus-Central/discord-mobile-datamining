@@ -1,6 +1,6 @@
-// === Module 17654: ChatEmojiEmoticonsSetting ===
+// === Module 17655: ChatEmojiEmoticonsSetting ===
 
-// Module 17654 (ChatEmojiEmoticonsSetting)
+// Module 17655 (ChatEmojiEmoticonsSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

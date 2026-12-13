@@ -1,6 +1,6 @@
-// === Module 18713: GuildsBarDirectMessage ===
+// === Module 18714: GuildsBarDirectMessage ===
 
-// Module 18713 (GuildsBarDirectMessage)
+// Module 18714 (GuildsBarDirectMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;

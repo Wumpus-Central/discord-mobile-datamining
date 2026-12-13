@@ -1,6 +1,6 @@
-// === Module 16571: UserProfileUpsellButton ===
+// === Module 16572: UserProfileUpsellButton ===
 
-// Module 16571 (UserProfileUpsellButton)
+// Module 16572 (UserProfileUpsellButton)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
 import noop from "module_19" /* 19 */;

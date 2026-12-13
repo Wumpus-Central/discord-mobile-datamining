@@ -1,6 +1,6 @@
-// === Module 18672: useHomeDrawerToggleAccessibilityAction ===
+// === Module 18673: useHomeDrawerToggleAccessibilityAction ===
 
-// Module 18672 (useHomeDrawerToggleAccessibilityAction)
+// Module 18673 (useHomeDrawerToggleAccessibilityAction)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
 

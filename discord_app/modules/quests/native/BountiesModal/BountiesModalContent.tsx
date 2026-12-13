@@ -1,6 +1,6 @@
-// === Module 17156: BountiesModalContent ===
+// === Module 17157: BountiesModalContent ===
 
-// Module 17156 (BountiesModalContent)
+// Module 17157 (BountiesModalContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import timing_timing from "timing/timing" /* 5788 */;
@@ -13,7 +13,7 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9879 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
 import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14609 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17098 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17099 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -117,7 +117,7 @@ function BountiesModalContentInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -173,7 +173,7 @@ function BountiesModalContentInner(bounty) {
             closure_129_6(closure_128_1 + closure_1_8);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp34) {
         if (tmp4 === c3) {
@@ -382,7 +382,7 @@ function BountiesModalContentWithAppStore(arg0) {
 }
 const View = fn(17).View;
 const BOUNTY_ORB_AMOUNT = fn(6106).BOUNTY_ORB_AMOUNT;
-const BountiesModalConstants = fn(17102);
+const BountiesModalConstants = fn(17103);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_9, getBountyVideoEndPeekTargetScale: closure_10 } = BountiesModalConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12 } = Constants);

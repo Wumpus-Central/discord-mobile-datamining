@@ -1,6 +1,6 @@
-// === Module 16363: MobileNativeUpdateStore ===
+// === Module 16364: MobileNativeUpdateStore ===
 
-// Module 16363 (MobileNativeUpdateStore)
+// Module 16364 (MobileNativeUpdateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

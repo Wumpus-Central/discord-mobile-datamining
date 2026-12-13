@@ -1,6 +1,6 @@
-// === Module 18163: DoubleTapToReactSetting ===
+// === Module 18164: DoubleTapToReactSetting ===
 
-// Module 18163 (DoubleTapToReactSetting)
+// Module 18164 (DoubleTapToReactSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

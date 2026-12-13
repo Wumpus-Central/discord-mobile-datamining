@@ -1,12 +1,12 @@
-// === Module 19250: PortalKeyboardRenderer ===
+// === Module 19259: PortalKeyboardRenderer ===
 
-// Module 19250 (PortalKeyboardRenderer)
+// Module 19259 (PortalKeyboardRenderer)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import native from "native" /* 5304 */;
 import useKeyboardType from "useKeyboardType" /* 5829 */;
 import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5830 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19251 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19260 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
 

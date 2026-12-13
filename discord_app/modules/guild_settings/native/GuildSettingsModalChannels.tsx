@@ -1,6 +1,6 @@
-// === Module 18439: GuildSettingsModalChannels ===
+// === Module 18440: GuildSettingsModalChannels ===
 
-// Module 18439 (GuildSettingsModalChannels)
+// Module 18440 (GuildSettingsModalChannels)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -26,17 +26,17 @@ import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12200 */;
 import _modDef12340 from "module_12340" /* 12340 */;
 import canManageChannelList from "canManageChannelList" /* 13892 */;
 import ChannelSortingUtils from "ChannelSortingUtils" /* 13893 */;
-import _modDef17480 from "module_17480" /* 17480 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18438 */;
-import ChannelReorderActions from "ChannelReorderActions" /* 18440 */;
-import _modDef18444 from "module_18444" /* 18444 */;
+import _modDef17481 from "module_17481" /* 17481 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18439 */;
+import ChannelReorderActions from "ChannelReorderActions" /* 18441 */;
+import _modDef18445 from "module_18445" /* 18445 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18437 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18438 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
 
 const canManageChannelListDefault = canManageChannelList;
@@ -332,7 +332,7 @@ Category.prototype["render"] = function render() {
   } else {
     tmp3Result = null;
     if (null != sortHandlers) {
-      const obj7 = { source: tmp12(18442), style: actionIconStyle };
+      const obj7 = { source: tmp12(18443), style: actionIconStyle };
       tmp3Result = closure_1_16(native.Icon, obj7);
     }
   }
@@ -494,7 +494,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                                   if (closure_2_0.pendingFocusId === closure_1_0) {
                                     if (0 < diff) {
                                       let _setTimeout = setTimeout;
-                                      closure_2_0.focusTimer = setTimeout(/* F146308 */ function() { ... }, 100);
+                                      closure_2_0.focusTimer = setTimeout(/* F146397 */ function() { ... }, 100);
                                     }
                                     closure_2_0.revealPendingRow();
                                   }
@@ -721,9 +721,9 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj = { label: null, icon: null, onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t.ffgJrs);
-        obj.icon = _modDef18444;
+        obj.icon = _modDef18445;
         obj.onPress = function onPress() {
-          closure_1_1(18438).startReordering(constants.GUILD_CATEGORY);
+          closure_1_1(18439).startReordering(constants.GUILD_CATEGORY);
         };
         items.push(obj);
       }
@@ -732,15 +732,15 @@ class GuildSettingsModalChannels extends PureComponent3 {
       obj2.label = intl2.string(util.t.nIfr0Y);
       obj2.icon = _modDef12340;
       obj2.onPress = function onPress() {
-        closure_1_1(18438).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
+        closure_1_1(18439).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
       };
       items.push(obj2);
       const obj3 = { label: null, icon: null, onPress: null };
       const intl3 = util.intl;
       obj3.label = intl3.string(util.t.CYnO4s);
-      obj3.icon = _modDef17480;
+      obj3.icon = _modDef17481;
       obj3.onPress = function onPress() {
-        closure_1_1(18438).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
+        closure_1_1(18439).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
       };
       items.push(obj3);
       const obj5 = { key: "GuildSettingsChannelsSort", header: null, options: null, hasIcons: true };
@@ -918,7 +918,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj2 = { key: null, name: null, title: null, returnRef: null, onClose: null, options: null };
         const _HermesInternal = HermesInternal;
         obj2.key = "ChannelReorderCategory-" + id;
-        let obj = applyArgumentsResult(18440);
+        let obj = applyArgumentsResult(18441);
         obj2.name = applyArgumentsResult(5858).computeChannelName(localChannel, UserStore, RelationshipStore);
         const intl = applyArgumentsResult(1113).intl;
         obj2.title = intl.string(_modDef4991.FINzph);

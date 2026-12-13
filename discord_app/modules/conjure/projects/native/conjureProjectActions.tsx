@@ -1,6 +1,6 @@
-// === Module 19227: conjureProjectActions ===
+// === Module 19236: conjureProjectActions ===
 
-// Module 19227 (conjureProjectActions)
+// Module 19236 (conjureProjectActions)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
@@ -10,7 +10,7 @@ import CopyIcon from "CopyIcon" /* 5971 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 12542 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19230 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19239 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7863 */;
@@ -28,7 +28,7 @@ let closure_13 = async function _importIntoProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -292,7 +292,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj9.label = intl9.string(tmp8(muted[10]).jYAR58);
         obj9.IconComponent = tmp3(muted[29]).EyeSlashIcon;
         obj9.action = function action() {
-          return closure_2_1(19130)(project);
+          return closure_2_1(19136)(project);
         };
         items.push(obj9);
       }
@@ -304,7 +304,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj10.label = intl10.string(tmp8(muted[10]).mS61Dm);
         obj10.IconComponent = tmp3(muted[29]).EyeSlashIcon;
         obj10.action = function action() {
-          return closure_2_1(19230)({ project, target, action: "remove" });
+          return closure_2_1(19239)({ project, target, action: "remove" });
         };
         items.push(obj10);
       }

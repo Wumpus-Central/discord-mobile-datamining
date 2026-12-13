@@ -1,7 +1,7 @@
-// === Module 19995: updateVisualRefresh ===
+// === Module 20003: updateVisualRefresh ===
 
-// Module 19995 (updateVisualRefresh)
-import NativeThemeModuleDefault from "NativeThemeModule" /* 16376 */;
+// Module 20003 (updateVisualRefresh)
+import NativeThemeModuleDefault from "NativeThemeModule" /* 16377 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/themes/native/updateVisualRefresh.tsx");

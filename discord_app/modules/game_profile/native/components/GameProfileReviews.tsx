@@ -81,7 +81,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "t", topCriticRatingCount: "color", tier: "isArray" };
+    opencritic = { topCriticRating: "t", topCriticRatingCount: "color", tier: "category" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {

@@ -1,6 +1,6 @@
-// === Module 19186: showConjureMoveProjectSheet ===
+// === Module 19195: showConjureMoveProjectSheet ===
 
-// Module 19186 (showConjureMoveProjectSheet)
+// Module 19195 (showConjureMoveProjectSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import TableRowIcon from "TableRowIcon" /* 6869 */;
@@ -29,7 +29,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -69,7 +69,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
             const obj2 = tmp5(5953);
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c3 = tmp;

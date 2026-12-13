@@ -165,6 +165,7 @@ const obj = {
   QUEST_BAR_PREVIEW: "/quest-bar-preview",
   CONJURE: "/conjure",
   CONJURE_PROJECT: null,
+  CONJURE_APP: null,
   GLOBAL_DISCOVERY_SERVERS: "/discovery/servers",
   GLOBAL_DISCOVERY_GAMES: "/discovery/games",
   GLOBAL_DISCOVERY_APPS: "/discovery/applications",
@@ -336,6 +337,9 @@ obj.USER_GUILD_NOTIFICATION_SETTINGS = function USER_GUILD_NOTIFICATION_SETTINGS
 };
 obj.CONJURE_PROJECT = function CONJURE_PROJECT(arg0) {
   return "/conjure/" + arg0;
+};
+obj.CONJURE_APP = function CONJURE_APP(arg0) {
+  return "/conjure/app/" + arg0;
 };
 obj.GLOBAL_DISCOVERY_APPS_CATEGORY = function GLOBAL_DISCOVERY_APPS_CATEGORY(arg0) {
   return "/discovery/applications/categories/" + arg0;

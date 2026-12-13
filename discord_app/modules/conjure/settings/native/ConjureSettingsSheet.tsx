@@ -1,6 +1,6 @@
-// === Module 19121: ConjureSettingsSheet ===
+// === Module 19127: ConjureSettingsSheet ===
 
-// Module 19121 (ConjureSettingsSheet)
+// Module 19127 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
@@ -219,7 +219,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

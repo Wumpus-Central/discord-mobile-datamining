@@ -1,8 +1,8 @@
-// === Module 15713: ProgramRewardsTypes ===
+// === Module 15714: ProgramRewardsTypes ===
 
-// Module 15713 (ProgramRewardsTypes)
-import RewardProgram from "RewardProgram" /* 15714 */;
-import ProgramCurrentState from "ProgramCurrentState" /* 15715 */;
+// Module 15714 (ProgramRewardsTypes)
+import RewardProgram from "RewardProgram" /* 15715 */;
+import ProgramCurrentState from "ProgramCurrentState" /* 15716 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rewards/ProgramRewardsTypes.tsx");

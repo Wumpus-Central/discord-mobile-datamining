@@ -1,6 +1,6 @@
-// === Module 19793: useVoiceChannelAppOptions ===
+// === Module 19801: useVoiceChannelAppOptions ===
 
-// Module 19793 (useVoiceChannelAppOptions)
+// Module 19801 (useVoiceChannelAppOptions)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ConjureUtils from "ConjureUtils" /* 7737 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;

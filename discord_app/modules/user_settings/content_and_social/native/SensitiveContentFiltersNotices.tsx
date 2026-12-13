@@ -1,11 +1,11 @@
-// === Module 16891: SensitiveContentFiltersNotices ===
+// === Module 16892: SensitiveContentFiltersNotices ===
 
-// Module 16891 (SensitiveContentFiltersNotices)
+// Module 16892 (SensitiveContentFiltersNotices)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16744 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16745 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ export function SensitiveContentFiltersTeenNotice() {
   let obj = require("AgeNoticeSettingsNoticesLazy");
   _require = require("SensitiveMediaGoreRedactionSettingsUtils").useSensitiveContentFilterHelpArticle();
   if (isAgeNoticeSettingsNoticeEnabled) {
-    let tmp4Result = jsx(tmp(16881).ContentFiltersTeenNotice, {});
+    let tmp4Result = jsx(tmp(16882).ContentFiltersTeenNotice, {});
   } else {
     const obj3 = {
       label: tmp(1113).t.EUo0yj,

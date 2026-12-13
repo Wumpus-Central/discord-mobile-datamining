@@ -1,6 +1,6 @@
-// === Module 18786: VoicePanelDockGlow ===
+// === Module 18792: VoicePanelDockGlow ===
 
-// Module 18786 (VoicePanelDockGlow)
+// Module 18792 (VoicePanelDockGlow)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import ColorUtils from "ColorUtils" /* 5241 */;

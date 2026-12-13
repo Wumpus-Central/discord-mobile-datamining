@@ -1,6 +1,6 @@
-// === Module 15729: ActivityInviteModalStore ===
+// === Module 15730: ActivityInviteModalStore ===
 
-// Module 15729 (ActivityInviteModalStore)
+// Module 15730 (ActivityInviteModalStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;

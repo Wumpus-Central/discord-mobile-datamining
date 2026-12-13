@@ -1,6 +1,6 @@
-// === Module 20154: useTapGestures ===
+// === Module 20162: useTapGestures ===
 
-// Module 20154 (useTapGestures)
+// Module 20162 (useTapGestures)
 import _mod1712 from "module_1712" /* 1712 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import spring_spring from "spring/spring" /* 5773 */;

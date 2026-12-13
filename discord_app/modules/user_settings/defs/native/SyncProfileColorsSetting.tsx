@@ -1,6 +1,6 @@
-// === Module 17601: SyncProfileColorsSetting ===
+// === Module 17602: SyncProfileColorsSetting ===
 
-// Module 17601 (SyncProfileColorsSetting)
+// Module 17602 (SyncProfileColorsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -17,7 +17,7 @@ const toggle = SettingBuilders.createToggle({
     items = [AccessibilityStore];
     return initialize.useStateFromStores(items, () => AccessibilityStore.syncProfileThemeWithUserTheme);
   },
-  onValueChange: fn(16374).toggleSyncProfileThemeWithUserTheme
+  onValueChange: fn(16375).toggleSyncProfileThemeWithUserTheme
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/SyncProfileColorsSetting.tsx");

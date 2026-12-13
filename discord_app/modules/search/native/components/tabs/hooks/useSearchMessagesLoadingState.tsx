@@ -1,9 +1,9 @@
-// === Module 19662: useSearchMessagesLoadingState ===
+// === Module 19670: useSearchMessagesLoadingState ===
 
-// Module 19662 (useSearchMessagesLoadingState)
+// Module 19670 (useSearchMessagesLoadingState)
 import initialize from "initialize" /* 504 */;
 import SearchUtils from "SearchUtils" /* 13330 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19590 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19598 */;
 import SearchMessageStore from "SearchMessageStore" /* 8309 */;
 import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 

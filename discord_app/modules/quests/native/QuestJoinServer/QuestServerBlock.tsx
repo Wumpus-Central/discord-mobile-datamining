@@ -1,6 +1,6 @@
-// === Module 17307: QuestServerBlock ===
+// === Module 17308: QuestServerBlock ===
 
-// Module 17307 (QuestServerBlock)
+// Module 17308 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;

@@ -1,6 +1,6 @@
-// === Module 16488: conjureAppPictureInPictureFrames ===
+// === Module 16489: conjureAppPictureInPictureFrames ===
 
-// Module 16488 (conjureAppPictureInPictureFrames)
+// Module 16489 (conjureAppPictureInPictureFrames)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -9,9 +9,9 @@ import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
 import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7849 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
 import closeFrameDefault from "closeFrame" /* 13867 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16484 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16487 */;
-import isLeftBuilderPreviewFrameDefault from "isLeftBuilderPreviewFrame" /* 16489 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16485 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16488 */;
+import isLeftBuilderPreviewFrameDefault from "isLeftBuilderPreviewFrame" /* 16490 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;

@@ -1,6 +1,6 @@
-// === Module 20768: GuildSettingsRoleEdit ===
+// === Module 20776: GuildSettingsRoleEdit ===
 
-// Module 20768 (GuildSettingsRoleEdit)
+// Module 20776 (GuildSettingsRoleEdit)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -20,12 +20,12 @@ import InlineNotice from "InlineNotice" /* 8102 */;
 import Form from "Form" /* 8252 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9205 */;
 import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11977 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20759 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20769 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20770 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20779 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20781 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20782 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20767 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20777 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20778 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20787 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20789 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20790 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -34,17 +34,17 @@ import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20755 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20763 */;
 
 require = fn;
 let closure_4 = ["guild"];
 const View = fn(17).View;
 const isEveryoneRole = fn(5151).isEveryoneRole;
-const RoleColorsStyle = fn(20755).RoleColorsStyle;
-const constants = fn(20750).GuildSettingsRoleEditSections;
+const RoleColorsStyle = fn(20763).RoleColorsStyle;
+const constants = fn(20758).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, DEFAULT_ROLE_COLOR: closure_19, GuildSettingsSections: closure_20 } = Constants);
-const HOLOGRAPHIC_ROLE_COLORS = fn(20757).HOLOGRAPHIC_ROLE_COLORS;
+const HOLOGRAPHIC_ROLE_COLORS = fn(20765).HOLOGRAPHIC_ROLE_COLORS;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
 const createStyles = fn(5244);
@@ -172,10 +172,10 @@ class GuildSettingsRoleEdit extends PureComponent {
           closure_2 = editedRoleConnectionConfigurationsMap.get(id);
         }
         function success() {
-          applyArgumentsResult(20769).commitSectionChanges(id, effectiveSection);
+          applyArgumentsResult(20777).commitSectionChanges(id, effectiveSection);
           navigation.pop();
           closure_2_0.setState({ submitting: false, formErrors: {} });
-          const obj = applyArgumentsResult(20769);
+          const obj = applyArgumentsResult(20777);
           const obj3 = { text: null, variant: "success" };
           const intl = applyArgumentsResult(1113).intl;
           obj3.text = intl.string(applyArgumentsResult(1113).t.ulZn1j);
@@ -209,11 +209,11 @@ class GuildSettingsRoleEdit extends PureComponent {
               result.then(success, failure);
               const obj5 = closure_3_0(11977);
             } else if (typeof success === "function") {
-              closure_3_0(20769).commitSectionChanges(closure_1_5, effectiveSection);
+              closure_3_0(20777).commitSectionChanges(closure_1_5, effectiveSection);
               navigation.pop();
               const obj2 = { submitting: false, formErrors: {} };
               closure_0.setState(obj2);
-              const obj = closure_3_0(20769);
+              const obj = closure_3_0(20777);
               obj4 = { text: null, variant: "success" };
               const intl = closure_3_0(1113).intl;
               obj4.text = intl.string(closure_3_0(1113).t.ulZn1j);
@@ -271,7 +271,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -308,7 +308,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             v1(6635).deleteRole(closure_128_1.id, closure_128_2.id);
             closure_128_3.pop();
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp18) {
             c2 = tmp;
             throw tmp18;
@@ -353,11 +353,11 @@ class GuildSettingsRoleEdit extends PureComponent {
             const id = closure_2_0.props.role.id;
             const effectiveSection = closure_2_0.getEffectiveSection();
             if (effectiveSection === constants.VERIFICATIONS) {
-              const result = applyArgumentsResult(20769).discardConnectionsChanges(id);
-              const obj2 = applyArgumentsResult(20769);
+              const result = applyArgumentsResult(20777).discardConnectionsChanges(id);
+              const obj2 = applyArgumentsResult(20777);
             } else {
-              const result1 = applyArgumentsResult(20769).discardSectionChanges(id, effectiveSection);
-              const obj = applyArgumentsResult(20769);
+              const result1 = applyArgumentsResult(20777).discardSectionChanges(id, effectiveSection);
+              const obj = applyArgumentsResult(20777);
             }
             closure_0(true);
           };

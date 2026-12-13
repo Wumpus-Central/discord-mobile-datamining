@@ -1,9 +1,9 @@
-// === Module 17513: RoleColorsSetting ===
+// === Module 17514: RoleColorsSetting ===
 
-// Module 17513 (RoleColorsSetting)
+// Module 17514 (RoleColorsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16374 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16375 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 

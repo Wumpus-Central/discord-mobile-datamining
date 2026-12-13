@@ -1,8 +1,8 @@
-// === Module 17661: SwipeRightToLeftScreen ===
+// === Module 17662: SwipeRightToLeftScreen ===
 
-// Module 17661 (SwipeRightToLeftScreen)
+// Module 17662 (SwipeRightToLeftScreen)
 import SettingBuilders from "SettingBuilders" /* 11882 */;
-import SettingLayoutDefault from "SettingLayout" /* 16746 */;
+import SettingLayoutDefault from "SettingLayout" /* 16747 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 15852: StreamVolumeMovedStore ===
+// === Module 15853: StreamVolumeMovedStore ===
 
-// Module 15852 (StreamVolumeMovedStore)
+// Module 15853 (StreamVolumeMovedStore)
 import ZustandStore from "ZustandStore" /* 5831 */;
 import size from "module_2" /* 2 */;
 

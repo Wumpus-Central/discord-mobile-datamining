@@ -1,11 +1,11 @@
-// === Module 16400: validateConjureAppFrame ===
+// === Module 16401: validateConjureAppFrame ===
 
-// Module 16400 (validateConjureAppFrame)
+// Module 16401 (validateConjureAppFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
 import isConjureApplicationDefault from "isConjureApplication" /* 12274 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16399 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16400 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

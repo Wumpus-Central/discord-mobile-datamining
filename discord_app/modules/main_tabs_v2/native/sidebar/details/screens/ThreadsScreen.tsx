@@ -1,10 +1,10 @@
-// === Module 19672: ThreadsScreen ===
+// === Module 19680: ThreadsScreen ===
 
-// Module 19672 (ThreadsScreen)
+// Module 19680 (ThreadsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
 import navigateToThreadCreation from "navigateToThreadCreation" /* 11514 */;
-import ThreadListDefault from "ThreadList" /* 19673 */;
+import ThreadListDefault from "ThreadList" /* 19681 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 

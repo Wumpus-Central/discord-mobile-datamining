@@ -1,6 +1,6 @@
-// === Module 19578: useSearchResultsNavigationFocused ===
+// === Module 19586: useSearchResultsNavigationFocused ===
 
-// Module 19578 (useSearchResultsNavigationFocused)
+// Module 19586 (useSearchResultsNavigationFocused)
 import Link from "Link" /* 1507 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import useChatLayoutDefault from "useChatLayout" /* 5418 */;

@@ -1,6 +1,6 @@
-// === Module 20600: BaseActionInfo ===
+// === Module 20608: BaseActionInfo ===
 
-// Module 20600 (BaseActionInfo)
+// Module 20608 (BaseActionInfo)
 import util from "util" /* 1113 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

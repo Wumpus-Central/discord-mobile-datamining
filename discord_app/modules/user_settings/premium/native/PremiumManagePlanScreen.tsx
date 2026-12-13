@@ -1,6 +1,6 @@
-// === Module 17061: PremiumManagePlanScreen ===
+// === Module 17062: PremiumManagePlanScreen ===
 
-// Module 17061 (PremiumManagePlanScreen)
+// Module 17062 (PremiumManagePlanScreen)
 import PremiumManagePlanDefault from "PremiumManagePlan" /* 14165 */;
 import noop from "module_19" /* 19 */;
 

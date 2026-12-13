@@ -1,9 +1,9 @@
-// === Module 17976: DesignSystemsSetting ===
+// === Module 17977: DesignSystemsSetting ===
 
-// Module 17976 (DesignSystemsSetting)
+// Module 17977 (DesignSystemsSetting)
 import Constants from "Constants" /* 1071 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17438 */;
-import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 17977 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17439 */;
+import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 17978 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

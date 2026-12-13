@@ -1,6 +1,6 @@
-// === Module 15813: UserProfileActivityBadges ===
+// === Module 15814: UserProfileActivityBadges ===
 
-// Module 15813 (UserProfileActivityBadges)
+// Module 15814 (UserProfileActivityBadges)
 import nativeDefault from "native" /* 575 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
@@ -14,8 +14,8 @@ import TvIcon from "TvIcon" /* 10638 */;
 import MusicIcon from "MusicIcon" /* 10643 */;
 import TopicsIcon from "TopicsIcon" /* 12249 */;
 import HourglassIcon from "HourglassIcon" /* 15112 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15815 */;
-import Badges from "Badges" /* 15816 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15816 */;
+import Badges from "Badges" /* 15817 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

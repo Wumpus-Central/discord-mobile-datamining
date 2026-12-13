@@ -1,6 +1,6 @@
-// === Module 18370: HappeningNowCardActivity ===
+// === Module 18371: HappeningNowCardActivity ===
 
-// Module 18370 (HappeningNowCardActivity)
+// Module 18371 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -8,10 +8,10 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14570 */;
-import useLiveStageData from "useLiveStageData" /* 18368 */;
-import _modDef18371 from "module_18371" /* 18371 */;
+import useLiveStageData from "useLiveStageData" /* 18369 */;
 import _modDef18372 from "module_18372" /* 18372 */;
-import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18379 */;
+import _modDef18373 from "module_18373" /* 18373 */;
+import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18380 */;
 import noop from "module_19" /* 19 */;
 import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -145,7 +145,7 @@ function IconOrPreview(arg0) {
         if (type === tmp28(5624).ActivityTypes.LISTENING) {
           const intl3 = tmp28(1113).intl;
           stringResult = intl3.string(tmp28(1113).t.kUEnxN);
-        } else if (tmp2(15739)(activity)) {
+        } else if (tmp2(15740)(activity)) {
           const intl2 = tmp28(1113).intl;
           stringResult = intl2.string(tmp28(1113).t.T0uYK9);
         } else {
@@ -177,7 +177,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18381);
+      tmp2Result4 = tmp2(18382);
     }
   }
 }
@@ -199,13 +199,13 @@ function StageStreamAvatars(stage) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, View: closure_4 } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17477);
+const HappeningNowConstants = fn(17478);
 ({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: metroImportDefault, STATUS_CUTOUT_SMALL: closure_8, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18371, _modDef18372];
+let items = [_modDef18372, _modDef18373];
 const createStyles = fn(5244);
 let obj = { content: { flexShrink: 1, gap: 2 }, avatarStackContainer: { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 }, cardAvatar: { marginBottom: 2 }, cardImage: { height: HAPPENING_NOW_CONTENT_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, marginRight: 12, position: "relative" }, cardImageStream: { height: HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, position: "relative" }, cardImageAsset: null, cardImageAssetContainer: null, cardImageAssetBackground: null, cardImageStreamPreview: null, cardImageStreamLive: null, stageStreamLiveText: null, stagePreviewWrapper: null };
 let obj3 = { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 };

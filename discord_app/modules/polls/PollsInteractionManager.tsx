@@ -1,6 +1,6 @@
-// === Module 20495: PollsInteractionManager ===
+// === Module 20503: PollsInteractionManager ===
 
-// Module 20495 (PollsInteractionManager)
+// Module 20503 (PollsInteractionManager)
 import PollsInteractionStore from "PollsInteractionStore" /* 11843 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;

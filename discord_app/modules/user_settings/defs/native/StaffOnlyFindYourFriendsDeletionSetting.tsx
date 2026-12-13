@@ -1,6 +1,6 @@
-// === Module 16909: StaffOnlyFindYourFriendsDeletionSetting ===
+// === Module 16910: StaffOnlyFindYourFriendsDeletionSetting ===
 
-// Module 16909 (StaffOnlyFindYourFriendsDeletionSetting)
+// Module 16910 (StaffOnlyFindYourFriendsDeletionSetting)
 import _mod5159 from "module_5159" /* 5159 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -20,7 +20,7 @@ let closure_8 = async function _onFindYourFriendsDeletionPress() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -115,7 +115,7 @@ const pressable = SettingBuilders.createPressable({
     }
     return applyArgumentsResult;
   },
-  usePredicate: fn(16910).useStaffOrDeveloperSettingPredicate,
+  usePredicate: fn(16911).useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
     if (closure_6((isLoading) => isLoading.isLoading, _mod5159.shallow)) {

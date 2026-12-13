@@ -1,14 +1,14 @@
-// === Module 20249: VoicePanelControlsDrawer ===
+// === Module 20257: VoicePanelControlsDrawer ===
 
-// Module 20249 (VoicePanelControlsDrawer)
+// Module 20257 (VoicePanelControlsDrawer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import Suspender from "Suspender" /* 5713 */;
 import useRefValueDefault from "useRefValue" /* 6710 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
 import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13262 */;
-import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20250 */;
-import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20262 */;
+import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20258 */;
+import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20270 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -181,7 +181,7 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   let tmp32 = null;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj4 = { channelId, tab, wrapperSpecs, mode };
-    tmp32 = closure_9(tmp(20246), obj4);
+    tmp32 = closure_9(tmp(20254), obj4);
   }
   const items9 = [tmp32, , , ];
   let tmp36 = !tmp6;
