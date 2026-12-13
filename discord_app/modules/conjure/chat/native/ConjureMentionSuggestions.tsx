@@ -40,13 +40,17 @@ export default function ConjureMentionSuggestions(arg0) {
           icon: closure_1_3(projectId(fileThumbnail[8]).Avatar, {
             user: user.user,
             size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL,
-            guildId: "t",
+            guildId: "fileFinishedImporting",
           }),
           label: null,
           subLabel: null,
           onPress: null,
         };
-        const obj2 = { user: user.user, size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL, guildId: "t" };
+        const obj2 = {
+          user: user.user,
+          size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL,
+          guildId: "fileFinishedImporting",
+        };
         obj.label = projectId(fileThumbnail[9]).getName(user.user);
         obj.subLabel = user.user.username;
         obj.onPress = function onPress() {

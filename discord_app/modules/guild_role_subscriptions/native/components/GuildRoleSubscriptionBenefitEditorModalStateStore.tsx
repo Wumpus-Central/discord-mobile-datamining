@@ -4,7 +4,7 @@ import _mod5159 from "../../../../../_runtime/metro/05159__.js";
 import identity from "../../../../../_runtime/metro/01260__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
-let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "TableRow", description: "done", refId: "t" });
+let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "DARK", description: "done", refId: "t" });
 let closure_3 = identity.createWithEqualityFn((arg0) => {
   closure_0 = arg0;
   const obj = {};

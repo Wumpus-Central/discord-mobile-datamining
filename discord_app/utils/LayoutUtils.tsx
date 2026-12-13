@@ -425,7 +425,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "t", bottom: "Symbol", left: "color", right: "__packager_asset" };
+  const rect = { top: "tag", bottom: "round", left: "set", right: "Array" };
   if (null != top2.top) {
     rect.top = top.top;
   }

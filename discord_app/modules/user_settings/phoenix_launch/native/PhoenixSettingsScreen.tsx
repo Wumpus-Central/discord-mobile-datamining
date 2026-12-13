@@ -48,11 +48,11 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(17950).useConfig(
+  const requiresNitro = bottom(17951).useConfig(
     { location: "PhoenixSettingsScreen" },
     { autoTrackExposure: false },
   ).requiresNitro;
-  let obj2 = bottom(17950);
+  let obj2 = bottom(17951);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () =>
     closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2),
@@ -74,7 +74,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           v2(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;

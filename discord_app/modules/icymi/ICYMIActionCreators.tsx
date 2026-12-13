@@ -162,7 +162,7 @@ function fetchDiscoverDehydrated(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -356,7 +356,7 @@ function fetchDiscoverDehydrated(arg0) {
                   const obj4 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
                 }
                 c11 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (8 === tmp12) {
@@ -530,7 +530,7 @@ function fetchDiscoverDehydrated(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -934,7 +934,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1039,7 +1039,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1114,7 +1114,7 @@ export default {
                 if (tmp38Result.getWaterwheelsDiscoverEnabled("fetchDehydrated")) {
                   if (tmp66.isDiscoverBackground) {
                     c8 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                   c8 = 3;
                   const obj10 = { value: fetchDiscoverDehydrated(tmp66), done: true };
@@ -1199,7 +1199,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1229,7 +1229,7 @@ export default {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (1 === tmp7) {
             c3 = 0;
@@ -1275,7 +1275,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1335,7 +1335,7 @@ export default {
             }
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
           c5 = 3;
         } catch (tmp26) {
@@ -1371,7 +1371,7 @@ export default {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1465,7 +1465,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1539,7 +1539,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1613,7 +1613,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

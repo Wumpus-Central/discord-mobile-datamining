@@ -57,7 +57,7 @@ let closure_11 = async function _startConjurePublish() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -129,7 +129,7 @@ let closure_11 = async function _startConjurePublish() {
                   project.getIntegrationStatus(id),
                 );
                 const obj3 = projectId(7851);
-                let tmp13 = null != projectId(19093).conjurePublishReviewReason(project, publishStatus, result);
+                let tmp13 = null != projectId(19099).conjurePublishReviewReason(project, publishStatus, result);
                 if (!tmp13) {
                   let safetyHold;
                   if (publishStatus != null) {
@@ -141,22 +141,22 @@ let closure_11 = async function _startConjurePublish() {
                     if (publishStatus != null) {
                       views = publishStatus.views;
                     }
-                    let result1 = projectId(19094).conjureViewPlacementNeeded(views);
+                    let result1 = projectId(19100).conjureViewPlacementNeeded(views);
                     if (!result1) {
                       let views1;
                       if (publishStatus != null) {
                         views1 = publishStatus.views;
                       }
                       const obj4 = { personal: "user" === project.install_scope };
-                      result1 = projectId(19092).conjurePendingViewPlacementDiffers(
+                      result1 = projectId(19098).conjurePendingViewPlacementDiffers(
                         views1,
                         pending.getPending(id),
                         obj4,
                       );
-                      const tmp8Result4 = projectId(19092);
+                      const tmp8Result4 = projectId(19098);
                     }
                     tmp15 = result1;
-                    const tmp8Result3 = projectId(19094);
+                    const tmp8Result3 = projectId(19100);
                   }
                   tmp13 = tmp15;
                 }

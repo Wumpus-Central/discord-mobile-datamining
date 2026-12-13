@@ -104,7 +104,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -181,7 +181,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
           };
           closure_133_1(closure_133_2[13]).dispatch(obj14);
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp32) {
         c7 = tmp;
@@ -431,7 +431,7 @@ export function useConjurePublishEvalForm(pending) {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

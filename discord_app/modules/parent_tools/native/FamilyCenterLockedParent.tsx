@@ -46,7 +46,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const parentAgeLockoutCopy = handleTabChange(16944).getParentAgeLockoutCopy("teen" === tmp4);
+  const parentAgeLockoutCopy = handleTabChange(16945).getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
   items = [handleTabChange];
@@ -54,7 +54,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   const callback = noop.useCallback(() => {
     handleTabChange(FamilyCenterSubPages.REQUESTS);
   }, items);
-  const obj = handleTabChange(16944);
+  const obj = handleTabChange(16945);
   const items1 = [
     closure_6(handleTabChange(8103).WarningIcon, { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }),
     closure_6(handleTabChange(5762).Heading, {

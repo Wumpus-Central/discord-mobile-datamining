@@ -121,7 +121,7 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "#B7D19F",
+    shouldShowThread: "Suomi",
   });
   return metroImportDefault(_modDef1659.View, obj2);
 }

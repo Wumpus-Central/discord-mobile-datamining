@@ -36,7 +36,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -100,7 +100,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
           return obj;
         } else {
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c6 = tmp;

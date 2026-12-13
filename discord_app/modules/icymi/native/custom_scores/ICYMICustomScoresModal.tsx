@@ -46,7 +46,7 @@ export default function ICYMICustomScoresModal() {
         return obj;
       },
       getComponent() {
-        return closure_0(18930).default;
+        return closure_0(18936).default;
       },
     }),
     closure_3(closure_5.Screen, {
@@ -56,7 +56,7 @@ export default function ICYMICustomScoresModal() {
         return obj;
       },
       getComponent() {
-        return closure_0(18931).default;
+        return closure_0(18937).default;
       },
     }),
   ];

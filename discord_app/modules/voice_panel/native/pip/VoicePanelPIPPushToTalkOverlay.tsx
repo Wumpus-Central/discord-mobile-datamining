@@ -13,7 +13,7 @@ import module_1659_mod from "../../../../../_runtime/metro/01659__.js";
 
 const require = globalThis.__r;
 
-const _modDef20207 = tmp4(20207);
+const _modDef20215 = tmp4(20215);
 require = fn;
 const PUSH_TO_TALK_PIP_PHYSICS = fn(11684).PUSH_TO_TALK_PIP_PHYSICS;
 const jsxProd = fn(21);
@@ -321,7 +321,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   obj8.children = closure_7(closure_11, {
     style: animatedStyle1,
     size: require("native").Icon.Sizes.SMALL_20,
-    source: _modDef20207,
+    source: _modDef20215,
     disableColor: true,
   });
   obj7.children = closure_7(NativeView, obj8);

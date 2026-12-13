@@ -180,7 +180,7 @@ function DemoNavigator(arg0) {
     obj7.headerTitle = function headerTitle() {
       return closure_1_7(closure_1_0(6885).NavigatorHeader, {
         title: constants.ICON,
-        icon: closure_1_7(closure_1_0(18024).SparklesIcon, { size: "sm" }),
+        icon: closure_1_7(closure_1_0(18025).SparklesIcon, { size: "sm" }),
       });
     };
     obj7.render = function render() {

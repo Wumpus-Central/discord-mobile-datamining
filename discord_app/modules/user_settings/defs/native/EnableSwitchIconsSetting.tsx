@@ -16,7 +16,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: fn(8485).MobileUserSettings.ACCESSIBILITY,
   useValue: useEnableSwitchIconsSettingValue,
-  onValueChange: fn(16374).setSwitchIconsEnabled,
+  onValueChange: fn(16375).setSwitchIconsEnabled,
   hasIcon: true,
 });
 const size = fn(2);

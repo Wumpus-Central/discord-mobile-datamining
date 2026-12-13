@@ -9,7 +9,7 @@ const RPCCommands = fn(1071).RPCCommands;
 const ActivityPanelModes = fn(5437).ActivityPanelModes;
 const FrameIntent = fn(5435).FrameIntent;
 const obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16407);
+const CONTEXT_MENU_ICON_NAMES = fn(16408);
 const obj3 = {
   scope: null,
   handler(args) {

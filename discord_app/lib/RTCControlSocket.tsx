@@ -267,7 +267,7 @@ prototype["createWebSocket"] = function createWebSocket() {
     );
   }, closure_13);
   const obj = self(5455);
-  obj2 = self(16100);
+  obj2 = self(16101);
   const webSocket = new WebSocket(
     "" +
       self.url +

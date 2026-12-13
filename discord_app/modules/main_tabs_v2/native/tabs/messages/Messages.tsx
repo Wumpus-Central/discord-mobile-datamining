@@ -53,7 +53,7 @@ export default noop.memo(function Messages(style) {
   useMessagesReconnectToCallsEffectDefault();
   obj6 = require("PlatformUtils");
   const commonTriggerPoint = require("useCommonTriggerPoint").useCommonTriggerPoint(
-    tmp4(18344).DmGdmListRenderTriggerPoint,
+    tmp4(18345).DmGdmListRenderTriggerPoint,
   );
   const layoutEffect = noop.useLayoutEffect(() => {
     TTIAnalyticsUtils.trackAppUIViewed();
@@ -120,12 +120,12 @@ export default noop.memo(function Messages(style) {
   const obj10 = { backgroundColor: nativeDefault.colors.PANEL_BG, children: null };
   const items2 = [closure_5(MessagesHeaderDefault, { height: headerSize, scrollPosition: sharedValue }), ,];
   if (tmp10.showFullscreenEmptyState) {
-    let tmp24Result = closure_5(tmp(18347), {});
+    let tmp24Result = closure_5(tmp(18348), {});
   } else {
     if ("legend" === list) {
-      let tmp27 = 18352;
+      let tmp27 = 18353;
     } else {
-      tmp27 = "flash" === list ? 18396 : 18397;
+      tmp27 = "flash" === list ? 18397 : 18398;
     }
     const obj11 = { ref };
     const merged = Object.assign(obj7);

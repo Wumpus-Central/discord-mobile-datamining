@@ -6,7 +6,7 @@ const obj = {
   gap: 0,
   gestureState: "y",
   dragRegion: "color",
-  dragSource: "Text",
+  dragSource: "scales",
   dropTarget: "diversity",
   isScrolling: "t",
   scrollPosition: "flags",

@@ -31,7 +31,7 @@ export default function GuildProgressButton(guild) {
   }, items1);
   let obj2 = { icon: null, label: null, subLabel: null, onPress: null, trailing: null };
   let obj = guild(13497);
-  obj2.icon = jsx(guild(8254).RowButton.Icon, { source: completed(18489) });
+  obj2.icon = jsx(guild(8254).RowButton.Icon, { source: completed(18490) });
   const intl = guild(1113).intl;
   obj2.label = intl.string(guild(1113).t.o3HK3d);
   obj2.subLabel = subtitle;

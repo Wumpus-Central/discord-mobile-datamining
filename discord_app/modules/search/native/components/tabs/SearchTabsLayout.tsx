@@ -303,19 +303,19 @@ export default function ConnectedSearchTabsLayout(width) {
   const items2 = [candidateTabs];
   const memo = noop.useMemo(() => new Set(candidateTabs), items2);
   const obj = searchContext(504);
-  const autoSearchGuildChannelTab = searchContext(19688).useAutoSearchGuildChannelTab(
+  const autoSearchGuildChannelTab = searchContext(19696).useAutoSearchGuildChannelTab(
     searchContext,
     !memo.has(constants.GUILD_CHANNELS),
   );
-  const obj3 = searchContext(19688);
-  const autoSearchMembersTab = searchContext(19689).useAutoSearchMembersTab(
+  const obj3 = searchContext(19696);
+  const autoSearchMembersTab = searchContext(19697).useAutoSearchMembersTab(
     searchContext,
     !memo.has(constants.MEMBERS),
   );
-  const obj4 = searchContext(19689);
-  const autoSearchPeopleTab = searchContext(19690).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj5 = searchContext(19690);
-  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19691).useAutoTrackSearchTabCountsViewedAnalytics({
+  const obj4 = searchContext(19697);
+  const autoSearchPeopleTab = searchContext(19698).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
+  const obj5 = searchContext(19698);
+  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19699).useAutoTrackSearchTabCountsViewedAnalytics({
     searchContext,
     visibleTabCounts,
     visibleTabs,

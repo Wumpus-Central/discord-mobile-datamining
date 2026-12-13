@@ -65,23 +65,23 @@ function AccountSectionHeading(children) {
 function YouStatusRadioGroup() {
   const memo = noop.useMemo(() => {
     const obj = {
-      icon: closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16134), variant: "text-status-online" }),
+      icon: closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16135), variant: "text-status-online" }),
       value: constants.ONLINE,
     };
     items = [obj, , ,];
     const obj3 = { icon: null, value: null };
-    const obj2 = { source: closure_1(16134), variant: "text-status-online" };
-    obj3.icon = closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16131), variant: "text-status-idle" });
+    const obj2 = { source: closure_1(16135), variant: "text-status-online" };
+    obj3.icon = closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16132), variant: "text-status-idle" });
     obj3.value = constants.IDLE;
     items[1] = obj3;
     const obj5 = { icon: null, value: null };
-    const obj4 = { source: closure_1(16131), variant: "text-status-idle" };
-    obj5.icon = closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16132), variant: "text-status-dnd" });
+    const obj4 = { source: closure_1(16132), variant: "text-status-idle" };
+    obj5.icon = closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16133), variant: "text-status-dnd" });
     obj5.value = constants.DND;
     items[2] = obj5;
     const obj7 = { icon: null, value: null };
-    const obj6 = { source: closure_1(16132), variant: "text-status-dnd" };
-    obj7.icon = closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16133), variant: "text-status-offline" });
+    const obj6 = { source: closure_1(16133), variant: "text-status-dnd" };
+    obj7.icon = closure_1_19(setting(6869).TableRowIcon, { source: closure_1(16134), variant: "text-status-offline" });
     obj7.value = constants.INVISIBLE;
     items[3] = obj7;
     return items;
@@ -245,8 +245,12 @@ function YouAccountRadioGroup() {
           subLabel: combined,
           icon: null,
         };
-        const obj4 = { user: obj, guildId: "t", size: stateFromStores(1188).AvatarSizes.REFRESH_MEDIUM_32 };
-        obj3.icon = closure_2_19(stateFromStores(1188).Avatar, obj4);
+        const obj2 = multiAccountUsers(5299);
+        obj3.icon = closure_2_19(stateFromStores(1188).Avatar, {
+          user: obj,
+          guildId: "t",
+          size: stateFromStores(1188).AvatarSizes.REFRESH_MEDIUM_32,
+        });
         return obj3;
       }),
     items2,
@@ -266,7 +270,7 @@ function YouAccountRadioGroup() {
     let obj5 = { style: tmp.manage, children: null };
     const obj6 = {
       onPress() {
-        return multiAccountUsers(18755)();
+        return multiAccountUsers(18756)();
       },
       children: null,
     };
@@ -327,7 +331,7 @@ function FocusModeSetting() {
             const obj = closure_1_0(10931);
             closure_1_1(5671).hideActionSheet();
             const obj2 = closure_1_1(5671);
-            const result = closure_1_0(18750).showYouAccountActionSheet();
+            const result = closure_1_0(18751).showYouAccountActionSheet();
           },
         };
         require("ActionSheetActionCreators").openLazy(

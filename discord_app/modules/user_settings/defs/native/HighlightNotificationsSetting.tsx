@@ -39,7 +39,7 @@ obj4.useDescription = function useDescription() {
   const intl = util.intl;
   return intl.string(_modDef3279.yHrluZ);
 };
-obj4.parent = fn(17674).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
+obj4.parent = fn(17675).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/HighlightNotificationsSetting.tsx");

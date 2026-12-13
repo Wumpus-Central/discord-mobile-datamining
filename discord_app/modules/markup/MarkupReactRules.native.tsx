@@ -48,7 +48,7 @@ class MarkupText {
     tmp3 = closure_0;
     tmp4 = closure_2;
     if (closure_3.useContext(closure_0(closure_2[10]).SpoilerHiddenContext)) {
-      obj = { style: null, onPress: "globalThis", onLongPress: "value", accessibilityRole: "flex" };
+      obj = { style: null, onPress: "colors", onLongPress: "filter", accessibilityRole: "AnalyticEvents" };
       items = [,];
       items[0] = merged.style;
       tmp5 = closure_14;
@@ -599,7 +599,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(15989).SignPostIcon;
+  let SignPostIcon = state(15990).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -610,7 +610,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(15991).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(15992).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -680,7 +680,7 @@ function MarkupStaticRouteLink(state) {
     }
     const tmp2Result = tmp2(6850);
   }
-  SignPostIcon = tmp2(15989).SignPostIcon;
+  SignPostIcon = tmp2(15990).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   state = state.state;
@@ -696,7 +696,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: null };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15993), size: null };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15994), size: null };
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {
     let SMALL = tmp3(1188).Icon.Sizes.EXTRA_SMALL_10;
@@ -790,7 +790,7 @@ style.listItem = { paddingTop: 4 };
 style.bullet = { fontFamily: Fonts.CODE_BOLD };
 style.strong = { fontFamily: Fonts.PRIMARY_BOLD };
 let obj3 = { translateY: nativeDefault.space.PX_4 };
-style.spoilerHiddenText = { color: fn(5798).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "isArray" };
+style.spoilerHiddenText = { color: fn(5798).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "t" };
 const createStyles = fn(5244);
 let obj6 = {
   link: null,
@@ -801,7 +801,7 @@ let obj6 = {
   codeBlock: null,
   blockQuote: null,
 };
-let obj4 = { color: fn(5798).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "isArray" };
+let obj4 = { color: fn(5798).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "t" };
 obj6.link = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.TEXT_LINK };
 let obj7 = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.TEXT_LINK };
 obj6.channelMention = {

@@ -82,8 +82,8 @@ export function QuestEmbedPreview(questId) {
       horizontalOffset: 0,
       pointerEvents: "none",
     });
-    tmp6 = jsx(stateFromStores(17323), { title: null, children: null });
-    const tmp9 = stateFromStores(17323);
+    tmp6 = jsx(stateFromStores(17324), { title: null, children: null });
+    const tmp9 = stateFromStores(17324);
   }
   return tmp6;
 }

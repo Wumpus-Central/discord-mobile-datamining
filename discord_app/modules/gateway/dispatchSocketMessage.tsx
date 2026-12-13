@@ -347,7 +347,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
           const tmp2Result = closure_1(items[41])(activities, hidden_activities);
           obj = { user: activities.user, status: activities.status, clientStatus: activities.client_status, activities: null, hiddenActivities: tmp2Result.hiddenActivities, guildId: id, processedAtTimestamp: activities.processed_at_timestamp };
           const activities1 = tmp2Result.activities;
-          obj.activities = activities1.map(/* F110462 */ function() { ... });
+          obj.activities = activities1.map(/* F110504 */ function() { ... });
           return obj;
         });
       });
@@ -569,7 +569,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
             if (activities == null) {
               activities = [];
             }
-            obj.activities = activities.map(/* F110462 */ function() { ... });
+            obj.activities = activities.map(/* F110504 */ function() { ... });
             let hidden_activities = sessionId.hidden_activities;
             if (hidden_activities == null) {
               hidden_activities = [];
@@ -633,8 +633,8 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
           });
           const dispatchResult1 = closure_1_1(572).dispatch(obj4);
         }
-        pinotReadyAction = user(15747).getPinotReadyAction(pinotReadyAction);
-        const obj7 = user(15747);
+        pinotReadyAction = user(15748).getPinotReadyAction(pinotReadyAction);
+        const obj7 = user(15748);
         const tmpResult4 = closure_1_1(572);
         closure_1_1(572).dispatch(pinotReadyAction).catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
@@ -1959,7 +1959,7 @@ defineSimpleDispatch(["USER_PAYMENT_SOURCES_UPDATE"], () => {
     const tmp3Result = tmp3(5993);
     const subscriptionPlansBySKUs = SubscriptionPlanActionCreatorsAll.fetchSubscriptionPlansBySKUs(SubscriptionPlanStore.getFetchedSKUIDs());
   }
-  obj3 = obj(15749);
+  obj3 = obj(15750);
 });
 defineSimpleDispatch(["USER_SUBSCRIPTIONS_UPDATE"], () => {
   const currentUser = UserActionCreatorsAll.fetchCurrentUser();

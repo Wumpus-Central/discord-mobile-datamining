@@ -28,6 +28,7 @@ import CustomThemeMobileStore from "../client_themes/native/CustomThemeMobileSto
 import ConjureOverlayWidgetsStore from "../conjure/overlay/ConjureOverlayWidgetsStore.tsx";
 import ConjureRichPresenceStore from "../conjure/presence/ConjureRichPresenceStore.tsx";
 import ConjureProjectStore from "../conjure/projects/ConjureProjectStore.tsx";
+import ConjurePinnedAppsStore from "../conjure/rail/ConjurePinnedAppsStore.tsx";
 import ConjureServerProjectActivityStore from "../conjure/server_workspace/ConjureServerProjectActivityStore.tsx";
 import ConnectivityIndicatorStateStore from "../connectivity/native/ConnectivityIndicatorStateStore.tsx";
 import ContentInventoryActivityStore from "../content_inventory/ContentInventoryActivityStore.tsx";

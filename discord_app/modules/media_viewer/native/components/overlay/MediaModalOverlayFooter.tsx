@@ -20,9 +20,9 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5244);
 let obj2 = {
-  drawerContainer: { overflow: "hidden", backgroundColor: "t" },
+  drawerContainer: { overflow: "hidden", backgroundColor: "Date" },
   drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 },
-  drawerHeader: { backgroundColor: "fill" },
+  drawerHeader: { backgroundColor: "isArray" },
   messagePreviewContainer: { marginLeft: 6 },
   thumbnailsContainer: { paddingTop: 8 },
 };

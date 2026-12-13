@@ -10,8 +10,8 @@ import _modDef8477 from "../../../../../_runtime/metro/08477__.js";
 import _modDef11966 from "../../../../../_runtime/metro/11966__.js";
 import _modDef11971 from "../../../../../_runtime/metro/11971__.js";
 import _modDef13853 from "../../../../../_runtime/metro/13853__.js";
-import _modDef18005 from "../../../../../_runtime/metro/18005__.js";
 import _modDef18006 from "../../../../../_runtime/metro/18006__.js";
+import _modDef18007 from "../../../../../_runtime/metro/18007__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -51,7 +51,7 @@ function DemoContextMenu(align) {
             IconComponent: "Array",
             iconSource: length2[index % length2.length],
             variant: true,
-            action: "__getInternalX",
+            action: true,
           };
           let str = "default";
           if (index === closure_0 - 1) {
@@ -75,7 +75,7 @@ function DemoContextMenu(align) {
           IconComponent: "Array",
           iconSource: length2[index % length2.length],
           variant: true,
-          action: "__getInternalX",
+          action: true,
         };
         let str = "default";
         if (index === closure_0 - 1) {
@@ -115,8 +115,8 @@ let items = [
   _modDef8477,
   _modDef11971,
   _modDef5981,
-  _modDef18005,
   _modDef18006,
+  _modDef18007,
   _modDef11966,
 ];
 let closure_8 = [

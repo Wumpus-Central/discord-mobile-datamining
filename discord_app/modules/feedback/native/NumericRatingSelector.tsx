@@ -48,13 +48,23 @@ let items = [arr.slice(0, 6), arr.slice(6)];
 const createStyles = fn(5244);
 let obj2 = {
   scale: { gap: nativeDefault.space.PX_8, direction: "ltr" },
+  scores: null,
   row: null,
+  endpoints: null,
+  endpoint: null,
+  endEndpoint: null,
   score: null,
   selected: null,
   pressed: null,
 };
-const obj3 = { gap: nativeDefault.space.PX_8, direction: "ltr" };
+let obj3 = { gap: nativeDefault.space.PX_8, direction: "ltr" };
+obj2.scores = { alignSelf: "center", gap: nativeDefault.space.PX_8 };
+let obj4 = { alignSelf: "center", gap: nativeDefault.space.PX_8 };
 obj2.row = { flexDirection: "row", justifyContent: "center", gap: nativeDefault.space.PX_8 };
+let obj5 = { flexDirection: "row", justifyContent: "center", gap: nativeDefault.space.PX_8 };
+obj2.endpoints = { flexDirection: "row", gap: nativeDefault.space.PX_16, marginTop: nativeDefault.space.PX_4 };
+obj2.endpoint = { flex: 1 };
+obj2.endEndpoint = { flex: 1, textAlign: "right" };
 let size = {
   width: nativeDefault.space.PX_48,
   height: nativeDefault.space.PX_48,
@@ -66,12 +76,12 @@ let size = {
   justifyContent: "center",
 };
 obj2.score = size;
-const obj4 = { flexDirection: "row", justifyContent: "center", gap: nativeDefault.space.PX_8 };
+let obj6 = { flexDirection: "row", gap: nativeDefault.space.PX_16, marginTop: nativeDefault.space.PX_4 };
 obj2.selected = {
   backgroundColor: nativeDefault.colors.TOGGLEBUTTON_BACKGROUND_SELECTED,
   borderColor: nativeDefault.colors.TOGGLEBUTTON_BORDER_SELECTED,
 };
-const obj5 = {
+let obj7 = {
   backgroundColor: nativeDefault.colors.TOGGLEBUTTON_BACKGROUND_SELECTED,
   borderColor: nativeDefault.colors.TOGGLEBUTTON_BORDER_SELECTED,
 };
@@ -81,7 +91,18 @@ size = fn(2);
 const result = size.fileFinishedImporting("modules/feedback/native/NumericRatingSelector.tsx");
 
 export default function NumericRatingSelector(arg0) {
-  ({ value: require, onChange: importDefault, label, scaleDescription, getScoreLabel: dependencyMap } = arg0);
+  ({
+    value: require,
+    onChange: importDefault,
+    label,
+    scaleDescription,
+    endpointLabels,
+    getScoreLabel: dependencyMap,
+    scoreRows,
+  } = arg0);
+  if (scoreRows === undefined) {
+    scoreRows = items;
+  }
   const tmp = closure_8();
   const row = tmp;
   const obj = { spacing: nativeDefault.space.PX_16, children: null };
@@ -93,15 +114,21 @@ export default function NumericRatingSelector(arg0) {
     accessibilityHint: scaleDescription,
     children: null,
   };
-  const items1 = [
-    closure_5(Text_Text.Text, {
+  let tmp5Result = null;
+  if (null != scaleDescription) {
+    const obj3 = {
       variant: "body-xs/normal",
       color: "text-subtle",
       importantForAccessibility: "no",
       accessibilityElementsHidden: true,
       children: scaleDescription,
-    }),
-    items.map((arr, index) =>
+    };
+    tmp5Result = closure_5(Text_Text.Text, obj3);
+  }
+  const items1 = [tmp5Result];
+  const obj4 = { style: tmp.scores, children: null };
+  const items2 = [
+    scoreRows.map((arr, index) =>
       hasOwnProperty(
         React4,
         {
@@ -112,6 +139,29 @@ export default function NumericRatingSelector(arg0) {
       ),
     ),
   ];
+  let tmp2Result = null;
+  if (null != endpointLabels) {
+    const obj5 = {
+      style: tmp.endpoints,
+      importantForAccessibility: "no-hide-descendants",
+      accessibilityElementsHidden: true,
+      children: null,
+    };
+    const obj6 = { variant: "body-xs/normal", color: "text-subtle", style: tmp.endpoint, children: endpointLabels.low };
+    const items3 = [closure_5(Text_Text.Text, obj6)];
+    const obj7 = {
+      variant: "body-xs/normal",
+      color: "text-subtle",
+      style: tmp.endEndpoint,
+      children: endpointLabels.high,
+    };
+    items3[1] = closure_5(Text_Text.Text, obj7);
+    obj5.children = items3;
+    tmp2Result = closure_6(closure_4, obj5);
+  }
+  items2[1] = tmp2Result;
+  obj4.children = items2;
+  items1[1] = closure_6(closure_4, obj4);
   obj2.children = items1;
   items[1] = closure_6(closure_4, obj2);
   obj.children = items;

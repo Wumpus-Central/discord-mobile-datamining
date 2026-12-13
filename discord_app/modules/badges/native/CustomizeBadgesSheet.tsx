@@ -210,8 +210,8 @@ let items = [
   {
     code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})",
   },
-  fn(16641).BADGE_GRID_COLUMNS,
-  fn(16641).BADGE_GRID_GAP,
+  fn(16642).BADGE_GRID_COLUMNS,
+  fn(16642).BADGE_GRID_GAP,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -480,13 +480,13 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
       items15,
       orderShared,
       tileSize,
-      tmp2(16641).BADGE_GRID_GAP,
+      tmp2(16642).BADGE_GRID_GAP,
       tmp2(1659).clamp,
       sharedValue2,
-      tmp2(16641).BADGE_GRID_COLUMNS,
+      tmp2(16642).BADGE_GRID_COLUMNS,
       sharedValue3,
       slotOffset,
-      tmp2(15938).moveBadgeInDisplayOrder,
+      tmp2(15939).moveBadgeInDisplayOrder,
       badge_id,
       tmp2(1712).scheduleOnRN,
       tmp2(5673).triggerHapticFeedback,
@@ -1272,12 +1272,12 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   const tmp5Result17 = require("Sheet/BottomSheet");
   badgeTileSize = require("BadgeGrid").getBadgeTileSize(bottomSheetWidth);
   const sum1 = fixedBadges.length + reorderableBadges.length + hiddenBadges.length;
-  const rounded = Math.ceil(sum1 / tmp5(16641).BADGE_GRID_COLUMNS);
+  const rounded = Math.ceil(sum1 / tmp5(16642).BADGE_GRID_COLUMNS);
   let num = 0;
   if (rounded > 0) {
     let result = rounded * badgeTileSize;
     const diff = rounded - 1;
-    num = result + diff * tmp5(16641).BADGE_GRID_GAP;
+    num = result + diff * tmp5(16642).BADGE_GRID_GAP;
   }
   const tmp5Result18 = require("BadgeGrid");
   animatedRef = require("../../../../_runtime/metro/01659__.js").useAnimatedRef();
@@ -1417,8 +1417,8 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       const intl3 = tmp5(1113).intl;
       obj6.children = intl3.string(tmp5(1113).t.JrOki0);
       obj5.children = onCommitOrder(tmp5(5762).Text, obj6);
-      tmp56 = onCommitOrder(tmp2(16642), obj5);
-      const tmp2Result = tmp2(16642);
+      tmp56 = onCommitOrder(tmp2(16643), obj5);
+      const tmp2Result = tmp2(16643);
     }
     const items21 = [tmp56];
     const obj7 = { accessibilityRole: "list", style: null, children: null };

@@ -30,7 +30,7 @@ let closure_9 = async function _startNativeImpression(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -89,7 +89,7 @@ let closure_9 = async function _startNativeImpression(arg0) {
             );
             closure_130_7(closure_129_0, closure_129_3);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             const obj8 = { metadataSealed: closure_129_1, impressionId: closure_129_0, specs: null, signal: null };
             items = [closure_129_4];
@@ -209,7 +209,7 @@ let closure_10 = async function _getImpressionToken(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -294,7 +294,7 @@ let closure_11 = async function _getStoreKitCredential(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -349,7 +349,7 @@ let closure_11 = async function _getStoreKitCredential(arg0) {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c4 = 3;

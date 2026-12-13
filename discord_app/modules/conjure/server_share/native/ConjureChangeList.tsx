@@ -14,7 +14,7 @@ const jsxProd = fn(21);
 let obj = {
   bots: fn(12141).RobotIcon,
   channels: fn(6831).AppsIcon,
-  test_app: fn(17780).BeakerIcon,
+  test_app: fn(17781).BeakerIcon,
   profile_widget: fn(8084).IdCardIcon,
   overlay: fn(7924).GameControllerIcon,
   automod: fn(10886).ShieldIcon,

@@ -1,4 +1,6 @@
 // discord_app/modules/conjure/debug/perf_trace/ConjurePerfTraceFormat.tsx
+import util from "../../../../intl/index.native.tsx";
+import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
 import ConjurePerfTraceLayout from "ConjurePerfTraceLayout.tsx";
 import ConjurePerfTraceRounding from "ConjurePerfTraceRounding.tsx";
 import ConjureTimeFormat from "../ConjureTimeFormat.tsx";
@@ -71,7 +73,7 @@ function formatUsd(toFixed) {
   }
   return "$" + toFixed.toFixed(num);
 }
-let closure_5 = ["Arguments", "Result", "Usage", "Details"];
+let closure_6 = ["Arguments", "Result", "Usage", "Details"];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceFormat.tsx");
 
@@ -108,16 +110,16 @@ export function formatTokens(reduced1) {
   }
 }
 export { formatPerfMs };
-export function formatSpanCount(dropped, arg1) {
+export function formatSpanCount(reduced, arg1) {
   let str = arg1;
   if (arg1 === undefined) {
     str = "span";
   }
   let str2 = "s";
-  if (1 === dropped) {
+  if (1 === reduced) {
     str2 = "";
   }
-  return "" + dropped + " " + str + str2;
+  return "" + reduced + " " + str + str2;
 }
 export { perfNodeDuration };
 export function perfNodeTimeLabel(marker) {
@@ -152,12 +154,8 @@ export function perfNodeTimeLabel(marker) {
   }
 }
 export function perfSmallerLabel(row) {
-  const count = row.count;
-  let str = "s";
-  if (1 === count) {
-    str = "";
-  }
-  return "" + count + " " + "smaller span" + str;
+  const intl = util.intl;
+  return intl.formatToPlainString(_modDef4381.nGUkob, { count: row.count });
 }
 export function perfTickLabel(totalMs) {
   if (0 === totalMs) {
@@ -250,7 +248,7 @@ export function perfNodeSections(node) {
   }
   const items3 = [
     { title: null, rows: items },
-    ...closure_5.flatMap((title) => {
+    ...closure_6.flatMap((title) => {
       value = map.get(title);
       if (null == value) {
         items = [];

@@ -40,7 +40,7 @@ export default function DevToolsBountyQaScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -60,7 +60,7 @@ export default function DevToolsBountyQaScreen() {
                 toast("No dock bounty in memory. Pick a lookback window.", "bounty-qa-missing-id");
                 dependencyMap = 0;
                 c3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 c1 = 3;
                 c3 = 1;
@@ -211,7 +211,7 @@ export default function DevToolsBountyQaScreen() {
       label: "Reset and re-serve",
       subLabel:
         "Clears serve, dismiss, claim, and impression for the selected scope, then asks the dock for a new decision.",
-      icon: closure_8(stateFromStores(17250).UndoIcon, {}),
+      icon: closure_8(stateFromStores(17251).UndoIcon, {}),
       onPress: function handleResetAndRefresh() {
         const self = this;
         const apply = closure_2.apply;
@@ -229,7 +229,7 @@ export default function DevToolsBountyQaScreen() {
     label: "Reset and re-serve",
     subLabel:
       "Clears serve, dismiss, claim, and impression for the selected scope, then asks the dock for a new decision.",
-    icon: closure_8(stateFromStores(17250).UndoIcon, {}),
+    icon: closure_8(stateFromStores(17251).UndoIcon, {}),
     onPress: function handleResetAndRefresh() {
       const self = this;
       const apply = closure_2.apply;
@@ -244,7 +244,7 @@ export default function DevToolsBountyQaScreen() {
   items6[1] = closure_8(stateFromStores(6857).TableRow, {
     label: "Refresh Organic Serve",
     subLabel: "Re-runs the dock decision without clearing delivery state. Use to confirm a cooldown still blocks.",
-    icon: closure_8(stateFromStores(17248).RedoIcon, {}),
+    icon: closure_8(stateFromStores(17249).RedoIcon, {}),
     onPress: function handleRefreshOrganicServe() {
       const questToDeliver = stateFromStores(9738).fetchQuestToDeliver(
         stateFromStores(6109).AdPlacement.MOBILE_HOME_DOCK_AREA,

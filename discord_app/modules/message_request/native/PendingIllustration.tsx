@@ -1,10 +1,10 @@
 // discord_app/modules/message_request/native/PendingIllustration.tsx
 import noop from "../../../../_runtime/metro/00019__.js";
-import "module_19869";
-import "module_19870";
-import "module_19871";
-import "module_19872";
-import "module_19873";
+import "module_19877";
+import "module_19878";
+import "module_19879";
+import "module_19880";
+import "module_19881";
 import metadata from "../../../../discord_assets/assets/images/native/illustrations/pending_light-3x.png.js";
 
 const jsx = fn(21).jsx;

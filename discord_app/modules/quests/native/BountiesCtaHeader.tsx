@@ -11,10 +11,10 @@ import AnalyticsActions from "../lib/analytics/AnalyticsActions.tsx";
 import AnalyticsTypes from "../lib/analytics/AnalyticsTypes.tsx";
 import BountiesModalActionCreatorsDefault from "BountiesModal/BountiesModalActionCreators.tsx";
 import BountiesModalTypes from "BountiesModal/BountiesModalTypes.tsx";
-import _modDef17153 from "../../../../discord_assets/assets/quests/bounties/starfield_bg.mp4.js";
+import _modDef17154 from "../../../../discord_assets/assets/quests/bounties/starfield_bg.mp4.js";
 import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet.tsx";
 import BountiesBannerBackgroundDefault from "BountiesBannerBackground.tsx";
-import _modDef17178 from "../../../../discord_assets/assets/quests/bounties/bounty_banner.mp4.js";
+import _modDef17179 from "../../../../discord_assets/assets/quests/bounties/bounty_banner.mp4.js";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -33,7 +33,7 @@ function StarfieldBackground() {
     paused: null,
     importantForAccessibility: "no-hide-descendants",
   };
-  obj2.source = { uri: _modDef17153 };
+  obj2.source = { uri: _modDef17154 };
   obj2.style = timestampProducer.absoluteFillObject;
   obj2.paused = stateFromStores;
   return application_id(common_Video.VideoComponent, obj2);
@@ -150,7 +150,7 @@ function BountiesCtaHeaderInner(bounties) {
   items3[1] = headerRoundedBottom;
   const obj4 = { uri: null, style: null, children: null };
   let obj = bounties(504);
-  obj4.uri = _modDef17178;
+  obj4.uri = _modDef17179;
   const items4 = [tmp.header, ,];
   let headerWithFooter = tmp7Result;
   if (tmp7Result) {
@@ -348,7 +348,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesCtaHeader.tsx");
 
 export default noop.memo(function BountiesCtaHeader(bounties) {
-  const tmp2 = bounties(17179)();
+  const tmp2 = bounties(17180)();
   const containerRef = tmp2.containerRef;
   bounties = bounties.bounties;
   const isEmptyOrCompleted = bounties.isEmptyOrCompleted;
@@ -358,8 +358,8 @@ export default noop.memo(function BountiesCtaHeader(bounties) {
   }
   dependencyMap = _objectWithoutProperties(bounties, closure_3);
   if (!tmp3) {
-    const bountyCarouselEmptyStateAnalytics = containerRef(17180).useBountyCarouselEmptyStateAnalytics(null);
-    const obj2 = { theme: containerRef(16705).ThemeTypes.DARK, children: null };
+    const bountyCarouselEmptyStateAnalytics = containerRef(17181).useBountyCarouselEmptyStateAnalytics(null);
+    const obj2 = { theme: containerRef(16706).ThemeTypes.DARK, children: null };
     if (tmp3) {
       const obj3 = { containerRef };
       let tmp9Result = closure_12(BountiesEmptyCard, obj3);

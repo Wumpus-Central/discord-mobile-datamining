@@ -18,7 +18,7 @@ import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let computeMaxX = fn(18311).computeMaxX;
+let computeMaxX = fn(18312).computeMaxX;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const GestureConstants = fn(11709);
 ({

@@ -6,6 +6,7 @@ import BottomSheetTitleHeader from "../../../../design/components/Sheet/native/B
 import ActionSheet from "../../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import ConjureEffortTiers from "../ConjureEffortTiers.tsx";
 import ConjureModelLabels from "../ConjureModelLabels.tsx";
+import useConjureLandingModelCatalogDefault from "../useConjureLandingModelCatalog.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -198,11 +199,11 @@ let result = size.fileFinishedImporting("modules/conjure/model_settings/native/C
 
 export default ConjureEffortPicker;
 export const CONJURE_EFFORT_PICKER_SHEET_KEY = "ConjureEffortPickerSheet";
-export function ConjureEffortPickerSheet(onChange) {
-  onChange = onChange.onChange;
-  ({ tiers, choices } = onChange);
-  const tmp = _slicedToArray(noop.useState(onChange.initialSettings), 2);
-  closure_1 = tmp[1];
+export function ConjureEffortPickerSheet(initialSettings) {
+  ({ tiers, choices, onChange } = initialSettings);
+  const tmp = useConjureLandingModelCatalogDefault();
+  const tmp2 = _slicedToArray(noop.useState(initialSettings.initialSettings), 2);
+  closure_1 = tmp2[1];
   items = [onChange];
   const callback = noop.useCallback((arg0) => {
     closure_1(arg0);
@@ -213,15 +214,16 @@ export function ConjureEffortPickerSheet(onChange) {
   const intl = util.intl;
   obj2.title = intl.string(_modDef4381.aBPQxX);
   obj.header = timestampProducer(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
-  obj.children = timestampProducer(View, {
-    children: timestampProducer(ConjureEffortPicker, {
-      settings: tmp[0],
-      tiers,
-      choices,
-      disabled: false,
-      onChange: callback,
-      hideTitle: true,
-    }),
-  });
+  const obj3 = { settings: tmp2[0], tiers: null, choices: null, disabled: false, onChange: null, hideTitle: true };
+  if (tiers == null) {
+    tiers = tmp.tiers;
+  }
+  obj3.tiers = tiers;
+  if (choices == null) {
+    choices = tmp.choices;
+  }
+  obj3.choices = choices;
+  obj3.onChange = callback;
+  obj.children = timestampProducer(View, { children: timestampProducer(ConjureEffortPicker, obj3) });
   return timestampProducer(ActionSheet.ActionSheet, obj);
 }

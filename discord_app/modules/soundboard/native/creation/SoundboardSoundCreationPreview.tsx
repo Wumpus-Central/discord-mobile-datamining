@@ -87,15 +87,15 @@ let obj3 = {
 };
 obj2.waveformCard = {
   flex: 1,
-  borderRadius: fn(20693).OUTER_RADIUS,
-  paddingVertical: fn(20693).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(20693).SIDE_BORDER_WIDTH,
+  borderRadius: fn(20701).OUTER_RADIUS,
+  paddingVertical: fn(20701).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(20701).SIDE_BORDER_WIDTH,
 };
 let obj4 = {
   flex: 1,
-  borderRadius: fn(20693).OUTER_RADIUS,
-  paddingVertical: fn(20693).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(20693).SIDE_BORDER_WIDTH,
+  borderRadius: fn(20701).OUTER_RADIUS,
+  paddingVertical: fn(20701).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(20701).SIDE_BORDER_WIDTH,
 };
 obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
@@ -231,7 +231,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20685).loadSoundboardAudioPreview(c4, closure_2_0(20685).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20693).loadSoundboardAudioPreview(c4, closure_2_0(20693).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {
@@ -367,7 +367,7 @@ export default function SoundboardSoundCreationPreview(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -464,7 +464,7 @@ export default function SoundboardSoundCreationPreview(source) {
                   closure_129_12(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             }
             c3 = 0;

@@ -140,9 +140,9 @@ export default function DevToolsTogglesScreen() {
       label: "Clear All",
       variant: "danger",
       onPress() {
-        first(17923).clearAll();
-        const obj = first(17923);
-        first(17898).clearAll();
+        first(17924).clearAll();
+        const obj = first(17924);
+        first(17899).clearAll();
       },
       arrow: true,
     }),
@@ -155,9 +155,9 @@ export default function DevToolsTogglesScreen() {
     label: "Clear All",
     variant: "danger",
     onPress() {
-      first(17923).clearAll();
-      const obj = first(17923);
-      first(17898).clearAll();
+      first(17924).clearAll();
+      const obj = first(17924);
+      first(17899).clearAll();
     },
     arrow: true,
   };
@@ -180,7 +180,7 @@ export default function DevToolsTogglesScreen() {
             description: tmp3,
             value: tmp2,
             onValueChange(arg0) {
-              return first(17923).toggle(query, arg0);
+              return first(17924).toggle(query, arg0);
             },
           },
           tmp,

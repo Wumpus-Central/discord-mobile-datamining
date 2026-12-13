@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "String",
-  notifCenterActive: "arrow_heading_up",
-  notifCenterTabFocused: null,
+  notifCenterActive: "head_bandage",
+  notifCenterTabFocused: "face_with_head_bandage",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "arrow_heading_up",
-      notifCenterTabFocused: null,
+      notifCenterActive: "head_bandage",
+      notifCenterTabFocused: "face_with_head_bandage",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "arrow_heading_up",
-      notifCenterTabFocused: null,
+      notifCenterActive: "head_bandage",
+      notifCenterTabFocused: "face_with_head_bandage",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "arrow_heading_up",
-      notifCenterTabFocused: null,
+      notifCenterActive: "head_bandage",
+      notifCenterTabFocused: "face_with_head_bandage",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

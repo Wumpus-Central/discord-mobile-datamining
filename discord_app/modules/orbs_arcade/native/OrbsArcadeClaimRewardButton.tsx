@@ -47,7 +47,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -66,22 +66,22 @@ export default function OrbsArcadeClaimRewardButton(game) {
               let orbsArcadeClaimableRewards;
               let gameState;
               closure_128_3 = undefined;
-              orbsArcadeClaimableRewards = tmp5(17186).getOrbsArcadeClaimableRewards(
+              orbsArcadeClaimableRewards = tmp5(17187).getOrbsArcadeClaimableRewards(
                 game.rewards,
                 gameStateForGame.getGameStateForGame(game.id),
               );
               dependencyMap = 1;
-              const obj6 = tmp5(17186);
+              const obj6 = tmp5(17187);
               c3 = 2;
               c4 = 1;
-              const obj4 = { value: tmp5(17191).claimOrbsArcadeRewards(game.id), done: false };
+              const obj4 = { value: tmp5(17192).claimOrbsArcadeRewards(game.id), done: false };
               return obj4;
             }
           } else if (1 === tmp8) {
             dependencyMap = 0;
             showOrbsArcadeClaimRewardsError();
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -106,15 +106,15 @@ export default function OrbsArcadeClaimRewardButton(game) {
                 showOrbsArcadeClaimRewardsError();
               }
               if (closure_128_3.length > 0) {
-                const result = tmp5(17206).openOrbsArcadeRewardsCollectedModal(
+                const result = tmp5(17207).openOrbsArcadeRewardsCollectedModal(
                   closure_128_3,
                   closure_128_0.entitlements,
                 );
-                const obj = tmp5(17206);
+                const obj = tmp5(17207);
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp24) {
           if (tmp4 === dependencyMap) {

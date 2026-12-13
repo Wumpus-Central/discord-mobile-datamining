@@ -113,7 +113,7 @@ export default function FamilyCenterRequestsPage() {
   const obj2 = { style: tmp.container, children: null };
   items = [React5(FamilyCenterParentalConsentNoticeDefault, {}), , , , ,];
   const obj3 = { bottom: true, children: null };
-  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 16943 : 16991), {});
+  items[1] = React5(importDefault(useShowParentAgeLockoutDefault() ? 16944 : 16992), {});
   items[2] = React5(FamilyCenterAcceptedLinksDefault, {});
   items[3] = React5(FamilyCenterPendingLinksDefault, {});
   items[4] = React5(FamilyCenterMaxConnectionsBlurb, {});

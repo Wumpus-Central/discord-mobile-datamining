@@ -58,9 +58,9 @@ function FailedUserRow(user) {
       status: true,
       isMobileOnline: null,
       isVROnline: null,
-      size: "nl-BQ",
-      avatarDecoration: "nl",
-      autoStatusCutout: false,
+      size: "family_wwgg",
+      avatarDecoration: "family_mmb",
+      autoStatusCutout: "family_mmg",
     };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {

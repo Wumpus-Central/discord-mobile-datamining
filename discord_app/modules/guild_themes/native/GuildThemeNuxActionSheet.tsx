@@ -43,8 +43,8 @@ export default function GuildThemeNuxActionSheet(guildId) {
   let stateFromStores;
   let callback1;
   const tmp = closure_14();
-  [tmp5, c2] = noop.useState(guildId(18453).getInitialGuildThemeNuxSelection);
-  const tmp4 = _slicedToArray(noop.useState(guildId(18453).getInitialGuildThemeNuxSelection), 2);
+  [tmp5, c2] = noop.useState(guildId(18454).getInitialGuildThemeNuxSelection);
+  const tmp4 = _slicedToArray(noop.useState(guildId(18454).getInitialGuildThemeNuxSelection), 2);
   [tmp7, c3] = noop.useState(null);
   const tmp6 = _slicedToArray(noop.useState(null), 2);
   [tmp9, c4] = noop.useState(false);
@@ -107,7 +107,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -193,7 +193,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   obj3.onDismiss = callback3;
   obj3.contentStyles = tmp.container;
   const items7 = [
-    closure_10(markAsDismissed(18454), { themeSettings: stateFromStores1, isPersonal: tmp10 }),
+    closure_10(markAsDismissed(18455), { themeSettings: stateFromStores1, isPersonal: tmp10 }),
     ,
     ,
     ,

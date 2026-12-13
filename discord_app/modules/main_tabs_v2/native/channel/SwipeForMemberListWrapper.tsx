@@ -542,12 +542,12 @@ export default function _default(channelId) {
       position: translateX,
       openAt: 0,
       closedAt: maxWidth,
-      resolveOpenName: tmp12(18299).getBaseScreenName,
-      resolveClosedName: tmp12(18299).getBaseScreenName,
+      resolveOpenName: tmp12(18300).getBaseScreenName,
+      resolveClosedName: tmp12(18300).getBaseScreenName,
       onCoveringChange: callback2,
     };
-    tmp63 = navigation(tmp2(18302), obj4);
-    const tmp2Result = tmp2(18302);
+    tmp63 = navigation(tmp2(18303), obj4);
+    const tmp2Result = tmp2(18303);
   }
   const items30 = [tmp63];
   let obj5 = { gesture: memo2, children: null };

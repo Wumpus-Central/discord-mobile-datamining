@@ -68,7 +68,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           } else {
             v1(5809).pop();
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           dependencyMap = tmp;
@@ -123,7 +123,7 @@ function QuestActivityUnenrolledModalInner(quest) {
   const obj9 = quest(5305);
   const isQuestAccessSuspended = quest(9735).useIsQuestAccessSuspended();
   const obj10 = quest(9735);
-  trackQuestContentClickedWithImpression = quest(17180).useTrackQuestContentClickedWithImpression();
+  trackQuestContentClickedWithImpression = quest(17181).useTrackQuestContentClickedWithImpression();
   const items3 = [quest.id, trackQuestContentClickedWithImpression];
   const callback1 = noop.useCallback(() => {
     trackQuestContentClickedWithImpression({

@@ -20,11 +20,11 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guil
 
 export default noop.memo(
   function GuildsOnly() {
-    const trackTabPerformance = enabled(18308).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-    let obj = enabled(18308);
+    const trackTabPerformance = enabled(18309).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+    let obj = enabled(18309);
     const tmp5 = isChatBesideChannelList(5411)();
     const isEligibleForQuests = enabled(9727).getIsEligibleForQuests();
-    const GuildsRenderExperiment = enabled(18309).GuildsRenderExperiment;
+    const GuildsRenderExperiment = enabled(18310).GuildsRenderExperiment;
     enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
     isChatBesideChannelList = undefined;
     dependencyMap = undefined;
@@ -105,21 +105,21 @@ export default noop.memo(
     if (!enabled) {
       const obj3 = { gradient: tmp5, children: null };
       const items1 = [
-        closure_8(tmp4(18310), {}),
-        closure_8(tmp4(18738), {}),
-        closure_8(tmp4(18782), {}),
-        closure_8(tmp4(18785), { placement: "channel-list" }),
+        closure_8(tmp4(18311), {}),
+        closure_8(tmp4(18739), {}),
+        closure_8(tmp4(18783), {}),
+        closure_8(tmp4(18791), { placement: "channel-list" }),
         ,
       ];
       let tmp10Result = isEligibleForQuests;
       if (isEligibleForQuests) {
-        tmp10Result = closure_8(tmp4(17333), {});
+        tmp10Result = closure_8(tmp4(17334), {});
       }
       const obj4 = { children: null };
       items1[4] = tmp10Result;
-      items1[5] = closure_8(tmp(18292).BackgroundChatHost, {});
+      items1[5] = closure_8(tmp(18293).BackgroundChatHost, {});
       obj4.children = items1;
-      obj3.children = closure_9(tmp(17239).QuestDockExternalCoordinationContextProvider, obj4);
+      obj3.children = closure_9(tmp(17240).QuestDockExternalCoordinationContextProvider, obj4);
       let tmp10Result2 = closure_8(tmp(5304).ThemeContextProvider, obj3);
     } else {
       tmp10Result2 = null;

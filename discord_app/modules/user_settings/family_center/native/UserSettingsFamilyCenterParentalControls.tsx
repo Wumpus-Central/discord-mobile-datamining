@@ -55,12 +55,12 @@ export default function FamilyCenterParentalControlsSettings() {
   }
   dependencyMap = tmp12;
   const tmp2Result = stackNavigation(7364);
-  const selectedTeenUser = stackNavigation(16966).useSelectedTeenUser();
+  const selectedTeenUser = stackNavigation(16967).useSelectedTeenUser();
   let id;
   if (selectedTeenUser != null) {
     id = selectedTeenUser.id;
   }
-  const tmp15 = selectedSubPage(16989)();
+  const tmp15 = selectedSubPage(16990)();
   closure_4 = tmp15;
   ref = id.useRef(false);
   items = [true === autoOpenCreate, id, stackNavigation];
@@ -103,21 +103,21 @@ export default function FamilyCenterParentalControlsSettings() {
         stackNavigation.setOptions(obj);
       }
     }
-    stackNavigation.setOptions({ title: "t", headerRight: "formatToPlainString" });
+    stackNavigation.setOptions({ title: "find", headerRight: "AnalyticEvents" });
   }, items1);
   const obj2 = { label: null, id: null, page: null };
   let intl = tmp2(1113).intl;
   obj2.label = intl.string(stackNavigation(1113).t["+o1pDZ"]);
   obj2.id = FamilyCenterSubPages.CONTENT_AND_SOCIAL;
-  obj2.page = closure_8(selectedSubPage(17011), {});
+  obj2.page = closure_8(selectedSubPage(17012), {});
   const items2 = [obj2];
   const obj3 = { label: null, id: null, page: null };
   const intl2 = tmp2(1113).intl;
   obj3.label = intl2.string(stackNavigation(1113).t.OAuOHD);
   obj3.id = FamilyCenterSubPages.DATA_AND_PRIVACY;
-  obj3.page = closure_8(selectedSubPage(17012), {});
+  obj3.page = closure_8(selectedSubPage(17013), {});
   items2[1] = obj3;
-  const tmp2Result3 = stackNavigation(16966);
+  const tmp2Result3 = stackNavigation(16967);
   const tmp2Result4 = stackNavigation(9286);
   const segmentedControlState = tmp2Result4.useSegmentedControlState({
     items: items2,
@@ -135,7 +135,7 @@ export default function FamilyCenterParentalControlsSettings() {
     const obj6 = { style: tmp.container, children: null };
     const obj7 = { bottom: true, style: tmp.content, children: null };
     const obj8 = { readOnly: tmp15 };
-    obj7.children = closure_8(tmp5(17013), obj8);
+    obj7.children = closure_8(tmp5(17014), obj8);
     obj6.children = closure_8(tmp2(7625).SafeAreaPaddingView, obj7);
     obj5.children = closure_8(ref, obj6);
     let obj9 = obj5;

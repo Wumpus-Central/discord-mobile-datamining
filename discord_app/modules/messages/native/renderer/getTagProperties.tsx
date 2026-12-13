@@ -69,8 +69,8 @@ export default function getTagProperties(arg0) {
         tagType: SYSTEM_DM_TAG_SYSTEM_TYPE,
         tagIconUrl: tmp5,
         opTagText: stringResult2,
-        opTagTextColor: null,
-        opTagBackgroundColor: null,
+        opTagTextColor: "nick",
+        opTagBackgroundColor: "nick",
       };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;

@@ -66,19 +66,19 @@ export default function ConjureDebugScene(projectId) {
     items: memo.map((id) => {
       const obj = { id, label: null, page: null };
       if ("worker" === id) {
-        const intl2 = projectId(conjureTraceTabEnabled[8]).intl;
-        let str = intl2.string(navigation(conjureTraceTabEnabled[9])["50D0FZ"]);
+        const intl4 = projectId(conjureTraceTabEnabled[8]).intl;
+        let stringResult = intl4.string(navigation(conjureTraceTabEnabled[9])["50D0FZ"]);
       } else if ("agent" === id) {
-        const intl = projectId(conjureTraceTabEnabled[8]).intl;
-        str = intl.string(navigation(conjureTraceTabEnabled[9]).UkbTK1);
+        const intl3 = projectId(conjureTraceTabEnabled[8]).intl;
+        stringResult = intl3.string(navigation(conjureTraceTabEnabled[9]).UkbTK1);
+      } else if ("trace" === id) {
+        const intl2 = projectId(conjureTraceTabEnabled[8]).intl;
+        stringResult = intl2.string(navigation(conjureTraceTabEnabled[9]).O6nNjP);
       } else {
-        str = "Trace";
-        if ("trace" !== id) {
-          const intl3 = projectId(conjureTraceTabEnabled[8]).intl;
-          str = intl3.string(navigation(conjureTraceTabEnabled[9])["+VRYCm"]);
-        }
+        const intl = projectId(conjureTraceTabEnabled[8]).intl;
+        stringResult = intl.string(navigation(conjureTraceTabEnabled[9])["+VRYCm"]);
       }
-      obj.label = str;
+      obj.label = stringResult;
       return obj;
     }),
     onSetActiveIndex(arg0) {
@@ -94,19 +94,19 @@ export default function ConjureDebugScene(projectId) {
     items: memo.map((id) => {
       const obj = { id, label: null, page: null };
       if ("worker" === id) {
-        const intl2 = projectId(conjureTraceTabEnabled[8]).intl;
-        let str = intl2.string(navigation(conjureTraceTabEnabled[9])["50D0FZ"]);
+        const intl4 = projectId(conjureTraceTabEnabled[8]).intl;
+        let stringResult = intl4.string(navigation(conjureTraceTabEnabled[9])["50D0FZ"]);
       } else if ("agent" === id) {
-        const intl = projectId(conjureTraceTabEnabled[8]).intl;
-        str = intl.string(navigation(conjureTraceTabEnabled[9]).UkbTK1);
+        const intl3 = projectId(conjureTraceTabEnabled[8]).intl;
+        stringResult = intl3.string(navigation(conjureTraceTabEnabled[9]).UkbTK1);
+      } else if ("trace" === id) {
+        const intl2 = projectId(conjureTraceTabEnabled[8]).intl;
+        stringResult = intl2.string(navigation(conjureTraceTabEnabled[9]).O6nNjP);
       } else {
-        str = "Trace";
-        if ("trace" !== id) {
-          const intl3 = projectId(conjureTraceTabEnabled[8]).intl;
-          str = intl3.string(navigation(conjureTraceTabEnabled[9])["+VRYCm"]);
-        }
+        const intl = projectId(conjureTraceTabEnabled[8]).intl;
+        stringResult = intl.string(navigation(conjureTraceTabEnabled[9])["+VRYCm"]);
       }
-      obj.label = str;
+      obj.label = stringResult;
       return obj;
     }),
     onSetActiveIndex(arg0) {

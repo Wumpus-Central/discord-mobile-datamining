@@ -22,10 +22,10 @@ export function getRunningGameAnalytics(streamApplication) {
     return {
       gameName: "t",
       gameId: "color",
-      exe: "includes",
-      distributor: "version",
+      exe: "LengthDelimited",
+      distributor: "value",
       sku: "fill",
-      gameMetadata: "TypeError",
+      gameMetadata: "Button",
       rawExePath: "AnalyticEvents",
     };
   } else {

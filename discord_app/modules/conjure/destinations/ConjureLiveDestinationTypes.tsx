@@ -22,6 +22,8 @@ export function parseConjureDeepLink(str) {
       return { type: "overlay" };
     } else if ("server" === substr) {
       return { type: "server" };
+    } else if ("pin" === substr) {
+      return { type: "rail_pin" };
     } else {
       const index = substr.indexOf("/");
       if (-1 === index) {

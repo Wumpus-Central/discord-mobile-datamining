@@ -10,7 +10,7 @@ import useAgeSpecificText from "../hooks/useAgeSpecificText.tsx";
 import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
 import FamilyCenterEmptyDefault from "FamilyCenterEmpty.tsx";
 import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow.tsx";
-import _modDef17003 from "../../../../_runtime/metro/17003__.js";
+import _modDef17004 from "../../../../_runtime/metro/17004__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -27,10 +27,10 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
     const obj3 = { name: str1 };
     obj.accessibilityLabel = intl.formatToPlainString(_modDef2881.T7DUoU, obj3);
     obj.onPress = function handleDisconnect() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17001, dependencyMap.paths), { otherUser: str });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17002, dependencyMap.paths), { otherUser: str });
     };
     obj.style = tmp.actionButton;
-    const obj4 = { size: str(1188).Icon.Sizes.SMALL, disableColor: true, source: _modDef17003 };
+    const obj4 = { size: str(1188).Icon.Sizes.SMALL, disableColor: true, source: _modDef17004 };
     obj.children = closure_7(str(1188).Icon, obj4);
     obj2.actions = closure_7(str(6866).PressableOpacity, obj);
     tmp4Result = closure_7(FamilyCenterLinkRowDefault, obj2);

@@ -29,12 +29,12 @@ function FamilyCenterModalAcceptScreen(otherUser) {
   const obj = otherUser(12607);
   obj5.iconSrc = acceptLinkRequest(5968);
   obj5.iconStyles = tmp.icon;
-  const items1 = [closure_5(acceptLinkRequest(17002), obj5), ,];
+  const items1 = [closure_5(acceptLinkRequest(17003), obj5), ,];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: null };
   let intl = otherUser(1113).intl;
   obj6.children = intl.string(acceptLinkRequest(2881).rlNJwZ);
   items1[1] = closure_5(otherUser(5762).Text, obj6);
-  items1[2] = closure_5(acceptLinkRequest(16965), { user: otherUser });
+  items1[2] = closure_5(acceptLinkRequest(16966), { user: otherUser });
   obj4.children = items1;
   const items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(12609), {})];
   const obj7 = { style: tmp.disclaimer, variant: "body-xs/normal", color: "text-default", children: null };

@@ -21,7 +21,7 @@ import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedSty
 import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField.tsx";
 import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton.tsx";
 import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton.tsx";
-import _modDef16696 from "../../../../discord_assets/assets/images/native/user_profile/sample_banner-2x.png.js";
+import _modDef16697 from "../../../../discord_assets/assets/images/native/user_profile/sample_banner-2x.png.js";
 import UserProfileDisplayNameStylesEditButtonDefault from "UserProfileDisplayNameStylesEditButton.tsx";
 import UserProfileHexagonCampaignDisplayNameStyleEditButtonDefault from "UserProfileHexagonCampaignDisplayNameStyleEditButton.tsx";
 import UserProfileEditThemeDefault from "UserProfileEditTheme.tsx";
@@ -47,15 +47,15 @@ const useBadgesDefault = tmp(8890);
 const useFetchCollectiblesCategoriesAndPurchasesDefault = tmp(10498);
 const useSafeAreaAvoidingInputsDefault = tmp(11524);
 const UserProfileCustomStatusBubbleDefault = tmp(14820);
-const useUserProfileBannerHeightDefault = tmp(15758);
-const UserProfileFixedBackgroundDefault = tmp(15761);
-const EditUserProfileAvatarDefault = tmp(16581);
-const useCollectiblesPurchasesLoadFailedToastDefault = tmp(16588);
-const useUserProfileEditFormDefault = tmp(16592);
-const useStickyEditFormHeadersDefault = tmp(16599);
-const useScrollToUserProfileEditFormSectionDefault = tmp(16631);
-const useTryItOutUpsellScrollTrackingDefault = tmp(16697);
-const UserProfilePremiumTryItOutUpsellDefault = tmp(16727);
+const useUserProfileBannerHeightDefault = tmp(15759);
+const UserProfileFixedBackgroundDefault = tmp(15762);
+const EditUserProfileAvatarDefault = tmp(16582);
+const useCollectiblesPurchasesLoadFailedToastDefault = tmp(16589);
+const useUserProfileEditFormDefault = tmp(16593);
+const useStickyEditFormHeadersDefault = tmp(16600);
+const useScrollToUserProfileEditFormSectionDefault = tmp(16632);
+const useTryItOutUpsellScrollTrackingDefault = tmp(16698);
+const UserProfilePremiumTryItOutUpsellDefault = tmp(16728);
 require = fn;
 function EditUserProfileBanner(arg0) {
   ({ user, displayProfile, pendingBanner, tryItOutBanner, isTryItOut, pendingAvatarSrc, pendingAccentColor, pendingThemeColors, disabled } = arg0);
@@ -622,7 +622,7 @@ function UserProfileEditFormContent(currentUser) {
               currentUser: _undefined,
               onLayout: closure_50.onTryItOutSectionLayout,
               onPreviewPremium() {
-                    return _undefined(16652).openPremiumTryItOutModal();
+                    return _undefined(16653).openPremiumTryItOutModal();
                   }
             };
             tmp12Result5 = colors(UserProfilePremiumTryItOutSectionDefault, obj20);
@@ -687,7 +687,7 @@ function UserProfileEditFormContent(currentUser) {
     let tmp58Result2 = tmp58(tmp, obj);
   } else {
     let obj28 = { isTryItOut: flag, isVisible: derivedValue };
-    tmp58Result2 = tmp58(tmp4(16729).UserProfilePremiumUpsellCard, obj28);
+    tmp58Result2 = tmp58(tmp4(16730).UserProfilePremiumUpsellCard, obj28);
   }
 }
 get_ActivityIndicator = fn(17);
@@ -699,7 +699,7 @@ const Constants = fn(1071);
 const HexagonCampaignConstants = fn(5269);
 ({ HexagonCampaignPerk: closure_11, HexagonCampaignPerkAvailability: closure_12 } = HexagonCampaignConstants);
 let closure_13 = fn(1081).ProfileCustomizationScrollPositions;
-let closure_14 = fn(16695).UserProfileEditAutoFocusElement;
+let closure_14 = fn(16696).UserProfileEditAutoFocusElement;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 let closure_18 = [1];
@@ -707,7 +707,7 @@ let closure_19 = module_1659.createAnimatedComponent(ScrollView);
 const createStyles = fn(5244);
 let obj = { stickyHeader: { zIndex: 2 }, tabsAnchor: { marginTop: nativeDefault.space.PX_12 } };
 let closure_20 = createStyles.createStyles(obj);
-let obj4 = { assetOrigin: fn(7360).AssetOriginTypes.NEW_ASSET, imageUri: _modDef16696, staticImageUri: _modDef16696, description: "", originalAsset: "backgroundColor" };
+let obj4 = { assetOrigin: fn(7360).AssetOriginTypes.NEW_ASSET, imageUri: _modDef16697, staticImageUri: _modDef16697, description: "", originalAsset: "backgroundColor" };
 let closure_25 = { code: "(function UserProfileEditFormTsx1(){let[isBoardTabOnScreen,isTryItOutMobileRefreshEnabled,isScrolledAboveTryItOutSection]=this.__closure;if(isBoardTabOnScreen.get()){return false;}if(isTryItOutMobileRefreshEnabled){return isScrolledAboveTryItOutSection.get();}return true;})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditForm.tsx");

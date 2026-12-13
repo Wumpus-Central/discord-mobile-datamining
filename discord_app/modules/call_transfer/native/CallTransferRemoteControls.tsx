@@ -88,20 +88,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(18827).useTransferDevice(sessionId).name;
+  name = sessionId(18833).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(18827);
-  const canInviteMembers = sessionId(18790).useCanInviteMembers(id);
+  const tmp4Result = sessionId(18833);
+  const canInviteMembers = sessionId(18796).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(18790);
-  const inviteMembersCallback = sessionId(18791).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(18796);
+  const inviteMembersCallback = sessionId(18797).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {

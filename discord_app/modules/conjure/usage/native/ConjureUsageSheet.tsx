@@ -65,13 +65,13 @@ export default function ConjureUsageSheet(projectId) {
     const obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_12, children: null };
     const obj6 = { variant: "body-md/semibold", color: "text-default", children: null };
     const intl2 = tmp2(1113).intl;
-    const obj7 = { mana: null };
+    const obj7 = { mp: null };
     const sumTokenUsageResult1 = tmp2Result.sumTokenUsage(
       sumTokenUsageResult,
       tmp2(7866).usageOrEmpty(stateFromStores.compaction),
     );
     const tmp2Result10 = tmp2(7866);
-    obj7.mana = tmp2(7866).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
+    obj7.mp = tmp2(7866).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
     obj6.children = intl2.formatToPlainString(_modDef4381.gMuw5d, obj7);
     const items2 = [closure_5(tmp2(5762).Text, obj6), ,];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: null };

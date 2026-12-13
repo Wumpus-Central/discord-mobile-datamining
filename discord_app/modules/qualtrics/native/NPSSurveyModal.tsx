@@ -1,253 +1,97 @@
 // discord_app/modules/qualtrics/native/NPSSurveyModal.tsx
-import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import _modDef2199 from "../SentimentSurveyCard.messages.js";
-import setAccessibilityFocus from "../../a11y/native/setAccessibilityFocus.android.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import ClipboardCheckIcon from "../../../design/components/Icon/native/redesign/generated/ClipboardCheckIcon.tsx";
+import SurveyModalScreenDefault from "SurveyModalScreen.tsx";
+import NumericRatingSelectorDefault from "../../feedback/native/NumericRatingSelector.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import SurveyStore from "../../../stores/SurveyStore.tsx";
 
 require = fn;
-function SurveyHeader() {
-  const obj = { title: null, icon: null };
-  const intl = util.intl;
-  obj.title = intl.string(_modDef2199["8I9sPr"]);
-  const obj2 = { style: closure_14().headerIcon, children: null };
-  const tmp = closure_14();
-  obj2.children = closure_1_11(ClipboardCheckIcon.ClipboardCheckIcon, {
-    size: "sm",
-    color: nativeDefault.colors.ICON_DEFAULT,
+function SurveyScreen(arg0) {
+  ({ step, score, reason } = arg0);
+  ({ onNext, onFinish: importDefault } = arg0);
+  ({ onScoreChange, onReasonChange, onClose } = arg0);
+  let num = 1;
+  const tmp = closure_9();
+  if ("score" !== step) {
+    let num2;
+    if ("reason" === step) {
+      num2 = 2;
+    }
+    num = num2;
+  }
+  const obj = { question: num, thanksBody: null, onClose: null, footer: null, children: null };
+  let intl = reason(1113).intl;
+  obj.thanksBody = intl.string(_modDef2199["4xWajj"]);
+  obj.onClose = onClose;
+  const obj2 = { style: tmp.action, children: null };
+  const intl2 = reason(1113).intl;
+  const t = reason(1113).t;
+  const obj3 = { text: intl2.string("score" === step ? t.PDTjLN : t.geKm7t), disabled: null == score, onPress: null };
+  if ("score" !== step) {
+    onNext = () => importDefault(reason);
+  }
+  obj3.onPress = onNext;
+  obj2.children = jsx(reason(5776).Button, {
+    text: intl2.string("score" === step ? t.PDTjLN : t.geKm7t),
+    disabled: null == score,
+    onPress: null,
   });
-  obj.icon = closure_1_11(metroImportDefault, obj2);
-  return closure_1_11(NavigatorHeader.NavigatorHeader, obj);
-}
-function SurveyScreen(step) {
-  step = step.step;
-  ({ score, reason } = step);
-  ({ onNext, onFinish: dependencyMap } = step);
-  ({ onScoreChange, onReasonChange, onClose } = step);
-  const tmp3 = closure_14(reason(7353)().insets.bottom);
-  const ref = noop.useRef(null);
-  items = [step];
-  const effect = noop.useEffect(() => {
-    if ("thanks" === step) {
-      hasOwnProperty.dismiss();
-      const obj2 = { ref };
-      const result = setAccessibilityFocus.setAccessibilityFocus(obj2);
-    }
-  }, items);
-  let obj = { style: tmp3.screen, children: null };
-  let obj2 = {
-    style: tmp3.scroll,
-    contentContainerStyle: tmp3.scrollContent,
-    keyboardShouldPersistTaps: "handled",
-    children: null,
-  };
-  const items1 = [tmp3.content];
-  let thanks = tmp10;
-  if ("thanks" === step) {
-    thanks = tmp3.thanks;
-  }
-  const obj3 = { style: items1, children: null };
-  items1[1] = thanks;
-  const obj4 = { children: null };
-  const obj5 = { style: null, children: null };
-  if ("thanks" === step) {
-    obj5.style = tmp3.successIcon;
-    const obj6 = { size: "md", color: reason(575).colors.ICON_FEEDBACK_POSITIVE };
-    obj5.children = closure_11(step(7636).CheckmarkSmallIcon, obj6);
-    const items2 = [closure_11(closure_7, obj5), , ,];
-    const obj7 = { ref, variant: "heading-lg/semibold", children: null };
-    const intl6 = step(1113).intl;
-    obj7.children = intl6.string(step(1113).t.kZbFIO);
-    items2[1] = closure_11(step(5762).Heading, obj7);
-    const obj8 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.thanksBody, children: null };
-    const intl7 = step(1113).intl;
-    obj8.children = intl7.string(reason(2199)["4xWajj"]);
-    items2[2] = closure_11(step(5762).Text, obj8);
-    const obj9 = { text: null, variant: "secondary", onPress: null };
-    const intl8 = step(1113).intl;
-    obj9.text = intl8.string(step(1113).t.cpT0Cq);
-    obj9.onPress = onClose;
-    items2[3] = closure_11(step(5776).Button, obj9);
-    obj4.children = items2;
-    let tmp16 = step;
-    let tmp17 = obj4;
+  obj.footer = <View style={tmp.action}>{null}</View>;
+  if ("score" === step) {
+    const obj4 = { value: score, onChange: onScoreChange, label: null, scaleDescription: null, getScoreLabel: null };
+    const intl5 = reason(1113).intl;
+    obj4.label = intl5.string(_modDef2199.hgrowF);
+    const intl6 = reason(1113).intl;
+    obj4.scaleDescription = intl6.string(_modDef2199["8h0pcW"]);
+    obj4.getScoreLabel = function getScoreLabel(score) {
+      const intl = reason(1113).intl;
+      return intl.formatToPlainString(_modDef2199.BcGrrr, { score });
+    };
+    let tmp2Result = jsx(NumericRatingSelectorDefault, {
+      value: score,
+      onChange: onScoreChange,
+      label: null,
+      scaleDescription: null,
+      getScoreLabel: null,
+    });
+    const tmp3Result = NumericRatingSelectorDefault;
   } else {
-    obj5.style = tmp3.progress;
-    let intl = step(1113).intl;
-    let num = 2;
-    if ("score" === step) {
-      num = 1;
-    }
-    const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: null };
-    const obj11 = { step: num };
-    obj10.children = intl.format(reason(2199).oVt9CC, obj11);
-    const items3 = [closure_11(step(5762).Text, obj10)];
-    const obj12 = {
-      style: tmp3.track,
-      accessibilityElementsHidden: true,
-      importantForAccessibility: "no-hide-descendants",
-      children: null,
-    };
-    const obj13 = { style: "score" === step ? tmp3.first : tmp3.second };
-    obj12.children = closure_11(closure_7, obj13);
-    items3[1] = closure_11(closure_7, obj12);
-    obj5.children = items3;
-    const items4 = [closure_13(closure_7, obj5)];
-    if ("score" === step) {
-      const obj14 = { value: score, onChange: onScoreChange, label: null, scaleDescription: null, getScoreLabel: null };
-      const intl4 = tmp12(1113).intl;
-      obj14.label = intl4.string(reason(2199).hgrowF);
-      const intl5 = tmp12(1113).intl;
-      obj14.scaleDescription = intl5.string(reason(2199)["8h0pcW"]);
-      obj14.getScoreLabel = function getScoreLabel(score) {
-        const intl = step(1113).intl;
-        return intl.formatToPlainString(reason(2199).BcGrrr, { score });
-      };
-      let tmp8Result = closure_11(reason(18784), obj14);
-      const tmpResult = reason(18784);
-    } else {
-      const obj15 = { label: null, description: null, value: null, onChange: null, maxLength: 500, autoFocus: true };
-      const intl2 = tmp12(1113).intl;
-      obj15.label = intl2.string(reason(2199).nUuUpI);
-      const intl3 = tmp12(1113).intl;
-      obj15.description = intl3.string(reason(2199).oQE6BC);
-      obj15.value = reason;
-      obj15.onChange = onReasonChange;
-      tmp8Result = closure_11(tmp12(7455).TextArea, obj15);
-    }
-    items4[1] = tmp8Result;
-    obj4.children = items4;
-    tmp16 = tmp12;
-    tmp17 = obj4;
+    const obj5 = { label: null, description: null, value: null, onChange: null, maxLength: 500, autoFocus: true };
+    const intl3 = reason(1113).intl;
+    obj5.label = intl3.string(_modDef2199.nUuUpI);
+    const intl4 = reason(1113).intl;
+    obj5.description = intl4.string(_modDef2199.oQE6BC);
+    obj5.value = reason;
+    obj5.onChange = onReasonChange;
+    tmp2Result = jsx(reason(7455).TextArea, {
+      label: null,
+      description: null,
+      value: null,
+      onChange: null,
+      maxLength: 500,
+      autoFocus: true,
+    });
   }
-  obj3.children = closure_13(closure_12, tmp17);
-  obj2.children = closure_11(closure_7, obj3);
-  const items5 = [closure_11(closure_6, obj2)];
-  let tmp8Result2 = null;
-  if ("thanks" !== step) {
-    const obj16 = { style: tmp3.footer, children: null };
-    const obj17 = { direction: "horizontal", spacing: reason(575).space.PX_8, style: tmp3.actions, children: null };
-    const obj18 = { style: tmp3.action, children: null };
-    const intl9 = tmp16(1113).intl;
-    const t = tmp16(1113).t;
-    const obj19 = {
-      text: intl9.string("score" === step ? t.PDTjLN : t.geKm7t),
-      disabled: null == score,
-      onPress: null,
-    };
-    if ("score" !== step) {
-      onNext = () => dependencyMap(reason);
-    }
-    obj19.onPress = onNext;
-    obj18.children = closure_11(tmp16(5776).Button, obj19);
-    obj17.children = closure_11(closure_7, obj18);
-    obj16.children = closure_11(tmp16(5761).Stack, obj17);
-    tmp8Result2 = closure_11(closure_7, obj16);
-  }
-  items5[1] = tmp8Result2;
-  obj.children = items5;
-  return closure_13(closure_7, obj);
-}
-get_ActivityIndicator = fn(17);
-({ Keyboard: hasOwnProperty, ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACTION_SHEET_MAX_WIDTH = fn(7654).ACTION_SHEET_MAX_WIDTH;
-const jsxProd = fn(21);
-({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5244);
-let closure_14 = createStyles.createStyles(() => {
-  let num = arg0;
-  if (arg0 === undefined) {
-    num = 0;
-  }
-  const obj = {
-    screen: { flex: 1, paddingBottom: num },
-    scroll: { flex: 1 },
-    scrollContent: { flexGrow: 1, padding: nativeDefault.space.PX_16 },
-    content: null,
-    progress: null,
-    track: null,
-    first: null,
-    second: null,
-    footer: null,
-    actions: null,
-    action: null,
-    thanks: null,
-    successIcon: null,
+  obj.children = tmp2Result;
+  return jsx(SurveyModalScreenDefault, {
+    question: num,
     thanksBody: null,
-    headerIcon: null,
-  };
-  const obj2 = { flexGrow: 1, padding: nativeDefault.space.PX_16 };
-  obj.content = {
-    width: "100%",
-    maxWidth: ACTION_SHEET_MAX_WIDTH,
-    alignSelf: "center",
-    gap: nativeDefault.space.PX_16,
-  };
-  const obj3 = { width: "100%", maxWidth: ACTION_SHEET_MAX_WIDTH, alignSelf: "center", gap: nativeDefault.space.PX_16 };
-  obj.progress = { gap: nativeDefault.space.PX_8 };
-  const obj4 = { gap: nativeDefault.space.PX_8 };
-  obj.track = {
-    height: nativeDefault.space.PX_4,
-    borderRadius: nativeDefault.radii.round,
-    backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
-    overflow: "hidden",
-  };
-  const size = { height: "100%", width: "50%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
-  obj.first = size;
-  const size1 = { height: "100%", width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
-  obj.second = size1;
-  const obj5 = {
-    height: nativeDefault.space.PX_4,
-    borderRadius: nativeDefault.radii.round,
-    backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
-    overflow: "hidden",
-  };
-  obj.footer = {
-    paddingHorizontal: nativeDefault.space.PX_16,
-    paddingVertical: nativeDefault.space.PX_16,
-    borderTopWidth: 1,
-    borderTopColor: nativeDefault.colors.BORDER_MUTED,
-  };
-  obj.actions = { width: "100%", maxWidth: ACTION_SHEET_MAX_WIDTH, alignSelf: "center" };
-  obj.action = { flex: 1 };
-  obj.thanks = { flex: 1, justifyContent: "center", gap: 0 };
-  const obj6 = {
-    paddingHorizontal: nativeDefault.space.PX_16,
-    paddingVertical: nativeDefault.space.PX_16,
-    borderTopWidth: 1,
-    borderTopColor: nativeDefault.colors.BORDER_MUTED,
-  };
-  obj.successIcon = {
-    alignSelf: "flex-start",
-    padding: nativeDefault.space.PX_12,
-    borderRadius: nativeDefault.radii.round,
-    backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
-    marginBottom: nativeDefault.space.PX_16,
-  };
-  const obj7 = {
-    alignSelf: "flex-start",
-    padding: nativeDefault.space.PX_12,
-    borderRadius: nativeDefault.radii.round,
-    backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
-    marginBottom: nativeDefault.space.PX_16,
-  };
-  obj.thanksBody = { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_24 };
-  const obj9 = { marginEnd: nativeDefault.space.PX_8, transform: null };
-  const obj8 = { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_24 };
-  items = [{ translateY: -nativeDefault.space.PX_4 / 2 }];
-  obj9.transform = items;
-  obj.headerIcon = obj9;
-  return obj;
-});
-let size = fn(2);
-let result = size.fileFinishedImporting("modules/qualtrics/native/NPSSurveyModal.tsx");
+    onClose: null,
+    footer: null,
+    children: null,
+  });
+}
+const View = fn(17).View;
+const AnalyticEvents = fn(1071).AnalyticEvents;
+let jsx = fn(21).jsx;
+const createStyles = fn(5244);
+let closure_9 = createStyles.createStyles({ action: { flex: 1 } });
+const size = fn(2);
+const result = size.fileFinishedImporting("modules/qualtrics/native/NPSSurveyModal.tsx");
 
 export default function NPSSurveyModal(surveyId) {
   surveyId = surveyId.surveyId;
@@ -263,9 +107,9 @@ export default function NPSSurveyModal(surveyId) {
   closure_6 = tmp3[1];
   const tmp5 = first(noop.useState(""), 2);
   const first2 = tmp5[0];
-  closure_8 = tmp5[1];
-  items = [closure_8];
-  const stateFromStores = surveyId(responseId[21]).useStateFromStores(items, () => {
+  jsx = tmp5[1];
+  items = [closure_6];
+  const stateFromStores = surveyId(responseId[13]).useStateFromStores(items, () => {
     const currentSurvey = SurveyStore.getCurrentSurvey();
     let key;
     if (currentSurvey != null) {
@@ -298,11 +142,11 @@ export default function NPSSurveyModal(surveyId) {
       if (current.isSurveyCurrent) {
         if (!current.finished) {
           const obj2 = { survey_id, response_id, action_type: "dismissed", score, has_text: false };
-          surveyKey(responseId[23]).track(stateFromStores.SENTIMENT_SURVEY_ACTIONED, obj2);
-          const obj = surveyKey(responseId[23]);
+          surveyKey(responseId[15]).track(first2.SENTIMENT_SURVEY_ACTIONED, obj2);
+          const obj = surveyKey(responseId[15]);
         }
-        surveyId(responseId[24]).surveyHide(closure_1_1, true);
-        const obj3 = surveyId(responseId[24]);
+        surveyId(responseId[16]).surveyHide(closure_1_1, true);
+        const obj3 = surveyId(responseId[16]);
       }
     },
     items4,
@@ -335,20 +179,23 @@ export default function NPSSurveyModal(surveyId) {
       }
     }
   }, items5);
-  let obj = surveyId(responseId[21]);
+  let obj = surveyId(responseId[13]);
   const items6 = [first, first1, first2, callback, callback1];
-  const screens = surveyId(responseId[25]).useNavigatorScreens(() => {
-    const obj = { survey: null };
+  const screens = surveyId(responseId[17]).useNavigatorScreens(() => {
+    let obj = { survey: null };
     const obj2 = {
       headerLeft() {
         return null;
       },
       headerRight: NavigatorHeader.getHeaderCloseButton(callback),
       headerTitle() {
-        return onClose(closure_1_15, {});
+        const obj = { title: null };
+        const intl = surveyId(1113).intl;
+        obj.title = intl.string(surveyKey(2199)["8I9sPr"]);
+        return onReasonChange(surveyId(18785).SurveyModalHeader, obj);
       },
       render() {
-        return callback(SurveyScreen, {
+        return onReasonChange(closure_10, {
           step,
           score,
           reason,
@@ -365,5 +212,5 @@ export default function NPSSurveyModal(surveyId) {
     obj.survey = obj2;
     return obj;
   }, items6);
-  return callback(surveyId(responseId[26]).Modal, { screens, initialRouteName: "survey" });
+  return jsx(surveyId(responseId[19]).Modal, { screens, initialRouteName: "survey" });
 }

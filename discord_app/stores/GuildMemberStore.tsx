@@ -91,9 +91,9 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
       colorString: null,
       colorStrings: null,
       colorRoleId: "backgroundColor",
-      hoistRoleId: "index",
-      iconRoleId: "Object",
-      highestRoleId: "t",
+      hoistRoleId: "PX_12",
+      iconRoleId: "y",
+      highestRoleId: "isArray",
     };
   } else {
     const iter = roles[Symbol.iterator]();

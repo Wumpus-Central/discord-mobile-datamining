@@ -96,10 +96,10 @@ export function formatMs(cpu_ms) {
   }
   return "\u2014";
 }
-export function formatCount(cache_read_input_tokens) {
+export function formatCount(errors) {
   let str = "\u2014";
-  if (Number.isFinite(cache_read_input_tokens)) {
-    str = cache_read_input_tokens.toLocaleString();
+  if (Number.isFinite(errors)) {
+    str = errors.toLocaleString();
   }
   return str;
 }

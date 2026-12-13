@@ -14,6 +14,21 @@ import ConjureDebugGitSection from "ConjureDebugGitSection.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
+function roleRow(intl34, codegen) {
+  const obj = { label: intl34, value: null, hint: null };
+  const intl = util.intl;
+  const obj2 = { count: null };
+  const obj3 = ConjureDebugFormat;
+  obj2.count = obj3.formatCount(ConjureUsageTypes.runeCount(codegen));
+  obj.value = intl.formatToPlainString(_modDef4381.yHJxuP, obj2);
+  const intl2 = util.intl;
+  const obj5 = { input: null, output: null, cacheRead: null };
+  obj5.input = ConjureDebugFormat.formatCount(codegen.input_tokens);
+  obj5.output = ConjureDebugFormat.formatCount(codegen.output_tokens);
+  obj5.cacheRead = ConjureDebugFormat.formatCount(codegen.cache_read_input_tokens);
+  obj.hint = intl2.formatToPlainString(_modDef4381.yxj1Va, obj5);
+  return React4(ConjureDebugPrimitives.DebugStatRow, obj);
+}
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
@@ -69,86 +84,18 @@ export default function ConjureDebugAgentTab(arg0) {
     obj4.value = tmp9Result.formatCount(ConjureUsageTypes.runesFromUsd(lifetime.cost_usd));
     const intl33 = util.intl;
     const obj5 = { count: null };
-    const tmp9Result44 = ConjureUsageTypes;
+    const tmp9Result24 = ConjureUsageTypes;
     obj5.count = ConjureDebugFormat.formatCount(lifetime.turns);
     obj4.hint = intl33.formatToPlainString(_modDef4381.NCdUIh, obj5);
     const items1 = [React4(ConjureDebugPrimitives.DebugStatRow, obj4), , , ,];
     const intl34 = util.intl;
-    const orchestrator = lifetime.orchestrator;
-    const tmp9Result45 = ConjureDebugFormat;
-    const obj6 = { label: intl34.string(_modDef4381.xtxP0e), value: null, hint: null };
+    items1[1] = roleRow(intl34.string(_modDef4381.xtxP0e), lifetime.orchestrator);
     const intl35 = util.intl;
-    const obj7 = { count: null };
-    const stringResult = intl34.string(_modDef4381.xtxP0e);
-    const tmp9Result46 = ConjureDebugFormat;
-    obj7.count = tmp9Result46.formatCount(ConjureUsageTypes.runeCount(orchestrator));
-    obj6.value = intl35.formatToPlainString(_modDef4381.yHJxuP, obj7);
-    const tmp9Result47 = ConjureUsageTypes;
-    const formatCountResult = ConjureDebugFormat.formatCount(orchestrator.input_tokens);
-    const tmp9Result48 = ConjureDebugFormat;
-    const tmp9Result49 = ConjureDebugFormat;
-    const formatCountResult1 = ConjureDebugFormat.formatCount(orchestrator.output_tokens);
-    const _HermesInternal4 = HermesInternal;
-    obj6.hint =
-      "" +
-      formatCountResult +
-      " in \u00B7 " +
-      formatCountResult1 +
-      " out \u00B7 " +
-      ConjureDebugFormat.formatCount(orchestrator.cache_read_input_tokens) +
-      " cache read";
-    items1[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj6);
+    items1[2] = roleRow(intl35.string(_modDef4381["9Sj3SX"]), lifetime.codegen);
     const intl36 = util.intl;
-    const codegen = lifetime.codegen;
-    const tmp9Result50 = ConjureDebugFormat;
-    const obj8 = { label: intl36.string(_modDef4381["9Sj3SX"]), value: null, hint: null };
-    const intl37 = util.intl;
-    const obj9 = { count: null };
-    const stringResult1 = intl36.string(_modDef4381["9Sj3SX"]);
-    const tmp9Result51 = ConjureDebugFormat;
-    obj9.count = tmp9Result51.formatCount(ConjureUsageTypes.runeCount(codegen));
-    obj8.value = intl37.formatToPlainString(_modDef4381.yHJxuP, obj9);
-    const tmp9Result52 = ConjureUsageTypes;
-    const formatCountResult2 = ConjureDebugFormat.formatCount(codegen.input_tokens);
-    const tmp9Result53 = ConjureDebugFormat;
-    const tmp9Result54 = ConjureDebugFormat;
-    const formatCountResult3 = ConjureDebugFormat.formatCount(codegen.output_tokens);
-    const _HermesInternal5 = HermesInternal;
-    obj8.hint =
-      "" +
-      formatCountResult2 +
-      " in \u00B7 " +
-      formatCountResult3 +
-      " out \u00B7 " +
-      ConjureDebugFormat.formatCount(codegen.cache_read_input_tokens) +
-      " cache read";
-    items1[2] = React4(ConjureDebugPrimitives.DebugStatRow, obj8);
-    const intl38 = util.intl;
-    const tmp9Result55 = ConjureDebugFormat;
-    const stringResult2 = intl38.string(_modDef4381.ANCEo3);
-    const usageOrEmptyResult = ConjureUsageTypes.usageOrEmpty(lifetime.compaction);
-    const obj10 = { label: stringResult2, value: null, hint: null };
-    const intl39 = util.intl;
-    const obj11 = { count: null };
-    const tmp9Result56 = ConjureUsageTypes;
-    const tmp9Result57 = ConjureDebugFormat;
-    obj11.count = tmp9Result57.formatCount(ConjureUsageTypes.runeCount(usageOrEmptyResult));
-    obj10.value = intl39.formatToPlainString(_modDef4381.yHJxuP, obj11);
-    const tmp9Result58 = ConjureUsageTypes;
-    const formatCountResult4 = ConjureDebugFormat.formatCount(usageOrEmptyResult.input_tokens);
-    const tmp9Result59 = ConjureDebugFormat;
-    const tmp9Result60 = ConjureDebugFormat;
-    const formatCountResult5 = ConjureDebugFormat.formatCount(usageOrEmptyResult.output_tokens);
-    const _HermesInternal6 = HermesInternal;
-    obj10.hint =
-      "" +
-      formatCountResult4 +
-      " in \u00B7 " +
-      formatCountResult5 +
-      " out \u00B7 " +
-      ConjureDebugFormat.formatCount(usageOrEmptyResult.cache_read_input_tokens) +
-      " cache read";
-    items1[3] = React4(ConjureDebugPrimitives.DebugStatRow, obj10);
+    const tmp9Result25 = ConjureDebugFormat;
+    const stringResult = intl36.string(_modDef4381.ANCEo3);
+    items1[3] = roleRow(stringResult, ConjureUsageTypes.usageOrEmpty(lifetime.compaction));
     let outcomes;
     if (status != null) {
       const agent = status.agent;
@@ -161,9 +108,9 @@ export default function ConjureDebugAgentTab(arg0) {
       const _Object = Object;
       tmp8Result6 = null;
       if (Object.keys(status.agent.outcomes).length > 0) {
-        const obj12 = { label: null, value: null };
+        const obj6 = { label: null, value: null };
         const intl2 = util.intl;
-        obj12.label = intl2.string(_modDef4381.SQHm7C);
+        obj6.label = intl2.string(_modDef4381.SQHm7C);
         const _Object2 = Object;
         const entries = Object.entries(status.agent.outcomes);
         const sorted = entries.sort((arg0, arg1) => {
@@ -175,233 +122,210 @@ export default function ConjureDebugAgentTab(arg0) {
           [tmp, tmp2] = item;
           return "" + ConjureDebugFormat.formatCount(tmp2) + " " + tmp;
         });
-        obj12.value = mapped.join(" \u00B7 ");
-        tmp8Result6 = React4(ConjureDebugPrimitives.DebugStatRow, obj12);
+        obj6.value = mapped.join(" \u00B7 ");
+        tmp8Result6 = React4(ConjureDebugPrimitives.DebugStatRow, obj6);
       }
     }
-    const obj13 = { children: null };
+    const obj7 = { children: null };
     items1[4] = tmp8Result6;
-    obj13.children = items1;
-    tmp6Result5 = timestampProducer(hasOwnProperty, obj13);
-    const tmp9Result61 = ConjureDebugFormat;
+    obj7.children = items1;
+    tmp6Result5 = timestampProducer(hasOwnProperty, obj7);
+    const tmp9Result26 = ConjureUsageTypes;
   }
   obj2.children = tmp6Result5;
   items[1] = React4(ConjureDebugPrimitives.DebugSection, obj2);
-  const obj14 = { title: null, children: null };
+  const obj8 = { title: null, children: null };
   const intl4 = util.intl;
-  obj14.title = intl4.string(_modDef4381.dZHPE5);
+  obj8.title = intl4.string(_modDef4381.dZHPE5);
   if (null == lastTurn) {
-    const obj15 = { children: null };
+    const obj9 = { children: null };
     const intl5 = util.intl;
-    obj15.children = intl5.string(_modDef4381.DfVjal);
-    let tmp8Result7 = React4(ConjureDebugPrimitives.DebugNote, obj15);
+    obj9.children = intl5.string(_modDef4381.DfVjal);
+    let tmp8Result7 = React4(ConjureDebugPrimitives.DebugNote, obj9);
   } else {
-    const intl40 = util.intl;
-    const total = lastTurn.total;
-    const obj16 = { label: intl40.string(_modDef4381["7X3i9d"]), value: null, hint: null };
-    const intl41 = util.intl;
-    const obj17 = { count: null };
-    const stringResult3 = intl40.string(_modDef4381["7X3i9d"]);
-    const tmp9Result62 = ConjureDebugFormat;
-    obj17.count = tmp9Result62.formatCount(ConjureUsageTypes.runeCount(total));
-    obj16.value = intl41.formatToPlainString(_modDef4381.yHJxuP, obj17);
-    const tmp9Result63 = ConjureUsageTypes;
-    const formatCountResult6 = ConjureDebugFormat.formatCount(total.input_tokens);
-    const tmp9Result64 = ConjureDebugFormat;
-    const tmp9Result65 = ConjureDebugFormat;
-    const formatCountResult7 = ConjureDebugFormat.formatCount(total.output_tokens);
-    const _HermesInternal7 = HermesInternal;
-    obj16.hint =
-      "" +
-      formatCountResult6 +
-      " in \u00B7 " +
-      formatCountResult7 +
-      " out \u00B7 " +
-      ConjureDebugFormat.formatCount(total.cache_read_input_tokens) +
-      " cache read";
-    const items2 = [React4(ConjureDebugPrimitives.DebugStatRow, obj16)];
-    const obj18 = { label: null, value: null };
-    const intl42 = util.intl;
-    obj18.label = intl42.string(_modDef4381["8OUg09"]);
+    const intl37 = util.intl;
+    const items2 = [roleRow(intl37.string(_modDef4381["7X3i9d"]), lastTurn.total)];
+    const obj10 = { label: null, value: null };
+    const intl38 = util.intl;
+    obj10.label = intl38.string(_modDef4381["8OUg09"]);
     let cache_hit_rate = lastTurn.cache_hit_rate;
     if (cache_hit_rate == null) {
       cache_hit_rate = ConjureUsageTypes.cacheHitRate(lastTurn.total);
-      const tmp9Result67 = ConjureUsageTypes;
+      const tmp9Result27 = ConjureUsageTypes;
     }
-    const obj19 = { children: null };
+    const obj11 = { children: null };
     const _HermesInternal = HermesInternal;
-    obj18.value = "" + Math.round(100 * cache_hit_rate) + "%";
-    items2[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj18);
-    obj19.children = items2;
-    tmp8Result7 = timestampProducer(hasOwnProperty, obj19);
-    const tmp9Result66 = ConjureDebugFormat;
+    obj10.value = "" + Math.round(100 * cache_hit_rate) + "%";
+    items2[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj10);
+    obj11.children = items2;
+    tmp8Result7 = timestampProducer(hasOwnProperty, obj11);
   }
-  obj14.children = tmp8Result7;
-  items[2] = React4(ConjureDebugPrimitives.DebugSection, obj14);
-  const obj20 = { title: null, children: null };
+  obj8.children = tmp8Result7;
+  items[2] = React4(ConjureDebugPrimitives.DebugSection, obj8);
+  const obj12 = { title: null, children: null };
   const intl6 = util.intl;
-  obj20.title = intl6.string(_modDef4381.NbRk9a);
+  obj12.title = intl6.string(_modDef4381.NbRk9a);
   if (null != lastCompaction) {
     if (null != contextCeiling) {
-      const obj21 = { children: null };
-      const obj22 = { label: null, used: null, max: null, formatValue: null };
+      const obj13 = { children: null };
+      const obj14 = { label: null, used: null, max: null, formatValue: null };
       const intl9 = util.intl;
-      obj22.label = intl9.string(_modDef4381.Kw5wiQ);
-      obj22.used = lastCompaction.tokensAfter;
-      obj22.max = contextCeiling;
-      obj22.formatValue = ConjureDebugFormat.formatCount;
-      const items3 = [React4(ConjureDebugPrimitives.DebugMeter, obj22)];
-      const obj23 = { label: null, value: null, hint: null };
+      obj14.label = intl9.string(_modDef4381.Kw5wiQ);
+      obj14.used = lastCompaction.tokensAfter;
+      obj14.max = contextCeiling;
+      obj14.formatValue = ConjureDebugFormat.formatCount;
+      const items3 = [React4(ConjureDebugPrimitives.DebugMeter, obj14)];
+      const obj15 = { label: null, value: null, hint: null };
       const intl10 = util.intl;
-      obj23.label = intl10.string(_modDef4381.mRbSns);
-      const tmp9Result68 = ConjureDebugFormat;
-      const formatCountResult8 = ConjureDebugFormat.formatCount(lastCompaction.tokensBefore);
+      obj15.label = intl10.string(_modDef4381.mRbSns);
+      const tmp9Result28 = ConjureDebugFormat;
+      const formatCountResult = ConjureDebugFormat.formatCount(lastCompaction.tokensBefore);
       const _HermesInternal2 = HermesInternal;
-      obj23.value = "" + formatCountResult8 + " \u2192 " + ConjureDebugFormat.formatCount(lastCompaction.tokensAfter);
+      obj15.value = "" + formatCountResult + " \u2192 " + ConjureDebugFormat.formatCount(lastCompaction.tokensAfter);
       const intl11 = util.intl;
-      const obj24 = { count: null, time: null };
-      const tmp9Result69 = ConjureDebugFormat;
-      obj24.count = ConjureDebugFormat.formatCount(lastCompaction.retainedMessages);
-      const tmp9Result70 = ConjureDebugFormat;
-      obj24.time = ConjureDebugFormat.formatObservedAt(lastCompaction.observedAt);
-      obj23.hint = intl11.formatToPlainString(_modDef4381.Vq3skS, obj24);
-      items3[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj23);
-      obj21.children = items3;
-      let tmp8Result11 = timestampProducer(hasOwnProperty, obj21);
-      const tmp9Result71 = ConjureDebugFormat;
+      const obj16 = { count: null, time: null };
+      const tmp9Result29 = ConjureDebugFormat;
+      obj16.count = ConjureDebugFormat.formatCount(lastCompaction.retainedMessages);
+      const tmp9Result30 = ConjureDebugFormat;
+      obj16.time = ConjureDebugFormat.formatObservedAt(lastCompaction.observedAt);
+      obj15.hint = intl11.formatToPlainString(_modDef4381.Vq3skS, obj16);
+      items3[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj15);
+      obj13.children = items3;
+      let tmp8Result11 = timestampProducer(hasOwnProperty, obj13);
+      const tmp9Result31 = ConjureDebugFormat;
     }
     const items4 = [tmp8Result11, , , ,];
     let tmp8Result8 = null;
     if (null != lastDecline) {
-      const obj25 = { label: null, value: null, critical: true, hint: null };
+      const obj17 = { label: null, value: null, critical: true, hint: null };
       const intl12 = util.intl;
-      obj25.label = intl12.string(_modDef4381["4BX5KK"]);
-      const tmp9Result72 = ConjureDebugFormat;
-      const formatCountResult9 = ConjureDebugFormat.formatCount(lastDecline.projected);
+      obj17.label = intl12.string(_modDef4381["4BX5KK"]);
+      const tmp9Result32 = ConjureDebugFormat;
+      const formatCountResult1 = ConjureDebugFormat.formatCount(lastDecline.projected);
       const _HermesInternal3 = HermesInternal;
-      obj25.value = "" + formatCountResult9 + " / " + ConjureDebugFormat.formatCount(lastDecline.threshold);
+      obj17.value = "" + formatCountResult1 + " / " + ConjureDebugFormat.formatCount(lastDecline.threshold);
       const intl13 = util.intl;
-      const obj26 = { time: null };
-      const tmp9Result73 = ConjureDebugFormat;
-      obj26.time = ConjureDebugFormat.formatObservedAt(lastDecline.observedAt);
-      obj25.hint = intl13.formatToPlainString(_modDef4381["6ngCax"], obj26);
-      tmp8Result8 = React4(ConjureDebugPrimitives.DebugStatRow, obj25);
-      const tmp9Result74 = ConjureDebugFormat;
+      const obj18 = { time: null };
+      const tmp9Result33 = ConjureDebugFormat;
+      obj18.time = ConjureDebugFormat.formatObservedAt(lastDecline.observedAt);
+      obj17.hint = intl13.formatToPlainString(_modDef4381["6ngCax"], obj18);
+      tmp8Result8 = React4(ConjureDebugPrimitives.DebugStatRow, obj17);
+      const tmp9Result34 = ConjureDebugFormat;
     }
     items4[1] = tmp8Result8;
-    const obj27 = { style: tmp.forceCompaction, children: null };
-    const obj28 = { variant: "secondary", size: "sm", text: null, disabled: null, onPress: null };
+    const obj19 = { style: tmp.forceCompaction, children: null };
+    const obj20 = { variant: "secondary", size: "sm", text: null, disabled: null, onPress: null };
     const intl14 = util.intl;
-    obj28.text = intl14.string(_modDef4381["1EiJeb"]);
-    obj28.disabled = "pending" === forceState;
-    obj28.onPress = handleForceCompaction;
-    const items5 = [React4(components_Button_Button.Button, obj28), ,];
-    let str9 = "text-muted";
+    obj20.text = intl14.string(_modDef4381["1EiJeb"]);
+    obj20.disabled = "pending" === forceState;
+    obj20.onPress = handleForceCompaction;
+    const items5 = [React4(components_Button_Button.Button, obj20), ,];
+    let str10 = "text-muted";
     if (null != tmp5) {
-      str9 = "text-muted";
+      str10 = "text-muted";
       if ("compacted" !== tmp5.outcome) {
-        str9 = "text-feedback-critical";
+        str10 = "text-feedback-critical";
       }
     }
-    const obj29 = {
+    const obj21 = {
       variant: "body-xs/normal",
-      color: str9,
+      color: str10,
       children: ConjureDebugLabels.forceCompactionStatus(forceState),
     };
-    items5[1] = React4(Text_Text.Text, obj29);
+    items5[1] = React4(Text_Text.Text, obj21);
     let pendingTurn;
     if (tmp5 != null) {
       pendingTurn = tmp5.pendingTurn;
     }
     let tmp6Result6 = null;
     if (true === pendingTurn) {
-      const obj30 = { children: null };
-      const obj31 = { variant: "critical-primary", size: "sm", text: null, onPress: null };
-      const intl43 = util.intl;
-      obj31.text = intl43.string(_modDef4381.ZxG2AI);
-      obj31.onPress = handleForceCompactionOverride;
-      const items6 = [React4(components_Button_Button.Button, obj31)];
-      const obj32 = { variant: "body-xs/normal", color: "text-muted", children: null };
-      const intl44 = util.intl;
-      obj32.children = intl44.string(_modDef4381.V73vdN);
-      items6[1] = React4(Text_Text.Text, obj32);
-      obj30.children = items6;
-      tmp6Result6 = timestampProducer(hasOwnProperty, obj30);
+      const obj22 = { children: null };
+      const obj23 = { variant: "critical-primary", size: "sm", text: null, onPress: null };
+      const intl39 = util.intl;
+      obj23.text = intl39.string(_modDef4381.ZxG2AI);
+      obj23.onPress = handleForceCompactionOverride;
+      const items6 = [React4(components_Button_Button.Button, obj23)];
+      const obj24 = { variant: "body-xs/normal", color: "text-muted", children: null };
+      const intl40 = util.intl;
+      obj24.children = intl40.string(_modDef4381.V73vdN);
+      items6[1] = React4(Text_Text.Text, obj24);
+      obj22.children = items6;
+      tmp6Result6 = timestampProducer(hasOwnProperty, obj22);
     }
     items5[2] = tmp6Result6;
-    obj27.children = items5;
-    items4[2] = timestampProducer(View, obj27);
-    const obj33 = { style: tmp.forceCompaction, children: null };
-    const obj34 = { variant: "secondary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
+    obj19.children = items5;
+    items4[2] = timestampProducer(View, obj19);
+    const obj25 = { style: tmp.forceCompaction, children: null };
+    const obj26 = { variant: "secondary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
     const intl15 = util.intl;
-    obj34.text = intl15.string(_modDef4381["5qCjBu"]);
-    let tmp25 = "pending" === restartState;
-    obj34.loading = tmp25;
-    if (!tmp25) {
-      tmp25 = turnRunning;
+    obj26.text = intl15.string(_modDef4381["5qCjBu"]);
+    let tmp26 = "pending" === restartState;
+    obj26.loading = tmp26;
+    if (!tmp26) {
+      tmp26 = turnRunning;
     }
-    obj34.disabled = tmp25;
-    obj34.onPress = handleRestartWorkspace;
-    const items7 = [React4(components_Button_Button.Button, obj34)];
-    let str11 = "text-muted";
+    obj26.disabled = tmp26;
+    obj26.onPress = handleRestartWorkspace;
+    const items7 = [React4(components_Button_Button.Button, obj26)];
+    let str12 = "text-muted";
     if (typeof restartState === "object") {
-      str11 = "text-muted";
+      str12 = "text-muted";
       if ("restarted" !== restartState.outcome) {
-        str11 = "text-feedback-critical";
+        str12 = "text-feedback-critical";
       }
     }
-    const obj35 = { variant: "body-xs/normal", accessibilityLiveRegion: "polite", color: str11, children: null };
-    const tmp9Result75 = ConjureDebugLabels;
-    obj35.children = ConjureDebugLabels.sandboxRestartStatus(restartState);
-    items7[1] = React4(Text_Text.Text, obj35);
-    obj33.children = items7;
-    items4[3] = timestampProducer(View, obj33);
-    const obj36 = { projectId };
-    items4[4] = React4(ConjureDebugGitSection.ConjureDebugRestartAgent, obj36);
-    obj20.children = items4;
-    items[3] = timestampProducer(ConjureDebugPrimitives.DebugSection, obj20);
-    const obj37 = { projectId };
-    items[4] = React4(ConjureDebugGitSection.ConjureDebugGitSection, obj37);
+    const obj27 = { variant: "body-xs/normal", accessibilityLiveRegion: "polite", color: str12, children: null };
+    const tmp9Result35 = ConjureDebugLabels;
+    obj27.children = ConjureDebugLabels.sandboxRestartStatus(restartState);
+    items7[1] = React4(Text_Text.Text, obj27);
+    obj25.children = items7;
+    items4[3] = timestampProducer(View, obj25);
+    const obj28 = { projectId };
+    items4[4] = React4(ConjureDebugGitSection.ConjureDebugRestartAgent, obj28);
+    obj12.children = items4;
+    items[3] = timestampProducer(ConjureDebugPrimitives.DebugSection, obj12);
+    const obj29 = { projectId };
+    items[4] = React4(ConjureDebugGitSection.ConjureDebugGitSection, obj29);
     if (null != session) {
-      const obj38 = { title: null, children: null };
+      const obj30 = { title: null, children: null };
       const intl16 = util.intl;
-      obj38.title = intl16.string(_modDef4381.EsSzCS);
+      obj30.title = intl16.string(_modDef4381.EsSzCS);
       let tmp6Result7 = null;
       if (null != session) {
-        const obj39 = { label: null, value: null, hint: null };
+        const obj31 = { label: null, value: null, hint: null };
         const intl17 = util.intl;
-        obj39.label = intl17.string(_modDef4381.CLXHAs);
-        obj39.value = ConjureDebugFormat.formatObservedAt(session.instance_since);
+        obj31.label = intl17.string(_modDef4381.CLXHAs);
+        obj31.value = ConjureDebugFormat.formatObservedAt(session.instance_since);
         const intl18 = util.intl;
-        obj39.hint = intl18.string(_modDef4381.UCwUEX);
-        const items8 = [React4(ConjureDebugPrimitives.DebugStatRow, obj39), , ,];
-        const obj40 = { label: null, value: null };
+        obj31.hint = intl18.string(_modDef4381.UCwUEX);
+        const items8 = [React4(ConjureDebugPrimitives.DebugStatRow, obj31), , ,];
+        const obj32 = { label: null, value: null };
         const intl19 = util.intl;
-        obj40.label = intl19.string(_modDef4381["8V8e1Z"]);
-        const tmp9Result77 = ConjureDebugFormat;
-        obj40.value = ConjureDebugFormat.formatCount(session.sockets);
-        items8[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj40);
-        const obj41 = { label: null, value: null };
+        obj32.label = intl19.string(_modDef4381["8V8e1Z"]);
+        const tmp9Result37 = ConjureDebugFormat;
+        obj32.value = ConjureDebugFormat.formatCount(session.sockets);
+        items8[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj32);
+        const obj33 = { label: null, value: null };
         const intl20 = util.intl;
-        obj41.label = intl20.string(_modDef4381["4pBzYW"]);
+        obj33.label = intl20.string(_modDef4381["4pBzYW"]);
         const intl21 = util.intl;
         const tmp2Result = _modDef4381;
-        obj41.value = intl21.string(session.turn_inflight ? tmp2Result.Wv025I : tmp2Result["7/lsFY"]);
-        items8[2] = React4(ConjureDebugPrimitives.DebugStatRow, obj41);
+        obj33.value = intl21.string(session.turn_inflight ? tmp2Result.Wv025I : tmp2Result["7/lsFY"]);
+        items8[2] = React4(ConjureDebugPrimitives.DebugStatRow, obj33);
         let tmp8Result9 = null;
         if (session.queued_messages > 0) {
-          const obj42 = { label: null, value: null };
+          const obj34 = { label: null, value: null };
           const intl22 = util.intl;
-          obj42.label = intl22.string(_modDef4381["3oUYnv"]);
-          obj42.value = ConjureDebugFormat.formatCount(session.queued_messages);
-          tmp8Result9 = React4(ConjureDebugPrimitives.DebugStatRow, obj42);
-          const tmp9Result79 = ConjureDebugFormat;
+          obj34.label = intl22.string(_modDef4381["3oUYnv"]);
+          obj34.value = ConjureDebugFormat.formatCount(session.queued_messages);
+          tmp8Result9 = React4(ConjureDebugPrimitives.DebugStatRow, obj34);
+          const tmp9Result39 = ConjureDebugFormat;
         }
-        const obj43 = { children: null };
+        const obj35 = { children: null };
         items8[3] = tmp8Result9;
-        obj43.children = items8;
-        tmp6Result7 = timestampProducer(hasOwnProperty, obj43);
-        const tmp9Result78 = ConjureDebugFormat;
+        obj35.children = items8;
+        tmp6Result7 = timestampProducer(hasOwnProperty, obj35);
+        const tmp9Result38 = ConjureDebugFormat;
       }
       const items9 = [tmp6Result7];
       let analytics;
@@ -410,12 +334,12 @@ export default function ConjureDebugAgentTab(arg0) {
       }
       let tmp8Result10 = null;
       if (null != analytics) {
-        const obj44 = { analytics: status.analytics };
-        tmp8Result10 = React4(ConjureDebugAnalytics.ConjureDebugAgentAnalyticsRows, obj44);
+        const obj36 = { analytics: status.analytics };
+        tmp8Result10 = React4(ConjureDebugAnalytics.ConjureDebugAgentAnalyticsRows, obj36);
       }
       items9[1] = tmp8Result10;
-      obj38.children = items9;
-      let tmp6Result8 = timestampProducer(ConjureDebugPrimitives.DebugSection, obj38);
+      obj30.children = items9;
+      let tmp6Result8 = timestampProducer(ConjureDebugPrimitives.DebugSection, obj30);
     } else {
       let analytics1;
       if (status != null) {
@@ -426,53 +350,53 @@ export default function ConjureDebugAgentTab(arg0) {
     items[5] = tmp6Result8;
     let tmp6Result9 = null;
     if (null != limits) {
-      const obj45 = { title: null, children: null };
+      const obj37 = { title: null, children: null };
       const intl23 = util.intl;
-      obj45.title = intl23.string(_modDef4381["LEIhp/"]);
-      const obj46 = { label: null, value: null };
+      obj37.title = intl23.string(_modDef4381["LEIhp/"]);
+      const obj38 = { label: null, value: null };
       const intl24 = util.intl;
-      obj46.label = intl24.string(_modDef4381.IlDBN3);
-      obj46.value = ConjureDebugFormat.formatCount(limits.max_subagent_iterations);
-      const items10 = [React4(ConjureDebugPrimitives.DebugStatRow, obj46), , , , ,];
-      const obj47 = { label: null, value: null };
+      obj38.label = intl24.string(_modDef4381.IlDBN3);
+      obj38.value = ConjureDebugFormat.formatCount(limits.max_subagent_iterations);
+      const items10 = [React4(ConjureDebugPrimitives.DebugStatRow, obj38), , , , ,];
+      const obj39 = { label: null, value: null };
       const intl25 = util.intl;
-      obj47.label = intl25.string(_modDef4381["ZdzKR+"]);
+      obj39.label = intl25.string(_modDef4381["ZdzKR+"]);
       const intl26 = util.intl;
-      const obj48 = { count: null };
-      const tmp9Result80 = ConjureDebugFormat;
-      obj48.count = ConjureDebugFormat.formatCount(limits.context_window_tokens);
-      obj47.value = intl26.formatToPlainString(_modDef4381.yHJxuP, obj48);
-      items10[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj47);
-      const obj49 = { label: null, value: null };
+      const obj40 = { count: null };
+      const tmp9Result40 = ConjureDebugFormat;
+      obj40.count = ConjureDebugFormat.formatCount(limits.context_window_tokens);
+      obj39.value = intl26.formatToPlainString(_modDef4381.yHJxuP, obj40);
+      items10[1] = React4(ConjureDebugPrimitives.DebugStatRow, obj39);
+      const obj41 = { label: null, value: null };
       const intl27 = util.intl;
-      obj49.label = intl27.string(_modDef4381.cIhN2W);
+      obj41.label = intl27.string(_modDef4381.cIhN2W);
       const intl28 = util.intl;
-      const obj50 = { count: null };
-      const tmp9Result81 = ConjureDebugFormat;
-      obj50.count = ConjureDebugFormat.formatCount(limits.per_turn_max_output_tokens);
-      obj49.value = intl28.formatToPlainString(_modDef4381.yHJxuP, obj50);
-      items10[2] = React4(ConjureDebugPrimitives.DebugStatRow, obj49);
-      const obj51 = { label: null, value: null };
+      const obj42 = { count: null };
+      const tmp9Result41 = ConjureDebugFormat;
+      obj42.count = ConjureDebugFormat.formatCount(limits.per_turn_max_output_tokens);
+      obj41.value = intl28.formatToPlainString(_modDef4381.yHJxuP, obj42);
+      items10[2] = React4(ConjureDebugPrimitives.DebugStatRow, obj41);
+      const obj43 = { label: null, value: null };
       const intl29 = util.intl;
-      obj51.label = intl29.string(_modDef4381["+fOn/q"]);
-      const tmp9Result82 = ConjureDebugFormat;
-      obj51.value = ConjureDebugFormat.formatCount(limits.max_user_message_chars);
-      items10[3] = React4(ConjureDebugPrimitives.DebugStatRow, obj51);
-      const obj52 = { label: null, value: null };
+      obj43.label = intl29.string(_modDef4381["+fOn/q"]);
+      const tmp9Result42 = ConjureDebugFormat;
+      obj43.value = ConjureDebugFormat.formatCount(limits.max_user_message_chars);
+      items10[3] = React4(ConjureDebugPrimitives.DebugStatRow, obj43);
+      const obj44 = { label: null, value: null };
       const intl30 = util.intl;
-      obj52.label = intl30.string(_modDef4381.kIHga0);
-      const tmp9Result83 = ConjureDebugFormat;
-      obj52.value = ConjureDebugFormat.formatCount(limits.max_build_attempts);
-      items10[4] = React4(ConjureDebugPrimitives.DebugStatRow, obj52);
-      const obj53 = { label: null, value: null };
+      obj44.label = intl30.string(_modDef4381.kIHga0);
+      const tmp9Result43 = ConjureDebugFormat;
+      obj44.value = ConjureDebugFormat.formatCount(limits.max_build_attempts);
+      items10[4] = React4(ConjureDebugPrimitives.DebugStatRow, obj44);
+      const obj45 = { label: null, value: null };
       const intl31 = util.intl;
-      obj53.label = intl31.string(_modDef4381.Iw03yW);
-      const tmp9Result84 = ConjureDebugFormat;
-      obj53.value = ConjureDebugFormat.formatCount(limits.max_session_attempts);
-      items10[5] = React4(ConjureDebugPrimitives.DebugStatRow, obj53);
-      obj45.children = items10;
-      tmp6Result9 = timestampProducer(ConjureDebugPrimitives.DebugSection, obj45);
-      const tmp9Result85 = ConjureDebugFormat;
+      obj45.label = intl31.string(_modDef4381.Iw03yW);
+      const tmp9Result44 = ConjureDebugFormat;
+      obj45.value = ConjureDebugFormat.formatCount(limits.max_session_attempts);
+      items10[5] = React4(ConjureDebugPrimitives.DebugStatRow, obj45);
+      obj37.children = items10;
+      tmp6Result9 = timestampProducer(ConjureDebugPrimitives.DebugSection, obj37);
+      const tmp9Result45 = ConjureDebugFormat;
     }
     items[6] = tmp6Result9;
     obj.children = items;
@@ -480,9 +404,9 @@ export default function ConjureDebugAgentTab(arg0) {
   }
   if (null != contextCeiling) {
     const intl8 = util.intl;
-    const obj54 = { ceiling: ConjureDebugFormat.formatCount(contextCeiling) };
-    let formatToPlainStringResult = intl8.formatToPlainString(_modDef4381.GMLCNv, obj54);
-    const tmp9Result86 = ConjureDebugFormat;
+    const obj46 = { ceiling: ConjureDebugFormat.formatCount(contextCeiling) };
+    let formatToPlainStringResult = intl8.formatToPlainString(_modDef4381.GMLCNv, obj46);
+    const tmp9Result46 = ConjureDebugFormat;
   } else {
     const intl7 = util.intl;
     formatToPlainStringResult = intl7.string(_modDef4381.s0U5Fv);

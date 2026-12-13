@@ -70,7 +70,7 @@ let closure_11 = async function _fetchAccountLinkingCampaignDetectableApps(arg0)
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -151,7 +151,7 @@ let closure_12 = async function _fetchAccountLinkingCampaigns() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -283,7 +283,7 @@ let closure_12 = async function _fetchAccountLinkingCampaigns() {
   }
 };
 let closure_6 = fn(7671).AccountLinkingCampaignEndpoints;
-const set = new Set(Object.values(fn(15694).DetectableAppNames));
+const set = new Set(Object.values(fn(15695).DetectableAppNames));
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/application_account_linking/AccountLinkingCampaignActionCreators.tsx",

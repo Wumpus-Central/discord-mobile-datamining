@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/quests/native/openQuestAccess
 
 export default function openQuestAccessSuspendedBottomSheet() {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(17264, dependencyMap.paths),
+    asyncRequireImpl(17265, dependencyMap.paths),
     QuestAccessSuspendedBottomSheet,
     {},
   );

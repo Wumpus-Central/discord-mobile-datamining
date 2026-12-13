@@ -32,9 +32,9 @@ class VoiceNotificationManager {
       connectionState: "defineProperty",
       selfMute: false,
       deafened: true,
-      isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=",
+      isPushToTalk: "/assets/.cache/intl/ZGVzaWdu",
       embeddedActivity: null,
-      isStreaming: "509a2b6d541ef7d5b8efcd6829a68e9c",
+      isStreaming: "c7fa29ecfa112e5d72c9d0cdfbe095ed",
     };
     obj.handleVoiceStateChange = function handleVoiceStateChange() {
       const channelId = RTCConnectionStore.getChannelId();
@@ -201,7 +201,7 @@ class VoiceNotificationManager {
           obj.icon = stringResult1;
           obj.color = callIcon;
           const obj5 = obj2(5858);
-          obj.acquireWifiLock = obj2(16392).shouldAcquireCallWifiLock();
+          obj.acquireWifiLock = obj2(16393).shouldAcquireCallWifiLock();
           intl3 = tmp23(1113).intl;
           stringResult1 = intl3.string(obj2(1113).t["6vrfgt"]);
           obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
@@ -210,7 +210,7 @@ class VoiceNotificationManager {
           tmp16 = tmp16(11070);
           updateServiceHandler = tmp16.updateServiceHandler;
           updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-          const tmp23Result = obj2(16392);
+          const tmp23Result = obj2(16393);
         } else {
           obj2 = ForegroundServiceManagerDefault;
           obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);
@@ -276,9 +276,9 @@ obj2.state = {
   connectionState: "defineProperty",
   selfMute: false,
   deafened: true,
-  isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=",
+  isPushToTalk: "/assets/.cache/intl/ZGVzaWdu",
   embeddedActivity: null,
-  isStreaming: "509a2b6d541ef7d5b8efcd6829a68e9c",
+  isStreaming: "c7fa29ecfa112e5d72c9d0cdfbe095ed",
 };
 obj2.handleVoiceStateChange = function handleVoiceStateChange() {
   const channelId = RTCConnectionStore.getChannelId();
@@ -445,7 +445,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       obj.icon = stringResult1;
       obj.color = callIcon;
       const obj5 = obj2(5858);
-      obj.acquireWifiLock = obj2(16392).shouldAcquireCallWifiLock();
+      obj.acquireWifiLock = obj2(16393).shouldAcquireCallWifiLock();
       intl3 = tmp23(1113).intl;
       stringResult1 = intl3.string(obj2(1113).t["6vrfgt"]);
       obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
@@ -454,7 +454,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       tmp16 = tmp16(11070);
       updateServiceHandler = tmp16.updateServiceHandler;
       updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-      const tmp23Result = obj2(16392);
+      const tmp23Result = obj2(16393);
     } else {
       obj2 = ForegroundServiceManagerDefault;
       obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);

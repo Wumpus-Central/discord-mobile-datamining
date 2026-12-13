@@ -14,22 +14,22 @@ let size = {
   x: "t",
   y: "Symbol",
   width: "color",
-  height: "__packager_asset",
+  height: "id",
   screenOrientation: fn(8983).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
-  isInitialized: "<string:1070512209>",
-  isVisible: "fill",
+  hasUserInteractedSinceOrientationChange: 1906,
+  isInitialized: 35840,
+  isVisible: 2068861184,
 };
 obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
   y: "Symbol",
   width: "color",
-  height: "__packager_asset",
+  height: "id",
   screenOrientation: fn(8983).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
-  isInitialized: "<string:1070512209>",
-  isVisible: "fill",
+  hasUserInteractedSinceOrientationChange: 1906,
+  isInitialized: 35840,
+  isVisible: 2068861184,
 };
 obj[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;

@@ -54,8 +54,8 @@ export default noop.memo(function GuildsBarWaterwheelsButton() {
     styles: guildsBarAnimatedWrapperStyles,
     overState: "y",
     config: memo,
-    label: true,
-    expandedChildren: "text-subtle",
+    label: null,
+    expandedChildren: "active",
     children: null,
   };
   const intl = util.intl;

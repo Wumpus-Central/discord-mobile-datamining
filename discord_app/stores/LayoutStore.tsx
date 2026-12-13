@@ -22,7 +22,7 @@ obj[OverlayWidgets.GUILDS] = {
   dragAnywhere: false,
   layoutPolicy: fn(15649).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "action" },
+    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "keys" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -35,7 +35,7 @@ let obj2 = {
   dragAnywhere: false,
   layoutPolicy: fn(15649).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "action" },
+    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "keys" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -74,7 +74,7 @@ obj[OverlayWidgets.VOICE] = {
   dragAnywhere: true,
   layoutPolicy: fn(15649).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "fill", right: "IconComponent" },
+    anchor: { left: 0.011, top: 0.011, bottom: "color", right: "typeName" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -87,7 +87,7 @@ let obj4 = {
   dragAnywhere: true,
   layoutPolicy: fn(15649).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "fill", right: "IconComponent" },
+    anchor: { left: 0.011, top: 0.011, bottom: "color", right: "typeName" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -437,7 +437,7 @@ prototype["initialize"] = function initialize(layouts) {
                 defaultSettings = tmp21.defaultSettings;
               }
               if (null == defaultSettings) {
-                return { v: "fill" };
+                return { v: "isArray" };
               } else {
                 obj = {};
                 const merged = Object.assign(defaultSettings);

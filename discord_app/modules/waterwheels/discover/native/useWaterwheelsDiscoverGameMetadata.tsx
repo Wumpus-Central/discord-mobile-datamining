@@ -45,7 +45,7 @@ export default function useWaterwheelsDiscoverGameMetadata(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -100,7 +100,7 @@ export default function useWaterwheelsDiscoverGameMetadata(arg0, arg1) {
               tmp38(c1);
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp38) {
           if (tmp5 === c3) {

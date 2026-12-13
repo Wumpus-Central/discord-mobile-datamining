@@ -111,7 +111,7 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
   let tmp28Result = requiresParentalConsent;
   if (requiresParentalConsent) {
     const obj13 = { style: tmp.warning, text: ageSpecificText1 };
-    tmp28Result = closure_6(tmp3(16946), obj13);
+    tmp28Result = closure_6(tmp3(16947), obj13);
   }
   items4[1] = tmp28Result;
   items4[2] = closure_6(otherUser(5762).Text, {

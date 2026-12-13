@@ -61,7 +61,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
       blurAnimatedProps,
       showBlur,
     };
-    items = [closure_7(tmp(15765), obj3)];
+    items = [closure_7(tmp(15766), obj3)];
     const obj4 = { style: contentAnimatedStyle, children: null };
     const obj5 = { user, guildId: null, backgroundColor: null, disableStatus: true };
     let guildId;

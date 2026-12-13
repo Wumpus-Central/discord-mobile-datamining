@@ -45,11 +45,7 @@ export default noop.memo(function LaunchPadMembers() {
         }
       }
     }
-    return {
-      channelId: "color",
-      type:
-        -310322263320615950000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
-    };
+    return { channelId: "color", type: -1370422365 };
   });
   if ("private" === stateFromStoresObject.type) {
     let obj2 = { style: tmp.wrapper, children: null };

@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(18051, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(18052, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -313,13 +313,7 @@ let closure_13 = {
   "300 × 300": { width: 300, height: 300 },
   "340 × 120": { width: 340, height: 120 },
 };
-let closure_14 = {
-  "Asset's own": "colors",
-  "1/1": "16/9",
-  "16/9": "stopRequested",
-  "4/3": "detectableGamesEtag",
-  "9/16": "woman_factory_worker_dark_skin_tone",
-};
+let closure_14 = { "Asset's own": "colors", "1/1": false, "16/9": false, "4/3": false, "9/16": false };
 let items = [
   "Asset default",
   "center",
@@ -334,10 +328,10 @@ let items = [
 ];
 let obj = {
   "Asset default": "colors",
-  Transparent: true,
-  "Opaque #5865f2": true,
-  "Translucent #5865f280": true,
-  "Translucent red #ff000080": true,
+  Transparent: false,
+  "Opaque #5865f2": false,
+  "Translucent #5865f280": false,
+  "Translucent red #ff000080": false,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5244);

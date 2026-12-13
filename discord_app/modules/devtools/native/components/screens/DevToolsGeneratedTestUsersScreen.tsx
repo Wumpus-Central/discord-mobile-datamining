@@ -37,7 +37,7 @@ function PoolIdInput(onSubmit) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -217,21 +217,21 @@ let items = [
   fn(12433).UserIcon,
   fn(10886).ShieldIcon,
   fn(12614).GiftIcon,
-  fn(17786).AchievementsIcon,
+  fn(17787).AchievementsIcon,
   fn(12615).PiggyBankIcon,
-  fn(17788).TreehouseIcon,
+  fn(17789).TreehouseIcon,
   fn(12320).SpeedometerIcon,
-  fn(17790).CompassIcon,
-  fn(15989).SignPostIcon,
-  fn(17792).CarIcon,
-  fn(17794).TrainIcon,
-  fn(17796).TeacupIcon,
-  fn(17798).InventoryIcon,
+  fn(17791).CompassIcon,
+  fn(15990).SignPostIcon,
+  fn(17793).CarIcon,
+  fn(17795).TrainIcon,
+  fn(17797).TeacupIcon,
+  fn(17799).InventoryIcon,
   fn(11179).FoodIcon,
-  fn(17800).BurgerIcon,
-  fn(17802).MagicDoorIcon,
-  fn(17804).PawPrintIcon,
-  fn(17806).RecordPlayerIcon,
+  fn(17801).BurgerIcon,
+  fn(17803).MagicDoorIcon,
+  fn(17805).PawPrintIcon,
+  fn(17807).RecordPlayerIcon,
   fn(10750).SettingsIcon,
 ];
 const createStyles = fn(5244);
@@ -271,7 +271,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -302,7 +302,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c2 = tmp;

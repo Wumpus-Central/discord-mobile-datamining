@@ -277,7 +277,7 @@ function GuildProfileFields(user) {
   obj7.onChange = function onChange(nickname) {
     return UserProfileSettingsActionCreators.setPendingChanges({ guildId: id, nickname });
   };
-  const tmp13 = id(16632);
+  const tmp13 = id(16633);
   obj7.placeholder = id(5299).getName(user);
   obj7.maxLength = maxLength;
   let tmp15 = !canEditNickname;
@@ -337,7 +337,7 @@ function GuildProfileFields(user) {
   obj8.placeholder = str2;
   obj8.maxLength = maxLength2;
   obj8.disabled = disabled;
-  items2[1] = closure_15(id(16632), obj8);
+  items2[1] = closure_15(id(16633), obj8);
   let tmp12Result = null;
   if (result) {
     const obj9 = {
@@ -389,8 +389,8 @@ function GuildProfileFields(user) {
     obj9.placeholder = str4;
     obj9.maxLength = bioMaxLength;
     obj9.disabled = disabled;
-    tmp12Result = closure_15(tmp8(16632), obj9);
-    const tmp8Result4 = tmp8(16632);
+    tmp12Result = closure_15(tmp8(16633), obj9);
+    const tmp8Result4 = tmp8(16633);
   }
   items2[2] = tmp12Result;
   obj6.children = items2;
@@ -487,5 +487,5 @@ export default function UserProfileEditorV2MainPage(arg0) {
     }
     return tmp14;
   }
-  tmp6 = stateFromStores1(16644)(stateFromStores1);
+  tmp6 = stateFromStores1(16645)(stateFromStores1);
 }

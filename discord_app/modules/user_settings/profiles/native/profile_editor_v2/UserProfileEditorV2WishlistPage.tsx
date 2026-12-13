@@ -32,10 +32,10 @@ function WishlistContent(userId) {
     let obj2 = { containerWidth: width, sidePadding: 0 };
     tmp5 = obj2;
   }
-  const tmp4 = editingDisabled(15784);
-  ({ cardWidth: c4, rowWidth } = editingDisabled(15784)(tmp5));
+  const tmp4 = editingDisabled(15785);
+  ({ cardWidth: c4, rowWidth } = editingDisabled(15785)(tmp5));
   let WishlistEmptyState = _require;
-  const tmp4Result = editingDisabled(15784)(tmp5);
+  const tmp4Result = editingDisabled(15785)(tmp5);
   items = [wishlist];
   let items1 = [userId];
   stateFromStores = require("initialize").useStateFromStores(
@@ -106,7 +106,7 @@ function WishlistContent(userId) {
       const result = UserProfileAnalyticsUtils.trackUserProfileWishlistAction(obj2);
       const obj4 = { wishlistId: stateFromStores, analyticsLocations, isUserProfileEditingRefresh: true };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(15966, dependencyMap.paths),
+        asyncRequireImpl(15967, dependencyMap.paths),
         "EditWishlistActionSheet",
         obj4,
       );
@@ -123,7 +123,7 @@ function WishlistContent(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ function WishlistContent(userId) {
     }
   }
   if (0 === memo.length) {
-    WishlistEmptyState = WishlistEmptyState(15957).WishlistEmptyState;
+    WishlistEmptyState = WishlistEmptyState(15958).WishlistEmptyState;
     obj = {};
     closure_12(WishlistEmptyState, obj);
   } else {

@@ -39,7 +39,7 @@ class AuthManager extends tmp3 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -77,8 +77,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18279).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18279);
+          const result = applyArgumentsResult(18280).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18280);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;

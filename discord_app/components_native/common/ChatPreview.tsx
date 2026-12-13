@@ -285,9 +285,9 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "String",
           shouldInitialScroll: "t",
-          animated: "Select a guild channel first",
-          scrollPosition: "critical",
-          focusTargetId: null,
+          animated: 0,
+          scrollPosition: 0,
+          focusTargetId: 0,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
@@ -365,9 +365,9 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "/assets/design/components/Icon/native/redesign/generated/images",
-        selectedChannelId: 24,
-        tapLinkData: 24,
+        messageChannel: null,
+        selectedChannelId: null,
+        tapLinkData: "M3.00002 13V12H2.00001V13H3.00002Z",
       };
       channel = applyArgumentsResult.props.channel;
       obj2.messageChannel = channel;

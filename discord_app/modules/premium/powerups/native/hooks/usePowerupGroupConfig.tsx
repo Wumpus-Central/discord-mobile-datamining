@@ -35,7 +35,7 @@ export default function usePowerupGroupConfig(arg0, arg1) {
         image: null,
         disabledReason: null,
         badge: "JSON",
-        forceStaticImages: "no-hide-descendants",
+        forceStaticImages: "JSON",
       };
       const intl = util.intl;
       obj2.title = intl.string(_modDef2913.KC9HRW);

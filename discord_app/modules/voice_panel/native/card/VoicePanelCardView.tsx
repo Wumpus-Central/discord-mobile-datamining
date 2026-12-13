@@ -398,7 +398,7 @@ const VoicePanelConstants = fn(11684);
   VOICE_PANEL_CHUNK_DIVISOR,
 } = VoicePanelConstants);
 const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20048).VoicePanelPIPModes;
+let VoicePanelPIPModes = fn(20056).VoicePanelPIPModes;
 const EDGE_GUTTER = fn(11687).EDGE_GUTTER;
 const isUserParticipant = fn(5447).isUserParticipant;
 const jsx = fn(21).jsx;

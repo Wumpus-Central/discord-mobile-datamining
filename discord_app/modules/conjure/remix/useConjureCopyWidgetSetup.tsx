@@ -80,7 +80,7 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
               v1();
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           c4 = tmp;

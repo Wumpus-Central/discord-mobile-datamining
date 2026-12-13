@@ -25,7 +25,7 @@ import MemoryRouter from "../../_runtime/14585_MemoryRouter.js";
 import RouteManagerDefault from "../modules/routing/RouteManager.tsx";
 import DiscordGestureHandlerRootViewDefault from "../modules/gesture_handler/native/DiscordGestureHandlerRootView.android.tsx";
 import MainNavigationLoggerDefault from "../modules/main_tabs_v2/helpers/MainNavigationLogger.tsx";
-import ReanimatedScreenProvider from "../../_runtime/16542_ReanimatedScreenProvider.js";
+import ReanimatedScreenProvider from "../../_runtime/16543_ReanimatedScreenProvider.js";
 import RootThemeContextProvider from "../modules/themes/RootThemeContextProvider.native.tsx";
 import AccessibilityPreferencesContextProviderDefault from "../modules/a11y/native/AccessibilityPreferencesContextProvider.native.tsx";
 import ErrorBoundaryDefault from "ErrorBoundary.tsx";
@@ -225,7 +225,7 @@ let result = module_1659.configureReanimatedLogger({ level: fn(1659).ReanimatedL
 try {
   fn(5690).enableFreeze();
   let obj6 = fn(5690);
-  let obj8 = { useTrackNavigatorScreenImpression: fn(16539).useTrackNavigatorScreenImpression };
+  let obj8 = { useTrackNavigatorScreenImpression: fn(16540).useTrackNavigatorScreenImpression };
   fn(7406).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = {
@@ -235,7 +235,7 @@ try {
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
-    const requestGatewaySocket = appEntryKey(16541).useRequestGatewaySocket("AppContainer:" + appEntryKey);
+    const requestGatewaySocket = appEntryKey(16542).useRequestGatewaySocket("AppContainer:" + appEntryKey);
     const effect = noop.useEffect(() => {
       if (!c23) {
         items = [closure_24, RNScreensTurboModule.RNScreensTurboModule];
@@ -267,8 +267,8 @@ try {
       }
       const obj = appEntryKey(1381);
     }, []);
-    let obj = appEntryKey(16541);
-    const riveAppStatePlaybackExperiment = appEntryKey(18219).useRiveAppStatePlaybackExperiment("AppContainer");
+    let obj = appEntryKey(16542);
+    const riveAppStatePlaybackExperiment = appEntryKey(18220).useRiveAppStatePlaybackExperiment("AppContainer");
     closure_129_0 = riveAppStatePlaybackExperiment;
     items = [riveAppStatePlaybackExperiment];
     const memo = noop.useMemo(() => {

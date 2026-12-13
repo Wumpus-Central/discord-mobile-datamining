@@ -136,8 +136,8 @@ const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureQu
 export default function ConjureQueuedSheet(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_11();
-  const conjureQueuedMessages = projectId(19264).useConjureQueuedMessages(projectId);
-  let obj = projectId(19264);
+  const conjureQueuedMessages = projectId(19273).useConjureQueuedMessages(projectId);
+  let obj = projectId(19273);
   items = [UserStore];
   importDefault = projectId(504).useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
@@ -148,7 +148,7 @@ export default function ConjureQueuedSheet(projectId) {
     return id;
   });
   const obj2 = projectId(504);
-  dependencyMap = projectId(19264).useConjureQueuedSteerable(projectId);
+  dependencyMap = projectId(19273).useConjureQueuedSteerable(projectId);
   closure_3 = tmp4;
   const items1 = [0 === conjureQueuedMessages.length];
   const effect = noop.useEffect(() => {

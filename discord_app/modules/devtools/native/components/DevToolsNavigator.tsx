@@ -65,8 +65,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
     }),
     ,
   ];
-  let merged = Object.assign(tmp(17777).DevToolsScreens);
-  let merged1 = Object.assign(tmp(17777).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(17778).DevToolsScreens);
+  let merged1 = Object.assign(tmp(17778).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp] = item;
