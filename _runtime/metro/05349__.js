@@ -7,7 +7,7 @@ import noop from "module_19" /* 19 */;
 let deps = Symbol("UNINITIALIZED");
 
 export function useDisposableMemo(fn2, _temp, items, current2) {
-  const obj = { value: "isArray", deps, pendingDisposal: "50%" };
+  const obj = { value: "isArray", deps, pendingDisposal: null };
   const tmp2 = React(obj);
   closure_0 = tmp2;
   const obj2 = React(_temp);

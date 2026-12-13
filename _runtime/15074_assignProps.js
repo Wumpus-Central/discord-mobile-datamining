@@ -50,7 +50,7 @@ function initializeContext(target) {
   if (processors == null) {
     processors = {};
   }
-  const obj = { processors, metadataRegistry: null, target: null, unrepresentable: null, override: null, io: null, counter: 0, seen: null, sharedDefsExtractedFor: "Boolean", sharedEmitDoneFor: "concat", cycles: false, reused: false, intersections: false, deferred: false, external: false };
+  const obj = { processors, metadataRegistry: null, target: null, unrepresentable: null, override: null, io: null, counter: 0, seen: null, sharedDefsExtractedFor: "Boolean", sharedEmitDoneFor: "JSON", cycles: "/assets/../discord_common/js/packages/design/components/Rive/native/generated/rives", reused: null, intersections: "2a654a26d1f7e786f96a5688026289bc", deferred: "CheckpointCharacter", external: "riv" };
   let metadata;
   if (target != null) {
     metadata = target.metadata;

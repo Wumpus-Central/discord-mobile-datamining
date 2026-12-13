@@ -1,7 +1,11 @@
 // === Module 16290: ? ===
 
 // Module 16290
-import _mod16276 from "module_16276" /* 16276 */;
+import _mod16274 from "module_16274" /* 16274 */;
+import _mod16291 from "module_16291" /* 16291 */;
 
+let closure_2 = _mod16274({}.hasOwnProperty);
 
-export default (arg0) => Object(_mod16276(arg0));
+export default Object.hasOwn || (function hasOwn(arg0, arg1) {
+  return closure_2(_mod16291(arg0), arg1);
+});

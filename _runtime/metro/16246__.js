@@ -1,7 +1,10 @@
 // === Module 16246: ? ===
 
 // Module 16246
+const require = globalThis.__r;
 
-export function shouldPolyfill() {
-  return !("supportedValuesOf" in Intl);
-}
+const require = arg1;
+const dependencyMap = arg6;
+
+export const shouldPolyfill = require("module_16247").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

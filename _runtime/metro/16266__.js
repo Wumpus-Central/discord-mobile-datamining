@@ -1,83 +1,80 @@
 // === Module 16266: ? ===
 
 // Module 16266
-let _globalThis = typeof globalThis === "object";
-if (typeof globalThis === "object") {
-  _globalThis = globalThis;
-}
-let tmp = _globalThis;
-if (_globalThis) {
-  const _Math = Math;
-  tmp = _globalThis.Math === Math;
-}
-if (tmp) {
-  tmp = _globalThis;
-}
-if (!tmp) {
-  const _window = window;
-  let _window2 = typeof window === "object";
-  if (typeof window === "object") {
-    _window2 = window;
-  }
-  let tmp2 = _window2;
-  if (_window2) {
-    const _Math2 = Math;
-    tmp2 = _window2.Math === Math;
-  }
-  if (tmp2) {
-    tmp2 = _window2;
-  }
-  tmp = tmp2;
-}
-if (!tmp) {
-  const _self = self;
-  let _self2 = typeof self === "object";
-  if (typeof self === "object") {
-    _self2 = self;
-  }
-  let tmp3 = _self2;
-  if (_self2) {
-    const _Math3 = Math;
-    tmp3 = _self2.Math === Math;
-  }
-  if (tmp3) {
-    tmp3 = _self2;
-  }
-  tmp = tmp3;
-}
-if (!tmp) {
-  let tmp5 = typeof global === "object";
-  if (typeof global === "object") {
-    tmp5 = global;
-  }
-  let tmp6 = tmp5;
-  if (tmp5) {
-    const _Math4 = Math;
-    tmp6 = tmp5.Math === Math;
-  }
-  if (tmp6) {
-    tmp6 = tmp5;
-  }
-  tmp = tmp6;
-}
-if (!tmp) {
-  let self = typeof this === "object";
-  if (typeof this === "object") {
-    self = this;
-  }
-  let tmp7 = self;
-  if (self) {
-    const _Math5 = Math;
-    tmp7 = self.Math === Math;
-  }
-  if (tmp7) {
-    tmp7 = self;
-  }
-  tmp = tmp7;
-}
-if (!tmp) {
-  const _Function = Function;
-  tmp = Function("return this")();
-}
+import _mod16267 from "module_16267" /* 16267 */;
+import _mod16268 from "module_16268" /* 16268 */;
+import _mod16269 from "module_16269" /* 16269 */;
+import _mod16306 from "module_16306" /* 16306 */;
+import _mod16307 from "module_16307" /* 16307 */;
+import _mod16323 from "module_16323" /* 16323 */;
+import _mod16324 from "module_16324" /* 16324 */;
 
-export default tmp;
+
+export default (dontCallGetSet, obj) => {
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16267;
+  if (_global) {
+    let prototype = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = _mod16268(target, {});
+      }
+      prototype = tmp4;
+    } else {
+      prototype = tmp4;
+      if (tmp4) {
+        prototype = _mod16267[target].prototype;
+      }
+    }
+  }
+  if (prototype) {
+    for (const key10024 in arg1) {
+      let tmp21 = arg1[key10024];
+      if (arg0.dontCallGetSet) {
+        obj = _mod16269;
+        let iter = obj.f(prototype, key10024);
+        value = iter;
+        if (iter) {
+          value = iter.value;
+        }
+        let tmp7 = value;
+      } else {
+        tmp7 = prototype[key10024];
+      }
+      let sum = key10024;
+      let tmp12 = _mod16306;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp12(sum, arg0.forced)) {
+        if (undefined !== tmp7) {
+          if (typeof tmp21 === typeof tmp7) {
+            continue;
+          } else {
+            let tmp22 = _mod16307(tmp21, tmp7);
+          }
+        }
+        continue;
+      }
+      let sham = arg0.sham;
+      if (!sham) {
+        let sham2 = tmp7;
+        if (tmp7) {
+          sham2 = tmp7.sham;
+        }
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp14 = _mod16323(tmp21, "sham", true);
+      }
+      let tmp19 = _mod16324(prototype, key10024, tmp21, arg0);
+      continue;
+    }
+  }
+};
