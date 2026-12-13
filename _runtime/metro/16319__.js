@@ -1,3 +1,11 @@
 // _runtime/metro/16319__.js
+import _mod16292 from "16292__.js";
 
-export const f = Object.getOwnPropertySymbols;
+export default (arg0) => {
+  if (_mod16292(arg0)) {
+    return arg0;
+  } else {
+    const tmp5 = new TypeError(String(arg0) + " is not an object");
+    throw tmp5;
+  }
+};

@@ -17,7 +17,7 @@ let closure_4 = async function _nitroFetch(arg0) {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

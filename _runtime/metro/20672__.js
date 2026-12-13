@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "c993344d8197e11d62f0d0a7ef753412",
-  name: "BoostGemOutlineIcon",
+  hash: "e34464fbaad016de0cccce358d754f22",
+  name: "ic_overflow_android",
   type: "png",
 });

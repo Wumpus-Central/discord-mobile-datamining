@@ -90,7 +90,7 @@ closure_1 = asyncGeneratorStep(async (arg0, arg1) => {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {

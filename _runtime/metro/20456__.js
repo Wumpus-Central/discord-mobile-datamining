@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/avatar/images",
-  width: 1024,
-  height: 1024,
-  scales: [1],
-  hash: "b225c92c2deab096557ce9aefaa47ba0",
-  name: "defaultAvatar2",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "71edbf43dc7b4d94780b9aa2b20aeca2",
+  name: "ArrowsLeftRightIcon",
   type: "png",
 });

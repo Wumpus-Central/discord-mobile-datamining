@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3, 4],
-  hash: "f8e89715670578a15207ba63137bbded",
-  name: "airplay",
+  hash: "4d740f655500daa7dbc22677153114f7",
+  name: "stream",
   type: "png",
 });

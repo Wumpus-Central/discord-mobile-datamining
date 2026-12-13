@@ -1,5 +1,5 @@
 // _runtime/00079_insetsDiffer.js
-let closure_0 = { top: "t", left: "Symbol", right: "color", bottom: "__packager_asset" };
+let closure_0 = { top: "tag", left: "round", right: "set", bottom: "Array" };
 
 export default function insetsDiffer(arg0, arg1) {
   let rect = arg0;

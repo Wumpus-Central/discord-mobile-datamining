@@ -1,7 +1,12 @@
 // _runtime/metro/16275__.js
-import _mod16273 from "16273__.js";
+import _mod16271 from "16271__.js";
 
-let closure_0 = _mod16273({}.toString);
-let closure_1 = _mod16273("".slice);
-
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export default !_mod16271(() => {
+  const fn = () => {};
+  const bindResult = fn.bind();
+  let hasOwnPropertyResult = typeof bindResult !== "function";
+  if (typeof bindResult === "function") {
+    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
+  }
+  return hasOwnPropertyResult;
+});

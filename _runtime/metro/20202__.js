@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/application_streaming",
-  width: 300,
-  height: 120,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "a3a7de10a959d0177fccd05afcb73752",
-  name: "img_stream_ended_dark",
+  hash: "1315424d527706110d695c3a9af3f09a",
+  name: "VoiceLowIcon",
   type: "png",
 });

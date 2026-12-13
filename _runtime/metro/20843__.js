@@ -1,4 +1,15 @@
 // _runtime/metro/20843__.js
-import _mod20844 from "20844__.js";
+import arrayReduce from "../05539_arrayReduce.js";
+import words from "../20844_words.js";
+import deburr from "../20848_deburr.js";
 
-export default _mod20844("toUpperCase");
+let closure_2 = RegExp("['\u2019]", "g");
+
+export default function createCompounder(arg0) {
+  closure_0 = arg0;
+  return (arg0) => {
+    const tmp = arrayReduce;
+    const tmp2 = words;
+    return tmp(tmp2(deburr(arg0).replace(closure_2, "")), closure_0, "");
+  };
+}

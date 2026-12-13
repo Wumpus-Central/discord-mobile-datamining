@@ -1,6 +1,13 @@
 // _runtime/metro/16316__.js
+import _mod16317 from "16317__.js";
 
-export default Math.trunc ||
-  function trunc(arg0) {
-    return 0 < +arg0 ? floor : ceil(+arg0);
-  };
+export default (arg0) => {
+  let num = 0;
+  {
+    num = 0;
+    if (0 !== tmp) {
+      num = _mod16317(tmp);
+    }
+  }
+  return num;
+};

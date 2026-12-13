@@ -1,11 +1,11 @@
 // _runtime/metro/16071__.js
-import _mod16068 from "16068__.js";
+import _mod16069 from "16069__.js";
 
-export default (arg0, arg1) => {
-  const tmp = new _mod16068(arg0, arg1);
-  return new _mod16068(arg0, arg1).set.map((arr) => {
-    const mapped = arr.map((value) => value.value);
-    const str = mapped.join(" ");
-    return mapped.join(" ").trim().split(" ");
-  });
+export default (arg0, arg1, arg2) => {
+  try {
+    const tmp7 = new _mod16069(arg1, arg2);
+    return tmp7.test(arg0);
+  } catch (err) {
+    return false;
+  }
 };

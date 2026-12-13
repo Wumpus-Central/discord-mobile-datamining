@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/icymi/native/images",
+  width: 77,
+  height: 95.5,
   scales: [2, 3],
-  hash: "308384ec5f601de5c19058de1122cf7d",
-  name: "PaintbrushThinIcon",
+  hash: "ebbb7db0461de915440e3bdd6a8249c9",
+  name: "flash",
   type: "png",
 });

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "5d4bcad769be151e5d1c1107917c4086",
-  name: "ExperimentalMobilePhoneTransferIcon",
+  hash: "2a4ccee273ee41c11404c86435470f59",
+  name: "ExperimentalBrowserTransferIcon",
   type: "png",
 });

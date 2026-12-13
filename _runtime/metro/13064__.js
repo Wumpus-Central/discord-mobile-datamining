@@ -339,7 +339,7 @@ asyncGeneratorStep(async function (arg0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -390,7 +390,7 @@ asyncGeneratorStep(async function (arg0) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -514,7 +514,7 @@ _classCallCheck = asyncGeneratorStep(async function (arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -545,7 +545,7 @@ _classCallCheck = asyncGeneratorStep(async function (arg0, arg1) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -642,7 +642,7 @@ closure_2 = asyncGeneratorStep(async function () {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -670,7 +670,7 @@ closure_2 = asyncGeneratorStep(async function () {
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
       } catch (tmp10) {
@@ -706,7 +706,7 @@ duration = asyncGeneratorStep(async function () {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -723,7 +723,7 @@ duration = asyncGeneratorStep(async function () {
           if (0 === self._pendingCount) {
             if (0 === self._queue.size) {
               c1 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
           const promise = new Promise((arg0) => {

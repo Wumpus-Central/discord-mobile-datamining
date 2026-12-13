@@ -1,11 +1,6 @@
 // _runtime/metro/16322__.js
-import _mod16269 from "16269__.js";
-import _mod16303 from "16303__.js";
-import _mod16320 from "16320__.js";
+import _mod16270 from "16270__.js";
+import _mod16271 from "16271__.js";
 
-export default _mod16269
-  ? (arg0, arg1, arg2) => _mod16320.f(arg0, arg1, _mod16303(1, arg2))
-  : (arg0, arg1, arg2) => {
-      arg0[arg1] = arg2;
-      return arg0;
-    };
+export default _mod16270 &&
+  _mod16271(() => 42 !== Object.defineProperty(() => {}, "prototype", { value: 42, writable: false }).prototype);

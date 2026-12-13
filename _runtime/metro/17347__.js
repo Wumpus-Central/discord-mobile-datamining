@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 47.5,
   height: 45,
   scales: [2, 3],
-  hash: "28fd1e8678dbc46a41535ba21f2612ba",
-  name: "wreath_light",
+  hash: "fb15886eed062b1ec5a318fb46ec24f1",
+  name: "wreath_dark",
   type: "png",
 });

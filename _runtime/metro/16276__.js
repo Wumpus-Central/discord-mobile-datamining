@@ -1,11 +1,7 @@
 // _runtime/metro/16276__.js
-import _mod16277 from "16277__.js";
+import _mod16274 from "16274__.js";
 
-export default (arg0) => {
-  if (_mod16277(arg0)) {
-    const tmp4 = new TypeError("Can't call method on " + arg0);
-    throw tmp4;
-  } else {
-    return arg0;
-  }
-};
+let closure_0 = _mod16274({}.toString);
+let closure_1 = _mod16274("".slice);
+
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

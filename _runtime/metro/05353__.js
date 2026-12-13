@@ -6,11 +6,11 @@ import _slicedToArray from "00032__.js";
 const RiveColor2 = tmp(5343);
 require = fn;
 fn(19).useCallback;
-const f34979 = (colorProperty, arg1) => colorProperty.colorProperty(arg1);
+const f34988 = (colorProperty, arg1) => colorProperty.colorProperty(arg1);
 
 export function useRiveColor(FillColor, instance) {
   const cResult = c.c(8);
-  const tmp4 = _slicedToArray(_mod5348.useRiveProperty(instance, FillColor, f34979), 3);
+  const tmp4 = _slicedToArray(_mod5348.useRiveProperty(instance, FillColor, f34988), 3);
   [tmp5, tmp6] = tmp4;
   require = tmp6;
   if (cResult[0] !== tmp5) {

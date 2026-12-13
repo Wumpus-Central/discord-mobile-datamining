@@ -1,17 +1,19 @@
 // _runtime/metro/16293__.js
-import _mod16284 from "16284__.js";
-import _mod16292 from "16292__.js";
-import _mod16294 from "16294__.js";
-import _mod16295 from "16295__.js";
-
-export default _mod16284
-  ? (arg0) => typeof arg0 === "symbol"
-  : (arg0) => {
-      const tmp3 = _mod16294("Symbol");
-      let tmpResultResult = _mod16292(tmp3);
-      if (tmpResultResult) {
-        tmpResultResult = _mod16295(tmp3.prototype, Object(arg0));
-        const tmpResult = _mod16295;
+let all = typeof document === "object";
+if (typeof document === "object") {
+  const _document = document;
+  all = document.all;
+}
+if (undefined === all) {
+  if (undefined !== all) {
+    let fn = (fn) => {
+      let tmp = typeof fn === "function";
+      if (typeof fn !== "function") {
+        tmp = fn === all;
       }
-      return tmpResultResult;
+      return tmp;
     };
+  }
+  module.exports = fn;
+}
+fn = (fn) => typeof fn === "function";

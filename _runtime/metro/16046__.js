@@ -1,12 +1,11 @@
 // _runtime/metro/16046__.js
-import _mod16038 from "16038__.js";
+import _mod16039 from "16039__.js";
 
-export default (str, arg1) => {
-  str = str.trim();
-  const tmpResult = _mod16038(str.replace(/^[=v]+/, ""), arg1);
+export default (arg0, arg1) => {
+  const tmp = _mod16039(arg0, arg1);
   let version = null;
-  if (tmpResult) {
-    version = tmpResult.version;
+  if (tmp) {
+    version = tmp.version;
   }
   return version;
 };
