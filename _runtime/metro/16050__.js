@@ -1,7 +1,15 @@
 // === Module 16050: ? ===
 
 // Module 16050
-import _mod16040 from "module_16040" /* 16040 */;
+import _mod16042 from "module_16042" /* 16042 */;
 
 
-export default (arg0, arg1) => new _mod16040(arg0, arg1).major;
+export default (str, arg1) => {
+  str = str.trim();
+  const tmpResult = _mod16042(str.replace(/^[=v]+/, ""), arg1);
+  let version = null;
+  if (tmpResult) {
+    version = tmpResult.version;
+  }
+  return version;
+};

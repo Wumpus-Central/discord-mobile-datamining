@@ -2,30 +2,79 @@
 
 // Module 16269
 import _mod16270 from "module_16270" /* 16270 */;
+import _mod16271 from "module_16271" /* 16271 */;
 import _mod16272 from "module_16272" /* 16272 */;
-import text from "text" /* 16279 */;
-import _mod16290 from "module_16290" /* 16290 */;
-import _mod16300 from "module_16300" /* 16300 */;
-import _mod16302 from "module_16302" /* 16302 */;
-import _mod16304 from "module_16304" /* 16304 */;
-import _mod16305 from "module_16305" /* 16305 */;
+import _mod16309 from "module_16309" /* 16309 */;
+import _mod16310 from "module_16310" /* 16310 */;
+import _mod16326 from "module_16326" /* 16326 */;
+import _mod16327 from "module_16327" /* 16327 */;
 
-if (!_mod16270) {
-  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
-    const tmp3 = _mod16272(arg0);
-    const tmp4 = text(arg1);
-    if (!_mod16302) {
-      if (_mod16290(tmp3, tmp4)) {
-        const tmpResult = _mod16304;
-        return tmpResult(!_mod16300(_mod16305.f, tmp3, tmp4), tmp3[tmp4]);
+
+export default (dontCallGetSet, obj) => {
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16270;
+  if (_global) {
+    let prototype = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = _mod16271(target, {});
       }
+      prototype = tmp4;
     } else {
-      try {
-        return getOwnPropertyDescriptor(tmp3, tmp4);
-      } catch (err) {
+      prototype = tmp4;
+      if (tmp4) {
+        prototype = _mod16270[target].prototype;
       }
     }
-  };
-}
-
-export const f = getOwnPropertyDescriptor;
+  }
+  if (prototype) {
+    for (const key10024 in arg1) {
+      let tmp21 = arg1[key10024];
+      if (arg0.dontCallGetSet) {
+        obj = _mod16272;
+        let iter = obj.f(prototype, key10024);
+        value = iter;
+        if (iter) {
+          value = iter.value;
+        }
+        let tmp7 = value;
+      } else {
+        tmp7 = prototype[key10024];
+      }
+      let sum = key10024;
+      let tmp12 = _mod16309;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp12(sum, arg0.forced)) {
+        if (undefined !== tmp7) {
+          if (typeof tmp21 === typeof tmp7) {
+            continue;
+          } else {
+            let tmp22 = _mod16310(tmp21, tmp7);
+          }
+        }
+        continue;
+      }
+      let sham = arg0.sham;
+      if (!sham) {
+        let sham2 = tmp7;
+        if (tmp7) {
+          sham2 = tmp7.sham;
+        }
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp14 = _mod16326(tmp21, "sham", true);
+      }
+      let tmp19 = _mod16327(prototype, key10024, tmp21, arg0);
+      continue;
+    }
+  }
+};

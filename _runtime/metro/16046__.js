@@ -1,14 +1,24 @@
 // === Module 16046: ? ===
 
 // Module 16046
-import _mod16039 from "module_16039" /* 16039 */;
-
-
-export default (arg0, arg1) => {
-  const tmp = _mod16039(arg0, arg1);
-  let version = null;
-  if (tmp) {
-    version = tmp.version;
+if (typeof process === "object") {
+  const _process3 = process;
+  if (process.env) {
+    const _process = process;
+    if (process.env.NODE_DEBUG) {
+      const _process2 = process;
+      if (obj.test(process.env.NODE_DEBUG)) {
+        let fn = () => {
+          items = ["SEMVER"];
+          HermesBuiltin.arraySpread(HermesBuiltin.copyRestArgs(), 1);
+          return console.error.apply(items);
+        };
+      }
+      module.exports = fn;
+      obj = /\bsemver\b/i;
+    }
   }
-  return version;
+}
+fn = () => {
+
 };

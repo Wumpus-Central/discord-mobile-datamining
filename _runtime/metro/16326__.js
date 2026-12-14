@@ -1,13 +1,12 @@
 // === Module 16326: ? ===
 
 // Module 16326
-import _mod16274 from "module_16274" /* 16274 */;
-import _mod16283 from "module_16283" /* 16283 */;
-import all from "module_16293" /* 16293 */;
+import _mod16273 from "module_16273" /* 16273 */;
+import _mod16307 from "module_16307" /* 16307 */;
+import _mod16324 from "module_16324" /* 16324 */;
 
-let closure_0 = _mod16274(Function.toString);
-if (!all(_mod16283.inspectSource)) {
-  _mod16283.inspectSource = (arg0) => closure_0(arg0);
-}
 
-export default _mod16283.inspectSource;
+export default _mod16273 ? ((arg0, arg1, arg2) => _mod16324.f(arg0, arg1, _mod16307(1, arg2))) : ((arg0, arg1, arg2) => {
+  arg0[arg1] = arg2;
+  return arg0;
+});

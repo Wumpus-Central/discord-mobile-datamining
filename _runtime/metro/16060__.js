@@ -1,7 +1,11 @@
 // === Module 16060: ? ===
 
 // Module 16060
-import _mod16054 from "module_16054" /* 16054 */;
+import _mod16043 from "module_16043" /* 16043 */;
 
 
-export default (arg0, arg1, arg2) => _mod16054(arg0, arg1, arg2) > 0;
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod16043(arg0, arg2);
+  const tmp = new _mod16043(arg1, arg2);
+  return obj.compare(tmp) || obj.compareBuild(tmp);
+};

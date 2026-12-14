@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/basic", scales: [1], hash: "281fe6dd23d2ea4f7accfc2e1b9a7a0b", name: "FrameEffect10_1", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/video_calls/native/images", width: 24, height: 24, scales: [2, 3], hash: "a2b44ab2faf9e7aa1dac11a1e1d9c4d6", name: "fullscreen", type: "png" });

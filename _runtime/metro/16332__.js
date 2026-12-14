@@ -1,10 +1,14 @@
 // === Module 16332: ? ===
 
 // Module 16332
-import _mod16310 from "module_16310" /* 16310 */;
-import _mod16311 from "module_16311" /* 16311 */;
+import _mod16270 from "module_16270" /* 16270 */;
+import all from "module_16296" /* 16296 */;
 
+let _moduleResult = all(_mod16270.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  _moduleResult = /native code/.test(String(_mod16270.WeakMap));
+  const obj = /native code/;
+}
 
-export default Object.keys || (function keys(arg0) {
-  return _mod16311(arg0, _mod16310);
-});
+export default _moduleResult;

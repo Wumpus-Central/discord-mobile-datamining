@@ -1,6 +1,7 @@
 // === Module 16336: ? ===
 
 // Module 16336
-import _mod17 from "module_17" /* 17 */;
+import _mod16270 from "module_16270" /* 16270 */;
 
-const parsed = parseInt(_mod17.Platform.Version, 10);
+
+export default _mod16270;

@@ -1,7 +1,7 @@
 // === Module 10774: QRCodeSvg ===
 
 // Module 10774 (QRCodeSvg)
-import inlineStyles from "inlineStyles" /* 8108 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
 import emptyFunction from "module_10771" /* 10771 */;
 import noop_mod from "module_19" /* 19 */;
 

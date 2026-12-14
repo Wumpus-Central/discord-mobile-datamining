@@ -1,7 +1,18 @@
 // === Module 16079: ? ===
 
 // Module 16079
-import _mod16077 from "module_16077" /* 16077 */;
+import _mod16072 from "module_16072" /* 16072 */;
 
 
-export default (arg0, arg1, arg2) => _mod16077(arg0, arg1, "<", arg2);
+export default (arg0, arg1) => {
+  try {
+    const tmp8 = new _mod16072(arg0, arg1);
+    let str = tmp8.range;
+    if (!str) {
+      str = "*";
+    }
+    return str;
+  } catch (err) {
+    return null;
+  }
+};
