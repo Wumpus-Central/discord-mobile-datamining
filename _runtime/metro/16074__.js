@@ -1,31 +1,11 @@
 // _runtime/metro/16074__.js
-import _mod16040 from "16040__.js";
+import _mod16072 from "16072__.js";
 
-const require = globalThis.__r;
-
-export default (arr, arg1, arg2) => {
-  _require = arg2;
-  dependencyMap = null;
-  closure_2 = null;
-  regex = null;
+export default (arg0, arg1, arg2) => {
   try {
-    let tmp9 = new require("16069__.js")(arg1, arg2);
-    regex = tmp9;
-    const item = arr.forEach((item) => {
-      if (regex.test(item)) {
-        let tmp = closure_1;
-        if (closure_1) {
-          tmp = 1 !== closure_2.compare(item);
-        }
-        if (!tmp) {
-          closure_1 = item;
-          const tmp9 = new _mod16040(closure_1, closure_0);
-          closure_2 = tmp9;
-        }
-      }
-    });
-    return dependencyMap;
+    const tmp7 = new _mod16072(arg1, arg2);
+    return tmp7.test(arg0);
   } catch (err) {
-    return tmp;
+    return false;
   }
 };

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "fb5649f1f88852917c191effae556b38",
-  name: "BillIcon",
+  hash: "fe0742351cd038dd9567f8c1afd0c1cd",
+  name: "CirclePlusIcon-primary",
   type: "png",
 });

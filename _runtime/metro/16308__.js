@@ -1,19 +1,19 @@
 // _runtime/metro/16308__.js
-import _mod16274 from "16274__.js";
-import _mod16295 from "16295__.js";
-import f2 from "../16309_f.js";
-import _mod16319 from "16319__.js";
-import _mod16320 from "16320__.js";
-
-let closure_2 = _mod16274([].concat);
-
-export default _mod16295("Reflect", "ownKeys") ||
-  function ownKeys(arg0) {
-    const fResult = f2.f(_mod16319(arg0));
-    const f = _mod16320.f;
-    let tmp2 = fResult;
-    if (f) {
-      tmp2 = closure_2(fResult, f(arg0));
-    }
-    return tmp2;
-  };
+let propertyIsEnumerable = {}.propertyIsEnumerable;
+if (!getOwnPropertyDescriptor) {
+  if (getOwnPropertyDescriptor) {
+    propertyIsEnumerable = function propertyIsEnumerable(ownPropertySymbols) {
+      const tmp = getOwnPropertyDescriptor(this, ownPropertySymbols);
+      return tmp && tmp.enumerable;
+    };
+  }
+  arg5.f = propertyIsEnumerable;
+} else {
+  const call = propertyIsEnumerable.call;
+  if (typeof call === "unknown") {
+    let propertyIsEnumerableResult = propertyIsEnumerable(1);
+  } else {
+    propertyIsEnumerableResult = call(obj, 1);
+  }
+  obj = { 1: 2 };
+}

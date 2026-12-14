@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "38b953f48a0e00372482b47475e23248",
-  name: "ic_leave_stage",
+  hash: "30795ffc0991a64017b5583eca163897",
+  name: "ic_stage_music_disabled",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/directory_channels/native/images",
+  httpServerLocation: "/assets/images/native/icons/empty_channel",
   width: 32,
   height: 32,
   scales: [2, 3],
-  hash: "cf9fbd33b5f8251873e494b446828ceb",
-  name: "invite",
+  hash: "2a77a373d0891300f53f455e7a8b0efa",
+  name: "personalize_32px",
   type: "png",
 });

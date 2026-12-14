@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/icons",
-  width: 12,
-  height: 12,
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "91cf7e45c8979413a0ad2486eb772598",
-  name: "ic_nitro_wheel",
+  hash: "72525f866a43ec6d6f9f30f81847a5d3",
+  name: "ic_star_filled",
   type: "png",
 });

@@ -1,11 +1,14 @@
 // _runtime/metro/16288__.js
-import _mod16267 from "16267__.js";
+import prop_mod from "16289__.js";
 
-const tmp = _mod16267.navigator && _mod16267.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
 }
 
-export default str;
+export default prop;

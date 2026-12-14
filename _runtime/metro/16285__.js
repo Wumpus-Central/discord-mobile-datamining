@@ -1,14 +1,16 @@
 // _runtime/metro/16285__.js
-import prop_mod from "16286__.js";
+import _mod16286 from "16286__.js";
 
-let prop = prop_mod;
-if (prop) {
-  const _Symbol = Symbol;
-  prop = !Symbol.sham;
-}
-if (prop) {
-  const _Symbol2 = Symbol;
-  prop = typeof Symbol.iterator === "symbol";
-}
-
-export default prop;
+export default (arg0, arg1) => {
+  let tmp3 = _mod16286[arg0];
+  if (!tmp3) {
+    let obj = arg1;
+    if (!arg1) {
+      obj = {};
+    }
+    _mod16286[arg0] = obj;
+    tmp3 = obj;
+    const tmpResult = _mod16286;
+  }
+  return tmp3;
+};

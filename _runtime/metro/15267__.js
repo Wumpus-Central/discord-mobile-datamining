@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/flower_star/dark",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/flower_star/light",
   width: 24,
-  height: 23,
+  height: 24,
   scales: [2, 3],
-  hash: "ded314673e0e4bafd84df14bbd2dcfb3",
-  name: "tier_1_24px",
+  hash: "1b5f32142ab22998fa2540426f00d327",
+  name: "tier_0_24px",
   type: "png",
 });

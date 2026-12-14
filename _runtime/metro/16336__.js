@@ -1,4 +1,4 @@
 // _runtime/metro/16336__.js
-import _mod17 from "00017__.js";
+import _mod16270 from "16270__.js";
 
-const parsed = parseInt(_mod17.Platform.Version, 10);
+export default _mod16270;
