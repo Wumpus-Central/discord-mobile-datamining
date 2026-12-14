@@ -1,6 +1,6 @@
-// === Module 15167: isTrustedConjureProjectLink ===
+// === Module 15170: isTrustedConjureProjectLink ===
 
-// Module 15167 (isTrustedConjureProjectLink)
+// Module 15170 (isTrustedConjureProjectLink)
 import conjureProjectLink from "conjureProjectLink" /* 5884 */;
 import size from "module_2" /* 2 */;
 

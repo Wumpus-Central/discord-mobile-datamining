@@ -1,6 +1,6 @@
-// === Module 17229: QuestCard ===
+// === Module 17234: QuestCard ===
 
-// Module 17229 (QuestCard)
+// Module 17234 (QuestCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -12,16 +12,16 @@ import Text_Text from "Text/Text" /* 5762 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
 import MetricEvents from "MetricEvents" /* 6003 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
-import OrbsIcon from "OrbsIcon" /* 8768 */;
+import OrbsIcon from "OrbsIcon" /* 8769 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
 import captureAdUserAction from "captureAdUserAction" /* 9740 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
 import AssetUtils from "AssetUtils" /* 9851 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17264 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17273 */;
-import VideoQuestModal from "VideoQuestModal" /* 17274 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17269 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17278 */;
+import VideoQuestModal from "VideoQuestModal" /* 17279 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -110,13 +110,13 @@ let result3 = size.fileFinishedImporting("modules/quests/native/QuestCard.tsx");
 export const ESTIMATED_CARD_HEIGHT = 348;
 export const QuestCard = noop.memo(function QuestCard(questContent) {
   function showQuestBottomSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17266, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, questContentPosition, sourceQuestContent });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17271, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, questContentPosition, sourceQuestContent });
   }
   function handleViewRequirements() {
     const obj = captureAdUserAction;
     obj.captureAdUserAction({ type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS, surfaceId: QUEST_HOME_MOBILE, sourceQuestContent, impressionId: getQuestImpressionId() });
     const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS, surfaceId: QUEST_HOME_MOBILE, sourceQuestContent, impressionId: getQuestImpressionId() };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17266, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, questContentPosition, sourceQuestContent });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17271, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, questContentPosition, sourceQuestContent });
   }
   ({ onLayout: closure_0, quest } = questContent);
   let QUEST_HOME_MOBILE = questContent.questContent;
@@ -519,7 +519,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -548,7 +548,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
                 return obj;
               } else {
                 v3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp9) {
               v3 = tmp;
@@ -690,7 +690,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
           const items25 = [tmp100(tmp3(tmp4[71]).Button, obj45), ];
           const obj46 = {
             onPress: function showQuestEnrollmentBlockedBottomSheet() {
-                      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17319, dependencyMap.paths), "QuestEnrollmentBlockedBottomSheet", { questId: quest.id, questEnrollmentBlockedUntil, sourceQuestContent });
+                      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17324, dependencyMap.paths), "QuestEnrollmentBlockedBottomSheet", { questId: quest.id, questEnrollmentBlockedUntil, sourceQuestContent });
                     },
             variant: "tertiary",
             text: null
@@ -829,7 +829,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
               openVideoQuestModalDefault(obj4);
             } else {
               const obj5 = { questId: quest.id, questContentPosition, sourceQuestContent };
-              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17266, dependencyMap.paths), "QuestBottomSheet", obj5);
+              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17271, dependencyMap.paths), "QuestBottomSheet", obj5);
             }
             const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: AnalyticsTypes.QuestContentCTA.WATCH_VIDEO, surfaceId: QUEST_HOME_MOBILE, sourceQuestContent, impressionId: getQuestImpressionId() };
           };
@@ -900,7 +900,7 @@ export const QuestCard = noop.memo(function QuestCard(questContent) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

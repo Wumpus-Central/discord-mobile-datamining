@@ -1,6 +1,6 @@
-// === Module 11522: ImageDescriptionEditor ===
+// === Module 11529: ImageDescriptionEditor ===
 
-// Module 11522 (ImageDescriptionEditor)
+// Module 11529 (ImageDescriptionEditor)
 import nativeDefault from "native" /* 575 */;
 import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10693 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -103,7 +103,7 @@ class ImageDescriptionEditor {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const React5 = fn(11523).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+const React5 = fn(11530).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5244);

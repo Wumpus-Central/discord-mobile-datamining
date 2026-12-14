@@ -1,6 +1,6 @@
-// === Module 11711: MobileRTCV2Experiment ===
+// === Module 11718: MobileRTCV2Experiment ===
 
-// Module 11711 (MobileRTCV2Experiment)
+// Module 11718 (MobileRTCV2Experiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

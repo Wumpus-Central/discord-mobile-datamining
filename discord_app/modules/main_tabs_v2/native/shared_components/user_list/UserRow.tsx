@@ -62,7 +62,7 @@ let closure_25 = async function _handleCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const PlatformUtils = fn(1361);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "isArray" };
+  let obj = { lineHeight: "fileFinishedImporting" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = fn(5244);
@@ -313,7 +313,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag3.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "t" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {

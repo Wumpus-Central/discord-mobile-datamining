@@ -1,6 +1,6 @@
-// === Module 14605: RewardCodeClaimHooks ===
+// === Module 14610: RewardCodeClaimHooks ===
 
-// Module 14605 (RewardCodeClaimHooks)
+// Module 14610 (RewardCodeClaimHooks)
 import openURLDefault from "openURL" /* 5946 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;

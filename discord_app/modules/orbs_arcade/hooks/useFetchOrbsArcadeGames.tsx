@@ -1,7 +1,7 @@
-// === Module 17191: useFetchOrbsArcadeGames ===
+// === Module 17196: useFetchOrbsArcadeGames ===
 
-// Module 17191 (useFetchOrbsArcadeGames)
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17192 */;
+// Module 17196 (useFetchOrbsArcadeGames)
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17197 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -9,7 +9,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/orbs_arcade/hooks/useFetchOrbsArcadeGames.tsx");
 
 export default function useFetchOrbsArcadeGames(location) {
-  const OrbsArcadeExperiment = enabled(17087).OrbsArcadeExperiment;
+  const OrbsArcadeExperiment = enabled(17092).OrbsArcadeExperiment;
   enabled = OrbsArcadeExperiment.useConfig({ location }).enabled;
   items = [enabled];
   const effect = noop.useEffect(() => {

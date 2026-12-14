@@ -1,6 +1,6 @@
-// === Module 14685: StartStageChannelModal ===
+// === Module 14690: StartStageChannelModal ===
 
-// Module 14685 (StartStageChannelModal)
+// Module 14690 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -13,7 +13,7 @@ import GuildIcon from "GuildIcon" /* 6708 */;
 import Pressables from "Pressables" /* 6866 */;
 import _modDef7459 from "module_7459" /* 7459 */;
 import HotspotStore2 from "HotspotStore" /* 7724 */;
-import Form from "Form" /* 8252 */;
+import Form from "Form" /* 8253 */;
 import StageSparkleDefault from "StageSparkle" /* 9296 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -153,7 +153,7 @@ export default function StartStageChannelModal(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

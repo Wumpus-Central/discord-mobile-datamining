@@ -1,8 +1,8 @@
-// === Module 15500: YouTabLottie ===
+// === Module 15503: YouTabLottie ===
 
-// Module 15500 (YouTabLottie)
+// Module 15503 (YouTabLottie)
 import LottieIcon from "LottieIcon" /* 10454 */;
-import _mod15501 from "module_15501" /* 15501 */;
+import _mod15504 from "module_15504" /* 15504 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function YouTabLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15501, animation: "all", ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15504, animation: "all", ref: ref.ref, layers, markers: items });
 }

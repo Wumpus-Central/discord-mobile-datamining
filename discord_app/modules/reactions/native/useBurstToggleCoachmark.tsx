@@ -1,6 +1,6 @@
-// === Module 11551: useBurstToggleCoachmark ===
+// === Module 11558: useBurstToggleCoachmark ===
 
-// Module 11551 (useBurstToggleCoachmark)
+// Module 11558 (useBurstToggleCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 10142 */;
@@ -56,6 +56,6 @@ export default function useBurstToggleCoachmark(targetRef) {
     return obj;
   }, items3);
   const tmpResult = first(9720);
-  const coachmark = first(11552).useCoachmark(targetRef, memo);
+  const coachmark = first(11559).useCoachmark(targetRef, memo);
   return tmp5[1];
 };

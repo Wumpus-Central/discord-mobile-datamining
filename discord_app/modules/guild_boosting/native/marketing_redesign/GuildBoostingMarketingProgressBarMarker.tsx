@@ -1,12 +1,12 @@
-// === Module 15235: GuildBoostingMarketingProgressBarMarker ===
+// === Module 15238: GuildBoostingMarketingProgressBarMarker ===
 
-// Module 15235 (GuildBoostingMarketingProgressBarMarker)
+// Module 15238 (GuildBoostingMarketingProgressBarMarker)
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import _modDef15236 from "module_15236" /* 15236 */;
-import _modDef15237 from "module_15237" /* 15237 */;
-import _modDef15238 from "module_15238" /* 15238 */;
+import _modDef15239 from "module_15239" /* 15239 */;
+import _modDef15240 from "module_15240" /* 15240 */;
+import _modDef15241 from "module_15241" /* 15241 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -87,7 +87,7 @@ function ProgressBarMarkerInnerContent(arg0) {
     }
     return tmp18;
   } else if (isDisabled) {
-    BoostGemSlashIcon = BoostGemSlashIcon(13611).BoostGemSlashIcon;
+    BoostGemSlashIcon = BoostGemSlashIcon(13617).BoostGemSlashIcon;
     let tmp22Result = closure_6(BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
   } else {
     const obj4 = { source: obj2[tier], style: null };
@@ -106,7 +106,7 @@ const BoostedGuildTiers = fn(1071).BoostedGuildTiers;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const TierMarkerPositions = { [BoostedGuildTiers.NONE]: 0, [BoostedGuildTiers.TIER_1]: 0.3333333333333333, [BoostedGuildTiers.TIER_2]: 0.6666666666666666, [BoostedGuildTiers.TIER_3]: 1 };
-let obj2 = { [TIER_1]: _modDef15236, [TIER_2]: _modDef15237, [TIER_3]: _modDef15238 };
+let obj2 = { [TIER_1]: _modDef15239, [TIER_2]: _modDef15240, [TIER_3]: _modDef15241 };
 ({ TIER_1, TIER_2, TIER_3 } = BoostedGuildTiers);
 let createStyles = fn(5244);
 let obj4 = { progressBarMarkerInnerCircle: { width: 17.5, height: 17.5, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }, progressBarMarkerInnerCircleBackground: { width: "100%", height: "100%", borderRadius: 17.5, position: "absolute" }, progressBarMarkerInnerCircleIcon: { width: 16, height: 16 }, progressBarMarkerInnerCircleIconUnlocked: null };
@@ -217,14 +217,14 @@ export default function ProgressBarMarker(arg0) {
       tmp25Result = tier !== BoostedGuildTiers.NONE;
     }
     if (tmp25Result) {
-      const obj7 = { source: tmp2(11966), style: tmp.progressBarMarkerUnlockedIcon };
+      const obj7 = { source: tmp2(11968), style: tmp.progressBarMarkerUnlockedIcon };
       tmp25Result = closure_6(tmp2(5958), obj7);
       const tmp2Result = tmp2(5958);
     }
     const items7 = [tmp25Result, ];
     const obj8 = { variant: "body-xs/medium", children: null };
     const tmp5Result = tmp5(1659);
-    obj8.children = tmp5(8514).getTierName(tier, { useLevels: false });
+    obj8.children = tmp5(8515).getTierName(tier, { useLevels: false });
     items7[1] = closure_6(tmp5(5762).Text, obj8);
     obj6.children = items7;
     items5[2] = closure_7(View, obj6);

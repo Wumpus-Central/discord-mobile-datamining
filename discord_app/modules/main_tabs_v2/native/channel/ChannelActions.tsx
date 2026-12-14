@@ -12,14 +12,14 @@ import PhoneCallIcon from "PhoneCallIcon" /* 9115 */;
 import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9117 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9123 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10909 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11880 */;
-import useSearchContext from "useSearchContext" /* 13282 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13283 */;
-import TrackingDefault from "Tracking" /* 13344 */;
-import IconActionButtonDefault from "IconActionButton" /* 14719 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 14730 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14732 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10916 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11882 */;
+import useSearchContext from "useSearchContext" /* 13288 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13289 */;
+import TrackingDefault from "Tracking" /* 13350 */;
+import IconActionButtonDefault from "IconActionButton" /* 14724 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 14735 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14737 */;
 import noop from "module_19" /* 19 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -393,7 +393,7 @@ export default function ChannelActions(channelId) {
   const obj3 = { style: containerStyle, children: null };
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    let tmp4Result = closure_14(tmp(14731).ForumChannelCloseSearchButton, obj4);
+    let tmp4Result = closure_14(tmp(14736).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

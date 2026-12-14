@@ -1,24 +1,24 @@
-// === Module 15803: UserProfileActivity ===
+// === Module 15806: UserProfileActivity ===
 
-// Module 15803 (UserProfileActivity)
+// Module 15806 (UserProfileActivity)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
 import transitionToGuild from "transitionToGuild" /* 9012 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9374 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 9914 */;
-import StreamActionCreators from "StreamActionCreators" /* 12023 */;
-import UserActivitySpotify from "UserActivitySpotify" /* 12254 */;
-import UserProfileActivityButtons from "UserProfileActivityButtons" /* 15841 */;
+import StreamActionCreators from "StreamActionCreators" /* 12025 */;
+import UserActivitySpotify from "UserActivitySpotify" /* 12256 */;
+import UserProfileActivityButtons from "UserProfileActivityButtons" /* 15844 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import RequestToStreamStore from "RequestToStreamStore" /* 15804 */;
+import RequestToStreamStore from "RequestToStreamStore" /* 15807 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -727,7 +727,7 @@ function VoiceCallActivityCard(arg0) {
   ({ isInChannel, style } = arg0);
   const tmp = closure_24();
   const tmp5 = stateFromStores(5858)(channel);
-  const tmp4 = stateFromStores(15839)(channel);
+  const tmp4 = stateFromStores(15842)(channel);
   items = [GuildStore];
   stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   let obj = channel(504);
@@ -742,9 +742,9 @@ function VoiceCallActivityCard(arg0) {
   let obj2 = channel(504);
   const tmp9 = stateFromStores(7667);
   ({ newestAnalyticsLocation: c2, analyticsLocations } = stateFromStores(7667)(stateFromStores(7694).USER_PROFILE_VOICE_ACTIVITY_CARD));
-  const tmp11 = stateFromStores(15829)({ display: "voice", activity: { type: "VOICE" }, voiceChannelId: channel.id, user, analyticsLocations });
+  const tmp11 = stateFromStores(15832)({ display: "voice", activity: { type: "VOICE" }, voiceChannelId: channel.id, user, analyticsLocations });
   closure_3 = tmp11;
-  stateFromStores(15830)({ userId: user.id, onAction: tmp11 });
+  stateFromStores(15833)({ userId: user.id, onAction: tmp11 });
   const obj5 = { style: null, title: null, titleStyle: null, children: null };
   const items2 = [tmp.card, style];
   obj5.style = items2;
@@ -772,7 +772,7 @@ function VoiceCallActivityCard(arg0) {
       id = stateFromStores.id;
     }
     obj7.guildId = id;
-    const items3 = [closure_21(tmp2(15847), obj7), ];
+    const items3 = [closure_21(tmp2(15850), obj7), ];
     const obj8 = { style: tmp.voiceCallContent, children: null };
     if (stateFromStores1) {
       const obj9 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
@@ -831,7 +831,7 @@ function VoiceCallActivityCard(arg0) {
     obj6.children = items3;
     const items7 = [closure_22(closure_7, obj6), ];
     const obj21 = { channel, isInChannel, onAction: tmp11 };
-    items7[1] = closure_21(channel(15841).VoiceChannelButtons, obj21);
+    items7[1] = closure_21(channel(15844).VoiceChannelButtons, obj21);
     obj5.children = items7;
     return closure_22(tmp14, obj5);
   }

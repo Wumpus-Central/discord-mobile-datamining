@@ -1,13 +1,13 @@
-// === Module 17281: VideoQuestPlayer ===
+// === Module 17286: VideoQuestPlayer ===
 
-// Module 17281 (VideoQuestPlayer)
+// Module 17286 (VideoQuestPlayer)
 import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
 import QuestActionCreators from "QuestActionCreators" /* 9738 */;
 import AssetUtils from "AssetUtils" /* 9851 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17111 */;
-import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17284 */;
-import VideoQuestCaptions from "VideoQuestCaptions" /* 17292 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
+import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17289 */;
+import VideoQuestCaptions from "VideoQuestCaptions" /* 17297 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import VideoQuestUIStore from "VideoQuestUIStore" /* 9704 */;
@@ -18,7 +18,7 @@ const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/VideoQuestPlayer.tsx");
 
-export const PlayerState = fn(17111).PlayerState;
+export const PlayerState = fn(17116).PlayerState;
 export const VideoQuestPlayer = noop.memo(function VideoQuestPlayer(onLoad) {
   onLoad = onLoad.onLoad;
   const onEnd = onLoad.onEnd;

@@ -1,10 +1,10 @@
-// === Module 17150: BountiesScrollRecapFooter ===
+// === Module 17155: BountiesScrollRecapFooter ===
 
-// Module 17150 (BountiesScrollRecapFooter)
+// Module 17155 (BountiesScrollRecapFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import OrbsIcon from "OrbsIcon" /* 8768 */;
+import OrbsIcon from "OrbsIcon" /* 8769 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

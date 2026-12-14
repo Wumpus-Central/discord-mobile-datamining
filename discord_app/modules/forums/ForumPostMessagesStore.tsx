@@ -1,6 +1,6 @@
-// === Module 8283: ForumPostMessagesStore ===
+// === Module 8284: ForumPostMessagesStore ===
 
-// Module 8283 (ForumPostMessagesStore)
+// Module 8284 (ForumPostMessagesStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

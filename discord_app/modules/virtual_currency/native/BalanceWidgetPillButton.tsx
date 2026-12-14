@@ -3,8 +3,8 @@
 // Module 10460 (BalanceWidgetPillButton)
 import util from "util" /* 1113 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import _modDef8769 from "module_8769" /* 8769 */;
-import IndicatorDot from "IndicatorDot" /* 8825 */;
+import _modDef8770 from "module_8770" /* 8770 */;
+import IndicatorDot from "IndicatorDot" /* 8826 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

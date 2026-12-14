@@ -1,6 +1,6 @@
-// === Module 13156: CommandDetailsOverflowMenu ===
+// === Module 13164: CommandDetailsOverflowMenu ===
 
-// Module 13156 (CommandDetailsOverflowMenu)
+// Module 13164 (CommandDetailsOverflowMenu)
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import _modDef7914 from "module_7914" /* 7914 */;
@@ -23,7 +23,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
         ClipboardUtils.copy(commandId);
         ToastUtils.presentIdCopied();
       };
-      obj.IconComponent = tmp(11478).IdIcon;
+      obj.IconComponent = tmp(11485).IdIcon;
       items = [obj];
       const obj2 = {
         items,
@@ -34,7 +34,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
               const intl = commandId(1113).intl;
               obj.accessibilityLabel = intl.string(commandId(1113).t.PdRCRg);
               obj.maxFontSizeMultiplier = 1.5;
-              return jsx(commandId(8105).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7914 });
+              return jsx(commandId(8106).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7914 });
             }
       };
       return jsx(tmp(10052).ContextMenu, {
@@ -46,7 +46,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
               const intl = commandId(1113).intl;
               obj.accessibilityLabel = intl.string(commandId(1113).t.PdRCRg);
               obj.maxFontSizeMultiplier = 1.5;
-              return jsx(commandId(8105).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7914 });
+              return jsx(commandId(8106).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: _modDef7914 });
             }
       });
     }

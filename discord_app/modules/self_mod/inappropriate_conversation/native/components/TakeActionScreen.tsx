@@ -1,11 +1,11 @@
-// === Module 17932: TakeActionScreen ===
+// === Module 17938: TakeActionScreen ===
 
-// Module 17932 (TakeActionScreen)
+// Module 17938 (TakeActionScreen)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11740 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11747 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -15,7 +15,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 let useState = fn(19).useState;
 const View = fn(17).View;
-const Constants = fn(11727);
+const Constants = fn(11734);
 ({ MODAL_LOCATION_CONTEXT_MOBILE: closure_10, NOFILTR_URL: closure_11, THROUGHLINE_URL: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
@@ -76,7 +76,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -94,7 +94,7 @@ export default function TakeActionButtons(senderId) {
             c1 = 1;
             dependencyMap = 1;
             const obj5 = {
-              value: tmp4(8322).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
+              value: tmp4(8323).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
                         dependencyMap(true);
                         const result = c1(8015).showReportSuccessToast(closure_1_0, closure_1_1);
                       }, () => {
@@ -112,7 +112,7 @@ export default function TakeActionButtons(senderId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_5(false);
-          closure_128_3(tmp4(11740).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
+          closure_128_3(tmp4(11747).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         dependencyMap = 3;
         const obj = { value, done: true };

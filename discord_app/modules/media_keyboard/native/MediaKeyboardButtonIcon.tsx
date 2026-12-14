@@ -1,6 +1,6 @@
-// === Module 13228: MediaKeyboardButtonIcon ===
+// === Module 13234: MediaKeyboardButtonIcon ===
 
-// Module 13228 (MediaKeyboardButtonIcon)
+// Module 13234 (MediaKeyboardButtonIcon)
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;

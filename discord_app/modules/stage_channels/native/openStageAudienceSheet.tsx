@@ -1,6 +1,6 @@
-// === Module 20251: openStageAudienceSheet ===
+// === Module 20264: openStageAudienceSheet ===
 
-// Module 20251 (openStageAudienceSheet)
+// Module 20264 (openStageAudienceSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
@@ -10,5 +10,5 @@ const STAGE_AUDIENCE_SHEET_KEY = StageChannelsConstants.STAGE_AUDIENCE_SHEET_KEY
 const result = size.fileFinishedImporting("modules/stage_channels/native/openStageAudienceSheet.tsx");
 
 export default function openStageAudienceSheet(channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14431, dependencyMap.paths), STAGE_AUDIENCE_SHEET_KEY, { channelId });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14436, dependencyMap.paths), STAGE_AUDIENCE_SHEET_KEY, { channelId });
 };

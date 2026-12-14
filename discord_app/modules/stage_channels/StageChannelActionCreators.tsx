@@ -10,7 +10,7 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8003 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8037 */;
+import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8038 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
@@ -82,7 +82,7 @@ let closure_12 = async function _startStage(arg0, arg1, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ let closure_12 = async function _startStage(arg0, arg1, arg2, arg3) {
               return obj6;
             } else {
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } else if (arg0 === 1) {
@@ -146,7 +146,7 @@ let closure_13 = async function _editStage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -166,7 +166,7 @@ let closure_13 = async function _editStage(arg0) {
           return obj5;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (arg0 === 1) {
         c3 = 3;
@@ -201,7 +201,7 @@ let closure_14 = async function _endStage(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -229,7 +229,7 @@ let closure_14 = async function _endStage(arg0) {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         c1 = tmp;

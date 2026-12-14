@@ -1,9 +1,9 @@
-// === Module 21029: ForwardGuildBreadcrumbManager ===
+// === Module 21042: ForwardGuildBreadcrumbManager ===
 
-// Module 21029 (ForwardGuildBreadcrumbManager)
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20449 */;
-import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21030 */;
-import BasicGuildStore from "BasicGuildStore" /* 8466 */;
+// Module 21042 (ForwardGuildBreadcrumbManager)
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20462 */;
+import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21043 */;
+import BasicGuildStore from "BasicGuildStore" /* 8467 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
@@ -24,8 +24,8 @@ function fetchForwardReferencedGuilds(message_reference) {
       tmp2 = null == BasicGuildStore.getGuildOrStatus(guild_id);
     }
     if (tmp2) {
-      const result = guild_id(13063).queueMessageLinkFetch(() => BasicGuildActionCreators.fetchBasicGuild(guild_id));
-      const obj = guild_id(13063);
+      const result = guild_id(13065).queueMessageLinkFetch(() => BasicGuildActionCreators.fetchBasicGuild(guild_id));
+      const obj = guild_id(13065);
     }
   }
 }

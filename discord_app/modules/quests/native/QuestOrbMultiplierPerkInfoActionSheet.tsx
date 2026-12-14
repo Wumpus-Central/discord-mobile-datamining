@@ -1,6 +1,6 @@
-// === Module 17318: QuestOrbMultiplierPerkInfoActionSheet ===
+// === Module 17323: QuestOrbMultiplierPerkInfoActionSheet ===
 
-// Module 17318 (QuestOrbMultiplierPerkInfoActionSheet)
+// Module 17323 (QuestOrbMultiplierPerkInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7658 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9859 */;
 import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10076 */;
 import noop from "module_19" /* 19 */;
@@ -149,6 +149,6 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   let obj3 = { visible: orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.UPSELL, children: null };
   const tmp4 = orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.UPSELL;
   obj3.children = closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result });
-  obj2.children = closure_8(orbMultiplierEligibility(17315), obj3);
+  obj2.children = closure_8(orbMultiplierEligibility(17320), obj3);
   return closure_8(multiplier(7653).BottomSheet, obj2);
 };

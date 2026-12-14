@@ -5,7 +5,7 @@ import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8310 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8311 */;
 import sortByMatchScore from "sortByMatchScore" /* 9031 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9043 */;
 import ReadStateUtils from "ReadStateUtils" /* 9044 */;
@@ -13,9 +13,9 @@ import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import DraftStore from "DraftStore" /* 8281 */;
+import DraftStore from "DraftStore" /* 8282 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -473,7 +473,7 @@ function handleGameAutocompleteSettled() {
     _null.refreshGameProfiles();
   }
 }
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const GUILD_VOCAL_CHANNELS_KEY = fn(5174).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ CHANNEL_NOTICE_SHOW_DELAY: closure_21, Permissions: closure_22 } = Constants);
@@ -627,7 +627,7 @@ const quickSwitcherStoreClass = new QuickSwitcherStoreClass(DispatcherDefault, {
         if (queryMode === tmp6(9031).AutocompleterResultTypes.VOICE_CHANNEL) {
           _null.setOptions({ voiceChannelGuildFilter: null }, true);
         } else {
-          _null.setOptions({ userFilters: null, voiceChannelGuildFilter: "t" }, true);
+          _null.setOptions({ userFilters: null, voiceChannelGuildFilter: "isArray" }, true);
         }
       }
       if (queryMode === sortByMatchScore.AutocompleterResultTypes.USER) {
@@ -671,7 +671,7 @@ const quickSwitcherStoreClass = new QuickSwitcherStoreClass(DispatcherDefault, {
       if (sidebarState != null) {
         type = sidebarState.type;
       }
-      if (type === obj2(8310).SidebarType.VIEW_CHANNEL) {
+      if (type === obj2(8311).SidebarType.VIEW_CHANNEL) {
         if (sidebarState.channelId !== channelId) {
           if (null != ChannelSectionStore.getCurrentSidebarChannelId(channelId)) {
             if (null == ChannelSectionStore.getGuildSidebarState(tmp)) {

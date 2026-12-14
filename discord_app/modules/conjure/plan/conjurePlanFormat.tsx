@@ -1,9 +1,9 @@
-// === Module 19420: conjurePlanFormat ===
+// === Module 19428: conjurePlanFormat ===
 
-// Module 19420 (conjurePlanFormat)
+// Module 19428 (conjurePlanFormat)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2123 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19421 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19429 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

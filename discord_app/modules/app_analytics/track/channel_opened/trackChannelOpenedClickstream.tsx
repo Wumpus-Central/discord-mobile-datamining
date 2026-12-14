@@ -1,7 +1,7 @@
-// === Module 8299: trackChannelOpenedClickstream ===
+// === Module 8300: trackChannelOpenedClickstream ===
 
-// Module 8299 (trackChannelOpenedClickstream)
-import Clickstream from "Clickstream" /* 8300 */;
+// Module 8300 (trackChannelOpenedClickstream)
+import Clickstream from "Clickstream" /* 8301 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;

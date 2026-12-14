@@ -1,6 +1,6 @@
-// === Module 14471: VoiceSensitivity ===
+// === Module 14476: VoiceSensitivity ===
 
-// Module 14471 (VoiceSensitivity)
+// Module 14476 (VoiceSensitivity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
@@ -100,7 +100,7 @@ export default function VoiceSensitivity(auto) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -137,7 +137,7 @@ export default function VoiceSensitivity(auto) {
               mediaEngine.on(auto(5472).MediaEngineEvent.VoiceActivity, callback);
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c2 = tmp;

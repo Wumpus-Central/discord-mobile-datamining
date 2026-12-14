@@ -1,9 +1,9 @@
-// === Module 13053: useBannerBots ===
+// === Module 13055: useBannerBots ===
 
-// Module 13053 (useBannerBots)
+// Module 13055 (useBannerBots)
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13030 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13032 */;
 
 const require = fn;
 const size = fn(2);
@@ -13,7 +13,7 @@ export function useBannerBots(context) {
   context = context.context;
   let first1;
   let obj = (function useAppsMap(context) {
-    const apps = first1(13054).useApplicationsInContext({ context: context.context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
+    const apps = first1(13056).useApplicationsInContext({ context: context.context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
     items = [apps];
     return React.useMemo(() => {
       const map = new Map();
@@ -24,11 +24,11 @@ export function useBannerBots(context) {
       return map;
     }, items);
   })({ context });
-  let apps = first1(13054).useApplicationsInContext({ context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
-  let obj2 = first1(13054);
+  let apps = first1(13056).useApplicationsInContext({ context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
+  let obj2 = first1(13056);
   const tmp2 = first1;
   const obj3 = (function useCommandsMap(context) {
-    const commands = first1(13054).useApplicationCommandsInContext({ context: context.context, includeBuiltIn: false }).commands;
+    const commands = first1(13056).useApplicationCommandsInContext({ context: context.context, includeBuiltIn: false }).commands;
     items = [commands];
     return React.useMemo(() => {
       const map = new Map();
@@ -61,8 +61,8 @@ export function useBannerBots(context) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const activityApplications = first1(13023).useActivityApplications({ guildId: guild_id, fetchesShelf: true });
-  const obj4 = first1(13023);
+  const activityApplications = first1(13025).useActivityApplications({ guildId: guild_id, fetchesShelf: true });
+  const obj4 = first1(13025);
   items = [AppLauncherOnboardingStore];
   const stateFromStores = tmp2(504).useStateFromStores(items, () => recentApplicationCommandMetadata.getRecentApplicationCommandMetadata());
   value = null;

@@ -1,12 +1,12 @@
-// === Module 17645: SettingsChatScreen ===
+// === Module 17650: SettingsChatScreen ===
 
-// Module 17645 (SettingsChatScreen)
+// Module 17650 (SettingsChatScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
-import _modDef11231 from "module_11231" /* 11231 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
-import SettingLayoutDefault from "SettingLayout" /* 16747 */;
+import _modDef11238 from "module_11238" /* 11238 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingLayoutDefault from "SettingLayout" /* 16750 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
@@ -31,7 +31,7 @@ function VideoUploadQualityNitroUpsell() {
     const obj4 = { style: tmp3.card, children: null };
     const obj5 = { border: "none", shadow: "none", children: null };
     const obj6 = { style: tmp3.cardContent, children: null };
-    const obj7 = { style: tmp3.cardIcon, source: _modDef11231, size: tmp(1188).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
+    const obj7 = { style: tmp3.cardIcon, source: _modDef11238, size: tmp(1188).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
     const items2 = [closure_9(tmp(1188).Icon, obj7), ];
     const obj8 = { variant: "body-sm/medium", color: "text-muted", children: null };
     const intl2 = tmp(1113).intl;
@@ -52,7 +52,7 @@ function VideoUploadQualityNitroUpsell() {
   return closure_10(View, { children });
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(8485).MobileUserSettings;
+const MobileUserSettings = fn(8486).MobileUserSettings;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);

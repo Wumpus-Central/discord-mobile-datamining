@@ -1,9 +1,9 @@
-// === Module 11066: useCreateThread ===
+// === Module 11073: useCreateThread ===
 
-// Module 11066 (useCreateThread)
+// Module 11073 (useCreateThread)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import MessageParserDefault from "MessageParser" /* 8649 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
 import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9990 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -12,7 +12,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const MessageSendLocation = fn(5249).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/useCreateThread.tsx");
@@ -60,7 +60,7 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11067)();
+      const obj7 = new analyticsLocations(11074)();
       closure_129_1 = obj7;
       const maxFileSizeResult = guildId(6577).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;

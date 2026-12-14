@@ -1,10 +1,10 @@
-// === Module 15484: MenuItem ===
+// === Module 15487: MenuItem ===
 
-// Module 15484 (MenuItem)
+// Module 15487 (MenuItem)
 import IconDefault from "Icon" /* 5778 */;
 import FormRowDefault from "FormRow" /* 7640 */;
 import FormLabelDefault from "FormLabel" /* 7642 */;
-import Menu from "Menu" /* 15478 */;
+import Menu from "Menu" /* 15481 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

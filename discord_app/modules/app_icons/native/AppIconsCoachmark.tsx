@@ -1,13 +1,13 @@
-// === Module 19936: AppIconsCoachmark ===
+// === Module 19949: AppIconsCoachmark ===
 
-// Module 19936 (AppIconsCoachmark)
+// Module 19949 (AppIconsCoachmark)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import _modDef10078 from "module_10078" /* 10078 */;
-import AppIconUtils from "AppIconUtils" /* 14101 */;
-import _modDef19937 from "module_19937" /* 19937 */;
+import AppIconUtils from "AppIconUtils" /* 14106 */;
+import _modDef19950 from "module_19950" /* 19950 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -47,7 +47,7 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const obj4 = { style: tmp.info, children: null };
   const obj5 = { source: null, style: null };
   const isPremiumResult = PremiumUtilsDefault.isPremium(stateFromStores);
-  obj5.source = _modDef19937;
+  obj5.source = _modDef19950;
   obj5.style = tmp.image;
   const items2 = [closure_7(FastImageDefault, obj5), , ];
   const obj6 = { style: tmp.titleContainer, children: null };

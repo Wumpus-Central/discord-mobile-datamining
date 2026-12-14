@@ -1,6 +1,6 @@
-// === Module 14565: CallTile ===
+// === Module 14570: CallTile ===
 
-// Module 14565 (CallTile)
+// Module 14570 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -10,12 +10,12 @@ import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 *
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import _modDef7941 from "module_7941" /* 7941 */;
 import RevealProvider from "RevealProvider" /* 9933 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14566 */;
-import _modDef14571 from "module_14571" /* 14571 */;
-import _modDef14572 from "module_14572" /* 14572 */;
-import _modDef14573 from "module_14573" /* 14573 */;
-import _modDef14574 from "module_14574" /* 14574 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 14575 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14571 */;
+import _modDef14576 from "module_14576" /* 14576 */;
+import _modDef14577 from "module_14577" /* 14577 */;
+import _modDef14578 from "module_14578" /* 14578 */;
+import _modDef14579 from "module_14579" /* 14579 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 14580 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -32,7 +32,7 @@ class StreamPreviewTile {
     obj1 = {
       guildId: participant.stream.guildId,
       userId: participant.user.id,
-      style: { aspectRatio: "fileFinishedImporting", borderRadius: false },
+      style: { aspectRatio: "fileBytes", borderRadius: false },
       disableTransition: true,
       onPress() {
             return closure_1_8();
@@ -45,17 +45,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14571;
+    let tmp3 = _modDef14576;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14572;
+      tmp3 = _modDef14577;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef7941;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14573;
+      tmp3 = _modDef14578;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14574;
+      tmp3 = _modDef14579;
     }
   }
   let tmp14 = null;

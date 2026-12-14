@@ -1,6 +1,6 @@
-// === Module 19939: RobloxConnectionCoachmark ===
+// === Module 19952: RobloxConnectionCoachmark ===
 
-// Module 19939 (RobloxConnectionCoachmark)
+// Module 19952 (RobloxConnectionCoachmark)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -13,12 +13,12 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import PlatformsDefault from "Platforms" /* 7478 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15694 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15697 */;
 
 require = fn;
 function RobloxIcon(theme) {
@@ -45,7 +45,7 @@ function UserIcon() {
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
   const items1 = [state(View, { style: tmp.avatarInnerBorder }), ];
   const obj3 = { style: tmp.avatarInnerBorder };
-  items1[1] = state(native.Avatar, { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "fileFinishedImporting" });
+  items1[1] = state(native.Avatar, { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" });
   obj2.children = items1;
   return gesture(View, obj2);
 }
@@ -107,7 +107,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const intl3 = markAsDismissed(1113).intl;
   obj11.text = intl3.string(markAsDismissed(1113).t.ItuabN);
   const obj6 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  obj11.icon = closure_13(markAsDismissed(14755).WindowLaunchIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+  obj11.icon = closure_13(markAsDismissed(14760).WindowLaunchIcon, { size: "sm", color: nativeDefault.colors.WHITE });
   obj11.onPress = function handleConnect() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     if (markAsDismissed != null) {
@@ -132,7 +132,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
 };
 export function useShouldShowRobloxConnectionCoachmark() {
   items = [LocalAppDetectionStore];
-  stateFromStores = stateFromStores(504).useStateFromStores(items, () => appInstalled.isAppInstalled(stateFromStores(15695).DetectableAppNames.ROBLOX));
+  stateFromStores = stateFromStores(504).useStateFromStores(items, () => appInstalled.isAppInstalled(stateFromStores(15698).DetectableAppNames.ROBLOX));
   const tmp2 = hasRoloxAccount(noop.useState(false), 2);
   const first = tmp2[0];
   dependencyMap = tmp2[1];

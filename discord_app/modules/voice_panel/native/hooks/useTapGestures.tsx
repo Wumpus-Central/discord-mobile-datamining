@@ -1,6 +1,6 @@
-// === Module 20162: useTapGestures ===
+// === Module 20175: useTapGestures ===
 
-// Module 20162 (useTapGestures)
+// Module 20175 (useTapGestures)
 import _mod1712 from "module_1712" /* 1712 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import spring_spring from "spring/spring" /* 5773 */;
@@ -20,7 +20,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useTap
 
 export default function useTapGestures(onSingleTap) {
   let current = onSingleTap;
-  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(11683)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(11690)).isFocusedVideoZoomed;
   dependencyMap = noop.useRef(onSingleTap);
   noop = tmp;
   closure_4 = tmp2;

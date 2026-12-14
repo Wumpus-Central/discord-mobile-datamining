@@ -4,7 +4,7 @@
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
 import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
 import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9320 */;
 import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9322 */;
@@ -49,7 +49,7 @@ const createStyles = fn(5244);
 let obj = { redTint: { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }, defaultTint: null, noTint: null };
 let obj3 = { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
 obj.defaultTint = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
-obj.noTint = { tintColor: "isArray" };
+obj.noTint = { tintColor: "fileFinishedImporting" };
 let closure_6 = createStyles.createStyles(obj);
 let obj4 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 const memoResult = noop.memo(function MuteDeafenIcon(arg0) {

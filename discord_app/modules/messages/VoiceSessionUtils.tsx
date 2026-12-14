@@ -1,11 +1,11 @@
-// === Module 8636: VoiceSessionUtils ===
+// === Module 8637: VoiceSessionUtils ===
 
-// Module 8636 (VoiceSessionUtils)
+// Module 8637 (VoiceSessionUtils)
 import useMessageAuthor from "useMessageAuthor" /* 6546 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8492 */;
-import maybeSortByProbability from "maybeSortByProbability" /* 8639 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8493 */;
+import maybeSortByProbability from "maybeSortByProbability" /* 8640 */;
 import noop from "module_19" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
 

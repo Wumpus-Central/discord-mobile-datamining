@@ -1,6 +1,6 @@
-// === Module 16418: ActivitySessionAnalytics ===
+// === Module 16421: ActivitySessionAnalytics ===
 
-// Module 16418 (ActivitySessionAnalytics)
+// Module 16421 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -11,10 +11,10 @@ import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
 import QuestMatchingUtils from "QuestMatchingUtils" /* 9909 */;
 import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9918 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 9976 */;
-import getPlatformDefault from "getPlatform" /* 12271 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12287 */;
-import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 12290 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14270 */;
+import getPlatformDefault from "getPlatform" /* 12273 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12289 */;
+import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 12292 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14275 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
@@ -22,7 +22,7 @@ import QuestStore from "QuestStore" /* 9702 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16419 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16422 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 
 require = fn;
@@ -106,7 +106,7 @@ let closure_18 = async function _trackFrameSessionStartFailed(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

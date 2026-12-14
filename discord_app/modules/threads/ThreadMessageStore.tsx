@@ -1,6 +1,6 @@
-// === Module 8287: ThreadMessageStore ===
+// === Module 8288: ThreadMessageStore ===
 
-// Module 8287 (ThreadMessageStore)
+// Module 8288 (ThreadMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;

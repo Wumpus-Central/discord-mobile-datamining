@@ -1,13 +1,13 @@
-// === Module 18770: YouBarName ===
+// === Module 18776: YouBarName ===
 
-// Module 18770 (YouBarName)
+// Module 18776 (YouBarName)
 import nativeDefault from "native" /* 575 */;
 import GuildTagDefault from "GuildTag" /* 9382 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10470 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10634 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12953 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18771 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12955 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18777 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -42,8 +42,8 @@ export default noop.memo(function YouName(username) {
   items = [SelfPresenceStore];
   const stateFromStores = userId(504).useStateFromStores(items, () => status.getStatus());
   let obj = userId(504);
-  const customStatusActivity = userId(8886).useCustomStatusActivity();
-  let obj2 = userId(8886);
+  const customStatusActivity = userId(8887).useCustomStatusActivity();
+  let obj2 = userId(8887);
   state = undefined;
   if (customStatusActivity != null) {
     state = customStatusActivity.state;

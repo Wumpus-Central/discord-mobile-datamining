@@ -1,13 +1,13 @@
-// === Module 19344: ConjureVoiceChannelPinCard ===
+// === Module 19352: ConjureVoiceChannelPinCard ===
 
-// Module 19344 (ConjureVoiceChannelPinCard)
+// Module 19352 (ConjureVoiceChannelPinCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10881 */;
-import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19345 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10853 */;
+import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19353 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -18,7 +18,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   channels = undefined;
   dependencyMap = undefined;
   const tmp = closure_10();
-  const conjureVoiceChannelPinForm = channels(19345).useConjureVoiceChannelPinForm(projectId.projectId);
+  const conjureVoiceChannelPinForm = channels(19353).useConjureVoiceChannelPinForm(projectId.projectId);
   ({ guildId, channels } = conjureVoiceChannelPinForm);
   const selected = conjureVoiceChannelPinForm.selected;
   ({ setPicked: c2, pinning } = conjureVoiceChannelPinForm);

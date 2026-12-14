@@ -1,6 +1,6 @@
-// === Module 19522: ConjurePerfTraceModal ===
+// === Module 19535: ConjurePerfTraceModal ===
 
-// Module 19522 (ConjurePerfTraceModal)
+// Module 19535 (ConjurePerfTraceModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -8,10 +8,10 @@ import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7720 */;
-import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19523 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19524 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19527 */;
-import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19531 */;
+import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19536 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19537 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19540 */;
+import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19544 */;
 import noop from "module_19" /* 19 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 7864 */;
 
@@ -22,11 +22,11 @@ function WaterfallRow(node) {
   ({ onSelect: dependencyMap, onToggle: noop, onExpandSubtree: closure_4 } = node);
   const tmp = closure_11();
   const detail = tmp;
-  const perfCategoryColors = node(19523).usePerfCategoryColors();
+  const perfCategoryColors = node(19536).usePerfCategoryColors();
   if (collapsed) {
     let ChevronSmallDownIcon = tmp2(7720).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(12953).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(12955).ChevronSmallDownIcon;
   }
   if (node.failed) {
     let running = tmp.failed;
@@ -66,7 +66,7 @@ function WaterfallRow(node) {
   obj2.accessibilityState = obj3;
   const obj4 = { style: null, children: null };
   const items1 = [tmp.rowTop, ];
-  let obj = node(19523);
+  let obj = node(19536);
   items1[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
   obj4.style = items1;
   if (node.children.length > 0) {
@@ -119,14 +119,14 @@ function WaterfallRow(node) {
   let tmp13Result5 = null;
   if (node.failed) {
     const obj15 = { size: "xs", color: selected(575).colors.STATUS_DANGER };
-    tmp13Result5 = tmp13(tmp2(8103).WarningIcon, obj15);
+    tmp13Result5 = tmp13(tmp2(8104).WarningIcon, obj15);
   }
   items2[6] = tmp13Result5;
   const obj16 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const obj11 = { variant: "body-xs/semibold", color: "text-strong", children: node.service };
   const obj12 = { variant: "body-xs/normal", color: "text-default", style: tmp.operation, lineClamp: 1, children: node.operation };
   const obj5 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-  obj16.children = node(19524).perfNodeDuration(node);
+  obj16.children = node(19537).perfNodeDuration(node);
   items2[7] = tmp13(node(5762).Text, obj16);
   obj4.children = items2;
   const items4 = [closure_9(closure_6, obj4), , ];
@@ -143,8 +143,8 @@ function WaterfallRow(node) {
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
     items6[1] = obj21;
     obj20.style = items6;
-    const tmp2Result2 = tmp2(19524);
-    obj20.children = tmp2(19524).perfNodeSections(node).map((item) => {
+    const tmp2Result2 = tmp2(19537);
+    obj20.children = tmp2(19537).perfNodeSections(node).map((item) => {
       ({ title, rows } = item);
       let obj = { style: detail.detail, children: null };
       let tmp3 = null;
@@ -176,7 +176,7 @@ function WaterfallRow(node) {
       return React6(timestampProducer, obj, title);
     });
     tmp13Result6 = tmp13(closure_6, obj20);
-    const perfNodeSectionsResult = tmp2(19524).perfNodeSections(node);
+    const perfNodeSectionsResult = tmp2(19537).perfNodeSections(node);
   }
   items4[2] = tmp13Result6;
   obj2.children = items4;

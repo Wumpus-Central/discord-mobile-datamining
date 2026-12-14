@@ -1,19 +1,19 @@
-// === Module 17486: SameAsDeviceThemeSetting ===
+// === Module 17491: SameAsDeviceThemeSetting ===
 
-// Module 17486 (SameAsDeviceThemeSetting)
+// Module 17491 (SameAsDeviceThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17328 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17333 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.c445ix);
   },
-  parent: fn(8485).MobileUserSettings.APPEARANCE,
+  parent: fn(8486).MobileUserSettings.APPEARANCE,
   useValue: function useSameAsDeviceThemeValue() {
     items = [ThemeStore];
     return initialize.useStateFromStores(items, () => sameAsDeviceThemeEnabled.isSameAsDeviceThemeEnabled());

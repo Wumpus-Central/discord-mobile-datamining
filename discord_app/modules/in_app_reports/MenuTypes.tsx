@@ -1,6 +1,6 @@
-// === Module 8323: MenuTypes ===
+// === Module 8324: MenuTypes ===
 
-// Module 8323 (MenuTypes)
+// Module 8324 (MenuTypes)
 import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5895 */;
 import size from "module_2" /* 2 */;
 

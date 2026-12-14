@@ -1,14 +1,14 @@
-// === Module 10832: startConjureScopeMigration ===
+// === Module 10858: startConjureScopeMigration ===
 
-// Module 10832 (startConjureScopeMigration)
+// Module 10858 (startConjureScopeMigration)
 import util from "util" /* 1113 */;
 import retryAsyncDefault from "retryAsync" /* 1492 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import createNonce from "createNonce" /* 10827 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10833 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 10837 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10838 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10852 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10859 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 10862 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10863 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 
@@ -34,7 +34,7 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -66,7 +66,7 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
           };
           c6 = 2;
           c7 = 1;
-          const obj5 = { value: retryAsyncDefault(() => closure_0(10834).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap), obj4), done: false };
+          const obj5 = { value: retryAsyncDefault(() => closure_0(10860).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap), obj4), done: false };
           return obj5;
         }
       } else if (1 === tmp7) {

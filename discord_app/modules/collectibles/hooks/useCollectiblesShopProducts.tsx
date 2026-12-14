@@ -1,16 +1,16 @@
 // === Module 9578: useCollectiblesShopProducts ===
 
 // Module 9578 (useCollectiblesShopProducts)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9582 */;
 import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9583 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9585 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8779 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8780 */;
 import StorefrontProductStore from "StorefrontProductStore" /* 9579 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8352 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8353 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8353 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8354 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 11533: messages/MessagesUtils ===
+// === Module 11540: messages/MessagesUtils ===
 
-// Module 11533 (messages/MessagesUtils)
+// Module 11540 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -29,22 +29,22 @@ import Client from "Client" /* 6559 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6685 */;
 import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6784 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8278 */;
-import Tracking from "Tracking" /* 8280 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8456 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8461 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8671 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8279 */;
+import Tracking from "Tracking" /* 8281 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8457 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8462 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
 import QuestActionCreators from "QuestActionCreators" /* 9738 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11534 */;
-import computeScrollData from "computeScrollData" /* 11575 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11576 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11579 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11580 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11541 */;
+import computeScrollData from "computeScrollData" /* 11582 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11583 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11586 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11587 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8438 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8439 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
@@ -122,7 +122,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -157,7 +157,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
                 const findMessageIndexResult = findMessageIndex(SnowflakeUtilsDefault.castChannelIdAsMessageId(channel.id));
                 if (null == findMessageIndexResult) {
                   c3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   const obj8 = { animated: !useReducedMotion };
                   NativeChatUtilsDefault.scrollTo(chatRef.current, findMessageIndexResult, obj8);
@@ -212,7 +212,7 @@ function parseVoiceStateChannelIdSummary(prop) {
   return map;
 }
 let closure_5 = fn(9944).updateShouldShowJumpToPresentButton;
-const RowGeneratorConstants = fn(8416);
+const RowGeneratorConstants = fn(8417);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, MessageEmbedTypes: closure_18, MessageTypes: closure_19, Permissions: closure_20, MAX_MESSAGES_PER_CHANNEL: closure_21 } = Constants);

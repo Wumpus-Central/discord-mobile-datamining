@@ -1,6 +1,6 @@
-// === Module 12248: SummaryActionSheet ===
+// === Module 12250: SummaryActionSheet ===
 
-// Module 12248 (SummaryActionSheet)
+// Module 12250 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -10,13 +10,13 @@ import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8278 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8304 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8279 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
 import showShareActionSheet from "showShareActionSheet" /* 9014 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import SummaryStore from "SummaryStore" /* 11699 */;
+import SummaryStore from "SummaryStore" /* 11706 */;
 
 require = fn;
 const View = fn(17).View;
@@ -72,8 +72,8 @@ export default function SummaryActionSheet(summary) {
         guild_id1 = channel.guild_id;
       }
       const obj2 = { guildId: guild_id1 };
-      tmpResult.openLazy(asyncRequireImpl(12061, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
-      const tmp7 = asyncRequireImpl(12061, dependencyMap.paths);
+      tmpResult.openLazy(asyncRequireImpl(12063, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
+      const tmp7 = asyncRequireImpl(12063, dependencyMap.paths);
     }
   }, items);
   const items2 = [summary, channel, message];
@@ -182,7 +182,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { summary: findSummaryResult };
-    obj.openLazy(asyncRequireImpl(12248, dependencyMap.paths), "SummaryDivider" + summaryId, obj2);
-    const tmp5 = asyncRequireImpl(12248, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(12250, dependencyMap.paths), "SummaryDivider" + summaryId, obj2);
+    const tmp5 = asyncRequireImpl(12250, dependencyMap.paths);
   }
 }

@@ -11,8 +11,8 @@ import transitionToChannel from "transitionToChannel" /* 5802 */;
 import preloadChannelDefault from "preloadChannel" /* 5804 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import isChangelogChannelDefault from "isChangelogChannel" /* 7984 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8025 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8032 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8026 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8033 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChangelogStore from "ChangelogStore" /* 8018 */;
@@ -58,7 +58,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -305,8 +305,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(8025).fireSurveyAction(tmp2(8032).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(8025);
+        tmp5(8026).fireSurveyAction(tmp2(8033).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(8026);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -327,7 +327,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -559,8 +559,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(8035).checkGuildTemplateDirty(closure_128_2);
-        name(8035);
+        const result = name(8036).checkGuildTemplateDirty(closure_128_2);
+        name(8036);
       }
       return closure_128_1;
     })();
@@ -580,7 +580,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -718,7 +718,7 @@ export default {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

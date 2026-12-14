@@ -1,6 +1,6 @@
-// === Module 15746: GuildMFAWarningStore ===
+// === Module 15749: GuildMFAWarningStore ===
 
-// Module 15746 (GuildMFAWarningStore)
+// Module 15749 (GuildMFAWarningStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;

@@ -1,14 +1,14 @@
-// === Module 17209: OrbsArcadePlayButton ===
+// === Module 17214: OrbsArcadePlayButton ===
 
-// Module 17209 (OrbsArcadePlayButton)
+// Module 17214 (OrbsArcadePlayButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ButtonConstants from "ButtonConstants" /* 5781 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17195 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17213 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17200 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17218 */;
 import noop from "module_19" /* 19 */;
 import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9733 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17186 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17191 */;
 
 require = fn;
 function OrbsArcadePaidPlayLabel(count) {
@@ -19,7 +19,7 @@ function OrbsArcadePaidPlayLabel(count) {
   const formatResult = intl.format(size(1113).t.oSWYca, {
     count: count.orbCost,
     orbIconHook() {
-      return jsx(size(8768).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
+      return jsx(size(8769).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
     }
   });
   let arr = formatResult;

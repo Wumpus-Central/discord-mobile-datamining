@@ -13,14 +13,14 @@ import AlertModal from "AlertModal" /* 5688 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import getQuestLogger from "getQuestLogger" /* 9710 */;
 import QuestActionCreators from "QuestActionCreators" /* 9738 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 9747 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9856 */;
-import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 14612 */;
-import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 14620 */;
-import CloudIcon from "CloudIcon" /* 14621 */;
+import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 14617 */;
+import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 14625 */;
+import CloudIcon from "CloudIcon" /* 14626 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9733 */;
@@ -28,14 +28,14 @@ import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9733 */;
 require = fn;
 function openRewardClaimBottomSheet(arg0) {
   ({ questId, questContent, questContentPosition, sourceQuestContent } = arg0);
-  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14604, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
+  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14609, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
 }
 function viewReward(quest) {
   quest = quest.quest;
   ({ product, questContent, questContentPosition, onSuccess, sourceQuestContent } = quest);
   if (obj.hasQuestRewardCode(quest.config)) {
     const obj2 = { questId: quest.id, questContent, questContentPosition, sourceQuestContent };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14604, dependencyMap.paths), timestampProducer, obj2);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14609, dependencyMap.paths), timestampProducer, obj2);
   } else {
     if (tmpResult.hasVirtualCurrencyReward(quest.config)) {
       const obj3 = { quest };
@@ -61,7 +61,7 @@ let closure_15 = async function _handleRewardClaim(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -132,7 +132,7 @@ let closure_16 = async function _handleRewardClaimThenView(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

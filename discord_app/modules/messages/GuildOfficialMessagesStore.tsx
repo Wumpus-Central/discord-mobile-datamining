@@ -1,6 +1,6 @@
-// === Module 15705: GuildOfficialMessagesStore ===
+// === Module 15708: GuildOfficialMessagesStore ===
 
-// Module 15705 (GuildOfficialMessagesStore)
+// Module 15708 (GuildOfficialMessagesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;

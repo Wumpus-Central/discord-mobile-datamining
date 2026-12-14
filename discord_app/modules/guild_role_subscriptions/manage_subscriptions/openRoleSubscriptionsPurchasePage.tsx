@@ -1,6 +1,6 @@
-// === Module 17395: openRoleSubscriptionsPurchasePage ===
+// === Module 17400: openRoleSubscriptionsPurchasePage ===
 
-// Module 17395 (openRoleSubscriptionsPurchasePage)
+// Module 17400 (openRoleSubscriptionsPurchasePage)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;

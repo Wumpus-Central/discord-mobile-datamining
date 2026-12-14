@@ -1,17 +1,17 @@
-// === Module 8880: IndividualProductPreview ===
+// === Module 8881: IndividualProductPreview ===
 
-// Module 8880 (IndividualProductPreview)
+// Module 8881 (IndividualProductPreview)
 import nativeDefault from "native" /* 575 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useCurrentUser from "useCurrentUser" /* 8734 */;
-import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8881 */;
+import useCurrentUser from "useCurrentUser" /* 8735 */;
+import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8882 */;
 import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10468 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14848 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14849 */;
-import FractionalNitroPreview from "FractionalNitroPreview" /* 14850 */;
-import OrbBadgePreview from "OrbBadgePreview" /* 14853 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14851 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14852 */;
+import FractionalNitroPreview from "FractionalNitroPreview" /* 14853 */;
+import OrbBadgePreview from "OrbBadgePreview" /* 14856 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

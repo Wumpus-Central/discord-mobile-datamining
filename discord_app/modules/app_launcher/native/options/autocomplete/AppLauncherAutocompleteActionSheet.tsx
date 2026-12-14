@@ -1,6 +1,6 @@
-// === Module 13172: AppLauncherAutocompleteActionSheet ===
+// === Module 13180: AppLauncherAutocompleteActionSheet ===
 
-// Module 13172 (AppLauncherAutocompleteActionSheet)
+// Module 13180 (AppLauncherAutocompleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -9,11 +9,11 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Text_Text from "Text/Text" /* 5762 */;
 import _mod6015 from "module_6015" /* 6015 */;
 import TableRow from "TableRow" /* 6857 */;
-import executeCommandDefault from "executeCommand" /* 11259 */;
-import _modDef13169 from "module_13169" /* 13169 */;
+import executeCommandDefault from "executeCommand" /* 11266 */;
+import _modDef13177 from "module_13177" /* 13177 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8306 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8307 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import apply from "apply" /* 12 */;
 
@@ -126,7 +126,7 @@ function Item(arg0) {
   }).exhaustive();
 }
 function AutocompleteFailedEmptyState() {
-  const obj = { style: closure_12().emptyState, lightSource: _modDef13169, darkSource: _modDef13169, title: null };
+  const obj = { style: closure_12().emptyState, lightSource: _modDef13177, darkSource: _modDef13177, title: null };
   const intl = util.intl;
   obj.title = intl.string(util.t.rTAbPn);
   return React6(native.EmptyState, obj);

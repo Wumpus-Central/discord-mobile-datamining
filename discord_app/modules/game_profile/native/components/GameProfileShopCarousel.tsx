@@ -3,7 +3,7 @@
 // Module 9534 (GameProfileShopCarousel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import GameProfileSection from "GameProfileSection" /* 9511 */;
 import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9521 */;

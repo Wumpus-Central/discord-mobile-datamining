@@ -1,9 +1,9 @@
-// === Module 17970: useSortedDevToolsScreens ===
+// === Module 17976: useSortedDevToolsScreens ===
 
-// Module 17970 (useSortedDevToolsScreens)
+// Module 17976 (useSortedDevToolsScreens)
 import initialize from "initialize" /* 504 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 17774 */;
-import DevToolsScreens from "DevToolsScreens" /* 17778 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 17779 */;
+import DevToolsScreens from "DevToolsScreens" /* 17783 */;
 import _slicedToArray from "module_32" /* 32 */;
 import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9742 */;
 

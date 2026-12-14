@@ -1,16 +1,16 @@
-// === Module 13219: application_commands/ApplicationCommandUtils ===
+// === Module 13225: application_commands/ApplicationCommandUtils ===
 
-// Module 13219 (application_commands/ApplicationCommandUtils)
+// Module 13225 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2113 from "module_2113" /* 2113 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
-import DraftStore from "DraftStore" /* 8281 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import DraftStore from "DraftStore" /* 8282 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11482 */;
-import _modDef13220 from "module_13220" /* 13220 */;
-import _modDef13221 from "module_13221" /* 13221 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11489 */;
+import _modDef13226 from "module_13226" /* 13226 */;
+import _modDef13227 from "module_13227" /* 13227 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,9 +25,9 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   } else {
     const id = section.id;
     if (BuiltInSectionId.BUILT_IN === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13220);
+      return AvatarUtilsDefault.makeSource(_modDef13226);
     } else if (tmp10.FRECENCY === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13221);
+      return AvatarUtilsDefault.makeSource(_modDef13227);
     } else {
       if (section.type === ApplicationCommandTypes.ApplicationCommandSectionType.APPLICATION) {
         const obj5 = { id: null, icon: null, bot: null, botIconFirst: true, guildMember: null };

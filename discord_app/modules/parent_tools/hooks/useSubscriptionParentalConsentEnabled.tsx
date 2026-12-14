@@ -1,7 +1,7 @@
-// === Module 16985: useSubscriptionParentalConsentEnabled ===
+// === Module 16990: useSubscriptionParentalConsentEnabled ===
 
-// Module 16985 (useSubscriptionParentalConsentEnabled)
-import SubscriptionParentalConsentExperimentDefault from "SubscriptionParentalConsentExperiment" /* 16986 */;
+// Module 16990 (useSubscriptionParentalConsentEnabled)
+import SubscriptionParentalConsentExperimentDefault from "SubscriptionParentalConsentExperiment" /* 16991 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSubscriptionParentalConsentEnabled.tsx");

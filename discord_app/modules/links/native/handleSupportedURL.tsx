@@ -11,8 +11,8 @@ import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
 import QuestContent from "QuestContent" /* 6111 */;
 import AdPlacement from "AdPlacement" /* 6112 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9353 */;
 import GameProfileActionCreators from "GameProfileActionCreators" /* 9408 */;
@@ -22,16 +22,16 @@ import QuestUtils from "QuestUtils" /* 9732 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 9914 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12328 */;
-import ApplicationUtils from "ApplicationUtils" /* 12411 */;
-import authorizeCallbackDefault from "authorizeCallback" /* 12413 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12604 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13742 */;
-import BountyActionCreators from "BountyActionCreators" /* 14599 */;
-import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15157 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15326 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15359 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15473 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12330 */;
+import ApplicationUtils from "ApplicationUtils" /* 12413 */;
+import authorizeCallbackDefault from "authorizeCallback" /* 12415 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12606 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13748 */;
+import BountyActionCreators from "BountyActionCreators" /* 14604 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15160 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15329 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15362 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15476 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
@@ -47,11 +47,11 @@ const Constants = fn(1071);
 const StaticChannelRoute = fn(5100).StaticChannelRoute;
 const StreamTypes = fn(5819).StreamTypes;
 const NativePermissionTypes = fn(6582).NativePermissionTypes;
-let closure_21 = fn(12412).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_22 = fn(8347).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_21 = fn(12414).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_22 = fn(8348).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_23 = fn(5988).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15319).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8485).MobileUserSettings;
+const SHARE_SCREEN_MODAL_KEY = fn(15322).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8486).MobileUserSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
 
@@ -228,7 +228,7 @@ export default function handleSupportedURL(payload) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -365,7 +365,7 @@ export default function handleSupportedURL(payload) {
         } else if (tmp.REMOTE_AUTH === type) {
           remoteAuthFingerprint = payload.remoteAuthFingerprint;
           pathname(null != remoteAuthFingerprint ? (() => {
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15330, dependencyMap.paths), { remoteAuthFingerprint }, "REMOTE_AUTH_MODAL");
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15333, dependencyMap.paths), { remoteAuthFingerprint }, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let obj = payload(inviteCode[46]);
             const tmp3 = payload(inviteCode[46]).isMetaQuest() ? NativePermissionTypes.HEADSET_CAMERA : NativePermissionTypes.CAMERA;
@@ -422,7 +422,7 @@ export default function handleSupportedURL(payload) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -489,7 +489,7 @@ export default function handleSupportedURL(payload) {
                     const obj3 = payload(paths[54]);
                   }
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp35) {
                 c4 = tmp;
@@ -518,7 +518,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -572,7 +572,7 @@ export default function handleSupportedURL(payload) {
                   const obj4 = tmp4(paths[57]);
                 }
                 c2 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp37) {
                 c2 = tmp;
                 throw tmp37;
@@ -630,7 +630,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -693,8 +693,8 @@ export default function handleSupportedURL(payload) {
                       const obj5 = closure_1(5809);
                       tmp10 = tmp50;
                       const obj10 = { screen: constants.CONNECTIONS };
-                      dependencyMap(8273).openUserSettings(obj10);
-                      const obj6 = dependencyMap(8273);
+                      dependencyMap(8274).openUserSettings(obj10);
+                      const obj6 = dependencyMap(8274);
                       c7 = 1;
                       c8 = 1;
                       const obj11 = { value: closure_1(7690).callback(payload.provider, obj7), done: false };
@@ -796,7 +796,7 @@ export default function handleSupportedURL(payload) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     try {

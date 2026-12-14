@@ -1,6 +1,6 @@
-// === Module 15038: UserProfileWidgetGameReorderGrid ===
+// === Module 15041: UserProfileWidgetGameReorderGrid ===
 
-// Module 15038 (UserProfileWidgetGameReorderGrid)
+// Module 15041 (UserProfileWidgetGameReorderGrid)
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
@@ -9,8 +9,8 @@ import HapticUtils from "HapticUtils" /* 5673 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import timingPresets from "timingPresets" /* 6696 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15012 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15027 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15015 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15030 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = tmp2(1659);
@@ -186,7 +186,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx3.__workletHash = 9299530621583;
     UserProfileWidgetGameReorderGridTsx3.__initData = tmp28;
     const animatedReaction = tmp5(1659).useAnimatedReaction(UserProfileWidgetGameReorderGridTsx2, UserProfileWidgetGameReorderGridTsx3);
-    let items4 = [c10, orderShared, tmp5(1659).clamp, sharedValue4, itemWidth, gap, columns, sharedValue5, itemHeight, tmp5(15027).moveItem, gameId, tmp5(1712).scheduleOnRN, tmp5(5673).triggerHapticFeedback, tmp5(5673).HapticFeedbackTypes];
+    let items4 = [c10, orderShared, tmp5(1659).clamp, sharedValue4, itemWidth, gap, columns, sharedValue5, itemHeight, tmp5(15030).moveItem, gameId, tmp5(1712).scheduleOnRN, tmp5(5673).triggerHapticFeedback, tmp5(5673).HapticFeedbackTypes];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -633,7 +633,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
     }
   }, items);
   const obj2 = gameIds(1659);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15027)(scrollRef));
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15030)(scrollRef));
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

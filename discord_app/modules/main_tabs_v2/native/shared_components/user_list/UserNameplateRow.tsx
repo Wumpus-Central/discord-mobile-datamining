@@ -7,7 +7,7 @@ import TableRowDivider from "TableRowDivider" /* 6854 */;
 import TableRow from "TableRow" /* 6857 */;
 import TableRowGroupContext from "TableRowGroupContext" /* 6858 */;
 import Card from "Card" /* 6859 */;
-import NameplateDefault from "Nameplate" /* 8847 */;
+import NameplateDefault from "Nameplate" /* 8848 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

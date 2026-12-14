@@ -6,7 +6,7 @@ import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9584 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import StorefrontProductStore from "StorefrontProductStore" /* 9579 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8371 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8372 */;
 
 require = fn;
 let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
@@ -20,7 +20,7 @@ let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -132,7 +132,7 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

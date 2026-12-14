@@ -1,9 +1,9 @@
-// === Module 12509: HSVColorPicker ===
+// === Module 12511: HSVColorPicker ===
 
-// Module 12509 (HSVColorPicker)
+// Module 12511 (HSVColorPicker)
 import _mod1659 from "module_1659" /* 1659 */;
-import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 12510 */;
-import HuePickerDefault from "HuePicker" /* 12511 */;
+import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 12512 */;
+import HuePickerDefault from "HuePicker" /* 12513 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

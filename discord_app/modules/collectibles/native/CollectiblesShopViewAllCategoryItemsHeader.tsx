@@ -1,12 +1,12 @@
-// === Module 18116: CollectiblesShopViewAllCategoryItemsHeader ===
+// === Module 18122: CollectiblesShopViewAllCategoryItemsHeader ===
 
-// Module 18116 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 18122 (CollectiblesShopViewAllCategoryItemsHeader)
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1506 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import HeaderShared from "HeaderShared" /* 9089 */;
 import _modDef9100 from "module_9100" /* 9100 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14113 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14118 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

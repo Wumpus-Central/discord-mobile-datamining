@@ -1,6 +1,6 @@
-// === Module 8472: enhanced_role_colors/EnhancedRoleColorUtils ===
+// === Module 8473: enhanced_role_colors/EnhancedRoleColorUtils ===
 
-// Module 8472 (enhanced_role_colors/EnhancedRoleColorUtils)
+// Module 8473 (enhanced_role_colors/EnhancedRoleColorUtils)
 import _modDef671 from "module_671" /* 671 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6734 */;

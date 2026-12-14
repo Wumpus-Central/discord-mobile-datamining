@@ -1,6 +1,6 @@
-// === Module 11758: BlockConfirmationActionSheet ===
+// === Module 11765: BlockConfirmationActionSheet ===
 
-// Module 11758 (BlockConfirmationActionSheet)
+// Module 11765 (BlockConfirmationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -14,7 +14,7 @@ import TableRowGroup from "TableRowGroup" /* 6948 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import UserActionCreators from "UserActionCreators" /* 7862 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import _modDef11759 from "module_11759" /* 11759 */;
+import _modDef11766 from "module_11766" /* 11766 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ function BlockedInformationTable() {
 }
 const View = fn(17).View;
 const UserRemediationAction = fn(8021).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(11757);
+const RestrictionConfirmationConstants = fn(11764);
 ({ BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_11, IGNORE_CONFIRMATION_ACTION_SHEET_KEY: closure_12, RESTRICTION_CONFIRMATION_ACTION_SHEET_HEIGHT: map1 } = RestrictionConfirmationConstants);
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_14, AnalyticEvents: closure_15, RelationshipTypes: closure_16 } = Constants);
@@ -61,7 +61,7 @@ let closure_20 = createStyles.createStyles(obj);
 let obj8 = { textAlign: "center", marginTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4 };
 let items = [
   {
-    icon: _modDef11759,
+    icon: _modDef11766,
     text() {
       const intl = util.intl;
       return intl.string(util.t.fjFJFV);
@@ -79,7 +79,7 @@ let items = [
 
 ];
 let obj9 = {
-  icon: _modDef11759,
+  icon: _modDef11766,
   text() {
     const intl = util.intl;
     return intl.string(util.t.fjFJFV);
@@ -94,7 +94,7 @@ let obj9 = {
   }
 };
 items[1] = {
-  icon: _modDef11759,
+  icon: _modDef11766,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -109,7 +109,7 @@ items[1] = {
   }
 };
 let obj10 = {
-  icon: _modDef11759,
+  icon: _modDef11766,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -219,7 +219,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     const obj9 = { guildId: "t", user: stateFromStores, animate: null, size: tmp7(1188).AvatarSizes.XLARGE, style: tmp.avatar };
     const items8 = [closure_18(tmp7(1188).Avatar, obj9), ];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp2(11760) };
+    const obj11 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp2(11767) };
     obj10.children = closure_18(tmp7(1188).Icon, obj11);
     items8[1] = closure_18(closure_6, obj10);
     obj8.children = items8;
@@ -256,7 +256,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
         AnalyticsUtilsDefault.track(constants.USER_REMEDIATION_ACTION, { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" });
         const obj2 = { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" };
         const obj3 = ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequireImpl(11761, dependencyMap.paths);
+        const tmp2 = asyncRequireImpl(11768, dependencyMap.paths);
         obj3.openLazy(tmp2, application_id, { userId, channelId, onBlock, onSuccess, onIgnore, impressionName: discord_common_AnalyticsUtils.ImpressionNames.IGNORE_USER_CONFIRMATION }, "replaceTopSheet");
       };
       obj17.children = closure_18(tmp7(6857).TableRow, obj18);
@@ -287,7 +287,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -325,7 +325,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
             }
             v1(5671).hideActionSheet(closure_1_11);
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp24) {
             dependencyMap = tmp;
             throw tmp24;

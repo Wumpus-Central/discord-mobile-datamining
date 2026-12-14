@@ -1,6 +1,6 @@
-// === Module 20083: ActivityInviteSheet ===
+// === Module 20096: ActivityInviteSheet ===
 
-// Module 20083 (ActivityInviteSheet)
+// Module 20096 (ActivityInviteSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
@@ -174,7 +174,7 @@ export default function ActivityInviteSheet(activity) {
       let tmp17Result2 = closure_12(tmp11(1188).EmptyState, obj9);
     } else {
       const obj10 = { data: stateFromStores, error: tmp6, getSendState: callback, onInviteSent: callback2, onPressAvatar: callback1 };
-      tmp17Result2 = closure_12(tmp2(20084), obj10);
+      tmp17Result2 = closure_12(tmp2(20097), obj10);
     }
     const obj11 = { children: null };
     items4[1] = tmp17Result2;

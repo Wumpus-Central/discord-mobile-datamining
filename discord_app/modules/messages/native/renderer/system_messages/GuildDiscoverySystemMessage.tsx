@@ -1,8 +1,8 @@
-// === Module 8531: GuildDiscoverySystemMessage ===
+// === Module 8532: GuildDiscoverySystemMessage ===
 
-// Module 8531 (GuildDiscoverySystemMessage)
+// Module 8532 (GuildDiscoverySystemMessage)
 import util from "util" /* 1113 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 

@@ -1,15 +1,15 @@
-// === Module 12931: SidekickStats ===
+// === Module 12933: SidekickStats ===
 
-// Module 12931 (SidekickStats)
+// Module 12933 (SidekickStats)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3599 from "module_3599" /* 3599 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import ChatIcon from "ChatIcon" /* 6796 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12662 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12871 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12902 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12664 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12873 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12904 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

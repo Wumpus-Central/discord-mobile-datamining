@@ -1,20 +1,20 @@
-// === Module 11229: StickerPackHeader ===
+// === Module 11236: StickerPackHeader ===
 
-// Module 11229 (StickerPackHeader)
+// Module 11236 (StickerPackHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
 import Pressables from "Pressables" /* 6866 */;
-import _modDef11230 from "module_11230" /* 11230 */;
-import _modDef11231 from "module_11231" /* 11231 */;
-import StickerPackBannerDefault from "StickerPackBanner" /* 11232 */;
+import _modDef11237 from "module_11237" /* 11237 */;
+import _modDef11238 from "module_11238" /* 11238 */;
+import StickerPackBannerDefault from "StickerPackBanner" /* 11239 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const StickerPickerConstants = fn(11095);
+const StickerPickerConstants = fn(11102);
 ({ PADDING_VERTICAL, PADDING_HORIZONTAL } = StickerPickerConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
@@ -48,14 +48,14 @@ export default noop.memo(function StickerPackHeader(withDescription) {
   let result = StickersUtils.isStickerPackAnimated(stickerPack);
   if (result) {
     const obj5 = { style: tmp.iconContainer, children: null };
-    const obj6 = { source: _modDef11230, style: tmp.animatedIcon, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color };
+    const obj6 = { source: _modDef11237, style: tmp.animatedIcon, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color };
     obj5.children = React4(native.Icon, obj6);
     result = React4(View, obj5);
   }
   items[1] = result;
   const obj7 = { style: tmp.iconContainer, children: null };
   const obj3 = { style: tmp.label, lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stickerPack.name };
-  obj7.children = React4(native.Icon, { source: _modDef11231, style: tmp.premiumIcon, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color });
+  obj7.children = React4(native.Icon, { source: _modDef11238, style: tmp.premiumIcon, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color });
   items[2] = React4(View, obj7);
   obj2.children = items;
   obj.children = hasOwnProperty(View, obj2);

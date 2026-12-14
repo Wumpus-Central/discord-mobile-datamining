@@ -1,11 +1,11 @@
-// === Module 13726: ContactSyncLandingOnboardingRedesign ===
+// === Module 13732: ContactSyncLandingOnboardingRedesign ===
 
-// Module 13726 (ContactSyncLandingOnboardingRedesign)
+// Module 13732 (ContactSyncLandingOnboardingRedesign)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13719 */;
-import _modDef13727 from "module_13727" /* 13727 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13728 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13725 */;
+import _modDef13733 from "module_13733" /* 13733 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13734 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -50,7 +50,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -82,7 +82,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         c2 = tmp;
@@ -90,7 +90,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
       }
     }
   }), items);
-  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13727 };
+  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13733 };
   const items1 = [closure_7(FastImageDefault, obj3), , , , ];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = onNext(1113).intl;

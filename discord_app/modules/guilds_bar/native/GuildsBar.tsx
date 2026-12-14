@@ -1,13 +1,13 @@
-// === Module 18660: GuildsBar ===
+// === Module 18666: GuildsBar ===
 
-// Module 18660 (GuildsBar)
+// Module 18666 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6711 */;
 import FastListDefault from "FastList" /* 7443 */;
-import StartupProfilerDefault from "StartupProfiler" /* 11928 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18472 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18661 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18669 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18736 */;
+import StartupProfilerDefault from "StartupProfiler" /* 11930 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18478 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18667 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18675 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18742 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -80,7 +80,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   }, items1);
   let obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(11928).Profiles.Guilds;
+  obj.profile = fastListRef(11930).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp10 = StartupProfilerDefault;

@@ -1,12 +1,12 @@
-// === Module 19182: ConjureLinkedAppHeader ===
+// === Module 19461: ConjureLinkedAppHeader ===
 
-// Module 19182 (ConjureLinkedAppHeader)
+// Module 19461 (ConjureLinkedAppHeader)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AppsIcon from "AppsIcon" /* 6831 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13920 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19181 */;
-import ConjureLinkedAppConnectorDefault from "ConjureLinkedAppConnector" /* 19183 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10886 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19207 */;
+import ConjureLinkedAppConnectorDefault from "ConjureLinkedAppConnector" /* 19462 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

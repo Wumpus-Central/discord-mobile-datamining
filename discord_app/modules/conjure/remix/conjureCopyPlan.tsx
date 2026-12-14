@@ -1,15 +1,15 @@
-// === Module 10831: conjureCopyPlan ===
+// === Module 10857: conjureCopyPlan ===
 
-// Module 10831 (conjureCopyPlan)
+// Module 10857 (conjureCopyPlan)
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
 import ConjureRemix from "ConjureRemix" /* 10825 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 10832 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 10858 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
 let result = size.fileFinishedImporting("modules/conjure/remix/conjureCopyPlan.tsx");
 
-export function conjureCopyKeepsUpdates(project, id, arg2) {
+export function conjureCopyKeepsUpdates(project, id, arg2, arg3) {
   let str = arg3;
   if (arg3 === undefined) {
     str = "";
@@ -23,7 +23,7 @@ export function conjureCopyKeepsUpdates(project, id, arg2) {
   }
   return tmp;
 }
-export function sendConjureCopyFirstMessage(install_scope, projectId, id) {
+export function sendConjureCopyFirstMessage(install_scope, id, id, arg3) {
   let str = arg3;
   if (arg3 === undefined) {
     str = "";
@@ -35,10 +35,10 @@ export function sendConjureCopyFirstMessage(install_scope, projectId, id) {
       str3 = "added";
     }
     const tmp2Result = startConjureScopeMigration;
-    const result = tmp2Result.sendConjureScopeMigrationMessage(projectId, startConjureScopeMigration.conjureScopeMigrationMessage(str3, trimmed));
+    const result = tmp2Result.sendConjureScopeMigrationMessage(id, startConjureScopeMigration.conjureScopeMigrationMessage(str3, trimmed));
     const tmp2Result2 = startConjureScopeMigration;
   } else if ("" !== trimmed) {
-    sendUserMessage(projectId, trimmed);
+    sendUserMessage(id, trimmed);
   }
   obj = ConjureRemix;
 }

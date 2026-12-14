@@ -1,10 +1,10 @@
-// === Module 12911: CheckpointTag ===
+// === Module 12913: CheckpointTag ===
 
-// Module 12911 (CheckpointTag)
+// Module 12913 (CheckpointTag)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

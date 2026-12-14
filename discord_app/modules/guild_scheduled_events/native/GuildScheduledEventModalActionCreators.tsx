@@ -10,12 +10,12 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import ReportModals from "ReportModals" /* 8322 */;
+import ReportModals from "ReportModals" /* 8323 */;
 import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9158 */;
 import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9163 */;
 import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9265 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14691 */;
+import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14696 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -56,7 +56,7 @@ let closure_21 = async function _transitionToEventDetailsFromInvite(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -97,7 +97,7 @@ let closure_21 = async function _transitionToEventDetailsFromInvite(arg0) {
           const obj = closure_131_0(closure_131_2[32]);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp23) {
       c5 = tmp;
@@ -126,7 +126,7 @@ export function closeGuildEventListActionSheet() {
 }
 export function openStartGuildEventModal(event, recurrenceId, onCloseActionSheet) {
   ActionSheetActionCreatorsDefault.hideAllActionSheets();
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14681, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet }, colors);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14686, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet }, colors);
 }
 export function openDeleteGuildEventActionSheet(eventId, guildId, recurrenceId) {
   const lazyResult = noop.lazy(() => event(paths[14])(paths[19], paths.paths));
@@ -356,7 +356,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
             obj2.label = intl2.string(tmp3(tmp4[23]).t.cK1GGY);
             obj2.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideAllActionSheets();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14681, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet: "fileFinishedImporting" }, colors);
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14686, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet: "t" }, colors);
             };
             items.push(obj2);
           }
@@ -428,7 +428,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
               onPress() {
                           ({ id, guild_id } = closure_0);
                           const lazyResult = noop.lazy(() => event(paths[14])(paths[19], paths.paths));
-                          useAlertStore.openAlert("DeleteEventAlert", <lazyResult eventId={id} guildId={guild_id} recurrenceId="fileFinishedImporting" />);
+                          useAlertStore.openAlert("DeleteEventAlert", <lazyResult eventId={id} guildId={guild_id} recurrenceId="t" />);
                         }
             };
             items.push(obj7);

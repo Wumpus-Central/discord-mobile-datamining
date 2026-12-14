@@ -1,6 +1,6 @@
-// === Module 15971: WishlistAnalyticsContext ===
+// === Module 15974: WishlistAnalyticsContext ===
 
-// Module 15971 (WishlistAnalyticsContext)
+// Module 15974 (WishlistAnalyticsContext)
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

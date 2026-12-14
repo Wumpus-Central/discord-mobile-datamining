@@ -1,12 +1,12 @@
-// === Module 18420: VoiceUserNameItem ===
+// === Module 18426: VoiceUserNameItem ===
 
-// Module 18420 (VoiceUserNameItem)
+// Module 18426 (VoiceUserNameItem)
 import util from "util" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6547 */;
 import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9371 */;
-import VoiceGuildTagDefault from "VoiceGuildTag" /* 18421 */;
+import VoiceGuildTagDefault from "VoiceGuildTag" /* 18427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

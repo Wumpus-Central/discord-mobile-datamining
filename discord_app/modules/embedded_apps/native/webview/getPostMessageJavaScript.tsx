@@ -1,7 +1,7 @@
-// === Module 14345: getPostMessageJavaScript ===
+// === Module 14350: getPostMessageJavaScript ===
 
-// Module 14345 (getPostMessageJavaScript)
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14344 */;
+// Module 14350 (getPostMessageJavaScript)
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14349 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = EmbeddedAppConstants.EMBEDDED_APP_FRAME_ELEMENT_ID;

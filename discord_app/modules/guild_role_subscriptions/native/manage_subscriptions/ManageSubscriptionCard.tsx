@@ -1,6 +1,6 @@
-// === Module 17391: ManageSubscriptionCard ===
+// === Module 17396: ManageSubscriptionCard ===
 
-// Module 17391 (ManageSubscriptionCard)
+// Module 17396 (ManageSubscriptionCard)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
@@ -10,9 +10,9 @@ import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import Pressables from "Pressables" /* 6866 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12953 */;
-import FormSeparatorDefault from "FormSeparator" /* 17392 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17397 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12955 */;
+import FormSeparatorDefault from "FormSeparator" /* 17397 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17402 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -108,7 +108,7 @@ function CardBody(isTrial) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -124,13 +124,13 @@ function CardBody(isTrial) {
           } else {
             closure_128_0 = undefined;
             const _Date = Date;
-            const resubscribeAction = tmp5(17389).getResubscribeAction(subscription, isTrial, Date.now());
-            if (resubscribeAction !== tmp5(17389).ResubscribeAction.TRIAL_ALERT) {
-              if (resubscribeAction !== tmp5(17389).ResubscribeAction.PURCHASE_PAGE) {
+            const resubscribeAction = tmp5(17394).getResubscribeAction(subscription, isTrial, Date.now());
+            if (resubscribeAction !== tmp5(17394).ResubscribeAction.TRIAL_ALERT) {
+              if (resubscribeAction !== tmp5(17394).ResubscribeAction.PURCHASE_PAGE) {
                 dependencyMap = 1;
                 _slicedToArray(true);
                 closure_128_0 = false;
-                if (resubscribeAction === tmp5(17389).ResubscribeAction.NATIVE_PURCHASE) {
+                if (resubscribeAction === tmp5(17394).ResubscribeAction.NATIVE_PURCHASE) {
                   c4 = 3;
                   c5 = 1;
                   const obj5 = { value: resubscribeSubscription(), done: false };
@@ -142,7 +142,7 @@ function CardBody(isTrial) {
                   return obj6;
                 }
               } else {
-                tmp3(17395)(guildId);
+                tmp3(17400)(guildId);
               }
             } else {
               const obj7 = { body: null, confirmText: null, isDismissable: true };
@@ -154,7 +154,7 @@ function CardBody(isTrial) {
               const obj9 = tmp3(5670);
             }
             c5 = 3;
-            const obj8 = tmp5(17389);
+            const obj8 = tmp5(17394);
           }
         } else if (1 === tmp8) {
           dependencyMap = 0;

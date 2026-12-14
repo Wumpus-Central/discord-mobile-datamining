@@ -1,7 +1,7 @@
-// === Module 20418: HolidayEventsUtils ===
+// === Module 20431: HolidayEventsUtils ===
 
-// Module 20418 (HolidayEventsUtils)
-import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20416 */;
+// Module 20431 (HolidayEventsUtils)
+import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20429 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/holidays/HolidayEventsUtils.tsx");

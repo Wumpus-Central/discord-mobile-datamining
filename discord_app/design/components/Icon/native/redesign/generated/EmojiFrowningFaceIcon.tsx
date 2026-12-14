@@ -1,9 +1,9 @@
-// === Module 12916: EmojiFrowningFaceIcon ===
+// === Module 12918: EmojiFrowningFaceIcon ===
 
-// Module 12916 (EmojiFrowningFaceIcon)
+// Module 12918 (EmojiFrowningFaceIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod12917 from "module_12917" /* 12917 */;
+import _mod12919 from "module_12919" /* 12919 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiFrowningFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12917, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12919, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

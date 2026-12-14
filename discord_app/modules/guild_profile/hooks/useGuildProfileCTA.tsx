@@ -1,10 +1,10 @@
-// === Module 12396: useGuildProfileCTA ===
+// === Module 12398: useGuildProfileCTA ===
 
-// Module 12396 (useGuildProfileCTA)
+// Module 12398 (useGuildProfileCTA)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8002 */;
-import GuildTagUtils from "GuildTagUtils" /* 8721 */;
-import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12397 */;
+import GuildTagUtils from "GuildTagUtils" /* 8722 */;
+import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12399 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

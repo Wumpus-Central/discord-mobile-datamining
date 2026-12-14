@@ -1,6 +1,6 @@
-// === Module 19723: FriendsNavigator ===
+// === Module 19736: FriendsNavigator ===
 
-// Module 19723 (FriendsNavigator)
+// Module 19736 (FriendsNavigator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
@@ -9,14 +9,14 @@ import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
 import HeaderShared from "HeaderShared" /* 9089 */;
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9099 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11996 */;
-import _modDef13628 from "module_13628" /* 13628 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11998 */;
+import _modDef13634 from "module_13634" /* 13634 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function RequestsSettingsModalButton(onPress) {
   const obj = { isModal: true, children: null };
-  const obj2 = { source: _modDef13628, onPress: onPress.onPress, accessibilityLabel: null };
+  const obj2 = { source: _modDef13634, onPress: onPress.onPress, accessibilityLabel: null };
   const intl = util.intl;
   obj2.accessibilityLabel = intl.string(util.t["3D5yo/"]);
   obj.children = React4(HeaderShared.HeaderIconButton, obj2);
@@ -89,7 +89,7 @@ function FriendsNavigator() {
         return obj;
       },
       getComponent() {
-        return closure_0(19724).default;
+        return closure_0(19737).default;
       }
     }),
   ,
@@ -109,7 +109,7 @@ function FriendsNavigator() {
   obj5.title = intl.string(require("util").t.jD1qzM);
   obj4.options = obj5;
   obj4.getComponent = function getComponent() {
-    return closure_0(19730).default;
+    return closure_0(19743).default;
   };
   items[1] = closure_4(closure_6.Screen, obj4);
   const obj6 = { name: "gdm", options: null, getComponent: null };
@@ -118,7 +118,7 @@ function FriendsNavigator() {
   obj7.title = intl2.string(require("util").t["3hF1W4"]);
   obj6.options = obj7;
   obj6.getComponent = function getComponent() {
-    return closure_0(19733).default;
+    return closure_0(19746).default;
   };
   items[2] = closure_4(closure_6.Screen, obj6);
   const obj8 = { name: "add-friend", options: null, getComponent: null };
@@ -127,7 +127,7 @@ function FriendsNavigator() {
   obj9.title = intl3.string(require("util").t.w5uwoI);
   obj8.options = obj9;
   obj8.getComponent = function getComponent() {
-    return closure_0(19734).default;
+    return closure_0(19747).default;
   };
   items[3] = closure_4(closure_6.Screen, obj8);
   const obj10 = { name: "add-friends", options: null, getComponent: null };
@@ -136,7 +136,7 @@ function FriendsNavigator() {
   obj11.title = intl4.string(require("util").t.zIJnA6);
   obj10.options = obj11;
   obj10.getComponent = function getComponent() {
-    return closure_0(19735).default;
+    return closure_0(19748).default;
   };
   items[4] = closure_4(closure_6.Screen, obj10);
   const obj12 = { name: "username-search", options: null, getComponent: null };
@@ -145,7 +145,7 @@ function FriendsNavigator() {
   obj13.title = intl5.string(require("util").t.QzVsOs);
   obj12.options = obj13;
   obj12.getComponent = function getComponent() {
-    return closure_0(19746).default;
+    return closure_0(19759).default;
   };
   items[5] = closure_4(closure_6.Screen, obj12);
   const obj14 = { name: "suggested-friends", options: null, getComponent: null };
@@ -154,7 +154,7 @@ function FriendsNavigator() {
   obj15.title = intl6.string(require("util").t["1uAmCw"]);
   obj14.options = obj15;
   obj14.getComponent = function getComponent() {
-    return closure_0(19747).default;
+    return closure_0(19760).default;
   };
   items[6] = closure_4(closure_6.Screen, obj14);
   const obj16 = { name: "requests-settings", options: null, getComponent: null };
@@ -163,7 +163,7 @@ function FriendsNavigator() {
   obj17.title = intl7.string(require("util").t.XT4hVl);
   obj16.options = obj17;
   obj16.getComponent = function getComponent() {
-    return closure_0(19748).default;
+    return closure_0(19761).default;
   };
   items[7] = closure_4(closure_6.Screen, obj16);
   items[8] = closure_4(closure_6.Screen, {
@@ -183,7 +183,7 @@ function FriendsNavigator() {
       return obj;
     },
     getComponent() {
-      return closure_0(19750).default;
+      return closure_0(19763).default;
     }
   });
   const obj19 = { name: "spam-requests", options: null, getComponent: null };
@@ -192,7 +192,7 @@ function FriendsNavigator() {
   obj20.title = intl8.string(require("util").t.oHVeHc);
   obj19.options = obj20;
   obj19.getComponent = function getComponent() {
-    return closure_0(19753).default;
+    return closure_0(19766).default;
   };
   items[9] = closure_4(closure_6.Screen, obj19);
   const obj21 = { name: "ignored-user-requests", options: null, getComponent: null };
@@ -201,7 +201,7 @@ function FriendsNavigator() {
   obj22.title = intl9.string(require("util").t.tFY5Zb);
   obj21.options = obj22;
   obj21.getComponent = function getComponent() {
-    return closure_0(19754).default;
+    return closure_0(19767).default;
   };
   items[10] = closure_4(closure_6.Screen, obj21);
   obj2.children = items;

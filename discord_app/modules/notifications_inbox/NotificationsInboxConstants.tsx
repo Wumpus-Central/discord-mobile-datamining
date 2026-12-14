@@ -1,6 +1,6 @@
-// === Module 8717: NotificationsInboxConstants ===
+// === Module 8718: NotificationsInboxConstants ===
 
-// Module 8717 (NotificationsInboxConstants)
+// Module 8718 (NotificationsInboxConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;

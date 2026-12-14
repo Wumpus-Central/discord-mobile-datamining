@@ -1,6 +1,6 @@
-// === Module 14593: convertRouteToNavigation ===
+// === Module 14598: convertRouteToNavigation ===
 
-// Module 14593 (convertRouteToNavigation)
+// Module 14598 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
 import matchPathCompat from "matchPathCompat" /* 5281 */;
@@ -10,7 +10,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import useChatLayout from "useChatLayout" /* 5418 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9114 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10839 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -103,7 +103,7 @@ export function convertRouteToNavigation(pathname) {
                   const tmpResult26 = NavigationRouteUtils;
                 }
                 if (tmp18) {
-                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "globalThis" };
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "getId" };
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;
                 }

@@ -1,12 +1,12 @@
-// === Module 17485: SettingsAppearanceChannelListPreviewNitroUpsell ===
+// === Module 17490: SettingsAppearanceChannelListPreviewNitroUpsell ===
 
-// Module 17485 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17490 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8761 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8762 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 8504: PrivateChannelIntegrationSystemMessageUtils ===
+// === Module 8505: PrivateChannelIntegrationSystemMessageUtils ===
 
-// Module 8504 (PrivateChannelIntegrationSystemMessageUtils)
+// Module 8505 (PrivateChannelIntegrationSystemMessageUtils)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,6 +1,6 @@
-// === Module 11477: ForumTagContextMenu ===
+// === Module 11484: ForumTagContextMenu ===
 
-// Module 11477 (ForumTagContextMenu)
+// Module 11484 (ForumTagContextMenu)
 import jsxProd from "jsxProd" /* 21 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
@@ -16,7 +16,7 @@ export default function ForumTagContextMenu(children) {
   const enabled = DeveloperMode.useSetting();
   const intl = tagId(1113).intl;
   obj.label = intl.string(tagId(1113).t["8VG6IY"]);
-  obj.IconComponent = tagId(11478).IdIcon;
+  obj.IconComponent = tagId(11485).IdIcon;
   obj.action = function action() {
     ClipboardUtils.copy(tagId);
     ToastUtils.presentIdCopied();

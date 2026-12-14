@@ -1,6 +1,6 @@
-// === Module 11164: CustomEmojiContent ===
+// === Module 11171: CustomEmojiContent ===
 
-// Module 11164 (CustomEmojiContent)
+// Module 11171 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -9,12 +9,12 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5198 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import StarOutlineIcon from "StarOutlineIcon" /* 9889 */;
 import StarIcon from "StarIcon" /* 9891 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11162 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11167 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11169 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11174 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5199 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
@@ -208,7 +208,7 @@ export default function CustomEmojiContent(emojiNode) {
     if (sourceType !== isFavoriteEmoji.PACK) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11166, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11173, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
       }
       const intl4 = tmp2(nonce[27]).intl;
       obj17.accessibilityLabel = intl4.string(tmp2(nonce[27]).t.PdRCRg);

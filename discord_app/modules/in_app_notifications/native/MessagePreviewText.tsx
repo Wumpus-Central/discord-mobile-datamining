@@ -1,6 +1,6 @@
-// === Module 10953: MessagePreviewText ===
+// === Module 10960: MessagePreviewText ===
 
-// Module 10953 (MessagePreviewText)
+// Module 10960 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
@@ -10,12 +10,12 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import useMessageAuthor from "useMessageAuthor" /* 6546 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6628 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10935 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10954 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 10955 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10974 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 10979 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10980 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10942 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10961 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 10962 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10981 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 10986 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10987 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
@@ -133,7 +133,7 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10936);
+const InAppNotificationConstants = fn(10943);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
@@ -150,7 +150,7 @@ let obj7 = { borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.spa
 obj6.embedAccentBar = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 let obj8 = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 obj6.embedTextContainer = { flex: 1, gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_8 };
-let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "color" };
+let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "round" };
 obj6.embedMediaContainer = size;
 obj6.embedMedia = { width: "100%", height: "100%" };
 let closure_11 = createStyles.createStyles(obj6);

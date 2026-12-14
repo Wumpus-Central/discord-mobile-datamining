@@ -1,6 +1,6 @@
-// === Module 18860: SoundboardHooks ===
+// === Module 18866: SoundboardHooks ===
 
-// Module 18860 (SoundboardHooks)
+// Module 18866 (SoundboardHooks)
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
-const SoundboardStyleConstants = fn(18851);
+const SoundboardStyleConstants = fn(18857);
 ({ SOUNDS_PER_ROW: closure_6, SOUND_ROW_PADDING: metroImportDefault } = SoundboardStyleConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardHooks.tsx");
@@ -36,7 +36,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -55,7 +55,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
               const obj2 = shouldFetch(5363);
               c1 = 1;
               c0 = 1;
-              const obj6 = { value: shouldFetch(11861).maybeFetchSoundboardSounds(), done: false };
+              const obj6 = { value: shouldFetch(11863).maybeFetchSoundboardSounds(), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -67,7 +67,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           c0 = tmp;
           throw tmp8;

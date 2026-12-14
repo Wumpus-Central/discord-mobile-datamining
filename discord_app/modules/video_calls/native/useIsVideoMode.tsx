@@ -1,6 +1,6 @@
-// === Module 14462: useIsVideoMode ===
+// === Module 14467: useIsVideoMode ===
 
-// Module 14462 (useIsVideoMode)
+// Module 14467 (useIsVideoMode)
 import initialize from "initialize" /* 504 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

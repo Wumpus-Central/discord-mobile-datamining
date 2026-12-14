@@ -1,6 +1,6 @@
-// === Module 19177: useConjurePublishSchedule ===
+// === Module 19204: useConjurePublishSchedule ===
 
-// Module 19177 (useConjurePublishSchedule)
+// Module 19204 (useConjurePublishSchedule)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -96,7 +96,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -166,7 +166,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                   closure_129_7(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 closure_129_3(closure_128_1);
                 const intl = tmp6(tmp80[6]).intl;

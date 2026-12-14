@@ -1,6 +1,6 @@
-// === Module 20708: GuildSettingsModalServerTagCustomize ===
+// === Module 20721: GuildSettingsModalServerTagCustomize ===
 
-// Module 20708 (GuildSettingsModalServerTagCustomize)
+// Module 20721 (GuildSettingsModalServerTagCustomize)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -13,7 +13,7 @@ import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 require = fn;
 const View = fn(17).View;
 let GuildProfileFetchStatus = fn(9221).GuildProfileFetchStatus;
-const BADGES = fn(8443).BADGES;
+const BADGES = fn(8444).BADGES;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;

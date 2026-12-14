@@ -1,6 +1,6 @@
-// === Module 14816: ZoomLayoutGesture ===
+// === Module 14819: ZoomLayoutGesture ===
 
-// Module 14816 (ZoomLayoutGesture)
+// Module 14819 (ZoomLayoutGesture)
 import _modDef1659 from "module_1659" /* 1659 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import noop from "module_19" /* 19 */;
@@ -90,7 +90,7 @@ releaseTranslation.__closure = items3;
 releaseTranslation.__workletHash = 13668627211373;
 releaseTranslation.__initData = tmp4;
 const createStyles = fn(5244);
-let closure_9 = createStyles.createStyles({ container: { flex: 1, overflow: "hidden" }, content: { flex: 1 } });
+let closure_9 = createStyles.createStyles({ container: { flex: 1, overflow: "hidden" }, content: { flex: 1, justifyContent: "center" } });
 let closure_10 = { code: "(function ZoomLayoutGestureNativeTsx4(){let[cancelAnimation,scale,translateX,translateY]=this.__closure;cancelAnimation(scale);cancelAnimation(translateX);cancelAnimation(translateY);})" };
 let closure_11 = { code: "(function ZoomLayoutGestureNativeTsx5(zoom){let[contentWidth,containerWidth,contentHeight,containerHeight]=this.__closure;return{x:Math.max(0,(contentWidth*zoom-containerWidth.get())/2),y:Math.max(0,(contentHeight*zoom-containerHeight.get())/2)};})" };
 let closure_12 = { code: "(function ZoomLayoutGestureNativeTsx6(x,y,zoom){let[getTranslationBounds]=this.__closure;const bounds=getTranslationBounds(zoom);return{x:Math.max(-bounds.x,Math.min(bounds.x,x)),y:Math.max(-bounds.y,Math.min(bounds.y,y))};})" };
@@ -638,13 +638,13 @@ export default noop.memo(function ZoomLayoutGesture(onCreateGesture) {
     }
   }, items17);
   const imperativeHandle = obj11.useImperativeHandle(ref, () => ({
-    zoomTo(scale) {
-      let num = scale.scale;
-      ({ x, y } = scale);
+    zoomTo(point) {
+      let num = point.scale;
+      ({ x, y } = point);
       if (num === undefined) {
         num = 2;
       }
-      let flag = scale.animated;
+      let flag = point.animated;
       if (flag === undefined) {
         flag = true;
       }

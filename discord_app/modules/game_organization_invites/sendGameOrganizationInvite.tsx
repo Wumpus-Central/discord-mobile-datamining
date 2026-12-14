@@ -1,9 +1,9 @@
-// === Module 12221: sendGameOrganizationInvite ===
+// === Module 12223: sendGameOrganizationInvite ===
 
-// Module 12221 (sendGameOrganizationInvite)
+// Module 12223 (sendGameOrganizationInvite)
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5251 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12222 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12224 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -27,7 +27,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

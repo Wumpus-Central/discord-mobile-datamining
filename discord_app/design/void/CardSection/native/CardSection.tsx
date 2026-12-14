@@ -1,8 +1,8 @@
-// === Module 8268: CardSection ===
+// === Module 8269: CardSection ===
 
-// Module 8268 (CardSection)
+// Module 8269 (CardSection)
 import nativeDefault from "native" /* 575 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8269 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8270 */;
 import noop from "module_19" /* 19 */;
 import TextStyles from "TextStyles" /* 5846 */;
 

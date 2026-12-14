@@ -1,6 +1,6 @@
-// === Module 19891: RestrictedMessagePreviewLayout ===
+// === Module 19904: RestrictedMessagePreviewLayout ===
 
-// Module 19891 (RestrictedMessagePreviewLayout)
+// Module 19904 (RestrictedMessagePreviewLayout)
 import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 

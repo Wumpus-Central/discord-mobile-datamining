@@ -1,6 +1,6 @@
-// === Module 18327: MessagesItemChannelBase ===
+// === Module 18333: MessagesItemChannelBase ===
 
-// Module 18327 (MessagesItemChannelBase)
+// Module 18333 (MessagesItemChannelBase)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
@@ -71,7 +71,7 @@ export default noop.memo(function MessagesItemChannelBase(channel) {
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       let obj3 = obj2;
     } else {
-      obj3 = { status: "find", activities: "AnalyticEvents" };
+      obj3 = { status: "t", activities: "formatToPlainString" };
     }
     return obj3;
   });

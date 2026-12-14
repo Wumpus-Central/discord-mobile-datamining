@@ -1,6 +1,6 @@
-// === Module 18989: ICYMICustomStatusRow ===
+// === Module 18995: ICYMICustomStatusRow ===
 
-// Module 18989 (ICYMICustomStatusRow)
+// Module 18995 (ICYMICustomStatusRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -9,8 +9,8 @@ import TrashIcon from "TrashIcon" /* 5978 */;
 import Pressables from "Pressables" /* 6866 */;
 import ReactionIcon from "ReactionIcon" /* 9528 */;
 import PencilIcon from "PencilIcon" /* 10051 */;
-import _modDef11526 from "module_11526" /* 11526 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12131 */;
+import _modDef11533 from "module_11533" /* 11533 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12133 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -19,7 +19,7 @@ import ICYMIStore from "ICYMIStore" /* 8986 */;
 require = fn;
 function UploadPlaceholder() {
   const obj = { style: closure_13(false).uploadContainer, children: null };
-  items = [React5(native.Icon, { source: _modDef11526, size: native.IconSizes.SMALL }), ];
+  items = [React5(native.Icon, { source: _modDef11533, size: native.IconSizes.SMALL }), ];
   const obj3 = { variant: "body-md/normal", color: "text-strong", children: null };
   const intl = util.intl;
   obj3.children = intl.string(util.t["3UB9ad"]);
@@ -36,7 +36,7 @@ let closure_12 = createStyles.createStyles((backgroundColor) => {
   const obj = { background: { backgroundColor, overflow: "hidden" } };
   return obj;
 });
-const createICYMIStyles = fn(18932);
+const createICYMIStyles = fn(18938);
 let closure_13 = createICYMIStyles.createICYMIStyles((gap, arg1) => {
   let num = 56;
   if (!arg1) {

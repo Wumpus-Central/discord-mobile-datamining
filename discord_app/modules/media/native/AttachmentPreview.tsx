@@ -1,6 +1,6 @@
-// === Module 11029: AttachmentPreview ===
+// === Module 11036: AttachmentPreview ===
 
-// Module 11029 (AttachmentPreview)
+// Module 11036 (AttachmentPreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -8,13 +8,6 @@ import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import FileUtils from "FileUtils" /* 6577 */;
 import common_Video from "common/Video" /* 8953 */;
-import _modDef11030 from "module_11030" /* 11030 */;
-import _modDef11031 from "module_11031" /* 11031 */;
-import _modDef11032 from "module_11032" /* 11032 */;
-import _modDef11033 from "module_11033" /* 11033 */;
-import _modDef11034 from "module_11034" /* 11034 */;
-import _modDef11035 from "module_11035" /* 11035 */;
-import _modDef11036 from "module_11036" /* 11036 */;
 import _modDef11037 from "module_11037" /* 11037 */;
 import _modDef11038 from "module_11038" /* 11038 */;
 import _modDef11039 from "module_11039" /* 11039 */;
@@ -22,6 +15,13 @@ import _modDef11040 from "module_11040" /* 11040 */;
 import _modDef11041 from "module_11041" /* 11041 */;
 import _modDef11042 from "module_11042" /* 11042 */;
 import _modDef11043 from "module_11043" /* 11043 */;
+import _modDef11044 from "module_11044" /* 11044 */;
+import _modDef11045 from "module_11045" /* 11045 */;
+import _modDef11046 from "module_11046" /* 11046 */;
+import _modDef11047 from "module_11047" /* 11047 */;
+import _modDef11048 from "module_11048" /* 11048 */;
+import _modDef11049 from "module_11049" /* 11049 */;
+import _modDef11050 from "module_11050" /* 11050 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ class AttachmentIcon {
       }
       let tmp2 = obj4[obj.classifyFileName(obj, str)];
       if (tmp2 == null) {
-        tmp2 = _modDef11041;
+        tmp2 = _modDef11048;
       }
       return tmp2;
     }, items);
@@ -94,7 +94,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5244);
 let obj = { fileInfoAttachmentPreviewFile: { flexDirection: "row", alignItems: "center", overflow: "hidden", borderRadius: nativeDefault.radii.sm, height: 75, padding: 12, flex: 1, gap: nativeDefault.space.PX_8 }, attachmentFileIcon: { height: 32, width: 24 }, attachmentFileName: { paddingRight: 4, paddingLeft: 4, maxWidth: 136 }, videoIcon: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, alignItems: "center", justifyContent: "center" } };
 const metroImportDefault = createStyles.createStyles(obj);
-let obj4 = { archive: _modDef11030, acrobat: _modDef11031, ae: _modDef11032, ai: _modDef11033, audio: _modDef11034, code: _modDef11035, document: _modDef11036, image: _modDef11037, photoshop: _modDef11038, sketch: _modDef11039, spreadsheet: _modDef11040, unknown: _modDef11041, video: _modDef11042, webcode: _modDef11043 };
+let obj4 = { archive: _modDef11037, acrobat: _modDef11038, ae: _modDef11039, ai: _modDef11040, audio: _modDef11041, code: _modDef11042, document: _modDef11043, image: _modDef11044, photoshop: _modDef11045, sketch: _modDef11046, spreadsheet: _modDef11047, unknown: _modDef11048, video: _modDef11049, webcode: _modDef11050 };
 let closure_12 = noop.memo(function ImageThumbnail(borderRadius) {
   ({ uri, width, height, style, fileName } = borderRadius);
   const size = { uri, width, height };

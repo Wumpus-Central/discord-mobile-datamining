@@ -1,8 +1,8 @@
 // === Module 8950: MediaModalTiktok ===
 
 // Module 8950 (MediaModalTiktok)
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8916 */;
-import useVideoControls from "useVideoControls" /* 8917 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8917 */;
+import useVideoControls from "useVideoControls" /* 8918 */;
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8951 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

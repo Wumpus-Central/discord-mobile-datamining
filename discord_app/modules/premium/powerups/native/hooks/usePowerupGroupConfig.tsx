@@ -1,12 +1,12 @@
-// === Module 13576: usePowerupGroupConfig ===
+// === Module 13582: usePowerupGroupConfig ===
 
-// Module 13576 (usePowerupGroupConfig)
+// Module 13582 (usePowerupGroupConfig)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import GuildTagUtils from "GuildTagUtils" /* 8721 */;
-import _modDef13577 from "module_13577" /* 13577 */;
-import _modDef13578 from "module_13578" /* 13578 */;
+import GuildTagUtils from "GuildTagUtils" /* 8722 */;
+import _modDef13583 from "module_13583" /* 13583 */;
+import _modDef13584 from "module_13584" /* 13584 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 
@@ -31,12 +31,12 @@ export default function usePowerupGroupConfig(arg0, arg1) {
   const items1 = [arg1, stateFromStores];
   return noop.useMemo(() => {
     if ("guildTagsBadgePacks" === group.group) {
-      const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "JSON", forceStaticImages: "JSON" };
+      const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "JSON", forceStaticImages: "no-hide-descendants" };
       const intl = util.intl;
       obj2.title = intl.string(_modDef2913.KC9HRW);
       const intl2 = util.intl;
       obj2.description = intl2.string(_modDef2913.GJiSmP);
-      const obj3 = { staticUrl: _modDef13577, animatedUrl: _modDef13578 };
+      const obj3 = { staticUrl: _modDef13583, animatedUrl: _modDef13584 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {

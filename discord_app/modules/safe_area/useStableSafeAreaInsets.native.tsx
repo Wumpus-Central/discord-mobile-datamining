@@ -1,10 +1,10 @@
-// === Module 14369: useStableSafeAreaInsets ===
+// === Module 14374: useStableSafeAreaInsets ===
 
-// Module 14369 (useStableSafeAreaInsets)
+// Module 14374 (useStableSafeAreaInsets)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import useSafeAreaInsets from "useSafeAreaInsets" /* 1634 */;
 import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1646 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11716 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11723 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

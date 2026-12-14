@@ -1,6 +1,6 @@
-// === Module 8277: ChannelSettingsStore ===
+// === Module 8278: ChannelSettingsStore ===
 
-// Module 8277 (ChannelSettingsStore)
+// Module 8278 (ChannelSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;

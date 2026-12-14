@@ -1,6 +1,6 @@
-// === Module 13676: useChatPlaceholderAnimatedStyles ===
+// === Module 13682: useChatPlaceholderAnimatedStyles ===
 
-// Module 13676 (useChatPlaceholderAnimatedStyles)
+// Module 13682 (useChatPlaceholderAnimatedStyles)
 import initialize from "initialize" /* 504 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;

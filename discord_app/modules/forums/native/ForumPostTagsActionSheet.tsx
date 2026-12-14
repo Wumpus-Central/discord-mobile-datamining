@@ -1,15 +1,15 @@
-// === Module 11529: ForumPostTagsActionSheet ===
+// === Module 11536: ForumPostTagsActionSheet ===
 
-// Module 11529 (ForumPostTagsActionSheet)
+// Module 11536 (ForumPostTagsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9123 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11530 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11537 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const MAX_FORUM_POST_TAGS = fn(8293).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8294).MAX_FORUM_POST_TAGS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5244);
@@ -45,15 +45,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(11061).useAppliedTags(thread);
+  let appliedTags = thread(11068).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(11061);
+  let obj = thread(11068);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(11061).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(11068).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -70,7 +70,7 @@ export default function ForumPostTagsActionSheet(thread) {
   obj3.subtitle = intl2.string(thread(1113).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
   obj2.header = toggleTag(thread(7652).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(11061);
+  const tmp4Result = thread(11068);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,

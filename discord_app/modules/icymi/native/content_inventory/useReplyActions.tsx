@@ -1,12 +1,12 @@
-// === Module 18984: useReplyActions ===
+// === Module 18990: useReplyActions ===
 
-// Module 18984 (useReplyActions)
+// Module 18990 (useReplyActions)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11546 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -15,7 +15,7 @@ import UserStore from "UserStore" /* 1389 */;
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const EmojiIntention = fn(1392).EmojiIntention;
 const MessageSendLocation = fn(5249).MessageSendLocation;
 const size = fn(2);
@@ -74,7 +74,7 @@ export function useReplyActions(content) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -229,7 +229,7 @@ export function useReplyActions(content) {
         const obj3 = { itemId: user.id, itemType: str, actionParameters: { actionGestureType: "press", actionTargetElement: "item_container", actionIntentType: "open", actionDestinationType: null } };
         ICYMIActionCreatorsDefault.feedItemActioned(obj3);
         const obj5 = { content: user, author: tmp, sendMessage, onPressEmoji: callback1 };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18985, dependencyMap.paths), "ReactActionSheet", obj5);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18991, dependencyMap.paths), "ReactActionSheet", obj5);
       }
     }, items6);
     obj2.openEmojiPicker = callback2;

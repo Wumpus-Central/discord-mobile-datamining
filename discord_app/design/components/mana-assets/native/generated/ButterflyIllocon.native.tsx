@@ -1,20 +1,20 @@
-// === Module 19384: ButterflyIllocon ===
+// === Module 19392: ButterflyIllocon ===
 
-// Module 19384 (ButterflyIllocon)
+// Module 19392 (ButterflyIllocon)
 import FastImageDefault from "FastImage" /* 5958 */;
 import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef19385 from "module_19385" /* 19385 */;
-import _modDef19386 from "module_19386" /* 19386 */;
-import _modDef19387 from "module_19387" /* 19387 */;
+import _modDef19393 from "module_19393" /* 19393 */;
+import _modDef19394 from "module_19394" /* 19394 */;
+import _modDef19395 from "module_19395" /* 19395 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19385 }, 3: null };
-const obj2 = { uri: _modDef19385 };
-obj[2] = { uri: _modDef19386 };
-const obj3 = { uri: _modDef19386 };
-obj[3] = { uri: _modDef19387 };
+let obj = { 1: null, 2: { uri: _modDef19393 }, 3: null };
+const obj2 = { uri: _modDef19393 };
+obj[2] = { uri: _modDef19394 };
+const obj3 = { uri: _modDef19394 };
+obj[3] = { uri: _modDef19395 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ButterflyIllocon.native.tsx");
 

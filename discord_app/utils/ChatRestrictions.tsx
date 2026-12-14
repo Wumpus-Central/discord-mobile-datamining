@@ -1,9 +1,9 @@
-// === Module 11079: ChatRestrictions ===
+// === Module 11086: ChatRestrictions ===
 
-// Module 11079 (ChatRestrictions)
+// Module 11086 (ChatRestrictions)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11080 */;
+import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11087 */;
 import size from "module_2" /* 2 */;
 
 const TOKEN_REGEX = Constants.TOKEN_REGEX;

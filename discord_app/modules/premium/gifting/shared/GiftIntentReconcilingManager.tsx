@@ -1,6 +1,6 @@
-// === Module 20517: GiftIntentReconcilingManager ===
+// === Module 20530: GiftIntentReconcilingManager ===
 
-// Module 20517 (GiftIntentReconcilingManager)
+// Module 20530 (GiftIntentReconcilingManager)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -9,7 +9,7 @@ import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreato
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6169 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8645 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8646 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 require = fn;

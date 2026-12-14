@@ -1,6 +1,6 @@
-// === Module 18534: StageVoiceChannel ===
+// === Module 18540: StageVoiceChannel ===
 
-// Module 18534 (StageVoiceChannel)
+// Module 18540 (StageVoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
@@ -9,10 +9,10 @@ import MemberVerificationModalActionCreators from "MemberVerificationModalAction
 import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6784 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import ChannelItemDefault from "ChannelItem" /* 18412 */;
-import VoiceUsersDefault from "VoiceUsers" /* 18417 */;
-import ChannelInfoDefault from "ChannelInfo" /* 18524 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18535 */;
+import ChannelItemDefault from "ChannelItem" /* 18418 */;
+import VoiceUsersDefault from "VoiceUsers" /* 18423 */;
+import ChannelInfoDefault from "ChannelInfo" /* 18530 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18541 */;
 import noop from "module_19" /* 19 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9795 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

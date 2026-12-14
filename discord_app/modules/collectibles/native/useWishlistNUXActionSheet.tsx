@@ -1,6 +1,6 @@
-// === Module 8788: useWishlistNUXActionSheet ===
+// === Module 8789: useWishlistNUXActionSheet ===
 
-// Module 8788 (useWishlistNUXActionSheet)
+// Module 8789 (useWishlistNUXActionSheet)
 import noop from "module_19" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

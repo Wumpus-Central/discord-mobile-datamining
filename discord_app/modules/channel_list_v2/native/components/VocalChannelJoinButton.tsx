@@ -1,6 +1,6 @@
-// === Module 13276: VocalChannelJoinButton ===
+// === Module 13282: VocalChannelJoinButton ===
 
-// Module 13276 (VocalChannelJoinButton)
+// Module 13282 (VocalChannelJoinButton)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -87,9 +87,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13277).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13277);
-  let connectedUserLimitFormatted = channel(13277).useConnectedUserLimitFormatted({ channel, video: tmp12, userCount: sum });
+  const connectedUserLimit = channel(13283).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13283);
+  let connectedUserLimitFormatted = channel(13283).useConnectedUserLimitFormatted({ channel, video: tmp12, userCount: sum });
   let tmp15 = !stateFromStores;
   if (!stateFromStores) {
     tmp15 = !isConnectedToVoiceChannel;
@@ -158,5 +158,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13277);
+  const tmp3Result4 = channel(13283);
 });

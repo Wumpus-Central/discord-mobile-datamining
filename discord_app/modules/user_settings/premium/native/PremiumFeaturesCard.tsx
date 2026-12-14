@@ -10,8 +10,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8398 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8615 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8399 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8616 */;
 import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10131 */;
 import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10138 */;
 import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10151 */;
@@ -270,8 +270,8 @@ export default function PremiumFeaturesCard(premiumType) {
   _modDef38(set.has(premiumType), "only Tier 0 and Tier 2 are supported");
   const premiumTrialOffer = premiumType(6054).usePremiumTrialOffer();
   const obj = premiumType(6054);
-  const premiumDiscountOffer = premiumType(8627).usePremiumDiscountOffer();
-  const obj2 = premiumType(8627);
+  const premiumDiscountOffer = premiumType(8628).usePremiumDiscountOffer();
+  const obj2 = premiumType(8628);
   const discountInfo = premiumType(10136).useActiveDiscountState().discountInfo;
   const obj3 = premiumType(10136);
   const tmp11 = useFractionalPremiumInfoDefault();
@@ -449,7 +449,7 @@ export default function PremiumFeaturesCard(premiumType) {
           const obj20 = { text: stringResult, icon: null, iconPosition: null, variant: null, size: "md", grow: true, shiny: null, disabled: null, onPress: null };
           if (null != premiumDiscountOffer) {
             const obj22 = { style: tmp3.buttonIcon, color: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT, size: "sm" };
-            const tmp50Result7 = closure_20(tmp8(8764).NitroWheelIcon, obj22);
+            const tmp50Result7 = closure_20(tmp8(8765).NitroWheelIcon, obj22);
           }
           obj20.icon = tmp50Result7;
           let str2;

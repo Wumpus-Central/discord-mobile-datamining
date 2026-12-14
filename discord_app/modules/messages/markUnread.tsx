@@ -1,10 +1,10 @@
-// === Module 10904: markUnread ===
+// === Module 10911: markUnread ===
 
-// Module 10904 (markUnread)
+// Module 10911 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8278 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8279 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -23,7 +23,7 @@ let closure_11 = async function _markUnread(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -89,7 +89,7 @@ let closure_11 = async function _markUnread(arg0) {
             const toArrayResult = messages.toArray();
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

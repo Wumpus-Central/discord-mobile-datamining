@@ -1,6 +1,6 @@
-// === Module 15108: refreshApplicationWidget ===
+// === Module 15111: refreshApplicationWidget ===
 
-// Module 15108 (refreshApplicationWidget)
+// Module 15111 (refreshApplicationWidget)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -22,7 +22,7 @@ export function refreshApplicationWidget(play) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,25 +1,25 @@
-// === Module 13008: useChatInputRefs ===
+// === Module 13010: useChatInputRefs ===
 
-// Module 13008 (useChatInputRefs)
+// Module 13010 (useChatInputRefs)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8304 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12096 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12097 */;
-import ChatInputSendUtils from "ChatInputSendUtils" /* 12455 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13009 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12098 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12099 */;
+import ChatInputSendUtils from "ChatInputSendUtils" /* 12457 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13011 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8307 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
 import StickersStore from "StickersStore" /* 6159 */;
-import DraftStore from "DraftStore" /* 8281 */;
-import EditMessageStore from "EditMessageStore" /* 11846 */;
+import DraftStore from "DraftStore" /* 8282 */;
+import EditMessageStore from "EditMessageStore" /* 11848 */;
 import SlowmodeStore from "SlowmodeStore" /* 9986 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 let closure_11 = fn(9944).updateChatInputContainerHeight;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const COMMAND_SENTINEL = fn(6731).COMMAND_SENTINEL;
@@ -384,7 +384,7 @@ export default function useChatInputRefs(chatInputProps) {
                 const merged = Object.assign(ref.current);
                 obj4.chatInputRef = chatInputRef;
                 obj2.params = obj4;
-                const result = threadCreationCallback(12455).chatInputSendApplicationCommand(obj2);
+                const result = threadCreationCallback(12457).chatInputSendApplicationCommand(obj2);
               });
             }
             if (!sendCommandResult) {
@@ -411,8 +411,8 @@ export default function useChatInputRefs(chatInputProps) {
                     const merged = Object.assign(tmp.current);
                     obj4.chatInputRef = chatInputRef;
                     obj.params = obj4;
-                    const result1 = chatInputProps(12455).chatInputHandleSendText(obj);
-                    const obj3 = chatInputProps(12455);
+                    const result1 = chatInputProps(12457).chatInputHandleSendText(obj);
+                    const obj3 = chatInputProps(12457);
                   }
                 }
                 const keyboardType = chatInputProps(5829).getKeyboardType();

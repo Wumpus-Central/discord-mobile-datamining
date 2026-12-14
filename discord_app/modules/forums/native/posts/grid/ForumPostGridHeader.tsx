@@ -1,16 +1,16 @@
-// === Module 12464: ForumPostGridHeader ===
+// === Module 12466: ForumPostGridHeader ===
 
-// Module 12464 (ForumPostGridHeader)
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12465 */;
-import ForumPostUsername from "ForumPostUsername" /* 12467 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12476 */;
-import ForumPostNewTagDefault from "ForumPostNewTag" /* 12477 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 12478 */;
+// Module 12466 (ForumPostGridHeader)
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12467 */;
+import ForumPostUsername from "ForumPostUsername" /* 12469 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12478 */;
+import ForumPostNewTagDefault from "ForumPostNewTag" /* 12479 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 12480 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ForumTimestampFormats = fn(8293).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8294).ForumTimestampFormats;
 const ChannelFlags = fn(5100).ChannelFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);

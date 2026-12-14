@@ -1,6 +1,6 @@
-// === Module 20146: activityPlatformToConnectedAccountType ===
+// === Module 20159: activityPlatformToConnectedAccountType ===
 
-// Module 20146 (activityPlatformToConnectedAccountType)
+// Module 20159 (activityPlatformToConnectedAccountType)
 import Constants from "Constants" /* 1071 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 20825: SafetyCheckScreen ===
+// === Module 20838: SafetyCheckScreen ===
 
-// Module 20825 (SafetyCheckScreen)
+// Module 20838 (SafetyCheckScreen)
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

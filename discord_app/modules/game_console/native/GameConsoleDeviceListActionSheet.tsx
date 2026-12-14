@@ -1,15 +1,15 @@
-// === Module 14517: GameConsoleDeviceListActionSheet ===
+// === Module 14522: GameConsoleDeviceListActionSheet ===
 
-// Module 14517 (GameConsoleDeviceListActionSheet)
+// Module 14522 (GameConsoleDeviceListActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14508 */;
-import _modDef14518 from "module_14518" /* 14518 */;
-import _modDef14519 from "module_14519" /* 14519 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14513 */;
+import _modDef14523 from "module_14523" /* 14523 */;
+import _modDef14524 from "module_14524" /* 14524 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -35,7 +35,7 @@ function TransferFooter(arg0) {
 function DeviceOption(children) {
   const tmp = closure_14();
   const obj = { style: tmp.deviceOption, children: null };
-  const obj2 = { style: tmp.deviceIcon, source: _modDef14518 };
+  const obj2 = { style: tmp.deviceIcon, source: _modDef14523 };
   items = [closure_1_11(FastImageDefault, obj2), closure_1_11(Text_Text.Text, { style: tmp.deviceText, color: "mobile-text-heading-primary", variant: "body-md/semibold", children: children.name })];
   obj.children = items;
   return application_id(metroImportDefault, obj);
@@ -43,7 +43,7 @@ function DeviceOption(children) {
 function EmptyState() {
   const tmp = closure_14();
   const obj = { style: tmp.emptyContainer, children: null };
-  const obj2 = { source: _modDef14519, style: tmp.emptyArt };
+  const obj2 = { source: _modDef14524, style: tmp.emptyArt };
   items = [closure_1_11(FastImageDefault, obj2), , ];
   const obj3 = { style: tmp.emptyHeader, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
@@ -95,7 +95,7 @@ export default function GameConsoleListActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ export default function GameConsoleListActionSheet(arg0) {
             timestampProducer(true);
             v1 = 1;
             dependencyMap = 1;
-            const obj4 = { value: tmp4(14510).transferToPlaystationWithAlert(require, stateFromStores[_slicedToArray], importDefault), done: false };
+            const obj4 = { value: tmp4(14515).transferToPlaystationWithAlert(require, stateFromStores[_slicedToArray], importDefault), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -128,7 +128,7 @@ export default function GameConsoleListActionSheet(arg0) {
           const ComponentDispatch = tmp4(1108).ComponentDispatch;
           ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         dependencyMap = tmp;

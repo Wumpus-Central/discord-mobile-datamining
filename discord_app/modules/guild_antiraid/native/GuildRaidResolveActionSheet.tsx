@@ -1,13 +1,13 @@
-// === Module 12554: GuildRaidResolveActionSheet ===
+// === Module 12556: GuildRaidResolveActionSheet ===
 
-// Module 12554 (GuildRaidResolveActionSheet)
+// Module 12556 (GuildRaidResolveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6703 */;
 import ActionSheet from "ActionSheet" /* 7709 */;
-import AutomodFeedback from "AutomodFeedback" /* 8433 */;
+import AutomodFeedback from "AutomodFeedback" /* 8434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -53,7 +53,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

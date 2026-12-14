@@ -1,8 +1,8 @@
-// === Module 14898: InteractionStatus ===
+// === Module 14901: InteractionStatus ===
 
-// Module 14898 (InteractionStatus)
+// Module 14901 (InteractionStatus)
 import util from "util" /* 1113 */;
-import InteractionUtils from "InteractionUtils" /* 8686 */;
+import InteractionUtils from "InteractionUtils" /* 8687 */;
 import size from "module_2" /* 2 */;
 
 const constants = { LOADING: 0, [0]: "LOADING", FAILED: 1, [1]: "FAILED", EPHEMERAL_SUCCESS: 999, [999]: "EPHEMERAL_SUCCESS" };

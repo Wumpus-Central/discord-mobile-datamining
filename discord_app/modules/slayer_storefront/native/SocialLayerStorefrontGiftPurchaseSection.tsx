@@ -1,6 +1,6 @@
-// === Module 13942: SocialLayerStorefrontGiftPurchaseSection ===
+// === Module 13947: SocialLayerStorefrontGiftPurchaseSection ===
 
-// Module 13942 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 13947 (SocialLayerStorefrontGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -145,7 +145,7 @@ export default function SocialLayerStorefrontGiftPurchaseSection(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

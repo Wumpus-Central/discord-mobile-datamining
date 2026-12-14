@@ -1,6 +1,6 @@
-// === Module 17119: BountyRewardClaimErrorUtils ===
+// === Module 17124: BountyRewardClaimErrorUtils ===
 
-// Module 17119 (BountyRewardClaimErrorUtils)
+// Module 17124 (BountyRewardClaimErrorUtils)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

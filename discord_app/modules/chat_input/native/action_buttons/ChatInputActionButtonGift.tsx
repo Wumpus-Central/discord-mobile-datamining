@@ -1,6 +1,6 @@
-// === Module 13236: ChatInputActionButtonGift ===
+// === Module 13242: ChatInputActionButtonGift ===
 
-// Module 13236 (ChatInputActionButtonGift)
+// Module 13242 (ChatInputActionButtonGift)
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5077 */;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ChatInputActionType = fn(12984).ChatInputActionType;
+const ChatInputActionType = fn(12986).ChatInputActionType;
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

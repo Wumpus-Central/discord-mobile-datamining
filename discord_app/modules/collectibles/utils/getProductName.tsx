@@ -3,7 +3,7 @@
 // Module 9567 (getProductName)
 import util from "util" /* 1113 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/getProductName.tsx");

@@ -1,6 +1,6 @@
-// === Module 20674: EmptyServerSettingsEmoji ===
+// === Module 20687: EmptyServerSettingsEmoji ===
 
-// Module 20674 (EmptyServerSettingsEmoji)
+// Module 20687 (EmptyServerSettingsEmoji)
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import _mod9244 from "module_9244" /* 9244 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getEmptyServerSettingsEmojiSource(theme) {
   return _mod9244.getIllustrationSource(theme, {
     dark() {
-      return require("module_20675");
+      return require("module_20688");
     },
     darker() {
-      return require("module_20676");
+      return require("module_20689");
     },
     light() {
-      return require("module_20677");
+      return require("module_20690");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useEmptyServerSettingsEmojiSource() {
   const obj = shared;
   return _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20675");
+      return require("module_20688");
     },
     darker() {
-      return require("module_20676");
+      return require("module_20689");
     },
     light() {
-      return require("module_20677");
+      return require("module_20690");
     }
   });
 }
@@ -44,25 +44,25 @@ export function EmptyServerSettingsEmoji(arg0) {
   const obj = shared;
   const illustrationSource = _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20675");
+      return require("module_20688");
     },
     darker() {
-      return require("module_20676");
+      return require("module_20689");
     },
     light() {
-      return require("module_20677");
+      return require("module_20690");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_20675");
+      return require("module_20688");
     },
     darker() {
-      return require("module_20676");
+      return require("module_20689");
     },
     light() {
-      return require("module_20677");
+      return require("module_20690");
     }
   };
   const merged = Object.assign(arg0);

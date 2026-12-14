@@ -1,6 +1,6 @@
-// === Module 14743: useActivityStatusLabel ===
+// === Module 14748: useActivityStatusLabel ===
 
-// Module 14743 (useActivityStatusLabel)
+// Module 14748 (useActivityStatusLabel)
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10634 */;
 import isGameActivityDefault from "isGameActivity" /* 10641 */;

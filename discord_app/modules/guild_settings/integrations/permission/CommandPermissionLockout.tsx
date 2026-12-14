@@ -1,8 +1,8 @@
-// === Module 20736: CommandPermissionLockout ===
+// === Module 20749: CommandPermissionLockout ===
 
-// Module 20736 (CommandPermissionLockout)
+// Module 20749 (CommandPermissionLockout)
 import util from "util" /* 1113 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9205 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 

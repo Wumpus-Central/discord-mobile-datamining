@@ -1,12 +1,12 @@
-// === Module 20040: FrameView ===
+// === Module 20053: FrameView ===
 
-// Module 20040 (FrameView)
+// Module 20053 (FrameView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import leaveFrame from "leaveFrame" /* 7850 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16491 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20042 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16494 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20055 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;

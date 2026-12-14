@@ -1,14 +1,14 @@
-// === Module 19642: SmartSearchResults ===
+// === Module 19655: SmartSearchResults ===
 
-// Module 19642 (SmartSearchResults)
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13345 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13351 */;
-import SmartSearchCitation from "SmartSearchCitation" /* 19644 */;
+// Module 19655 (SmartSearchResults)
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13351 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13357 */;
+import SmartSearchCitation from "SmartSearchCitation" /* 19657 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const MAX_PRESENTED_CITATIONS = fn(13324).MAX_PRESENTED_CITATIONS;
+const MAX_PRESENTED_CITATIONS = fn(13330).MAX_PRESENTED_CITATIONS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -45,7 +45,7 @@ export function SmartSearchResults(smartSearchQuery) {
   const effect = memo.useEffect(() => {
     SmartSearchAnalyticsManagerDefault.setAnswer({ smartSearchQuery, answerText: entry.answerText, presentedCitations: memo, hasKeywordResults }, SearchSessionAnalyticsManagerDefault);
     return () => {
-      hasKeywordResults(13351).setAnswer(null, hasKeywordResults(13345));
+      hasKeywordResults(13357).setAnswer(null, hasKeywordResults(13351));
     };
   }, items2);
   let obj = { children: null };

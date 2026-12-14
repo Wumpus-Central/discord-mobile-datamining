@@ -1,17 +1,17 @@
-// === Module 20005: LaunchPadContainer ===
+// === Module 20018: LaunchPadContainer ===
 
-// Module 20005 (LaunchPadContainer)
+// Module 20018 (LaunchPadContainer)
 import _mod1659 from "module_1659" /* 1659 */;
 import OverlayViewDefault from "OverlayView" /* 5689 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8922 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11879 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13018 */;
-import LaunchPadGestureRefContextDefault from "LaunchPadGestureRefContext" /* 18296 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20006 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20007 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 20035 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8923 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11881 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13020 */;
+import LaunchPadGestureRefContextDefault from "LaunchPadGestureRefContext" /* 18302 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20019 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20020 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 20048 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -32,7 +32,7 @@ function LaunchPadOverlay(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const LaunchPadConstants = fn(11878);
+const LaunchPadConstants = fn(11880);
 ({ LAUNCH_PAD_SPRING_CONFIG: hasOwnProperty, LaunchPadTypes: closure_6 } = LaunchPadConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

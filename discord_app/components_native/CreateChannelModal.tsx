@@ -14,7 +14,7 @@ import TableRow from "TableRow" /* 6857 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import FormRadio from "FormRadio" /* 6950 */;
 import HeaderActionButton from "HeaderActionButton" /* 7919 */;
-import Form from "Form" /* 8252 */;
+import Form from "Form" /* 8253 */;
 import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9208 */;
 import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9211 */;
 import _slicedToArray from "module_32" /* 32 */;

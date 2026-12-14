@@ -1,15 +1,15 @@
-// === Module 20357: ConjureTurnNotificationManager ===
+// === Module 20370: ConjureTurnNotificationManager ===
 
-// Module 20357 (ConjureTurnNotificationManager)
+// Module 20370 (ConjureTurnNotificationManager)
 import UserSettings from "UserSettings" /* 5068 */;
 import ConjureUtils from "ConjureUtils" /* 7737 */;
 import conjureProjectMute from "conjureProjectMute" /* 7821 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7894 */;
-import SoundUtils from "SoundUtils" /* 10943 */;
-import conjureMentions from "conjureMentions" /* 19327 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
+import SoundUtils from "SoundUtils" /* 10950 */;
+import conjureMentions from "conjureMentions" /* 19335 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10918 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;

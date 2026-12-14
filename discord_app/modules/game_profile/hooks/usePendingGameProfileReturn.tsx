@@ -1,6 +1,6 @@
-// === Module 13458: usePendingGameProfileReturn ===
+// === Module 13464: usePendingGameProfileReturn ===
 
-// Module 13458 (usePendingGameProfileReturn)
+// Module 13464 (usePendingGameProfileReturn)
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9408 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 14639: ConjureProjectsSheet ===
+// === Module 14644: ConjureProjectsSheet ===
 
-// Module 14639 (ConjureProjectsSheet)
+// Module 14644 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -13,13 +13,13 @@ import Search_SearchBar from "Search/SearchBar" /* 7421 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
 import ActionSheet from "ActionSheet" /* 7709 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import IconButton from "IconButton" /* 8105 */;
+import IconButton from "IconButton" /* 8106 */;
 import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9728 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10839 */;
-import _modDef10893 from "module_10893" /* 10893 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 13920 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14640 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14643 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 10886 */;
+import _modDef10900 from "module_10900" /* 10900 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14645 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14648 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -54,7 +54,7 @@ export default function ConjureProjectsSheet() {
   obj.title = intl.string(_modDef4381.uk6jhJ);
   let tmp10Result;
   if ("you_screen" === placement) {
-    const obj2 = { icon: _modDef10893, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj2 = { icon: _modDef10900, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
     const intl2 = util.intl;
     obj2.accessibilityLabel = intl2.string(_modDef4381.qCBh6V);
     obj2.onPress = confirmPin;

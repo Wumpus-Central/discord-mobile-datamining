@@ -1,6 +1,6 @@
-// === Module 18649: FavoritesGuildChannelList ===
+// === Module 18655: FavoritesGuildChannelList ===
 
-// Module 18649 (FavoritesGuildChannelList)
+// Module 18655 (FavoritesGuildChannelList)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import ChannelListState from "ChannelListState" /* 9796 */;
 import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10818 */;

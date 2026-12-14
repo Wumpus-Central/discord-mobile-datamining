@@ -1,6 +1,6 @@
-// === Module 12520: GuildMemberUtils ===
+// === Module 12522: GuildMemberUtils ===
 
-// Module 12520 (GuildMemberUtils)
+// Module 12522 (GuildMemberUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

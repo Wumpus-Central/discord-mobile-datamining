@@ -1,6 +1,6 @@
-// === Module 12363: GameOrganizationCharacterList ===
+// === Module 12365: GameOrganizationCharacterList ===
 
-// Module 12363 (GameOrganizationCharacterList)
+// Module 12365 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
@@ -10,7 +10,7 @@ import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Card from "Card" /* 6859 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12210 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12212 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

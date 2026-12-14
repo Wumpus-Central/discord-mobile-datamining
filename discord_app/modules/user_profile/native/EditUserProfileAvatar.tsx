@@ -1,9 +1,9 @@
-// === Module 16582: EditUserProfileAvatar ===
+// === Module 16585: EditUserProfileAvatar ===
 
-// Module 16582 (EditUserProfileAvatar)
+// Module 16585 (EditUserProfileAvatar)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8722 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8723 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
@@ -129,7 +129,7 @@ export default function EditUserProfileAvatar(user) {
       }
     }
     obj2.handleEditAvatarDecorationSelect = editAvatarDecoration;
-    const tmp3 = asyncRequireImpl(16584, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(16587, dependencyMap.paths);
     if (null != guildId) {
       let avatar1;
       if (stateFromStores != null) {

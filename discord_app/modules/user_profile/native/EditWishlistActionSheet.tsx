@@ -1,16 +1,16 @@
-// === Module 15967: EditWishlistActionSheet ===
+// === Module 15970: EditWishlistActionSheet ===
 
-// Module 15967 (EditWishlistActionSheet)
+// Module 15970 (EditWishlistActionSheet)
 import Discord from "Discord" /* 0 */;
 import nativeDefault from "native" /* 575 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8804 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 15936 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8805 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 15939 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import WishlistStore from "WishlistStore" /* 8797 */;
+import WishlistStore from "WishlistStore" /* 8798 */;
 import UserStore from "UserStore" /* 1389 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 
@@ -19,8 +19,8 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const getWishlistProductLines = fn(8798).getWishlistProductLines;
-let closure_13 = fn(8790).TrackUserProfileWishlistActions;
+const getWishlistProductLines = fn(8799).getWishlistProductLines;
+let closure_13 = fn(8791).TrackUserProfileWishlistActions;
 const ACTION_SHEET_MAX_WIDTH = fn(7654).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);

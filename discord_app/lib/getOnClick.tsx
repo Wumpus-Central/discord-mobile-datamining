@@ -16,10 +16,10 @@ import safeTransitionToDefault from "safeTransitionTo" /* 7734 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
 import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10555 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12147 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12278 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 12965 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15157 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12149 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12280 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 12967 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15160 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
@@ -61,7 +61,7 @@ let closure_19 = async function _openInviteModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -90,7 +90,7 @@ let closure_19 = async function _openInviteModal() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         c2 = tmp;
@@ -115,7 +115,7 @@ let closure_20 = async function _handleInviteCodedLink(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -254,7 +254,7 @@ let closure_20 = async function _handleInviteCodedLink(arg0, arg1) {
           return obj;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp72) {
         c7 = tmp;
         throw tmp72;
@@ -311,7 +311,7 @@ export default function getOnClick(assetURL) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "find", skuId: "AnalyticEvents" };
+            result = { applicationId: "t", skuId: "formatToPlainString" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -324,7 +324,7 @@ export default function getOnClick(assetURL) {
         openURLDefault(closure_0);
         return true;
       }
-      result = { applicationId: code, skuId: "t" };
+      result = { applicationId: code, skuId: "isArray" };
     };
   }
   if (null != findCodedLinkResult) {
@@ -407,7 +407,7 @@ export default function getOnClick(assetURL) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15156, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15159, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(assetURL, analyticsLocations);
         });
         return true;
@@ -621,7 +621,7 @@ export default function getOnClick(assetURL) {
         return true;
       };
     }
-    tmp2Result6 = tmp2(8698);
+    tmp2Result6 = tmp2(8699);
   }
   const tmp2Result5 = require("LinkUtils");
 };

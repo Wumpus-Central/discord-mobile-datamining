@@ -1,6 +1,6 @@
-// === Module 12508: ColorPickerUtils ===
+// === Module 12510: ColorPickerUtils ===
 
-// Module 12508 (ColorPickerUtils)
+// Module 12510 (ColorPickerUtils)
 import size from "module_2" /* 2 */;
 
 let items = [{ code: "(function normalizeValue_ColorPickerUtilsTsx1(value){if(value<0)return 0;if(value>1)return 1;return value;})" }];

@@ -1,19 +1,19 @@
-// === Module 16772: AccountEmailSetting ===
+// === Module 16775: AccountEmailSetting ===
 
-// Module 16772 (AccountEmailSetting)
+// Module 16775 (AccountEmailSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6882 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["w/qqKK"]);
   },
-  parent: fn(8485).MobileUserSettings.ACCOUNT,
+  parent: fn(8486).MobileUserSettings.ACCOUNT,
   useTrailing: function useAccountEmailSettingTrailing() {
     items = [UserStore];
     return initialize.useStateFromStores(items, () => {

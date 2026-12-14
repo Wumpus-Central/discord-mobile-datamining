@@ -2,8 +2,8 @@
 
 // Module 9538 (useTrackShopCardClick)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

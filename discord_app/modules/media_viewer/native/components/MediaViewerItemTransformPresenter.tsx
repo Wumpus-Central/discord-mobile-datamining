@@ -1,8 +1,8 @@
-// === Module 14812: MediaViewerItemTransformPresenter ===
+// === Module 14818: MediaViewerItemTransformPresenter ===
 
-// Module 14812 (MediaViewerItemTransformPresenter)
+// Module 14818 (MediaViewerItemTransformPresenter)
 import _modDef1659 from "module_1659" /* 1659 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14809 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14813 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -43,73 +43,74 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   windowHeight = windowHeight.windowHeight;
   importDefault = windowHeight;
   ({ entranceAnimationDriver, index } = windowHeight);
-  ({ useItemVisible, panGestureConfig } = windowHeight);
+  dependencyMap = index;
+  const overlayEnabled = windowHeight.overlayEnabled;
+  noop = overlayEnabled;
   const entranceAnimation = require("useEntranceAnimation").useEntranceAnimation(entranceAnimationDriver);
   ({ loads, handleLoad, handleError, handleLoadStart } = entranceAnimation);
   obj = require("useEntranceAnimation");
   const mediaItemHasSpoiler = require("useMediaItemHasSpoiler").useMediaItemHasSpoiler(index);
   let size = getMediaViewerStateForScreenDefault(windowWidth, windowHeight, source);
   const width = size.width;
-  dependencyMap = width;
+  c4 = width;
   const height = size.height;
-  noop = height;
-  const itemVisible = useItemVisible(index);
-  const overlayEnabled = panGestureConfig.overlayEnabled;
-  c4 = overlayEnabled;
+  StyleSheet = height;
+  const obj2 = require("useMediaItemHasSpoiler");
+  const derivedStateFromSharedValue = require("useStateFromSharedValue").useDerivedStateFromSharedValue(windowHeight.selectedIndex, (arg0) => arg0 === c2);
   items = [overlayEnabled];
   const callback = noop.useCallback(() => {
-    const result = _undefined.set(!_undefined.get());
+    const result = _undefined2.set(!_undefined2.get());
   }, items);
   let items1 = [];
   if (Array.isArray(source)) {
     if (loads <= 1) {
-      const obj4 = { key: null, onLoadStart: null, onLoad: null, onError: null, source: null, style: null, index: null, hasSpoiler: null, visible: null, onToggleOverlay: null };
+      const obj5 = { key: null, onLoadStart: null, onLoad: null, onError: null, source: null, style: null, index: null, hasSpoiler: null, visible: null, onToggleOverlay: null };
       const _HermesInternal2 = HermesInternal;
-      obj4.key = "0:" + index + ":" + source[0].uri;
-      obj4.onLoadStart = handleLoadStart;
-      obj4.onLoad = handleLoad;
-      obj4.onError = handleError;
-      obj4.source = source[0];
-      obj4.style = c7.platformStyles;
-      obj4.index = index;
-      obj4.hasSpoiler = mediaItemHasSpoiler;
-      obj4.visible = itemVisible;
-      obj4.onToggleOverlay = callback;
-      items1.push(renderMedia(obj4));
-    }
-    if (loads >= 1) {
-      const obj5 = { key: null, source: null, style: null, onLoad: null, onError: null, pointerEvents: null, fadeDuration: 0, index: null, hasSpoiler: null, visible: null, onToggleOverlay: null };
-      const _HermesInternal3 = HermesInternal;
-      obj5.key = "1:" + index + ":" + source[0].uri;
-      obj5.source = source[1];
-      obj5.style = c7.platformStyles;
+      obj5.key = "0:" + index + ":" + source[0].uri;
+      obj5.onLoadStart = handleLoadStart;
       obj5.onLoad = handleLoad;
       obj5.onError = handleError;
+      obj5.source = source[0];
+      obj5.style = c7.platformStyles;
+      obj5.index = index;
+      obj5.hasSpoiler = mediaItemHasSpoiler;
+      obj5.visible = derivedStateFromSharedValue;
+      obj5.onToggleOverlay = callback;
+      items1.push(renderMedia(obj5));
+    }
+    if (loads >= 1) {
+      const obj6 = { key: null, source: null, style: null, onLoad: null, onError: null, pointerEvents: null, fadeDuration: 0, index: null, hasSpoiler: null, visible: null, onToggleOverlay: null };
+      const _HermesInternal3 = HermesInternal;
+      obj6.key = "1:" + index + ":" + source[0].uri;
+      obj6.source = source[1];
+      obj6.style = c7.platformStyles;
+      obj6.onLoad = handleLoad;
+      obj6.onError = handleError;
       let str5 = "auto";
       if (tmp10) {
         str5 = "none";
       }
-      obj5.pointerEvents = str5;
-      obj5.index = index;
-      obj5.hasSpoiler = mediaItemHasSpoiler;
-      obj5.visible = itemVisible;
-      obj5.onToggleOverlay = callback;
-      items1.push(renderMedia(obj5));
+      obj6.pointerEvents = str5;
+      obj6.index = index;
+      obj6.hasSpoiler = mediaItemHasSpoiler;
+      obj6.visible = derivedStateFromSharedValue;
+      obj6.onToggleOverlay = callback;
+      items1.push(renderMedia(obj6));
     }
   } else {
-    const obj6 = { key: null, onLoadStart: null, onLoad: null, onError: null, source: null, style: null, index: null, hasSpoiler: null, visible: null, onToggleOverlay: null };
+    const obj7 = { key: null, onLoadStart: null, onLoad: null, onError: null, source: null, style: null, index: null, hasSpoiler: null, visible: null, onToggleOverlay: null };
     const _HermesInternal = HermesInternal;
-    obj6.key = "0:" + index + ":" + source.uri;
-    obj6.onLoadStart = handleLoadStart;
-    obj6.onLoad = handleLoad;
-    obj6.onError = handleError;
-    obj6.source = source;
-    obj6.style = c7.platformStyles;
-    obj6.index = index;
-    obj6.hasSpoiler = mediaItemHasSpoiler;
-    obj6.visible = itemVisible;
-    obj6.onToggleOverlay = callback;
-    items1.push(renderMedia(obj6));
+    obj7.key = "0:" + index + ":" + source.uri;
+    obj7.onLoadStart = handleLoadStart;
+    obj7.onLoad = handleLoad;
+    obj7.onError = handleError;
+    obj7.source = source;
+    obj7.style = c7.platformStyles;
+    obj7.index = index;
+    obj7.hasSpoiler = mediaItemHasSpoiler;
+    obj7.visible = derivedStateFromSharedValue;
+    obj7.onToggleOverlay = callback;
+    items1.push(renderMedia(obj7));
   }
   let result = width / height;
   const result1 = (windowHeight - height) / 2;
@@ -129,8 +130,8 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
     height2 = height;
     width2 = width;
   }
-  const obj2 = require("useMediaItemHasSpoiler");
-  const obj3 = noop;
+  const obj3 = require("useStateFromSharedValue");
+  const obj4 = noop;
   let items2 = [c9, entranceAnimationDriver, require("module_1659").interpolate, require("module_1659").Extrapolation, width2, width, height2, height, diff, diff1, num3, c8];
   _require = undefined;
   importDefault = undefined;
@@ -226,7 +227,7 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   MediaViewerItemTransformPresenterTsx3.__initData = tmp36;
   const items6 = [windowWidth, windowHeight, width, height];
   const animatedStyle1 = require("module_1659").useAnimatedStyle(MediaViewerItemTransformPresenterTsx3);
-  const memo = obj3.useMemo(() => {
+  const memo = obj4.useMemo(() => {
     obj = { container: null, child: null };
     const size = { width, height, alignItems: "center", justifyContent: "center" };
     obj.container = size;
@@ -234,18 +235,18 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
     obj.child = size1;
     return StyleSheet.create(obj);
   }, items6);
-  const obj7 = { collapsable: false, style: memo.container, children: null };
-  const obj8 = { style: memo.child, children: null };
-  const obj9 = { style: null, children: null };
+  const obj8 = { style: memo.container, children: null };
+  const obj9 = { style: memo.child, children: null };
+  const obj10 = { style: null, children: null };
   const items7 = [c7.presenter, animatedStyle];
-  obj9.style = items7;
-  const obj10 = { style: null, children: items1 };
+  obj10.style = items7;
+  const obj11 = { style: null, children: items1 };
   const items8 = [StyleSheet.absoluteFill, animatedStyle1];
-  obj10.style = items8;
-  obj9.children = jsx(_modDef1659.View, { style: null, children: items1 });
-  obj8.children = jsx(_modDef1659.View, { style: null, children: null });
-  obj7.children = <c4 style={memo.child}>{null}</c4>;
-  return <c4 collapsable={false} style={memo.container}>{null}</c4>;
+  obj11.style = items8;
+  obj10.children = jsx(_modDef1659.View, { style: null, children: items1 });
+  obj9.children = jsx(_modDef1659.View, { style: null, children: null });
+  obj8.children = <c4 style={memo.child}>{null}</c4>;
+  return <c4 style={memo.container}>{null}</c4>;
 };
 export function canPresentWithTransforms(source) {
   source = source.source;

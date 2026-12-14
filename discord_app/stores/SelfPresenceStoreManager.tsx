@@ -1,6 +1,6 @@
-// === Module 20536: SelfPresenceStoreManager ===
+// === Module 20549: SelfPresenceStoreManager ===
 
-// Module 20536 (SelfPresenceStoreManager)
+// Module 20549 (SelfPresenceStoreManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

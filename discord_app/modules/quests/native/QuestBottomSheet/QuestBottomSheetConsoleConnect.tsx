@@ -1,6 +1,6 @@
-// === Module 17314: QuestBottomSheetConsoleConnect ===
+// === Module 17319: QuestBottomSheetConsoleConnect ===
 
-// Module 17314 (QuestBottomSheetConsoleConnect)
+// Module 17319 (QuestBottomSheetConsoleConnect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
@@ -10,7 +10,7 @@ import AdCreativeType from "AdCreativeType" /* 6113 */;
 import TableRow from "TableRow" /* 6857 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 9435 */;
 import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9592 */;
 import captureAdUserAction from "captureAdUserAction" /* 9740 */;
@@ -85,7 +85,7 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   quest = quest.quest;
   ({ step: importDefault, sourceQuestContent: dependencyMap } = quest);
   function openQuestBottomSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17266, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17271, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
   }
   const xboxAndPlaystationAccounts = quest(9735).useConnectedAccounts().xboxAndPlaystationAccounts;
   let obj = quest(9735);

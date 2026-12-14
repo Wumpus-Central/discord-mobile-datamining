@@ -1,12 +1,12 @@
-// === Module 12350: checkGameOrganizationJoinEligibility ===
+// === Module 12352: checkGameOrganizationJoinEligibility ===
 
-// Module 12350 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12351 */;
+// Module 12352 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12353 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11585 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12174 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11581 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12176 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11588 */;
 
 const require = fn;
 let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
@@ -20,7 +20,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -93,7 +93,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
     }
   }
 };
-const GameOrganizationInviteConstants = fn(11582);
+const GameOrganizationInviteConstants = fn(11589);
 ({ GameOrganizationCharacterMode: closure_8, GameOrganizationCantJoinReasons: closure_9, GameOrganizationInviteStates: closure_10 } = GameOrganizationInviteConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/checkGameOrganizationJoinEligibility.tsx");

@@ -1,6 +1,6 @@
-// === Module 14873: FractionalNitroCollectedActionSheet ===
+// === Module 14876: FractionalNitroCollectedActionSheet ===
 
-// Module 14873 (FractionalNitroCollectedActionSheet)
+// Module 14876 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5251 */;
@@ -9,14 +9,14 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9542 */;
 import _modDef10296 from "module_10296" /* 10296 */;
 import _modDef10297 from "module_10297" /* 10297 */;
-import _modDef14874 from "module_14874" /* 14874 */;
+import _modDef14877 from "module_14877" /* 14877 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function NitroAcquiredHeader(skuId) {
   const tmp = closure_12();
   const obj = { style: tmp.header, children: null };
-  const obj2 = { source: _modDef14874 };
+  const obj2 = { source: _modDef14877 };
   items = [React6(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.fractionNitroIcon, children: null };
   const size = { skuId: skuId.skuId, width: FractionalNitroCoinIllustration.FRACTIONAL_NITRO_COIN_SIZE.COLLECTED_SHEET, height: FractionalNitroCoinIllustration.FRACTIONAL_NITRO_COIN_SIZE.COLLECTED_SHEET };
@@ -62,7 +62,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   dependencyMap = tmp;
   const tmp4 = consumed(6050)();
   noop = tmp4;
-  const fetchFractionalPremiumInfo = skuId(8396).useFetchFractionalPremiumInfo();
+  const fetchFractionalPremiumInfo = skuId(8397).useFetchFractionalPremiumInfo();
   const isFractionalPremiumActive = fetchFractionalPremiumInfo.isFractionalPremiumActive;
   const expiresAt = fetchFractionalPremiumInfo.expiresAt;
   items = [consumed, tmp4];
@@ -132,7 +132,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const obj4 = { children: null };
   const items2 = [tmp12Result, ];
   const obj5 = { style: tmp.questionIconContainer, onPress: callback, children: null };
-  let obj = skuId(8396);
+  let obj = skuId(8397);
   obj5.children = tmp15(skuId(10465).CircleQuestionIcon, { style: tmp.questionIcon, color: consumed(575).colors.WHITE });
   items2[1] = tmp15(skuId(6866).PressableOpacity, obj5);
   obj4.children = items2;

@@ -1,6 +1,6 @@
-// === Module 8895: VideoBackgroundManager ===
+// === Module 8896: VideoBackgroundManager ===
 
-// Module 8895 (VideoBackgroundManager)
+// Module 8896 (VideoBackgroundManager)
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 

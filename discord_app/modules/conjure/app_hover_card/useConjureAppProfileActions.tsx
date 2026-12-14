@@ -1,6 +1,6 @@
-// === Module 13904: useConjureAppProfileActions ===
+// === Module 13910: useConjureAppProfileActions ===
 
-// Module 13904 (useConjureAppProfileActions)
+// Module 13910 (useConjureAppProfileActions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureAppProfileActions.tsx");
@@ -12,7 +12,7 @@ export default function useConjureAppProfileActions(arg0, ownerProject, arg2) {
     obj3.copyTicket = ticket;
     let obj = obj3;
   } else {
-    obj = { ownerProject, copyProject: null, copyTicket: "fileFinishedImporting" };
+    obj = { ownerProject, copyProject: null, copyTicket: "t" };
     let tmp3 = null;
     if (tmp) {
       tmp3 = arg0;

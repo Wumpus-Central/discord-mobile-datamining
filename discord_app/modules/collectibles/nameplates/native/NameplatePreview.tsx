@@ -3,7 +3,7 @@
 // Module 10469 (NameplatePreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8892 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8893 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

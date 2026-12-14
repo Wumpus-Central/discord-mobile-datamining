@@ -1,6 +1,6 @@
-// === Module 12918: EmojiCube ===
+// === Module 12920: EmojiCube ===
 
-// Module 12918 (EmojiCube)
+// Module 12920 (EmojiCube)
 import nativeDefault from "native" /* 575 */;
 import EmojiDefault from "Emoji" /* 7633 */;
 import _slicedToArray from "module_32" /* 32 */;

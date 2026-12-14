@@ -1,16 +1,16 @@
-// === Module 21007: clips/ClipsManager ===
+// === Module 21020: clips/ClipsManager ===
 
-// Module 21007 (clips/ClipsManager)
+// Module 21020 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import isClipsEnabled from "isClipsEnabled" /* 15561 */;
-import ClipsExperiment from "ClipsExperiment" /* 15562 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21009 */;
-import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 21010 */;
-import isVoiceRecordingAllowedForUser from "isVoiceRecordingAllowedForUser" /* 21011 */;
+import isClipsEnabled from "isClipsEnabled" /* 15564 */;
+import ClipsExperiment from "ClipsExperiment" /* 15565 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21022 */;
+import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 21023 */;
+import isVoiceRecordingAllowedForUser from "isVoiceRecordingAllowedForUser" /* 21024 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
@@ -47,7 +47,7 @@ let closure_25 = async function _getCodecSurvey() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -340,7 +340,7 @@ prototype["applyClipsDefaultSettings"] = function applyClipsDefaultSettings(clas
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -408,7 +408,7 @@ prototype["applyClipsDefaultSettings"] = function applyClipsDefaultSettings(clas
             const obj = decision(1258);
           }
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp42) {
         dependencyMap = tmp;
@@ -430,7 +430,7 @@ prototype["updateAllowVoiceRecordingDefault"] = function updateAllowVoiceRecordi
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -460,7 +460,7 @@ prototype["updateAllowVoiceRecordingDefault"] = function updateAllowVoiceRecordi
         } else {
           v1(572).dispatch({ type: "CLIPS_ALLOW_VOICE_RECORDING_UPDATE" });
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp12) {
         c2 = tmp;
@@ -545,7 +545,7 @@ prototype["updateHardwareClassification"] = function updateHardwareClassificatio
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -660,7 +660,7 @@ prototype["classifyAndApplyHardware"] = function classifyAndApplyHardware() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -745,7 +745,7 @@ prototype["classifyAndApplyHardware"] = function classifyAndApplyHardware() {
             return obj;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp35) {
         c3 = tmp;

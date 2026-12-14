@@ -1,6 +1,6 @@
-// === Module 20783: EnhancedRoleColorsSelectStyleModal ===
+// === Module 20796: EnhancedRoleColorsSelectStyleModal ===
 
-// Module 20783 (EnhancedRoleColorsSelectStyleModal)
+// Module 20796 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1113 */;
@@ -12,13 +12,13 @@ import useThemeDefault from "useTheme" /* 6050 */;
 import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6734 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import RowGeneratorDefault from "RowGenerator" /* 8415 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8472 */;
-import _modDef11636 from "module_11636" /* 11636 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20762 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20763 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20765 */;
-import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20784 */;
+import RowGeneratorDefault from "RowGenerator" /* 8416 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8473 */;
+import _modDef11643 from "module_11643" /* 11643 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20775 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20776 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20778 */;
+import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20797 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -117,7 +117,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
               const result = EnhancedRoleColorUtils.extractColorStringsFromServerColors(id.colors);
               message.message.roleColors = enhanced_role_colors_EnhancedRoleColorUtils.processColorStrings(result);
               message.message.shouldShowRoleOnName = true;
-              message.message.avatarURL = _modDef11636;
+              message.message.avatarURL = _modDef11643;
             }
           }),
 

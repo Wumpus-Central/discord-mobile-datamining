@@ -1,6 +1,6 @@
-// === Module 15812: isOnPlayStation ===
+// === Module 15815: isOnPlayStation ===
 
-// Module 15812 (isOnPlayStation)
+// Module 15815 (isOnPlayStation)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
 import size from "module_2" /* 2 */;
 

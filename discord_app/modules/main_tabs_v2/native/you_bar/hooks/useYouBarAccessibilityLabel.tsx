@@ -1,6 +1,6 @@
-// === Module 18750: useYouBarAccessibilityLabel ===
+// === Module 18756: useYouBarAccessibilityLabel ===
 
-// Module 18750 (useYouBarAccessibilityLabel)
+// Module 18756 (useYouBarAccessibilityLabel)
 import util from "util" /* 1113 */;
 import UserUtils from "UserUtils" /* 5299 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;

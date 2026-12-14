@@ -1,6 +1,6 @@
-// === Module 19665: GroupDMNitroUpsellBanner ===
+// === Module 19678: GroupDMNitroUpsellBanner ===
 
-// Module 19665 (GroupDMNitroUpsellBanner)
+// Module 19678 (GroupDMNitroUpsellBanner)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -8,11 +8,11 @@ import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import _modDef8617 from "module_8617" /* 8617 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12177 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12182 */;
-import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12186 */;
-import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19666 */;
+import _modDef8618 from "module_8618" /* 8618 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12179 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12184 */;
+import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12188 */;
+import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19679 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -160,7 +160,7 @@ function FloatingBanner(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const number = fn(12179).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const number = fn(12181).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
@@ -214,7 +214,7 @@ export default function GroupDMNitroUpsellBanner(wrapperStyle) {
     tmp15 = !stateFromStores;
   }
   obj7.shiny = tmp15;
-  obj7.icon = _modDef8617;
+  obj7.icon = _modDef8618;
   obj7.onPress = tmp7Result;
   obj6.trailing = React6(components_Button_Button.Button, obj7);
   const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };

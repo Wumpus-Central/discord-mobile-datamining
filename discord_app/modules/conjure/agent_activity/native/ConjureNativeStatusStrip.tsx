@@ -1,14 +1,14 @@
-// === Module 19471: ConjureNativeStatusStrip ===
+// === Module 19483: ConjureNativeStatusStrip ===
 
-// Module 19471 (ConjureNativeStatusStrip)
+// Module 19483 (ConjureNativeStatusStrip)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19297 */;
-import ConjureUsageSheet from "ConjureUsageSheet" /* 19472 */;
-import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19473 */;
-import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19474 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10852 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19305 */;
+import ConjureUsageSheet from "ConjureUsageSheet" /* 19484 */;
+import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19485 */;
+import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19486 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
@@ -110,7 +110,7 @@ function ThinkingIndicator(line) {
   return closure_9(ref2, obj3);
 }
 const View = fn(17).View;
-const AI_LOADER_CYCLE_MS = fn(15487).AI_LOADER_CYCLE_MS;
+const AI_LOADER_CYCLE_MS = fn(15490).AI_LOADER_CYCLE_MS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5244);
@@ -186,13 +186,13 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj3.publishPending = tmp9;
   obj3.publishing = stateFromStores;
   obj3.publishAdds = stateFromStores1;
-  const thinkingLabelResult = projectId(19297).thinkingLabel(obj3);
+  const thinkingLabelResult = projectId(19305).thinkingLabel(obj3);
   const intl = tmp2(1113).intl;
   const stringResult = intl.string(thinkingLabelResult);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19297).runesUsedLabels(projectUsage);
-    const tmp2Result2 = tmp2(19297);
+    runesUsedLabelsResult = tmp2(19305).runesUsedLabels(projectUsage);
+    const tmp2Result2 = tmp2(19305);
   }
   let tmp13 = null != activity;
   if (tmp13) {
@@ -278,7 +278,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       return closure_9(View, obj4);
     }
   }
-  const tmp20 = thinkingLabelResult === projectId(19297).RECALLING_LINES[0];
+  const tmp20 = thinkingLabelResult === projectId(19305).RECALLING_LINES[0];
   let tmp21 = thinking;
   if (!thinking) {
     tmp21 = tmp20;
@@ -309,5 +309,5 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj16.onPress = onToggleThinking;
   obj16.children = closure_8(ThinkingIndicator, { line: stringResult, rotating: tmp20, immediate: saving });
   tmp18Result6 = closure_8(tmp2(6866).PressableOpacity, obj16);
-  const tmp2Result = projectId(19297);
+  const tmp2Result = projectId(19305);
 };

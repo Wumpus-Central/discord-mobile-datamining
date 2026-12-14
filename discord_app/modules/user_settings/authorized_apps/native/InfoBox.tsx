@@ -1,6 +1,6 @@
-// === Module 11867: InfoBox ===
+// === Module 11869: InfoBox ===
 
-// Module 11867 (InfoBox)
+// Module 11869 (InfoBox)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;

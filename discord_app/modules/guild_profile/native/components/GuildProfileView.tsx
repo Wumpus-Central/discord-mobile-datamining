@@ -15,7 +15,7 @@ import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9388
 import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9389 */;
 import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9390 */;
 import GuildProfileGamesDefault from "GuildProfileGames" /* 9403 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14662 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14667 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 

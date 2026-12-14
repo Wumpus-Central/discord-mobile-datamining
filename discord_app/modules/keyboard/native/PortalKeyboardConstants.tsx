@@ -1,6 +1,6 @@
-// === Module 13021: PortalKeyboardConstants ===
+// === Module 13023: PortalKeyboardConstants ===
 
-// Module 13021 (PortalKeyboardConstants)
+// Module 13023 (PortalKeyboardConstants)
 import BottomSheetModal from "BottomSheetModal" /* 6996 */;
 import size from "module_2" /* 2 */;
 

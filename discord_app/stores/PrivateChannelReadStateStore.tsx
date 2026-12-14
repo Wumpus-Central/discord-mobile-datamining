@@ -1,6 +1,6 @@
-// === Module 15742: PrivateChannelReadStateStore ===
+// === Module 15745: PrivateChannelReadStateStore ===
 
-// Module 15742 (PrivateChannelReadStateStore)
+// Module 15745 (PrivateChannelReadStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FunctionUtils from "FunctionUtils" /* 2167 */;

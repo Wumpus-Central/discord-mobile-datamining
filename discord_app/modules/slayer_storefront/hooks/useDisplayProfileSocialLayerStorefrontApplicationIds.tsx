@@ -1,6 +1,6 @@
-// === Module 8808: useDisplayProfileSocialLayerStorefrontApplicationIds ===
+// === Module 8809: useDisplayProfileSocialLayerStorefrontApplicationIds ===
 
-// Module 8808 (useDisplayProfileSocialLayerStorefrontApplicationIds)
+// Module 8809 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import apply from "apply" /* 12 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7854 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7856 */;

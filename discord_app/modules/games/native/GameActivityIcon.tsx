@@ -6,7 +6,7 @@ import AvatarUtils from "AvatarUtils" /* 1416 */;
 import shared from "shared" /* 5251 */;
 import native from "native" /* 5304 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8222 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8223 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

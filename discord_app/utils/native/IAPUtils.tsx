@@ -8,7 +8,7 @@ import v1 from "v1" /* 1271 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1380 */;
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
-import ProductIds from "ProductIds" /* 8620 */;
+import ProductIds from "ProductIds" /* 8621 */;
 import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10283 */;
 import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10284 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -51,7 +51,7 @@ let closure_16 = async function _makeIAPRequest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -141,7 +141,7 @@ let closure_17 = async function _purchaseProduct(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -228,7 +228,7 @@ let closure_18 = async function _restorePurchases(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -425,7 +425,7 @@ let closure_21 = async function _fetchStoreFront() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

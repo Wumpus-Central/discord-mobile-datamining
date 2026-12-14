@@ -1,14 +1,14 @@
-// === Module 8328: in_app_reports/ReportUtils ===
+// === Module 8329: in_app_reports/ReportUtils ===
 
-// Module 8328 (in_app_reports/ReportUtils)
+// Module 8329 (in_app_reports/ReportUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8025 */;
-import MenuTypes from "MenuTypes" /* 8323 */;
-import ReportMenuType from "ReportMenuType" /* 8327 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8026 */;
+import MenuTypes from "MenuTypes" /* 8324 */;
+import ReportMenuType from "ReportMenuType" /* 8328 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
@@ -99,7 +99,7 @@ const navigation_history = async function _submitHeadlessReport(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -155,7 +155,7 @@ const navigation_history = async function _submitHeadlessReport(arg0) {
         return obj;
       } else {
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp10) {
       c5 = tmp;
@@ -231,7 +231,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "fileFinishedImporting", message_id: "AnalyticEvents", stage_instance_id: "AnalyticEvents", guild_id: "AnalyticEvents", guild_scheduled_event_id: "AnalyticEvents", user_id: "_desired", email_token: "AnalyticEvents", application_id: "AnalyticEvents", entrypoint: "theme", widget_id: "" };
+  let obj2 = { channel_id: "color", message_id: "mode", stage_instance_id: "colors", guild_id: "name", guild_scheduled_event_id: "colors", user_id: "min", email_token: "rejectWithError", application_id: "flex", entrypoint: "jsxs", widget_id: "fill" };
   obj.language = str;
   obj.breadcrumbs = arr.map((nodeRef) => nodeRef.nodeRef);
   obj.elements = arr.reduce((acc, item) => {
@@ -425,7 +425,7 @@ export function submitReport(language, name, arr) {
   if (DevSettingsStore.get("iar_skip_api_report_submit")) {
     let resolved = Promise.resolve();
   } else {
-    const REPORT_TO_MOD = obj4(8327).ReportMenuTypeSets.REPORT_TO_MOD;
+    const REPORT_TO_MOD = obj4(8328).ReportMenuTypeSets.REPORT_TO_MOD;
     if (REPORT_TO_MOD.has(name.name)) {
       let str2 = language.language;
       const obj = { version: null, variant: null, language: null, breadcrumbs: null, elements: null };
@@ -458,8 +458,8 @@ export function submitReport(language, name, arr) {
         return {};
       }, {});
       let tmp14 = null;
-      if (name.name === tmp4(8323).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "t", message_id: "color", guild_id: "category" };
+      if (name.name === tmp4(8324).ModeratorReportNames.MESSAGE) {
+        let obj2 = { channel_id: "t", message_id: "code", guild_id: "applicationId" };
         obj4 = {};
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);
@@ -471,11 +471,11 @@ export function submitReport(language, name, arr) {
       }
       obj4 = tmp14;
       const HTTP2 = tmp4(1287).HTTP;
-      const REPORT_TO_MOD2 = tmp4(8327).ReportMenuTypeSets.REPORT_TO_MOD;
+      const REPORT_TO_MOD2 = tmp4(8328).ReportMenuTypeSets.REPORT_TO_MOD;
       const _HermesInternal2 = HermesInternal;
       const hasItem = REPORT_TO_MOD2.has(name.name);
       _modDef38(hasItem, "Invalid report type " + name.name);
-      if (name.name === tmp4(8323).ModeratorReportNames.MESSAGE) {
+      if (name.name === tmp4(8324).ModeratorReportNames.MESSAGE) {
         const request = { url: closure_8.SUBMIT_MODERATOR_MESSAGE_REPORT(name.record.channel_id, name.record.id), body: tmp14, rejectWithError: false };
         let nextPromise = HTTP2.post(request).then((result) => {
           SafetyToastsActionCreatorsDefault.showSuccessToast(SafetyToastType.REPORT_TO_MOD_SUCCESS);
@@ -511,7 +511,7 @@ export function submitReport(language, name, arr) {
       const request1 = { url: null, body: null, rejectWithError: false };
       name = name.name;
       let _Object = Object;
-      const values = Object.values(tmp4(8323).ReportNames);
+      const values = Object.values(tmp4(8324).ReportNames);
       const _HermesInternal = HermesInternal;
       const hasItem1 = values.includes(name);
       _modDef38(hasItem1, "Invalid report type " + name.name);
@@ -520,7 +520,7 @@ export function submitReport(language, name, arr) {
       nextPromise = HTTP.post(request1);
     }
     resolved = nextPromise.then((result) => {
-      QualtricsActionCreatorsDefault.fireSurveyAction(obj4(8032).SurveyActionTypes.REPORT_SUBMITTED);
+      QualtricsActionCreatorsDefault.fireSurveyAction(obj4(8033).SurveyActionTypes.REPORT_SUBMITTED);
       return result;
     });
   }

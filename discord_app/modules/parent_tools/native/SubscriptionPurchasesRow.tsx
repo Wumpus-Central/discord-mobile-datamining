@@ -1,12 +1,12 @@
-// === Module 16989: SubscriptionPurchasesRow ===
+// === Module 16994: SubscriptionPurchasesRow ===
 
-// Module 16989 (SubscriptionPurchasesRow)
+// Module 16994 (SubscriptionPurchasesRow)
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import AlertModal from "AlertModal" /* 5688 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16886 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16890 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16889 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16893 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,9 +16,9 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/Subscript
 
 export default function SubscriptionPurchasesRow(teenId) {
   teenId = teenId.teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16886).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16889).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  importDefault = teenId(16967).useSelectedTeenUser();
+  importDefault = teenId(16972).useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {
     let obj2 = { label: null, subLabel: null, value: null, onValueChange: null };
@@ -47,8 +47,8 @@ export default function SubscriptionPurchasesRow(teenId) {
         const intl4 = util.intl;
         obj.cancelText = intl4.string(_modDef2881["DEz1/V"]);
         obj.onConfirm = function onConfirm() {
-          const ParentalControlledSubscriptionPurchasesAllowed = teenId(16886).ParentalControlledSubscriptionPurchasesAllowed;
-          teenId(16890).showToastIfSaveFails(ParentalControlledSubscriptionPurchasesAllowed.updateControlledSetting(closure_1_0, true));
+          const ParentalControlledSubscriptionPurchasesAllowed = teenId(16889).ParentalControlledSubscriptionPurchasesAllowed;
+          teenId(16893).showToastIfSaveFails(ParentalControlledSubscriptionPurchasesAllowed.updateControlledSetting(closure_1_0, true));
         };
         tmpResult.showConfirmModal(obj);
       } else {

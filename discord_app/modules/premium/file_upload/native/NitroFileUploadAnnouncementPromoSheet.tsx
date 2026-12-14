@@ -1,6 +1,6 @@
-// === Module 19959: NitroFileUploadAnnouncementPromoSheet ===
+// === Module 19972: NitroFileUploadAnnouncementPromoSheet ===
 
-// Module 19959 (NitroFileUploadAnnouncementPromoSheet)
+// Module 19972 (NitroFileUploadAnnouncementPromoSheet)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

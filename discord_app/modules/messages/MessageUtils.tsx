@@ -1,6 +1,6 @@
-// === Module 10921: MessageUtils ===
+// === Module 10928: MessageUtils ===
 
-// Module 10921 (MessageUtils)
+// Module 10928 (MessageUtils)
 import AgeGateUtils from "AgeGateUtils" /* 5904 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;

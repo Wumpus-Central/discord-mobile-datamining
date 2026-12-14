@@ -1,6 +1,6 @@
-// === Module 16643: UserProfileUpsellCard ===
+// === Module 16646: UserProfileUpsellCard ===
 
-// Module 16643 (UserProfileUpsellCard)
+// Module 16646 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
@@ -42,7 +42,7 @@ export default function UserProfileUpsellCard(headerText) {
   if (null != headerText) {
     const obj3 = { style: tmp.titleContainer, children: null };
     const obj4 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, size: "xs" };
-    const items3 = [closure_6(tmp3(8764).NitroWheelIcon, obj4), ];
+    const items3 = [closure_6(tmp3(8765).NitroWheelIcon, obj4), ];
     const obj5 = { variant: "heading-xs/semibold", children: headerText };
     items3[1] = closure_6(tmp3(5762).Text, obj5);
     obj3.children = items3;

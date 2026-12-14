@@ -1,13 +1,13 @@
-// === Module 19563: ConjureFrameUpdateBar ===
+// === Module 19576: ConjureFrameUpdateBar ===
 
-// Module 19563 (ConjureFrameUpdateBar)
+// Module 19576 (ConjureFrameUpdateBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
-import RefreshIcon from "RefreshIcon" /* 13927 */;
-import restartFrames from "restartFrames" /* 14723 */;
+import RefreshIcon from "RefreshIcon" /* 13932 */;
+import restartFrames from "restartFrames" /* 14728 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5434 */;
 
@@ -32,7 +32,7 @@ class ConjureFrameUpdateBarContent {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(19559).useConjureFrameUpdateAvailable;
+let closure_6 = fn(19572).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5244);

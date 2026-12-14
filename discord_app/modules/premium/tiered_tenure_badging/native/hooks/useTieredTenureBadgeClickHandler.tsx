@@ -1,11 +1,11 @@
-// === Module 14834: useTieredTenureBadgeClickHandler ===
+// === Module 14837: useTieredTenureBadgeClickHandler ===
 
-// Module 14834 (useTieredTenureBadgeClickHandler)
+// Module 14837 (useTieredTenureBadgeClickHandler)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 14073 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 14078 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 require = fn;
 const PremiumTypes = fn(1391).PremiumTypes;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8908).DEFAULT_PREMIUM_BADGE_ID;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8909).DEFAULT_PREMIUM_BADGE_ID;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const UserProfileThemeTypes = fn(7719).UserProfileThemeTypes;
@@ -58,7 +58,7 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
         openUserSettings.openUserSettings(obj2);
       } else {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp4 = asyncRequireImpl(14073, dependencyMap.paths);
+        const tmp4 = asyncRequireImpl(14078, dependencyMap.paths);
         const obj4 = { userId };
         obj.openLazy(tmp4, TieredTenureBadgeActionSheet.TIERED_TENURE_BADGE_ACTION_SHEET_KEY, obj4, "stack");
       }

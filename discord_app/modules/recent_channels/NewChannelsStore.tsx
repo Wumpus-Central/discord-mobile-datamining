@@ -7,7 +7,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import NSFWContentGate from "NSFWContentGate" /* 5932 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8310 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8311 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

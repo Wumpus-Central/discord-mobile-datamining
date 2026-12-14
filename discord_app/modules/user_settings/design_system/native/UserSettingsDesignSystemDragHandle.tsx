@@ -1,6 +1,6 @@
-// === Module 18054: UserSettingsDesignSystemDragHandle ===
+// === Module 18060: UserSettingsDesignSystemDragHandle ===
 
-// Module 18054 (UserSettingsDesignSystemDragHandle)
+// Module 18060 (UserSettingsDesignSystemDragHandle)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;

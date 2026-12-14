@@ -4,7 +4,7 @@
 import util from "util" /* 1113 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8817 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8818 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9374 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 10645 */;
 import getChannelCopyForEmbeddedActivityDefault from "getChannelCopyForEmbeddedActivity" /* 10646 */;

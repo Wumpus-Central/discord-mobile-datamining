@@ -1,6 +1,6 @@
-// === Module 20477: NewUserUtils ===
+// === Module 20490: NewUserUtils ===
 
-// Module 20477 (NewUserUtils)
+// Module 20490 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -9,14 +9,14 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6596 */;
 import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8996 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13716 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13826 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18286 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18618 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18620 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20476 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13722 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13832 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18292 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18624 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18626 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20489 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18238 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18244 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
 import NewUserStore from "NewUserStore" /* 5815 */;
@@ -38,7 +38,7 @@ let closure_17 = async function _shouldSkipContactSyncStep() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -127,7 +127,7 @@ let closure_23 = async function _getNextOnboardingStep() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -249,12 +249,12 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13739).NewUserTypes;
-const NotificationPermissionConstants = fn(13419);
+const NewUserTypes = fn(13745).NewUserTypes;
+const NotificationPermissionConstants = fn(13425);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13711).ContactPermissions;
+const ContactPermissions = fn(13717).ContactPermissions;
 let closure_14 = fn(6582).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
@@ -269,7 +269,7 @@ let closure_18 = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -349,7 +349,7 @@ let closure_18 = asyncGeneratorStep(async () => {
             } else {
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } else if (arg0 === 1) {
@@ -398,7 +398,7 @@ let closure_19 = asyncGeneratorStep(async () => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,6 +1,6 @@
-// === Module 13383: DiceRollBar ===
+// === Module 13389: DiceRollBar ===
 
-// Module 13383 (DiceRollBar)
+// Module 13389 (DiceRollBar)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;
@@ -12,7 +12,7 @@ const _modDef1659 = _mod1659;
 
 require = fn;
 const View = fn(17).View;
-const useDiceRollState = fn(12981).useDiceRollState;
+const useDiceRollState = fn(12983).useDiceRollState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5244);
@@ -135,12 +135,12 @@ export default function DiceRollBar(channelId) {
   if (null == tmp2) {
     return null;
   } else {
-    const barText = tmp3(13384).getBarText(flag, tmp2.results);
+    const barText = tmp3(13390).getBarText(flag, tmp2.results);
     const obj5 = { style: null, children: null };
     const items7 = [animatedStyle, tmp.animatedContainer];
     obj5.style = items7;
     const obj6 = { style: tmp.container, children: null };
-    const obj7 = { style: tmp23, children: closure_7(tmp3(8765).DiceIcon, { size: "md" }) };
+    const obj7 = { style: tmp23, children: closure_7(tmp3(8766).DiceIcon, { size: "md" }) };
     const items8 = [closure_7(_modDef1659.View, obj7), ];
     const obj8 = { variant: "body-sm/normal", color: "text-default", children: barText };
     items8[1] = closure_7(tmp3(5762).Text, obj8);

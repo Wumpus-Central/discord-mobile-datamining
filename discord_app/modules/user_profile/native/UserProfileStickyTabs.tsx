@@ -1,11 +1,11 @@
-// === Module 16651: UserProfileStickyTabs ===
+// === Module 16654: UserProfileStickyTabs ===
 
-// Module 16651 (UserProfileStickyTabs)
+// Module 16654 (UserProfileStickyTabs)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
-import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15974 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
+import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15977 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

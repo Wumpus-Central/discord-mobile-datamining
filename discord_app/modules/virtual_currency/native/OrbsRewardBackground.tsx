@@ -1,14 +1,14 @@
-// === Module 14617: OrbsRewardBackground ===
+// === Module 14622: OrbsRewardBackground ===
 
-// Module 14617 (OrbsRewardBackground)
+// Module 14622 (OrbsRewardBackground)
 import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef14618 from "module_14618" /* 14618 */;
+import _modDef14623 from "module_14623" /* 14623 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
-const _modDef14619 = tmp15(14619);
+const _modDef14624 = tmp15(14624);
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -51,7 +51,7 @@ export function OrbsRewardBackground(arg0) {
   const obj4 = { source: null, style: null, resizeMode: "cover", onLoad: null };
   const obj5 = { uri: null };
   const tmp7 = _slicedToArray(noop.useState(false), 2);
-  obj5.uri = _modDef14618;
+  obj5.uri = _modDef14623;
   obj4.source = obj5;
   obj4.style = style;
   obj4.onLoad = callback;
@@ -62,7 +62,7 @@ export function OrbsRewardBackground(arg0) {
   }
   if (tmp14Result) {
     const obj6 = { source: null, style: null, resizeMode: "cover", onLoad: null, disableFocus: true, playInBackground: true, preventsDisplaySleepDuringVideoPlayback: false };
-    const obj7 = { uri: _modDef14619 };
+    const obj7 = { uri: _modDef14624 };
     obj6.source = obj7;
     obj6.style = style;
     obj6.onLoad = callback1;

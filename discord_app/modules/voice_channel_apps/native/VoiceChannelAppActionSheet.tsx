@@ -1,9 +1,9 @@
-// === Module 19804: VoiceChannelAppActionSheet ===
+// === Module 19817: VoiceChannelAppActionSheet ===
 
-// Module 19804 (VoiceChannelAppActionSheet)
+// Module 19817 (VoiceChannelAppActionSheet)
 import _modDef4479 from "module_4479" /* 4479 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import VoiceChannelAppIconDefault from "VoiceChannelAppIcon" /* 19803 */;
+import VoiceChannelAppIconDefault from "VoiceChannelAppIcon" /* 19816 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/voice_channel_apps/native/Voi
 
 export default function VoiceChannelAppActionSheet(guildId) {
   ({ selectedApplicationId, onChange } = guildId);
-  const voiceChannelAppSettingOptions = onChange(19801).useVoiceChannelAppSettingOptions(guildId.guildId, selectedApplicationId);
+  const voiceChannelAppSettingOptions = onChange(19814).useVoiceChannelAppSettingOptions(guildId.guildId, selectedApplicationId);
   ({ options, listState } = voiceChannelAppSettingOptions);
   items = [onChange];
   const callback = noop.useCallback((arg0) => {

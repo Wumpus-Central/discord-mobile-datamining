@@ -1,8 +1,8 @@
-// === Module 15411: GuildBadgeLava ===
+// === Module 15414: GuildBadgeLava ===
 
-// Module 15411 (GuildBadgeLava)
-import inlineStyles from "inlineStyles" /* 8108 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15396 */;
+// Module 15414 (GuildBadgeLava)
+import inlineStyles from "inlineStyles" /* 8109 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15399 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

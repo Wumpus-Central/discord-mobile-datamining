@@ -1,10 +1,10 @@
-// === Module 13845: ForumTagFilterActionSheet ===
+// === Module 13851: ForumTagFilterActionSheet ===
 
-// Module 13845 (ForumTagFilterActionSheet)
+// Module 13851 (ForumTagFilterActionSheet)
 import initialize from "initialize" /* 504 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import EmojiDefault from "Emoji" /* 7633 */;
-import Tracking from "Tracking" /* 8280 */;
+import Tracking from "Tracking" /* 8281 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
@@ -36,7 +36,7 @@ function EmojiIcon(arg0) {
   obj2.name = emojiName;
   return jsx(EmojiDefault, { style: tmp.emoji, textEmojiStyle: tmp.textEmoji, fastImageStyle: tmp.imageEmoji, src: null, name: null });
 }
-const ForumChannelStore = fn(12463);
+const ForumChannelStore = fn(12465);
 ({ useForumChannelStore: closure_6, useForumChannelStoreApi: metroImportDefault } = ForumChannelStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_8, AnalyticsPages: closure_9, AnalyticsSections: closure_10 } = Constants);

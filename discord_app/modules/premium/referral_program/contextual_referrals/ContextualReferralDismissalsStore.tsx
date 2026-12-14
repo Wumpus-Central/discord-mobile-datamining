@@ -1,6 +1,6 @@
-// === Module 15708: ContextualReferralDismissalsStore ===
+// === Module 15711: ContextualReferralDismissalsStore ===
 
-// Module 15708 (ContextualReferralDismissalsStore)
+// Module 15711 (ContextualReferralDismissalsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
@@ -11,7 +11,7 @@ function handleReset() {
   return true;
 }
 let set = new Set();
-const networkTtlCache = new fn(15709).NetworkTtlCache();
+const networkTtlCache = new fn(15712).NetworkTtlCache();
 let closure_3 = 0;
 const Store = initializeDefault.Store;
 class ContextualReferralDismissalsStore extends Store {

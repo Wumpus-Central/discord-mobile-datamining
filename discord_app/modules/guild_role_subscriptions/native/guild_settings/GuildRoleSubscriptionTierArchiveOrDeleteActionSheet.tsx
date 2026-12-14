@@ -1,6 +1,6 @@
-// === Module 20943: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
+// === Module 20956: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
 
-// Module 20943 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 20956 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -11,7 +11,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import BottomSheetModal from "BottomSheetModal" /* 6996 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20944 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20957 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

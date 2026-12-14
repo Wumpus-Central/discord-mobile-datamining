@@ -1,6 +1,6 @@
-// === Module 13115: getPrimaryAppCommand ===
+// === Module 13119: getPrimaryAppCommand ===
 
-// Module 13115 (getPrimaryAppCommand)
+// Module 13119 (getPrimaryAppCommand)
 import Server from "Server" /* 2123 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
 import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 9975 */;
@@ -28,7 +28,7 @@ let closure_10 = async function _getPrimaryAppCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,13 +1,13 @@
-// === Module 8399: EntitlementStore ===
+// === Module 8400: EntitlementStore ===
 
-// Module 8399 (EntitlementStore)
+// Module 8400 (EntitlementStore)
 import applyDefault from "apply" /* 12 */;
 import initializeAll from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8400 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8401 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8401 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8402 */;
 import EntitlementRecord from "EntitlementRecord" /* 2172 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2169 */;
 import SKUStore from "SKUStore" /* 6629 */;

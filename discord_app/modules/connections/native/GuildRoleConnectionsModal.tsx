@@ -1,6 +1,6 @@
-// === Module 11973: GuildRoleConnectionsModal ===
+// === Module 11975: GuildRoleConnectionsModal ===
 
-// Module 11973 (GuildRoleConnectionsModal)
+// Module 11975 (GuildRoleConnectionsModal)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
 
@@ -30,7 +30,7 @@ export default noop.memo(function GuildRoleConnectionsModal(guildId) {
       return jsx(guildId(7919).HeaderActionButton, { source: onClose(7920), onPress, accessibilityLabel: null });
     };
     obj2.render = function render() {
-      return jsx(onClose(11974), { guildId, onCloseModal });
+      return jsx(onClose(11976), { guildId, onCloseModal });
     };
     obj[GUILD_ROLE_CONNECTIONS_SCREEN] = obj2;
     return obj;

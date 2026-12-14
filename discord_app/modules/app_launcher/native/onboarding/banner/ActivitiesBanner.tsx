@@ -1,9 +1,9 @@
-// === Module 13034: ActivitiesBanner ===
+// === Module 13036: ActivitiesBanner ===
 
-// Module 13034 (ActivitiesBanner)
+// Module 13036 (ActivitiesBanner)
 import util from "util" /* 1113 */;
-import useActivityApplications from "useActivityApplications" /* 13023 */;
-import BannerBaseDefault from "BannerBase" /* 13049 */;
+import useActivityApplications from "useActivityApplications" /* 13025 */;
+import BannerBaseDefault from "BannerBase" /* 13051 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

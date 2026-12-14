@@ -1,9 +1,9 @@
-// === Module 19146: conjureSettingsSaved ===
+// === Module 19152: conjureSettingsSaved ===
 
-// Module 19146 (conjureSettingsSaved)
+// Module 19152 (conjureSettingsSaved)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15200 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15203 */;
 import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 
 require = fn;

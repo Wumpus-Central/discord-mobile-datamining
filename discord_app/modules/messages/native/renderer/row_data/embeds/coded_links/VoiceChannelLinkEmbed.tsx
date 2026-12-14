@@ -1,12 +1,12 @@
-// === Module 14944: VoiceChannelLinkEmbed ===
+// === Module 14947: VoiceChannelLinkEmbed ===
 
-// Module 14944 (VoiceChannelLinkEmbed)
+// Module 14947 (VoiceChannelLinkEmbed)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;

@@ -1,6 +1,6 @@
-// === Module 15850: useUserProfileVoiceActivity ===
+// === Module 15853: useUserProfileVoiceActivity ===
 
-// Module 15850 (useUserProfileVoiceActivity)
+// Module 15853 (useUserProfileVoiceActivity)
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9374 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;

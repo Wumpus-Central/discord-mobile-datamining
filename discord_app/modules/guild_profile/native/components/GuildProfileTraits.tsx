@@ -1,6 +1,6 @@
-// === Module 14662: GuildProfileTraits ===
+// === Module 14667: GuildProfileTraits ===
 
-// Module 14662 (GuildProfileTraits)
+// Module 14667 (GuildProfileTraits)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;

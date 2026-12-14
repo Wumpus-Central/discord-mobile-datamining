@@ -1,14 +1,14 @@
-// === Module 20063: conjureAppPictureInPictureActions ===
+// === Module 20076: conjureAppPictureInPictureActions ===
 
-// Module 20063 (conjureAppPictureInPictureActions)
+// Module 20076 (conjureAppPictureInPictureActions)
 import _modDef4381 from "module_4381" /* 4381 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10838 */;
-import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13864 */;
-import closeFrameDefault from "closeFrame" /* 13867 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13897 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16484 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10863 */;
+import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13870 */;
+import closeFrameDefault from "closeFrame" /* 13873 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13903 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16487 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 

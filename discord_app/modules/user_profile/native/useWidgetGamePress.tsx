@@ -1,6 +1,6 @@
-// === Module 15016: useWidgetGamePress ===
+// === Module 15019: useWidgetGamePress ===
 
-// Module 15016 (useWidgetGamePress)
+// Module 15019 (useWidgetGamePress)
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9404 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import size from "module_2" /* 2 */;

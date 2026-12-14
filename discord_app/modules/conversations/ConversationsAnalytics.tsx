@@ -1,6 +1,6 @@
-// === Module 11993: ConversationsAnalytics ===
+// === Module 11995: ConversationsAnalytics ===
 
-// Module 11993 (ConversationsAnalytics)
+// Module 11995 (ConversationsAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 

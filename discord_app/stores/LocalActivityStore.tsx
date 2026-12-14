@@ -8,7 +8,7 @@ import _modDef1346 from "module_1346" /* 1346 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
-import ActivityFlagUtils from "ActivityFlagUtils" /* 12266 */;
+import ActivityFlagUtils from "ActivityFlagUtils" /* 12268 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
@@ -20,7 +20,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 15211 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 15214 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import SessionsStore from "SessionsStore" /* 5444 */;
 

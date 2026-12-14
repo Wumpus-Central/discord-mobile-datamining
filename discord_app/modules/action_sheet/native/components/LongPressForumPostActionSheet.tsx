@@ -1,6 +1,6 @@
-// === Module 11053: LongPressForumPostActionSheet ===
+// === Module 11060: LongPressForumPostActionSheet ===
 
-// Module 11053 (LongPressForumPostActionSheet)
+// Module 11060 (LongPressForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -15,18 +15,18 @@ import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import ActionSheetRow from "ActionSheetRow" /* 7711 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8278 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8277 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8279 */;
 import buildFavoritesSectionButtonsDefault from "buildFavoritesSectionButtons" /* 10820 */;
-import markChannelUnreadDefault from "markChannelUnread" /* 10903 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11056 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11533 */;
-import threadActionSheets from "threadActionSheets" /* 11591 */;
-import useFavoritesGuildChannelActionsDefault from "useFavoritesGuildChannelActions" /* 11594 */;
+import markChannelUnreadDefault from "markChannelUnread" /* 10910 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11063 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11540 */;
+import threadActionSheets from "threadActionSheets" /* 11598 */;
+import useFavoritesGuildChannelActionsDefault from "useFavoritesGuildChannelActions" /* 11601 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8287 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
@@ -58,8 +58,8 @@ export default function ForumPostLongPressActionSheet(thread) {
   const items3 = [ReadStateStore];
   const stateFromStores3 = thread(504).useStateFromStores(items3, () => ReadStateStore.hasUnreadOrMentions(thread.id));
   const obj4 = thread(504);
-  const canMarkChannelUnread = thread(10903).useCanMarkChannelUnread(thread);
-  const obj5 = thread(10903);
+  const canMarkChannelUnread = thread(10910).useCanMarkChannelUnread(thread);
+  const obj5 = thread(10910);
   const items4 = [LurkingStore];
   const stateFromStores4 = thread(504).useStateFromStores(items4, () => {
     let isLurkingResult = null != closure_2;
@@ -69,8 +69,8 @@ export default function ForumPostLongPressActionSheet(thread) {
     return isLurkingResult;
   });
   const obj6 = thread(504);
-  const firstMessage = thread(11593).useFirstForumPostMessage(thread).firstMessage;
-  const obj7 = thread(11593);
+  const firstMessage = thread(11600).useFirstForumPostMessage(thread).firstMessage;
+  const obj7 = thread(11600);
   const isThreadModerator = thread(7775).useIsThreadModerator(parentChannel);
   const obj8 = thread(7775);
   const canManageThread = thread(7775).useCanManageThread(thread);
@@ -134,7 +134,7 @@ export default function ForumPostLongPressActionSheet(thread) {
     items7.push(obj16);
   }
   const obj17 = { sectionKey: "mark-as-read", buttons: [] };
-  const MarkChannelUnreadExperiment = tmp(10900).MarkChannelUnreadExperiment;
+  const MarkChannelUnreadExperiment = tmp(10907).MarkChannelUnreadExperiment;
   if (MarkChannelUnreadExperiment.getConfig({ location: "forum_post_action_sheet" }).enabled) {
     if (!stateFromStores3) {
       if (canMarkChannelUnread) {
@@ -142,7 +142,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const obj18 = { label: null, IconComponent: null, onPress: null };
         let intl = tmp(1113).intl;
         obj18.label = intl.string(tmp(1113).t.RpE9k7);
-        obj18.IconComponent = tmp(10901).ChatMarkUnreadIcon;
+        obj18.IconComponent = tmp(10908).ChatMarkUnreadIcon;
         obj18.onPress = function onPress() {
           markChannelUnreadDefault(thread.id);
         };
@@ -205,7 +205,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         const t2 = tmp(1113).t;
         if (locked) {
           obj23.label = string2(t2["/OKSxp"]);
-          obj23.IconComponent = tmp(11054).LockUnlockedIcon;
+          obj23.IconComponent = tmp(11061).LockUnlockedIcon;
           obj23.onPress = function onPress() {
             ThreadActionCreatorsDefault.unlockThread(thread);
           };
@@ -260,9 +260,9 @@ export default function ForumPostLongPressActionSheet(thread) {
           const obj26 = { label: null, IconComponent: null, onPress: null };
           const intl9 = tmp(1113).intl;
           obj26.label = intl9.string(tmp(1113).t["436ZFw"]);
-          obj26.IconComponent = tmp(11531).TagsIcon;
+          obj26.IconComponent = tmp(11538).TagsIcon;
           obj26.onPress = function onPress() {
-            ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11529, dependencyMap.paths), "ForumPostTagsActionSheet", { thread, parentChannel, canManageThread });
+            ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11536, dependencyMap.paths), "ForumPostTagsActionSheet", { thread, parentChannel, canManageThread });
           };
           buttons7.push(obj26);
         }
@@ -288,14 +288,14 @@ export default function ForumPostLongPressActionSheet(thread) {
           const t3 = tmp(1113).t;
           if (hasFlagResult) {
             obj29.label = string4(t3.trD8ao);
-            obj29.IconComponent = tmp(10892).PinIcon;
+            obj29.IconComponent = tmp(10899).PinIcon;
             obj29.onPress = function onPress() {
               return ThreadActionCreatorsDefault.unpin(thread);
             };
             push4(obj29);
           } else {
             obj29.label = string4(t3.EnaWhu);
-            obj29.IconComponent = tmp(10892).PinIcon;
+            obj29.IconComponent = tmp(10899).PinIcon;
             obj29.onPress = function onPress() {
               if (null != ThreadMessageStore) {
                 const obj3 = { title: null, body: null, cancelText: null, confirmText: null, onConfirm: null };
@@ -326,7 +326,7 @@ export default function ForumPostLongPressActionSheet(thread) {
               const obj31 = { label: null, IconComponent: null, onPress: null };
               const intl14 = tmp(1113).intl;
               obj31.label = intl14.string(tmp(1113).t.DQ797g);
-              obj31.IconComponent = tmp(11478).IdIcon;
+              obj31.IconComponent = tmp(11485).IdIcon;
               obj31.onPress = function onPress() {
                 ClipboardUtils.copy(thread.id);
                 ToastUtils.presentPostIdCopied();
@@ -337,7 +337,7 @@ export default function ForumPostLongPressActionSheet(thread) {
             }
             const obj32 = { showGradient: true, startExpanded: tmp(1631).isMetaQuest(), header: null, children: null };
             const obj33 = { title: tmp18, icon: tmp21 };
-            obj32.header = tmp20(tmp(11595).ActionSheetIconHeader, obj33);
+            obj32.header = tmp20(tmp(11602).ActionSheetIconHeader, obj33);
             obj32.children = items7.map((buttons) => {
               buttons = buttons.buttons;
               return jsx(ActionSheetRow.ActionSheetRow.Group, {
@@ -449,14 +449,14 @@ export default function ForumPostLongPressActionSheet(thread) {
           push3(obj36);
         } else {
           obj36.label = string3(onPress["nP+Ykd"]);
-          obj36.IconComponent = tmp(10905).BellSlashIcon;
+          obj36.IconComponent = tmp(10912).BellSlashIcon;
           obj36.onPress = function onPress() {
             const obj = ActionSheetActionCreatorsDefault;
             const obj2 = { guildId: null, channelId: null };
             const combined = "muteSettings" + thread.id;
             obj2.guildId = thread.getGuildId();
             obj2.channelId = thread.id;
-            obj.openLazy(asyncRequireImpl(10985, dependencyMap.paths), combined, obj2);
+            obj.openLazy(asyncRequireImpl(10992, dependencyMap.paths), combined, obj2);
           };
           push3(obj36);
         }
@@ -466,7 +466,7 @@ export default function ForumPostLongPressActionSheet(thread) {
         intl11 = tmp(1113).intl;
         string3 = intl11.string;
         obj37.label = string3(tmp(1113).t.HcoRu0);
-        obj37.IconComponent = tmp(10907).ChannelNotificationIcon;
+        obj37.IconComponent = tmp(10914).ChannelNotificationIcon;
         onPress = function onPress() {
           return threadActionSheets.showThreadNotificationsBottomSheet(thread);
         };

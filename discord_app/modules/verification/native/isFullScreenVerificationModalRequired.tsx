@@ -1,8 +1,8 @@
-// === Module 20473: isFullScreenVerificationModalRequired ===
+// === Module 20486: isFullScreenVerificationModalRequired ===
 
-// Module 20473 (isFullScreenVerificationModalRequired)
+// Module 20486 (isFullScreenVerificationModalRequired)
 import VerificationUtilsDefault from "VerificationUtils" /* 6959 */;
-import SafetyFlowsLegacyRequiredActionsExperiment from "SafetyFlowsLegacyRequiredActionsExperiment" /* 20474 */;
+import SafetyFlowsLegacyRequiredActionsExperiment from "SafetyFlowsLegacyRequiredActionsExperiment" /* 20487 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

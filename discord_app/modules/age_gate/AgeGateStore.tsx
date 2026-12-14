@@ -1,6 +1,6 @@
-// === Module 18230: AgeGateStore ===
+// === Module 18236: AgeGateStore ===
 
-// Module 18230 (AgeGateStore)
+// Module 18236 (AgeGateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;

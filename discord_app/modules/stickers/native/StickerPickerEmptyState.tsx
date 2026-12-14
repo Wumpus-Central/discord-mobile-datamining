@@ -1,11 +1,11 @@
-// === Module 11246: StickerPickerEmptyState ===
+// === Module 11253: StickerPickerEmptyState ===
 
-// Module 11246 (StickerPickerEmptyState)
+// Module 11253 (StickerPickerEmptyState)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import StickerDefault from "Sticker" /* 10997 */;
-import StickersHooks from "StickersHooks" /* 11218 */;
+import StickerDefault from "Sticker" /* 11004 */;
+import StickersHooks from "StickersHooks" /* 11225 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import StickersStore from "StickersStore" /* 6159 */;
@@ -110,7 +110,7 @@ export default function _default() {
   const intl3 = require("util").intl;
   obj8.text = intl3.string(require("util").t.pj0XBN);
   obj8.onPress = function onPress() {
-    return analyticsLocations(11240)({ section: constants.EXPRESSION_PICKER });
+    return analyticsLocations(11247)({ section: constants.EXPRESSION_PICKER });
   };
   obj7.children = closure_11(require("components/Button/Button").Button, obj8);
   items2[3] = closure_11(View, obj7);

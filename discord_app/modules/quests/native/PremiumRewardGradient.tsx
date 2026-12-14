@@ -1,6 +1,6 @@
-// === Module 17315: PremiumRewardGradient ===
+// === Module 17320: PremiumRewardGradient ===
 
-// Module 17315 (PremiumRewardGradient)
+// Module 17320 (PremiumRewardGradient)
 import nativeDefault from "native" /* 575 */;
 import design_shared from "design/shared" /* 5252 */;
 import useToken from "useToken" /* 5753 */;

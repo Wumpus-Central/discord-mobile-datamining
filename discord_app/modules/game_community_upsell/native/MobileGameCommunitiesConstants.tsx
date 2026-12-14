@@ -1,6 +1,6 @@
-// === Module 18568: MobileGameCommunitiesConstants ===
+// === Module 18574: MobileGameCommunitiesConstants ===
 
-// Module 18568 (MobileGameCommunitiesConstants)
+// Module 18574 (MobileGameCommunitiesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_community_upsell/native/MobileGameCommunitiesConstants.tsx");

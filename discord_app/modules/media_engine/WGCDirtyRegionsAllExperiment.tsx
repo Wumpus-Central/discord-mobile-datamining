@@ -1,6 +1,6 @@
-// === Module 16032: WGCDirtyRegionsAllExperiment ===
+// === Module 16035: WGCDirtyRegionsAllExperiment ===
 
-// Module 16032 (WGCDirtyRegionsAllExperiment)
+// Module 16035 (WGCDirtyRegionsAllExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

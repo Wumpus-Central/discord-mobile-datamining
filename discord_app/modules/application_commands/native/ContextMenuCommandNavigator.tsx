@@ -1,9 +1,9 @@
-// === Module 19856: ContextMenuCommandNavigator ===
+// === Module 19869: ContextMenuCommandNavigator ===
 
-// Module 19856 (ContextMenuCommandNavigator)
+// Module 19869 (ContextMenuCommandNavigator)
 import nativeDefault from "native" /* 575 */;
 import HeaderShared from "HeaderShared" /* 9089 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11996 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11998 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ export default function ContextMenuCommandNavigator() {
   obj5.title = intl.string(require("util").t.PHjkRE);
   obj4.options = obj5;
   obj4.getComponent = function getComponent() {
-    return closure_0(19857).default;
+    return closure_0(19870).default;
   };
   items = [
     closure_4(Screen, obj4),
@@ -72,7 +72,7 @@ export default function ContextMenuCommandNavigator() {
         return { title };
       },
       getComponent() {
-        return closure_0(19859).default;
+        return closure_0(19872).default;
       }
     })
   ];

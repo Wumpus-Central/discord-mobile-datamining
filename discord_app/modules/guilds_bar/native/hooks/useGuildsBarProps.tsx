@@ -1,21 +1,21 @@
-// === Module 18669: useGuildsBarProps ===
+// === Module 18675: useGuildsBarProps ===
 
-// Module 18669 (useGuildsBarProps)
+// Module 18675 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18723 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18729 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import MessageRequestStore from "MessageRequestStore" /* 5430 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15734 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15737 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15742 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15745 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18662 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
 
 const require = globalThis.__r;
 
@@ -76,7 +76,7 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   return tmp;
 }
 const GuildsNodeType = fn(6097).GuildsNodeType;
-const GuildsBarConstants = fn(18659);
+const GuildsBarConstants = fn(18665);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
@@ -279,19 +279,19 @@ export default function useGuildsBarProps(arg0) {
         }
         return num;
       };
-      obj.itemSize = function itemSize(arg0, arg1) {
+      obj.itemSize = function itemSize(SPEAKER, arg1) {
         num = closure_1_1;
-        if (guildsNFolders.MESSAGES !== arg0) {
+        if (guildsNFolders.MESSAGES !== SPEAKER) {
           num = closure_1_1;
-          if (guildsNFolders.FAVORITES !== arg0) {
+          if (guildsNFolders.FAVORITES !== SPEAKER) {
             num = closure_1_1;
-            if (guildsNFolders.LURKING_GUILDS !== arg0) {
+            if (guildsNFolders.LURKING_GUILDS !== SPEAKER) {
               num = closure_1_1;
-              if (guildsNFolders.GUEST_GUILDS !== arg0) {
+              if (guildsNFolders.GUEST_GUILDS !== SPEAKER) {
                 num = closure_1_1;
-                if (guildsNFolders.CHECKPOINT_INTRO !== arg0) {
+                if (guildsNFolders.CHECKPOINT_INTRO !== SPEAKER) {
                   let num6 = arg1;
-                  if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === arg0) {
+                  if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === SPEAKER) {
                     if (num6 == null) {
                       num6 = -1;
                     }
@@ -300,9 +300,9 @@ export default function useGuildsBarProps(arg0) {
                       num7 = closure_1_1;
                     }
                     num = num7;
-                  } else if (guildsNFolders.SEPARATOR === arg0) {
+                  } else if (guildsNFolders.SEPARATOR === SPEAKER) {
                     num = 1 + 2 * tmp5;
-                  } else if (guildsNFolders.PENDING_JOIN_REQUESTS === arg0) {
+                  } else if (guildsNFolders.PENDING_JOIN_REQUESTS === SPEAKER) {
                     let num3 = 0;
                     if (null != num6) {
                       num3 = 0;
@@ -320,7 +320,7 @@ export default function useGuildsBarProps(arg0) {
                   } else {
                     num = 0;
                     if (null != num6) {
-                      const diff = arg0 - guildsNFolders.GUILDS;
+                      const diff = SPEAKER - guildsNFolders.GUILDS;
                       if (guildsNFolders.length < diff) {
                         const element = guildsNFolders[diff];
                         let num2 = 0;
@@ -470,13 +470,13 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18724), {}, item);
+              return pendingFolderNode(closure_1_1(18730), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18725), {}, item);
+              return pendingFolderNode(closure_1_1(18731), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18726), {}, item);
+              return pendingFolderNode(closure_1_1(18732), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18727), {}, item);
+              return pendingFolderNode(closure_1_1(18733), {}, item);
             }
           })
         };
@@ -501,7 +501,7 @@ export default function useGuildsBarProps(arg0) {
       };
       obj.renderAccessory = function renderAccessory(memo1) {
         const obj = { children: null };
-        items = [pendingFolderNode(closure_1_1(18729), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18730), { fastList: memo1 })];
+        items = [pendingFolderNode(closure_1_1(18735), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18736), { fastList: memo1 })];
         obj.children = items;
         return isScreenReaderEnabled(stateFromStores3, obj);
       };

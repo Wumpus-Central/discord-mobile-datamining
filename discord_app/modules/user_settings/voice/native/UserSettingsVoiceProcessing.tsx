@@ -1,12 +1,12 @@
-// === Module 14487: UserSettingsVoiceProcessing ===
+// === Module 14492: UserSettingsVoiceProcessing ===
 
-// Module 14487 (UserSettingsVoiceProcessing)
+// Module 14492 (UserSettingsVoiceProcessing)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14488 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14489 */;
-import KrispLogoDefault from "KrispLogo" /* 14492 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14493 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14494 */;
+import KrispLogoDefault from "KrispLogo" /* 14497 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
@@ -15,7 +15,7 @@ const Text_Text = EUNgko(5762);
 const TableRadioGroup = EUNgko(6946);
 const TableRadioRow = EUNgko(6949);
 const TableSwitchRow = EUNgko(7712);
-const UserSettingsVoice = EUNgko(14464);
+const UserSettingsVoice = EUNgko(14469);
 require = fn;
 class VoiceProcessingOptions {
   constructor() {

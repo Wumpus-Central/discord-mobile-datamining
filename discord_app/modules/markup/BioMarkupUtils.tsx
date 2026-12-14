@@ -1,6 +1,6 @@
-// === Module 13146: BioMarkupUtils ===
+// === Module 13150: BioMarkupUtils ===
 
-// Module 13146 (BioMarkupUtils)
+// Module 13150 (BioMarkupUtils)
 import privDefault from "priv" /* 1457 */;
 import _modDef2074 from "module_2074" /* 2074 */;
 import MarkupReactRulesDefault from "MarkupReactRules" /* 5797 */;

@@ -7,7 +7,7 @@ import PremiumUtils from "PremiumUtils" /* 2180 */;
 import _modDef3795 from "module_3795" /* 3795 */;
 import FriendsIcon from "FriendsIcon" /* 5956 */;
 import ScreenStreamIcon from "ScreenStreamIcon" /* 7922 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
 import ReactionIcon from "ReactionIcon" /* 9528 */;
 import UploadIcon from "UploadIcon" /* 10140 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 10142 */;

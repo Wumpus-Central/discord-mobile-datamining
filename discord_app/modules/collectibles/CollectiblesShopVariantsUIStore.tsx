@@ -2,7 +2,7 @@
 
 // Module 9539 (CollectiblesShopVariantsUIStore)
 import _mod5159 from "module_5159" /* 5159 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 

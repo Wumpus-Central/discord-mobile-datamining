@@ -1,6 +1,6 @@
-// === Module 12948: useAutoSelectTraitOption ===
+// === Module 12950: useAutoSelectTraitOption ===
 
-// Module 12948 (useAutoSelectTraitOption)
+// Module 12950 (useAutoSelectTraitOption)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

@@ -1,11 +1,11 @@
-// === Module 12460: AddMediaToOriginalForumPostActionSheet ===
+// === Module 12462: AddMediaToOriginalForumPostActionSheet ===
 
-// Module 12460 (AddMediaToOriginalForumPostActionSheet)
+// Module 12462 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
-import Tracking from "Tracking" /* 8280 */;
+import Tracking from "Tracking" /* 8281 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ let closure_16 = async function _upload2(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -227,7 +227,7 @@ let closure_16 = async function _upload2(arg0) {
   }
 };
 const View = fn(17).View;
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const Constants = fn(1071);
 ({ AbortCodes: closure_11, Endpoints: closure_12 } = Constants);
 const jsxProd = fn(21);

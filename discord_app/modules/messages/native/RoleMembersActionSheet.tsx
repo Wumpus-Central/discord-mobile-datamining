@@ -1,6 +1,6 @@
-// === Module 12162: RoleMembersActionSheet ===
+// === Module 12164: RoleMembersActionSheet ===
 
-// Module 12162 (RoleMembersActionSheet)
+// Module 12164 (RoleMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -80,9 +80,9 @@ export default function RoleMembersActionSheet(guildId) {
     }
     obj5.channelId = channelId;
     obj5.roleId = roleId;
-    obj4.children = closure_8(tmp9(12163), obj5);
+    obj4.children = closure_8(tmp9(12165), obj5);
     tmp16Result = closure_8(tmp3(7653).BottomSheet, obj4);
-    let tmp9Result = tmp9(12163);
+    let tmp9Result = tmp9(12165);
   }
   return tmp16Result;
 };

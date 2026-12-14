@@ -1,6 +1,6 @@
-// === Module 10836: ConjurePublishTypes ===
+// === Module 10852: ConjurePublishTypes ===
 
-// Module 10836 (ConjurePublishTypes)
+// Module 10852 (ConjurePublishTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/ConjurePublishTypes.tsx");

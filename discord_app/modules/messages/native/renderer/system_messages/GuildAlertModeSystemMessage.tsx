@@ -1,15 +1,15 @@
-// === Module 8556: GuildAlertModeSystemMessage ===
+// === Module 8557: GuildAlertModeSystemMessage ===
 
-// Module 8556 (GuildAlertModeSystemMessage)
+// Module 8557 (GuildAlertModeSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8464 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8557 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8465 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8558 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;

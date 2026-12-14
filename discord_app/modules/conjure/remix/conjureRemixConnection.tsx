@@ -19,7 +19,7 @@ let closure_5 = async function _acceptRemix(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -119,7 +119,7 @@ let closure_5 = async function _acceptRemix(arg0) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "JSON" };
                         }
                       } else {
                         try {
@@ -269,7 +269,7 @@ export const remixFrameHandlers = {
     })(ws.ws, id.id, id.project_id);
   },
   remix_state(pending, projectId) {
-    DispatcherDefault.dispatch({ type: "CONJURE_REMIX_STATE_SET", projectId: projectId.projectId, pending: pending.pending, failed: pending.failed });
+    DispatcherDefault.dispatch({ type: "CONJURE_REMIX_STATE_SET", projectId: projectId.projectId, pending: pending.pending, failed: pending.failed, stage: pending.stage });
   }
 };
 export function acceptRemix() {

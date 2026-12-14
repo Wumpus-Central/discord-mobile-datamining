@@ -1,6 +1,6 @@
-// === Module 17141: BountiesScrollIndicatorAnimation ===
+// === Module 17146: BountiesScrollIndicatorAnimation ===
 
-// Module 17141 (BountiesScrollIndicatorAnimation)
+// Module 17146 (BountiesScrollIndicatorAnimation)
 import nativeDefault from "native" /* 575 */;
 import BountiesScrollIndicatorRive from "BountiesScrollIndicatorRive" /* 5372 */;
 import useToken from "useToken" /* 5753 */;

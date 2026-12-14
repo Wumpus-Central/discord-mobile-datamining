@@ -1,6 +1,6 @@
-// === Module 12478: ForumPostTitle ===
+// === Module 12480: ForumPostTitle ===
 
-// Module 12478 (ForumPostTitle)
+// Module 12480 (ForumPostTitle)
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,12 +1,12 @@
-// === Module 10914: ChannelContainer ===
+// === Module 10921: ChannelContainer ===
 
-// Module 10914 (ChannelContainer)
+// Module 10921 (ChannelContainer)
 import initialize from "initialize" /* 504 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
 import useChatLayoutDefault from "useChatLayout" /* 5418 */;
-import common_NotificationsDefault from "common/Notifications" /* 10915 */;
-import useChannelStylesShared from "useChannelStylesShared" /* 11649 */;
+import common_NotificationsDefault from "common/Notifications" /* 10922 */;
+import useChannelStylesShared from "useChannelStylesShared" /* 11656 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -104,13 +104,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(channelId(11650), obj4);
+      tmp15 = closure_10(channelId(11657), obj4);
     }
   }
   const items3 = [tmp15, children.children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(channelId(11670), obj5);
+    tmp5 = closure_10(channelId(11677), obj5);
   }
   items3[2] = tmp5;
   obj3.children = items3;

@@ -1,6 +1,6 @@
-// === Module 18646: ? ===
+// === Module 18652: ? ===
 
-// Module 18646
+// Module 18652
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CheersSpotIllustration-2x.png.js");

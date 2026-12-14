@@ -1,10 +1,10 @@
-// === Module 14906: SurveyIndication ===
+// === Module 14909: SurveyIndication ===
 
-// Module 14906 (SurveyIndication)
+// Module 14909 (SurveyIndication)
 import util from "util" /* 1113 */;
 import PushNotificationConstants from "PushNotificationConstants" /* 5913 */;
-import _modDef14907 from "module_14907" /* 14907 */;
-import _modDef14908 from "module_14908" /* 14908 */;
+import _modDef14910 from "module_14910" /* 14910 */;
+import _modDef14911 from "module_14911" /* 14911 */;
 import size from "module_2" /* 2 */;
 
 const NotificationTypes = PushNotificationConstants.NotificationTypes;
@@ -26,11 +26,11 @@ export function createSurveyIndication(message, forcedTheme, pushFeedbackType) {
   }
   const obj2 = { content: intl.formatToParts(GwWhce, { handleMessage: obj }), feedbackIconUrl: null };
   obj.notificationType = TOP_MESSAGE_PUSH;
-  const tmp2Result = tmp2(8447);
+  const tmp2Result = tmp2(8448);
   if (tmp2Result2.isThemeDark(forcedTheme)) {
-    let tmp7Result = _modDef14907;
+    let tmp7Result = _modDef14910;
   } else {
-    tmp7Result = _modDef14908;
+    tmp7Result = _modDef14911;
   }
   obj2.feedbackIconUrl = tmp2Result.getAssetUriForEmbed(tmp7Result);
   return obj2;

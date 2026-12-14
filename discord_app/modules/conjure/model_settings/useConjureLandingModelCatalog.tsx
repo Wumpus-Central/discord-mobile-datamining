@@ -1,6 +1,6 @@
-// === Module 19193: useConjureLandingModelCatalog ===
+// === Module 19217: useConjureLandingModelCatalog ===
 
-// Module 19193 (useConjureLandingModelCatalog)
+// Module 19217 (useConjureLandingModelCatalog)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -74,7 +74,7 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
               closure_130_9 = null;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const obj7 = { type: "CONJURE_MODEL_CATALOG_SET", catalog: body };
             closure_130_1(closure_130_2[6]).dispatch(obj7);
@@ -87,7 +87,7 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
           closure_130_9 = null;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp37) {
       closure_3 = tmp37;
@@ -103,8 +103,8 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-let obj = { tiers: fn(19194).CONJURE_LANDING_TIER_SEATS, choices: null };
-const ConjureLandingModelChoices = fn(19194);
+let obj = { tiers: fn(19218).CONJURE_LANDING_TIER_SEATS, choices: null };
+const ConjureLandingModelChoices = fn(19218);
 obj.choices = ConjureLandingModelChoices.landingModelChoices();
 let closure_9 = null;
 let closure_10 = 0;

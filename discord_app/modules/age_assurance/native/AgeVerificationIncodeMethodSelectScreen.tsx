@@ -1,6 +1,6 @@
-// === Module 8042: AgeVerificationIncodeMethodSelectScreen ===
+// === Module 8043: AgeVerificationIncodeMethodSelectScreen ===
 
-// Module 8042 (AgeVerificationIncodeMethodSelectScreen)
+// Module 8043 (AgeVerificationIncodeMethodSelectScreen)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const VerificationMethod = fn(5897).VerificationMethod;
-let closure_8 = fn(8040).buildIncodeParamsInjection;
+let closure_8 = fn(8041).buildIncodeParamsInjection;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5244);
@@ -39,7 +39,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
   } else {
     let obj4 = { align: "stretch", spacing: 24, style: tmp5.container, children: null };
     let obj5 = { align: "center", justify: "center", spacing: 16, children: null };
-    const items1 = [closure_9(tmp7(8050).ShieldSpotIllustration, { height: 100, width: 177 }), ];
+    const items1 = [closure_9(tmp7(8051).ShieldSpotIllustration, { height: 100, width: 177 }), ];
     let obj6 = { align: "center", justify: "center", spacing: 8, children: null };
     let obj7 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp5.header, children: null };
     const intl = tmp7(1113).intl;

@@ -1,11 +1,11 @@
-// === Module 12691: CheckpointCharacterStage ===
+// === Module 12693: CheckpointCharacterStage ===
 
-// Module 12691 (CheckpointCharacterStage)
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12692 */;
-import CheckpointCharacterDataBinding from "CheckpointCharacterDataBinding" /* 12858 */;
+// Module 12693 (CheckpointCharacterStage)
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12694 */;
+import CheckpointCharacterDataBinding from "CheckpointCharacterDataBinding" /* 12860 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12637 */;
+import CheckpointStore from "CheckpointStore" /* 12639 */;
 
 require = fn;
 function CheckpointCharacterStage(stage) {

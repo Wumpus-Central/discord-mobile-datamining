@@ -1,12 +1,12 @@
-// === Module 16560: DevToolsNavigator ===
+// === Module 16563: DevToolsNavigator ===
 
-// Module 16560 (DevToolsNavigator)
+// Module 16563 (DevToolsNavigator)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import Types from "Types" /* 5811 */;
 import HeaderShared from "HeaderShared" /* 9089 */;
-import SettingHookHarnessDefault from "SettingHookHarness" /* 16561 */;
-import DevToolsContentDefault from "DevToolsContent" /* 17969 */;
+import SettingHookHarnessDefault from "SettingHookHarness" /* 16564 */;
+import DevToolsContentDefault from "DevToolsContent" /* 17975 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -50,7 +50,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
         return {
           headerTitle() {
             const obj = { style: { flexDirection: "row" }, children: null };
-            items = [closure_1_4(closure_1_0(12549).HammerIcon, { size: "sm" }), ];
+            items = [closure_1_4(closure_1_0(12551).HammerIcon, { size: "sm" }), ];
             const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
             items[1] = closure_1_4(closure_1_0(5762).Text, obj2);
             obj.children = items;
@@ -63,8 +63,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
   ,
 
   ];
-  let merged = Object.assign(tmp(17778).DevToolsScreens);
-  let merged1 = Object.assign(tmp(17778).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(17783).DevToolsScreens);
+  let merged1 = Object.assign(tmp(17783).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp, ] = item;
@@ -88,7 +88,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
       return {
         headerTitle() {
           const obj = { style: { flexDirection: "row" }, children: null };
-          items = [closure_1_4(closure_1_0(12549).HammerIcon, { size: "sm" }), ];
+          items = [closure_1_4(closure_1_0(12551).HammerIcon, { size: "sm" }), ];
           const obj2 = { style: { marginLeft: closure_1_1(575).space.PX_8 }, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: "DevTools" };
           items[1] = closure_1_4(closure_1_0(5762).Text, obj2);
           obj.children = items;

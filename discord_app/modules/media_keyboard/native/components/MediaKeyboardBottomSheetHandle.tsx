@@ -1,8 +1,8 @@
-// === Module 11494: MediaKeyboardBottomSheetHandle ===
+// === Module 11501: MediaKeyboardBottomSheetHandle ===
 
-// Module 11494 (MediaKeyboardBottomSheetHandle)
+// Module 11501 (MediaKeyboardBottomSheetHandle)
 import util from "util" /* 1113 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8922 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8923 */;
 import native from "native" /* 9168 */;
 import noop from "module_19" /* 19 */;
 

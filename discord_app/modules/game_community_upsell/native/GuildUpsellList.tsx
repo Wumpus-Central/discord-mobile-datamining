@@ -1,12 +1,12 @@
-// === Module 18578: GuildUpsellList ===
+// === Module 18584: GuildUpsellList ===
 
-// Module 18578 (GuildUpsellList)
+// Module 18584 (GuildUpsellList)
 import nativeDefault from "native" /* 575 */;
-import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 18579 */;
+import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 18585 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17818 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17823 */;
 
 const require = fn;
 const View = fn(17).View;

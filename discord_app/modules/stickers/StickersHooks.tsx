@@ -1,14 +1,14 @@
-// === Module 11218: StickersHooks ===
+// === Module 11225: StickersHooks ===
 
-// Module 11218 (StickersHooks)
+// Module 11225 (StickersHooks)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import StickersTypes from "StickersTypes" /* 6161 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
 import useManageResourcePermissions from "useManageResourcePermissions" /* 9151 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11202 */;
-import StickersActionCreators from "StickersActionCreators" /* 11219 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11209 */;
+import StickersActionCreators from "StickersActionCreators" /* 11226 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -371,7 +371,7 @@ export function useFavoriteStickerIds() {
   return stickerIds;
 }
 export function useFavoriteStickers() {
-  const favoriteStickers = stickerIds(11202).useFrecencySettings().favoriteStickers;
+  const favoriteStickers = stickerIds(11209).useFrecencySettings().favoriteStickers;
   stickerIds = undefined;
   if (favoriteStickers != null) {
     stickerIds = favoriteStickers.stickerIds;
@@ -379,7 +379,7 @@ export function useFavoriteStickers() {
   if (stickerIds == null) {
     stickerIds = closure_13;
   }
-  const obj = stickerIds(11202);
+  const obj = stickerIds(11209);
   items = [StickersStore];
   const items1 = [stickerIds];
   return stickerIds(504).useStateFromStoresArray(items, () => {
@@ -423,7 +423,7 @@ export function useLatestFrecentStickerIds() {
   return keys;
 }
 export function useLatestFrecentStickers() {
-  const frecencySettings = keys(11202).useFrecencySettings();
+  const frecencySettings = keys(11209).useFrecencySettings();
   keys = closure_13;
   let stickers;
   if (frecencySettings != null) {
@@ -442,7 +442,7 @@ export function useLatestFrecentStickers() {
     }
     keys = Object.keys(stickers1);
   }
-  const obj = keys(11202);
+  const obj = keys(11209);
   items = [StickersStore];
   const items1 = [keys];
   return keys(504).useStateFromStoresArray(items, () => {
@@ -491,7 +491,7 @@ export function useStickerForRenderableSticker(renderableSticker, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

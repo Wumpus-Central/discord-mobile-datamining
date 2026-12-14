@@ -1,6 +1,6 @@
-// === Module 10916: InAppNotificationStore ===
+// === Module 10923: InAppNotificationStore ===
 
-// Module 10916 (InAppNotificationStore)
+// Module 10923 (InAppNotificationStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
@@ -12,24 +12,24 @@ import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5933 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8538 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8540 */;
-import RestrictedScheduleNotificationUtils from "RestrictedScheduleNotificationUtils" /* 10919 */;
-import MessageUtils from "MessageUtils" /* 10921 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 10922 */;
-import isChannelFocused from "isChannelFocused" /* 10926 */;
-import useFormattedMessagePreview from "useFormattedMessagePreview" /* 10934 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10935 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10937 */;
-import playInAppMessageSound from "playInAppMessageSound" /* 10941 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8539 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8541 */;
+import RestrictedScheduleNotificationUtils from "RestrictedScheduleNotificationUtils" /* 10926 */;
+import MessageUtils from "MessageUtils" /* 10928 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 10929 */;
+import isChannelFocused from "isChannelFocused" /* 10933 */;
+import useFormattedMessagePreview from "useFormattedMessagePreview" /* 10941 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10942 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10944 */;
+import playInAppMessageSound from "playInAppMessageSound" /* 10948 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10917 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10924 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10918 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
@@ -38,7 +38,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 function handleAlertMessage() {
   if (obj.allowInAppNotifications()) {
-    const result = tmp(10938).shouldShowRaidInAppNotification();
+    const result = tmp(10945).shouldShowRaidInAppNotification();
     const guildId = result.guildId;
     if (result.show) {
       if (null != guildId) {
@@ -46,7 +46,7 @@ function handleAlertMessage() {
         if (null == guild) {
           return false;
         } else {
-          channel = ChannelStore.getChannel(channel(10940)(guild));
+          channel = ChannelStore.getChannel(channel(10947)(guild));
           if (null == channel) {
             return false;
           } else if (SelectedChannelStore.getChannelId() === channel.id) {
@@ -61,7 +61,7 @@ function handleAlertMessage() {
               const obj4 = {
                 type: ALERT,
                 key: guildId,
-                duration: tmp(10935).getNotificationDuration(ALERT),
+                duration: tmp(10942).getNotificationDuration(ALERT),
                 onDismiss() {
                               InAppNotificationActionCreatorsDefault.clearNotification();
                               merged.dismissNotification({ guild, channel });
@@ -70,11 +70,11 @@ function handleAlertMessage() {
                 guild,
                 inAppNotificationId: null
               };
-              const tmpResult3 = tmp(10935);
-              obj4.inAppNotificationId = tmp(10935).generateInAppNotificationId();
+              const tmpResult3 = tmp(10942);
+              obj4.inAppNotificationId = tmp(10942).generateInAppNotificationId();
               obj3.notification = obj4;
               handleEnqueueNotification(obj3);
-              const tmpResult4 = tmp(10935);
+              const tmpResult4 = tmp(10942);
             }
           }
         }
@@ -84,7 +84,7 @@ function handleAlertMessage() {
   } else {
     return false;
   }
-  obj = guild(10922);
+  obj = guild(10929);
 }
 function handleEnqueueNotification(notification) {
   notification = notification.notification;
@@ -161,9 +161,9 @@ prototype["wasRecentlyDismissed"] = function wasRecentlyDismissed(guild) {
 };
 let merged = Object.assign({ dissmissedAlertsMap: null, threshold: null });
 let obj = {};
-obj[fn(8540).GuildIncidentAlertTypes.JOIN_RAID] = new Map();
+obj[fn(8541).GuildIncidentAlertTypes.JOIN_RAID] = new Map();
 let map = new Map();
-obj[fn(8540).GuildIncidentAlertTypes.DM_RAID] = new Map();
+obj[fn(8541).GuildIncidentAlertTypes.DM_RAID] = new Map();
 merged[0] = obj;
 merged[1] = { amount: 1, unitOfTime: "hour" };
 let c21 = null;
@@ -209,7 +209,7 @@ let obj2 = Object.create(NotificationQueue.prototype);
 obj2.queue = [];
 let isInRestrictedHours = FamilyCenterStore.isCurrentUserInRestrictedHours();
 let c24 = false;
-let EMPTY_SCHEDULE_SNAPSHOT = fn(10919).EMPTY_SCHEDULE_SNAPSHOT;
+let EMPTY_SCHEDULE_SNAPSHOT = fn(10926).EMPTY_SCHEDULE_SNAPSHOT;
 const Store = initializeDefault.Store;
 class InAppNotificationStore extends Store {
 }
@@ -351,7 +351,7 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
       tmp = tmp4;
     }
     if (tmp) {
-      obj2 = channelId(10935);
+      obj2 = channelId(10942);
       const result = obj2.extractMetadataFromNotification(_null);
       ({ guildId, channelId: channelId2, messageId: messageId2 } = result);
       const obj4 = { type: _null.type, guild_id: guildId, channel_id: channelId2, message_id: messageId2, dismiss_reason: "message_acked", in_app_notification_id: _null.inAppNotificationId };
@@ -424,8 +424,8 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
                   if (null != channel) {
                     if (!obj4.isEnabled()) {
                       if (!ChannelRTCStore.getChatOpen(channelId)) {
-                        const result1 = emoji(10922).shouldIncludeSelectedChannel();
-                        const tmp19Result9 = emoji(10922);
+                        const result1 = emoji(10929).shouldIncludeSelectedChannel();
+                        const tmp19Result9 = emoji(10929);
                         const obj = { message, channel, reactor: user, includeSelectedChannel: result1 };
                         if (tmp19Result10.shouldNotifyForReaction(obj)) {
                           const messageRecord = emoji(6170).createMessageRecord(message);
@@ -452,7 +452,7 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
                             const obj3 = {
                               type: REACTION,
                               key: channelId,
-                              duration: emoji(10935).getNotificationDuration(REACTION),
+                              duration: emoji(10942).getNotificationDuration(REACTION),
                               onDismiss() {
                                                         InAppNotificationActionCreatorsDefault.clearNotification();
                                                       },
@@ -464,19 +464,19 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
                               reaction: found,
                               inAppNotificationId: null
                             };
-                            const tmp19Result13 = emoji(10935);
-                            obj3.inAppNotificationId = emoji(10935).generateInAppNotificationId();
+                            const tmp19Result13 = emoji(10942);
+                            obj3.inAppNotificationId = emoji(10942).generateInAppNotificationId();
                             obj2.notification = obj3;
                             handleEnqueueNotification(obj2);
-                            const tmp19Result14 = emoji(10935);
+                            const tmp19Result14 = emoji(10942);
                           } else {
                             return false;
                           }
-                          tmp19Result12 = emoji(10934);
+                          tmp19Result12 = emoji(10941);
                         } else {
                           return false;
                         }
-                        tmp19Result10 = emoji(10922);
+                        tmp19Result10 = emoji(10929);
                       }
                     }
                     return false;
@@ -487,7 +487,7 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
             }
             return false;
           }
-          obj14 = emoji(10922);
+          obj14 = emoji(10929);
         }
       }
     }
@@ -631,12 +631,12 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
       tmp = tmp4;
     }
     if (tmp) {
-      const result = channelId(10935).extractMetadataFromNotification(_null);
+      const result = channelId(10942).extractMetadataFromNotification(_null);
       ({ guildId, channelId: channelId2, messageId } = result);
       obj2 = AppAnalyticsUtilsDefault;
       const obj3 = { type: _null.type, guild_id: guildId, channel_id: channelId2, message_id: messageId, dismiss_reason: "notification_clicked", in_app_notification_id: _null.inAppNotificationId };
       obj2.trackWithMetadata(constants.IN_APP_NOTIFICATION_DISMISSED, obj3);
-      const obj = channelId(10935);
+      const obj = channelId(10942);
     }
     obj2.removeAll(function predicate(type) {
       let tmp2 = type.type === constants3.MESSAGE;
@@ -690,12 +690,12 @@ const inAppNotificationStore = new InAppNotificationStore(DispatcherDefault, {
       const tmp3 = _null.type === constants3.MESSAGE && _null.channel.id === channelId && chatOpen;
     }
     if (tmp) {
-      const result = channelId(10935).extractMetadataFromNotification(_null);
+      const result = channelId(10942).extractMetadataFromNotification(_null);
       ({ guildId, channelId: channelId2, messageId } = result);
       obj2 = chatOpen(5621);
       const obj3 = { type: _null.type, guild_id: guildId, channel_id: channelId2, message_id: messageId, dismiss_reason: "notification_clicked", in_app_notification_id: _null.inAppNotificationId };
       obj2.trackWithMetadata(constants.IN_APP_NOTIFICATION_DISMISSED, obj3);
-      const obj = channelId(10935);
+      const obj = channelId(10942);
     }
     obj2.removeAll(function predicate(type) {
       let tmp = type.type === constants3.MESSAGE;

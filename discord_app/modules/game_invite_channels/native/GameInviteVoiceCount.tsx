@@ -1,6 +1,6 @@
-// === Module 12493: GameInviteVoiceCount ===
+// === Module 12495: GameInviteVoiceCount ===
 
-// Module 12493 (GameInviteVoiceCount)
+// Module 12495 (GameInviteVoiceCount)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;

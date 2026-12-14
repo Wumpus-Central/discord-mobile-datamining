@@ -1,14 +1,14 @@
-// === Module 8279: ArchivedThreadsStore ===
+// === Module 8280: ArchivedThreadsStore ===
 
-// Module 8279 (ArchivedThreadsStore)
+// Module 8280 (ArchivedThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
 import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5104 */;
-import Tracking from "Tracking" /* 8280 */;
-import ForumUtils from "ForumUtils" /* 8292 */;
+import Tracking from "Tracking" /* 8281 */;
+import ForumUtils from "ForumUtils" /* 8293 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;

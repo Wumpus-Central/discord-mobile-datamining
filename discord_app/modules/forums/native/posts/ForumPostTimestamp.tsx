@@ -1,12 +1,12 @@
-// === Module 12476: ForumPostTimestamp ===
+// === Module 12478: ForumPostTimestamp ===
 
-// Module 12476 (ForumPostTimestamp)
+// Module 12478 (ForumPostTimestamp)
 import Text_Text from "Text/Text" /* 5762 */;
 import ForumHooks from "ForumHooks" /* 9120 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useForumChannelStore = fn(12463).useForumChannelStore;
+const useForumChannelStore = fn(12465).useForumChannelStore;
 const jsx = fn(21).jsx;
 const createStyles = fn(5244);
 let closure_4 = createStyles.createStyles({ text: { lineHeight: 18, height: 18 } });

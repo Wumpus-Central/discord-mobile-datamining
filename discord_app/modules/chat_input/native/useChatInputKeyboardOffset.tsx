@@ -1,6 +1,6 @@
-// === Module 13440: useChatInputKeyboardOffset ===
+// === Module 13446: useChatInputKeyboardOffset ===
 
-// Module 13440 (useChatInputKeyboardOffset)
+// Module 13446 (useChatInputKeyboardOffset)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;

@@ -4,7 +4,7 @@
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 

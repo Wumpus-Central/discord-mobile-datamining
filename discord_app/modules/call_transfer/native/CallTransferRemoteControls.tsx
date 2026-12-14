@@ -1,6 +1,6 @@
-// === Module 18847: CallTransferRemoteControls ===
+// === Module 18853: CallTransferRemoteControls ===
 
-// Module 18847 (CallTransferRemoteControls)
+// Module 18853 (CallTransferRemoteControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
@@ -10,17 +10,17 @@ import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9117 */;
 import CallsUtils from "CallsUtils" /* 9305 */;
 import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9322 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
-import SoundboardIcon from "SoundboardIcon" /* 13552 */;
-import HeadphonesIcon2 from "HeadphonesIcon" /* 13554 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14451 */;
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14484 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18821 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18839 */;
+import SoundboardIcon from "SoundboardIcon" /* 13558 */;
+import HeadphonesIcon2 from "HeadphonesIcon" /* 13560 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14456 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14489 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18827 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 18845 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import CallTransferStore from "CallTransferStore" /* 15641 */;
+import CallTransferStore from "CallTransferStore" /* 15644 */;
 
 require = fn;
 function CallTransferRemoteMuteButton(arg0) {
@@ -84,20 +84,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(18833).useTransferDevice(sessionId).name;
+  name = sessionId(18839).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(18833);
-  const canInviteMembers = sessionId(18796).useCanInviteMembers(id);
+  const tmp4Result = sessionId(18839);
+  const canInviteMembers = sessionId(18802).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(18796);
-  const inviteMembersCallback = sessionId(18797).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(18802);
+  const inviteMembersCallback = sessionId(18803).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {
@@ -214,7 +214,7 @@ function CallTransferRemoteMuteButton(arg0) {
         const obj6 = { size: "sm", color: require("native").colors.ICON_FEEDBACK_CRITICAL };
         tmp7Result = jsx(sessionId(button[36]).MicrophoneSlashIcon, { size: "sm", color: require("native").colors.ICON_FEEDBACK_CRITICAL });
       } else {
-        tmp7Result = require("module_12663");
+        tmp7Result = require("module_12665");
       }
       obj3.icon = tmp7Result;
       obj3.onPress = handlePress;
@@ -244,8 +244,8 @@ export function CallTransferRemoteControls(channelId) {
   const sessionId = channelId.sessionId;
   closure_129_0 = sessionId;
   ({ onExpand, onContextMenuOpen } = channelId);
-  const CallTransferExperiment = channelId(11712).CallTransferExperiment;
-  let remoteControls = CallTransferExperiment.useConfig({ location: "CallTransferRemoteControls" }, channelId(11712).NO_EXPOSURE).remoteControls;
+  const CallTransferExperiment = channelId(11719).CallTransferExperiment;
+  let remoteControls = CallTransferExperiment.useConfig({ location: "CallTransferRemoteControls" }, channelId(11719).NO_EXPOSURE).remoteControls;
   items = [CallTransferStore];
   const items1 = [sessionId];
   if (remoteControls) {

@@ -1,8 +1,8 @@
-// === Module 12540: ConjureRemoveFromServerForm ===
+// === Module 12542: ConjureRemoveFromServerForm ===
 
-// Module 12540 (ConjureRemoveFromServerForm)
+// Module 12542 (ConjureRemoveFromServerForm)
 import _modDef4381 from "module_4381" /* 4381 */;
-import useConjureRemoveFromServerDefault from "useConjureRemoveFromServer" /* 12541 */;
+import useConjureRemoveFromServerDefault from "useConjureRemoveFromServer" /* 12543 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -63,7 +63,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
             const obj = tmp5(dependencyMap[4]);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         c3 = tmp;
@@ -77,7 +77,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
   let tmp6Result = null;
   if (optionalItems.length > 0) {
     let obj = { items: [], optionalItems };
-    tmp6Result = closure_4(tmp(12539), obj);
+    tmp6Result = closure_4(tmp(12541), obj);
   }
   children[1] = tmp6Result;
   children[2] = notes.map((children) => closure_1_4(onRemoved(dependencyMap[6]).Text, { variant: "body-sm/normal", color: "text-muted", children }, children));

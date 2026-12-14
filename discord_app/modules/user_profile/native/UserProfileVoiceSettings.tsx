@@ -1,13 +1,13 @@
-// === Module 15851: UserProfileVoiceSettings ===
+// === Module 15854: UserProfileVoiceSettings ===
 
-// Module 15851 (UserProfileVoiceSettings)
+// Module 15854 (UserProfileVoiceSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9353 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13655 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15854 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13661 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15857 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5448 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
@@ -246,8 +246,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(8904).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(8904);
+  const trackUserProfileAction = channel(8905).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(8905);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -282,7 +282,7 @@ function CurrentUserVoiceSettings(channel) {
     if (stateFromStores) {
       let MicrophoneIcon = tmp2(9326).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(12662).MicrophoneIcon;
+      MicrophoneIcon = tmp2(12664).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;

@@ -1,12 +1,12 @@
-// === Module 19750: FriendRequestsScreen ===
+// === Module 19763: FriendRequestsScreen ===
 
-// Module 19750 (FriendRequestsScreen)
+// Module 19763 (FriendRequestsScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18892 */;
-import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19752 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18898 */;
+import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19765 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9095 */;
@@ -84,9 +84,9 @@ export default function FriendRequestsScreen() {
   first = tmp9[0];
   dependencyMap = tmp11;
   let obj2 = analyticsLocations(563);
-  gameRelationshipsByType = analyticsLocations(15872).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
-  let obj3 = analyticsLocations(15872);
-  gameRelationshipsByType1 = analyticsLocations(15872).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
+  gameRelationshipsByType = analyticsLocations(15875).useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
+  let obj3 = analyticsLocations(15875);
+  gameRelationshipsByType1 = analyticsLocations(15875).useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
   const items3 = [gameRelationshipsByType, gameRelationshipsByType1];
   const memo = gameRelationshipsByType1.useMemo(() => {
     set = new Set();
@@ -105,7 +105,7 @@ export default function FriendRequestsScreen() {
   pendingOutgoingIds = memo1.pendingOutgoingIds;
   spamIds = memo1.spamIds;
   const ignoredUserIds = memo1.ignoredUserIds;
-  let obj4 = analyticsLocations(15872);
+  let obj4 = analyticsLocations(15875);
   const items5 = [ignoredUserIds];
   const items6 = [ignoredUserIds, gameRelationshipsByType, gameRelationshipsByType1, pendingIncomingIds, pendingOutgoingIds, spamIds];
   const stateFromStores = analyticsLocations(563).useStateFromStores(items5, () => {
@@ -311,11 +311,11 @@ export default function FriendRequestsScreen() {
       stringResult = intl4.string(tmp4(1113).t["yvzX/Z"]);
     }
     const obj17 = { title: stringResult, illustration: null, disableBackgroundOverlay: true };
-    WumpusCouchSpotIllustration = tmp4(17258).WumpusCouchSpotIllustration;
+    WumpusCouchSpotIllustration = tmp4(17263).WumpusCouchSpotIllustration;
     obj17.illustration = WumpusCouchSpotIllustration;
-    obj16.children = tmp32(tmp2(13358), obj17);
+    obj16.children = tmp32(tmp2(13364), obj17);
     tmp32(tmp33, obj16);
-    const tmp2Result = tmp2(13358);
+    const tmp2Result = tmp2(13364);
   } else {
     if (first1 === tmp25.Incoming) {
       outgoingSection = incomingSection;

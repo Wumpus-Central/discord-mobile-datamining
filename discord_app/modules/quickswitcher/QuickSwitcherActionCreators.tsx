@@ -1,6 +1,6 @@
-// === Module 13878: QuickSwitcherActionCreators ===
+// === Module 13884: QuickSwitcherActionCreators ===
 
-// Module 13878 (QuickSwitcherActionCreators)
+// Module 13884 (QuickSwitcherActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
@@ -11,20 +11,20 @@ import safeTransitionToDefault from "safeTransitionTo" /* 7734 */;
 import ValidationUtilsDefault from "ValidationUtils" /* 7986 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import transitionToGuild from "transitionToGuild" /* 9012 */;
 import sortByMatchScore from "sortByMatchScore" /* 9031 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9408 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11908 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 13880 */;
-import TabsExperiment from "TabsExperiment" /* 13881 */;
-import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 13882 */;
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 13883 */;
-import showChannelTabLimitToast from "showChannelTabLimitToast" /* 13884 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11910 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 13886 */;
+import TabsExperiment from "TabsExperiment" /* 13887 */;
+import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 13888 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 13889 */;
+import showChannelTabLimitToast from "showChannelTabLimitToast" /* 13890 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 13879 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 13885 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2169 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
@@ -325,7 +325,7 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -363,7 +363,7 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
           const obj = closure_130_1(closure_130_2[16]);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp20) {
       c4 = tmp;
@@ -482,7 +482,7 @@ export function switchToResultInNewTab(type) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -514,11 +514,11 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(13882);
+                      const obj = tmp5(13888);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp21) {
                     c3 = tmp;
@@ -539,7 +539,7 @@ export function switchToResultInNewTab(type) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -571,11 +571,11 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(13882);
+                      const obj = tmp5(13888);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp21) {
                     c3 = tmp;

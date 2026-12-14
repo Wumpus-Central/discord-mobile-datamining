@@ -1,6 +1,6 @@
-// === Module 8890: useBadges ===
+// === Module 8891: useBadges ===
 
-// Module 8890 (useBadges)
+// Module 8891 (useBadges)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;

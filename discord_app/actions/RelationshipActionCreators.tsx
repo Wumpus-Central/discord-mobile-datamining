@@ -13,9 +13,10 @@ import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 80
 import SafetyToastsUtils from "SafetyToastsUtils" /* 8016 */;
 import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8022 */;
 import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8023 */;
-import FriendsUtils from "FriendsUtils" /* 8024 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8025 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8032 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8024 */;
+import FriendsUtils from "FriendsUtils" /* 8025 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8026 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8033 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -64,25 +65,28 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
       if (!obj9.isLimitedAccessErrorCode(status, num)) {
         if (num !== tmp2.RELATIONSHIP_INVALID_NO_CONFIRMATION) {
           if (SHOW_ALWAYS === obj.SHOW_ALWAYS) {
-            if (null != userTag) {
+            const tmp23 = getRequestFailureMessageDefault(error);
+            if (tmp23 != null) {
+              const obj3 = { title: null, body: null, confirmText: null };
+              const intl2 = util.intl;
+              obj3.title = intl2.string(util.t["6moJ8s"]);
+              obj3.body = tmp23;
+              const intl3 = util.intl;
+              obj3.confirmText = intl3.string(util.t.BddRzS);
+              ContextMenuActionCreators.closeContextMenu();
+              const tmp19Result = ContextMenuActionCreators;
+              AlertActionCreatorsDefault.show(obj3);
+              const tmp22Result = AlertActionCreatorsDefault;
+            } else if (null != userTag) {
               if (!num) {
                 num = 0;
               }
               let humanizeAbortCodeResult = FriendsUtils.humanizeAbortCode(num, userTag);
-              const tmp18Result = FriendsUtils;
+              const tmp19Result2 = FriendsUtils;
             } else {
               const intl = util.intl;
               humanizeAbortCodeResult = intl.string(util.t.paDJBM);
             }
-            const obj3 = { title: null, body: null, confirmText: null };
-            const intl2 = util.intl;
-            obj3.title = intl2.string(util.t["6moJ8s"]);
-            obj3.body = humanizeAbortCodeResult;
-            const intl3 = util.intl;
-            obj3.confirmText = intl3.string(util.t.BddRzS);
-            ContextMenuActionCreators.closeContextMenu();
-            const tmp18Result2 = ContextMenuActionCreators;
-            AlertActionCreatorsDefault.show(obj3);
           }
         }
       }
@@ -121,7 +125,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,6 +1,6 @@
-// === Module 20421: IAPManager ===
+// === Module 20434: IAPManager ===
 
-// Module 20421 (IAPManager)
+// Module 20434 (IAPManager)
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 const prototype = function IAPManager() {

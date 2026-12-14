@@ -1,14 +1,14 @@
-// === Module 19480: conjureComposerPills ===
+// === Module 19493: conjureComposerPills ===
 
-// Module 19480 (conjureComposerPills)
+// Module 19493 (conjureComposerPills)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import UserUtils from "UserUtils" /* 5299 */;
-import _modDef10978 from "module_10978" /* 10978 */;
-import ChatInputParser from "ChatInputParser" /* 12458 */;
+import _modDef10985 from "module_10985" /* 10985 */;
+import ChatInputParser from "ChatInputParser" /* 12460 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19158 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19164 */;
 
 require = fn;
 const Image = fn(17).Image;
@@ -16,7 +16,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/chat/native/conjureComposerPills.tsx");
 
 export function conjureFilePillIcon() {
-  return Image.resolveAssetSource(_modDef10978).uri;
+  return Image.resolveAssetSource(_modDef10985).uri;
 }
 export function conjurePillText(current, name, combined) {
   combined = "\u2060" + name;
@@ -60,7 +60,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   const map = new Map();
   return {
-    text: draft.replace(map(19327).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19335).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       if (null != arg1) {
         const user = UserStore.getUser(arg1);
         let name = arg1;
@@ -111,7 +111,7 @@ export function decodeConjurePills(draft) {
       const obj3 = { raw, icon: null };
       let uri = null;
       if (null == arg1) {
-        uri = Image.resolveAssetSource(_modDef10978).uri;
+        uri = Image.resolveAssetSource(_modDef10985).uri;
       }
       obj3.icon = uri;
       const result = map.set(tmp16, obj3);

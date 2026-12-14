@@ -1,9 +1,9 @@
-// === Module 17888: CaptchaTestModal ===
+// === Module 17894: CaptchaTestModal ===
 
-// Module 17888 (CaptchaTestModal)
+// Module 17894 (CaptchaTestModal)
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 17890 */;
+import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 17896 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ function CaptchaTestScreen(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -172,11 +172,11 @@ obj2.footerButton = { paddingHorizontal: nativeDefault.space.PX_16 };
 let obj6 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.content = { margin: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };
 let closure_9 = createStyles.createStyles(obj2);
-const prop = fn(17889).HCAPTCHA_DIFFICULTY_OPTIONS;
+const prop = fn(17895).HCAPTCHA_DIFFICULTY_OPTIONS;
 const options = prop.map((label) => ({ name: label.label, value: label.value }));
-let items = [fn(17890).CaptchaDeciderType.HCAPTCHA_RQDATA, fn(17890).CaptchaDeciderType.SMITE_RQDATA];
+let items = [fn(17896).CaptchaDeciderType.HCAPTCHA_RQDATA, fn(17896).CaptchaDeciderType.SMITE_RQDATA];
 const set = new Set(items);
-const prop1 = fn(17889).CAPTCHA_DECIDER_TYPE_OPTIONS;
+const prop1 = fn(17895).CAPTCHA_DECIDER_TYPE_OPTIONS;
 const mapped = prop1.map((label) => ({ name: label.label, value: label.value }));
 const options2 = mapped.filter((value) => set.has(value.value));
 const constants = { TEST_CAPTCHA: "TEST_CAPTCHA" };

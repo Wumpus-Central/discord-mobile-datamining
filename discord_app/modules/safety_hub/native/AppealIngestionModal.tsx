@@ -1,21 +1,21 @@
-// === Module 12579: AppealIngestionModal ===
+// === Module 12581: AppealIngestionModal ===
 
-// Module 12579 (AppealIngestionModal)
+// Module 12581 (AppealIngestionModal)
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12578 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12580 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8071 */;
+import SafetyHubStore from "SafetyHubStore" /* 8072 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8045);
+const SafetyHubConstants = fn(8046);
 ({ APPEAL_INGESTION_IMPRESSION_PROPERTIES: closure_9, AppealIngestionSections: closure_10 } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
@@ -64,7 +64,7 @@ export default function AppealIngestionModal(classificationId) {
           return closure_1_11(isDsaEligible(5762).Text, { variant: "body-md/normal", children: "backgroundColor" });
         },
         render() {
-          return closure_2_11(flag(12580), { isDsaEligible, isCoppa, isDeveloperClassification });
+          return closure_2_11(flag(12582), { isDsaEligible, isCoppa, isDeveloperClassification });
         },
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_SPEED_BUMP,
         impressionProperties
@@ -76,7 +76,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5762).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj4.render = function render() {
-        return closure_2_11(flag(12589), { isDsaEligible });
+        return closure_2_11(flag(12591), { isDsaEligible });
       };
       obj4.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_COLLECT_SIGNAL;
       obj4.impressionProperties = impressionProperties;
@@ -87,7 +87,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5762).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj6.render = function render() {
-        return closure_2_11(flag(12591), { isDsaEligible });
+        return closure_2_11(flag(12593), { isDsaEligible });
       };
       obj6.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_CONFIRM_SUBMISSION;
       obj6.impressionProperties = impressionProperties;
@@ -98,7 +98,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5762).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj8.render = function render() {
-        return closure_1_11(isCoppa(12593), {});
+        return closure_1_11(isCoppa(12595), {});
       };
       obj8.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_REQUEST_SENT;
       obj8.impressionProperties = impressionProperties;
@@ -109,7 +109,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5762).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj10.render = function render() {
-        return closure_1_11(isCoppa(12595), {});
+        return closure_1_11(isCoppa(12597), {});
       };
       obj10.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_THANKS;
       obj10.impressionProperties = impressionProperties;
@@ -224,7 +224,7 @@ export function AppealIngestionModalScreen(children) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -245,7 +245,7 @@ export function AppealIngestionModalScreen(children) {
               v2("");
               v2 = 2;
               c5 = 1;
-              const obj6 = { value: tmp27(12575).requestReview(tmp35, safetyHubAppealSignal, stateFromStores1), done: false };
+              const obj6 = { value: tmp27(12577).requestReview(tmp35, safetyHubAppealSignal, stateFromStores1), done: false };
               return obj6;
             }
           }
@@ -258,8 +258,8 @@ export function AppealIngestionModalScreen(children) {
             if (body != null) {
               code = body.code;
             }
-            closure_129_4(safetyHubAppealSignal(8044).getRequestReviewErrorFromCode(code));
-            const obj2 = safetyHubAppealSignal(8044);
+            closure_129_4(safetyHubAppealSignal(8045).getRequestReviewErrorFromCode(code));
+            const obj2 = safetyHubAppealSignal(8045);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;

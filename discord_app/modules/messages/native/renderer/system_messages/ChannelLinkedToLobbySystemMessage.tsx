@@ -1,12 +1,12 @@
-// === Module 8609: ChannelLinkedToLobbySystemMessage ===
+// === Module 8610: ChannelLinkedToLobbySystemMessage ===
 
-// Module 8609 (ChannelLinkedToLobbySystemMessage)
+// Module 8610 (ChannelLinkedToLobbySystemMessage)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8464 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8465 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
 require = fn;

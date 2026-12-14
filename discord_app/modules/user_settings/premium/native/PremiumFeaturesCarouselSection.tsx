@@ -1,16 +1,16 @@
-// === Module 14131: PremiumFeaturesCarouselSection ===
+// === Module 14136: PremiumFeaturesCarouselSection ===
 
-// Module 14131 (PremiumFeaturesCarouselSection)
+// Module 14136 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14132 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14135 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14138 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14141 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14137 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14140 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14143 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14146 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -183,7 +183,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   const tmp = closure_14();
   const analyticsLocations = first(7667)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
-  ({ width, ref, onLayout } = first(8877)());
+  ({ width, ref, onLayout } = first(8878)());
   if (undefined === width) {
     width = analyticsLocations(1500).getWindowDimensions().width;
     let obj2 = analyticsLocations(1500);

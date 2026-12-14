@@ -1,7 +1,7 @@
-// === Module 8891: UserProfileBanner ===
+// === Module 8892: UserProfileBanner ===
 
-// Module 8891 (UserProfileBanner)
-import BannerDefault from "Banner" /* 8899 */;
+// Module 8892 (UserProfileBanner)
+import BannerDefault from "Banner" /* 8900 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

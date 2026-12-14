@@ -1,12 +1,12 @@
-// === Module 11728: useStrangerDangerWarning ===
+// === Module 11735: useStrangerDangerWarning ===
 
-// Module 11728 (useStrangerDangerWarning)
+// Module 11735 (useStrangerDangerWarning)
 import initialize from "initialize" /* 504 */;
-import useUserIsTeen from "useUserIsTeen" /* 8344 */;
-import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 11729 */;
-import useIsMessageRequest from "useIsMessageRequest" /* 11730 */;
-import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11731 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11732 */;
+import useUserIsTeen from "useUserIsTeen" /* 8345 */;
+import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 11736 */;
+import useIsMessageRequest from "useIsMessageRequest" /* 11737 */;
+import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11738 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11739 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

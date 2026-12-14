@@ -1,8 +1,8 @@
-// === Module 16467: commands/conjureDevicePermissions ===
+// === Module 16470: commands/conjureDevicePermissions ===
 
-// Module 16467 (commands/conjureDevicePermissions)
-import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10849 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16401 */;
+// Module 16470 (commands/conjureDevicePermissions)
+import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10840 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16404 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -12,26 +12,26 @@ const RPCCommands = fn(1071).RPCCommands;
 let obj = { [RPC_SCOPE_CONFIG.ANY]: items };
 items = [RPC_EMBEDDED_APP_SCOPE, RPC_AUTHENTICATED_SCOPE];
 const obj2 = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16408);
+let CONTEXT_MENU_ICON_NAMES = fn(16411);
 obj2[RPCCommands.GET_DEVICE_PERMISSIONS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_DEVICE_PERMISSIONS, {
   scope: obj,
   handler(socket) {
     const frame = validateConjureAppFrameDefault(socket.socket).frame;
     const obj = { permissions: null };
-    const prop = frame(10851).CONJURE_DEVICE_PERMISSION_NAMES;
+    const prop = frame(10842).CONJURE_DEVICE_PERMISSION_NAMES;
     obj.permissions = prop.map((item) => requestConjureDevicePermissions.getConjureDevicePermissionStatus(frame.applicationId, item));
     return obj;
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(16408);
+CONTEXT_MENU_ICON_NAMES = fn(16411);
 obj2[RPCCommands.REQUEST_DEVICE_PERMISSIONS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.REQUEST_DEVICE_PERMISSIONS, {
   scope: obj,
   handler(arg0) {
     ({ socket: require, args: importDefault } = arg0);
     return (async () => {
       value = {};
-      ({ frame, iframeId } = v1(16401)(require));
-      await v1(10849)({ applicationId: frame.applicationId, iframeId, permissions: permissions.permissions });
+      ({ frame, iframeId } = v1(16404)(require));
+      await v1(10840)({ applicationId: frame.applicationId, iframeId, permissions: permissions.permissions });
       value.permissions = value;
       return value;
     })();

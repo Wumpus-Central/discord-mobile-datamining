@@ -1,10 +1,10 @@
-// === Module 13271: MemberActionUtils ===
+// === Module 13277: MemberActionUtils ===
 
-// Module 13271 (MemberActionUtils)
+// Module 13277 (MemberActionUtils)
 import useIsNewMemberDefault from "useIsNewMember" /* 7767 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8298 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8299 */;
 
 const require = globalThis.__r;
 

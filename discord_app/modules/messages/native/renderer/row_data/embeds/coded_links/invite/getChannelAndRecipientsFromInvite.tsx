@@ -1,6 +1,6 @@
-// === Module 14929: getChannelAndRecipientsFromInvite ===
+// === Module 14932: getChannelAndRecipientsFromInvite ===
 
-// Module 14929 (getChannelAndRecipientsFromInvite)
+// Module 14932 (getChannelAndRecipientsFromInvite)
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import size from "module_2" /* 2 */;
 

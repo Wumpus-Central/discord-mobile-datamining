@@ -1,8 +1,8 @@
-// === Module 16787: handleOpenUnconfirmedAgeGroupSupportArticle ===
+// === Module 16790: handleOpenUnconfirmedAgeGroupSupportArticle ===
 
-// Module 16787 (handleOpenUnconfirmedAgeGroupSupportArticle)
+// Module 16790 (handleOpenUnconfirmedAgeGroupSupportArticle)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
 import LocationMetadataStore from "LocationMetadataStore" /* 9919 */;
 
 const AgeNoticeConstants = fn(5907);

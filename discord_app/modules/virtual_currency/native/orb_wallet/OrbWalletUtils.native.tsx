@@ -1,11 +1,11 @@
-// === Module 17077: OrbWalletUtils ===
+// === Module 17082: OrbWalletUtils ===
 
-// Module 17077 (OrbWalletUtils)
+// Module 17082 (OrbWalletUtils)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
 import QuestContent from "QuestContent" /* 6111 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
 import noop from "module_19" /* 19 */;
 

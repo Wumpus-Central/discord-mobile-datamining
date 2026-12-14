@@ -1,13 +1,13 @@
-// === Module 18417: VoiceUsers ===
+// === Module 18423: VoiceUsers ===
 
-// Module 18417 (VoiceUsers)
+// Module 18423 (VoiceUsers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9106 */;
-import ChannelListLayout from "ChannelListLayout" /* 10960 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13554 */;
+import ChannelListLayout from "ChannelListLayout" /* 10967 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13560 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 
@@ -87,7 +87,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   obj7.sessionId = result.sessionId;
   obj7.channel = channel;
   obj7.isGuest = isGuest;
-  obj4.children = closure_6(tmp(18418), obj7, user.id);
+  obj4.children = closure_6(tmp(18424), obj7, user.id);
   return closure_6(View, obj4);
 });
 const size = fn(2);

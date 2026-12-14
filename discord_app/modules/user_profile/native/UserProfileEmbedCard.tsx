@@ -1,23 +1,23 @@
-// === Module 11893: UserProfileEmbedCard ===
+// === Module 11895: UserProfileEmbedCard ===
 
-// Module 11893 (UserProfileEmbedCard)
+// Module 11895 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8474 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8679 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8795 */;
-import useDisplayProfile from "useDisplayProfile" /* 8809 */;
-import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 11894 */;
-import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 11895 */;
-import useUserProfileMutuals from "useUserProfileMutuals" /* 11896 */;
-import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 11897 */;
-import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 11898 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8475 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8680 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8796 */;
+import useDisplayProfile from "useDisplayProfile" /* 8810 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 11896 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 11897 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 11898 */;
+import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 11899 */;
+import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 11900 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;

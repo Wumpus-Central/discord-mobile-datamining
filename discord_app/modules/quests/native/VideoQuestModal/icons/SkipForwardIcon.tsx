@@ -1,7 +1,7 @@
-// === Module 17136: SkipForwardIcon ===
+// === Module 17141: SkipForwardIcon ===
 
-// Module 17136 (SkipForwardIcon)
-import inlineStyles from "inlineStyles" /* 8108 */;
+// Module 17141 (SkipForwardIcon)
+import inlineStyles from "inlineStyles" /* 8109 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

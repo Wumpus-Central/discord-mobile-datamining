@@ -1,15 +1,15 @@
-// === Module 8081: AgeVerificationExpressiveV2Modal ===
+// === Module 8082: AgeVerificationExpressiveV2Modal ===
 
-// Module 8081 (AgeVerificationExpressiveV2Modal)
+// Module 8082 (AgeVerificationExpressiveV2Modal)
 import nativeDefault from "native" /* 575 */;
 import user from "user" /* 1402 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8064 */;
-import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8065 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8065 */;
+import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8066 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -72,7 +72,7 @@ function MethodsScreen(onClose) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

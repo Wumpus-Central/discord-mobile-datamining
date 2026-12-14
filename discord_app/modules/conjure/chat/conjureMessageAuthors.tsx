@@ -1,6 +1,6 @@
-// === Module 11926: conjureMessageAuthors ===
+// === Module 11928: conjureMessageAuthors ===
 
-// Module 11926 (conjureMessageAuthors)
+// Module 11928 (conjureMessageAuthors)
 import UserActionCreatorsAll from "UserActionCreators" /* 7862 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

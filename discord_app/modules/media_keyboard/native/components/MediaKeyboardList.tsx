@@ -1,16 +1,16 @@
-// === Module 11496: MediaKeyboardList ===
+// === Module 11503: MediaKeyboardList ===
 
-// Module 11496 (MediaKeyboardList)
+// Module 11503 (MediaKeyboardList)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6596 */;
 import openPrivacySettingsDefault from "openPrivacySettings" /* 6597 */;
-import DeviceMediaDefault from "DeviceMedia" /* 11497 */;
-import MediaKeyboardItem from "MediaKeyboardItem" /* 11501 */;
-import MediaKeyboardFooterDefault from "MediaKeyboardFooter" /* 11508 */;
-import MediaKeyboardLimitedPickerNoticeDefault from "MediaKeyboardLimitedPickerNotice" /* 11510 */;
+import DeviceMediaDefault from "DeviceMedia" /* 11504 */;
+import MediaKeyboardItem from "MediaKeyboardItem" /* 11508 */;
+import MediaKeyboardFooterDefault from "MediaKeyboardFooter" /* 11515 */;
+import MediaKeyboardLimitedPickerNoticeDefault from "MediaKeyboardLimitedPickerNotice" /* 11517 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DimensionsStore from "DimensionsStore" /* 1501 */;
@@ -351,7 +351,7 @@ export default noop.memo(function MediaKeyboardList(channel) {
     obj8.onScroll = callback;
     const intl = tmp9(1113).intl;
     obj8.accessibilityLabel = intl.string(tmp9(1113).t.XONG6A);
-    obj8.footerSize = tmp9(11508).FOOTER_HEIGHT;
+    obj8.footerSize = tmp9(11515).FOOTER_HEIGHT;
     obj8.renderFooter = callback4;
     obj8.chunkBase = minimum;
     let prop;

@@ -1,13 +1,13 @@
-// === Module 12944: RarityBadge ===
+// === Module 12946: RarityBadge ===
 
-// Module 12944 (RarityBadge)
+// Module 12946 (RarityBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6174 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

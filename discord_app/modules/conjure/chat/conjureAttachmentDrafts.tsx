@@ -1,10 +1,10 @@
-// === Module 19287: conjureAttachmentDrafts ===
+// === Module 19294: conjureAttachmentDrafts ===
 
-// Module 19287 (conjureAttachmentDrafts)
+// Module 19294 (conjureAttachmentDrafts)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19121 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19159 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19127 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19165 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
@@ -161,7 +161,7 @@ export function conjureAttachmentTooLargeText(contentType) {
 export function uploadConjureAttachment(arg0, size, name, contentType) {
   _require = contentType;
   if (obj.isConjureAttachmentWithinLimit(size.size, contentType)) {
-    let tmpResult = tmp(19159);
+    let tmpResult = tmp(19165);
     const result = tmpResult.uploadAttachmentBytes(arg0, size, name, contentType);
     let catchPromise = result.catch((error) => {
       if (error instanceof conjureAttachmentRequests.ConjureAttachmentTooLargeError) {
@@ -180,11 +180,11 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
     let obj2 = { errorText: null };
     let intl = tmp(1113).intl;
     const obj3 = { size: null };
-    const tmpResult3 = tmp(19121);
-    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(19121).conjureAttachmentLimit(contentType));
+    const tmpResult3 = tmp(19127);
+    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(19127).conjureAttachmentLimit(contentType));
     obj2.errorText = intl.formatToPlainString(_modDef4381.JZ59Bo, obj3);
     catchPromise = Promise.resolve(obj2);
-    const tmpResult4 = tmp(19121);
+    const tmpResult4 = tmp(19127);
   }
   return catchPromise;
 }

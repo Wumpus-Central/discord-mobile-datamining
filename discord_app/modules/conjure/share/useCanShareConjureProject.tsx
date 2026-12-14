@@ -1,7 +1,7 @@
-// === Module 19126: useCanShareConjureProject ===
+// === Module 19132: useCanShareConjureProject ===
 
-// Module 19126 (useCanShareConjureProject)
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
+// Module 19132 (useCanShareConjureProject)
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10852 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 

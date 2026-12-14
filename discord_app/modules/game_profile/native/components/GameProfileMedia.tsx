@@ -3,8 +3,8 @@
 // Module 9453 (GameProfileMedia)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import openMediaModal from "openMediaModal" /* 8914 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8915 */;
+import openMediaModal from "openMediaModal" /* 8915 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8916 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import GameProfileMediaSources from "GameProfileMediaSources" /* 9454 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 12015: handleMessagesTapLink ===
+// === Module 12017: handleMessagesTapLink ===
 
-// Module 12015 (handleMessagesTapLink)
+// Module 12017 (handleMessagesTapLink)
 import router_utils from "router_utils" /* 1099 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
@@ -13,23 +13,23 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import useMessageAuthor from "useMessageAuthor" /* 6546 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8500 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8501 */;
 import GameProfileActionCreators from "GameProfileActionCreators" /* 9408 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10688 */;
-import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 11944 */;
-import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12016 */;
-import handleAcceptEventInstantInviteDefault from "handleAcceptEventInstantInvite" /* 12017 */;
-import StreamActionCreators from "StreamActionCreators" /* 12023 */;
-import openPinnedMessagesDefault from "openPinnedMessages" /* 12053 */;
-import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 12054 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12055 */;
-import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 12056 */;
-import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 12059 */;
+import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 11946 */;
+import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12018 */;
+import handleAcceptEventInstantInviteDefault from "handleAcceptEventInstantInvite" /* 12019 */;
+import StreamActionCreators from "StreamActionCreators" /* 12025 */;
+import openPinnedMessagesDefault from "openPinnedMessages" /* 12055 */;
+import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 12056 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12057 */;
+import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 12058 */;
+import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 12061 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8421 */;
-import SummaryStore from "SummaryStore" /* 11699 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8422 */;
+import SummaryStore from "SummaryStore" /* 11706 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import InviteStore from "InviteStore" /* 5860 */;
@@ -125,7 +125,7 @@ let closure_21 = async function _jumpToMessageOrToast() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -159,7 +159,7 @@ let closure_21 = async function _jumpToMessageOrToast() {
             const obj = closure_131_0(closure_131_2[42]);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp14) {
         c5 = tmp;
@@ -400,7 +400,7 @@ export function handleMessagesTapLink(tapLinkData) {
                 const obj2 = GuildHighlightsNotificationsActionCreators;
                 const result5 = obj2.openGuildHighlightNotificationForPush(guild_id2, data.message, data.notificationType, constants.MESSAGE_EMBED);
               } else {
-                const tmp104 = asyncRequireImpl(12082, dependencyMap.paths);
+                const tmp104 = asyncRequireImpl(12084, dependencyMap.paths);
                 const obj45 = { location: constants.MESSAGE_EMBED, messageId: data.message.id, notificationType: null };
                 let TOP_MESSAGE_PUSH = data.notificationType;
                 if (TOP_MESSAGE_PUSH == null) {

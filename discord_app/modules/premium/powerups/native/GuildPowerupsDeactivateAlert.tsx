@@ -1,12 +1,12 @@
-// === Module 13567: GuildPowerupsDeactivateAlert ===
+// === Module 13573: GuildPowerupsDeactivateAlert ===
 
-// Module 13567 (GuildPowerupsDeactivateAlert)
+// Module 13573 (GuildPowerupsDeactivateAlert)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13568 */;
-import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13569 */;
+import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13574 */;
+import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13575 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

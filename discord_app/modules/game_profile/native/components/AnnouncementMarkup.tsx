@@ -6,7 +6,7 @@ import _modDef2074 from "module_2074" /* 2074 */;
 import CustomMarkup from "CustomMarkup" /* 5795 */;
 import Spoiler from "Spoiler" /* 5798 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8596 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8597 */;
 import noop from "module_19" /* 19 */;
 import apply_mod from "apply" /* 12 */;
 

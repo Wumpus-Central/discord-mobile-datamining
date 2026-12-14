@@ -1,11 +1,11 @@
-// === Module 14332: ActivityTile ===
+// === Module 14337: ActivityTile ===
 
-// Module 14332 (ActivityTile)
+// Module 14337 (ActivityTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import native2 from "native" /* 5304 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14336 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14341 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -42,7 +42,7 @@ function ActivityTileInner(participant) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ function ActivityTileInner(participant) {
               const obj4 = { applicationId: stateFromStores.applicationId, activityChannelId: id.id, locationObject: _location.location, analyticsLocations };
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: v1(12284)(obj4), done: false };
+              const obj5 = { value: v1(12286)(obj4), done: false };
               return obj5;
             } else {
               dependencyMap = 3;
@@ -74,8 +74,8 @@ function ActivityTileInner(participant) {
           dependencyMap = 3;
           throw value;
         } else if (arg0 !== 2) {
-          const result = tmp2(14335).setOrientationLockState(closure_128_3);
-          const obj = tmp2(14335);
+          const result = tmp2(14340).setOrientationLockState(closure_128_3);
+          const obj = tmp2(14340);
         }
         dependencyMap = 3;
         const obj6 = { value, done: true };
@@ -243,7 +243,7 @@ function ActivityTileInner(participant) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ ThemeTypes: closure_8, Fonts } = Constants);
-let ActivityLayoutMode = fn(12279).ActivityLayoutMode;
+let ActivityLayoutMode = fn(12281).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const XSMALL = fn(1188).AvatarSizes.XSMALL;

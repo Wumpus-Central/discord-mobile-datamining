@@ -1,19 +1,32 @@
-// === Module 12342: build_overrides/BuildOverrideUtils ===
+// === Module 12344: build_overrides/BuildOverrideUtils ===
 
-// Module 12342 (build_overrides/BuildOverrideUtils)
+// Module 12344 (build_overrides/BuildOverrideUtils)
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1378 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11016 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12343 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8024 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11023 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12345 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11838 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11840 */;
 
 require = fn;
+function showRequestFailure(title, arg1) {
+  const tmp3 = getRequestFailureMessageDefault(arg1);
+  let flag = null != tmp3;
+  if (flag) {
+    const obj = { title, body: tmp3, isDismissable: true };
+    actions_AlertActionCreatorsDefault.show(obj);
+    flag = true;
+    const tmpResult = actions_AlertActionCreatorsDefault;
+  }
+  return flag;
+}
 function setBuildOverrideForBranch(id) {
   setBuildOverride({ type: "branch", id });
 }
 function setBuildOverride() {
   const self = this;
-  const apply = closure_8.apply;
+  const apply = closure_9.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -21,18 +34,18 @@ function setBuildOverride() {
   }
   return applyArgumentsResult;
 }
-let closure_8 = async function _setBuildOverride(arg0) {
+let closure_9 = async function _setBuildOverride(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  } else if (tmp5 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -46,8 +59,8 @@ let closure_8 = async function _setBuildOverride(arg0) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          closure_2 = tmp2;
-          closure_1 = tmp5;
+          closure_2 = tmp3;
+          closure_1 = tmp2;
           closure_129_0 = closure_0;
           closure_129_1 = undefined;
           const obj7 = {};
@@ -67,28 +80,28 @@ let closure_8 = async function _setBuildOverride(arg0) {
       } else {
         closure_129_1 = value;
         if (200 === closure_129_1.status) {
-          const result = closure_130_0(closure_130_2[4]).recordDeviceBuildOverride(closure_129_0);
-          const obj = closure_130_0(closure_130_2[4]);
+          const result = closure_130_0(closure_130_2[6]).recordDeviceBuildOverride(closure_129_0);
+          const obj = closure_130_0(closure_130_2[6]);
         }
-        if (400 !== closure_129_1.status) {
-          const result1 = closure_130_1(closure_130_2[5]).checkForUpdateAndReload();
-          const obj4 = closure_130_1(closure_130_2[5]);
-        } else {
+        if (closure_130_6("Override Error", closure_129_1)) {
+          c4 = 3;
+        } else if (400 === closure_129_1.status) {
           const obj10 = { title: "Override Error", body: closure_129_1.body[closure_130_5], isDismissable: true };
-          closure_130_1(closure_130_2[6]).show(obj10);
-          const obj2 = closure_130_1(closure_130_2[6]);
+          closure_130_1(closure_130_2[4]).show(obj10);
+          const obj2 = closure_130_1(closure_130_2[4]);
         }
-        c4 = 3;
+        const result1 = closure_130_1(closure_130_2[7]).checkForUpdateAndReload();
+        const obj4 = closure_130_1(closure_130_2[7]);
       }
-    } catch (tmp29) {
+    } catch (tmp34) {
       c4 = tmp;
-      throw tmp29;
+      throw tmp34;
     }
   }
 };
 function clearBuildOverride() {
   const self = this;
-  const apply = closure_10.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -96,76 +109,89 @@ function clearBuildOverride() {
   }
   return applyArgumentsResult;
 }
-let closure_10 = async function _clearBuildOverride() {
-  if (c3 === 2) {
-    c3 = 3;
+let closure_11 = async function _clearBuildOverride() {
+  if (c5 === 2) {
+    c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  } else if (tmp6 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
-      c3 = 2;
-      if (0 === c2) {
+      c5 = 2;
+      if (0 === c4) {
         if (arg0 === 1) {
-          c3 = 3;
+          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c3 = 3;
+          c5 = 3;
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          closure_1 = tmp5;
-          closure_0 = tmp2;
+          closure_1 = tmp3;
+          closure_0 = tmp7;
           closure_128_0 = undefined;
-          c2 = 1;
           c3 = 1;
+          c4 = 2;
+          c5 = 1;
           const obj6 = { value: ApplyBuildOverrideUtils.clearBuildOverride(), done: false };
           return obj6;
         }
+      } else if (1 === tmp7) {
+        c3 = 0;
+        closure_128_1 = closure_2;
+        closure_129_6("Clear Override Error", closure_2);
+        throw closure_128_1;
       } else if (arg0 === 1) {
-        c3 = 3;
+        c5 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c3 = 3;
+        c3 = 0;
+        c5 = 3;
         const obj7 = { value, done: true };
         return obj7;
       } else {
         closure_128_0 = value;
+        c3 = 0;
         if (400 !== closure_128_0.status) {
-          const result = closure_129_1(closure_129_2[5]).checkForUpdateAndReload();
-          const obj3 = closure_129_1(closure_129_2[5]);
+          const result = closure_129_1(closure_129_2[7]).checkForUpdateAndReload();
+          const obj3 = closure_129_1(closure_129_2[7]);
         } else {
           const obj8 = { title: "Clear Override Error", body: closure_128_0.body, isDismissable: true };
-          closure_129_1(closure_129_2[6]).show(obj8);
-          const obj = closure_129_1(closure_129_2[6]);
+          closure_129_1(closure_129_2[4]).show(obj8);
+          const obj = closure_129_1(closure_129_2[4]);
         }
-        c3 = 3;
+        c5 = 3;
       }
-    } catch (tmp18) {
-      c3 = tmp;
-      throw tmp18;
+    } catch (tmp27) {
+      closure_2 = tmp27;
+      if (tmp4 === c3) {
+        c5 = tmp2;
+        throw tmp27;
+      } else {
+        c4 = tmp;
+      }
     }
   }
 };
-let closure_11 = async function _toggleOverride(arg0) {
+let closure_12 = async function _toggleOverride(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  } else if (tmp3 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -179,14 +205,14 @@ let closure_11 = async function _toggleOverride(arg0) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          c2 = 0;
-          closure_1 = tmp2;
+          closure_2 = tmp4;
+          c1 = 0;
           closure_129_0 = undefined;
           const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
           let id;
           if (overrides != null) {
             if (overrides[str] != null) {
-              id = tmp18.id;
+              id = tmp19.id;
             }
           }
           const buildOverride = currentBuildOverride.getBuildOverride(closure_0);
@@ -196,7 +222,7 @@ let closure_11 = async function _toggleOverride(arg0) {
             const targetBuildOverride = override.targetBuildOverride;
             if (targetBuildOverride != null) {
               if (targetBuildOverride[str] != null) {
-                id1 = tmp23.id;
+                id1 = tmp24.id;
               }
             }
           }
@@ -207,7 +233,7 @@ let closure_11 = async function _toggleOverride(arg0) {
               if (null != id1) {
                 setBuildOverrideForBranch(id1);
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             obj10 = BuildOverrideUtils;
@@ -227,32 +253,35 @@ let closure_11 = async function _toggleOverride(arg0) {
         return obj6;
       } else {
         closure_129_0 = value;
-        if (400 === closure_129_0.status) {
+        if (closure_130_6("Override Error", closure_129_0)) {
+          c4 = 3;
+          return { value: "JSON", done: "JSON" };
+        } else if (400 === closure_129_0.status) {
           const obj7 = { title: "Override Error", body: closure_129_0.body[closure_130_5], isDismissable: true };
-          closure_130_1(closure_130_2[6]).show(obj7);
-          const obj = closure_130_1(closure_130_2[6]);
+          closure_130_1(closure_130_2[4]).show(obj7);
+          const obj = closure_130_1(closure_130_2[4]);
         }
       }
-      const result = closure_130_1(closure_130_2[5]).checkForUpdateAndReload();
-      const obj3 = closure_130_1(closure_130_2[5]);
-    } catch (tmp29) {
+      const result = closure_130_1(closure_130_2[7]).checkForUpdateAndReload();
+      const obj3 = closure_130_1(closure_130_2[7]);
+    } catch (tmp30) {
       c4 = tmp;
-      throw tmp29;
+      throw tmp30;
     }
   }
 };
-let closure_12 = async function _setBuildOverrideFromLink(arg0) {
+let closure_13 = async function _setBuildOverrideFromLink(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  } else if (tmp5 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -266,14 +295,14 @@ let closure_12 = async function _setBuildOverrideFromLink(arg0) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          closure_2 = tmp2;
-          closure_1 = tmp5;
+          closure_2 = tmp3;
+          closure_1 = tmp2;
           closure_129_0 = undefined;
           const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
           let id;
           if (overrides != null) {
             if (overrides[str] != null) {
-              id = tmp18.id;
+              id = tmp21.id;
             }
           }
           const buildOverride = currentBuildOverride.getBuildOverride(closure_0);
@@ -283,7 +312,7 @@ let closure_12 = async function _setBuildOverrideFromLink(arg0) {
             const targetBuildOverride = override.targetBuildOverride;
             if (targetBuildOverride != null) {
               if (targetBuildOverride[str] != null) {
-                id1 = tmp23.id;
+                id1 = tmp26.id;
               }
             }
           }
@@ -306,17 +335,20 @@ let closure_12 = async function _setBuildOverrideFromLink(arg0) {
         return obj7;
       } else {
         closure_129_0 = value;
-        if (400 === closure_129_0.status) {
+        if (closure_130_6("Override Error", closure_129_0)) {
+          c4 = 3;
+          return { value: "JSON", done: "JSON" };
+        } else if (400 === closure_129_0.status) {
           const obj8 = { title: "Override Error", body: closure_129_0.body[closure_130_5], isDismissable: true };
-          closure_130_1(closure_130_2[6]).show(obj8);
-          const obj = closure_130_1(closure_130_2[6]);
+          closure_130_1(closure_130_2[4]).show(obj8);
+          const obj = closure_130_1(closure_130_2[4]);
         }
       }
-      const result = closure_130_1(closure_130_2[5]).checkForUpdateAndReload();
-      const obj3 = closure_130_1(closure_130_2[5]);
-    } catch (tmp26) {
+      const result = closure_130_1(closure_130_2[7]).checkForUpdateAndReload();
+      const obj3 = closure_130_1(closure_130_2[7]);
+    } catch (tmp29) {
       c4 = tmp;
-      throw tmp26;
+      throw tmp29;
     }
   }
 };
@@ -337,7 +369,7 @@ export function refreshBuildOverride() {
 export { clearBuildOverride };
 export function toggleOverride() {
   const self = this;
-  const apply = closure_11.apply;
+  const apply = closure_12.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -347,7 +379,7 @@ export function toggleOverride() {
 }
 export function setBuildOverrideFromLink() {
   const self = this;
-  const apply = closure_12.apply;
+  const apply = closure_13.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

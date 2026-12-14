@@ -1,11 +1,11 @@
-// === Module 8722: ProfileCustomizationUtils ===
+// === Module 8723: ProfileCustomizationUtils ===
 
-// Module 8722 (ProfileCustomizationUtils)
+// Module 8723 (ProfileCustomizationUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5251 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 

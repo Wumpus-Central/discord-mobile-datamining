@@ -1,10 +1,10 @@
-// === Module 17495: CircleMinusIcon ===
+// === Module 17500: CircleMinusIcon ===
 
-// Module 17495 (CircleMinusIcon)
+// Module 17500 (CircleMinusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod17496 from "module_17496" /* 17496 */;
-import _mod17497 from "module_17497" /* 17497 */;
+import _mod17501 from "module_17501" /* 17501 */;
+import _mod17502 from "module_17502" /* 17502 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,8 +26,8 @@ export function CircleMinusIcon(color) {
   const merged = Object.assign(color, Object.assign({ style: 0, secondaryColor: 0, color: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod17496, color: secondaryColor, style }), ];
-  const obj3 = { source: _mod17497, color: INTERACTIVE_ICON_DEFAULT, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod17501, color: secondaryColor, style }), ];
+  const obj3 = { source: _mod17502, color: INTERACTIVE_ICON_DEFAULT, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

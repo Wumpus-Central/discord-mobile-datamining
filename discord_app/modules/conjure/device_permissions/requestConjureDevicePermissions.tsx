@@ -1,11 +1,11 @@
-// === Module 10849: requestConjureDevicePermissions ===
+// === Module 10840: requestConjureDevicePermissions ===
 
-// Module 10849 (requestConjureDevicePermissions)
+// Module 10840 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import FramesStore from "FramesStore" /* 5434 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10850 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10841 */;
 
 const require = fn;
 let closure_10 = async function _requestConjureDevicePermissions(arg0) {
@@ -19,7 +19,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -84,7 +84,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {

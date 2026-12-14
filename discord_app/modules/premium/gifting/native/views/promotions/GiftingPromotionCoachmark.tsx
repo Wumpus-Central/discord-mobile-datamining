@@ -1,6 +1,6 @@
-// === Module 19938: GiftingPromotionCoachmark ===
+// === Module 19951: GiftingPromotionCoachmark ===
 
-// Module 19938 (GiftingPromotionCoachmark)
+// Module 19951 (GiftingPromotionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import usePreviousDefault from "usePrevious" /* 5902 */;
@@ -97,7 +97,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       helpArticle = coachmarkComponent.helpArticle;
     }
   }
-  const helpArticleLinkProps = markAsDismissed(14041).getHelpArticleLinkProps(helpArticle, "");
+  const helpArticleLinkProps = markAsDismissed(14046).getHelpArticleLinkProps(helpArticle, "");
   url = undefined;
   if (helpArticleLinkProps != null) {
     url = helpArticleLinkProps.url;
@@ -151,7 +151,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     items4[2] = closure_13(closure_4, obj8);
     const obj13 = { grow: true, icon: null, text: null, onPress: null };
     const obj14 = { size: "sm", color: tmp11(575).colors.WHITE };
-    obj13.icon = closure_11(markAsDismissed(12614).GiftIcon, obj14);
+    obj13.icon = closure_11(markAsDismissed(12616).GiftIcon, obj14);
     const intl = markAsDismissed(1113).intl;
     obj13.text = intl.string(markAsDismissed(1113).t.Ve9Ge6);
     obj13.onPress = callback;

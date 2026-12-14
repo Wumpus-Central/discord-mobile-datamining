@@ -1,6 +1,6 @@
-// === Module 8885: UserProfileSharedStyles ===
+// === Module 8886: UserProfileSharedStyles ===
 
-// Module 8885 (UserProfileSharedStyles)
+// Module 8886 (UserProfileSharedStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 7719 */;
 import createStyles from "createStyles" /* 5244 */;

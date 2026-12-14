@@ -1,6 +1,6 @@
-// === Module 15995: E2eLatencyMeasurementExperiment ===
+// === Module 15998: E2eLatencyMeasurementExperiment ===
 
-// Module 15995 (E2eLatencyMeasurementExperiment)
+// Module 15998 (E2eLatencyMeasurementExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 20242: ? ===
+// === Module 20255: ? ===
 
-// Module 20242
+// Module 20255
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SpeakerSpotIllustration-1x.png.js");

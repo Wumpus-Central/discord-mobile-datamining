@@ -1,6 +1,6 @@
-// === Module 20899: ? ===
+// === Module 20912: ? ===
 
-// Module 20899
+// Module 20912
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarGraggleExample-2x.png.js");

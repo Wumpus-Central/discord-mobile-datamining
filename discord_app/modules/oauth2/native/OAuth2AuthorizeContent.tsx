@@ -1,6 +1,6 @@
-// === Module 15184: OAuth2AuthorizeContent ===
+// === Module 15187: OAuth2AuthorizeContent ===
 
-// Module 15184 (OAuth2AuthorizeContent)
+// Module 15187 (OAuth2AuthorizeContent)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;

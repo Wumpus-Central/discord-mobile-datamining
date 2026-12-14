@@ -20,12 +20,12 @@ import isChangelogChannelDefault from "isChangelogChannel" /* 7984 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
 import isOptInEnabled from "isOptInEnabled" /* 9098 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10925 */;
-import isChannelFocused from "isChannelFocused" /* 10926 */;
-import OverlaySupported from "OverlaySupported" /* 15999 */;
-import OverlayVisibility from "OverlayVisibility" /* 16000 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16001 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16003 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10932 */;
+import isChannelFocused from "isChannelFocused" /* 10933 */;
+import OverlaySupported from "OverlaySupported" /* 16002 */;
+import OverlayVisibility from "OverlayVisibility" /* 16003 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16004 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16006 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -40,7 +40,7 @@ import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import DimensionStore from "DimensionStore" /* 6556 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
@@ -124,7 +124,7 @@ let closure_81 = async function _processBulkAckQueue(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -172,7 +172,7 @@ let closure_81 = async function _processBulkAckQueue(arg0) {
         closure_130_68.length = 0;
         closure_130_69 = false;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } else if (2 === tmp7) {
         if (arg0 === 1) {
           c6 = 3;
@@ -184,7 +184,7 @@ let closure_81 = async function _processBulkAckQueue(arg0) {
         } else {
           closure_130_80(closure_129_0);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (arg0 === 1) {
         c6 = 3;
@@ -1925,14 +1925,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(16002, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(16005, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(16002, dependencyMap.paths);
+          const promise = asyncRequireImpl(16005, dependencyMap.paths);
         }
       }
     });
@@ -3257,7 +3257,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: 100, isExplicitUserAction: 50, trackAnalytics: true });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "stack", isExplicitUserAction: null, trackAnalytics: null });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3644,7 +3644,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "NEUTRAL_18", trackAnalytics: 1 });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "motorcycle", trackAnalytics: "racing_motorcycle" });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

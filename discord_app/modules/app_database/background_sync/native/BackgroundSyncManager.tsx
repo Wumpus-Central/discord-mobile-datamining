@@ -1,7 +1,7 @@
-// === Module 20335: BackgroundSyncManager ===
+// === Module 20348: BackgroundSyncManager ===
 
-// Module 20335 (BackgroundSyncManager)
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20336 */;
+// Module 20348 (BackgroundSyncManager)
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20349 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

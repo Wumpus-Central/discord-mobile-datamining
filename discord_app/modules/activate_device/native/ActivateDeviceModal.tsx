@@ -1,6 +1,6 @@
-// === Module 15345: ActivateDeviceModal ===
+// === Module 15348: ActivateDeviceModal ===
 
-// Module 15345 (ActivateDeviceModal)
+// Module 15348 (ActivateDeviceModal)
 import _modDef7920 from "module_7920" /* 7920 */;
 import noop from "module_19" /* 19 */;
 
@@ -34,7 +34,7 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         render() {
-          return jsx(userCode(15346).ActivateDevice, { onClose, prefilledUserCode });
+          return jsx(userCode(15349).ActivateDevice, { onClose, prefilledUserCode });
         }
       }
     };

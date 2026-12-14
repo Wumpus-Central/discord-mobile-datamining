@@ -1,6 +1,6 @@
-// === Module 16974: FamilyCenterActivityRow ===
+// === Module 16979: FamilyCenterActivityRow ===
 
-// Module 16974 (FamilyCenterActivityRow)
+// Module 16979 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -8,17 +8,17 @@ import _modDef2881 from "module_2881" /* 2881 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import GuildBadgeDefault from "GuildBadge" /* 6712 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 16975 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16978 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 16979 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 16980 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16983 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 16984 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_TO_TEXT = fn(8347).ACTION_TO_TEXT;
+const ACTION_TO_TEXT = fn(8348).ACTION_TO_TEXT;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -55,7 +55,7 @@ const memoResult = noop.memo((action) => {
     const tmp3Result2 = UserUtilsDefault;
     const _Date = Date;
     const date = new Date(extractTimestampResult);
-    obj7.children = tmp6(8410).formatUserActivityTimestamp(date.getTime(), value.timestampFormatter);
+    obj7.children = tmp6(8411).formatUserActivityTimestamp(date.getTime(), value.timestampFormatter);
     items2[1] = closure_8(tmp6(5762).Text, obj7);
     obj5.children = items2;
     items1[1] = closure_9(View, obj5);

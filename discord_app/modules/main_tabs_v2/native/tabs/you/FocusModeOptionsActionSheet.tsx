@@ -1,6 +1,6 @@
-// === Module 18761: FocusModeOptionsActionSheet ===
+// === Module 18767: FocusModeOptionsActionSheet ===
 
-// Module 18761 (FocusModeOptionsActionSheet)
+// Module 18767 (FocusModeOptionsActionSheet)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
@@ -91,7 +91,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/
 
 export default function FocusModeOptionsActionSheet(onSelect) {
   onSelect = onSelect.onSelect;
-  const focusModeEnabled = onSelect(10931).useFocusModeEnabled();
+  const focusModeEnabled = onSelect(10938).useFocusModeEnabled();
   const obj2 = { title: null, hasIcons: false, children: null };
   const intl = onSelect(1113).intl;
   obj2.title = intl.string(onSelect(1113).t["sNX1E+"]);

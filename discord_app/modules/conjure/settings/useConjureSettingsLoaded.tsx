@@ -1,6 +1,6 @@
-// === Module 19337: useConjureSettingsLoaded ===
+// === Module 19345: useConjureSettingsLoaded ===
 
-// Module 19337 (useConjureSettingsLoaded)
+// Module 19345 (useConjureSettingsLoaded)
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7876 */;
 
 const require = globalThis.__r;

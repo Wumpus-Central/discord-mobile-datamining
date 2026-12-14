@@ -1,13 +1,13 @@
-// === Module 8532: ApplicationCommandSourceSystemMessage ===
+// === Module 8533: ApplicationCommandSourceSystemMessage ===
 
-// Module 8532 (ApplicationCommandSourceSystemMessage)
+// Module 8533 (ApplicationCommandSourceSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
-import ApplicationCommands from "ApplicationCommands" /* 8533 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
+import ApplicationCommands from "ApplicationCommands" /* 8534 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;

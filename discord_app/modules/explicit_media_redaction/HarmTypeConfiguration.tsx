@@ -1,13 +1,13 @@
-// === Module 8669: HarmTypeConfiguration ===
+// === Module 8670: HarmTypeConfiguration ===
 
-// Module 8669 (HarmTypeConfiguration)
+// Module 8670 (HarmTypeConfiguration)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import MediaTypes from "MediaTypes" /* 6180 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8339 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8343 */;
-import ObscureMediaModels from "ObscureMediaModels" /* 8670 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8671 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8340 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8344 */;
+import ObscureMediaModels from "ObscureMediaModels" /* 8671 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

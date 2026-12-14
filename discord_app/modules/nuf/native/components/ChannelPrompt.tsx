@@ -1,6 +1,6 @@
-// === Module 13825: ChannelPrompt ===
+// === Module 13831: ChannelPrompt ===
 
-// Module 13825 (ChannelPrompt)
+// Module 13831 (ChannelPrompt)
 import util from "util" /* 1113 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

@@ -1,17 +1,17 @@
-// === Module 16933: FamilyCenterSetting ===
+// === Module 16936: FamilyCenterSetting ===
 
-// Module 16933 (FamilyCenterSetting)
+// Module 16936 (FamilyCenterSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import WarningIcon from "WarningIcon" /* 8103 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16934 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 16935 */;
+import WarningIcon from "WarningIcon" /* 8104 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16937 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 16938 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

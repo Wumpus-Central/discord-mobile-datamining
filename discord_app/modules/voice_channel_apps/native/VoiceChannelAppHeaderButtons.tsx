@@ -1,10 +1,10 @@
-// === Module 20149: VoiceChannelAppHeaderButtons ===
+// === Module 20162: VoiceChannelAppHeaderButtons ===
 
-// Module 20149 (VoiceChannelAppHeaderButtons)
+// Module 20162 (VoiceChannelAppHeaderButtons)
 import _modDef4479 from "module_4479" /* 4479 */;
-import _modDef13866 from "module_13866" /* 13866 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13869 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20091 */;
+import _modDef13872 from "module_13872" /* 13872 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13875 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20104 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,15 +16,15 @@ const result = size.fileFinishedImporting("modules/voice_channel_apps/native/Voi
 export default function VoiceChannelAppHeaderButtons(arg0) {
   ({ channel, inCall } = arg0);
   let id;
-  const voiceChannelAppAvailable = id(20150).useVoiceChannelAppAvailable(channel, inCall);
-  const obj = id(20150);
-  const voiceChannelAppOpen = id(20150).useVoiceChannelAppOpen(channel, inCall);
-  const obj2 = id(20150);
-  const voiceChannelAppVisible = id(20150).useVoiceChannelAppVisible(channel);
+  const voiceChannelAppAvailable = id(20163).useVoiceChannelAppAvailable(channel, inCall);
+  const obj = id(20163);
+  const voiceChannelAppOpen = id(20163).useVoiceChannelAppOpen(channel, inCall);
+  const obj2 = id(20163);
+  const voiceChannelAppVisible = id(20163).useVoiceChannelAppVisible(channel);
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
-    const obj4 = { icon: importDefault(voiceChannelAppVisible ? 18006 : 6760), accessibilityLabel: null, onPress: null };
+    const obj4 = { icon: importDefault(voiceChannelAppVisible ? 18012 : 6760), accessibilityLabel: null, onPress: null };
     const intl = tmp(1113).intl;
     if (voiceChannelAppVisible) {
       let ZtYyOx = tmp(1113).t["3jrUBj"];
@@ -38,7 +38,7 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
     items = [closure_3(VoicePanelIconButtonDefault, obj4), ];
     let tmp9Result = null;
     if (voiceChannelAppOpen) {
-      const obj5 = { icon: _modDef13866, accessibilityLabel: null, onPress: null };
+      const obj5 = { icon: _modDef13872, accessibilityLabel: null, onPress: null };
       const intl2 = tmp(1113).intl;
       obj5.accessibilityLabel = intl2.string(_modDef4479["D+wwh8"]);
       obj5.onPress = function onPress() {

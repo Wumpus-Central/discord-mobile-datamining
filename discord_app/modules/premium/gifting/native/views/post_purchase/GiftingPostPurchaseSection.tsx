@@ -1,17 +1,17 @@
-// === Module 13990: GiftingPostPurchaseSection ===
+// === Module 13995: GiftingPostPurchaseSection ===
 
-// Module 13990 (GiftingPostPurchaseSection)
+// Module 13995 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ClockIcon from "ClockIcon" /* 5980 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13621 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13791 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13627 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13797 */;
 import noop from "module_19" /* 19 */;
 
-const ChevronSmallDownIcon2 = ICON_SUBTLE(12953);
-const ChevronSmallUpIcon = ICON_SUBTLE(13991);
+const ChevronSmallDownIcon2 = ICON_SUBTLE(12955);
+const ChevronSmallUpIcon = ICON_SUBTLE(13996);
 require = fn;
 function ProgressRing(iconUrl) {
   iconUrl = iconUrl.iconUrl;

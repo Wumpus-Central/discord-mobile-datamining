@@ -1,6 +1,6 @@
-// === Module 19231: ConjureChatMoreSheet ===
+// === Module 19238: ConjureChatMoreSheet ===
 
-// Module 19231 (ConjureChatMoreSheet)
+// Module 19238 (ConjureChatMoreSheet)
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import noop from "module_19" /* 19 */;
@@ -40,7 +40,7 @@ function MoreRow(row) {
     return jsx(row(6857).TableRow, { label: row.label, variant: str, icon: null, onPress: null });
   }
 }
-const conjureDesignFeedbackStore = fn(19232);
+const conjureDesignFeedbackStore = fn(19239);
 ({ enterConjureDesignFeedback: c3, exitConjureDesignFeedback: closure_4, useConjureDesignFeedback: hasOwnProperty } = conjureDesignFeedbackStore);
 const jsx = fn(21).jsx;
 const ConjureChatMoreSheet = "ConjureChatMoreSheet";
@@ -53,8 +53,8 @@ export default function ConjureChatMoreSheet(canAnnotate) {
   const id = merged.project.id;
   const isConjureProjectMuted = id(7821).useIsConjureProjectMuted(id);
   const obj = id(7821);
-  const conjureControlActive = id(15187).useConjureControlActive(id);
-  const obj2 = id(15187);
+  const conjureControlActive = id(15190).useConjureControlActive(id);
+  const obj2 = id(15190);
   const obj4 = {};
   const merged1 = Object.assign(merged);
   obj4.muted = isConjureProjectMuted;
@@ -74,7 +74,7 @@ export default function ConjureChatMoreSheet(canAnnotate) {
     tmp = obj5;
   }
   obj4.annotate = tmp;
-  const result = id(19233).conjureChatMoreSections(obj4);
+  const result = id(19240).conjureChatMoreSections(obj4);
   const obj6 = { dismissAccessibilityLabel: null, children: null };
   const intl = tmp3(1113).intl;
   obj6.dismissAccessibilityLabel = intl.string(_modDef4381.OsD9T0);

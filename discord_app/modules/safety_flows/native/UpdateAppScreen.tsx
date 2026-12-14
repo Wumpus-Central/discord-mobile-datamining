@@ -1,6 +1,6 @@
-// === Module 21080: UpdateAppScreen ===
+// === Module 21093: UpdateAppScreen ===
 
-// Module 21080 (UpdateAppScreen)
+// Module 21093 (UpdateAppScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;

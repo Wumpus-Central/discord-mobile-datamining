@@ -1,6 +1,6 @@
-// === Module 12826: ? ===
+// === Module 12828: ? ===
 
-// Module 12826
+// Module 12828
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_14_magical_sapphire.webp.js");

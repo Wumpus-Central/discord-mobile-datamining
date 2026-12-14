@@ -1,11 +1,11 @@
-// === Module 11084: autocompleter/AutocompleteUtils ===
+// === Module 11091: autocompleter/AutocompleteUtils ===
 
-// Module 11084 (autocompleter/AutocompleteUtils)
+// Module 11091 (autocompleter/AutocompleteUtils)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import TimestampUtils from "TimestampUtils" /* 6750 */;
-import FormDividerDefault from "FormDivider" /* 8258 */;
+import FormDividerDefault from "FormDivider" /* 8259 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -19,7 +19,7 @@ function AutocompleteFormDivider() {
 let closure_3 = fn(5097).isGuildSelectableChannelType;
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: metroImportDefault, WHITESPACE_RE: closure_8 } = Constants);
-const ApplicationCommandsConstants = fn(11085);
+const ApplicationCommandsConstants = fn(11092);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_9, AUTOCOMPLETE_ROW_HEIGHT: closure_10 } = ApplicationCommandsConstants);
 const ChannelAutocompleteConstants = fn(6731);
 ({ CHANNEL_SENTINEL: closure_11, EMOJI_SENTINEL: closure_12, GAME_MENTION_SENTINEL: map1, MENTION_SENTINEL: closure_14 } = ChannelAutocompleteConstants);

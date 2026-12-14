@@ -1,6 +1,6 @@
-// === Module 17299: QuestContextMenu ===
+// === Module 17304: QuestContextMenu ===
 
-// Module 17299 (QuestContextMenu)
+// Module 17304 (QuestContextMenu)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
@@ -10,7 +10,7 @@ import QuestTypes from "QuestTypes" /* 6109 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
 import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6880 */;
 import _modDef7914 from "module_7914" /* 7914 */;
-import IconButton from "IconButton" /* 8105 */;
+import IconButton from "IconButton" /* 8106 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
 import QuestActionCreators from "QuestActionCreators" /* 9738 */;
 import captureAdUserAction from "captureAdUserAction" /* 9740 */;
@@ -18,9 +18,9 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 9861 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12502 */;
-import _modDef17226 from "module_17226" /* 17226 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17255 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12504 */;
+import _modDef17231 from "module_17231" /* 17231 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17260 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 9702 */;
@@ -136,7 +136,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef17226;
+    obj2.iconSource = _modDef17231;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };

@@ -1,17 +1,17 @@
-// === Module 20500: NotificationReactivationActionSheet ===
+// === Module 20513: NotificationReactivationActionSheet ===
 
-// Module 20500 (NotificationReactivationActionSheet)
+// Module 20513 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;
-import _modDef20501 from "module_20501" /* 20501 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13426 */;
+import _modDef20514 from "module_20514" /* 20514 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const EventActionType = fn(13419).EventActionType;
+const EventActionType = fn(13425).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -39,13 +39,13 @@ export default function NotificationReactivationActionSheet(location) {
     });
   }, items);
   const callback1 = noop.useCallback(() => {
-    AnalyticsUtilsDefault.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "fileFinishedImporting" });
-    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "fileFinishedImporting" };
+    AnalyticsUtilsDefault.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" });
+    const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" };
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items1);
   let obj = { children: null };
   let obj2 = { style: tmp.container, children: null };
-  const obj3 = { style: tmp.image, source: _modDef20501, resizeMode: "contain" };
+  const obj3 = { style: tmp.image, source: _modDef20514, resizeMode: "contain" };
   const items2 = [closure_7(FastImageDefault, obj3), , , ];
   const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = _location(1113).intl;

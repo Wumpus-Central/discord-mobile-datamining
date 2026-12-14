@@ -1,13 +1,13 @@
-// === Module 8227: AppStoreAgeAssurance ===
+// === Module 8228: AppStoreAgeAssurance ===
 
-// Module 8227 (AppStoreAgeAssurance)
-import PlayAgeSignals from "PlayAgeSignals" /* 8228 */;
+// Module 8228 (AppStoreAgeAssurance)
+import PlayAgeSignals from "PlayAgeSignals" /* 8229 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-let closure_3 = { [fn(8228).AgeSignalsStatus.SHARED]: "SHARED", [fn(8228).AgeSignalsStatus.NOT_SHARED]: "NOT_SHARED", [fn(8228).AgeSignalsStatus.VERIFICATION_REQUIRED]: "VERIFICATION_REQUIRED" };
-let closure_4 = { [fn(8228).AgeRangeSource.TIER_A]: "TIER_A", [fn(8228).AgeRangeSource.TIER_B]: "TIER_B", [fn(8228).AgeRangeSource.TIER_C]: "TIER_C", [fn(8228).AgeRangeSource.TIER_D]: "TIER_D" };
-let closure_5 = { [fn(8228).SignificantChangeStatus.APPROVED]: "APPROVED", [fn(8228).SignificantChangeStatus.PENDING]: "PENDING", [fn(8228).SignificantChangeStatus.DECLINED]: "DECLINED" };
+let closure_3 = { [fn(8229).AgeSignalsStatus.SHARED]: "SHARED", [fn(8229).AgeSignalsStatus.NOT_SHARED]: "NOT_SHARED", [fn(8229).AgeSignalsStatus.VERIFICATION_REQUIRED]: "VERIFICATION_REQUIRED" };
+let closure_4 = { [fn(8229).AgeRangeSource.TIER_A]: "TIER_A", [fn(8229).AgeRangeSource.TIER_B]: "TIER_B", [fn(8229).AgeRangeSource.TIER_C]: "TIER_C", [fn(8229).AgeRangeSource.TIER_D]: "TIER_D" };
+let closure_5 = { [fn(8229).SignificantChangeStatus.APPROVED]: "APPROVED", [fn(8229).SignificantChangeStatus.PENDING]: "PENDING", [fn(8229).SignificantChangeStatus.DECLINED]: "DECLINED" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/native/AppStoreAgeAssurance.android.tsx");
 

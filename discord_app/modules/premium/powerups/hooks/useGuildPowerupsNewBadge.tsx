@@ -1,16 +1,16 @@
-// === Module 13532: useGuildPowerupsNewBadge ===
+// === Module 13538: useGuildPowerupsNewBadge ===
 
-// Module 13532 (useGuildPowerupsNewBadge)
+// Module 13538 (useGuildPowerupsNewBadge)
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5077 */;
-import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13527 */;
+import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13533 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const constants = fn(8525).GuildPowerupNewPerkMarketingVersion;
+const constants = fn(8526).GuildPowerupNewPerkMarketingVersion;
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
 let closure_8 = fn(5076).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE;
 const size = fn(2);
@@ -64,7 +64,7 @@ export function useAutoDismissGuildPowerupsNewBadge(guildId) {
   items = [GuildPowerupsStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => GuildPowerupsStore.getStateForGuild(closure_0));
   let obj = require("initialize");
-  const tmp2Result = num(13527)(guildId, stateFromStores);
+  const tmp2Result = num(13533)(guildId, stateFromStores);
   num = 0;
   if (tmp2Result >= constants.GUILD_THEME) {
     num = tmp2Result;

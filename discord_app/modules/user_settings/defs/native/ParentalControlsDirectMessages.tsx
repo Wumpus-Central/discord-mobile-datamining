@@ -1,14 +1,14 @@
-// === Module 18167: ParentalControlsDirectMessages ===
+// === Module 18173: ParentalControlsDirectMessages ===
 
-// Module 18167 (ParentalControlsDirectMessages)
+// Module 18173 (ParentalControlsDirectMessages)
 import util from "util" /* 1113 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16885 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16886 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16890 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16888 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16889 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16893 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 
 require = fn;
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -18,7 +18,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(util.t.wbYDfT);
   },
-  parent: fn(8485).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8486).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {
     return !useParentalControlSettings.useDefaultGuildsRestricted();
   },

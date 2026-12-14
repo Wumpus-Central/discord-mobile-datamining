@@ -1,12 +1,12 @@
-// === Module 17307: QuestJoinServerRewardTitle ===
+// === Module 17312: QuestJoinServerRewardTitle ===
 
-// Module 17307 (QuestJoinServerRewardTitle)
+// Module 17312 (QuestJoinServerRewardTitle)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useFontScale from "useFontScale" /* 5783 */;
-import OrbsIcon from "OrbsIcon" /* 8768 */;
+import OrbsIcon from "OrbsIcon" /* 8769 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9856 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

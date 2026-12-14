@@ -1,6 +1,6 @@
-// === Module 14620: openQuestCollectibleRewardModal ===
+// === Module 14625: openQuestCollectibleRewardModal ===
 
-// Module 14620 (openQuestCollectibleRewardModal)
+// Module 14625 (openQuestCollectibleRewardModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;

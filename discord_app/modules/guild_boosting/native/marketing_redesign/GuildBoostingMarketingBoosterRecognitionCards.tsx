@@ -1,17 +1,17 @@
-// === Module 15249: GuildBoostingMarketingBoosterRecognitionCards ===
+// === Module 15252: GuildBoostingMarketingBoosterRecognitionCards ===
 
-// Module 15249 (GuildBoostingMarketingBoosterRecognitionCards)
+// Module 15252 (GuildBoostingMarketingBoosterRecognitionCards)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import HeartIcon from "HeartIcon" /* 8786 */;
+import HeartIcon from "HeartIcon" /* 8787 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 9235 */;
 import BoostGemIcon from "BoostGemIcon" /* 10144 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 14197 */;
-import _modDef15250 from "module_15250" /* 15250 */;
-import _modDef15251 from "module_15251" /* 15251 */;
-import _modDef15252 from "module_15252" /* 15252 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 14202 */;
 import _modDef15253 from "module_15253" /* 15253 */;
+import _modDef15254 from "module_15254" /* 15254 */;
+import _modDef15255 from "module_15255" /* 15255 */;
+import _modDef15256 from "module_15256" /* 15256 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -43,19 +43,19 @@ export default function GuildBoostingMarketingBoosterRecognitionCards() {
   obj2.children = intl.string(util.t.IzKs3o);
   items = [React4(Text_Text.Heading, obj2), ];
   const obj3 = { style: tmp.recognitionCardsContainer, children: null };
-  const obj4 = { icon: _modDef15250, IconComponent: BoostGemIcon.BoostGemIcon, children: null };
+  const obj4 = { icon: _modDef15253, IconComponent: BoostGemIcon.BoostGemIcon, children: null };
   const intl2 = util.intl;
   obj4.children = intl2.string(util.t.TZigSO);
   const items1 = [React4(Card, obj4), , , ];
-  const obj5 = { icon: _modDef15251, IconComponent: BoostTier3Icon.BoostTier3Icon, children: null };
+  const obj5 = { icon: _modDef15254, IconComponent: BoostTier3Icon.BoostTier3Icon, children: null };
   const intl3 = util.intl;
   obj5.children = intl3.string(util.t.hjQuV2);
   items1[1] = React4(Card, obj5);
-  const obj6 = { icon: _modDef15252, IconComponent: ShieldUserIcon.ShieldUserIcon, children: null };
+  const obj6 = { icon: _modDef15255, IconComponent: ShieldUserIcon.ShieldUserIcon, children: null };
   const intl4 = util.intl;
   obj6.children = intl4.string(util.t["2RUcaM"]);
   items1[2] = React4(Card, obj6);
-  const obj7 = { icon: _modDef15253, IconComponent: HeartIcon.HeartIcon, children: null };
+  const obj7 = { icon: _modDef15256, IconComponent: HeartIcon.HeartIcon, children: null };
   const intl5 = util.intl;
   obj7.children = intl5.string(util.t.bJoZKV);
   items1[3] = React4(Card, obj7);

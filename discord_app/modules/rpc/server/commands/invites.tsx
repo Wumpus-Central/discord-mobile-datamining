@@ -1,6 +1,6 @@
-// === Module 16434: invites ===
+// === Module 16437: invites ===
 
-// Module 16434 (invites)
+// Module 16437 (invites)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -10,7 +10,7 @@ const InstantInviteSources = fn(1071).InstantInviteSources;
 const Constants = fn(1082);
 ({ RPCCommands, RPCErrors: closure_6 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16408);
+const CONTEXT_MENU_ICON_NAMES = fn(16411);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(5878).OAuth2Scopes.DM_CHANNELS_MESSAGES_WRITE, fn(5878).OAuth2Scopes.ACTIVITIES_INVITES_WRITE];
@@ -30,7 +30,7 @@ obj3.handler = function handler(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -57,10 +57,10 @@ obj3.handler = function handler(arg0) {
                 throw rPCError1;
               } else {
                 const kind = connectedActivityLocation.kind;
-                if (tmp3(12290).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
-                  if (tmp3(12290).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
-                    if (tmp3(12290).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
-                      if (tmp3(12290).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
+                if (tmp3(12292).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
+                  if (tmp3(12292).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
+                    if (tmp3(12292).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
+                      if (tmp3(12292).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
                         const obj8 = { errorCode: constants2.NO_ELIGIBLE_ACTIVITY };
                         const rPCError2 = new tmp3(7792).RPCError(obj8, "Unsupported activity location");
                         throw rPCError2;
@@ -86,8 +86,8 @@ obj3.handler = function handler(arg0) {
                   const obj13 = { value: tmp3(9970).sendEmbeddedActivityInviteUser(obj11), done: false };
                   return obj13;
                 }
-                channel = tmp3(16435).validateOpenInviteDialog(tmp68).channel;
-                const obj5 = tmp3(16435);
+                channel = tmp3(16438).validateOpenInviteDialog(tmp68).channel;
+                const obj5 = tmp3(16438);
               }
             }
           }
@@ -107,7 +107,7 @@ obj3.handler = function handler(arg0) {
         } else {
           c2 = 0;
           connectedActivityLocation = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp61) {
         if (tmp4 === c2) {

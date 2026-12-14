@@ -1,9 +1,9 @@
-// === Module 8088: AppleNeutralIcon ===
+// === Module 8089: AppleNeutralIcon ===
 
-// Module 8088 (AppleNeutralIcon)
+// Module 8089 (AppleNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod8089 from "module_8089" /* 8089 */;
+import _mod8090 from "module_8090" /* 8090 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AppleNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8089, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8090, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

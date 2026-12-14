@@ -1,18 +1,18 @@
-// === Module 21090: AppStoreParentalRevocationScreen ===
+// === Module 21103: AppStoreParentalRevocationScreen ===
 
-// Module 21090 (AppStoreParentalRevocationScreen)
+// Module 21103 (AppStoreParentalRevocationScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import ModalScreen from "ModalScreen" /* 8047 */;
-import ModalContent from "ModalContent" /* 8049 */;
-import ModalFooter from "ModalFooter" /* 12364 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12502 */;
-import ModalActionButton from "ModalActionButton" /* 13887 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21075 */;
+import ModalScreen from "ModalScreen" /* 8048 */;
+import ModalContent from "ModalContent" /* 8050 */;
+import ModalFooter from "ModalFooter" /* 12366 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12504 */;
+import ModalActionButton from "ModalActionButton" /* 13893 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21088 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

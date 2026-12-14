@@ -1,6 +1,6 @@
-// === Module 19015: StandaloneChannelScreen ===
+// === Module 19021: StandaloneChannelScreen ===
 
-// Module 19015 (StandaloneChannelScreen)
+// Module 19021 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9091 */;

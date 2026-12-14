@@ -1,11 +1,11 @@
-// === Module 8572: MobileCodeHighlighter ===
+// === Module 8573: MobileCodeHighlighter ===
 
-// Module 8572 (MobileCodeHighlighter)
+// Module 8573 (MobileCodeHighlighter)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import SyntaxHighlighter from "SyntaxHighlighter" /* 8573 */;
-import syntaxHighlighter from "syntaxHighlighter" /* 8574 */;
-import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8575 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8577 */;
+import SyntaxHighlighter from "SyntaxHighlighter" /* 8574 */;
+import syntaxHighlighter from "syntaxHighlighter" /* 8575 */;
+import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8576 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8578 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ let closure_15 = async function _readGrammarPack() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -204,7 +204,7 @@ let closure_16 = async function _runGrammarLoad() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -325,7 +325,7 @@ let closure_20 = async function _highlightMobileCodeAsync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -383,7 +383,7 @@ let closure_20 = async function _highlightMobileCodeAsync(arg0) {
 };
 const useSyncExternalStore = fn(19).useSyncExternalStore;
 const AppState = fn(17).AppState;
-const CLASS_NAMES = fn(8573).CLASS_NAMES;
+const CLASS_NAMES = fn(8574).CLASS_NAMES;
 const mapped = CLASS_NAMES.map((item) => SyntaxHighlighter.CLASS_COLORS[item]);
 let closure_7 = [];
 const re8 = /^\s*$/;
@@ -618,5 +618,5 @@ export function highlightMessageCodeBlocks(content) {
   } else {
     return false;
   }
-  obj = enabled(8574);
+  obj = enabled(8575);
 }

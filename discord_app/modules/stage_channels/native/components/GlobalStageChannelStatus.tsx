@@ -1,6 +1,6 @@
-// === Module 14404: GlobalStageChannelStatus ===
+// === Module 14409: GlobalStageChannelStatus ===
 
-// Module 14404 (GlobalStageChannelStatus)
+// Module 14409 (GlobalStageChannelStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
@@ -8,8 +8,8 @@ import useChannelNameDefault from "useChannelName" /* 5858 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
 import StatusBarDefault from "StatusBar" /* 9940 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9965 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11642 */;
-import PushNotificationDefault from "PushNotification" /* 13415 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11649 */;
+import PushNotificationDefault from "PushNotification" /* 13421 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ class StageChannelRaiseHandAck {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -51,8 +51,8 @@ class StageChannelRaiseHandAck {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
                   const obj5 = { entryPoint: tmp3(5898).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(8039).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(8039);
+                  const result = v2(8040).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(8040);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;

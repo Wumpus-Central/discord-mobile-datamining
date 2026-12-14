@@ -1,12 +1,12 @@
-// === Module 18736: GuildsBarDragPreview ===
+// === Module 18742: GuildsBarDragPreview ===
 
-// Module 18736 (GuildsBarDragPreview)
+// Module 18742 (GuildsBarDragPreview)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import _mod5159 from "module_5159" /* 5159 */;
 import native from "native" /* 5304 */;
 import noop from "module_19" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18662 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
 
 require = fn;
 function PreviewItem(overState) {
@@ -167,7 +167,7 @@ function PreviewItem(overState) {
   const memo = noop.useMemo(() => {
     if ("convert-after" === c1) {
       if (null != c0) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "color", expanded: -0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000019329629886914913, children: 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000027356289907691358 };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "backgroundColor", expanded: "isArray", children: "AnalyticEvents" };
         items = [tmp2];
         element.children = items;
         return element;
@@ -359,7 +359,7 @@ function AnimatedItemPreview(cleanUp) {
     let obj5 = { id: null, expanded: null, color: null, name: null, childNodes: null, isDragPreview: true, hideExpandedChildren: null };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(18670), obj5);
+    let tmp22Result = tmp22(tmp4(18676), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
@@ -367,14 +367,14 @@ function AnimatedItemPreview(cleanUp) {
       tmp25 = transitionState === tmp2(5304).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(18690), obj6);
-    const tmp4Result = tmp4(18690);
+    tmp22Result = tmp22(tmp4(18696), obj6);
+    const tmp4Result = tmp4(18696);
   }
   obj4.children = tmp22Result;
   return jsx(_modDef1659.View, obj4);
 }
 let GuildsNodeType = fn(6097).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(18659).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(18665).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
 let createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ dragPreview: { position: "absolute", left: 0 }, animatedPreviewStyle: { position: "absolute" }, dragPreviewHome: { right: 0 } });
@@ -422,7 +422,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       if (null != dragSpecs) {
         if (null != overSpecs) {
           state = overSpecs.state;
-          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/images/platforms", dragRegion: 24, windowSize: 24, dropComplete: null, listInsets: "51c56027f271f175240f0fff23cdb627" };
+          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: "Button", scrollPosition: "Button", dragRegion: "Button", windowSize: "Button", dropComplete: "Button", listInsets: "Button" };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;
           let node;

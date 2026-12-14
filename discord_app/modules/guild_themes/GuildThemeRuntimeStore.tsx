@@ -5,8 +5,8 @@ import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import guildThemeSerialization from "guildThemeSerialization" /* 5114 */;
-import Powerups from "Powerups" /* 8444 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
+import Powerups from "Powerups" /* 8445 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 

@@ -1,6 +1,6 @@
-// === Module 14927: invite/GuildInvite ===
+// === Module 14930: invite/GuildInvite ===
 
-// Module 14927 (invite/GuildInvite)
+// Module 14930 (invite/GuildInvite)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -15,18 +15,18 @@ import Constants2 from "Constants" /* 5873 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8002 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8419 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8420 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
 import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9398 */;
-import _modDef12405 from "module_12405" /* 12405 */;
-import _modDef12406 from "module_12406" /* 12406 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12959 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13796 */;
-import _modDef13799 from "module_13799" /* 13799 */;
-import GuestUtilsDefault from "GuestUtils" /* 14928 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14929 */;
-import getHeaderTextForInvite from "getHeaderTextForInvite" /* 14930 */;
+import _modDef12407 from "module_12407" /* 12407 */;
+import _modDef12408 from "module_12408" /* 12408 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12961 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13802 */;
+import _modDef13805 from "module_13805" /* 13805 */;
+import GuestUtilsDefault from "GuestUtils" /* 14931 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14932 */;
+import getHeaderTextForInvite from "getHeaderTextForInvite" /* 14933 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -70,7 +70,7 @@ export function createExpiredGuildInvite(author, arg1, theme) {
     tmp6 = require;
   }
   obj.headerText = str.toUpperCase();
-  obj.titleColor = tmp6(8419).processColorOrThrow(nativeDefault.unsafe_rawColors.RED_400);
+  obj.titleColor = tmp6(8420).processColorOrThrow(nativeDefault.unsafe_rawColors.RED_400);
   if (arg1) {
     const intl4 = tmp6(1113).intl;
     let stringResult = intl4.string(tmp6(1113).t["F/OLvL"]);
@@ -93,11 +93,11 @@ export function createExpiredGuildInvite(author, arg1, theme) {
   obj.subtitle = stringResult;
   const intl5 = tmp6(1113).intl;
   obj.titleText = intl5.string(tmp6(1113).t["Jhx/ud"]);
-  const tmp6Result = tmp6(8419);
+  const tmp6Result = tmp6(8420);
   if (tmp6Result2.isThemeDark(theme)) {
-    let tmpResult2 = _modDef12405;
+    let tmpResult2 = _modDef12407;
   } else {
-    tmpResult2 = _modDef12406;
+    tmpResult2 = _modDef12408;
   }
   obj.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = tmp3.colors);
@@ -150,7 +150,7 @@ export function createDisabledGuildInvite(invite, theme) {
   obj2.helpCenterArticleURL = HelpdeskUtilsDefault.getArticleURL(constants.INVITE_DISABLED);
   obj2.guildIcon = tmp11;
   const tmpResult = HelpdeskUtilsDefault;
-  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef13799);
+  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef13805);
   let tmp17;
   if (null == tmp11) {
     let tmp18;
@@ -208,9 +208,9 @@ export function createErroredGuildInvite(code, arg1, theme) {
   obj3.titleText = title;
   const tmp5Result = RowGeneratorStyleSheet;
   if (tmp5Result2.isThemeDark(theme)) {
-    let tmpResult = _modDef12405;
+    let tmpResult = _modDef12407;
   } else {
-    tmpResult = _modDef12406;
+    tmpResult = _modDef12408;
   }
   obj3.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
   ({ thumbnailBackgroundColor: obj2.thumbnailBackgroundColor, subtitleColor: obj2.subtitleColor } = colors);

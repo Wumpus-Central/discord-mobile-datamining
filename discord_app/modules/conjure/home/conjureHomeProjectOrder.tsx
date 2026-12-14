@@ -1,6 +1,6 @@
-// === Module 14628: conjureHomeProjectOrder ===
+// === Module 14633: conjureHomeProjectOrder ===
 
-// Module 14628 (conjureHomeProjectOrder)
+// Module 14633 (conjureHomeProjectOrder)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 8804: WishlistActionCreators ===
+// === Module 8805: WishlistActionCreators ===
 
-// Module 8804 (WishlistActionCreators)
+// Module 8805 (WishlistActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -10,7 +10,7 @@ import UserProfileStore from "UserProfileStore" /* 7852 */;
 import UserStore from "UserStore" /* 1389 */;
 import BillingInfoStore from "BillingInfoStore" /* 2181 */;
 import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7752 */;
-import WishlistRecord from "WishlistRecord" /* 8798 */;
+import WishlistRecord from "WishlistRecord" /* 8799 */;
 
 require = fn;
 function extraWishlistParams() {
@@ -44,7 +44,7 @@ function maybeDispatchAdditionalActions(wishlist_items) {
     const tmpResult = StorefrontUtils;
   }
 }
-const getWishlistSkuIds = fn(8798).getWishlistSkuIds;
+const getWishlistSkuIds = fn(8799).getWishlistSkuIds;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, Endpoints: closure_11, PaymentGateways: closure_12 } = Constants);
 const size = fn(2);
@@ -114,7 +114,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -341,7 +341,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

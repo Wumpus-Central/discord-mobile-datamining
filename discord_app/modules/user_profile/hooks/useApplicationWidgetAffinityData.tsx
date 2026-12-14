@@ -1,10 +1,10 @@
-// === Module 15913: useApplicationWidgetAffinityData ===
+// === Module 15916: useApplicationWidgetAffinityData ===
 
-// Module 15913 (useApplicationWidgetAffinityData)
-import LibraryApplicationStatisticsActionCreators from "LibraryApplicationStatisticsActionCreators" /* 15915 */;
+// Module 15916 (useApplicationWidgetAffinityData)
+import LibraryApplicationStatisticsActionCreators from "LibraryApplicationStatisticsActionCreators" /* 15918 */;
 import noop from "module_19" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
-import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 15914 */;
+import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 15917 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 16739: SettingsAccountScreen ===
+// === Module 16742: SettingsAccountScreen ===
 
-// Module 16739 (SettingsAccountScreen)
+// Module 16742 (SettingsAccountScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
@@ -8,13 +8,13 @@ import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5925 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
 import MFAUtils from "MFAUtils" /* 7332 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12575 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16743 */;
-import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16744 */;
-import SettingLayoutDefault from "SettingLayout" /* 16747 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12577 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16746 */;
+import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16747 */;
+import SettingLayoutDefault from "SettingLayout" /* 16750 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16740 */;
+import WebAuthnStore from "WebAuthnStore" /* 16743 */;
 
 require = fn;
 function PasswordlessUpsell() {
@@ -26,7 +26,7 @@ function PasswordlessUpsell() {
   const obj5 = { style: { width: 70, height: 70 }, children: null };
   const obj6 = { source: null, resizeMode: "contain", style: null };
   const obj = require("useNavigation");
-  obj6.source = require("module_16741");
+  obj6.source = require("module_16744");
   obj6.style = tmp.upsellImagePasswordless;
   obj5.children = closure_10(FastImageDefault, obj6);
   items = [closure_10(View, obj5), ];
@@ -67,7 +67,7 @@ function AccountTwoFALabel() {
   first = tmp3[0];
   closure_1 = tmp5;
   let obj = first(504);
-  const isUserVerified = first(16742).useIsUserVerified();
+  const isUserVerified = first(16745).useIsUserVerified();
   const items1 = [tmp3[1], first, isUserVerified];
   const memo = noop.useMemo(() => {
     let tmp = MFAUtils.hasWebAuthn && isUserVerified && closure_1;
@@ -135,7 +135,7 @@ function AccountSecurityPage() {
   return refs(SettingLayoutDefault, { node });
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(8485).MobileUserSettings;
+const MobileUserSettings = fn(8486).MobileUserSettings;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);

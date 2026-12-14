@@ -1,6 +1,6 @@
-// === Module 10973: MessagePreviewParagraph ===
+// === Module 10980: MessagePreviewParagraph ===
 
-// Module 10973 (MessagePreviewParagraph)
+// Module 10980 (MessagePreviewParagraph)
 import Text_Text from "Text/Text" /* 5762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

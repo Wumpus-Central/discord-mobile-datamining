@@ -11,7 +11,7 @@ import TableRadioGroup from "TableRadioGroup" /* 6946 */;
 import TableRadioRow from "TableRadioRow" /* 6949 */;
 import TextInput from "TextInput" /* 6970 */;
 import TextArea from "TextArea" /* 7455 */;
-import _modDef8271 from "module_8271" /* 8271 */;
+import _modDef8272 from "module_8272" /* 8272 */;
 import ScheduleUtils from "ScheduleUtils" /* 9146 */;
 import useGuildsUserCanStartStageIn from "useGuildsUserCanStartStageIn" /* 9180 */;
 import _modDef9181 from "module_9181" /* 9181 */;
@@ -146,7 +146,7 @@ export function GuildEventEntityTypeSelection(arg0) {
     obj4.value = constants.STAGE_INSTANCE;
     const intl6 = util.intl;
     obj4.description = intl6.string(util.t.LgALpp);
-    obj4.icon = _modDef8271;
+    obj4.icon = _modDef8272;
     obj4.IconComponent = StageIcon.StageIcon;
     obj4.disabled = 0 === channelsUserCanStartStageIn.length || disabled;
     items.unshift(obj4);

@@ -1,6 +1,6 @@
-// === Module 10922: NotificationTextUtils ===
+// === Module 10929: NotificationTextUtils ===
 
-// Module 10922 (NotificationTextUtils)
+// Module 10929 (NotificationTextUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
@@ -15,14 +15,14 @@ import AgeGateUtils from "AgeGateUtils" /* 5904 */;
 import isMessageMentioned from "isMessageMentioned" /* 6551 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
 import isForwardMessage from "isForwardMessage" /* 6628 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8498 */;
-import MessageParserDefault from "MessageParser" /* 8649 */;
-import IsolateString from "IsolateString" /* 8653 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8921 */;
-import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 10924 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10925 */;
-import isChannelFocused from "isChannelFocused" /* 10926 */;
-import FocusModeUtils from "FocusModeUtils" /* 10931 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8499 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
+import IsolateString from "IsolateString" /* 8654 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8922 */;
+import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 10931 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10932 */;
+import isChannelFocused from "isChannelFocused" /* 10933 */;
+import FocusModeUtils from "FocusModeUtils" /* 10938 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import MessageRequestStore from "MessageRequestStore" /* 5430 */;
@@ -38,7 +38,7 @@ import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
 import UserStore from "UserStore" /* 1389 */;
-import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 10923 */;
+import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 10930 */;
 
 const isForwardMessageDefault = isForwardMessage;
 

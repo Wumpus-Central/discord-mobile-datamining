@@ -1,6 +1,6 @@
-// === Module 19897: OpenUserSettingsTriggerPoint ===
+// === Module 19910: OpenUserSettingsTriggerPoint ===
 
-// Module 19897 (OpenUserSettingsTriggerPoint)
+// Module 19910 (OpenUserSettingsTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5661 */;
 import Helpers from "Helpers" /* 10308 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 18024: UserSettingsDesignSystemNavigator ===
+// === Module 18030: UserSettingsDesignSystemNavigator ===
 
-// Module 18024 (UserSettingsDesignSystemNavigator)
+// Module 18030 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
@@ -11,10 +11,10 @@ import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import _mod6892 from "module_6892" /* 6892 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
 import Navigator from "Navigator" /* 7369 */;
-import ModalScreen from "ModalScreen" /* 8047 */;
-import ModalContent from "ModalContent" /* 8049 */;
-import ModalFooter from "ModalFooter" /* 12364 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15550 */;
+import ModalScreen from "ModalScreen" /* 8048 */;
+import ModalContent from "ModalContent" /* 8050 */;
+import ModalFooter from "ModalFooter" /* 12366 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -49,7 +49,7 @@ function HomeScreen(navigation) {
   });
   obj2.children = closure_7(closure_6, obj3);
   obj.children = closure_7(DemoScreen, obj2);
-  return closure_7(navigation(8047).ModalScreen, obj);
+  return closure_7(navigation(8048).ModalScreen, obj);
 }
 function SimpleScreen(arg0) {
   ({ title, description } = arg0);
@@ -135,7 +135,7 @@ function DemoNavigator(arg0) {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(6885).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18025).SparklesIcon, { size: "sm" }) });
+      return closure_1_7(closure_1_0(6885).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18031).SparklesIcon, { size: "sm" }) });
     };
     obj7.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.ICON, description: "The icon sits before the title." });

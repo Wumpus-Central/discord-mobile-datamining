@@ -1,6 +1,6 @@
-// === Module 10995: MediaPreviewRightAccessory ===
+// === Module 11002: MediaPreviewRightAccessory ===
 
-// Module 10995 (MediaPreviewRightAccessory)
+// Module 11002 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -12,16 +12,16 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6806 */;
 import EyeIcon from "EyeIcon" /* 6986 */;
 import PlayIcon from "PlayIcon" /* 7966 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8666 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8671 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8672 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8696 */;
-import ClipView from "ClipView" /* 8842 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8920 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8673 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8697 */;
+import ClipView from "ClipView" /* 8843 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
 import common_VideoDefault from "common/Video" /* 8953 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10974 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 10996 */;
-import StickerDefault from "Sticker" /* 10997 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10981 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 11003 */;
+import StickerDefault from "Sticker" /* 11004 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
@@ -281,7 +281,7 @@ createStyles = fn(5244);
 let closure_14 = createStyles.createStyles({ container: { overflow: "visible" } });
 createStyles = fn(5244);
 let obj11 = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, justifyContent: "center", alignItems: "center" };
-let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(10936).RIGHT_ACCESSORY_LEFT_MARGIN } });
+let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(10943).RIGHT_ACCESSORY_LEFT_MARGIN } });
 size = fn(2);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/MediaPreviewRightAccessory.tsx");
 

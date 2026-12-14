@@ -1,6 +1,6 @@
-// === Module 14995: useProfileSortedGames ===
+// === Module 14998: useProfileSortedGames ===
 
-// Module 14995 (useProfileSortedGames)
+// Module 14998 (useProfileSortedGames)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import noop from "module_19" /* 19 */;

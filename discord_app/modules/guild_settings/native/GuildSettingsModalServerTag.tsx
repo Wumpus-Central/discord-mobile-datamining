@@ -1,11 +1,11 @@
-// === Module 20706: GuildSettingsModalServerTag ===
+// === Module 20719: GuildSettingsModalServerTag ===
 
-// Module 20706 (GuildSettingsModalServerTag)
+// Module 20719 (GuildSettingsModalServerTag)
 import nativeDefault from "native" /* 575 */;
-import Powerups from "Powerups" /* 8444 */;
+import Powerups from "Powerups" /* 8445 */;
 import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9223 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13505 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13511 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ require = fn;
 const AppState = fn(17).AppState;
 let GuildProfileFetchStatus = fn(9221).GuildProfileFetchStatus;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const GuildTagConstants = fn(8443);
+const GuildTagConstants = fn(8444);
 ({ BADGES: closure_11, GuildTagBadgeSize: closure_12 } = GuildTagConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
@@ -61,8 +61,8 @@ export default function GuildSettingsModalServerTag(guildId) {
   closure_6 = tmp10[1];
   let guildSupportsTagsResult = null != stateFromStores;
   if (guildSupportsTagsResult) {
-    guildSupportsTagsResult = tmp2(8721).guildSupportsTags(stateFromStores);
-    const tmp2Result = tmp2(8721);
+    guildSupportsTagsResult = tmp2(8722).guildSupportsTags(stateFromStores);
+    const tmp2Result = tmp2(8722);
   }
   GuildProfileFetchStatus = guildSupportsTagsResult;
   let tag;
@@ -155,7 +155,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -245,7 +245,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         }
       }
     }
-    navigation.setOptions({ headerRight: "isArray" });
+    navigation.setOptions({ headerRight: "fileFinishedImporting" });
   }, items9);
   const items10 = [guildId, stateFromStores2];
   closure_13 = obj7.useCallback(() => {
@@ -316,7 +316,7 @@ export default function GuildSettingsModalServerTag(guildId) {
                   return GuildProfileActionCreators.getGuildProfile(guildId, true);
                 }
         };
-        return closure_13(navigation(14663), obj8);
+        return closure_13(navigation(14668), obj8);
       } else if (null == stateFromStores1) {
         return closure_13(tmp2(7409).SceneLoadingIndicator, {});
       } else {
@@ -361,7 +361,7 @@ export default function GuildSettingsModalServerTag(guildId) {
             let badgeColorSecondary = stateFromStores1.badgeColorSecondary;
             size.secondaryTintColor = badgeColorSecondary;
             ({ SIZE_16: obj16.width, SIZE_16: obj16.height } = closure_12);
-            tmp32Result = tmp32(tmp2(15394).GuildBadge, size);
+            tmp32Result = tmp32(tmp2(15397).GuildBadge, size);
           }
           const items12 = [tmp32Result, tmp29];
           obj13.children = items12;
@@ -387,17 +387,17 @@ export default function GuildSettingsModalServerTag(guildId) {
           const obj19 = { guildId, tag: null, badge: null, primaryColor: null, secondaryColor: null, isDirty: null };
           ({ tag: obj22.tag, badge: obj22.badge, badgeColorPrimary: obj22.primaryColor, badgeColorSecondary: obj22.secondaryColor } = stateFromStores1);
           obj19.isDirty = result1;
-          items14[3] = tmp32(tmp39(15391), obj19);
+          items14[3] = tmp32(tmp39(15394), obj19);
           obj15.children = items14;
           let tmp40 = obj15;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp32(tmp39(20707), obj20), tmp31Result2];
+          const items15 = [tmp32(tmp39(20720), obj20), tmp31Result2];
           obj15.children = items15;
           tmp40 = obj15;
         }
         obj14.children = closure_14(tmp2(5761).Stack, tmp40);
-        return closure_13(tmp2(8252).Form, obj14);
+        return closure_13(tmp2(8253).Form, obj14);
       }
     } else {
       return closure_13(tmp2(7409).SceneLoadingIndicator, {});

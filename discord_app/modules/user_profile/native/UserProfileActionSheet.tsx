@@ -1,6 +1,6 @@
-// === Module 15756: UserProfileActionSheet ===
+// === Module 15759: UserProfileActionSheet ===
 
-// Module 15756 (UserProfileActionSheet)
+// Module 15759 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import isChangelogUserDefault from "isChangelogUser" /* 5145 */;
@@ -8,18 +8,18 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 58
 import BottomSheetModal from "BottomSheetModal" /* 6996 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import UserActionCreators from "UserActionCreators" /* 7862 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8852 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8853 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8858 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15760 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8853 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8854 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8859 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15763 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;

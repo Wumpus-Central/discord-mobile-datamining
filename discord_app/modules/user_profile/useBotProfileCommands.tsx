@@ -1,7 +1,7 @@
-// === Module 14846: useBotProfileCommands ===
+// === Module 14849: useBotProfileCommands ===
 
-// Module 14846 (useBotProfileCommands)
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11266 */;
+// Module 14849 (useBotProfileCommands)
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11273 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

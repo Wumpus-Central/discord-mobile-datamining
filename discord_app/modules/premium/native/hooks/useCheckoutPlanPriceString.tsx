@@ -1,6 +1,6 @@
-// === Module 14227: useCheckoutPlanPriceString ===
+// === Module 14232: useCheckoutPlanPriceString ===
 
-// Module 14227 (useCheckoutPlanPriceString)
+// Module 14232 (useCheckoutPlanPriceString)
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10148 */;
 import noop from "module_19" /* 19 */;
 

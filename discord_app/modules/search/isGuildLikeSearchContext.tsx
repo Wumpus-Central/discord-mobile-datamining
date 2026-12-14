@@ -1,6 +1,6 @@
-// === Module 13334: isGuildLikeSearchContext ===
+// === Module 13340: isGuildLikeSearchContext ===
 
-// Module 13334 (isGuildLikeSearchContext)
+// Module 13340 (isGuildLikeSearchContext)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

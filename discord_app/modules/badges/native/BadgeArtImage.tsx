@@ -1,10 +1,10 @@
-// === Module 14010: BadgeArtImage ===
+// === Module 14015: BadgeArtImage ===
 
-// Module 14010 (BadgeArtImage)
+// Module 14015 (BadgeArtImage)
 import DurationsDefault from "Durations" /* 1088 */;
 import TimeUtils from "TimeUtils" /* 5455 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -53,7 +53,7 @@ function SvgArt(url) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -71,7 +71,7 @@ function SvgArt(url) {
                 closure_1 = tmp2;
                 closure_129_0 = undefined;
                 closure_129_1 = undefined;
-                items = [closure_2_0(8108).fetchText(c0), closure_2_11()];
+                items = [closure_2_0(8109).fetchText(c0), closure_2_11()];
                 c3 = 1;
                 c4 = 1;
                 const obj4 = { value: Promise.race(items), done: false };
@@ -90,7 +90,7 @@ function SvgArt(url) {
               if (closure_129_0 == null) {
                 c0 = "";
               }
-              closure_129_1 = closure_2_0(8108).parse(c0);
+              closure_129_1 = closure_2_0(8109).parse(c0);
               if (null == closure_129_1) {
                 const _Error = Error;
                 const error = new Error("svg has no content");
@@ -100,7 +100,7 @@ function SvgArt(url) {
                 const obj = { value: closure_129_1, done: true };
                 return obj;
               }
-              const obj6 = closure_2_0(8108);
+              const obj6 = closure_2_0(8109);
             }
           } catch (tmp15) {
             c4 = tmp;
@@ -165,7 +165,7 @@ function SvgArt(url) {
       let obj2 = { ast: tmp2, override: null };
       const size = { width, height };
       obj2.override = size;
-      tmp9 = jsx(url(8108).SvgAst, { ast: tmp2, override: null });
+      tmp9 = jsx(url(8109).SvgAst, { ast: tmp2, override: null });
     }
     fallback = tmp9;
   }

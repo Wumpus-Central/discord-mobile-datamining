@@ -1,6 +1,6 @@
-// === Module 8078: AppStoreAgeSignalSupport ===
+// === Module 8079: AppStoreAgeSignalSupport ===
 
-// Module 8078 (AppStoreAgeSignalSupport)
+// Module 8079 (AppStoreAgeSignalSupport)
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
 import size from "module_2" /* 2 */;

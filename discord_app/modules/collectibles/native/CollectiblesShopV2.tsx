@@ -1,25 +1,25 @@
-// === Module 18064: CollectiblesShopV2 ===
+// === Module 18070: CollectiblesShopV2 ===
 
-// Module 18064 (CollectiblesShopV2)
+// Module 18070 (CollectiblesShopV2)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8403 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8404 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
 import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9568 */;
 import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9582 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 10132 */;
-import takeWhileDefault from "takeWhile" /* 18071 */;
-import ShopCategory from "ShopCategory" /* 18075 */;
-import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18077 */;
+import takeWhileDefault from "takeWhile" /* 18077 */;
+import ShopCategory from "ShopCategory" /* 18081 */;
+import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18083 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8393 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8394 */;
 
 require = fn;
 function ImprovedLoadingCollectiblesShopInternal(arg0) {
@@ -119,7 +119,7 @@ class CollectiblesShopV2 {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const FeedBlockRecord = fn(8387).FeedBlockRecord;
+const FeedBlockRecord = fn(8388).FeedBlockRecord;
 const CollectiblesShopConstants = fn(1073);
 ({ COLLECTIBLES_SHOP_CACHE_DURATION_MS: map1, CollectiblesMobileShopScreen: closure_14, CollectibleShopTab: closure_15, SHOP_ALL_PAGE_SIZE } = CollectiblesShopConstants);
 let closure_17 = CollectiblesShopConstants.TWELVE_DAYS_COLLECTION_SKU_ID;

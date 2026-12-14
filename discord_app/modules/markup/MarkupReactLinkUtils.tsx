@@ -1,6 +1,6 @@
-// === Module 12016: MarkupReactLinkUtils ===
+// === Module 12018: MarkupReactLinkUtils ===
 
-// Module 12016 (MarkupReactLinkUtils)
+// Module 12018 (MarkupReactLinkUtils)
 import markup_MarkupParser from "markup/MarkupParser" /* 6851 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
 import size from "module_2" /* 2 */;

@@ -1,24 +1,24 @@
-// === Module 14015: BadgeDetailsSheet ===
+// === Module 14020: BadgeDetailsSheet ===
 
-// Module 14015 (BadgeDetailsSheet)
+// Module 14020 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8911 */;
-import BadgeUtils from "BadgeUtils" /* 14011 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14012 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14014 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14030 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
+import BadgeUtils from "BadgeUtils" /* 14016 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14017 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14019 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14035 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14013 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14018 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 
 const _modDef1659 = _mod1659;
 
@@ -785,7 +785,7 @@ export default function BadgeDetailsSheet(badgeId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -815,7 +815,7 @@ export default function BadgeDetailsSheet(badgeId) {
           } else {
             closure_1_6(true);
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c2 = tmp;

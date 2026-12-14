@@ -1,16 +1,16 @@
-// === Module 20235: VoicePanelDisconnectCancelButton ===
+// === Module 20248: VoicePanelDisconnectCancelButton ===
 
-// Module 20235 (VoicePanelDisconnectCancelButton)
+// Module 20248 (VoicePanelDisconnectCancelButton)
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8004 */;
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9917 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9935 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
-import StreamActionCreators from "StreamActionCreators" /* 12023 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14424 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20231 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+import StreamActionCreators from "StreamActionCreators" /* 12025 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14429 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20244 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -21,7 +21,7 @@ import VoicePanelStore from "VoicePanelStore" /* 8005 */;
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11684).VoicePanelModes;
+const VoicePanelModes = fn(11691).VoicePanelModes;
 const jsx = fn(21).jsx;
 const constants = { USER: 0, [0]: "USER", STREAM: 1, [1]: "STREAM", ACTIVITY: 2, [2]: "ACTIVITY" };
 const createStyles = fn(5244);
@@ -151,9 +151,9 @@ export default function DisconnectCancelButton(props) {
     }
   }, items4);
   if (first === constants.ACTIVITY) {
-    PhoneHangUpIcon = tmp8(13865).DoorExitIcon;
+    PhoneHangUpIcon = tmp8(13871).DoorExitIcon;
   } else if (first === constants.STREAM) {
-    PhoneHangUpIcon = tmp8(20236).ScreenXIcon;
+    PhoneHangUpIcon = tmp8(20249).ScreenXIcon;
   } else {
     PhoneHangUpIcon = tmp8(9117).PhoneHangUpIcon;
   }

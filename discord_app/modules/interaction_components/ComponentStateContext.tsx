@@ -1,22 +1,22 @@
-// === Module 8683: ComponentStateContext ===
+// === Module 8684: ComponentStateContext ===
 
-// Module 8683 (ComponentStateContext)
+// Module 8684 (ComponentStateContext)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2123 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
 import InteractionTypes from "InteractionTypes" /* 6177 */;
 import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6178 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6181 */;
-import InteractionUtils from "InteractionUtils" /* 8686 */;
+import InteractionUtils from "InteractionUtils" /* 8687 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8435 */;
+import InteractionStore from "InteractionStore" /* 8436 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8684 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8685 */;
 
 require = fn;
 function isInteractionComponent(type) {
@@ -142,7 +142,7 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8487);
+  const obj5 = channel(8488);
   const isThreadModerator = channel(7775).useIsThreadModerator(channel);
   const tmpResult = channel(7775);
   let tmp9 = !stateFromStores;

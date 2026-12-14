@@ -1,19 +1,19 @@
-// === Module 20068: ActivityPanelController ===
+// === Module 20081: ActivityPanelController ===
 
-// Module 20068 (ActivityPanelController)
+// Module 20081 (ActivityPanelController)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import DeviceOrientation from "DeviceOrientation" /* 8983 */;
 import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9970 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14338 */;
-import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20069 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14343 */;
+import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20082 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import AppFreezeStore from "AppFreezeStore" /* 8944 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14389 */;
+import AppFreezeStore from "AppFreezeStore" /* 8945 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14394 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 
@@ -356,6 +356,6 @@ export default function ActivityPanelController(children) {
     }
   }, items1);
   let obj = mode(504);
-  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20072)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children.children}</BaseActivityPanelController>;
+  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20085)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children.children}</BaseActivityPanelController>;
 };
 export { BaseActivityPanelController };

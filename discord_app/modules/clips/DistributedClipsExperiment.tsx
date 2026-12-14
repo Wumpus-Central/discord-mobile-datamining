@@ -1,6 +1,6 @@
-// === Module 16024: DistributedClipsExperiment ===
+// === Module 16027: DistributedClipsExperiment ===
 
-// Module 16024 (DistributedClipsExperiment)
+// Module 16027 (DistributedClipsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

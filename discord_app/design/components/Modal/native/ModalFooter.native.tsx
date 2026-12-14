@@ -1,6 +1,6 @@
-// === Module 12364: ModalFooter ===
+// === Module 12366: ModalFooter ===
 
-// Module 12364 (ModalFooter)
+// Module 12366 (ModalFooter)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
 import noop from "module_19" /* 19 */;

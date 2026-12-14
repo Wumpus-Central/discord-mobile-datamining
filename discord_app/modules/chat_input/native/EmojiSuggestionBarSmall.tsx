@@ -1,11 +1,11 @@
-// === Module 13454: EmojiSuggestionBarSmall ===
+// === Module 13460: EmojiSuggestionBarSmall ===
 
-// Module 13454 (EmojiSuggestionBarSmall)
+// Module 13460 (EmojiSuggestionBarSmall)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11131 */;
-import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11153 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13435 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11138 */;
+import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11160 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13441 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -74,7 +74,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
   });
 }
 const jsx = fn(21).jsx;
-const sum = fn(11113).IMAGE_SIZE + 2 * nativeDefault.space.PX_8 + 2;
+const sum = fn(11120).IMAGE_SIZE + 2 * nativeDefault.space.PX_8 + 2;
 const hasOwnProperty = sum;
 let closure_6 = sum + nativeDefault.space.PX_8;
 const createStyles = fn(5244);

@@ -1,6 +1,6 @@
-// === Module 13084: useClickOnHomeActivityOpensAppDetails ===
+// === Module 13086: useClickOnHomeActivityOpensAppDetails ===
 
-// Module 13084 (useClickOnHomeActivityOpensAppDetails)
+// Module 13086 (useClickOnHomeActivityOpensAppDetails)
 import UserSettings from "UserSettings" /* 5068 */;
 import size from "module_2" /* 2 */;
 

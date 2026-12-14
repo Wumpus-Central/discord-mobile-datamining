@@ -1,6 +1,6 @@
-// === Module 15029: UserProfileWidgetReorderList ===
+// === Module 15032: UserProfileWidgetReorderList ===
 
-// Module 15029 (UserProfileWidgetReorderList)
+// Module 15032 (UserProfileWidgetReorderList)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
@@ -9,7 +9,7 @@ import timing_timing from "timing/timing" /* 5788 */;
 import timingPresets from "timingPresets" /* 6696 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import useStableCallbackDefault from "useStableCallback" /* 7345 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15027 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15030 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

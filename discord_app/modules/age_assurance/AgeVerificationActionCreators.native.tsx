@@ -1,14 +1,14 @@
-// === Module 8039: AgeVerificationActionCreators ===
+// === Module 8040: AgeVerificationActionCreators ===
 
-// Module 8039 (AgeVerificationActionCreators)
+// Module 8040 (AgeVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8244 */;
-import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8245 */;
-import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8246 */;
+import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8245 */;
+import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8246 */;
+import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8247 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -177,7 +177,7 @@ function showManualReviewFallbackModal(AUTOMATED_UNDERAGE_APPEALS, arg1) {
 }
 const AgeVerificationConstants = fn(5897);
 ({ AGE_VERIFICATION_MODAL_KEY: hasOwnProperty, AGE_VERIFICATION_GET_STARTED_MODAL_KEY: closure_6, AGE_VERIFICATION_QUEST_UNSUPPORTED_ALERT_KEY: metroImportDefault, MANUAL_REVIEW_DECIDED_TEEN_ALERT_KEY: closure_8, MANUAL_REVIEW_FALLBACK_ALERT_KEY: closure_9, MANUAL_REVIEW_PENDING_ALERT_KEY: closure_10, VerificationVendorName: closure_11 } = AgeVerificationConstants);
-let closure_12 = fn(8040).AGE_VERIFICATION_INCODE_PATH;
+let closure_12 = fn(8041).AGE_VERIFICATION_INCODE_PATH;
 const NativePermissionTypes = fn(6582).NativePermissionTypes;
 const SafetyToastType = fn(8010).SafetyToastType;
 const jsx = fn(21).jsx;
@@ -236,7 +236,7 @@ export default {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -254,7 +254,7 @@ export default {
                   entryPoint = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj5 = { value: entryPoint(8069).shouldShowManualReviewFallback(entryPoint), done: false };
+                  const obj5 = { value: entryPoint(8070).shouldShowManualReviewFallback(entryPoint), done: false };
                   return obj5;
                 }
               } else if (arg0 === 1) {

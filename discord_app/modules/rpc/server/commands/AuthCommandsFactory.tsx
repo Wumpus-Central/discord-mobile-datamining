@@ -1,16 +1,16 @@
-// === Module 16477: AuthCommandsFactory ===
+// === Module 16480: AuthCommandsFactory ===
 
-// Module 16477 (AuthCommandsFactory)
+// Module 16480 (AuthCommandsFactory)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16426 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16429 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 import UserStore from "UserStore" /* 1389 */;
-import LeakyBucket from "LeakyBucket" /* 14361 */;
+import LeakyBucket from "LeakyBucket" /* 14366 */;
 
 const require = globalThis.__r;
 
@@ -36,7 +36,7 @@ let closure_18 = async function _authorizeWithPrompt(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -376,7 +376,7 @@ let closure_20 = async function _authenticate(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -817,7 +817,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             const tmp36 = new closure_1(7791)(obj3, "Already authing");
             throw tmp36;
           } else {
-            let result = socket(16426).validateSocketFrameVisible(socket);
+            let result = socket(16429).validateSocketFrameVisible(socket);
             socket.authorization.authing = true;
             if ("token" === args.response_type) {
               socket.authorization.authing = false;
@@ -904,7 +904,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               }
               scope = args.scope;
             }
-            let obj = socket(16426);
+            let obj = socket(16429);
           }
         }
       }

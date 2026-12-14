@@ -1,6 +1,6 @@
-// === Module 15944: UserProfilePrivacyNotice ===
+// === Module 15947: UserProfilePrivacyNotice ===
 
-// Module 15944 (UserProfilePrivacyNotice)
+// Module 15947 (UserProfilePrivacyNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
@@ -10,7 +10,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
 import Pressables from "Pressables" /* 6866 */;
 import XSmallIcon from "XSmallIcon" /* 6941 */;
-import useUserIsTeen from "useUserIsTeen" /* 8344 */;
+import useUserIsTeen from "useUserIsTeen" /* 8345 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

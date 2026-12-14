@@ -1,11 +1,11 @@
-// === Module 18561: useGuildActionRows ===
+// === Module 18567: useGuildActionRows ===
 
-// Module 18561 (useGuildActionRows)
+// Module 18567 (useGuildActionRows)
 import useIsNewMemberDefault from "useIsNewMember" /* 7767 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11951 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13371 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13535 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18516 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11953 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13377 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13541 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18522 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
 

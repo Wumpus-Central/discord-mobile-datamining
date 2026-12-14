@@ -1,6 +1,6 @@
-// === Module 20543: StageChannelRequestToSpeakMessageManager ===
+// === Module 20556: StageChannelRequestToSpeakMessageManager ===
 
-// Module 20543 (StageChannelRequestToSpeakMessageManager)
+// Module 20556 (StageChannelRequestToSpeakMessageManager)
 import MessageTypes from "MessageTypes" /* 1087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -32,8 +32,8 @@ StageChannelRequestToSpeakMessageManager.prototype["handleVoiceStateUpdates"] = 
               if (null != requestToSpeakTimestamp) {
                 user = user.getUser(userId);
                 if (null != user) {
-                  const result = userId(20544).sendStageRequestToSpeakEphemeralMessage(channelId, user, requestToSpeakTimestamp);
-                  const tmp11Result = userId(20544);
+                  const result = userId(20557).sendStageRequestToSpeakEphemeralMessage(channelId, user, requestToSpeakTimestamp);
+                  const tmp11Result = userId(20557);
                 }
               } else {
                 messages = messages.getMessages(channelId);

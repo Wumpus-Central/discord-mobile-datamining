@@ -1,18 +1,18 @@
-// === Module 18114: CollectiblesShopViewAllCategoryItems ===
+// === Module 18120: CollectiblesShopViewAllCategoryItems ===
 
-// Module 18114 (CollectiblesShopViewAllCategoryItems)
+// Module 18120 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import springPresets from "springPresets" /* 5779 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8403 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8404 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8779 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8780 */;
 import IAPStore from "IAPStore" /* 6040 */;
 
 require = fn;
@@ -220,7 +220,7 @@ function CategoryItemsBySku(categorySkuId) {
   if (category != null) {
     logoUrl = category.logoUrl;
   }
-  const obj8 = { logoUrl, buttonColor: "t", categoryName: null };
+  const obj8 = { logoUrl, buttonColor: "t", categoryName: -1 };
   let name;
   if (category != null) {
     name = category.name;

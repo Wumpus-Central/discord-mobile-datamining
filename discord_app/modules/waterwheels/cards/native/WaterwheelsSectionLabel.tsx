@@ -1,6 +1,6 @@
-// === Module 18590: WaterwheelsSectionLabel ===
+// === Module 18596: WaterwheelsSectionLabel ===
 
-// Module 18590 (WaterwheelsSectionLabel)
+// Module 18596 (WaterwheelsSectionLabel)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;

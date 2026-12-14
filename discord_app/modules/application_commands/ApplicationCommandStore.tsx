@@ -1,12 +1,12 @@
-// === Module 8307: ApplicationCommandStore ===
+// === Module 8308: ApplicationCommandStore ===
 
-// Module 8307 (ApplicationCommandStore)
+// Module 8308 (ApplicationCommandStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 
 require = fn;
@@ -14,12 +14,12 @@ function handleInit() {
   closure_5 = {};
   return true;
 }
-function getOrCreateChannelState(channelId) {
-  if (!(channelId in dependencyMap)) {
+function getOrCreateChannelState(arg0) {
+  if (!(arg0 in dependencyMap)) {
     const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
-    dependencyMap[channelId] = obj;
+    dependencyMap[arg0] = obj;
   }
-  return dependencyMap[channelId];
+  return dependencyMap[arg0];
 }
 function handleSetActiveCommand(arg0) {
   ({ channelId, command, initialValues, source, commandOrigin } = arg0);
@@ -177,12 +177,12 @@ prototype["initialize"] = function initialize() {
     }
   });
 };
-prototype["getActiveCommand"] = function getActiveCommand(channelId) {
-  if (!(channelId in dependencyMap)) {
+prototype["getActiveCommand"] = function getActiveCommand(id) {
+  if (!(id in dependencyMap)) {
     const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
-    dependencyMap[channelId] = obj;
+    dependencyMap[id] = obj;
   }
-  return dependencyMap[channelId].activeCommand;
+  return dependencyMap[id].activeCommand;
 };
 prototype["getActiveCommandSection"] = function getActiveCommandSection(id) {
   if (!(id in dependencyMap)) {

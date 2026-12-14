@@ -1,6 +1,6 @@
-// === Module 12863: useCheckpointCharacterTextureManager ===
+// === Module 12865: useCheckpointCharacterTextureManager ===
 
-// Module 12863 (useCheckpointCharacterTextureManager)
+// Module 12865 (useCheckpointCharacterTextureManager)
 import DataBindByName from "DataBindByName" /* 5313 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ let closure_5 = async function _loadImage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

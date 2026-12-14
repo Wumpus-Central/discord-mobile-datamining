@@ -1,9 +1,9 @@
-// === Module 19513: useConjureActivityLine ===
+// === Module 19526: useConjureActivityLine ===
 
-// Module 19513 (useConjureActivityLine)
+// Module 19526 (useConjureActivityLine)
 import conjureChatTurns from "conjureChatTurns" /* 7808 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 19278 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19297 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 19285 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19305 */;
 import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 
 const require = globalThis.__r;

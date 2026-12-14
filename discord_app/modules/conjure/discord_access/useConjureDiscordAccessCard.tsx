@@ -1,6 +1,6 @@
-// === Module 19467: useConjureDiscordAccessCard ===
+// === Module 19479: useConjureDiscordAccessCard ===
 
-// Module 19467 (useConjureDiscordAccessCard)
+// Module 19479 (useConjureDiscordAccessCard)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import shared from "shared" /* 5251 */;
@@ -117,7 +117,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

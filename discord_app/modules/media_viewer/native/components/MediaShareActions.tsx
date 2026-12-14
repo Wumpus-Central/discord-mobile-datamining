@@ -15,14 +15,14 @@ import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import ActionSheet from "ActionSheet" /* 7709 */;
 import ActionSheetRow from "ActionSheetRow" /* 7711 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8916 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8920 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8917 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
 import showShareActionSheet from "showShareActionSheet" /* 9014 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 9023 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9085 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11622 */;
-import ShareIcon from "ShareIcon" /* 12891 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 14755 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11629 */;
+import ShareIcon from "ShareIcon" /* 12893 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 14760 */;
 import noop from "module_19" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 8986 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -124,7 +124,7 @@ function useMediaShareActions(source) {
       if ("embed" !== source.accessoryType) {
         const attachmentId = source.attachmentId;
         if (null != attachmentId) {
-          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "id" };
+          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "destructive" };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
           obj4.onlyAttachmentIds = items;
@@ -132,7 +132,7 @@ function useMediaShareActions(source) {
           ForwardModalUtils.openForwardModal(obj3);
         }
       } else {
-        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "id" };
+        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "destructive" };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];
         obj7.onlyEmbedIndices = items1;
@@ -162,7 +162,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12105, dependencyMap.paths), closure_11, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12107, dependencyMap.paths), closure_11, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;

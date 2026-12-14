@@ -1,6 +1,6 @@
-// === Module 8035: GuildTemplateTooltipActionCreators ===
+// === Module 8036: GuildTemplateTooltipActionCreators ===
 
-// Module 8035 (GuildTemplateTooltipActionCreators)
+// Module 8036 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -23,7 +23,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -55,7 +55,7 @@ export default {
             return obj;
           }
           guildId = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp7) {
           guildId = tmp;
           throw tmp7;

@@ -1,6 +1,6 @@
-// === Module 12023: StreamActionCreators ===
+// === Module 12025: StreamActionCreators ===
 
-// Module 12023 (StreamActionCreators)
+// Module 12025 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -12,12 +12,12 @@ import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12026 */;
-import transitionToStreamDefault from "transitionToStream" /* 12052 */;
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12028 */;
+import transitionToStreamDefault from "transitionToStream" /* 12054 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12024 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12025 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12026 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12027 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -99,7 +99,7 @@ let closure_20 = async function _fetchStreamPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -369,7 +369,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(12052)(closure_1_1);
+          closure_1(12054)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

@@ -1,8 +1,8 @@
-// === Module 15972: AddToWishlistGrid ===
+// === Module 15975: AddToWishlistGrid ===
 
-// Module 15972 (AddToWishlistGrid)
-import WishlistAnalyticsContext from "WishlistAnalyticsContext" /* 15971 */;
-import AddToWishlistItemCardDefault from "AddToWishlistItemCard" /* 15973 */;
+// Module 15975 (AddToWishlistGrid)
+import WishlistAnalyticsContext from "WishlistAnalyticsContext" /* 15974 */;
+import AddToWishlistItemCardDefault from "AddToWishlistItemCard" /* 15976 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

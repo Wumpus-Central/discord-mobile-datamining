@@ -3,7 +3,7 @@
 // Module 8997 (ICYMIUtils)
 import util from "util" /* 1113 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
 import ICYMITypes from "ICYMITypes" /* 8991 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
 import generateHydrationId from "generateHydrationId" /* 9005 */;
@@ -27,7 +27,7 @@ let closure_12 = async function _hydrateItems(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -109,7 +109,7 @@ let closure_12 = async function _hydrateItems(arg0) {
         return obj;
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp17) {
       c4 = tmp;
       throw tmp17;

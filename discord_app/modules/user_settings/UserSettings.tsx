@@ -7,7 +7,7 @@ import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8340 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8341 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
 import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5069 */;
 

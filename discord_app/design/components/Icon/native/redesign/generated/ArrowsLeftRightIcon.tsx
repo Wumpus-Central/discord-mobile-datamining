@@ -1,9 +1,9 @@
-// === Module 20455: ArrowsLeftRightIcon ===
+// === Module 20468: ArrowsLeftRightIcon ===
 
-// Module 20455 (ArrowsLeftRightIcon)
+// Module 20468 (ArrowsLeftRightIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod20456 from "module_20456" /* 20456 */;
+import _mod20469 from "module_20469" /* 20469 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ArrowsLeftRightIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20456, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20469, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

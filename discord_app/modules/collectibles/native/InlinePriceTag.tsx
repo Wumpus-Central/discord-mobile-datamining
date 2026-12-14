@@ -1,6 +1,6 @@
-// === Module 14856: InlinePriceTag ===
+// === Module 14859: InlinePriceTag ===
 
-// Module 14856 (InlinePriceTag)
+// Module 14859 (InlinePriceTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,17 +8,17 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
-import useCurrentUser from "useCurrentUser" /* 8734 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
-import OrbsIcon from "OrbsIcon" /* 8768 */;
-import TagIcon from "TagIcon" /* 8874 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
+import useCurrentUser from "useCurrentUser" /* 8735 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
+import OrbsIcon from "OrbsIcon" /* 8769 */;
+import TagIcon from "TagIcon" /* 8875 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
 import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9555 */;
 import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9566 */;
 import useProductDisableState from "useProductDisableState" /* 9573 */;
-import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14857 */;
+import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14860 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6040 */;
 

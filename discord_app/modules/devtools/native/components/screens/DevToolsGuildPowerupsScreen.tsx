@@ -1,6 +1,6 @@
-// === Module 17911: DevToolsGuildPowerupsScreen ===
+// === Module 17917: DevToolsGuildPowerupsScreen ===
 
-// Module 17911 (DevToolsGuildPowerupsScreen)
+// Module 17917 (DevToolsGuildPowerupsScreen)
 import nativeDefault from "native" /* 575 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -8,12 +8,12 @@ import _modDef2175 from "module_2175" /* 2175 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import TableSwitchRow from "TableSwitchRow" /* 7712 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13520 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17814 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13526 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17819 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13589 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13595 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
@@ -39,7 +39,7 @@ let closure_21 = async function _setWarningBoosts(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -83,7 +83,7 @@ let closure_21 = async function _setWarningBoosts(arg0) {
         const obj = closure_132_0(closure_132_2[14]);
         const guildBoostEntitlements = closure_132_0(closure_132_2[15]).fetchGuildBoostEntitlements(closure_131_0, true);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp20) {
       c6 = tmp;
@@ -102,7 +102,7 @@ let closure_22 = async function _sendPowerupsSystemMessage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -132,7 +132,7 @@ let closure_22 = async function _sendPowerupsSystemMessage(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -164,7 +164,7 @@ function GuildDCSwitchRow(dc) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const DevToolsGuildPowerupsConstants = fn(17912);
+const DevToolsGuildPowerupsConstants = fn(17918);
 ({ GUILD_DCS: closure_11, SERVER_TAG_GUILD_DCS: closure_12, USER_DCS: map1, getGuildDCString: closure_14, getUserDCString: closure_15 } = DevToolsGuildPowerupsConstants);
 const Endpoints = fn(1071).Endpoints;
 const jsxProd = fn(21);

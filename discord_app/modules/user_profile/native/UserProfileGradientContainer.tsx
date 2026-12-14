@@ -1,8 +1,8 @@
-// === Module 14818: UserProfileGradientContainer ===
+// === Module 14821: UserProfileGradientContainer ===
 
-// Module 14818 (UserProfileGradientContainer)
+// Module 14821 (UserProfileGradientContainer)
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useUserProfileGradientColors from "useUserProfileGradientColors" /* 14819 */;
+import useUserProfileGradientColors from "useUserProfileGradientColors" /* 14822 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

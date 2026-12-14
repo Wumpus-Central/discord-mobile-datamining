@@ -1,16 +1,16 @@
-// === Module 13561: useGuildPowerupOnActivate ===
+// === Module 13567: useGuildPowerupOnActivate ===
 
-// Module 13561 (useGuildPowerupOnActivate)
+// Module 13567 (useGuildPowerupOnActivate)
 import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8514 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8515 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8515 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8516 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8525);
+const GuildPowerupsConstants = fn(8526);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");

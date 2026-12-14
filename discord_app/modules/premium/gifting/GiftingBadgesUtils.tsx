@@ -3,14 +3,14 @@
 // Module 10505 (GiftingBadgesUtils)
 import util from "util" /* 1113 */;
 import _modDef2977 from "module_2977" /* 2977 */;
-import BadgeId from "BadgeId" /* 8791 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8911 */;
+import BadgeId from "BadgeId" /* 8792 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_5 = fn(8906).getSingleRequirementThreshold;
+let closure_5 = fn(8907).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 

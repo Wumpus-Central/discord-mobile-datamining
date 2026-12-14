@@ -1,6 +1,6 @@
-// === Module 12269: AppLauncherUtils ===
+// === Module 12271: AppLauncherUtils ===
 
-// Module 12269 (AppLauncherUtils)
+// Module 12271 (AppLauncherUtils)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -8,15 +8,15 @@ import Server from "Server" /* 2123 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12240 */;
-import getPlatformDefault from "getPlatform" /* 12271 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12273 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
+import getPlatformDefault from "getPlatform" /* 12273 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12275 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import AppLauncherStore from "AppLauncherStore" /* 12270 */;
+import AppLauncherStore from "AppLauncherStore" /* 12272 */;
 
 const require = globalThis.__r;
 
@@ -169,7 +169,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -237,7 +237,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp39) {
         commandTargetId = tmp39;

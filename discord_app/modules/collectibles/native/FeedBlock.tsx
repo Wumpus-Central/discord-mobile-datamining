@@ -1,13 +1,13 @@
-// === Module 18097: FeedBlock ===
+// === Module 18103: FeedBlock ===
 
-// Module 18097 (FeedBlock)
+// Module 18103 (FeedBlock)
 import initializeDefault from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
-import uniqByDefault from "uniqBy" /* 15685 */;
+import uniqByDefault from "uniqBy" /* 15688 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
@@ -50,9 +50,9 @@ export default function _default(screen) {
   const stateFromStores = screen(504).useStateFromStores(items, () => screen(closure_2[10]).isThemeDark(memo.theme));
   let obj2 = screen(504);
   const isInImprovedMobileShopLoading = screen(9568).useIsInImprovedMobileShopLoading();
-  const tmp5 = isInImprovedMobileShopLoading(18088)();
+  const tmp5 = isInImprovedMobileShopLoading(18094)();
   dependencyMap = tmp5;
-  let tmp6 = isInImprovedMobileShopLoading(18069)(feedBlock);
+  let tmp6 = isInImprovedMobileShopLoading(18075)(feedBlock);
   const shownSkuIds = tmp6.shownSkuIds;
   ({ resolvedSkuIds, isPersonalized } = tmp6);
   if (!isInImprovedMobileShopLoading) {
@@ -108,15 +108,15 @@ export default function _default(screen) {
     return found;
   }, items4);
   const tmp4Result = isInImprovedMobileShopLoading(10132);
-  const tmpResult4 = screen(17173);
-  const filteredAndSortedProducts = tmpResult4.useFilteredAndSortedProducts({ products: memo2, maxProducts: screen(18069).MAX_FEED_PRODUCTS, screen });
-  let obj4 = { products: memo2, maxProducts: screen(18069).MAX_FEED_PRODUCTS, screen };
+  const tmpResult4 = screen(17178);
+  const filteredAndSortedProducts = tmpResult4.useFilteredAndSortedProducts({ products: memo2, maxProducts: screen(18075).MAX_FEED_PRODUCTS, screen });
+  let obj4 = { products: memo2, maxProducts: screen(18075).MAX_FEED_PRODUCTS, screen };
   const items5 = [collectiblesShopProducts];
   const stateFromStores1 = screen(504).useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
   const tmpResult5 = screen(504);
   analyticsLocations = isInImprovedMobileShopLoading(7667)(tmp4(7694).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
   const tmp4Result3 = isInImprovedMobileShopLoading(7667);
-  closure_9 = screen(8750).useCollectiblesAnalyticsContext();
+  closure_9 = screen(8751).useCollectiblesAnalyticsContext();
   const intl = tmp(1113).intl;
   const string = intl.string;
   const t = tmp(1113).t;
@@ -187,12 +187,12 @@ export default function _default(screen) {
   obj7.children = items7;
   const items8 = [closure_10(resolvedSkuIds, obj7), , ];
   const obj11 = { products: filteredAndSortedProducts, loadingCardsNum: null, preferVCPrice: null, accessibilityLabel: null, disableBundleStaticBackground: null };
-  const tmpResult6 = screen(8750);
-  obj11.loadingCardsNum = screen(18069).MAX_FEED_PRODUCTS;
+  const tmpResult6 = screen(8751);
+  obj11.loadingCardsNum = screen(18075).MAX_FEED_PRODUCTS;
   obj11.preferVCPrice = preferVCPrice;
   obj11.accessibilityLabel = stringResult;
   obj11.disableBundleStaticBackground = disableBundleStaticBackground;
-  items8[1] = closure_9(isInImprovedMobileShopLoading(18092), obj11);
+  items8[1] = closure_9(isInImprovedMobileShopLoading(18098), obj11);
   const obj12 = { style: feedFooterOrbImage.feedFooter, children: null };
   const obj13 = { variant: "heading-lg/semibold", accessibilityRole: "header", children: null };
   const intl4 = tmp(1113).intl;
@@ -233,20 +233,20 @@ export default function _default(screen) {
   items9[1] = closure_9(screen(5776).Button, obj14);
   if (screen === loadedGoogleSkuIds.ORBS) {
     obj = { source: null, enableAnimation: null, resizeMode: "contain", style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-    const obj15 = { uri: tmp4(stateFromStores1 ? 18099 : 18100) };
+    const obj15 = { uri: tmp4(stateFromStores1 ? 18105 : 18106) };
     obj.source = obj15;
     obj.enableAnimation = !stateFromStores1;
     feedFooterOrbImage = feedFooterOrbImage.feedFooterOrbImage;
     obj.style = feedFooterOrbImage;
-    const tmp25 = stateFromStores1 ? 18099 : 18100;
+    const tmp25 = stateFromStores1 ? 18105 : 18106;
   } else {
     const obj16 = { source: null, style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
     if (stateFromStores) {
-      obj16.source = tmp(18101);
+      obj16.source = tmp(18107);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       let tmp24 = obj16;
     } else {
-      obj16.source = tmp(18102);
+      obj16.source = tmp(18108);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       tmp24 = obj16;
     }
@@ -257,5 +257,5 @@ export default function _default(screen) {
     obj5.children = closure_10(tmp19, obj6);
     return tmp17(tmp(7667).AnalyticsLocationProvider, obj5);
   }
-  const tmp4Result4 = isInImprovedMobileShopLoading(18092);
+  const tmp4Result4 = isInImprovedMobileShopLoading(18098);
 };

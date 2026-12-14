@@ -1,13 +1,13 @@
-// === Module 20147: VoicePanelConsoleFacepile ===
+// === Module 20160: VoicePanelConsoleFacepile ===
 
-// Module 20147 (VoicePanelConsoleFacepile)
+// Module 20160 (VoicePanelConsoleFacepile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import NativeViewDefault from "NativeView" /* 6711 */;
-import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14505 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14676 */;
+import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14510 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14681 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 11717: useSafeAreaBottomKeyboardInfoController ===
+// === Module 11724: useSafeAreaBottomKeyboardInfoController ===
 
-// Module 11717 (useSafeAreaBottomKeyboardInfoController)
+// Module 11724 (useSafeAreaBottomKeyboardInfoController)
 import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1646 */;
 import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2023 */;
 import noop from "module_19" /* 19 */;

@@ -1,19 +1,19 @@
-// === Module 15378: ShareAccountSwitcher ===
+// === Module 15381: ShareAccountSwitcher ===
 
-// Module 15378 (ShareAccountSwitcher)
+// Module 15381 (ShareAccountSwitcher)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13426 */;
-import ShareUtils from "ShareUtils" /* 15374 */;
+import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13432 */;
+import ShareUtils from "ShareUtils" /* 15377 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13422).MultiAccountTokenStatus;
-let closure_7 = fn(15319).SHARE_ACCOUNT_SWITCHER_KEY;
-let closure_8 = fn(13423).MultiAccountSwitchLocation;
+const MultiAccountTokenStatus = fn(13428).MultiAccountTokenStatus;
+let closure_7 = fn(15322).SHARE_ACCOUNT_SWITCHER_KEY;
+let closure_8 = fn(13429).MultiAccountSwitchLocation;
 const jsx = fn(21).jsx;
 const createStyles = fn(5244);
 let obj2 = { list: { paddingBottom: nativeDefault.space.PX_8 } };
@@ -23,8 +23,8 @@ const result = size.fileFinishedImporting("modules/share/native/ShareAccountSwit
 
 export default function ShareAccountSwitcher() {
   const tmp = closure_10();
-  const multiAccountUsers = stateFromStores(15371).useMultiAccountUsers().multiAccountUsers;
-  let obj = stateFromStores(15371);
+  const multiAccountUsers = stateFromStores(15374).useMultiAccountUsers().multiAccountUsers;
+  let obj = stateFromStores(15374);
   items = [AuthenticationStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => id.getId());
   const items1 = [stateFromStores];

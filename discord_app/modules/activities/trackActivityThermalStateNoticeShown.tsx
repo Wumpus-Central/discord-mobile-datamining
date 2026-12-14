@@ -1,6 +1,6 @@
-// === Module 20106: trackActivityThermalStateNoticeShown ===
+// === Module 20119: trackActivityThermalStateNoticeShown ===
 
-// Module 20106 (trackActivityThermalStateNoticeShown)
+// Module 20119 (trackActivityThermalStateNoticeShown)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

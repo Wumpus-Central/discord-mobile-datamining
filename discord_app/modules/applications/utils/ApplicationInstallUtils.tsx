@@ -1,8 +1,8 @@
-// === Module 12273: ApplicationInstallUtils ===
+// === Module 12275: ApplicationInstallUtils ===
 
-// Module 12273 (ApplicationInstallUtils)
+// Module 12275 (ApplicationInstallUtils)
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12274 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12276 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
 
 require = fn;

@@ -1,16 +1,16 @@
-// === Module 13196: AppLauncherViewAllScreen ===
+// === Module 13202: AppLauncherViewAllScreen ===
 
-// Module 13196 (AppLauncherViewAllScreen)
+// Module 13202 (AppLauncherViewAllScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6889 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
-import AppLauncherContext from "AppLauncherContext" /* 12239 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13036 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 13125 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import AppLauncherContext from "AppLauncherContext" /* 12241 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13038 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13129 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ let obj3 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOA
 obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", height: 24, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingHorizontal: DEFAULT_CONTENT_PADDING, marginBottom: 12 };
 let obj4 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", height: 24, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingHorizontal: DEFAULT_CONTENT_PADDING, marginBottom: 12 };
 obj2.list = { paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: nativeDefault.space.PX_4 };
-let size = { width: fn(13125).BACK_BUTTON_SIZE, height: fn(13125).BACK_BUTTON_SIZE, alignItems: "center", justifyContent: "center" };
+let size = { width: fn(13129).BACK_BUTTON_SIZE, height: fn(13129).BACK_BUTTON_SIZE, alignItems: "center", justifyContent: "center" };
 obj2.backButton = size;
 let closure_10 = createStyles.createStyles(obj2);
 size = fn(2);

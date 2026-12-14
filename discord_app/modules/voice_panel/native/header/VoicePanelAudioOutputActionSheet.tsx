@@ -9,7 +9,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import NativeViewDefault from "NativeView" /* 6711 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import useOnConnectToConsole from "useOnConnectToConsole" /* 14675 */;
+import useOnConnectToConsole from "useOnConnectToConsole" /* 14680 */;
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import AudioManagerStore from "AudioManagerStore" /* 9306 */;
@@ -68,8 +68,8 @@ function VoicePanelAudioConsoleSection(channel) {
   channel = channel.channel;
   let arr;
   let awaitingRemoteSessionInfo;
-  arr = arr(14505)();
-  dependencyMap = arr(14400)();
+  arr = arr(14510)();
+  dependencyMap = arr(14405)();
   let tmp = closure_13();
   items = [awaitingRemoteSessionInfo];
   const stateFromStores = channel(563).useStateFromStores(items, () => awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo());

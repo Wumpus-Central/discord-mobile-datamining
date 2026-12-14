@@ -1,9 +1,9 @@
-// === Module 11697: isSelectedFromHomeChannel ===
+// === Module 11704: isSelectedFromHomeChannel ===
 
-// Module 11697 (isSelectedFromHomeChannel)
+// Module 11704 (isSelectedFromHomeChannel)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 21093: LocalMessageCacheStatsManager ===
+// === Module 21106: LocalMessageCacheStatsManager ===
 
-// Module 21093 (LocalMessageCacheStatsManager)
+// Module 21106 (LocalMessageCacheStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import MessageCacheStatsDefault from "MessageCacheStats" /* 9772 */;
 import Constants from "Constants" /* 1071 */;

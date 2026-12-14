@@ -1,7 +1,7 @@
-// === Module 18843: VoicePanelMaxCapacityAlert ===
+// === Module 18849: VoicePanelMaxCapacityAlert ===
 
-// Module 18843 (VoicePanelMaxCapacityAlert)
-import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 18841 */;
+// Module 18849 (VoicePanelMaxCapacityAlert)
+import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 18847 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 

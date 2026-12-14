@@ -1,6 +1,6 @@
-// === Module 13880: ChannelTabRoutes ===
+// === Module 13886: ChannelTabRoutes ===
 
-// Module 13880 (ChannelTabRoutes)
+// Module 13886 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import util from "util" /* 1113 */;

@@ -1,6 +1,6 @@
-// === Module 12885: CheckpointPressable ===
+// === Module 12887: CheckpointPressable ===
 
-// Module 12885 (CheckpointPressable)
+// Module 12887 (CheckpointPressable)
 import nativeDefault from "native" /* 575 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;

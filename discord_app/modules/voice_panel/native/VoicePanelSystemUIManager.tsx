@@ -1,9 +1,9 @@
-// === Module 20193: VoicePanelSystemUIManager ===
+// === Module 20206: VoicePanelSystemUIManager ===
 
-// Module 20193 (VoicePanelSystemUIManager)
+// Module 20206 (VoicePanelSystemUIManager)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 9942 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
@@ -11,8 +11,8 @@ import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11684).VoicePanelModes;
-const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
+const VoicePanelModes = fn(11691).VoicePanelModes;
+const VoicePanelControlsModes = fn(11689).VoicePanelControlsModes;
 const ParticipantTypes = fn(5447).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);

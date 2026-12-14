@@ -4,7 +4,7 @@
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import _modDef8271 from "module_8271" /* 8271 */;
+import _modDef8272 from "module_8272" /* 8272 */;
 import _modDef9276 from "module_9276" /* 9276 */;
 import _modDef9277 from "module_9277" /* 9277 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
@@ -34,7 +34,7 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     const intl4 = util.intl;
     let stringResult = intl4.string(util.t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = _modDef8271;
+      tmp8Result = _modDef8272;
     }
     let entity_type;
     if (event != null) {

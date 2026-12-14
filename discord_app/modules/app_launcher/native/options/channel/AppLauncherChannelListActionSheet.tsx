@@ -1,6 +1,6 @@
-// === Module 13192: AppLauncherChannelListActionSheet ===
+// === Module 13200: AppLauncherChannelListActionSheet ===
 
-// Module 13192 (AppLauncherChannelListActionSheet)
+// Module 13200 (AppLauncherChannelListActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
@@ -8,7 +8,7 @@ import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
 import TextIcon3 from "TextIcon" /* 6805 */;
 import TableRow from "TableRow" /* 6857 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13180 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13188 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;

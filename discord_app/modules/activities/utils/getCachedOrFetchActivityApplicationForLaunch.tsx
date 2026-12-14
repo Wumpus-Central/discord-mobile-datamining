@@ -1,6 +1,6 @@
-// === Module 12286: getCachedOrFetchActivityApplicationForLaunch ===
+// === Module 12288: getCachedOrFetchActivityApplicationForLaunch ===
 
-// Module 12286 (getCachedOrFetchActivityApplicationForLaunch)
+// Module 12288 (getCachedOrFetchActivityApplicationForLaunch)
 import fetchShelf from "fetchShelf" /* 9963 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;

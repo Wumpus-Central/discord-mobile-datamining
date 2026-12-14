@@ -1,10 +1,10 @@
-// === Module 8247: ManualReviewActionCreators ===
+// === Module 8248: ManualReviewActionCreators ===
 
-// Module 8247 (ManualReviewActionCreators)
+// Module 8248 (ManualReviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8044 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -32,7 +32,7 @@ let closure_14 = async function _handleManualReviewCta() {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

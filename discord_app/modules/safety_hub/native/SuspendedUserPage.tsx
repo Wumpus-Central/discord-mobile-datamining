@@ -1,6 +1,6 @@
-// === Module 19901: SuspendedUserPage ===
+// === Module 19914: SuspendedUserPage ===
 
-// Module 19901 (SuspendedUserPage)
+// Module 19914 (SuspendedUserPage)
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -10,14 +10,14 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import LinkingDefault from "Linking" /* 5950 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
 import _modDef7920 from "module_7920" /* 7920 */;
-import IconButton from "IconButton" /* 8105 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16801 */;
+import IconButton from "IconButton" /* 8106 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16804 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8071 */;
+import SafetyHubStore from "SafetyHubStore" /* 8072 */;
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8045);
+const SafetyHubConstants = fn(8046);
 ({ AgeCheckStatus: closure_6, SafetyHubLinks: metroImportDefault } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

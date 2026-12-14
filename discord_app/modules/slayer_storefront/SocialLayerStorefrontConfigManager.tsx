@@ -1,6 +1,6 @@
-// === Module 15723: SocialLayerStorefrontConfigManager ===
+// === Module 15726: SocialLayerStorefrontConfigManager ===
 
-// Module 15723 (SocialLayerStorefrontConfigManager)
+// Module 15726 (SocialLayerStorefrontConfigManager)
 import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10427 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 

@@ -1,6 +1,6 @@
-// === Module 19873: useMessageRequestsCount ===
+// === Module 19886: useMessageRequestsCount ===
 
-// Module 19873 (useMessageRequestsCount)
+// Module 19886 (useMessageRequestsCount)
 import initialize from "initialize" /* 504 */;
 import MessageRequestStore from "MessageRequestStore" /* 5430 */;
 

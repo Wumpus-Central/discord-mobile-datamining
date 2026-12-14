@@ -1,13 +1,13 @@
-// === Module 13212: PollAnswerInput ===
+// === Module 13218: PollAnswerInput ===
 
-// Module 13212 (PollAnswerInput)
+// Module 13218 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import PollsUtils from "PollsUtils" /* 8454 */;
+import PollsUtils from "PollsUtils" /* 8455 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11546 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -88,8 +88,8 @@ function ImageInput(openImageInputActionSheet) {
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const DraftType = fn(8281).DraftType;
-const PollsConstants = fn(8458);
+const DraftType = fn(8282).DraftType;
+const PollsConstants = fn(8459);
 ({ MAX_POLL_ANSWER_LENGTH: closure_10, POLL_CREATION_IMAGE_INPUT_ACTION_SHEET_KEY: closure_11 } = PollsConstants);
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsxProd = fn(21);
@@ -152,7 +152,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13214, dependencyMap.paths), closure_2_11, { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker });
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13220, dependencyMap.paths), closure_2_11, { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker });
       },
       iconSrc: index(channelId[21]),
       containerStyle: tmp.defaultImageContainer,
@@ -161,7 +161,7 @@ export default function PollAnswerInput(answer) {
     }),
 
   ];
-  const obj5 = { ref: inputRef, textAlignVertical: "center", showTopContainer: false, showBorder: false, placeholder: null, onChange: null, onSubmitEditing: null, onFocus: null, onBlur: null, submitBehavior: "submit", style: null, selectionColor: "color", textContentType: -1370422365, accessibilityLabel: true, accessibilityHint: true, maxLength: null, returnKeyType: "golddust", required: true, autoCorrect: "/assets/design/components/Icon/native/redesign/generated/images", "aria-invalid": 24 };
+  const obj5 = { ref: inputRef, textAlignVertical: "center", showTopContainer: false, showBorder: false, placeholder: null, onChange: null, onSubmitEditing: null, onFocus: null, onBlur: null, submitBehavior: "submit", style: null, selectionColor: "code", textContentType: -1370422365, accessibilityLabel: 1090589184, accessibilityHint: 92317, maxLength: 7578993, returnKeyType: 16777216, required: 33554432, autoCorrect: 1107296256, "aria-invalid": 89878 };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);
   obj5.onChange = function onChange(text) {

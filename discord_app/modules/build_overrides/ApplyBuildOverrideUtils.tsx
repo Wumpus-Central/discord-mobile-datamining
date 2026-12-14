@@ -1,10 +1,11 @@
-// === Module 12343: ApplyBuildOverrideUtils ===
+// === Module 12345: ApplyBuildOverrideUtils ===
 
-// Module 12343 (ApplyBuildOverrideUtils)
+// Module 12345 (ApplyBuildOverrideUtils)
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8024 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
-let closure_6 = async function _applyStaffBuildOverride() {
+let closure_7 = async function _applyStaffBuildOverride() {
   c6 = 0;
   c7 = 0;
   c5 = 0;
@@ -19,7 +20,7 @@ let closure_6 = async function _applyStaffBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -38,7 +39,7 @@ let closure_6 = async function _applyStaffBuildOverride() {
             closure_130_0 = undefined;
             c5 = 1;
             const HTTP = closure_2_0(1287).HTTP;
-            const request = { url: closure_2_0(1378).getAPIEndpoint(closure_2_5), body: null, headers: null, oldFormErrors: true, rejectWithError: false };
+            const request = { url: closure_2_0(1378).getAPIEndpoint(closure_2_6), body: null, headers: null, oldFormErrors: true, rejectWithError: false };
             const obj4 = { overrides, version: closure_2_0(1378).APP_VERSION };
             request.body = obj4;
             token = token.getToken();
@@ -71,7 +72,7 @@ let closure_6 = async function _applyStaffBuildOverride() {
             closure_130_0 = value;
             c6 = 3;
             c7 = 1;
-            const obj9 = { value: closure_131_2(closure_130_0), done: false };
+            const obj9 = { value: closure_131_3(closure_130_0), done: false };
             return obj9;
           }
         } else if (arg0 === 1) {
@@ -100,7 +101,7 @@ let closure_6 = async function _applyStaffBuildOverride() {
     }
   })();
 };
-let closure_7 = async function _applyPublicBuildOverride() {
+let closure_8 = async function _applyPublicBuildOverride() {
   c5 = 0;
   c6 = 0;
   c4 = 0;
@@ -115,7 +116,7 @@ let closure_7 = async function _applyPublicBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -160,7 +161,7 @@ let closure_7 = async function _applyPublicBuildOverride() {
             closure_129_0 = value;
             c5 = 3;
             c6 = 1;
-            const obj8 = { value: closure_130_2(closure_129_0), done: false };
+            const obj8 = { value: closure_130_3(closure_129_0), done: false };
             return obj8;
           }
         } else if (arg0 === 1) {
@@ -189,18 +190,18 @@ let closure_7 = async function _applyPublicBuildOverride() {
     }
   })();
 };
-let closure_8 = async function _clearBuildOverride() {
+let closure_9 = async function _clearBuildOverride() {
   closure_1 = tmp2;
   const HTTP = React(1287).HTTP;
-  await HTTP.del({ url: closure_2_0(1378).getAPIEndpoint(closure_2_5), oldFormErrors: true, rejectWithError: false });
+  await HTTP.del({ url: closure_2_0(1378).getAPIEndpoint(closure_2_6), oldFormErrors: true, rejectWithError: false });
   closure_128_0 = value;
-  await closure_129_2(closure_128_0);
+  await closure_129_3(closure_128_0);
   return closure_128_0;
 };
-let c5 = "/__development/build_overrides";
+let c6 = "/__development/build_overrides";
 let closure_0 = asyncGeneratorStep(async (arg0) => {
-  if (dependencyMap === 2) {
-    dependencyMap = 3;
+  if (c1 === 2) {
+    c1 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp3 === 3) {
     if (arg0 === 1) {
@@ -209,38 +210,38 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
-      dependencyMap = 2;
-      if (0 === c2) {
+      c1 = 2;
+      if (0 === dependencyMap) {
         if (arg0 === 1) {
-          dependencyMap = 3;
+          c1 = 3;
           throw value;
         } else if (arg0 === 2) {
-          dependencyMap = 3;
+          c1 = 3;
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          c2 = 1;
           dependencyMap = 1;
+          c1 = 1;
           const obj4 = { value: closure_0(dependencyMap[2]).default.setBuildOverrideCookieHeader(closure_0.headers["set-cookie"]), done: false };
           return obj4;
         }
       } else if (arg0 === 1) {
-        dependencyMap = 3;
+        c1 = 3;
         throw value;
       } else if (arg0 === 2) {
-        dependencyMap = 3;
+        c1 = 3;
         const obj = { value, done: true };
         return obj;
       } else {
-        dependencyMap = 3;
-        return { value: "JSON", done: null };
+        c1 = 3;
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp8) {
-      dependencyMap = tmp;
+      c1 = tmp;
       throw tmp8;
     }
   }
@@ -260,7 +261,7 @@ const result = size.fileFinishedImporting("modules/build_overrides/ApplyBuildOve
 
 export function applyStaffBuildOverride() {
   const self = this;
-  const apply = closure_6.apply;
+  const apply = closure_7.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -270,7 +271,7 @@ export function applyStaffBuildOverride() {
 }
 export function applyPublicBuildOverride() {
   const self = this;
-  const apply = closure_7.apply;
+  const apply = closure_8.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -280,7 +281,7 @@ export function applyPublicBuildOverride() {
 }
 export function clearBuildOverride() {
   const self = this;
-  const apply = closure_8.apply;
+  const apply = closure_9.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -302,9 +303,12 @@ export function getPublicBuildOverrideLink(body) {
       const obj2 = { url: false, error: status.body };
       let obj = obj2;
     } else {
-      obj = { url: false, error: null };
-      const _HermesInternal = HermesInternal;
-      obj.error = "Error making API request (" + status.status + ")";
+      let combined = getRequestFailureMessageDefault(status);
+      if (combined == null) {
+        const _HermesInternal = HermesInternal;
+        combined = "Error making API request (" + status.status + ")";
+      }
+      obj = { url: false, error: combined };
     }
     return obj;
   });

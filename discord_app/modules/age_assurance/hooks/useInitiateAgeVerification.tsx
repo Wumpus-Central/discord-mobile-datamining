@@ -1,10 +1,10 @@
-// === Module 8094: useInitiateAgeVerification ===
+// === Module 8095: useInitiateAgeVerification ===
 
-// Module 8094 (useInitiateAgeVerification)
+// Module 8095 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8043 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8095 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8044 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8096 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -57,7 +57,7 @@ function useAgeVerificationRunner(onComplete) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

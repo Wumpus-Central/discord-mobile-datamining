@@ -1,6 +1,6 @@
-// === Module 14552: StageChannelBackground ===
+// === Module 14557: StageChannelBackground ===
 
-// Module 14552 (StageChannelBackground)
+// Module 14557 (StageChannelBackground)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

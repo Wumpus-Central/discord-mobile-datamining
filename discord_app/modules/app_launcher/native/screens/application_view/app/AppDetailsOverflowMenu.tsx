@@ -1,6 +1,6 @@
-// === Module 13127: AppDetailsOverflowMenu ===
+// === Module 13131: AppDetailsOverflowMenu ===
 
-// Module 13127 (AppDetailsOverflowMenu)
+// Module 13131 (AppDetailsOverflowMenu)
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import noop from "module_19" /* 19 */;
@@ -13,10 +13,10 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/a
 export default function AppDetailsOverflowMenu(application) {
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  dependencyMap = application(12269).getInstallAppProps(application);
-  let obj = application(12269);
-  const tmp3 = onAddAppMenuClick(13128);
-  let tmp3Result = tmp3(application(12269).getInstallableApplication(application));
+  dependencyMap = application(12271).getInstallAppProps(application);
+  let obj = application(12271);
+  const tmp3 = onAddAppMenuClick(13132);
+  let tmp3Result = tmp3(application(12271).getInstallableApplication(application));
   if (tmp3Result) {
     tmp3Result = null != onAddAppMenuClick;
   }
@@ -28,7 +28,7 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.action = function action() {
       return onAddAppMenuClick({ installAppProps });
     };
-    obj3.IconComponent = tmp(13129).CirclePlusIcon;
+    obj3.IconComponent = tmp(13133).CirclePlusIcon;
     items.push(obj3);
   }
   const DeveloperMode = tmp(5068).DeveloperMode;
@@ -40,7 +40,7 @@ export default function AppDetailsOverflowMenu(application) {
       ClipboardUtils.copy(application.id);
       ToastUtils.presentIdCopied();
     };
-    obj4.IconComponent = tmp(11478).IdIcon;
+    obj4.IconComponent = tmp(11485).IdIcon;
     items.push(obj4);
   }
   let tmp8 = null;

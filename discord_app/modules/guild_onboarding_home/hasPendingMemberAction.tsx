@@ -1,13 +1,13 @@
-// === Module 8297: hasPendingMemberAction ===
+// === Module 8298: hasPendingMemberAction ===
 
-// Module 8297 (hasPendingMemberAction)
+// Module 8298 (hasPendingMemberAction)
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
 import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7768 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8298 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8299 */;
 
 const GuildFeatures = fn(1071).GuildFeatures;
 const GuildMemberFlags = fn(5162).GuildMemberFlags;

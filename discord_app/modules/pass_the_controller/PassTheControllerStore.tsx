@@ -6,9 +6,9 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import InputEvent from "InputEvent" /* 15573 */;
-import InputHostDefault from "InputHost" /* 15574 */;
-import InputGuestDefault from "InputGuest" /* 15578 */;
+import InputEvent from "InputEvent" /* 15576 */;
+import InputHostDefault from "InputHost" /* 15577 */;
+import InputGuestDefault from "InputGuest" /* 15581 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
@@ -98,7 +98,7 @@ function stopGuest(streamKey) {
   }
   return flag;
 }
-let closure_7 = fn(15565).isPassTheControllerBlocked;
+let closure_7 = fn(15568).isPassTheControllerBlocked;
 const Constants = fn(1071);
 ({ ApplicationStreamDeleteReasons: closure_8, RTCConnectionStates: closure_9, VoiceFlags: closure_10 } = Constants);
 const StreamTypes = fn(5819).StreamTypes;
@@ -206,7 +206,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                 const rTCConnection = RTCConnectionStore.getRTCConnection();
                 tmp50 = null;
                 if (null != rTCConnection) {
-                  const inputConnection = new inputConnection1(15566).InputConnection(rTCConnection, AuthenticationStore.getId());
+                  const inputConnection = new inputConnection1(15569).InputConnection(rTCConnection, AuthenticationStore.getId());
                   closure_129_0 = inputConnection;
                   function h() {
                     if (c13 === inputConnection1) {
@@ -224,7 +224,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                       }
                     }
                   }
-                  inputConnection.on(inputConnection1(15573).InputEvent.Disconnect, h);
+                  inputConnection.on(inputConnection1(15576).InputEvent.Disconnect, h);
                   inputConnection.connect();
                   inputConnection1 = inputConnection;
                   tmp50 = inputConnection;
@@ -267,7 +267,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
             const rTCConnection2 = RTCConnectionStore.getRTCConnection();
             tmp15 = null;
             if (null != rTCConnection2) {
-              inputConnection1 = new inputConnection1(15566).InputConnection(rTCConnection2, AuthenticationStore.getId());
+              inputConnection1 = new inputConnection1(15569).InputConnection(rTCConnection2, AuthenticationStore.getId());
               h = function h() {
                 if (c13 === inputConnection1) {
                   if (null != c15) {
@@ -284,7 +284,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                   }
                 }
               };
-              inputConnection1.on(inputConnection1(15573).InputEvent.Disconnect, h);
+              inputConnection1.on(inputConnection1(15576).InputEvent.Disconnect, h);
               inputConnection1.connect();
               tmp15 = inputConnection1;
             }

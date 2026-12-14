@@ -1,6 +1,6 @@
-// === Module 18810: VoicePanelSettingsOverview ===
+// === Module 18816: VoicePanelSettingsOverview ===
 
-// Module 18810 (VoicePanelSettingsOverview)
+// Module 18816 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,19 +16,19 @@ import TableRow from "TableRow" /* 6857 */;
 import TableRowIcon from "TableRowIcon" /* 6869 */;
 import TableRowArrow from "TableRowArrow" /* 6870 */;
 import TableSwitchRow from "TableSwitchRow" /* 7712 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
-import _modDef8320 from "module_8320" /* 8320 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8277 */;
+import _modDef8321 from "module_8321" /* 8321 */;
 import showShareActionSheet from "showShareActionSheet" /* 9014 */;
 import FormComponents from "FormComponents" /* 9316 */;
 import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9330 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9353 */;
 import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9367 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11644 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14463 */;
-import ShieldLockIcon from "ShieldLockIcon" /* 14673 */;
-import WrenchIcon from "WrenchIcon" /* 17758 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18808 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18811 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11651 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14468 */;
+import ShieldLockIcon from "ShieldLockIcon" /* 14678 */;
+import WrenchIcon from "WrenchIcon" /* 17763 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18814 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18817 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
@@ -132,7 +132,7 @@ function ShareActivityLogsButton() {
       const tmpResult2 = showShareActionSheet;
     }
   }, []);
-  let obj = { onPress: callback, icon: collapsedCategories(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8320 }), label: null, trailing: null };
+  let obj = { onPress: callback, icon: collapsedCategories(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8321 }), label: null, trailing: null };
   let intl = util.intl;
   obj.label = intl.string(util.t.iQzQs3);
   obj.trailing = collapsedCategories(TableRowArrow.TableRowArrow, {});
@@ -145,7 +145,7 @@ function ActivityDebugToggle() {
     DispatcherDefault.dispatch({ type: "EMBEDDED_ACTIVITY_SET_DEBUG_OVERLAY_VISIBILITY", visible });
   }, []);
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null };
-  obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8320 });
+  obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8321 });
   const intl = util.intl;
   obj2.accessibilityHint = intl.string(util.t["qv5/SP"]);
   obj2.value = stateFromStores;
@@ -250,7 +250,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }, items9);
   const items11 = [channelId, stateFromStores4];
   const callback4 = stateFromStores1.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18812, dependencyMap.paths), closure_17, { channelId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18818, dependencyMap.paths), closure_17, { channelId });
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

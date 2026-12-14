@@ -1,6 +1,6 @@
-// === Module 11587: MessageViewTrackingManager ===
+// === Module 11594: MessageViewTrackingManager ===
 
-// Module 11587 (MessageViewTrackingManager)
+// Module 11594 (MessageViewTrackingManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

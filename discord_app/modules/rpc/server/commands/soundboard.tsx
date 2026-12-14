@@ -1,8 +1,8 @@
-// === Module 16466: soundboard ===
+// === Module 16469: soundboard ===
 
-// Module 16466 (soundboard)
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11861 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
+// Module 16469 (soundboard)
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11863 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14360 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SoundboardStore from "SoundboardStore" /* 5448 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -53,7 +53,7 @@ obj4.handler = function handler(args) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -73,7 +73,7 @@ obj4.handler = function handler(args) {
             closure_128_3 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(11861).maybeFetchSoundboardSounds(), done: false };
+            const obj5 = { value: tmp2(11863).maybeFetchSoundboardSounds(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -86,14 +86,14 @@ obj4.handler = function handler(args) {
         } else {
           currentUser2 = currentUser.getCurrentUser();
           sound2 = sound.getSound(closure_129_0, closure_129_1);
-          closure_128_2 = tmp5(14482)();
+          closure_128_2 = tmp5(14487)();
           let result = null != sound2;
           if (result) {
             result = null != currentUser2;
           }
           if (result) {
-            result = tmp2(14478).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
-            const obj = tmp2(14478);
+            result = tmp2(14483).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
+            const obj = tmp2(14483);
           }
           closure_128_3 = result;
           if (null == closure_128_2) {
@@ -101,14 +101,14 @@ obj4.handler = function handler(args) {
             const tmp52 = new tmp5(7791)(obj8, "Invalid Channel.");
             throw tmp52;
           } else if (closure_128_3) {
-            if (tmp5(14484)(closure_128_2)) {
+            if (tmp5(14489)(closure_128_2)) {
               if (null != sound2) {
                 items = [tmp5(7694).RPC];
-                tmp2(14478).playSound(sound2, closure_128_2.id, items);
-                const obj4 = tmp2(14478);
+                tmp2(14483).playSound(sound2, closure_128_2.id, items);
+                const obj4 = tmp2(14483);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               const obj9 = { errorCode: constants.INVALID_PERMISSIONS };
               const tmp32 = new tmp5(7791)(obj9, "Invalid Permissions.");

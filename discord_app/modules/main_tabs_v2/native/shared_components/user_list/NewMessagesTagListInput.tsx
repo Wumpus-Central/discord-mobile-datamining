@@ -1,6 +1,6 @@
-// === Module 13359: NewMessagesTagListInput ===
+// === Module 13365: NewMessagesTagListInput ===
 
-// Module 13359 (NewMessagesTagListInput)
+// Module 13365 (NewMessagesTagListInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;

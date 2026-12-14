@@ -1,17 +1,17 @@
-// === Module 13138: ActivityDetailContent ===
+// === Module 13142: ActivityDetailContent ===
 
-// Module 13138 (ActivityDetailContent)
+// Module 13142 (ActivityDetailContent)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import AppLauncherContext from "AppLauncherContext" /* 12239 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12240 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12269 */;
-import DeveloperActivityShelfActionCreatorsAll from "DeveloperActivityShelfActionCreators" /* 12309 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 13042 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13078 */;
+import AppLauncherContext from "AppLauncherContext" /* 12241 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12271 */;
+import DeveloperActivityShelfActionCreatorsAll from "DeveloperActivityShelfActionCreators" /* 12311 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 13044 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -92,12 +92,12 @@ function TryItOutButton(applicationId) {
   items = [applicationId, analyticsLocations];
   let str = "primary";
   const callback = noop.useCallback(asyncGeneratorStep(async () => {
-    v2(1258).track(constants.APP_DETAIL_PAGE_ENTRY_POINT_COMMAND_BUTTON_CLICKED, { application_id: applicationId, button_action: tmp3(12240).EntryPointCommandButtonActions.OPEN_APP_DM });
+    v2(1258).track(constants.APP_DETAIL_PAGE_ENTRY_POINT_COMMAND_BUTTON_CLICKED, { application_id: applicationId, button_action: tmp3(12242).EntryPointCommandButtonActions.OPEN_APP_DM });
     const _setTimeout = setTimeout;
     closure_3.current = setTimeout(() => {
       closure_1_2(true);
     }, 250);
-    await v2(12278).launch({ applicationId, analyticsLocations });
+    await v2(12280).launch({ applicationId, analyticsLocations });
     if (1 === tmp7) {
       dependencyMap = 0;
       const _clearTimeout = clearTimeout;
@@ -149,10 +149,10 @@ export default function ActivityDetailContent(application) {
   importDefault = undefined;
   ({ sectionName, onActivityItemSelected, hasCommands } = application);
   const tmp = closure_15();
-  const width = application(12239).useRequiredAppLauncherContext().width;
-  let obj = application(12239);
-  const getPrimaryAppCommand = application(13115).useGetPrimaryAppCommand(context, application.id);
-  const obj2 = application(13115);
+  const width = application(12241).useRequiredAppLauncherContext().width;
+  let obj = application(12241);
+  const getPrimaryAppCommand = application(13119).useGetPrimaryAppCommand(context, application.id);
+  const obj2 = application(13119);
   const analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.APP_DETAIL).analyticsLocations;
   [tmp8, c1] = noop.useState(undefined);
   const callback = noop.useCallback((nativeEvent) => {
@@ -160,7 +160,7 @@ export default function ActivityDetailContent(application) {
   }, []);
   const tmp7 = _slicedToArray(noop.useState(undefined), 2);
   const isScreenLandscape = application(9966).useIsScreenLandscape();
-  let detailsContainerLandscape = entrypoint !== application(12240).AppLauncherEntrypoint.VOICE && isScreenLandscape;
+  let detailsContainerLandscape = entrypoint !== application(12242).AppLauncherEntrypoint.VOICE && isScreenLandscape;
   const obj3 = application(9966);
   items = [DeveloperActivityShelfStore];
   const stateFromStoresObject = application(504).useStateFromStoresObject(items, () => ({ isDeveloperOfThisApp: DeveloperActivityShelfStore.inDevModeForApplication(application.id), activityUrlOverride: DeveloperActivityShelfStore.getActivityUrlOverride(), useActivityUrlOverride: DeveloperActivityShelfStore.getUseActivityUrlOverride() }));
@@ -210,15 +210,15 @@ export default function ActivityDetailContent(application) {
     }
     const tmp2Result8 = tmp2(7673);
     const obj9 = { context, applicationId: application.id };
-    const activityAction = tmp2(13042).useActivityAction(obj9);
-    const tmp2Result9 = tmp2(13042);
-    const delayedSwapToActivityActionLeave = tmp2(13141).useDelayedSwapToActivityActionLeave(activityAction);
+    const activityAction = tmp2(13044).useActivityAction(obj9);
+    const tmp2Result9 = tmp2(13044);
+    const delayedSwapToActivityActionLeave = tmp2(13145).useDelayedSwapToActivityActionLeave(activityAction);
     const obj10 = { context, application, activityAction: delayedSwapToActivityActionLeave };
-    const tmp2Result10 = tmp2(13141);
-    ({ reason, disabled } = tmp5(13142)(obj10));
+    const tmp2Result10 = tmp2(13145);
+    ({ reason, disabled } = tmp5(13146)(obj10));
     const obj11 = { context, application, botUserId: null };
     let id;
-    tmp5(13143);
+    tmp5(13147);
     if (bot != null) {
       id = bot.id;
     }
@@ -258,15 +258,15 @@ export default function ActivityDetailContent(application) {
         isDeveloperOfThisApp = !hasCommands;
       }
       if (isDeveloperOfThisApp) {
-        isDeveloperOfThisApp = tmp2(12269).isActivityApp(application);
-        const tmp2Result11 = tmp2(12269);
+        isDeveloperOfThisApp = tmp2(12271).isActivityApp(application);
+        const tmp2Result11 = tmp2(12271);
       }
       if (isDeveloperOfThisApp) {
         const obj18 = { style: tmp.buttonContainer, children: null };
         const obj19 = { type: "warning", message: null, role: "none" };
         const intl3 = tmp2(1113).intl;
         obj19.message = intl3.format(tmp2(1113).t["s/3hjE"], {});
-        obj18.children = closure_11(tmp2(8102).InlineNotice, obj19);
+        obj18.children = closure_11(tmp2(8103).InlineNotice, obj19);
         const tmp33 = closure_11(View, obj18);
       }
     }
@@ -285,13 +285,13 @@ export default function ActivityDetailContent(application) {
     const obj24 = { style: heroMediaContainerLandscape, onLayout: callback, children: null };
     const obj25 = { applicationId: application.id, width: null, contentWidth: null };
     let result = width;
-    const tmp29 = tmp5(13142)(obj10);
+    const tmp29 = tmp5(13146)(obj10);
     if (detailsContainerLandscape) {
       result = 65 * width / 100;
     }
     obj25.width = result;
     obj25.contentWidth = tmp8;
-    obj24.children = closure_11(tmp5(13079), obj25);
+    obj24.children = closure_11(tmp5(13081), obj25);
     const items4 = [closure_11(View, obj24), ];
     const items5 = [tmp.details, ];
     if (detailsContainerLandscape) {
@@ -301,22 +301,22 @@ export default function ActivityDetailContent(application) {
     items5[1] = detailsContainerLandscape;
     obj26.style = items5;
     const obj27 = { application };
-    const items6 = [closure_11(tmp5(13145), obj27), , , , ];
+    const items6 = [closure_11(tmp5(13149), obj27), , , , ];
     const obj28 = { style: tmp.tagList, children: null };
     const obj29 = { icon: null, tagName: null, accessibilityLabel: null };
     const obj30 = { style: tmp.tagIcon, size: "xs" };
     obj29.icon = closure_11(tmp2(6814).GroupIcon, obj30);
-    const tmp5Result3 = tmp5(13079);
+    const tmp5Result3 = tmp5(13081);
     let num5 = num;
     if (num == null) {
       num5 = 0;
     }
-    obj29.tagName = tmp2(13147).getItemSubtitleForMaxPlayersShort(num5);
-    const tmp2Result12 = tmp2(13147);
+    obj29.tagName = tmp2(13151).getItemSubtitleForMaxPlayersShort(num5);
+    const tmp2Result12 = tmp2(13151);
     if (num == null) {
       num = 0;
     }
-    obj29.accessibilityLabel = tmp5(13147)(num);
+    obj29.accessibilityLabel = tmp5(13151)(num);
     const items7 = [closure_11(Tag, obj29, "participants"), ];
     const tags = application.tags;
     let mapped;
@@ -346,5 +346,5 @@ export default function ActivityDetailContent(application) {
     const error = new Error("ActivityDetailContent was passed the Built-in App, which is not supported.");
     throw error;
   }
-  tmp2Result7 = application(12269);
+  tmp2Result7 = application(12271);
 };

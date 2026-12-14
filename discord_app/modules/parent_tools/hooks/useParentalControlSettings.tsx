@@ -1,16 +1,16 @@
-// === Module 16885: useParentalControlSettings ===
+// === Module 16888: useParentalControlSettings ===
 
-// Module 16885 (useParentalControlSettings)
+// Module 16888 (useParentalControlSettings)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8343 */;
-import useUserLinks from "useUserLinks" /* 8345 */;
-import useSelectedTeen from "useSelectedTeen" /* 8409 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16886 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16889 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8344 */;
+import useUserLinks from "useUserLinks" /* 8346 */;
+import useSelectedTeen from "useSelectedTeen" /* 8410 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16889 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16892 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8349 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8350 */;
 
 const require = globalThis.__r;
 
@@ -110,8 +110,8 @@ export function useDefaultGuildsRestricted() {
   return controlledSetting1;
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
-  const selectedTeen = controlledSetting(8409).useSelectedTeen();
-  const ParentalControlledFriendSourceFlags = controlledSetting(16886).ParentalControlledFriendSourceFlags;
+  const selectedTeen = controlledSetting(8410).useSelectedTeen();
+  const ParentalControlledFriendSourceFlags = controlledSetting(16889).ParentalControlledFriendSourceFlags;
   let id;
   if (selectedTeen != null) {
     id = selectedTeen.id;
@@ -145,7 +145,7 @@ export function useParentalControlledConsent(PERSONALIZATION) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -171,10 +171,10 @@ export function useParentalControlledConsent(PERSONALIZATION) {
               items2 = [closure_0];
             }
             c4 = 1;
-            tmp3(8348).updateTeenConsents(tmp28, items1, items2);
+            tmp3(8349).updateTeenConsents(tmp28, items1, items2);
             c2 = 2;
             c5 = 1;
-            const obj3 = tmp3(8348);
+            const obj3 = tmp3(8349);
           }
         } else {
           if (1 === tmp7) {

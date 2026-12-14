@@ -1,6 +1,6 @@
-// === Module 18111: DebugLogView ===
+// === Module 18117: DebugLogView ===
 
-// Module 18111 (DebugLogView)
+// Module 18117 (DebugLogView)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
@@ -9,7 +9,7 @@ import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4, TouchableOpacity: hasOwnProperty } = get_ActivityIndicator);
-const CollectiblesDebugStore = fn(8365);
+const CollectiblesDebugStore = fn(8366);
 ({ useCollectiblesDebugStore: metroImportDefault, addDebugLog: closure_8 } = CollectiblesDebugStore);
 const jsxProd = fn(21);
 ({ jsxs: closure_9, jsx: closure_10 } = jsxProd);

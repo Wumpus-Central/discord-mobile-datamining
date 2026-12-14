@@ -1,6 +1,6 @@
-// === Module 12628: openSoundmojiActionSheet ===
+// === Module 12630: openSoundmojiActionSheet ===
 
-// Module 12628 (openSoundmojiActionSheet)
+// Module 12630 (openSoundmojiActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6743 */;
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/premium/sounds/soundmoji/nati
 
 export default function openSoundmojiActionSheet(arg0) {
   if (obj.getSoundmojiRenderingExperiment({ location: "openSoundmojiActionSheet" })) {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12629, dependencyMap.paths), "soundmoji_actionsheet_key", arg0);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12631, dependencyMap.paths), "soundmoji_actionsheet_key", arg0);
   }
   obj = SoundmojiRenderingExperiment;
 };

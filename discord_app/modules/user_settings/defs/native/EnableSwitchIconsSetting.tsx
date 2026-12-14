@@ -1,6 +1,6 @@
-// === Module 17598: EnableSwitchIconsSetting ===
+// === Module 17603: EnableSwitchIconsSetting ===
 
-// Module 17598 (EnableSwitchIconsSetting)
+// Module 17603 (EnableSwitchIconsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -10,15 +10,15 @@ function useEnableSwitchIconsSettingValue() {
   items = [AccessibilityStore];
   return initialize.useStateFromStores(items, () => isSwitchIconsEnabled.isSwitchIconsEnabled);
 }
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["S3z+pV"]);
   },
-  parent: fn(8485).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8486).MobileUserSettings.ACCESSIBILITY,
   useValue: useEnableSwitchIconsSettingValue,
-  onValueChange: fn(16375).setSwitchIconsEnabled,
+  onValueChange: fn(16378).setSwitchIconsEnabled,
   hasIcon: true
 });
 const size = fn(2);

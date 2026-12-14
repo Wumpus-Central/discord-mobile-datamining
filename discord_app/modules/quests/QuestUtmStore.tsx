@@ -8,9 +8,9 @@ let obj = module_560.create((arg0) => {
   state = arg0;
   obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "round",
-    utmCampaignCurrent: "no",
-    utmContentCurrent: "typeName",
+    utmMediumCurrent: "code",
+    utmCampaignCurrent: "construct",
+    utmContentCurrent: "PX_12",
     setUtmCurrentContext(utmSourceCurrent) {
       return state({ utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent });
     },

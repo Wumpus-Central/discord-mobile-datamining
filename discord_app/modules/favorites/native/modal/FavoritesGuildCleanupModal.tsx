@@ -1,12 +1,12 @@
-// === Module 18434: FavoritesGuildCleanupModal ===
+// === Module 18440: FavoritesGuildCleanupModal ===
 
-// Module 18434 (FavoritesGuildCleanupModal)
+// Module 18440 (FavoritesGuildCleanupModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import TableRadioRow from "TableRadioRow" /* 6949 */;
-import Modal from "Modal" /* 12161 */;
+import Modal from "Modal" /* 12163 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ function closeCleanup() {
 }
 function CleanupScreen() {
   const tmp3 = closure_14(loading(1634)().bottom);
-  const tmp4 = loading(18435)(closeCleanup);
+  const tmp4 = loading(18441)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: null };

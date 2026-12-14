@@ -1,12 +1,12 @@
-// === Module 20823: EnableCommunityModal ===
+// === Module 20836: EnableCommunityModal ===
 
-// Module 20823 (EnableCommunityModal)
+// Module 20836 (EnableCommunityModal)
 import util from "util" /* 1113 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6891 */;
 import Navigator from "Navigator" /* 7369 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20822 */;
-import EnableCommunitySharedNavigation from "EnableCommunitySharedNavigation" /* 20824 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20835 */;
+import EnableCommunitySharedNavigation from "EnableCommunitySharedNavigation" /* 20837 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,7 +41,7 @@ export default function EnableCommunityModal() {
           return null;
         },
         render() {
-          return closure_1_4(closure_1_1(20825), {});
+          return closure_1_4(closure_1_1(20838), {});
         }
       },
       [closure_1_0(closure_1_2[8]).EnableCommunityModalSteps.STEP_2]: {
@@ -50,7 +50,7 @@ export default function EnableCommunityModal() {
           return null;
         },
         render() {
-          return closure_1_4(closure_1_1(20837), {});
+          return closure_1_4(closure_1_1(20850), {});
         }
       },
       [closure_1_0(closure_1_2[8]).EnableCommunityModalSteps.STEP_3]: {
@@ -59,7 +59,7 @@ export default function EnableCommunityModal() {
           return null;
         },
         render() {
-          return closure_1_4(closure_1_1(20838), {});
+          return closure_1_4(closure_1_1(20851), {});
         }
       }
     };

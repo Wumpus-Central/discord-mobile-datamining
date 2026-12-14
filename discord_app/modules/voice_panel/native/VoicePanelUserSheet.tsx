@@ -1,10 +1,10 @@
-// === Module 20159: VoicePanelUserSheet ===
+// === Module 20172: VoicePanelUserSheet ===
 
-// Module 20159 (VoicePanelUserSheet)
+// Module 20172 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import UserProfileActivity from "UserProfileActivity" /* 15803 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20158 */;
+import UserProfileActivity from "UserProfileActivity" /* 15806 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20171 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -176,7 +176,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj4 = channelId(504);
   const name = channelId(5857).useName(guildId, channelId, stateFromStores);
-  const live = userId(15848)(userId).live;
+  const live = userId(15851)(userId).live;
   closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -189,8 +189,8 @@ export default function VoicePanelUserSheet(userId) {
       if (null != stateFromStores2) {
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const cachedSourceFromURI = channelId(8869).getCachedSourceFromURI(avatarURL);
-          const tmp2Result = channelId(8869);
+          const cachedSourceFromURI = channelId(8870).getCachedSourceFromURI(avatarURL);
+          const tmp2Result = channelId(8870);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
         const obj2 = { style: tmp.wrapper, children: null };
@@ -225,7 +225,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(tmp7(15851), obj12);
+        items6[2] = closure_11(tmp7(15854), obj12);
         obj2.children = items6;
         obj9.children = closure_12(closure_5, obj2);
         return closure_11(channelId(7653).BottomSheet, obj9);

@@ -1,6 +1,6 @@
-// === Module 8363: CollectiblesUtils ===
+// === Module 8364: CollectiblesUtils ===
 
-// Module 8363 (CollectiblesUtils)
+// Module 8364 (CollectiblesUtils)
 import apply from "apply" /* 12 */;
 import Constants2 from "Constants" /* 1082 */;
 import util from "util" /* 1113 */;
@@ -12,11 +12,11 @@ import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8356 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8357 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8358 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8364 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8357 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8358 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8359 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8365 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

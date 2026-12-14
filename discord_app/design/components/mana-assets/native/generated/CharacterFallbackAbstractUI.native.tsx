@@ -1,19 +1,19 @@
-// === Module 12215: CharacterFallbackAbstractUI ===
+// === Module 12217: CharacterFallbackAbstractUI ===
 
-// Module 12215 (CharacterFallbackAbstractUI)
+// Module 12217 (CharacterFallbackAbstractUI)
 import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef12216 from "module_12216" /* 12216 */;
-import _modDef12217 from "module_12217" /* 12217 */;
 import _modDef12218 from "module_12218" /* 12218 */;
+import _modDef12219 from "module_12219" /* 12219 */;
+import _modDef12220 from "module_12220" /* 12220 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12216 }, 3: null };
-let obj2 = { uri: _modDef12216 };
-obj[2] = { uri: _modDef12217 };
-const obj3 = { uri: _modDef12217 };
-obj[3] = { uri: _modDef12218 };
+let obj = { 1: null, 2: { uri: _modDef12218 }, 3: null };
+let obj2 = { uri: _modDef12218 };
+obj[2] = { uri: _modDef12219 };
+const obj3 = { uri: _modDef12219 };
+obj[3] = { uri: _modDef12220 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CharacterFallbackAbstractUI.native.tsx");
 

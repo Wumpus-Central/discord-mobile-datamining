@@ -1,10 +1,10 @@
-// === Module 21023: MessageSendFailureNotificationManager ===
+// === Module 21036: MessageSendFailureNotificationManager ===
 
-// Module 21023 (MessageSendFailureNotificationManager)
+// Module 21036 (MessageSendFailureNotificationManager)
 import util from "util" /* 1113 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10935 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10937 */;
-import PushNotificationDefault from "PushNotification" /* 13415 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10942 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10944 */;
+import PushNotificationDefault from "PushNotification" /* 13421 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;

@@ -1,19 +1,19 @@
-// === Module 14752: ConjureAppChannelSheet ===
+// === Module 14757: ConjureAppChannelSheet ===
 
-// Module 14752 (ConjureAppChannelSheet)
+// Module 14757 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
 import useAppChannelApplication from "useAppChannelApplication" /* 7738 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8277 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 10823 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10839 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14750 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14755 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14749 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14754 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 

@@ -1,6 +1,6 @@
-// === Module 16809: useIsNewClassification ===
+// === Module 16812: useIsNewClassification ===
 
-// Module 16809 (useIsNewClassification)
+// Module 16812 (useIsNewClassification)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

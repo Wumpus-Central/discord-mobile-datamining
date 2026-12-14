@@ -1,10 +1,10 @@
-// === Module 15533: Tag ===
+// === Module 15536: Tag ===
 
-// Module 15533 (Tag)
+// Module 15536 (Tag)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import TagGroupTypes from "TagGroupTypes" /* 15531 */;
-import TagGraphic from "TagGraphic" /* 15534 */;
+import TagGroupTypes from "TagGroupTypes" /* 15534 */;
+import TagGraphic from "TagGraphic" /* 15537 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 19764: useReferralProgramCoachmark ===
+// === Module 19777: useReferralProgramCoachmark ===
 
-// Module 19764 (useReferralProgramCoachmark)
+// Module 19777 (useReferralProgramCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef19765 from "module_19765" /* 19765 */;
+import _modDef19778 from "module_19778" /* 19778 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,8 +14,8 @@ require = fn;
 function ReferralProgramCoachmarkImg() {
   const tmp = closure_9();
   const obj = { style: tmp.coachmarkImageContainer, children: null };
-  const obj2 = { source: _modDef19765, style: tmp.coachmarkImage };
-  obj.children = jsx(FastImageDefault, { source: _modDef19765, style: tmp.coachmarkImage });
+  const obj2 = { source: _modDef19778, style: tmp.coachmarkImage };
+  obj.children = jsx(FastImageDefault, { source: _modDef19778, style: tmp.coachmarkImage });
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 const View = fn(17).View;

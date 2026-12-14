@@ -1,16 +1,16 @@
-// === Module 13413: ChatInputNotificationNudge ===
+// === Module 13419: ChatInputNotificationNudge ===
 
-// Module 13413 (ChatInputNotificationNudge)
+// Module 13419 (ChatInputNotificationNudge)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13144 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13421 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13148 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13426 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
-const PostReactionPermissionNudgeExperimentDefault = tmp4(13429);
+const PostReactionPermissionNudgeExperimentDefault = tmp4(13435);
 require = fn;
 function ChatInputNotificationNudgeImpl(children) {
   ({ promptType: require, location: importDefault, surface } = children);
@@ -66,11 +66,11 @@ function ChatInputNotificationNudgeImpl(children) {
 const noop = fn(19);
 ({ useCallback: closure_4, useEffect: hasOwnProperty } = noop);
 const View = fn(17).View;
-const PermissionPromptType = fn(13414).PermissionPromptType;
+const PermissionPromptType = fn(13420).PermissionPromptType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, NOOP: closure_11 } = Constants);
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
-const NotificationPermissionConstants = fn(13419);
+const NotificationPermissionConstants = fn(13425);
 ({ EventActionLocation: map1, EventActionType: closure_14, NotificationNudgeAnalyticsAction: closure_15, NotificationNudgeSurface: closure_16 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
@@ -109,11 +109,11 @@ export default function ChatInputNotificationNudge(channel) {
     tmp5 = !useIsAppDMDefault(channel);
   }
   const obj = channel(504);
-  const shouldShowPushNotificationNudgeByPromptType = channel(13420).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.CHANNEL_BANNER);
-  const tmpResult = channel(13420);
+  const shouldShowPushNotificationNudgeByPromptType = channel(13426).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.CHANNEL_BANNER);
+  const tmpResult = channel(13426);
   const tmp4Result = PostReactionPermissionNudgeExperimentDefault;
-  const shouldShowPushNotificationNudgeByPromptType1 = channel(13420).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.POST_REACTION_BANNER);
-  const tmpResult4 = channel(13420);
+  const shouldShowPushNotificationNudgeByPromptType1 = channel(13426).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.POST_REACTION_BANNER);
+  const tmpResult4 = channel(13426);
   let prop = null;
   if (tmp5) {
     prop = null;

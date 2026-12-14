@@ -1,9 +1,9 @@
-// === Module 19115: BadgeIcon ===
+// === Module 19121: BadgeIcon ===
 
-// Module 19115 (BadgeIcon)
+// Module 19121 (BadgeIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod19116 from "module_19116" /* 19116 */;
+import _mod19122 from "module_19122" /* 19122 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BadgeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19116, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19122, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 19530: ConjurePerfTraceLaunchCategories ===
+// === Module 19543: ConjurePerfTraceLaunchCategories ===
 
-// Module 19530 (ConjurePerfTraceLaunchCategories)
+// Module 19543 (ConjurePerfTraceLaunchCategories)
 import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7885 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 12307: focusVoiceChannelActivity ===
+// === Module 12309: focusVoiceChannelActivity ===
 
-// Module 12307 (focusVoiceChannelActivity)
+// Module 12309 (focusVoiceChannelActivity)
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 

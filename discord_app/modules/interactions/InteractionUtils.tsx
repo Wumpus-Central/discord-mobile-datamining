@@ -1,15 +1,15 @@
-// === Module 8686: InteractionUtils ===
+// === Module 8687: InteractionUtils ===
 
-// Module 8686 (InteractionUtils)
+// Module 8687 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2123 */;
 import InteractionTypes from "InteractionTypes" /* 6177 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8687 */;
-import SkemaUtils from "SkemaUtils" /* 8688 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8688 */;
+import SkemaUtils from "SkemaUtils" /* 8689 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8435 */;
+import InteractionStore from "InteractionStore" /* 8436 */;
 
 require = fn;
 let closure_10 = async function _executeMessageComponentInteraction(arg0) {
@@ -34,7 +34,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
   } else if (2 === tmp7) {
     c3 = 0;
     c5 = 3;
-    return { value: "JSON", done: null };
+    return { value: "JSON", done: "JSON" };
   } else if (3 === tmp7) {
     if (arg0 === 1) {
       c5 = 3;

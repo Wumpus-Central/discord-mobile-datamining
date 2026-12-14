@@ -1,20 +1,20 @@
-// === Module 19592: useOnPressSearchItem ===
+// === Module 19605: useOnPressSearchItem ===
 
-// Module 19592 (useOnPressSearchItem)
+// Module 19605 (useOnPressSearchItem)
 import util from "util" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13322 */;
-import TrackingDefault from "Tracking" /* 13344 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13328 */;
+import TrackingDefault from "Tracking" /* 13350 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8439 */;
+import ConversationStore from "ConversationStore" /* 8440 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import SearchQueryStore from "SearchQueryStore" /* 13337 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
 
 const require = globalThis.__r;
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -22,10 +22,10 @@ const SearchPlatformUtilsDefault = SearchPlatformUtils;
 require = fn;
 function addCurrentSearchQueryToSearchHistory(type) {
   const tags = SearchQueryStore.getTags(type);
-  { type: constants2.TEXT, text: SearchQueryStore.getTextInputValue(type), tags };
+  { type: constants.TEXT, text: SearchQueryStore.getTextInputValue(type), tags };
   _require = type;
   type = type.type;
-  if (constants3.DMS === type) {
+  if (constants2.DMS === type) {
     const result = require("SearchPlatformUtils").delayUntilNavigationComplete(() => {
       obj = SearchPlatformActionCreatorsDefault;
       return obj.addSearchHistoryItem(closure_0, obj);
@@ -54,7 +54,7 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -85,7 +85,7 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
       } else {
         value.openGuildVoiceModal(closure_129_0, "Channel List");
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp12) {
       c3 = tmp;
@@ -95,7 +95,7 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
 };
 const SearchConstants = fn(9111);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(19593).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(19606).SearchNavigatorScreens;
 const SearchFilterAddLocations = fn(9110).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
@@ -108,9 +108,9 @@ export function useOnPressSearchLink(searchContext) {
   return noop.useCallback((target, arg1) => {
     searchContext = arg1;
     const tags = SearchQueryStore.getTags(searchContext);
-    { type: constants2.TEXT, text: SearchQueryStore.getTextInputValue(searchContext), tags };
+    { type: constants.TEXT, text: SearchQueryStore.getTextInputValue(searchContext), tags };
     const type = searchContext.type;
-    if (constants3.DMS === type) {
+    if (constants2.DMS === type) {
       const result = SearchPlatformUtils.delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
@@ -176,8 +176,8 @@ export function useOnPressMessageItem(searchContext) {
           obj4 = {};
           const merged = Object.assign(obj2);
           obj4.onBeforeJumpToMessage = function onBeforeJumpToMessage() {
-            const ComponentDispatch = closure_0(closure_2[23]).ComponentDispatch;
-            ComponentDispatch.dispatch(constants.HIDE_CHANNEL_DETAILS, { channelId: closure_0.id, screenIndex: screenIndex.screenIndex });
+            const ComponentDispatch = channel(onEndReached[23]).ComponentDispatch;
+            ComponentDispatch.dispatch(constants.HIDE_CHANNEL_DETAILS, { channelId: id.id, screenIndex: screenIndex.screenIndex });
           };
           obj3.params = obj4;
           navigation.navigate("sidebar", obj3);
@@ -206,7 +206,7 @@ export function useOnPressConversationCitation(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -267,7 +267,7 @@ export function useOnPressConversationCitation(searchContext) {
               }
             });
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp12) {
@@ -291,16 +291,15 @@ export function useOnPressConversationCitation(searchContext) {
 export function useOnPressMediaItem(searchContext) {
   searchContext = searchContext.searchContext;
   const allMediaResults = searchContext.allMediaResults;
-  let onEndReached = searchContext.onEndReached;
-  let onEndReachedThreshold = searchContext.onEndReachedThreshold;
+  const onEndReached = searchContext.onEndReached;
+  const onEndReachedThreshold = searchContext.onEndReachedThreshold;
   const navigation = searchContext(onEndReached[17]).useNavigation();
   const context = navigation.useContext(searchContext(onEndReached[18]).SwipeForMemberListContext);
   items = [searchContext, navigation, context, allMediaResults, onEndReached, onEndReachedThreshold];
   return navigation.useCallback((channelId, originViewOrOriginLayout) => {
-    searchContext = channelId;
-    const tags = SearchQueryStore.getTags(searchContext);
-    channel = { type: constants2.TEXT, text: SearchQueryStore.getTextInputValue(searchContext), tags };
-    const type = searchContext.type;
+    const tags = SearchQueryStore.getTags(channel);
+    const obj = { type: constants2.TEXT, text: SearchQueryStore.getTextInputValue(channel), tags };
+    const type = channel.type;
     if (constants3.DMS === type) {
       const result = searchContext(onEndReached[10]).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
@@ -313,7 +312,7 @@ export function useOnPressMediaItem(searchContext) {
     if (constants.AUDIO === type2) {
       if (null != channel) {
         const messages = allMediaResults(onEndReached[19]).fetchMessages(channelId.channelId, channelId.messageId);
-        const obj8 = allMediaResults(onEndReached[19]);
+        const obj9 = allMediaResults(onEndReached[19]);
         const result1 = searchContext(onEndReached[10]).performKeyboardAwareNavigation(() => {
           closure_0 = channel;
           closure_1 = context;
@@ -329,8 +328,8 @@ export function useOnPressMediaItem(searchContext) {
             const obj4 = {};
             const merged = Object.assign(obj2);
             obj4.onBeforeJumpToMessage = function onBeforeJumpToMessage() {
-              const ComponentDispatch = closure_0(closure_2[23]).ComponentDispatch;
-              ComponentDispatch.dispatch(constants.HIDE_CHANNEL_DETAILS, { channelId: closure_0.id, screenIndex: screenIndex.screenIndex });
+              const ComponentDispatch = channel(onEndReached[23]).ComponentDispatch;
+              ComponentDispatch.dispatch(constants.HIDE_CHANNEL_DETAILS, { channelId: id.id, screenIndex: screenIndex.screenIndex });
             };
             obj3.params = obj4;
             navigation.navigate("sidebar", obj3);
@@ -338,15 +337,15 @@ export function useOnPressMediaItem(searchContext) {
             navigation.navigate(SearchNavigatorScreens.SEARCH_CHAT_PREVIEW, obj2);
           }
         });
-        const obj9 = searchContext(onEndReached[10]);
+        const obj10 = searchContext(onEndReached[10]);
       }
     } else {
       if (null != channel) {
         if (obj3.isChannelSpoilerGated(channel)) {
-          const messages1 = allMediaResults(tmp10[19]).fetchMessages(channelId.channelId, channelId.messageId);
-          const obj6 = allMediaResults(tmp10[19]);
-          const result2 = tmp9(tmp10[10]).performKeyboardAwareNavigation(() => {
-            closure_0 = channel;
+          const messages1 = allMediaResults(onEndReached[19]).fetchMessages(channelId.channelId, channelId.messageId);
+          const obj7 = allMediaResults(onEndReached[19]);
+          const result2 = searchContext(onEndReached[10]).performKeyboardAwareNavigation(() => {
+            const id = channel;
             const screenIndex = context;
             const obj2 = { channelId: channel.id, guildId: null, searchContext: null };
             let guildId = channel.getGuildId();
@@ -360,8 +359,8 @@ export function useOnPressMediaItem(searchContext) {
               const obj4 = {};
               const merged = Object.assign(obj2);
               obj4.onBeforeJumpToMessage = function onBeforeJumpToMessage() {
-                const ComponentDispatch = closure_0(closure_2[23]).ComponentDispatch;
-                ComponentDispatch.dispatch(constants.HIDE_CHANNEL_DETAILS, { channelId: closure_0.id, screenIndex: screenIndex.screenIndex });
+                const ComponentDispatch = channel(onEndReached[23]).ComponentDispatch;
+                ComponentDispatch.dispatch(constants.HIDE_CHANNEL_DETAILS, { channelId: id.id, screenIndex: screenIndex.screenIndex });
               };
               obj3.params = obj4;
               navigation.navigate("sidebar", obj3);
@@ -369,30 +368,21 @@ export function useOnPressMediaItem(searchContext) {
               navigation.navigate(SearchNavigatorScreens.SEARCH_CHAT_PREVIEW, obj2);
             }
           });
-          const tmp9Result = tmp9(tmp10[10]);
+          const tmp9Result = searchContext(onEndReached[10]);
         }
         obj3 = searchContext(onEndReached[24]);
-        tmp9 = searchContext;
       }
-      onEndReached = 0;
-      onEndReachedThreshold = 0;
-      items = [];
-      const item = channel.forEach((type) => {
-        if (!tmp2) {
-          items.push(type.sources);
-          if (tmp6) {
-            closure_3 = closure_2;
-          }
-          closure_2 = closure_2 + 1;
-          tmp6 = type.messageId === messageId.messageId && type.mediaIndex === tmp5.mediaIndex;
-        }
-        tmp2 = type.type !== constants.ATTACHMENT && type.type !== constants.EMBED && type.type !== constants.COMPONENT;
-      });
-      const obj5 = { initialSources: items, initialIndex: onEndReachedThreshold, onEndReached, onEndReachedThreshold, analyticsSource: "Search", originViewOrOriginLayout };
-      searchContext(onEndReached[25]).openMediaModal(obj5);
-      let obj4 = searchContext(onEndReached[25]);
+      const mediaViewerSources = searchContext(onEndReached[10]).getMediaViewerSources(obj);
+      let obj4 = searchContext(onEndReached[10]);
+      const obj6 = { initialSources: mediaViewerSources, initialIndex: null, onEndReached: null, onEndReachedThreshold: null, analyticsSource: "Search", originViewOrOriginLayout: null };
+      const _Math = Math;
+      obj6.initialIndex = Math.max(mediaViewerSources.indexOf(channelId.sources), 0);
+      obj6.onEndReached = onEndReached;
+      obj6.onEndReachedThreshold = onEndReachedThreshold;
+      obj6.originViewOrOriginLayout = originViewOrOriginLayout;
+      searchContext(onEndReached[25]).openMediaModal(obj6);
+      const obj5 = searchContext(onEndReached[25]);
     }
-    const obj = { type: constants2.TEXT, text: SearchQueryStore.getTextInputValue(searchContext), tags };
   }, items);
 }
 export function useOnPressGroupDMItem(searchContext) {
@@ -402,7 +392,7 @@ export function useOnPressGroupDMItem(searchContext) {
   return noop.useCallback((channelId) => {
     closure_0 = searchContext;
     const type = searchContext.type;
-    if (constants3.DMS === type) {
+    if (constants2.DMS === type) {
       const result = SearchPlatformUtils.delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
@@ -425,7 +415,7 @@ export function useOnPressDMItem(searchContext) {
   return noop.useCallback((userId, arg1) => {
     closure_0 = searchContext;
     const type = searchContext.type;
-    if (constants3.DMS === type) {
+    if (constants2.DMS === type) {
       const result = SearchPlatformUtils.delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
@@ -451,10 +441,10 @@ export function useOnPressGuildTextChannel(searchContext) {
     if (null == channel) {
       return null;
     } else {
-      const obj4 = { type: constants2.GUILD_TEXT_CHANNEL, channelId: channel.id };
+      const obj4 = { type: constants.GUILD_TEXT_CHANNEL, channelId: channel.id };
       id = searchContext;
       const type = searchContext.type;
-      if (constants3.DMS === type) {
+      if (constants2.DMS === type) {
         const result = SearchPlatformUtils.delayUntilNavigationComplete(() => {
           obj = SearchPlatformActionCreatorsDefault;
           return obj.addSearchHistoryItem(closure_0, obj);
@@ -546,11 +536,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(13322).delayUntilNavigationComplete(() => {
+      const result = searchContext(13328).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(13322);
+      let obj2 = searchContext(13328);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

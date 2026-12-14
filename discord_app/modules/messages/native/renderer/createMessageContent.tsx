@@ -1,36 +1,36 @@
-// === Module 8434: createMessageContent ===
+// === Module 8435: createMessageContent ===
 
-// Module 8434 (createMessageContent)
+// Module 8435 (createMessageContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1113 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5933 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8438 */;
-import GuildTagConstants from "GuildTagConstants" /* 8443 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
-import MessageCountUtils from "MessageCountUtils" /* 8446 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
-import _modDef8448 from "module_8448" /* 8448 */;
-import transformMessageComponentsDefault from "transformMessageComponents" /* 8681 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8439 */;
+import GuildTagConstants from "GuildTagConstants" /* 8444 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
+import MessageCountUtils from "MessageCountUtils" /* 8447 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
+import _modDef8449 from "module_8449" /* 8449 */;
+import transformMessageComponentsDefault from "transformMessageComponents" /* 8682 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8421 */;
-import InteractionStore from "InteractionStore" /* 8435 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8422 */;
+import InteractionStore from "InteractionStore" /* 8436 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
-import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8436 */;
+import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8437 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8287 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UploadStore from "UploadStore" /* 8442 */;
+import UploadStore from "UploadStore" /* 8443 */;
 import UserStore from "UserStore" /* 1389 */;
 import MessageConstants from "MessageConstants" /* 5249 */;
 import Constants from "Constants" /* 1071 */;
@@ -69,7 +69,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 const obj3 = { title: channelName, messageCountLabel: intl5, messageCountAccessibilityLabel: string2, messagePreviewString: null, archived: true, archivedIconUrl: null, backgroundColor: null };
                 const intl4 = util.intl;
                 obj3.messagePreviewString = intl4.string(util.t.ZTo4HS);
-                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8448);
+                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8449);
                 obj3.backgroundColor = backgroundColor;
                 obj4 = obj3;
                 const tmp15Result2 = renderer_EmbedUtils;
@@ -1152,7 +1152,7 @@ function createMessageContent(message) {
       applicationIconSource = author.getAvatarSource(undefined);
       tmp14Result76 = tmp14(tmp5[55]);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "head_bandage", hasBailedAst: "face_with_head_bandage" };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "face_in_clouds", hasBailedAst: "fearful" };
     const tmp14Result70 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);

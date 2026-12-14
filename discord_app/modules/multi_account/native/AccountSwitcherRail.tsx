@@ -1,6 +1,6 @@
-// === Module 19715: AccountSwitcherRail ===
+// === Module 19728: AccountSwitcherRail ===
 
-// Module 19715 (AccountSwitcherRail)
+// Module 19728 (AccountSwitcherRail)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -8,14 +8,14 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import SettingsIcon from "SettingsIcon" /* 10750 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13426 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18756 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13432 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18762 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import StreamerModeStore from "StreamerModeStore" /* 5300 */;
 import UserStore from "UserStore" /* 1389 */;
-import MultiAccountStore from "MultiAccountStore" /* 13422 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15370 */;
+import MultiAccountStore from "MultiAccountStore" /* 13428 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15373 */;
 
 const CircleInformationIcon = CheckmarkSmallIcon(5975);
 const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7636);
@@ -231,8 +231,8 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13422).MultiAccountTokenStatus;
-let Constants = fn(13423);
+const MultiAccountTokenStatus = fn(13428).MultiAccountTokenStatus;
+let Constants = fn(13429);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);

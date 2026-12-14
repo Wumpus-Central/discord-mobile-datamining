@@ -1,6 +1,6 @@
-// === Module 19905: PlayableFrameBanner ===
+// === Module 19918: PlayableFrameBanner ===
 
-// Module 19905 (PlayableFrameBanner)
+// Module 19918 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -10,7 +10,7 @@ import PlayableTypes from "PlayableTypes" /* 9865 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17231 */;
+import PlayableStore from "PlayableStore" /* 17236 */;
 
 const require = globalThis.__r;
 
@@ -89,7 +89,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

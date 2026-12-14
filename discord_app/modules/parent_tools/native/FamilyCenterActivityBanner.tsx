@@ -1,20 +1,25 @@
-// === Module 16949: FamilyCenterActivityBanner ===
+// === Module 16952: FamilyCenterActivityBanner ===
 
-// Module 16949 (FamilyCenterActivityBanner)
+// Module 16952 (FamilyCenterActivityBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useUserLinks from "useUserLinks" /* 8345 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12610 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12611 */;
-import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 16950 */;
+import assetHelpers from "assetHelpers" /* 6957 */;
+import useUserLinks from "useUserLinks" /* 8346 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12612 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12613 */;
+import _modDef16953 from "module_16953" /* 16953 */;
+import _modDef16954 from "module_16954" /* 16954 */;
+import _modDef16955 from "module_16955" /* 16955 */;
+import _modDef16956 from "module_16956" /* 16956 */;
+import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 16957 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function FamilyCenterActivityBannerButton() {
-  const tmp = closure_6();
+  const tmp = closure_8();
   const hasActiveLinks = useUserLinks.useHasActiveLinks();
   const tmp5 = useIsParentExperienceDefault();
   let tmp6 = null;
@@ -33,23 +38,38 @@ function FamilyCenterActivityBannerButton() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
+let obj = { 1: null, 2: { uri: _modDef16953 }, 3: null };
+let obj2 = { uri: _modDef16953 };
+obj[2] = { uri: _modDef16953 };
+let obj3 = { uri: _modDef16953 };
+obj[3] = { uri: _modDef16954 };
+let obj5 = { 1: null, 2: null, 3: null };
+let obj4 = { uri: _modDef16954 };
+obj5[1] = { uri: _modDef16955 };
+const obj6 = { uri: _modDef16955 };
+obj5[2] = { uri: _modDef16955 };
+const obj7 = { uri: _modDef16955 };
+obj5[3] = { uri: _modDef16956 };
 let createStyles = fn(5244);
-let closure_6 = createStyles.createStyles({ container: { width: "100%" } });
+let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
 createStyles = fn(5244);
-let obj3 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 }, art: null, header: null, description: null };
-let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
-obj3.art = { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 };
-let obj5 = { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 };
-obj3.header = { marginBottom: nativeDefault.space.PX_8, textAlign: "center" };
-obj3.description = { textAlign: "center" };
-let closure_8 = createStyles.createStyles(obj3);
-const size = fn(2);
+const obj11 = { container: null, art: null, header: null, description: null };
+const obj8 = { uri: _modDef16956 };
+obj11.container = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
+const obj12 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
+obj11.art = { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 };
+const obj13 = { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 };
+obj11.header = { marginBottom: nativeDefault.space.PX_8, textAlign: "center" };
+obj11.description = { textAlign: "center" };
+let closure_10 = createStyles.createStyles(obj11);
+let size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterActivityBanner.tsx");
 
 export default function FamilyCenterActivityBanner() {
-  const tmp4 = closure_8();
-  const tmp3 = useIsParentExperienceDefault();
-  const hasMaxConnections = useUserLinks.useHasMaxConnections();
+  const tmp2 = useIsParentExperienceDefault();
+  const tmp3 = closure_10();
+  obj = useUserLinks;
+  const hasMaxConnections = obj.useHasMaxConnections();
   const intl = util.intl;
   const obj2 = useAgeSpecificText;
   const intl2 = util.intl;
@@ -58,18 +78,27 @@ export default function FamilyCenterActivityBanner() {
   const intl3 = util.intl;
   const obj3 = useAgeSpecificText;
   const intl4 = util.intl;
-  const obj4 = { style: tmp4.container, children: null };
+  const obj4 = { style: tmp3.container, children: null };
   const ageSpecificText1 = obj3.useAgeSpecificText(intl3.format(_modDef2881.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" }), intl4.format(_modDef2881.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const obj5 = { source: null, style: null };
   const formatResult = intl3.format(_modDef2881.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
-  obj5.source = importDefault(tmp3 ? 16957 : 16958);
-  obj5.style = tmp4.art;
-  items = [React4(FastImageDefault, obj5), React4(Text_Text.Text, { style: tmp4.header, variant: "heading-lg/semibold", children: ageSpecificText }), React4(Text_Text.Text, { style: tmp4.description, variant: "body-sm/medium", color: "text-muted", children: ageSpecificText1 }), ];
-  let tmp13Result = null;
-  if (!hasMaxConnections) {
-    tmp13Result = React4(FamilyCenterActivityBannerButton, {});
+  obj5 = assetHelpers;
+  const size = { source: obj5.getAssetSource(tmp2 ? obj : obj5), style: tmp3.art, width: null, height: null };
+  let num = 243;
+  if (tmp2) {
+    num = 185;
   }
-  items[3] = tmp13Result;
+  size.width = num;
+  let num2 = 119;
+  if (tmp2) {
+    num2 = 125;
+  }
+  size.height = num2;
+  items = [React4(FastImageDefault, size), React4(Text_Text.Text, { style: tmp3.header, variant: "heading-lg/semibold", children: ageSpecificText }), React4(Text_Text.Text, { style: tmp3.description, variant: "body-sm/medium", color: "text-muted", children: ageSpecificText1 }), ];
+  let tmp12Result = null;
+  if (!hasMaxConnections) {
+    tmp12Result = React4(FamilyCenterActivityBannerButton, {});
+  }
+  items[3] = tmp12Result;
   obj4.children = items;
   return hasOwnProperty(View, obj4);
 };

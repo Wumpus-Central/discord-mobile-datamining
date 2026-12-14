@@ -1,6 +1,6 @@
-// === Module 20437: FramePanelUtils ===
+// === Module 20450: FramePanelUtils ===
 
-// Module 20437 (FramePanelUtils)
+// Module 20450 (FramePanelUtils)
 import initialize from "initialize" /* 504 */;
 import FramesStore from "FramesStore" /* 5434 */;
 

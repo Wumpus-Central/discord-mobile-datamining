@@ -1,6 +1,6 @@
-// === Module 18450: LurkerServerPreviewJoinButton ===
+// === Module 18456: LurkerServerPreviewJoinButton ===
 
-// Module 18450 (LurkerServerPreviewJoinButton)
+// Module 18456 (LurkerServerPreviewJoinButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -31,7 +31,7 @@ export default noop.memo(function LurkerServerPreviewJoinButton(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

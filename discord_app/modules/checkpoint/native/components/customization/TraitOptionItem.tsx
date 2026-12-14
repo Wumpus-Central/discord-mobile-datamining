@@ -1,13 +1,13 @@
-// === Module 12941: TraitOptionItem ===
+// === Module 12943: TraitOptionItem ===
 
-// Module 12941 (TraitOptionItem)
+// Module 12943 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6174 */;
 import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6220 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import jsxProd from "jsxProd" /* 21 */;

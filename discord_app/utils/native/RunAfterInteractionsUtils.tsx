@@ -4,7 +4,7 @@
 import Timers from "Timers" /* 5087 */;
 import size from "module_2" /* 2 */;
 
-function runAfterInteractions(preloadTimestampParser) {
+function runAfterInteractions(callback2) {
   let num = MINUTE;
   if (MINUTE === undefined) {
     num = 2000;
@@ -12,9 +12,9 @@ function runAfterInteractions(preloadTimestampParser) {
   const immediate = setImmediate(() => {
     delayedCall.cancel();
     try {
-      preloadTimestampParser();
+      callback2();
     } catch (tmp4) {
-      preloadTimestampParser = tmp4;
+      callback2 = tmp4;
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
         throw closure_0;
@@ -23,7 +23,7 @@ function runAfterInteractions(preloadTimestampParser) {
   });
   const delayedCall = new Timers.DelayedCall(num, () => {
     clearImmediate(closure_1);
-    preloadTimestampParser();
+    callback2();
   });
   delayedCall.delay();
   return {

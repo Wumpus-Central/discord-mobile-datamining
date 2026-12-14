@@ -1,6 +1,6 @@
-// === Module 11835: isVoiceEmbeddedActivity ===
+// === Module 11837: isVoiceEmbeddedActivity ===
 
-// Module 11835 (isVoiceEmbeddedActivity)
+// Module 11837 (isVoiceEmbeddedActivity)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

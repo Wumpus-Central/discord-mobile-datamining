@@ -7,13 +7,13 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import GuildTagUtils from "GuildTagUtils" /* 8721 */;
+import GuildTagUtils from "GuildTagUtils" /* 8722 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let GuildTagBadgeSize = fn(8443).GuildTagBadgeSize;
+let GuildTagBadgeSize = fn(8444).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5244);

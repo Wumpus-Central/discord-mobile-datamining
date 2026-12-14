@@ -1,14 +1,14 @@
-// === Module 15021: UserProfileWidgetGameTags ===
+// === Module 15024: UserProfileWidgetGameTags ===
 
-// Module 15021 (UserProfileWidgetGameTags)
+// Module 15024 (UserProfileWidgetGameTags)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import XSmallIcon from "XSmallIcon" /* 6941 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
-import WidgetUtils from "WidgetUtils" /* 14998 */;
-import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 15022 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
+import WidgetUtils from "WidgetUtils" /* 15001 */;
+import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 15025 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -39,7 +39,7 @@ function GameTag(removeButtonRef) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_7 = fn(8790).TrackUserProfileEditActions;
+let closure_7 = fn(8791).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let xs = "xs";

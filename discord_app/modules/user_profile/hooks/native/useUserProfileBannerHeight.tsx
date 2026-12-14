@@ -1,6 +1,6 @@
-// === Module 15759: useUserProfileBannerHeight ===
+// === Module 15762: useUserProfileBannerHeight ===
 
-// Module 15759 (useUserProfileBannerHeight)
+// Module 15762 (useUserProfileBannerHeight)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import Constants from "Constants" /* 7719 */;
 import size from "module_2" /* 2 */;

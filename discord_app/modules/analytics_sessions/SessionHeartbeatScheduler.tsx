@@ -10,9 +10,9 @@ import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import SessionUtils from "SessionUtils" /* 9745 */;
 import SessionForegroundUtils2 from "SessionForegroundUtils" /* 9846 */;
-import SessionRouteUtils2 from "SessionRouteUtils" /* 15287 */;
-import MonotonicClock from "MonotonicClock" /* 15288 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15290 */;
+import SessionRouteUtils2 from "SessionRouteUtils" /* 15290 */;
+import MonotonicClock from "MonotonicClock" /* 15291 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15293 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -41,7 +41,7 @@ let closure_26 = async function _trackHeartbeat() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -240,7 +240,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -279,7 +279,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp16) {
       c3 = tmp;
@@ -365,7 +365,7 @@ let closure_39 = async function _getSession() {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -525,7 +525,7 @@ let closure_20 = { state: "uninitialized" };
 let state = RTCConnectionStore.getState();
 const SessionForegroundUtils = fn(9846);
 let closure_22 = SessionForegroundUtils.isForegrounded();
-const SessionRouteUtils = fn(15287);
+const SessionRouteUtils = fn(15290);
 let closure_23 = SessionRouteUtils.isActiveUserRoute();
 let token = AuthenticationStore.getToken();
 const size = fn(2);

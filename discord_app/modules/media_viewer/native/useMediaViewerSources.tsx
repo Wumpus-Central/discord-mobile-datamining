@@ -1,6 +1,6 @@
-// === Module 8915: useMediaViewerSources ===
+// === Module 8916: useMediaViewerSources ===
 
-// Module 8915 (useMediaViewerSources)
+// Module 8916 (useMediaViewerSources)
 import ZustandStore from "ZustandStore" /* 5831 */;
 import size from "module_2" /* 2 */;
 
@@ -26,15 +26,15 @@ export function setMediaViewerSources(sources) {
   }
   zustandStore.setState({ sources: sources.sources, userRevealedIndexes: set });
 }
-export function updateMediaViewerSources(items) {
-  zustandStore.setState({ sources: items });
+export function updateMediaViewerSources(mediaViewerSources) {
+  zustandStore.setState({ sources: mediaViewerSources });
 }
-export function removeSpoiler(index) {
+export function removeSpoiler(arg0) {
   const field = zustandStore.getField("userRevealedIndexes");
-  if (!field.has(index)) {
+  if (!field.has(arg0)) {
     const _Set = Set;
     set = new Set(field);
-    set.add(index);
+    set.add(arg0);
     const obj2 = { userRevealedIndexes: set };
     zustandStore.setState(obj2);
   }

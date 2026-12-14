@@ -1,13 +1,13 @@
-// === Module 17482: SettingsAppearanceGradientBackground ===
+// === Module 17487: SettingsAppearanceGradientBackground ===
 
-// Module 17482 (SettingsAppearanceGradientBackground)
+// Module 17487 (SettingsAppearanceGradientBackground)
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import timingPresets from "timingPresets" /* 6696 */;
-import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17483 */;
-import getGradientStartPontDefault from "getGradientStartPont" /* 17484 */;
+import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17488 */;
+import getGradientStartPontDefault from "getGradientStartPont" /* 17489 */;
 import noop from "module_19" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17452 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17457 */;
 import module_1659_mod from "module_1659" /* 1659 */;
 
 const require = globalThis.__r;

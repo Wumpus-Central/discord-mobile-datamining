@@ -10,7 +10,7 @@ import UserSettings from "UserSettings" /* 5068 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8287 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import UserStore from "UserStore" /* 1389 */;

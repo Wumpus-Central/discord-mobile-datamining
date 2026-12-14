@@ -1,21 +1,21 @@
-// === Module 21082: ParentalConsentConnectionScreen ===
+// === Module 21095: ParentalConsentConnectionScreen ===
 
-// Module 21082 (ParentalConsentConnectionScreen)
+// Module 21095 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16952 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16959 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_9 = fn(8347).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
+let closure_9 = fn(8348).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "https://support.discord.com/hc/articles/14155060633623";
@@ -126,7 +126,7 @@ export default function ParentalConsentConnectionScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -194,7 +194,7 @@ export default function ParentalConsentConnectionScreen() {
     obj2.title = intl.string(_modDef3247.dMMSA0);
     const intl2 = util.intl;
     obj2.body = intl2.format(_modDef3247["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(16953, dependencyMap.paths), closure_9, obj2);
+    obj.openLazy(asyncRequireImpl(16960, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = { title: null, subtitle: null, subtitleColor: "text-muted", submitting: null, footer: null, children: null };
   const tmp14Result = tmp14(noop.useState(false), 2);

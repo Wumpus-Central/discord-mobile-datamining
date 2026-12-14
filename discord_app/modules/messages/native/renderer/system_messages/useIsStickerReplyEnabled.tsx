@@ -1,6 +1,6 @@
-// === Module 8505: useIsStickerReplyEnabled ===
+// === Module 8506: useIsStickerReplyEnabled ===
 
-// Module 8505 (useIsStickerReplyEnabled)
+// Module 8506 (useIsStickerReplyEnabled)
 import ThreadHooks from "ThreadHooks" /* 7775 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

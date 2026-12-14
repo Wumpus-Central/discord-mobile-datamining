@@ -1,13 +1,13 @@
-// === Module 15656: ContentInventoryActivityStore ===
+// === Module 15659: ContentInventoryActivityStore ===
 
-// Module 15656 (ContentInventoryActivityStore)
+// Module 15659 (ContentInventoryActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
-import utils from "utils" /* 8705 */;
-import matchUtils from "matchUtils" /* 8813 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8814 */;
+import utils from "utils" /* 8706 */;
+import matchUtils from "matchUtils" /* 8814 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8815 */;
 import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9006 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
@@ -48,7 +48,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8705);
+    tmpResult = tmp(8706);
   }
   return tmp3;
 }
@@ -155,7 +155,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8701).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8702).ContentInventoryEntryType.LISTENED_SESSION];
 new Set(items);
 const map = new Map();
 let set = new Set();

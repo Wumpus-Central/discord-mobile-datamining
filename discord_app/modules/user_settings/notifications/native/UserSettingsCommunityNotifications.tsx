@@ -1,13 +1,13 @@
-// === Module 17694: UserSettingsCommunityNotifications ===
+// === Module 17699: UserSettingsCommunityNotifications ===
 
-// Module 17694 (UserSettingsCommunityNotifications)
+// Module 17699 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
 import TableSwitchRow from "TableSwitchRow" /* 7712 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10917 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10924 */;
 
 require = fn;
 const jsxProd = fn(21);
@@ -58,7 +58,7 @@ export default function UserSettingsCommunityNotifications() {
         })
     };
     obj3.children = closure_4(tmp2(5761).Stack, obj4);
-    tmp5 = closure_4(tmp2(8252).Form, obj3);
+    tmp5 = closure_4(tmp2(8253).Form, obj3);
   }
   return tmp5;
 };

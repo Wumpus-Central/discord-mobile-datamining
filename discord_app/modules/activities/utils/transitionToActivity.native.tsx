@@ -11,8 +11,8 @@ import ChannelCallConstants from "ChannelCallConstants" /* 9926 */;
 import ChannelCallModalDefault from "ChannelCallModal" /* 9931 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9935 */;
 import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9970 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11835 */;
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12302 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11837 */;
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12304 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 

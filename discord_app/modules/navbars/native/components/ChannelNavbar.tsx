@@ -1,6 +1,6 @@
-// === Module 13854: ChannelNavbar ===
+// === Module 13860: ChannelNavbar ===
 
-// Module 13854 (ChannelNavbar)
+// Module 13860 (ChannelNavbar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
 import Pressables from "Pressables" /* 6866 */;
-import isStreamingDefault from "isStreaming" /* 8903 */;
+import isStreamingDefault from "isStreaming" /* 8904 */;
 import ActivityStatusDefault from "ActivityStatus" /* 10631 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
@@ -420,7 +420,7 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12573), obj), ];
+      const children1 = [closure_16(closure_1(12575), obj), ];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
@@ -440,8 +440,8 @@ export function ChannelButtons(buttons) {
           }
           return tmp2;
         };
-        tmp3Result = closure_16(closure_1(11474), obj2);
-        const tmp4Result = closure_1(11474);
+        tmp3Result = closure_16(closure_1(11481), obj2);
+        const tmp4Result = closure_1(11481);
       }
       children1[1] = tmp3Result;
       return closure_17(closure_4, { children: children1 }, index);

@@ -1,16 +1,16 @@
-// === Module 15228: GuildPowerupsMarketingHeader ===
+// === Module 15231: GuildPowerupsMarketingHeader ===
 
-// Module 15228 (GuildPowerupsMarketingHeader)
+// Module 15231 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13514 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13535 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15229 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15230 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13520 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13541 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15232 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15233 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
 
 require = fn;
 function PerkText(children) {

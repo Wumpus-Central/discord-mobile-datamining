@@ -1,23 +1,23 @@
-// === Module 11259: executeCommand ===
+// === Module 11266: executeCommand ===
 
-// Module 11259 (executeCommand)
+// Module 11266 (executeCommand)
 import MessageQueue from "MessageQueue" /* 6565 */;
 import UploadUtils from "UploadUtils" /* 6571 */;
 import FileUtils from "FileUtils" /* 6577 */;
 import UploadLimits from "UploadLimits" /* 6606 */;
 import UserActionCreatorsAll from "UserActionCreators" /* 7862 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8687 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11266 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8688 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11273 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11260 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11267 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8307 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
 
 const MessageQueueDefault = MessageQueue;
 
@@ -38,7 +38,7 @@ let closure_21 = async function _executeCommand(arg0) {
         let obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -704,7 +704,7 @@ let closure_22 = async function _retryCommandMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -878,7 +878,7 @@ let closure_25 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1061,7 +1061,7 @@ let closure_28 = async function _getMaxAndTotalFileSize(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -1146,7 +1146,7 @@ let closure_29 = async function _stageAttachments(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1177,7 +1177,7 @@ let closure_29 = async function _stageAttachments(arg0) {
             }
             const intl = closure_0(1113).intl;
             const obj2 = { maxSize: null };
-            const obj = closure_2(8687);
+            const obj = closure_2(8688);
             obj2.maxSize = closure_0(6577).sizeString(dependencyMap);
             obj.setFailed(closure_1_1, constants.ENTITY_TOO_LARGE, intl.formatToPlainString(closure_0(1113).t.fxEKdS, obj2));
             const obj3 = closure_0(6577);

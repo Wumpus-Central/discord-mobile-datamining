@@ -2,8 +2,8 @@
 
 // Module 9389 (guild_profile/GuildProfileUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import tinycolorDefault from "tinycolor" /* 8361 */;
-import useAvatarColor from "useAvatarColor" /* 8702 */;
+import tinycolorDefault from "tinycolor" /* 8362 */;
+import useAvatarColor from "useAvatarColor" /* 8703 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 

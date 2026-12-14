@@ -1,8 +1,8 @@
-// === Module 12872: CheckpointText ===
+// === Module 12874: CheckpointText ===
 
-// Module 12872 (CheckpointText)
+// Module 12874 (CheckpointText)
 import Text_Text from "Text/Text" /* 5762 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12690 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12692 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

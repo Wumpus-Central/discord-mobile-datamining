@@ -1,6 +1,6 @@
-// === Module 19465: showConjureProjectServerSheet ===
+// === Module 19477: showConjureProjectServerSheet ===
 
-// Module 19465 (showConjureProjectServerSheet)
+// Module 19477 (showConjureProjectServerSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import TableRadioRow from "TableRadioRow" /* 6949 */;
@@ -21,7 +21,7 @@ function ConjureProjectServerSheet(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -59,15 +59,15 @@ function ConjureProjectServerSheet(projectId) {
             const obj2 = tmp5(5953);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp15) {
+      } catch (tmp18) {
         c3 = tmp;
-        throw tmp15;
+        throw tmp18;
       }
     }
   };
-  const tmp4 = pending(19197)(projectId.projectId);
+  const tmp4 = pending(19221)(projectId.projectId);
   _require = tmp4;
   ({ moving, guilds, guild, rows, pending } = tmp4);
   const error = tmp4.error;
@@ -91,7 +91,7 @@ function ConjureProjectServerSheet(projectId) {
   let tmp5Result3 = null;
   if (rows.length > 0) {
     let obj5 = { rows };
-    tmp5Result3 = closure_5(tmp2(19464), obj5);
+    tmp5Result3 = closure_5(tmp2(19476), obj5);
   }
   items[1] = tmp5Result3;
   let tmp5Result4 = null;

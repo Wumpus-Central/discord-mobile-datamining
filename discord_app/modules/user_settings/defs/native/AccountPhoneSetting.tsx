@@ -1,6 +1,6 @@
-// === Module 16773: AccountPhoneSetting ===
+// === Module 16776: AccountPhoneSetting ===
 
-// Module 16773 (AccountPhoneSetting)
+// Module 16776 (AccountPhoneSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
@@ -10,13 +10,13 @@ import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 let closure_4 = fn(7414).PHONE_VERIFICATION_MODAL_KEY;
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.dEYpSt);
   },
-  parent: fn(8485).MobileUserSettings.ACCOUNT,
+  parent: fn(8486).MobileUserSettings.ACCOUNT,
   useTrailing: function useAccountPhoneSettingTrailing() {
     items = [UserStore];
     return initialize.useStateFromStores(items, () => {

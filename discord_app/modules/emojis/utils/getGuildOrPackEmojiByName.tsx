@@ -1,6 +1,6 @@
-// === Module 8652: getGuildOrPackEmojiByName ===
+// === Module 8653: getGuildOrPackEmojiByName ===
 
-// Module 8652 (getGuildOrPackEmojiByName)
+// Module 8653 (getGuildOrPackEmojiByName)
 import EmojiTypes from "EmojiTypes" /* 5193 */;
 import size from "module_2" /* 2 */;
 

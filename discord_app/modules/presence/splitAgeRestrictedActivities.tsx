@@ -1,6 +1,6 @@
-// === Module 15751: splitAgeRestrictedActivities ===
+// === Module 15754: splitAgeRestrictedActivities ===
 
-// Module 15751 (splitAgeRestrictedActivities)
+// Module 15754 (splitAgeRestrictedActivities)
 import ContentClassificationReference from "ContentClassificationReference" /* 9938 */;
 import size from "module_2" /* 2 */;
 

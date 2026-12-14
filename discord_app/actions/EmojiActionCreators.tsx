@@ -1,6 +1,6 @@
-// === Module 11162: EmojiActionCreators ===
+// === Module 11169: EmojiActionCreators ===
 
-// Module 11162 (EmojiActionCreators)
+// Module 11169 (EmojiActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import wrappers from "wrappers" /* 1228 */;
@@ -32,7 +32,7 @@ let closure_13 = async function _updateEmoji(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

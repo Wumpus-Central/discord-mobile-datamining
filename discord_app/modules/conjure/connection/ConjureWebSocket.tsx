@@ -1,6 +1,6 @@
-// === Module 10835: ConjureWebSocket ===
+// === Module 10861: ConjureWebSocket ===
 
-// Module 10835 (ConjureWebSocket)
+// Module 10861 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");

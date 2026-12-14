@@ -1,9 +1,9 @@
-// === Module 17953: PhoenixLaunchState ===
+// === Module 17959: PhoenixLaunchState ===
 
-// Module 17953 (PhoenixLaunchState)
+// Module 17959 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17954 */;
-import LaunchClient2 from "LaunchClient" /* 17955 */;
+import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17960 */;
+import LaunchClient2 from "LaunchClient" /* 17961 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -166,7 +166,7 @@ let closure_18 = async function _storePhoenixRollout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -306,7 +306,7 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

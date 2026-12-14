@@ -1,8 +1,8 @@
-// === Module 19478: ConjureSetupAskBar ===
+// === Module 19491: ConjureSetupAskBar ===
 
-// Module 19478 (ConjureSetupAskBar)
+// Module 19491 (ConjureSetupAskBar)
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19348 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19356 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -43,7 +43,7 @@ export default function ConjureSetupAskBar(onPress) {
   const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6941).XSmallIcon, { size: "sm" }), onPress: onPress.onDismiss, accessibilityLabel: null };
   const intl4 = projectId(1113).intl;
   obj7.accessibilityLabel = intl4.string(ask(4381)["920tul"]);
-  items2[2] = closure_5(projectId(8105).IconButton, obj7);
+  items2[2] = closure_5(projectId(8106).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(19138), obj);
+  return closure_6(ask(19144), obj);
 };

@@ -7,7 +7,7 @@ import _modDef2175 from "module_2175" /* 2175 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8304 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
 import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10044 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -40,7 +40,7 @@ let closure_5 = async function _editScheduledMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,12 +1,12 @@
-// === Module 13936: GuildIconWithChannelType ===
+// === Module 13941: GuildIconWithChannelType ===
 
-// Module 13936 (GuildIconWithChannelType)
+// Module 13941 (GuildIconWithChannelType)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GuildIcon from "GuildIcon" /* 6708 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
-import ClipView from "ClipView" /* 8842 */;
-import Pile from "Pile" /* 13652 */;
+import ClipView from "ClipView" /* 8843 */;
+import Pile from "Pile" /* 13658 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;

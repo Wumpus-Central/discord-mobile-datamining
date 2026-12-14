@@ -1,6 +1,6 @@
-// === Module 19714: FavoritesEmptyState ===
+// === Module 19727: FavoritesEmptyState ===
 
-// Module 19714 (FavoritesEmptyState)
+// Module 19727 (FavoritesEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
@@ -8,8 +8,8 @@ import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 10811 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13833 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13872 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13839 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13878 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

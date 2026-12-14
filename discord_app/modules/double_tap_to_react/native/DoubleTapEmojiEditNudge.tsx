@@ -1,9 +1,9 @@
-// === Module 12130: DoubleTapEmojiEditNudge ===
+// === Module 12132: DoubleTapEmojiEditNudge ===
 
-// Module 12130 (DoubleTapEmojiEditNudge)
+// Module 12132 (DoubleTapEmojiEditNudge)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8479 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8480 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -52,7 +52,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -89,9 +89,9 @@ function DoubleTapEmojiEditNudgeInner(location) {
               return obj16;
             } else {
               const obj17 = { emoji: closure_129_0 };
-              const result = _location(11549).showDoubleTapEmojiUpdatedToast(obj17);
+              const result = _location(11556).showDoubleTapEmojiUpdatedToast(obj17);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp12) {
             c4 = tmp;
@@ -110,7 +110,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
       }
       return applyArgumentsResult;
     };
-    let result = _location(11546).openEmojiPickerActionSheet(obj2, "stack");
+    let result = _location(11553).openEmojiPickerActionSheet(obj2, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: null };
   const intl = _location(1113).intl;

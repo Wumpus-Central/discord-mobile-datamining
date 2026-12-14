@@ -1,8 +1,8 @@
-// === Module 19100: conjureViewPlacement ===
+// === Module 19106: conjureViewPlacement ===
 
-// Module 19100 (conjureViewPlacement)
+// Module 19106 (conjureViewPlacement)
 import ConjureViewsTypes from "ConjureViewsTypes" /* 7829 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19101 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19107 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

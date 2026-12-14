@@ -1,13 +1,13 @@
-// === Module 11848: GiftCodeActionCreators ===
+// === Module 11850: GiftCodeActionCreators ===
 
-// Module 11848 (GiftCodeActionCreators)
+// Module 11850 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5064 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11849 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11851 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 
 require = fn;
 function resolveGiftCode() {
@@ -31,7 +31,7 @@ let closure_11 = async function _resolveGiftCode(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -207,11 +207,11 @@ let closure_12 = async function _deliverGiftCodes() {
     return value.body;
   })();
 };
-let closure_6 = fn(8359).isUnknownCollectiblesItemRecord;
+let closure_6 = fn(8360).isUnknownCollectiblesItemRecord;
 const Constants = fn(1071);
 ({ COLLECTIBLES_APPLICATION_ID: metroImportDefault, Endpoints: closure_8, RPCCommands: closure_9 } = Constants);
 let closure_10 = fn(1391).PREMIUM_SUBSCRIPTION_APPLICATION;
-const merged = Object.assign(fn(11850).default);
+const merged = Object.assign(fn(11852).default);
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GiftCodeActionCreators.tsx");
 

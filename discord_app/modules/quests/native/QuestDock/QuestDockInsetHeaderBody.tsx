@@ -1,24 +1,24 @@
-// === Module 17356: QuestDockInsetHeaderBody ===
+// === Module 17361: QuestDockInsetHeaderBody ===
 
-// Module 17356 (QuestDockInsetHeaderBody)
+// Module 17361 (QuestDockInsetHeaderBody)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 14602 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14603 */;
-import QuestDockHooks from "QuestDockHooks" /* 17233 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17312 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17315 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17333 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17357 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 14607 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14608 */;
+import QuestDockHooks from "QuestDockHooks" /* 17238 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17317 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17320 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17338 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17362 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const QuestsExperimentLocations = fn(6106).QuestsExperimentLocations;
-const QuestDockConstants = fn(17236);
+const QuestDockConstants = fn(17241);
 const QUEST_DOCK_EXPANDED_PADDING_BOTTOM = QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_BOTTOM;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

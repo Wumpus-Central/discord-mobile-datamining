@@ -1,6 +1,6 @@
-// === Module 19761: ConsoleConnectionActionSheet ===
+// === Module 19774: ConsoleConnectionActionSheet ===
 
-// Module 19761 (ConsoleConnectionActionSheet)
+// Module 19774 (ConsoleConnectionActionSheet)
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import TableRow from "TableRow" /* 6857 */;
@@ -26,7 +26,7 @@ function connectXbox() {
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let items = [fn(19762).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
+let items = [fn(19775).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/native/ConsoleConnectionActionSheet.tsx");
 

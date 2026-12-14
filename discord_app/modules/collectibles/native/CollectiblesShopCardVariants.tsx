@@ -3,7 +3,7 @@
 // Module 9569 (CollectiblesShopCardVariants)
 import nativeDefault from "native" /* 575 */;
 import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7636 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8871 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8872 */;
 import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9570 */;
 import PlusSmallIcon from "PlusSmallIcon" /* 9571 */;
 import noop from "module_19" /* 19 */;
@@ -101,5 +101,5 @@ export default noop.memo(function CardProductVariants(product) {
   } else {
     return null;
   }
-  obj2 = defaultVariantIndex(8362);
+  obj2 = defaultVariantIndex(8363);
 });

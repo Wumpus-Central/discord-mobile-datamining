@@ -1,29 +1,29 @@
-// === Module 14833: UserProfilePrimaryInfo ===
+// === Module 14836: UserProfilePrimaryInfo ===
 
-// Module 14833 (UserProfilePrimaryInfo)
+// Module 14836 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import Pressables from "Pressables" /* 6866 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import GuildTagUtils from "GuildTagUtils" /* 8721 */;
-import BadgeId from "BadgeId" /* 8791 */;
-import ClipView from "ClipView" /* 8842 */;
-import useBadges from "useBadges" /* 8890 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import GuildTagUtils from "GuildTagUtils" /* 8722 */;
+import BadgeId from "BadgeId" /* 8792 */;
+import ClipView from "ClipView" /* 8843 */;
+import useBadges from "useBadges" /* 8891 */;
 import BotTagDefault from "BotTag" /* 9301 */;
 import GuildTagDefault from "GuildTag" /* 9382 */;
 import captureAdUserAction from "captureAdUserAction" /* 9740 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10470 */;
 import types from "types" /* 10471 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14006 */;
-import BadgeUtils from "BadgeUtils" /* 14011 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14030 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14011 */;
+import BadgeUtils from "BadgeUtils" /* 14016 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14035 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -396,7 +396,7 @@ function UnreadDotCutoutLayer(showDot) {
   const items1 = [tmp.cutoutLayerFill, showDot.style];
   obj2.style = items1;
   obj.children = closure_14(closure_6, obj2);
-  return closure_14(first(8842), obj);
+  return closure_14(first(8843), obj);
 }
 class ProfileBadgeRows {
   constructor(arg0) {
@@ -772,12 +772,12 @@ function GuildTag(primaryGuildOverride) {
 }
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const getBadgeName = fn(8790).getBadgeName;
+const getBadgeName = fn(8791).getBadgeName;
 const Constants = fn(7719);
 ({ DIVIDER_DOT: closure_10, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const GuildTagBadgeSize = fn(8443).GuildTagBadgeSize;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8908).DEFAULT_PREMIUM_BADGE_ID;
+const GuildTagBadgeSize = fn(8444).GuildTagBadgeSize;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8909).DEFAULT_PREMIUM_BADGE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;

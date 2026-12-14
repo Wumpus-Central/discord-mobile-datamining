@@ -1,12 +1,12 @@
-// === Module 11986: UserProfileSection ===
+// === Module 11988: UserProfileSection ===
 
-// Module 11986 (UserProfileSection)
+// Module 11988 (UserProfileSection)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import native from "native" /* 5304 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useProfileThemeValues from "useProfileThemeValues" /* 7696 */;
-import FormDivider from "FormDivider" /* 8258 */;
+import FormDivider from "FormDivider" /* 8259 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

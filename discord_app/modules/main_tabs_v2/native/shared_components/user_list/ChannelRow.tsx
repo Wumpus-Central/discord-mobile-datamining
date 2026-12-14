@@ -11,7 +11,7 @@ import TextIcon2 from "TextIcon" /* 6805 */;
 import ForumIcon from "ForumIcon" /* 6813 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import GuildIconWithChannelType from "GuildIconWithChannelType" /* 13936 */;
+import GuildIconWithChannelType from "GuildIconWithChannelType" /* 13941 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;

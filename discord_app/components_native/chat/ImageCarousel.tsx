@@ -1,6 +1,6 @@
-// === Module 11480: ImageCarousel ===
+// === Module 11487: ImageCarousel ===
 
-// Module 11480 (ImageCarousel)
+// Module 11487 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -18,13 +18,13 @@ import _modDef7321 from "module_7321" /* 7321 */;
 import PlayIcon from "PlayIcon" /* 7966 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10776 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11029 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11482 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11487 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11488 */;
-import _modDef11526 from "module_11526" /* 11526 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11036 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11489 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11494 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
+import _modDef11533 from "module_11533" /* 11533 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
@@ -387,8 +387,8 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8281).DraftType;
-const ImageCarouselConstants = fn(11481);
+const DraftType = fn(8282).DraftType;
+const ImageCarouselConstants = fn(11488);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

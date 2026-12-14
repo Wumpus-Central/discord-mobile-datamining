@@ -1,6 +1,6 @@
-// === Module 14883: ProductDetailsActionSheetSkeleton ===
+// === Module 14886: ProductDetailsActionSheetSkeleton ===
 
-// Module 14883 (ProductDetailsActionSheetSkeleton)
+// Module 14886 (ProductDetailsActionSheetSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;

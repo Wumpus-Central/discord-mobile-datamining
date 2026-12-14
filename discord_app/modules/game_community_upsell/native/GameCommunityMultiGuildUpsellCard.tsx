@@ -1,12 +1,12 @@
-// === Module 18579: GameCommunityMultiGuildUpsellCard ===
+// === Module 18585: GameCommunityMultiGuildUpsellCard ===
 
-// Module 18579 (GameCommunityMultiGuildUpsellCard)
+// Module 18585 (GameCommunityMultiGuildUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7913 */;
-import IconButton from "IconButton" /* 8105 */;
+import IconButton from "IconButton" /* 8106 */;
 import transitionToGuild from "transitionToGuild" /* 9012 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -132,7 +132,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

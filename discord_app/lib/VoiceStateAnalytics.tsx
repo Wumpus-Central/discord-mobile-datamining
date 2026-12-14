@@ -1,6 +1,6 @@
-// === Module 15996: VoiceStateAnalytics ===
+// === Module 15999: VoiceStateAnalytics ===
 
-// Module 15996 (VoiceStateAnalytics)
+// Module 15999 (VoiceStateAnalytics)
 import apply from "apply" /* 12 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;

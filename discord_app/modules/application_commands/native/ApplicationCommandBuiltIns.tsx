@@ -7,7 +7,7 @@ import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
-let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2123).ApplicationCommandType.CHAT, inputType: fn(8315).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6730).BuiltInSectionId.BUILT_IN };
+let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2123).ApplicationCommandType.CHAT, inputType: fn(8316).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6730).BuiltInSectionId.BUILT_IN };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
     const intl = require("util").intl;

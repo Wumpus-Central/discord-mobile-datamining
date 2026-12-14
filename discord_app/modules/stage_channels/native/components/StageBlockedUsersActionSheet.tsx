@@ -1,6 +1,6 @@
-// === Module 8248: StageBlockedUsersActionSheet ===
+// === Module 8249: StageBlockedUsersActionSheet ===
 
-// Module 8248 (StageBlockedUsersActionSheet)
+// Module 8249 (StageBlockedUsersActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -39,7 +39,7 @@ function RestrictedUser(guildId) {
   const items2 = [closure_9(native.CutoutableAvatarImage, { source: avatarSource, size: native.AvatarSizes.REFRESH_MEDIUM_32, style: tmp.avatar }), ];
   if (speaker) {
     const obj6 = { style: tmp.iconContainer, children: null };
-    const obj7 = { style: tmp.icon, source: user(8249), color: user(575).unsafe_rawColors.WHITE };
+    const obj7 = { style: tmp.icon, source: user(8250), color: user(575).unsafe_rawColors.WHITE };
     obj6.children = closure_9(native.Icon, obj7);
     speaker = closure_9(View, obj6);
   }
@@ -158,9 +158,9 @@ export default function StageBlockedUsersActionSheet(channel) {
   const tmp = closure_11();
   const tmp2 = items1(noop.useState(0), 2);
   dependencyMap = tmp2[1];
-  const stageBlockedUsers = channel(8250).useStageBlockedUsers(channel.id);
-  const obj = channel(8250);
-  const stageIgnoredUsers = channel(8250).useStageIgnoredUsers(channel.id);
+  const stageBlockedUsers = channel(8251).useStageBlockedUsers(channel.id);
+  const obj = channel(8251);
+  const stageIgnoredUsers = channel(8251).useStageIgnoredUsers(channel.id);
   const callback = noop.useCallback((nativeEvent) => {
     dependencyMap(nativeEvent.nativeEvent.layout.height);
   }, []);
@@ -182,7 +182,7 @@ export default function StageBlockedUsersActionSheet(channel) {
   items[1] = closure_9(channel(5776).Button, obj5);
   obj3.children = items;
   items1 = [];
-  const obj2 = channel(8250);
+  const obj2 = channel(8251);
   HermesBuiltin.arraySpread(stageIgnoredUsers, HermesBuiltin.arraySpread(stageBlockedUsers, 0));
   const obj6 = { scrollable: true, header: closure_9(StageBlockedUsersActionSheetHeader, { blockedUserCount: stageBlockedUsers.length, ignoredUserCount: stageIgnoredUsers.length }), footer: closure_10(channel(7625).SafeAreaPaddingView, obj3), children: null };
   const obj7 = { inActionSheet: true, contentContainerStyle: tmp.container, accessibilityLabel: null, sections: null, renderItem: null, itemSize: null };

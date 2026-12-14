@@ -1,8 +1,8 @@
-// === Module 11650: AnnouncementChannelLurkerBar ===
+// === Module 11657: AnnouncementChannelLurkerBar ===
 
-// Module 11650 (AnnouncementChannelLurkerBar)
+// Module 11657 (AnnouncementChannelLurkerBar)
 import nativeDefault from "native" /* 575 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11651 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11658 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

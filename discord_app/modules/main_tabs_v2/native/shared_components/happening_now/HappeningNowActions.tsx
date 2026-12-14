@@ -1,6 +1,6 @@
-// === Module 18388: HappeningNowActions ===
+// === Module 18394: HappeningNowActions ===
 
-// Module 18388 (HappeningNowActions)
+// Module 18394 (HappeningNowActions)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -8,12 +8,12 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9208 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13291 */;
-import _modDef13853 from "module_13853" /* 13853 */;
-import HappeningNowCardDefault from "HappeningNowCard" /* 17479 */;
-import _modDef18389 from "module_18389" /* 18389 */;
-import _modDef18390 from "module_18390" /* 18390 */;
-import _modDef18391 from "module_18391" /* 18391 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13297 */;
+import _modDef13859 from "module_13859" /* 13859 */;
+import HappeningNowCardDefault from "HappeningNowCard" /* 17484 */;
+import _modDef18395 from "module_18395" /* 18395 */;
+import _modDef18396 from "module_18396" /* 18396 */;
+import _modDef18397 from "module_18397" /* 18397 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -21,7 +21,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 
 require = fn;
 const View = fn(17).View;
-const HappeningNowConstants = fn(17478);
+const HappeningNowConstants = fn(17483);
 ({ HappeningNowCardTrackingType: closure_8, HAPPENING_NOW_CARD_HEIGHT } = HappeningNowConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, InstantInviteSources: closure_10 } = Constants);
@@ -61,7 +61,7 @@ export function HappeningNowCardCreateChannel(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CREATE_CHANNEL_CARD, order: 0, guild_id: guildId };
     CreateChannelModalActionCreatorsDefault.open(null, guildId, null, null);
   }, items);
-  obj.imageSource = _modDef18389;
+  obj.imageSource = _modDef18395;
   obj.onPress = callback;
   const intl = guildId(1113).intl;
   obj.text = intl.string(guildId(1113).t["fUYU+j"]);
@@ -81,7 +81,7 @@ export function HappeningNowCardCustomizeGuild(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CUSTOMIZE_CARD, order: 0, guild_id: guildId };
     GuildSettingsActionCreatorsDefault.open(guildId);
   }, items);
-  obj.imageSource = _modDef18390;
+  obj.imageSource = _modDef18396;
   obj.onPress = callback;
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
@@ -105,7 +105,7 @@ export function HappeningNowCardInvite(guildId) {
       const result = obj3.handleOpenInviteActionsheet(guild, channelId, channels, constants3.SERVER_PROFILE);
     }
   }, items);
-  obj.imageSource = _modDef18391;
+  obj.imageSource = _modDef18397;
   obj.onPress = callback;
   const intl = guildId(1113).intl;
   obj.text = intl.string(guildId(1113).t.VINpSK);
@@ -133,7 +133,7 @@ export function HappeningNowStudentHubAddServer(guildId) {
     }
     tmp4 = null != guild && null != defaultChannel;
   }, items);
-  obj.imageSource = _modDef13853;
+  obj.imageSource = _modDef13859;
   obj.onPress = callback;
   const intl = guildId(1113).intl;
   obj.text = intl.string(guildId(1113).t.emRpdS);

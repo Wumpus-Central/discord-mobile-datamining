@@ -1,7 +1,7 @@
-// === Module 19699: useAutoTrackSearchTabCountsViewedAnalytics ===
+// === Module 19712: useAutoTrackSearchTabCountsViewedAnalytics ===
 
-// Module 19699 (useAutoTrackSearchTabCountsViewedAnalytics)
-import TrackingDefault from "Tracking" /* 13344 */;
+// Module 19712 (useAutoTrackSearchTabCountsViewedAnalytics)
+import TrackingDefault from "Tracking" /* 13350 */;
 import noop from "module_19" /* 19 */;
 
 const SearchTabs = fn(9111).SearchTabs;

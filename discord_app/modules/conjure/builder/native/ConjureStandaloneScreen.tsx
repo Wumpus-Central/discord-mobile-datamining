@@ -1,6 +1,6 @@
-// === Module 19075: ConjureStandaloneScreen ===
+// === Module 19081: ConjureStandaloneScreen ===
 
-// Module 19075 (ConjureStandaloneScreen)
+// Module 19081 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -8,11 +8,11 @@ import ConjureActivity from "ConjureActivity" /* 5426 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9091 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19076 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19084 */;
-import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19484 */;
-import ConjureProjectListDefault from "ConjureProjectList" /* 19510 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19520 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19082 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19090 */;
+import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19497 */;
+import ConjureProjectListDefault from "ConjureProjectList" /* 19523 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19533 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
@@ -41,7 +41,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19076), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19082), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;

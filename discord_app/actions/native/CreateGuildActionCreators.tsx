@@ -1,6 +1,6 @@
-// === Module 13824: CreateGuildActionCreators ===
+// === Module 13830: CreateGuildActionCreators ===
 
-// Module 13824 (CreateGuildActionCreators)
+// Module 13830 (CreateGuildActionCreators)
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 
 const require = fn;

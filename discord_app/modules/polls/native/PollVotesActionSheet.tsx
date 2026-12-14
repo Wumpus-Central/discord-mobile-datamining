@@ -1,6 +1,6 @@
-// === Module 12114: PollVotesActionSheet ===
+// === Module 12116: PollVotesActionSheet ===
 
-// Module 12114 (PollVotesActionSheet)
+// Module 12116 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -12,11 +12,11 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
 import EmojiDefault from "Emoji" /* 7633 */;
-import PollsUtils from "PollsUtils" /* 8454 */;
-import PollTextUtils from "PollTextUtils" /* 8566 */;
-import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12115 */;
-import _modDef12122 from "module_12122" /* 12122 */;
-import _modDef12123 from "module_12123" /* 12123 */;
+import PollsUtils from "PollsUtils" /* 8455 */;
+import PollTextUtils from "PollTextUtils" /* 8567 */;
+import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12117 */;
+import _modDef12124 from "module_12124" /* 12124 */;
+import _modDef12125 from "module_12125" /* 12125 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -152,7 +152,7 @@ function PollVotesHeader(message) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ function PollVotesHeader(message) {
               }
               closure_129_6.current = true;
               v3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
           const current2 = closure_129_4.current;
@@ -396,9 +396,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef12122;
+    let tmp2Result = _modDef12124;
   } else {
-    tmp2Result = _modDef12123;
+    tmp2Result = _modDef12125;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), , ];

@@ -1,10 +1,10 @@
-// === Module 13530: useFeaturedExpiringPowerup ===
+// === Module 13536: useFeaturedExpiringPowerup ===
 
-// Module 13530 (useFeaturedExpiringPowerup)
-import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
+// Module 13536 (useFeaturedExpiringPowerup)
+import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8521 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
+import GameServerStore from "GameServerStore" /* 8522 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
 
 const require = globalThis.__r;
 

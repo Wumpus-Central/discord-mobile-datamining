@@ -1,6 +1,6 @@
-// === Module 17474: SettingsAppearanceChannelRowItem ===
+// === Module 17479: SettingsAppearanceChannelRowItem ===
 
-// Module 17474 (SettingsAppearanceChannelRowItem)
+// Module 17479 (SettingsAppearanceChannelRowItem)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1188 */;
 import GroupDMAvatar from "GroupDMAvatar" /* 10058 */;

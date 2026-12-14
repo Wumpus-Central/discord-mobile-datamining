@@ -1,7 +1,7 @@
-// === Module 11790: useUnreadSettingNotice ===
+// === Module 11797: useUnreadSettingNotice ===
 
-// Module 11790 (useUnreadSettingNotice)
-import UnreadSettingNoticeStore2Default from "UnreadSettingNoticeStore2" /* 11791 */;
+// Module 11797 (useUnreadSettingNotice)
+import UnreadSettingNoticeStore2Default from "UnreadSettingNoticeStore2" /* 11798 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

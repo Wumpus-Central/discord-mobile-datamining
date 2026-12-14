@@ -1,6 +1,6 @@
-// === Module 12424: ConnectionsRoleMessageBadgeActionSheet ===
+// === Module 12426: ConnectionsRoleMessageBadgeActionSheet ===
 
-// Module 12424 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 12426 (ConnectionsRoleMessageBadgeActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -18,8 +18,8 @@ import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6880 */;
 import PlatformsDefault from "Platforms" /* 7478 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7691 */;
 import BotTagDefault from "BotTag" /* 9301 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 11968 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11972 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 11970 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11974 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
@@ -27,7 +27,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12425 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12427 */;
 
 require = fn;
 function PopoutCheck(arg0) {

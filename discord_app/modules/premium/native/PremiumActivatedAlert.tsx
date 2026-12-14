@@ -8,7 +8,7 @@ import shared from "shared" /* 5251 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import _modDef8633 from "module_8633" /* 8633 */;
+import _modDef8634 from "module_8634" /* 8634 */;
 import PremiumImages4 from "PremiumImages" /* 10156 */;
 import PremiumImage from "PremiumImage" /* 10157 */;
 import _modDef10294 from "module_10294" /* 10294 */;
@@ -147,7 +147,7 @@ export default function PremiumActivatedAlert(onClose) {
         }
       }
     }
-    tier1Logo = _modDef8633;
+    tier1Logo = _modDef8634;
   }
   items[1] = hasOwnProperty(PremiumImage.PremiumImage, { image: tier1Logo, style: tmp9.logo });
   let tmp15Result = null;

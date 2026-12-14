@@ -1,6 +1,6 @@
-// === Module 8324: showReportModal ===
+// === Module 8325: showReportModal ===
 
-// Module 8324 (showReportModal)
+// Module 8325 (showReportModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -23,7 +23,7 @@ let closure_6 = async function _showReportModal(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

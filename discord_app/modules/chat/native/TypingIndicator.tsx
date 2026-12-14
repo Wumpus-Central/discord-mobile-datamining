@@ -1,20 +1,20 @@
-// === Module 12986: TypingIndicator ===
+// === Module 12988: TypingIndicator ===
 
-// Module 12986 (TypingIndicator)
+// Module 12988 (TypingIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import native from "native" /* 5304 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import useTypingTextDefault from "useTypingText" /* 12484 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12987 */;
-import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 12988 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 12989 */;
+import useTypingTextDefault from "useTypingText" /* 12486 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12989 */;
+import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 12990 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 12991 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6119 */;
-import TypingStore from "TypingStore" /* 12481 */;
+import TypingStore from "TypingStore" /* 12483 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -218,7 +218,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(12999), obj6);
+    let tmp32Result = closure_12(tmp4(13001), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -236,7 +236,7 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: sharedValue.SendMessage };
-    tmp31Result4 = closure_12(tmp4(13003), obj9);
+    tmp31Result4 = closure_12(tmp4(13005), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;

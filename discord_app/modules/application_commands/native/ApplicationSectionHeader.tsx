@@ -1,6 +1,6 @@
-// === Module 13401: ApplicationSectionHeader ===
+// === Module 13407: ApplicationSectionHeader ===
 
-// Module 13401 (ApplicationSectionHeader)
+// Module 13407 (ApplicationSectionHeader)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
@@ -34,7 +34,7 @@ export default function ApplicationSectionHeader(section) {
     }
   });
   const obj = section(504);
-  const applicationCommandsIconSource = section(13219).getApplicationCommandsIconSource(section, stateFromStores);
+  const applicationCommandsIconSource = section(13225).getApplicationCommandsIconSource(section, stateFromStores);
   let nick;
   if (stateFromStores != null) {
     nick = stateFromStores.nick;

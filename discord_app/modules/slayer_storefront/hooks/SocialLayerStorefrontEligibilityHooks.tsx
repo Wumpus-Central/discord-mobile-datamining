@@ -1,10 +1,10 @@
-// === Module 8811: SocialLayerStorefrontEligibilityHooks ===
+// === Module 8812: SocialLayerStorefrontEligibilityHooks ===
 
-// Module 8811 (SocialLayerStorefrontEligibilityHooks)
+// Module 8812 (SocialLayerStorefrontEligibilityHooks)
 import initialize from "initialize" /* 504 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8814 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8815 */;
 import noop from "module_19" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8812 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8813 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 import GuildStore from "GuildStore" /* 5115 */;

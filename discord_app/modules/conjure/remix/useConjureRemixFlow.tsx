@@ -1,0 +1,976 @@
+// === Module 10855: useConjureRemixFlow ===
+
+// Module 10855 (useConjureRemixFlow)
+import util from "util" /* 1113 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import _slicedToArray from "module_32" /* 32 */;
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
+import noop from "module_19" /* 19 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7875 */;
+
+require = fn;
+function progressSubtitle(arg0, server) {
+  if ("customize" === arg0) {
+    const intl3 = util.intl;
+    let stringResult = intl3.string(_modDef4381.nPHAZU);
+  } else if (null != server) {
+    const intl2 = util.intl;
+    const obj = { server };
+    stringResult = intl2.formatToPlainString(_modDef4381["4PdfX/"], obj);
+  } else {
+    const intl = util.intl;
+    stringResult = intl.string(_modDef4381.JdEug0);
+  }
+  return stringResult;
+}
+function stepLabels(arg0, server, arg2) {
+  if ("customize" === arg0) {
+    const intl3 = util.intl;
+    let stringResult = intl3.string(_modDef4381.f18FQe);
+    let tmp7 = importDefault;
+    let tmp9 = require;
+  } else if (null != server) {
+    const intl2 = util.intl;
+    const obj = { server };
+    stringResult = intl2.formatToPlainString(_modDef4381.kixDyu, obj);
+    tmp7 = importDefault;
+    tmp9 = require;
+  } else {
+    const intl = util.intl;
+    const tmp5 = _modDef4381;
+    if (arg2) {
+      let FUZyEf = tmp5.FUZyEf;
+      tmp7 = importDefault;
+    } else {
+      FUZyEf = tmp5["9oa9Om"];
+      tmp7 = importDefault;
+    }
+    stringResult = intl.string(FUZyEf);
+    tmp9 = require;
+  }
+  const intl4 = tmp9(1113).intl;
+  items = [intl4.string(tmp7(4381).hnnqud), , ];
+  const intl5 = tmp9(1113).intl;
+  items[1] = intl5.string(tmp7(4381).b4zSWD);
+  items[2] = stringResult;
+  return items;
+}
+function waitForRemixSetup(projectId, fn) {
+  closure_1 = fn;
+  let failure = ConjureRemixStore.getFailure(projectId);
+  if (null != failure) {
+    let obj2 = { ok: false, reason: failure };
+    let obj3 = obj2;
+  } else if (ConjureRemixStore.isSetupCompleted(projectId)) {
+    obj3 = { ok: true };
+  } else {
+    obj3 = null;
+    if (!ConjureRemixStore.isStarting(projectId)) {
+      obj3 = null;
+      if (null == ConjureRemixStore.getSetupStartedAt(projectId)) {
+        let integrationStatus = ConjureProjectStore.getIntegrationStatus(projectId);
+        let preview_ready;
+        if (integrationStatus != null) {
+          preview_ready = integrationStatus.preview_ready;
+        }
+        obj3 = null;
+        if (true === preview_ready) {
+          obj3 = { ok: true };
+        }
+      }
+    }
+  }
+  if (null != obj3) {
+    return Promise.resolve(obj3);
+  } else {
+    let setupStage = ConjureRemixStore.getSetupStage(projectId);
+    if (null != setupStage) {
+      fn(setupStage);
+    }
+    const promise = new Promise((projectId) => {
+      setupStage = c2;
+      c2 = null != ConjureRemixStore.getSetupStartedAt(projectId);
+      function done(arg0) {
+
+      }
+      let num = 45000;
+      if (!c2) {
+        num = projectId(setupStage[10]).CONJURE_REMIX_STARTING_MAX_MS;
+      }
+      let timeout = setTimeout(() => {
+        if (typeof done === "function") {
+          const _clearTimeout = clearTimeout;
+          clearTimeout(closure_4);
+          ConjureRemixStore.removeChangeListener(check);
+          ConjureProjectStore.removeChangeListener(check);
+          projectId({ ok: true });
+          const obj = { ok: true };
+        } else {
+          throw new TypeError("Trying to call a non-function");
+        }
+      }, num);
+      function check() {
+        let tmp = c2;
+        if (!c2) {
+          tmp = null == ConjureRemixStore.getSetupStartedAt(projectId);
+        }
+        if (!tmp) {
+          c2 = true;
+          let _clearTimeout = clearTimeout;
+          clearTimeout(timeout);
+          const _setTimeout = setTimeout;
+          timeout = setTimeout(() => {
+            if (typeof done === "function") {
+              const _clearTimeout = clearTimeout;
+              clearTimeout(closure_1_4);
+              ConjureRemixStore.removeChangeListener(check);
+              ConjureProjectStore.removeChangeListener(check);
+              projectId({ ok: true });
+              const obj = { ok: true };
+            } else {
+              throw new TypeError("Trying to call a non-function");
+            }
+          }, 45000);
+        }
+        setupStage = ConjureRemixStore.getSetupStage(projectId);
+        let tmp9 = null != setupStage;
+        if (tmp9) {
+          tmp9 = setupStage !== setupStage;
+        }
+        if (tmp9) {
+          setupStage(setupStage);
+        }
+        const failure = closure_1_10.getFailure(projectId);
+        if (null != failure) {
+          const obj2 = { ok: false, reason: failure };
+          let obj = obj2;
+        } else if (closure_1_10.isSetupCompleted(projectId)) {
+          obj = { ok: true };
+        } else {
+          obj = null;
+          if (!closure_1_10.isStarting(projectId)) {
+            obj = null;
+            if (null == closure_1_10.getSetupStartedAt(projectId)) {
+              integrationStatus = integrationStatus.getIntegrationStatus(projectId);
+              let preview_ready;
+              if (integrationStatus != null) {
+                preview_ready = integrationStatus.preview_ready;
+              }
+              obj = null;
+              if (true === preview_ready) {
+                obj = { ok: true };
+              }
+            }
+          }
+        }
+        if (null != obj) {
+          if (typeof done === "function") {
+            const _clearTimeout2 = clearTimeout;
+            clearTimeout(timeout);
+            ConjureRemixStore.removeChangeListener(check);
+            ConjureProjectStore.removeChangeListener(check);
+            projectId(obj);
+          } else {
+            throw new TypeError("Trying to call a non-function");
+          }
+        }
+      }
+      ConjureRemixStore.addChangeListener(check);
+      ConjureProjectStore.addChangeListener(check);
+    });
+    return promise;
+  }
+}
+function waitForPersonalProjectLive(arg0, arg1) {
+  closure_0 = arg0;
+  c1 = true;
+  let project = ConjureProjectStore.getProject(arg0);
+  let tmp2 = null;
+  if (null != project) {
+    let supported_surfaces = project.supported_surfaces;
+    let num;
+    if (supported_surfaces != null) {
+      num = supported_surfaces.length;
+    }
+    if (num == null) {
+      num = 0;
+    }
+    let tmp3 = null;
+    if (num > 0) {
+      tmp3 = project;
+    }
+    tmp2 = tmp3;
+  }
+  if (null != tmp2) {
+    let resolved = Promise.resolve(tmp2);
+  } else {
+    resolved = new Promise((arg0) => {
+      closure_0 = arg0;
+      function check() {
+        if (null == ConjureRemixStore.getFailure(closure_0)) {
+          project = project.getProject(closure_0);
+          let tmp13 = null;
+          if (null != project) {
+            if (!c1) {
+              let tmp15 = project;
+            } else {
+              const supported_surfaces = project.supported_surfaces;
+              let num;
+              if (supported_surfaces != null) {
+                num = supported_surfaces.length;
+              }
+              if (num == null) {
+                num = 0;
+              }
+              tmp15 = null;
+            }
+            tmp13 = tmp15;
+          }
+          if (null != tmp13) {
+            const _clearTimeout2 = clearTimeout;
+            clearTimeout(closure_2);
+            ConjureProjectStore.removeChangeListener(check);
+            ConjureRemixStore.removeChangeListener(check);
+            closure_0(tmp13);
+          }
+        } else {
+          const _clearTimeout = clearTimeout;
+          clearTimeout(closure_2);
+          ConjureProjectStore.removeChangeListener(check);
+          ConjureRemixStore.removeChangeListener(check);
+          closure_0(null);
+        }
+      }
+      const timeout = setTimeout(() => {
+        project = ConjureProjectStore.getProject(closure_0);
+        if (project == null) {
+          project = null;
+        }
+        clearTimeout(closure_2);
+        ConjureProjectStore.removeChangeListener(check);
+        ConjureRemixStore.removeChangeListener(check);
+        closure_0(project);
+      }, 15000);
+      ConjureProjectStore.addChangeListener(check);
+      ConjureRemixStore.addChangeListener(check);
+    });
+  }
+  return resolved;
+}
+let closure_15 = async function _preparePersonalCopyLive(arg0) {
+  if (c8 === 2) {
+    c8 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp6 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c8 = 2;
+      if (0 === c7) {
+        if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c8 = 3;
+          const obj6 = { value, done: true };
+          return obj6;
+        } else {
+          closure_5 = tmp3;
+          closure_4 = tmp54;
+          closure_132_0 = closure_0;
+          closure_132_1 = closure_1;
+          closure_132_2 = closure_2;
+          closure_132_4 = undefined;
+          closure_132_5 = undefined;
+          closure_132_3 = function sameAccount() {
+            return id.getId() === closure_1_2;
+          };
+          c6 = 1;
+          c7 = 2;
+          c8 = 1;
+          const obj7 = { value: ConjureActionCreators.getProject(closure_0), done: false };
+          return obj7;
+        }
+      } else {
+        if (1 === tmp7) {
+          c6 = 0;
+        } else {
+          if (2 === tmp7) {
+            if (arg0 === 1) {
+              c8 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 0;
+              c8 = 3;
+              const obj8 = { value, done: true };
+              return obj8;
+            } else {
+              c6 = 0;
+            }
+          } else if (3 === tmp7) {
+            if (arg0 === 1) {
+              c8 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c8 = 3;
+              const obj10 = { value, done: true };
+              return obj10;
+            } else {
+              closure_132_5 = value;
+              let hasProfileWidgetResult = closure_132_3();
+              if (hasProfileWidgetResult) {
+                hasProfileWidgetResult = closure_132_4;
+              }
+              if (hasProfileWidgetResult) {
+                hasProfileWidgetResult = null != closure_132_5;
+              }
+              if (hasProfileWidgetResult) {
+                hasProfileWidgetResult = closure_133_0(closure_133_2[12]).hasProfileWidget(closure_132_5);
+                const obj3 = closure_133_0(closure_133_2[12]);
+              }
+              if (!hasProfileWidgetResult) {
+                c8 = 3;
+              } else {
+                const obj4 = closure_133_0(closure_133_2[13]);
+                c7 = 4;
+                c8 = 1;
+                const obj12 = { value: obj4.ignoreErrors(closure_133_0(closure_133_2[14]).fetchWidgetConfigs(closure_132_5.application_id, { force: true })), done: false };
+                return obj12;
+              }
+            }
+          } else if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 !== 2) {
+            if (closure_132_3()) {
+              const result = closure_133_0(closure_133_2[12]).setConjureCopyWidgetOffered(closure_132_5.application_id, true);
+              const obj = closure_133_0(closure_133_2[12]);
+            }
+          }
+          c8 = 3;
+          const obj13 = { value, done: true };
+          return obj13;
+        }
+        if (closure_132_3()) {
+          closure_132_4 = closure_133_0(closure_133_2[12]).hasProfileWidget(closure_132_1);
+          if (!closure_132_4) {
+            const supported_surfaces = closure_132_1.supported_surfaces;
+            let length;
+            if (supported_surfaces != null) {
+              length = supported_surfaces.length;
+            }
+            c3 = length;
+            if (length == null) {
+              c3 = 0;
+            }
+          }
+          c7 = 3;
+          c8 = 1;
+          const obj14 = { value: closure_133_14(closure_132_0, true), done: false };
+          return obj14;
+        }
+      }
+    } catch (tmp53) {
+      if (tmp4 === c6) {
+        c8 = tmp2;
+        throw tmp53;
+      } else {
+        c7 = tmp;
+      }
+      tmp54 = c6;
+    }
+  }
+};
+const size = fn(2);
+let result = size.fileFinishedImporting("modules/conjure/remix/useConjureRemixFlow.tsx");
+
+export default function useConjureRemixFlow(remix) {
+  remix = remix.remix;
+  const onComplete = remix.onComplete;
+  const handoffDelayMs = remix.handoffDelayMs;
+  _slicedToArray = undefined;
+  noop = undefined;
+  let tmp = _slicedToArray(noop.useState({ kind: "form" }), 2);
+  _slicedToArray = tmp[1];
+  asyncGeneratorStep = noop.useRef(true);
+  noop = noop.useRef(false);
+  closure_6 = noop.useRef(onComplete);
+  items = [onComplete];
+  const effect = noop.useEffect(() => {
+    closure_6.current = onComplete;
+  }, items);
+  const effect1 = noop.useEffect(() => {
+    closure_4.current = true;
+    return () => {
+      closure_1_4.current = false;
+    };
+  }, []);
+  closure_0 = asyncGeneratorStep(async (arg0) => {
+    if (c8 === 2) {
+      c8 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp7 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        let obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        c8 = 2;
+        if (0 === c7) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c8 = 3;
+            let obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_3 = tmp5;
+            closure_131_0 = undefined;
+            closure_131_1 = undefined;
+            closure_131_2 = undefined;
+            closure_131_3 = undefined;
+            closure_131_4 = undefined;
+            ({ source: closure_131_0, serverId: closure_131_1, name: closure_131_2, changes: closure_131_3, autoUpdates: closure_131_4 } = closure_0);
+            let id;
+            closure_131_6 = undefined;
+            closure_131_8 = undefined;
+            closure_131_9 = undefined;
+            closure_131_10 = undefined;
+            closure_131_11 = undefined;
+            closure_131_12 = undefined;
+            closure_131_13 = undefined;
+            closure_131_14 = undefined;
+            let projectId;
+            let guildId;
+            closure_131_17 = undefined;
+            closure_131_18 = undefined;
+            closure_131_19 = undefined;
+            closure_131_20 = undefined;
+            closure_131_21 = undefined;
+            closure_131_7 = function sameAccount() {
+              return AuthenticationStore.getId() === closure_1_5;
+            };
+            c7 = 1;
+            c8 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === tmp8) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c8 = 3;
+            let obj4 = { value, done: true };
+            return obj4;
+          } else if (tmp207.current) {
+            c8 = 3;
+            return { value: null, done: true };
+          } else {
+            tmp207.current = true;
+            id = AuthenticationStore.getId();
+            closure_131_6 = function isMounted() {
+              return ref.current;
+            };
+            c6 = 1;
+            closure_131_22 = function updatePhase(arg0) {
+              if (typeof closure_1_6 === "function") {
+                if (ref.current) {
+                  closure_3(arg0);
+                }
+              } else {
+                throw new TypeError("Trying to call a non-function");
+              }
+            };
+            closure_131_23 = function setStep(step, server, arg2) {
+              const obj = { kind: "running", title, subtitle: null, steps: null };
+              if ("customize" === closure_1_10) {
+                const intl3 = closure_0(handoffDelayMs[8]).intl;
+                let stringResult = intl3.string(onComplete(handoffDelayMs[9]).nPHAZU);
+                let tmp2 = handoffDelayMs;
+                let tmp = closure_0;
+              } else if (null != server) {
+                const intl2 = closure_0(handoffDelayMs[8]).intl;
+                const obj2 = { server };
+                stringResult = intl2.formatToPlainString(onComplete(handoffDelayMs[9])["4PdfX/"], obj2);
+                tmp2 = handoffDelayMs;
+                tmp = closure_0;
+              } else {
+                tmp = closure_0;
+                tmp2 = handoffDelayMs;
+                const intl = closure_0(handoffDelayMs[8]).intl;
+                stringResult = intl.string(onComplete(handoffDelayMs[9]).JdEug0);
+              }
+              obj.subtitle = stringResult;
+              obj.steps = tmp(tmp2[16]).buildConjureProgressSteps(stepLabels(closure_1_10, server, closure_1_11), step, arg2);
+              if (typeof closure_1_6 === "function") {
+                if (ref.current) {
+                  closure_3(obj);
+                }
+              } else {
+                throw new TypeError("Trying to call a non-function");
+              }
+              const tmpResult = tmp(tmp2[16]);
+            };
+            closure_131_24 = function finishAndHandoff(arg0, arg1, arg2, arg3) {
+              const self = this;
+              const apply = closure_25.apply;
+              if (typeof apply === "unknown") {
+                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+              } else {
+                applyArgumentsResult = apply(self, arguments);
+              }
+              return applyArgumentsResult;
+            };
+            closure_131_25 = function _finishAndHandoff() {
+              const self = this;
+              const tmp = ref(function*(arg0, arg1, arg2, arg3) {
+                if (c8 === 2) {
+                  c8 = 3;
+                  throw new TypeError("Generator functions may not be called on executing generators");
+                } else if (tmp5 === 3) {
+                  if (arg0 === 1) {
+                    throw value;
+                  } else if (arg0 === 2) {
+                    const obj2 = { value, done: true };
+                    return obj2;
+                  } else {
+                    return { value: "JSON", done: "JSON" };
+                  }
+                } else {
+                  try {
+                    c8 = 2;
+                    if (0 === c7) {
+                      if (arg0 === 1) {
+                        c8 = 3;
+                        throw value;
+                      } else if (arg0 === 2) {
+                        c8 = 3;
+                        const obj3 = { value, done: true };
+                        return obj3;
+                      } else {
+                        closure_5 = tmp3;
+                        closure_133_0 = closure_0;
+                        closure_133_1 = closure_1;
+                        closure_133_2 = closure_3;
+                        closure_2_23(3, closure_2);
+                        if (closure_2_6()) {
+                          if (closure_2_7()) {
+                            let num7 = closure_2;
+                            if (closure_2 == null) {
+                              num7 = 260;
+                              if (closure_2_6.useReducedMotion) {
+                                num7 = 0;
+                              }
+                            }
+                            c7 = 1;
+                            c8 = 1;
+                            const obj4 = {
+                              value: (function waitMs(arg0) {
+                                            closure_0 = arg0;
+                                            if (arg0 <= 0) {
+                                              let resolved = Promise.resolve();
+                                            } else {
+                                              resolved = new Promise(/* F147486 */ function() { ... });
+                                            }
+                                            return resolved;
+                                          })(num7),
+                              done: false
+                            };
+                            return obj4;
+                          }
+                        }
+                        c8 = 3;
+                      }
+                    } else if (arg0 === 1) {
+                      c8 = 3;
+                      throw value;
+                    } else if (arg0 !== 2) {
+                      let tmp9 = closure_134_6();
+                      if (tmp9) {
+                        tmp9 = closure_134_7();
+                      }
+                      if (tmp9) {
+                        const obj = { projectId: closure_133_0, name: closure_134_8, guildId: closure_133_1, destination: closure_133_2 };
+                        tmp2.current(obj);
+                      }
+                    }
+                    c8 = 3;
+                    const obj5 = { value, done: true };
+                    return obj5;
+                  } catch (tmp25) {
+                    c8 = tmp;
+                    throw tmp25;
+                  }
+                }
+              });
+              closure_25 = tmp;
+              const apply = tmp.apply;
+              if (typeof apply === "unknown") {
+                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+              } else {
+                applyArgumentsResult = apply(self, arguments);
+              }
+              return applyArgumentsResult;
+            };
+            closure_131_8 = closure_131_2.trim();
+            const obj32 = closure_0(handoffDelayMs[15]);
+            closure_131_9 = obj32.conjureCopyKeepsUpdates(closure_131_0, closure_131_1, closure_131_4, closure_131_3);
+            let str = "customize";
+            if (closure_131_9) {
+              str = "copy";
+            }
+            closure_131_10 = str;
+            let hasProfileWidgetResult = "copy" === closure_131_10;
+            if (hasProfileWidgetResult) {
+              hasProfileWidgetResult = null == closure_131_1;
+            }
+            if (hasProfileWidgetResult) {
+              hasProfileWidgetResult = closure_0(handoffDelayMs[12]).hasProfileWidget(closure_131_0);
+              const obj33 = closure_0(handoffDelayMs[12]);
+            }
+            closure_131_11 = hasProfileWidgetResult;
+            let tmp184 = null;
+            if (null != closure_131_1) {
+              const guild = GuildStore.getGuild(closure_131_1);
+              let name;
+              if (guild != null) {
+                name = guild.name;
+              }
+              c1 = name;
+              if (name == null) {
+                c1 = null;
+              }
+              tmp184 = c1;
+            }
+            closure_131_12 = tmp184;
+            let intl2 = closure_0(handoffDelayMs[8]).intl;
+            let obj5 = { projectName: closure_131_8 };
+            closure_131_13 = intl2.formatToPlainString(onComplete(handoffDelayMs[9]).lDV3VN, obj5);
+            closure_131_23(0, closure_131_12);
+            let confirmResult = closure_131_1;
+            if (closure_131_9) {
+              const obj7 = { name: closure_131_8, copy: true };
+              let obj8 = obj7;
+            } else {
+              obj8 = { name: closure_131_8 };
+            }
+            confirmResult = closure_0.confirm(confirmResult, obj8);
+            c7 = 3;
+            c8 = 1;
+          }
+        } else if (2 === tmp8) {
+          c6 = 0;
+          tmp207.current = false;
+          throw tmp207;
+        } else if (3 === tmp8) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj9 = { value, done: true };
+            return obj9;
+          } else {
+            closure_131_14 = value;
+            if (closure_131_7()) {
+              if (null == tmp231) {
+                closure_131_22({ kind: "form" });
+                c6 = 0;
+                tmp207.current = false;
+                c8 = 3;
+                return { value: null, done: true };
+              } else if (closure_131_14.ok) {
+                projectId = closure_131_14.projectId;
+                guildId = closure_131_14.guildId;
+                let tmp113 = null;
+                if (null != guildId) {
+                  const guild1 = GuildStore.getGuild(guildId);
+                  let name1;
+                  if (guild1 != null) {
+                    name1 = guild1.name;
+                  }
+                  c2 = name1;
+                  if (name1 == null) {
+                    c2 = null;
+                  }
+                  tmp113 = c2;
+                }
+                closure_131_17 = tmp113;
+                const obj28 = closure_0(handoffDelayMs[15]);
+                const result = obj28.sendConjureCopyFirstMessage(closure_131_0, projectId, closure_131_1, closure_131_3);
+                let tmp130 = closure_131_9;
+                if (!closure_131_9) {
+                  tmp130 = null == guildId;
+                }
+                if (!tmp130) {
+                  const result1 = closure_0(handoffDelayMs[17]).allowConjureRemixPermissions(projectId, closure_131_0.id);
+                  const obj29 = closure_0(handoffDelayMs[17]);
+                }
+                closure_131_23(1, closure_131_17);
+                c7 = 4;
+                c8 = 1;
+                const obj11 = {
+                  value: waitForRemixSetup(projectId, (arg0) => {
+                                if ("preparing" === arg0) {
+                                  const intl = closure_0(handoffDelayMs[8]).intl;
+                                  closure_1_23(1, closure_1_17, intl.string(onComplete(handoffDelayMs[9]).rwUuys));
+                                }
+                              }),
+                  done: false
+                };
+                return obj11;
+              } else {
+                closure_131_22({ kind: "form" });
+                c6 = 0;
+                tmp207.current = false;
+                c8 = 3;
+                const obj12 = { value: closure_131_14, done: true };
+                return obj12;
+              }
+            } else {
+              c6 = 0;
+              tmp207.current = false;
+              c8 = 3;
+              const obj13 = { value: tmp231, done: true };
+              return obj13;
+            }
+          }
+        } else if (4 === tmp8) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj14 = { value, done: true };
+            return obj14;
+          } else {
+            closure_131_18 = value;
+            if (closure_131_7()) {
+              if (closure_131_18.ok) {
+                if ("customize" === closure_131_10) {
+                  c7 = 5;
+                  c8 = 1;
+                  const obj15 = { value: closure_131_24(projectId, guildId, closure_131_17, null), done: false };
+                  return obj15;
+                } else {
+                  closure_131_23(2, closure_131_17);
+                  if (null != guildId) {
+                    const obj21 = closure_0(handoffDelayMs[17]);
+                    const obj16 = {
+                      onPreviewWaiting(arg0) {
+                                        let num = 2;
+                                        if (arg0) {
+                                          num = 1;
+                                        }
+                                        let stringResult;
+                                        if (arg0) {
+                                          const intl = closure_0(handoffDelayMs[8]).intl;
+                                          stringResult = intl.string(onComplete(handoffDelayMs[9]).rwUuys);
+                                        }
+                                        closure_1_23(num, closure_1_17, stringResult);
+                                      },
+                      onConsentWaiting(arg0) {
+                                        let stringResult;
+                                        if (arg0) {
+                                          const intl = closure_0(handoffDelayMs[8]).intl;
+                                          stringResult = intl.string(onComplete(handoffDelayMs[9]).JZWWkt);
+                                        }
+                                        closure_1_23(2, closure_1_17, stringResult);
+                                      }
+                    };
+                    c7 = 6;
+                    c8 = 1;
+                    const obj18 = { value: obj21.publishConjureCopy(projectId, guildId, closure_131_0.id, obj16), done: false };
+                    return obj18;
+                  } else {
+                    c7 = 7;
+                    c8 = 1;
+                    const obj19 = {
+                      value: (function preparePersonalCopyLive(projectId, arg1, id) {
+                                        const self = this;
+                                        const apply = closure_1_15.apply;
+                                        if (typeof apply === "unknown") {
+                                          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                                        } else {
+                                          applyArgumentsResult = apply(self, arguments);
+                                        }
+                                        return applyArgumentsResult;
+                                      })(projectId, closure_131_0, id),
+                      done: false
+                    };
+                    return obj19;
+                  }
+                }
+              } else {
+                const obj20 = { kind: "failed", projectId, guildId, title: closure_131_13, subtitle: progressSubtitle(closure_131_10, closure_131_17), steps: null, error: null };
+                const obj17 = closure_0(handoffDelayMs[16]);
+                obj20.steps = obj17.buildConjureProgressSteps(stepLabels(closure_131_10, closure_131_17, closure_131_11), 1, undefined, 1);
+                let intl = closure_0(handoffDelayMs[8]).intl;
+                const obj22 = { reason: closure_131_18.reason };
+                obj20.error = intl.formatToPlainString(onComplete(handoffDelayMs[9]).Up6Ssw, obj22);
+                closure_131_22(obj20);
+                c6 = 0;
+                tmp207.current = false;
+                c8 = 3;
+                const obj23 = { value: closure_131_14, done: true };
+                return obj23;
+              }
+            } else {
+              c6 = 0;
+              tmp207.current = false;
+              c8 = 3;
+              const obj24 = { value: closure_131_14, done: true };
+              return obj24;
+            }
+          }
+        } else if (5 === tmp8) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj25 = { value, done: true };
+            return obj25;
+          } else {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj26 = { value: closure_131_14, done: true };
+            return obj26;
+          }
+        } else if (6 === tmp8) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj27 = { value, done: true };
+            return obj27;
+          } else {
+            closure_131_19 = value;
+            if (closure_131_7()) {
+              let conjureCopyDestination = null;
+              if (null != closure_131_19) {
+                conjureCopyDestination = closure_0(handoffDelayMs[17]).resolveConjureCopyDestination(projectId, guildId, closure_131_19.appChannelId);
+                const obj10 = closure_0(handoffDelayMs[17]);
+              }
+              closure_131_20 = conjureCopyDestination;
+              c7 = 8;
+              c8 = 1;
+              const obj30 = { value: closure_131_24(projectId, guildId, closure_131_17, closure_131_20), done: false };
+              return obj30;
+            } else {
+              c6 = 0;
+              tmp207.current = false;
+              c8 = 3;
+              const obj31 = { value: closure_131_14, done: true };
+              return obj31;
+            }
+          }
+        } else if (7 === tmp8) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj34 = { value, done: true };
+            return obj34;
+          } else if (closure_131_7()) {
+            closure_131_21 = closure_0(handoffDelayMs[17]).resolveConjureCopyDestination(projectId, null);
+            c7 = 9;
+            c8 = 1;
+            const obj35 = { value: closure_131_24(projectId, null, null, closure_131_21), done: false };
+            return obj35;
+          } else {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj36 = { value: closure_131_14, done: true };
+            return obj36;
+          }
+        } else if (8 === tmp8) {
+          if (arg0 === 1) {
+            c8 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj37 = { value, done: true };
+            return obj37;
+          } else {
+            c6 = 0;
+            tmp207.current = false;
+            c8 = 3;
+            const obj38 = { value: closure_131_14, done: true };
+            return obj38;
+          }
+        } else if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 0;
+          tmp207.current = false;
+          c8 = 3;
+          const obj39 = { value, done: true };
+          return obj39;
+        } else {
+          c6 = 0;
+          tmp207.current = false;
+          c8 = 3;
+          let obj = { value: closure_131_14, done: true };
+          return obj;
+        }
+      } catch (tmp207) {
+        if (tmp4 === c6) {
+          c8 = tmp2;
+          throw tmp207;
+        } else {
+          c7 = tmp;
+        }
+      }
+    }
+  });
+  const items1 = [remix, handoffDelayMs];
+  return {
+    phase: tmp[0],
+    start: noop.useCallback(function(arg0) {
+      const self = this;
+      const apply = closure_0.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    }, items1)
+  };
+};

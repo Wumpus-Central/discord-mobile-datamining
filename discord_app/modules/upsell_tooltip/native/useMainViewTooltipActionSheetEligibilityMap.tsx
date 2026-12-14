@@ -1,6 +1,6 @@
-// === Module 19992: useMainViewTooltipActionSheetEligibilityMap ===
+// === Module 20005: useMainViewTooltipActionSheetEligibilityMap ===
 
-// Module 19992 (useMainViewTooltipActionSheetEligibilityMap)
+// Module 20005 (useMainViewTooltipActionSheetEligibilityMap)
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
@@ -9,28 +9,28 @@ import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 527
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7673 */;
 import useAuthorizedAppsToken from "useAuthorizedAppsToken" /* 7674 */;
-import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8623 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8627 */;
+import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8624 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8628 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9638 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10420 */;
 import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10500 */;
 import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10505 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17542 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17919 */;
-import RobloxConnectionCoachmark from "RobloxConnectionCoachmark" /* 19939 */;
-import bloonsTDBattlesUpsellExperiment2 from "bloonsTDBattlesUpsellExperiment" /* 19979 */;
-import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 19993 */;
-import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 19994 */;
-import PremiumTrialOfferActionSheetKillSwitchExperiment2 from "PremiumTrialOfferActionSheetKillSwitchExperiment" /* 19995 */;
-import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 19996 */;
-import useNitroFileUploadMarketingEligible from "useNitroFileUploadMarketingEligible" /* 19997 */;
-import useEclairMarketingEligible from "useEclairMarketingEligible" /* 19998 */;
-import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19999 */;
-import useHexagonCampaignExpirySheetEligibility from "useHexagonCampaignExpirySheetEligibility" /* 20000 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17547 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17925 */;
+import RobloxConnectionCoachmark from "RobloxConnectionCoachmark" /* 19952 */;
+import bloonsTDBattlesUpsellExperiment2 from "bloonsTDBattlesUpsellExperiment" /* 19992 */;
+import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 20006 */;
+import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 20007 */;
+import PremiumTrialOfferActionSheetKillSwitchExperiment2 from "PremiumTrialOfferActionSheetKillSwitchExperiment" /* 20008 */;
+import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 20009 */;
+import useNitroFileUploadMarketingEligible from "useNitroFileUploadMarketingEligible" /* 20010 */;
+import useEclairMarketingEligible from "useEclairMarketingEligible" /* 20011 */;
+import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 20012 */;
+import useHexagonCampaignExpirySheetEligibility from "useHexagonCampaignExpirySheetEligibility" /* 20013 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19941 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19954 */;
 import PromotionsStore from "PromotionsStore" /* 9634 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;

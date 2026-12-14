@@ -1,6 +1,6 @@
-// === Module 12331: AcceptGuildTemplate ===
+// === Module 12333: AcceptGuildTemplate ===
 
-// Module 12331 (AcceptGuildTemplate)
+// Module 12333 (AcceptGuildTemplate)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -10,13 +10,13 @@ import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5152 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6702 */;
-import FormDividerDefault from "FormDivider" /* 8258 */;
+import FormDividerDefault from "FormDivider" /* 8259 */;
 import _modDef9181 from "module_9181" /* 9181 */;
 import RolePillDefault from "RolePill" /* 10795 */;
-import InvalidLink from "InvalidLink" /* 12332 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12334 */;
-import _modDef12339 from "module_12339" /* 12339 */;
-import _modDef12340 from "module_12340" /* 12340 */;
+import InvalidLink from "InvalidLink" /* 12334 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12336 */;
+import _modDef12341 from "module_12341" /* 12341 */;
+import _modDef12342 from "module_12342" /* 12342 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
 
@@ -143,9 +143,9 @@ function Channels(channels) {
       if (isGuildVocalChannelType(type)) {
         let tmp10Result = _modDef9181;
       } else if (type === constants2.GUILD_CATEGORY) {
-        tmp10Result = _modDef12339;
+        tmp10Result = _modDef12341;
       } else {
-        tmp10Result = _modDef12340;
+        tmp10Result = _modDef12342;
       }
       obj2.source = tmp10Result;
       const items1 = [closure_2_11(native.Icon, obj2), ];

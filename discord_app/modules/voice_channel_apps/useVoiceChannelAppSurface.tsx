@@ -1,11 +1,11 @@
-// === Module 20150: useVoiceChannelAppSurface ===
+// === Module 20163: useVoiceChannelAppSurface ===
 
-// Module 20150 (useVoiceChannelAppSurface)
-import voiceChannelAppSession from "voiceChannelAppSession" /* 12303 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19569 */;
-import useVoiceChannelApp from "useVoiceChannelApp" /* 19800 */;
+// Module 20163 (useVoiceChannelAppSurface)
+import voiceChannelAppSession from "voiceChannelAppSession" /* 12305 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19582 */;
+import useVoiceChannelApp from "useVoiceChannelApp" /* 19813 */;
 import FramesStore from "FramesStore" /* 5434 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16486 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16489 */;
 
 const require = globalThis.__r;
 

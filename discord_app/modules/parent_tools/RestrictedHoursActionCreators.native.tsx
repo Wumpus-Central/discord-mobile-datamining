@@ -1,6 +1,6 @@
-// === Module 20305: RestrictedHoursActionCreators ===
+// === Module 20318: RestrictedHoursActionCreators ===
 
-// Module 20305 (RestrictedHoursActionCreators)
+// Module 20318 (RestrictedHoursActionCreators)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

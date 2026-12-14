@@ -1,9 +1,9 @@
-// === Module 11696: useIsSelectedResourceChannel ===
+// === Module 11703: useIsSelectedResourceChannel ===
 
-// Module 11696 (useIsSelectedResourceChannel)
+// Module 11703 (useIsSelectedResourceChannel)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11697 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11704 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 

@@ -55,7 +55,7 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5655 */;
 import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5657 */;
 import DaveMessageValidator from "DaveMessageValidator" /* 5668 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15995 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 15998 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5454 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5464 */;
@@ -1789,7 +1789,7 @@ prototype["_trackSpatialAudioSessionEnded"] = function _trackSpatialAudioSession
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2337,7 +2337,7 @@ prototype["_setAvx512EntropyHistogramIfSupported"] = function _setAvx512EntropyH
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2373,7 +2373,7 @@ prototype["_setAvx512EntropyHistogramIfSupported"] = function _setAvx512EntropyH
             const obj = tmp2(dependencyMap[61]);
           }
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         dependencyMap = tmp;

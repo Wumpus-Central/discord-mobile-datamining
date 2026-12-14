@@ -1,6 +1,6 @@
-// === Module 15457: GuildPopoutStore ===
+// === Module 15460: GuildPopoutStore ===
 
-// Module 15457 (GuildPopoutStore)
+// Module 15460 (GuildPopoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9011 */;

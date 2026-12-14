@@ -1,12 +1,12 @@
-// === Module 8806: maybeFetchUserProfile ===
+// === Module 8807: maybeFetchUserProfile ===
 
-// Module 8806 (maybeFetchUserProfile)
+// Module 8807 (maybeFetchUserProfile)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7691 */;
 import UserActionCreators from "UserActionCreators" /* 7862 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import useAvatarColor from "useAvatarColor" /* 8702 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8807 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import useAvatarColor from "useAvatarColor" /* 8703 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8808 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

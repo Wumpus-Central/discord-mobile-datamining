@@ -1,11 +1,11 @@
-// === Module 20678: GuildSettingsModalStickers ===
+// === Module 20691: GuildSettingsModalStickers ===
 
-// Module 20678 (GuildSettingsModalStickers)
+// Module 20691 (GuildSettingsModalStickers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import GuildBoostingUtils2 from "GuildBoostingUtils" /* 8514 */;
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20682 */;
-import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20689 */;
+import GuildBoostingUtils2 from "GuildBoostingUtils" /* 8515 */;
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20695 */;
+import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20702 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -25,28 +25,28 @@ const jsxProd = fn(21);
 let obj = { tier: BoostedGuildTiers.NONE, title: null, numSlots: null };
 let intl = fn(1113).intl;
 obj.title = intl.string(fn(1113).t.tfVXhP);
-let GuildBoostingUtils = fn(8514);
+let GuildBoostingUtils = fn(8515);
 obj.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.NONE);
 let items = [obj, , , ];
 let obj2 = { tier: BoostedGuildTiers.TIER_1, title: null, IconComponent: null, numSlots: null };
 let intl2 = fn(1113).intl;
 obj2.title = intl2.string(fn(1113).t.nzXtaS);
-obj2.IconComponent = fn(20679).BoostGemOutlineIcon;
-GuildBoostingUtils = fn(8514);
+obj2.IconComponent = fn(20692).BoostGemOutlineIcon;
+GuildBoostingUtils = fn(8515);
 obj2.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.TIER_1);
 items[1] = obj2;
 let obj4 = { tier: BoostedGuildTiers.TIER_2, title: null, IconComponent: null, numSlots: null };
 let intl3 = fn(1113).intl;
 obj4.title = intl3.string(fn(1113).t["h33/uW"]);
 obj4.IconComponent = fn(10144).BoostGemIcon;
-GuildBoostingUtils = fn(8514);
+GuildBoostingUtils = fn(8515);
 obj4.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.TIER_2);
 items[2] = obj4;
 let obj6 = { tier: BoostedGuildTiers.TIER_3, title: null, IconComponent: null, numSlots: null };
 const intl4 = fn(1113).intl;
 obj6.title = intl4.string(fn(1113).t.BfF6ED);
-obj6.IconComponent = fn(14197).BoostTier3Icon;
-GuildBoostingUtils = fn(8514);
+obj6.IconComponent = fn(14202).BoostTier3Icon;
+GuildBoostingUtils = fn(8515);
 obj6.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.TIER_3);
 items[3] = obj6;
 const createStyles = fn(5244);

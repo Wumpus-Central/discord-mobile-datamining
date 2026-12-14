@@ -1,6 +1,6 @@
-// === Module 19173: useConjureLinkedApps ===
+// === Module 19179: useConjureLinkedApps ===
 
-// Module 19173 (useConjureLinkedApps)
+// Module 19179 (useConjureLinkedApps)
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -106,7 +106,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       }
       return value;
@@ -217,7 +217,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -298,7 +298,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     }
     return applyArgumentsResult;
   }, items13);
-  _require = asyncGeneratorStep(async (arg0) => {
+  asyncGeneratorStep(async (arg0) => {
     if (c5 === 2) {
       c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -309,7 +309,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -369,7 +369,6 @@ export default function useConjureLinkedApps(projectId, arg1) {
     }
   });
   const items14 = [projectId];
-  let name;
   const callback1 = obj.useCallback(function(arg0) {
     const self = this;
     const apply = closure_0.apply;
@@ -380,6 +379,186 @@ export default function useConjureLinkedApps(projectId, arg1) {
     }
     return applyArgumentsResult;
   }, items14);
+  asyncGeneratorStep(async (arg0, build) => {
+    closure_0 = arg0;
+    c5 = 0;
+    c6 = 0;
+    c4 = 0;
+    return (async (arg0, value) => {
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp6 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c6 = 2;
+          if (0 === v2) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              closure_3 = tmp3;
+              closure_2 = tmp7;
+              closure_130_0 = closure_0;
+              closure_130_1 = build;
+              closure_1_7(false);
+              closure_1_8(false);
+              c4 = 1;
+              const obj4 = { build };
+              v2 = 2;
+              c6 = 1;
+              const obj6 = { value: closure_0(first[6]).linkConjureApp(closure_0, closure_0, obj4), done: false };
+              return obj6;
+            }
+          } else if (1 === tmp7) {
+            c4 = 0;
+            if (ref.current === closure_0) {
+              closure_1_7(true);
+            }
+            c6 = 3;
+            return { value: false, done: true };
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c6 = 3;
+            let obj = { value, done: true };
+            return obj;
+          } else {
+            c4 = 0;
+            if (ref.current === closure_0) {
+              closure_1_8(true);
+              v2((arr) => arr.map((project_id) => {
+                let tmp = project_id;
+                if (project_id.project_id === closure_1_0) {
+                  const obj = {};
+                  const merged = Object.assign(project_id);
+                  obj.build = build;
+                  tmp = obj;
+                }
+                return tmp;
+              }));
+            }
+            c6 = 3;
+            return { value: true, done: true };
+          }
+        } catch (tmp23) {
+          if (tmp4 === c4) {
+            c6 = tmp2;
+            throw tmp23;
+          } else {
+            v2 = tmp;
+          }
+        }
+      }
+    })();
+  });
+  const items15 = [projectId];
+  const callback2 = obj.useCallback(function(arg0, arg1) {
+    const self = this;
+    const apply = closure_0.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    } else {
+      applyArgumentsResult = apply(self, arguments);
+    }
+    return applyArgumentsResult;
+  }, items15);
+  _require = asyncGeneratorStep(async (arg0) => {
+    if (v3 === 2) {
+      v3 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp6 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        v3 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            v3 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            v3 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_2 = tmp3;
+            closure_1 = tmp7;
+            closure_129_0 = current;
+            closure_1_7(false);
+            closure_1_8(false);
+            c3 = 1;
+            c4 = 2;
+            v3 = 1;
+            const obj5 = { value: current(first[6]).unlinkConjureApp(current, current), done: false };
+            return obj5;
+          }
+        } else if (1 === tmp7) {
+          c3 = 0;
+          if (ref.current === current) {
+            closure_1_7(true);
+          }
+          v3 = 3;
+          return { value: false, done: true };
+        } else if (arg0 === 1) {
+          v3 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 0;
+          v3 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          c3 = 0;
+          if (ref.current === current) {
+            closure_1_8(true);
+            v3((arr) => arr.filter((project_id) => project_id.project_id !== closure_1_0));
+          }
+          v3 = 3;
+          return { value: true, done: true };
+        }
+      } catch (tmp31) {
+        if (tmp4 === c3) {
+          v3 = tmp2;
+          throw tmp31;
+        } else {
+          c4 = tmp;
+        }
+      }
+    }
+  });
+  const items16 = [projectId];
+  let name;
+  const callback3 = obj.useCallback(function(arg0) {
+    const self = this;
+    const apply = closure_0.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    } else {
+      applyArgumentsResult = apply(self, arguments);
+    }
+    return applyArgumentsResult;
+  }, items16);
   if (stateFromStores1 != null) {
     name = stateFromStores1.name;
   }
@@ -388,7 +567,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     let obj6 = { projectId };
     name = intl.formatToPlainString(require("module_4381").HHCa93, obj6);
   }
-  const obj9 = { name, project: null, live: null, hasPreview: null, callers: null, targets: null, projects: null, names: null, failed: null, saved: null, setBuild: null, remove: null };
+  const obj9 = { name, project: null, live: null, hasPreview: null, callers: null, targets: null, projects: null, names: null, failed: null, saved: null, setBuild: null, remove: null, setTargetBuild: null, removeTarget: null };
   if (stateFromStores1 == null) {
     stateFromStores1 = null;
   }
@@ -402,5 +581,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   obj9.saved = tmp18[0];
   obj9.setBuild = callback;
   obj9.remove = callback1;
+  obj9.setTargetBuild = callback2;
+  obj9.removeTarget = callback3;
   return obj9;
 };

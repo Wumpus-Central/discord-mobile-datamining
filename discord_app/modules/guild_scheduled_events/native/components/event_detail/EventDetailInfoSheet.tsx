@@ -5,7 +5,7 @@ import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8038 */;
+import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8039 */;
 import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9273 */;
 import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9274 */;
 import GuildEventRecurrencesDefault from "GuildEventRecurrences" /* 9290 */;
@@ -162,7 +162,7 @@ export default function EventDetailInfoSheet(guildEvent) {
   let hasItem = set.has(guildEvent.entity_type);
   if (hasItem) {
     const obj19 = { noBackground: true, divider: null, onConfirmPress: null, channelId: null, style: null };
-    const items11 = [tmp2(8038).DividerPosition.TOP, tmp2(8038).DividerPosition.BOTTOM];
+    const items11 = [tmp2(8039).DividerPosition.TOP, tmp2(8039).DividerPosition.BOTTOM];
     obj19.divider = items11;
     obj19.onConfirmPress = function onConfirmPress() {
       return ActionSheetActionCreatorsDefault.hideAllActionSheets();

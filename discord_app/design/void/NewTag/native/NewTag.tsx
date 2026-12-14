@@ -1,6 +1,6 @@
-// === Module 16117: NewTag ===
+// === Module 16120: NewTag ===
 
-// Module 16117 (NewTag)
+// Module 16120 (NewTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;

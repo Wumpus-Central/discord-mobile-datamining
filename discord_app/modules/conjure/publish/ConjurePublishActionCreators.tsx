@@ -1,13 +1,13 @@
-// === Module 10858: ConjurePublishActionCreators ===
+// === Module 10849: ConjurePublishActionCreators ===
 
-// Module 10858 (ConjurePublishActionCreators)
+// Module 10849 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7845 */;
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7846 */;
 import ConjureAnalytics from "ConjureAnalytics" /* 7880 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7892 */;
-import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10860 */;
+import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10851 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
 import FramesStore from "FramesStore" /* 5434 */;
@@ -37,7 +37,7 @@ let closure_11 = async function _unpublishProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -123,7 +123,7 @@ let closure_12 = async function _unpublishLiveApp(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -223,7 +223,7 @@ let closure_13 = async function _refreshPublishedProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -426,7 +426,7 @@ let closure_16 = async function _refreshPublishedApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -492,7 +492,7 @@ let closure_16 = async function _refreshPublishedApplication() {
             })(closure_131_3);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp27) {
         c6 = tmp;

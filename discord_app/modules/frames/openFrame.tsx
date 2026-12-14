@@ -1,6 +1,6 @@
-// === Module 10877: openFrame ===
+// === Module 10835: openFrame ===
 
-// Module 10877 (openFrame)
+// Module 10835 (openFrame)
 import router_utils from "router_utils" /* 1099 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;

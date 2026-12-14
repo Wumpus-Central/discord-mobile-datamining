@@ -1,6 +1,6 @@
-// === Module 14432: useRequestToSpeakPermission ===
+// === Module 14437: useRequestToSpeakPermission ===
 
-// Module 14432 (useRequestToSpeakPermission)
+// Module 14437 (useRequestToSpeakPermission)
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

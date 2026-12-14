@@ -1,7 +1,7 @@
-// === Module 12582: AppealIngestionActivitySummary ===
+// === Module 12584: AppealIngestionActivitySummary ===
 
-// Module 12582 (AppealIngestionActivitySummary)
-import ClassificationEvidenceDefault from "ClassificationEvidence" /* 12583 */;
+// Module 12584 (AppealIngestionActivitySummary)
+import ClassificationEvidenceDefault from "ClassificationEvidence" /* 12585 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

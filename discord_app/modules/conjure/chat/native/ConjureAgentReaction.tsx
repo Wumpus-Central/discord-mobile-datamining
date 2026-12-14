@@ -1,6 +1,6 @@
-// === Module 19340: ConjureAgentReaction ===
+// === Module 19348: ConjureAgentReaction ===
 
-// Module 19340 (ConjureAgentReaction)
+// Module 19348 (ConjureAgentReaction)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserSettings from "UserSettings" /* 5068 */;

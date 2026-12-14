@@ -1,15 +1,15 @@
-// === Module 12005: ConversationListScreen ===
+// === Module 12007: ConversationListScreen ===
 
-// Module 12005 (ConversationListScreen)
+// Module 12007 (ConversationListScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11993 */;
-import ConversationListItemDefault from "ConversationListItem" /* 12006 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11995 */;
+import ConversationListItemDefault from "ConversationListItem" /* 12008 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 11990 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 11992 */;
 
 const require = globalThis.__r;
 
@@ -111,7 +111,7 @@ export default function ConversationListScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

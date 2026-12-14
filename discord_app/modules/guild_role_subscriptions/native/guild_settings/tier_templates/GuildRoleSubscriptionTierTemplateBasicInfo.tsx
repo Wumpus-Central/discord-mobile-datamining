@@ -1,12 +1,12 @@
-// === Module 20989: GuildRoleSubscriptionTierTemplateBasicInfo ===
+// === Module 21002: GuildRoleSubscriptionTierTemplateBasicInfo ===
 
-// Module 20989 (GuildRoleSubscriptionTierTemplateBasicInfo)
+// Module 21002 (GuildRoleSubscriptionTierTemplateBasicInfo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import GuildRoleSubscriptionTypeUtils from "GuildRoleSubscriptionTypeUtils" /* 17405 */;
+import GuildRoleSubscriptionTypeUtils from "GuildRoleSubscriptionTypeUtils" /* 17410 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

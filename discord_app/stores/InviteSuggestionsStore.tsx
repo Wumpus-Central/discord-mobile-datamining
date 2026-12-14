@@ -7,7 +7,7 @@ import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
 import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6633 */;
 import InstantInviteUtils from "InstantInviteUtils" /* 10730 */;
 import QuickSwitcherStore from "QuickSwitcherStore" /* 9030 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

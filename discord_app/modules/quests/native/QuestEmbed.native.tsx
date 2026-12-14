@@ -1,21 +1,21 @@
-// === Module 14949: QuestEmbed ===
+// === Module 14952: QuestEmbed ===
 
-// Module 14949 (QuestEmbed)
+// Module 14952 (QuestEmbed)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import shared from "shared" /* 5251 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import assetHelpers from "assetHelpers" /* 6957 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import QuestDataUtils from "QuestDataUtils" /* 9746 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 9747 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import AssetUtils from "AssetUtils" /* 9851 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14606 */;
-import _modDef14950 from "module_14950" /* 14950 */;
-import _modDef14951 from "module_14951" /* 14951 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14611 */;
+import _modDef14953 from "module_14953" /* 14953 */;
+import _modDef14954 from "module_14954" /* 14954 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import QuestStore from "QuestStore" /* 9702 */;
 
@@ -24,11 +24,11 @@ const QuestConstants = fn(6106);
 ({ QuestsExperimentLocations: hasOwnProperty, QuestEmbedFallbackReason: closure_6 } = QuestConstants);
 const ThemeTypes = fn(1071).ThemeTypes;
 const InviteTypes = fn(5873).InviteTypes;
-let obj = { 1: null, 2: { uri: _modDef14950 }, 3: null };
-let obj2 = { uri: _modDef14950 };
-obj[2] = { uri: _modDef14950 };
-let obj3 = { uri: _modDef14950 };
-obj[3] = { uri: _modDef14951 };
+let obj = { 1: null, 2: { uri: _modDef14953 }, 3: null };
+let obj2 = { uri: _modDef14953 };
+obj[2] = { uri: _modDef14953 };
+let obj3 = { uri: _modDef14953 };
+obj[3] = { uri: _modDef14954 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 

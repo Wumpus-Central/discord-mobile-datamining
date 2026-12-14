@@ -1,6 +1,6 @@
-// === Module 20996: NotificationSettingsModal ===
+// === Module 21009: NotificationSettingsModal ===
 
-// Module 20996 (NotificationSettingsModal)
+// Module 21009 (NotificationSettingsModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -24,18 +24,18 @@ import getFlattedChannelListDefault from "getFlattedChannelList" /* 7614 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
 import TableSwitchRow from "TableSwitchRow" /* 7712 */;
-import Form2 from "Form" /* 8252 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10984 */;
-import MutedUntilTextDefault from "MutedUntilText" /* 10989 */;
-import notifications_NotificationUtils from "notifications/NotificationUtils" /* 10990 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13833 */;
+import Form2 from "Form" /* 8253 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10991 */;
+import MutedUntilTextDefault from "MutedUntilText" /* 10996 */;
+import notifications_NotificationUtils from "notifications/NotificationUtils" /* 10997 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13839 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20563 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20576 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -62,8 +62,8 @@ function ConnectedNotificationSettings(guildId) {
     return tmp;
   }), items1);
   const obj2 = guildId(504);
-  shouldUseNewNotificationSystem = guildId(10990).useShouldUseNewNotificationSystem("NotificationSettingsModalNative");
-  const obj3 = guildId(10990);
+  shouldUseNewNotificationSystem = guildId(10997).useShouldUseNewNotificationSystem("NotificationSettingsModalNative");
+  const obj3 = guildId(10997);
   const items2 = [UserGuildSettingsStore];
   const items3 = [shouldUseNewNotificationSystem, memo, tmp3.channelOverrides];
   const obj5 = { children: null };
@@ -133,8 +133,8 @@ class NotificationSettings extends PureComponent {
         const _HermesInternal = HermesInternal;
         const tmpResult2 = ActionSheetActionCreatorsDefault;
         const obj2 = { guildId };
-        tmpResult2.openLazy(asyncRequireImpl(10985, dependencyMap.paths), "muteSettings" + guildId, obj2);
-        const tmp7 = asyncRequireImpl(10985, dependencyMap.paths);
+        tmpResult2.openLazy(asyncRequireImpl(10992, dependencyMap.paths), "muteSettings" + guildId, obj2);
+        const tmp7 = asyncRequireImpl(10992, dependencyMap.paths);
       }
     };
     applyArgumentsResult.handleToggleChange = function handleToggleChange(mobile_push, arg1, NotificationLabel) {
@@ -368,7 +368,7 @@ prototype["renderMuteSection"] = function renderMuteSection() {
   items = [closure_1_29(tmp6(6948).TableRowGroup, obj3, "mute"), ];
   let tmp10Result = null;
   if (muted) {
-    const obj5 = { muteConfig: props.muteConfig, type: tmp6(10989).MuteSettingType.SERVER };
+    const obj5 = { muteConfig: props.muteConfig, type: tmp6(10996).MuteSettingType.SERVER };
     tmp10Result = closure_1_29(MutedUntilTextDefault, obj5, "muted-until");
   }
   items[1] = tmp10Result;
@@ -505,7 +505,7 @@ export default function NotificationSettingsModal() {
     obj4.title = intl2.string(util.t.s7vIQT);
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.render = function render(guildId, navigation) {
-      return closure_1_29(closure_1_1(20997), { guildId: guildId.guildId, navigation });
+      return closure_1_29(closure_1_1(21010), { guildId: guildId.guildId, navigation });
     };
     obj[constants.ADD_OVERRIDE] = obj4;
     const obj6 = { headerLeft: null, title: null, render: null };
@@ -513,7 +513,7 @@ export default function NotificationSettingsModal() {
     const intl3 = util.intl;
     obj6.title = intl3.string(util.t.h850Ss);
     obj6.render = function render(channelId) {
-      return closure_1_29(closure_1_1(10983), { channelId: channelId.channelId });
+      return closure_1_29(closure_1_1(10990), { channelId: channelId.channelId });
     };
     obj[constants.CHANNEL_OVERRIDE] = obj6;
     return obj;

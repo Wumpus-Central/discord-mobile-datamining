@@ -1,17 +1,17 @@
-// === Module 18792: VoicePanelDockGlow ===
+// === Module 18798: VoicePanelDockGlow ===
 
-// Module 18792 (VoicePanelDockGlow)
+// Module 18798 (VoicePanelDockGlow)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8922 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
-import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13447 */;
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13448 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13452 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8923 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13453 */;
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13454 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13458 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,7 +21,7 @@ const inlineStylesDefault = inlineStyles;
 
 require = fn;
 let StyleSheet = fn(17).StyleSheet;
-const getDockInset = fn(11708).getDockInset;
+const getDockInset = fn(11715).getDockInset;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let items = [[0, 1], [0.18, 0.89], [0.36, 0.63], [0.52, 0.4], [0.66, 0.23], [0.78, 0.12], [0.88, 0.05], [0.95, 0.02], [1, 0]];

@@ -1,12 +1,12 @@
-// === Module 16783: DismissiblePremiumNewBadge ===
+// === Module 16786: DismissiblePremiumNewBadge ===
 
-// Module 16783 (DismissiblePremiumNewBadge)
+// Module 16786 (DismissiblePremiumNewBadge)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11474 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11481 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

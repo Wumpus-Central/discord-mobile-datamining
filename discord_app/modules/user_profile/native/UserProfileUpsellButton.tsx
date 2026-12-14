@@ -1,6 +1,6 @@
-// === Module 16572: UserProfileUpsellButton ===
+// === Module 16575: UserProfileUpsellButton ===
 
-// Module 16572 (UserProfileUpsellButton)
+// Module 16575 (UserProfileUpsellButton)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
 import noop from "module_19" /* 19 */;
@@ -43,7 +43,7 @@ export default function UserProfileUpsellButton(analyticsObject) {
     label = intl.string(tmp3(1113).t.pj0XBN);
   }
   obj2.text = label;
-  obj2.icon = jsx(analyticsObject(8764).NitroWheelIcon, { color: "white", size: "sm", style: tmp.nitroWheel });
+  obj2.icon = jsx(analyticsObject(8765).NitroWheelIcon, { color: "white", size: "sm", style: tmp.nitroWheel });
   return jsx(analyticsObject(5776).Button, {
     onPress() {
       const obj2 = { initialUpsellKey: constants2.CUSTOM_PROFILES, analyticsLocation: { page: constants.USER_SETTINGS, section: constants3.USER_PROFILE, object: analyticsObject }, analyticsLocations, analyticsProperties: { type: PremiumUpsellTypes.CUSTOM_PROFILE_UPSELL } };

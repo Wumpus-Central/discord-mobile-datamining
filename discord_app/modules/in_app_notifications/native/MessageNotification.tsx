@@ -1,18 +1,18 @@
-// === Module 10952: MessageNotification ===
+// === Module 10959: MessageNotification ===
 
-// Module 10952 (MessageNotification)
+// Module 10959 (MessageNotification)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import MessageParserDefault from "MessageParser" /* 8649 */;
-import MessagePreviewTextDefault from "MessagePreviewText" /* 10953 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
+import MessagePreviewTextDefault from "MessagePreviewText" /* 10960 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 require = fn;
-const InAppNotificationConstants = fn(10936);
+const InAppNotificationConstants = fn(10943);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: hasOwnProperty, NOTIFICATION_PREVIEW_LINE_CLAMP: closure_6 } = InAppNotificationConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5244);
@@ -93,7 +93,7 @@ export default noop.memo(function MessageNotification(notification) {
     transitionToChannel.transitionToMessage(channel.id, message.id, { navigationReplace: true });
   }, items2);
   const items4 = [channel, parentChannel, guild, nullableMessageAuthor, handleDismissNotification];
-  const callback1 = guild.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10982, dependencyMap.paths), { channelId: channel.id }, "in-app-notification-settings-modal"), items3);
+  const callback1 = guild.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10989, dependencyMap.paths), { channelId: channel.id }, "in-app-notification-settings-modal"), items3);
   const memo = guild.useMemo(() => ({ type: "message", channel, parentChannel, guild, author: nullableMessageAuthor, onDismiss: handleDismissNotification }), items4);
   const obj6 = { user: message.author, guildId: null, size: null };
   const guild2 = notification.guild;

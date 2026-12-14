@@ -1,6 +1,6 @@
-// === Module 15769: UserProfileOverflowMenu ===
+// === Module 15772: UserProfileOverflowMenu ===
 
-// Module 15769 (UserProfileOverflowMenu)
+// Module 15772 (UserProfileOverflowMenu)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -10,18 +10,18 @@ import ToastUtils from "ToastUtils" /* 5952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12167 */;
-import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12204 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13126 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 15770 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 15780 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15784 */;
-import openShareUserProfileModal from "openShareUserProfileModal" /* 15787 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 15794 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12169 */;
+import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12206 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13130 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 15773 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 15783 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15787 */;
+import openShareUserProfileModal from "openShareUserProfileModal" /* 15790 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 15797 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11585 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
@@ -32,7 +32,7 @@ const UserProfileThemeTypes = fn(7719).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AVATAR_MAX_SIZE: closure_12, ChannelTypesSets: map1, RelationshipTypes: closure_14 } = Constants);
 const ParticipantTypes = fn(5447).ParticipantTypes;
-let closure_16 = fn(11582).GameOrganizationInviteSources;
+let closure_16 = fn(11589).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = [];
@@ -344,7 +344,7 @@ export default function UserProfileOverflowMenu(user) {
         label: stringResult,
         action() {
               trackUserProfileAction({ action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations });
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15791, dependencyMap.paths), { userId: id, showUserProfile: callback1 });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15794, dependencyMap.paths), { userId: id, showUserProfile: callback1 });
               const obj = { action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations };
               const obj3 = { userId: id, showUserProfile: callback1 };
               ActionSheetActionCreatorsDefault.hideActionSheet();

@@ -1,12 +1,12 @@
-// === Module 12236: MarkupReactCommandRule ===
+// === Module 12238: MarkupReactCommandRule ===
 
-// Module 12236 (MarkupReactCommandRule)
+// Module 12238 (MarkupReactCommandRule)
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12242 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12244 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
@@ -114,7 +114,7 @@ function handleLongPressCommandMention(arg0, arg1) {
     const obj2 = { label: null, IconComponent: null, onPress: null };
     const intl2 = tmp(1113).intl;
     obj2.label = intl2.string(tmp(1113).t.oJ1Muw);
-    obj2.IconComponent = tmp(11478).IdIcon;
+    obj2.IconComponent = tmp(11485).IdIcon;
     obj2.onPress = function onPress() {
       ToastUtils.presentIdCopied();
       ClipboardUtils.copy(closure_1);
@@ -135,7 +135,7 @@ let result = size.fileFinishedImporting("modules/markup/native/MarkupReactComman
 export default function MarkupReactCommandRule(node) {
   node = node.node;
   ({ output, state, style } = node);
-  closure_1 = null != noop.useContext(node(12239).AppLauncherContext);
+  closure_1 = null != noop.useContext(node(12241).AppLauncherContext);
   dependencyMap = closure_6();
   let obj = {
     style,

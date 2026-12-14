@@ -1,12 +1,12 @@
-// === Module 15456: GuildActionSheetHeader ===
+// === Module 15459: GuildActionSheetHeader ===
 
-// Module 15456 (GuildActionSheetHeader)
+// Module 15459 (GuildActionSheetHeader)
 import nativeDefault from "native" /* 575 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15458 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15461 */;
 import noop from "module_19" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15457 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15460 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7777 */;
 
@@ -22,7 +22,7 @@ function CommunityPill(guildVisibility) {
   _require = intl.string(tmp4 ? t.op2cJ6 : t.TME4LJ);
   let ExperimentalWebIcon;
   if (tmp4) {
-    ExperimentalWebIcon = tmp2(11807).ExperimentalWebIcon;
+    ExperimentalWebIcon = tmp2(11814).ExperimentalWebIcon;
   }
   const obj = {
     style: tmp.communityPill,

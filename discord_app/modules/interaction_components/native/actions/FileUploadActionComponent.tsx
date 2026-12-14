@@ -1,17 +1,17 @@
-// === Module 12450: FileUploadActionComponent ===
+// === Module 12452: FileUploadActionComponent ===
 
-// Module 12450 (FileUploadActionComponent)
+// Module 12452 (FileUploadActionComponent)
 import util from "util" /* 1113 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
 import TableRow from "TableRow" /* 6857 */;
 import XSmallIcon from "XSmallIcon" /* 6941 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
-import IconButton from "IconButton" /* 8105 */;
+import IconButton from "IconButton" /* 8106 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import AttachmentPreview from "AttachmentPreview" /* 11029 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11488 */;
-import FileUpIcon from "FileUpIcon" /* 12451 */;
+import AttachmentPreview from "AttachmentPreview" /* 11036 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
+import FileUpIcon from "FileUpIcon" /* 12453 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -71,7 +71,7 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -136,7 +136,7 @@ export default function FileUploadActionComponent(maxValues) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -172,7 +172,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp5) {
           let v1 = 0;
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11489).hideMediaKeyboardActionSheet();
+        return InteractionModal(11496).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11488);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11489).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11495);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11496).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

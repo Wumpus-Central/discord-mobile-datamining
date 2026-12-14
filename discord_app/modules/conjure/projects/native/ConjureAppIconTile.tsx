@@ -1,10 +1,10 @@
-// === Module 11814: ConjureAppIconTile ===
+// === Module 10889: ConjureAppIconTile ===
 
-// Module 11814 (ConjureAppIconTile)
+// Module 10889 (ConjureAppIconTile)
 import Text_Text from "Text/Text" /* 5762 */;
 import AppsIcon from "AppsIcon" /* 6831 */;
-import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11815 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11817 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 10887 */;
+import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 10890 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

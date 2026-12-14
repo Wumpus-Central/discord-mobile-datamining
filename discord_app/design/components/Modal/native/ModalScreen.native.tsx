@@ -1,11 +1,11 @@
-// === Module 8047: ModalScreen ===
+// === Module 8048: ModalScreen ===
 
-// Module 8047 (ModalScreen)
+// Module 8048 (ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
 import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7371 */;
 import NavigatorGradientContext from "NavigatorGradientContext" /* 7411 */;
-import ExpressiveGradient from "ExpressiveGradient" /* 8048 */;
+import ExpressiveGradient from "ExpressiveGradient" /* 8049 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

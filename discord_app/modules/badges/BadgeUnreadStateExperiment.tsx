@@ -1,6 +1,6 @@
-// === Module 13969: BadgeUnreadStateExperiment ===
+// === Module 13974: BadgeUnreadStateExperiment ===
 
-// Module 13969 (BadgeUnreadStateExperiment)
+// Module 13974 (BadgeUnreadStateExperiment)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

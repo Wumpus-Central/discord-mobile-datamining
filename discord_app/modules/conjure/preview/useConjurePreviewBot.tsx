@@ -1,9 +1,9 @@
-// === Module 19085: useConjurePreviewBot ===
+// === Module 19091: useConjurePreviewBot ===
 
-// Module 19085 (useConjurePreviewBot)
+// Module 19091 (useConjurePreviewBot)
 import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10846 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15205 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10869 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15208 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -22,7 +22,7 @@ let closure_7 = async function _retryConjurePreviewBot(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

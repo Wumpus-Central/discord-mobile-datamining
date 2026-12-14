@@ -1,10 +1,10 @@
-// === Module 14844: BioText ===
+// === Module 14847: BioText ===
 
-// Module 14844 (BioText)
+// Module 14847 (BioText)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13146 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13150 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 13807: HubEmailConnectionContent ===
+// === Module 13813: HubEmailConnectionContent ===
 
-// Module 13807 (HubEmailConnectionContent)
+// Module 13813 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1506 */;
@@ -10,8 +10,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import TextInput from "TextInput" /* 6970 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13803 */;
-import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13810 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13809 */;
+import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13816 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -22,7 +22,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(13793);
+const HubConstants = fn(13799);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
@@ -51,7 +51,7 @@ export default function HubEmailConnectionContent(arg0) {
   c6 = undefined;
   let obj4;
   function handleLearnMore() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13808, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13814, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", {
       onClose() {
         return require("setAccessibilityFocus").setAccessibilityFocus({ ref, delay: 100 });
       }
@@ -68,7 +68,7 @@ export default function HubEmailConnectionContent(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,14 +1,14 @@
-// === Module 18203: EffectiveNotifSettingsLayout ===
+// === Module 18209: EffectiveNotifSettingsLayout ===
 
-// Module 18203 (EffectiveNotifSettingsLayout)
+// Module 18209 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18204 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18210 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15624 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15627 */;
 
 require = fn;
 function EffectiveSettingsHeader() {
@@ -37,7 +37,7 @@ function EffectiveSettingsHeader() {
     obj3.onPress = callback;
     obj3.loading = loading;
     obj2.action = obj3;
-    obj.children = closure_7(loading(8102).InlineNotice, obj2);
+    obj.children = closure_7(loading(8103).InlineNotice, obj2);
     tmp8 = closure_7(loading(5761).Stack, obj);
   }
   children[1] = tmp8;

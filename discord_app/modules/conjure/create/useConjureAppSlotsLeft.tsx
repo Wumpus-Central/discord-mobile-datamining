@@ -1,6 +1,6 @@
-// === Module 10840: useConjureAppSlotsLeft ===
+// === Module 10883: useConjureAppSlotsLeft ===
 
-// Module 10840 (useConjureAppSlotsLeft)
+// Module 10883 (useConjureAppSlotsLeft)
 import initialize from "initialize" /* 504 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import noop from "module_19" /* 19 */;

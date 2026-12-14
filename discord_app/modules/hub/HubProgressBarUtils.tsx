@@ -1,6 +1,6 @@
-// === Module 13702: HubProgressBarUtils ===
+// === Module 13708: HubProgressBarUtils ===
 
-// Module 13702 (HubProgressBarUtils)
+// Module 13708 (HubProgressBarUtils)
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;

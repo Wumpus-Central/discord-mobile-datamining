@@ -1,6 +1,6 @@
-// === Module 16036: AudioFidelityExperiment ===
+// === Module 16039: AudioFidelityExperiment ===
 
-// Module 16036 (AudioFidelityExperiment)
+// Module 16039 (AudioFidelityExperiment)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;

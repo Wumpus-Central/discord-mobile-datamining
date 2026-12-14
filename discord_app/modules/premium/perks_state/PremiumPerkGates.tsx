@@ -1,12 +1,12 @@
-// === Module 12180: PremiumPerkGates ===
+// === Module 12182: PremiumPerkGates ===
 
-// Module 12180 (PremiumPerkGates)
+// Module 12182 (PremiumPerkGates)
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;
 import user2 from "user" /* 1402 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
-import ProductCatalog from "ProductCatalog" /* 12181 */;
+import ProductCatalog from "ProductCatalog" /* 12183 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 

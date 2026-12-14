@@ -1,10 +1,10 @@
-// === Module 14477: UserSettingsSoundboardVolume ===
+// === Module 14482: UserSettingsSoundboardVolume ===
 
-// Module 14477 (UserSettingsSoundboardVolume)
+// Module 14482 (UserSettingsSoundboardVolume)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11861 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14473 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11863 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14478 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ const result = size.fileFinishedImporting("modules/user_settings/voice/native/Us
 
 export default function SoundboardVolume() {
   const tmp = closure_8();
-  const amplitudinalSoundboardVolume = analyticsLocations(14478).getAmplitudinalSoundboardVolume();
+  const amplitudinalSoundboardVolume = analyticsLocations(14483).getAmplitudinalSoundboardVolume();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const obj2 = { title: null, hasIcons: false, children: null };
   const intl = analyticsLocations(1113).intl;
@@ -37,7 +37,7 @@ export default function SoundboardVolume() {
     },
     accessibilityLabel: null
   };
-  const obj = analyticsLocations(14478);
+  const obj = analyticsLocations(14483);
   const intl3 = analyticsLocations(1113).intl;
   obj6.accessibilityLabel = intl3.string(analyticsLocations(1113).t.wQKOBb);
   obj5.children = closure_5(VolumeSliderDefault, obj6);
@@ -51,5 +51,5 @@ export default function SoundboardVolume() {
   obj4.children = items;
   obj3.subLabel = closure_7(closure_6, obj4);
   obj2.children = closure_5(analyticsLocations(6857).TableRow, obj3);
-  return closure_5(analyticsLocations(14464).UserSettingsTableRowGroup, obj2);
+  return closure_5(analyticsLocations(14469).UserSettingsTableRowGroup, obj2);
 };

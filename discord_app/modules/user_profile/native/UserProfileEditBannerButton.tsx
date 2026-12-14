@@ -1,18 +1,18 @@
-// === Module 16577: UserProfileEditBannerButton ===
+// === Module 16580: UserProfileEditBannerButton ===
 
-// Module 16577 (UserProfileEditBannerButton)
+// Module 16580 (UserProfileEditBannerButton)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import Pressables from "Pressables" /* 6866 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8891 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8892 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
 import PencilIcon from "PencilIcon" /* 10051 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15759 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15762 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10447 */;
 
-const EditButtonDefault = tmp(16578);
+const EditButtonDefault = tmp(16581);
 require = fn;
 function ProfilePreviewButton(userId) {
   userId = userId.userId;
@@ -47,7 +47,7 @@ function EditButton(disabled) {
   return metroImportDefault(Pressables.PressableOpacity, obj);
 }
 const View = fn(17).View;
-let closure_6 = fn(8790).TrackUserProfileEditActions;
+let closure_6 = fn(8791).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5244);

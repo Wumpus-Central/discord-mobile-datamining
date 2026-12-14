@@ -1,6 +1,6 @@
-// === Module 16704: GummyStripes ===
+// === Module 16707: GummyStripes ===
 
-// Module 16704 (GummyStripes)
+// Module 16707 (GummyStripes)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import noop from "module_19" /* 19 */;
 

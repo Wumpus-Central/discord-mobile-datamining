@@ -1,13 +1,13 @@
-// === Module 14656: components/GameIcon ===
+// === Module 14661: components/GameIcon ===
 
-// Module 14656 (components/GameIcon)
+// Module 14661 (components/GameIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import noop from "module_19" /* 19 */;
 
 const Pressables = FireIcon(6866);
-const FireIcon2 = FireIcon(14658);
+const FireIcon2 = FireIcon(14663);
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);

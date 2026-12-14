@@ -1,6 +1,6 @@
-// === Module 20830: ChannelSetup ===
+// === Module 20843: ChannelSetup ===
 
-// Module 20830 (ChannelSetup)
+// Module 20843 (ChannelSetup)
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import _mod9244 from "module_9244" /* 9244 */;
@@ -16,13 +16,13 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getChannelSetupSource(theme) {
   return _mod9244.getIllustrationSource(theme, {
     dark() {
-      return require("module_20831");
+      return require("module_20844");
     },
     darker() {
-      return require("module_20832");
+      return require("module_20845");
     },
     light() {
-      return require("module_20833");
+      return require("module_20846");
     }
   });
 }
@@ -30,13 +30,13 @@ export function useChannelSetupSource() {
   const obj = shared;
   return _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20831");
+      return require("module_20844");
     },
     darker() {
-      return require("module_20832");
+      return require("module_20845");
     },
     light() {
-      return require("module_20833");
+      return require("module_20846");
     }
   });
 }
@@ -44,25 +44,25 @@ export function ChannelSetup(arg0) {
   const obj = shared;
   const illustrationSource = _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20831");
+      return require("module_20844");
     },
     darker() {
-      return require("module_20832");
+      return require("module_20845");
     },
     light() {
-      return require("module_20833");
+      return require("module_20846");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_20831");
+      return require("module_20844");
     },
     darker() {
-      return require("module_20832");
+      return require("module_20845");
     },
     light() {
-      return require("module_20833");
+      return require("module_20846");
     }
   };
   const merged = Object.assign(arg0);

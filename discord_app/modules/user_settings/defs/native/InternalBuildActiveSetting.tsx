@@ -1,17 +1,17 @@
-// === Module 17966: InternalBuildActiveSetting ===
+// === Module 17972: InternalBuildActiveSetting ===
 
-// Module 17966 (InternalBuildActiveSetting)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16911 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16364 */;
+// Module 17972 (InternalBuildActiveSetting)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16914 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16367 */;
 
 require = fn;
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const obj2 = {
   useTitle() {
     return "Internal Build Active";
   },
   parent: null,
-  IconComponent: fn(17755).MobilePhoneSettingsIcon,
+  IconComponent: fn(17760).MobilePhoneSettingsIcon,
   useDescription: function useInternalBuildActiveDescription() {
     return "Build installed from builds.discord.tools";
   },
@@ -27,7 +27,7 @@ export default SettingBuilders.createStatic({
     return "Internal Build Active";
   },
   parent: null,
-  IconComponent: fn(17755).MobilePhoneSettingsIcon,
+  IconComponent: fn(17760).MobilePhoneSettingsIcon,
   useDescription: function useInternalBuildActiveDescription() {
     return "Build installed from builds.discord.tools";
   },

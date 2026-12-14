@@ -7,7 +7,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import Form from "Form" /* 8252 */;
+import Form from "Form" /* 8253 */;
 import StageSparkleDefault from "StageSparkle" /* 9296 */;
 import _modDef9299 from "module_9299" /* 9299 */;
 import noop from "module_19" /* 19 */;
@@ -113,7 +113,7 @@ const memoResult = noop.memo(function UserRow(eventUser) {
   obj3.onPress = function onPress() {
     showUserProfileActionSheetDefault({ userId: eventUser.user_id, sourceAnalyticsLocations: analyticsLocations });
   };
-  return closure_7(eventUser(8252).FormRow, obj3, eventUser.user_id);
+  return closure_7(eventUser(8253).FormRow, obj3, eventUser.user_id);
 });
 size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/event_detail/EventDetailRsvpSheet.tsx");
@@ -239,7 +239,7 @@ export default function EventDetailRsvpSheet(arg0) {
     obj.contentContainerStyle = items4;
     obj.data = userListItems;
     obj.renderItem = callback;
-    obj.ItemSeparatorComponent = guildId(8252).FormDivider;
+    obj.ItemSeparatorComponent = guildId(8253).FormDivider;
     obj.keyExtractor = keyExtractor;
     tmp8 = closure_7(guildId(7627).BottomSheetFlashList, obj);
   }

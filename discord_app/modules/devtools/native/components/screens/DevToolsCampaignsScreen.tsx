@@ -1,6 +1,6 @@
-// === Module 17915: DevToolsCampaignsScreen ===
+// === Module 17921: DevToolsCampaignsScreen ===
 
-// Module 17915 (DevToolsCampaignsScreen)
+// Module 17921 (DevToolsCampaignsScreen)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
@@ -11,8 +11,8 @@ import TableRowGroup from "TableRowGroup" /* 6948 */;
 import TextInput from "TextInput" /* 6970 */;
 import ActionSheet from "ActionSheet" /* 7709 */;
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9685 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 17916 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17919 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 17922 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17925 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 
 require = fn;
 function CampaignPicker() {
-  const tmp2 = loading(17916)();
+  const tmp2 = loading(17922)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -81,7 +81,7 @@ function CampaignPicker() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -113,7 +113,7 @@ function CampaignPicker() {
                   const obj = disabled(dependencyMap[15]);
                 }
                 c2 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp11) {
               c2 = tmp;

@@ -1,6 +1,6 @@
-// === Module 10881: ChannelPickerActionSheet ===
+// === Module 10853: ChannelPickerActionSheet ===
 
-// Module 10881 (ChannelPickerActionSheet)
+// Module 10853 (ChannelPickerActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
@@ -41,7 +41,7 @@ export default function ChannelPickerActionSheet(noChannelOptionLabel) {
   items = undefined;
   if (null != noChannelOptionLabel.noChannelOptionLabel) {
     let obj3 = { value: "", label: noChannelOptionLabel.noChannelOptionLabel, icon: null };
-    let obj4 = { source: require("module_10882") };
+    let obj4 = { source: require("module_10854") };
     obj3.icon = closure_5(require("TableRowIcon").TableRowIcon, obj4);
     items = closure_5(require("TableRadioRow").TableRadioRow, obj3);
   }

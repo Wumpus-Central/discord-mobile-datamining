@@ -1,8 +1,8 @@
-// === Module 20230: VoicePanelStyles ===
+// === Module 20243: VoicePanelStyles ===
 
-// Module 20230 (VoicePanelStyles)
+// Module 20243 (VoicePanelStyles)
 import nativeDefault from "native" /* 575 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8922 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8923 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 13821: HubEmailConnectionGuildSelectSearch ===
+// === Module 13827: HubEmailConnectionGuildSelectSearch ===
 
-// Module 13821 (HubEmailConnectionGuildSelectSearch)
+// Module 13827 (HubEmailConnectionGuildSelectSearch)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -11,9 +11,9 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import _mod7627 from "module_7627" /* 7627 */;
-import SearchBarNavDefault from "SearchBarNav" /* 13321 */;
-import HubActionCreatorsDefault from "HubActionCreators" /* 13809 */;
-import _modDef13822 from "module_13822" /* 13822 */;
+import SearchBarNavDefault from "SearchBarNav" /* 13327 */;
+import HubActionCreatorsDefault from "HubActionCreators" /* 13815 */;
+import _modDef13828 from "module_13828" /* 13828 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -24,7 +24,7 @@ require = fn;
 function EmptyState() {
   const tmp = closure_11();
   const obj = { style: tmp.emptyWrapper, children: null };
-  const obj2 = { style: tmp.emptyStateImage, source: _modDef13822 };
+  const obj2 = { style: tmp.emptyStateImage, source: _modDef13828 };
   items = [React5(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.emptyStateTitle, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
@@ -34,7 +34,7 @@ function EmptyState() {
   return React6(View, obj);
 }
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(13793).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13799).HubEmailConnectionSteps;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 const createStyles = fn(5244);
@@ -106,7 +106,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {

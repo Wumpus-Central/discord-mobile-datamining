@@ -1,9 +1,9 @@
-// === Module 12150: HighlightedCodeText ===
+// === Module 12152: HighlightedCodeText ===
 
-// Module 12150 (HighlightedCodeText)
+// Module 12152 (HighlightedCodeText)
 import nativeDefault from "native" /* 575 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8572 */;
-import SyntaxHighlighter from "SyntaxHighlighter" /* 8573 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8573 */;
+import SyntaxHighlighter from "SyntaxHighlighter" /* 8574 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

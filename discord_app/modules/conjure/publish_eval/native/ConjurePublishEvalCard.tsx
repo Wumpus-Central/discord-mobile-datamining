@@ -1,6 +1,6 @@
-// === Module 19476: ConjurePublishEvalCard ===
+// === Module 19488: ConjurePublishEvalCard ===
 
-// Module 19476 (ConjurePublishEvalCard)
+// Module 19488 (ConjurePublishEvalCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -8,7 +8,7 @@ import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import StarOutlineIcon2 from "StarOutlineIcon" /* 9889 */;
 import StarIcon from "StarIcon" /* 9891 */;
-import conjurePublishEval from "conjurePublishEval" /* 10862 */;
+import conjurePublishEval from "conjurePublishEval" /* 10872 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -42,11 +42,11 @@ function ScoreRow(dimension) {
   dimension = dimension.dimension;
   ({ value: importDefault, disabled: dependencyMap, onChange: noop } = dimension);
   const tmp = closure_8();
-  const result = dimension(10862).conjurePublishEvalDimensionLabel(dimension);
+  const result = dimension(10872).conjurePublishEvalDimensionLabel(dimension);
   const obj2 = { style: tmp.scoreRow, children: null };
   items = [closure_6(dimension(5762).Text, { variant: "body-sm/medium", color: "text-default", children: result }), ];
   const obj3 = { style: tmp.stars, accessibilityRole: "radiogroup", accessibilityLabel: result, children: null };
-  const prop = dimension(19477).CONJURE_PUBLISH_RATINGS;
+  const prop = dimension(19489).CONJURE_PUBLISH_RATINGS;
   obj3.children = prop.map((score) => timestampProducer(ScoreStar, { dimension, score, value, disabled, onChange }, score));
   items[1] = closure_6(closure_5, obj3);
   obj2.children = items;

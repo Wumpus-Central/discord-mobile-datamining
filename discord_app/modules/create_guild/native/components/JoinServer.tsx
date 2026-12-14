@@ -1,6 +1,6 @@
-// === Module 13787: components/JoinServer ===
+// === Module 13793: components/JoinServer ===
 
-// Module 13787 (components/JoinServer)
+// Module 13793 (components/JoinServer)
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
 import _slicedToArray from "module_32" /* 32 */;

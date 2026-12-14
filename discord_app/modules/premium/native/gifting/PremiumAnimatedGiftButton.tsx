@@ -1,6 +1,6 @@
-// === Module 13238: PremiumAnimatedGiftButton ===
+// === Module 13244: PremiumAnimatedGiftButton ===
 
-// Module 13238 (PremiumAnimatedGiftButton)
+// Module 13244 (PremiumAnimatedGiftButton)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 16486: VoiceChannelAppStore ===
+// === Module 16489: VoiceChannelAppStore ===
 
-// Module 16486 (VoiceChannelAppStore)
+// Module 16489 (VoiceChannelAppStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

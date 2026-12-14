@@ -1,9 +1,9 @@
-// === Module 17919: MobileBottomSheetCopy ===
+// === Module 17925: MobileBottomSheetCopy ===
 
-// Module 17919 (MobileBottomSheetCopy)
+// Module 17925 (MobileBottomSheetCopy)
 import util from "util" /* 1113 */;
 import MarketingStringFormat from "MarketingStringFormat" /* 9693 */;
-import PromotionStringUtils from "PromotionStringUtils" /* 14041 */;
+import PromotionStringUtils from "PromotionStringUtils" /* 14046 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/promotions/MobileBottomSheetCopy.tsx");

@@ -1,13 +1,13 @@
-// === Module 17272: QuestBottomSheetHooks ===
+// === Module 17277: QuestBottomSheetHooks ===
 
-// Module 17272 (QuestBottomSheetHooks)
+// Module 17277 (QuestBottomSheetHooks)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
 import captureAdUserAction from "captureAdUserAction" /* 9740 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17273 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17278 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -86,7 +86,7 @@ export function useMobileActivityPressHandler(questId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -127,7 +127,7 @@ export function useMobileActivityPressHandler(questId) {
           obj7.questContentPosition = questContentPosition;
           tmp4(9740).captureAdUserAction(obj7);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp12) {
         dependencyMap = tmp;

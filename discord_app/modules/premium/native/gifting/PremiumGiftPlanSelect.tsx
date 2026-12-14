@@ -8,7 +8,7 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 10507 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import PromotionsStore from "PromotionsStore" /* 9634 */;
 
 const require = globalThis.__r;
@@ -392,7 +392,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     const items19 = [, ];
     ({ headerImageContainer: arr20[0], headerImage: arr20[1] } = tmp13);
     obj25.style = items19;
-    obj25.source = tmp4(13977);
+    obj25.source = tmp4(13982);
     items17[2] = c12(tmp4(5958), obj25);
     const obj26 = { style: null };
     const items20 = [, ];

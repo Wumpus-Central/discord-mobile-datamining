@@ -1,6 +1,6 @@
-// === Module 15584: GatewaySocketOpCodes ===
+// === Module 15587: GatewaySocketOpCodes ===
 
-// Module 15584 (GatewaySocketOpCodes)
+// Module 15587 (GatewaySocketOpCodes)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2135 */;
 import RTCRegionStore from "RTCRegionStore" /* 5545 */;

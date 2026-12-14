@@ -1,9 +1,9 @@
-// === Module 19353: useConjureAutomodSettingsLink ===
+// === Module 19361: useConjureAutomodSettingsLink ===
 
-// Module 19353 (useConjureAutomodSettingsLink)
+// Module 19361 (useConjureAutomodSettingsLink)
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import openConjureDestination from "openConjureDestination" /* 10831 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -13,10 +13,9 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 const require = globalThis.__r;
 
 require = fn;
-const Constants = fn(1071);
-({ GuildSettingsSections: metroImportDefault, Permissions: closure_8 } = Constants);
+const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
-({ Fragment: closure_9, jsxs: closure_10 } = jsxProd);
+({ Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjureAutomodSettingsLink.tsx");
 
@@ -45,7 +44,7 @@ export default function useConjureAutomodSettingsLink(arg0) {
           const guild = GuildStore.getGuild(project.guild_id);
           let canResult = null != guild;
           if (canResult) {
-            canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
+            canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
           }
           const obj = { automod: tmp6, guildId: null };
           let guild_id = null;
@@ -72,10 +71,10 @@ export function ConjureAutomodSettingsLink(guildId) {
     " ",
     intl.format(guildId.update ? tmp3.esEGL5 : tmp3["XrN+Bg"], {
       onOpen() {
-        return GuildSettingsActionCreatorsDefault.open(guildId, constants.GUILD_AUTOMOD);
+        return openConjureDestination.openConjureDestination({ type: "automod", guildId });
       }
     })
   ];
   obj.children = items;
-  return closure_10(closure_9, obj);
+  return closure_9(closure_8, obj);
 }

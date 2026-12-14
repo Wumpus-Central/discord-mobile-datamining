@@ -1,16 +1,16 @@
-// === Module 20709: GuildSettingsServerTagColorPickerActionSheet ===
+// === Module 20722: GuildSettingsServerTagColorPickerActionSheet ===
 
-// Module 20709 (GuildSettingsServerTagColorPickerActionSheet)
+// Module 20722 (GuildSettingsServerTagColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12508 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12510 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildTagConstants = fn(8443);
+const GuildTagConstants = fn(8444);
 ({ GUILD_TAG_BADGE_NUM_CUSTOMIZABLE_COLORS: closure_6, GUILD_TAG_BADGE_PALETTE_PRESETS: metroImportDefault, GuildTagBadgeSize: closure_8 } = GuildTagConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);

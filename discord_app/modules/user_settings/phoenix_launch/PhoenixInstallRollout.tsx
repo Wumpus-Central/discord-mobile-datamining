@@ -1,6 +1,6 @@
-// === Module 17956: PhoenixInstallRollout ===
+// === Module 17962: PhoenixInstallRollout ===
 
-// Module 17956 (PhoenixInstallRollout)
+// Module 17962 (PhoenixInstallRollout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/PhoenixInstallRollout.tsx");

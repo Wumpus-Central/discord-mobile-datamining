@@ -1,6 +1,6 @@
-// === Module 16395: PreloadedUserSettingsMigrations ===
+// === Module 16398: PreloadedUserSettingsMigrations ===
 
-// Module 16395 (PreloadedUserSettingsMigrations)
+// Module 16398 (PreloadedUserSettingsMigrations)
 import initializeDefault from "initialize" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
@@ -9,7 +9,7 @@ import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /*
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5075 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import HotspotStore2 from "HotspotStore" /* 7724 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;

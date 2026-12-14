@@ -1,6 +1,6 @@
-// === Module 15119: InAppReportsGuildScheduledEventPreview ===
+// === Module 15122: InAppReportsGuildScheduledEventPreview ===
 
-// Module 15119 (InAppReportsGuildScheduledEventPreview)
+// Module 15122 (InAppReportsGuildScheduledEventPreview)
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import noop from "module_19" /* 19 */;

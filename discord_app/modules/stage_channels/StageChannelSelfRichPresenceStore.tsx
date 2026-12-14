@@ -1,6 +1,6 @@
-// === Module 15210: StageChannelSelfRichPresenceStore ===
+// === Module 15213: StageChannelSelfRichPresenceStore ===
 
-// Module 15210 (StageChannelSelfRichPresenceStore)
+// Module 15213 (StageChannelSelfRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;

@@ -7,7 +7,7 @@ import UserSettings from "UserSettings" /* 5068 */;
 import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6176 */;
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
 import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7840 */;
-import InteractionUtils from "InteractionUtils" /* 8686 */;
+import InteractionUtils from "InteractionUtils" /* 8687 */;
 import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -26,7 +26,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

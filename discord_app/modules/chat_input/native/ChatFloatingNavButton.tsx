@@ -1,6 +1,6 @@
-// === Module 13260: ChatFloatingNavButton ===
+// === Module 13266: ChatFloatingNavButton ===
 
-// Module 13260 (ChatFloatingNavButton)
+// Module 13266 (ChatFloatingNavButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import useToken from "useToken" /* 5753 */;

@@ -1,15 +1,15 @@
-// === Module 13099: SearchLocalAndGlobalContentView ===
+// === Module 13101: SearchLocalAndGlobalContentView ===
 
-// Module 13099 (SearchLocalAndGlobalContentView)
+// Module 13101 (SearchLocalAndGlobalContentView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import TableRow from "TableRow" /* 6857 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12240 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13036 */;
-import usePlaceholderSize from "usePlaceholderSize" /* 13039 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13038 */;
+import usePlaceholderSize from "usePlaceholderSize" /* 13041 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -39,15 +39,15 @@ function CommandRow(arg0) {
   let hasOptions;
   let onPressSend;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  const appLauncherIconSource = hasOptions(13036).getAppLauncherIconSource(application);
+  const appLauncherIconSource = hasOptions(13038).getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13041), obj2);
+    tmp4 = closure_10(onPressSend(13043), obj2);
   }
-  obj = hasOptions(13036);
-  const tmpResult = hasOptions(13100);
-  const commandRowSend = tmpResult.useCommandRowSend({ command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(12240).AppLauncherSectionName.SEARCH });
+  obj = hasOptions(13038);
+  const tmpResult = hasOptions(13102);
+  const commandRowSend = tmpResult.useCommandRowSend({ command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(12242).AppLauncherSectionName.SEARCH });
   hasOptions = commandRowSend.hasOptions;
   onPressSend = commandRowSend.onPressSend;
   items = [hasOptions];
@@ -69,14 +69,14 @@ function CommandRow(arg0) {
     }
   }, items1);
   const obj4 = { icon: tmp4, label: command.displayName, subLabel: null, subLabelLineClamp: 1, start: null, end: null, onPress: null, accessibilityActions: null, onAccessibilityAction: null, trailing: null };
-  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(12240).AppLauncherSectionName.SEARCH };
-  obj4.subLabel = hasOptions(12269).getSectionName(application);
+  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: hasOptions(12242).AppLauncherSectionName.SEARCH };
+  obj4.subLabel = hasOptions(12271).getSectionName(application);
   obj4.start = isFirstRow;
   obj4.end = isLastRow;
   obj4.onPress = onPress;
   obj4.accessibilityActions = memo;
   obj4.onAccessibilityAction = callback;
-  obj4.trailing = closure_10(onPressSend(13100), { hasOptions, sending: commandRowSend.sending, onPressSend });
+  obj4.trailing = closure_10(onPressSend(13102), { hasOptions, sending: commandRowSend.sending, onPressSend });
   return closure_10(hasOptions(6857).TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {
@@ -152,7 +152,7 @@ function CommandsExpandableList(expandedOverride) {
 }
 const View = fn(17).View;
 const getSection = fn(9971).getSection;
-const FetchState = fn(13055).FetchState;
+const FetchState = fn(13057).FetchState;
 const AppLauncherNativeConstants = fn(1505);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;

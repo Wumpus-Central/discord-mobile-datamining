@@ -1,6 +1,6 @@
-// === Module 14522: XboxInstallAlert ===
+// === Module 14527: XboxInstallAlert ===
 
-// Module 14522 (XboxInstallAlert)
+// Module 14527 (XboxInstallAlert)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;

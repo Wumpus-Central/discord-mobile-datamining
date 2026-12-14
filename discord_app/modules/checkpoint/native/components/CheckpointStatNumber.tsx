@@ -1,8 +1,8 @@
-// === Module 12871: CheckpointStatNumber ===
+// === Module 12873: CheckpointStatNumber ===
 
-// Module 12871 (CheckpointStatNumber)
+// Module 12873 (CheckpointStatNumber)
 import CheckpointNumbersRive from "CheckpointNumbersRive" /* 5386 */;
-import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import CheckpointTextDefault from "CheckpointText" /* 12874 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

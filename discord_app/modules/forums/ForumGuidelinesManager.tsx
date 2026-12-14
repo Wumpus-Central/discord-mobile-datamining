@@ -1,6 +1,6 @@
-// === Module 11091: ForumGuidelinesManager ===
+// === Module 11098: ForumGuidelinesManager ===
 
-// Module 11091 (ForumGuidelinesManager)
+// Module 11098 (ForumGuidelinesManager)
 import Storage2 from "Storage" /* 510 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 

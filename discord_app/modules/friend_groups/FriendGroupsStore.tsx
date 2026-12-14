@@ -1,9 +1,9 @@
-// === Module 15673: FriendGroupsStore ===
+// === Module 15676: FriendGroupsStore ===
 
-// Module 15673 (FriendGroupsStore)
+// Module 15676 (FriendGroupsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import ConsentStore from "ConsentStore" /* 5912 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;

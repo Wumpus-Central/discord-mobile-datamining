@@ -1,14 +1,14 @@
-// === Module 13028: useCanShowAppLauncherOnboarding ===
+// === Module 13030: useCanShowAppLauncherOnboarding ===
 
-// Module 13028 (useCanShowAppLauncherOnboarding)
+// Module 13030 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13029 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13030 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13031 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13032 */;
 
 const require = fn;
 const BuiltInSectionId = fn(6730).BuiltInSectionId;

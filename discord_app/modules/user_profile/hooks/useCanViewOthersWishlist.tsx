@@ -1,9 +1,9 @@
-// === Module 15935: useCanViewOthersWishlist ===
+// === Module 15938: useCanViewOthersWishlist ===
 
-// Module 15935 (useCanViewOthersWishlist)
-import useCanDMDefault from "useCanDM" /* 12928 */;
-import WishlistVisibility from "WishlistVisibility" /* 15936 */;
-import WishlistStore from "WishlistStore" /* 8797 */;
+// Module 15938 (useCanViewOthersWishlist)
+import useCanDMDefault from "useCanDM" /* 12930 */;
+import WishlistVisibility from "WishlistVisibility" /* 15939 */;
+import WishlistStore from "WishlistStore" /* 8798 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 

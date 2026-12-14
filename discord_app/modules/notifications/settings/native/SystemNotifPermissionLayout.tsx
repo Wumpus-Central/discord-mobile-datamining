@@ -1,16 +1,16 @@
-// === Module 18198: SystemNotifPermissionLayout ===
+// === Module 18204: SystemNotifPermissionLayout ===
 
-// Module 18198 (SystemNotifPermissionLayout)
+// Module 18204 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import openNotificationSettingsDefault from "openNotificationSettings" /* 13418 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;
+import openNotificationSettingsDefault from "openNotificationSettings" /* 13424 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13426 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13414 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18199 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13420 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18205 */;
 
 require = fn;
 function SystemNotifPermissionHeader() {
@@ -128,7 +128,7 @@ function SystemNotifPermissionHeader() {
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, NOOP: closure_9 } = Constants);
 let closure_10 = fn(6582).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13419);
+const NotificationPermissionConstants = fn(13425);
 ({ EventActionLocation: closure_11, EventActionType: closure_12, NotificationNudgeAnalyticsAction: map1, NotificationNudgeSurface: closure_14 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
@@ -171,15 +171,15 @@ export default function SystemNotifPermissionLayout(node) {
         closure_128_0 = value;
         if (closure_129_0) {
           if (null != closure_128_0) {
-            const result = node(13421).updateNotificationAuthorizationStatus(closure_128_0);
-            node(13421);
+            const result = node(13427).updateNotificationAuthorizationStatus(closure_128_0);
+            node(13427);
           }
           v2(true);
           c2 = 0;
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       }
       return value;

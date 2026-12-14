@@ -1,6 +1,6 @@
-// === Module 13110: AppLauncherGlobalSearchOnboardingBanner ===
+// === Module 13114: AppLauncherGlobalSearchOnboardingBanner ===
 
-// Module 13110 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13114 (AppLauncherGlobalSearchOnboardingBanner)
 import nativeDefault from "native" /* 575 */;
 import AppsIcon from "AppsIcon" /* 6831 */;
 import noop from "module_19" /* 19 */;
@@ -58,7 +58,7 @@ export default function GlobalSearchCoachmark(markAsDismissed) {
     obj.targetMeasurements = size;
     const size1 = { x: -140, y: -40, width: diff, height: windowDimensions.height };
     obj.surfaceMeasurements = size1;
-    tmp3 = jsx(markAsDismissed(11554).Coachmark, {
+    tmp3 = jsx(markAsDismissed(11561).Coachmark, {
       renderImgComponent: function appsIcon() {
           const obj = { style: closure_2.appsIcon, children: jsx(AppsIcon.AppsIcon, { style: closure_2.appsIconImage, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE }) };
           return <View style={closure_2.appsIcon}>{jsx(AppsIcon.AppsIcon, { style: closure_2.appsIconImage, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE })}</View>;

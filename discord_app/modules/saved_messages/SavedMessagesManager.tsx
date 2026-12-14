@@ -1,7 +1,7 @@
-// === Module 20531: SavedMessagesManager ===
+// === Module 20544: SavedMessagesManager ===
 
-// Module 20531 (SavedMessagesManager)
-import SavedMessagesActions from "SavedMessagesActions" /* 11609 */;
+// Module 20544 (SavedMessagesManager)
+import SavedMessagesActions from "SavedMessagesActions" /* 11616 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
@@ -17,7 +17,7 @@ let closure_3 = async function _refreshSavedMessages() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -47,7 +47,7 @@ let closure_3 = async function _refreshSavedMessages() {
       } else {
         const result = closure_128_0(closure_128_1[2]).showOverdueRemindersToast();
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp11) {
       c2 = tmp;

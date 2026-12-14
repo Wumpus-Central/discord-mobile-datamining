@@ -1,12 +1,12 @@
-// === Module 18264: PrivacyHint ===
+// === Module 18270: PrivacyHint ===
 
-// Module 18264 (PrivacyHint)
+// Module 18270 (PrivacyHint)
 import util from "util" /* 1113 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FormCheckbox from "FormCheckbox" /* 6876 */;
-import Form from "Form" /* 8252 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18265 */;
+import Form from "Form" /* 8253 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18271 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
 get_ActivityIndicator = fn(17);
 ({ View: c3, Pressable: closure_4 } = get_ActivityIndicator);
 const usePromoEmailConsentStore = fn(5911).usePromoEmailConsentStore;
-const useRegistrationUIStore = fn(18227).useRegistrationUIStore;
+const useRegistrationUIStore = fn(18233).useRegistrationUIStore;
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

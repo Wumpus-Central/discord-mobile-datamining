@@ -1,11 +1,11 @@
-// === Module 15375: ShareAttachments ===
+// === Module 15378: ShareAttachments ===
 
-// Module 15375 (ShareAttachments)
+// Module 15378 (ShareAttachments)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11029 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11036 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
 

@@ -1,6 +1,6 @@
-// === Module 13381: DoubleTapToReactActionSheet ===
+// === Module 13387: DoubleTapToReactActionSheet ===
 
-// Module 13381 (DoubleTapToReactActionSheet)
+// Module 13387 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -9,7 +9,7 @@ import UserSettings from "UserSettings" /* 5068 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8479 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8480 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -321,7 +321,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -361,7 +361,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         const _setTimeout = setTimeout;
         const timerId = setTimeout(() => closure_0(emoji[24]).showDoubleTapEmojiUpdatedToast({ emoji }), 500);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp24) {
         c3 = tmp;
         throw tmp24;

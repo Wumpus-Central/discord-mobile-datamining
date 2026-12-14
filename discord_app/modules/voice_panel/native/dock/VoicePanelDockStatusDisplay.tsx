@@ -1,16 +1,16 @@
-// === Module 18818: VoicePanelDockStatusDisplay ===
+// === Module 18824: VoicePanelDockStatusDisplay ===
 
-// Module 18818 (VoicePanelDockStatusDisplay)
+// Module 18824 (VoicePanelDockStatusDisplay)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _modDef3503 from "module_3503" /* 3503 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18820 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18826 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CallStore from "CallStore" /* 8034 */;
+import CallStore from "CallStore" /* 8035 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 
@@ -188,9 +188,9 @@ function StatusText(status) {
       ringing = dm2.ringing;
     }
     obj6.ringing = ringing;
-    tmp59Result = closure_11(tmp32(18820).DockUserTitle, obj6);
+    tmp59Result = closure_11(tmp32(18826).DockUserTitle, obj6);
   } else {
-    tmp59Result = closure_11(tmp32(18820).DockChannelTitle, {});
+    tmp59Result = closure_11(tmp32(18826).DockChannelTitle, {});
   }
   obj4.children = tmp59Result;
   const items7 = [closure_11(c5, obj4), ];
@@ -514,11 +514,11 @@ function StatusLayer(exit) {
   }
   if (moment) {
     let obj4 = { glyph: status.transfer.glyph };
-    let tmp31Result = tmp33(tmp3(18824).TransferTile, obj4);
+    let tmp31Result = tmp33(tmp3(18830).TransferTile, obj4);
   } else if ("self-joined" === status.kind) {
     let obj5 = { children: null };
     let obj6 = { size: "xs", color: tmp34(575).colors.ICON_VOICE_CONNECTED, accessible: false };
-    const items6 = [tmp33(tmp3(18845).ArrowLargeRightIcon, obj6), ];
+    const items6 = [tmp33(tmp3(18851).ArrowLargeRightIcon, obj6), ];
     const obj7 = { style: tmp.selfJoinTileBorder, pointerEvents: "none" };
     items6[1] = tmp33(tmp32, obj7);
     obj5.children = items6;
@@ -531,10 +531,10 @@ function StatusLayer(exit) {
     }
     obj8.dimmed = tmp37;
     obj8.entered = tmp13[0];
-    tmp31Result = tmp33(tmp3(18820).DockFace, obj8);
+    tmp31Result = tmp33(tmp3(18826).DockFace, obj8);
   } else {
     const obj9 = { streaming: status.streaming };
-    tmp31Result = tmp33(tmp3(18820).DockChannelIcon, obj9);
+    tmp31Result = tmp33(tmp3(18826).DockChannelIcon, obj9);
   }
   obj3.children = tmp31Result;
   const items7 = [sharedValue5(_modDef1659.View, obj3), ];
@@ -572,9 +572,9 @@ function getStatusItemKey(status) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(18819);
+const VoicePanelDockStatusStore = fn(18825);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
-const VoicePanelDockConstants = fn(11708);
+const VoicePanelDockConstants = fn(11715);
 ({ DOCK_TILE_RADIUS, DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);

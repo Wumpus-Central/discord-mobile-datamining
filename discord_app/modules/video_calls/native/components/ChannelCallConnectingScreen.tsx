@@ -1,6 +1,6 @@
-// === Module 14463: ChannelCallConnectingScreen ===
+// === Module 14468: ChannelCallConnectingScreen ===
 
-// Module 14463 (ChannelCallConnectingScreen)
+// Module 14468 (ChannelCallConnectingScreen)
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
@@ -11,12 +11,12 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import BottomSheetModal from "BottomSheetModal" /* 6996 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14464 */;
-import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14499 */;
-import _modDef14500 from "module_14500" /* 14500 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14501 */;
-import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14506 */;
-import beginConsoleTransfer from "beginConsoleTransfer" /* 14507 */;
+import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14469 */;
+import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14504 */;
+import _modDef14505 from "module_14505" /* 14505 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14506 */;
+import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14511 */;
+import beginConsoleTransfer from "beginConsoleTransfer" /* 14512 */;
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
@@ -130,7 +130,7 @@ export function ChannelCallConnectingHeader(channel) {
   channel = channel.channel;
   const tmp = closure_15();
   const tmp4 = useChannelNameDefault(channel);
-  const isVoiceChannelLocked = channel(14451).useIsVoiceChannelLocked(channel);
+  const isVoiceChannelLocked = channel(14456).useIsVoiceChannelLocked(channel);
   let fn = null;
   if (PermissionStore.can(Permissions.CREATE_INSTANT_INVITE, channel)) {
     fn = null;
@@ -141,7 +141,7 @@ export function ChannelCallConnectingHeader(channel) {
   items = [closure_12(View, { style: { width: 4 } }), , , ];
   let tmp9Result = null;
   if (null != fn) {
-    const obj2 = { source: _modDef14500, onPress: fn, accessibilityLabel: null };
+    const obj2 = { source: _modDef14505, onPress: fn, accessibilityLabel: null };
     const intl = tmp5(1113).intl;
     const obj3 = { channelName: tmp4 };
     obj2.accessibilityLabel = intl.formatToPlainString(tmp5(1113).t["dHHb/2"], obj3);

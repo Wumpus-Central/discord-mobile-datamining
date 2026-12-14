@@ -1,7 +1,7 @@
 // === Module 9555: useVirtualCurrencyData ===
 
 // Module 9555 (useVirtualCurrencyData)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
 import _mod9556 from "module_9556" /* 9556 */;
 import noop from "module_19" /* 19 */;
 

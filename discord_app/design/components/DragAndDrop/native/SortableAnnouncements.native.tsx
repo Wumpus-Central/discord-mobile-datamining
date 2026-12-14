@@ -1,6 +1,6 @@
-// === Module 15033: SortableAnnouncements ===
+// === Module 15036: SortableAnnouncements ===
 
-// Module 15033 (SortableAnnouncements)
+// Module 15036 (SortableAnnouncements)
 import debounceDefault from "debounce" /* 551 */;
 import util from "util" /* 1113 */;
 import _modDef2265 from "module_2265" /* 2265 */;

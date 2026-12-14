@@ -3,7 +3,7 @@
 // Module 9582 (CollectiblesShopManager)
 import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9583 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9585 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8779 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8780 */;
 import StorefrontProductStore from "StorefrontProductStore" /* 9579 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 

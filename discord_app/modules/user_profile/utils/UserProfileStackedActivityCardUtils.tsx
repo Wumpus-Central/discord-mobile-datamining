@@ -1,6 +1,6 @@
-// === Module 15849: UserProfileStackedActivityCardUtils ===
+// === Module 15852: UserProfileStackedActivityCardUtils ===
 
-// Module 15849 (UserProfileStackedActivityCardUtils)
+// Module 15852 (UserProfileStackedActivityCardUtils)
 import apply from "apply" /* 12 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import size from "module_2" /* 2 */;

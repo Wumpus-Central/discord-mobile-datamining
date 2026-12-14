@@ -1,7 +1,7 @@
-// === Module 18130: PinotSettingsLazy ===
+// === Module 18136: PinotSettingsLazy ===
 
-// Module 18130 (PinotSettingsLazy)
-import PinotMemberSetting from "PinotMemberSetting" /* 18131 */;
+// Module 18136 (PinotSettingsLazy)
+import PinotMemberSetting from "PinotMemberSetting" /* 18137 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/native/PinotSettingsLazy.tsx");

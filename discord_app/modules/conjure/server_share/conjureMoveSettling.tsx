@@ -1,6 +1,6 @@
-// === Module 10837: conjureMoveSettling ===
+// === Module 10862: conjureMoveSettling ===
 
-// Module 10837 (conjureMoveSettling)
+// Module 10862 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
 import conjureChatTurns from "conjureChatTurns" /* 7808 */;
 import conjureChatHistory from "conjureChatHistory" /* 7810 */;
@@ -654,7 +654,7 @@ let closure_27 = async function _watchConjureMoveTurn(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

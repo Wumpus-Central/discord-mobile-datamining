@@ -7,7 +7,7 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import _modDef8633 from "module_8633" /* 8633 */;
+import _modDef8634 from "module_8634" /* 8634 */;
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10148 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
 import _modDef10294 from "module_10294" /* 10294 */;
@@ -61,7 +61,7 @@ let closure_27 = async function _handleCancelSubscription() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -107,7 +107,7 @@ let closure_27 = async function _handleCancelSubscription() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c3 = tmp;
         throw tmp9;
@@ -207,7 +207,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -273,7 +273,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         c3 = tmp;
         throw tmp19;
@@ -442,7 +442,7 @@ class PremiumSubscriptionHeader {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -481,7 +481,7 @@ class PremiumSubscriptionHeader {
                 c3 = 0;
                 closure_128_2(false);
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp23) {
               closure_2 = tmp23;
@@ -698,8 +698,8 @@ obj24[obj8.ERROR] = fn(10156).PremiumImages.tier1LogoHorizontal;
 obj24[obj8.RESUB] = fn(10156).PremiumImages.tier1LogoHorizontalBlack;
 obj21[fn(2180).Branding.TIER_1] = obj24;
 let obj25 = {};
-obj25[obj8.ACTIVE] = _modDef8633;
-obj25[obj8.ERROR] = _modDef8633;
+obj25[obj8.ACTIVE] = _modDef8634;
+obj25[obj8.ERROR] = _modDef8634;
 obj25[obj8.RESUB] = fn(10156).PremiumImages.tier2LogoBlack;
 obj21[fn(2180).Branding.TIER_2] = obj25;
 let obj26 = {};

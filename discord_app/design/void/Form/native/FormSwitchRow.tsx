@@ -1,6 +1,6 @@
-// === Module 8265: FormSwitchRow ===
+// === Module 8266: FormSwitchRow ===
 
-// Module 8265 (FormSwitchRow)
+// Module 8266 (FormSwitchRow)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import RedesignCompat from "RedesignCompat" /* 6947 */;
 import FormRowDefault from "FormRow" /* 7640 */;
@@ -9,7 +9,7 @@ import TableSwitchRow from "TableSwitchRow" /* 7712 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const Form_FormSwitchDefault = tmp13(8263);
+const Form_FormSwitchDefault = tmp13(8264);
 require = fn;
 function FormSwitchRow(onValueChange) {
   onValueChange = onValueChange.onValueChange;

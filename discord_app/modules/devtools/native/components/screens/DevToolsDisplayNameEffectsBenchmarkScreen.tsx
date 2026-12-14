@@ -1,6 +1,6 @@
-// === Module 17940: DevToolsDisplayNameEffectsBenchmarkScreen ===
+// === Module 17946: DevToolsDisplayNameEffectsBenchmarkScreen ===
 
-// Module 17940 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 17946 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;

@@ -1,12 +1,12 @@
-// === Module 19484: ConjureHomeLanding ===
+// === Module 19497: ConjureHomeLanding ===
 
-// Module 19484 (ConjureHomeLanding)
+// Module 19497 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1507 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19084 */;
-import ConjureEffortPicker from "ConjureEffortPicker" /* 19189 */;
-import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19194 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19090 */;
+import ConjureEffortPicker from "ConjureEffortPicker" /* 19213 */;
+import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19218 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -27,7 +27,7 @@ obj2.hero = { gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.sp
 obj2.badgeRow = { flexDirection: "row" };
 let obj6 = { marginBottom: null };
 const diff = nativeDefault.space.PX_48 - PX_32;
-obj6.marginBottom = diff - fn(19485).CONJURE_HOME_CAROUSEL_ROOM_BELOW;
+obj6.marginBottom = diff - fn(19498).CONJURE_HOME_CAROUSEL_ROOM_BELOW;
 obj2.carousel = obj6;
 let obj5 = { gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_32 };
 obj2.showcase = { gap: nativeDefault.space.PX_16 };
@@ -58,7 +58,7 @@ export default function ConjureHomeLanding(focusRequest) {
   const navigation = require("useNavigation").useNavigation();
   _require = navigation;
   let obj = require("useNavigation");
-  const tmp7 = first(19078)();
+  const tmp7 = first(19084)();
   items = [closure_10, tmp7, first(1634)().bottom];
   _require = undefined;
   first = undefined;
@@ -82,7 +82,7 @@ export default function ConjureHomeLanding(focusRequest) {
   if (first !== require("conjureTarget").CONJURE_TARGET_USER) {
     CONJURE_TARGET_USER = first;
     if (!conjureEligibleGuilds.some((id) => id.id === first)) {
-      CONJURE_TARGET_USER = tmp3(19500).CONJURE_TARGET_USER;
+      CONJURE_TARGET_USER = tmp3(19513).CONJURE_TARGET_USER;
     }
   }
   let tmp15 = null;
@@ -115,7 +115,7 @@ export default function ConjureHomeLanding(focusRequest) {
       _undefined.dispatch(Link.StackActions.replace(conjureStandaloneScenes.ConjureScreenScenes.CHAT, obj2));
     }
   }, items2);
-  first(19193)();
+  first(19217)();
   [first1, onChange] = ref.useState(null);
   const items3 = [first1];
   const callback4 = obj3.useCallback(() => {
@@ -128,12 +128,12 @@ export default function ConjureHomeLanding(focusRequest) {
     ActionSheetActionCreators.showActionSheet(obj2);
     const obj3 = { initialSettings: CONJURE_DEFAULT_TIER_SETTINGS, onChange };
   }, items3);
-  const tmp27 = first(19501)({ guildId: tmp15, modelSettings: first1, onCreated: callback3 });
+  const tmp27 = first(19514)({ guildId: tmp15, modelSettings: first1, onCreated: callback3 });
   ({ sending, createError } = tmp27);
   const obj4 = { style: null, children: null };
   const items4 = [tmp2.root, animatedStyle];
   obj4.style = items4;
-  const items5 = [closure_7(first(19506), {}), , , ];
+  const items5 = [closure_7(first(19519), {}), , , ];
   const obj5 = { style: tmp2.scroll, contentContainerStyle: tmp2.content, keyboardShouldPersistTaps: "handled", onScrollBeginDrag: callback2, onTouchEnd: callback2, onScroll: callback, scrollEventThrottle: 100, children: null };
   const obj6 = { style: tmp2.hero, children: null };
   const obj7 = { style: tmp2.badgeRow, children: null };
@@ -156,12 +156,12 @@ export default function ConjureHomeLanding(focusRequest) {
   const items7 = [closure_8(onChange, obj6), , ];
   const tmp12Result = _slicedToArray(ref.useState(true), 2);
   const tmp30 = onChange;
-  items7[1] = closure_7(onChange, { style: tmp2.carousel, onLayout: callback1, children: closure_7(first(19485), { onScreen: tmp17 }) });
+  items7[1] = closure_7(onChange, { style: tmp2.carousel, onLayout: callback1, children: closure_7(first(19498), { onScreen: tmp17 }) });
   const obj13 = { style: tmp2.showcase, children: null };
   const obj14 = { variant: "heading-lg/medium", color: "text-strong", accessibilityRole: "header", style: tmp2.showcaseTitle, children: null };
   const intl4 = tmp3(1113).intl;
   obj14.children = intl4.string(first(4381).IiQEVd);
-  const items8 = [closure_7(require("Text/Text").Text, obj14), closure_7(first(19507), {})];
+  const items8 = [closure_7(require("Text/Text").Text, obj14), closure_7(first(19520), {})];
   obj13.children = items8;
   items7[2] = closure_8(onChange, obj13);
   obj5.children = items7;
@@ -173,7 +173,7 @@ export default function ConjureHomeLanding(focusRequest) {
   }
   items5[2] = tmp29Result;
   const obj16 = { projectId: null, canSend: true, running: false, onSendFiles: null, sending: null, focusRequest: null, ref: null, placeholder: null, stackedAccessory: null };
-  const obj12 = { style: tmp2.carousel, onLayout: callback1, children: closure_7(first(19485), { onScreen: tmp17 }) };
+  const obj12 = { style: tmp2.carousel, onLayout: callback1, children: closure_7(first(19498), { onScreen: tmp17 }) };
   obj16.projectId = require("ConjureHomeTypes").CONJURE_HOME_DRAFT_KEY;
   obj16.onSendFiles = tmp27.handleSend;
   obj16.sending = sending;
@@ -182,15 +182,15 @@ export default function ConjureHomeLanding(focusRequest) {
   const intl5 = tmp3(1113).intl;
   obj16.placeholder = intl5.string(first(4381).Hy0OLY);
   const obj17 = { style: tmp2.composerAccessory, children: null };
-  const items9 = [closure_7(first(19509), { target: CONJURE_TARGET_USER, guilds: conjureEligibleGuilds, onChange: tmp13[1] }), ];
+  const items9 = [closure_7(first(19522), { target: CONJURE_TARGET_USER, guilds: conjureEligibleGuilds, onChange: tmp13[1] }), ];
   const obj18 = { IconComponent: null, onPress: null, disabled: null, accessibilityLabel: null };
-  const tmp6Result = first(19479);
+  const tmp6Result = first(19492);
   obj18.IconComponent = require("FiltersHorizontalIcon").FiltersHorizontalIcon;
   obj18.onPress = callback4;
   obj18.disabled = sending;
   const intl6 = tmp3(1113).intl;
   obj18.accessibilityLabel = intl6.string(first(4381)["k2JN/p"]);
-  items9[1] = closure_7(first(13227), obj18);
+  items9[1] = closure_7(first(13233), obj18);
   obj17.children = items9;
   obj16.stackedAccessory = closure_8(tmp30, obj17);
   items5[3] = closure_7(tmp6Result, obj16);

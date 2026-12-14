@@ -1,21 +1,21 @@
-// === Module 17976: CreateBugReportSetting ===
+// === Module 17982: CreateBugReportSetting ===
 
-// Module 17976 (CreateBugReportSetting)
+// Module 17982 (CreateBugReportSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1364 */;
-import BugReportManagerDefault from "BugReportManager" /* 11045 */;
+import BugReportManagerDefault from "BugReportManager" /* 11052 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
 
 require = fn;
-const SettingBuilders = fn(11882);
+const SettingBuilders = fn(11884);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.aIkGJD);
   },
   parent: null,
-  IconComponent: fn(17758).WrenchIcon,
+  IconComponent: fn(17763).WrenchIcon,
   onValueChange: function handleCreateBugReportSettingToggle(arg0) {
     const setDeveloperOptionSettings = DeveloperOptionsActionCreators.setDeveloperOptionSettings;
     if (arg0) {
@@ -38,7 +38,7 @@ const toggle = SettingBuilders.createToggle({
     }
     return stringResult;
   },
-  usePredicate: fn(17963).useBugReporterExperimentSettingPredicate
+  usePredicate: fn(17969).useBugReporterExperimentSettingPredicate
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/CreateBugReportSetting.tsx");

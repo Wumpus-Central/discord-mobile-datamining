@@ -1,6 +1,6 @@
-// === Module 17291: VideoQoEMetricsExperiment ===
+// === Module 17296: VideoQoEMetricsExperiment ===
 
-// Module 17291 (VideoQoEMetricsExperiment)
+// Module 17296 (VideoQoEMetricsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 12573: TouchableHitBox ===
+// === Module 12575: TouchableHitBox ===
 
-// Module 12573 (TouchableHitBox)
+// Module 12575 (TouchableHitBox)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Pressables from "Pressables" /* 6866 */;

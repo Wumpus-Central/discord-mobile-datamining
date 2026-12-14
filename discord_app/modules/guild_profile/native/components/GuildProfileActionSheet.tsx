@@ -9,8 +9,8 @@ import BottomSheetModal from "BottomSheetModal" /* 6996 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7658 */;
 import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9384 */;
-import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 14664 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 14671 */;
+import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 14669 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 14676 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,9 +34,9 @@ export default function GuildProfileActionSheet(guildId) {
   const tmp = useThemeDefault();
   const backgroundColor = guildId(5753).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
   let obj = guildId(5753);
-  const bottomSheetRef = guildId(8726).useBottomSheetRef();
+  const bottomSheetRef = guildId(8727).useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
-  const obj2 = guildId(8726);
+  const obj2 = guildId(8727);
   const token = guildId(5753).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   items = [token];
   colors = noop.useMemo(() => {

@@ -1,6 +1,6 @@
-// === Module 12991: CustomTypingIndicatorDynamicAsset ===
+// === Module 12993: CustomTypingIndicatorDynamicAsset ===
 
-// Module 12991 (CustomTypingIndicatorDynamicAsset)
+// Module 12993 (CustomTypingIndicatorDynamicAsset)
 import FastImageDefault from "FastImage" /* 5958 */;
 import noop from "module_19" /* 19 */;
 

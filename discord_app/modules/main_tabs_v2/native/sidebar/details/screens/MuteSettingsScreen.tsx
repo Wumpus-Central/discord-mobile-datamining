@@ -1,9 +1,9 @@
-// === Module 19851: MuteSettingsScreen ===
+// === Module 19864: MuteSettingsScreen ===
 
-// Module 19851 (MuteSettingsScreen)
+// Module 19864 (MuteSettingsScreen)
 import nativeDefault from "native" /* 575 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 10986 */;
-import threadActionSheets from "threadActionSheets" /* 11591 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 10993 */;
+import threadActionSheets from "threadActionSheets" /* 11598 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -26,11 +26,11 @@ function UnmuteOptions(channel) {
   }, items);
   const obj2 = { icon: null, label: null, onPress: null, start: true, end: true };
   const tmp = closure_13();
-  obj2.icon = closure_10(channel(1188).Icon, { disableColor: true, source: navigation(10988) });
+  obj2.icon = closure_10(channel(1188).Icon, { disableColor: true, source: navigation(10995) });
   const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = channel(1113).intl;
   const obj5 = { name: null };
-  const obj3 = { disableColor: true, source: navigation(10988) };
+  const obj3 = { disableColor: true, source: navigation(10995) };
   obj5.name = channel(5858).computeChannelName(channel, UserStore, RelationshipStore, true);
   obj4.children = intl.format(channel(1113).t["eC+9rj"], obj5);
   obj2.label = closure_10(channel(5762).Text, obj4);
@@ -38,8 +38,8 @@ function UnmuteOptions(channel) {
   const items1 = [closure_10(channel(6857).TableRow, obj2), ];
   const obj7 = { muteConfig: channel.muteConfig, type: null };
   const obj6 = channel(5858);
-  const tmp6 = navigation(10989);
-  const MuteSettingType = channel(10989).MuteSettingType;
+  const tmp6 = navigation(10996);
+  const MuteSettingType = channel(10996).MuteSettingType;
   obj7.type = channel.isPrivate() ? MuteSettingType.DM : MuteSettingType.CHANNEL;
   items1[1] = closure_10(tmp6, obj7);
   obj.children = items1;

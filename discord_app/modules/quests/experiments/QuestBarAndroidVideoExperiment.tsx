@@ -1,6 +1,6 @@
-// === Module 17362: QuestBarAndroidVideoExperiment ===
+// === Module 17367: QuestBarAndroidVideoExperiment ===
 
-// Module 17362 (QuestBarAndroidVideoExperiment)
+// Module 17367 (QuestBarAndroidVideoExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

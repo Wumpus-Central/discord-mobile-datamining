@@ -1,8 +1,8 @@
-// === Module 11996: AppFrameContainer ===
+// === Module 11998: AppFrameContainer ===
 
-// Module 11996 (AppFrameContainer)
+// Module 11998 (AppFrameContainer)
 import nativeDefault from "native" /* 575 */;
-import useAppFrameDefault from "useAppFrame" /* 11997 */;
+import useAppFrameDefault from "useAppFrame" /* 11999 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

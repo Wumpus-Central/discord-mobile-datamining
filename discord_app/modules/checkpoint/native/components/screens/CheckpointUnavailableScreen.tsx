@@ -1,8 +1,8 @@
-// === Module 12895: CheckpointUnavailableScreen ===
+// === Module 12897: CheckpointUnavailableScreen ===
 
-// Module 12895 (CheckpointUnavailableScreen)
+// Module 12897 (CheckpointUnavailableScreen)
 import nativeDefault from "native" /* 575 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12870 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12872 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

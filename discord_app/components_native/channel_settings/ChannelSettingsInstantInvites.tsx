@@ -1,12 +1,12 @@
-// === Module 19809: ChannelSettingsInstantInvites ===
+// === Module 19822: ChannelSettingsInstantInvites ===
 
-// Module 19809 (ChannelSettingsInstantInvites)
+// Module 19822 (ChannelSettingsInstantInvites)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import InstantInvite from "InstantInvite" /* 10711 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8277 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8278 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ const InstantInviteDefault = InstantInvite;
 const FastestListDefault = tmp2(7426);
 const _modDef10797 = tmp2(10797);
 const _modDef10798 = tmp2(10798);
-const InstantInviteSelfMeasurerDefault = tmp2(19810);
+const InstantInviteSelfMeasurerDefault = tmp2(19823);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;

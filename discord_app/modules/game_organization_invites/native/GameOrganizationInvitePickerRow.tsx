@@ -1,6 +1,6 @@
-// === Module 12208: GameOrganizationInvitePickerRow ===
+// === Module 12210: GameOrganizationInvitePickerRow ===
 
-// Module 12208 (GameOrganizationInvitePickerRow)
+// Module 12210 (GameOrganizationInvitePickerRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
@@ -10,8 +10,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import GroupIcon from "GroupIcon" /* 6814 */;
 import TableRow from "TableRow" /* 6857 */;
 import InviteButtonDefault from "InviteButton" /* 10793 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12209 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12210 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12211 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12212 */;
 import noop from "module_19" /* 19 */;
 
 const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSendStateKey;

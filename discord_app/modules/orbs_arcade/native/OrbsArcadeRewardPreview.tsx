@@ -1,13 +1,13 @@
-// === Module 17201: OrbsArcadeRewardPreview ===
+// === Module 17206: OrbsArcadeRewardPreview ===
 
-// Module 17201 (OrbsArcadeRewardPreview)
+// Module 17206 (OrbsArcadeRewardPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2112 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8839 */;
-import _modDef8840 from "module_8840" /* 8840 */;
+import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8840 */;
+import _modDef8841 from "module_8841" /* 8841 */;
 import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9543 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17188 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17193 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ function CollectibleRewardPreview(size) {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { style: tmp.avatar, resizeMode: "contain", source: null, accessible: false };
   const obj2 = { skuId: size.reward.skuId, assetFormat: CollectiblesAssetUtils.CollectiblesItemAssetFormat.STATIC };
-  obj4.source = _modDef8840;
+  obj4.source = _modDef8841;
   items = [React4(FastImageDefault, obj4), ];
   let tmp6Result = null;
   if (null != collectiblesItemAssetUrl) {

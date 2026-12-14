@@ -1,6 +1,6 @@
-// === Module 8393: CollectiblesShopHomeStore ===
+// === Module 8394: CollectiblesShopHomeStore ===
 
-// Module 8393 (CollectiblesShopHomeStore)
+// Module 8394 (CollectiblesShopHomeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

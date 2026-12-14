@@ -1,6 +1,6 @@
-// === Module 15816: shouldShowActivityTimeBar ===
+// === Module 15819: shouldShowActivityTimeBar ===
 
-// Module 15816 (shouldShowActivityTimeBar)
+// Module 15819 (shouldShowActivityTimeBar)
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import size from "module_2" /* 2 */;
 

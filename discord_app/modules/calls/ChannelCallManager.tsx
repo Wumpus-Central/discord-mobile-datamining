@@ -1,16 +1,16 @@
-// === Module 20345: ChannelCallManager ===
+// === Module 20358: ChannelCallManager ===
 
-// Module 20345 (ChannelCallManager)
-import SoundpackStore from "SoundpackStore" /* 10944 */;
-import CallStore from "CallStore" /* 8034 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10918 */;
+// Module 20358 (ChannelCallManager)
+import SoundpackStore from "SoundpackStore" /* 10951 */;
+import CallStore from "CallStore" /* 8035 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
 import StreamerModeStore from "StreamerModeStore" /* 5300 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 let require = fn;
-const SoundUtils = fn(10943);
+const SoundUtils = fn(10950);
 let closure_8 = SoundUtils.createSoundForPack("call_calling", SoundpackStore.getSoundpack());
 class ChannelCallManager extends tmp2 {
   constructor() {

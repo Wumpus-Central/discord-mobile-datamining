@@ -1,6 +1,6 @@
-// === Module 14438: ChannelCallNavigatorIcon ===
+// === Module 14443: ChannelCallNavigatorIcon ===
 
-// Module 14438 (ChannelCallNavigatorIcon)
+// Module 14443 (ChannelCallNavigatorIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;

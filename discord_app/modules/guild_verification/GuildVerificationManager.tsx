@@ -1,11 +1,11 @@
-// === Module 20412: GuildVerificationManager ===
+// === Module 20425: GuildVerificationManager ===
 
-// Module 20412 (GuildVerificationManager)
+// Module 20425 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8002 */;
-import HubUtilsDefault from "HubUtils" /* 15150 */;
-import GuildVerificationUtils from "GuildVerificationUtils" /* 15151 */;
+import HubUtilsDefault from "HubUtils" /* 15153 */;
+import GuildVerificationUtils from "GuildVerificationUtils" /* 15154 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 

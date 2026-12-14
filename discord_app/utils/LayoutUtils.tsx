@@ -1,6 +1,6 @@
-// === Module 15650: LayoutUtils ===
+// === Module 15653: LayoutUtils ===
 
-// Module 15650 (LayoutUtils)
+// Module 15653 (LayoutUtils)
 import size from "module_2" /* 2 */;
 
 function getAnchorCoordsFromLayoutSize(arg0, height) {
@@ -427,7 +427,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "tag", bottom: "round", left: "set", right: "Array" };
+  const rect = { top: "t", bottom: "Symbol", left: "y", right: "JSON" };
   if (null != top2.top) {
     rect.top = top.top;
   }

@@ -1,9 +1,9 @@
-// === Module 15383: NsfwGateGuildSettingsActionSheet ===
+// === Module 15386: NsfwGateGuildSettingsActionSheet ===
 
-// Module 15383 (NsfwGateGuildSettingsActionSheet)
+// Module 15386 (NsfwGateGuildSettingsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15385 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15388 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/age_gate/native/components/Ns
 
 export default function NsfwGateGuildSettingsActionSheet(guild) {
   guild = guild.guild;
-  const messageRequestPrivacyOption = guild(15384).useMessageRequestPrivacyOption({ guild });
+  const messageRequestPrivacyOption = guild(15387).useMessageRequestPrivacyOption({ guild });
   const obj2 = { header: closure_3(guild(7652).BottomSheetTitleHeader, { title: guild.name }), children: null };
   const obj4 = { hasIcons: false, children: null };
   const obj5 = { label: null, onPress: null };
@@ -24,7 +24,7 @@ export default function NsfwGateGuildSettingsActionSheet(guild) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     NotificationSettingsModalActionCreatorsDefault.open(guild.id);
   };
-  items = [closure_3(guild(7711).ActionSheetRow, obj5), closure_3(guild(15385).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
+  items = [closure_3(guild(7711).ActionSheetRow, obj5), closure_3(guild(15388).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
   const obj6 = { variant: "danger", label: null, onPress: null };
   const intl2 = guild(1113).intl;
   obj6.label = intl2.string(guild(1113).t.J2TBi3);

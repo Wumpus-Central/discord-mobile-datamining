@@ -1,6 +1,6 @@
-// === Module 8487: useUserCommunicationDisabled ===
+// === Module 8488: useUserCommunicationDisabled ===
 
-// Module 8487 (useUserCommunicationDisabled)
+// Module 8488 (useUserCommunicationDisabled)
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5163 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;

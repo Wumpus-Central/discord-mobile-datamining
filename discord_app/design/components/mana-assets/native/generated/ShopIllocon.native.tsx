@@ -1,20 +1,20 @@
-// === Module 19955: ShopIllocon ===
+// === Module 19968: ShopIllocon ===
 
-// Module 19955 (ShopIllocon)
+// Module 19968 (ShopIllocon)
 import FastImageDefault from "FastImage" /* 5958 */;
 import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef19956 from "module_19956" /* 19956 */;
-import _modDef19957 from "module_19957" /* 19957 */;
-import _modDef19958 from "module_19958" /* 19958 */;
+import _modDef19969 from "module_19969" /* 19969 */;
+import _modDef19970 from "module_19970" /* 19970 */;
+import _modDef19971 from "module_19971" /* 19971 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19956 }, 3: null };
-const obj2 = { uri: _modDef19956 };
-obj[2] = { uri: _modDef19957 };
-const obj3 = { uri: _modDef19957 };
-obj[3] = { uri: _modDef19958 };
+let obj = { 1: null, 2: { uri: _modDef19969 }, 3: null };
+const obj2 = { uri: _modDef19969 };
+obj[2] = { uri: _modDef19970 };
+const obj3 = { uri: _modDef19970 };
+obj[3] = { uri: _modDef19971 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShopIllocon.native.tsx");
 

@@ -390,9 +390,9 @@ export function getOrientationLock() {
 export function useOrientation() {
   return obj3().orientation;
 }
-export function useOrientationListener(callback2) {
-  closure_0 = callback2;
-  items = [callback2];
+export function useOrientationListener(handleOrientationChange) {
+  closure_0 = handleOrientationChange;
+  items = [handleOrientationChange];
   const effect = noop.useEffect(() => obj3.subscribe(closure_0), items);
 }
 export function restoreDefaultOrientation() {

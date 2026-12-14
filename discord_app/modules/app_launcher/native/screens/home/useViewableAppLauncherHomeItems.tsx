@@ -1,8 +1,8 @@
-// === Module 13082: useViewableAppLauncherHomeItems ===
+// === Module 13084: useViewableAppLauncherHomeItems ===
 
-// Module 13082 (useViewableAppLauncherHomeItems)
+// Module 13084 (useViewableAppLauncherHomeItems)
 import noop from "module_19" /* 19 */;
-import AppLauncherStore from "AppLauncherStore" /* 12270 */;
+import AppLauncherStore from "AppLauncherStore" /* 12272 */;
 
 const require = fn;
 const size = fn(2);

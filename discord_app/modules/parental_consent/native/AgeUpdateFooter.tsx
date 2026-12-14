@@ -1,11 +1,11 @@
-// === Module 21084: AgeUpdateFooter ===
+// === Module 21097: AgeUpdateFooter ===
 
-// Module 21084 (AgeUpdateFooter)
+// Module 21097 (AgeUpdateFooter)
 import util from "util" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

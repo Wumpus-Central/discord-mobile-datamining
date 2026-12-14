@@ -1,6 +1,6 @@
-// === Module 15339: QRScannerModal ===
+// === Module 15342: QRScannerModal ===
 
-// Module 15339 (QRScannerModal)
+// Module 15342 (QRScannerModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
@@ -11,10 +11,10 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import QRLoginUtils from "QRLoginUtils" /* 6017 */;
 import _modDef7459 from "module_7459" /* 7459 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12604 */;
-import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15340 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12575 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12606 */;
+import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15343 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ function DCDQRScanner(arg0) {
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, requireNativeComponent } = get_ActivityIndicator);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-let closure_7 = fn(8347).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_7 = fn(8348).FAMILY_CENTER_LINK_REQUEST_REGEX;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PlatformUtils = fn(1381);
@@ -86,7 +86,7 @@ export default function QRScannerModal(showHelp) {
             ModalActionCreatorsDefault.pop();
             const tmp21Result = ModalActionCreatorsDefault;
             obj2 = { remoteAuthFingerprint: result };
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15330, dependencyMap.paths), obj2);
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15333, dependencyMap.paths), obj2);
             const tmp21Result4 = ModalActionCreatorsDefault;
           } else {
             let match;

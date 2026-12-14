@@ -2,7 +2,7 @@
 
 // Module 10582 (GiftAnimationData)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8648 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8649 */;
 import _mod10583 from "module_10583" /* 10583 */;
 import _mod10584 from "module_10584" /* 10584 */;
 import _mod10585 from "module_10585" /* 10585 */;

@@ -1,17 +1,17 @@
-// === Module 13946: CollectiblesShopGiftModal ===
+// === Module 13951: CollectiblesShopGiftModal ===
 
-// Module 13946 (CollectiblesShopGiftModal)
+// Module 13951 (CollectiblesShopGiftModal)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import Navigator from "Navigator" /* 7369 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import generated_NoResults from "generated/NoResults" /* 11562 */;
-import openGiftModal from "openGiftModal" /* 13945 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13948 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13951 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import generated_NoResults from "generated/NoResults" /* 11569 */;
+import openGiftModal from "openGiftModal" /* 13950 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13953 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13956 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 
 require = fn;
 function CollectiblesShopGiftModalContent(product) {
@@ -115,7 +115,7 @@ export default function CollectiblesShopGiftModal(skuId) {
   let skuId1;
   ({ lockedRecipientUser, giftingOrigin } = skuId);
   const effect = noop.useEffect(() => {
-    const badge = skuId(8911).fetchBadge(skuId(8791).BadgeId.GIFTING);
+    const badge = skuId(8912).fetchBadge(skuId(8792).BadgeId.GIFTING);
   }, []);
   items = [CollectiblesCategoryStore];
   const items1 = [skuId];

@@ -1,10 +1,10 @@
-// === Module 19425: useConjurePlanBotPreviewItems ===
+// === Module 19433: useConjurePlanBotPreviewItems ===
 
-// Module 19425 (useConjurePlanBotPreviewItems)
+// Module 19433 (useConjurePlanBotPreviewItems)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import UserActionCreators from "UserActionCreators" /* 7862 */;
-import conjurePlanBot from "conjurePlanBot" /* 19426 */;
+import conjurePlanBot from "conjurePlanBot" /* 19434 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import UserRecord from "UserRecord" /* 1408 */;
@@ -214,20 +214,20 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 }
                 const obj4 = {};
                 obj3.type = messageType;
-                const merged = Object.assign(exchanges(11269)(obj3));
+                const merged = Object.assign(exchanges(11276)(obj3));
                 obj4.id = StringResult;
                 obj4.state = constants.SENT;
                 if (null != interactionName) {
                   const obj5 = { interaction: null };
-                  obj6 = { id: StringResult, name: interactionName, type: projectId(6177).InteractionTypes.APPLICATION_COMMAND, user: projectId(11269).userRecordToServer(currentUser) };
+                  obj6 = { id: StringResult, name: interactionName, type: projectId(6177).InteractionTypes.APPLICATION_COMMAND, user: projectId(11276).userRecordToServer(currentUser) };
                   obj5.interaction = obj6;
                   let obj7 = obj5;
-                  const tmp2Result = projectId(11269);
+                  const tmp2Result = projectId(11276);
                 } else {
                   obj7 = {};
                 }
                 const merged1 = Object.assign(obj7);
-                const tmp4 = exchanges(11269);
+                const tmp4 = exchanges(11276);
                 items.push({ key: StringResult, record: obj2.createMessageRecord(obj4), isCommandReply: null != interactionName, menu: obj.menu });
                 const obj8 = { key: StringResult, record: obj2.createMessageRecord(obj4), isCommandReply: null != interactionName, menu: obj.menu };
               }

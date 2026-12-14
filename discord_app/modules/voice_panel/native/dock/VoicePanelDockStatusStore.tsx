@@ -1,6 +1,6 @@
-// === Module 18819: VoicePanelDockStatusStore ===
+// === Module 18825: VoicePanelDockStatusStore ===
 
-// Module 18819 (VoicePanelDockStatusStore)
+// Module 18825 (VoicePanelDockStatusStore)
 import _mod5159 from "module_5159" /* 5159 */;
 import UserStore from "UserStore" /* 1389 */;
 

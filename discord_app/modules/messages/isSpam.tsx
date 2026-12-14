@@ -1,7 +1,7 @@
 // === Module 9790: isSpam ===
 
 // Module 9790 (isSpam)
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8423 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8424 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

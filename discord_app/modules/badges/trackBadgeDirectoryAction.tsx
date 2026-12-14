@@ -1,9 +1,9 @@
-// === Module 14030: trackBadgeDirectoryAction ===
+// === Module 14035: trackBadgeDirectoryAction ===
 
-// Module 14030 (trackBadgeDirectoryAction)
+// Module 14035 (trackBadgeDirectoryAction)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 
 function trackBadgeDirectoryAction(arg0) {
   ({ badge, displayedUserId } = arg0);

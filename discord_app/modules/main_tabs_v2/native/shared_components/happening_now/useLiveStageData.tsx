@@ -1,6 +1,6 @@
-// === Module 18369: useLiveStageData ===
+// === Module 18375: useLiveStageData ===
 
-// Module 18369 (useLiveStageData)
+// Module 18375 (useLiveStageData)
 import applyDefault from "apply" /* 12 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
 import noop from "module_19" /* 19 */;

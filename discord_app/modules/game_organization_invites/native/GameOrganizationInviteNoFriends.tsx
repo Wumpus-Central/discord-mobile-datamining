@@ -1,6 +1,6 @@
-// === Module 15448: GameOrganizationInviteNoFriends ===
+// === Module 15451: GameOrganizationInviteNoFriends ===
 
-// Module 15448 (GameOrganizationInviteNoFriends)
+// Module 15451 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;

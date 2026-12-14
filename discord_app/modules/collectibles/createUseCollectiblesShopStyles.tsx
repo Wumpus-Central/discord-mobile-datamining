@@ -2,8 +2,8 @@
 
 // Module 10433 (createUseCollectiblesShopStyles)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import tinycolorDefault from "tinycolor" /* 8361 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8795 */;
+import tinycolorDefault from "tinycolor" /* 8362 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8796 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 

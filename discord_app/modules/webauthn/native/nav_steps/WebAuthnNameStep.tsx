@@ -1,12 +1,12 @@
-// === Module 16856: WebAuthnNameStep ===
+// === Module 16859: WebAuthnNameStep ===
 
-// Module 16856 (WebAuthnNameStep)
+// Module 16859 (WebAuthnNameStep)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useNavigation from "useNavigation" /* 1506 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7364 */;
-import Form from "Form" /* 8252 */;
+import Form from "Form" /* 8253 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -33,7 +33,7 @@ export default function WebAuthnNameStep() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ export default function WebAuthnNameStep() {
           v3(tmp32[10]).open("WEBAUTHN_CREDENTIAL_REGISTER_SUCCESS_TOAST_KEY", obj8);
           const replaced = closure_128_2.replace(constants.WEBAUTHN_SUCCESS);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp32) {
         if (tmp5 === c3) {

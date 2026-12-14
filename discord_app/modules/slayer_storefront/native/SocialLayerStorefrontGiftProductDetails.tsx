@@ -1,10 +1,10 @@
-// === Module 13941: SocialLayerStorefrontGiftProductDetails ===
+// === Module 13946: SocialLayerStorefrontGiftProductDetails ===
 
-// Module 13941 (SocialLayerStorefrontGiftProductDetails)
+// Module 13946 (SocialLayerStorefrontGiftProductDetails)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8868 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8869 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

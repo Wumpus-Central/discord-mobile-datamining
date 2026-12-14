@@ -1,6 +1,6 @@
-// === Module 13864: getConjureAppSoundButton ===
+// === Module 13870: getConjureAppSoundButton ===
 
-// Module 13864 (getConjureAppSoundButton)
+// Module 13870 (getConjureAppSoundButton)
 import _modDef4381 from "module_4381" /* 4381 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   if (arg1) {
     let VoiceXIcon = tmp(6826).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(12935).VoiceXIcon;
+    VoiceXIcon = tmp(12937).VoiceXIcon;
   }
   obj.IconComponent = VoiceXIcon;
   obj.onPress = function onPress() {

@@ -1,13 +1,13 @@
-// === Module 20051: ExternalPipViewVideo ===
+// === Module 20064: ExternalPipViewVideo ===
 
-// Module 20051 (ExternalPipViewVideo)
+// Module 20064 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ExternalPipDefault from "ExternalPip" /* 5559 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import VideoActionCreators from "VideoActionCreators" /* 20053 */;
-import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 20054 */;
+import VideoActionCreators from "VideoActionCreators" /* 20066 */;
+import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 20067 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -53,8 +53,8 @@ function ExternalPipViewVideoUser(userId) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
   }
   obj2.avatarURI = avatarURL;
-  const tmp7 = channelId(20052);
-  ({ gradientStops, backgroundColor } = channelId(20052)(obj2));
+  const tmp7 = channelId(20065);
+  ({ gradientStops, backgroundColor } = channelId(20065)(obj2));
   const items2 = [tmp.user, backgroundColor];
   const obj5 = {
     style: noop.useMemo(() => {
@@ -133,7 +133,7 @@ function ExternalPipViewVideoStream(streamId) {
       VideoActionCreators.updateVideoSize(tmp, size, 1);
     }
   }, items4);
-  const children = [closure_11(first(14295), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
+  const children = [closure_11(first(14300), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
   let tmp15Result = null;
   if (null == first) {
     tmp15Result = null;

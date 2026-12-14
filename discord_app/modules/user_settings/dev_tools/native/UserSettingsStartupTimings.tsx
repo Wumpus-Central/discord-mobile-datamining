@@ -1,14 +1,14 @@
-// === Module 17763: UserSettingsStartupTimings ===
+// === Module 17768: UserSettingsStartupTimings ===
 
-// Module 17763 (UserSettingsStartupTimings)
+// Module 17768 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 6856 */;
 import TableRow from "TableRow" /* 6857 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11012 */;
-import ShareIcon from "ShareIcon" /* 12891 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11019 */;
+import ShareIcon from "ShareIcon" /* 12893 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -75,7 +75,7 @@ export default function UserSettingsStartupTimings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -105,11 +105,11 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(11012)(closure_128_0);
+          closure_128_1 = tmp5(11019)(closure_128_0);
           const obj7 = { message: closure_128_1 };
           tmp2(9014).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         c3 = tmp;

@@ -1,6 +1,6 @@
-// === Module 8286: ThreadMembersStore ===
+// === Module 8287: ThreadMembersStore ===
 
-// Module 8286 (ThreadMembersStore)
+// Module 8287 (ThreadMembersStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

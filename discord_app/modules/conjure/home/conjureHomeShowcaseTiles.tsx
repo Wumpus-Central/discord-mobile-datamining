@@ -1,6 +1,6 @@
-// === Module 19508: conjureHomeShowcaseTiles ===
+// === Module 19521: conjureHomeShowcaseTiles ===
 
-// Module 19508 (conjureHomeShowcaseTiles)
+// Module 19521 (conjureHomeShowcaseTiles)
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
 

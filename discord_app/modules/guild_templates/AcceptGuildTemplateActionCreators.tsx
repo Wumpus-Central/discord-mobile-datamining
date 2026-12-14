@@ -1,6 +1,6 @@
-// === Module 12341: AcceptGuildTemplateActionCreators ===
+// === Module 12343: AcceptGuildTemplateActionCreators ===
 
-// Module 12341 (AcceptGuildTemplateActionCreators)
+// Module 12343 (AcceptGuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import transitionToGuild from "transitionToGuild" /* 9012 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;

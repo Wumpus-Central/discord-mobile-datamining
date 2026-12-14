@@ -1,22 +1,22 @@
-// === Module 13508: GameServerActionCreators ===
+// === Module 13514: GameServerActionCreators ===
 
-// Module 13508 (GameServerActionCreators)
+// Module 13514 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import StoreUtils from "StoreUtils" /* 5992 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8523 */;
-import GameServerMocks from "GameServerMocks" /* 13510 */;
-import GameServerStatus from "GameServerStatus" /* 13511 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13513 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8524 */;
+import GameServerMocks from "GameServerMocks" /* 13516 */;
+import GameServerStatus from "GameServerStatus" /* 13517 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13519 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13509 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13515 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GAME_SERVER_COLLECTION_ID = fn(8526).GAME_SERVER_COLLECTION_ID;
+const GAME_SERVER_COLLECTION_ID = fn(8527).GAME_SERVER_COLLECTION_ID;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);
@@ -317,10 +317,10 @@ export function wakeMyGameServer(arg0) {
   return HTTP.post({ url: constants.GAME_SERVER_ME_WAKE(arg0), rejectWithError: true }).then((body) => {
     body = body.body;
     let tmp3 = body;
-    if (body.status === closure_0(13511).GameServerStatus.SLEEPING) {
+    if (body.status === closure_0(13517).GameServerStatus.SLEEPING) {
       const obj2 = {};
       const merged = Object.assign(body);
-      obj2.status = closure_0(13511).GameServerStatus.STARTING;
+      obj2.status = closure_0(13517).GameServerStatus.STARTING;
       tmp3 = obj2;
     }
     const obj3 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: tmp3 };

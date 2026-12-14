@@ -1,6 +1,6 @@
-// === Module 14297: StreamQualityLiveIndicator ===
+// === Module 14302: StreamQualityLiveIndicator ===
 
-// Module 14297 (StreamQualityLiveIndicator)
+// Module 14302 (StreamQualityLiveIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;

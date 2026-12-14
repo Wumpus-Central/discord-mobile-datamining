@@ -1,6 +1,6 @@
-// === Module 14896: AvatarGrid ===
+// === Module 14899: AvatarGrid ===
 
-// Module 14896 (AvatarGrid)
+// Module 14899 (AvatarGrid)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;
@@ -31,7 +31,7 @@ function GridAvatar(user) {
   obj3.size = size;
   if (undefined !== pendingAvatarSrc) {
     const obj4 = { source: null };
-    const tmp2Result = tmp2(8892);
+    const tmp2Result = tmp2(8893);
     obj4.source = tmp2Result.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores1);
     const merged = Object.assign(obj3);
     let obj5 = obj4;

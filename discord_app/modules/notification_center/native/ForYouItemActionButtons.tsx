@@ -1,6 +1,6 @@
-// === Module 18899: ForYouItemActionButtons ===
+// === Module 18905: ForYouItemActionButtons ===
 
-// Module 18899 (ForYouItemActionButtons)
+// Module 18905 (ForYouItemActionButtons)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -16,7 +16,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9096 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10626 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18339 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18345 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -527,7 +527,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -564,7 +564,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         closure_128_1();
         focusChatInput(closure_128_0.message_channel_id);
         navigation = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp18) {
         navigation = tmp;
         throw tmp18;

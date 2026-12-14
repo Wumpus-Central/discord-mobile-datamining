@@ -1,11 +1,11 @@
-// === Module 8604: transformNativeMarkupMention ===
+// === Module 8605: transformNativeMarkupMention ===
 
-// Module 8604 (transformNativeMarkupMention)
+// Module 8605 (transformNativeMarkupMention)
 import MarkupTypes from "MarkupTypes" /* 5796 */;
 import MarkupRules from "MarkupRules" /* 6729 */;
 import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6737 */;
 import PlatformMarkupRules from "PlatformMarkupRules" /* 6754 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8605 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8606 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -21,15 +21,15 @@ export function transformNativeMention(value, allowGameMentions) {
   const type = value.type;
   if ("user" === type) {
     const str1 = value.value.toString();
-    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "fileFinishedImporting" };
+    const obj5 = { fullMatch: null, id: null, everyoneOrHere: "t" };
     const _HermesInternal2 = HermesInternal;
     obj5.fullMatch = "<@" + str1 + ">";
     obj5.id = str1;
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: 1090519490 }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "unsafe_rawColors" }, allowGameMentions);
   } else if ("here" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: 1090519490 }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "unsafe_rawColors" }, allowGameMentions);
   } else if ("role" === type) {
     return MarkupRules.hydrateRoleMention(value.value.toString(), allowGameMentions);
   } else if ("game" === type) {

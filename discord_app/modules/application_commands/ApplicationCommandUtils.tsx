@@ -1,6 +1,6 @@
-// === Module 8313: ApplicationCommandUtils ===
+// === Module 8314: ApplicationCommandUtils ===
 
-// Module 8313 (ApplicationCommandUtils)
+// Module 8314 (ApplicationCommandUtils)
 import applyDefault from "apply" /* 12 */;
 import IntegerDefault from "Integer" /* 14 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -8,9 +8,9 @@ import Constants2 from "Constants" /* 1082 */;
 import Server from "Server" /* 2123 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import DraftStore from "DraftStore" /* 8281 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8314 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import DraftStore from "DraftStore" /* 8282 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
@@ -122,13 +122,13 @@ function buildCommand(arg0) {
                     choices = choices.choices;
                     let mapped;
                     if (choices != null) {
-                      mapped = choices.map(/* F129361 */ function() { ... });
+                      mapped = choices.map(/* F129426 */ function() { ... });
                     }
                     obj.choices = mapped;
                     let options = choices.options;
                     let mapped1;
                     if (options != null) {
-                      mapped1 = options.map(/* F95380 */ function() { ... });
+                      mapped1 = options.map(/* F95431 */ function() { ... });
                     }
                     obj.options = mapped1;
                     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);

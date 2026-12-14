@@ -1,6 +1,6 @@
-// === Module 14611: ContentImpressionTracker ===
+// === Module 14616: ContentImpressionTracker ===
 
-// Module 14611 (ContentImpressionTracker)
+// Module 14616 (ContentImpressionTracker)
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
 import MetricEvents from "MetricEvents" /* 6003 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
@@ -19,7 +19,7 @@ import QuestStore from "QuestStore" /* 9702 */;
 const require = globalThis.__r;
 
 require = fn;
-const ContentImpressionTrackerConstants = fn(14610);
+const ContentImpressionTrackerConstants = fn(14615);
 ({ HEARTBEAT_SECONDS: closure_6, MIN_QUEST_VIEW_TIME_SECONDS: metroImportDefault, MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE: closure_8 } = ContentImpressionTrackerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
@@ -97,7 +97,7 @@ class QuestContentImpression {
           let obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -202,7 +202,7 @@ class QuestContentImpression {
               onImpressionCallback();
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c3 = tmp;

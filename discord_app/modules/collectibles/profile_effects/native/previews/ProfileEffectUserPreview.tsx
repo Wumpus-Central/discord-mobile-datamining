@@ -1,8 +1,8 @@
-// === Module 8881: ProfileEffectUserPreview ===
+// === Module 8882: ProfileEffectUserPreview ===
 
-// Module 8881 (ProfileEffectUserPreview)
+// Module 8882 (ProfileEffectUserPreview)
 import util from "util" /* 1113 */;
-import UserProfilePreviewDefault from "UserProfilePreview" /* 8882 */;
+import UserProfilePreviewDefault from "UserProfilePreview" /* 8883 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

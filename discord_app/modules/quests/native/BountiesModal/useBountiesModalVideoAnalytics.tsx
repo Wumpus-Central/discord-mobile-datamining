@@ -1,13 +1,13 @@
-// === Module 17121: useBountiesModalVideoAnalytics ===
+// === Module 17126: useBountiesModalVideoAnalytics ===
 
-// Module 17121 (useBountiesModalVideoAnalytics)
+// Module 17126 (useBountiesModalVideoAnalytics)
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
 import MetricEvents from "MetricEvents" /* 6003 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17111 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17123 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17128 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -98,7 +98,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -178,7 +178,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             obj9.trackAdContentEvent(obj8);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp35) {
           closure_3 = tmp35;

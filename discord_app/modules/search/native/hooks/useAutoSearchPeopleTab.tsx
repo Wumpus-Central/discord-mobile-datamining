@@ -1,15 +1,15 @@
-// === Module 19698: useAutoSearchPeopleTab ===
+// === Module 19711: useAutoSearchPeopleTab ===
 
-// Module 19698 (useAutoSearchPeopleTab)
+// Module 19711 (useAutoSearchPeopleTab)
 import apply from "apply" /* 12 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10613 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13322 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13328 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13337 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
 
 require = fn;
-let closure_5 = fn(13339).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
+let closure_5 = fn(13345).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/hooks/useAutoSearchPeopleTab.tsx");
 
@@ -28,8 +28,8 @@ export function useAutoSearchPeopleTab(searchContext, arg1) {
     if (!closure_1) {
       const debounceResult = apply.debounce((searchQueryString) => {
         if (!autocompleteVisible.isAutocompleteVisible(searchContext)) {
-          closure_1(13352).searchPeopleTab(searchContext, searchQueryString);
-          const obj = closure_1(13352);
+          closure_1(13358).searchPeopleTab(searchContext, searchQueryString);
+          const obj = closure_1(13358);
         }
       }, closure_5);
       return SearchPlatformUtilsDefault.subscribeTextInputValue(closure_0, debounceResult);
@@ -37,6 +37,6 @@ export function useAutoSearchPeopleTab(searchContext, arg1) {
   }, items1);
   const items2 = [searchContext];
   const effect2 = noop.useEffect(() => () => {
-    closure_1(13352).cleanupPeopleTab(searchContext);
+    closure_1(13358).cleanupPeopleTab(searchContext);
   }, items2);
 }

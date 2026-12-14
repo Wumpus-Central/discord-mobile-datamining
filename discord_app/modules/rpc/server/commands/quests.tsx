@@ -1,19 +1,19 @@
-// === Module 16471: quests ===
+// === Module 16474: quests ===
 
-// Module 16471 (quests)
+// Module 16474 (quests)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import QuestMatchingUtils from "QuestMatchingUtils" /* 9909 */;
-import RPCHelpers from "RPCHelpers" /* 14358 */;
+import RPCHelpers from "RPCHelpers" /* 14363 */;
 import QuestStore from "QuestStore" /* 9702 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4, AnalyticEvents: hasOwnProperty } = Constants);
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16408);
+let CONTEXT_MENU_ICON_NAMES = fn(16411);
 obj[RPCCommands.GET_QUEST_ENROLLMENT_STATUS] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_QUEST_ENROLLMENT_STATUS, {
   scope: fn(5878).OAuth2Scopes.IDENTIFY,
   handler(socket) {
@@ -50,7 +50,7 @@ obj[RPCCommands.GET_QUEST_ENROLLMENT_STATUS] = CONTEXT_MENU_ICON_NAMES.createRPC
     throw new RPCErrorDefault(obj5, "Quest not found: " + quest_id);
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(16408);
+CONTEXT_MENU_ICON_NAMES = fn(16411);
 let obj3 = {
   scope: fn(5878).OAuth2Scopes.IDENTIFY,
   handler(socket) {
@@ -122,7 +122,7 @@ obj[RPCCommands.QUEST_START_TIMER] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
     throw new RPCErrorDefault(obj9, "Quest not found: " + quest_id);
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(16408);
+CONTEXT_MENU_ICON_NAMES = fn(16411);
 let obj5 = {
   scope: fn(5878).OAuth2Scopes.IDENTIFY,
   handler(socket) {

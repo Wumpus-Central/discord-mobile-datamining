@@ -1,16 +1,16 @@
-// === Module 8728: EditCollectiblesCTAButton ===
+// === Module 8729: EditCollectiblesCTAButton ===
 
-// Module 8728 (EditCollectiblesCTAButton)
+// Module 8729 (EditCollectiblesCTAButton)
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8729 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8731 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8732 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8730 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8732 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8733 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
@@ -152,13 +152,13 @@ export default noop.memo(function EditCollectiblesCTAButton(user) {
   const tmp2Result = PremiumUtilsDefault;
   let result = require("CollectiblesUtils").isPremiumCollectiblesProduct(product);
   if (!result) {
-    result = tmp4(8363).isPremiumCollectiblesPurchase(purchase);
-    const tmp4Result8 = tmp4(8363);
+    result = tmp4(8364).isPremiumCollectiblesPurchase(purchase);
+    const tmp4Result8 = tmp4(8364);
   }
   let result1 = !canUseCollectiblesResult;
   if (!canUseCollectiblesResult) {
-    result1 = tmp4(8363).isPremiumCollectiblesPurchase(purchase);
-    const tmp4Result9 = tmp4(8363);
+    result1 = tmp4(8364).isPremiumCollectiblesPurchase(purchase);
+    const tmp4Result9 = tmp4(8364);
   }
   let tmp30 = null == selectedSkuId;
   if (!tmp30) {

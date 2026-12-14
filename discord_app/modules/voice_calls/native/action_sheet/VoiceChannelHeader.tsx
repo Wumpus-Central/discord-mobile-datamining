@@ -1,6 +1,6 @@
-// === Module 14705: VoiceChannelHeader ===
+// === Module 14710: VoiceChannelHeader ===
 
-// Module 14705 (VoiceChannelHeader)
+// Module 14710 (VoiceChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -9,12 +9,12 @@ import useChannelNameDefault from "useChannelName" /* 5858 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6787 */;
 import Pressables from "Pressables" /* 6866 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import _modDef10891 from "module_10891" /* 10891 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12176 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14451 */;
-import CallStateHooks from "CallStateHooks" /* 14706 */;
-import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14707 */;
-import OngoingCallTimerDefault from "OngoingCallTimer" /* 14708 */;
+import _modDef10898 from "module_10898" /* 10898 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12178 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14456 */;
+import CallStateHooks from "CallStateHooks" /* 14711 */;
+import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14712 */;
+import OngoingCallTimerDefault from "OngoingCallTimer" /* 14713 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -148,7 +148,7 @@ class VoiceChannelHeader {
   }
 }
 function AddMemberButton(onPress) {
-  const obj = { onPress: onPress.onPress, iconSource: _modDef10891, iconStyle: closure_12().icons, accessibilityLabel: null };
+  const obj = { onPress: onPress.onPress, iconSource: _modDef10898, iconStyle: closure_12().icons, accessibilityLabel: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t["6Qgrev"]);
   return refs(IconButton, obj);

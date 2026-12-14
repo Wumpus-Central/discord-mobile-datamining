@@ -1,6 +1,6 @@
-// === Module 12284: handleJoinEmbeddedActivity ===
+// === Module 12286: handleJoinEmbeddedActivity ===
 
-// Module 12284 (handleJoinEmbeddedActivity)
+// Module 12286 (handleJoinEmbeddedActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -22,7 +22,7 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

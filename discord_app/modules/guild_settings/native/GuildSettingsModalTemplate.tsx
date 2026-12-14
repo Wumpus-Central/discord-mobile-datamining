@@ -1,6 +1,6 @@
-// === Module 20804: GuildSettingsModalTemplate ===
+// === Module 20817: GuildSettingsModalTemplate ===
 
-// Module 20804 (GuildSettingsModalTemplate)
+// Module 20817 (GuildSettingsModalTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AlertModal from "AlertModal" /* 5688 */;
@@ -16,14 +16,14 @@ import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import HeaderActionButton from "HeaderActionButton" /* 7919 */;
 import native from "native" /* 9168 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12328 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20805 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12330 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20818 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const SceneLoadingIndicator = Text(7409);
-const Form = Text(8252);
+const Form = Text(8253);
 require = fn;
 function TemplateForm(guildId) {
   guildId = guildId.guildId;
@@ -169,7 +169,7 @@ function TemplateForm(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -191,7 +191,7 @@ function TemplateForm(guildId) {
                 closure_1_7(null);
                 closure_1_9(true);
                 c3 = 1;
-                const obj2 = guildTemplate(12328);
+                const obj2 = guildTemplate(12330);
                 c4 = 2;
                 c5 = 1;
                 const obj5 = { value: obj2.updateGuildTemplate(closure_0, tmp7.code, str, str2), done: false };
@@ -467,7 +467,7 @@ let closure_14 = noop.memo(function TemplateControls(arg0) {
   };
   const tmp = _slicedToArray(noop.useState(false), 2);
   _slicedToArray = tmp[1];
-  const tmp3 = guildTemplate(20806)(guildTemplate.code);
+  const tmp3 = guildTemplate(20819)(guildTemplate.code);
   noop = tmp3;
   let obj = { spacing: guildTemplate(575).space.PX_12, children: null };
   let obj2 = { label: null, children: null };

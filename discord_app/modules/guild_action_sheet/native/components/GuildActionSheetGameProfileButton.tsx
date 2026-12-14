@@ -1,11 +1,11 @@
-// === Module 15465: GuildActionSheetGameProfileButton ===
+// === Module 15468: GuildActionSheetGameProfileButton ===
 
-// Module 15465 (GuildActionSheetGameProfileButton)
+// Module 15468 (GuildActionSheetGameProfileButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import _modDef7925 from "module_7925" /* 7925 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9404 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15463 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15464 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15466 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15467 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,7 +29,7 @@ function GameProfileButton(applicationId) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       closure_1();
     };
-    tmp6 = jsx(tmp4(8105).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
+    tmp6 = jsx(tmp4(8106).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
   }
   return tmp6;
 }

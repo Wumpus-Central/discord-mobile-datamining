@@ -1,13 +1,13 @@
-// === Module 8026: SurveyStore ===
+// === Module 8027: SurveyStore ===
 
-// Module 8026 (SurveyStore)
+// Module 8027 (SurveyStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import surveyFetch from "surveyFetch" /* 8027 */;
+import surveyFetch from "surveyFetch" /* 8028 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

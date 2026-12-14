@@ -1,6 +1,6 @@
-// === Module 18914: ForYouSuggestedFriendsSectionHeader ===
+// === Module 18920: ForYouSuggestedFriendsSectionHeader ===
 
-// Module 18914 (ForYouSuggestedFriendsSectionHeader)
+// Module 18920 (ForYouSuggestedFriendsSectionHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;

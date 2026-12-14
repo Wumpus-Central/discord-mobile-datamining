@@ -1,6 +1,6 @@
-// === Module 11853: useGiftSubscriptionAgreement ===
+// === Module 11855: useGiftSubscriptionAgreement ===
 
-// Module 11853 (useGiftSubscriptionAgreement)
+// Module 11855 (useGiftSubscriptionAgreement)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,14 +20,14 @@ export default function useGiftSubscriptionAgreement(code) {
   items = [code, isResolvingAgreement];
   const effect = noop.useEffect(() => {
     closure_0 = async function _lookUpOnOpen(arg0) {
-      await closure_2_1(11848).resolveGiftCode(closure_0, { withSubscriptionPlan: true, withGiftSubscriptionAgreement: true });
+      await closure_2_1(11850).resolveGiftCode(closure_0, { withSubscriptionPlan: true, withGiftSubscriptionAgreement: true });
       if (1 === tmp7) {
         c4 = 0;
         closure_129_0 = closure_3;
-        const result = isResolvingAgreement(11848).reportUnexpectedGiftCodeError(closure_129_0);
+        const result = isResolvingAgreement(11850).reportUnexpectedGiftCodeError(closure_129_0);
         tmp3(true);
         c6 = 3;
-        isResolvingAgreement(11848);
+        isResolvingAgreement(11850);
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;

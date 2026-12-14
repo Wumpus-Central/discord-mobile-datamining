@@ -1,6 +1,6 @@
-// === Module 17866: MFAConstants ===
+// === Module 17872: MFAConstants ===
 
-// Module 17866 (MFAConstants)
+// Module 17872 (MFAConstants)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

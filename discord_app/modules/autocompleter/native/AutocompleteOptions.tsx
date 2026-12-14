@@ -1,12 +1,12 @@
-// === Module 11257: AutocompleteOptions ===
+// === Module 11264: AutocompleteOptions ===
 
-// Module 11257 (AutocompleteOptions)
+// Module 11264 (AutocompleteOptions)
 import util from "util" /* 1113 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
-import StickersActionCreators from "StickersActionCreators" /* 11219 */;
-import executeCommandDefault from "executeCommand" /* 11259 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8306 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8307 */;
+import StickersActionCreators from "StickersActionCreators" /* 11226 */;
+import executeCommandDefault from "executeCommand" /* 11266 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8307 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
 import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
 import StickersStore from "StickersStore" /* 6159 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -19,7 +19,7 @@ const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_10, MAX_AUTOCOMPLETE_RESULTS: closure_11 } = Constants);
 const ChannelAutocompleteConstants = fn(6731);
 ({ MENTION_SENTINEL: closure_12, EMOJI_SENTINEL: map1, CHANNEL_SENTINEL: closure_14, COMMAND_SENTINEL: closure_15 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11258).AutocompleteTypes;
+const AutocompleteTypes = fn(11265).AutocompleteTypes;
 const EmojiConstants = fn(1392);
 ({ EmojiIntention: closure_17, EMOJI_MAX_LENGTH: closure_18, EMOJI_URL_BASE_SIZE: closure_19 } = EmojiConstants);
 let c20 = false;
@@ -154,20 +154,30 @@ export function getAutocompleteOptions(channel, arg1) {
             executeCommand(obj2);
             const autocompleteChoices = ApplicationCommandAutocompleteStore.getAutocompleteChoices(channel.id, option.option.name, query);
             if (null == autocompleteChoices) {
-              const _Array = Array;
-              const array = new Array(4);
-              const obj6 = { type: constants.CHOICE_LOADING };
-              let fillResult = array.fill(obj6);
-            } else if (0 === autocompleteChoices.length) {
-              const obj7 = { type: constants.LABEL, label: null };
-              const intl = util.intl;
-              obj7.label = intl.string(util.t["41014u"]);
-              items = [obj7];
-              fillResult = items;
+              if (ApplicationCommandAutocompleteStore.getAutocompleteFailed(channel.id, option.option.name, query)) {
+                const obj7 = { type: constants.LABEL, label: null };
+                const intl2 = util.intl;
+                obj7.label = intl2.string(util.t.rTAbPn);
+                items = [obj7];
+                let fillResult = items;
+              } else {
+                const _Array = Array;
+                const array = new Array(4);
+                const obj8 = { type: constants.CHOICE_LOADING };
+                fillResult = array.fill(obj8);
+              }
             } else {
-              fillResult = autocompleteChoices.map((choice) => ({ type: constants.CHOICE, choice }));
+              if (0 === autocompleteChoices.length) {
+                const obj9 = { type: constants.LABEL, label: null };
+                const intl = util.intl;
+                obj9.label = intl.string(util.t["41014u"]);
+                const items1 = [obj9];
+                let mapped = items1;
+              } else {
+                mapped = autocompleteChoices.map((choice) => ({ type: constants.CHOICE, choice }));
+              }
+              return mapped;
             }
-            return fillResult;
           }
         }
       }
@@ -176,13 +186,13 @@ export function getAutocompleteOptions(channel, arg1) {
         choices = option.choices;
       }
       if (null == choices) {
-        let items1 = [];
+        let items2 = [];
       } else {
-        const obj8 = { query, choices };
-        const choices1 = AutocompleteUtilsDefault.queryChoiceResults(obj8).choices;
-        items1 = choices1.map((choice) => ({ type: constants.CHOICE, choice }));
+        const obj10 = { query, choices };
+        const choices1 = AutocompleteUtilsDefault.queryChoiceResults(obj10).choices;
+        items2 = choices1.map((choice) => ({ type: constants.CHOICE, choice }));
       }
-      return items1;
+      return items2;
     },
     matches() {
       return false;
@@ -272,7 +282,7 @@ export function getAutocompleteOptions(channel, arg1) {
                 const stickerPacks = StickersActionCreators.fetchStickerPacks();
               }
               const items2 = [query];
-              const items3 = [channel, (arg0, arg1) => arg1 === channel(11220).StickerSendability.SENDABLE];
+              const items3 = [channel, (arg0, arg1) => arg1 === channel(11227).StickerSendability.SENDABLE];
               items1 = AutocompleteUtilsDefault.queryStickers(items2, true, items3);
               const tmp2Result = AutocompleteUtilsDefault;
             }

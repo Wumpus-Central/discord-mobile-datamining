@@ -1,13 +1,13 @@
-// === Module 10911: ChannelVoiceChatModal ===
+// === Module 10918: ChannelVoiceChatModal ===
 
-// Module 10911 (ChannelVoiceChatModal)
+// Module 10918 (ChannelVoiceChatModal)
 import native from "native" /* 5304 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
 import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10693 */;
-import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 10912 */;
-import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13861 */;
+import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 10919 */;
+import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13867 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

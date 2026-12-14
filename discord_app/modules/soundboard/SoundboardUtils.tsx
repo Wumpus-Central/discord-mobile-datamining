@@ -1,6 +1,6 @@
-// === Module 14478: SoundboardUtils ===
+// === Module 14483: SoundboardUtils ===
 
-// Module 14478 (SoundboardUtils)
+// Module 14483 (SoundboardUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -11,10 +11,10 @@ import UserUtils from "UserUtils" /* 5299 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import SoundboardTypes from "SoundboardTypes" /* 6747 */;
 import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6748 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11861 */;
-import useMuteStates from "useMuteStates" /* 13451 */;
-import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14479 */;
-import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14482 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11863 */;
+import useMuteStates from "useMuteStates" /* 13457 */;
+import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14484 */;
+import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14487 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -124,7 +124,7 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -192,9 +192,9 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
               tmp26 = null;
               if (closure_130_16(closure_129_1)) {
                 (function playCustomJoinSound(sound, id) {
-                  closure_1_0(11861).playSoundLocally(id, sound);
-                  const obj = closure_1_0(11861);
-                  const result = closure_1_0(14479).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                  closure_1_0(11863).playSoundLocally(id, sound);
+                  const obj = closure_1_0(11863);
+                  const result = closure_1_0(14484).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                 })(closure_129_4, closure_129_1.id);
               }
             }
@@ -205,7 +205,7 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
         }
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp36) {
       c4 = tmp;
       throw tmp36;

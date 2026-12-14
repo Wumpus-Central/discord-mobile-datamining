@@ -1,6 +1,6 @@
-// === Module 10930: conjureDMAppChannel ===
+// === Module 10937: conjureDMAppChannel ===
 
-// Module 10930 (conjureDMAppChannel)
+// Module 10937 (conjureDMAppChannel)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;

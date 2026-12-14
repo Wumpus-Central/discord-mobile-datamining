@@ -1,6 +1,6 @@
-// === Module 14265: UserSettingsGiftingBadgeProgress ===
+// === Module 14270: UserSettingsGiftingBadgeProgress ===
 
-// Module 14265 (UserSettingsGiftingBadgeProgress)
+// Module 14270 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2977 from "module_2977" /* 2977 */;
@@ -12,7 +12,7 @@ import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10505 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 
 require = fn;
 function GiftingBadgeIntro(analyticsLocation) {
@@ -86,7 +86,7 @@ function GiftingBadgeIntro(analyticsLocation) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_8 = fn(8906).getSingleRequirementThreshold;
+let closure_8 = fn(8907).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const createStyles = fn(5244);
@@ -248,7 +248,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const items5 = [closure_10(closure_6, obj6), , , , ];
     const obj18 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
     const obj19 = { size: "sm", color: tmp4(575).unsafe_rawColors.WHITE };
-    obj18.icon = closure_9(tmp7(12614).GiftIcon, obj19);
+    obj18.icon = closure_9(tmp7(12616).GiftIcon, obj19);
     const intl4 = tmp7(1113).intl;
     obj18.text = intl4.string(tmp4(2977).DZnomS);
     obj18.onPress = function onPress() {
@@ -269,9 +269,9 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     obj22.children = intl5.string(tmp4(2977).WZ4cXA);
     const items6 = [closure_9(tmp7(5762).Text, obj22), ];
     if (tmp11Result) {
-      let ChevronSmallDownIcon = tmp7(13991).ChevronSmallUpIcon;
+      let ChevronSmallDownIcon = tmp7(13996).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(12953).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(12955).ChevronSmallDownIcon;
     }
     const obj23 = { color: tmp4(575).colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);

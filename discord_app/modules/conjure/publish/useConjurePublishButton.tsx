@@ -1,9 +1,9 @@
-// === Module 19095: useConjurePublishButton ===
+// === Module 19101: useConjurePublishButton ===
 
-// Module 19095 (useConjurePublishButton)
+// Module 19101 (useConjurePublishButton)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10846 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10869 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

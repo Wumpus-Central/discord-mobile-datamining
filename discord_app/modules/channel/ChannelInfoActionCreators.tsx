@@ -1,6 +1,6 @@
-// === Module 11889: ChannelInfoActionCreators ===
+// === Module 11891: ChannelInfoActionCreators ===
 
-// Module 11889 (ChannelInfoActionCreators)
+// Module 11891 (ChannelInfoActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import ChannelStatusStore from "ChannelStatusStore" /* 9797 */;

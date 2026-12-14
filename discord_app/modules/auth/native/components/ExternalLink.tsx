@@ -1,6 +1,6 @@
-// === Module 18261: ExternalLink ===
+// === Module 18267: ExternalLink ===
 
-// Module 18261 (ExternalLink)
+// Module 18267 (ExternalLink)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

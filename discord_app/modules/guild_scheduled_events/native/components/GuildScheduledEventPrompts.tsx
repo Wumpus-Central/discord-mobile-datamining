@@ -1,9 +1,9 @@
-// === Module 14413: GuildScheduledEventPrompts ===
+// === Module 14418: GuildScheduledEventPrompts ===
 
-// Module 14413 (GuildScheduledEventPrompts)
+// Module 14418 (GuildScheduledEventPrompts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Form from "Form" /* 8252 */;
+import Form from "Form" /* 8253 */;
 import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9153 */;
 import noop from "module_19" /* 19 */;
 
@@ -86,7 +86,7 @@ export function StartEventPrompt(event) {
     const intl2 = tmp2(1113).intl;
     const obj4 = { startTime: tmp2(5065).calendarFormat(recurrenceId(2175)(scheduled_start_time)) };
     obj2.subtitle = intl2.formatToPlainString(tmp2(1113).t.PTebCR, obj4);
-    tmp4 = jsx(tmp2(8252).FormCTA, {
+    tmp4 = jsx(tmp2(8253).FormCTA, {
       style: tmp.actionBarCTAContainer,
       onPress: function handleStartEvent() {
           const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);

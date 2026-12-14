@@ -1,6 +1,6 @@
-// === Module 13863: openAppChannelToChat ===
+// === Module 13869: openAppChannelToChat ===
 
-// Module 13863 (openAppChannelToChat)
+// Module 13869 (openAppChannelToChat)
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9114 */;
 import size from "module_2" /* 2 */;

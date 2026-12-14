@@ -1,6 +1,6 @@
-// === Module 8922: useStateFromSharedValue ===
+// === Module 8923: useStateFromSharedValue ===
 
-// Module 8922 (useStateFromSharedValue)
+// Module 8923 (useStateFromSharedValue)
 import _mod1712 from "module_1712" /* 1712 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

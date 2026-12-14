@@ -1,6 +1,6 @@
-// === Module 13983: PremiumGiftPurchaseButton ===
+// === Module 13988: PremiumGiftPurchaseButton ===
 
-// Module 13983 (PremiumGiftPurchaseButton)
+// Module 13988 (PremiumGiftPurchaseButton)
 import nativeDefault from "native" /* 575 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
@@ -8,7 +8,7 @@ import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
 import PremiumGiftModal from "PremiumGiftModal" /* 10479 */;
 import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10509 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import PromotionsStore from "PromotionsStore" /* 9634 */;
 
 require = fn;
@@ -91,7 +91,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     }
   }, items2);
   const tmp4Result = defaultSelection(504);
-  const product = defaultSelection(11859).useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
+  const product = defaultSelection(11861).useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
   let tmp14 = null != product;
   if (tmp14) {
     tmp14 = product.items.length > 0;

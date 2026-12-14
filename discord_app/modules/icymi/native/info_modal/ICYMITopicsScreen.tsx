@@ -1,6 +1,6 @@
-// === Module 18956: ICYMITopicsScreen ===
+// === Module 18962: ICYMITopicsScreen ===
 
-// Module 18956 (ICYMITopicsScreen)
+// Module 18962 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
@@ -10,20 +10,20 @@ import ForumIcon from "ForumIcon" /* 6813 */;
 import GameControllerIcon from "GameControllerIcon" /* 7924 */;
 import TvIcon from "TvIcon" /* 10638 */;
 import MusicIcon from "MusicIcon" /* 10643 */;
-import FoodIcon from "FoodIcon" /* 11179 */;
-import BicycleIcon from "BicycleIcon" /* 11181 */;
-import PencilSparkleIcon from "PencilSparkleIcon" /* 11519 */;
-import RobotIcon from "RobotIcon" /* 12141 */;
-import MedalIcon from "MedalIcon" /* 12421 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12615 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16370 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17439 */;
-import ScienceIcon from "ScienceIcon" /* 18958 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18959 */;
+import FoodIcon from "FoodIcon" /* 11186 */;
+import BicycleIcon from "BicycleIcon" /* 11188 */;
+import PencilSparkleIcon from "PencilSparkleIcon" /* 11526 */;
+import RobotIcon from "RobotIcon" /* 12143 */;
+import MedalIcon from "MedalIcon" /* 12423 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12617 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16373 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17444 */;
+import ScienceIcon from "ScienceIcon" /* 18964 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18965 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18950 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18956 */;
 
 require = fn;
 function WordTopic(categoryid) {
@@ -78,7 +78,7 @@ function WordTopic(categoryid) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const GuildPrimaryCategory = fn(18957).GuildPrimaryCategory;
+const GuildPrimaryCategory = fn(18963).GuildPrimaryCategory;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5244);
@@ -119,7 +119,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,16 +1,16 @@
-// === Module 16955: ConnectGuardianCard ===
+// === Module 16962: ConnectGuardianCard ===
 
-// Module 16955 (ConnectGuardianCard)
+// Module 16962 (ConnectGuardianCard)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16952 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16959 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(8347).FAMILY_CENTER_REQUEST_QR_CODE_URL;
+let closure_6 = fn(8348).FAMILY_CENTER_REQUEST_QR_CODE_URL;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5244);

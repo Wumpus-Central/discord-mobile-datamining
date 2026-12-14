@@ -1,6 +1,6 @@
-// === Module 16606: ProfileCustomizationProfileSelector ===
+// === Module 16609: ProfileCustomizationProfileSelector ===
 
-// Module 16606 (ProfileCustomizationProfileSelector)
+// Module 16609 (ProfileCustomizationProfileSelector)
 import nativeDefault from "native" /* 575 */;
 import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5687 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-let closure_4 = fn(16607).PROFILE_SELECTOR_ACTION_SHEET_KEY;
+let closure_4 = fn(16610).PROFILE_SELECTOR_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
 const createStyles = fn(5244);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 } };
@@ -41,7 +41,7 @@ export default function ProfileCustomizationProfileSelector(guild) {
     tmp8 = importDefault;
   }
   obj2.icon = tmpResult;
-  obj2.trailing = jsx(guild(12953).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
+  obj2.trailing = jsx(guild(12955).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
   const intl2 = tmp3(1113).intl;
   let name1;
   if (guild != null) {

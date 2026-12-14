@@ -1,6 +1,6 @@
-// === Module 19751: ClearAllIncomingRequestsAlertModal ===
+// === Module 19764: ClearAllIncomingRequestsAlertModal ===
 
-// Module 19751 (ClearAllIncomingRequestsAlertModal)
+// Module 19764 (ClearAllIncomingRequestsAlertModal)
 import util from "util" /* 1113 */;
 import AlertModal from "AlertModal" /* 5688 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
@@ -29,7 +29,7 @@ let closure_7 = async function _handleConfirm() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -57,7 +57,7 @@ let closure_7 = async function _handleConfirm() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp7) {
       c0 = tmp;

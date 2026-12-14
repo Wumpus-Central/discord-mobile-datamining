@@ -1,6 +1,6 @@
-// === Module 19349: ConjureSecretsSheet ===
+// === Module 19357: ConjureSecretsSheet ===
 
-// Module 19349 (ConjureSecretsSheet)
+// Module 19357 (ConjureSecretsSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -10,7 +10,7 @@ import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
 import ActionSheet from "ActionSheet" /* 7709 */;
 import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7710 */;
-import conjureSetupForm from "conjureSetupForm" /* 19145 */;
+import conjureSetupForm from "conjureSetupForm" /* 19151 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -72,7 +72,7 @@ export default function ConjureSecretsSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -182,7 +182,7 @@ export default function ConjureSecretsSheet(arg0) {
       }
     }
   };
-  const tmp3 = request(8877)();
+  const tmp3 = request(8878)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -362,7 +362,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp19Result3 = null;
     if ("" !== request.note) {
       let obj12 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp19Result3 = tmp19(request(19147), obj12);
+      tmp19Result3 = tmp19(request(19153), obj12);
     }
   }
   const items2 = [tmp19Result3, , , ];
@@ -442,7 +442,7 @@ export default function ConjureSecretsSheet(arg0) {
   } else {
     ekefN9 = request(4381)["xEfQj/"];
   }
-  const tmpResult = request(19171);
+  const tmpResult = request(19177);
   items2[2] = loading(tmpResult, { title: intl6.string(ekefN9), children: mapped1 });
   let tmp19Result4 = null;
   if (tmp13) {

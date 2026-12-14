@@ -1,12 +1,12 @@
-// === Module 20607: getActionInfo ===
+// === Module 20620: getActionInfo ===
 
-// Module 20607 (getActionInfo)
+// Module 20620 (getActionInfo)
 import TextIcon from "TextIcon" /* 6805 */;
 import CircleXIcon2 from "CircleXIcon" /* 6980 */;
-import ClockWarningIcon from "ClockWarningIcon" /* 12545 */;
-import Constants from "Constants" /* 12556 */;
-import ChatXIcon from "ChatXIcon" /* 13487 */;
-import BaseActionInfo from "BaseActionInfo" /* 20608 */;
+import ClockWarningIcon from "ClockWarningIcon" /* 12547 */;
+import Constants from "Constants" /* 12558 */;
+import ChatXIcon from "ChatXIcon" /* 13493 */;
+import BaseActionInfo from "BaseActionInfo" /* 20621 */;
 import size from "module_2" /* 2 */;
 
 const AutomodActionType = Constants.AutomodActionType;

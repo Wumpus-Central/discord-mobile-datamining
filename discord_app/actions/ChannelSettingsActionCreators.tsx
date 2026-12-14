@@ -1,11 +1,11 @@
-// === Module 8276: ChannelSettingsActionCreators ===
+// === Module 8277: ChannelSettingsActionCreators ===
 
-// Module 8276 (ChannelSettingsActionCreators)
+// Module 8277 (ChannelSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8277 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8278 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;
@@ -61,7 +61,7 @@ let closure_9 = async function _saveChannel(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -200,8 +200,8 @@ let closure_9 = async function _saveChannel(arg0) {
             tmp5 = isThreadResult;
           }
           if (!tmp5) {
-            const result = closure_1(8035).checkGuildTemplateDirty(guildId);
-            const tmpResult = closure_1(8035);
+            const result = closure_1(8036).checkGuildTemplateDirty(guildId);
+            const tmpResult = closure_1(8036);
           }
           return arg0;
         }, (body) => {
@@ -238,7 +238,7 @@ let closure_10 = async function _deleteChannel(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -292,7 +292,7 @@ let closure_10 = async function _deleteChannel(arg0) {
         }
         closure_130_8();
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp22) {
       c4 = tmp;

@@ -1,12 +1,12 @@
-// === Module 20008: useLaunchPadAnimatedStyles ===
+// === Module 20021: useLaunchPadAnimatedStyles ===
 
-// Module 20008 (useLaunchPadAnimatedStyles)
+// Module 20021 (useLaunchPadAnimatedStyles)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11878 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13018 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19078 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13020 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19084 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

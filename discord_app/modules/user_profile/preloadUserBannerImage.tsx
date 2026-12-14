@@ -1,6 +1,6 @@
-// === Module 8807: preloadUserBannerImage ===
+// === Module 8808: preloadUserBannerImage ===
 
-// Module 8807 (preloadUserBannerImage)
+// Module 8808 (preloadUserBannerImage)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 17316: QuestOrbMultiplierPerkPill ===
+// === Module 17321: QuestOrbMultiplierPerkPill ===
 
-// Module 17316 (QuestOrbMultiplierPerkPill)
+// Module 17321 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
@@ -9,10 +9,10 @@ import useToken from "useToken" /* 5753 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useTheme from "useTheme" /* 6050 */;
 import Pressables from "Pressables" /* 6866 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9859 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17317 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17322 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

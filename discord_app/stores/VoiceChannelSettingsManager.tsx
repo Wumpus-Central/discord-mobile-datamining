@@ -1,12 +1,12 @@
-// === Module 20560: VoiceChannelSettingsManager ===
+// === Module 20573: VoiceChannelSettingsManager ===
 
-// Module 20560 (VoiceChannelSettingsManager)
+// Module 20573 (VoiceChannelSettingsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import BitRateStore from "BitRateStore" /* 16026 */;
+import BitRateStore from "BitRateStore" /* 16029 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import VideoQualityModeStore from "VideoQualityModeStore" /* 16027 */;
+import VideoQualityModeStore from "VideoQualityModeStore" /* 16030 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 function updateVoiceSettings() {

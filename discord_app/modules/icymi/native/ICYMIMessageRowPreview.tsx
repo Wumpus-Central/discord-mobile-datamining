@@ -1,11 +1,11 @@
-// === Module 18976: ICYMIMessageRowPreview ===
+// === Module 18982: ICYMIMessageRowPreview ===
 
-// Module 18976 (ICYMIMessageRowPreview)
+// Module 18982 (ICYMIMessageRowPreview)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import createStyles from "createStyles" /* 5244 */;
-import RowGeneratorDefault from "RowGenerator" /* 8415 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8697 */;
+import RowGeneratorDefault from "RowGenerator" /* 8416 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
 import noop from "module_19" /* 19 */;
 
@@ -165,7 +165,7 @@ export const MessageRowPreview = noop.memo(function MessageRowPreview(message) {
   let obj = {};
   const merged1 = Object.assign(memo);
   const obj2 = {};
-  const merged2 = Object.assign(message(8417).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8418).DEFAULT_OPTIONS);
   obj2.ignoreMentioned = true;
   obj2.renderReplies = false;
   obj2.renderThreadEmbeds = false;

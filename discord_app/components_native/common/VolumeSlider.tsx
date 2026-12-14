@@ -1,11 +1,11 @@
-// === Module 14473: VolumeSlider ===
+// === Module 14478: VolumeSlider ===
 
-// Module 14473 (VolumeSlider)
+// Module 14478 (VolumeSlider)
 import util from "util" /* 1113 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6826 */;
-import VoiceXIcon from "VoiceXIcon" /* 12935 */;
-import Slider from "Slider" /* 14474 */;
+import VoiceXIcon from "VoiceXIcon" /* 12937 */;
+import Slider from "Slider" /* 14479 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

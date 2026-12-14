@@ -1,6 +1,6 @@
-// === Module 8649: MessageParser ===
+// === Module 8650: MessageParser ===
 
-// Module 8649 (MessageParser)
+// Module 8650 (MessageParser)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
@@ -11,10 +11,10 @@ import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import MarkupRulesDefault from "MarkupRules" /* 6729 */;
 import MarkupTextRule2 from "MarkupTextRule" /* 6736 */;
-import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8650 */;
-import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8651 */;
-import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8652 */;
-import IsolateString from "IsolateString" /* 8653 */;
+import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8651 */;
+import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8652 */;
+import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8653 */;
+import IsolateString from "IsolateString" /* 8654 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

@@ -1,8 +1,8 @@
-// === Module 13319: GuildDirectoryPlaceholderRow ===
+// === Module 13325: GuildDirectoryPlaceholderRow ===
 
-// Module 13319 (GuildDirectoryPlaceholderRow)
+// Module 13325 (GuildDirectoryPlaceholderRow)
 import nativeDefault from "native" /* 575 */;
-import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13320 */;
+import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13326 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

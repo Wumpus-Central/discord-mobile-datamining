@@ -1,6 +1,6 @@
-// === Module 14113: useYouBarSettingsSafeArea ===
+// === Module 14118: useYouBarSettingsSafeArea ===
 
-// Module 14113 (useYouBarSettingsSafeArea)
+// Module 14118 (useYouBarSettingsSafeArea)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;

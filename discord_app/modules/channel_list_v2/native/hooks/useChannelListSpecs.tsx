@@ -1,7 +1,7 @@
-// === Module 18426: useChannelListSpecs ===
+// === Module 18432: useChannelListSpecs ===
 
-// Module 18426 (useChannelListSpecs)
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13078 */;
+// Module 18432 (useChannelListSpecs)
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -11,11 +11,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/hooks/useChannelListSpecs.tsx");
 
 export default function useChannelListSpecs(banner) {
-  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18427).useRedesignGuildHeaderHeight(banner);
+  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18433).useRedesignGuildHeaderHeight(banner);
   height = height(1500)({ ignoreKeyboard: true }).height;
-  const tmp2 = height(18315)();
+  const tmp2 = height(18321)();
   dependencyMap = tmp2;
-  const obj = redesignGuildHeaderHeight(18427);
+  const obj = redesignGuildHeaderHeight(18433);
   const fontScale = redesignGuildHeaderHeight(5783).useFontScale();
   closure_4 = tmp4;
   const top = height(1634)().top;

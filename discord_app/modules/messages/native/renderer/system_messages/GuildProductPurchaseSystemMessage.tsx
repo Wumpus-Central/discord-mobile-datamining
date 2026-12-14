@@ -1,14 +1,14 @@
-// === Module 8548: GuildProductPurchaseSystemMessage ===
+// === Module 8549: GuildProductPurchaseSystemMessage ===
 
-// Module 8548 (GuildProductPurchaseSystemMessage)
+// Module 8549 (GuildProductPurchaseSystemMessage)
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
 import useMessageAuthor from "useMessageAuthor" /* 6546 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8502 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8503 */;
 import MessageRecord from "MessageRecord" /* 5187 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 

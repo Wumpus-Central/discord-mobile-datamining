@@ -17,7 +17,7 @@ import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8439 */;
+import ConversationStore from "ConversationStore" /* 8440 */;
 import ICYMIStore from "ICYMIStore" /* 8986 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
@@ -164,7 +164,7 @@ export default function ForwardModal(message) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

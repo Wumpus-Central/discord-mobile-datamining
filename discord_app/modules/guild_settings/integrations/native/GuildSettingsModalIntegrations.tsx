@@ -1,13 +1,13 @@
-// === Module 20652: GuildSettingsModalIntegrations ===
+// === Module 20665: GuildSettingsModalIntegrations ===
 
-// Module 20652 (GuildSettingsModalIntegrations)
+// Module 20665 (GuildSettingsModalIntegrations)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16452 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19831 */;
+import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16455 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19844 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20653 */;
+import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20666 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 
@@ -15,10 +15,10 @@ const require = globalThis.__r;
 
 const require = fn;
 let useGuildIndexState = fn(9971).useGuildIndexState;
-const FetchState = fn(20653).FetchState;
+const FetchState = fn(20666).FetchState;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, GuildSettingsSections: closure_12, Permissions: map1, PlatformTypes } = Constants);
-let closure_14 = fn(20654).INTEGRATIONS_SEARCH_MIN_APPS;
+let closure_14 = fn(20667).INTEGRATIONS_SEARCH_MIN_APPS;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
 let items = [, ];

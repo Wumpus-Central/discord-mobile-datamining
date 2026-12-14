@@ -1,6 +1,6 @@
-// === Module 15474: openActivityDMLauncher ===
+// === Module 15477: openActivityDMLauncher ===
 
-// Module 15474 (openActivityDMLauncher)
+// Module 15477 (openActivityDMLauncher)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_5 = async function _openActivityDMLauncher(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

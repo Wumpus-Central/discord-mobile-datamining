@@ -1,10 +1,10 @@
-// === Module 18078: ShopBlockItem ===
+// === Module 18084: ShopBlockItem ===
 
-// Module 18078 (ShopBlockItem)
+// Module 18084 (ShopBlockItem)
 import nativeDefault from "native" /* 575 */;
-import ShopBlockType from "ShopBlockType" /* 8381 */;
+import ShopBlockType from "ShopBlockType" /* 8382 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 
 require = fn;
 const View = fn(17).View;

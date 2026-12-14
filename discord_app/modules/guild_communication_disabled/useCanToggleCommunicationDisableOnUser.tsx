@@ -1,6 +1,6 @@
-// === Module 12521: useCanToggleCommunicationDisableOnUser ===
+// === Module 12523: useCanToggleCommunicationDisableOnUser ===
 
-// Module 12521 (useCanToggleCommunicationDisableOnUser)
+// Module 12523 (useCanToggleCommunicationDisableOnUser)
 import Constants from "Constants" /* 1071 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;

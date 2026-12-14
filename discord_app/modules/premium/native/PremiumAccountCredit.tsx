@@ -10,7 +10,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import GameIcon from "GameIcon" /* 7677 */;
 import BoostGemIcon from "BoostGemIcon" /* 10144 */;
 import noop from "module_19" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8399 */;
+import EntitlementStore from "EntitlementStore" /* 8400 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 const GameIconDefault = GameIcon;

@@ -1,15 +1,15 @@
-// === Module 17308: QuestServerBlock ===
+// === Module 17313: QuestServerBlock ===
 
-// Module 17308 (QuestServerBlock)
+// Module 17313 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import useToken from "useToken" /* 5753 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
-import tinycolorDefault from "tinycolor" /* 8361 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8702 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
+import tinycolorDefault from "tinycolor" /* 8362 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8703 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9394 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -158,12 +158,12 @@ export default function QuestServerBlock(profile) {
     const obj14 = { children: null };
     const obj15 = { id, x1: "0", y1: "0", x2: "0", y2: "1", children: null };
     const obj16 = { offset: "0", stopColor: token };
-    const items3 = [closure_9(tmp10(8108).Stop, obj16), ];
+    const items3 = [closure_9(tmp10(8109).Stop, obj16), ];
     const obj17 = { offset: "1", stopColor: token, stopOpacity: 0 };
-    items3[1] = closure_9(tmp10(8108).Stop, obj17);
+    items3[1] = closure_9(tmp10(8109).Stop, obj17);
     obj15.children = items3;
-    obj14.children = closure_10(tmp10(8108).LinearGradient, obj15);
-    const items4 = [closure_9(tmp10(8108).Defs, obj14), ];
+    obj14.children = closure_10(tmp10(8109).LinearGradient, obj15);
+    const items4 = [closure_9(tmp10(8109).Defs, obj14), ];
     const size2 = { x: 0.5, y: 0.5, width: null, height: null, rx: null, stroke: null, strokeWidth: 1, fill: "none" };
     const _Math = Math;
     size2.width = Math.max(0, size.width - 1);
@@ -172,9 +172,9 @@ export default function QuestServerBlock(profile) {
     size2.rx = tmp7(575).space.PX_20 - 0.5;
     const _HermesInternal = HermesInternal;
     size2.stroke = "url(#" + id + ")";
-    items4[1] = closure_9(tmp10(8108).Rect, size2);
+    items4[1] = closure_9(tmp10(8109).Rect, size2);
     size1.children = items4;
-    tmp16Result = closure_10(tmp10(8108).Svg, size1);
+    tmp16Result = closure_10(tmp10(8109).Svg, size1);
   }
   items2[1] = tmp16Result;
   const obj18 = { style: tmp6.body, children: null };

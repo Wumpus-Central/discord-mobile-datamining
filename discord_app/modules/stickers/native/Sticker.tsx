@@ -1,13 +1,13 @@
-// === Module 10997: Sticker ===
+// === Module 11004: Sticker ===
 
-// Module 10997 (Sticker)
+// Module 11004 (Sticker)
 import util from "util" /* 1113 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import StickersTypes from "StickersTypes" /* 6161 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
 import _modDef7634 from "module_7634" /* 7634 */;
 import _modDef7635 from "module_7635" /* 7635 */;
-import NativeLottieView from "NativeLottieView" /* 8507 */;
+import NativeLottieView from "NativeLottieView" /* 8508 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 

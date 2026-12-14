@@ -1,6 +1,6 @@
-// === Module 8445: getEmbedThemeColors ===
+// === Module 8446: getEmbedThemeColors ===
 
-// Module 8445 (getEmbedThemeColors)
+// Module 8446 (getEmbedThemeColors)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import shared from "shared" /* 5251 */;

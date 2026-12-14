@@ -1,9 +1,9 @@
-// === Module 15837: UserProfileActivityTimebar ===
+// === Module 15840: UserProfileActivityTimebar ===
 
-// Module 15837 (UserProfileActivityTimebar)
+// Module 15840 (UserProfileActivityTimebar)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useActivityTimer from "useActivityTimer" /* 8929 */;
+import useActivityTimer from "useActivityTimer" /* 8930 */;
 import noop from "module_19" /* 19 */;
 
 const useActivityTimerDefault = useActivityTimer;

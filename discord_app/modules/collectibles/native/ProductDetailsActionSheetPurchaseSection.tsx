@@ -1,6 +1,6 @@
-// === Module 14864: ProductDetailsActionSheetPurchaseSection ===
+// === Module 14867: ProductDetailsActionSheetPurchaseSection ===
 
-// Module 14864 (ProductDetailsActionSheetPurchaseSection)
+// Module 14867 (ProductDetailsActionSheetPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -13,11 +13,11 @@ import Text_Text from "Text/Text" /* 5762 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5999 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import OrbsIcon from "OrbsIcon" /* 8768 */;
-import openGiftModal from "openGiftModal" /* 13945 */;
+import OrbsIcon from "OrbsIcon" /* 8769 */;
+import openGiftModal from "openGiftModal" /* 13950 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8367 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
 
 require = fn;
 function GiftButton(onTrackPress) {
@@ -80,7 +80,7 @@ function VCButton(balance) {
   } else {
     str = "primary";
   }
-  obj3 = balance(8871);
+  obj3 = balance(8872);
   color = balance(5782).useButtonTextColorStyles(str);
   const tmp2Result = balance(5782);
   navigation = balance(1506).useNavigation();
@@ -88,12 +88,12 @@ function VCButton(balance) {
   items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
   closure_8 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14865, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14868, dependencyMap.paths), {
       skuId: product.skuId,
       analyticsLocations,
       onCheckoutSuccess(arg0) {
-        const collectiblesPurchases = balance(8350).fetchCollectiblesPurchases();
-        const obj = balance(8350);
+        const collectiblesPurchases = balance(8351).fetchCollectiblesPurchases();
+        const obj = balance(8351);
         product(5809).popWithKey(ORB_CHECKOUT_MODAL);
         if (product.skuId === analyticsLocations.ORB_PROFILE_BADGE) {
           const obj3 = {
@@ -103,7 +103,7 @@ function VCButton(balance) {
               },
             orbBalancePriorToPurchase
           };
-          product(5809).pushLazy(balance(2125)(14872, dependencyMap.paths), obj3, modalKey);
+          product(5809).pushLazy(balance(2125)(14875, dependencyMap.paths), obj3, modalKey);
           const tmp4Result = product(5809);
         } else {
           const ALL = balance(1074).FractionalPremiumSKUsSets.ALL;
@@ -127,8 +127,8 @@ function VCButton(balance) {
               navigation.navigate(constants.PREMIUM_MANAGE_PLAN);
               product(5671).hideActionSheet();
             };
-            tmp4Result3.openLazy(balance(2125)(14873, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
-            const tmp10 = balance(2125)(14873, dependencyMap.paths);
+            tmp4Result3.openLazy(balance(2125)(14876, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
+            const tmp10 = balance(2125)(14876, dependencyMap.paths);
           } else {
             const obj5 = { product, useCategoryImage: true, showOrbBalancePill: true, orbBalancePriorToPurchase, stageCollectibleChangeForEditProfile };
             product(10430).open(obj5);

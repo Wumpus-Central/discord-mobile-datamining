@@ -1,6 +1,6 @@
-// === Module 19683: ThreadBrowserRowSubtext ===
+// === Module 19696: ThreadBrowserRowSubtext ===
 
-// Module 19683 (ThreadBrowserRowSubtext)
+// Module 19696 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -9,13 +9,13 @@ import Text_Text from "Text/Text" /* 5762 */;
 import useMessageAuthorDefault from "useMessageAuthor" /* 6546 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6734 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8472 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8592 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8473 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8593 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8287 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
 
 require = fn;
 function MessageContent(arg0) {
@@ -26,8 +26,8 @@ function MessageContent(arg0) {
   let roleStyle;
   const tmp = closure_13();
   items = [message.author.id];
-  const subscribeGuildMembers = message(12489).useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
-  let obj = message(12489);
+  const subscribeGuildMembers = message(12491).useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
+  let obj = message(12491);
   const items1 = [UserStore];
   const stateFromStores = message(504).useStateFromStores(items1, () => {
     let author = UserStore.getUser(message.author.id);
@@ -43,9 +43,9 @@ function MessageContent(arg0) {
   ({ nick: c2, colorString: c3, colorStrings: c4 } = useMessageAuthorDefault(message));
   let tmp4 = useMessageAuthorDefault(message);
   const extractTimestampResult = SnowflakeUtilsDefault.extractTimestamp(message.id);
-  const timestampString = message(8316).getTimestampString(extractTimestampResult);
-  const obj5 = message(8316);
-  const timestampAccessibilityLabel = message(8316).getTimestampAccessibilityLabel(extractTimestampResult);
+  const timestampString = message(8317).getTimestampString(extractTimestampResult);
+  const obj5 = message(8317);
+  const timestampAccessibilityLabel = message(8317).getTimestampAccessibilityLabel(extractTimestampResult);
   roleStyle = useHasEnhancedRoleColorsDefault(thread.guild_id, stateFromStores.id);
   const obj7 = { user: stateFromStores, timestamp: timestampString, accessibilityLabel: timestampAccessibilityLabel, children: null };
   const obj8 = { lineClamp: 1, ellipsizeMode: "tail", lineBreakMode: "tail", style: tmp.subtextContent, variant: "body-sm/medium", color: "text-default", children: null };
@@ -240,7 +240,7 @@ export function ThreadSubtext(thread) {
   const items1 = [id];
   const stateFromStores = id(504).useStateFromStores(items, () => ThreadMessageStore.getMostRecentMessage(id), items1);
   const obj = id(504);
-  const lastMessageTimestamp = id(8316).useLastMessageTimestamp(thread);
+  const lastMessageTimestamp = id(8317).useLastMessageTimestamp(thread);
   if (null != stateFromStores) {
     if (!items.includes(stateFromStores.type)) {
       if (!thread.isArchivedThread()) {
@@ -249,9 +249,9 @@ export function ThreadSubtext(thread) {
       }
     }
   }
-  const obj2 = id(8316);
-  const timestampString = id(8316).getTimestampString(lastMessageTimestamp);
-  const tmpResult = id(8316);
-  const tmpResult2 = id(8316);
-  return closure_9(closure_14, { thread, timestamp: timestampString, accessibilityLabel: id(8316).getTimestampAccessibilityLabel(lastMessageTimestamp) });
+  const obj2 = id(8317);
+  const timestampString = id(8317).getTimestampString(lastMessageTimestamp);
+  const tmpResult = id(8317);
+  const tmpResult2 = id(8317);
+  return closure_9(closure_14, { thread, timestamp: timestampString, accessibilityLabel: id(8317).getTimestampAccessibilityLabel(lastMessageTimestamp) });
 }

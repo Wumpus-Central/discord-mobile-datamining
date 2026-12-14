@@ -1,11 +1,11 @@
-// === Module 19843: ChannelSettingsEditForumTag ===
+// === Module 19856: ChannelSettingsEditForumTag ===
 
-// Module 19843 (ChannelSettingsEditForumTag)
+// Module 19856 (ChannelSettingsEditForumTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9123 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11546 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
@@ -214,7 +214,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       };
       setOptions(obj);
     } else {
-      setOptions({ headerRight: "isArray" });
+      setOptions({ headerRight: "fileFinishedImporting" });
     }
   }, items5);
   const obj5 = { style: tmp.container, children: null };

@@ -1,6 +1,6 @@
-// === Module 14165: PremiumManagePlan ===
+// === Module 14170: PremiumManagePlan ===
 
-// Module 14165 (PremiumManagePlan)
+// Module 14170 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -19,16 +19,16 @@ import Pressables from "Pressables" /* 6866 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6889 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8398 */;
-import _modDef8617 from "module_8617" /* 8617 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8399 */;
+import _modDef8618 from "module_8618" /* 8618 */;
 import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10130 */;
 import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10313 */;
 import PremiumManagementUtils from "PremiumManagementUtils" /* 10355 */;
 import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10359 */;
 import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10423 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 14115 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14144 */;
-import DuplicatePremiumSubscriptionsNoticeDefault from "DuplicatePremiumSubscriptionsNotice" /* 14168 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 14120 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14149 */;
+import DuplicatePremiumSubscriptionsNoticeDefault from "DuplicatePremiumSubscriptionsNotice" /* 14173 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -36,7 +36,7 @@ import UserStore from "UserStore" /* 1389 */;
 import BillingInfoStore from "BillingInfoStore" /* 2181 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import EntitlementStore from "EntitlementStore" /* 8399 */;
+import EntitlementStore from "EntitlementStore" /* 8400 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import IAPStore from "IAPStore" /* 6040 */;
 
@@ -372,7 +372,7 @@ function SubscriptionAndBillingInfo(subscription) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -410,7 +410,7 @@ function SubscriptionAndBillingInfo(subscription) {
               c3 = 0;
               closure_128_8(false);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp24) {
             if (tmp4 === c3) {
@@ -486,7 +486,7 @@ function FractionalPremiumCredits(durationText) {
   obj10.colors = items2;
   const obj12 = { children: null };
   const tmp11 = LinearGradientDefault;
-  obj12.children = closure_1_28(native.Icon, { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8617, size: native.IconSizes.LARGE });
+  obj12.children = closure_1_28(native.Icon, { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8618, size: native.IconSizes.LARGE });
   obj10.children = closure_1_28(metroImportDefault, obj12);
   obj9.children = closure_1_28(tmp11, obj10);
   const items3 = [closure_1_28(metroImportDefault, obj9), ];
@@ -564,7 +564,7 @@ function FractionalPremiumCredits(durationText) {
   const intl4 = util.intl;
   obj31.children = intl4.string(util.t["B66Z+f"]);
   tmp8Result = closure_1_28(Text_Text.Text, obj31);
-  const obj13 = { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8617, size: native.IconSizes.LARGE };
+  const obj13 = { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8618, size: native.IconSizes.LARGE };
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_6, View: metroImportDefault, ScrollView: closure_8, ActivityIndicator: closure_9 } = get_ActivityIndicator);
@@ -652,8 +652,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(14113).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(14113);
+  const youBarSettingsOutsideSafeAreaTop = navigation(14118).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(14118);
   navigation = navigation(1506).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -692,9 +692,9 @@ export default function PremiumManagePlan() {
     tmp5 = SubscriptionPlanStore.isLoadedForPremiumSKUs() || SubscriptionPlanStore.isFetchingForPremiumSKUs();
   });
   const obj6 = navigation(504);
-  let isInReverseTrial = navigation(8631).useIsInReverseTrial();
-  const obj8 = navigation(8631);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14115).CountDownMessageTypes.SHORT_TIME);
+  let isInReverseTrial = navigation(8632).useIsInReverseTrial();
+  const obj8 = navigation(8632);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14120).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString = navigation(2180).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
     if (!tmp10.isPurchasedExternally) {

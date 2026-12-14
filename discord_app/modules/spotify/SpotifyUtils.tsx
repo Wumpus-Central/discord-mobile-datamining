@@ -1,9 +1,9 @@
-// === Module 12255: SpotifyUtils ===
+// === Module 12257: SpotifyUtils ===
 
-// Module 12255 (SpotifyUtils)
+// Module 12257 (SpotifyUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import SpotifyActionCreators from "SpotifyActionCreators" /* 7780 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12256 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7781 */;
@@ -30,7 +30,7 @@ let closure_13 = async function _getSpotifyMetadataFromActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,17 +1,17 @@
-// === Module 20238: VoicePanelSoundboardButton ===
+// === Module 20251: VoicePanelSoundboardButton ===
 
-// Module 20238 (VoicePanelSoundboardButton)
+// Module 20251 (VoicePanelSoundboardButton)
 import nativeDefault from "native" /* 575 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
-import useSoundboardConfigDefault from "useSoundboardConfig" /* 18869 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+import useSoundboardConfigDefault from "useSoundboardConfig" /* 18875 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 
 const NativeViewDefault = tmp(6711);
-const VoicePanelAnimatedButtonWrapperDefault = tmp(20231);
-const useSoundboardCoachmarkDefault = tmp(20239);
-const SoundboardButtonCoachmarkDefault = tmp(20240);
+const VoicePanelAnimatedButtonWrapperDefault = tmp(20244);
+const useSoundboardCoachmarkDefault = tmp(20252);
+const SoundboardButtonCoachmarkDefault = tmp(20253);
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
@@ -31,27 +31,27 @@ export default function SoundboardButton(wrapperSpecs) {
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_9();
   let tmp20Result = channelId;
-  const voicePanelButtonStyles = channelId(20230).useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(20230);
-  ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(channelId, channelId(18869).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
+  const voicePanelButtonStyles = channelId(20243).useVoicePanelButtonStyles(wrapperSpecs);
+  const obj2 = channelId(20243);
+  ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(channelId, channelId(18875).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
   if (disabled) {
     let color = nativeDefault.colors.ICON_MUTED;
   } else {
     color = voicePanelButtonStyles.iconFill.color;
   }
-  const tmp6Result = useSoundboardConfigDefault(channelId, channelId(18869).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
-  const tmp8 = tmp20Result(18857).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
-  const tmp20ResultResult = tmp20Result(18857);
+  const tmp6Result = useSoundboardConfigDefault(channelId, channelId(18875).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
+  const tmp8 = tmp20Result(18863).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
+  const tmp20ResultResult = tmp20Result(18863);
   items = [ChannelStore];
   const stateFromStores = tmp20Result(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const tmp20ResultResult1 = tmp20Result(504);
-  const derivedStateFromSharedValue = tmp20Result(8922).useDerivedStateFromSharedValue(wrapperSpecs, (hidden) => !hidden.hidden);
-  const tmp20ResultResult2 = tmp20Result(8922);
+  const derivedStateFromSharedValue = tmp20Result(8923).useDerivedStateFromSharedValue(wrapperSpecs, (hidden) => !hidden.hidden);
+  const tmp20ResultResult2 = tmp20Result(8923);
   let tmp11 = visible;
   if (visible) {
     tmp11 = derivedStateFromSharedValue;
   }
-  const soundboardMobileNUXConfig = tmp20Result(18870).useSoundboardMobileNUXConfig({ location: "VoicePanelSoundboardButton", trackExposure: tmp11 });
+  const soundboardMobileNUXConfig = tmp20Result(18876).useSoundboardMobileNUXConfig({ location: "VoicePanelSoundboardButton", trackExposure: tmp11 });
   const ref = noop.useRef(null);
   _slicedToArray(useSoundboardCoachmarkDefault(channelId, wrapperSpecs), 2);
   if (!visible) {
@@ -71,9 +71,9 @@ export default function SoundboardButton(wrapperSpecs) {
     const items2 = [closure_6(NativeViewDefault, obj3), ];
     let obj5 = { ref, style: tmp3.iconContainer, children: null };
     if (tmp8) {
-      let SoundboardIcon = tmp20Result(18872).SoundboardNewIcon;
+      let SoundboardIcon = tmp20Result(18878).SoundboardNewIcon;
     } else {
-      SoundboardIcon = tmp20Result(13552).SoundboardIcon;
+      SoundboardIcon = tmp20Result(13558).SoundboardIcon;
     }
     const obj6 = { children: null };
     const obj7 = { color };
@@ -92,5 +92,5 @@ export default function SoundboardButton(wrapperSpecs) {
     closure_7(closure_8, obj6);
     const tmpResult2 = NativeViewDefault;
   }
-  const tmp20ResultResult3 = tmp20Result(18870);
+  const tmp20ResultResult3 = tmp20Result(18876);
 };

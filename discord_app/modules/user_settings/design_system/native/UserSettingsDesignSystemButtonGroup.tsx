@@ -1,11 +1,11 @@
-// === Module 17989: UserSettingsDesignSystemButtonGroup ===
+// === Module 17995: UserSettingsDesignSystemButtonGroup ===
 
-// Module 17989 (UserSettingsDesignSystemButtonGroup)
+// Module 17995 (UserSettingsDesignSystemButtonGroup)
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import ButtonGroup from "ButtonGroup" /* 6092 */;
-import IconButton from "IconButton" /* 8105 */;
+import IconButton from "IconButton" /* 8106 */;
 import _modDef10751 from "module_10751" /* 10751 */;
 import noop from "module_19" /* 19 */;
 

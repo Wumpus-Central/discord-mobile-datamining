@@ -1,6 +1,6 @@
-// === Module 14029: badgeDetailsCtas ===
+// === Module 14034: badgeDetailsCtas ===
 
-// Module 14029 (badgeDetailsCtas)
+// Module 14034 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import util from "util" /* 1113 */;
@@ -9,9 +9,9 @@ import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import openURLDefault from "openURL" /* 5946 */;
 import QuestContent from "QuestContent" /* 6111 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import BadgeId from "BadgeId" /* 8791 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import BadgeId from "BadgeId" /* 8792 */;
 import QuestsEligibility from "QuestsEligibility" /* 9727 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;

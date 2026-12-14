@@ -81,7 +81,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "t", topCriticRatingCount: "color", tier: "category" };
+    opencritic = { topCriticRating: "t", topCriticRatingCount: "code", tier: "applicationId" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {
@@ -242,7 +242,7 @@ obj2.opencriticTopCriticImage = { width: 32, height: 32 };
 obj2.opencriticTopCriticRatingContainer = { position: "absolute", top: 0, left: 1, right: 0, bottom: 0, alignItems: "center", justifyContent: "center" };
 obj2.linkText = { textDecorationLine: "underline" };
 let closure_8 = createStyles.createStyles(obj2);
-let obj11 = { appStore: fn(8088).AppleNeutralIcon, googlePlay: fn(9462).GooglePlayNeutralIcon };
+let obj11 = { appStore: fn(8089).AppleNeutralIcon, googlePlay: fn(9462).GooglePlayNeutralIcon };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileReviews.tsx");
 

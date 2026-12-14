@@ -1,7 +1,7 @@
-// === Module 20963: FormEmojiPicker ===
+// === Module 20976: FormEmojiPicker ===
 
-// Module 20963 (FormEmojiPicker)
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11546 */;
+// Module 20976 (FormEmojiPicker)
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,17 +21,17 @@ export default function FormEmojiPicker(emoji) {
     emojiId = onChange(5190).convertSurrogateToName(emojiName, false);
     let obj = onChange(5190);
   }
-  const emojiByIdOrName = guildId(17417).useEmojiByIdOrName(guildId, emojiId);
+  const emojiByIdOrName = guildId(17422).useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
     allEmojiNamesString = tmp3(5194).getAllEmojiNamesString(emojiByIdOrName);
     const tmp3Result = tmp3(5194);
   }
   const intl = tmp3(1113).intl;
-  let obj2 = guildId(17417);
+  let obj2 = guildId(17422);
   if (null != emojiId) {
     const obj3 = { guildId, id: emojiId };
-    let tmp9 = jsx(onChange(17416), { guildId, id: emojiId });
+    let tmp9 = jsx(onChange(17421), { guildId, id: emojiId });
     let tmp8 = jsx;
   } else {
     tmp8 = jsx;

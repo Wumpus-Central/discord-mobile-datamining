@@ -1,7 +1,7 @@
-// === Module 8913: openUserProfileAvatarMediaViewer ===
+// === Module 8914: openUserProfileAvatarMediaViewer ===
 
-// Module 8913 (openUserProfileAvatarMediaViewer)
-import openMediaModal from "openMediaModal" /* 8914 */;
+// Module 8914 (openUserProfileAvatarMediaViewer)
+import openMediaModal from "openMediaModal" /* 8915 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 require = fn;

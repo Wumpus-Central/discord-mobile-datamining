@@ -1,11 +1,11 @@
-// === Module 16604: BackIconWithBadge ===
+// === Module 16607: BackIconWithBadge ===
 
-// Module 16604 (BackIconWithBadge)
+// Module 16607 (BackIconWithBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6889 */;
 import XSmallIcon from "XSmallIcon" /* 6941 */;
-import ClipView from "ClipView" /* 8842 */;
+import ClipView from "ClipView" /* 8843 */;
 import XLargeIcon from "XLargeIcon" /* 10653 */;
 import noop from "module_19" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;

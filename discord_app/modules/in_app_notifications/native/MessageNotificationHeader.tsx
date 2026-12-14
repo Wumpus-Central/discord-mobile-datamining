@@ -1,6 +1,6 @@
-// === Module 10993: MessageNotificationHeader ===
+// === Module 11000: MessageNotificationHeader ===
 
-// Module 10993 (MessageNotificationHeader)
+// Module 11000 (MessageNotificationHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;

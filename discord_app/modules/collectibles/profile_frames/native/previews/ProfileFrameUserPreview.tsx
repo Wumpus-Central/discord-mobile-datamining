@@ -2,7 +2,7 @@
 
 // Module 10468 (ProfileFrameUserPreview)
 import util from "util" /* 1113 */;
-import UserProfilePreviewDefault from "UserProfilePreview" /* 8882 */;
+import UserProfilePreviewDefault from "UserProfilePreview" /* 8883 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

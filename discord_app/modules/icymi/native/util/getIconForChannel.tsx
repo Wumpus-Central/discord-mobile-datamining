@@ -1,6 +1,6 @@
-// === Module 18974: getIconForChannel ===
+// === Module 18980: getIconForChannel ===
 
-// Module 18974 (getIconForChannel)
+// Module 18980 (getIconForChannel)
 import Constants from "Constants" /* 1071 */;
 import TextIcon from "TextIcon" /* 6805 */;
 import ImageIcon from "ImageIcon" /* 6812 */;

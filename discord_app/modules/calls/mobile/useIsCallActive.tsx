@@ -1,7 +1,7 @@
-// === Module 8493: useIsCallActive ===
+// === Module 8494: useIsCallActive ===
 
-// Module 8493 (useIsCallActive)
-import CallStore from "CallStore" /* 8034 */;
+// Module 8494 (useIsCallActive)
+import CallStore from "CallStore" /* 8035 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 
 const require = globalThis.__r;

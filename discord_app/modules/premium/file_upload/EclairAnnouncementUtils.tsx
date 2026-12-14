@@ -1,13 +1,13 @@
-// === Module 19966: EclairAnnouncementUtils ===
+// === Module 19979: EclairAnnouncementUtils ===
 
-// Module 19966 (EclairAnnouncementUtils)
+// Module 19979 (EclairAnnouncementUtils)
 import util from "util" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _modDef3017 from "module_3017" /* 3017 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 19967 */;
+import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 19980 */;
 import size from "module_2" /* 2 */;
 
 const MAX_ECLAIR_SIZE = PremiumConstants.MAX_ECLAIR_SIZE;

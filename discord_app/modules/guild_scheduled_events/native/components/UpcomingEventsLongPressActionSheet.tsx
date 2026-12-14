@@ -1,6 +1,6 @@
-// === Module 13374: UpcomingEventsLongPressActionSheet ===
+// === Module 13380: UpcomingEventsLongPressActionSheet ===
 
-// Module 13374 (UpcomingEventsLongPressActionSheet)
+// Module 13380 (UpcomingEventsLongPressActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
@@ -40,19 +40,19 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   const items2 = [closure_7(guildId(7652).BottomSheetTitleHeader, obj3), , ];
   const obj6 = { leading: null, label: null, onPress: null };
   const tmp9 = stateFromStores1(6708);
-  obj6.leading = closure_7(guildId(1188).Icon, { source: stateFromStores1(13375) });
+  obj6.leading = closure_7(guildId(1188).Icon, { source: stateFromStores1(13381) });
   const obj8 = { text: null };
   const intl2 = guildId(1113).intl;
   obj8.text = intl2.string(guildId(1113).t.e6RscS);
-  obj6.label = closure_7(guildId(8252).FormLabel, obj8);
+  obj6.label = closure_7(guildId(8253).FormLabel, obj8);
   obj6.onPress = function onPress() {
     ReadStateActionCreators.ackGuildFeature(guildId, ReadStateTypes.GUILD_EVENT);
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  items2[1] = closure_7(guildId(8252).FormRow, obj6);
+  items2[1] = closure_7(guildId(8253).FormRow, obj6);
   const obj9 = { leading: null, label: null, onPress: null };
-  const obj7 = { source: stateFromStores1(13375) };
-  obj9.leading = closure_7(guildId(1188).Icon, { source: tmp8(stateFromStores1 ? 13376 : 13377) });
+  const obj7 = { source: stateFromStores1(13381) };
+  obj9.leading = closure_7(guildId(1188).Icon, { source: tmp8(stateFromStores1 ? 13382 : 13383) });
   const intl3 = tmp2(1113).intl;
   const string = intl3.string;
   const t = tmp2(1113).t;
@@ -62,12 +62,12 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
     stringResult = string(t.ONG3Yz);
   }
   const obj11 = { children: null };
-  obj9.label = closure_7(guildId(8252).FormLabel, { text: stringResult });
+  obj9.label = closure_7(guildId(8253).FormLabel, { text: stringResult });
   obj9.onPress = function onPress() {
     const NotificationLabel = NotificationSettingsUtils.NotificationLabel;
     const result = NotificationSettingsModalActionCreatorsDefault.updateGuildNotificationSettings(guildId, { mute_scheduled_events: !stateFromStores1 }, NotificationLabel.mutedEvents(!stateFromStores1));
   };
-  items2[2] = closure_7(guildId(8252).FormRow, obj9);
+  items2[2] = closure_7(guildId(8253).FormRow, obj9);
   obj11.children = items2;
   return closure_8(guildId(7709).ActionSheet, obj11);
 };

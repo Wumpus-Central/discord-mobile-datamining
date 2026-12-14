@@ -1,14 +1,14 @@
-// === Module 8851: ProfileFrameSamplePreview ===
+// === Module 8852: ProfileFrameSamplePreview ===
 
-// Module 8851 (ProfileFrameSamplePreview)
+// Module 8852 (ProfileFrameSamplePreview)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5753 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import _modDef6925 from "module_6925" /* 6925 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8852 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8853 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8858 */;
-import _modDef8866 from "module_8866" /* 8866 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8853 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8854 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8859 */;
+import _modDef8867 from "module_8867" /* 8867 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ const UserProfileThemeTypes = fn(7719).UserProfileThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5244);
-let obj2 = { profileFrameContainer: { flex: 1 }, profileContainer: { flex: 1, overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.xs }, sampleProfile: { width: "100%", aspectRatio: fn(8828).SAMPLE_PROFILE_ASPECT_RATIO } };
+let obj2 = { profileFrameContainer: { flex: 1 }, profileContainer: { flex: 1, overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.xs }, sampleProfile: { width: "100%", aspectRatio: fn(8829).SAMPLE_PROFILE_ASPECT_RATIO } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/previews/ProfileFrameSamplePreview.tsx");
@@ -73,7 +73,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   const obj8 = { style: { position: "absolute", top: overflowTop, bottom: overflowBottom, right: 0, width: overflowHorizontal, backgroundColor: "black" } };
   const obj9 = { style: { position: "absolute", top: overflowTop - xs, left: overflowHorizontal - xs, width: 2 * xs, height: 2 * xs, borderRadius: xs, backgroundColor: "black" } };
   tmp13 = _modDef6925;
-  obj18.uri = _modDef8866;
+  obj18.uri = _modDef8867;
   obj17.source = obj18;
   obj17.style = tmp.sampleProfile;
   obj16.children = timestampProducer(FastImageDefault, obj17);

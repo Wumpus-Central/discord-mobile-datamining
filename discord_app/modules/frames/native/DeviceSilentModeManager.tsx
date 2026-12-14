@@ -1,8 +1,8 @@
-// === Module 20362: DeviceSilentModeManager ===
+// === Module 20375: DeviceSilentModeManager ===
 
-// Module 20362 (DeviceSilentModeManager)
+// Module 20375 (DeviceSilentModeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import NativeDeviceSilentModeModuleDefault from "NativeDeviceSilentModeModule" /* 20363 */;
+import NativeDeviceSilentModeModuleDefault from "NativeDeviceSilentModeModule" /* 20376 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 

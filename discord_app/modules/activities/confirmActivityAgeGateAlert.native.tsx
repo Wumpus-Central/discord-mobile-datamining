@@ -1,12 +1,12 @@
-// === Module 12292: confirmActivityAgeGateAlert ===
+// === Module 12294: confirmActivityAgeGateAlert ===
 
-// Module 12292 (confirmActivityAgeGateAlert)
+// Module 12294 (confirmActivityAgeGateAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ActivityAnnouncementDefault from "ActivityAnnouncement" /* 12293 */;
+import ActivityAnnouncementDefault from "ActivityAnnouncement" /* 12295 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

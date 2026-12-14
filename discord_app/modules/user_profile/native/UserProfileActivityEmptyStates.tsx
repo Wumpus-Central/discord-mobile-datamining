@@ -1,6 +1,6 @@
-// === Module 15931: UserProfileActivityEmptyStates ===
+// === Module 15934: UserProfileActivityEmptyStates ===
 
-// Module 15931 (UserProfileActivityEmptyStates)
+// Module 15934 (UserProfileActivityEmptyStates)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

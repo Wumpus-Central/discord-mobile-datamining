@@ -1,6 +1,6 @@
-// === Module 17207: openOrbsArcadeRewardsCollectedModal ===
+// === Module 17212: openOrbsArcadeRewardsCollectedModal ===
 
-// Module 17207 (openOrbsArcadeRewardsCollectedModal)
+// Module 17212 (openOrbsArcadeRewardsCollectedModal)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

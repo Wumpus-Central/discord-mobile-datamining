@@ -1,6 +1,6 @@
-// === Module 14002: PremiumGiftPurchaseSuccess ===
+// === Module 14007: PremiumGiftPurchaseSuccess ===
 
-// Module 14002 (PremiumGiftPurchaseSuccess)
+// Module 14007 (PremiumGiftPurchaseSuccess)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5990 */;

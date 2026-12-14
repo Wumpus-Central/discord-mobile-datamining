@@ -1,8 +1,8 @@
-// === Module 20504: ParentalConsentManager ===
+// === Module 20517: ParentalConsentManager ===
 
-// Module 20504 (ParentalConsentManager)
+// Module 20517 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8226 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8227 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
@@ -13,20 +13,20 @@ class ParentalConsentManager extends tmp2 {
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.actions = {
       CONNECTION_OPEN_SUPPLEMENTAL() {
-            const result = applyArgumentsResult(20505).isAppStoreConsentReinstatementEnabledForSession();
-            const obj = applyArgumentsResult(20505);
-            const result1 = applyArgumentsResult(8226).beginAppStoreAgeSignalReport(result);
-            const obj2 = applyArgumentsResult(8226);
-            const result2 = applyArgumentsResult(20505).beginAppStoreConsentReinstatement();
+            const result = applyArgumentsResult(20518).isAppStoreConsentReinstatementEnabledForSession();
+            const obj = applyArgumentsResult(20518);
+            const result1 = applyArgumentsResult(8227).beginAppStoreAgeSignalReport(result);
+            const obj2 = applyArgumentsResult(8227);
+            const result2 = applyArgumentsResult(20518).beginAppStoreConsentReinstatement();
           },
       POST_CONNECTION_OPEN() {
-            return applyArgumentsResult(8226).startPendingAppStoreAgeSignalReport();
+            return applyArgumentsResult(8227).startPendingAppStoreAgeSignalReport();
           },
       APP_STATE_UPDATE(arg0) {
             return applyArgumentsResult.handleAppStateUpdate(arg0);
           },
       LOGOUT() {
-            return applyArgumentsResult(20505).cancelAppStoreConsentReinstatement();
+            return applyArgumentsResult(20518).cancelAppStoreConsentReinstatement();
           }
     };
     return applyArgumentsResult;

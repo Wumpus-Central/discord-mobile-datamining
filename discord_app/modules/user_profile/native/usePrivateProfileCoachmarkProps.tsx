@@ -1,9 +1,9 @@
-// === Module 18745: usePrivateProfileCoachmarkProps ===
+// === Module 18751: usePrivateProfileCoachmarkProps ===
 
-// Module 18745 (usePrivateProfileCoachmarkProps)
+// Module 18751 (usePrivateProfileCoachmarkProps)
 import util from "util" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
-import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18746 */;
+import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18752 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

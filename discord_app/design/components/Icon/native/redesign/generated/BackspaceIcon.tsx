@@ -1,9 +1,9 @@
-// === Module 11191: BackspaceIcon ===
+// === Module 11198: BackspaceIcon ===
 
-// Module 11191 (BackspaceIcon)
+// Module 11198 (BackspaceIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod11192 from "module_11192" /* 11192 */;
+import _mod11199 from "module_11199" /* 11199 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BackspaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11192, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11199, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,15 +1,15 @@
-// === Module 16655: usePremiumTryItOutPresetShuffle ===
+// === Module 16658: usePremiumTryItOutPresetShuffle ===
 
-// Module 16655 (usePremiumTryItOutPresetShuffle)
+// Module 16658 (usePremiumTryItOutPresetShuffle)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import shared from "shared" /* 5251 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8723 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16571 */;
-import TryItOutPresets from "TryItOutPresets" /* 16656 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8724 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16574 */;
+import TryItOutPresets from "TryItOutPresets" /* 16659 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -26,7 +26,7 @@ export default function usePremiumTryItOutPresetShuffle() {
     const obj2 = { banner: null, themeColors: null, displayNameStyles: null, lastPreset: null };
     const obj3 = UserProfileActionCreators;
     const obj5 = ProfilePendingImageUtils;
-    obj2.banner = obj5.createPendingImage({ assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "globalThis" });
+    obj2.banner = obj5.createPendingImage({ assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getId" });
     const themeColors = tryItOutPresetConfig.themeColors;
     obj2.themeColors = isThemeLightResult ? themeColors.light : themeColors.dark;
     obj2.displayNameStyles = tryItOutPresetConfig.displayNameStyles;

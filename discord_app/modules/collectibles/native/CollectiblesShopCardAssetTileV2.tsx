@@ -7,13 +7,13 @@ import ColorUtils from "ColorUtils" /* 5241 */;
 import useToken from "useToken" /* 5753 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import LockIcon from "LockIcon" /* 6820 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8823 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8827 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8829 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8839 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8851 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8867 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8824 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 8828 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8830 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8840 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8852 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8868 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9535 */;
 import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9536 */;
 import _modDef9541 from "module_9541" /* 9541 */;
@@ -62,7 +62,7 @@ function ProductPreviewInner(arg0) {
   ({ product, cardWidth } = arg0);
   ({ disableBundleStaticBackground, muteBundleStaticBackground } = arg0);
   const tmp = closure_10();
-  const shopProductItems = cardWidth(8727).useShopProductItems(product);
+  const shopProductItems = cardWidth(8728).useShopProductItems(product);
   items = [cardWidth];
   ({ firstProfileEffect, firstAvatarDecoration, firstNameplate } = shopProductItems);
   const memo = noop.useMemo(() => {
@@ -114,7 +114,7 @@ function ProductPreviewInner(arg0) {
       }
     }
   }
-  const obj = cardWidth(8727);
+  const obj = cardWidth(8728);
 }
 function AssetTileInternal(solidBackground) {
   let flag = solidBackground.solidBackground;

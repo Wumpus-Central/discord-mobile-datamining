@@ -1,9 +1,9 @@
-// === Module 14197: BoostTier3Icon ===
+// === Module 14202: BoostTier3Icon ===
 
-// Module 14197 (BoostTier3Icon)
+// Module 14202 (BoostTier3Icon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod14198 from "module_14198" /* 14198 */;
+import _mod14203 from "module_14203" /* 14203 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BoostTier3Icon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14198, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14203, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,11 +1,11 @@
-// === Module 12940: TraitOptionList ===
+// === Module 12942: TraitOptionList ===
 
-// Module 12940 (TraitOptionList)
+// Module 12942 (TraitOptionList)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
-import TraitOptionItem from "TraitOptionItem" /* 12941 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
+import TraitOptionItem from "TraitOptionItem" /* 12943 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -89,8 +89,8 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(12685)(options(12915));
-  const tmp4 = options(12685);
+  closure_7 = options(12687)(options(12917));
+  const tmp4 = options(12687);
   const isScreenReaderEnabled = size(5745).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
@@ -99,7 +99,7 @@ export default function TraitOptionList(size) {
   const tmp8 = options(6719)(bound);
   let obj2 = size(5745);
   [tmp10, c13] = disabled(noop.useState(options(1500)().width), 2);
-  const width = size(12941).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(12943).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -237,7 +237,7 @@ export default function TraitOptionList(size) {
     size = traitOption;
     closure_1 = index;
     const obj = { size, traitOption, accessibilityLabel: null, isSelected: null, showSelectedBorder: null, hideCornerFlag: null, disabled: null, onPress: null };
-    const tmp2 = options(12941);
+    const tmp2 = options(12943);
     obj.accessibilityLabel = size(6541).getAssetAccessibilityLabel(traitOption, { skipRarity: skipDescription, skipDescription });
     obj.isSelected = traitOption.optionId === closure_2;
     let tmp5 = isScreenReaderEnabled;

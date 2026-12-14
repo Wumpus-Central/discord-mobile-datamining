@@ -1,6 +1,6 @@
-// === Module 18510: ConjureNumberBadge ===
+// === Module 18516: ConjureNumberBadge ===
 
-// Module 18510 (ConjureNumberBadge)
+// Module 18516 (ConjureNumberBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;

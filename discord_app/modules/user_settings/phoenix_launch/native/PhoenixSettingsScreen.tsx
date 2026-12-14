@@ -1,11 +1,11 @@
-// === Module 17957: PhoenixSettingsScreen ===
+// === Module 17963: PhoenixSettingsScreen ===
 
-// Module 17957 (PhoenixSettingsScreen)
+// Module 17963 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import switchToPhoenix from "switchToPhoenix" /* 17958 */;
+import switchToPhoenix from "switchToPhoenix" /* 17964 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -42,8 +42,8 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(17951).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
-  let obj2 = bottom(17951);
+  const requiresNitro = bottom(17957).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
+  let obj2 = bottom(17957);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2));
   let obj3 = require("initialize");
@@ -63,7 +63,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           v2(false);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -153,7 +153,7 @@ export default function PhoenixSettingsScreen() {
     } else {
       obj8 = { variant: "primary", icon: null, text: null, loading: null, onPress: null };
       const obj9 = { size: "sm", color: tmp2(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      obj8.icon = closure_10(tmp5(14658).FireIcon, obj9);
+      obj8.icon = closure_10(tmp5(14663).FireIcon, obj9);
       const intl5 = tmp5(1113).intl;
       obj8.text = intl5.string(tmp2(4861).vVxb4Y);
       obj8.loading = tmp10;
@@ -165,7 +165,7 @@ export default function PhoenixSettingsScreen() {
     obj6.title = string(tmp2Result.y9iUhJ);
     const intl2 = tmp5(1113).intl;
     obj6.body = intl2.string(tmp2(4861)["4AA4MK"]);
-    const obj10 = { variant: "expressive", icon: tmp2(8617), text: null, onPress: null };
+    const obj10 = { variant: "expressive", icon: tmp2(8618), text: null, onPress: null };
     const intl3 = tmp5(1113).intl;
     obj10.text = intl3.string(tmp2(4861).SdwcaZ);
     obj10.onPress = openNitroUpgrade;

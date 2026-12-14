@@ -1,6 +1,6 @@
-// === Module 18270: typing ===
+// === Module 18276: typing ===
 
-// Module 18270 (typing)
+// Module 18276 (typing)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/remote_auth/typing.tsx");

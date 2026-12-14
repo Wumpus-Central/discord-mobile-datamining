@@ -1,6 +1,6 @@
-// === Module 16084: WindowsMediaFoundationGpuEncode ===
+// === Module 16087: WindowsMediaFoundationGpuEncode ===
 
-// Module 16084 (WindowsMediaFoundationGpuEncode)
+// Module 16087 (WindowsMediaFoundationGpuEncode)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

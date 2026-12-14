@@ -1,12 +1,12 @@
-// === Module 18380: HappeningNowAvatarStack ===
+// === Module 18386: HappeningNowAvatarStack ===
 
-// Module 18380 (HappeningNowAvatarStack)
+// Module 18386 (HappeningNowAvatarStack)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import ClipView from "ClipView" /* 8842 */;
+import ClipView from "ClipView" /* 8843 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
@@ -16,7 +16,7 @@ const ClipViewDefault = ClipView;
 
 require = fn;
 const View = fn(17).View;
-const CHANNEL_SPRING_CONFIG = fn(15553).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15556).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { damping: 17, stiffness: 320, mass: 0.5 };
@@ -247,7 +247,7 @@ export function HappeningNowAvatarStack(userLimit) {
       const items14 = [tmp3.ellipsisWrapper, animatedStyle];
       obj10.style = items14;
       const obj11 = { style: tmp3.ellipsisBorder };
-      obj10.children = tmp31(tmp6(18381).TypingIndicator, obj11);
+      obj10.children = tmp31(tmp6(18387).TypingIndicator, obj11);
       tmp31Result2 = tmp31(tmp30(1659).View, obj10);
     }
     items13[1] = tmp31Result2;

@@ -1,6 +1,6 @@
-// === Module 13894: useConjureChannelProject ===
+// === Module 13900: useConjureChannelProject ===
 
-// Module 13894 (useConjureChannelProject)
+// Module 13900 (useConjureChannelProject)
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

@@ -1,6 +1,6 @@
-// === Module 15207: ConjureSocketHeartbeat ===
+// === Module 15210: ConjureSocketHeartbeat ===
 
-// Module 15207 (ConjureSocketHeartbeat)
+// Module 15210 (ConjureSocketHeartbeat)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureSocketHeartbeat.tsx");

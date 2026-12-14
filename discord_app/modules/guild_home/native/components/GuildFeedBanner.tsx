@@ -1,14 +1,14 @@
-// === Module 19040: GuildFeedBanner ===
+// === Module 19046: GuildFeedBanner ===
 
-// Module 19040 (GuildFeedBanner)
+// Module 19046 (GuildFeedBanner)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import timingPresets from "timingPresets" /* 6696 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15458 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15461 */;
 import noop from "module_19" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15457 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15460 */;
 import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
@@ -136,7 +136,7 @@ function GuildFeedBanner(guild) {
                   const obj2 = { text: null, icon: null };
                   const intl = _undefined(1113).intl;
                   obj2.text = intl.string(_undefined(1113).t.O8lDI2);
-                  obj2.icon = _undefined(11807).ExperimentalWebIcon;
+                  obj2.icon = _undefined(11814).ExperimentalWebIcon;
                   sharedValue(5953).open("DISCOVERABLE_GUILD_HEADER_PUBLIC_INFO", obj2);
                 },
           children: null
@@ -180,16 +180,16 @@ function GuildFeedBanner(guild) {
     return closure_10(View, obj3);
   } else {
     if (tmp2Result4.isThemeDark(tmp10)) {
-      let tmp8Result2 = tmp8(19043);
+      let tmp8Result2 = tmp8(19049);
     } else {
-      tmp8Result2 = tmp8(19044);
+      tmp8Result2 = tmp8(19050);
     }
     tmp2Result4 = tmp2(5251);
   }
-  tmp15 = sharedValue(19042)();
+  tmp15 = sharedValue(19048)();
 }
 const View = fn(17).View;
-const GuildFeedConstants = fn(19041);
+const GuildFeedConstants = fn(19047);
 ({ GUILD_FEED_MIN_BANNER_HEIGHT: metroImportDefault, GUILD_FEED_CARD_MARGIN_HORIZONTAL } = GuildFeedConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);

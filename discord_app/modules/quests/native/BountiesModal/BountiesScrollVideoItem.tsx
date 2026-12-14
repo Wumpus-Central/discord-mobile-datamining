@@ -1,10 +1,10 @@
-// === Module 17110: BountiesScrollVideoItem ===
+// === Module 17115: BountiesScrollVideoItem ===
 
-// Module 17110 (BountiesScrollVideoItem)
+// Module 17115 (BountiesScrollVideoItem)
 import QuestContent from "QuestContent" /* 6111 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14609 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17111 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14614 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -124,7 +124,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {
@@ -310,7 +310,7 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(14609).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(14614).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
     adCreativeType: bounty(6113).AdCreativeType.BOUNTY,
     questContent: bounty(6111).QuestContent.VIDEO_MODAL_MOBILE,

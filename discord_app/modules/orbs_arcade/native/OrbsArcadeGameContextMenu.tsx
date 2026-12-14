@@ -1,10 +1,10 @@
-// === Module 17227: OrbsArcadeGameContextMenu ===
+// === Module 17232: OrbsArcadeGameContextMenu ===
 
-// Module 17227 (OrbsArcadeGameContextMenu)
+// Module 17232 (OrbsArcadeGameContextMenu)
 import util from "util" /* 1113 */;
 import CircleQuestionIcon from "CircleQuestionIcon" /* 10465 */;
-import RefreshIcon from "RefreshIcon" /* 13927 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17192 */;
+import RefreshIcon from "RefreshIcon" /* 13932 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17197 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -55,9 +55,9 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17195).trackOrbsArcadeCtaClicked(id, game(17195).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17195).OrbsArcadeCtaLocation.GAME_TILE, surface);
-      const obj = game(17195);
-      const result1 = game(17196).openOrbsArcadeInfoSheet(id.id, surface);
+      const result = game(17200).trackOrbsArcadeCtaClicked(id, game(17200).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17200).OrbsArcadeCtaLocation.GAME_TILE, surface);
+      const obj = game(17200);
+      const result1 = game(17201).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;
@@ -103,7 +103,7 @@ export default function OrbsArcadeGameContextMenu(game) {
       obj.accessibilityLabel = intl.string(game(1113).t.reWgFH);
       const intl2 = game(1113).intl;
       obj.accessibilityHint = intl2.string(game(1113).t.hd0b7t);
-      return jsx(game(8105).IconButton, { ref: ref.ref });
+      return jsx(game(8106).IconButton, { ref: ref.ref });
     }
   });
 };

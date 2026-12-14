@@ -1,13 +1,13 @@
-// === Module 11150: PremiumFeatureUpsell ===
+// === Module 11157: PremiumFeatureUpsell ===
 
-// Module 11150 (PremiumFeatureUpsell)
+// Module 11157 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
 import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10031 */;
 import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
 import noop from "module_19" /* 19 */;

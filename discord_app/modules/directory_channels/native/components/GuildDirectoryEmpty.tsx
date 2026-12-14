@@ -1,9 +1,9 @@
-// === Module 13834: GuildDirectoryEmpty ===
+// === Module 13840: GuildDirectoryEmpty ===
 
-// Module 13834 (GuildDirectoryEmpty)
+// Module 13840 (GuildDirectoryEmpty)
 import nativeDefault from "native" /* 575 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13291 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13297 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 
@@ -32,13 +32,13 @@ export default function GuildDirectoryEmpty(guild) {
   const obj = guild(504);
   const obj3 = { contentContainerStyle: null, children: null };
   const items1 = [tmp.container, ];
-  const obj2 = guild(13290);
+  const obj2 = guild(13296);
   items1[1] = { paddingBottom: channel(1634)().bottom + 16 };
   obj3.contentContainerStyle = items1;
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
   const obj5 = { source: null, style: null };
   const obj4 = { paddingBottom: channel(1634)().bottom + 16 };
-  obj5.source = channel(13835);
+  obj5.source = channel(13841);
   obj5.style = tmp.header;
   const items2 = [closure_6(channel(5958), obj5), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", children: null };
@@ -56,12 +56,12 @@ export default function GuildDirectoryEmpty(guild) {
       onPress() {
           return GuildDirectoryAddModalActionCreatorsDefault.open({ directoryGuildName: guild.name, directoryGuildId: guild.id, directoryChannelId: channel.id });
         },
-      iconSource: tmp2(13836),
+      iconSource: tmp2(13842),
       title: null
     };
     const intl3 = tmp4(1113).intl;
     obj9.title = intl3.string(tmp4(1113).t.hyK15i);
-    tmp8Result = closure_6(tmp4(8252).FormCTA, obj9);
+    tmp8Result = closure_6(tmp4(8253).FormCTA, obj9);
   }
   items2[3] = tmp8Result;
   const obj10 = {
@@ -69,12 +69,12 @@ export default function GuildDirectoryEmpty(guild) {
     onPress() {
       return instant_invite_InstantInviteUtils.handleOpenInviteActionsheet(guild, channel.id, closure_2, constants.HUB_EMPTY_STATE);
     },
-    iconSource: channel(13837),
+    iconSource: channel(13843),
     title: null
   };
   const intl4 = tmp4(1113).intl;
   obj10.title = intl4.string(guild(1113).t.L4bwJ9);
-  items2[4] = closure_6(guild(8252).FormCTA, obj10);
+  items2[4] = closure_6(guild(8253).FormCTA, obj10);
   obj3.children = items2;
   return closure_7(ScrollView, obj3);
 };

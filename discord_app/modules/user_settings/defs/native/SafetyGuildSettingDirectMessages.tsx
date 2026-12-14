@@ -1,20 +1,20 @@
-// === Module 18150: SafetyGuildSettingDirectMessages ===
+// === Module 18156: SafetyGuildSettingDirectMessages ===
 
-// Module 18150 (SafetyGuildSettingDirectMessages)
+// Module 18156 (SafetyGuildSettingDirectMessages)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16885 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18145 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18151 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16888 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18151 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18157 */;
 import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18142);
+const UserSettingsSafetySelectedGuildStore = fn(18148);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(11883).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(11882);
+let closure_6 = fn(11885).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(11884);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const allowFriendsFromMutualGuildsOnly = useAllowFriendsFromMutualGuildsOnly.useAllowFriendsFromMutualGuildsOnly();
@@ -52,7 +52,7 @@ const toggle = SettingBuilders.createToggle({
       return stringResult;
     }
   },
-  parent: fn(8485).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8486).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue() {
     const selectedGuildId = hasOwnProperty().selectedGuildId;
     const RestrictedGuildIds = UserSettings.RestrictedGuildIds;

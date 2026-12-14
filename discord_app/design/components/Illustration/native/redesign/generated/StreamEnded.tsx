@@ -1,6 +1,6 @@
-// === Module 20209: StreamEnded ===
+// === Module 20222: StreamEnded ===
 
-// Module 20209 (StreamEnded)
+// Module 20222 (StreamEnded)
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import _mod9244 from "module_9244" /* 9244 */;
@@ -16,10 +16,10 @@ const result = size.fileFinishedImporting("design/components/Illustration/native
 export function getStreamEndedSource(theme) {
   return _mod9244.getIllustrationSource(theme, {
     dark() {
-      return require("module_20210");
+      return require("module_20223");
     },
     darker() {
-      return require("module_20211");
+      return require("module_20224");
     }
   });
 }
@@ -27,10 +27,10 @@ export function useStreamEndedSource() {
   const obj = shared;
   return _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20210");
+      return require("module_20223");
     },
     darker() {
-      return require("module_20211");
+      return require("module_20224");
     }
   });
 }
@@ -38,19 +38,19 @@ export function StreamEnded(arg0) {
   const obj = shared;
   const illustrationSource = _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20210");
+      return require("module_20223");
     },
     darker() {
-      return require("module_20211");
+      return require("module_20224");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_20210");
+      return require("module_20223");
     },
     darker() {
-      return require("module_20211");
+      return require("module_20224");
     }
   };
   const merged = Object.assign(arg0);

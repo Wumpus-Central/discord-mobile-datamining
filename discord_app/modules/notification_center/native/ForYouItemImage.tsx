@@ -1,10 +1,10 @@
-// === Module 18901: ForYouItemImage ===
+// === Module 18907: ForYouItemImage ===
 
-// Module 18901 (ForYouItemImage)
+// Module 18907 (ForYouItemImage)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Pressables from "Pressables" /* 6866 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8892 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8893 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -12,7 +12,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 const View = fn(17).View;
 const getGuildAcronym = fn(5111).getGuildAcronym;
-const Constants = fn(18902);
+const Constants = fn(18908);
 ({ FRIEND_BACKGROUND, MESSAGE_BACKGROUND, PROFILE_BACKGROUND } = Constants);
 const jsx = fn(21).jsx;
 let createStyles = fn(5244);

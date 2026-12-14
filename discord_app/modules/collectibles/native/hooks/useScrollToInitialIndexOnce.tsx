@@ -1,6 +1,6 @@
-// === Module 18076: useScrollToInitialIndexOnce ===
+// === Module 18082: useScrollToInitialIndexOnce ===
 
-// Module 18076 (useScrollToInitialIndexOnce)
+// Module 18082 (useScrollToInitialIndexOnce)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

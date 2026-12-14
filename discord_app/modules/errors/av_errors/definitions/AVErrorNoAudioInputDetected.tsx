@@ -1,8 +1,8 @@
-// === Module 21038: AVErrorNoAudioInputDetected ===
+// === Module 21051: AVErrorNoAudioInputDetected ===
 
-// Module 21038 (AVErrorNoAudioInputDetected)
+// Module 21051 (AVErrorNoAudioInputDetected)
 import AVError from "AVError" /* 5648 */;
-import AVErrorContext from "AVErrorContext" /* 21039 */;
+import AVErrorContext from "AVErrorContext" /* 21052 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;

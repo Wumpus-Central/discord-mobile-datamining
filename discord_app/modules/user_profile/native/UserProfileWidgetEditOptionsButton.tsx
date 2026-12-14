@@ -1,7 +1,7 @@
-// === Module 15007: UserProfileWidgetEditOptionsButton ===
+// === Module 15010: UserProfileWidgetEditOptionsButton ===
 
-// Module 15007 (UserProfileWidgetEditOptionsButton)
-import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15008 */;
+// Module 15010 (UserProfileWidgetEditOptionsButton)
+import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15011 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -18,5 +18,5 @@ export default function UserProfileWidgetEditOptionsButton(widget) {
   obj.onPress = function onPress() {
     return openUserProfileWidgetEditOptionsActionSheetDefault({ widget, returnFocusRef: ref });
   };
-  return jsx(widget(8105).IconButton, { ref, size: "sm", variant: "secondary", icon: jsx(widget(7913).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null });
+  return jsx(widget(8106).IconButton, { ref, size: "sm", variant: "secondary", icon: jsx(widget(7913).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }), accessibilityLabel: null, onPress: null });
 };

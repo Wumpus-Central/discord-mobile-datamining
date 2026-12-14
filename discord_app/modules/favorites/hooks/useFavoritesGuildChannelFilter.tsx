@@ -1,6 +1,6 @@
-// === Module 13874: useFavoritesGuildChannelFilter ===
+// === Module 13880: useFavoritesGuildChannelFilter ===
 
-// Module 13874 (useFavoritesGuildChannelFilter)
+// Module 13880 (useFavoritesGuildChannelFilter)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import sortByMatchScore from "sortByMatchScore" /* 9031 */;

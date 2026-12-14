@@ -1,11 +1,11 @@
-// === Module 19160: ConjureFileThumbnail ===
+// === Module 19166: ConjureFileThumbnail ===
 
-// Module 19160 (ConjureFileThumbnail)
+// Module 19166 (ConjureFileThumbnail)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import FileIcon from "FileIcon" /* 10977 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19121 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19161 */;
+import FileIcon from "FileIcon" /* 10984 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19127 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19167 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

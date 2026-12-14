@@ -1,10 +1,10 @@
-// === Module 11896: useUserProfileMutuals ===
+// === Module 11898: useUserProfileMutuals ===
 
-// Module 11896 (useUserProfileMutuals)
+// Module 11898 (useUserProfileMutuals)
 import apply from "apply" /* 12 */;
 import usePrevValueDefault from "usePrevValue" /* 9292 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 

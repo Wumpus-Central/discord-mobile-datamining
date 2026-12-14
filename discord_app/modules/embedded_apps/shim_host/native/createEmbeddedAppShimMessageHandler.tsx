@@ -1,7 +1,7 @@
-// === Module 14346: createEmbeddedAppShimMessageHandler ===
+// === Module 14351: createEmbeddedAppShimMessageHandler ===
 
-// Module 14346 (createEmbeddedAppShimMessageHandler)
-import bridgeProtocol from "bridgeProtocol" /* 14348 */;
+// Module 14351 (createEmbeddedAppShimMessageHandler)
+import bridgeProtocol from "bridgeProtocol" /* 14353 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/embedded_apps/shim_host/native/createEmbeddedAppShimMessageHandler.tsx");

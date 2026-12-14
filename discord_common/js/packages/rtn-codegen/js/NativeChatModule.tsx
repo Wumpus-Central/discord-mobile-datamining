@@ -1,6 +1,6 @@
-// === Module 8680: NativeChatModule ===
+// === Module 8681: NativeChatModule ===
 
-// Module 8680 (NativeChatModule)
+// Module 8681 (NativeChatModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 
