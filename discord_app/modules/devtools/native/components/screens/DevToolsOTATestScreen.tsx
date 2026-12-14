@@ -113,7 +113,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/devtools/native/components/screens/DevToolsOTATestScreen.tsx");
 
 export default function DevToolsOTATestScreen() {
-  closure_6 = async function _verifyFiles() {
+  closure_7 = async function _verifyFiles() {
     if (c3 === 2) {
       c3 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -124,7 +124,7 @@ export default function DevToolsOTATestScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -140,10 +140,10 @@ export default function DevToolsOTATestScreen() {
           } else {
             closure_0 = tmp2;
             closure_128_0 = undefined;
-            noop(true);
+            timestampProducer(true);
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(11016).verifyOtaFiles(), done: false };
+            const obj5 = { value: tmp5(11023).verifyOtaFiles(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -155,12 +155,12 @@ export default function DevToolsOTATestScreen() {
           return obj;
         } else {
           closure_128_0 = value;
-          closure_129_5(false);
+          closure_129_6(false);
           const obj7 = { default: OtaVerificationActionSheet };
           const obj8 = { result: closure_128_0 };
           tmp5(5671).openLazy(Promise.resolve(obj7), "OtaVerificationActionSheet", obj8);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c3 = tmp;
@@ -173,29 +173,94 @@ export default function DevToolsOTATestScreen() {
   [tmp5, dependencyMap] = noop.useState(null);
   const tmp4 = _slicedToArray(noop.useState(null), 2);
   [tmp7, asyncGeneratorStep] = noop.useState(null);
-  const tmp8 = _slicedToArray(noop.useState(""), 2);
-  _slicedToArray = tmp8[1];
   const tmp6 = _slicedToArray(noop.useState(null), 2);
-  [tmp10, noop] = noop.useState(false);
+  [tmp9, _slicedToArray] = noop.useState("");
+  const tmp8 = _slicedToArray(noop.useState(""), 2);
+  [tmp11, noop] = noop.useState(null);
+  const tmp10 = _slicedToArray(noop.useState(null), 2);
+  [tmp13, closure_6] = noop.useState(false);
   const effect = noop.useEffect(() => {
-    const otaRootPath = BundleUpdaterDefault.getOtaRootPath();
+    closure_0 = async function _loadLastCheck() {
+      if (c3 === 2) {
+        c3 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp4 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c3 = 2;
+          if (0 === c2) {
+            if (arg0 === 1) {
+              c3 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 3;
+              const obj4 = { value, done: true };
+              return obj4;
+            } else {
+              closure_1 = tmp5;
+              closure_0 = tmp2;
+              let metrics;
+              c2 = 1;
+              c3 = 1;
+              const obj5 = { value: closure_2_1(11023).getInitialOtaUpdateChecked(), done: false };
+              return obj5;
+            }
+          } else if (arg0 === 1) {
+            c3 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            metrics = value.metrics;
+            closure_1_5(closure_2_1(17861)(metrics));
+            c3 = 3;
+            return { value: "JSON", done: "JSON" };
+          }
+        } catch (tmp15) {
+          c3 = tmp;
+          throw tmp15;
+        }
+      }
+    };
+    const otaRootPath = closure_1(11023).getOtaRootPath();
     otaRootPath.then(closure_1);
-    const manifestInfo = BundleUpdaterDefault.getManifestInfo();
-    manifestInfo.then(dependencyMap);
-    const buildOverrideCookieContents = BundleUpdaterDefault.getBuildOverrideCookieContents();
-    buildOverrideCookieContents.then(asyncGeneratorStep);
-    const otaStatus = BundleUpdaterDefault.getOtaStatus();
+    let obj = closure_1(11023);
+    const manifestInfo = closure_1(11023).getManifestInfo();
+    manifestInfo.then(closure_2);
+    const obj2 = closure_1(11023);
+    const buildOverrideCookieContents = closure_1(11023).getBuildOverrideCookieContents();
+    buildOverrideCookieContents.then(closure_3);
+    let obj3 = closure_1(11023);
+    const otaStatus = closure_1(11023).getOtaStatus();
     otaStatus.then(closure_4);
+    (function loadLastCheck() {
+      const self = this;
+      const apply = closure_0.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    })();
   }, []);
   let obj = { style: tmp.wrap, contentContainerStyle: tmp.contentContainer, children: null };
-  let obj2 = { title: "OTA Status", hasIcons: true, children: null };
-  const tmp13 = closure_6;
-  const tmp9 = _slicedToArray(noop.useState(false), 2);
+  const tmp12 = _slicedToArray(noop.useState(false), 2);
   items = [
     closure_8(subLabel(6857).TableRow, {
       label: "Status",
-      subLabel: tmp8[0],
-      icon: closure_8(subLabel(17758).WrenchIcon, {}),
+      subLabel: tmp9,
+      icon: closure_8(subLabel(17763).WrenchIcon, {}),
     }),
     closure_8(subLabel(6857).TableRow, {
       label: "Root Path (tap to copy)",
@@ -205,8 +270,20 @@ export default function DevToolsOTATestScreen() {
       },
     }),
   ];
-  obj2.children = items;
-  const items1 = [closure_9(subLabel(6948).TableRowGroup, obj2), , ,];
+  let tmp15Result = null;
+  if (null != tmp11) {
+    let obj4 = { label: null, subLabel: null };
+    const intl = tmp18(1113).intl;
+    obj4.label = intl.string(tmp18(1113).t["eeyL+q"]);
+    obj4.subLabel = tmp11;
+    tmp15Result = closure_8(tmp18(6857).TableRow, obj4);
+  }
+  items[2] = tmp15Result;
+  const items1 = [
+    closure_9(subLabel(6948).TableRowGroup, { title: "OTA Status", hasIcons: true, children: items }),
+    ,
+    ,
+  ];
   let str;
   if (tmp5 != null) {
     str = tmp5.source;
@@ -214,8 +291,8 @@ export default function DevToolsOTATestScreen() {
   if (str == null) {
     str = "Unknown";
   }
-  let obj3 = { label: "Status", subLabel: tmp8[0], icon: closure_8(subLabel(17758).WrenchIcon, {}) };
-  let obj4 = {
+  let obj2 = { label: "Status", subLabel: tmp9, icon: closure_8(subLabel(17763).WrenchIcon, {}) };
+  let obj3 = {
     label: "Root Path (tap to copy)",
     subLabel,
     onPress: function copyRootPath() {
@@ -226,10 +303,10 @@ export default function DevToolsOTATestScreen() {
     closure_8(subLabel(6857).TableRow, {
       label: "Manifest Source",
       subLabel: str,
-      icon: closure_8(subLabel(17758).WrenchIcon, {}),
+      icon: closure_8(subLabel(17763).WrenchIcon, {}),
     }),
   ];
-  const obj6 = { icon: closure_8(subLabel(14713).PaperIcon, {}), label: null };
+  const obj6 = { icon: closure_8(subLabel(14718).PaperIcon, {}), label: null };
   let str2 = "{}";
   if (null != tmp5) {
     let metadata = tmp5.metadata;
@@ -243,27 +320,27 @@ export default function DevToolsOTATestScreen() {
   items2[1] = closure_8(subLabel(6857).TableRow, obj6);
   obj7.children = items2;
   items1[1] = closure_9(subLabel(6948).TableRowGroup, obj7);
-  let obj8 = { icon: closure_8(subLabel(17758).WrenchIcon, {}), label: "Is cookie set?", subLabel: null };
+  let obj8 = { icon: closure_8(subLabel(17763).WrenchIcon, {}), label: "Is cookie set?", subLabel: null };
   let str3 = "Yes";
   if (null == tmp7) {
     str3 = "No";
   }
   obj8.subLabel = str3;
   const items3 = [closure_8(subLabel(6857).TableRow, obj8)];
-  let tmp12Result = null != tmp7;
-  if (tmp12Result) {
-    const obj9 = { icon: closure_8(tmp15(17758).WrenchIcon, {}), label: null };
+  let tmp15Result2 = null != tmp7;
+  if (tmp15Result2) {
+    const obj9 = { icon: closure_8(tmp18(17763).WrenchIcon, {}), label: null };
     const _JSON = JSON;
     obj9.label = JSON.stringify(tmp7, null, 2);
-    tmp12Result = closure_8(tmp15(6857).TableRow, obj9);
+    tmp15Result2 = closure_8(tmp18(6857).TableRow, obj9);
   }
-  items3[1] = tmp12Result;
+  items3[1] = tmp15Result2;
   items1[2] = closure_9(subLabel(6948).TableRowGroup, {
     title: "Build Override Cookie",
     hasIcons: true,
     children: items3,
   });
-  let obj5 = { label: "Manifest Source", subLabel: str, icon: closure_8(subLabel(17758).WrenchIcon, {}) };
+  let obj5 = { label: "Manifest Source", subLabel: str, icon: closure_8(subLabel(17763).WrenchIcon, {}) };
   const items4 = [
     closure_8(subLabel(6857).TableRow, {
       label: "Check for Update & Reload",
@@ -272,7 +349,7 @@ export default function DevToolsOTATestScreen() {
     }),
   ];
   let str4 = "Verify content hashes for all app files";
-  if (tmp10) {
+  if (tmp13) {
     str4 = "Verification in progress";
   }
   const obj11 = { spacing: 16, children: null };
@@ -285,10 +362,10 @@ export default function DevToolsOTATestScreen() {
   items4[1] = closure_8(subLabel(6857).TableRow, {
     label: "Verify OTA Files",
     subLabel: str4,
-    icon: closure_8(subLabel(17856).ClipboardCheckIcon, {}),
+    icon: closure_8(subLabel(17862).ClipboardCheckIcon, {}),
     onPress: function verifyFiles() {
       const self = this;
-      const apply = closure_6.apply;
+      const apply = closure_7.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -296,11 +373,11 @@ export default function DevToolsOTATestScreen() {
       }
       return applyArgumentsResult;
     },
-    disabled: tmp10,
+    disabled: tmp13,
   });
   obj12.children = items4;
   items1[3] = closure_9(subLabel(6948).TableRowGroup, obj12);
   obj11.children = items1;
   obj.children = closure_9(subLabel(5761).Stack, obj11);
-  return closure_8(tmp13, obj);
+  return closure_8(closure_6, obj);
 }

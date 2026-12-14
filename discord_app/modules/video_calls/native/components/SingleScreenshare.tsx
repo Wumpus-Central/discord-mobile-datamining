@@ -34,7 +34,7 @@ export default function SingleScreenshare(channel) {
     stageStreamContainer = tmp.stageStreamContainer;
   }
   obj.containerStyle = stageStreamContainer;
-  return jsx(channel(14537), {
+  return jsx(channel(14542), {
     participant: channel.participant,
     onSingleTap() {
       closure_1_3();

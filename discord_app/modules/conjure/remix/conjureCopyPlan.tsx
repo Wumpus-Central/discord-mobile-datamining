@@ -7,7 +7,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
 let result = size.fileFinishedImporting("modules/conjure/remix/conjureCopyPlan.tsx");
 
-export function conjureCopyKeepsUpdates(project, id, arg2) {
+export function conjureCopyKeepsUpdates(project, id, arg2, arg3) {
   let str = arg3;
   if (arg3 === undefined) {
     str = "";
@@ -21,7 +21,7 @@ export function conjureCopyKeepsUpdates(project, id, arg2) {
   }
   return tmp;
 }
-export function sendConjureCopyFirstMessage(install_scope, projectId, id) {
+export function sendConjureCopyFirstMessage(install_scope, id, id, arg3) {
   let str = arg3;
   if (arg3 === undefined) {
     str = "";
@@ -34,12 +34,12 @@ export function sendConjureCopyFirstMessage(install_scope, projectId, id) {
     }
     const tmp2Result = startConjureScopeMigration;
     const result = tmp2Result.sendConjureScopeMigrationMessage(
-      projectId,
+      id,
       startConjureScopeMigration.conjureScopeMigrationMessage(str3, trimmed),
     );
     const tmp2Result2 = startConjureScopeMigration;
   } else if ("" !== trimmed) {
-    sendUserMessage(projectId, trimmed);
+    sendUserMessage(id, trimmed);
   }
   obj = ConjureRemix;
 }

@@ -46,7 +46,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8705);
+    tmpResult = tmp(8706);
   }
   return tmp3;
 }
@@ -153,7 +153,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8701).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8702).ContentInventoryEntryType.LISTENED_SESSION];
 new Set(items);
 const map = new Map();
 let set = new Set();

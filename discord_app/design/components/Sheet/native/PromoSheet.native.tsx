@@ -31,7 +31,7 @@ export function PromoSheet(arg0) {
         ? function SheetBackground(arg0) {
             const obj = {};
             const merged = Object.assign(arg0);
-            obj.children = closure_2_7(gradientColor(8048).ExpressiveGradient, {
+            obj.children = closure_2_7(gradientColor(8049).ExpressiveGradient, {
               offsetBottom: 0.25,
               color,
               backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND,

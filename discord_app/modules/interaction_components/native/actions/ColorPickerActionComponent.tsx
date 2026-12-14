@@ -280,7 +280,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       obj10.onPress = function onPress() {
         return importDefault({ type, value: null });
       };
-      closure_5(tmp(8105).IconButton, obj10);
+      closure_5(tmp(8106).IconButton, obj10);
     }
   }
   items5[1] = tmp27;

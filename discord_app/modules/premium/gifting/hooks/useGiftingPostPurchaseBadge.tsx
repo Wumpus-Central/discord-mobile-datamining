@@ -5,8 +5,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import BadgeDirectoryStore from "../../../badges/BadgeDirectoryStore.tsx";
 
 require = fn;
-let closure_5 = fn(8906).getSingleRequirementThreshold;
-const GiftingBadgeConstants = fn(13967);
+let closure_5 = fn(8907).getSingleRequirementThreshold;
+const GiftingBadgeConstants = fn(13972);
 ({
   getNextTierForProgress: closure_6,
   getRemainingGiftsToNextTier: metroImportDefault,

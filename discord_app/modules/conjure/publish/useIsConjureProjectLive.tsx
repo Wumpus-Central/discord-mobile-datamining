@@ -32,8 +32,8 @@ export default function useIsConjureProjectLive(id) {
     items1,
   );
   if (null != stateFromStores) {
-    let isConjureLiveResult = id(10836).isConjureLive(stateFromStores);
-    const tmp2Result = id(10836);
+    let isConjureLiveResult = id(10852).isConjureLive(stateFromStores);
+    const tmp2Result = id(10852);
   } else {
     let num;
     if (id != null) {

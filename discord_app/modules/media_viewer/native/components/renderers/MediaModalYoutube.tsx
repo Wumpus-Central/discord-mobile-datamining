@@ -30,7 +30,7 @@ export default noop.memo(function MediaModalYoutube(visible) {
   closure_5 = tmp8;
   const ref = noop.useRef(null);
   const effect = noop.useEffect(() => {
-    const MediaViewerAnalytics = visible(8916).MediaViewerAnalytics;
+    const MediaViewerAnalytics = visible(8917).MediaViewerAnalytics;
     const result = MediaViewerAnalytics.trackMessageEmbedsActionCompleted({ platform: "youtube", action: "attempted" });
   }, []);
   items = [ref, visible, tmp8, tmp7, playerState];
@@ -154,10 +154,10 @@ export default noop.memo(function MediaModalYoutube(visible) {
       ref.current = null;
     }
   }, items1);
-  let youtubeVideoIdFromURI = visible(8920).getYoutubeVideoIdFromURI(source.uri);
+  let youtubeVideoIdFromURI = visible(8921).getYoutubeVideoIdFromURI(source.uri);
   if (youtubeVideoIdFromURI == null) {
-    youtubeVideoIdFromURI = tmp(8920).getYoutubeClipVideoIdFromURI(source.uri);
-    const tmpResult = tmp(8920);
+    youtubeVideoIdFromURI = tmp(8921).getYoutubeClipVideoIdFromURI(source.uri);
+    const tmpResult = tmp(8921);
   }
   if (null == youtubeVideoIdFromURI) {
     return null;
@@ -165,7 +165,7 @@ export default noop.memo(function MediaModalYoutube(visible) {
     if (playerState === tmp(8951).PlayerState.ERRORED) {
       if ("embed_not_allowed" === tmp5[0]) {
         let obj2 = { videoId: youtubeVideoIdFromURI.videoId };
-        return jsx(tmp6(14795), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp6(14800), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const isAndroidResult = tmp(1381).isAndroid();
@@ -262,5 +262,5 @@ export default noop.memo(function MediaModalYoutube(visible) {
       youtubeVideoIdFromURI.videoId,
     );
   }
-  let obj = visible(8920);
+  let obj = visible(8921);
 });

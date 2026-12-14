@@ -8,7 +8,7 @@ import GuildPowerupsStore from "../GuildPowerupsStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const constants = fn(8525).GuildPowerupNewPerkMarketingVersion;
+const constants = fn(8526).GuildPowerupNewPerkMarketingVersion;
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
 let closure_8 = fn(5076).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE;
 const size = fn(2);
@@ -66,7 +66,7 @@ export function useAutoDismissGuildPowerupsNewBadge(guildId) {
     GuildPowerupsStore.getStateForGuild(closure_0),
   );
   let obj = require("initialize");
-  const tmp2Result = num(13527)(guildId, stateFromStores);
+  const tmp2Result = num(13533)(guildId, stateFromStores);
   num = 0;
   if (tmp2Result >= constants.GUILD_THEME) {
     num = tmp2Result;

@@ -9,7 +9,7 @@ import GuildRoleStore from "../../../../../stores/GuildRoleStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const PublicGuildsConstants = fn(8559);
+const PublicGuildsConstants = fn(8560);
 ({ MODERATOR_PERMISSIONS: closure_9, MODERATOR_PERMISSIONS_FLAG: closure_10 } = PublicGuildsConstants);
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, HelpdeskArticles: closure_12, UserNotificationSettings: map1 } = Constants);
@@ -96,8 +96,8 @@ export default function FinishingTouchesScreen() {
       first(9251).saveGuild(features.id, obj4);
       if (removeResult !== everyoneRole.permissions) {
         items = [obj2];
-        guild(20777).saveRoleSettings(features.id, items);
-        const obj = guild(20777);
+        guild(20790).saveRoleSettings(features.id, items);
+        const obj = guild(20790);
       }
       const obj5 = first(9251);
     }
@@ -106,11 +106,11 @@ export default function FinishingTouchesScreen() {
     noop.useState(!closure_9.some((item) => PermissionUtilsAll.canEveryone(item, guild))),
     2,
   );
-  const tmp19 = defaultMessageNotifications(20827)();
-  const enableCommunitySharedStyles = guild(20826).useEnableCommunitySharedStyles();
+  const tmp19 = defaultMessageNotifications(20840)();
+  const enableCommunitySharedStyles = guild(20839).useEnableCommunitySharedStyles();
   let obj4 = {
     headerRef: ref,
-    currentStep: guild(20824).EnableCommunityModalSteps.STEP_3,
+    currentStep: guild(20837).EnableCommunityModalSteps.STEP_3,
     onSuccess: callback1,
     disableNextStep: !first1,
     buttonText: null,
@@ -150,7 +150,7 @@ export default function FinishingTouchesScreen() {
   const obj10 = { spacing: 24, style: { paddingHorizontal: token }, children: null };
   const obj11 = { formSwitchDisabled: defaultMessageNotifications === constants2.ONLY_MENTIONS, children: null };
   const obj7 = { resizeMode: "contain", source: tmp19.finishingTouches };
-  const tmp2Result = guild(20826);
+  const tmp2Result = guild(20839);
   const obj12 = { label: null, value: null, disabled: null, onValueChange: null };
   const intl5 = tmp2(1113).intl;
   obj12.label = intl5.format(guild(1113).t.K8Eg4P, {
@@ -167,14 +167,14 @@ export default function FinishingTouchesScreen() {
   obj12.disabled = defaultMessageNotifications === constants2.ONLY_MENTIONS;
   obj12.onValueChange = callback;
   obj11.children = closure_14(guild(7712).TableSwitchRow, obj12);
-  const items4 = [closure_14(defaultMessageNotifications(20836), obj11)];
+  const items4 = [closure_14(defaultMessageNotifications(20849), obj11)];
   const obj15 = { formSwitchDisabled: first2, children: null };
   const obj13 = {
     infoHook() {
       return null;
     },
   };
-  const tmp4Result = defaultMessageNotifications(20836);
+  const tmp4Result = defaultMessageNotifications(20849);
   const obj16 = { label: null, value: null, disabled: null, onValueChange: null };
   const intl6 = tmp2(1113).intl;
   obj16.label = intl6.format(guild(1113).t.v8qCoG, {
@@ -186,7 +186,7 @@ export default function FinishingTouchesScreen() {
   obj16.disabled = first2;
   obj16.onValueChange = tmp13;
   obj15.children = closure_14(guild(7712).TableSwitchRow, obj16);
-  items4[1] = closure_14(defaultMessageNotifications(20836), obj15);
+  items4[1] = closure_14(defaultMessageNotifications(20849), obj15);
   obj14.children = items4;
   const items5 = [closure_15(guild(6948).TableRowGroup, obj14)];
   const obj18 = { title: null, hasIcons: false, children: null };
@@ -213,7 +213,7 @@ export default function FinishingTouchesScreen() {
       return null;
     },
   };
-  const tmp4Result4 = defaultMessageNotifications(20836);
+  const tmp4Result4 = defaultMessageNotifications(20849);
   obj21.communityGuidelines = defaultMessageNotifications(2195).getArticleURL(constants.PUBLIC_GUILD_GUILDLINES);
   const tmp4Result5 = defaultMessageNotifications(2195);
   obj21.typesOfGuilds = defaultMessageNotifications(2195).getArticleURL(
@@ -222,5 +222,5 @@ export default function FinishingTouchesScreen() {
   obj20.children = intl9.format(guild(1113).t["BwbW/Q"], obj21);
   items3[2] = closure_14(guild(5762).Text, obj20);
   obj4.children = items3;
-  return closure_15(guild(20824).EnableCommunityModalScreen, obj4);
+  return closure_15(guild(20837).EnableCommunityModalScreen, obj4);
 }

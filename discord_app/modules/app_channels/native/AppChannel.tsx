@@ -9,9 +9,9 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import ApplicationActionCreators from "../../applications/ApplicationActionCreators.tsx";
 import ConjurePreviewActionCreators from "../../conjure/preview/ConjurePreviewActionCreators.tsx";
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat.tsx";
+import ConjureAppIconTileDefault from "../../conjure/projects/native/ConjureAppIconTile.tsx";
 import conjureDMAppChannel from "../../conjure/app_channel/conjureDMAppChannel.tsx";
 import useChannelContentGate from "../../chat/native/useChannelContentGate.tsx";
-import ConjureAppIconTileDefault from "../../conjure/projects/native/ConjureAppIconTile.tsx";
 import getInlineFramePresentationDefault from "../../frames/native/getInlineFramePresentation.tsx";
 import FrameSurfaceState from "../../frames/native/FrameSurfaceState.tsx";
 import useChannelAppFrameTeardownDefault from "../../frames/useChannelAppFrameTeardown.tsx";
@@ -182,7 +182,7 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19559).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19572).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let createStyles = fn(5244);

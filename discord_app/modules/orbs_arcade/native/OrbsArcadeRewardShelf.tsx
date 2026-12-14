@@ -31,9 +31,9 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   const obj2 = { children: null };
   const obj = rewards(504);
   const items2 = [
-    closure_9(rewards(13652).Pile, {
+    closure_9(rewards(13658).Pile, {
       "aria-label": memo,
-      shape: rewards(8842).CutoutShape.Circle,
+      shape: rewards(8843).CutoutShape.Circle,
       size: v50,
       gap: 2,
       depthX: 0.28,

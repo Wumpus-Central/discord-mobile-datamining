@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import EmailSettingsStore from "../EmailSettingsStore.tsx";
 
 require = fn;
-const MobileUserSettings = fn(8485).MobileUserSettings;
+const MobileUserSettings = fn(8486).MobileUserSettings;
 const jsx = fn(21).jsx;
 const createStyles = fn(5244);
 let obj = { notice: { padding: nativeDefault.space.PX_16 } };

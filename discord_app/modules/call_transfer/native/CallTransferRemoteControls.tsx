@@ -88,20 +88,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(18833).useTransferDevice(sessionId).name;
+  name = sessionId(18839).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(18833);
-  const canInviteMembers = sessionId(18796).useCanInviteMembers(id);
+  const tmp4Result = sessionId(18839);
+  const canInviteMembers = sessionId(18802).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(18796);
-  const inviteMembersCallback = sessionId(18797).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(18802);
+  const inviteMembersCallback = sessionId(18803).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {
@@ -246,7 +246,7 @@ function CallTransferRemoteMuteButton(arg0) {
           color: require("native").colors.ICON_FEEDBACK_CRITICAL,
         });
       } else {
-        tmp7Result = require("../../../../_runtime/metro/12663__.js");
+        tmp7Result = require("../../../../_runtime/metro/12665__.js");
       }
       obj3.icon = tmp7Result;
       obj3.onPress = handlePress;
@@ -292,10 +292,10 @@ export function CallTransferRemoteControls(channelId) {
   const sessionId = channelId.sessionId;
   closure_129_0 = sessionId;
   ({ onExpand, onContextMenuOpen } = channelId);
-  const CallTransferExperiment = channelId(11712).CallTransferExperiment;
+  const CallTransferExperiment = channelId(11719).CallTransferExperiment;
   let remoteControls = CallTransferExperiment.useConfig(
     { location: "CallTransferRemoteControls" },
-    channelId(11712).NO_EXPOSURE,
+    channelId(11719).NO_EXPOSURE,
   ).remoteControls;
   items = [CallTransferStore];
   const items1 = [sessionId];

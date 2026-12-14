@@ -22,13 +22,13 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
     currentUser.getCurrentUser(),
   );
   const obj = BLOONS_TD_BATTLES_2_APPLICATION_ID(563);
-  const accountLinkBottomSheetStyles = BLOONS_TD_BATTLES_2_APPLICATION_ID(19978).useAccountLinkBottomSheetStyles();
+  const accountLinkBottomSheetStyles = BLOONS_TD_BATTLES_2_APPLICATION_ID(19991).useAccountLinkBottomSheetStyles();
   BLOONS_TD_BATTLES_2_APPLICATION_ID = closure_5.BLOONS_TD_BATTLES_2_APPLICATION_ID;
-  const obj2 = BLOONS_TD_BATTLES_2_APPLICATION_ID(19978);
+  const obj2 = BLOONS_TD_BATTLES_2_APPLICATION_ID(19991);
   const getOrFetchApplication = BLOONS_TD_BATTLES_2_APPLICATION_ID(7673).useGetOrFetchApplication(
     BLOONS_TD_BATTLES_2_APPLICATION_ID,
   );
-  const bloonsTDBattlesUpsellExperiment = BLOONS_TD_BATTLES_2_APPLICATION_ID(19979).bloonsTDBattlesUpsellExperiment;
+  const bloonsTDBattlesUpsellExperiment = BLOONS_TD_BATTLES_2_APPLICATION_ID(19992).bloonsTDBattlesUpsellExperiment;
   [][0] = BLOONS_TD_BATTLES_2_APPLICATION_ID;
   if (null != stateFromStores) {
     if (null != getOrFetchApplication) {
@@ -40,9 +40,9 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
         children: null,
       };
       const obj5 = { game: getOrFetchApplication, size: tmp(7677).GameIconSizes.LARGE };
-      const items1 = [closure_6(GameIconDefault, obj5), closure_6(tmp(19982).UnionOrbsIcon, {})];
-      const obj6 = { guildId: "Array", user: stateFromStores, size: "defineProperty", "aria-label": "app" };
-      obj6.size = tmp(15552).AvatarSizes.XXLARGE;
+      const items1 = [closure_6(GameIconDefault, obj5), closure_6(tmp(19995).UnionOrbsIcon, {})];
+      const obj6 = { guildId: "Array", user: stateFromStores, size: "default", "aria-label": "en-CK" };
+      obj6.size = tmp(15555).AvatarSizes.XXLARGE;
       let username;
       if (stateFromStores != null) {
         username = stateFromStores.username;
@@ -84,7 +84,7 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
         body: closure_7(tmp(5761).Stack, obj4),
         onSuccess: tmp6,
       };
-      return closure_6(tmp(19978).AccountLinkUpsellBottomSheet, obj12);
+      return closure_6(tmp(19991).AccountLinkUpsellBottomSheet, obj12);
     }
   }
   return null;

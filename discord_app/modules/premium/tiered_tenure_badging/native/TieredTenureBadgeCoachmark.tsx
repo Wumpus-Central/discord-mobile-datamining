@@ -91,13 +91,13 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     };
     obj.onButtonPress = function onButtonPress() {
       dependencyMap(constants2.TAKE_ACTION);
-      tieredTenureBadgeData(8273).openUserSettings({ screen: constants.PREMIUM });
+      tieredTenureBadgeData(8274).openUserSettings({ screen: constants.PREMIUM });
     };
     const intl3 = util.intl;
     obj.buttonLabel = intl3.string(util.t.RzWDqY);
     return obj;
   }, items2);
   const tmpResult3 = tieredTenureBadgeData(9720);
-  const coachmark = tieredTenureBadgeData(11552).useCoachmark(targetRef, memo);
+  const coachmark = tieredTenureBadgeData(11559).useCoachmark(targetRef, memo);
   return null;
 }

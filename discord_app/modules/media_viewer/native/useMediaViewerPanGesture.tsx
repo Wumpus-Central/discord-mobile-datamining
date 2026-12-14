@@ -14,10 +14,10 @@ let closure_5 = {
   code: "(function useMediaViewerPanGestureTsx1(){let[scheduleOnRN,handleClose]=this.__closure;scheduleOnRN(handleClose);})",
 };
 let closure_6 = {
-  code: "(function useMediaViewerPanGestureTsx2(){let[start,translatePos,isInteracting]=this.__closure;start.set({x:0,y:translatePos.get()});isInteracting.set(true);})",
+  code: "(function useMediaViewerPanGestureTsx2(){let[startY,translatePos,isInteracting]=this.__closure;startY.set(translatePos.get());isInteracting.set(true);})",
 };
 let closure_7 = {
-  code: "(function useMediaViewerPanGestureTsx3({velocityY:velocityY,translationY:translationY}){let[translatePos,start,velocity]=this.__closure;translatePos.set(translationY+start.get().y);velocity.set(velocityY);})",
+  code: "(function useMediaViewerPanGestureTsx3({velocityY:velocityY,translationY:translationY}){let[translatePos,startY,velocity]=this.__closure;translatePos.set(translationY+startY.get());velocity.set(velocityY);})",
 };
 let closure_8 = {
   code: "(function useMediaViewerPanGestureTsx4(_,manager){let[enabled]=this.__closure;if(!enabled.get()){manager.fail();}})",
@@ -39,9 +39,7 @@ export function useMediaViewerPanGestureConfig(arg0, swipeVelocityThreshold, onC
   let obj3 = require("../../../../_runtime/metro/01659__.js");
   const sharedValue3 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
   const obj4 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue4 = require("../../../../_runtime/metro/01659__.js").useSharedValue({ y: 0, x: 0 });
-  const obj5 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue5 = require("../../../../_runtime/metro/01659__.js").useSharedValue(true);
+  const sharedValue4 = require("../../../../_runtime/metro/01659__.js").useSharedValue(true);
   items = [onClose];
   const callback = sharedValue.useCallback(() => {
     useVideoControls.tryPauseCurrentVideo();
@@ -85,66 +83,63 @@ export function useMediaViewerPanGestureConfig(arg0, swipeVelocityThreshold, onC
     swipeVelocityThreshold,
     callback1,
     sharedValue4,
-    sharedValue5,
   ];
   return sharedValue.useMemo(
     () => ({
       velocity: sharedValue3,
       isClosing: sharedValue,
       isInteracting: sharedValue1,
-      overlayEnabled: sharedValue5,
+      overlayEnabled: sharedValue4,
       translatePos: sharedValue2,
       swipeVelocityThreshold,
       dismiss: callback1,
-      start: sharedValue4,
     }),
     items2,
   );
 }
 export function useMediaViewerPanGesture(panGestureConfig, derivedValue) {
-  let swipeVelocityThreshold = panGestureConfig.swipeVelocityThreshold;
+  const swipeVelocityThreshold = panGestureConfig.swipeVelocityThreshold;
   const velocity = panGestureConfig.velocity;
   const isInteracting = panGestureConfig.isInteracting;
   const translatePos = panGestureConfig.translatePos;
-  const start = panGestureConfig.start;
-  closure_5 = derivedValue;
+  closure_4 = derivedValue;
   const tmp = velocity(isInteracting[6])(panGestureConfig.dismiss);
-  closure_6 = tmp;
-  items = [tmp, derivedValue, isInteracting, start, swipeVelocityThreshold, translatePos, velocity];
-  const callback = translatePos.useCallback(() => {
+  closure_5 = tmp;
+  const sharedValue = swipeVelocityThreshold(isInteracting[1]).useSharedValue(0);
+  items = [tmp, derivedValue, isInteracting, sharedValue, swipeVelocityThreshold, translatePos, velocity];
+  return translatePos.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const maxPointersResult = Gesture.Pan().maxPointers(1);
     const activeOffsetYResult = Gesture.Pan().maxPointers(1).activeOffsetY([-10, 10]);
-    items = [_undefined6, start, translatePos, isInteracting];
+    items = [_undefined6, sharedValue, translatePos, isInteracting];
     [tmp6, tmp7, tmp8, tmp9] = items;
     function useMediaViewerPanGestureTsx2() {
-      const point = { x: 0, y: _undefined2.get() };
-      const result = _undefined.set(point);
+      const result = _undefined.set(_undefined2.get());
       const result1 = _undefined3.set(true);
     }
     const items1 = [tmp7, tmp8, tmp9];
     useMediaViewerPanGestureTsx2.__closure = items1;
-    useMediaViewerPanGestureTsx2.__workletHash = 8573219711611;
+    useMediaViewerPanGestureTsx2.__workletHash = 13612413449088;
     useMediaViewerPanGestureTsx2.__initData = tmp6;
     const failOffsetXResult = Gesture.Pan().maxPointers(1).activeOffsetY([-10, 10]).failOffsetX([-10, 10]);
-    const items2 = [closure_7, translatePos, start, velocity];
+    const items2 = [closure_7, translatePos, sharedValue, velocity];
     [tmp11, tmp12, tmp13, tmp14] = items2;
     function useMediaViewerPanGestureTsx3(arg0) {
       ({ velocityY, translationY } = arg0);
-      const result = _undefined.set(translationY + _undefined2.get().y);
+      const result = _undefined.set(translationY + _undefined2.get());
       const result1 = _undefined3.set(velocityY);
     }
     const items3 = [tmp12, tmp13, tmp14];
     useMediaViewerPanGestureTsx3.__closure = items3;
-    useMediaViewerPanGestureTsx3.__workletHash = 9325111251933;
+    useMediaViewerPanGestureTsx3.__workletHash = 3647522486474;
     useMediaViewerPanGestureTsx3.__initData = tmp11;
     const onStartResult = Gesture.Pan()
       .maxPointers(1)
       .activeOffsetY([-10, 10])
       .failOffsetX([-10, 10])
       .onStart(useMediaViewerPanGestureTsx2);
-    const items4 = [closure_8, _undefined5];
+    const items4 = [closure_8, closure_4];
     [tmp15, tmp16] = items4;
     function useMediaViewerPanGestureTsx4(arg0, fail) {
       if (!_undefined.get()) {
@@ -167,7 +162,7 @@ export function useMediaViewerPanGesture(panGestureConfig, derivedValue) {
       velocity,
       swipeVelocityThreshold,
       _mod1712.scheduleOnRN,
-      _undefined6,
+      _undefined5,
       translatePos,
       spring_spring.withSpring,
       closure_4,
@@ -204,22 +199,4 @@ export function useMediaViewerPanGesture(panGestureConfig, derivedValue) {
       .onTouchesDown(useMediaViewerPanGestureTsx4)
       .onEnd(useMediaViewerPanGestureTsx5);
   }, items);
-  let items1 = [callback];
-  return translatePos.useMemo(() => {
-    const Gesture = swipeVelocityThreshold(isInteracting[7]).Gesture;
-    const NativeResult = Gesture.Native();
-    swipeVelocityThreshold = NativeResult;
-    dependencyMap = [];
-    return {
-      panGestureGenerator(index) {
-        if (null != dependencyMap[index]) {
-          return dependencyMap[index];
-        } else {
-          dependencyMap[index] = callback().blocksExternalGesture(NativeResult);
-          return dependencyMap[index];
-        }
-      },
-      nativeGesture: NativeResult,
-    };
-  }, items1);
 }

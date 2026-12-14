@@ -9,8 +9,8 @@ import ChannelRTCStore from "../../calls/ChannelRTCStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11684).VoicePanelModes;
-const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
+const VoicePanelModes = fn(11691).VoicePanelModes;
+const VoicePanelControlsModes = fn(11689).VoicePanelControlsModes;
 const ParticipantTypes = fn(5447).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);

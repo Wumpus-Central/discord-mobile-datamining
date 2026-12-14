@@ -26,12 +26,12 @@ export default noop.memo(function InviteActivityButton(applicationId) {
       onPress() {
         const obj = ActionSheetActionCreatorsDefault;
         obj.openLazy(
-          asyncRequireImpl(20083, dependencyMap.paths),
+          asyncRequireImpl(20096, dependencyMap.paths),
           "ActivityInviteSheet-" + stateFromStores.session_id,
           { activity: stateFromStores },
         );
       },
-      icon: stateFromStores(10891),
+      icon: stateFromStores(10898),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",
@@ -47,12 +47,12 @@ export default noop.memo(function InviteActivityButton(applicationId) {
       onPress() {
         const obj = ActionSheetActionCreatorsDefault;
         obj.openLazy(
-          asyncRequireImpl(20083, dependencyMap.paths),
+          asyncRequireImpl(20096, dependencyMap.paths),
           "ActivityInviteSheet-" + stateFromStores.session_id,
           { activity: stateFromStores },
         );
       },
-      icon: stateFromStores(10891),
+      icon: stateFromStores(10898),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",

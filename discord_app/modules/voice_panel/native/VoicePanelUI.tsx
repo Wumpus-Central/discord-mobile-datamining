@@ -35,17 +35,17 @@ const require = globalThis.__r;
 const module_1659 = _mod1659;
 
 const closeVoicePanelsDefault = tmp2(9914);
-const calculateVoicePanelHeaderSpecsDefault = tmp2(11690);
-const useControlsLockDefault = tmp2(20126);
-const useControlsHoverGestureDefault = tmp2(20132);
-const VoicePanelHeaderDefault = tmp2(20133);
-const VoicePanelCardViewDefault = tmp2(20154);
-const VoicePanelPreJoinContentDefault = tmp2(20186);
-const VoicePanelVoiceChannelAppDefault = tmp2(20190);
-const VoicePanelSystemUIManagerDefault = tmp2(20193);
-const VoicePanelAccessibilityViewDefault = tmp2(20194);
-const VoicePanelDismissableContentDefault = tmp2(20195);
-const VoicePanelControlsDefault = tmp2(20216);
+const calculateVoicePanelHeaderSpecsDefault = tmp2(11697);
+const useControlsLockDefault = tmp2(20139);
+const useControlsHoverGestureDefault = tmp2(20145);
+const VoicePanelHeaderDefault = tmp2(20146);
+const VoicePanelCardViewDefault = tmp2(20167);
+const VoicePanelPreJoinContentDefault = tmp2(20199);
+const VoicePanelVoiceChannelAppDefault = tmp2(20203);
+const VoicePanelSystemUIManagerDefault = tmp2(20206);
+const VoicePanelAccessibilityViewDefault = tmp2(20207);
+const VoicePanelDismissableContentDefault = tmp2(20208);
+const VoicePanelControlsDefault = tmp2(20229);
 require = fn;
 function NOOP() {}
 function log() {
@@ -871,7 +871,7 @@ function AnimatedWrapper(arg0) {
 get_ActivityIndicator = fn(17);
 let StyleSheet = get_ActivityIndicator.StyleSheet;
 ({ Pressable: closure_6, ScrollView } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11684);
+const VoicePanelConstants = fn(11691);
 ({
   BORDER_RADIUS_PHYSICS: closure_10,
   DEFAULT_BORDER_RADIUS,
@@ -882,9 +882,9 @@ const VoicePanelConstants = fn(11684);
 } = VoicePanelConstants);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ LAYOUT_PHYSICS, DRAWER_SPRING_PHYSICS_GESTURE_ACTIVE: closure_14, DEFAULT_BORDER_RADIUS_PIP } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11689).VoicePanelControlsModes;
 const isActivityParticipant = fn(5447).isActivityParticipant;
-const POP_RESISTANCE = fn(11685).POP_RESISTANCE;
+const POP_RESISTANCE = fn(11692).POP_RESISTANCE;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
 log = new LoggerDefault("VoicePanelUI");
@@ -2717,12 +2717,12 @@ export default noop.memo(function VoicePanelUI() {
     let tmp105Result = tmp107;
     if (isDockEnabled) {
       const obj23 = { children: tmp107 };
-      tmp105Result = closure_18(tmp13(20128).VoicePanelContentWithDock, obj23);
+      tmp105Result = closure_18(tmp13(20141).VoicePanelContentWithDock, obj23);
     }
     obj22.children = tmp105Result;
     items37[1] = closure_18(AnimatedWrapper, obj22);
     const obj24 = { children: null };
-    items37[2] = closure_18(tmp2(isDockEnabled ? 20197 : 20207), {});
+    items37[2] = closure_18(tmp2(isDockEnabled ? 20210 : 20220), {});
     tmp2 = VoicePanelControlsDefault;
     const obj25 = { gestureState: sharedValue4 };
     tmp105Result3 = closure_18(tmp2, obj25);

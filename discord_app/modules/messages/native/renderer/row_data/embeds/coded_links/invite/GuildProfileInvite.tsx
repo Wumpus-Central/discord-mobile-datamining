@@ -13,7 +13,7 @@ import _slicedToArray from "../../../../../../../../../_runtime/metro/00032__.js
 import LocaleStore from "../../../../../../../user_settings/LocaleStore.tsx";
 
 require = fn;
-const CodedLinkExtendedType = fn(12959).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12961).CodedLinkExtendedType;
 const GuildFeatures = fn(1071).GuildFeatures;
 const InviteTypes = fn(5873).InviteTypes;
 const size = fn(2);
@@ -126,24 +126,24 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let guildProfileCTAType = null;
   if (null != guildProfileFromInvite) {
-    guildProfileCTAType = tmp4(12396).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
-    const tmp4Result13 = tmp4(12396);
+    guildProfileCTAType = tmp4(12398).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
+    const tmp4Result13 = tmp4(12398);
   }
-  if (id(12396).CTATypes.IS_MEMBER === guildProfileCTAType) {
+  if (id(12398).CTATypes.IS_MEMBER === guildProfileCTAType) {
     const intl7 = tmp4(1113).intl;
     let stringResult = intl7.string(tmp4(1113).t.IRoQXr);
-  } else if (tmp4(12396).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
+  } else if (tmp4(12398).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
     const intl6 = tmp4(1113).intl;
     stringResult = intl6.string(tmp4(1113).t["4yfIDk"]);
-  } else if (tmp4(12396).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
+  } else if (tmp4(12398).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
     const intl5 = tmp4(1113).intl;
     stringResult = intl5.string(tmp4(1113).t["7XdMW2"]);
-  } else if (tmp4(12396).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
+  } else if (tmp4(12398).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
     const intl4 = tmp4(1113).intl;
     stringResult = intl4.string(tmp4(1113).t.MMlhsr);
   } else {
-    if (tmp4(12396).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
-      const JOIN_VIA_INVITE = tmp4(12396).CTATypes.JOIN_VIA_INVITE;
+    if (tmp4(12398).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
+      const JOIN_VIA_INVITE = tmp4(12398).CTATypes.JOIN_VIA_INVITE;
     }
     const intl3 = tmp4(1113).intl;
     stringResult = intl3.string(tmp4(1113).t.XpeFYr);
@@ -251,9 +251,9 @@ export function createGuildProfileInvite(invite, theme) {
   obj9.type = GUILD;
   obj9.inviteSplash = tmp20;
   const tmp10 = _slicedToArray(id(9387).getBackgroundForProfile(theme, profilePrimaryColor), 2);
-  obj9.bannerColor = id(8419).processColorOrThrow(tmp11);
-  const tmp4Result16 = id(8419);
-  obj9.bannerColorSecondary = id(8419).processColorOrThrow(tmp12);
+  obj9.bannerColor = id(8420).processColorOrThrow(tmp11);
+  const tmp4Result16 = id(8420);
+  obj9.bannerColorSecondary = id(8420).processColorOrThrow(tmp12);
   if (found == null) {
     found = [];
   }
@@ -271,8 +271,8 @@ export function createGuildProfileInvite(invite, theme) {
   obj9.hasProfileOverflow = tmp42;
   let assetUriForEmbed;
   if (null != guildBadgeImageSource) {
-    assetUriForEmbed = tmp4(8447).getAssetUriForEmbed(guildBadgeImageSource);
-    const tmp4Result18 = tmp4(8447);
+    assetUriForEmbed = tmp4(8448).getAssetUriForEmbed(guildBadgeImageSource);
+    const tmp4Result18 = tmp4(8448);
   }
   obj9.badgeIconUrl = assetUriForEmbed;
   obj9.acceptLabelBackgroundColor = tmp3.colors.acceptLabelGreenBackgroundColor;

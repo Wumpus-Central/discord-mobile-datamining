@@ -33,7 +33,7 @@ export function useConjureConnectActions(projectId, presentError) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -52,7 +52,7 @@ export function useConjureConnectActions(projectId, presentError) {
                 closure_128_0 = undefined;
                 c2 = 1;
                 c3 = 1;
-                const obj6 = { value: type(19203).requestExternalAuthorizeUrl(closure_0, type.type), done: false };
+                const obj6 = { value: type(19229).requestExternalAuthorizeUrl(closure_0, type.type), done: false };
                 return obj6;
               }
             } else if (arg0 === 1) {
@@ -79,7 +79,7 @@ export function useConjureConnectActions(projectId, presentError) {
                 stringResult = intl.string(presentError(4381).POxkSh);
               }
               closure_1(stringResult);
-              obj3 = type(19204);
+              obj3 = type(19230);
             }
           } catch (tmp34) {
             c3 = tmp;
@@ -88,7 +88,7 @@ export function useConjureConnectActions(projectId, presentError) {
         }
       };
       if (null != projectId) {
-        const result = projectId(19204).beginExternalAuthorization(ref.current, type.type);
+        const result = projectId(19230).beginExternalAuthorization(ref.current, type.type);
         if (null != result) {
           ref.current = result;
           dependencyMap(result);
@@ -113,7 +113,7 @@ export function useConjureConnectActions(projectId, presentError) {
             return applyArgumentsResult;
           })();
         }
-        let obj = projectId(19204);
+        let obj = projectId(19230);
       }
     }, items),
   };

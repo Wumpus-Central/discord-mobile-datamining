@@ -232,16 +232,16 @@ export function usePremiumPerkCard() {
   }
   const callback = noop.useCallback(() => {
     const obj2 = { screen: constants.COLLECTIBLES_SHOP, params: null };
-    const obj = subscriptionPlansLoaded(8273);
+    const obj = subscriptionPlansLoaded(8274);
     obj2.params = { analyticsSource: AnalyticsLocationDefault.PREMIUM_MARKETING_PERK_CARD };
     obj.openUserSettings(obj2);
   }, []);
   const callback1 = noop.useCallback(() => {
-    subscriptionPlansLoaded(8273).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION });
+    subscriptionPlansLoaded(8274).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION });
   }, []);
   items = [subscriptionPlansLoaded];
   const callback2 = noop.useCallback(() => {
-    subscriptionPlansLoaded(8273).openUserSettings({ screen: constants.APPEARANCE_THEME_PICKER });
+    subscriptionPlansLoaded(8274).openUserSettings({ screen: constants.APPEARANCE_THEME_PICKER });
   }, []);
   const callback3 = noop.useCallback(() => {
     const obj2 = {
@@ -271,7 +271,7 @@ export function usePremiumPerkCard() {
   };
   const obj5 = { title: null, description: null, imageSrc: null, buttonOnPress: null };
   const callback4 = noop.useCallback(() => {
-    subscriptionPlansLoaded(8273).openUserSettings({ screen: constants.APP_ICONS });
+    subscriptionPlansLoaded(8274).openUserSettings({ screen: constants.APP_ICONS });
   }, []);
   const intl = tmp(1113).intl;
   obj5.title = intl.string(tmp(1113).t.KcyDwF);

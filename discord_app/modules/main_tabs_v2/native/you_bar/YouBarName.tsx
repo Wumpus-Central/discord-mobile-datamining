@@ -62,8 +62,8 @@ export default noop.memo(function YouName(username) {
   items = [SelfPresenceStore];
   const stateFromStores = userId(504).useStateFromStores(items, () => status.getStatus());
   let obj = userId(504);
-  const customStatusActivity = userId(8886).useCustomStatusActivity();
-  let obj2 = userId(8886);
+  const customStatusActivity = userId(8887).useCustomStatusActivity();
+  let obj2 = userId(8887);
   state = undefined;
   if (customStatusActivity != null) {
     state = customStatusActivity.state;

@@ -226,7 +226,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   const tmp = closure_14();
   const analyticsLocations = first(7667)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
-  ({ width, ref, onLayout } = first(8877)());
+  ({ width, ref, onLayout } = first(8878)());
   if (undefined === width) {
     width = analyticsLocations(1500).getWindowDimensions().width;
     let obj2 = analyticsLocations(1500);

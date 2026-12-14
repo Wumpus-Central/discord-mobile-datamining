@@ -100,8 +100,8 @@ export default function DevToolsTogglesScreen() {
   let tmp = closure_12();
   const tmp3 = _slicedToArray(noop.useState(""), 2);
   const query = tmp3[0];
-  const manaTextMigrationHighlightRestartNotice = query(15538).useManaTextMigrationHighlightRestartNotice();
-  let obj = query(15538);
+  const manaTextMigrationHighlightRestartNotice = query(15541).useManaTextMigrationHighlightRestartNotice();
+  let obj = query(15541);
   const tmp5 = query;
   items = [DesignTogglesStore];
   const items1 = [query];
@@ -140,9 +140,9 @@ export default function DevToolsTogglesScreen() {
       label: "Clear All",
       variant: "danger",
       onPress() {
-        first(17924).clearAll();
-        const obj = first(17924);
-        first(17899).clearAll();
+        first(17930).clearAll();
+        const obj = first(17930);
+        first(17905).clearAll();
       },
       arrow: true,
     }),
@@ -155,9 +155,9 @@ export default function DevToolsTogglesScreen() {
     label: "Clear All",
     variant: "danger",
     onPress() {
-      first(17924).clearAll();
-      const obj = first(17924);
-      first(17899).clearAll();
+      first(17930).clearAll();
+      const obj = first(17930);
+      first(17905).clearAll();
     },
     arrow: true,
   };
@@ -180,7 +180,7 @@ export default function DevToolsTogglesScreen() {
             description: tmp3,
             value: tmp2,
             onValueChange(arg0) {
-              return first(17924).toggle(query, arg0);
+              return first(17930).toggle(query, arg0);
             },
           },
           tmp,

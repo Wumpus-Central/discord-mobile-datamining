@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/threads/native/threadActionSh
 
 export function showThreadNotificationsBottomSheet(channel) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(11592, dependencyMap.paths),
+    asyncRequireImpl(11599, dependencyMap.paths),
     "ThreadNotificationsBottomSheet",
     { channel },
   );

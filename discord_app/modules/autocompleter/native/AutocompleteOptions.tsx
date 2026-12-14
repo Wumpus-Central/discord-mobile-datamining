@@ -22,7 +22,7 @@ const ChannelAutocompleteConstants = fn(6731);
   CHANNEL_SENTINEL: closure_14,
   COMMAND_SENTINEL: closure_15,
 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11258).AutocompleteTypes;
+const AutocompleteTypes = fn(11265).AutocompleteTypes;
 const EmojiConstants = fn(1392);
 ({ EmojiIntention: closure_17, EMOJI_MAX_LENGTH: closure_18, EMOJI_URL_BASE_SIZE: closure_19 } = EmojiConstants);
 let c20 = false;
@@ -179,20 +179,30 @@ export function getAutocompleteOptions(channel, arg1) {
               query,
             );
             if (null == autocompleteChoices) {
-              const _Array = Array;
-              const array = new Array(4);
-              const obj6 = { type: constants.CHOICE_LOADING };
-              let fillResult = array.fill(obj6);
-            } else if (0 === autocompleteChoices.length) {
-              const obj7 = { type: constants.LABEL, label: null };
-              const intl = util.intl;
-              obj7.label = intl.string(util.t["41014u"]);
-              items = [obj7];
-              fillResult = items;
+              if (ApplicationCommandAutocompleteStore.getAutocompleteFailed(channel.id, option.option.name, query)) {
+                const obj7 = { type: constants.LABEL, label: null };
+                const intl2 = util.intl;
+                obj7.label = intl2.string(util.t.rTAbPn);
+                items = [obj7];
+                let fillResult = items;
+              } else {
+                const _Array = Array;
+                const array = new Array(4);
+                const obj8 = { type: constants.CHOICE_LOADING };
+                fillResult = array.fill(obj8);
+              }
             } else {
-              fillResult = autocompleteChoices.map((choice) => ({ type: constants.CHOICE, choice }));
+              if (0 === autocompleteChoices.length) {
+                const obj9 = { type: constants.LABEL, label: null };
+                const intl = util.intl;
+                obj9.label = intl.string(util.t["41014u"]);
+                const items1 = [obj9];
+                let mapped = items1;
+              } else {
+                mapped = autocompleteChoices.map((choice) => ({ type: constants.CHOICE, choice }));
+              }
+              return mapped;
             }
-            return fillResult;
           }
         }
       }
@@ -201,13 +211,13 @@ export function getAutocompleteOptions(channel, arg1) {
         choices = option.choices;
       }
       if (null == choices) {
-        let items1 = [];
+        let items2 = [];
       } else {
-        const obj8 = { query, choices };
-        const choices1 = AutocompleteUtilsDefault.queryChoiceResults(obj8).choices;
-        items1 = choices1.map((choice) => ({ type: constants.CHOICE, choice }));
+        const obj10 = { query, choices };
+        const choices1 = AutocompleteUtilsDefault.queryChoiceResults(obj10).choices;
+        items2 = choices1.map((choice) => ({ type: constants.CHOICE, choice }));
       }
-      return items1;
+      return items2;
     },
     matches() {
       return false;
@@ -306,7 +316,7 @@ export function getAutocompleteOptions(channel, arg1) {
                 const stickerPacks = StickersActionCreators.fetchStickerPacks();
               }
               const items2 = [query];
-              const items3 = [channel, (arg0, arg1) => arg1 === channel(11220).StickerSendability.SENDABLE];
+              const items3 = [channel, (arg0, arg1) => arg1 === channel(11227).StickerSendability.SENDABLE];
               items1 = AutocompleteUtilsDefault.queryStickers(items2, true, items3);
               const tmp2Result = AutocompleteUtilsDefault;
             }

@@ -192,7 +192,7 @@ export default function NPSSurveyModal(surveyId) {
         const obj = { title: null };
         const intl = surveyId(1113).intl;
         obj.title = intl.string(surveyKey(2199)["8I9sPr"]);
-        return onReasonChange(surveyId(18785).SurveyModalHeader, obj);
+        return onReasonChange(surveyId(18791).SurveyModalHeader, obj);
       },
       render() {
         return onReasonChange(closure_10, {

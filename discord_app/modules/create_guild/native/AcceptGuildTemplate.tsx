@@ -13,8 +13,8 @@ import _modDef9181 from "../../../../_runtime/metro/09181__.js";
 import RolePillDefault from "../../../components_native/common/RolePill.tsx";
 import InvalidLink from "../../../design/components/Illustration/native/redesign/generated/InvalidLink.tsx";
 import GuildIconUploaderDefault from "../../guild/native/GuildIconUploader.tsx";
-import _modDef12339 from "../../../../_runtime/metro/12339__.js";
-import _modDef12340 from "../../../../_runtime/metro/12340__.js";
+import _modDef12341 from "../../../../_runtime/metro/12341__.js";
+import _modDef12342 from "../../../../_runtime/metro/12342__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import TextStyles_mod from "../../rebrand/native/TextStyles.tsx";
 
@@ -197,9 +197,9 @@ function Channels(channels) {
         if (isGuildVocalChannelType(type)) {
           let tmp10Result = _modDef9181;
         } else if (type === constants2.GUILD_CATEGORY) {
-          tmp10Result = _modDef12339;
+          tmp10Result = _modDef12341;
         } else {
-          tmp10Result = _modDef12340;
+          tmp10Result = _modDef12342;
         }
         obj2.source = tmp10Result;
         const items1 = [closure_2_11(native.Icon, obj2)];

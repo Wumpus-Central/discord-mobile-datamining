@@ -30,7 +30,7 @@ function handleEnd() {
   }
   return flag;
 }
-const GuildThemePreviewConstants = fn(15389);
+const GuildThemePreviewConstants = fn(15392);
 ({ GuildThemePreviewOrigin, GuildThemePreviewOwner } = GuildThemePreviewConstants);
 const timeout = new fn(5087).Timeout();
 let closure_5 = {
@@ -160,7 +160,7 @@ const guildThemePreviewStore = new GuildThemePreviewStore(DispatcherDefault, {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: tmp, customUserThemeSettings: "t" };
+      const obj2 = { presetId: tmp, customUserThemeSettings: "isArray" };
       const isEqualResult = apply.isEqual(closure_5.draft, obj2);
       let flag = !isEqualResult;
       if (isEqualResult) {

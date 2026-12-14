@@ -8,7 +8,7 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(8790).TrackUserProfileEditActions;
+let closure_6 = fn(8791).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5244);
@@ -32,7 +32,7 @@ export default function UserProfileWidgetEditingHeader() {
   obj4.children = intl.string(stateFromStores(1113).t.OYlggR);
   const items1 = [closure_7(stateFromStores(5762).Heading, obj4), ,];
   const obj5 = { size: "sm", variant: "secondary", icon: null, text: null, onPress: null };
-  let obj2 = stateFromStores(15115);
+  let obj2 = stateFromStores(15118);
   obj5.icon = closure_7(stateFromStores(9571).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
   const intl2 = stateFromStores(1113).intl;
   obj5.text = intl2.string(stateFromStores(1113).t["lBG2s/"]);
@@ -43,7 +43,7 @@ export default function UserProfileWidgetEditingHeader() {
     });
     const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15922, dependencyMap.paths),
+      asyncRequireImpl(15925, dependencyMap.paths),
       "UserProfileWidgetAddActionSheet",
     );
   };
@@ -58,18 +58,18 @@ export default function UserProfileWidgetEditingHeader() {
     onPress: null,
   };
   const obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
-  obj7.icon = closure_7(stateFromStores(13152).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
+  obj7.icon = closure_7(stateFromStores(13156).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
   const intl3 = stateFromStores(1113).intl;
   obj7.accessibilityLabel = intl3.string(stateFromStores(1113).t.tm1WHd);
   obj7.disabled = obj2.useBoardWidgets(stateFromStores).length < 2;
   obj7.onPress = function onPress() {
     return ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(16648, dependencyMap.paths),
+      asyncRequireImpl(16651, dependencyMap.paths),
       "UserProfileWidgetReorderActionSheet",
       { returnFocusRef: ref },
     );
   };
-  items1[2] = closure_7(stateFromStores(8105).IconButton, obj7);
+  items1[2] = closure_7(stateFromStores(8106).IconButton, obj7);
   obj3.children = items1;
   return closure_8(View, obj3);
 }

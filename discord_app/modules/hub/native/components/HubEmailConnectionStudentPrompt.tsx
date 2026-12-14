@@ -6,7 +6,7 @@ import TextStyles from "../../../rebrand/native/TextStyles.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(13793).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13799).HubEmailConnectionSteps;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, Fonts } = Constants);
 const jsxProd = fn(21);
@@ -46,7 +46,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   const obj = onClose(1506);
   const obj6 = { source: null };
   const tmp2 = invite(7640);
-  obj6.source = invite(13805);
+  obj6.source = invite(13811);
   obj5.leading = closure_6(invite(5958), obj6);
   obj5.trailing = invite(7640).Arrow;
   const intl2 = onClose(1113).intl;
@@ -62,7 +62,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   const tmp3 = invite(5958);
   const obj8 = { source: null };
   const tmp4 = invite(7640);
-  obj8.source = invite(13806);
+  obj8.source = invite(13812);
   obj7.leading = closure_6(invite(5958), obj8);
   obj7.trailing = invite(7640).Arrow;
   const intl4 = onClose(1113).intl;
@@ -71,5 +71,5 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   items[2] = closure_6(tmp4, obj7);
   obj3.children = items;
   obj2.children = closure_7(View, obj3);
-  return closure_6(onClose(13803).HubEmailConnectionScreen, obj2);
+  return closure_6(onClose(13809).HubEmailConnectionScreen, obj2);
 }

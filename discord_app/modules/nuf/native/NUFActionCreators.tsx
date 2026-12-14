@@ -26,7 +26,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp25) {
         c3 = tmp;
@@ -93,14 +93,14 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
     }
   })();
 };
-const ContactSyncModalStore = fn(13710);
+const ContactSyncModalStore = fn(13716);
 ({
   setAllowEmail: closure_4,
   setAllowSync: hasOwnProperty,
   setName: closure_6,
   useContactSyncModalStore: metroImportDefault,
 } = ContactSyncModalStore);
-let closure_10 = fn(13739).NUF_DISCOVERABILITY_MODAL_KEY;
+let closure_10 = fn(13745).NUF_DISCOVERABILITY_MODAL_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
 let closure_12 = fn(7352).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
 const size = fn(2);

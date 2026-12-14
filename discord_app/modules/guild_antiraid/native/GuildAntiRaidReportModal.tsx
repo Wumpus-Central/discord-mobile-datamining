@@ -90,7 +90,7 @@ function ReportModal(onSubmit) {
   return closure_11(View, obj);
 }
 const View = fn(17).View;
-const GuildReportRaidModalConstants = fn(15454);
+const GuildReportRaidModalConstants = fn(15457);
 ({
   getReportRaidHelpArticleURL: metroImportDefault,
   getReportRaidTypeLabel: closure_8,
@@ -150,7 +150,7 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -167,9 +167,9 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
               dependencyMap = 3;
             } else {
               tmp21.current = true;
-              const result = tmp2(12516).trackReportRaidViewed(guildId, first);
-              const obj2 = tmp2(12516);
-              tmp2(12516).handleReportRaid(guildId);
+              const result = tmp2(12518).trackReportRaidViewed(guildId, first);
+              const obj2 = tmp2(12518);
+              tmp2(12518).handleReportRaid(guildId);
               const intl = tmp2(1113).intl;
               c1 = 1;
               dependencyMap = 1;

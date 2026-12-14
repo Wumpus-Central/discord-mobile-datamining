@@ -14,7 +14,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8443).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8444).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5244);
@@ -59,8 +59,8 @@ let closure_11 = noop.memo(function Item(item) {
     if (profile != null) {
       badge = profile.badge;
     }
-    guildTagBadgeUrl = item(8721).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
-    let obj = item(8721);
+    guildTagBadgeUrl = item(8722).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
+    let obj = item(8722);
   }
   const radioA11yNative = item(5305).useRadioA11yNative({ selected });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
@@ -97,7 +97,7 @@ let closure_11 = noop.memo(function Item(item) {
   } else {
     tmp10Result = null;
     if (showNoneIcon) {
-      const obj5 = { IconComponent: tmp7(11763).DenyIcon };
+      const obj5 = { IconComponent: tmp7(11770).DenyIcon };
       tmp10Result = closure_7(tmp7(6857).TableRow.Icon, obj5);
     }
   }
@@ -167,7 +167,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const tmp7 = isUserProfileEditingRefresh(noop.useState(""), 2);
   first = tmp7[0];
   ref = noop.useRef(null);
-  const guildTagCreationUpsell = tmp6(14665).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
+  const guildTagCreationUpsell = tmp6(14670).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   items = [availableGuilds];
   memo = noop.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
@@ -245,7 +245,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   obj5.onChange = tmp7[1];
   const tmp16 = c7(tmp6(7421).SearchBar, obj5);
   const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: null, children: null };
-  const tmp6Result = tmp6(14665);
+  const tmp6Result = tmp6(14670);
   const items5 = [
     c7(first, {
       style: tmp.titleContainer,

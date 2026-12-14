@@ -3,7 +3,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 const require = fn;
-let closure_5 = fn(8790).TrackUserProfileEditActions;
+let closure_5 = fn(8791).TrackUserProfileEditActions;
 const widgetShowsGameDetails = fn(7855).widgetShowsGameDetails;
 const jsx = fn(21).jsx;
 const constants = { REORDER_GAMES: "reorder-games", REMOVE: "remove-widget" };
@@ -74,7 +74,7 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
           if (constants2.REORDER_GAMES === label.key) {
             if (obj.isGameWidget(widget)) {
               closure_3.current = false;
-              closure_1_1(5671).hideActionSheet(label(15008).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+              closure_1_1(5671).hideActionSheet(label(15011).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
               let obj2 = closure_1_1(5671);
               const tmp9 = closure_1_6(widget.type);
               const openLazy = closure_1_1(5671).openLazy;
@@ -82,14 +82,14 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
               if (tmp9) {
                 const obj3 = { widgetType: widget.type, returnFocusRef };
                 openLazy(
-                  tmp2Result(15010, dependencyMap.paths),
+                  tmp2Result(15013, dependencyMap.paths),
                   "UserProfileWidgetGameDetailsReorderActionSheet",
                   obj3,
                 );
               } else {
                 const obj4 = { widgetType: widget.type, returnFocusRef };
                 openLazy(
-                  tmp2Result(15037, dependencyMap.paths),
+                  tmp2Result(15040, dependencyMap.paths),
                   "UserProfileWidgetGameCoverGridReorderActionSheet",
                   obj4,
                 );
@@ -99,14 +99,14 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
             obj = label(7854);
           } else if (tmp.REMOVE === key) {
             closure_3.current = false;
-            closure_1_1(5671).hideActionSheet(label(15008).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+            closure_1_1(5671).hideActionSheet(label(15011).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
             const obj5 = closure_1_1(5671);
             const obj7 = {
               widgetName: widgetTitle,
               onConfirm() {
-                const result = profileEditAnalyticsOptions(14998).removeWidgetFromPending(profileEditAnalyticsOptions);
-                const obj = profileEditAnalyticsOptions(14998);
-                const obj2 = profileEditAnalyticsOptions(8905);
+                const result = profileEditAnalyticsOptions(15001).removeWidgetFromPending(profileEditAnalyticsOptions);
+                const obj = profileEditAnalyticsOptions(15001);
+                const obj2 = profileEditAnalyticsOptions(8906);
                 const merged = Object.assign(profileEditAnalyticsOptions.getProfileEditAnalyticsOptions());
                 const result1 = obj2.trackUserProfileEditAction({
                   userId: id.getId(),
@@ -120,8 +120,8 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
                 return profileEditAnalyticsOptions(5755).setAccessibilityFocus({ ref, delay: 100 });
               },
             };
-            label(13655).confirmRemoveWidget(obj7);
-            const obj6 = label(13655);
+            label(13661).confirmRemoveWidget(obj7);
+            const obj6 = label(13661);
           }
         },
       };
@@ -139,7 +139,7 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
             if (constants2.REORDER_GAMES === label.key) {
               if (obj.isGameWidget(widget)) {
                 closure_3.current = false;
-                closure_1_1(5671).hideActionSheet(label(15008).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+                closure_1_1(5671).hideActionSheet(label(15011).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
                 let obj2 = closure_1_1(5671);
                 const tmp9 = closure_1_6(widget.type);
                 const openLazy = closure_1_1(5671).openLazy;
@@ -147,14 +147,14 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
                 if (tmp9) {
                   const obj3 = { widgetType: widget.type, returnFocusRef };
                   openLazy(
-                    tmp2Result(15010, dependencyMap.paths),
+                    tmp2Result(15013, dependencyMap.paths),
                     "UserProfileWidgetGameDetailsReorderActionSheet",
                     obj3,
                   );
                 } else {
                   const obj4 = { widgetType: widget.type, returnFocusRef };
                   openLazy(
-                    tmp2Result(15037, dependencyMap.paths),
+                    tmp2Result(15040, dependencyMap.paths),
                     "UserProfileWidgetGameCoverGridReorderActionSheet",
                     obj4,
                   );
@@ -164,15 +164,15 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
               obj = label(7854);
             } else if (tmp.REMOVE === key) {
               closure_3.current = false;
-              closure_1_1(5671).hideActionSheet(label(15008).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
+              closure_1_1(5671).hideActionSheet(label(15011).USER_PROFILE_WIDGET_EDIT_OPTIONS_ACTION_SHEET_KEY);
               const obj5 = closure_1_1(5671);
               const obj7 = {
                 widgetName: widgetTitle,
                 onConfirm() {
                   const result =
-                    profileEditAnalyticsOptions(14998).removeWidgetFromPending(profileEditAnalyticsOptions);
-                  const obj = profileEditAnalyticsOptions(14998);
-                  const obj2 = profileEditAnalyticsOptions(8905);
+                    profileEditAnalyticsOptions(15001).removeWidgetFromPending(profileEditAnalyticsOptions);
+                  const obj = profileEditAnalyticsOptions(15001);
+                  const obj2 = profileEditAnalyticsOptions(8906);
                   const merged = Object.assign(profileEditAnalyticsOptions.getProfileEditAnalyticsOptions());
                   const result1 = obj2.trackUserProfileEditAction({
                     userId: id.getId(),
@@ -186,8 +186,8 @@ export default function UserProfileWidgetEditOptionsActionSheet(widget) {
                   return profileEditAnalyticsOptions(5755).setAccessibilityFocus({ ref, delay: 100 });
                 },
               };
-              label(13655).confirmRemoveWidget(obj7);
-              const obj6 = label(13655);
+              label(13661).confirmRemoveWidget(obj7);
+              const obj6 = label(13661);
             }
           },
         },

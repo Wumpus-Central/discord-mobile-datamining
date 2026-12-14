@@ -20,7 +20,7 @@ function GuildDirectoryEditDescription(entry) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -34,7 +34,7 @@ function GuildDirectoryEditDescription(entry) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const obj3 = tmp4(13299);
+            const obj3 = tmp4(13305);
             dependencyMap = 1;
             c4 = 1;
             const obj5 = {
@@ -51,9 +51,9 @@ function GuildDirectoryEditDescription(entry) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          closure_1(13297).close();
+          closure_1(13303).close();
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp15) {
         c4 = tmp;

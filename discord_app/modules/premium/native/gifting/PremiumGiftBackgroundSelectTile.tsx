@@ -3,43 +3,43 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import _modDef2945 from "../../gifting/PremiumGifting.messages.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import _modDef13956 from "../../../../../_runtime/metro/13956__.js";
-import _modDef13957 from "../../../../../_runtime/metro/13957__.js";
-import _modDef13958 from "../../../../../_runtime/metro/13958__.js";
-import _modDef13959 from "../../../../../_runtime/metro/13959__.js";
-import _modDef13960 from "../../../../../discord_assets/assets/premium/gifting/halloween-card-small.png.js";
-import _modDef13961 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_cake.png.js";
-import _modDef13962 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_chest.png.js";
-import _modDef13963 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_coffee.png.js";
-import _modDef13964 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_box.png.js";
+import _modDef13961 from "../../../../../_runtime/metro/13961__.js";
+import _modDef13962 from "../../../../../_runtime/metro/13962__.js";
+import _modDef13963 from "../../../../../_runtime/metro/13963__.js";
+import _modDef13964 from "../../../../../_runtime/metro/13964__.js";
+import _modDef13965 from "../../../../../discord_assets/assets/premium/gifting/halloween-card-small.png.js";
+import _modDef13966 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_cake.png.js";
+import _modDef13967 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_chest.png.js";
+import _modDef13968 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_coffee.png.js";
+import _modDef13969 from "../../../../../discord_assets/assets/premium/gifting/seasonal/gift_box.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, Pressable: closure_4 } = get_ActivityIndicator);
 const PremiumGiftStyles = fn(1391).PremiumGiftStyles;
-const GIFT_STYLE_DESCRIPTIONS = fn(13955).GIFT_STYLE_DESCRIPTIONS;
+const GIFT_STYLE_DESCRIPTIONS = fn(13960).GIFT_STYLE_DESCRIPTIONS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const GIFT_STYLE_IMG = {
-  [STANDARD_BOX]: _modDef13956,
-  [CAKE]: _modDef13957,
-  [CHEST]: _modDef13958,
-  [COFFEE]: _modDef13959,
+  [STANDARD_BOX]: _modDef13961,
+  [CAKE]: _modDef13962,
+  [CHEST]: _modDef13963,
+  [COFFEE]: _modDef13964,
 };
 ({ STANDARD_BOX, CAKE, CHEST, COFFEE } = PremiumGiftStyles);
-GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = { uri: _modDef13960 };
+GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = { uri: _modDef13965 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SNOWGLOBE] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.BOX] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.CUP] = null;
-let obj2 = { uri: _modDef13960 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = { uri: _modDef13961 };
-let obj3 = { uri: _modDef13961 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = { uri: _modDef13962 };
-let obj4 = { uri: _modDef13962 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13963 };
-const obj5 = { uri: _modDef13963 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13964 };
+let obj2 = { uri: _modDef13965 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = { uri: _modDef13966 };
+let obj3 = { uri: _modDef13966 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = { uri: _modDef13967 };
+let obj4 = { uri: _modDef13967 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13968 };
+const obj5 = { uri: _modDef13968 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13969 };
 const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles((arg0) => {
   const size = {

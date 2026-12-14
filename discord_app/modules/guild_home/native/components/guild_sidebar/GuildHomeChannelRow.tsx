@@ -27,7 +27,7 @@ export default function GuildHomeChannelRow(selected) {
   const callback = noop.useCallback(() => {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.GUILD_HOME));
   }, items);
-  const ChannelModes = id(13378).ChannelModes;
+  const ChannelModes = id(13384).ChannelModes;
   if (selected) {
     let DEFAULT = ChannelModes.SELECTED;
     let tmp5 = tmp3;
@@ -54,8 +54,8 @@ export default function GuildHomeChannelRow(selected) {
   const intl2 = tmp5(1113).intl;
   obj2.name = intl2.string(tmp5(1113).t.VbpLyU);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp5(13378).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp5(13378).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(15990).SignPostIcon });
+  obj.name = jsx(tmp5(13384).BaseChannelName, { name: null, mode: null });
+  obj.icon = jsx(tmp5(13384).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(15993).SignPostIcon });
   return (
     <tmp7
       onPress={callback}

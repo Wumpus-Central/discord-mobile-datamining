@@ -160,7 +160,7 @@ export default noop.memo(function GuildsBarPendingGuild(guildId) {
     styles: null,
     externalChildren: null,
     expandedChildren: null,
-    children: "MediaEngineStore go live",
+    children: "Force explicit content obscure blur effect on for message media and embeds",
   };
   let str = guildName;
   const tmp2Result2 = guildId(stateFromStores[19]);
@@ -206,6 +206,6 @@ export default noop.memo(function GuildsBarPendingGuild(guildId) {
     styles: null,
     externalChildren: null,
     expandedChildren: null,
-    children: "MediaEngineStore go live",
+    children: "Force explicit content obscure blur effect on for message media and embeds",
   });
 });

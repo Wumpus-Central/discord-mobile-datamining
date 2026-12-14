@@ -17,7 +17,7 @@ import SlowmodeStore from "../../../stores/SlowmodeStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 let closure_11 = fn(9944).updateChatInputContainerHeight;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const COMMAND_SENTINEL = fn(6731).COMMAND_SENTINEL;
@@ -413,7 +413,7 @@ export default function useChatInputRefs(chatInputProps) {
                   const merged = Object.assign(ref.current);
                   obj4.chatInputRef = chatInputRef;
                   obj2.params = obj4;
-                  const result = threadCreationCallback(12455).chatInputSendApplicationCommand(obj2);
+                  const result = threadCreationCallback(12457).chatInputSendApplicationCommand(obj2);
                 },
               );
             }
@@ -444,8 +444,8 @@ export default function useChatInputRefs(chatInputProps) {
                       const merged = Object.assign(tmp.current);
                       obj4.chatInputRef = chatInputRef;
                       obj.params = obj4;
-                      const result1 = chatInputProps(12455).chatInputHandleSendText(obj);
-                      const obj3 = chatInputProps(12455);
+                      const result1 = chatInputProps(12457).chatInputHandleSendText(obj);
+                      const obj3 = chatInputProps(12457);
                     }
                   }
                   const keyboardType = chatInputProps(5829).getKeyboardType();

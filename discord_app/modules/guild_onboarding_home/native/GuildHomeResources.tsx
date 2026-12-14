@@ -5,8 +5,8 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import MessageActionCreatorsDefault from "../../../actions/MessageActionCreators.tsx";
 import GuildOnboardingHomeActionCreators from "../GuildOnboardingHomeActionCreators.tsx";
 import useResourceChannelsDefault from "../useResourceChannels.tsx";
-import _modDef19054 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
-import _modDef19055 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
+import _modDef19060 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
+import _modDef19061 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildChannelStore from "../../../stores/GuildChannelStore.tsx";
@@ -43,8 +43,8 @@ function ResourceChannelRow(channelId) {
     first = forumPostMediaProperties[0];
   }
   const obj6 = channelId(9007);
-  let flag = channelId(12471).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19056)(firstResult);
+  let flag = channelId(12473).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
+  const tmp11 = stateFromStores(19062)(firstResult);
   const tmp12 =
     null != stateFromStores &&
     null == stateFromStores2.first() &&
@@ -153,7 +153,7 @@ function ResourceChannelRow(channelId) {
               }
               obj19.firstMessageId = id;
               obj19.containerStyle = tmp.thumbnail;
-              tmp19Result6 = closure_11(tmp2(12471).ForumPostMediaThumbnail, obj19);
+              tmp19Result6 = closure_11(tmp2(12473).ForumPostMediaThumbnail, obj19);
               const tmp2Result2 = tmp2(9007);
             }
           }
@@ -171,11 +171,11 @@ const Constants = fn(1071);
 ({ Permissions: closure_9, Routes: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef19054 }, 3: null };
-let obj2 = { uri: _modDef19054 };
-obj[2] = { uri: _modDef19054 };
-let obj3 = { uri: _modDef19054 };
-obj[3] = { uri: _modDef19055 };
+let obj = { 1: null, 2: { uri: _modDef19060 }, 3: null };
+let obj2 = { uri: _modDef19060 };
+obj[2] = { uri: _modDef19060 };
+let obj3 = { uri: _modDef19060 };
+obj[3] = { uri: _modDef19061 };
 const createStyles = fn(5244);
 let obj6 = {
   container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" },
@@ -187,7 +187,7 @@ let obj6 = {
   emptyStateImage: null,
   icon: null,
 };
-let obj4 = { uri: _modDef19055 };
+let obj4 = { uri: _modDef19061 };
 obj6.channelContainer = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   marginBottom: 8,

@@ -11,7 +11,7 @@ import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDra
 import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
-const UserProfileWidgetGameReorderGridDefault = tmp4(15038);
+const UserProfileWidgetGameReorderGridDefault = tmp4(15041);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -91,8 +91,8 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
       gameIds: memo,
       columns,
       itemWidth: coverWidth,
-      itemHeight: coverWidth / tmp(14986).GAME_COVER_ASPECT_RATIO,
-      gap: tmp(14986).GAME_COVER_GRID_GAP,
+      itemHeight: coverWidth / tmp(14989).GAME_COVER_ASPECT_RATIO,
+      gap: tmp(14989).GAME_COVER_GRID_GAP,
       scrollRef: animatedRef,
       onCommitOrder: callback,
       renderGame: callback1,

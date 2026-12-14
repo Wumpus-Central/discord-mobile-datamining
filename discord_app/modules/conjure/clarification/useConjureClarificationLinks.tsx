@@ -1,4 +1,6 @@
 // discord_app/modules/conjure/clarification/useConjureClarificationLinks.tsx
+import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
+import conjureLinkedAppData from "../linked_apps/conjureLinkedAppData.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -6,7 +8,8 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 const require = globalThis.__r;
 
-const require = fn;
+require = fn;
+let builds = {};
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/clarification/useConjureClarificationLinks.tsx");
 
@@ -37,10 +40,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
   let tmp2 = memo(first.useState({}), 2);
   first = tmp2[0];
   closure_5 = tmp2[1];
-  const tmp4 = memo(first.useState({}), 2);
-  const first1 = tmp4[0];
-  closure_7 = tmp4[1];
-  first.useRef(new Set());
+  builds = first.useRef(new Set());
   let items1 = [memo];
   const effect = first.useEffect(() => {
     closure_0 = async function _readStart(arg0) {
@@ -108,130 +108,86 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
     },
     items3,
   );
-  let obj2 = { builds: null, linkFor: null };
-  const items4 = [first1, memo];
-  obj2.builds = first.useMemo(() => {
-    const entries = Object.entries(memo);
-    return Object.fromEntries(
-      entries.flatMap((item) => {
-        [tmp, tmp2] = item;
-        if (null == first1[tmp2.key]) {
-          items = [];
-        } else {
-          const items1 = [tmp, tmp3];
-          items = [items1];
-        }
-        return items;
-      }),
-    );
-  }, items4);
-  const items5 = [first1, arg1, arg2, memo, arg0, stateFromStoresObject, first];
-  obj2.linkFor = first.useCallback((arg0) => {
-    closure_0 = arg0;
-    closure_1 = tmp;
-    let tmp2 = null;
-    if (null != memo[arg0]) {
-      tmp2 = first[tmp.key];
-    }
-    if (closure_2[arg0] != null) {
-      first = tmp4[0];
-      if (first != null) {
-        const name = first.name;
+  const items4 = [arg1, arg2, memo, arg0, stateFromStoresObject, first];
+  let obj = require("initialize");
+  return {
+    builds,
+    linkFor: first.useCallback((arg0) => {
+      closure_0 = arg0;
+      let tmp2 = null;
+      if (null != memo[arg0]) {
+        tmp2 = first[tmp.key];
       }
-    }
-    if (stateFromStoresObject[closure_0] != null) {
-      let name2 = tmp8.name;
-    }
-    if (null != memo[arg0]) {
-      if (null != tmp2) {
-        if (null != name) {
-          if (null != name2) {
-            let tmp16 = stateFromStoresObject[tmp.caller];
-            let tmp9 = name;
-            if (tmp.caller === closure_0) {
-              tmp9 = name2;
+      if (closure_2[arg0] != null) {
+        first = tmp4[0];
+        if (first != null) {
+          const name = first.name;
+        }
+      }
+      if (stateFromStoresObject[closure_0] != null) {
+        let name2 = tmp8.name;
+      }
+      if (null != memo[arg0]) {
+        if (null != tmp2) {
+          if (null != name) {
+            if (null != name2) {
+              let tmp15 = stateFromStoresObject[tmp.caller];
+              let tmp9 = name;
+              if (tmp.caller === closure_0) {
+                tmp9 = name2;
+              }
+              const obj = {
+                caller: tmp9,
+                target: null,
+                targetLive: null,
+                targetHasPreview: null,
+                callerHasPreview: null,
+                callerHostedExternally: false,
+              };
+              if (tmp.caller === closure_0) {
+                name2 = name;
+              }
+              obj.target = name2;
+              ({ live: obj.targetLive, hasPreview: obj.targetHasPreview } = tmp2);
+              let usesPreviewAppResult = null == tmp15;
+              if (!usesPreviewAppResult) {
+                usesPreviewAppResult = ConjureProjectTypes.usesPreviewApp(tmp15);
+              }
+              obj.callerHasPreview = usesPreviewAppResult;
+              const questions = closure_1.questions;
+              const found = questions.find((id) => id.id === closure_0);
+              const obj3 = { sides: obj, callerProject: null, targetProject: null, flow: null, purpose: null };
+              if (tmp15 == null) {
+                tmp15 = null;
+              }
+              obj3.callerProject = tmp15;
+              let tmp16 = stateFromStoresObject[tmp.target];
+              if (tmp16 == null) {
+                tmp16 = null;
+              }
+              obj3.targetProject = tmp16;
+              let link_flow;
+              if (found != null) {
+                link_flow = found.link_flow;
+              }
+              if (link_flow == null) {
+                link_flow = tmp2.flow;
+              }
+              obj3.flow = link_flow;
+              let link_purpose;
+              if (found != null) {
+                link_purpose = found.link_purpose;
+              }
+              if (link_purpose == null) {
+                link_purpose = tmp2.purpose;
+              }
+              obj3.purpose = conjureLinkedAppData.linkedAppPurpose(link_purpose);
+              return obj3;
             }
-            let obj = {
-              caller: tmp9,
-              target: null,
-              targetLive: null,
-              targetHasPreview: null,
-              callerHasPreview: null,
-              callerHostedExternally: false,
-            };
-            if (tmp.caller === closure_0) {
-              name2 = name;
-            }
-            obj.target = name2;
-            ({ live: obj.targetLive, hasPreview: obj.targetHasPreview } = tmp2);
-            let usesPreviewAppResult = null == tmp16;
-            if (!usesPreviewAppResult) {
-              usesPreviewAppResult = closure_0(closure_1[7]).usesPreviewApp(tmp16);
-              const obj2 = closure_0(closure_1[7]);
-            }
-            obj.callerHasPreview = usesPreviewAppResult;
-            let build = first1[tmp.key];
-            if (build == null) {
-              build = tmp2.build;
-            }
-            const questions = closure_1.questions;
-            const found = questions.find((id) => id.id === closure_0);
-            const obj3 = {
-              sides: obj,
-              callerProject: null,
-              targetProject: null,
-              flow: null,
-              purpose: null,
-              data: null,
-              value: null,
-              aria: null,
-              onChange: null,
-            };
-            if (tmp16 == null) {
-              tmp16 = null;
-            }
-            obj3.callerProject = tmp16;
-            let tmp17 = stateFromStoresObject[tmp.target];
-            if (tmp17 == null) {
-              tmp17 = null;
-            }
-            obj3.targetProject = tmp17;
-            let link_flow;
-            if (found != null) {
-              link_flow = found.link_flow;
-            }
-            if (link_flow == null) {
-              link_flow = tmp2.flow;
-            }
-            obj3.flow = link_flow;
-            let link_purpose;
-            if (found != null) {
-              link_purpose = found.link_purpose;
-            }
-            if (link_purpose == null) {
-              link_purpose = tmp2.purpose;
-            }
-            obj3.purpose = closure_0(closure_1[8]).linkedAppPurpose(link_purpose);
-            const obj4 = closure_0(closure_1[8]);
-            obj3.data = closure_0(closure_1[8]).linkedAppChatData(obj, build);
-            obj3.value = build;
-            const obj5 = closure_0(closure_1[8]);
-            obj3.aria = closure_0(closure_1[8]).linkedAppChatAria(obj);
-            obj3.onChange = function onChange(arg0) {
-              closure_0 = arg0;
-              return closure_1_7((arg0) => {
-                const obj = {};
-                const merged = Object.assign(arg0);
-                obj[key.key] = closure_0;
-                return obj;
-              });
-            };
-            return obj3;
           }
         }
       }
-    }
-    return null;
-  }, items5);
-  return obj2;
+      return null;
+    }, items4),
+  };
 }

@@ -106,8 +106,8 @@ const prototype = NotificationTokenManager.prototype;
 prototype["_initialize"] = function _initialize() {
   const self = this;
   if (obj.isAndroid()) {
-    self._denylistUnsubscribe = tmp(16387).initializeClientNotifDenylist();
-    const tmpResult = tmp(16387);
+    self._denylistUnsubscribe = tmp(16390).initializeClientNotifDenylist();
+    const tmpResult = tmp(16390);
   }
   if (null != self.token) {
     self.handleToken(self.token);

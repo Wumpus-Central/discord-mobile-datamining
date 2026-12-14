@@ -5,7 +5,7 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const Pressables = FireIcon(6866);
-const FireIcon2 = FireIcon(14658);
+const FireIcon2 = FireIcon(14663);
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);

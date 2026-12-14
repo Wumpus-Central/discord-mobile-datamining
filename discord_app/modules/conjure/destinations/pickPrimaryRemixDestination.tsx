@@ -5,10 +5,14 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/destinations/pickPrimaryRemixDestination.tsx");
 
-export function pickPrimaryRemixDestination(arg0) {
-  ({ project, guildId, appChannelId, canManageGuild } = arg0);
+export function pickPrimaryRemixDestination(canOpenOverlay) {
+  ({ project, guildId, appChannelId, canManageGuild } = canOpenOverlay);
   if (canManageGuild === undefined) {
     canManageGuild = false;
+  }
+  let flag = canOpenOverlay.canOpenOverlay;
+  if (flag === undefined) {
+    flag = false;
   }
   if (null != guildId) {
     if (null != appChannelId) {
@@ -40,22 +44,27 @@ export function pickPrimaryRemixDestination(arg0) {
   if (null != project) {
     if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.BOT)) {
       const obj6 = { type: "bot_dm", botUserId: conjureAppInServer.conjureProductionBotUserId(project) };
-      let tmp7 = obj6;
+      let obj = obj6;
       const tmp3Result = conjureAppInServer;
     }
-    return tmp7;
+    return obj;
   }
   if (null != guildId) {
     if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD)) {
       if (canManageGuild) {
         const obj7 = { type: "automod", guildId };
-        tmp7 = obj7;
+        obj = obj7;
       }
     }
   }
-  tmp7 = null;
-  if (null != guildId) {
-    const obj = { type: "server", guildId };
-    tmp7 = obj;
+  obj = null;
+  if (flag) {
+    obj = null;
+    if (null != project) {
+      obj = null;
+      if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.OVERLAY)) {
+        obj = { type: "overlay" };
+      }
+    }
   }
 }

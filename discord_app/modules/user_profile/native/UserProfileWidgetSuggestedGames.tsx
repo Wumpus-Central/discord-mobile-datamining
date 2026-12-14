@@ -8,12 +8,12 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 const AccessibilityAnnouncer2 = trackUserProfileEditAction(5253);
-const UserProfileAnalyticsUtils = trackUserProfileEditAction(8905);
-const WidgetUtils = trackUserProfileEditAction(14998);
+const UserProfileAnalyticsUtils = trackUserProfileEditAction(8906);
+const WidgetUtils = trackUserProfileEditAction(15001);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_7 = fn(8790).TrackUserProfileEditActions;
+let closure_7 = fn(8791).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;

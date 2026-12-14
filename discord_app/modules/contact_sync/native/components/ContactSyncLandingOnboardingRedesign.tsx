@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter.tsx";
-import _modDef13727 from "../../../../../_runtime/metro/13727__.js";
+import _modDef13733 from "../../../../../_runtime/metro/13733__.js";
 import ContactSyncErrorDefault from "ContactSyncError.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -61,7 +61,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -93,7 +93,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
               closure_128_0();
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c2 = tmp;
@@ -103,7 +103,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
     }),
     items,
   );
-  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13727 };
+  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13733 };
   const items1 = [closure_7(FastImageDefault, obj3), , , ,];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = onNext(1113).intl;

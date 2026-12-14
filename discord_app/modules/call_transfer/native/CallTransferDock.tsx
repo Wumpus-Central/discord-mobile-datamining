@@ -4,7 +4,7 @@ import _modDef3535 from "../CallTransfer.messages.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import useDockBoxShadowDefault from "../../voice_panel/native/dock/useDockBoxShadow.tsx";
-import _modDef18832 from "../../../../_runtime/metro/18832__.js";
+import _modDef18838 from "../../../../_runtime/metro/18838__.js";
 import useGuardedVoiceJoinDefault from "../../voice_panel/native/hooks/useGuardedVoiceJoin.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -102,14 +102,14 @@ function useCallTransferStatus(channelId) {
   return tmp25;
 }
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11708);
+const VoicePanelDockConstants = fn(11715);
 ({ DOCK_TILE_SIZE, DOCK_TILE_RADIUS } = VoicePanelDockConstants);
 const jsx = fn(21).jsx;
 let obj = {
-  browser: fn(18825).ExperimentalBrowserTransferIcon,
-  computer: fn(18827).ExperimentalScreenTransferIcon,
-  laptop: fn(18829).ExperimentalLaptopTransferIcon,
-  phone: fn(18831).ExperimentalMobilePhoneTransferIcon,
+  browser: fn(18831).ExperimentalBrowserTransferIcon,
+  computer: fn(18833).ExperimentalScreenTransferIcon,
+  laptop: fn(18835).ExperimentalLaptopTransferIcon,
+  phone: fn(18837).ExperimentalMobilePhoneTransferIcon,
 };
 const createStyles = fn(5244);
 let obj3 = { tile: null, button: null };
@@ -241,7 +241,7 @@ export function CallTransferButton(arg0) {
   const obj3 = {
     variant: "active",
     size: "sm",
-    icon: _modDef18832,
+    icon: _modDef18838,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
@@ -259,7 +259,7 @@ export function CallTransferButton(arg0) {
   obj2.children = jsx(require("IconButton").IconButton, {
     variant: "active",
     size: "sm",
-    icon: _modDef18832,
+    icon: _modDef18838,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,

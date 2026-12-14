@@ -6,13 +6,13 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const GameOrganizationInviteConstants = fn(11582);
+const GameOrganizationInviteConstants = fn(11589);
 ({
   GameOrganizationInviteJoinImpressionSteps: metroImportDefault,
   GameOrganizationCharacterMode: closure_8,
   GameOrganizationInviteAcceptStatus: closure_9,
 } = GameOrganizationInviteConstants);
-const onPress = fn(12359).closeGameOrganizationJoinModal;
+const onPress = fn(12361).closeGameOrganizationJoinModal;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5244);
@@ -45,7 +45,7 @@ export function AcceptStep(code) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

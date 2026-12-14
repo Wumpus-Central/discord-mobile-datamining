@@ -96,7 +96,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   let obj2 = channelId(504);
   const appChannelApplication = channelId(7738).useAppChannelApplication(stateFromStores);
   let obj3 = channelId(7738);
-  const appChannelBotUserId = channelId(12200).useAppChannelBotUserId(stateFromStores);
+  const appChannelBotUserId = channelId(12202).useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
     tmp9 = appChannelApplication;
@@ -129,7 +129,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     try {
@@ -308,7 +308,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
     }
   }, items3);
   let obj5 = { variant: "body-md/medium", color: "text-muted", children: null };
-  let obj4 = channelId(12200);
+  let obj4 = channelId(12202);
   obj5.children = channelId(5858).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
   const tmp12 = closure_20(channelId(5762).Text, obj5);
   if (channelId.type === constants.MEMBER) {
@@ -337,7 +337,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
     let intl = tmp2(1113).intl;
     const obj12 = { appName: tmp9.name };
     obj11.message = intl.format(tmp2(1113).t["Xq++FA"], obj12);
-    obj10.children = closure_20(tmp2(8102).InlineNotice, obj11);
+    obj10.children = closure_20(tmp2(8103).InlineNotice, obj11);
     tmp11Result2 = closure_20(closure_7, obj10);
   }
   items5[1] = tmp11Result2;
@@ -357,7 +357,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
         const obj = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: channelId(19434).renderDescription(description.description),
+          children: channelId(19442).renderDescription(description.description),
         };
         items = [closure_2_20(channelId(5762).Text, obj)];
         let tmp5Result = null;
@@ -369,7 +369,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           }
         }
         items[1] = tmp5Result;
-        const obj2 = channelId(19434);
+        const obj2 = channelId(19442);
         const tmp3Result = closure_2_22(closure_2_21, { children: items });
         const tmp6Result = channelId(1381);
         const obj4 = {
@@ -389,7 +389,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
           onValueChange: null,
         };
         const tmp10 = channelId(1381).isAndroid() || undefined;
-        obj5.savedValue = channelId(19821).getChannelPermissionOverwriteValue(
+        obj5.savedValue = channelId(19834).getChannelPermissionOverwriteValue(
           permissionOverwrites.permissionOverwrites[overwriteId],
           flag,
         );

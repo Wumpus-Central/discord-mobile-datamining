@@ -4,8 +4,8 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import shared from "../../../design/shared.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef13848 from "../../../../_runtime/metro/13848__.js";
-import _modDef13849 from "../../../../_runtime/metro/13849__.js";
+import _modDef13854 from "../../../../_runtime/metro/13854__.js";
+import _modDef13855 from "../../../../_runtime/metro/13855__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -36,9 +36,9 @@ export default noop.memo(function ForumChannelEmptyState(topViewHeight) {
   const obj = shared;
   const tmp9 = FastImageDefault;
   if (obj3.isThemeLight(obj.useThemeContext().theme)) {
-    let tmp4Result = _modDef13848;
+    let tmp4Result = _modDef13854;
   } else {
-    tmp4Result = _modDef13849;
+    tmp4Result = _modDef13855;
   }
   const items1 = [React4(tmp9, { source: tmp4Result, style: tmp.image }), ,];
   const obj5 = {

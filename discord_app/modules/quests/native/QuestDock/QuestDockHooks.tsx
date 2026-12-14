@@ -30,7 +30,7 @@ const require = globalThis.__r;
 require = fn;
 const QuestConstants = fn(6106);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
-const QuestDockConstants = fn(17236);
+const QuestDockConstants = fn(17241);
 ({
   QUEST_DOCK_CLOSED_HEIGHT: closure_8,
   QUEST_DOCK_COLLAPSED_HEIGHT: closure_9,
@@ -351,7 +351,7 @@ export function useActionSheetPressHandler(questCreative, stack, arg2) {
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(17245, dependencyMap.paths),
+      asyncRequireImpl(17250, dependencyMap.paths),
       "QuestDockContextMenuActionSheet",
       { creative, impressionId: questImpressionId },
       closure_1,

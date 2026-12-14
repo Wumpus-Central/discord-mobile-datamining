@@ -87,8 +87,8 @@ export function markReferralProgramPopoverSeen(promotionId) {
   }
 }
 export function useIsReferralProgramPopoverShowable() {
-  let isEligibleSenderForReferralProgram = stateFromStores1(8623).useIsEligibleSenderForReferralProgram(false);
-  let obj = stateFromStores1(8623);
+  let isEligibleSenderForReferralProgram = stateFromStores1(8624).useIsEligibleSenderForReferralProgram(false);
+  let obj = stateFromStores1(8624);
   items = [ReferralTrialStore];
   const stateFromStores = stateFromStores1(504).useStateFromStores(items, () =>
     ReferralTrialStore.getReferralsRemaining(),

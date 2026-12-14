@@ -8,7 +8,7 @@ import DiceRollStore from "DiceRollStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-const INITIAL_STATE = fn(12981).INITIAL_STATE;
+const INITIAL_STATE = fn(12983).INITIAL_STATE;
 const DiceRollConstants = fn(9980);
 ({
   AFTER_ROLL_DELAY_MS: metroImportDefault,

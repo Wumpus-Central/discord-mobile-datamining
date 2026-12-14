@@ -25,7 +25,7 @@ function MainPage() {
   });
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8790).UserProfileSections;
+const UserProfileSections = fn(8791).UserProfileSections;
 const PROFILE_SIDE_PADDING = fn(7719).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
@@ -80,7 +80,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(14994)(userId);
+  arr = tmp2(14997)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);

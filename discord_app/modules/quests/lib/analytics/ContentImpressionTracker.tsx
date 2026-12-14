@@ -17,7 +17,7 @@ import QuestStore from "../../QuestStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ContentImpressionTrackerConstants = fn(14610);
+const ContentImpressionTrackerConstants = fn(14615);
 ({
   HEARTBEAT_SECONDS: closure_6,
   MIN_QUEST_VIEW_TIME_SECONDS: metroImportDefault,
@@ -118,7 +118,7 @@ class QuestContentImpression {
           let obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ class QuestContentImpression {
               onImpressionCallback();
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c3 = tmp;

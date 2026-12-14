@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const MessageSendLocation = fn(5249).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/useCreateThread.tsx");
@@ -66,7 +66,7 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11067)();
+      const obj7 = new analyticsLocations(11074)();
       closure_129_1 = obj7;
       const maxFileSizeResult = guildId(6577).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;

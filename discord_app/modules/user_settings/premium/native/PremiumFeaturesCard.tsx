@@ -268,8 +268,8 @@ export default function PremiumFeaturesCard(premiumType) {
   _modDef38(set.has(premiumType), "only Tier 0 and Tier 2 are supported");
   const premiumTrialOffer = premiumType(6054).usePremiumTrialOffer();
   const obj = premiumType(6054);
-  const premiumDiscountOffer = premiumType(8627).usePremiumDiscountOffer();
-  const obj2 = premiumType(8627);
+  const premiumDiscountOffer = premiumType(8628).usePremiumDiscountOffer();
+  const obj2 = premiumType(8628);
   const discountInfo = premiumType(10136).useActiveDiscountState().discountInfo;
   const obj3 = premiumType(10136);
   const tmp11 = useFractionalPremiumInfoDefault();
@@ -447,7 +447,7 @@ export default function PremiumFeaturesCard(premiumType) {
           const obj20 = { text: stringResult, icon: null, iconPosition: null, variant: null, size: "md", grow: true, shiny: null, disabled: null, onPress: null };
           if (null != premiumDiscountOffer) {
             const obj22 = { style: tmp3.buttonIcon, color: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT, size: "sm" };
-            const tmp50Result7 = closure_20(tmp8(8764).NitroWheelIcon, obj22);
+            const tmp50Result7 = closure_20(tmp8(8765).NitroWheelIcon, obj22);
           }
           obj20.icon = tmp50Result7;
           let str2;

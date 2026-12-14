@@ -3,8 +3,8 @@ import util from "../../../intl/index.native.tsx";
 import retryAsyncDefault from "../../../../discord_common/js/packages/backoff/retryAsync.tsx";
 import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import createNonce from "../../messages/createNonce.tsx";
-import conjureUserMessageLimit from "../chat/conjureUserMessageLimit.tsx";
 import ConjurePublishTypes from "../publish/ConjurePublishTypes.tsx";
+import conjureUserMessageLimit from "../chat/conjureUserMessageLimit.tsx";
 import conjureMoveSettling from "conjureMoveSettling.tsx";
 import openConjureProjectInBuilderDefault from "../projects/openConjureProjectInBuilder.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -32,7 +32,7 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -66,7 +66,7 @@ let closure_9 = async function _sendConjureScopeMigrationMessage(arg0) {
           c7 = 1;
           const obj5 = {
             value: retryAsyncDefault(
-              () => closure_0(10834).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap),
+              () => closure_0(10860).sendConjureMessageToProject(closure_1_0, closure_1_1, dependencyMap),
               obj4,
             ),
             done: false,

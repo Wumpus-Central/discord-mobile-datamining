@@ -53,7 +53,7 @@ function FamilyCenterActivitySectionHeader(displayType) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const FamilyCenterConstants = fn(8347);
+const FamilyCenterConstants = fn(8348);
 ({ FAMILY_CENTER_ITEMS_SHOWN_INCREMENTS: metroImportDefault, TeenActionDisplayType: closure_8 } =
   FamilyCenterConstants);
 const jsxProd = fn(21);
@@ -96,15 +96,15 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 export default function FamilyCenterActivitySection(displayType) {
   displayType = displayType.displayType;
   let loadMoreButton = closure_13();
-  const actionsForDisplayType = displayType(16968).useActionsForDisplayType(displayType);
-  const obj = displayType(16968);
-  const actionTotalsForDisplayType = displayType(16968).useActionTotalsForDisplayType(displayType);
+  const actionsForDisplayType = displayType(16973).useActionsForDisplayType(displayType);
+  const obj = displayType(16973);
+  const actionTotalsForDisplayType = displayType(16973).useActionTotalsForDisplayType(displayType);
   const callback = noop.useCallback(() => {
     const intl = displayType(1113).intl;
     displayType(5952).presentFailedToast(intl.string(loadMore(2881).Wu8BK2));
   }, []);
-  const obj2 = displayType(16968);
-  const familyCenterActions = displayType(12607).useFamilyCenterActions({ onError: callback });
+  const obj2 = displayType(16973);
+  const familyCenterActions = displayType(12609).useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const tmp7 = _slicedToArray(noop.useState(closure_7), 2);
   dependencyMap = tmp7[1];
@@ -122,7 +122,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const obj6 = { displayType };
     const items1 = [
       closure_9(FamilyCenterActivitySectionHeader, obj6),
-      substr.map((action) => closure_1_9(loadMore(16974), { action }, action.event_id)),
+      substr.map((action) => closure_1_9(loadMore(16979), { action }, action.event_id)),
     ];
     if (substr.length >= actionTotalsForDisplayType) {
       items1[2] = null;
@@ -158,5 +158,5 @@ export default function FamilyCenterActivitySection(displayType) {
       closure_9(closure_6, obj7);
     }
   }
-  const obj3 = displayType(12607);
+  const obj3 = displayType(12609);
 }

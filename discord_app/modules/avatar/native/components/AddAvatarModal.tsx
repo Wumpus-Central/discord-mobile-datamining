@@ -32,7 +32,7 @@ function AddAvatarScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -69,23 +69,23 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16571);
-              obj11.description = tmp2(8725).generateAvatarDescription();
+              const obj = tmp2(16574);
+              obj11.description = tmp2(8726).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8725);
+              const obj3 = tmp2(8726);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8720).setPendingChanges(obj12);
-            const obj4 = tmp2(8720);
+            tmp2(8721).setPendingChanges(obj12);
+            const obj4 = tmp2(8721);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8722).announcePendingAvatarChange(str);
+            const result = tmp2(8723).announcePendingAvatarChange(str);
             closure_129_2(undefined);
             c3 = 3;
-            const obj6 = tmp2(8722);
+            const obj6 = tmp2(8723);
           }
           closure_129_0(true);
         }
@@ -154,7 +154,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(20471), {
+    closure_9(selectedAvatar(20484), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -181,7 +181,7 @@ function AddAvatarScreen() {
   obj5.children = items3;
   const items4 = [
     closure_10(View, obj5),
-    closure_9(selectedAvatar(20462), { onAvatarSelect: tmp4[1], selectedAvatar }),
+    closure_9(selectedAvatar(20475), { onAvatarSelect: tmp4[1], selectedAvatar }),
   ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };

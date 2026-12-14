@@ -79,16 +79,16 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
   [USER_INTERACTION]: fn(6796).ChatIcon,
-  [USER_CALLED]: fn(12612).PhoneIcon,
+  [USER_CALLED]: fn(12614).PhoneIcon,
   [USER_ADD]: fn(5956).FriendsIcon,
-  [GUILD_ADD]: fn(15240).ServerGridIcon,
+  [GUILD_ADD]: fn(15243).ServerGridIcon,
   [GUILD_INTERACTION]: fn(6798).ThreadIcon,
-  [PURCHASES]: fn(8090).CreditCardIcon,
+  [PURCHASES]: fn(8091).CreditCardIcon,
   [TOTAL_VOICE_MINUTES]: fn(5980).ClockIcon,
-  [GIFTS]: fn(12614).GiftIcon,
+  [GIFTS]: fn(12616).GiftIcon,
 };
 ({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } =
-  fn(8347).TeenActionDisplayType);
+  fn(8348).TeenActionDisplayType);
 let createStyles = fn(5244);
 let obj3 = {
   row: {

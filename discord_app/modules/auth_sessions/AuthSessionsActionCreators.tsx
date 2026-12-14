@@ -34,7 +34,7 @@ let closure_6 = async function _logOutSessions(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_6 = async function _logOutSessions(arg0) {
             items = length;
             if (num2 === length.length) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             items = [length];

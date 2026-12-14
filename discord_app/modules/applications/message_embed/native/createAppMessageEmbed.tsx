@@ -29,7 +29,7 @@ import ApplicationStore from "../../ApplicationStore.tsx";
 require = fn;
 const FetchState = fn(7800).FetchState;
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const CodedLinkExtendedType = fn(12959).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12961).CodedLinkExtendedType;
 let closure_10 = ["embedded_cover"];
 let c11 = 512;
 const size = fn(2);

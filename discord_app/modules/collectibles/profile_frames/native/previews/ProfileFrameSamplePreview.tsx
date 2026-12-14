@@ -6,7 +6,7 @@ import _modDef6925 from "../../../../../../_runtime/metro/06925__.js";
 import scaleProfileFrameDefault from "../../scaleProfileFrame.tsx";
 import ProfileFrameDefault from "../ProfileFrame.tsx";
 import ProfileFrameLayerOrder from "../../../../../../discord_common/js/shared/shared-constants/ProfileFrameLayerOrder.tsx";
-import _modDef8866 from "../../../../../../discord_assets/assets/collectibles/previews/sample_profile_small-2x.png.js";
+import _modDef8867 from "../../../../../../discord_assets/assets/collectibles/previews/sample_profile_small-2x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -28,7 +28,7 @@ let obj2 = {
     borderColor: nativeDefault.colors.BORDER_NORMAL,
     borderRadius: nativeDefault.radii.xs,
   },
-  sampleProfile: { width: "100%", aspectRatio: fn(8828).SAMPLE_PROFILE_ASPECT_RATIO },
+  sampleProfile: { width: "100%", aspectRatio: fn(8829).SAMPLE_PROFILE_ASPECT_RATIO },
 };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -240,7 +240,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
     },
   };
   tmp13 = _modDef6925;
-  obj18.uri = _modDef8866;
+  obj18.uri = _modDef8867;
   obj17.source = obj18;
   obj17.style = tmp.sampleProfile;
   obj16.children = timestampProducer(FastImageDefault, obj17);

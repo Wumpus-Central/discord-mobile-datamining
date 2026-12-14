@@ -10,7 +10,7 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import BoostingActionCreators from "../../../../actions/native/BoostingActionCreators.tsx";
 import SequencedLottieAnimationViewDefault from "../../../../components_native/common/SequencedLottieAnimationView.tsx";
-import _mod15278 from "../../../../../_runtime/metro/15278__.js";
+import _mod15281 from "../../../../../_runtime/metro/15281__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../../stores/GuildStore.tsx";
@@ -125,9 +125,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const tmp14 = LinearGradientDefault;
   const tmp15 = FastImageDefault;
   if (tmp2Result.isThemeLight(tmp9)) {
-    let tmp8Result = tmp8(15279);
+    let tmp8Result = tmp8(15282);
   } else {
-    tmp8Result = tmp8(15280);
+    tmp8Result = tmp8(15283);
   }
   obj6.source = tmp8Result;
   obj5.children = closure_8(tmp15, obj6);

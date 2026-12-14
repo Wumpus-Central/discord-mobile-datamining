@@ -137,5 +137,5 @@ export default noop.memo(function CardProductVariants(product) {
   } else {
     return null;
   }
-  obj2 = defaultVariantIndex(8362);
+  obj2 = defaultVariantIndex(8363);
 });

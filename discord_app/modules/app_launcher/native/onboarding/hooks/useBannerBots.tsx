@@ -11,7 +11,7 @@ export function useBannerBots(context) {
   context = context.context;
   let first1;
   let obj = (function useAppsMap(context) {
-    const apps = first1(13054).useApplicationsInContext({
+    const apps = first1(13056).useApplicationsInContext({
       context: context.context,
       onlyWithCommands: true,
       includeBuiltIn: false,
@@ -28,17 +28,17 @@ export function useBannerBots(context) {
       return map;
     }, items);
   })({ context });
-  let apps = first1(13054).useApplicationsInContext({
+  let apps = first1(13056).useApplicationsInContext({
     context,
     onlyWithCommands: true,
     includeBuiltIn: false,
     includeEmbeddedApps: false,
     includeNonEmbeddedApps: true,
   }).apps;
-  let obj2 = first1(13054);
+  let obj2 = first1(13056);
   const tmp2 = first1;
   const obj3 = (function useCommandsMap(context) {
-    const commands = first1(13054).useApplicationCommandsInContext({
+    const commands = first1(13056).useApplicationCommandsInContext({
       context: context.context,
       includeBuiltIn: false,
     }).commands;
@@ -74,8 +74,8 @@ export function useBannerBots(context) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const activityApplications = first1(13023).useActivityApplications({ guildId: guild_id, fetchesShelf: true });
-  const obj4 = first1(13023);
+  const activityApplications = first1(13025).useActivityApplications({ guildId: guild_id, fetchesShelf: true });
+  const obj4 = first1(13025);
   items = [AppLauncherOnboardingStore];
   const stateFromStores = tmp2(504).useStateFromStores(items, () =>
     recentApplicationCommandMetadata.getRecentApplicationCommandMetadata(),

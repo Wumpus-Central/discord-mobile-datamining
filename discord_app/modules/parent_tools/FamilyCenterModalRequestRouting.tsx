@@ -53,7 +53,7 @@ let closure_10 = async function _resolveConnectionPrereqTarget(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -111,7 +111,7 @@ let closure_10 = async function _resolveConnectionPrereqTarget(arg0) {
     }
   }
 };
-const FamilyCenterConstants = fn(8347);
+const FamilyCenterConstants = fn(8348);
 ({ FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE: closure_4, FamilyCenterFailureCode } = FamilyCenterConstants);
 const frozen = Object.freeze({
   PREREQ_LOADING: "PREREQ_LOADING",

@@ -7,7 +7,7 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import ConjureMessageTime from "../ConjureMessageTime.tsx";
 import ConjureMessageActionSheet from "ConjureMessageActionSheet.tsx";
-import _modDef19333 from "../../../../../_runtime/metro/19333__.js";
+import _modDef19341 from "../../../../../_runtime/metro/19341__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -71,9 +71,9 @@ let obj2 = {
   agentAvatar: null,
 };
 let size = {
-  width: fn(19318).MESSAGE_AVATAR_SIZE,
-  height: fn(19318).MESSAGE_AVATAR_SIZE,
-  borderRadius: fn(19318).MESSAGE_AVATAR_SIZE / 2,
+  width: fn(19326).MESSAGE_AVATAR_SIZE,
+  height: fn(19326).MESSAGE_AVATAR_SIZE,
+  borderRadius: fn(19326).MESSAGE_AVATAR_SIZE / 2,
 };
 obj2.agentAvatar = size;
 const metroImportDefault = createStyles.createStyles(obj2);
@@ -84,8 +84,8 @@ export { ConjureMessageHeader };
 export function ConjureUserHeader(arg0) {
   let messageAuthorUser;
   ({ userId, at } = arg0);
-  messageAuthorUser = messageAuthorUser(11926).useMessageAuthorUser(userId);
-  let obj = messageAuthorUser(11926);
+  messageAuthorUser = messageAuthorUser(11928).useMessageAuthorUser(userId);
+  let obj = messageAuthorUser(11928);
   const name = messageAuthorUser(5299).useName(messageAuthorUser);
   [][0] = messageAuthorUser;
   let tmp4 = null;
@@ -111,7 +111,7 @@ export function ConjureUserAvatar(size) {
     NORMAL = messageAuthorUser(1188).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
-  messageAuthorUser = messageAuthorUser(11926).useMessageAuthorUser(size.userId);
+  messageAuthorUser = messageAuthorUser(11928).useMessageAuthorUser(size.userId);
   items = [messageAuthorUser];
   const callback = noop.useCallback(() => {
     if (null != messageAuthorUser) {
@@ -129,7 +129,7 @@ export function ConjureUserAvatar(size) {
     };
     const intl = tmp3(1113).intl;
     obj2.accessibilityLabel = intl.string(tmp3(1113).t.iXAna6);
-    const obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "fileFinishedImporting" };
+    const obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "t" };
     obj2.children = closure_5(tmp3(1188).Avatar, obj3);
     tmp7 = closure_5(tmp3(6866).PressableOpacity, obj2);
   }
@@ -138,7 +138,7 @@ export function ConjureUserAvatar(size) {
 export function ConjureAvatar() {
   const obj = { source: null, style: null };
   const tmp = closure_7();
-  obj.source = _modDef19333;
+  obj.source = _modDef19341;
   obj.style = tmp.agentAvatar;
   return hasOwnProperty(FastImageDefault, obj);
 }

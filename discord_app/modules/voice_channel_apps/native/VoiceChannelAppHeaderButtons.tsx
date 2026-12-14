@@ -1,6 +1,6 @@
 // discord_app/modules/voice_channel_apps/native/VoiceChannelAppHeaderButtons.tsx
 import _modDef4479 from "../VoiceChannelApps.messages.js";
-import _modDef13866 from "../../../../_runtime/metro/13866__.js";
+import _modDef13872 from "../../../../_runtime/metro/13872__.js";
 import VoiceChannelAppActionCreators from "../VoiceChannelAppActionCreators.tsx";
 import VoicePanelIconButtonDefault from "../../voice_panel/native/shared/VoicePanelIconButton.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -14,16 +14,16 @@ const result = size.fileFinishedImporting("modules/voice_channel_apps/native/Voi
 export default function VoiceChannelAppHeaderButtons(arg0) {
   ({ channel, inCall } = arg0);
   let id;
-  const voiceChannelAppAvailable = id(20150).useVoiceChannelAppAvailable(channel, inCall);
-  const obj = id(20150);
-  const voiceChannelAppOpen = id(20150).useVoiceChannelAppOpen(channel, inCall);
-  const obj2 = id(20150);
-  const voiceChannelAppVisible = id(20150).useVoiceChannelAppVisible(channel);
+  const voiceChannelAppAvailable = id(20163).useVoiceChannelAppAvailable(channel, inCall);
+  const obj = id(20163);
+  const voiceChannelAppOpen = id(20163).useVoiceChannelAppOpen(channel, inCall);
+  const obj2 = id(20163);
+  const voiceChannelAppVisible = id(20163).useVoiceChannelAppVisible(channel);
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
     const obj4 = {
-      icon: importDefault(voiceChannelAppVisible ? 18006 : 6760),
+      icon: importDefault(voiceChannelAppVisible ? 18012 : 6760),
       accessibilityLabel: null,
       onPress: null,
     };
@@ -40,7 +40,7 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
     items = [closure_3(VoicePanelIconButtonDefault, obj4)];
     let tmp9Result = null;
     if (voiceChannelAppOpen) {
-      const obj5 = { icon: _modDef13866, accessibilityLabel: null, onPress: null };
+      const obj5 = { icon: _modDef13872, accessibilityLabel: null, onPress: null };
       const intl2 = tmp(1113).intl;
       obj5.accessibilityLabel = intl2.string(_modDef4479["D+wwh8"]);
       obj5.onPress = function onPress() {

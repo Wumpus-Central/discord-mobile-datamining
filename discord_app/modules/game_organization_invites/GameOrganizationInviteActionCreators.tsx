@@ -5,7 +5,7 @@ import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacter
 import GameOrganizationInviteStore from "GameOrganizationInviteStore.tsx";
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(11582);
+const GameOrganizationInviteConstants = fn(11589);
 ({
   GameOrganizationCharacterMode: metroImportDefault,
   GameOrganizationInviteAcceptFailureReason: closure_8,
@@ -14,7 +14,7 @@ const GameOrganizationInviteConstants = fn(11582);
   GameOrganizationLinkedGuildJoinStatus: closure_11,
 } = GameOrganizationInviteConstants);
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationGameStore = fn(11840);
+const GameOrganizationGameStore = fn(11842);
 let obj = {
   resolveGameOrganizationInvite(arg0) {
     closure_0 = arg0;
@@ -29,7 +29,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -101,7 +101,7 @@ let obj = {
             tmp3(tmp45[8]).dispatch(obj15);
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp45) {
           if (tmp4 === c3) {
@@ -127,7 +127,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -168,7 +168,7 @@ let obj = {
             };
             tmp2(572).dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           c3 = tmp;
@@ -190,7 +190,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -228,7 +228,7 @@ let obj = {
             };
             tmp2(572).dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c3 = tmp;
@@ -251,7 +251,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

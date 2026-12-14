@@ -10,7 +10,7 @@ let obj = {
   untranslatedName: "leave",
   displayName: "leave",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: fn(6730).BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj, "untranslatedDescription", {

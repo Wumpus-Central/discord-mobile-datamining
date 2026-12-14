@@ -207,7 +207,7 @@ function MainCallScreen(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -245,7 +245,7 @@ function MainCallScreen(channel) {
           } else {
             closure_129_0 = true;
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp7) {
           c3 = tmp;
@@ -266,13 +266,13 @@ function MainCallScreen(channel) {
       }
     };
   }, []);
-  isConnectedToVoiceChannel(14451);
+  isConnectedToVoiceChannel(14456);
   if (isChannelContentGated) {
     let obj3 = { onReturnToSafety: id(5809).pop, guildId: null, channelId: null };
     ({ guild_id: obj6.guildId, id: obj6.channelId } = channel);
-    let tmp14Result2 = closure_12(id(11679), obj3);
+    let tmp14Result2 = closure_12(id(11686), obj3);
     let tmp11 = closure_12;
-    const tmp20 = id(11679);
+    const tmp20 = id(11686);
   } else {
     if (!tmp10) {
       if (!channel.isVocalThread()) {
@@ -285,7 +285,7 @@ function MainCallScreen(channel) {
     let tmp14Result = null;
     if (channel.isGuildStageVoice()) {
       let obj7 = { channel };
-      tmp14Result = closure_12(id(14390), obj7);
+      tmp14Result = closure_12(id(14395), obj7);
     }
     obj5.children = tmp14Result;
     tmp14Result2 = closure_12(closure_6, obj5);
@@ -293,7 +293,7 @@ function MainCallScreen(channel) {
   }
   let obj2 = isConnectedToVoiceChannel(5904);
   const tmp21 = id(5411)();
-  const tmp22 = id(14402);
+  const tmp22 = id(14407);
   const tmp2Result = isConnectedToVoiceChannel(1381);
   const tmp23 = isConnectedToVoiceChannel(1381).isAndroid() || !isConnectedToVoiceChannel;
   return tmp11(tmp22, {
@@ -306,7 +306,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
 const ChannelCallScreens = fn(9926).ChannelCallScreens;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_11 = fn(12412).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_11 = fn(12414).OAUTH2_AUTHORIZE_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5244);

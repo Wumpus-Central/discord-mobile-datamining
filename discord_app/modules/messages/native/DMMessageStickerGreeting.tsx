@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 const _modDef1659 = tmp5(1659);
 const LinearGradientDefault = tmp5(5789);
-const StickerDefault = tmp5(10997);
+const StickerDefault = tmp5(11004);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -86,8 +86,8 @@ export default function DMMessageStickerGreeting(channel) {
   }
   const intl2 = Text(1113).intl;
   const formatToPlainStringResult = intl2.formatToPlainString(Text(1113).t.m0zYbV, { username: name });
-  const showConvoStarterInDM = Text(13258).useShowConvoStarterInDM(channel);
-  const TextResult = Text(13258);
+  const showConvoStarterInDM = Text(13264).useShowConvoStarterInDM(channel);
+  const TextResult = Text(13264);
   const items2 = [c7];
   const items3 = [showConvoStarterInDM];
   const stateFromStores2 = Text(504).useStateFromStores(
@@ -131,7 +131,7 @@ export default function DMMessageStickerGreeting(channel) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ export default function DMMessageStickerGreeting(channel) {
                   v2(false);
                   showErrorToast(tmp26);
                   c5 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   c3 = 1;
                   const obj4 = { channelId: _undefined.id, source: "In-channel greet" };
@@ -290,7 +290,7 @@ export default function DMMessageStickerGreeting(channel) {
   const TextResult4 = Text(5753);
   const items10 = [Text(5241).hexWithOpacity(token, 0), token];
   const TextResult5 = Text(5241);
-  const shouldAnimateSticker = Text(11218).useShouldAnimateSticker(false);
+  const shouldAnimateSticker = Text(11225).useShouldAnimateSticker(false);
   if (!showConvoStarterInDM) {
     return null;
   } else {
@@ -343,5 +343,5 @@ export default function DMMessageStickerGreeting(channel) {
     obj5.children = items11;
     closure_11(_modDef1659.View, obj5);
   }
-  const TextResult6 = Text(11218);
+  const TextResult6 = Text(11225);
 }

@@ -58,7 +58,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -100,7 +100,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "JSON" };
                       }
                     } else {
                       try {
@@ -119,8 +119,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             closure_128_0 = undefined;
                             closure_128_1 = undefined;
                             if (closure_2_1) {
-                              const result = displayNameStyles(16594).saveHexagonCampaignPreviousDisplayNameStyles();
-                              const obj6 = displayNameStyles(16594);
+                              const result = displayNameStyles(16597).saveHexagonCampaignPreviousDisplayNameStyles();
+                              const obj6 = displayNameStyles(16597);
                             }
                             if (closure_1_10) {
                               closure_1_12.current = true;
@@ -145,12 +145,12 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               };
                               return obj5;
                             } else if (closure_1_7) {
-                              const result1 = tmp41(8723).setTryItOutDisplayNameStyles(displayNameStyles);
-                              const tmp41Result = tmp41(8723);
+                              const result1 = tmp41(8724).setTryItOutDisplayNameStyles(displayNameStyles);
+                              const tmp41Result = tmp41(8724);
                             } else {
                               const obj7 = { guildId, displayNameStyles };
-                              tmp41(8720).setPendingChanges(obj7);
-                              const tmp41Result2 = tmp41(8720);
+                              tmp41(8721).setPendingChanges(obj7);
+                              const tmp41Result2 = tmp41(8721);
                             }
                           }
                         } else if (1 === tmp9) {
@@ -198,9 +198,9 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               obj15.perks = items;
                               obj15.content = displayNameStyles(6109).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
                               obj15.contentSurface =
-                                displayNameStyles(16595).HexagonCampaignContentSurface.USER_PROFILE;
-                              const result2 = displayNameStyles(16595).trackHexagonCampaignPerkAction(obj15);
-                              const obj = displayNameStyles(16595);
+                                displayNameStyles(16598).HexagonCampaignContentSurface.USER_PROFILE;
+                              const result2 = displayNameStyles(16598).trackHexagonCampaignPerkAction(obj15);
+                              const obj = displayNameStyles(16598);
                             }
                             c3 = 0;
                             closure_1_12.current = false;
@@ -214,16 +214,16 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         };
                         closure_2_1(1258).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
                         if (closure_129_1) {
-                          const result3 = displayNameStyles(16594).markHexagonCampaignPerkApplied(
+                          const result3 = displayNameStyles(16597).markHexagonCampaignPerkApplied(
                             constants2.DISPLAY_NAME_STYLE,
                           );
-                          const obj12 = displayNameStyles(16594);
+                          const obj12 = displayNameStyles(16597);
                         }
                         if (closure_1_8 != null) {
                           closure_1_8();
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } catch (tmp79) {
                         closure_2 = tmp79;
                         if (tmp5 === c3) {

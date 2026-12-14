@@ -6,6 +6,47 @@ import AppAnalyticsUtils from "../app_analytics/AppAnalyticsUtils.tsx";
 import ApplicationCommandStore from "ApplicationCommandStore.tsx";
 
 require = fn;
+function getOrCreateChannelState(id) {
+  if (!map1.has(id)) {
+    const activeCommand = ApplicationCommandStore.getActiveCommand(id);
+    id = undefined;
+    if (activeCommand != null) {
+      id = activeCommand.id;
+    }
+    const obj3 = {
+      commandId: id,
+      optionName: ApplicationCommandStore.getActiveOptionName(id),
+      optionNameToAutocompleteQueries: null,
+      optionNameToLastResults: null,
+      optionNameToNonce: null,
+      optionNameToLastQuery: null,
+      optionNameToContextKey: null,
+      optionNameToFailedQuery: null,
+      lastErrored: false,
+      lastResponseNonce: "Array",
+    };
+    const _Map = Map;
+    map = new Map();
+    obj3.optionNameToAutocompleteQueries = map;
+    const _Map2 = Map;
+    map1 = new Map();
+    obj3.optionNameToLastResults = map1;
+    const _Map3 = Map;
+    map2 = new Map();
+    obj3.optionNameToNonce = map2;
+    const _Map4 = Map;
+    const map3 = new Map();
+    obj3.optionNameToLastQuery = map3;
+    const _Map5 = Map;
+    const map4 = new Map();
+    obj3.optionNameToContextKey = map4;
+    const _Map6 = Map;
+    const map5 = new Map();
+    obj3.optionNameToFailedQuery = map5;
+    const result = obj.set(id, obj3);
+  }
+  return map1.get(id);
+}
 function handleInit() {
   map.clear();
   map1.clear();
@@ -32,6 +73,8 @@ function handleSetActiveCommand(arg0) {
       optionNameToLastQuery.clear();
       const optionNameToContextKey = value.optionNameToContextKey;
       optionNameToContextKey.clear();
+      const optionNameToFailedQuery = value.optionNameToFailedQuery;
+      optionNameToFailedQuery.clear();
       const optionNameToAutocompleteQueries = value.optionNameToAutocompleteQueries;
       optionNameToAutocompleteQueries.clear();
       const optionNameToLastResults = value.optionNameToLastResults;
@@ -47,7 +90,7 @@ let map = new Map();
 let map1 = new Map();
 let map2 = new Map();
 const PlatformUtils = fn(1381);
-let closure_7 = PlatformUtils.isDesktop();
+let closure_8 = PlatformUtils.isDesktop();
 const Store = initializeDefault.Store;
 class ApplicationCommandAutocompleteStore extends Store {}
 const prototype = ApplicationCommandAutocompleteStore.prototype;
@@ -55,78 +98,14 @@ prototype["initialize"] = function initialize() {
   this.waitFor(ApplicationCommandStore);
 };
 prototype["getLastErrored"] = function getLastErrored(id) {
-  if (!map1.has(id)) {
-    const activeCommand = ApplicationCommandStore.getActiveCommand(id);
-    id = undefined;
-    if (activeCommand != null) {
-      id = activeCommand.id;
-    }
-    const obj3 = {
-      commandId: id,
-      optionName: ApplicationCommandStore.getActiveOptionName(id),
-      optionNameToAutocompleteQueries: null,
-      optionNameToLastResults: null,
-      optionNameToNonce: null,
-      optionNameToLastQuery: null,
-      optionNameToContextKey: null,
-      lastErrored: false,
-      lastResponseNonce: "Array",
-    };
-    const _Map = Map;
-    map = new Map();
-    obj3.optionNameToAutocompleteQueries = map;
-    const _Map2 = Map;
-    map1 = new Map();
-    obj3.optionNameToLastResults = map1;
-    const _Map3 = Map;
-    map2 = new Map();
-    obj3.optionNameToNonce = map2;
-    const _Map4 = Map;
-    const map3 = new Map();
-    obj3.optionNameToLastQuery = map3;
-    const _Map5 = Map;
-    const map4 = new Map();
-    obj3.optionNameToContextKey = map4;
-    const result = obj.set(id, obj3);
-  }
-  return map1.get(id).lastErrored;
+  return getOrCreateChannelState(id).lastErrored;
+};
+prototype["getAutocompleteFailed"] = function getAutocompleteFailed(id, name, query) {
+  const optionNameToFailedQuery = getOrCreateChannelState(id).optionNameToFailedQuery;
+  return optionNameToFailedQuery.get(name) === query;
 };
 prototype["getAutocompleteChoices"] = function getAutocompleteChoices(id, name, query) {
-  if (!map1.has(id)) {
-    const activeCommand = ApplicationCommandStore.getActiveCommand(id);
-    id = undefined;
-    if (activeCommand != null) {
-      id = activeCommand.id;
-    }
-    const obj3 = {
-      commandId: id,
-      optionName: ApplicationCommandStore.getActiveOptionName(id),
-      optionNameToAutocompleteQueries: null,
-      optionNameToLastResults: null,
-      optionNameToNonce: null,
-      optionNameToLastQuery: null,
-      optionNameToContextKey: null,
-      lastErrored: false,
-      lastResponseNonce: "Array",
-    };
-    const _Map = Map;
-    map = new Map();
-    obj3.optionNameToAutocompleteQueries = map;
-    const _Map2 = Map;
-    map1 = new Map();
-    obj3.optionNameToLastResults = map1;
-    const _Map3 = Map;
-    map2 = new Map();
-    obj3.optionNameToNonce = map2;
-    const _Map4 = Map;
-    const map3 = new Map();
-    obj3.optionNameToLastQuery = map3;
-    const _Map5 = Map;
-    const map4 = new Map();
-    obj3.optionNameToContextKey = map4;
-    const result = obj.set(id, obj3);
-  }
-  const optionNameToAutocompleteQueries = obj.get(id).optionNameToAutocompleteQueries;
+  const optionNameToAutocompleteQueries = getOrCreateChannelState(id).optionNameToAutocompleteQueries;
   value = optionNameToAutocompleteQueries.get(name);
   let value2;
   if (value != null) {
@@ -135,78 +114,10 @@ prototype["getAutocompleteChoices"] = function getAutocompleteChoices(id, name, 
   return value2;
 };
 prototype["getAutocompleteLastChoices"] = function getAutocompleteLastChoices(id, name) {
-  if (!map1.has(id)) {
-    const activeCommand = ApplicationCommandStore.getActiveCommand(id);
-    id = undefined;
-    if (activeCommand != null) {
-      id = activeCommand.id;
-    }
-    const obj3 = {
-      commandId: id,
-      optionName: ApplicationCommandStore.getActiveOptionName(id),
-      optionNameToAutocompleteQueries: null,
-      optionNameToLastResults: null,
-      optionNameToNonce: null,
-      optionNameToLastQuery: null,
-      optionNameToContextKey: null,
-      lastErrored: false,
-      lastResponseNonce: "Array",
-    };
-    const _Map = Map;
-    map = new Map();
-    obj3.optionNameToAutocompleteQueries = map;
-    const _Map2 = Map;
-    map1 = new Map();
-    obj3.optionNameToLastResults = map1;
-    const _Map3 = Map;
-    map2 = new Map();
-    obj3.optionNameToNonce = map2;
-    const _Map4 = Map;
-    const map3 = new Map();
-    obj3.optionNameToLastQuery = map3;
-    const _Map5 = Map;
-    const map4 = new Map();
-    obj3.optionNameToContextKey = map4;
-    const result = obj.set(id, obj3);
-  }
-  return map1.get(id).optionNameToLastResults.get(name);
+  return getOrCreateChannelState(id).optionNameToLastResults.get(name);
 };
 prototype["getLastResponseNonce"] = function getLastResponseNonce(id) {
-  if (!map1.has(id)) {
-    const activeCommand = ApplicationCommandStore.getActiveCommand(id);
-    id = undefined;
-    if (activeCommand != null) {
-      id = activeCommand.id;
-    }
-    const obj3 = {
-      commandId: id,
-      optionName: ApplicationCommandStore.getActiveOptionName(id),
-      optionNameToAutocompleteQueries: null,
-      optionNameToLastResults: null,
-      optionNameToNonce: null,
-      optionNameToLastQuery: null,
-      optionNameToContextKey: null,
-      lastErrored: false,
-      lastResponseNonce: "Array",
-    };
-    const _Map = Map;
-    map = new Map();
-    obj3.optionNameToAutocompleteQueries = map;
-    const _Map2 = Map;
-    map1 = new Map();
-    obj3.optionNameToLastResults = map1;
-    const _Map3 = Map;
-    map2 = new Map();
-    obj3.optionNameToNonce = map2;
-    const _Map4 = Map;
-    const map3 = new Map();
-    obj3.optionNameToLastQuery = map3;
-    const _Map5 = Map;
-    const map4 = new Map();
-    obj3.optionNameToContextKey = map4;
-    const result = obj.set(id, obj3);
-  }
-  return map1.get(id).lastResponseNonce;
+  return getOrCreateChannelState(id).lastResponseNonce;
 };
 ApplicationCommandAutocompleteStore.displayName = "ApplicationCommandAutocompleteStore";
 const applicationCommandAutocompleteStore = new ApplicationCommandAutocompleteStore(DispatcherDefault, {
@@ -215,84 +126,52 @@ const applicationCommandAutocompleteStore = new ApplicationCommandAutocompleteSt
   CHANNEL_SELECT: handleInit,
   APPLICATION_COMMAND_AUTOCOMPLETE_REQUEST: function handleApplicationCommandAutocompleteRequest(arg0) {
     ({ nonce, channelId, query, name, contextKey } = arg0);
-    if (!map1.has(channelId)) {
-      const activeCommand = ApplicationCommandStore.getActiveCommand(channelId);
-      let id;
-      if (activeCommand != null) {
-        id = activeCommand.id;
-      }
-      const obj3 = {
-        commandId: id,
-        optionName: ApplicationCommandStore.getActiveOptionName(channelId),
-        optionNameToAutocompleteQueries: null,
-        optionNameToLastResults: null,
-        optionNameToNonce: null,
-        optionNameToLastQuery: null,
-        optionNameToContextKey: null,
-        lastErrored: false,
-        lastResponseNonce: "Array",
-      };
-      const _Map = Map;
-      map = new Map();
-      obj3.optionNameToAutocompleteQueries = map;
-      const _Map2 = Map;
-      map1 = new Map();
-      obj3.optionNameToLastResults = map1;
-      const _Map3 = Map;
-      map2 = new Map();
-      obj3.optionNameToNonce = map2;
-      const _Map4 = Map;
-      const map3 = new Map();
-      obj3.optionNameToLastQuery = map3;
-      const _Map5 = Map;
-      const map4 = new Map();
-      obj3.optionNameToContextKey = map4;
-      const result = obj.set(channelId, obj3);
-    }
-    value = obj.get(channelId);
-    const optionNameToContextKey = value.optionNameToContextKey;
+    const tmp = getOrCreateChannelState(channelId);
+    const optionNameToContextKey = tmp.optionNameToContextKey;
     if (optionNameToContextKey.get(name) !== contextKey) {
-      const optionNameToContextKey2 = value.optionNameToContextKey;
-      const result1 = optionNameToContextKey2.set(name, contextKey);
-      const optionNameToAutocompleteQueries = value.optionNameToAutocompleteQueries;
+      const optionNameToContextKey2 = tmp.optionNameToContextKey;
+      const result = optionNameToContextKey2.set(name, contextKey);
+      const optionNameToAutocompleteQueries = tmp.optionNameToAutocompleteQueries;
       optionNameToAutocompleteQueries.delete(name);
-      value.optionNameToLastResults.delete(name);
-      const optionNameToLastQuery = value.optionNameToLastQuery;
+      tmp.optionNameToLastResults.delete(name);
+      const optionNameToLastQuery = tmp.optionNameToLastQuery;
       optionNameToLastQuery.delete(name);
-      const optionNameToLastResults = value.optionNameToLastResults;
+      const optionNameToLastResults = tmp.optionNameToLastResults;
     }
-    const optionNameToLastQuery2 = value.optionNameToLastQuery;
+    const optionNameToLastQuery2 = tmp.optionNameToLastQuery;
     if (optionNameToLastQuery2.get(name) === query) {
       return false;
     } else {
-      const optionNameToLastQuery3 = value.optionNameToLastQuery;
-      const result2 = optionNameToLastQuery3.set(name, query);
-      const optionNameToAutocompleteQueries2 = value.optionNameToAutocompleteQueries;
-      const value4 = optionNameToAutocompleteQueries2.get(name);
-      let value5;
-      if (value4 != null) {
-        value5 = value4.get(query);
+      const optionNameToLastQuery3 = tmp.optionNameToLastQuery;
+      const result1 = optionNameToLastQuery3.set(name, query);
+      const optionNameToAutocompleteQueries2 = tmp.optionNameToAutocompleteQueries;
+      value = optionNameToAutocompleteQueries2.get(name);
+      let value3;
+      if (value != null) {
+        value3 = value.get(query);
       }
-      if (null != value5) {
-        value.lastErrored = false;
-        const result3 = value.optionNameToLastResults.set(name, value5);
+      if (null != value3) {
+        tmp.lastErrored = false;
+        const result2 = tmp.optionNameToLastResults.set(name, value3);
         return true;
       } else {
-        const optionNameToNonce2 = value.optionNameToNonce;
-        const value6 = optionNameToNonce2.get(name);
-        if (null != value6) {
-          map.delete(value6);
+        const optionNameToNonce2 = tmp.optionNameToNonce;
+        const value4 = optionNameToNonce2.get(name);
+        if (null != value4) {
+          map.delete(value4);
         }
-        const obj4 = { channelId, query, name };
-        const result4 = map.set(nonce, obj4);
+        const obj = { channelId, query, name };
+        const result3 = map.set(nonce, obj);
         const _Date = Date;
         const date = new Date();
-        const result5 = map2.set(nonce, date);
-        const optionNameToNonce = value.optionNameToNonce;
-        const result6 = optionNameToNonce.set(name, nonce);
+        const result4 = map2.set(nonce, date);
+        const optionNameToNonce = tmp.optionNameToNonce;
+        const result5 = optionNameToNonce.set(name, nonce);
+        const optionNameToFailedQuery = tmp.optionNameToFailedQuery;
+        optionNameToFailedQuery.delete(name);
         let flag;
-        if (value.lastErrored) {
-          value.lastErrored = false;
+        if (tmp.lastErrored) {
+          tmp.lastErrored = false;
           flag = true;
         }
         return flag;
@@ -307,59 +186,24 @@ const applicationCommandAutocompleteStore = new ApplicationCommandAutocompleteSt
       return false;
     } else {
       obj.delete(nonce);
-      const channelId = value.channelId;
-      if (!map1.has(channelId)) {
-        const activeCommand = ApplicationCommandStore.getActiveCommand(channelId);
-        let id;
-        if (activeCommand != null) {
-          id = activeCommand.id;
-        }
-        const obj3 = {
-          commandId: id,
-          optionName: ApplicationCommandStore.getActiveOptionName(channelId),
-          optionNameToAutocompleteQueries: null,
-          optionNameToLastResults: null,
-          optionNameToNonce: null,
-          optionNameToLastQuery: null,
-          optionNameToContextKey: null,
-          lastErrored: false,
-          lastResponseNonce: "Array",
-        };
+      const tmp28 = getOrCreateChannelState(value.channelId);
+      const optionNameToAutocompleteQueries3 = tmp28.optionNameToAutocompleteQueries;
+      if (null == optionNameToAutocompleteQueries3.get(value.name)) {
+        const optionNameToAutocompleteQueries = tmp28.optionNameToAutocompleteQueries;
         const _Map = Map;
         map = new Map();
-        obj3.optionNameToAutocompleteQueries = map;
-        const _Map2 = Map;
-        map1 = new Map();
-        obj3.optionNameToLastResults = map1;
-        const _Map3 = Map;
-        map2 = new Map();
-        obj3.optionNameToNonce = map2;
-        const _Map4 = Map;
-        const map3 = new Map();
-        obj3.optionNameToLastQuery = map3;
-        const _Map5 = Map;
-        const map4 = new Map();
-        obj3.optionNameToContextKey = map4;
-        const result = obj10.set(channelId, obj3);
+        const result = optionNameToAutocompleteQueries.set(value.name, map);
       }
-      const value4 = obj10.get(channelId);
-      const optionNameToAutocompleteQueries = value4.optionNameToAutocompleteQueries;
-      if (null == optionNameToAutocompleteQueries.get(value.name)) {
-        const optionNameToAutocompleteQueries2 = value4.optionNameToAutocompleteQueries;
-        const _Map6 = Map;
-        const map5 = new Map();
-        const result1 = optionNameToAutocompleteQueries2.set(value.name, map5);
-      }
-      let tmp33 = closure_7;
-      if (closure_7) {
+      let tmp8 = closure_8;
+      if (closure_8) {
         const activeOption = ApplicationCommandStore.getActiveOption(value.channelId);
         let type;
         if (activeOption != null) {
           type = activeOption.type;
         }
-        tmp33 = type === Server.ApplicationCommandOptionType.INTEGER;
+        tmp8 = type === Server.ApplicationCommandOptionType.INTEGER;
       }
-      closure_0 = tmp33;
+      closure_0 = tmp8;
       let mapped;
       if (choices != null) {
         mapped = choices.map((item) => {
@@ -380,32 +224,32 @@ const applicationCommandAutocompleteStore = new ApplicationCommandAutocompleteSt
       if (mapped == null) {
         mapped = [];
       }
-      const value5 = map2.get(nonce);
+      const value3 = map2.get(nonce);
       let num = 0;
-      if (null != value5) {
+      if (null != value3) {
         const _Date = Date;
         const date = new Date();
         const time = date.getTime();
-        num = time - value5.getTime();
+        num = time - value3.getTime();
       }
-      const obj5 = { duration_ms: num, error: false, num_options: mapped.length };
+      const obj3 = { duration_ms: num, error: false, num_options: mapped.length };
       AppAnalyticsUtils.trackWithMetadata(
         AnalyticEvents.APPLICATION_COMMAND_OPTION_STRING_AUTOCOMPLETE_PERFORMANCE,
-        obj5,
+        obj3,
       );
       map2.delete(nonce);
-      const optionNameToAutocompleteQueries3 = value4.optionNameToAutocompleteQueries;
-      const value6 = optionNameToAutocompleteQueries3.get(value.name);
-      if (value6 != null) {
-        const result2 = value6.set(value.query, mapped);
+      const optionNameToAutocompleteQueries2 = tmp28.optionNameToAutocompleteQueries;
+      const value4 = optionNameToAutocompleteQueries2.get(value.name);
+      if (value4 != null) {
+        const result1 = value4.set(value.query, mapped);
       }
-      const optionNameToLastQuery = value4.optionNameToLastQuery;
+      const optionNameToLastQuery = tmp28.optionNameToLastQuery;
       if (optionNameToLastQuery.get(value.name) === value.query) {
-        value4.lastErrored = false;
-        const result3 = value4.optionNameToLastResults.set(value.name, mapped);
-        const optionNameToLastResults = value4.optionNameToLastResults;
+        tmp28.lastErrored = false;
+        const result2 = tmp28.optionNameToLastResults.set(value.name, mapped);
+        const optionNameToLastResults = tmp28.optionNameToLastResults;
       }
-      value4.lastResponseNonce = nonce;
+      tmp28.lastResponseNonce = nonce;
       return true;
     }
     obj = map;
@@ -419,7 +263,7 @@ const applicationCommandAutocompleteStore = new ApplicationCommandAutocompleteSt
       if (null == value) {
         return false;
       } else {
-        obj7.delete(nonce);
+        map.delete(nonce);
         const value2 = map2.get(nonce);
         let num = 0;
         if (null != value2) {
@@ -434,45 +278,15 @@ const applicationCommandAutocompleteStore = new ApplicationCommandAutocompleteSt
           obj,
         );
         map2.delete(nonce);
-        const channelId = value.channelId;
-        if (!map1.has(channelId)) {
-          const activeCommand = ApplicationCommandStore.getActiveCommand(channelId);
-          let id;
-          if (activeCommand != null) {
-            id = activeCommand.id;
-          }
-          const obj3 = {
-            commandId: id,
-            optionName: ApplicationCommandStore.getActiveOptionName(channelId),
-            optionNameToAutocompleteQueries: null,
-            optionNameToLastResults: null,
-            optionNameToNonce: null,
-            optionNameToLastQuery: null,
-            optionNameToContextKey: null,
-            lastErrored: false,
-            lastResponseNonce: "Array",
-          };
-          const _Map = Map;
-          map = new Map();
-          obj3.optionNameToAutocompleteQueries = map;
-          const _Map2 = Map;
-          map1 = new Map();
-          obj3.optionNameToLastResults = map1;
-          const _Map3 = Map;
-          map2 = new Map();
-          obj3.optionNameToNonce = map2;
-          const _Map4 = Map;
-          const map3 = new Map();
-          obj3.optionNameToLastQuery = map3;
-          const _Map5 = Map;
-          const map4 = new Map();
-          obj3.optionNameToContextKey = map4;
-          const result = obj4.set(channelId, obj3);
+        const tmp12 = getOrCreateChannelState(value.channelId);
+        tmp12.lastErrored = true;
+        const optionNameToNonce = tmp12.optionNameToNonce;
+        if (optionNameToNonce.get(value.name) === nonce) {
+          const optionNameToFailedQuery = tmp12.optionNameToFailedQuery;
+          const result = optionNameToFailedQuery.set(value.name, value.query);
         }
-        map1.get(channelId).lastErrored = true;
         return true;
       }
-      obj7 = map;
     }
   },
   APPLICATION_COMMAND_SET_ACTIVE_COMMAND: handleSetActiveCommand,
@@ -498,6 +312,8 @@ const applicationCommandAutocompleteStore = new ApplicationCommandAutocompleteSt
         optionNameToLastQuery.clear();
         const optionNameToContextKey = value.optionNameToContextKey;
         optionNameToContextKey.clear();
+        const optionNameToFailedQuery = value.optionNameToFailedQuery;
+        optionNameToFailedQuery.clear();
         const optionNameToAutocompleteQueries = value.optionNameToAutocompleteQueries;
         optionNameToAutocompleteQueries.clear();
         const optionNameToLastResults = value.optionNameToLastResults;

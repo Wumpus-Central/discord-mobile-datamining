@@ -23,7 +23,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
         ClipboardUtils.copy(commandId);
         ToastUtils.presentIdCopied();
       };
-      obj.IconComponent = tmp(11478).IdIcon;
+      obj.IconComponent = tmp(11485).IdIcon;
       items = [obj];
       const obj2 = {
         items,
@@ -34,7 +34,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
           const intl = commandId(1113).intl;
           obj.accessibilityLabel = intl.string(commandId(1113).t.PdRCRg);
           obj.maxFontSizeMultiplier = 1.5;
-          return jsx(commandId(8105).IconButton, {
+          return jsx(commandId(8106).IconButton, {
             ref: ref.ref,
             size: "sm",
             variant: "secondary-overlay",
@@ -51,7 +51,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
           const intl = commandId(1113).intl;
           obj.accessibilityLabel = intl.string(commandId(1113).t.PdRCRg);
           obj.maxFontSizeMultiplier = 1.5;
-          return jsx(commandId(8105).IconButton, {
+          return jsx(commandId(8106).IconButton, {
             ref: ref.ref,
             size: "sm",
             variant: "secondary-overlay",

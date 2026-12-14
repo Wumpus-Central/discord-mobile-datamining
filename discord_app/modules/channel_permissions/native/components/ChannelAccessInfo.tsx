@@ -149,7 +149,7 @@ export default function ChannelAccessInfo(guild) {
     }
     obj10 = { children: null };
     const MEMBERS = constants.MEMBERS;
-    channel(13492);
+    channel(13498);
     const items5 = [renderCounts(MEMBERS, existingMembers.length, 0, tmp2(6814).GroupIcon)];
     const ROLES = constants.ROLES;
     channel(9237);
@@ -161,7 +161,7 @@ export default function ChannelAccessInfo(guild) {
   obj3.children = closure_9(closure_10, obj10);
   const items6 = [closure_8(View, obj3)];
   const tmp2Result = guild(9205);
-  items6[1] = closure_8(guild(1188).Icon, { source: tmp16(13494), size: guild(1188).Icon.Sizes.SMALL });
+  items6[1] = closure_8(guild(1188).Icon, { source: tmp16(13500), size: guild(1188).Icon.Sizes.SMALL });
   obj2.children = items6;
   items2[1] = closure_9(guild(6866).PressableOpacity, obj2);
   obj11.children = items2;

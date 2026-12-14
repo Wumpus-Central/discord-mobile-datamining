@@ -153,7 +153,7 @@ function CutoutGuildBanner(guild) {
   const obj4 = { cutouts: null, children: null };
   const size = { shape: null, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   const obj = guild(504);
-  size.shape = guild(8842).CutoutShape.RoundedRect;
+  size.shape = guild(8843).CutoutShape.RoundedRect;
   const items1 = [size];
   obj4.cutouts = items1;
   if (null != guild.banner) {
@@ -280,7 +280,7 @@ get_ActivityIndicator = fn(17);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createICYMIStyles = fn(18932);
+const createICYMIStyles = fn(18938);
 let closure_15 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = {
     container: {
@@ -462,7 +462,7 @@ export default function ICYMIJoinGuildsScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -512,7 +512,7 @@ export default function ICYMIJoinGuildsScreen() {
               const obj8 = v3(8998);
               const recommendedGuilds = v3(8998).getRecommendedGuilds();
               const obj9 = v3(8998);
-              v3(5809).popWithKey(stateFromStoresArray(18947).ICYMI_INFO_MODAL_KEY);
+              v3(5809).popWithKey(stateFromStoresArray(18953).ICYMI_INFO_MODAL_KEY);
               dependencyMap = 3;
               const obj13 = { value: undefined, done: true };
               return obj13;
@@ -543,9 +543,9 @@ export default function ICYMIJoinGuildsScreen() {
             const obj19 = v3(8998);
             const recommendedGuilds1 = v3(8998).getRecommendedGuilds();
             const obj20 = v3(8998);
-            v3(5809).popWithKey(stateFromStoresArray(18947).ICYMI_INFO_MODAL_KEY);
+            v3(5809).popWithKey(stateFromStoresArray(18953).ICYMI_INFO_MODAL_KEY);
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp33) {
           dependencyMap = tmp;

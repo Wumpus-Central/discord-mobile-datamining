@@ -328,7 +328,7 @@ prototype["render"] = function render() {
   items1[4] = closure_11(webhookId(6948).TableRowGroup, obj11);
   obj2.children = items1;
   obj.children = closure_12(webhookId(5761).Stack, obj2);
-  return closure_11(webhookId(8252).Form, obj);
+  return closure_11(webhookId(8253).Form, obj);
 };
 EditWebhook.contextType = fn(5304).ThemeContext;
 const size = fn(2);

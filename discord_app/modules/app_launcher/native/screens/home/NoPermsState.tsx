@@ -8,13 +8,27 @@ import useThemeDefault from "../../../../../hooks/useTheme.tsx";
 import AppLauncherTypes from "../../../AppLauncherTypes.tsx";
 import AppLauncherNativeUtils from "../../AppLauncherNativeUtils.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
+import "module_13110";
+import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_dark-3x.png.js";
+import "module_13112";
+import metadata_mod from "../../../../../../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_light-3x.png.js";
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
+let metadata = metadata_mod;
+let assetHelpers = fn(6957);
+let obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+obj2[3] = { uri: metadata };
+const assetSource = assetHelpers.getAssetSource(obj2);
+let metadata = metadata_mod;
+assetHelpers = fn(6957);
+let obj4 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+obj4[3] = { uri: metadata };
+const assetSource2 = assetHelpers.getAssetSource(obj4);
 const createStyles = fn(5244);
-let obj2 = {
+const obj6 = {
   container: {
     paddingVertical: 16,
     paddingHorizontal: 24,
@@ -29,18 +43,18 @@ let obj2 = {
   textContainer: { flexShrink: 1 },
   image: { width: 64, height: 64 },
 };
-let closure_6 = createStyles.createStyles(obj2);
+let closure_8 = createStyles.createStyles(obj6);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/home/NoPermsState.tsx");
 
 export default function EmptyState() {
-  const tmp = closure_6();
-  const tmp4Result = importDefault(shared.isThemeLight(useThemeDefault()) ? 13108 : 13109);
+  const tmp = closure_8();
+  const tmp5 = shared.isThemeLight(useThemeDefault()) ? closure_7 : closure_6;
   const logAppLauncherEmptyStateView = AppLauncherNativeUtils.useLogAppLauncherEmptyStateView(
     AppLauncherTypes.AppLauncherEmptyStateType.HOME_NO_PERMISSIONS,
   );
   const obj2 = { style: tmp.container, children: null };
-  items = [React4(FastImageDefault, { style: tmp.image, resizeMode: "contain", source: tmp4Result })];
+  items = [React4(FastImageDefault, { style: tmp.image, resizeMode: "contain", source: tmp5 })];
   const obj4 = { style: tmp.textContainer, variant: "body-sm/medium", color: "text-muted", children: null };
   const intl = util.intl;
   obj4.children = intl.string(util.t.uDnXXj);

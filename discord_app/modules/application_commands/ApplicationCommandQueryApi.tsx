@@ -188,14 +188,14 @@ let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 const BuiltInSectionId = fn(6730).BuiltInSectionId;
 const NOOP = fn(1071).NOOP;
 let items = [fn(2123).ApplicationCommandType.CHAT];
-let section = { id: "placeholder-section", type: fn(8315).ApplicationCommandSectionType.APPLICATION, name: "" };
+let section = { id: "placeholder-section", type: fn(8316).ApplicationCommandSectionType.APPLICATION, name: "" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryApi.tsx");
 
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "t", command: "color", section: "category" };
+    return { application: "t", command: "code", section: "applicationId" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -246,7 +246,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "t", command: "color", section: "category" };
+    return { application: "t", command: "code", section: "applicationId" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "find", application: "AnalyticEvents" };
+    return { command: "t", application: "formatToPlainString" };
   }, items);
 }
 export { useCommandsForApplication };

@@ -2,13 +2,13 @@
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 let size = {
-  id: "find",
+  id: "fill",
   mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: "body-xs/medium",
-  showSecondaryPIP: "text-default",
-  scale: null,
+  containerHeight: "isArray",
+  showSecondaryPIP: "backgroundColor",
+  scale: "params",
 };
 const ReanimatedHelperTypes = fn(7444);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);

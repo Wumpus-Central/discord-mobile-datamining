@@ -16,7 +16,7 @@ function handleConfirmAge() {
   });
 }
 const View = fn(17).View;
-const FamilyCenterSubPages = fn(8347).FamilyCenterSubPages;
+const FamilyCenterSubPages = fn(8348).FamilyCenterSubPages;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5244);
@@ -46,7 +46,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const parentAgeLockoutCopy = handleTabChange(16945).getParentAgeLockoutCopy("teen" === tmp4);
+  const parentAgeLockoutCopy = handleTabChange(16948).getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
   items = [handleTabChange];
@@ -54,9 +54,9 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   const callback = noop.useCallback(() => {
     handleTabChange(FamilyCenterSubPages.REQUESTS);
   }, items);
-  const obj = handleTabChange(16945);
+  const obj = handleTabChange(16948);
   const items1 = [
-    closure_6(handleTabChange(8103).WarningIcon, { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }),
+    closure_6(handleTabChange(8104).WarningIcon, { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }),
     closure_6(handleTabChange(5762).Heading, {
       variant: "heading-xl/semibold",
       color: "text-strong",

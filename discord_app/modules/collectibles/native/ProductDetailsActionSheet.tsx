@@ -541,7 +541,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11562).NoResults, body: null, children: null };
+    const obj7 = { Illustration: tmp(11569).NoResults, body: null, children: null };
     const intl = tmp(1113).intl;
     obj7.body = intl.string(tmp(1113).t.eAn6z2);
     const obj8 = { text: null, onPress: null };
@@ -553,7 +553,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(14883), {});
+    tmp11 = closure_14(tmp5(14886), {});
   }
   ref = ref1.useRef(null);
 }

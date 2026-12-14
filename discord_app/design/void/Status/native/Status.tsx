@@ -6,13 +6,13 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import EllipsisDefault from "../../Ellipsis/native/Ellipsis.tsx";
 import Status_StatusUtils from "StatusUtils.tsx";
 import getStatusContainerStyleDefault from "getStatusContainerStyle.tsx";
-import _modDef16129 from "../../../../../_runtime/metro/16129__.js";
-import _modDef16130 from "../../../../../_runtime/metro/16130__.js";
-import _modDef16131 from "../../../../../_runtime/metro/16131__.js";
 import _modDef16132 from "../../../../../_runtime/metro/16132__.js";
 import _modDef16133 from "../../../../../_runtime/metro/16133__.js";
 import _modDef16134 from "../../../../../_runtime/metro/16134__.js";
 import _modDef16135 from "../../../../../_runtime/metro/16135__.js";
+import _modDef16136 from "../../../../../_runtime/metro/16136__.js";
+import _modDef16137 from "../../../../../_runtime/metro/16137__.js";
+import _modDef16138 from "../../../../../_runtime/metro/16138__.js";
 import useFlashListAnimationDisabler from "../../../../modules/main_tabs_v2/native/shared_components/guild_channels/useFlashListAnimationDisabler.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -23,7 +23,7 @@ require = fn;
 const View = fn(17).View;
 const STATUS_PADDING = fn(1189).STATUS_PADDING;
 const StatusTypes = fn(1071).StatusTypes;
-const ChannelAnimationConstants = fn(15553);
+const ChannelAnimationConstants = fn(15556);
 ({
   TYPING_ENTERING: metroImportDefault,
   TYPING_EXITING: closure_8,
@@ -102,23 +102,23 @@ export default function Status(isMobileOnline) {
   const obj2 = { style: closure_12().statusIcon, source: null, resizeMode: "stretch" };
   const tmp = closure_12();
   if (streaming) {
-    let tmp4Result = _modDef16129;
+    let tmp4Result = _modDef16132;
   } else if (flag2) {
-    tmp4Result = _modDef16130;
-  } else if (flag) {
-    tmp4Result = _modDef16131;
-  } else if (StatusTypes.IDLE === status) {
-    tmp4Result = _modDef16132;
-  } else if (StatusTypes.DND === status) {
     tmp4Result = _modDef16133;
+  } else if (flag) {
+    tmp4Result = _modDef16134;
+  } else if (StatusTypes.IDLE === status) {
+    tmp4Result = _modDef16135;
+  } else if (StatusTypes.DND === status) {
+    tmp4Result = _modDef16136;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp4Result = _modDef16135;
+        tmp4Result = _modDef16138;
       }
     }
-    tmp4Result = _modDef16134;
+    tmp4Result = _modDef16137;
   }
   obj2.source = tmp4Result;
   obj.children = refs(FastImageDefault, obj2);
@@ -234,23 +234,23 @@ export function StatusWithTyping(status) {
   const obj6 = { style: tmp.statusIcon, source: null, resizeMode: "stretch" };
   const tmp5Result4 = _mod1659;
   if (streaming) {
-    let tmp3Result2 = _modDef16129;
+    let tmp3Result2 = _modDef16132;
   } else if (flag2) {
-    tmp3Result2 = _modDef16130;
-  } else if (flag) {
-    tmp3Result2 = _modDef16131;
-  } else if (StatusTypes.IDLE === status) {
-    tmp3Result2 = _modDef16132;
-  } else if (StatusTypes.DND === status) {
     tmp3Result2 = _modDef16133;
+  } else if (flag) {
+    tmp3Result2 = _modDef16134;
+  } else if (StatusTypes.IDLE === status) {
+    tmp3Result2 = _modDef16135;
+  } else if (StatusTypes.DND === status) {
+    tmp3Result2 = _modDef16136;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp3Result2 = _modDef16135;
+        tmp3Result2 = _modDef16138;
       }
     }
-    tmp3Result2 = _modDef16134;
+    tmp3Result2 = _modDef16137;
   }
   obj6.source = tmp3Result2;
   obj5.children = refs(FastImageDefault, obj6);

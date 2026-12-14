@@ -130,7 +130,7 @@ export default function UserProfileActivityVoiceChannel(guild) {
   obj15.onPress = function handlePressAvatars() {
     onAction({ action: "PRESS_VOICE_CHANNEL_AVATARS" });
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15840, dependencyMap.paths),
+      asyncRequireImpl(15843, dependencyMap.paths),
       "UserProfileActivityVoiceChannelUsers",
       {
         users,

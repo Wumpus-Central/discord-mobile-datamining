@@ -310,7 +310,7 @@ function TrayCover(game) {
   return ref(_modDef1659.View, obj6);
 }
 const View = fn(17).View;
-const InterestGamePickerConstants = fn(18609);
+const InterestGamePickerConstants = fn(18615);
 ({
   MAX_SELECTIONS: closure_6,
   INTEREST_GAME_TRAY_CARD_HEIGHT: metroImportDefault,

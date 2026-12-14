@@ -6,6 +6,7 @@ import AccessibilityAnnouncer2 from "../../../../../../discord_common/js/package
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import ToastUtils from "../../../../toast/native/ToastUtils.tsx";
 import TextField from "../../../../../design/components/TextField/native/TextField.native.tsx";
+import getRequestFailureMessageDefault from "../../../../network/getRequestFailureMessage.tsx";
 import FriendsUtils from "../../../../../utils/FriendsUtils.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -184,7 +185,7 @@ export default function _default(arg0) {
         substr = trimmed.substring(1);
         tmp2 = substr;
       }
-      const validateDiscordTagResult = sourcePage(8024).validateDiscordTag(tmp2);
+      const validateDiscordTagResult = sourcePage(8025).validateDiscordTag(tmp2);
       if (null != validateDiscordTagResult) {
         let obj3 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: validateDiscordTagResult };
         closure_6(obj3);
@@ -228,43 +229,56 @@ export default function _default(arg0) {
                 }
               }
               if (null != note) {
-                const obj2 = { status: constants.ERROR, field: constants2.MESSAGE, message: null, a11yMessage: null };
+                const obj3 = { status: constants.ERROR, field: constants2.MESSAGE, message: null, a11yMessage: null };
                 const intl = util.intl;
-                obj2.message = intl.string(util.t.ckHwck);
+                obj3.message = intl.string(util.t.ckHwck);
                 const intl2 = util.intl;
-                obj2.a11yMessage = intl2.string(util.t.ckHwck);
-                let obj3 = obj2;
+                obj3.a11yMessage = intl2.string(util.t.ckHwck);
+                closure_6(obj3);
               } else {
-                obj3 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: null, a11yMessage: null };
-                let num;
-                if (body != null) {
-                  const body2 = body.body;
-                  if (body2 != null) {
-                    num = body2.code;
+                let result = getRequestFailureMessageDefault(body);
+                const obj4 = {
+                  status: constants.ERROR,
+                  field: constants2.DISCORD_TAG,
+                  message: null,
+                  a11yMessage: null,
+                };
+                let humanizeAbortCodeResult = result;
+                if (result == null) {
+                  let num;
+                  if (body != null) {
+                    const body2 = body.body;
+                    if (body2 != null) {
+                      num = body2.code;
+                    }
                   }
-                }
-                if (num == null) {
-                  num = -1;
-                }
-                obj3.message = FriendsUtils.humanizeAbortCode(num, substr);
-                let num2;
-                if (body != null) {
-                  const body3 = body.body;
-                  if (body3 != null) {
-                    num2 = body3.code;
+                  if (num == null) {
+                    num = -1;
                   }
+                  humanizeAbortCodeResult = FriendsUtils.humanizeAbortCode(num, substr);
                 }
-                if (num2 == null) {
-                  num2 = -1;
+                obj4.message = humanizeAbortCodeResult;
+                if (result == null) {
+                  let num2;
+                  if (body != null) {
+                    const body3 = body.body;
+                    if (body3 != null) {
+                      num2 = body3.code;
+                    }
+                  }
+                  if (num2 == null) {
+                    num2 = -1;
+                  }
+                  result = FriendsUtils.humanizeAbortCodeForA11y(num2, substr);
                 }
-                obj3.a11yMessage = FriendsUtils.humanizeAbortCodeForA11y(num2, substr);
+                obj4.a11yMessage = result;
+                closure_6(obj4);
               }
-              closure_6(obj3);
             },
           );
         const sendRequestResult = ref(8020).sendRequest(obj6);
       }
-      let obj = sourcePage(8024);
+      let obj = sourcePage(8025);
     }
   }
   ({ style, onFocus, autoFocusInput, headerText, ref } = arg0);

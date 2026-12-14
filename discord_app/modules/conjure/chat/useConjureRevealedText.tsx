@@ -101,7 +101,7 @@ export function useConjureRevealedText(source, streaming) {
             const obj2 = { target, length: target.length };
             dependencyMap(obj2);
           }
-          obj = closure_0(19223);
+          obj = closure_0(19202);
         }
         obj = conjurePageVisibility;
         return conjurePageVisibility.subscribePageVisibility(flushIfHidden);
@@ -123,8 +123,8 @@ export function useConjureRevealedText(source, streaming) {
     obj5 = { target: source, length: null };
     if (streaming) {
       ({ target, length } = tmp2);
-      let length2 = target(19222).reconcileRevealedLength(target, source, length);
-      const targetResult = target(19222);
+      let length2 = target(19201).reconcileRevealedLength(target, source, length);
+      const targetResult = target(19201);
     } else {
       length2 = source.length;
     }

@@ -519,7 +519,7 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12573), obj)];
+      const children1 = [closure_16(closure_1(12575), obj)];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
@@ -542,8 +542,8 @@ export function ChannelButtons(buttons) {
           }
           return tmp2;
         };
-        tmp3Result = closure_16(closure_1(11474), obj2);
-        const tmp4Result = closure_1(11474);
+        tmp3Result = closure_16(closure_1(11481), obj2);
+        const tmp4Result = closure_1(11481);
       }
       children1[1] = tmp3Result;
       return closure_17(closure_4, { children: children1 }, index);

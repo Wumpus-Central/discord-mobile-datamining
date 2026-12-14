@@ -53,7 +53,7 @@ export default function StartStageChannelEventActionSheet(channel) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -231,7 +231,7 @@ export default function StartStageChannelEventActionSheet(channel) {
   obj8.placeholder = intl7.string(channel(1113).t.ZwWruY);
   obj8.onSubmitEditing = handleSave;
   items2[1] = closure_13(channel(6970).TextInput, obj8);
-  items2[2] = closure_13(tmp11(8038), {
+  items2[2] = closure_13(tmp11(8039), {
     onConfirmPress() {
       return stateFromStores(_undefined[17]).hideActionSheet(closure_1_10);
     },

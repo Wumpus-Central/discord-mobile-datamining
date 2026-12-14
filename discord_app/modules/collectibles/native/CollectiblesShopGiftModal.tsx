@@ -175,7 +175,7 @@ export default function CollectiblesShopGiftModal(skuId) {
   let skuId1;
   ({ lockedRecipientUser, giftingOrigin } = skuId);
   const effect = noop.useEffect(() => {
-    const badge = skuId(8911).fetchBadge(skuId(8791).BadgeId.GIFTING);
+    const badge = skuId(8912).fetchBadge(skuId(8792).BadgeId.GIFTING);
   }, []);
   items = [CollectiblesCategoryStore];
   const items1 = [skuId];

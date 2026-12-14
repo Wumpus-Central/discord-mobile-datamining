@@ -107,13 +107,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(channelId(11650), obj4);
+      tmp15 = closure_10(channelId(11657), obj4);
     }
   }
   const items3 = [tmp15, children.children];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(channelId(11670), obj5);
+    tmp5 = closure_10(channelId(11677), obj5);
   }
   items3[2] = tmp5;
   obj3.children = items3;

@@ -71,7 +71,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -96,7 +96,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
                 c4 = 2;
                 c5 = 1;
                 const obj5 = {
-                  value: tmp34(20728).saveApplicationPermissions(id, guildId, Object.values(editedApplication)),
+                  value: tmp34(20741).saveApplicationPermissions(id, guildId, Object.values(editedApplication)),
                   done: false,
                 };
                 return obj5;
@@ -117,9 +117,9 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
               const obj6 = { value, done: true };
               return obj6;
             } else {
-              tmp34(20728).resetPermissions();
+              tmp34(20741).resetPermissions();
               dependencyMap = 0;
-              const obj = tmp34(20728);
+              const obj = tmp34(20741);
             }
             getEditedApplication = closure_129_5(false);
           }

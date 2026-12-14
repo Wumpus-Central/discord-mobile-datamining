@@ -4,9 +4,9 @@ import useShopProductItems from "useShopProductItems.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const isAvatarDecorationRecord = fn(8356).isAvatarDecorationRecord;
-const isProfileEffectRecord = fn(8357).isProfileEffectRecord;
-const isProfileFrameRecord = fn(8358).isProfileFrameRecord;
+const isAvatarDecorationRecord = fn(8357).isAvatarDecorationRecord;
+const isProfileEffectRecord = fn(8358).isProfileEffectRecord;
+const isProfileFrameRecord = fn(8359).isProfileFrameRecord;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useCollectibleProfileOverrides.tsx");
 

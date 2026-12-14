@@ -31,7 +31,7 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
       const result = hasUnsavedChanges(7356).resetAndCloseUserProfileForm();
       closure_1_6.resetState();
       const obj = hasUnsavedChanges(7356);
-      shouldBlockExit(15001).clearPendingWidgets();
+      shouldBlockExit(15004).clearPendingWidgets();
     },
     [],
   );

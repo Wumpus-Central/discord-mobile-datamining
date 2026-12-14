@@ -63,7 +63,7 @@ export default noop.memo(function InstantInvite(onInviteRevoked) {
         obj.accessibilityLabel = intl.string(invite(1113).t.DEoVWZ);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(invite(8105).IconButton, obj);
+        return closure_1_8(invite(8106).IconButton, obj);
       },
     }),
   ];
@@ -86,7 +86,7 @@ export default noop.memo(function InstantInvite(onInviteRevoked) {
       obj.accessibilityLabel = intl.string(invite(1113).t.DEoVWZ);
       obj.ref = ref.ref;
       const merged1 = Object.assign(merged);
-      return closure_1_8(invite(8105).IconButton, obj);
+      return closure_1_8(invite(8106).IconButton, obj);
     },
   };
   items3[1] = closure_8(invite(10721).InstantInviteDetails, { channel: memo, expiresAt: invite.getExpiresAt() });
@@ -212,7 +212,7 @@ export function LinkedChannelInvite(channel) {
         obj.accessibilityLabel = intl.string(channel(1113).t.DEoVWZ);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(channel(8105).IconButton, obj);
+        return closure_1_8(channel(8106).IconButton, obj);
       },
     }),
   ];

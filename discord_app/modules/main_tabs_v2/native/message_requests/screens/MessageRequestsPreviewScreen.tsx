@@ -17,7 +17,7 @@ export default function MessageRequestsScreen(route) {
   const channelId = route.route.params.channelId;
   const ref = noop.useRef(null);
   items = [channelId];
-  const isMessageRequestRestrictedViewer = channelId(13463).useIsMessageRequestRestrictedViewer();
+  const isMessageRequestRestrictedViewer = channelId(13469).useIsMessageRequestRestrictedViewer();
   const effect = noop.useEffect(() => {
     const obj = MessageManagerDefault;
     const messages = obj.fetchMessages({ channelId, messageId: ReadStateStore.lastMessageId(channelId) });
@@ -43,5 +43,5 @@ export default function MessageRequestsScreen(route) {
     });
   }
   obj2.children = tmp5Result;
-  return jsx(channelId(10914).ChannelContainer, { guildId: ME, channelId, children: null });
+  return jsx(channelId(10921).ChannelContainer, { guildId: ME, channelId, children: null });
 }

@@ -7,7 +7,7 @@ import EmojiStore from "../../emojis/EmojiStore.tsx";
 
 require = fn;
 const isContentShown = fn(5084).isContentShown;
-const NITRO_UPSELL_ALERT_KEY = fn(8480).NITRO_UPSELL_ALERT_KEY;
+const NITRO_UPSELL_ALERT_KEY = fn(8481).NITRO_UPSELL_ALERT_KEY;
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const EmojiConstants = fn(1392);
 ({ EmojiDisabledReasons: closure_8, EmojiIntention: closure_9 } = EmojiConstants);
@@ -138,10 +138,10 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
           channelId: channel.id,
           messageId: message.id,
           emoji: tmp8,
-          location: tmp(8456).ReactionLocations.DOUBLE_TAP,
+          location: tmp(8457).ReactionLocations.DOUBLE_TAP,
         };
-        tmp(8456).removeReaction(obj6);
-        const tmpResult11 = tmp(8456);
+        tmp(8457).removeReaction(obj6);
+        const tmpResult11 = tmp(8457);
       } else {
         if (flag) {
           let byName = UnicodeEmojisDefault.getByName("heart");
@@ -184,14 +184,14 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
               const tmpResult12 = tmp(5684);
             } else if (null != emojiUnavailableReason) {
               const obj13 = { emojiName: customEmojiById.name, reason: emojiUnavailableReason };
-              const result3 = tmp(8483).showDoubleTapErrorToast(obj13);
-              const tmpResult13 = tmp(8483);
+              const result3 = tmp(8484).showDoubleTapErrorToast(obj13);
+              const tmpResult13 = tmp(8484);
             }
           }
           const result4 = tmp(5673).triggerHapticFeedback(tmp(5673).HapticFeedbackTypes.IMPACT_LIGHT);
-          const tmpResult15 = tmp(8456);
+          const tmpResult15 = tmp(8457);
           const id = channel.id;
-          tmpResult15.addReaction(id, message.id, tmp8, tmp(8456).ReactionLocations.DOUBLE_TAP);
+          tmpResult15.addReaction(id, message.id, tmp8, tmp(8457).ReactionLocations.DOUBLE_TAP);
           const tmpResult14 = tmp(5673);
           const obj14 = { dismissAction: ContentDismissActionType.INDIRECT_ACTION };
           const result5 = tmp(5275).UNSAFE_markDismissibleContentAsDismissed(
@@ -213,12 +213,12 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
             emojiName1 = setting.emojiName;
           }
           const obj16 = { emojiName: emojiName1 };
-          const result7 = tmp(8483).showDoubleTapErrorToast(obj16);
-          const tmpResult18 = tmp(8483);
+          const result7 = tmp(8484).showDoubleTapErrorToast(obj16);
+          const tmpResult18 = tmp(8484);
         }
       }
     }
-    tmpResult = tmp(8481);
+    tmpResult = tmp(8482);
   }
 }
 export function areEmojisEqual(customEmojiById, emoji) {

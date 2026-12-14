@@ -82,8 +82,8 @@ export default function HeroBlockHeader(heroBlock) {
   const category = heroBlock.category;
   dependencyMap = heroBlock(1506).useNavigation();
   let obj = heroBlock(1506);
-  const analyticsContext = heroBlock(8750).useCollectiblesAnalyticsContext();
-  let obj2 = heroBlock(8750);
+  const analyticsContext = heroBlock(8751).useCollectiblesAnalyticsContext();
+  let obj2 = heroBlock(8751);
   const tmp5 = closure_10();
   const tmp4 = category(6050)();
   const token = heroBlock(5753).useToken(category(575).colors.BACKGROUND_BASE_LOW);
@@ -245,9 +245,9 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(18081);
+      let tmp3Result = tmp3(18087);
     } else {
-      tmp3Result = tmp3(18082);
+      tmp3Result = tmp3(18088);
     }
     tmpResult = tmp(5251);
   }

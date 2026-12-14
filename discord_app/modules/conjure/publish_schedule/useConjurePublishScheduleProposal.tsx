@@ -45,7 +45,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -114,9 +114,9 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
     )[0]
   ) {
     let intl = tmp(1113).intl;
-    const obj2 = { time: tmp(19178).formatPublishScheduleTime(trigger.next_run_at) };
+    const obj2 = { time: tmp(19205).formatPublishScheduleTime(trigger.next_run_at) };
     formatToPlainStringResult = intl.formatToPlainString(_modDef4381.orZDqY, obj2);
-    const tmpResult = tmp(19178);
+    const tmpResult = tmp(19205);
   }
   let obj3 = { summary: null, firstPublish: null, status: null, error: null, onTurnOn: null };
   const tmp4 = _slicedToArray(noop.useState("idle"), 2);

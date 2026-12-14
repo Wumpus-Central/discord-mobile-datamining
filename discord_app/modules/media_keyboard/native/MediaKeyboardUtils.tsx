@@ -61,7 +61,7 @@ let closure_23 = async function _handleAttachFile(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -227,7 +227,7 @@ function handleSelectKeyboardItem(channelId, node, isIncluded, createdUsingInApp
     UploadAttachmentActionCreatorsDefault.addFile(obj2);
   }
 }
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const MediaKeyboardConstants = fn(1630);
 ({ MediaKeyboardTarget: closure_9, InAppCameraUsedViews: closure_10 } = MediaKeyboardConstants);
 const Constants = fn(1071);
@@ -758,7 +758,7 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F146066 */ function() { ... });
+                              someResult = assets.some(/* F146185 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
@@ -1132,7 +1132,7 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F146066 */ function() { ... });
+                              someResult = assets.some(/* F146185 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }

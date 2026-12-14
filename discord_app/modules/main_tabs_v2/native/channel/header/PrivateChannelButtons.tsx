@@ -111,9 +111,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   );
   const tmp2Result = channelId(504);
   inappropriateConversationSafetyToolsWarningForChannel =
-    channelId(11773).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
+    channelId(11780).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
   closure_6 = tmp7;
-  const tmp2Result8 = channelId(11773);
+  const tmp2Result8 = channelId(11780);
   const items3 = [visibleParticipants, totalParticipantCount];
   let stateFromStores2 = channelId(504).useStateFromStores(items3, () => {
     let type;
@@ -141,7 +141,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   const tmp2Result9 = channelId(504);
   const items4 = [callParticipants];
   const stateFromStores3 = channelId(504).useStateFromStores(items4, () => callParticipants.supports(constants2.VIDEO));
-  const VideoGuardExperiment = tmp2(14733).VideoGuardExperiment;
+  const VideoGuardExperiment = tmp2(14738).VideoGuardExperiment;
   const videoEnabled = VideoGuardExperiment.useConfig({ location: "PrivateChannelButtons" }).videoEnabled;
   closure_7 = tmp10;
   const tmp2Result10 = channelId(504);
@@ -149,8 +149,8 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
-  const isCallActiveNullable = channelId(8493).useIsCallActiveNullable(id);
-  const tmp2Result11 = channelId(8493);
+  const isCallActiveNullable = channelId(8494).useIsCallActiveNullable(id);
+  const tmp2Result11 = channelId(8494);
   const items5 = [inappropriateConversationSafetyToolsWarningForChannel];
   callParticipants = channelId(504).useStateFromStoresObject(items5, () => {
     let isMultiUserDMResult;
@@ -190,15 +190,15 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     tmp15 = callParticipants.length > 0;
   }
   closure_11 = tmp15;
-  const tmp17 = screenIndex(14734)({ context: { type: "channel", channel: stateFromStores } });
+  const tmp17 = screenIndex(14739)({ context: { type: "channel", channel: stateFromStores } });
   application = tmp17.application;
   let obj2 = { context: { type: "channel", channel: stateFromStores } };
   const tmp2Result12 = channelId(504);
-  let tmp18 = null != channelId(10930).useDMAppChannelApplicationId(stateFromStores);
+  let tmp18 = null != channelId(10937).useDMAppChannelApplicationId(stateFromStores);
   if (tmp18) {
     tmp18 = "channel-secondary-view-chat" !== screenIndex;
   }
-  const tmp2Result13 = channelId(10930);
+  const tmp2Result13 = channelId(10937);
   let tmp19 = null;
   if (tmp18) {
     tmp19 = channelId;
@@ -286,7 +286,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       AppAnalyticsUtilsDefault.trackWithMetadata(constants.SETTINGS_PANE_VIEWED, obj2);
       const obj4 = { userId: recipientId, channel: stateFromStores, application };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(14753, dependencyMap.paths),
+        asyncRequireImpl(14758, dependencyMap.paths),
         "AppDMOptionsBottomSheet",
         obj4,
       );
@@ -334,7 +334,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     };
     const intl6 = tmp2(1113).intl;
     obj3.accessibilityLabel = intl6.string(tmp2(1113).t["+KSnWX"]);
-    obj3.children = closure_21(tmp2(14755).WindowLaunchIcon, { size: "sm" });
+    obj3.children = closure_21(tmp2(14760).WindowLaunchIcon, { size: "sm" });
     let tmp28Result = closure_21(tmp2(6866).PressableOpacity, obj3);
   } else if (tmp17.isAppDM) {
     let tmp47Result2 = null;
@@ -355,7 +355,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
         obj5.accessibilityLabel = intl3.string(tmp2(1113).t.kkKapG);
         const items13 = [closure_21(tmp2(6796).ChatIcon, { size: "sm" })];
         if (hasUnread) {
-          let tmp50Result = closure_21(tmp2(14719).ButtonBadge, { badgePosition: "right" });
+          let tmp50Result = closure_21(tmp2(14724).ButtonBadge, { badgePosition: "right" });
         } else {
           tmp50Result = null;
         }
@@ -523,9 +523,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             const intl2 = tmp2(1113).intl;
             obj16.accessibilityLabel = intl2.string(tmp2(1113).t.oCqlGG);
             if (videoEnabled) {
-              let VideoDenyIcon = tmp2(10956).VideoIcon;
+              let VideoDenyIcon = tmp2(10963).VideoIcon;
             } else {
-              VideoDenyIcon = tmp2(14757).VideoDenyIcon;
+              VideoDenyIcon = tmp2(14762).VideoDenyIcon;
             }
             obj16.children = tmp36(VideoDenyIcon, { size: "sm" });
             tmp36(tmp2(6866).PressableOpacity, obj16);

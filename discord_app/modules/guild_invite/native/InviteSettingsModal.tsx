@@ -143,7 +143,7 @@ function AdvancedInstantInviteScreen() {
   obj5.onChangeTemporary = callback3;
   obj5.onChangeFlags = callback4;
   obj5.onChangeRoleIds = callback5;
-  obj4.children = jsx(channel(21000), {
+  obj4.children = jsx(channel(21013), {
     style: tmp.formContent,
     channel: first,
     guild,
@@ -159,7 +159,7 @@ function AdvancedInstantInviteScreen() {
     onChangeFlags: null,
     onChangeRoleIds: null,
   });
-  return jsx(navigation(8252).Form, { contentContainerStyle: tmp.formContainer, children: null });
+  return jsx(navigation(8253).Form, { contentContainerStyle: tmp.formContainer, children: null });
 }
 const Constants = fn(1071);
 ({ InviteModalScenes: closure_9, Permissions: closure_10 } = Constants);

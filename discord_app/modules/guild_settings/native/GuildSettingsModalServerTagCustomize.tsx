@@ -11,7 +11,7 @@ import GuildSettingsStore from "../GuildSettingsStore.tsx";
 require = fn;
 const View = fn(17).View;
 let GuildProfileFetchStatus = fn(9221).GuildProfileFetchStatus;
-const BADGES = fn(8443).BADGES;
+const BADGES = fn(8444).BADGES;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;

@@ -5,8 +5,8 @@ import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetA
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import ConjureUtils from "../../shared/ConjureUtils.tsx";
-import ConjureServerPickerSheetDefault from "../../shared/native/ConjureServerPickerSheet.tsx";
 import ChannelPickerActionSheetDefault from "../../../channel/native/ChannelPickerActionSheet.tsx";
+import ConjureServerPickerSheetDefault from "../../shared/native/ConjureServerPickerSheet.tsx";
 import ConjureGuildPickerSheetDefault from "../../guild_pickers/native/ConjureGuildPickerSheet.tsx";
 import ConjureClarification from "../ConjureClarification.tsx";
 import useConjureProjectPickerOptionsDefault from "../useConjureProjectPickerOptions.tsx";

@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import GuildScheduledEventsConstants from "../GuildScheduledEventsConstants.tsx";
-import _modDef8271 from "../../../../_runtime/metro/08271__.js";
+import _modDef8272 from "../../../../_runtime/metro/08272__.js";
 import _modDef9276 from "../../../../_runtime/metro/09276__.js";
 import _modDef9277 from "../../../../_runtime/metro/09277__.js";
 import GuildScheduledEventStore from "../GuildScheduledEventStore.tsx";
@@ -32,7 +32,7 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     const intl4 = util.intl;
     let stringResult = intl4.string(util.t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = _modDef8271;
+      tmp8Result = _modDef8272;
     }
     let entity_type;
     if (event != null) {

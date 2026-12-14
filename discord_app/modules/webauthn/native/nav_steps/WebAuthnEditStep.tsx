@@ -48,7 +48,7 @@ export default function WebAuthnEditStep() {
   obj4.placeholder = credential.name;
   obj4.disabled = tmp5;
   obj4.clearButtonVisibility = credential(1188).ClearButtonVisibility.WITH_CONTENT;
-  items = [closure_6(credential(8252).FormInput, obj4), closure_6(credential(8252).FormDivider, {})];
+  items = [closure_6(credential(8253).FormInput, obj4), closure_6(credential(8253).FormDivider, {})];
   const obj5 = {
     onPress() {
       dependencyMap(true);
@@ -92,5 +92,5 @@ export default function WebAuthnEditStep() {
   obj5.text = intl2.string(credential(1113).t["7asiR3"]);
   items[2] = closure_6(credential(5776).Button, obj5);
   obj3.children = items;
-  return closure_7(credential(8252).Form, obj3);
+  return closure_7(credential(8253).Form, obj3);
 }

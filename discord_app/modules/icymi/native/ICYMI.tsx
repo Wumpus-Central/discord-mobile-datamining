@@ -42,8 +42,8 @@ const require = globalThis.__r;
 const util = LeftBackIconWithBadge(1113);
 const Pressables = LeftBackIconWithBadge(6866);
 const XSmallIcon = LeftBackIconWithBadge(6941);
-const BackIconWithBadge = LeftBackIconWithBadge(16604);
-const notifications_Notifications = LeftBackIconWithBadge(18881);
+const BackIconWithBadge = LeftBackIconWithBadge(16607);
+const notifications_Notifications = LeftBackIconWithBadge(18887);
 require = fn;
 function SettingsButton() {
   return gesture(IconButton.IconButton, {
@@ -185,7 +185,7 @@ function ICYMI(inNestedNavigator) {
       hasOpenedEnoughTimesResult = ICYMIStore.hasOpenedEnoughTimes();
     }
     if (hasOpenedEnoughTimesResult) {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18955, dependencyMap.paths), "ICYMIFeedbackSheet", {});
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18961, dependencyMap.paths), "ICYMIFeedbackSheet", {});
     }
   }, items6);
   const ref = handleOnRefresh.useRef(null);
@@ -231,7 +231,7 @@ function ICYMI(inNestedNavigator) {
     } else {
       let obj = {
         scrollToTop() {
-          isFocused(11601).showForLaterModal(isFocused(11602).SavedMessageSortTypes.BOOKMARK);
+          isFocused(11608).showForLaterModal(isFocused(11609).SavedMessageSortTypes.BOOKMARK);
         },
       };
       ref1.current = obj;
@@ -421,7 +421,7 @@ function keyExtractor(id) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, RefreshControl: closure_6 } = get_ActivityIndicator);
-let closure_12 = fn(18931).NUM_GUILDS_EXTENDED_ONBOARDING;
+let closure_12 = fn(18937).NUM_GUILDS_EXTENDED_ONBOARDING;
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
@@ -438,7 +438,7 @@ let closure_17 = createStyles.createStyles((paddingTop) => {
   };
   return obj;
 });
-const createICYMIStyles = fn(18932);
+const createICYMIStyles = fn(18938);
 let closure_18 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = {
     container: { flex: 1, flexShrink: 1, flexGrow: 1 },

@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
   Image: metroImportDefault,
   ActivityIndicator: closure_8,
 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(8045);
+const SafetyHubConstants = fn(8046);
 ({
   DEFAULT_MEDIA_MAX_WIDTH: closure_12,
   DEFAULT_MEDIA_MAX_HEIGHT: map1,
@@ -48,10 +48,10 @@ export default function ClassificationEvidence(arg0) {
   const items1 = [id];
   const resolveAssetSource = first3.resolveAssetSource;
   if (obj3.useStateFromStores(items1, () => ref(5251).isThemeLight(id.theme))) {
-    let assetSource = resolveAssetSource(tmp11(12585));
+    let assetSource = resolveAssetSource(tmp11(12587));
     let tmp13 = tmp11;
   } else {
-    assetSource = resolveAssetSource(tmp11(12586));
+    assetSource = resolveAssetSource(tmp11(12588));
     tmp13 = tmp11;
   }
   let first2 = arg0.flaggedContent[0];
@@ -73,10 +73,10 @@ export default function ClassificationEvidence(arg0) {
         str = "";
       }
       obj.filename = str;
-      obj.flags = ref(8044).getSpoilerFlagsForAttachment(filename);
+      obj.flags = ref(8045).getSpoilerFlagsForAttachment(filename);
       obj.size = 0;
       obj.proxy_url = filename.url;
-      const obj2 = ref(8044);
+      const obj2 = ref(8045);
       if (obj3.isImageFile(filename.filename)) {
         const obj4 = {};
         const merged1 = Object.assign(obj);
@@ -260,7 +260,7 @@ export default function ClassificationEvidence(arg0) {
     let obj10 = obj4;
   } else {
     const obj6 = { ref, onTapImage: callback, inverted: false };
-    const items9 = [closure_18(tmp13(12225), obj6)];
+    const items9 = [closure_18(tmp13(12227), obj6)];
     const obj7 = { rowGenerator, message: null, modifyRow: null, pointerEvents: "none" };
     const tmp13Result = tmp13(10060);
     const obj8 = {

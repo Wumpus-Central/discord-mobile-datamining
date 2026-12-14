@@ -204,7 +204,7 @@ const AgeVerificationConstants = fn(5897);
   MANUAL_REVIEW_PENDING_ALERT_KEY: closure_10,
   VerificationVendorName: closure_11,
 } = AgeVerificationConstants);
-let closure_12 = fn(8040).AGE_VERIFICATION_INCODE_PATH;
+let closure_12 = fn(8041).AGE_VERIFICATION_INCODE_PATH;
 const NativePermissionTypes = fn(6582).NativePermissionTypes;
 const SafetyToastType = fn(8010).SafetyToastType;
 const jsx = fn(21).jsx;
@@ -261,7 +261,7 @@ export default {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -279,7 +279,7 @@ export default {
                   entryPoint = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj5 = { value: entryPoint(8069).shouldShowManualReviewFallback(entryPoint), done: false };
+                  const obj5 = { value: entryPoint(8070).shouldShowManualReviewFallback(entryPoint), done: false };
                   return obj5;
                 }
               } else if (arg0 === 1) {

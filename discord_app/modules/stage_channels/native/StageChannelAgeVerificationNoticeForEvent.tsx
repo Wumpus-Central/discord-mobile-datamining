@@ -41,7 +41,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
           color: "text-default",
           style: contentText.linkText,
           onPress() {
-            const obj = contentText(8039);
+            const obj = contentText(8040);
             const result = obj.showAgeVerificationGetStartedModal({
               entryPoint: onConfirmPress(5898).AgeVerificationModalEntryPoint.START_STAGE_PROMPT,
             });
@@ -60,7 +60,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     if (isVerifiedTeen) {
       let WarningIcon = Text(5975).CircleInformationIcon;
     } else {
-      WarningIcon = Text(8103).WarningIcon;
+      WarningIcon = Text(8104).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: contentText(575).colors.TEXT_DEFAULT, style: contentText.icon };
     items = [closure_5(WarningIcon, obj5)];
@@ -79,7 +79,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
       str = "info";
     }
     obj7 = { type: str, message: formatResult, role: "status" };
-    return closure_5(Text(8102).InlineNotice, obj7);
+    return closure_5(Text(8103).InlineNotice, obj7);
   }
   let obj = onConfirmPress(5888);
 }

@@ -158,7 +158,7 @@ const memoResult = noop.memo(function UserRow(eventUser) {
   obj3.onPress = function onPress() {
     showUserProfileActionSheetDefault({ userId: eventUser.user_id, sourceAnalyticsLocations: analyticsLocations });
   };
-  return closure_7(eventUser(8252).FormRow, obj3, eventUser.user_id);
+  return closure_7(eventUser(8253).FormRow, obj3, eventUser.user_id);
 });
 size = fn(2);
 const result = size.fileFinishedImporting(
@@ -292,7 +292,7 @@ export default function EventDetailRsvpSheet(arg0) {
     obj.contentContainerStyle = items4;
     obj.data = userListItems;
     obj.renderItem = callback;
-    obj.ItemSeparatorComponent = guildId(8252).FormDivider;
+    obj.ItemSeparatorComponent = guildId(8253).FormDivider;
     obj.keyExtractor = keyExtractor;
     tmp8 = closure_7(guildId(7627).BottomSheetFlashList, obj);
   }

@@ -121,12 +121,12 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "Suomi",
+    shouldShowThread: "BILLING_PAYMENT_SOURCE_CREATE_FAIL",
   });
   return metroImportDefault(_modDef1659.View, obj2);
 }
 const View = fn(17).View;
-const enterDelayMs = fn(12984).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+const enterDelayMs = fn(12986).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5244);

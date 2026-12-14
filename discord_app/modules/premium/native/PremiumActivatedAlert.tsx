@@ -6,7 +6,7 @@ import shared from "../../../design/shared.tsx";
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
-import _modDef8633 from "../../../../_runtime/metro/08633__.js";
+import _modDef8634 from "../../../../_runtime/metro/08634__.js";
 import PremiumImages4 from "PremiumImages.tsx";
 import PremiumImage from "PremiumImage.tsx";
 import _modDef10294 from "../../../../_runtime/metro/10294__.js";
@@ -163,7 +163,7 @@ export default function PremiumActivatedAlert(onClose) {
         }
       }
     }
-    tier1Logo = _modDef8633;
+    tier1Logo = _modDef8634;
   }
   items[1] = hasOwnProperty(PremiumImage.PremiumImage, { image: tier1Logo, style: tmp9.logo });
   let tmp15Result = null;

@@ -111,7 +111,7 @@ function ServerWidgetOptionRow(widget) {
   }
   const obj2 = { icon: null, label: null, subLabel: null, onPress: null };
   const obj = widget(7673);
-  obj2.icon = closure_6(widget(6857).TableRow.Icon, { IconComponent: widget(13129).CirclePlusIcon });
+  obj2.icon = closure_6(widget(6857).TableRow.Icon, { IconComponent: widget(13133).CirclePlusIcon });
   obj2.label = str;
   const intl = tmp(1113).intl;
   obj2.subLabel = intl.formatToPlainString(_modDef4381.ZZywee, { applicationName: str });

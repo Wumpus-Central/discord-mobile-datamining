@@ -6,9 +6,9 @@ import Constants from "../../../../../../instant_invite/Constants.tsx";
 import GuildTemplatesConstants from "../../../../../../guild_templates/GuildTemplatesConstants.tsx";
 import RowGeneratorStyleSheet from "../../../RowGeneratorStyleSheet.tsx";
 import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
-import _modDef12405 from "../../../../../../../../_runtime/metro/12405__.js";
-import _modDef12406 from "../../../../../../../../_runtime/metro/12406__.js";
-import _modDef14941 from "../../../../../../../../_runtime/metro/14941__.js";
+import _modDef12407 from "../../../../../../../../_runtime/metro/12407__.js";
+import _modDef12408 from "../../../../../../../../_runtime/metro/12408__.js";
+import _modDef14944 from "../../../../../../../../_runtime/metro/14944__.js";
 import GuildTemplateStore from "../../../../../../guild_templates/GuildTemplateStore.tsx";
 import size from "../../../../../../../../_runtime/metro/00002__.js";
 
@@ -42,9 +42,9 @@ export function createGuildTemplateEmbed(code, theme) {
     const intl2 = util.intl;
     obj.titleText = intl2.string(util.t.A6MwXE);
     if (obj3.isThemeDark(theme)) {
-      let tmpResult = _modDef12405;
+      let tmpResult = _modDef12407;
     } else {
-      tmpResult = _modDef12406;
+      tmpResult = _modDef12408;
     }
     obj.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
     obj.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;
@@ -63,7 +63,7 @@ export function createGuildTemplateEmbed(code, theme) {
     obj10.titleColor = colors.titleColor;
     obj10.subtitle = formatToPlainStringResult;
     obj10.subtitleColor = colors.subtitleColor;
-    obj10.thumbnailUrl = Image.resolveAssetSource(_modDef14941).uri;
+    obj10.thumbnailUrl = Image.resolveAssetSource(_modDef14944).uri;
     ({
       acceptLabelGreenColor: obj6.acceptLabelColor,
       acceptLabelGreenBackgroundColor: obj6.acceptLabelBackgroundColor,

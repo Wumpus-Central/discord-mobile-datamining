@@ -61,8 +61,8 @@ export function useCanReportRaid(guild) {
   );
   let hasDetectedActivityResult = null != stateFromStores1;
   if (hasDetectedActivityResult) {
-    hasDetectedActivityResult = tmp(8538).hasDetectedActivity(stateFromStores1);
-    const tmpResult = tmp(8538);
+    hasDetectedActivityResult = tmp(8539).hasDetectedActivity(stateFromStores1);
+    const tmpResult = tmp(8539);
   }
   let tmp6 = !hasDetectedActivityResult;
   if (!hasDetectedActivityResult) {

@@ -235,7 +235,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
       columns,
       sharedValue5,
       itemHeight,
-      tmp5(15027).moveItem,
+      tmp5(15030).moveItem,
       gameId,
       tmp5(1712).scheduleOnRN,
       tmp5(5673).triggerHapticFeedback,
@@ -882,7 +882,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
     }
   }, items);
   const obj2 = gameIds(1659);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15027)(scrollRef));
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15030)(scrollRef));
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

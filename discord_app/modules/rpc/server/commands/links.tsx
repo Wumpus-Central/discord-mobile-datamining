@@ -53,7 +53,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -246,7 +246,7 @@ const items = [,];
 const set = new Set(items);
 let closure_10 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16408);
+let CONTEXT_MENU_ICON_NAMES = fn(16411);
 let obj3 = {
   scope: null,
   handler(socket) {
@@ -263,7 +263,7 @@ let obj3 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -277,8 +277,8 @@ let obj3 = {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const result = v3(14358).validatePostMessageTransport(socket.transport);
-              const obj6 = v3(14358);
+              const result = v3(14363).validatePostMessageTransport(socket.transport);
+              const obj6 = v3(14363);
               const obj4 = { opened: false };
               if (obj7.isSocketFrameVisible(socket)) {
                 c1 = 1;
@@ -305,7 +305,7 @@ let obj3 = {
               } else {
                 let tmp5 = obj4;
               }
-              obj7 = v3(16426);
+              obj7 = v3(16429);
             }
           } else if (arg0 === 1) {
             v3 = 3;
@@ -356,15 +356,15 @@ let obj4 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE];
 obj4.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.NAVIGATE_TO_CONNECTIONS] = obj4;
-CONTEXT_MENU_ICON_NAMES = fn(16408);
+CONTEXT_MENU_ICON_NAMES = fn(16411);
 let obj6 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
     ({ custom_id: importDefault, message: dependencyMap, link_id: asyncGeneratorStep } = socket.args);
-    let result = socket(14358).validatePostMessageTransport(socket.transport);
-    let obj = socket(14358);
-    const validateApplicationResult = socket(14358).validateApplication(socket.application);
+    let result = socket(14363).validatePostMessageTransport(socket.transport);
+    let obj = socket(14363);
+    const validateApplicationResult = socket(14363).validateApplication(socket.application);
     c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
       const obj3 = { errorCode: constants.INVALID_COMMAND };
@@ -372,7 +372,7 @@ let obj6 = {
       throw tmp23;
     } else {
       if (tmpResult.isEmbeddedApplication(socket.application)) {
-        const result1 = tmp(16426).validateSocketFrameVisible(socket);
+        const result1 = tmp(16429).validateSocketFrameVisible(socket);
         const promise = new Promise((arg0) => {
           closure_0 = arg0;
           const obj2 = { applicationId, customId, linkId, channelId: null, message: null, onShare: null };
@@ -398,7 +398,7 @@ let obj6 = {
       }
       tmpResult = tmp(2157);
     }
-    let obj2 = socket(14358);
+    let obj2 = socket(14363);
   },
 };
 const items3 = [RPC_AUTHENTICATED_SCOPE];

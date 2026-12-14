@@ -4,67 +4,91 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 
 const map = new Map();
 const map1 = new Map();
+const map2 = new Map();
 const set = new Set();
+const set1 = new Set();
 let items = [];
-let closure_4 = items;
+let closure_6 = items;
 const Store = initializeDefault.Store;
 class ConjureRemixStore extends Store {}
 const prototype = ConjureRemixStore.prototype;
-prototype["getFailure"] = function getFailure(arg0) {
-  return map.get(arg0);
+prototype["getFailure"] = function getFailure(projectId) {
+  return map.get(projectId);
 };
-prototype["getSetupStartedAt"] = function getSetupStartedAt(arg0) {
+prototype["getSetupStartedAt"] = function getSetupStartedAt(projectId) {
   value = undefined;
-  if (null === map.get(arg0)) {
-    value = map1.get(arg0);
+  if (null === map.get(projectId)) {
+    value = map2.get(projectId);
   }
   return value;
 };
-prototype["isStarting"] = function isStarting(arg0) {
-  return set.has(arg0);
+prototype["getSetupStage"] = function getSetupStage(projectId) {
+  value = undefined;
+  if (null === map.get(projectId)) {
+    value = map1.get(projectId);
+  }
+  return value;
+};
+prototype["isSetupCompleted"] = function isSetupCompleted(projectId) {
+  return set1.has(projectId);
+};
+prototype["isStarting"] = function isStarting(projectId) {
+  return set.has(projectId);
 };
 prototype["getOfferedCopyWidgetApplicationIds"] = function getOfferedCopyWidgetApplicationIds() {
-  return closure_4;
+  return closure_6;
 };
 const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
   CONJURE_REMIX_STATE_SET: function handleRemixStateSet(pending) {
-    ({ projectId, failed } = pending);
+    ({ projectId, failed, stage } = pending);
     if (pending.pending) {
-      let tmp6 = null == failed;
-      if (tmp6) {
-        tmp6 = null !== map.get(projectId);
+      set1.delete(projectId);
+      let tmp14 = null == failed;
+      if (tmp14) {
+        tmp14 = null !== map.get(projectId);
       }
-      if (tmp6) {
+      if (tmp14) {
         const _Date = Date;
-        const result = map1.set(projectId, Date.now());
+        const result = map2.set(projectId, Date.now());
       }
-      const result1 = map.set(projectId, failed);
-      let flag = true;
+      if (null == failed) {
+        if (null != stage) {
+          const result1 = map1.set(projectId, stage);
+        }
+        const result2 = map.set(projectId, failed);
+        return true;
+      }
+      if (null != failed) {
+        map1.delete(projectId);
+      }
     } else {
+      map2.delete(projectId);
       map1.delete(projectId);
-      flag = map.delete(projectId) || tmp;
+      const hasItem = set1.has(projectId);
+      set1.add(projectId);
+      return map.delete(projectId) || tmp || !hasItem;
     }
-    return flag;
   },
   CONJURE_REMIX_STARTING_SET: function handleRemixStartingSet(projectId) {
     projectId = projectId.projectId;
     if (projectId.starting) {
+      set1.delete(projectId);
       const hasItem = set.has(projectId);
       let flag = !hasItem;
       if (!hasItem) {
         set.add(projectId);
         flag = true;
       }
-      let deleteResult = flag;
+      let deleteResult1 = flag;
     } else {
-      deleteResult = set.delete(projectId);
+      deleteResult1 = set.delete(projectId);
     }
-    return deleteResult;
+    return deleteResult1;
   },
   CONJURE_COPY_WIDGET_OFFER_SET: function handleCopyWidgetOfferSet(applicationId) {
     applicationId = applicationId.applicationId;
     const offered = applicationId.offered;
-    const tmp = closure_4.includes(applicationId) !== offered;
+    const tmp = closure_6.includes(applicationId) !== offered;
     if (!tmp) {
       return tmp;
     } else {
@@ -75,16 +99,30 @@ const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, {
       } else {
         found = arr.filter((item) => item !== applicationId);
       }
-      closure_4 = found;
+      closure_6 = found;
     }
   },
   LOGOUT: function handleLogout() {
-    let flag = 0 !== closure_4.length;
-    if (flag) {
-      closure_4 = items;
-      flag = true;
+    let tmp = closure_6.length > 0;
+    if (!tmp) {
+      tmp = set1.size > 0;
     }
-    return flag;
+    if (!tmp) {
+      tmp = map1.size > 0;
+    }
+    if (!tmp) {
+      tmp = map.size > 0;
+    }
+    if (!tmp) {
+      tmp = set.size > 0;
+    }
+    closure_6 = items;
+    set1.clear();
+    map1.clear();
+    map.clear();
+    map2.clear();
+    set.clear();
+    return tmp;
   },
 });
 const size = fn(2);

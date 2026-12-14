@@ -4,9 +4,9 @@ import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import AvatarUtils from "../../../../utils/AvatarUtils.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import MagicWandIcon from "../../../../design/components/Icon/native/redesign/generated/MagicWandIcon.tsx";
-import ConjureAppIconTileDefault from "ConjureAppIconTile.tsx";
 import useConjureProjectIcon from "../useConjureProjectIcon.tsx";
+import ConjureAppIconTileDefault from "ConjureAppIconTile.tsx";
+import MagicWandIcon from "../../../../design/components/Icon/native/redesign/generated/MagicWandIcon.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const useConjureProjectIconDefault = useConjureProjectIcon;

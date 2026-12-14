@@ -136,7 +136,7 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   const obj4 = { children: null };
   const formatResult = intl3.format(tmp5(1113).t.AwGSWl, obj);
   items = [
-    closure_5(View, { style: tmp.headerAsset, children: closure_5(tmp5(14089).FistBumpSpotIllustration, {}) }),
+    closure_5(View, { style: tmp.headerAsset, children: closure_5(tmp5(14094).FistBumpSpotIllustration, {}) }),
     closure_5(tmp5(5762).Text, {
       variant: "heading-lg/semibold",
       color: "mobile-text-heading-primary",
@@ -151,7 +151,7 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
     }),
   ];
   const obj8 = { style: tmp.recipientContainer, children: null };
-  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14089).FistBumpSpotIllustration, {}) };
+  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14094).FistBumpSpotIllustration, {}) };
   const obj6 = {
     variant: "heading-lg/semibold",
     color: "mobile-text-heading-primary",

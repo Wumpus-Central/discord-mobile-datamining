@@ -53,14 +53,14 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17195).trackOrbsArcadeCtaClicked(
+      const result = game(17200).trackOrbsArcadeCtaClicked(
         id,
-        game(17195).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
-        game(17195).OrbsArcadeCtaLocation.GAME_TILE,
+        game(17200).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
+        game(17200).OrbsArcadeCtaLocation.GAME_TILE,
         surface,
       );
-      const obj = game(17195);
-      const result1 = game(17196).openOrbsArcadeInfoSheet(id.id, surface);
+      const obj = game(17200);
+      const result1 = game(17201).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;
@@ -106,7 +106,7 @@ export default function OrbsArcadeGameContextMenu(game) {
       obj.accessibilityLabel = intl.string(game(1113).t.reWgFH);
       const intl2 = game(1113).intl;
       obj.accessibilityHint = intl2.string(game(1113).t.hd0b7t);
-      return jsx(game(8105).IconButton, { ref: ref.ref });
+      return jsx(game(8106).IconButton, { ref: ref.ref });
     },
   });
 }

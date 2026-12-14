@@ -7,14 +7,14 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration.tsx";
 import _modDef10296 from "../../../../_runtime/metro/10296__.js";
 import _modDef10297 from "../../../../_runtime/metro/10297__.js";
-import _modDef14874 from "../../../../_runtime/metro/14874__.js";
+import _modDef14877 from "../../../../_runtime/metro/14877__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 function NitroAcquiredHeader(skuId) {
   const tmp = closure_12();
   const obj = { style: tmp.header, children: null };
-  const obj2 = { source: _modDef14874 };
+  const obj2 = { source: _modDef14877 };
   items = [React6(FastImageDefault, obj2)];
   const obj3 = { style: tmp.fractionNitroIcon, children: null };
   const size = {
@@ -90,7 +90,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   dependencyMap = tmp;
   const tmp4 = consumed(6050)();
   noop = tmp4;
-  const fetchFractionalPremiumInfo = skuId(8396).useFetchFractionalPremiumInfo();
+  const fetchFractionalPremiumInfo = skuId(8397).useFetchFractionalPremiumInfo();
   const isFractionalPremiumActive = fetchFractionalPremiumInfo.isFractionalPremiumActive;
   const expiresAt = fetchFractionalPremiumInfo.expiresAt;
   items = [consumed, tmp4];
@@ -160,7 +160,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const obj4 = { children: null };
   const items2 = [tmp12Result];
   const obj5 = { style: tmp.questionIconContainer, onPress: callback, children: null };
-  let obj = skuId(8396);
+  let obj = skuId(8397);
   obj5.children = tmp15(skuId(10465).CircleQuestionIcon, {
     style: tmp.questionIcon,
     color: consumed(575).colors.WHITE,

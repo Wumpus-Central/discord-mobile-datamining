@@ -11,7 +11,7 @@ function ConjurePublishBlockedSheet(onConfirm) {
   ({ reason, override } = onConfirm);
   const tmp = closure_7();
   const tmp2 = onConfirm;
-  const conjurePublishBlockedCopy = onConfirm(10854).getConjurePublishBlockedCopy(reason, override);
+  const conjurePublishBlockedCopy = onConfirm(10845).getConjurePublishBlockedCopy(reason, override);
   const obj2 = {
     header: closure_4(onConfirm(7652).BottomSheetTitleHeader, { title: conjurePublishBlockedCopy.title }),
     children: null,

@@ -36,15 +36,15 @@ let closure_10 = noop.memo(function BugReporterFeature(item) {
   const obj = {
     start,
     end,
-    value: item(11006).getFeatureId(item),
+    value: item(11013).getFeatureId(item),
     label: item.name,
     legacyCompat_selected: null,
     legacyCompat_onPress: null,
   };
-  const obj2 = item(11006);
-  const featureId = item(11006).getFeatureId(item);
-  const obj3 = item(11006);
-  obj.legacyCompat_selected = featureId === item(11006).getFeatureId(feature);
+  const obj2 = item(11013);
+  const featureId = item(11013).getFeatureId(item);
+  const obj3 = item(11013);
+  obj.legacyCompat_selected = featureId === item(11013).getFeatureId(feature);
   obj.legacyCompat_onPress = function legacyCompat_onPress() {
     setFeature(item);
     ActionSheetActionCreatorsDefault.hideActionSheet();

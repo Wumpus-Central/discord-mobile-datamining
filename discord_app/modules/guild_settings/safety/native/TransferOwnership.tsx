@@ -11,7 +11,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const TransferOwnershipConstants = fn(12533);
+const TransferOwnershipConstants = fn(12535);
 ({ TransferOwnershipModalScenes: closure_9, TransferOwnershipVerificationTypes: closure_10 } =
   TransferOwnershipConstants);
 const NOOP = fn(1071).NOOP;
@@ -70,7 +70,7 @@ export default function TransferOwnership(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -101,8 +101,8 @@ export default function TransferOwnership(guild) {
             v1(9251)
               .transferOwnership(user.id, id.id, MFA)
               .then(() => {
-                v1(12531).close();
-                const obj = v1(12531);
+                v1(12533).close();
+                const obj = v1(12533);
                 v1(9251).close();
                 const obj2 = v1(9251);
                 const result = closure_1_0(5952).showTransferOwnershipSuccess();
@@ -185,7 +185,7 @@ export default function TransferOwnership(guild) {
   const obj9 = { source: null, style: null };
   const obj7 = { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token };
   const tmp12 = c7;
-  obj9.source = toUser(12535);
+  obj9.source = toUser(12537);
   obj9.style = tmp5.arrow;
   const items1 = [closure_12(toUser(5958), obj9), , ,];
   const obj10 = { style: tmp5.avatarsWrapper, children: null };

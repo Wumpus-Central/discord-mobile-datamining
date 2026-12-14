@@ -7,7 +7,7 @@ import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx
 import NativePaymentHooksDefault from "../../../payments/native/hooks/NativePaymentHooks.android.tsx";
 import useStoreFrontPriceDefault from "../../../billing/native/subscription/useStoreFrontPrice.tsx";
 import GuildRoleSubscriptionListingEditStateUtilsAll from "../../edit_state/GuildRoleSubscriptionListingEditStateUtils.tsx";
-import _modDef19030 from "../../../../../_runtime/metro/19030__.js";
+import _modDef19036 from "../../../../../_runtime/metro/19036__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import SubscriptionPlanStore from "../../../../stores/billing/SubscriptionPlanStore.tsx";
@@ -137,7 +137,7 @@ export function ArrowButton(arg0) {
       style: tmp.arrowButtonText,
       children: text,
     }),
-    refs(native.Icon, { size: native.Icon.Sizes.SMALL, source: _modDef19030, style: tmp.arrowButtonIcon }),
+    refs(native.Icon, { size: native.Icon.Sizes.SMALL, source: _modDef19036, style: tmp.arrowButtonIcon }),
   ];
   obj.children = items;
   return closure_1_11(Pressables.PressableOpacity, obj);

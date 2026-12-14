@@ -11,10 +11,10 @@ import LifecycleManager from "../../../lib/LifecycleManager.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_4, Keyboard: hasOwnProperty } = get_ActivityIndicator);
-const PermissionStateType = fn(13414).PermissionStateType;
+const PermissionStateType = fn(13420).PermissionStateType;
 const ME = fn(1071).ME;
 let closure_8 = fn(6582).NotificationAuthorizationStatus;
-const NewUserTypes = fn(13739).NewUserTypes;
+const NewUserTypes = fn(13745).NewUserTypes;
 let closure_10 = { REGISTER: "register", LOGIN: "login" };
 let c11 = null;
 class AuthManager extends tmp3 {
@@ -39,7 +39,7 @@ class AuthManager extends tmp3 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -77,8 +77,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18280).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18280);
+          const result = applyArgumentsResult(18286).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18286);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;
@@ -105,13 +105,13 @@ class AuthManager extends tmp3 {
     };
     applyArgumentsResult.handleRegisterComplete = function handleRegisterComplete() {
       if (!obj.hasDeferredInvite()) {
-        applyArgumentsResult(13826).setNewUser(constants.ORGANIC_REGISTERED);
-        const tmpResult = applyArgumentsResult(13826);
+        applyArgumentsResult(13832).setNewUser(constants.ORGANIC_REGISTERED);
+        const tmpResult = applyArgumentsResult(13832);
       }
       obj = applyArgumentsResult(10728);
       const result = MobileOnboardingFrictionExperimentDefault.trackMobileOnboardingFrictionExposure("AuthManager");
-      applyArgumentsResult(13738).startOnboarding();
-      const tmpResult2 = applyArgumentsResult(13738);
+      applyArgumentsResult(13744).startOnboarding();
+      const tmpResult2 = applyArgumentsResult(13744);
     };
     applyArgumentsResult.handleLoginWithConnection = function handleLoginWithConnection() {
       const result = applyArgumentsResult.handlePushNotificationOptIn(() => {

@@ -1587,7 +1587,7 @@ export function useManuallyStartConsoleQuest(questId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2583,7 +2583,7 @@ export function useFetchQuestHomeBounties(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2623,7 +2623,7 @@ export function useFetchQuestHomeBounties(arg0) {
             c3 = 0;
             closure_128_6(true);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           if (tmp4 === c3) {
@@ -2670,7 +2670,7 @@ export function useFetchQuestHomeBounties(arg0) {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -2690,7 +2690,7 @@ export function useFetchQuestHomeBounties(arg0) {
               c3 = 1;
               if (null != closure_0) {
                 if (arr.length > 0) {
-                  const fetchBountyPreview = previewAdCreativeIds(14599).fetchBountyPreview;
+                  const fetchBountyPreview = previewAdCreativeIds(14604).fetchBountyPreview;
                   const VIDEO_MODAL_MOBILE = previewAdCreativeIds(6109).AdPlacement.VIDEO_MODAL_MOBILE;
                   if (closure_2) {
                     c1 = 4;
@@ -2703,13 +2703,13 @@ export function useFetchQuestHomeBounties(arg0) {
                     const obj6 = { value: fetchBountyPreview(arr, VIDEO_MODAL_MOBILE), done: false };
                     return obj6;
                   }
-                  const tmp35 = previewAdCreativeIds(14599);
+                  const tmp35 = previewAdCreativeIds(14604);
                 }
               }
               c1 = 2;
               v3 = 1;
               const obj7 = {
-                value: previewAdCreativeIds(14599).fetchQuestHomeBounties(
+                value: previewAdCreativeIds(14604).fetchQuestHomeBounties(
                   previewAdCreativeIds(6109).AdPlacement.VIDEO_MODAL_MOBILE,
                 ),
                 done: false,
@@ -2766,7 +2766,7 @@ export function useFetchQuestHomeBounties(arg0) {
               v3(false);
             }
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp38) {
           closure_2 = tmp38;

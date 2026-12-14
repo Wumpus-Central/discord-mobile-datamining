@@ -192,9 +192,9 @@ export function useConjureProjectItemState(project) {
     num = 0;
   }
   closure_1 = tmp;
-  let result = id(10836).conjureProjectHasBuild(project, null);
+  let result = id(10852).conjureProjectHasBuild(project, null);
   dependencyMap = result;
-  const obj = id(10836);
+  const obj = id(10852);
   items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(
     items,

@@ -39,7 +39,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -136,7 +136,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -190,7 +190,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items2);
   noop = noop.useCallback(() => {
-    const obj = closure_0(16595);
+    const obj = closure_0(16598);
     const result = obj.trackHexagonCampaignContentClicked({
       content: closure_0(6109).QuestContent.AD_PERK_MODAL,
       questContentCTA: closure_0(9752).QuestContentCTA.LEARN_MORE,
@@ -199,7 +199,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
       content: closure_0(6109).QuestContent.AD_PERK_MODAL,
       questContentCTA: closure_0(9752).QuestContentCTA.LEARN_MORE,
     };
-    const result1 = closure_0(16709).openHexagonCampaignLearnMore();
+    const result1 = closure_0(16712).openHexagonCampaignLearnMore();
   }, []);
   let obj3 = {
     illustration: jsx(require("BundleAbstractUI").BundleAbstractUI, { accessible: false }),

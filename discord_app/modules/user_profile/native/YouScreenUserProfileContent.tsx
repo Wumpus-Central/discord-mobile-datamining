@@ -276,10 +276,10 @@ function YouScreenPrimaryInfoSection(arg0) {
 }
 const View = fn(17).View;
 const useIsContentShown = fn(5084).useIsContentShown;
-const UserProfileSections = fn(8790).UserProfileSections;
+const UserProfileSections = fn(8791).UserProfileSections;
 let UserProfileThemeTypes = fn(7719).UserProfileThemeTypes;
 const ContentDismissActionType = fn(5090).ContentDismissActionType;
-let closure_12 = fn(16696).UserProfileEditAutoFocusElement;
+let closure_12 = fn(16699).UserProfileEditAutoFocusElement;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 const size = fn(2);

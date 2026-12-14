@@ -32,7 +32,7 @@ class StageChannelRaiseHandAck {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -49,8 +49,8 @@ class StageChannelRaiseHandAck {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
                   const obj5 = { entryPoint: tmp3(5898).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(8039).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(8039);
+                  const result = v2(8040).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(8040);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;

@@ -10,7 +10,7 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const IN_APP_REPORTS_NODE = fn(8330).IN_APP_REPORTS_NODE;
+const IN_APP_REPORTS_NODE = fn(8331).IN_APP_REPORTS_NODE;
 let jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/native/components/InAppReportModal.tsx");
@@ -72,7 +72,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -99,7 +99,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
               }
               c3 = 1;
               c4 = 1;
-              const obj5 = { value: nodeMap(8328).submitReport(closure_1, closure_0, closure_0), done: false };
+              const obj5 = { value: nodeMap(8329).submitReport(closure_1, closure_0, closure_0), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -117,8 +117,8 @@ export default function InAppReportModal(isEligibleForFeedback) {
             closure_129_2 = report_id;
             if (null != closure_129_2) {
               closure_1_11(closure_129_2);
-              const result = nodeMap(8325).markVoiceCallReported(c3, closure_129_2);
-              const obj = nodeMap(8325);
+              const result = nodeMap(8326).markVoiceCallReported(c3, closure_129_2);
+              const obj = nodeMap(8326);
             }
             closure_129_3 = closure_129_0[closure_129_0.length - 1];
             closure_1_13(closure_1_6[closure_129_3.nodeRef].report_type);

@@ -7,7 +7,7 @@ import IconButton from "../../../../design/components/Button/native/IconButton.n
 import _modDef9118 from "../../../../../_runtime/metro/09118__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
-import _modDef13553 from "../../../../../_runtime/metro/13553__.js";
+import _modDef13559 from "../../../../../_runtime/metro/13559__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import SoundboardNewSoundsBadgeMobileExperiment from "../../../soundboard/native/SoundboardNewSoundsBadgeMobileExperiment.tsx";
 import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
@@ -93,7 +93,7 @@ function DockHangUpButton(channelId) {
   obj.accessibilityLabel = intl.string(channelId(1113).t["6vrfgt"]);
   obj.icon = _modDef9118;
   obj.onPress = callback;
-  return closure_9(channelId(8105).IconButton, obj);
+  return closure_9(channelId(8106).IconButton, obj);
 }
 function DockSoundboardButton(disabled) {
   disabled = disabled.disabled;
@@ -126,7 +126,7 @@ function DockSoundboardButton(disabled) {
     const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
   } else {
-    tmp5Result = _modDef13553;
+    tmp5Result = _modDef13559;
   }
   obj3.icon = tmp5Result;
   obj3.onPress = onPress;
@@ -141,7 +141,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5244);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(11708).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(11715).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
   soundboardButton: { justifyContent: "center", alignItems: "center" },
 };

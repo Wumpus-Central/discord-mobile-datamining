@@ -67,8 +67,8 @@ let obj = {
     return true;
   },
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8705).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8705).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8706).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8706).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -359,7 +359,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "isArray" };
+          obj8 = { title: "fileFinishedImporting" };
         }
         tmpResult6 = ContentInventoryTypes;
       }

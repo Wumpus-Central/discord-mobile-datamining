@@ -127,7 +127,7 @@ const ChannelRecord = fn(5097);
   GUILD_WEBHOOK_CHANNEL_TYPES: closure_14,
 } = ChannelRecord);
 const isGuildNSFW = fn(5111).isGuildNSFW;
-let closure_25 = fn(19791).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(19804).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_26,
@@ -153,7 +153,7 @@ const ChannelConstants = fn(5100);
   MAX_CHANNEL_TOPIC_LENGTH: closure_43,
   MAX_FORUM_CHANNEL_TOPIC_LENGTH: closure_44,
 } = ChannelConstants);
-const MAX_FORUM_TAGS = fn(8293).MAX_FORUM_TAGS;
+const MAX_FORUM_TAGS = fn(8294).MAX_FORUM_TAGS;
 let closure_46 = fn(1112).DEFAULT_AUTO_ARCHIVE_DURATION;
 const jsxProd = fn(21);
 ({ jsx: closure_47, jsxs: closure_48, Fragment: closure_49 } = jsxProd);
@@ -418,7 +418,7 @@ class ChannelSettingsOverview extends PureComponent {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -532,7 +532,7 @@ class ChannelSettingsOverview extends PureComponent {
                 closure_128_6 = tmp2(7737).conjureChannelAppId(closure_128_1);
                 if (tmp65 != guild2) {
                   if (tmp65 != closure_128_6) {
-                    const conjureServerApp = tmp2(12537).loadConjureServerApp(guild2.id, closure_128_6);
+                    const conjureServerApp = tmp2(12539).loadConjureServerApp(guild2.id, closure_128_6);
                     tmp65 = closure_128_5;
                     conjureServerApp.then((app) => {
                       if (null == app) {
@@ -545,7 +545,7 @@ class ChannelSettingsOverview extends PureComponent {
                       }
                       return tmp6;
                     }, closure_128_5);
-                    const obj9 = tmp2(12537);
+                    const obj9 = tmp2(12539);
                   }
                 }
                 closure_128_5();
@@ -900,7 +900,7 @@ prototype["renderSlowmode"] = function renderSlowmode() {
       obj2.maxValue = length.length - 1;
       obj2.onChange = self.handleSlowmodeChange;
       obj2.formatValue = formatSlowmodeCooldown;
-      obj.children = closure_1_47(tmp8(15529).TableSliderRow, obj2);
+      obj.children = closure_1_47(tmp8(15532).TableSliderRow, obj2);
       items.push(closure_1_47(tmp8(6948).TableRowGroup, obj, "slowmode-section"));
       return items;
     } else {
@@ -941,7 +941,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(19797).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(19810).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1405,7 +1405,7 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
     const obj4 = { text: stringResult };
     obj3.trailing = closure_47(self(6857).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(5103).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(19805).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(19818).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {
@@ -1681,7 +1681,7 @@ prototype["renderForumTags"] = function renderForumTags() {
         };
         const intl3 = canManageChannels(1113).intl;
         obj5.accessibilityLabel = intl3.string(canManageChannels(1113).t["/jubeD"]);
-        obj4.children = closure_47(canManageChannels(8105).IconButton, obj5);
+        obj4.children = closure_47(canManageChannels(8106).IconButton, obj5);
         tmp10Result = closure_47(View, obj4);
       }
       const obj7 = { children: null };
@@ -1768,7 +1768,7 @@ prototype["renderCategory"] = function renderCategory() {
         const obj = self(5858);
       }
       const obj2 = {
-        icon: closure_47(tmp7(18449).FolderPlusIcon, {}),
+        icon: closure_47(tmp7(18455).FolderPlusIcon, {}),
         label: null,
         trailing: null,
         arrow: null,

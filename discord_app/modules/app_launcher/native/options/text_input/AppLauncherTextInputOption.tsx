@@ -141,7 +141,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     returnKeyType: true,
     multiline: null,
     keyboardType: null,
-    onPressIn: "readAsArrayBuffer",
+    onPressIn: "__notifyAnimationEnd",
   };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;

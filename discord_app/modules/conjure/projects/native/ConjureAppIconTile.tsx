@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/projects/native/ConjureAppIconTile.tsx
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import AppsIcon from "../../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
-import useConjureDefaultAppIconDefault from "../useConjureDefaultAppIcon.native.tsx";
 import useConjureProjectIcon from "../useConjureProjectIcon.tsx";
+import useConjureDefaultAppIconDefault from "../useConjureDefaultAppIcon.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;

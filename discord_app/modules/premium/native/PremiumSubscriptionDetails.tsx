@@ -5,7 +5,7 @@ import PremiumUtilsDefault from "../../../utils/PremiumUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
-import _modDef8633 from "../../../../_runtime/metro/08633__.js";
+import _modDef8634 from "../../../../_runtime/metro/08634__.js";
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils.tsx";
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils.tsx";
 import _modDef10294 from "../../../../_runtime/metro/10294__.js";
@@ -59,7 +59,7 @@ let closure_27 = async function _handleCancelSubscription() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -105,7 +105,7 @@ let closure_27 = async function _handleCancelSubscription() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c3 = tmp;
         throw tmp9;
@@ -205,7 +205,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -271,7 +271,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         c3 = tmp;
         throw tmp19;
@@ -440,7 +440,7 @@ class PremiumSubscriptionHeader {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -479,7 +479,7 @@ class PremiumSubscriptionHeader {
                 c3 = 0;
                 closure_128_2(false);
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp23) {
               closure_2 = tmp23;
@@ -696,8 +696,8 @@ obj24[obj8.ERROR] = fn(10156).PremiumImages.tier1LogoHorizontal;
 obj24[obj8.RESUB] = fn(10156).PremiumImages.tier1LogoHorizontalBlack;
 obj21[fn(2180).Branding.TIER_1] = obj24;
 let obj25 = {};
-obj25[obj8.ACTIVE] = _modDef8633;
-obj25[obj8.ERROR] = _modDef8633;
+obj25[obj8.ACTIVE] = _modDef8634;
+obj25[obj8.ERROR] = _modDef8634;
 obj25[obj8.RESUB] = fn(10156).PremiumImages.tier2LogoBlack;
 obj21[fn(2180).Branding.TIER_2] = obj25;
 let obj26 = {};

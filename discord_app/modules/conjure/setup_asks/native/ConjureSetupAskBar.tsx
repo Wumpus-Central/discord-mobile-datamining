@@ -68,7 +68,7 @@ export default function ConjureSetupAskBar(onPress) {
   };
   const intl4 = projectId(1113).intl;
   obj7.accessibilityLabel = intl4.string(ask(4381)["920tul"]);
-  items2[2] = closure_5(projectId(8105).IconButton, obj7);
+  items2[2] = closure_5(projectId(8106).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(19138), obj);
+  return closure_6(ask(19144), obj);
 }

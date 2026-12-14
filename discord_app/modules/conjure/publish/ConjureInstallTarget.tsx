@@ -18,7 +18,7 @@ let closure_3 = async function _claimConjureInstallGuild(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -53,7 +53,7 @@ let closure_3 = async function _claimConjureInstallGuild(arg0) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c2 = tmp;
         throw tmp9;
@@ -76,7 +76,7 @@ let closure_4 = async function _repairConjureGuildHints(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ let closure_4 = async function _repairConjureGuildHints(arg0) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp8) {
         c2 = tmp;
         throw tmp8;

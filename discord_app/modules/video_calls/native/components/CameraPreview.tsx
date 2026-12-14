@@ -312,8 +312,8 @@ export default function CameraPreviewContainer(channel) {
     tmp12 = stateFromStores1;
   }
   const obj3 = channel(504);
-  const isStreamFocused = channel(14385).useIsStreamFocused(channel.id);
-  const tmp4Result = channel(14385);
+  const isStreamFocused = channel(14390).useIsStreamFocused(channel.id);
+  const tmp4Result = channel(14390);
   const isViewingActivity = channel(9952).useIsViewingActivity({ channelId: channel.id });
   const obj4 = { channelId: channel.id };
   const tmp4Result7 = channel(9952);
@@ -473,7 +473,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  flag(14386)(channel);
+  flag(14391)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       let tmp25 = null;

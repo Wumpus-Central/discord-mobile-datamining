@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import HapticUtils from "../../../../haptics/HapticUtils.native.tsx";
 import CheckpointCustomizationUtils from "../../../CheckpointCustomizationUtils.tsx";
-import inlineStyles from "../../../../../../_runtime/08108_inlineStyles.js";
+import inlineStyles from "../../../../../../_runtime/08109_inlineStyles.js";
 import TraitOptionItem from "TraitOptionItem.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -96,8 +96,8 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(12685)(options(12915));
-  const tmp4 = options(12685);
+  closure_7 = options(12687)(options(12917));
+  const tmp4 = options(12687);
   const isScreenReaderEnabled = size(5745).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
@@ -109,7 +109,7 @@ export default function TraitOptionList(size) {
   const tmp8 = options(6719)(bound);
   let obj2 = size(5745);
   [tmp10, c13] = disabled(noop.useState(options(1500)().width), 2);
-  const width = size(12941).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(12943).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -278,7 +278,7 @@ export default function TraitOptionList(size) {
       disabled: null,
       onPress: null,
     };
-    const tmp2 = options(12941);
+    const tmp2 = options(12943);
     obj.accessibilityLabel = size(6541).getAssetAccessibilityLabel(traitOption, {
       skipRarity: skipDescription,
       skipDescription,

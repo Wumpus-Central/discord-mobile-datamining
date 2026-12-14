@@ -94,8 +94,8 @@ function ImageInput(openImageInputActionSheet) {
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const DraftType = fn(8281).DraftType;
-const PollsConstants = fn(8458);
+const DraftType = fn(8282).DraftType;
+const PollsConstants = fn(8459);
 ({ MAX_POLL_ANSWER_LENGTH: closure_10, POLL_CREATION_IMAGE_INPUT_ACTION_SHEET_KEY: closure_11 } = PollsConstants);
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsxProd = fn(21);
@@ -180,7 +180,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13214, dependencyMap.paths), closure_2_11, {
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13220, dependencyMap.paths), closure_2_11, {
           channelId,
           index,
           answer,
@@ -207,15 +207,15 @@ export default function PollAnswerInput(answer) {
     onBlur: null,
     submitBehavior: "submit",
     style: null,
-    selectionColor: "color",
+    selectionColor: "code",
     textContentType: -1370422365,
-    accessibilityLabel: true,
-    accessibilityHint: true,
-    maxLength: null,
-    returnKeyType: "golddust",
-    required: true,
-    autoCorrect: "/assets/design/components/Icon/native/redesign/generated/images",
-    "aria-invalid": 24,
+    accessibilityLabel: 1090589184,
+    accessibilityHint: 92317,
+    maxLength: 7578993,
+    returnKeyType: 16777216,
+    required: 33554432,
+    autoCorrect: 1107296256,
+    "aria-invalid": 89878,
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

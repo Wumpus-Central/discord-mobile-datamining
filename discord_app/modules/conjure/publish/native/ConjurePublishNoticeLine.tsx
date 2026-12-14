@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish/native/ConjurePublishNoticeLine.tsx
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import transitionToGuild from "../../../routing/transitionToGuild.native.tsx";
+import openConjureDestination from "../../destinations/openConjureDestination.native.tsx";
 import ConjurePublishNotesSheet from "ConjurePublishNotesSheet.tsx";
 import useConjurePatchNotesLink from "../useConjurePatchNotesLink.tsx";
 import useConjurePublishedAppNameDefault from "../useConjurePublishedAppName.tsx";
@@ -89,7 +89,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   if (name == null) {
     name = null;
   }
-  const obj2 = { name: tmp2, server: null, onOpenServer: null };
+  let obj2 = { name: tmp2, server: null, onOpenServer: null };
   let str;
   let obj = require("conjurePublishCard");
   if (tmp3 != null) {
@@ -101,13 +101,14 @@ export default function ConjurePublishNoticeLine(arg0) {
   obj2.server = str;
   obj2.onOpenServer = function onOpenServer() {
     if (null != closure_0) {
-      transitionToGuild.transitionToGuild(tmp.guildId);
+      const obj2 = { type: "server", guildId: tmp.guildId };
+      const result = openConjureDestination.openConjureDestination(obj2);
     }
   };
   const children = [intl.format(require("conjurePublishCard").publishNoticeMessage(notice, name, tmp4.automod), obj2)];
   if (null != tmp4.guildId) {
     const obj3 = { guildId: tmp4.guildId, update: notice.update };
-    let tmp9 = closure_3(tmp6(19353).ConjureAutomodSettingsLink, obj3);
+    let tmp9 = closure_3(tmp6(19361).ConjureAutomodSettingsLink, obj3);
   } else {
     tmp9 = null;
     if (!tmp4.automod) {

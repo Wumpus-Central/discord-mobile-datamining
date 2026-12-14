@@ -16,17 +16,17 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_1 = arg1;
   let obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileFinishedImporting",
+    overSpecs: "fileBytes",
     dropSpecs: "AnalyticEvents",
     dragRegion: require("../../../../_runtime/metro/01659__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: 12,
-    scrollPosition: 12,
-    windowSize: null,
-    setStateShallow: null,
-    dropStart: 0,
-    dropComplete: "No Output Devices",
+    listInsets: 120000,
+    scrollPosition: null,
+    windowSize: "\u{1F9C5}",
+    setStateShallow: 12,
+    dropStart: 497,
+    dropComplete: 900000,
   };
   let obj2 = require("../../../../_runtime/metro/01659__.js");
   obj.gestureState = require("../../../../_runtime/metro/01659__.js").makeMutable(obj);
@@ -93,7 +93,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -124,7 +124,7 @@ export function useItemDragState(guildId, flag) {
       if (null == dropSpecs) {
         const obj2 = {
           isDragTarget: false,
-          dragState: "fileFinishedImporting",
+          dragState: "fileBytes",
           overState: "AnalyticEvents",
           itemSize: null,
           dragDropInProgress,

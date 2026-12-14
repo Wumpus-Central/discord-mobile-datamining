@@ -1,7 +1,7 @@
 // discord_app/modules/virtual_currency/native/BalanceWidgetPillButton.tsx
 import util from "../../../intl/index.native.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
-import _modDef8769 from "../../../../_runtime/metro/08769__.js";
+import _modDef8770 from "../../../../_runtime/metro/08770__.js";
 import IndicatorDot from "../../../design/components/IndicatorDot/native/IndicatorDot.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 

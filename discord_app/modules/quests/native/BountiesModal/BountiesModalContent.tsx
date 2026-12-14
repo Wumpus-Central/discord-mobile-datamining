@@ -124,7 +124,7 @@ function BountiesModalContentInner(bounty) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ function BountiesModalContentInner(bounty) {
               closure_129_6(closure_128_1 + closure_1_8);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp34) {
           if (tmp4 === c3) {
@@ -563,7 +563,7 @@ function BountiesModalContentWithAppStore(arg0) {
 }
 const View = fn(17).View;
 const BOUNTY_ORB_AMOUNT = fn(6106).BOUNTY_ORB_AMOUNT;
-const BountiesModalConstants = fn(17103);
+const BountiesModalConstants = fn(17108);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_9, getBountyVideoEndPeekTargetScale: closure_10 } =
   BountiesModalConstants);
 const Constants = fn(1071);

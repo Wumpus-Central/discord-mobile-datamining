@@ -9,10 +9,10 @@ import ChannelStore from "../../../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 
 const _modDef1659 = tmp(1659);
-const isVoiceEmbeddedActivityDefault = tmp(11835);
-const EmbeddedActivityViewDefault = tmp(14337);
-const FrameRenderTargetDefault = tmp(19251);
-const getActivityContainerPIPStylesSpecDefault = tmp(20076);
+const isVoiceEmbeddedActivityDefault = tmp(11837);
+const EmbeddedActivityViewDefault = tmp(14342);
+const FrameRenderTargetDefault = tmp(19258);
+const getActivityContainerPIPStylesSpecDefault = tmp(20089);
 const require = fn;
 const ActivityPanelModes = fn(5437).ActivityPanelModes;
 const FramesConstants = fn(5435);
@@ -21,7 +21,7 @@ const FramesConstants = fn(5435);
   FrameLayoutModes: closure_9,
   getPipOrientationLockStateForFrame: closure_10,
 } = FramesConstants);
-const ActivityLayoutMode = fn(12279).ActivityLayoutMode;
+const ActivityLayoutMode = fn(12281).ActivityLayoutMode;
 const jsx = fn(21).jsx;
 const createStyles = fn(5244);
 let closure_13 = createStyles.createStyles({

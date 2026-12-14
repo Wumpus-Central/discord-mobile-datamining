@@ -683,7 +683,7 @@ function useQuestDockSwipeGesture() {
   return memo;
 }
 const QuestDockMode = fn(6106).QuestDockMode;
-const QuestDockConstants = fn(17236);
+const QuestDockConstants = fn(17241);
 ({
   QUEST_DOCK_COLLAPSED_HEIGHT: hasOwnProperty,
   QUEST_DOCK_CLOSED_HEIGHT: closure_6,

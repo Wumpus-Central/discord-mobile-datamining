@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef1659 from "../../../../../../_runtime/metro/01659__.js";
 import AddFriendsScreenUtils from "AddFriendsScreenUtils.tsx";
-import _modDef18920 from "../../../../../../_runtime/metro/18920__.js";
+import _modDef18926 from "../../../../../../_runtime/metro/18926__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -387,7 +387,7 @@ export function ContactSuggestionActions(user) {
   const items10 = [tmp.icon, animatedStyle];
   obj8.style = items10;
   const tmp2Result2 = require("../../../../../../_runtime/metro/01659__.js");
-  obj8.children = c5(require("native").Icon, { source: _modDef18920, color: tmp.icon.color });
+  obj8.children = c5(require("native").Icon, { source: _modDef18926, color: tmp.icon.color });
   const items11 = [c5(_modDef1659.View, obj8)];
   const obj10 = { style: animatedStyle1, children: null };
   const obj11 = { variant: "secondary", size: str, grow: false, text: null, onPress: null };

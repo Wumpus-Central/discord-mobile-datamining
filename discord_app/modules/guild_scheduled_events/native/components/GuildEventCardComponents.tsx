@@ -151,7 +151,7 @@ class GuildEventJoinAndRSVPAction {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -502,7 +502,7 @@ export function GuildEventShareAction(event) {
     }
   };
   obj3.icon = importDefault(tmp3 ? 9268 : 5968);
-  return closure_21(event(8105).IconButton, obj3);
+  return closure_21(event(8106).IconButton, obj3);
 }
 export function GuildEventModeratorAction(event) {
   event = event.event;

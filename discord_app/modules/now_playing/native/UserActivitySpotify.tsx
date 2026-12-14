@@ -2,7 +2,7 @@
 import native from "../../../design/void/native.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import ClientInfoUtilsAll from "../../../utils/native/ClientInfoUtils.tsx";
-import _modDef8709 from "../../../../_runtime/metro/08709__.js";
+import _modDef8710 from "../../../../_runtime/metro/08710__.js";
 import SpotifyUtils from "../../spotify/SpotifyUtils.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -56,7 +56,7 @@ let closure_14 = async function _openUrl(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -353,7 +353,7 @@ export function SpotifyPlayButton(activity) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -414,7 +414,7 @@ export function SpotifyPlayButton(activity) {
   };
   let obj = { style: activity.style, children: null };
   let obj2 = {
-    icon: closure_9(activity(5776).Button.Icon, { source: _modDef8709 }),
+    icon: closure_9(activity(5776).Button.Icon, { source: _modDef8710 }),
     text: null,
     size: "sm",
     onPress: null,

@@ -8,7 +8,7 @@ require = fn;
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
 let obj = { simple: _modDef4381.Mqb8mc, balanced: _modDef4381.zCZfA6, complex: _modDef4381["8l2atm"] };
-const CONJURE_MODEL_TIERS = fn(19192).CONJURE_MODEL_TIERS;
+const CONJURE_MODEL_TIERS = fn(19216).CONJURE_MODEL_TIERS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 

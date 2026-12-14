@@ -2,11 +2,11 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import ContactSyncModalActionCreators from "../ContactSyncModalActionCreators.tsx";
-import _modDef15325 from "../../../../../_runtime/metro/15325__.js";
+import _modDef15328 from "../../../../../_runtime/metro/15328__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const dismissUpsellCTA = fn(13712).dismissUpsellCTA;
+const dismissUpsellCTA = fn(13718).dismissUpsellCTA;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
@@ -57,7 +57,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7706).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15325,
+    iconSource: _modDef15328,
     title: null,
     subtitle: null,
   };
@@ -67,7 +67,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
   obj.title = intl.string(location(1113).t.T6Rfd9);
   const intl2 = location(1113).intl;
   obj.subtitle = intl2.string(location(1113).t.c6KIpg);
-  return jsx(location(8252).FormCTA, {
+  return jsx(location(8253).FormCTA, {
     onPress: function handleOpen() {
       const obj2 = { type: constants2.CONTACT_SYNC_MODAL, location: null };
       let str = location;
@@ -95,7 +95,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7706).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15325,
+    iconSource: _modDef15328,
     title: null,
     subtitle: null,
   });

@@ -47,10 +47,10 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  const allGuildProfileGames = id(14660).useAllGuildProfileGames(profile);
-  let obj = id(14660);
+  const allGuildProfileGames = id(14665).useAllGuildProfileGames(profile);
+  let obj = id(14665);
   const intl = id(1113).intl;
-  const obj2 = id(8726);
+  const obj2 = id(8727);
   items = [id];
   const str = intl.format(id(1113).t.vuAVo7, { serverName: profile.name });
   const callback = noop.useCallback(() => {

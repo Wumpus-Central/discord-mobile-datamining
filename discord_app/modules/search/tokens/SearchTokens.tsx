@@ -292,7 +292,7 @@ function isValidChannelAutocomplete(token, items) {
         flag = flag2;
       }
     }
-    obj2 = replaced(13334);
+    obj2 = replaced(13340);
   }
   return flag;
 }

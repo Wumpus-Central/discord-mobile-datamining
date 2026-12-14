@@ -111,7 +111,6 @@ let closure_3 = [
   "stickySectionsVariant",
   "persistantKeys",
   "disableRecyclingOnFullCompute",
-  "disableLegacyGestureHandling",
   "viewabilityConfig",
   "onViewableItemsChanged",
   "debugLayout",
@@ -322,11 +321,11 @@ prototype2["getSizeForSection"] = function getSizeForSection(arg0) {
   }
   return numResult;
 };
-prototype2["getSizeForItem"] = function getSizeForItem(arg0, arg1) {
+prototype2["getSizeForItem"] = function getSizeForItem(SPEAKER, arg1) {
   const itemSize = this.props.itemSize;
   let itemSizeResult = itemSize;
   if (typeof itemSize !== "number") {
-    itemSizeResult = itemSize(arg0, arg1);
+    itemSizeResult = itemSize(SPEAKER, arg1);
   }
   return itemSizeResult;
 };
@@ -2563,7 +2562,6 @@ prototype4["render"] = function render() {
     stickySectionsVariant,
     persistantKeys,
     disableRecyclingOnFullCompute,
-    disableLegacyGestureHandling,
     viewabilityConfig,
     onViewableItemsChanged,
     debugLayout,
@@ -2616,7 +2614,6 @@ prototype4["render"] = function render() {
 FastList.defaultProps = {
   batchesToRender: 12,
   contentInset: { top: 0, right: 0, left: 0, bottom: 0 },
-  disableLegacyGestureHandling: false,
   disableRecyclingOnFullCompute: false,
   stickyHeaderFooter: false,
 };

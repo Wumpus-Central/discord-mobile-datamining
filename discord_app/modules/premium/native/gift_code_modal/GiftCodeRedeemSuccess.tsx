@@ -55,11 +55,11 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   items = [SKUStore];
   const stateFromStores = giftCode(504).useStateFromStores(items, () => SKUStore.get(giftCode.skuId));
   let obj = giftCode(504);
-  const getOrFetchSubscriptionPlan = giftCode(11855).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
-  const obj2 = giftCode(11855);
+  const getOrFetchSubscriptionPlan = giftCode(11857).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
+  const obj2 = giftCode(11857);
   const getOrFetchApplication = giftCode(7673).useGetOrFetchApplication(giftCode.applicationId);
   const obj3 = giftCode(7673);
-  const obj4 = giftCode(11859);
+  const obj4 = giftCode(11861);
   let skuId = null;
   if (obj5.isCollectiblesGiftCode(giftCode)) {
     skuId = giftCode.skuId;
@@ -73,15 +73,15 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   if (product != null) {
     type = product.type;
   }
-  obj5 = giftCode(8363);
+  obj5 = giftCode(8364);
   let tmp10 = product;
   if (product == null) {
     const obj6 = { items: [] };
     tmp10 = obj6;
   }
-  const shopProductItems = giftCode(8727).useShopProductItems(tmp10);
+  const shopProductItems = giftCode(8728).useShopProductItems(tmp10);
   ({ firstAvatarDecoration, firstProfileEffect, firstNameplate } = shopProductItems);
-  const tmp2Result = giftCode(8727);
+  const tmp2Result = giftCode(8728);
   let tmp12 = product;
   if (product == null) {
     const obj7 = { skuId: "", type: tmp2(2118).CollectiblesItemType.BUNDLE, items: [] };
@@ -110,7 +110,7 @@ export default function GiftCodeRedeemSuccess(giftCode) {
       if (tmp2Result8.isGameItemSKU(stateFromStores)) {
         const obj10 = { style: tmp.gameItemCard, children: null };
         const obj11 = { sku: stateFromStores };
-        obj10.children = closure_8(user(8868), obj11);
+        obj10.children = closure_8(user(8869), obj11);
         let tmp24Result = closure_8(closure_5, obj10);
       } else {
         const obj12 = { game: getOrFetchApplication, size: tmp2(7677).GameIconSizes.LARGE, skuId: giftCode.skuId };
@@ -135,7 +135,7 @@ export default function GiftCodeRedeemSuccess(giftCode) {
           size: "large",
           targetSize: tmp15,
         };
-        tmp20Result = closure_8(user(8827), obj15);
+        tmp20Result = closure_8(user(8828), obj15);
       }
       obj14.children = tmp20Result;
       obj13.children = closure_8(closure_5, obj14);

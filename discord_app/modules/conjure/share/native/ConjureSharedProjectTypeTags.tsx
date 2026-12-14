@@ -10,10 +10,10 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = {
   app: fn(6831).AppsIcon,
-  overlay: fn(13911).WindowTopIcon,
+  overlay: fn(13917).WindowTopIcon,
   profile_widget: fn(10686).UserCircleIcon,
-  bot: fn(12141).RobotIcon,
-  automod: fn(10886).ShieldIcon,
+  bot: fn(12143).RobotIcon,
+  automod: fn(10895).ShieldIcon,
 };
 const createStyles = fn(5244);
 let obj3 = { tags: { flexDirection: "row", flexShrink: 0, gap: nativeDefault.space.PX_4 }, tag: null };

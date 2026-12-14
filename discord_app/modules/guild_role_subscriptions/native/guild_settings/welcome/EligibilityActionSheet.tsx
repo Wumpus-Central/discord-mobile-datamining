@@ -31,7 +31,7 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
           const obj = closure_1_1(5671);
           closure_1_1(9251).close();
           const obj2 = closure_1_1(9251);
-          onRequireModeratorMFAClick(8273).openUserSettings({ screen: constants.ACCOUNT });
+          onRequireModeratorMFAClick(8274).openUserSettings({ screen: constants.ACCOUNT });
         },
         onRequireModeratorMFAClick() {
           ActionSheetActionCreatorsDefault.hideActionSheet(EligibilityActionSheet);

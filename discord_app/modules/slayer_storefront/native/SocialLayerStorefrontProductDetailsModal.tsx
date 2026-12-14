@@ -332,8 +332,8 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       sku_id: skuId,
       guild_id: true,
       application_id: true,
-      cta_type: true,
-      location_stack: "color",
+      cta_type: "__getBytes",
+      location_stack: null,
     };
     let applicationId;
     if (stateFromStores != null) {
@@ -542,7 +542,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     }
     obj = BillingPlatformUtils;
   }, items9);
-  const OTPACOMOrderExperiment = tmp4(8735).OTPACOMOrderExperiment;
+  const OTPACOMOrderExperiment = tmp4(8736).OTPACOMOrderExperiment;
   let enabled = OTPACOMOrderExperiment.useConfig({ location: "SocialLayerStorefrontProductDetailsModal" }).enabled;
   const tmp16Result6 = mobileStoreFront(stateFromStores.useState(0), 2);
   let isAndroidSlayerOTPOrdersEnabled = skuId(10561).useIsAndroidSlayerOTPOrdersEnabled(
@@ -639,7 +639,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       tmp54 = null;
       if (null != memo) {
         const obj11 = { sku: stateFromStores };
-        tmp54 = closure_14(tmp2(8868), obj11);
+        tmp54 = closure_14(tmp2(8869), obj11);
       }
     }
     let tmp58 = null;
@@ -707,7 +707,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     const items15 = [closure_14(memo1, obj20)];
     if (result1) {
       const obj22 = {
-        icon: tmp2(8654),
+        icon: tmp2(8655),
         variant: "primary",
         size: "lg",
         disabled: tmp29,
@@ -717,7 +717,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       const intl2 = tmp4(1113).intl;
       obj22.accessibilityLabel = intl2.string(tmp4(1113).t.QAZA5f);
       obj22.onPress = tmp53;
-      result1 = closure_14(tmp4(8105).IconButton, obj22);
+      result1 = closure_14(tmp4(8106).IconButton, obj22);
     }
     items15[1] = result1;
     obj19.children = items15;
@@ -990,7 +990,7 @@ obj.hero = {
   overflow: "hidden",
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
-obj.heroLandscape = { flex: 1, minHeight: 140, height: "fileFinishedImporting" };
+obj.heroLandscape = { flex: 1, minHeight: 140, height: "backgroundColor" };
 let obj20 = {
   marginHorizontal: nativeDefault.space.PX_16,
   height: fn(10558).MOBILE_HERO_HEIGHT_PX,

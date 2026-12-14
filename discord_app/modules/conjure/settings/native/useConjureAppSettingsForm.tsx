@@ -43,7 +43,7 @@ function ConjureChannelSettingRow(def) {
   );
   const items2 = [value];
   const memo = found.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items2);
-  guildId(19141);
+  guildId(19147);
   if (null != guildId) {
     if (null != stateFromStores) {
       const result = guildId(7737).conjureSettingChannels(stateFromStores, def.channel_filter);
@@ -59,10 +59,10 @@ function ConjureChannelSettingRow(def) {
         let obj4 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(19147).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(19153).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
         tmp11Result = closure_12(guildId(5762).Text, obj4);
-        const tmp2Result3 = guildId(19147);
+        const tmp2Result3 = guildId(19153);
       }
       obj3.subLabel = tmp11Result;
       obj3.disabled = disabled;
@@ -131,7 +131,7 @@ function ConjurePickerSettingRow(def) {
   noop = undefined;
   closure_6 = undefined;
   ({ shortLinks, disabled, fallback } = def);
-  let tmp4 = def(19141)(guildId, def);
+  let tmp4 = def(19147)(guildId, def);
   items = [value];
   const memo = noop.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items);
   const tmp = closure_16();
@@ -143,21 +143,21 @@ function ConjurePickerSettingRow(def) {
   if ("channel" !== def.type) {
     tmp7 = closure_15;
   }
-  const conjureChannelBotAccessWarning = guildId(19141).useConjureChannelBotAccessWarning(
+  const conjureChannelBotAccessWarning = guildId(19147).useConjureChannelBotAccessWarning(
     projectId,
     tmp6,
     isPreview,
     tmp7,
   );
-  let obj = guildId(19141);
+  let obj = guildId(19147);
   let tmp9 = null;
   if ("user" === def.type) {
     tmp9 = guildId;
   }
-  const conjureMemberRequests = guildId(19142).useConjureMemberRequests(tmp9, memo);
+  const conjureMemberRequests = guildId(19148).useConjureMemberRequests(tmp9, memo);
   if (null != guildId) {
     if (null != tmp4) {
-      const withSavedPicksResult = guildId(19141).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
+      const withSavedPicksResult = guildId(19147).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
       noop = withSavedPicksResult;
       closure_6 = tmp18;
       if (true === def.multiple) {
@@ -182,10 +182,10 @@ function ConjurePickerSettingRow(def) {
         const obj5 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(19147).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(19153).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
         tmp15Result = closure_12(guildId(5762).Text, obj5);
-        const tmp5Result4 = guildId(19147);
+        const tmp5Result4 = guildId(19153);
       }
       const obj6 = { hasIcons: false, children: null };
       obj4.subLabel = tmp15Result;
@@ -1339,7 +1339,7 @@ export default function useConjureAppSettingsForm(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1361,7 +1361,7 @@ export default function useConjureAppSettingsForm(projectId) {
                 return { value: false, done: true };
               } else if (null != key) {
                 _undefined2(true);
-                _undefined3(tmp34);
+                _undefined3(tmp35);
                 c5 = 3;
                 return { value: false, done: true };
               } else {
@@ -1372,7 +1372,7 @@ export default function useConjureAppSettingsForm(projectId) {
                     c3 = 2;
                     c4 = 3;
                     c5 = 1;
-                    const obj4 = { value: projectId(tmp48[20]).submitProjectSettings(projectId, memo2), done: false };
+                    const obj4 = { value: projectId(tmp49[20]).submitProjectSettings(projectId, memo2), done: false };
                     return obj4;
                   }
                 }
@@ -1383,7 +1383,7 @@ export default function useConjureAppSettingsForm(projectId) {
           } else if (1 === tmp8) {
             c3 = 0;
             closure_129_16(false);
-            throw tmp48;
+            throw tmp49;
           } else if (2 === tmp8) {
             c3 = 1;
             closure_129_17(true);
@@ -1404,7 +1404,7 @@ export default function useConjureAppSettingsForm(projectId) {
             rebuildRequired = value.rebuildRequired;
             closure_128_1 = "" !== closure_129_36;
             const obj7 = { rebuildRequired, notifyAgent: closure_129_1, incomplete: closure_128_1 };
-            const result = projectId(tmp48[21]).settleProjectSettingsSave(closure_129_0, obj7);
+            const result = projectId(tmp49[21]).settleProjectSettingsSave(closure_129_0, obj7);
             closure_129_10({});
             closure_129_12({});
             closure_129_14({});
@@ -1412,24 +1412,24 @@ export default function useConjureAppSettingsForm(projectId) {
             closure_129_21(false);
             if (closure_128_1) {
               const obj8 = { text: null, variant: "success" };
-              const intl = projectId(tmp48[16]).intl;
+              const intl = projectId(tmp49[16]).intl;
               const obj10 = { items: closure_129_36 };
-              obj8.text = intl.formatToPlainString(tmp4(tmp48[17])["xfz7+k"], obj10);
-              projectId(tmp48[22]).showToast(obj8);
-              const obj = projectId(tmp48[22]);
+              obj8.text = intl.formatToPlainString(tmp4(tmp49[17])["xfz7+k"], obj10);
+              projectId(tmp49[22]).showToast(obj8);
+              const obj = projectId(tmp49[22]);
             } else if (closure_129_2 != null) {
               closure_129_2();
             }
             c3 = 0;
             closure_129_16(false);
             c5 = 3;
-            const obj9 = projectId(tmp48[21]);
+            const obj9 = projectId(tmp49[21]);
           }
-        } catch (tmp48) {
+        } catch (tmp49) {
           if (tmp5 === c3) {
             c5 = tmp3;
-            throw tmp48;
-          } else if (tmp2 === tmp50) {
+            throw tmp49;
+          } else if (tmp2 === tmp51) {
             c4 = tmp2;
           } else {
             c4 = tmp;

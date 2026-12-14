@@ -51,7 +51,7 @@ export default function useUploadAvatar(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -112,21 +112,21 @@ export default function useUploadAvatar(guildId) {
             }
             const obj10 = { imageUri: base64, description: null, originalMd5: null };
             tmp22 = tmp2;
-            const obj2 = tmp2(16571);
-            obj10.description = tmp2(8725).generateAvatarDescription();
+            const obj2 = tmp2(16574);
+            obj10.description = tmp2(8726).generateAvatarDescription();
             obj10.originalMd5 = originalMd5;
             closure_128_4 = obj2.createPendingImage(obj10);
             if (closure_129_1) {
-              tmp2(8723).setTryItOutAvatar(closure_128_4);
-              const tmp28Result = tmp2(8723);
+              tmp2(8724).setTryItOutAvatar(closure_128_4);
+              const tmp28Result = tmp2(8724);
             } else {
               const obj11 = { guildId: closure_129_0, avatar: closure_128_4 };
-              tmp2(8720).setPendingChanges(obj11);
-              const tmp28Result2 = tmp2(8720);
-              const result = tmp2(8722).announcePendingAvatarChange("set");
-              const obj7 = tmp2(8722);
+              tmp2(8721).setPendingChanges(obj11);
+              const tmp28Result2 = tmp2(8721);
+              const result = tmp2(8723).announcePendingAvatarChange("set");
+              const obj7 = tmp2(8723);
             }
-            const obj4 = tmp2(8725);
+            const obj4 = tmp2(8726);
           }
         } catch (tmp38) {
           c3 = tmp;

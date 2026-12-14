@@ -4,11 +4,6 @@ import AvatarUtilsDefault from "../../utils/AvatarUtils.tsx";
 import ImageLoaderUtils from "../image_upload/ImageLoaderUtils.tsx";
 import UnicodeEmojisDefault from "../emojis/UnicodeEmojis.tsx";
 import EmojiUtilsDefault from "../../utils/EmojiUtils.tsx";
-import _modDef14304 from "../../../_runtime/metro/14304__.js";
-import _modDef14305 from "../../../_runtime/metro/14305__.js";
-import _modDef14306 from "../../../_runtime/metro/14306__.js";
-import _modDef14307 from "../../../_runtime/metro/14307__.js";
-import _modDef14308 from "../../../_runtime/metro/14308__.js";
 import _modDef14309 from "../../../_runtime/metro/14309__.js";
 import _modDef14310 from "../../../_runtime/metro/14310__.js";
 import _modDef14311 from "../../../_runtime/metro/14311__.js";
@@ -26,19 +21,19 @@ import _modDef14322 from "../../../_runtime/metro/14322__.js";
 import _modDef14323 from "../../../_runtime/metro/14323__.js";
 import _modDef14324 from "../../../_runtime/metro/14324__.js";
 import _modDef14325 from "../../../_runtime/metro/14325__.js";
+import _modDef14326 from "../../../_runtime/metro/14326__.js";
+import _modDef14327 from "../../../_runtime/metro/14327__.js";
+import _modDef14328 from "../../../_runtime/metro/14328__.js";
+import _modDef14329 from "../../../_runtime/metro/14329__.js";
+import _modDef14330 from "../../../_runtime/metro/14330__.js";
 import UserStore from "../../stores/UserStore.tsx";
 import apply from "../../../_runtime/00012_apply.js";
 
 require = fn;
-const VoiceChannelEffectsConstants = fn(14303);
+const VoiceChannelEffectsConstants = fn(14308);
 ({ EMOJI_SIZE: closure_4, VoiceChannelEffectAnimationType } = VoiceChannelEffectsConstants);
-const items = [_modDef14304];
+const items = [_modDef14309];
 const items1 = [
-  _modDef14305,
-  _modDef14306,
-  _modDef14307,
-  _modDef14308,
-  _modDef14309,
   _modDef14310,
   _modDef14311,
   _modDef14312,
@@ -55,6 +50,11 @@ const items1 = [
   _modDef14323,
   _modDef14324,
   _modDef14325,
+  _modDef14326,
+  _modDef14327,
+  _modDef14328,
+  _modDef14329,
+  _modDef14330,
 ];
 const AnimationTypeToAnimations = {
   [VoiceChannelEffectAnimationType.BASIC]: items,

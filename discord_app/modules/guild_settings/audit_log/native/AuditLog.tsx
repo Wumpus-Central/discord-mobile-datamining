@@ -680,7 +680,7 @@ prototype["render"] = function render() {
   obj4.border = str3;
   obj4.onPress = onHeaderClick;
   const obj5 = { style: tmp.rowContainer, children: null };
-  const items2 = [closure_14(user(20641), { action: log.action }), , ,];
+  const items2 = [closure_14(user(20654), { action: log.action }), , ,];
   const obj7 = {
     accessibilityRole: "button",
     accessibilityLabel: null,
@@ -753,7 +753,7 @@ prototype["render"] = function render() {
           const items4 = [tmp.arrow, rotate90];
           obj11.style = items4;
           obj11.size = tmp10(1188).Icon.Sizes.CUSTOM;
-          obj11.source = tmp18(16575);
+          obj11.source = tmp18(16578);
           tmp17Result = closure_14(tmp10(1188).Icon, obj11);
         }
         items2[3] = tmp17Result;

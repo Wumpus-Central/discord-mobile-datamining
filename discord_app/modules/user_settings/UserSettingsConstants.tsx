@@ -65,8 +65,8 @@ export function createEmptyEditInfo() {
     errorCallbacks: [],
     loaded: false,
     loading: "color",
-    triggeredMigrations: "t",
-    offlineEditDataVersion: "color",
+    triggeredMigrations: "<string:349195472>",
+    offlineEditDataVersion: "<string:1497671643>",
   };
   return obj;
 }

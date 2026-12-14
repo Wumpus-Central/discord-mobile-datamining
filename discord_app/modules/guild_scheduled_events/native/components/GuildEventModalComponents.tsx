@@ -9,7 +9,7 @@ import TableRadioGroup from "../../../../design/components/TableRow/native/Table
 import TableRadioRow from "../../../../design/components/TableRow/native/TableRadioRow.native.tsx";
 import TextInput from "../../../../design/components/TextInput/native/TextInput.native.tsx";
 import TextArea from "../../../../design/components/TextInput/native/TextArea.native.tsx";
-import _modDef8271 from "../../../../../_runtime/metro/08271__.js";
+import _modDef8272 from "../../../../../_runtime/metro/08272__.js";
 import ScheduleUtils from "../../utils/ScheduleUtils.tsx";
 import useGuildsUserCanStartStageIn from "../../useGuildsUserCanStartStageIn.tsx";
 import _modDef9181 from "../../../../../_runtime/metro/09181__.js";
@@ -144,7 +144,7 @@ export function GuildEventEntityTypeSelection(arg0) {
     obj4.value = constants.STAGE_INSTANCE;
     const intl6 = util.intl;
     obj4.description = intl6.string(util.t.LgALpp);
-    obj4.icon = _modDef8271;
+    obj4.icon = _modDef8272;
     obj4.IconComponent = StageIcon.StageIcon;
     obj4.disabled = 0 === channelsUserCanStartStageIn.length || disabled;
     items.unshift(obj4);

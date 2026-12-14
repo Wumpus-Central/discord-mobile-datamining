@@ -12,8 +12,8 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const MAX_STORED_MESSAGES = fn(15678).MAX_STORED_MESSAGES;
-let closure_10 = fn(17478).HappeningNowCardTrackingType;
+const MAX_STORED_MESSAGES = fn(15681).MAX_STORED_MESSAGES;
+let closure_10 = fn(17483).HappeningNowCardTrackingType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
 const jsxProd = fn(21);

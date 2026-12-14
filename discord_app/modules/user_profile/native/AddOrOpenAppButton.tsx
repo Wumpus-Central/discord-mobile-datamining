@@ -37,7 +37,7 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12502).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(12504).LinkExternalSmallIcon;
       let tmp6 = application;
     }
     const items1 = [application];
@@ -102,7 +102,7 @@ function OpenAppButton(profileApplication) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

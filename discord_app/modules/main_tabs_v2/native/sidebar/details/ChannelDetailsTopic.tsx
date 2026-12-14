@@ -355,7 +355,7 @@ let obj = {
 const PlatformUtils = fn(1381);
 let obj3 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj3 = { lineHeight: "isArray" };
+  obj3 = { lineHeight: "fileFinishedImporting" };
 }
 let merged = Object.assign(obj3);
 obj.topicText = { paddingVertical: 5 };

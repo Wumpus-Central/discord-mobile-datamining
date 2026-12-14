@@ -83,9 +83,9 @@ function ForumPostMedia(obscureReason) {
   if (obscureReason.isMediaPost) {
     const obj2 = {};
     const merged = Object.assign(obscureReason);
-    let tmp6Result = closure_9(ref(12473), obj2);
+    let tmp6Result = closure_9(ref(12475), obj2);
     let tmp12 = closure_9;
-    const tmp19 = ref(12473);
+    const tmp19 = ref(12475);
   } else {
     if (tmp3Result.isAndroid()) {
       const obj3 = {};
@@ -101,7 +101,7 @@ function ForumPostMedia(obscureReason) {
     tmp3Result = tmp3(1381);
   }
   if (null != obscureReason.obscureReason) {
-    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8670).AGE_VERIFICATION_OBSCURABLE_REASONS;
+    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8671).AGE_VERIFICATION_OBSCURABLE_REASONS;
     if (AGE_VERIFICATION_OBSCURABLE_REASONS.has(obscureReason.obscureReason)) {
       if (shouldAgeVerifyForReason) {
         const obj5 = { style: null, ref: null, children: null };
@@ -112,7 +112,7 @@ function ForumPostMedia(obscureReason) {
           androidRippleConfig: ANDROID_FOREGROUND_RIPPLE,
           activeOpacity: 0,
           onPress() {
-            const obj = ref(8039);
+            const obj = ref(8040);
             const result = obj.showAgeVerificationGetStartedModal({
               entryPoint: obscureReason(5898).AgeVerificationModalEntryPoint.FORUM_POST_MEDIA_PREVIEW,
             });

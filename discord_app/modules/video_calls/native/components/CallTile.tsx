@@ -9,10 +9,10 @@ import showUserProfileActionSheetDefault from "../../../user_profile/native/show
 import _modDef7941 from "../../../../../_runtime/metro/07941__.js";
 import RevealProvider from "RevealProvider.tsx";
 import TouchableStreamPreviewDefault from "../../../../components_native/TouchableStreamPreview.tsx";
-import _modDef14571 from "../../../../../_runtime/metro/14571__.js";
-import _modDef14572 from "../../../../../_runtime/metro/14572__.js";
-import _modDef14573 from "../../../../../_runtime/metro/14573__.js";
-import _modDef14574 from "../../../../../_runtime/metro/14574__.js";
+import _modDef14576 from "../../../../../_runtime/metro/14576__.js";
+import _modDef14577 from "../../../../../_runtime/metro/14577__.js";
+import _modDef14578 from "../../../../../_runtime/metro/14578__.js";
+import _modDef14579 from "../../../../../_runtime/metro/14579__.js";
 import ParticipantTitleDefault from "ParticipantTitle.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
@@ -30,7 +30,7 @@ class StreamPreviewTile {
     obj1 = {
       guildId: participant.stream.guildId,
       userId: participant.user.id,
-      style: { aspectRatio: "fileFinishedImporting", borderRadius: false },
+      style: { aspectRatio: "fileBytes", borderRadius: false },
       disableTransition: true,
       onPress() {
         return closure_1_8();
@@ -43,17 +43,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14571;
+    let tmp3 = _modDef14576;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14572;
+      tmp3 = _modDef14577;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef7941;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14573;
+      tmp3 = _modDef14578;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14574;
+      tmp3 = _modDef14579;
     }
   }
   let tmp14 = null;

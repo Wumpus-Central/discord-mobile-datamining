@@ -383,15 +383,15 @@ const ActivityPanelConstants = fn(5437);
   ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_9,
   ActivityPanelModes: closure_10,
 } = ActivityPanelConstants);
-const ActivityPanelNativeConstants = fn(19913);
+const ActivityPanelNativeConstants = fn(19926);
 ({
   DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_11,
   DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_12,
   DEFAULT_LANDSCAPE_PILLERBOX_CONFIG: map1,
 } = ActivityPanelNativeConstants);
 let ThemeTypes = fn(1071).ThemeTypes;
-const IS_IOS = fn(11684).IS_IOS;
-const ActivityLayoutMode = fn(12279).ActivityLayoutMode;
+const IS_IOS = fn(11691).IS_IOS;
+const ActivityLayoutMode = fn(12281).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = { duration: 300 };

@@ -86,12 +86,12 @@ export default function PremiumGiftSuccess() {
   }
   obj4.hasOrbsReward = someResult;
   const isEligibleForGiftingPostPurchaseStep =
-    selectedGiftingPromotionReward(13985).useIsEligibleForGiftingPostPurchaseStep(obj4);
+    selectedGiftingPromotionReward(13990).useIsEligibleForGiftingPostPurchaseStep(obj4);
   const tmp10 = useGiftingPromotionConfigDefault();
   importDefault = tmp10;
   const tmp11 = useShouldShowGiftingPromotionDecoDefault();
   dependencyMap = tmp11;
-  const obj3 = selectedGiftingPromotionReward(13985);
+  const obj3 = selectedGiftingPromotionReward(13990);
   const getOrFetchPurchase = selectedGiftingPromotionReward(10498).useGetOrFetchPurchase(
     selectedGiftingPromotionReward,
     false,
@@ -123,7 +123,7 @@ export default function PremiumGiftSuccess() {
   }, items2);
   if (isEligibleForGiftingPostPurchaseStep) {
     const obj5 = { planId: null, selectedRewardSkuIds: null, prePurchaseGiftingBadgeProgress: null, quantity: 1 };
-    const tmpResult = tmp(13988);
+    const tmpResult = tmp(13993);
     obj5.planId = selectedGiftingPromotionReward(2180).getPlanIdForPremiumType(premiumType, planInterval);
     obj5.selectedRewardSkuIds = memo;
     obj5.prePurchaseGiftingBadgeProgress = prePurchaseGiftingBadgeProgress;
@@ -131,20 +131,20 @@ export default function PremiumGiftSuccess() {
   } else {
     if (null == recipientUser) {
       const obj6 = { giftCodeRecord };
-      let tmp17 = closure_7(tmp(14002), obj6);
+      let tmp17 = closure_7(tmp(14007), obj6);
       let tmp16 = closure_7;
     } else {
       tmp16 = closure_7;
-      tmp17 = closure_7(tmp(14003), {});
+      tmp17 = closure_7(tmp(14008), {});
     }
     if (null != getOrFetchPurchase) {
       const obj7 = { purchase: getOrFetchPurchase };
-      let tmp16Result = tmp16(tmp(14004), obj7);
+      let tmp16Result = tmp16(tmp(14009), obj7);
     } else if (null == recipientUser) {
       const obj8 = { giftCodeRecord };
-      tmp16Result = tmp16(selectedGiftingPromotionReward(14002).PremiumGiftSuccessActions, obj8);
+      tmp16Result = tmp16(selectedGiftingPromotionReward(14007).PremiumGiftSuccessActions, obj8);
     } else {
-      tmp16Result = tmp16(selectedGiftingPromotionReward(14003).PremiumGiftDMSuccessActions, {});
+      tmp16Result = tmp16(selectedGiftingPromotionReward(14008).PremiumGiftDMSuccessActions, {});
     }
     const obj9 = { children: null };
     const obj10 = { style: tmp3.bodyContainer, children: tmp17 };

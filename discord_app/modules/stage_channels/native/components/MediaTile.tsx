@@ -22,8 +22,8 @@ export default noop.memo(function MediaTile(channel) {
   const participant = channel.participant;
   const size = channel.size;
   const tmp = closure_7();
-  const speakerTileStyles = channel(14555).useSpeakerTileStyles();
-  const obj = channel(14555);
+  const speakerTileStyles = channel(14560).useSpeakerTileStyles();
+  const obj = channel(14560);
   const tmp5 = participant;
   const isScreenLandscape = channel(9966).useIsScreenLandscape();
   const obj2 = channel(9966);
@@ -39,9 +39,9 @@ export default noop.memo(function MediaTile(channel) {
     tmp8 = null;
     if (stateFromStores.type !== ParticipantTypes.ACTIVITY) {
       const obj4 = { style: null, children: null };
-      const items2 = [tmp.container, tmp2(14555).getSizeStyle(size, speakerTileStyles)];
-      const tmp2Result = tmp2(14555);
-      items2[2] = tmp2(14555).getTileWidthStyle(size, participant(1500)().width, isScreenLandscape);
+      const items2 = [tmp.container, tmp2(14560).getSizeStyle(size, speakerTileStyles)];
+      const tmp2Result = tmp2(14560);
+      items2[2] = tmp2(14560).getTileWidthStyle(size, participant(1500)().width, isScreenLandscape);
       obj4.style = items2;
       const obj5 = {
         hasBottomSafeArea: false,
@@ -54,11 +54,11 @@ export default noop.memo(function MediaTile(channel) {
         shrinkStreamEmptyState: false,
         contentStyle: null,
       };
-      const tmp2Result2 = tmp2(14555);
+      const tmp2Result2 = tmp2(14560);
       obj5.avatarSize = tmp2(1188).AvatarSizes.XLARGE;
       obj5.channel = channel;
       obj5.contentStyle = tmp.media;
-      obj4.children = jsx(tmp5(14565), {
+      obj4.children = jsx(tmp5(14570), {
         hasBottomSafeArea: false,
         hasLeftSafeArea: false,
         hasRightSafeArea: false,
@@ -70,7 +70,7 @@ export default noop.memo(function MediaTile(channel) {
         contentStyle: null,
       });
       tmp8 = <View style={null}>{null}</View>;
-      const tmp5Result = tmp5(14565);
+      const tmp5Result = tmp5(14570);
     }
   }
   return tmp8;

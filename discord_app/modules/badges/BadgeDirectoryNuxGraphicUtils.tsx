@@ -2,10 +2,10 @@
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 let items = [
-  fn(8791).BadgeId.STREAMING,
-  fn(8791).BadgeId.GAME_VARIETY,
-  fn(8791).BadgeId.GAME_TIME,
-  fn(8791).BadgeId.ACCOUNT_AGE,
+  fn(8792).BadgeId.STREAMING,
+  fn(8792).BadgeId.GAME_VARIETY,
+  fn(8792).BadgeId.GAME_TIME,
+  fn(8792).BadgeId.ACCOUNT_AGE,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/badges/BadgeDirectoryNuxGraphicUtils.tsx");

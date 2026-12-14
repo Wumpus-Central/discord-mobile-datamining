@@ -26,7 +26,7 @@ let closure_13 = async function _importIntoProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -290,7 +290,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj9.label = intl9.string(tmp8(muted[10]).jYAR58);
         obj9.IconComponent = tmp3(muted[29]).EyeSlashIcon;
         obj9.action = function action() {
-          return closure_2_1(19136)(project);
+          return closure_2_1(19142)(project);
         };
         items.push(obj9);
       }
@@ -302,7 +302,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj10.label = intl10.string(tmp8(muted[10]).mS61Dm);
         obj10.IconComponent = tmp3(muted[29]).EyeSlashIcon;
         obj10.action = function action() {
-          return closure_2_1(19239)({ project, target, action: "remove" });
+          return closure_2_1(19246)({ project, target, action: "remove" });
         };
         items.push(obj10);
       }

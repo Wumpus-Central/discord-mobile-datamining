@@ -51,8 +51,8 @@ function MuteButton(channelId) {
   obj5.onPress = callback;
   obj5.variant = token1;
   obj5.size = token;
-  obj5.icon = tmp5(stateFromStores ? 10906 : 8450);
-  return closure_15(channelId(8105).IconButton, obj5, constants.MUTE);
+  obj5.icon = tmp5(stateFromStores ? 10913 : 8451);
+  return closure_15(channelId(8106).IconButton, obj5, constants.MUTE);
 }
 function SearchButton(channelId) {
   channelId = channelId.channelId;
@@ -93,7 +93,7 @@ function SearchButton(channelId) {
   obj5.size = token;
   obj5.icon = _modDef7423;
   obj5.disabled = shouldHideChannelContent;
-  return closure_15(channelId(8105).IconButton, obj5, constants.SEARCH);
+  return closure_15(channelId(8106).IconButton, obj5, constants.SEARCH);
 }
 function SettingsButton(channel) {
   channel = channel.channel;
@@ -133,7 +133,7 @@ function SettingsButton(channel) {
   obj4.variant = token1;
   obj4.size = token;
   obj4.icon = navigation(10751);
-  return closure_15(channel(8105).IconButton, obj4, constants.SETTINGS);
+  return closure_15(channel(8106).IconButton, obj4, constants.SETTINGS);
 }
 function SearchBar(channel) {
   channel = channel.channel;
@@ -359,7 +359,7 @@ let obj = {
   container: {
     position: "relative",
     zIndex: 1,
-    height: fn(13369).SEARCH_BAR_HEIGHT,
+    height: fn(13375).SEARCH_BAR_HEIGHT,
     marginTop: nativeDefault.space.PX_8,
   },
   navigationHeader: null,
@@ -370,7 +370,7 @@ let obj = {
 let obj3 = {
   position: "relative",
   zIndex: 1,
-  height: fn(13369).SEARCH_BAR_HEIGHT,
+  height: fn(13375).SEARCH_BAR_HEIGHT,
   marginTop: nativeDefault.space.PX_8,
 };
 obj.navigationHeader = {
@@ -379,7 +379,7 @@ obj.navigationHeader = {
   paddingHorizontal: nativeDefault.space.PX_16,
   paddingVertical: nativeDefault.space.PX_4,
   position: "absolute",
-  height: fn(13369).SEARCH_BAR_HEIGHT,
+  height: fn(13375).SEARCH_BAR_HEIGHT,
 };
 obj.backButton = { alignSelf: "stretch", justifyContent: "center" };
 let obj4 = {
@@ -388,7 +388,7 @@ let obj4 = {
   paddingHorizontal: nativeDefault.space.PX_16,
   paddingVertical: nativeDefault.space.PX_4,
   position: "absolute",
-  height: fn(13369).SEARCH_BAR_HEIGHT,
+  height: fn(13375).SEARCH_BAR_HEIGHT,
 };
 obj.buttonsContainer = {
   flex: 1,

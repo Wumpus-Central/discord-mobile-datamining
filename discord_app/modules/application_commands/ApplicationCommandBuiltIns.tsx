@@ -36,7 +36,7 @@ const DiceRollConstants = fn(9980);
 let closure_11 = fn(5158).getDisableCommunicationDurationOptions;
 const MessageSendLocation = fn(5249).MessageSendLocation;
 let obj = {};
-let obj2 = { id: BuiltInSectionId.BUILT_IN, type: fn(8315).ApplicationCommandSectionType.BUILT_IN };
+let obj2 = { id: BuiltInSectionId.BUILT_IN, type: fn(8316).ApplicationCommandSectionType.BUILT_IN };
 Object.defineProperty(obj2, "name", {
   get: () => {
     const intl = require("util").intl;
@@ -45,7 +45,7 @@ Object.defineProperty(obj2, "name", {
   set: undefined,
 });
 obj[BuiltInSectionId.BUILT_IN] = obj2;
-let obj3 = { id: BuiltInSectionId.FRECENCY, type: fn(8315).ApplicationCommandSectionType.BUILT_IN };
+let obj3 = { id: BuiltInSectionId.FRECENCY, type: fn(8316).ApplicationCommandSectionType.BUILT_IN };
 Object.defineProperty(obj3, "name", {
   get: () => {
     const intl = require("util").intl;
@@ -60,7 +60,7 @@ let obj4 = {
   untranslatedName: "shrug",
   displayName: "shrug",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN_TEXT,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN_TEXT,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj4, "untranslatedDescription", {
@@ -114,7 +114,7 @@ let obj6 = {
   untranslatedName: "tableflip",
   displayName: "tableflip",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN_TEXT,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN_TEXT,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj6, "untranslatedDescription", {
@@ -168,7 +168,7 @@ let obj8 = {
   untranslatedName: "unflip",
   displayName: "unflip",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN_TEXT,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN_TEXT,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj8, "untranslatedDescription", {
@@ -222,7 +222,7 @@ let obj10 = {
   untranslatedName: "tts",
   displayName: "tts",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN_TEXT,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN_TEXT,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj10, "untranslatedDescription", {
@@ -288,7 +288,7 @@ const obj12 = {
   untranslatedName: "me",
   displayName: "me",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN_TEXT,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN_TEXT,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj12, "untranslatedDescription", {
@@ -342,7 +342,7 @@ const obj14 = {
   untranslatedName: "spoiler",
   displayName: "spoiler",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN_TEXT,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN_TEXT,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj14, "untranslatedDescription", {
@@ -397,7 +397,7 @@ const obj16 = {
   untranslatedName: "nick",
   displayName: "nick",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj16, "untranslatedDescription", {
@@ -475,7 +475,7 @@ const obj18 = {
   untranslatedName: "thread",
   displayName: "thread",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj18, "untranslatedDescription", {
@@ -600,7 +600,7 @@ const obj21 = {
   untranslatedName: "kick",
   displayName: "kick",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj21, "untranslatedDescription", {
@@ -671,7 +671,7 @@ obj21.execute = function execute(arr, guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -780,7 +780,7 @@ const obj24 = {
   untranslatedName: "ban",
   displayName: "ban",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj24, "untranslatedDescription", {
@@ -926,7 +926,7 @@ obj24.execute = function execute(arr, guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1044,7 +1044,7 @@ const obj28 = {
   untranslatedName: "timeout",
   displayName: "timeout",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj28, "untranslatedDescription", {
@@ -1142,7 +1142,7 @@ obj28.execute = function execute(arr, guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1271,7 +1271,7 @@ const obj32 = {
   untranslatedName: "msg",
   displayName: "msg",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj32, "untranslatedDescription", {
@@ -1343,7 +1343,7 @@ obj32.execute = function execute(arr, channel) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1380,9 +1380,9 @@ obj32.execute = function execute(arr, channel) {
           const obj7 = tmp2(6063);
           const id = channel2.id;
           const obj9 = { location: constants.PRIVATE_MESSAGE_COMMAND };
-          obj7.sendMessage(id, tmp2(8649).parse(channel2, closure_129_2), true, obj9);
+          obj7.sendMessage(id, tmp2(8650).parse(channel2, closure_129_2), true, obj9);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         c3 = tmp;
@@ -1438,7 +1438,7 @@ const obj35 = {
   untranslatedName: "roll-dice",
   displayName: "roll-dice",
   type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8315).ApplicationCommandInputType.BUILT_IN,
+  inputType: fn(8316).ApplicationCommandInputType.BUILT_IN,
   applicationId: BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj35, "untranslatedDescription", {

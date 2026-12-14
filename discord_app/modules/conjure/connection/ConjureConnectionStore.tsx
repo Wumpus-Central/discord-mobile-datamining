@@ -417,7 +417,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -468,7 +468,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
           closure_131_7 = closure_5;
           if (closure_131_1.disposed) {
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             let status;
             if (closure_131_7 != null) {
@@ -567,7 +567,7 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
         }
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp91) {
       closure_5 = tmp91;
@@ -613,7 +613,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp28(15207).ConjureSocketHeartbeat(
+    const conjureSocketHeartbeat = new tmp28(15210).ConjureSocketHeartbeat(
       () => conjureWebSocket.sendPing(),
       () => {
         value = map.get(closure_0);
@@ -861,19 +861,19 @@ const merged5 = Object.assign(fn(7888).liveReloadFrameHandlers);
 const merged6 = Object.assign(fn(7889).managedCopyFrameHandlers);
 const merged7 = Object.assign(fn(7890).modelSettingsFrameHandlers);
 const merged8 = Object.assign(fn(7891).previewFrameHandlers);
-const merged9 = Object.assign(fn(10848).publishFrameHandlers);
-const merged10 = Object.assign(fn(10868).publishEvalFrameHandlers);
-const merged11 = Object.assign(fn(15198).publishScheduleFrameHandlers);
+const merged9 = Object.assign(fn(10839).publishFrameHandlers);
+const merged10 = Object.assign(fn(10878).publishEvalFrameHandlers);
+const merged11 = Object.assign(fn(15201).publishScheduleFrameHandlers);
 const merged12 = Object.assign(fn(10826).remixFrameHandlers);
-const merged13 = Object.assign(fn(15200).settingsFrameHandlers);
+const merged13 = Object.assign(fn(15203).settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(fn(15202).appBuildRequestStepHandlers);
+const merged14 = Object.assign(fn(15205).appBuildRequestStepHandlers);
 const merged15 = Object.assign(fn(7879).chatStepHandlers);
 const merged16 = Object.assign(fn(7883).debugStepHandlers);
 const merged17 = Object.assign(fn(7891).previewStepHandlers);
-const merged18 = Object.assign(fn(15203).projectStepHandlers);
-const merged19 = Object.assign(fn(10848).publishStepHandlers);
-const merged20 = Object.assign(fn(15204).usageStepHandlers);
+const merged18 = Object.assign(fn(15206).projectStepHandlers);
+const merged19 = Object.assign(fn(10839).publishStepHandlers);
+const merged20 = Object.assign(fn(15207).usageStepHandlers);
 const set2 = new Set([
   "hello",
   "preview_bot_ready",

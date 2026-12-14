@@ -72,10 +72,10 @@ export default function GuildSelector(disabled) {
     const intl2 = selectedGuildId(1113).intl;
     name = intl2.string(selectedGuildId(1113).t.oM4E1A);
   }
-  items1[2] = closure_7(selectedGuildId(8252).FormRow, {
+  items1[2] = closure_7(selectedGuildId(8253).FormRow, {
     label: name,
     disabled: disabled.disabled,
-    trailing: closure_7(selectedGuildId(8252).FormRow.Arrow, {}),
+    trailing: closure_7(selectedGuildId(8253).FormRow.Arrow, {}),
     DEPRECATED_style: tmp.select,
     onPress: callback,
   });

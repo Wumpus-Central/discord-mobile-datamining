@@ -48,7 +48,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -119,7 +119,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
             }
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp35) {
           if (tmp4 === c4) {
@@ -191,7 +191,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   }
   const obj9 = { children: null };
   let obj2 = modalSessionId(5888);
-  obj9.children = closure_7(modalSessionId(8049).ModalContent, {
+  obj9.children = closure_7(modalSessionId(8050).ModalContent, {
     children: closure_7(modalSessionId(5761).Stack, {
       align: "center",
       justify: "center",
@@ -199,5 +199,5 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       children: tmp15,
     }),
   });
-  return closure_7(modalSessionId(8047).ModalScreen, obj9);
+  return closure_7(modalSessionId(8048).ModalScreen, obj9);
 }

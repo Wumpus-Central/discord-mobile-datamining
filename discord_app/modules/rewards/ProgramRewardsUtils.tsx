@@ -14,8 +14,8 @@ function canFetchXboxProgramReward() {
 }
 const PremiumTypes = fn(1391).PremiumTypes;
 const dependencyMap = {
-  [fn(15714).RewardProgram.NITRO]: canFetchNitroProgramReward,
-  [fn(15714).RewardProgram.XBOX]: canFetchXboxProgramReward,
+  [fn(15717).RewardProgram.NITRO]: canFetchNitroProgramReward,
+  [fn(15717).RewardProgram.XBOX]: canFetchXboxProgramReward,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rewards/ProgramRewardsUtils.tsx");

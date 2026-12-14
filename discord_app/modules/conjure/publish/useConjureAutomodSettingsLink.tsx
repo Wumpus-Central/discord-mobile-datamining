@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish/useConjureAutomodSettingsLink.tsx
 import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
-import GuildSettingsActionCreatorsDefault from "../../guild_settings/GuildSettingsActionCreators.tsx";
+import openConjureDestination from "../destinations/openConjureDestination.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
 import PermissionStore from "../../../stores/PermissionStore.tsx";
@@ -11,10 +11,9 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const Constants = fn(1071);
-({ GuildSettingsSections: metroImportDefault, Permissions: closure_8 } = Constants);
+const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
-({ Fragment: closure_9, jsxs: closure_10 } = jsxProd);
+({ Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjureAutomodSettingsLink.tsx");
 
@@ -43,7 +42,7 @@ export default function useConjureAutomodSettingsLink(arg0) {
           const guild = GuildStore.getGuild(project.guild_id);
           let canResult = null != guild;
           if (canResult) {
-            canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
+            canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
           }
           const obj = { automod: tmp6, guildId: null };
           let guild_id = null;
@@ -70,10 +69,10 @@ export function ConjureAutomodSettingsLink(guildId) {
     " ",
     intl.format(guildId.update ? tmp3.esEGL5 : tmp3["XrN+Bg"], {
       onOpen() {
-        return GuildSettingsActionCreatorsDefault.open(guildId, constants.GUILD_AUTOMOD);
+        return openConjureDestination.openConjureDestination({ type: "automod", guildId });
       },
     }),
   ];
   obj.children = items;
-  return closure_10(closure_9, obj);
+  return closure_9(closure_8, obj);
 }

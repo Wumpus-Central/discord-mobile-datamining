@@ -149,7 +149,7 @@ export function conjurePlanRequirementGroups(proposal, guild) {
     key: "intents",
     caption: _modDef4381["7TKfpj"],
     names: proposal.privileged_intents,
-    label: guildPermissionSpecMap(19420).formatConjurePlanRequirementLabel,
+    label: guildPermissionSpecMap(19428).formatConjurePlanRequirementLabel,
   };
   return items.flatMap((names) => {
     names = names.names;

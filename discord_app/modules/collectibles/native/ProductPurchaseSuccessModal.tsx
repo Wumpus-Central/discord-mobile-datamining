@@ -8,7 +8,7 @@ import spring_spring from "../../../design/animation/reanimated/spring/spring.ts
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import _mod6892 from "../../../../_runtime/metro/06892__.js";
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
-import tinycolorDefault from "../../../../_runtime/08361_tinycolor.js";
+import tinycolorDefault from "../../../../_runtime/08362_tinycolor.js";
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators.tsx";
 import useCollectiblesShopStylesDefault from "../useCollectiblesShopStyles.native.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -478,7 +478,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
         } = shopProductItems);
         obj14.previewAssets = product.previewAssets;
         obj14.targetSize = tmp34;
-        tmp39Result = tmp39(tmp4(8827), obj14);
+        tmp39Result = tmp39(tmp4(8828), obj14);
       }
       obj13.children = tmp39Result;
       let tmp39Result2 = tmp39(closure_7, obj13);
@@ -489,10 +489,10 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
         avatarSource,
         animate: !stateFromStores,
       };
-      tmp39Result2 = tmp39(tmp4(8839), obj15);
+      tmp39Result2 = tmp39(tmp4(8840), obj15);
     } else if (tmp2(2118).CollectiblesItemType.PROFILE_EFFECT === type) {
       const obj16 = { user: currentUser, profileEffect: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(8881), obj16);
+      tmp39Result2 = tmp39(tmp4(8882), obj16);
     } else if (tmp2(2118).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
       tmp39Result2 = tmp39(tmp4(10468), obj17);
@@ -517,7 +517,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       obj20.children = intl3.format(tmp2(1113).t.YNaxMp, obj21);
       const items16 = [tmp40(tmp2(5762).Heading, obj20)];
       const obj22 = { variant: "body-md/medium", color: "text-overlay-light", style: tmp6.title, children: null };
-      let result = tmp2(8363).isPremiumCollectiblesProduct(product);
+      let result = tmp2(8364).isPremiumCollectiblesProduct(product);
       const intl4 = tmp2(1113).intl;
       const format = intl4.format;
       const t = tmp2(1113).t;
@@ -533,7 +533,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       items16[1] = tmp40(tmp2(5762).Text, obj22);
       obj25.children = items16;
       renderMessagesResult = closure_12(closure_13, obj25);
-      const tmp2Result24 = tmp2(8363);
+      const tmp2Result24 = tmp2(8364);
     }
     obj19.children = renderMessagesResult;
     items14[1] = tmp40(tmp4(1659).View, obj19);

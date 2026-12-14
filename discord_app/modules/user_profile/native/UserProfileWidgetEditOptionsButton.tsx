@@ -23,7 +23,7 @@ export default function UserProfileWidgetEditOptionsButton(widget) {
   obj.onPress = function onPress() {
     return openUserProfileWidgetEditOptionsActionSheetDefault({ widget, returnFocusRef: ref });
   };
-  return jsx(widget(8105).IconButton, {
+  return jsx(widget(8106).IconButton, {
     ref,
     size: "sm",
     variant: "secondary",

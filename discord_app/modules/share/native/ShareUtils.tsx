@@ -15,7 +15,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
               guildId(9988).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
               const obj3 = guildId(9988);
               const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
-              guildId(8304).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
+              guildId(8305).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
             },
           };
           c4 = 2;
@@ -117,7 +117,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
     }
   }
 };
-const DraftType = fn(8281).DraftType;
+const DraftType = fn(8282).DraftType;
 const MessageSendLocation = fn(5249).MessageSendLocation;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");

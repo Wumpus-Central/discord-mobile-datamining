@@ -64,7 +64,7 @@ function HomeScreen(navigation) {
   });
   obj2.children = closure_7(closure_6, obj3);
   obj.children = closure_7(DemoScreen, obj2);
-  return closure_7(navigation(8047).ModalScreen, obj);
+  return closure_7(navigation(8048).ModalScreen, obj);
 }
 function SimpleScreen(arg0) {
   ({ title, description } = arg0);
@@ -180,7 +180,7 @@ function DemoNavigator(arg0) {
     obj7.headerTitle = function headerTitle() {
       return closure_1_7(closure_1_0(6885).NavigatorHeader, {
         title: constants.ICON,
-        icon: closure_1_7(closure_1_0(18025).SparklesIcon, { size: "sm" }),
+        icon: closure_1_7(closure_1_0(18031).SparklesIcon, { size: "sm" }),
       });
     };
     obj7.render = function render() {
