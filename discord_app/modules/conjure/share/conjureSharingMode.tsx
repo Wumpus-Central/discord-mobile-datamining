@@ -19,7 +19,7 @@ export function conjureSharingMode(stateFromStores, shareLinksEnabled) {
   }
   return str;
 }
-export function conjureSharingChange(flags, arg1, arg2) {
+export function conjureSharingChange(flags, c3, arg2) {
   const conjureSharingFlagsResult = conjureSharingFlags.conjureSharingFlags(flags, "public" === arg2);
   if (null == conjureSharingFlagsResult) {
     return null;
@@ -30,14 +30,14 @@ export function conjureSharingChange(flags, arg1, arg2) {
     }
     let tmp3 = "link" === arg2;
     if (tmp3) {
-      tmp3 = true !== arg1;
+      tmp3 = true !== c3;
     }
     if (tmp3) {
       obj2.share_links_enabled = true;
     }
     let tmp4 = "collaborators" === arg2;
     if (tmp4) {
-      tmp4 = false !== arg1;
+      tmp4 = false !== c3;
     }
     if (tmp4) {
       obj2.share_links_enabled = false;

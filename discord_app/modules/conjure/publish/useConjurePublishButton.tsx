@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/useConjurePublishButton.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import useConjurePublishActionDefault from "useConjurePublishAction.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePub
 export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   items = [guildId, platform, busy];
   const memo = noop.useMemo(() => ({ guildId, platform, busy }), items);
-  const tmp4 = useConjurePublishActionDefault(arg0, memo);
+  const tmp4 = useConjurePublishActionDefault(arg0, memo, true);
   let str;
   if (tmp4 != null) {
     str = tmp4.state;
@@ -29,7 +29,6 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     state: str,
     variant: null,
     text: null,
-    indicator: null,
     hint: null,
     pendingChanges: null,
   };
@@ -40,7 +39,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   obj.variant = str3;
   if (tmp5) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4381.kAfbEN);
+    let stringResult = intl2.string(_modDef4443.kAfbEN);
   } else {
     stringResult = undefined;
     if (tmp4 != null) {
@@ -48,19 +47,10 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     }
     if (stringResult == null) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4381["120EFN"]);
+      stringResult = intl.string(_modDef4443["120EFN"]);
     }
   }
   obj.text = stringResult;
-  let str4 = "publishing";
-  if ("publishing" !== str) {
-    let str6 = null;
-    if ("action_needed" === str) {
-      str6 = "unpublished";
-    }
-    str4 = str6;
-  }
-  obj.indicator = str4;
   let failure;
   if (tmp4 != null) {
     failure = tmp4.failure;
@@ -69,7 +59,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     let stringResult1 = null;
     if ("auto_synced" === str) {
       const intl3 = util.intl;
-      stringResult1 = intl3.string(_modDef4381.W4LzCY);
+      stringResult1 = intl3.string(_modDef4443.W4LzCY);
     }
     failure = stringResult1;
   }

@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/publish_schedule/useConjurePublishScheduleProposal.tsx
-import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -8,7 +8,7 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const canPublishProject = fn(5423).canPublishProject;
+const canPublishProject = fn(5486).canPublishProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishScheduleProposal.tsx");
 
@@ -114,9 +114,9 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
     )[0]
   ) {
     let intl = tmp(1113).intl;
-    const obj2 = { time: tmp(19205).formatPublishScheduleTime(trigger.next_run_at) };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4381.orZDqY, obj2);
-    const tmpResult = tmp(19205);
+    const obj2 = { time: tmp(19273).formatPublishScheduleTime(trigger.next_run_at) };
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4443.orZDqY, obj2);
+    const tmpResult = tmp(19273);
   }
   let obj3 = { summary: null, firstPublish: null, status: null, error: null, onTurnOn: null };
   const tmp4 = _slicedToArray(noop.useState("idle"), 2);

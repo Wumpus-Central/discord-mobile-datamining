@@ -24,7 +24,7 @@ function Code(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 },
   code: { fontFamily: fn(1071).Fonts.CODE_BOLD },
@@ -96,7 +96,7 @@ export default function UserSettingsStartupTimings() {
               closure_128_1 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(9832).getAppFirstVisibleTimestamp(), done: false };
+              const obj5 = { value: tmp5(9903).getAppFirstVisibleTimestamp(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -108,9 +108,9 @@ export default function UserSettingsStartupTimings() {
             return obj6;
           } else {
             closure_128_0 = value;
-            closure_128_1 = tmp5(11019)(closure_128_0);
+            closure_128_1 = tmp5(11090)(closure_128_0);
             const obj7 = { message: closure_128_1 };
-            tmp2(9014).showShareActionSheet(obj7, "Startup Timing");
+            tmp2(9084).showShareActionSheet(obj7, "Startup Timing");
             c3 = 3;
             return { value: "JSON", done: "JSON" };
           }
@@ -294,6 +294,6 @@ export default function UserSettingsStartupTimings() {
   obj5.renderItem = function renderItem(children) {
     return closure_8(lastTrackedAppUiViewed2Properties, { children: children.item });
   };
-  obj4.children = closure_8(tmp10(7627).FlashList, obj5);
+  obj4.children = closure_8(tmp10(7691).FlashList, obj5);
   return closure_8(checked, obj4);
 }

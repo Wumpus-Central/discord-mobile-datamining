@@ -10,7 +10,7 @@ import FileSystemStore from "../../stores/FileSystemStore.tsx";
 import AutomaticLifecycleManager from "../../../../lib/AutomaticLifecycleManager.tsx";
 
 let require = fn;
-let SaveableChannelsStore = fn(9762);
+let SaveableChannelsStore = fn(9833);
 ({ MAXIMUM_MESSAGES_PER_CHANNEL_DEFAULT: closure_6, MAXIMUM_MESSAGES_PER_CHANNEL_EVER: metroImportDefault } =
   SaveableChannelsStore);
 let SaveableChannelsStore = SaveableChannelsStore_mod;
@@ -63,12 +63,12 @@ class KvBackgroundManager extends tmp4 {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  prefix = v1(5122).channels(prefix);
-                  const obj5 = v1(5122);
+                  prefix = v1(5186).channels(prefix);
+                  const obj5 = v1(5186);
                   const obj6 = prefix;
-                  closure_1 = v1(5122).messages(prefix);
-                  const obj7 = v1(5122);
-                  closure_2 = v1(5122).channelsTemp(prefix);
+                  closure_1 = v1(5186).messages(prefix);
+                  const obj7 = v1(5186);
+                  closure_2 = v1(5186).channelsTemp(prefix);
                   if (closure_1_8.canEvictOrphans()) {
                     v1 = 1;
                     c0 = 1;
@@ -92,7 +92,7 @@ class KvBackgroundManager extends tmp4 {
                     };
                     return obj4;
                   }
-                  const obj8 = v1(5122);
+                  const obj8 = v1(5186);
                 }
               } else if (arg0 === 1) {
                 c0 = 3;
@@ -149,12 +149,12 @@ class KvBackgroundManager extends tmp4 {
                         let tmp10 = new.target;
                         let tmp11 = new.target;
                         let flag = true;
-                        let table = new c0(5123).Table(items, tmp5, closure_1_0, true);
+                        let table = new c0(5187).Table(items, tmp5, closure_1_0, true);
                         let upgradeTransactionResult = table.upgradeTransaction(arg0);
                         let deleteResult = upgradeTransactionResult.delete();
                         continue;
                       }
-                      tmp = c0(5122).DEPRECATED_KEYSPACES[Symbol.iterator]();
+                      tmp = c0(5186).DEPRECATED_KEYSPACES[Symbol.iterator]();
                     }, "deleteDeprecatedKeyspaces"),
                     done: false,
                   };

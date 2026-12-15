@@ -10,6 +10,7 @@ const LaunchCategory = {
   APP: "app",
   NETWORK: "network",
   BROWSER_CACHE: "browser_cache",
+  CONJURE_MARK: "conjure_mark",
   UNATTRIBUTED: "unattributed",
 };
 const obj2 = { categories: null, colorSlots: null, categorize: null, summary: null };
@@ -21,10 +22,11 @@ const items = [
   { id: LaunchCategory.APP, label: "App" },
   { id: LaunchCategory.NETWORK, label: "Network" },
   { id: LaunchCategory.BROWSER_CACHE, label: "Browser cache" },
+  { id: LaunchCategory.CONJURE_MARK, label: "Conjure marks" },
   { id: LaunchCategory.UNATTRIBUTED, label: "Unattributed" },
 ];
 obj2.categories = items;
-const items1 = [0, 7, 2, 4, 1, 6, 3, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
+const items1 = [0, 7, 2, 4, 1, 6, 3, 5, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
 obj2.colorSlots = items1;
 obj2.categorize = function categorize(category) {
   let UNATTRIBUTED = category.category;

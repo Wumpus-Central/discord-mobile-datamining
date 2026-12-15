@@ -66,11 +66,11 @@ export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
   const effect = noop.useEffect(() => {
     function handleFrameDeepLinkQueued(channelId) {
       if (channelId.channelId === handleFrameDeepLinkQueued) {
-        const rootNavigationRef = handleFrameDeepLinkQueued(5416).getRootNavigationRef();
+        const rootNavigationRef = handleFrameDeepLinkQueued(5479).getRootNavigationRef();
         handleFrameDeepLinkQueued = tmp;
-        const obj2 = handleFrameDeepLinkQueued(5416);
+        const obj2 = handleFrameDeepLinkQueued(5479);
         const tmp6 = handleFrameDeepLinkQueued;
-        const rootNavigationRef1 = handleFrameDeepLinkQueued(5416).getRootNavigationRef();
+        const rootNavigationRef1 = handleFrameDeepLinkQueued(5479).getRootNavigationRef();
         let num = -1;
         if (null != rootNavigationRef1) {
           num = -1;
@@ -96,7 +96,7 @@ export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
             rootNavigationRef.dispatch(obj);
           }
         }
-        const obj4 = handleFrameDeepLinkQueued(5416);
+        const obj4 = handleFrameDeepLinkQueued(5479);
       }
     }
     if (null != handleFrameDeepLinkQueued) {

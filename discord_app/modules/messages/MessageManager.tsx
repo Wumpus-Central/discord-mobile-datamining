@@ -14,6 +14,7 @@ import isChangelogChannelDefault from "../changelog/utils/isChangelogChannel.tsx
 import SidebarActionTypes from "../sidebar/SidebarActionTypes.tsx";
 import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey.native.tsx";
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils.tsx";
+import RestoreFirstUnreadRecoveryExperiment from "experiments/RestoreFirstUnreadRecoveryExperiment.tsx";
 import getAdaptiveMessageLimit from "getAdaptiveMessageLimit.native.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import ChannelRTCStore from "../calls/ChannelRTCStore.tsx";
@@ -31,7 +32,7 @@ function fetchMessages(arg0) {
   ({ guildId, channelId, messageId, forceFetch, isPreload, skipLocalFetch, avoidInitialScroll, fetchKey } = arg0);
   if (null != channelId) {
     if (!isStaticChannelRoute(channelId)) {
-      if (tmp4) {
+      if (tmp5) {
         const nitroMessagePrefetchKey = getNitroMessagePrefetchKey.getNitroMessagePrefetchKey(channelId);
       }
       const channel = ChannelStore.getChannel(channelId);
@@ -50,60 +51,93 @@ function fetchMessages(arg0) {
           if (orCreate.some(AttachmentUrlUtilsAll.messageHasExpiredAttachmentUrl)) {
             logger.log("Found expired attachment link, clearing messages");
             ChannelMessagesDefault.clear(channelId);
-            const tmp13Result = ChannelMessagesDefault;
+            const tmp14Result = ChannelMessagesDefault;
             orCreate1 = ChannelMessagesDefault.getOrCreate(channelId);
-            const tmp13Result9 = ChannelMessagesDefault;
+            const tmp14Result9 = ChannelMessagesDefault;
           }
           let obj8 = orCreate1;
-          if (tmp19) {
+          if (tmp20) {
             const obj2 = { jumpTargetId: null, jumped: false, jumpType: Client.JumpType.ANIMATED };
             const mutation = orCreate1.mutate(obj2);
             ChannelMessagesDefault.commit(mutation);
             obj8 = mutation;
-            const tmp13Result10 = ChannelMessagesDefault;
+            const tmp14Result10 = ChannelMessagesDefault;
           }
           let obj11 = obj8;
-          if (tmp23) {
+          if (tmp24) {
             const mutation1 = obj8.mutate({ focusTargetId: null });
             ChannelMessagesDefault.commit(mutation1);
             obj11 = mutation1;
-            const tmp13Result11 = ChannelMessagesDefault;
+            const tmp14Result11 = ChannelMessagesDefault;
+          }
+          let oldestUnreadMessageId = null;
+          if (null == messageId) {
+            oldestUnreadMessageId = null;
+            if (!isPreload) {
+              oldestUnreadMessageId = null;
+              if (!tmp3) {
+                oldestUnreadMessageId = null;
+                if (obj11.ready) {
+                  oldestUnreadMessageId = null;
+                  if (!obj11.hasMoreAfter) {
+                    oldestUnreadMessageId = null;
+                    if (!obj11.cached) {
+                      oldestUnreadMessageId = null;
+                      if (!obj11.loadingMore) {
+                        oldestUnreadMessageId = null;
+                        if (ReadStateStore.hasTrackedUnread(channelId)) {
+                          oldestUnreadMessageId = ReadStateStore.getOldestUnreadMessageId(channelId);
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          let result = null != oldestUnreadMessageId;
+          if (result) {
+            result = !obj11.has(oldestUnreadMessageId, false);
+          }
+          if (result) {
+            result = RestoreFirstUnreadRecoveryExperiment.isRestoreFirstUnreadRecoveryEnabled();
           }
           if (isPreload) {
             if (!GatewayConnectionStore.isConnected()) {
-              let flag = true;
+              let flag2 = true;
             }
             let hasUnreadResult = isChangelogChannelDefault(channelId);
             if (hasUnreadResult) {
               hasUnreadResult = ReadStateStore.hasUnread(channelId);
             }
             if (hasUnreadResult) {
-              flag = true;
+              flag2 = true;
             }
-            if (flag) {
-              ChannelMessagesDefault.commit(obj11.mutate({ loadingMore: true }));
+            if (flag2) {
+              const obj4 = { loadingMore: true, isRecoveringFirstUnread: result };
+              ChannelMessagesDefault.commit(obj11.mutate(obj4));
               if (null == messageId) {
                 let isThreadResult;
                 if (channel != null) {
                   isThreadResult = channel.isThread();
                 }
                 if (isThreadResult) {
-                  let flag2 = false;
+                  let flag3 = false;
                   if (!ReadStateStore.hasOpenedThread(channelId)) {
-                    if (null == obj4) {
+                    if (null == obj5) {
                       const Storage = Storage3.Storage;
-                      obj4 = Storage.get(viewedThreadIds, {});
-                      if (obj4 == null) {
-                        obj4 = {};
+                      obj5 = Storage.get(viewedThreadIds, {});
+                      if (obj5 == null) {
+                        obj5 = {};
                       }
                     }
-                    flag2 = false;
-                    if (!(channelId in obj4)) {
+                    flag3 = false;
+                    if (!(channelId in obj5)) {
                       const _Date = Date;
-                      obj4[channelId] = Date.now();
+                      obj5[channelId] = Date.now();
                       const _Date2 = Date;
-                      for (const key10139 in obj4) {
-                        if (obj4[key10139] >= tmp42) {
+                      for (const key10158 in obj5) {
+                        if (obj5[key10158] >= tmp46) {
                           continue;
                         } else {
                           delete tmp[tmp2];
@@ -112,14 +146,14 @@ function fetchMessages(arg0) {
                         continue;
                       }
                       const Storage2 = Storage3.Storage;
-                      const result = Storage2.set(viewedThreadIds, obj4);
-                      flag2 = true;
+                      const result1 = Storage2.set(viewedThreadIds, obj5);
+                      flag3 = true;
                     }
                   }
-                  if (flag2) {
+                  if (flag3) {
                     const _HermesInternal2 = HermesInternal;
                     logger.log("Jumping to start of thread " + channel.id);
-                    const obj5 = {
+                    const obj6 = {
                       channelId,
                       limit: null,
                       jump: null,
@@ -128,15 +162,15 @@ function fetchMessages(arg0) {
                       avoidInitialScroll: null,
                       fetchKey: null,
                     };
-                    const tmp13Result13 = MessageActionCreatorsDefault;
-                    obj5.limit = getAdaptiveMessageLimit.getMessageLimit("MessageManager.threadStart");
-                    const obj6 = { messageId: channelId, flash: false };
-                    obj5.jump = obj6;
-                    obj5.isPreload = isPreload;
-                    obj5.skipLocalFetch = skipLocalFetch;
-                    obj5.avoidInitialScroll = avoidInitialScroll;
-                    obj5.fetchKey = fetchKey;
-                    return tmp13Result13.fetchMessages(obj5);
+                    const tmp14Result13 = MessageActionCreatorsDefault;
+                    obj6.limit = getAdaptiveMessageLimit.getMessageLimit("MessageManager.threadStart");
+                    const obj7 = { messageId: channelId, flash: false };
+                    obj6.jump = obj7;
+                    obj6.isPreload = isPreload;
+                    obj6.skipLocalFetch = skipLocalFetch;
+                    obj6.avoidInitialScroll = avoidInitialScroll;
+                    obj6.fetchKey = fetchKey;
+                    return tmp14Result13.fetchMessages(obj6);
                   }
                 }
                 let isThreadResult1;
@@ -151,7 +185,7 @@ function fetchMessages(arg0) {
                       logger.log(
                         "Jumping to most recent message in thread " + channel.id + " - " + trackedAckMessageId,
                       );
-                      const obj7 = {
+                      const obj9 = {
                         channelId,
                         limit: null,
                         jump: null,
@@ -160,15 +194,15 @@ function fetchMessages(arg0) {
                         avoidInitialScroll: null,
                         fetchKey: null,
                       };
-                      const tmp13Result14 = MessageActionCreatorsDefault;
-                      obj7.limit = getAdaptiveMessageLimit.getMessageLimit("MessageManager.threadUnread");
-                      const obj9 = { messageId: trackedAckMessageId, flash: false, offset: 1 };
-                      obj7.jump = obj9;
-                      obj7.isPreload = isPreload;
-                      obj7.skipLocalFetch = skipLocalFetch;
-                      obj7.avoidInitialScroll = avoidInitialScroll;
-                      obj7.fetchKey = fetchKey;
-                      return tmp13Result14.fetchMessages(obj7);
+                      const tmp14Result14 = MessageActionCreatorsDefault;
+                      obj9.limit = getAdaptiveMessageLimit.getMessageLimit("MessageManager.threadUnread");
+                      const obj10 = { messageId: trackedAckMessageId, flash: false, offset: 1 };
+                      obj9.jump = obj10;
+                      obj9.isPreload = isPreload;
+                      obj9.skipLocalFetch = skipLocalFetch;
+                      obj9.avoidInitialScroll = avoidInitialScroll;
+                      obj9.fetchKey = fetchKey;
+                      return tmp14Result14.fetchMessages(obj9);
                     }
                   }
                 }
@@ -177,55 +211,65 @@ function fetchMessages(arg0) {
                 } else {
                   messageLimit = getAdaptiveMessageLimit.getMessageLimit("MessageManager.initialFetch");
                 }
-                const obj10 = {
+                const obj12 = {
                   channelId,
                   limit: messageLimit,
                   isPreload,
-                  skipLocalFetch,
+                  skipLocalFetch: null,
                   jump: null,
                   avoidInitialScroll: null,
                   fetchKey: null,
                   nitroPrefetchKey: null,
                 };
-                const obj12 = { jumpType: Client.JumpType.ANIMATED };
-                obj10.jump = obj12;
-                obj10.avoidInitialScroll = avoidInitialScroll;
-                obj10.fetchKey = fetchKey;
-                obj10.nitroPrefetchKey = nitroMessagePrefetchKey;
-                return MessageActionCreatorsDefault.fetchMessages(obj10);
+                let tmp62 = skipLocalFetch;
+                if (!skipLocalFetch) {
+                  tmp62 = result;
+                }
+                obj12.skipLocalFetch = tmp62;
+                if (result) {
+                  const obj15 = { messageId: oldestUnreadMessageId, flash: false };
+                  let obj16 = obj15;
+                } else {
+                  obj16 = { jumpType: Client.JumpType.ANIMATED };
+                }
+                obj12.jump = obj16;
+                obj12.avoidInitialScroll = avoidInitialScroll;
+                obj12.fetchKey = fetchKey;
+                obj12.nitroPrefetchKey = nitroMessagePrefetchKey;
+                return MessageActionCreatorsDefault.fetchMessages(obj12);
               } else {
-                const obj13 = {
+                const obj17 = {
                   channelId,
                   messageId,
                   flash: true,
                   isPreload,
                   skipLocalFetch,
-                  jumpType: tmp3,
+                  jumpType: tmp4,
                   avoidInitialScroll,
                   nitroPrefetchKey: nitroMessagePrefetchKey,
                 };
-                MessageActionCreatorsDefault.jumpToMessage(obj13);
-                const tmp13Result16 = MessageActionCreatorsDefault;
+                MessageActionCreatorsDefault.jumpToMessage(obj17);
+                const tmp14Result16 = MessageActionCreatorsDefault;
               }
-              const tmp13Result12 = ChannelMessagesDefault;
+              const tmp14Result12 = ChannelMessagesDefault;
             }
           }
           if (!obj11.loadingMore) {
-            let tmp27 = null != guildId;
-            if (tmp27) {
-              tmp27 = null == GuildStore.getGuild(guildId);
+            let tmp31 = null != guildId;
+            if (tmp31) {
+              tmp31 = null == GuildStore.getGuild(guildId);
             }
-            flag = forceFetch;
-            if (!tmp27) {
-              flag = true;
+            flag2 = forceFetch;
+            if (!tmp31) {
+              flag2 = true;
             }
           }
-          flag = forceFetch;
+          flag2 = forceFetch;
           if (null != messageId) {
-            flag = true;
+            flag2 = true;
           }
-          tmp19 = null != orCreate1.jumpTargetId && null == messageId;
-          tmp23 = null != obj8.focusTargetId && null == messageId;
+          tmp20 = null != orCreate1.jumpTargetId && null == messageId;
+          tmp24 = null != obj8.focusTargetId && null == messageId;
         } else {
           const GUILD_THREADS_ONLY = constants3.GUILD_THREADS_ONLY;
         }
@@ -270,10 +314,11 @@ function handleConnectionOpen() {
       const guildId = channel1.getGuildId();
       const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(id);
       if (null != currentSidebarChannelId) {
-        obj4 = {
+        const obj4 = {
           guildId,
           channelId: currentSidebarChannelId,
           messageId: ChannelSectionStore.getCurrentSidebarMessageId(id),
+          skipFirstUnreadRecovery: "t",
         };
         fetchMessages(obj4);
       }
@@ -295,7 +340,7 @@ function loadSelectedChannelIfNecessary() {
         if (!loadingMore) {
           const obj6 = { guildId: channel.getGuildId(), channelId: null, messageId: null };
           ({ id: obj3.channelId, id: id2 } = channel);
-          obj4 = matchPathCompat;
+          const obj4 = matchPathCompat;
           const obj8 = { path: closure_1_19.CHANNEL(":guild", ":channel", ":message"), exact: true };
           const matchPathResult = obj4.matchPath(router_utils.getHistory().location.pathname, obj8);
           let message;
@@ -316,6 +361,7 @@ function loadSelectedChannelIfNecessary() {
             guildId,
             channelId: currentSidebarChannelId,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(id3),
+            skipFirstUnreadRecovery: "t",
           };
           fetchMessages(obj9);
         }
@@ -328,6 +374,7 @@ function loadSelectedChannelIfNecessary() {
             guildId: guildId1,
             channelId: currentSidebarChannelId1,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(id),
+            skipFirstUnreadRecovery: "t",
           };
           fetchMessages(obj10);
         }
@@ -348,6 +395,7 @@ function handleChannelSelect(skipMessageFetch) {
         guildId,
         channelId: currentSidebarChannelId,
         messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId),
+        skipFirstUnreadRecovery: "t",
       };
       fetchMessages(obj3);
     }
@@ -381,6 +429,7 @@ function handleChannelSectionStoreChange() {
             guildId,
             channelId: currentSidebarChannelId,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId),
+            skipFirstUnreadRecovery: "t",
           };
           fetchMessages(obj);
         }
@@ -392,7 +441,7 @@ function handleChannelSectionStoreChange() {
 function handleChannelPreload(context) {
   ({ guildId, channelId } = context);
   if (context.context === closure_1_16) {
-    const obj = { guildId, channelId };
+    const obj = { guildId, channelId, skipFirstUnreadRecovery: true };
     fetchMessages(obj);
     const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(channelId);
     if (null != currentSidebarChannelId) {
@@ -400,6 +449,7 @@ function handleChannelPreload(context) {
         guildId,
         channelId: currentSidebarChannelId,
         messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId),
+        skipFirstUnreadRecovery: true,
       };
       fetchMessages(obj3);
     }
@@ -497,7 +547,7 @@ function handleAppWillBecomeActive() {
     const newLocalMessages = MessageActionCreatorsDefault.fetchNewLocalMessages(channelId, gesture);
   }
 }
-const isTextChannel = fn(5097).isTextChannel;
+const isTextChannel = fn(5158).isTextChannel;
 const Constants = fn(1071);
 ({
   MAX_MESSAGES_PER_CHANNEL: closure_14,
@@ -508,7 +558,7 @@ const Constants = fn(1071);
   Routes: closure_19,
   ChannelTypesSets: closure_20,
 } = Constants);
-const isStaticChannelRoute = fn(5100).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5161).isStaticChannelRoute;
 let closure_22 = 10 * DurationsDefault.Millis.SECOND;
 const logger = new LoggerDefault("MessageManager");
 let closure_26 = 90 * DurationsDefault.Millis.DAY;

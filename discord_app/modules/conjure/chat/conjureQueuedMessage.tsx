@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/chat/conjureQueuedMessage.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import conjureChatConnection from "conjureChatConnection.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ConjureChatStore from "ConjureChatStore.tsx";
@@ -94,7 +94,7 @@ export function queuedPreview(conjureQueuedMessages) {
       let content = tmp.content;
     } else {
       const intl = util.intl;
-      content = intl.string(_modDef4381["07XimM"]);
+      content = intl.string(_modDef4443["07XimM"]);
     }
     return content;
   }

@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/discord_access/useConjureDiscordAccessCard.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import shared from "../../../design/shared.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -22,7 +22,7 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
     const intl = util.intl;
     const intl2 = util.intl;
     let flag = false;
-    const stringResult = intl.string(_modDef4381.Mt9ElY);
+    const stringResult = intl.string(_modDef4443.Mt9ElY);
     const substr = messages.slice(findIndexResult + 1);
     const iter = substr[Symbol.iterator]();
     const nextResult = iter.next();
@@ -54,10 +54,10 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
       }
       continue;
     }
-    stringResult1 = intl2.string(_modDef4381.peWVwI);
+    stringResult1 = intl2.string(_modDef4443.peWVwI);
   }
 }
-const isProjectOwner = fn(5423).isProjectOwner;
+const isProjectOwner = fn(5486).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/discord_access/useConjureDiscordAccessCard.tsx");
 
@@ -154,7 +154,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
                   dependencyMap = 1;
                   c3 = 2;
                   c4 = 1;
-                  const obj5 = { value: closure_0(7814).grantConjureDiscordAccess(closure_0), done: false };
+                  const obj5 = { value: closure_0(7878).grantConjureDiscordAccess(closure_0), done: false };
                   return obj5;
                 }
               }
@@ -165,9 +165,9 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
             closure_129_5.current = false;
             closure_129_6(false);
             const intl = closure_0(1113).intl;
-            closure_128_0 = intl.string(tmp3(4381)["xSbZZ/"]);
+            closure_128_0 = intl.string(tmp3(4443)["xSbZZ/"]);
             closure_129_7(closure_128_0);
-            const AccessibilityAnnouncer = closure_0(5251).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = closure_0(5314).AccessibilityAnnouncer;
             AccessibilityAnnouncer.announce(closure_128_0, "assertive");
             c4 = 3;
             const obj6 = { value: undefined, done: true };
@@ -179,11 +179,11 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
             dependencyMap = 0;
             closure_129_6(false);
             closure_129_4("allowed");
-            const AccessibilityAnnouncer2 = closure_0(5251).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer2 = closure_0(5314).AccessibilityAnnouncer;
             const intl2 = closure_0(1113).intl;
-            AccessibilityAnnouncer2.announce(intl2.string(tmp3(4381)["3uwqln"]), "polite");
+            AccessibilityAnnouncer2.announce(intl2.string(tmp3(4443)["3uwqln"]), "polite");
             const intl3 = closure_0(1113).intl;
-            closure_129_2(intl3.string(tmp3(4381).Mt9ElY));
+            closure_129_2(intl3.string(tmp3(4443).Mt9ElY));
           }
           dependencyMap = 0;
           c4 = 3;

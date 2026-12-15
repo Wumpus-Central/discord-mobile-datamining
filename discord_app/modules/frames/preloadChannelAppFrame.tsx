@@ -1,5 +1,6 @@
 // discord_app/modules/frames/preloadChannelAppFrame.tsx
 import frameLaunchSteps from "timing/frameLaunchSteps.tsx";
+import loadEmbeddedAppCSPForLaunch from "../embedded_apps/csp/loadEmbeddedAppCSPForLaunch.tsx";
 import FrameLaunchTimingTypes from "timing/FrameLaunchTimingTypes.tsx";
 import FrameLaunchTimingManager from "timing/FrameLaunchTimingManager.native.tsx";
 import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget.tsx";
@@ -7,7 +8,7 @@ import FramesStore from "FramesStore.tsx";
 
 require = fn;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/frames/preloadChannelAppFrame.tsx");
+let result = size.fileFinishedImporting("modules/frames/preloadChannelAppFrame.tsx");
 
 export function preloadChannelAppFrame(id) {
   const tmp2 = getChannelAppLaunchTargetDefault(id);
@@ -33,5 +34,15 @@ export function preloadChannelAppFrame(id) {
         surface,
       );
     }
+  }
+}
+export function preloadChannelAppFramePolicy(arg0) {
+  const tmp2 = getChannelAppLaunchTargetDefault(arg0);
+  let tmp3 = null != tmp2;
+  if (tmp3) {
+    tmp3 = null == FramesStore.getFrame(tmp2.frameId);
+  }
+  if (tmp3) {
+    const result = loadEmbeddedAppCSPForLaunch.prefetchEmbeddedAppCSPOnHover(tmp2.applicationId);
   }
 }

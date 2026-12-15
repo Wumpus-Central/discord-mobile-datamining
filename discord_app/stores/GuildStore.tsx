@@ -1,9 +1,9 @@
 // discord_app/stores/GuildStore.tsx
 import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
-import FavoritesConstants from "../modules/favorites/FavoritesConstants.tsx";
-import GuildRecordUtilsAll from "../utils/GuildRecordUtils.tsx";
 import SetUtils from "../../discord_common/js/shared/utils/SetUtils.tsx";
 import LibdiscoreStore2 from "../modules/libdiscore/stores/LibdiscoreStore.tsx";
+import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import GuildRecordUtilsAll from "../utils/GuildRecordUtils.tsx";
 import libdiscoreExperiments from "../modules/libdiscore/libdiscoreExperiments.tsx";
 import PlainRecord from "../lib/PlainRecord.tsx";
 import GuildRecord from "../records/GuildRecord.tsx";
@@ -35,7 +35,6 @@ const LibdiscoreStore = LibdiscoreStore2.LibdiscoreStore;
   updateJoinedAt: metroImportDefault,
   updateGameApplications: closure_8,
 } = GuildRecord);
-const FAVORITES_GUILD_RECORD = FavoritesConstants.FAVORITES_GUILD_RECORD;
 class GuildStore extends LibdiscoreStore {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -43,13 +42,14 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        if (obj.isFavoritesGuildId(guildId)) {
-          value = FAVORITES_GUILD_RECORD;
+        const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(guildId);
+        if (null != pseudoGuild) {
+          let guildRecord = pseudoGuild.getGuildRecord();
         } else {
           const database = applyArgumentsResult.database;
-          value = database.get(guildId);
+          guildRecord = database.get(guildId);
         }
-        return value;
+        return guildRecord;
       }
     };
     database = applyArgumentsResult.database;

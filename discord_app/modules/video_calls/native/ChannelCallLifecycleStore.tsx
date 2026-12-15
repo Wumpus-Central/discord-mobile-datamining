@@ -4,7 +4,7 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 import _modDef1346 from "../../../../_runtime/metro/01346__.js";
 import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";
 
-const VoiceCallOverlayType = fn(9926).VoiceCallOverlayType;
+const VoiceCallOverlayType = fn(9997).VoiceCallOverlayType;
 let c4 = false;
 let c5 = false;
 let c6 = false;
@@ -15,7 +15,7 @@ let size = {
   y: "Symbol",
   width: "y",
   height: "JSON",
-  screenOrientation: fn(8983).OrientationType.PORTRAIT,
+  screenOrientation: fn(9053).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,
   isVisible: null,
@@ -26,7 +26,7 @@ const size1 = {
   y: "Symbol",
   width: "y",
   height: "JSON",
-  screenOrientation: fn(8983).OrientationType.PORTRAIT,
+  screenOrientation: fn(9053).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,
   isVisible: null,

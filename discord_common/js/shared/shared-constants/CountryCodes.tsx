@@ -1133,6 +1133,7 @@ obj.INACTIVE_ACCOUNT_DELETION_COUNTRIES = new Set([
   "SI",
   "SK",
   "TF",
+  "US",
   "WF",
   "YT",
 ]);
@@ -1179,6 +1180,7 @@ const set14 = new Set([
   "SI",
   "SK",
   "TF",
+  "US",
   "WF",
   "YT",
 ]);

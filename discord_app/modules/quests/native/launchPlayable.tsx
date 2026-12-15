@@ -86,7 +86,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           items = [closure_2_0.applicationId];
                           c3 = 1;
                           c4 = 1;
-                          const obj8 = { value: tmp3(7668).fetchApplications(items, false), done: false };
+                          const obj8 = { value: tmp3(7732).fetchApplications(items, false), done: false };
                           return obj8;
                         }
                       }
@@ -138,17 +138,17 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           tmp32 = id !== closure_129_0.id;
                         }
                         if (tmp32) {
-                          closure_0(7850).leaveFrame(frame.id);
-                          const obj5 = closure_0(7850);
+                          closure_0(7915).leaveFrame(frame.id);
+                          const obj5 = closure_0(7915);
                         }
-                        closure_129_5.id = closure_0(17380).recordPlayableLaunch(closure_129_0, closure_129_2);
-                        const obj6 = closure_0(17380);
+                        closure_129_5.id = closure_0(17454).recordPlayableLaunch(closure_129_0, closure_129_2);
+                        const obj6 = closure_0(17454);
                         const obj13 = { applicationId: closure_129_0.applicationId, surface, analyticsContext: null };
                         const obj14 = { isStart: true, analyticsLocations: closure_129_1 };
                         obj13.analyticsContext = obj14;
-                        closure_128_1 = tmp3(9913).launchFrame(obj13);
-                        const obj7 = tmp3(9913);
-                        tmp3(9913).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
+                        closure_128_1 = tmp3(9984).launchFrame(obj13);
+                        const obj7 = tmp3(9984);
+                        tmp3(9984).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
                         dependencyMap = 1;
                         c3 = 3;
                         c4 = 1;
@@ -159,7 +159,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                         const error = new Error("Application cannot launch a contextless frame");
                         throw error;
                       }
-                      obj4 = closure_0(13144);
+                      obj4 = closure_0(13216);
                     }
                   } catch (tmp69) {
                     if (tmp4 === dependencyMap) {
@@ -186,8 +186,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 isPendingLaunchResult = c7.isPendingLaunch(closure_1_5.id);
               }
               if (isPendingLaunchResult) {
-                const result = closure_0(17380).completePlayableLaunch(closure_1_5.id, { success: false });
-                const obj = closure_0(17380);
+                const result = closure_0(17454).completePlayableLaunch(closure_1_5.id, { success: false });
+                const obj = closure_0(17454);
               }
               closure_1_5.id = null;
               let tmp7 = null != c6;
@@ -195,8 +195,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 tmp7 = null != closure_5.getFrame(c6);
               }
               if (tmp7) {
-                closure_0(7850).leaveFrame(c6);
-                const obj2 = closure_0(7850);
+                closure_0(7915).leaveFrame(c6);
+                const obj2 = closure_0(7915);
               }
               c6 = null;
             };
@@ -210,7 +210,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                   if (rootNavigationRef.isReady()) {
                     if (
                       !(function focusExistingRoute(id) {
-                        const rootNavigationRef = closure_1_0(5416).getRootNavigationRef();
+                        const rootNavigationRef = closure_1_0(5479).getRootNavigationRef();
                         if (rootNavigationRef != null) {
                           const routes = rootNavigationRef.getRootState().routes;
                           const found = routes.find((name) => "playable-game" === name.name);
@@ -387,7 +387,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
     }
   })();
 };
-const FramesConstants = fn(5435);
+const FramesConstants = fn(5498);
 ({ MAIN_SURFACE: closure_8, makeFrameId: closure_9 } = FramesConstants);
 let closure_10 = new LoggerDefault("launchPlayable");
 let c11 = false;

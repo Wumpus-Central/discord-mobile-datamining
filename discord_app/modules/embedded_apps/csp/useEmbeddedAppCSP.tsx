@@ -16,10 +16,10 @@ let obj2 = {
     }
     return combined;
   },
-  get(arg0) {
+  get(applicationRouterOrigin) {
     let policy = null;
-    if (null != arg0) {
-      policy = EmbeddedAppCSPStore.getPolicy(arg0);
+    if (null != applicationRouterOrigin) {
+      policy = EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
     }
     return policy;
   },

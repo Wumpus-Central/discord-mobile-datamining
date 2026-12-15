@@ -4,7 +4,7 @@ import native from "../../../../design/void/native.tsx";
 import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import native2 from "../../../../../discord_common/js/packages/design/native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07024_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
 import ClipView from "../../../../design/components/Icon/native/ClipView.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -227,7 +227,7 @@ function YouBarAvatarLarge(transitionState) {
     };
     obj6.style = size2;
     obj5.children = closure_22(c6, obj6);
-    const items8 = [closure_22(tmp35(8843), obj5), , ,];
+    const items8 = [closure_22(tmp35(8912), obj5), , ,];
     const obj7 = {
       user: stateFromStores,
       guildId: "t",
@@ -237,7 +237,7 @@ function YouBarAvatarLarge(transitionState) {
       status: null,
       statusSizeOverride: null,
       cutout: null,
-      statusStyle: "roundToNearestPixel",
+      statusStyle: "set",
     };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
@@ -249,7 +249,7 @@ function YouBarAvatarLarge(transitionState) {
     obj7.statusStyle = rect;
     items8[1] = closure_22(tmp2(1188).Avatar, obj7);
     let mapped;
-    const tmp35Result = tmp35(8843);
+    const tmp35Result = tmp35(8912);
     const tmp44 = c6;
     if (memo != null) {
       const nativeCutouts1 = memo.nativeCutouts;
@@ -282,33 +282,33 @@ function YouBarAvatarLarge(transitionState) {
     };
     obj9.style = size4;
     obj8.children = closure_22(tmp44, obj9);
-    items8[2] = closure_22(tmp35(8843), obj8);
+    items8[2] = closure_22(tmp35(8912), obj8);
     let tmp41Result = null != avatarDecoration;
     if (tmp41Result) {
       const obj10 = { size: null, avatarDecoration: null, decorationStyle: null, animate: null, cutout: null };
-      const tmp35Result4 = tmp35(8842);
-      obj10.size = tmp2(8714).getDecorationSizeForAvatarSize(tmp45);
+      const tmp35Result4 = tmp35(8911);
+      obj10.size = tmp2(8783).getDecorationSizeForAvatarSize(tmp45);
       obj10.avatarDecoration = avatarDecoration;
       const rect1 = { position: "absolute", top: null, left: null };
-      const tmp2Result20 = tmp2(8714);
-      rect1.top = -tmp2(8714).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
-      const tmp2Result21 = tmp2(8714);
-      rect1.left = -tmp2(8714).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
+      const tmp2Result20 = tmp2(8783);
+      rect1.top = -tmp2(8783).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
+      const tmp2Result21 = tmp2(8783);
+      rect1.left = -tmp2(8783).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX / 2;
       obj10.decorationStyle = rect1;
       obj10.animate = stateFromStores1 && "always";
-      const tmp2Result22 = tmp2(8714);
-      const tmp2Result23 = tmp2(8714);
+      const tmp2Result22 = tmp2(8783);
+      const tmp2Result23 = tmp2(8783);
       obj10.cutout = tmp2Result23.getDecorationCutoutForAvatarCutout(
         memo,
-        (tmp2(8714).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX) / 2,
+        (tmp2(8783).getDecorationSizeForAvatarSize(tmp45) - YOU_BAR_AVATAR_LARGE_PX) / 2,
       );
       tmp41Result = closure_22(tmp35Result4, obj10, avatarDecoration.asset);
-      const tmp2Result24 = tmp2(8714);
+      const tmp2Result24 = tmp2(8783);
     }
     items8[3] = tmp41Result;
     obj4.children = items8;
     tmp40Result = closure_23(tmp35(1659).View, obj4);
-    const tmp35Result3 = tmp35(8843);
+    const tmp35Result3 = tmp35(8912);
   }
   return tmp40Result;
 }
@@ -437,7 +437,7 @@ function YouBarAvatar(transitionState) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const YouBarConstants = fn(17244);
+const YouBarConstants = fn(17318);
 ({
   YOU_BAR_AVATAR_LARGE_SIZE: closure_11,
   YOU_BAR_AVATAR_PLACEHOLDER_SIZE: closure_12,
@@ -450,7 +450,7 @@ const YouBarConstants = fn(17244);
 const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { avatarShadow: null, coachmarkAnchor: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj.avatarShadow = {};
@@ -672,7 +672,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
       },
       renderItem: callback2,
     };
-    const items6 = [closure_22(tmp2(5304).TransitionGroup, obj7)];
+    const items6 = [closure_22(tmp2(5367).TransitionGroup, obj7)];
     let tmp18Result = null;
     if (null != coachmarkAnchorRef) {
       const obj8 = { ref: coachmarkAnchorRef, style: tmp.coachmarkAnchor, pointerEvents: "none", collapsable: false };
@@ -682,7 +682,7 @@ export default noop.memo(function YouBarAvatarAnimated(isLargeAvatar) {
     obj6.children = items6;
     obj5.children = closure_23(_modDef1659.View, obj6);
     obj4.children = closure_22(closure_7, obj5);
-    tmp18Result2 = closure_22(tmp2(7024).GestureDetector, obj4);
+    tmp18Result2 = closure_22(tmp2(7088).GestureDetector, obj4);
   }
   return tmp18Result2;
 });

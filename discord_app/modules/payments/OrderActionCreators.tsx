@@ -621,14 +621,14 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(6033);
+const OrderConstants = fn(6097);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
 let obj = {
-  [SPENDING_LIMIT_REACHED]: fn(5917).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
-  [SPENDING_LIMIT_WILL_EXCEED]: fn(5917).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
+  [SPENDING_LIMIT_REACHED]: fn(5981).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
+  [SPENDING_LIMIT_WILL_EXCEED]: fn(5981).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
 };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
@@ -710,15 +710,15 @@ OrderSigningFailedWithConstraintsError.prototype["getUserFacingMessage"] = funct
     if (null != found) {
       blockingReasonCode = found;
     }
-    return blockingReasonCode(6034).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
+    return blockingReasonCode(6098).getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
   } else {
     const prop1 = self.unsatisfiedConstraints;
     const found1 = prop1.find(
       (reason_code) => !blockingReasonCode(dependencyMap[7]).isOrderDriftReasonCode(reason_code.reason_code),
     );
     if (null != found1) {
-      let message = blockingReasonCode(6034).getOrderConstraintMessage(found1, fallbackMessage);
-      const obj2 = blockingReasonCode(6034);
+      let message = blockingReasonCode(6098).getOrderConstraintMessage(found1, fallbackMessage);
+      const obj2 = blockingReasonCode(6098);
     } else {
       message = fallbackMessage;
       if (null != self.order.error) {

@@ -13,8 +13,8 @@ const result = size.fileFinishedImporting(
 export default function UserProfileEditableTileBannerImageButton(disabled) {
   ({ user, guildId } = disabled);
   const id = user.id;
-  let obj = guildId(8810)(id, guildId);
-  const tmp3 = guildId(7667);
+  let obj = guildId(8879)(id, guildId);
+  const tmp3 = guildId(7731);
   items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [guildId, id];
   const stateFromStoresObject = id(504).useStateFromStoresObject(
@@ -53,17 +53,17 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     }
   }
   if (null === pendingBanner) {
-    const bannerAccessibleValue = tmp4(16619).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
+    const bannerAccessibleValue = tmp4(16695).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = {
       user,
       guildId,
-      analyticsLocations: tmp3(guildId(7694).EDIT_BANNER).analyticsLocations,
+      analyticsLocations: tmp3(guildId(7758).EDIT_BANNER).analyticsLocations,
       showRemoveBanner: null,
     };
-    const tmp4Result = tmp4(16619);
-    const tmpResult = guildId(16571);
-    obj3.showRemoveBanner = tmp4(8723).showRemoveBanner(pendingBanner, currentProfileBanner);
-    const tmp4Result2 = tmp4(8723);
+    const tmp4Result = tmp4(16695);
+    const tmpResult = guildId(16647);
+    obj3.showRemoveBanner = tmp4(8792).showRemoveBanner(pendingBanner, currentProfileBanner);
+    const tmp4Result2 = tmp4(8792);
     const obj4 = {
       displayProfile: obj,
       bannerChange: pendingBanner,
@@ -71,7 +71,7 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
       onPress: tmpResult(obj3),
       disabled: disabled.disabled,
     };
-    return jsx(guildId(16626), {
+    return jsx(guildId(16702), {
       displayProfile: obj,
       bannerChange: pendingBanner,
       accessibilityValue: bannerAccessibleValue,

@@ -13,11 +13,11 @@ import PIPSpeakerStore from "PIPSpeakerStore.tsx";
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20135);
+const useExternalPipSelectedTileDefault = tmp6(20240);
 require = fn;
-const VoicePanelModes = fn(11691).VoicePanelModes;
-const ActivityPanelModes = fn(5437).ActivityPanelModes;
-const asLaunched = fn(5435).asLaunched;
+const VoicePanelModes = fn(11761).VoicePanelModes;
+const ActivityPanelModes = fn(5500).ActivityPanelModes;
+const asLaunched = fn(5498).asLaunched;
 let closure_12 = {
   code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})",
 };
@@ -44,8 +44,8 @@ export function useControllerPIPState(channelId) {
     mode: "AnalyticEvents",
     width: false,
     height: null,
-    containerHeight: "isArray",
-    showSecondaryPIP: "backgroundColor",
+    containerHeight: "yes",
+    showSecondaryPIP: null,
     scale: sharedValue,
   };
   const ref = noop.useRef(size);

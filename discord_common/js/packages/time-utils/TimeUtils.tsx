@@ -1,6 +1,6 @@
 // discord_common/js/packages/time-utils/TimeUtils.tsx
 import u from "../performance-utils/index.js";
-import findLastIndexDefault from "../../../../_runtime/05457_findLastIndex.js";
+import findLastIndexDefault from "../../../../_runtime/05521_findLastIndex.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
@@ -15,7 +15,7 @@ function sleep(asMilliseconds) {
     const timerId = setTimeout(() => closure_0(), asMillisecondsResult);
   });
 }
-const tryCatch = fn(5456);
+const tryCatch = fn(5520);
 let c4 = 3600000;
 function now() {
   const _performance = u.performance;
@@ -591,7 +591,7 @@ export function getTimeUnit(arg0, arg1) {
   importDefault = arg1;
   const tmp2 = findLastIndexDefault(
     items,
-    (unit) => f90457(unit.unit),
+    (unit) => f90830(unit.unit),
     items.findIndex((max) => {
       max = max.max;
       let tmp = max.unit === obj.NONE;
@@ -607,7 +607,7 @@ export function getTimeUnit(arg0, arg1) {
   if (null != tmp2) {
     return tmp2.unit;
   } else {
-    const found = items.find((unit) => f90457(unit.unit));
+    const found = items.find((unit) => f90830(unit.unit));
     let unit = null;
     if (null != found) {
       unit = found.unit;
@@ -633,10 +633,10 @@ export function getTimeAndUnit(rounded, items) {
     return obj2;
   } else {
     closure_0 = rounded;
-    const f90457 = (dependencyMap) => closure_0.includes(dependencyMap);
-    const tmp12 = f90457(5457)(
+    const f90830 = (dependencyMap) => closure_0.includes(dependencyMap);
+    const tmp12 = f90830(5521)(
       items,
-      (unit) => f90457(unit.unit),
+      (unit) => f90830(unit.unit),
       items.findIndex((max) => {
         max = max.max;
         let tmp = max.unit === obj.NONE;
@@ -652,7 +652,7 @@ export function getTimeAndUnit(rounded, items) {
     if (null != tmp12) {
       let unit = tmp12.unit;
     } else {
-      const found = items.find((unit) => f90457(unit.unit));
+      const found = items.find((unit) => f90830(unit.unit));
       unit = null;
       if (null != found) {
         unit = found.unit;

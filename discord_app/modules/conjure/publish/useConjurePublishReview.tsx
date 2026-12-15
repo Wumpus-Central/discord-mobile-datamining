@@ -2,8 +2,8 @@
 import conjureBotPermissions from "conjureBotPermissions.tsx";
 import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import ChannelPermissionsUtils from "../../channel_permissions/ChannelPermissionsUtils.tsx";
-import conjurePublishReview from "conjurePublishReview.tsx";
 import useConjureAppIdentityDraftDefault from "../identity/useConjureAppIdentityDraft.tsx";
+import conjurePublishReview from "conjurePublishReview.tsx";
 import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions.tsx";
 import useConjurePublishRemixDefault from "useConjurePublishRemix.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -19,9 +19,9 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19118);
+const useConjureViewPlacementDefault = tmp(19330);
 require = fn;
-const isProjectOwner = fn(5423).isProjectOwner;
+const isProjectOwner = fn(5486).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);
@@ -161,8 +161,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19117).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19117);
+    result = tmp4(19198).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19198);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -247,8 +247,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19106).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19106);
+    length = tmp4(19322).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19322);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;

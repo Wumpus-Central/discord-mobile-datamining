@@ -1,15 +1,19 @@
 // discord_app/modules/conjure/preview/useConjurePreviewBot.tsx
+import util from "../../../intl/index.native.tsx";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import conjureBotPermissions from "../publish/conjureBotPermissions.tsx";
 import useConjurePublishAction from "../publish/useConjurePublishAction.tsx";
 import conjurePreviewBotConnection from "conjurePreviewBotConnection.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
+import GuildStore from "../../../stores/GuildStore.tsx";
+import PermissionStore from "../../../stores/PermissionStore.tsx";
 import ConjureConnectionStore from "../connection/ConjureConnectionStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 require = fn;
-let closure_7 = async function _retryConjurePreviewBot(arg0) {
+let closure_11 = async function _retryConjurePreviewBot(arg0) {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -69,7 +73,7 @@ let closure_7 = async function _retryConjurePreviewBot(arg0) {
           c5 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          integrationStatus = closure_131_6.getIntegrationStatus(closure_130_0);
+          integrationStatus = closure_131_9.getIntegrationStatus(closure_130_0);
           let prop;
           if (integrationStatus != null) {
             prop = integrationStatus.integration_installed;
@@ -85,6 +89,7 @@ let closure_7 = async function _retryConjurePreviewBot(arg0) {
     }
   }
 };
+const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/useConjurePreviewBot.tsx");
 
@@ -102,8 +107,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   }
   let usesPreviewAppResult = "guild" === install_scope && null != id.guild_id;
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(5424).usesPreviewApp(id);
-    const obj = id(5424);
+    usesPreviewAppResult = id(5487).usesPreviewApp(id);
+    const obj = id(5487);
   }
   if (usesPreviewAppResult) {
     let tmp7 = "bot" === arg2;
@@ -127,8 +132,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(7817).approvesConjureProjectPermissions(approvable_bot_permissions);
-    const obj2 = id(7817);
+    usesPreviewAppResult = id(7881).approvesConjureProjectPermissions(approvable_bot_permissions);
+    const obj2 = id(7881);
   }
   items = [ConjureConnectionStore];
   const items1 = [id];
@@ -145,7 +150,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   );
   const obj3 = id(504);
   [tmp13, tmp14] = noop.useState(null);
-  dependencyMap = tmp14;
+  importDefault = tmp14;
   if (stateFromStores) {
     stateFromStores = null != id;
   }
@@ -158,22 +163,49 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   if (usesPreviewAppResult) {
     usesPreviewAppResult = tmp13 !== id;
   }
-  _slicedToArray = usesPreviewAppResult;
+  dependencyMap = usesPreviewAppResult;
   const items2 = [usesPreviewAppResult, id];
   const effect = noop.useEffect(() => {
     if (closure_2) {
       if (null != timeout) {
         const _setTimeout = setTimeout;
-        timeout = setTimeout(() => closure_1_1(closure_0), id(tmp14[7]).CONJURE_PREVIEW_BOT_WAIT_MS);
+        timeout = setTimeout(() => closure_1_1(closure_0), id(usesPreviewAppResult[12]).CONJURE_PREVIEW_BOT_WAIT_MS);
         return () => clearTimeout(closure_0);
       }
     }
   }, items2);
   return usesPreviewAppResult;
 }
+export function conjurePreviewBotInstallFailedMessage(arg0, arg1) {
+  let tmp = null;
+  if (null != arg0) {
+    const project = ConjureProjectStore.getProject(arg0);
+    let guild_id;
+    if (project != null) {
+      guild_id = project.guild_id;
+    }
+    tmp = guild_id;
+  }
+  if (tmp == null) {
+    tmp = arg1;
+  }
+  let guild = null;
+  if (null != tmp) {
+    guild = GuildStore.getGuild(tmp);
+  }
+  if (null != guild) {
+    if (PermissionStore.can(Permissions.MANAGE_GUILD, guild)) {
+      const intl2 = util.intl;
+      let stringResult = intl2.string(_modDef4443.omAJZf);
+    }
+    return stringResult;
+  }
+  const intl = util.intl;
+  stringResult = intl.string(_modDef4443.ThLkCA);
+}
 export function retryConjurePreviewBot() {
   const self = this;
-  const apply = closure_7.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

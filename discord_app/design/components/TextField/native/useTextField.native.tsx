@@ -87,6 +87,10 @@ export function useTextField(merged, ref) {
     if (current != null) {
       current.clear();
     }
+    const current2 = ref.current;
+    if (current2 != null) {
+      current2.setNativeProps({ text: "" });
+    }
     const onClear = merged.onClear;
     if (onClear != null) {
       onClear();

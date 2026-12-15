@@ -1,6 +1,7 @@
 // discord_app/modules/parent_tools/hooks/useUserLinks.tsx
 import useStateFromStores from "../../../../discord_common/js/packages/flux/useStateFromStores.tsx";
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup.tsx";
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 import FamilyCenterStore from "../FamilyCenterStore.tsx";
@@ -8,7 +9,7 @@ import FamilyCenterStore from "../FamilyCenterStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const FamilyCenterConstants = fn(8348);
+const FamilyCenterConstants = fn(8414);
 ({
   ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER: closure_6,
   FAMILY_CENTER_REQUEST_QR_CODE_URL: metroImportDefault,
@@ -318,9 +319,9 @@ export function useAcceptedRequestsCount() {
 }
 export function useActivityWindowTimeStamp(activityWindowTimestampFormatter) {
   _require = activityWindowTimestampFormatter;
-  closure_1 = require("useSelectedTeen").useSelectedTeenId();
+  const tmp2 = useSubscriptionParentalConsentEnabledDefault();
+  importDefault = require("useSelectedTeen").useSelectedTeenId();
   const obj = require("useSelectedTeen");
-  const tmp = _require;
   items = [FamilyCenterStore];
   const stateFromStores = require("useStateFromStores").useStateFromStores(items, () => {
     let rangeStartTimestamp = null;
@@ -333,8 +334,13 @@ export function useActivityWindowTimeStamp(activityWindowTimestampFormatter) {
   if (null != stateFromStores) {
     const _Date = Date;
     const date = new Date(stateFromStores);
-    result = tmp(8411).formatUserActivityTimestamp(date.getTime(), () => closure_0, 7);
-    const tmpResult = tmp(8411);
+    let num = 7;
+    const time = date.getTime();
+    if (tmp2) {
+      num = tmp3(8480).ACTIVITY_WINDOW_DAYS;
+    }
+    result = tmp3(8480).formatUserActivityTimestamp(time, () => closure_0, num);
+    const tmp3Result = tmp3(8480);
   }
   return result;
 }
@@ -348,8 +354,8 @@ export function useLinkTimestampText(id, status) {
     return null;
   } else {
     const _Date = Date;
-    tmp(8411).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
-    const tmpResult = tmp(8411);
+    tmp(8480).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
+    const tmpResult = tmp(8480);
   }
   const obj = require("useStateFromStores");
   tmp = _require;

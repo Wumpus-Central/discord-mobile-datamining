@@ -16,7 +16,7 @@ import RTCControlSocket from "RTCControlSocket.tsx";
 import DiscordNativeDefault from "DiscordNative.tsx";
 import CrossPlatformNativeUtilsDefault from "../utils/CrossPlatformNativeUtils.native.tsx";
 import TimeUtils from "../../discord_common/js/packages/time-utils/TimeUtils.tsx";
-import flatRestDefault from "../../_runtime/05519_flatRest.js";
+import flatRestDefault from "../../_runtime/05583_flatRest.js";
 import DaveKeyHolderRosterDefault from "../modules/rtc/DaveKeyHolderRoster.tsx";
 import DaveKeyHolderLingerTrackerDefault from "../modules/rtc/DaveKeyHolderLingerTracker.tsx";
 import DaveJoinTimerDefault from "../modules/rtc/DaveJoinTimer.tsx";
@@ -117,7 +117,7 @@ function getEventHistoryString() {
   }
   return JSON.stringify(items);
 }
-const getSystemAnalyticsInfo = fn(5466).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5530).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({
   AnalyticEvents: closure_18,
@@ -126,10 +126,10 @@ let Constants = fn(1071);
   RTCConnectionQuality: closure_21,
   BoostedGuildTiers: closure_22,
 } = Constants);
-const StreamSettingsConstants = fn(5546);
+const StreamSettingsConstants = fn(5610);
 ({ ApplicationStreamFPS: closure_23, ApplicationStreamResolutions: closure_24 } = StreamSettingsConstants);
-let closure_25 = fn(5547).BROWSER_SUPPORTS_UNIFIED_PLAN;
-Constants = fn(5451);
+let closure_25 = fn(5611).BROWSER_SUPPORTS_UNIFIED_PLAN;
+Constants = fn(5515);
 ({
   Features: closure_26,
   MediaEngineContextTypes: closure_27,
@@ -1654,9 +1654,9 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    const tmp49 = new self(5552)();
+    const tmp49 = new self(5616)();
     self._daveRecipientTracker = tmp49;
-    const tmp53 = new self(5550)();
+    const tmp53 = new self(5614)();
     self._daveKeyHolderLingerTracker = tmp53;
     self._davePassthroughInit = false;
     self._daveRecipientsActive = false;

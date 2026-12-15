@@ -1,9 +1,9 @@
 // discord_app/lib/search/snowballStemmer.tsx
-import _mod19662 from "../../../_runtime/metro/19662__.js";
+import _mod19767 from "../../../_runtime/metro/19767__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("lib/search/snowballStemmer.tsx");
 
 export function snowballStem(arg0) {
-  return _mod19662.stem(arg0);
+  return _mod19767.stem(arg0);
 }

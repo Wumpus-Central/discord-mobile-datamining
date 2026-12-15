@@ -22,15 +22,15 @@ const prototype = ConjurePublishStatusStore.prototype;
 prototype["initialize"] = function initialize() {
   this.waitFor(ConjureProjectStore);
 };
-prototype["getPublishStatus"] = function getPublishStatus(id) {
-  value = map.get(id);
+prototype["getPublishStatus"] = function getPublishStatus(arg0) {
+  value = map.get(arg0);
   if (value == null) {
     value = null;
   }
   return value;
 };
-prototype["isProjectPublishing"] = function isProjectPublishing(id) {
-  return set.has(id);
+prototype["isProjectPublishing"] = function isProjectPublishing(projectId) {
+  return set.has(projectId);
 };
 prototype["getPublishApprovalUrl"] = function getPublishApprovalUrl(projectId) {
   value = map1.get(projectId);
@@ -74,8 +74,8 @@ prototype["getPublishFailure"] = function getPublishFailure(arg0) {
   }
   return value;
 };
-prototype["isAppChannelPending"] = function isAppChannelPending(id) {
-  return set1.has(id);
+prototype["isAppChannelPending"] = function isAppChannelPending(arg0) {
+  return set1.has(arg0);
 };
 let closure_13 = [];
 let closure_14 = [];

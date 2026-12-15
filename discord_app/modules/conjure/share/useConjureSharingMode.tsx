@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/share/useConjureSharingMode.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -9,15 +9,54 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let isProjectOwner = fn(5423).isProjectOwner;
+function conjureSharingOptions(install_scope) {
+  const intl = util.intl;
+  const tmp5 = _modDef4443;
+  if ("user" === install_scope) {
+    let GLdC7b = tmp5.umob1Q;
+    let tmp6 = importDefault;
+  } else {
+    GLdC7b = tmp5.GLdC7b;
+    tmp6 = importDefault;
+  }
+  const obj = { value: "collaborators", label: intl.string(GLdC7b), description: null };
+  const intl2 = util.intl;
+  const tmp6Result = tmp6(4443);
+  obj.description = intl2.string("user" === install_scope ? tmp6Result.mU6fzr : tmp6Result.Nvva0C);
+  items = [obj, ,];
+  const obj2 = { value: "link", label: null, description: null };
+  const intl3 = util.intl;
+  obj2.label = intl3.string(tmp6(4443)["ezD+PA"]);
+  const intl4 = util.intl;
+  obj2.description = intl4.string(tmp6(4443).EcB0kq);
+  items[1] = obj2;
+  const obj3 = { value: "public", label: null, description: null };
+  const intl5 = util.intl;
+  obj3.label = intl5.string(tmp6(4443).f9AcX6);
+  const intl6 = util.intl;
+  obj3.description = intl6.string(tmp6(4443).vA37l0);
+  items[2] = obj3;
+  return items;
+}
+let isProjectOwner = fn(5486).isProjectOwner;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
 
 export default function useConjureSharingMode(arg0) {
   _require = arg0;
-  items = [ConjureProjectStore];
+  let obj = arg1;
+  if (arg1 === undefined) {
+    obj = {};
+  }
+  let flag = obj.loadShareLinks;
+  if (flag === undefined) {
+    flag = true;
+  }
+  let stateFromStores;
+  c6 = undefined;
+  items = [c6];
   const items1 = [arg0];
-  const stateFromStores = require("initialize").useStateFromStores(
+  stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
       let project = ConjureProjectStore.getProject(closure_0);
@@ -28,20 +67,18 @@ export default function useConjureSharingMode(arg0) {
     },
     items1,
   );
-  const tmp4 = stateFromStores(shareLinksEnabled[7])(arg0);
-  shareLinksEnabled = tmp4.shareLinksEnabled;
-  const loadFailed = tmp4.loadFailed;
+  const tmp4 = flag(stateFromStores[7])(arg0, flag);
+  const shareLinksEnabled = tmp4.shareLinksEnabled;
   const setShareLinksEnabled = tmp4.setShareLinksEnabled;
   const reload = tmp4.reload;
-  let obj = require("initialize");
-  const tmp = _require;
-  const tmp2 = shareLinksEnabled;
-  [tmp6, ConjureProjectStore] = setShareLinksEnabled(reload.useState(null), 2);
+  let obj2 = require("initialize");
+  let obj3 = reload;
+  [tmp6, c6] = setShareLinksEnabled(reload.useState(null), 2);
   const tmp7 = setShareLinksEnabled(reload.useState(false), 2);
   isProjectOwner = tmp7[1];
-  _require = loadFailed(function* (arg0) {
-    if (v3 === 2) {
-      v3 = 3;
+  _require = shareLinksEnabled(function* (arg0) {
+    if (v32 === 2) {
+      v32 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp6 === 3) {
       if (arg0 === 1) {
@@ -54,102 +91,97 @@ export default function useConjureSharingMode(arg0) {
       }
     } else {
       try {
-        v3 = 2;
-        if (0 === v2) {
+        v32 = 2;
+        if (0 === v3) {
           if (arg0 === 1) {
-            v3 = 3;
+            v32 = 3;
             throw value;
           } else if (arg0 === 2) {
-            v3 = 3;
+            v32 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
             closure_2 = tmp3;
-            closure_1 = tmp37;
+            closure_1 = tmp38;
             closure_129_0 = undefined;
             closure_129_1 = undefined;
             let conjureSharingChangeResult = null;
-            if (null != closure_1) {
-              if (null != closure_2) {
-                conjureSharingChangeResult = closure_0(shareLinksEnabled[8]).conjureSharingChange(
-                  tmp45,
-                  tmp25,
-                  closure_0,
-                );
-                const obj4 = closure_0(shareLinksEnabled[8]);
-              } else {
-                conjureSharingChangeResult = null;
-              }
+            if (null != closure_2) {
+              conjureSharingChangeResult = closure_0(stateFromStores[8]).conjureSharingChange(tmp46, c3, closure_0);
+              const obj4 = closure_0(stateFromStores[8]);
             }
             closure_129_0 = conjureSharingChangeResult;
-            if (null != closure_1) {
+            if (null != closure_2) {
               if (null != conjureSharingChangeResult) {
                 const _Object = Object;
                 if (0 !== Object.keys(conjureSharingChangeResult).length) {
-                  ConjureProjectStore(closure_0);
+                  _undefined(closure_0);
                   closure_1_7(false);
                   closure_129_1 = true;
                   c3 = 1;
-                  v2 = 3;
-                  v3 = 1;
+                  v3 = 2;
+                  v32 = 1;
                   const obj6 = {
-                    value: closure_0(shareLinksEnabled[9]).updateProjectSettings(tmp45.id, conjureSharingChangeResult),
+                    value: closure_0(stateFromStores[9]).updateProjectSettings(tmp46.id, conjureSharingChangeResult),
                     done: false,
                   };
                   return obj6;
                 }
               }
             }
-            v3 = 3;
+            v32 = 3;
             return { value: true, done: true };
           }
-        } else if (1 === tmp7) {
-          c3 = 0;
-          closure_129_1 = false;
-          closure_1_7(true);
-          v2 = 2;
-          v3 = 1;
-          const obj7 = { value: v3(), done: false };
-          return obj7;
         } else {
-          if (2 === tmp7) {
-            if (arg0 === 1) {
+          if (1 === tmp7) {
+            c3 = 0;
+            closure_129_1 = false;
+            closure_1_7(true);
+            if (closure_1) {
               v3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              v3 = 3;
-              const obj8 = { value, done: true };
-              return obj8;
+              v32 = 1;
+              const obj7 = { value: v32(), done: false };
+              return obj7;
             } else {
-              ConjureProjectStore(null);
-              v3 = 3;
+              _undefined(null);
+              v32 = 3;
+            }
+          } else if (2 === tmp7) {
+            if (arg0 === 1) {
+              v32 = 3;
+              throw value;
+            } else if (arg0 !== 2) {
+              if (null != closure_129_0.share_links_enabled) {
+                v3(closure_129_0.share_links_enabled);
+              }
+              c3 = 0;
             }
           } else if (arg0 === 1) {
-            v3 = 3;
+            v32 = 3;
             throw value;
-          } else if (arg0 !== 2) {
-            if (null != closure_129_0.share_links_enabled) {
-              v2(closure_129_0.share_links_enabled);
-            }
-            c3 = 0;
+          } else if (arg0 === 2) {
+            v32 = 3;
+            const obj = { value, done: true };
+            return obj;
           }
           c3 = 0;
-          v3 = 3;
-          const obj = { value, done: true };
-          return obj;
+          v32 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
         }
-      } catch (tmp36) {
+      } catch (tmp37) {
         if (tmp4 === c3) {
-          v3 = tmp2;
-          throw tmp36;
+          v32 = tmp2;
+          throw tmp37;
         } else {
-          v2 = tmp;
+          v3 = tmp;
         }
-        tmp37 = c3;
+        tmp38 = c3;
       }
     }
   });
-  const items2 = [stateFromStores, shareLinksEnabled, loadFailed, setShareLinksEnabled, reload];
+  const items2 = [stateFromStores, shareLinksEnabled, setShareLinksEnabled, flag, reload];
+  let install_scope;
   const callback = reload.useCallback(function () {
     const self = this;
     const apply = closure_0.apply;
@@ -160,72 +192,53 @@ export default function useConjureSharingMode(arg0) {
     }
     return applyArgumentsResult;
   }, items2);
-  let tmp10 = null != stateFromStores;
-  const memo = reload.useMemo(() => {
-    const obj = { value: "collaborators", label: null };
-    const intl = closure_0(shareLinksEnabled[4]).intl;
-    obj.label = intl.string(stateFromStores(shareLinksEnabled[5])["a/Tlqf"]);
-    items = [obj, ,];
-    const obj2 = { value: "link", label: null };
-    const intl2 = closure_0(shareLinksEnabled[4]).intl;
-    obj2.label = intl2.string(stateFromStores(shareLinksEnabled[5]).e0VakN);
-    items[1] = obj2;
-    const obj3 = { value: "public", label: null };
-    const intl3 = closure_0(shareLinksEnabled[4]).intl;
-    obj3.label = intl3.string(stateFromStores(shareLinksEnabled[5])["98MAcX"]);
-    items[2] = obj3;
-    return items;
-  }, []);
-  if (tmp10) {
-    tmp10 = isProjectOwner(stateFromStores);
+  if (stateFromStores != null) {
+    install_scope = stateFromStores.install_scope;
   }
-  let obj2 = {
-    project: stateFromStores,
-    isOwner: tmp10,
-    options: memo,
-    mode: null,
-    canChange: null,
-    changing: null,
-    loadFailed: null,
-    saveFailed: null,
-    reload: null,
-    changeMode: null,
-  };
-  let tmp12 = tmp6;
+  const items3 = [install_scope];
+  let tmp11 = null != stateFromStores;
+  const memo = obj3.useMemo(() => conjureSharingOptions(install_scope), items3);
+  if (tmp11) {
+    tmp11 = isProjectOwner(stateFromStores);
+  }
+  let tmp13 = tmp6;
   if (tmp6 == null) {
     let conjureSharingModeResult = null;
     if (null != stateFromStores) {
       conjureSharingModeResult = tmp(tmp2[8]).conjureSharingMode(stateFromStores, shareLinksEnabled);
       const tmpResult = tmp(tmp2[8]);
     }
-    tmp12 = conjureSharingModeResult;
+    tmp13 = conjureSharingModeResult;
   }
-  obj2.mode = tmp12;
-  let tmp14 = null != stateFromStores && tmp10;
-  if (tmp14) {
-    tmp14 = null != shareLinksEnabled || loadFailed;
-    const tmp15 = null != shareLinksEnabled || loadFailed;
+  let tmp15 = null;
+  if (null != stateFromStores) {
+    let tmp16 = tmp6;
+    if (tmp6 == null) {
+      let str = "collaborators";
+      if (tmpResult2.isProjectPublic(stateFromStores)) {
+        str = "public";
+      }
+      tmp16 = str;
+      tmpResult2 = tmp(tmp2[10]);
+    }
+    let str2 = "collaborators";
+    if ("public" === tmp16) {
+      str2 = "public";
+    }
+    tmp15 = str2;
   }
-  obj2.canChange = tmp14;
-  obj2.changing = null != tmp6;
-  obj2.loadFailed = loadFailed;
-  obj2.saveFailed = tmp7[0];
-  obj2.reload = reload;
-  obj2.changeMode = callback;
-  return obj2;
+  return {
+    project: stateFromStores,
+    isOwner: tmp11,
+    options: memo,
+    access: tmp15,
+    mode: tmp13,
+    canChange: null != stateFromStores && tmp11,
+    changing: null != tmp6,
+    loadFailed: tmp4.loadFailed,
+    saveFailed: tmp7[0],
+    reload,
+    changeMode: callback,
+  };
 }
-export function conjureSharingOptions() {
-  const obj = { value: "collaborators", label: null };
-  const intl = util.intl;
-  obj.label = intl.string(_modDef4381["a/Tlqf"]);
-  items = [obj, ,];
-  const obj2 = { value: "link", label: null };
-  const intl2 = util.intl;
-  obj2.label = intl2.string(_modDef4381.e0VakN);
-  items[1] = obj2;
-  const obj3 = { value: "public", label: null };
-  const intl3 = util.intl;
-  obj3.label = intl3.string(_modDef4381["98MAcX"]);
-  items[2] = obj3;
-  return items;
-}
+export { conjureSharingOptions };

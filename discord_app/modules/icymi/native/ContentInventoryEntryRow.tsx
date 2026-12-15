@@ -21,9 +21,9 @@ export default function ContentInventoryEntryRow(content) {
     return null;
   } else {
     const content_type = content.content_type;
-    if (tmp(8702).ContentInventoryEntryType.TOP_GAME !== content_type) {
-      if (tmp(8702).ContentInventoryEntryType.PLAYED_GAME !== content_type) {
-        if (tmp(8702).ContentInventoryEntryType.CUSTOM_STATUS === content_type) {
+    if (tmp(8771).ContentInventoryEntryType.TOP_GAME !== content_type) {
+      if (tmp(8771).ContentInventoryEntryType.PLAYED_GAME !== content_type) {
+        if (tmp(8771).ContentInventoryEntryType.CUSTOM_STATUS === content_type) {
           const obj2 = { content, renderForScreenshot: flag, visible: null };
           if (flag2 == null) {
             flag2 = false;

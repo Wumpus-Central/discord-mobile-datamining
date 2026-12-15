@@ -17,4 +17,4 @@ export default function useTimeValue(arg0) {
     return tmp2;
   });
 }
-export const timeToMinutes = fn(10927).timeToMinutes;
+export const timeToMinutes = fn(10998).timeToMinutes;

@@ -2,6 +2,7 @@
 import util from "../../intl/index.native.tsx";
 import AvatarUtils from "../../utils/AvatarUtils.tsx";
 import CollectiblesItemType from "../../../discord_common/js/shared/shared-constants/CollectiblesItemType.tsx";
+import PremiumUtils from "../../utils/PremiumUtils.tsx";
 import _modDef2881 from "FamilyCenter.messages.js";
 import AvatarDecorationRecord from "../collectibles/records/AvatarDecorationRecord.tsx";
 import ProfileEffectRecord from "../collectibles/records/ProfileEffectRecord.tsx";
@@ -30,7 +31,12 @@ function getCollectibleTypeName(type) {
 }
 const isAvatarDecorationRecord = AvatarDecorationRecord.isAvatarDecorationRecord;
 const isProfileEffectRecord = ProfileEffectRecord.isProfileEffectRecord;
-({ PremiumSubscriptionSKUs: hasOwnProperty, SubscriptionPlanInfo: closure_6 } = PremiumConstants);
+({
+  PREMIUM_GUILD_SUBSCRIPTION_PLANS: hasOwnProperty,
+  PREMIUM_PLANS: closure_6,
+  PremiumSubscriptionSKUs: metroImportDefault,
+  SubscriptionPlanInfo: closure_8,
+} = PremiumConstants);
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityPurchaseRowUtils.tsx");
 
 export const PREVIEW_SIZE = 40;
@@ -77,16 +83,24 @@ export function isGuildBoostSubscription(subscriptionPlanId) {
 export function getPurchaseDisplayInfo(name, subscriptionPlanId) {
   const isSubscription = null != subscriptionPlanId;
   if (null != name) {
-    let displayName = name.name;
+    let displayName2 = name.name;
     const typeName = getCollectibleTypeName(name.type);
-  } else if (isSubscription) {
-    if (null != subscriptionPlanId) {
+  } else {
+    let tmp2 = isSubscription;
+    if (isSubscription) {
+      tmp2 = null != subscriptionPlanId;
+    }
+    if (tmp2) {
+      if (set2.has(subscriptionPlanId)) {
+        let displayName = PremiumUtils.getDisplayName(subscriptionPlanId);
+        displayName2 = displayName;
+      }
       let name1;
       if (dependencyMap[subscriptionPlanId] != null) {
-        name1 = tmp4.name;
+        name1 = tmp10.name;
       }
       displayName = name1;
     }
   }
-  return { displayName, typeName, isSubscription };
+  return { displayName: displayName2, typeName, isSubscription };
 }

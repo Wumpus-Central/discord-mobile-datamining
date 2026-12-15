@@ -387,8 +387,8 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationApplicationConfigStore = fn(11592);
-const GameOrganizationGameStore = fn(11842);
+const GameOrganizationApplicationConfigStore = fn(11662);
+const GameOrganizationGameStore = fn(11912);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationActionCreators.tsx");
 

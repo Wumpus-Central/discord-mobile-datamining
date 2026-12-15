@@ -4,17 +4,17 @@ import inject from "inject.tsx";
 import RosterUpdate from "RosterUpdate.tsx";
 import VideoQualityManager from "../VideoQualityManager.tsx";
 import discord_common_BaseConnectionEvent from "../BaseConnectionEvent.tsx";
-import _modDef5490 from "../../../../../_runtime/metro/05490__.js";
+import _modDef5554 from "../../../../../_runtime/metro/05554__.js";
 import VideoCodecUtils from "../utils/VideoCodecUtils.tsx";
 import discord_common_VoiceEngine from "VoiceEngine.tsx";
-import reduceDefault from "../../../../../_runtime/05538_reduce.js";
-import _modDef5541 from "../../../../../_runtime/metro/05541__.js";
+import reduceDefault from "../../../../../_runtime/05602_reduce.js";
+import _modDef5605 from "../../../../../_runtime/metro/05605__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import BaseConnection from "../BaseConnection.tsx";
 
 require = fn;
-let Constants = fn(5451);
+let Constants = fn(5515);
 ({
   StatsFilter: hasOwnProperty,
   ExperimentFlags: closure_6,
@@ -24,7 +24,7 @@ let Constants = fn(5451);
   MediaTypes: closure_10,
   SIMULCAST_HQ_QUALITY: closure_11,
 } = Constants);
-Constants = fn(5474);
+Constants = fn(5538);
 ({
   NATIVE_MODE_VALUES: closure_12,
   InputModes: map1,
@@ -252,7 +252,7 @@ class Connection extends tmp4 {
       closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.VideoCodecError, arg0);
     };
     tmp1.handleVideo = function handleVideo(arg0, ssrc, arg2, arr) {
-      const tmp2 = _modDef5490(closure_0.videoStreamParameters);
+      const tmp2 = _modDef5554(closure_0.videoStreamParameters);
       closure_0 = tmp2;
       if (arg0 === closure_0.userId) {
         if (null != arr) {
@@ -422,9 +422,9 @@ class Connection extends tmp4 {
               if (diff1 >= 0) {
                 closure_0.emit(
                   discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate,
-                  100 * _modDef5541(diff1 / (diff + diff1), 0, 1),
+                  100 * _modDef5605(diff1 / (diff + diff1), 0, 1),
                 );
-                const tmp6 = _modDef5541(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = _modDef5605(diff1 / (diff + diff1), 0, 1);
               }
             }
             const outbound = rtp.rtp.outbound;
@@ -1984,7 +1984,10 @@ prototype["startSamplesLocalPlayback"] = function startSamplesLocalPlayback(arg0
 };
 prototype["stopAllSamplesLocalPlayback"] = function stopAllSamplesLocalPlayback() {
   const conn = this.conn;
-  const result = conn.stopAllSamplesLocalPlayback();
+  const stopAllSamplesLocalPlayback = conn.stopAllSamplesLocalPlayback;
+  if (stopAllSamplesLocalPlayback != null) {
+    const result = stopAllSamplesLocalPlayback();
+  }
 };
 prototype["stopSamplesLocalPlayback"] = function stopSamplesLocalPlayback(arg0) {
   const conn = this.conn;

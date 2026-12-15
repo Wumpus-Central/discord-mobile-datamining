@@ -6,13 +6,13 @@ import size from "../../../../_runtime/metro/00002__.js";
 const result = size.fileFinishedImporting("modules/orbs_arcade/native/openOrbsArcadeSheets.tsx");
 
 export function openOrbsArcadeRewardsSheet(id, surface) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17202, dependencyMap.paths), "OrbsArcadeRewardsSheet", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17276, dependencyMap.paths), "OrbsArcadeRewardsSheet", {
     gameId: id,
     surface,
   });
 }
 export function openOrbsArcadeInfoSheet(id, surface) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17219, dependencyMap.paths), "OrbsArcadeInfoSheet", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17293, dependencyMap.paths), "OrbsArcadeInfoSheet", {
     gameId: id,
     surface,
   });
@@ -23,7 +23,7 @@ export function openOrbsArcadeRewardUnlockedSheet(id, surface) {
     set = new Set();
   }
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(17221, dependencyMap.paths),
+    asyncRequireImpl(17295, dependencyMap.paths),
     "OrbsArcadeRewardUnlockedSheet",
     { gameId: id, surface, unlockedRewardIds: set },
   );

@@ -39,11 +39,11 @@ function ObscuredView(source) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const Constants = fn(8947);
+const Constants = fn(9016);
 ({ THUMBNAIL_WIDTH_MARGIN: metroImportDefault, THUMBNAIL_MARGIN, THUMBNAIL_HEIGHT } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_11 = createStyles.createStyles({
   containerPortrait: { height: 60 },
   thumbnailButtonPortrait: { overflow: "hidden", marginHorizontal: THUMBNAIL_MARGIN, borderRadius: 2 },
@@ -53,7 +53,7 @@ let closure_12 = noop.memo(function MediaThumbnail(source) {
   source = source.source;
   const index = source.index;
   const onSelect = source.onSelect;
-  ({ numSources, selectedIndex, useThumbnailStyle } = source);
+  ({ numSources, selectedIndex, firstIndex, useThumbnailStyle } = source);
   const tmp = closure_11();
   if (Array.isArray(source)) {
     source = source[0];
@@ -85,7 +85,10 @@ let closure_12 = noop.memo(function MediaThumbnail(source) {
   const intl = util.intl;
   obj2.accessibilityLabel = intl.string(util.t.lS0xTe);
   const intl2 = util.intl;
-  obj2.accessibilityHint = intl2.formatToPlainString(util.t["9FoDB/"], { index: index + 1, total: numSources });
+  obj2.accessibilityHint = intl2.formatToPlainString(util.t["9FoDB/"], {
+    index: index - firstIndex + 1,
+    total: numSources,
+  });
   obj2.accessibilityState = { selected: selectedIndex === index };
   obj2.onPress = callback;
   const items3 = [
@@ -104,94 +107,103 @@ const result = size.fileFinishedImporting("modules/media_viewer/native/component
 
 export default function MediaViewerThumbnails(syncer) {
   syncer = syncer.syncer;
-  const sources = syncer.sources;
-  _require = sources;
-  ({ onEndReached, onEndReachedThreshold } = syncer);
-  const thumbnailsProps = syncer.useThumbnailsProps();
+  _require = syncer;
+  let selectedIndex;
+  let start;
+  let count;
+  const getSource = syncer.getSource;
+  ({ useThumbnailsProps, onEndReached, onEndReachedThreshold } = syncer);
+  const tmp = closure_11();
+  const tmp2 = _require;
+  const tmp3 = selectedIndex;
+  selectedIndex = start(require("MediaSourceUtil").useSelectedMediaSource(syncer), 1)[0];
+  items = [syncer, selectedIndex];
+  const memo = count.useMemo(() => _undefined.getThumbnailRange(first), items);
+  start = memo.start;
+  count = memo.count;
+  const thumbnailsProps = useThumbnailsProps(memo);
   const headerBufferSize = thumbnailsProps.headerBufferSize;
   const bufferStyle = thumbnailsProps.bufferStyle;
   const footerBufferSize = thumbnailsProps.footerBufferSize;
   const onSelect = thumbnailsProps.onSelect;
   const useThumbnailStyle = thumbnailsProps.useThumbnailStyle;
-  items = [sources.length];
+  const items1 = [count];
   ({ ref, scrollEnabled, onScroll, screenWidth } = thumbnailsProps);
-  const memo = onSelect.useMemo(
-    () => Array.from({ length: _undefined.length }, (arg0, arg1) => arg1 * closure_1_7),
-    items,
-  );
-  const tmp = closure_11();
-  const tmp4 = _require;
-  const tmp5 = bufferStyle;
-  const selectedIndex = footerBufferSize(require("MediaSourceUtil").useSelectedMediaSource(syncer), 1)[0];
-  const items1 = [sources, selectedIndex, onSelect, useThumbnailStyle];
-  const items2 = [sources.length];
-  const callback = onSelect.useCallback(
-    (arg0, index) =>
+  const memo1 = count.useMemo(() => Array.from({ length: count }, (arg0, arg1) => arg1 * footerBufferSize), items1);
+  const items2 = [getSource, start, count, selectedIndex, onSelect, useThumbnailStyle];
+  const items3 = [count];
+  const callback = count.useCallback(
+    (arg0, arg1) =>
       React5(closure_12, {
-        index,
-        source: _undefined[index],
-        numSources: _undefined.length,
+        index: start + arg1,
+        firstIndex: start,
+        source: getSource(start + arg1),
+        numSources: count,
         selectedIndex,
         onSelect,
         useThumbnailStyle,
       }),
-    items1,
+    items2,
   );
-  const memo1 = onSelect.useMemo(() => {
-    items = [_undefined.length];
+  const memo2 = count.useMemo(() => {
+    items = [count];
     return items;
-  }, items2);
-  const obj2 = require("MediaSourceUtil");
-  const items3 = [closure_13, scrollEnabled];
+  }, items3);
+  let obj = require("MediaSourceUtil");
+  const items4 = [closure_13, scrollEnabled];
   _require = undefined;
-  [tmp9, tmp10] = items3;
+  [tmp10, tmp11] = items4;
   class MediaViewerThumbnailsTsx1 {
     constructor() {
       obj = { scrollEnabled: closure_0.get() };
       return obj;
     }
   }
-  const items4 = [tmp10];
-  MediaViewerThumbnailsTsx1.__closure = items4;
+  const items5 = [tmp11];
+  MediaViewerThumbnailsTsx1.__closure = items5;
   MediaViewerThumbnailsTsx1.__workletHash = 12189184507540;
-  MediaViewerThumbnailsTsx1.__initData = tmp9;
-  const items5 = [headerBufferSize, bufferStyle];
+  MediaViewerThumbnailsTsx1.__initData = tmp10;
+  const items6 = [headerBufferSize, bufferStyle];
   const animatedProps = require("../../../../../_runtime/metro/01659__.js").useAnimatedProps(MediaViewerThumbnailsTsx1);
-  const items6 = [footerBufferSize, bufferStyle];
-  const callback1 = obj.useCallback(() => {
+  const items7 = [footerBufferSize, bufferStyle];
+  const callback1 = obj2.useCallback(() => {
     const obj = { style: null };
     items = [{ width: headerBufferSize }, bufferStyle];
     obj.style = items;
     return React5(_modDef1659.View, obj);
-  }, items5);
-  const callback2 = obj.useCallback(() => {
+  }, items6);
+  const callback2 = obj2.useCallback(() => {
     const obj = { style: null };
     items = [{ width: footerBufferSize }, bufferStyle];
     obj.style = items;
     return React5(_modDef1659.View, obj);
-  }, items6);
-  return closure_8(tmp4(tmp5[15]).AnimatedFastList, {
-    ref,
-    style: tmp.containerPortrait,
-    sections: memo1,
-    stickyHeaderFooter: true,
-    disableContentWrappers: true,
-    automaticallyAdjustContentInsets: false,
-    showsVerticalScrollIndicator: false,
-    showsHorizontalScrollIndicator: false,
-    initialScrollStart: memo[selectedIndex],
-    itemSize,
-    renderItem: callback,
-    onScroll,
-    horizontal: true,
-    headerSize: headerBufferSize,
-    footerSize: footerBufferSize,
-    renderHeader: callback1,
-    renderFooter: callback2,
-    onEndReached,
-    endReachedThreshold: onEndReachedThreshold,
-    chunkBase: screenWidth,
-    snapToOffsets: memo,
-    animatedProps,
-  });
+  }, items7);
+  return onSelect(
+    tmp2(tmp3[15]).AnimatedFastList,
+    {
+      ref,
+      style: tmp.containerPortrait,
+      sections: memo2,
+      stickyHeaderFooter: true,
+      disableContentWrappers: true,
+      automaticallyAdjustContentInsets: false,
+      showsVerticalScrollIndicator: false,
+      showsHorizontalScrollIndicator: false,
+      initialScrollStart: memo1[selectedIndex - start],
+      itemSize: footerBufferSize,
+      renderItem: callback,
+      onScroll,
+      horizontal: true,
+      headerSize: headerBufferSize,
+      footerSize: footerBufferSize,
+      renderHeader: callback1,
+      renderFooter: callback2,
+      onEndReached,
+      endReachedThreshold: onEndReachedThreshold,
+      chunkBase: screenWidth,
+      snapToOffsets: memo1,
+      animatedProps,
+    },
+    start,
+  );
 }

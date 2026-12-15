@@ -170,8 +170,8 @@ function handleUpdateOptionStates(channelId) {
           isActive: false,
           lastValidationResult: null,
           optionValue: null,
-          location: "isArray",
-          length: "JSON",
+          location: "round",
+          length: "WireType",
         };
         if (tmp.activeOptionName === tmp9) {
           tmp.activeOptionName = null;

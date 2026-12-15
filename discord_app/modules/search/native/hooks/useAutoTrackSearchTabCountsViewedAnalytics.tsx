@@ -2,21 +2,22 @@
 import TrackingDefault from "../tracking/Tracking.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const SearchTabs = fn(9111).SearchTabs;
+const SearchTabs = fn(9182).SearchTabs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoTrackSearchTabCountsViewedAnalytics.tsx");
 
 export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
   searchContext = searchContext.searchContext;
+  const contextualProperties = searchContext.contextualProperties;
   const visibleTabCounts = searchContext.visibleTabCounts;
   const visibleTabs = searchContext.visibleTabs;
-  closure_3 = visibleTabs.useRef(visibleTabs);
+  closure_4 = visibleTabCounts.useRef(visibleTabs);
   items = [visibleTabs];
-  const effect = visibleTabs.useEffect(() => {
-    closure_3.current = visibleTabs;
+  const effect = visibleTabCounts.useEffect(() => {
+    closure_4.current = visibleTabs;
   }, items);
-  const items1 = [searchContext, visibleTabCounts];
-  const effect1 = visibleTabs.useEffect(() => {
+  const items1 = [searchContext, contextualProperties, visibleTabCounts];
+  const effect1 = visibleTabCounts.useEffect(() => {
     if (null != visibleTabCounts) {
       const _Object = Object;
       const keys = Object.keys(visibleTabCounts);
@@ -38,6 +39,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
       if (reduced > 0) {
         const obj2 = {
           searchContext,
+          contextualProperties,
           searchResultTotalCount: reduced,
           numMemberTabReturnedResults: null,
           numChannelTabReturnedResults: null,

@@ -2,7 +2,7 @@
 import applyDefault from "../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import LocalSvgDefault from "../../../svg/native/LocalSvg.tsx";
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = {
   grid: { gap: nativeDefault.space.PX_12 },
   row: null,
@@ -136,7 +136,7 @@ let closure_8 = noop.memo(function FeaturedProject(inspiration) {
     const _HermesInternal = HermesInternal;
     obj10.accessibilityLabel = "" + inspiration.name + ", " + inspiration.shortPrompt;
     const intl = util.intl;
-    obj10.accessibilityHint = intl.string(_modDef4381["6CQjTy"]);
+    obj10.accessibilityHint = intl.string(_modDef4443["6CQjTy"]);
     obj10.children = tmp8;
   }
   return React4(Card.Card, obj10);

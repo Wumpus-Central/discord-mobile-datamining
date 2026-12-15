@@ -102,9 +102,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const SafetyToastType = fn(8010).SafetyToastType;
+const SafetyToastType = fn(8076).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(8021).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(8087).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -432,8 +432,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8015).showFailedToast();
-        const AccessibilityAnnouncer = userId(5251).AccessibilityAnnouncer;
+        channelId(8081).showFailedToast();
+        const AccessibilityAnnouncer = userId(5314).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
       });
@@ -460,8 +460,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(8015).showFailedToast();
-        const AccessibilityAnnouncer = userId(5251).AccessibilityAnnouncer;
+        channelId(8081).showFailedToast();
+        const AccessibilityAnnouncer = userId(5314).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
       });

@@ -241,13 +241,13 @@ export function replaceAt(value, diff, arg2) {
   substr[diff] = arg2;
   return substr;
 }
-export function isOutsideTurn(value) {
-  let tmp = "side_reply" === value.kind;
+export function isOutsideTurn(items2) {
+  let tmp = "side_reply" === items2.kind;
   if (!tmp) {
-    tmp = "publish_notice" === value.kind;
+    tmp = "publish_notice" === items2.kind;
   }
   if (!tmp) {
-    tmp = "project_event" === value.kind;
+    tmp = "project_event" === items2.kind;
   }
   return tmp;
 }

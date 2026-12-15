@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockGestureDetector.tsx
 import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07024_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
 import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import QuestDockUtils from "QuestDockUtils.tsx";
 import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext.tsx";
@@ -682,8 +682,8 @@ function useQuestDockSwipeGesture() {
   );
   return memo;
 }
-const QuestDockMode = fn(6106).QuestDockMode;
-const QuestDockConstants = fn(17241);
+const QuestDockMode = fn(6170).QuestDockMode;
+const QuestDockConstants = fn(17315);
 ({
   QUEST_DOCK_COLLAPSED_HEIGHT: hasOwnProperty,
   QUEST_DOCK_CLOSED_HEIGHT: closure_6,

@@ -75,15 +75,15 @@ export default {
     const tmp3 = closure_11(stateFromStores, arg2, obj);
     const tmp4 = set;
     let channelEventsSection = dependencyMap;
-    const VoiceInThreadsExperiment = set(7775).VoiceInThreadsExperiment;
+    const VoiceInThreadsExperiment = set(7839).VoiceInThreadsExperiment;
     let enabled = VoiceInThreadsExperiment.getCurrentConfig({ guildId: guild_id, location: "3ad37d_1" }).enabled;
     if (enabled) {
       enabled = set.has(stateFromStores.type);
     }
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
-    const tmp4Result = tmp4(6079);
-    const isStageVideoEnabledResult = tmp4(6079).isStageVideoEnabled(guild_id);
-    let result = tmp4(19441).canCurrentUserManageMessageFilters(guild_id);
+    const tmp4Result = tmp4(6143);
+    const isStageVideoEnabledResult = tmp4(6143).isStageVideoEnabled(guild_id);
+    let result = tmp4(19545).canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;
     set = new Set();
@@ -133,13 +133,13 @@ export default {
       items[4] = permissions_PermissionUtilsAll.generateChannelAppsSection(tmp3, intl27.string(tmp4(1113).t["rrh/W6"]));
       if (tmp.showStageChannelPermissions) {
         const intl28 = tmp4(1113).intl;
-        const items1 = [obj33(19442).generateChannelStageSection(tmp3, intl28.string(tmp4(1113).t.yniauk))];
+        const items1 = [obj33(19546).generateChannelStageSection(tmp3, intl28.string(tmp4(1113).t.yniauk))];
         let items2 = items1;
-        const obj33Result = obj33(19442);
+        const obj33Result = obj33(19546);
       } else {
         items2 = [];
       }
-      obj33 = obj33(19442);
+      obj33 = obj33(19546);
       const intl29 = tmp4(1113).intl;
       channelEventsSection = obj33.generateChannelEventsSection(tmp3, intl29.string(tmp4(1113).t.b8lplT));
       items[HermesBuiltin.arraySpread(items2, 5)] = channelEventsSection;
@@ -365,7 +365,7 @@ export default {
       }
       return mapped;
     }
-    const tmp4Result2 = tmp4(19441);
+    const tmp4Result2 = tmp4(19545);
   },
   generateGuildPermissionSpec(features) {
     set = new Set();

@@ -4,6 +4,26 @@ import util from "../../intl/index.native.tsx";
 import _modDef2881 from "FamilyCenter.messages.js";
 
 require = fn;
+function getPurchasesDescription(arg0, arg1) {
+  const intl = util.intl;
+  const string = intl.string;
+  let MEIjba = _modDef2881;
+  if (arg1) {
+    if (arg0) {
+      MEIjba = MEIjba.MEIjba;
+      let stringResult = string(MEIjba);
+    } else {
+      stringResult = string(MEIjba["6T6kjM"]);
+    }
+  } else {
+    if (arg0) {
+      let stringResult1 = string(MEIjba.cqIdqZ);
+    } else {
+      stringResult1 = string(MEIjba["85PtWu"]);
+    }
+    return stringResult1;
+  }
+}
 const result = 30 * DurationsDefault.Millis.SECOND;
 const result1 = 5 * DurationsDefault.Millis.MINUTE;
 const result2 = 5 * DurationsDefault.Millis.MINUTE;
@@ -252,31 +272,15 @@ const items7 = [
       const intl = util.intl;
       return intl.string(_modDef2881.NMYKsh);
     },
-    tooltipDescription(arg0) {
-      const intl = util.intl;
-      const string = intl.string;
-      const tmp = _modDef2881;
-      if (arg0) {
-        let stringResult = string(tmp.cqIdqZ);
-      } else {
-        stringResult = string(tmp["85PtWu"]);
-      }
-      return stringResult;
+    tooltipDescription(arg0, arg1) {
+      return getPurchasesDescription(arg0, arg1);
     },
     sectionHeader(amount) {
       const intl = util.intl;
       return intl.formatToPlainString(_modDef2881.FPViWL, { amount });
     },
-    sectionDescription(arg0) {
-      const intl = util.intl;
-      const string = intl.string;
-      const tmp = _modDef2881;
-      if (arg0) {
-        let stringResult = string(tmp.cqIdqZ);
-      } else {
-        stringResult = string(tmp["85PtWu"]);
-      }
-      return stringResult;
+    sectionDescription(arg0, arg1) {
+      return getPurchasesDescription(arg0, arg1);
     }
   }
 ];
@@ -289,17 +293,31 @@ const items8 = [
       const intl = util.intl;
       return intl.string(_modDef2881.ULUspo);
     },
-    tooltipDescription() {
+    tooltipDescription(arg0, arg1) {
       const intl = util.intl;
-      return intl.string(_modDef2881.nH8vlc);
+      const string = intl.string;
+      const tmp = _modDef2881;
+      if (arg1) {
+        let stringResult = string(tmp.KHROXa);
+      } else {
+        stringResult = string(tmp.nH8vlc);
+      }
+      return stringResult;
     },
     sectionHeader(amount) {
       const intl = util.intl;
       return intl.formatToPlainString(_modDef2881["0R6I/b"], { amount });
     },
-    sectionDescription() {
+    sectionDescription(arg0, arg1) {
       const intl = util.intl;
-      return intl.string(_modDef2881.nH8vlc);
+      const string = intl.string;
+      const tmp = _modDef2881;
+      if (arg1) {
+        let stringResult = string(tmp.KHROXa);
+      } else {
+        stringResult = string(tmp.nH8vlc);
+      }
+      return stringResult;
     }
   }
 ];

@@ -1049,6 +1049,8 @@ export const PremiumUpsellTypes = {
   SOUNDBOARD_QUICK_ACCESS_PICKER_UPSELL: "soundboard_quick_access_picker_upsell",
   SOUNDBOARD_PICKER_FLOATING_UPSELL: "soundboard_picker_floating_upsell",
   SOUNDBOARD_ECHO_SOUND_DETAILS_UPSELL: "soundboard_echo_sound_details_upsell",
+  SOUNDBOARD_NITRO_SOUNDS_CAROUSEL: "soundboard_nitro_sounds_carousel",
+  SOUNDBOARD_PREMIUM_DEFAULT_SOUND_CLICKED: "soundboard_premium_default_sound_clicked",
   APP_ICON_UPSELL: "app_icon_upsell",
   COLLECTIBLES_SHOP: "collectibles_shop",
   COLLECTIBLES_PROFILE_SETTINGS_UPSELL: "collectibles_profile_settings_upsell",

@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import KeyboardManagerUtils from "../../../../utils/native/KeyboardManagerUtils.tsx";
-import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../../intl/ConjureUntranslated.messages.js";
 import conjureServerProject from "../../server_workspace/conjureServerProject.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -128,7 +128,7 @@ function ProjectGroup(arg0) {
     children: null,
   };
   const intl = util.intl;
-  const tmp19 = _modDef4381;
+  const tmp19 = _modDef4443;
   if (collapsed) {
     let bEFqlW = tmp19.bEFqlW;
     let tmp21 = importDefault;
@@ -185,7 +185,7 @@ function ServerProjectGroup(guildId) {
   }
   if (name == null) {
     const intl = guildId(1113).intl;
-    name = intl.string(_modDef4381["6bhivN"]);
+    name = intl.string(_modDef4443["6bhivN"]);
   }
   obj2.title = name;
   obj2.guild = stateFromStores;
@@ -201,7 +201,7 @@ function ServerProjectGroup(guildId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = {
   state: { alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_24 },
   trailingIndicator: null,
@@ -270,8 +270,8 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     hideServer = false;
   }
   let tmp = closure_11();
-  const conjureHomeProjectState = project(14631).useConjureHomeProjectState(project.id);
-  let obj = project(14631);
+  const conjureHomeProjectState = project(14707).useConjureHomeProjectState(project.id);
+  let obj = project(14707);
   items = [ConjurePublishStatusStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(
@@ -290,9 +290,9 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     items1,
   );
   let obj2 = project(504);
-  let result = project(14631).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj3 = project(14631);
-  const conjureProjectShareTargetDetails = project(14649).useConjureProjectShareTargetDetails(project);
+  let result = project(14707).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
+  let obj3 = project(14707);
+  const conjureProjectShareTargetDetails = project(14725).useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     let tmp10 = conjureProjectShareTargetDetails;
   } else {
@@ -302,19 +302,19 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     }
     tmp10 = null;
   }
-  let obj4 = project(14649);
-  let result1 = project(14631).conjureProjectActivityTimeLabel(project, "abbreviated");
+  let obj4 = project(14725);
+  let result1 = project(14707).conjureProjectActivityTimeLabel(project, "abbreviated");
   let stringResult = null;
   if (result) {
     const intl = tmp2(1113).intl;
-    stringResult = intl.string(_modDef4381.CSAaT0);
+    stringResult = intl.string(_modDef4443.CSAaT0);
   }
   if ("deleting" === conjureHomeProjectState) {
     const intl4 = tmp2(1113).intl;
-    let stringResult1 = intl4.string(_modDef4381.Yh5pAc);
+    let stringResult1 = intl4.string(_modDef4443.Yh5pAc);
   } else if ("in_progress" === conjureHomeProjectState) {
     const intl3 = tmp2(1113).intl;
-    stringResult1 = intl3.string(_modDef4381["Y8pS+n"]);
+    stringResult1 = intl3.string(_modDef4443["Y8pS+n"]);
   } else {
     const items2 = [result1, ,];
     let label;
@@ -325,10 +325,10 @@ let closure_15 = noop.memo(function ProjectRow(project) {
       let stringResult2 = null;
       if (tmp2Result2.isConjureProjectWithoutServer(project)) {
         const intl2 = tmp2(1113).intl;
-        stringResult2 = intl2.string(_modDef4381.poYQxw);
+        stringResult2 = intl2.string(_modDef4443.poYQxw);
       }
       label = stringResult2;
-      tmp2Result2 = tmp2(14649);
+      tmp2Result2 = tmp2(14725);
     }
     items2[1] = label;
     items2[2] = stringResult;
@@ -339,7 +339,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
   let stringResult3 = null;
   if ("unread" === conjureHomeProjectState) {
     const intl5 = tmp2(1113).intl;
-    stringResult3 = intl5.string(_modDef4381["N+3Pzk"]);
+    stringResult3 = intl5.string(_modDef4443["N+3Pzk"]);
   }
   items3[2] = stringResult3;
   const found1 = items3.filter((item) => {
@@ -374,7 +374,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         if ("guild" === tmp10.kind) {
           const obj8 = {
             guild: tmp10.guild,
-            size: tmp2(6708).GuildIconSizes.XXSMALL,
+            size: tmp2(6772).GuildIconSizes.XXSMALL,
             selected: false,
             style: tmp.shareTargetIcon,
           };
@@ -382,7 +382,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         } else {
           const obj9 = { style: tmp.userIconWrapper, children: null };
           const obj10 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE };
-          obj9.children = closure_8(tmp2(12435).UserIcon, obj10);
+          obj9.children = closure_8(tmp2(12507).UserIcon, obj10);
           tmp25Result4 = closure_8(View, obj9);
         }
         items4[1] = tmp25Result4;
@@ -435,7 +435,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     tmp38 = stringResult1;
   }
   tmp42Result = tmp38;
-  const tmp2Result = project(14631);
+  const tmp2Result = project(14707);
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectGroupList.tsx");
@@ -458,34 +458,34 @@ export default function ConjureProjectGroupList(query) {
           const obj2 = { style: tmp.state, children: null };
           const obj3 = { variant: "body-sm/normal", color: "text-subtle", children: null };
           const intl4 = tmp5(1113).intl;
-          obj3.children = intl4.string(_modDef4381.X37fkR);
-          obj2.children = closure_8(tmp5(5762).Text, obj3);
+          obj3.children = intl4.string(_modDef4443.X37fkR);
+          obj2.children = closure_8(tmp5(5826).Text, obj3);
           let tmp14Result1 = closure_8(View, obj2);
         } else if ("error" === stateFromStores) {
           const obj4 = { style: tmp.state, children: null };
           const obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
           const intl2 = tmp5(1113).intl;
-          obj5.children = intl2.string(_modDef4381.DJAPMO);
-          const items1 = [closure_8(tmp5(5762).Text, obj5)];
+          obj5.children = intl2.string(_modDef4443.DJAPMO);
+          const items1 = [closure_8(tmp5(5826).Text, obj5)];
           const obj6 = { variant: "secondary", size: "sm", text: null, onPress: null };
           const intl3 = tmp5(1113).intl;
-          obj6.text = intl3.string(_modDef4381["WFJ/vb"]);
+          obj6.text = intl3.string(_modDef4443["WFJ/vb"]);
           obj6.onPress = function onPress() {
             return forceExpanded(dependencyMap[32]).listMyProjects();
           };
-          items1[1] = closure_8(tmp5(5776).Button, obj6);
+          items1[1] = closure_8(tmp5(5840).Button, obj6);
           obj4.children = items1;
           tmp14Result1 = closure_9(View, obj4);
         } else {
           if ("success" !== stateFromStores) {
-            const obj7 = { style: tmp.state, children: closure_8(tmp5(6702).ActivityIndicator, {}) };
+            const obj7 = { style: tmp.state, children: closure_8(tmp5(6766).ActivityIndicator, {}) };
             let obj8 = obj7;
           } else {
             obj8 = { style: tmp.state, children: null };
             const obj9 = { variant: "body-sm/normal", color: "text-subtle", children: null };
             const intl = tmp5(1113).intl;
-            obj9.children = intl.string(_modDef4381["9/5sLV"]);
-            obj8.children = closure_8(tmp5(5762).Text, obj9);
+            obj9.children = intl.string(_modDef4443["9/5sLV"]);
+            obj8.children = closure_8(tmp5(5826).Text, obj9);
           }
           tmp14Result1 = closure_8(View, obj8);
         }
@@ -497,19 +497,19 @@ export default function ConjureProjectGroupList(query) {
     const obj10 = { style: tmp.group, children: null };
     const obj11 = { title: null, hasIcons: true, children: null };
     const intl5 = tmp5(1113).intl;
-    obj11.title = intl5.string(_modDef4381.w9wAEy);
+    obj11.title = intl5.string(_modDef4443.w9wAEy);
     obj11.children = personal.map((project) => closure_1_8(closure_1_15, { project }, project.id));
-    const items2 = [closure_8(tmp5(6948).TableRowGroup, obj11)];
+    const items2 = [closure_8(tmp5(7012).TableRowGroup, obj11)];
     let tmp18Result = null;
     if (collaborating.length > 0) {
       const obj12 = {
-        groupKey: tmp5(14652).CONJURE_COLLABORATING_GROUP_KEY,
+        groupKey: tmp5(14728).CONJURE_COLLABORATING_GROUP_KEY,
         title: null,
         projects: null,
         forceExpanded: null,
       };
       const intl6 = tmp5(1113).intl;
-      obj12.title = intl6.string(_modDef4381.dOfCq0);
+      obj12.title = intl6.string(_modDef4443.dOfCq0);
       obj12.projects = collaborating;
       obj12.forceExpanded = tmp7;
       tmp18Result = closure_8(ProjectGroup, obj12);

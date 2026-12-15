@@ -11,7 +11,7 @@ let result = size.fileFinishedImporting("modules/nuf/native/showPushNotification
 export function showPushNotificationPromptModal(onComplete) {
   onComplete = onComplete.onComplete;
   ModalActionCreatorsDefault.pushLazy(
-    onComplete(2125)(18287, dependencyMap.paths),
+    onComplete(2125)(18372, dependencyMap.paths),
     {
       onComplete: function closeModal() {
         ModalActionCreatorsDefault.popWithKey(closure_4);
@@ -26,5 +26,5 @@ export function showPushNotificationPromptModal(onComplete) {
       onComplete();
     },
   };
-  const result = onComplete(13427).setPushPermissionState(PermissionStateType.PROMPT_SEEN);
+  const result = onComplete(13499).setPushPermissionState(PermissionStateType.PROMPT_SEEN);
 }

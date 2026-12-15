@@ -8,7 +8,7 @@ import MfaOptionScreenDefault from "MfaOptionScreen.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const buttonDefault = tmp15(17880);
+const buttonDefault = tmp15(17954);
 require = fn;
 function AndroidAuthRadioGroup(setAuthenticator) {
   setAuthenticator = setAuthenticator.setAuthenticator;
@@ -34,7 +34,7 @@ function AndroidAuthRadioGroup(setAuthenticator) {
   });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   radioItem: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md },
 };
@@ -85,9 +85,9 @@ export default function WebAuthnScreen(arg0) {
           const intl = finish(1113).intl;
           dependencyMap(intl.string(finish(1113).t.xSCvBf));
         } else {
-          const result = finish(7332).captureWebAuthnException(error, {});
+          const result = finish(7396).captureWebAuthnException(error, {});
           dependencyMap(error.message);
-          const tmpResult = finish(7332);
+          const tmpResult = finish(7396);
         }
       })
       .finally(() => _undefined(false));
@@ -107,7 +107,7 @@ export default function WebAuthnScreen(arg0) {
   obj3.headerText = intl.string(finish(1113).t.saHocI);
   const intl2 = finish(1113).intl;
   obj3.subtitle = intl2.string(finish(1113).t.YpMrqM);
-  obj3.headerImage = challenge(finish(16853).KeyImage, {});
+  obj3.headerImage = challenge(finish(16929).KeyImage, {});
   let shouldDisplayAndroidFidoSelector = NativeCeremoniesDefault.shouldDisplayAndroidFidoSelector;
   if (shouldDisplayAndroidFidoSelector) {
     obj4 = { authenticatorSelection, setAuthenticator: tmpResult[1], inProgress: null };

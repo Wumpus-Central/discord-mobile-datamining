@@ -84,9 +84,9 @@ function collectForumAnalyticsMetadata(sessionId) {
   }
   return tmp;
 }
-const DraftType = fn(8282).DraftType;
+const DraftType = fn(8348).DraftType;
 const Permissions = fn(1071).Permissions;
-const ChannelFlags = fn(5100).ChannelFlags;
+const ChannelFlags = fn(5161).ChannelFlags;
 const constants = fn(1112).ThreadSortOrderReadableForAnalytics;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/tracking/TrackingUtils.tsx");

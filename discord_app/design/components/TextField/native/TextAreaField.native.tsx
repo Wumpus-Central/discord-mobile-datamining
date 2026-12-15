@@ -4,19 +4,19 @@ import InputFieldContainer from "../../Input/native/InputFieldContainer.native.t
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const util = prop(1113);
-const native = prop(5404);
-const useToken = prop(5753);
-const Text_Text = prop(5762);
-const useScaledTextLineHeight = prop(5800);
-const useTextField = prop(6978);
-const NativeTextInput = prop(6993);
-const propsForNativeTextInput = prop(7318);
-const useCharacterLimitAnnouncement = prop(7457);
+const native = prop(5467);
+const useToken = prop(5817);
+const Text_Text = prop(5826);
+const useScaledTextLineHeight = prop(5864);
+const useTextField = prop(7042);
+const NativeTextInput = prop(7057);
+const propsForNativeTextInput = prop(7382);
+const useCharacterLimitAnnouncement = prop(7521);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_6 = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {

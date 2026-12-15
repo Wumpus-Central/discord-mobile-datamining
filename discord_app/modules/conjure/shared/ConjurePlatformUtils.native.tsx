@@ -631,14 +631,14 @@ let closure_20 = async function _relayPreviewControl(arg0) {
     }
   }
 };
-const isLaunched = fn(5435).isLaunched;
-const LocalNotificationTypes = fn(7895).LocalNotificationTypes;
-let items = [fn(5878).OAuth2Scopes.BOT, fn(5878).OAuth2Scopes.APPLICATIONS_COMMANDS];
+const isLaunched = fn(5498).isLaunched;
+const LocalNotificationTypes = fn(7961).LocalNotificationTypes;
+let items = [fn(5942).OAuth2Scopes.BOT, fn(5942).OAuth2Scopes.APPLICATIONS_COMMANDS];
 const ConjureAppInstallSheet = "ConjureAppInstallSheet";
 let c17 = 0;
 let c18 = 0;
 let c21 = 0;
-const conjurePreviewControlLease = fn(15190);
+const conjurePreviewControlLease = fn(15266);
 let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -741,7 +741,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
     const obj4 = require("WebView");
   }
 });
-const conjurePreviewOperationSurfaces = fn(15196);
+const conjurePreviewOperationSurfaces = fn(15272);
 let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -750,14 +750,14 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
   }
   let tmp3 = null;
   if (null != prop) {
-    const conjureBuilderPreviewFrame = iframeId(7830).getConjureBuilderPreviewFrame(prop);
+    const conjureBuilderPreviewFrame = iframeId(7894).getConjureBuilderPreviewFrame(prop);
     let tmp7 = null;
     if (null != conjureBuilderPreviewFrame) {
       const obj3 = { applicationId: prop, launched: isLaunched(conjureBuilderPreviewFrame) };
       tmp7 = obj3;
     }
     tmp3 = tmp7;
-    const obj2 = iframeId(7830);
+    const obj2 = iframeId(7894);
   }
   let launched;
   if (tmp3 != null) {
@@ -778,13 +778,13 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
     }
     let tmp12 = null;
     if (null != prop1) {
-      const conjureBuilderPreviewFrame1 = iframeId(7830).getConjureBuilderPreviewFrame(prop1);
+      const conjureBuilderPreviewFrame1 = iframeId(7894).getConjureBuilderPreviewFrame(prop1);
       iframeId = null;
       if (isLaunched(conjureBuilderPreviewFrame1)) {
         iframeId = conjureBuilderPreviewFrame1.data.iframeId;
       }
       tmp12 = iframeId;
-      const obj5 = iframeId(7830);
+      const obj5 = iframeId(7894);
     }
     iframeId = tmp12;
     const obj6 = {
@@ -864,7 +864,7 @@ export default {
     };
     if (ActionSheetStore.isOpen()) {
       const obj3 = ActionSheetActionCreatorsDefault;
-      const tmp16 = asyncRequireImpl(7897, dependencyMap.paths);
+      const tmp16 = asyncRequireImpl(7963, dependencyMap.paths);
       const obj2 = {};
       const merged = Object.assign(obj);
       obj2.sheetKey = ConjureAppInstallSheet;
@@ -1031,8 +1031,8 @@ export default {
   endPreviewOperation(projectId) {
     closure_22.end(projectId);
   },
-  reloadAppFrames(application_id) {
-    restartFrames.restartAppFrames(application_id);
+  reloadAppFrames(application_id, arg1) {
+    restartFrames.restartAppFrames(application_id, arg1);
   }
 };
 export function setConjurePreviewFrameVisibility(iframeId, visible) {

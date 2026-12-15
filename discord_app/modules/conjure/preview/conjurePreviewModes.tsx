@@ -167,3 +167,19 @@ export function previewBotInstallBlocksMode(activeMode, arg1) {
   }
   return tmp;
 }
+export function previewBotReleasedForLiveApp(activeMode, previewReady) {
+  let usesPreviewApp = "bot" === activeMode && previewReady.previewReady;
+  if (usesPreviewApp) {
+    usesPreviewApp = "user" !== previewReady.installScope;
+  }
+  if (usesPreviewApp) {
+    usesPreviewApp = previewReady.usesPreviewApp;
+  }
+  if (usesPreviewApp) {
+    usesPreviewApp = "live_current" === previewReady.publishState;
+  }
+  if (usesPreviewApp) {
+    usesPreviewApp = !previewReady.hasFrame;
+  }
+  return usesPreviewApp;
+}

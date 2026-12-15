@@ -1,7 +1,7 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDnDStore.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod5159 from "../../../../_runtime/metro/05159__.js";
+import _mod5223 from "../../../../_runtime/metro/05223__.js";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 import identity from "../../../../_runtime/metro/01260__.js";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -23,9 +23,9 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: null,
     listInsets: 120000,
     scrollPosition: null,
-    windowSize: "\u{1F9C5}",
-    setStateShallow: 12,
-    dropStart: 497,
+    windowSize: "\u{1F34D}",
+    setStateShallow: 6,
+    dropStart: 481,
     dropComplete: 900000,
   };
   let obj2 = require("../../../../_runtime/metro/01659__.js");
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
+      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "isArray", overSpecs: "backgroundColor" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -217,7 +217,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5159.shallow);
+  }, _mod5223.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

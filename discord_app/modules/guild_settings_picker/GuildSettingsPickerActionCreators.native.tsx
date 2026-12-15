@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/guild_settings_picker/GuildSe
 
 export function openGuildSettingsPickerModal(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(15363, dependencyMap.paths),
+    asyncRequireImpl(15439, dependencyMap.paths),
     "GuildSettingsPickerBottomSheet",
     arg0,
   );

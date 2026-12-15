@@ -8,7 +8,7 @@ const require = globalThis.__r;
 const require = fn;
 const Constants = fn(1071);
 ({ ME: closure_6, Routes: metroImportDefault } = Constants);
-const MessageSendLocation = fn(5249).MessageSendLocation;
+const MessageSendLocation = fn(5312).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/usePrivateChannelWave.native.tsx");
 

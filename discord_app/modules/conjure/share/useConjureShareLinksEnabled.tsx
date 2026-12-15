@@ -90,16 +90,25 @@ const result = size.fileFinishedImporting("modules/conjure/share/useConjureShare
 
 export default function useConjureShareLinksEnabled(arg0) {
   closure_0 = arg0;
+  let flag = arg1;
+  if (arg1 === undefined) {
+    flag = true;
+  }
+  _slicedToArray = undefined;
+  noop = undefined;
   const tmp = _slicedToArray(noop.useState(null), 2);
-  closure_1 = tmp[1];
-  [tmp3, _slicedToArray] = noop.useState(false);
-  const setShareLinksEnabled = noop.useCallback((arg0) => {
-    closure_1(arg0);
-    _slicedToArray(false);
+  _slicedToArray = tmp[1];
+  const tmp2 = _slicedToArray(noop.useState(false), 2);
+  asyncGeneratorStep = tmp2[1];
+  noop = noop.useRef(0);
+  items = [arg0, flag];
+  const callback = noop.useCallback((arg0) => {
+    ref.current = ref.current + 1;
+    closure_2(arg0);
+    closure_3(false);
   }, []);
-  items = [arg0, setShareLinksEnabled];
   const effect = noop.useEffect(() => {
-    closure_1 = async function _load() {
+    closure_2 = async function _load() {
       if (v3 === 2) {
         v3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -141,95 +150,106 @@ export default function useConjureShareLinksEnabled(arg0) {
             return obj;
           } else {
             closure_128_0 = value;
-            if (closure_129_0.signal.aborted) {
+            let aborted = closure_129_0.signal.aborted;
+            if (!aborted) {
+              aborted = ref.current !== closure_129_1;
+            }
+            if (aborted) {
               v3 = 3;
             } else if (null != closure_128_0) {
-              v3(closure_128_0);
+              v1(closure_128_0);
+              v3(false);
             }
-            v1(true);
+            v3(true);
           }
-        } catch (tmp23) {
+        } catch (tmp25) {
           v3 = tmp;
-          throw tmp23;
+          throw tmp25;
         }
       }
     };
-    const abortController = new AbortController();
-    (function load() {
-      const self = this;
-      const apply = closure_1.apply;
-      if (typeof apply === "unknown") {
-        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-      } else {
-        applyArgumentsResult = apply(self, arguments);
-      }
-      return applyArgumentsResult;
-    })();
-    return () => abortController.abort();
-  }, items);
-  const items1 = [arg0, setShareLinksEnabled];
-  const tmp2 = _slicedToArray(noop.useState(false), 2);
-  return {
-    shareLinksEnabled: tmp[0],
-    loadFailed: tmp3,
-    setShareLinksEnabled,
-    reload: noop.useCallback(
-      setShareLinksEnabled(function* () {
-        if (c3 === 2) {
-          c3 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp4 === 3) {
-          if (arg0 === 1) {
-            throw value;
-          } else if (arg0 === 2) {
-            const obj2 = { value, done: true };
-            return obj2;
-          } else {
-            return { value: "JSON", done: "JSON" };
-          }
+    if (flag) {
+      const _AbortController = AbortController;
+      const abortController = new AbortController();
+      const sum = ref.current + 1;
+      ref.current = sum;
+      (function load() {
+        const self = this;
+        const apply = closure_2.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
         } else {
-          try {
-            c3 = 2;
-            if (0 === c2) {
-              if (arg0 === 1) {
-                c3 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c3 = 3;
-                const obj3 = { value, done: true };
-                return obj3;
-              } else {
-                closure_1 = tmp5;
-                closure_0 = tmp2;
-                closure_128_0 = undefined;
-                c2 = 1;
-                c3 = 1;
-                const obj4 = { value: readShareLinksEnabled(closure_0), done: false };
-                return obj4;
-              }
-            } else if (arg0 === 1) {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      })();
+      return () => abortController.abort();
+    }
+  }, items);
+  let obj = { shareLinksEnabled: tmp[0], loadFailed: tmp2[0], setShareLinksEnabled: callback, reload: null };
+  const items1 = [arg0];
+  obj.reload = noop.useCallback(
+    asyncGeneratorStep(async () => {
+      if (c3 === 2) {
+        c3 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp4 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c3 = 2;
+          if (0 === c2) {
+            if (arg0 === 1) {
               c3 = 3;
               throw value;
             } else if (arg0 === 2) {
               c3 = 3;
-              const obj = { value, done: true };
-              return obj;
+              const obj3 = { value, done: true };
+              return obj3;
             } else {
-              closure_128_0 = value;
-              if (null == closure_128_0) {
-                closure_129_2(true);
-              } else {
-                closure_129_3(closure_128_0);
-              }
-              c3 = 3;
+              closure_1 = tmp5;
+              closure_0 = tmp2;
+              closure_128_0 = undefined;
+              closure_128_1 = undefined;
+              const sum = ref.current + 1;
+              ref.current = sum;
+              closure_128_0 = sum;
+              c2 = 1;
+              c3 = 1;
+              const obj4 = { value: readShareLinksEnabled(closure_0), done: false };
+              return obj4;
             }
-          } catch (tmp19) {
-            c3 = tmp;
-            throw tmp19;
+          } else if (arg0 === 1) {
+            c3 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            closure_128_1 = value;
+            if (closure_129_4.current !== closure_128_0) {
+              c3 = 3;
+            } else if (null != closure_128_1) {
+              closure_129_2(closure_128_1);
+              closure_129_3(false);
+            }
+            closure_129_3(true);
           }
+        } catch (tmp27) {
+          c3 = tmp;
+          throw tmp27;
         }
-      }),
-      items1,
-    ),
-  };
+      }
+    }),
+    items1,
+  );
+  return obj;
 }

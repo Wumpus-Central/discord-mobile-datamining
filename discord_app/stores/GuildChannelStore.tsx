@@ -2,10 +2,10 @@
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import BigFlagUtilsAll from "../../discord_common/js/shared/utils/BigFlagUtils.tsx";
+import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
 import PermissionUtilsAll from "../utils/PermissionUtils.tsx";
 import useChannelName from "../modules/channel/useChannelName.tsx";
 import GatedChannelStore from "../modules/channel/GatedChannelStore.tsx";
-import FavoriteStore from "../modules/favorites/FavoriteStore.tsx";
 import AuthenticationStore from "AuthenticationStore.tsx";
 import ChannelStore from "ChannelStore.tsx";
 import GuildMemberStore from "GuildMemberStore.tsx";
@@ -19,12 +19,12 @@ function comparator(comparator, comparator2) {
   return comparator.comparator - comparator2.comparator;
 }
 function resetAllGuildChannels() {
-  closure_24 = {};
-  closure_28 = {};
+  closure_21 = {};
   closure_25 = {};
-  closure_26 = {};
-  if (null != c23) {
-    rebuildGuildChannels(c23);
+  closure_22 = {};
+  closure_23 = {};
+  if (null != c20) {
+    rebuildGuildChannels(c20);
   }
 }
 function rebuildGuildChannels(guildId) {
@@ -34,53 +34,46 @@ function rebuildGuildChannels(guildId) {
   items = [obj];
   obj[ChannelTypes.GUILD_CATEGORY] = items;
   obj.count = 0;
-  closure_24[guildId] = obj;
+  closure_21[guildId] = obj;
   dependencyMap[guildId] = [];
   const id = obj.id;
-  obj3 = {};
-  if (obj2.isFavoritesGuildId(id)) {
-    const favoriteChannels = FavoriteStore.getFavoriteChannels();
-    let tmp7 = obj3;
-    const keys = Object.keys();
-    if (keys !== undefined) {
-      tmp7 = obj3;
-      while (keys[tmp] !== undefined) {
-        let channel = ChannelStore.getChannel(tmp15);
-        if (null == channel) {
-          continue;
-        } else {
-          let tmp17 = closure_6(favoriteChannels, favoriteChannels[tmp15], channel);
-          let obj4 = { channel: tmp17, comparator: tmp17.position };
-          obj3[tmp15] = obj4;
-          continue;
-        }
+  const pseudoGuild = obj(5175).getPseudoGuild(id);
+  if (null != pseudoGuild) {
+    let tmp8 = (function getChannelsForPseudoGuild(pseudoGuild) {
+      obj = {};
+      const channelRecords = pseudoGuild.getChannelRecords((arg0) => channel.getChannel(arg0));
+      for (const item10009 of channelRecords) {
+        let obj2 = { channel: item10009, comparator: item10009.position };
+        obj[item10009.id] = obj2;
         continue;
       }
-    }
+      return obj;
+    })(pseudoGuild);
   } else {
+    obj3 = {};
     const mutableGuildChannelsForGuild = ChannelStore.getMutableGuildChannelsForGuild(id);
-    tmp7 = obj3;
-    const keys1 = Object.keys();
-    if (keys1 !== undefined) {
-      tmp7 = obj3;
-      while (keys1[tmp] !== undefined) {
-        let obj8 = {
-          channel: mutableGuildChannelsForGuild[tmp9],
-          comparator: mutableGuildChannelsForGuild[tmp9].position,
+    tmp8 = obj3;
+    const keys = Object.keys();
+    if (keys !== undefined) {
+      tmp8 = obj3;
+      while (keys[tmp] !== undefined) {
+        let obj7 = {
+          channel: mutableGuildChannelsForGuild[tmp10],
+          comparator: mutableGuildChannelsForGuild[tmp10].position,
         };
-        obj3[tmp9] = obj8;
+        obj3[tmp10] = obj7;
         continue;
       }
     }
   }
-  obj2 = obj(5118);
-  const item = id(12).forEach(tmp7, (channel) => {
+  let obj2 = obj(5175);
+  const item = id(12).forEach(tmp8, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
     let type = channel.type;
-    if (metroImportDefault(type)) {
+    if (hasOwnProperty(type)) {
       type = SELECTABLE;
-    } else if (React6(type)) {
+    } else if (metroImportDefault(type)) {
       type = VOCAL;
     }
     if (channel.type === ChannelTypes.GUILD_DIRECTORY) {
@@ -96,9 +89,9 @@ function rebuildGuildChannels(guildId) {
   const sorted = obj[SELECTABLE].sort(comparator);
   const sorted1 = obj[VOCAL].sort(comparator);
   const sorted2 = obj[ChannelTypes.GUILD_CATEGORY].sort(comparator);
-  const obj9 = {};
-  closure_25[obj.id] = obj9;
-  closure_129_0 = obj9;
+  const obj8 = {};
+  closure_22[obj.id] = obj8;
+  closure_129_0 = obj8;
   closure_129_1 = {};
   const item1 = obj[SELECTABLE].forEach((channel) => {
     channel = channel.channel;
@@ -150,7 +143,7 @@ function rebuildGuildChannels(guildId) {
       return false;
     })(UserStore.getCurrentUser(), guildId)
   ) {
-    tmp23[guildId] = true;
+    tmp16[guildId] = true;
   } else {
     delete tmp2[tmp3];
   }
@@ -161,8 +154,8 @@ function handleGuildUpdates(guild) {
   if (null == id) {
     return false;
   } else {
-    closure_24[id] = undefined;
-    if (c23 === id) {
+    closure_21[id] = undefined;
+    if (c20 === id) {
       rebuildGuildChannels(id);
     }
   }
@@ -172,45 +165,49 @@ function handleChannelUpdate(channel) {
   if (null == guild_id) {
     return false;
   } else {
-    closure_24[guild_id] = undefined;
-    if (guild_id === c23) {
+    closure_21[guild_id] = undefined;
+    if (guild_id === c20) {
       rebuildGuildChannels(guild_id);
     }
   }
 }
 function handleGuildRoleUpdate(guildId) {
   guildId = guildId.guildId;
-  closure_24[guildId] = undefined;
-  if (guildId === c23) {
+  closure_21[guildId] = undefined;
+  if (guildId === c20) {
     rebuildGuildChannels(guildId);
   }
 }
 function hasElevatedPermissions(user, context) {
   obj = BigFlagUtilsAll;
-  return obj.hasAny(PermissionUtilsAll.computePermissions({ user, context, checkElevated: false }), nativeID);
+  return obj.hasAny(PermissionUtilsAll.computePermissions({ user, context, checkElevated: false }), closure_1_17);
 }
-function handleFavoritesUpdate() {
-  rebuildGuildChannels(closure_1_17);
+function handlePseudoGuildsUpdate() {
+  const pseudoGuilds = PseudoGuildRegistry.getPseudoGuilds();
+  while (tmp2 !== undefined) {
+    let tmp5 = rebuildGuildChannels(tmp3.id);
+    continue;
+  }
+  tmp2 = pseudoGuilds[Symbol.iterator]();
 }
-let closure_6 = fn(5175).createFavoritesGuildChannelRecord;
-const ChannelRecord = fn(5097);
+const ChannelRecord = fn(5158);
 ({
-  isGuildSelectableChannelType: metroImportDefault,
-  GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_8,
-  isGuildVocalChannelType: closure_9,
+  isGuildSelectableChannelType: hasOwnProperty,
+  GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_6,
+  isGuildVocalChannelType: metroImportDefault,
   createChannelRecord,
 } = ChannelRecord);
 const Constants = fn(1071);
-({ FAVORITES: closure_17, ChannelTypes } = Constants);
-({ Permissions: closure_19, ElevatedPermissions: closure_20 } = Constants);
+const ChannelTypes = Constants.ChannelTypes;
+({ Permissions: closure_16, ElevatedPermissions: closure_17 } = Constants);
 const SELECTABLE = "SELECTABLE";
 const VOCAL = "VOCAL";
-let c23 = null;
+let c20 = null;
 const dependencyMap = {};
-let closure_25 = {};
-let closure_26 = {};
+let closure_22 = {};
+let closure_23 = {};
 let channelId = null;
-let closure_28 = {};
+let closure_25 = {};
 let obj = {
   comparator: -1,
   channel: createChannelRecord({
@@ -223,8 +220,8 @@ let obj3 = { id: Constants.NULL_STRING_GUILD_ID, SELECTABLE: [], VOCAL: [] };
 let items = [obj];
 obj3[ChannelTypes.GUILD_CATEGORY] = items;
 obj3.count = 0;
-let closure_31 = [];
-let closure_32 = {};
+let closure_28 = [];
+let closure_29 = {};
 const Store = initializeDefault.Store;
 class GuildChannelStore extends Store {}
 const prototype = GuildChannelStore.prototype;
@@ -232,18 +229,16 @@ prototype["initialize"] = function initialize() {
   this.waitFor(
     AuthenticationStore,
     ChannelStore,
-    FavoriteStore,
     GatedChannelStore,
     GuildMemberStore,
     GuildStore,
     PermissionStore,
     UserStore,
   );
-  items = [FavoriteStore];
-  this.syncWith(items, handleFavoritesUpdate);
+  this.syncWith(PseudoGuildRegistry.getPseudoGuildStores(), handlePseudoGuildsUpdate);
 };
 prototype["getAllGuilds"] = function getAllGuilds() {
-  return closure_24;
+  return closure_21;
 };
 prototype["getChannels"] = function getChannels(guildId) {
   if (null != guildId) {
@@ -315,11 +310,11 @@ prototype["getVocalChannelIds"] = function getVocalChannelIds(set) {
 };
 prototype["getDirectoryChannelIds"] = function getDirectoryChannelIds(guildId) {
   let mapped;
-  if (closure_28[guildId] != null) {
+  if (closure_25[guildId] != null) {
     mapped = arr.map((channel) => channel.channel.id);
   }
   if (mapped == null) {
-    mapped = closure_31;
+    mapped = closure_28;
   }
   return mapped;
 };
@@ -328,7 +323,7 @@ prototype["hasSelectableChannel"] = function hasSelectableChannel(guildId, arg1)
   return selectableChannelIds.includes(arg1);
 };
 prototype["hasElevatedPermissions"] = function hasElevatedPermissions(arg0) {
-  return closure_26[arg0] || false;
+  return closure_23[arg0] || false;
 };
 prototype["hasChannels"] = function hasChannels(arg0) {
   return this.getChannels(arg0).count > 0;
@@ -338,13 +333,13 @@ prototype["hasCategories"] = function hasCategories(guild_id) {
 };
 prototype["getTextChannelNameDisambiguations"] = function getTextChannelNameDisambiguations(guildId) {
   if (null != guildId) {
-    let tmp3 = closure_25[guildId];
+    let tmp3 = closure_22[guildId];
     if (tmp3 == null) {
-      tmp3 = closure_32;
+      tmp3 = closure_29;
     }
     let tmp = tmp3;
   } else {
-    tmp = closure_32;
+    tmp = closure_29;
   }
   return tmp;
 };
@@ -357,7 +352,7 @@ const guildChannelStore = new GuildChannelStore(DispatcherDefault, {
     if (guildId == null) {
       tmp = null;
     }
-    c23 = tmp;
+    c20 = tmp;
     let tmp2 = null != guildId;
     if (tmp2) {
       if (null == dependencyMap[guildId]) {
@@ -384,8 +379,8 @@ const guildChannelStore = new GuildChannelStore(DispatcherDefault, {
     if (AuthenticationStore.getId() !== guildId.user.id) {
       return false;
     } else {
-      closure_24[guildId] = undefined;
-      if (guildId === c23) {
+      closure_21[guildId] = undefined;
+      if (guildId === c20) {
         rebuildGuildChannels(guildId);
       }
     }
@@ -399,9 +394,9 @@ const guildChannelStore = new GuildChannelStore(DispatcherDefault, {
       let guild_id = iter.next().guild_id;
       let tmp = guild_id;
       if (null != guild_id) {
-        closure_24[tmp] = undefined;
+        closure_21[tmp] = undefined;
         flag = true;
-        if (c23 === tmp) {
+        if (c20 === tmp) {
           let tmp7 = rebuildGuildChannels(tmp);
         }
       }
@@ -429,9 +424,9 @@ const guildChannelStore = new GuildChannelStore(DispatcherDefault, {
         }
         let flag2 = null != guildId;
         if (flag2) {
-          closure_24[guildId] = undefined;
+          closure_21[guildId] = undefined;
           flag2 = true;
-          if (guildId === c23) {
+          if (guildId === c20) {
             rebuildGuildChannels(guildId);
             flag2 = true;
           }
@@ -450,9 +445,9 @@ const guildChannelStore = new GuildChannelStore(DispatcherDefault, {
     }
     flag = null != guildId1;
     if (flag) {
-      closure_24[guildId1] = undefined;
+      closure_21[guildId1] = undefined;
       flag = true;
-      if (guildId1 === c23) {
+      if (guildId1 === c20) {
         rebuildGuildChannels(guildId1);
         flag = true;
       }
@@ -483,7 +478,7 @@ const guildChannelStore = new GuildChannelStore(DispatcherDefault, {
         if (flag) {
           dependencyMap[guildId] = undefined;
           flag = true;
-          if (guildId === closure_1_23) {
+          if (guildId === closure_1_20) {
             rebuildGuildChannels(guildId);
             flag = true;
           }

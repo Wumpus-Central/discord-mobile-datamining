@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/builder/native/ConjureStandaloneScreen.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../../intl/ConjureUntranslated.messages.js";
 import ConjureActivity from "../../projects/ConjureActivity.tsx";
 import NavigatorHeader from "../../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import ConjureActionCreators from "../../projects/ConjureActionCreators.tsx";
@@ -46,7 +46,7 @@ function GlobalChatScene(projectId) {
     },
     items1,
   );
-  return closure_11(fallbackGuildId(19082), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19168), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -86,10 +86,10 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5244);
+let createStyles = fn(5307);
 let obj2 = { serverBack: { marginLeft: -nativeDefault.space.PX_16 } };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5244);
+createStyles = fn(5307);
 let closure_15 = createStyles.createStyles((height) => {
   const obj = { serverHeader: { height } };
   return obj;
@@ -128,7 +128,7 @@ export default function ConjureStandaloneScreen(guildId) {
     projectId = context.projectId;
   }
   let obj = guildId(focusRequest[15]);
-  const tmp8 = closure_15(onBack(focusRequest[18])().top + guildId(focusRequest[19]).NAV_BAR_HEIGHT);
+  const tmp8 = closure_15(onBack(focusRequest[18])().top + guildId(focusRequest[19]).CONJURE_EDITOR_HEADER_HEIGHT);
   let items1 = [stateFromStores];
   const items2 = [guildId];
   stateFromStores = guildId(focusRequest[12]).useStateFromStores(items1, () => GuildStore.getGuild(guildId), items2);
@@ -249,7 +249,7 @@ export default function ConjureStandaloneScreen(guildId) {
     if (closure_5) {
       const obj = { title: null };
       const intl = util.intl;
-      obj.title = intl.string(_modDef4381.uk6jhJ);
+      obj.title = intl.string(_modDef4443.uk6jhJ);
       tmp = closure_2_11(NavigatorHeader.NavigatorHeader, obj);
     }
     return tmp;

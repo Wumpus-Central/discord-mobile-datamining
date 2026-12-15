@@ -37,7 +37,7 @@ function createNativePlaceholderConfig(listFooter) {
     placeholderFeedLabelSecondarySize: "Date",
     placeholderFeedPadding: "AnalyticEvents",
     placeholderFeedShape: "AnalyticEvents",
-    placeholderFeedShapeSize: "flags",
+    placeholderFeedShapeSize: "code",
     placeholderType: NONE,
     width: true,
     height: true,
@@ -161,7 +161,7 @@ function createNativePlaceholderConfig(listFooter) {
   }
 }
 const processColor = fn(17).processColor;
-const obj = { sectionItem: { type: fn(7433).FastestListPropsPlaceholderType.NONE } };
+const obj = { sectionItem: { type: fn(7497).FastestListPropsPlaceholderType.NONE } };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx");
 

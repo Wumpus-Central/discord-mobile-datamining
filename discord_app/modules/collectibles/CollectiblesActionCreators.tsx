@@ -874,16 +874,16 @@ let closure_32 = async function _fetchCollectiblesShopHome() {
     return value;
   })();
 };
-const addDebugLog = fn(8366).addDebugLog;
-let closure_11 = fn(8369).CollectiblesCategoriesRecord;
-const CollectiblesMarketingRecord = fn(8373);
+const addDebugLog = fn(8433).addDebugLog;
+let closure_11 = fn(8436).CollectiblesCategoriesRecord;
+const CollectiblesMarketingRecord = fn(8440);
 ({ CollectiblesMarketingsRecord: closure_12, rehydratePersistedMarketings: map1 } = CollectiblesMarketingRecord);
-let closure_16 = fn(8380).CollectiblesShopHomeRecord;
+let closure_16 = fn(8447).CollectiblesShopHomeRecord;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
 ({ Endpoints: closure_18, Routes, UserSettingsSections: closure_19 } = Constants);
-const CollectiblesShopHomeStore = fn(8394);
-const CollectiblesShopStore = fn(8395);
+const CollectiblesShopHomeStore = fn(8461);
+const CollectiblesShopStore = fn(8462);
 let result = 10 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/collectibles/CollectiblesActionCreators.tsx");
@@ -892,7 +892,7 @@ export default { openCollectiblesShop, closeCollectiblesShop, fetchCollectiblesP
 export { openCollectiblesShop };
 export { openCollectiblesShopMobile };
 export function isCollectiblesShopOpen() {
-  const rootNavigationRef = isCollectiblesShopRoute(5416).getRootNavigationRef();
+  const rootNavigationRef = isCollectiblesShopRoute(5479).getRootNavigationRef();
   const tmp = null == rootNavigationRef || !rootNavigationRef.isReady();
   let tmp2 = !tmp;
   if (!tmp) {

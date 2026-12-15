@@ -1,13 +1,13 @@
 // discord_app/modules/copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js
 import AssetJsonUtils from "../../asset_json/native/AssetJsonUtils.tsx";
-import _mod4990 from "../../../../_runtime/metro/04990__.js";
+import _mod5052 from "../../../../_runtime/metro/05052__.js";
 import module_1153_mod from "../../../../_runtime/metro/01153__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let module_1153 = module_1153_mod;
 const loader = module_1153.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4990);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod5052);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

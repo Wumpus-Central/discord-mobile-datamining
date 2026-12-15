@@ -6,7 +6,7 @@ import BigFlagUtilsAll from "../../../../discord_common/js/shared/utils/BigFlagU
 import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUtils.tsx";
 import util from "../../../intl/index.native.tsx";
 import _modDef2175 from "../../../../_runtime/metro/02175__.js";
-import _modDef4989 from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
+import _modDef5051 from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
 import DateUtils from "../../../utils/DateUtils.tsx";
 import UserUtilsDefault from "../../../utils/UserUtils.tsx";
 import TimeUtils from "../../../../discord_common/js/packages/time-utils/TimeUtils.tsx";
@@ -241,7 +241,7 @@ function transformAvailableForumTagChange(newValue) {
   }
   return newValue;
 }
-const AuditLogChange = fn(20649).AuditLogChange;
+const AuditLogChange = fn(20755).AuditLogChange;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 const AuditLogChangeKeys = Constants.AuditLogChangeKeys;
@@ -260,17 +260,17 @@ const AuditLogTargetTypes = Constants.AuditLogTargetTypes;
   SystemChannelFlags: closure_28,
   AuditLogActionTypes: closure_29,
 } = Constants);
-const ChannelFlags = fn(5100).ChannelFlags;
-const AutomodTriggerType = fn(12558).AutomodTriggerType;
-const GuildOnboardingMode = fn(7470).GuildOnboardingMode;
-const GuildScheduledEventsConstants = fn(5099);
+const ChannelFlags = fn(5161).ChannelFlags;
+const AutomodTriggerType = fn(12630).AutomodTriggerType;
+const GuildOnboardingMode = fn(7534).GuildOnboardingMode;
+const GuildScheduledEventsConstants = fn(5160);
 ({
   GuildScheduledEventEntityTypes: items,
   GuildScheduledEventStatus: closure_34,
   GuildScheduledEventPrivacyLevel: closure_35,
 } = GuildScheduledEventsConstants);
 let closure_36 = new LoggerDefault("AuditLogUtils");
-items = [fn(5455).TimeUnits.DAYS, fn(5455).TimeUnits.HOURS, fn(5455).TimeUnits.MINUTES, fn(5455).TimeUnits.SECONDS];
+items = [fn(5519).TimeUnits.DAYS, fn(5519).TimeUnits.HOURS, fn(5519).TimeUnits.MINUTES, fn(5519).TimeUnits.SECONDS];
 let closure_38 = {
   [AuditLogTargetTypes.CHANNEL]: { [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.PERMISSION_OVERWRITES]: true },
   [AuditLogTargetTypes.CHANNEL_OVERWRITE]: {
@@ -654,19 +654,19 @@ class ACTION_FILTER_ITEMS {
   }
 }
 let obj = {
-  [fn(5455).TimeUnits.SECONDS]: (seconds) => {
+  [fn(5519).TimeUnits.SECONDS]: (seconds) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.geSp4K, { seconds });
   },
-  [fn(5455).TimeUnits.MINUTES]: (minutes) => {
+  [fn(5519).TimeUnits.MINUTES]: (minutes) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.iXLF9W, { minutes });
   },
-  [fn(5455).TimeUnits.HOURS]: (hours) => {
+  [fn(5519).TimeUnits.HOURS]: (hours) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.xCjYxK, { hours });
   },
-  [fn(5455).TimeUnits.DAYS]: (days) => {
+  [fn(5519).TimeUnits.DAYS]: (days) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t["k2UNz+"], { days });
   },
@@ -927,7 +927,7 @@ export function getChangeStrings(targetType) {
           __3TkD = __3TkD(1113).t.MWp6H7;
           obj20[AuditLogChangeKeys.TEMPORARY] = (newValue) => (newValue.newValue ? __3TkD : _5kDYS3);
           const obj23 = {};
-          obj23[__3TkD(8002).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
+          obj23[__3TkD(8068).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
           __3TkD = obj23;
           obj20[AuditLogChangeKeys.FLAGS] = (arg0) => __3TkD[arg0.newValue];
           obj20[AuditLogChangeKeys.ROLE_IDS] = () => __3TkD(1113).t.gb1Owj;
@@ -2679,7 +2679,7 @@ export function transformLogs(arr, arg1) {
                             let tmp10 = null;
                             if (tmp9) {
                               tmp10 = ((channel) =>
-                                result3(5858).computeChannelName(channel, user, closure_1_12, true))(tmp7);
+                                result3(5922).computeChannelName(channel, user, closure_1_12, true))(tmp7);
                             }
                             let tmp11 = tmp10;
                             if (null == tmp10) {
@@ -2765,7 +2765,7 @@ export function transformLogs(arr, arg1) {
           const tmp205 = ((targetId16) => closure_1_10.getChannel(targetId16))(targetId16);
           let tmp208 = null;
           if (tmp207) {
-            tmp208 = ((channel) => result3(5858).computeChannelName(channel, user, closure_1_12, true))(tmp205);
+            tmp208 = ((channel) => result3(5922).computeChannelName(channel, user, closure_1_12, true))(tmp205);
           }
           let tmp209 = tmp208;
           if (null == tmp208) {
@@ -2813,8 +2813,8 @@ export function transformLogs(arr, arg1) {
             user = authStore.getUser(id);
           }
           if (tmp225) {
-            id = items(5299).getUserTag(user);
-            let obj4 = items(5299);
+            id = items(5362).getUserTag(user);
+            let obj4 = items(5362);
           }
           obj.subtarget = id;
           tmp225 = null != user && true;
@@ -2888,7 +2888,7 @@ export function transformLogs(arr, arg1) {
               (event_exception_id) => event_exception_id.event_exception_id === result3.options.event_exception_id,
             );
           }
-          let obj5 = closure_0(5065);
+          let obj5 = closure_0(5127);
           const tmp245 = items(2175);
           let str5;
           if (found20 != null) {
@@ -3412,7 +3412,7 @@ export function transformLogs(arr, arg1) {
                                                   const mapped6 = newValue22.map(ChannelStore.getChannel);
                                                   const found2 = mapped6.filter((item) => null != item);
                                                   const mapped7 = found2.map((item) =>
-                                                    newValue(5858).computeChannelName(item, user, closure_1_12, true),
+                                                    newValue(5922).computeChannelName(item, user, closure_1_12, true),
                                                   );
                                                   if (null == mapped7) {
                                                     newValue5 = mapped7;
@@ -3429,7 +3429,7 @@ export function transformLogs(arr, arg1) {
                                                   const mapped8 = oldValue22.map(ChannelStore.getChannel);
                                                   const found3 = mapped8.filter((item) => null != item);
                                                   const mapped9 = found3.map((item) =>
-                                                    newValue(5858).computeChannelName(item, user, closure_1_12, true),
+                                                    newValue(5922).computeChannelName(item, user, closure_1_12, true),
                                                   );
                                                   if (null == mapped9) {
                                                     oldValue5 = mapped9;

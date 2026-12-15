@@ -4,8 +4,8 @@ import _mod1100 from "../../../_runtime/metro/01100__.js";
 import util from "../../intl/index.native.tsx";
 import _modDef2881 from "../parent_tools/FamilyCenter.messages.js";
 import _modDef2913 from "../premium/powerups/GuildPowerups.messages.js";
-import _modDef3439 from "../game_server/GameServer.messages.js";
-import _modDef4381 from "../conjure/intl/ConjureUntranslated.messages.js";
+import _modDef3501 from "../game_server/GameServer.messages.js";
+import _modDef4443 from "../conjure/intl/ConjureUntranslated.messages.js";
 import matchPathCompat from "../routing/matchPathCompat.tsx";
 import RouteUtils from "../routing/RouteUtils.tsx";
 import Constants from "../../Constants.tsx";
@@ -139,7 +139,7 @@ let obj3 = {
   },
   my_projects() {
     const intl = util.intl;
-    return intl.string(_modDef4381.uk6jhJ);
+    return intl.string(_modDef4443.uk6jhJ);
   },
   notifications() {
     const intl = util.intl;
@@ -148,11 +148,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4443.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4443.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = util.intl;
@@ -192,7 +192,7 @@ obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef3439.vCzwM7);
+  return intl.string(_modDef3501.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = util.intl;

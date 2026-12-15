@@ -28,17 +28,17 @@ function GameProfileWebsiteLink(action) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const IGDB_ATTRIBUTION_LINK = fn(8994).IGDB_ATTRIBUTION_LINK;
+const IGDB_ATTRIBUTION_LINK = fn(9064).IGDB_ATTRIBUTION_LINK;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(8816).PlatformType.DESKTOP] = fn(9590).ScreenIcon;
-obj.mobile = fn(7341).MobilePhoneIcon;
-obj[fn(8816).PlatformType.XBOX] = fn(9435).XboxNeutralIcon;
-obj[fn(8816).PlatformType.PLAYSTATION] = fn(9592).PlaystationNeutralIcon;
-obj[fn(8816).PlatformType.NINTENDO] = fn(9594).NintendoSwitchNeutralIcon;
-obj[fn(8816).PlatformType.ROBLOX] = fn(9425).RobloxNeutralIcon;
-const createStyles = fn(5244);
+obj[fn(8885).PlatformType.DESKTOP] = fn(9661).ScreenIcon;
+obj.mobile = fn(7405).MobilePhoneIcon;
+obj[fn(8885).PlatformType.XBOX] = fn(9506).XboxNeutralIcon;
+obj[fn(8885).PlatformType.PLAYSTATION] = fn(9663).PlaystationNeutralIcon;
+obj[fn(8885).PlatformType.NINTENDO] = fn(9665).NintendoSwitchNeutralIcon;
+obj[fn(8885).PlatformType.ROBLOX] = fn(9496).RobloxNeutralIcon;
+const createStyles = fn(5307);
 let obj3 = {
   container: { gap: nativeDefault.space.PX_8 },
   headerText: null,
@@ -95,8 +95,8 @@ export default function GameProfileDetails(game) {
   const hideLinks = game.hideLinks;
   const tmp = closure_11();
   dependencyMap = tmp;
-  const gameProfileLinks = game(9596).useGameProfileLinks(game);
-  const tmp5 = trackAction(9597)(game);
+  const gameProfileLinks = game(9667).useGameProfileLinks(game);
+  const tmp5 = trackAction(9668)(game);
   const length = tmp5;
   items = [, , , , , ,];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);
@@ -162,7 +162,7 @@ export default function GameProfileDetails(game) {
             }
             if (length.length <= 0) {
               const mapped3 = gameProfileLinks.map((item) =>
-                trackAction(9598)(item, trackAction(575).colors.ICON_SUBTLE),
+                trackAction(9669)(item, trackAction(575).colors.ICON_SUBTLE),
               );
               const found = mapped3.filter((item) => null != item);
               let tmp75 = !hideLinks;
@@ -212,7 +212,7 @@ export default function GameProfileDetails(game) {
                   obj = {
                     size: "md",
                     color: trackAction(575).colors.ICON_SUBTLE,
-                    accessibilityLabel: game(9597).getGameProfilePlatformText(item),
+                    accessibilityLabel: game(9668).getGameProfilePlatformText(item),
                   };
                   return closure_1_8(closure_1_10[item], obj, item);
                 }),
@@ -266,7 +266,7 @@ export default function GameProfileDetails(game) {
     };
     let intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t["7OjmmH"]);
-    let items1 = [closure_8(tmp2(5762).Heading, obj3)];
+    let items1 = [closure_8(tmp2(5826).Heading, obj3)];
     let obj4 = {
       style: tmp.detailsContainer,
       children: memo.map((children, index) => {

@@ -14,9 +14,9 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/Subscript
 
 export default function SubscriptionPurchasesRow(teenId) {
   teenId = teenId.teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16889).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16965).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  importDefault = teenId(16972).useSelectedTeenUser();
+  importDefault = teenId(17048).useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {
     let obj2 = { label: null, subLabel: null, value: null, onValueChange: null };
@@ -25,7 +25,7 @@ export default function SubscriptionPurchasesRow(teenId) {
     const obj3 = { variant: "body-xs/medium", color: "text-muted", children: null };
     let intl2 = tmp(1113).intl;
     obj3.children = intl2.string(_modDef2881["v4z/im"]);
-    obj2.subLabel = jsx(tmp(5762).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
+    obj2.subLabel = jsx(tmp(5826).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
     obj2.value = controlledSetting;
     obj2.onValueChange = function handleChange(arg0) {
       if (arg0) {
@@ -54,8 +54,8 @@ export default function SubscriptionPurchasesRow(teenId) {
         obj.cancelText = intl4.string(_modDef2881["DEz1/V"]);
         obj.onConfirm = function onConfirm() {
           const ParentalControlledSubscriptionPurchasesAllowed =
-            teenId(16889).ParentalControlledSubscriptionPurchasesAllowed;
-          teenId(16893).showToastIfSaveFails(
+            teenId(16965).ParentalControlledSubscriptionPurchasesAllowed;
+          teenId(16969).showToastIfSaveFails(
             ParentalControlledSubscriptionPurchasesAllowed.updateControlledSetting(closure_1_0, true),
           );
         };
@@ -69,7 +69,7 @@ export default function SubscriptionPurchasesRow(teenId) {
         const tmpResult2 = FamilyCenterSaveErrorUtils;
       }
     };
-    tmp4 = jsx(tmp(7712).TableSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null });
+    tmp4 = jsx(tmp(7776).TableSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null });
   }
   return tmp4;
 }

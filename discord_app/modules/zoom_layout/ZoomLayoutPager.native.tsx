@@ -1,6 +1,6 @@
 // discord_app/modules/zoom_layout/ZoomLayoutPager.native.tsx
 import _modDef1659 from "../../../_runtime/metro/01659__.js";
-import LegacyBaseButton from "../../../_runtime/07024_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../_runtime/07088_LegacyBaseButton.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
 let obj = {};
-let merged = Object.assign(fn(5779).springStandard);
+let merged = Object.assign(fn(5843).springStandard);
 obj.stiffness = 100;
 obj.overshootClamping = true;
 let closure_8 = {
@@ -20,7 +20,7 @@ let closure_9 = {
   code: "(function ZoomLayoutPagerNativeTsx2(finished){let[onScroll,page,width,isPaging,onMomentumEnd]=this.__closure;var _onScroll,_onMomentumEnd;if(!finished)return;(_onScroll=onScroll)===null||_onScroll===void 0||_onScroll(page*width);isPaging.set(false);(_onMomentumEnd=onMomentumEnd)===null||_onMomentumEnd===void 0||_onMomentumEnd();})",
 };
 let closure_10 = {
-  code: "(function ZoomLayoutPagerNativeTsx3(index,animated=true,velocity=0){let[stopPaging,pageCount,currentPageShared,scheduleOnRN,updateCurrentPage,isPaging,onMomentumBegin,pagePosition,withSpring,SPRING_CONFIG,width,_worklet_7743549908746_init_data,onScroll,onMomentumEnd]=this.__closure;stopPaging();const page=Math.max(0,Math.min(pageCount-1,index));currentPageShared.set(page);scheduleOnRN(updateCurrentPage,page);if(animated){var _onMomentumBegin;isPaging.set(true);(_onMomentumBegin=onMomentumBegin)===null||_onMomentumBegin===void 0||_onMomentumBegin();pagePosition.set(withSpring(page,{...SPRING_CONFIG,velocity:-velocity/width},'respect-motion-settings',function ZoomLayoutPagerNativeTsx2Factory([_worklet_7743549908746_init_data,onScroll,page,width,isPaging,onMomentumEnd]){const ZoomLayoutPagerNativeTsx2=function(finished){if(!finished)return;onScroll===null||onScroll===void 0||onScroll(page*width);isPaging.set(false);onMomentumEnd===null||onMomentumEnd===void 0||onMomentumEnd();};ZoomLayoutPagerNativeTsx2.__closure=[onScroll,page,width,isPaging,onMomentumEnd];ZoomLayoutPagerNativeTsx2.__workletHash=7743549908746;ZoomLayoutPagerNativeTsx2.__initData=_worklet_7743549908746_init_data;return ZoomLayoutPagerNativeTsx2;}([_worklet_7743549908746_init_data,onScroll,page,width,isPaging,onMomentumEnd])));}else{var _onScroll;pagePosition.set(page);(_onScroll=onScroll)===null||_onScroll===void 0||_onScroll(page*width);}})",
+  code: "(function ZoomLayoutPagerNativeTsx3(index,animated=true,velocity=0){let[stopPaging,firstPage,lastPage,currentPageShared,scheduleOnRN,updateCurrentPage,isPaging,onMomentumBegin,pagePosition,withSpring,SPRING_CONFIG,width,_worklet_7743549908746_init_data,onScroll,onMomentumEnd]=this.__closure;stopPaging();const page=Math.max(firstPage,Math.min(lastPage,index));currentPageShared.set(page);scheduleOnRN(updateCurrentPage,page);if(animated){var _onMomentumBegin;isPaging.set(true);(_onMomentumBegin=onMomentumBegin)===null||_onMomentumBegin===void 0||_onMomentumBegin();pagePosition.set(withSpring(page,{...SPRING_CONFIG,velocity:-velocity/width},'respect-motion-settings',function ZoomLayoutPagerNativeTsx2Factory([_worklet_7743549908746_init_data,onScroll,page,width,isPaging,onMomentumEnd]){const ZoomLayoutPagerNativeTsx2=function(finished){if(!finished)return;onScroll===null||onScroll===void 0||onScroll(page*width);isPaging.set(false);onMomentumEnd===null||onMomentumEnd===void 0||onMomentumEnd();};ZoomLayoutPagerNativeTsx2.__closure=[onScroll,page,width,isPaging,onMomentumEnd];ZoomLayoutPagerNativeTsx2.__workletHash=7743549908746;ZoomLayoutPagerNativeTsx2.__initData=_worklet_7743549908746_init_data;return ZoomLayoutPagerNativeTsx2;}([_worklet_7743549908746_init_data,onScroll,page,width,isPaging,onMomentumEnd])));}else{var _onScroll;pagePosition.set(page);(_onScroll=onScroll)===null||_onScroll===void 0||_onScroll(page*width);}})",
 };
 let closure_11 = {
   code: "(function ZoomLayoutPagerNativeTsx4(_,manager){let[gestureEnabled]=this.__closure;if(!gestureEnabled.get())manager.fail();})",
@@ -29,7 +29,7 @@ let closure_12 = {
   code: "(function ZoomLayoutPagerNativeTsx5(){let[stopPaging,dragStartPosition,pagePosition,dragging,isPaging,onBeginDrag]=this.__closure;var _onBeginDrag;stopPaging();dragStartPosition.set(pagePosition.get());dragging.set(true);isPaging.set(true);(_onBeginDrag=onBeginDrag)===null||_onBeginDrag===void 0||_onBeginDrag();})",
 };
 let closure_13 = {
-  code: "(function ZoomLayoutPagerNativeTsx6(event){let[dragStartPosition,width,pageCount,pagePosition]=this.__closure;let position=dragStartPosition.get()-event.translationX/width;const lastPage=Math.max(0,pageCount-1);if(position<0)position*=0.3;else if(position>lastPage)position=lastPage+(position-lastPage)*0.3;pagePosition.set(position);})",
+  code: "(function ZoomLayoutPagerNativeTsx6(event){let[dragStartPosition,width,firstPage,lastPage,pagePosition]=this.__closure;let position=dragStartPosition.get()-event.translationX/width;if(position<firstPage)position=firstPage+(position-firstPage)*0.3;else if(position>lastPage)position=lastPage+(position-lastPage)*0.3;pagePosition.set(position);})",
 };
 let closure_14 = {
   code: "(function ZoomLayoutPagerNativeTsx7(event,success){let[pagePosition,dragStartPosition,pageChangeVelocityThreshold,pageChangePositionThreshold,goToPage]=this.__closure;const distance=pagePosition.get()-dragStartPosition.get();const startPage=Math.round(dragStartPosition.get());let page=Math.round(pagePosition.get());if(success&&Math.abs(event.velocityX)>pageChangeVelocityThreshold){const forward=event.velocityX<0;const reversed=forward?distance<0:distance>0;page=reversed?startPage:startPage+(forward?1:-1);}else if(success&&Math.abs(distance)>pageChangePositionThreshold){page=startPage+(distance>0?1:-1);}goToPage(page,true,success?event.velocityX:0);})",
@@ -47,7 +47,7 @@ let closure_18 = {
   code: "(function ZoomLayoutPagerNativeTsx11(){let[selectedPage,isPaging]=this.__closure;return{page:selectedPage.get(),paging:isPaging.get()};})",
 };
 let closure_19 = {
-  code: "(function ZoomLayoutPagerNativeTsx12({page:page,paging:paging}){let[currentPageShared,pageCount,goToPage]=this.__closure;if(!paging&&(page!==currentPageShared.get()||page>=pageCount))goToPage(page,false);})",
+  code: "(function ZoomLayoutPagerNativeTsx12({page:page,paging:paging}){let[currentPageShared,firstPage,pageCount,goToPage]=this.__closure;if(!paging&&(page!==currentPageShared.get()||page>=firstPage+pageCount))goToPage(page,false);})",
 };
 let closure_20 = {
   code: '(function ZoomLayoutPagerNativeTsx13(){let[pagePosition]=this.__closure;return{transform:[{translateX:-pagePosition.get()*100+"%"}]};})',
@@ -55,50 +55,58 @@ let closure_20 = {
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/zoom_layout/ZoomLayoutPager.native.tsx");
 
-export default noop.memo(function ZoomLayoutPager(pageCount) {
-  pageCount = pageCount.pageCount;
-  _require = pageCount;
-  let num = pageCount.pageChangePositionThreshold;
+export default noop.memo(function ZoomLayoutPager(firstPage) {
+  let num = firstPage.firstPage;
   if (num === undefined) {
-    num = 0.3;
+    num = 0;
   }
-  c1 = num;
-  let num2 = pageCount.pageChangeVelocityThreshold;
+  _require = num;
+  const pageCount = firstPage.pageCount;
+  c1 = pageCount;
+  let num2 = firstPage.pageChangePositionThreshold;
   if (num2 === undefined) {
-    num2 = 500;
+    num2 = 0.3;
   }
   dependencyMap = num2;
-  let width = pageCount.width;
-  _slicedToArray = width;
-  const height = pageCount.height;
-  noop = height;
-  const selectedPage = pageCount.selectedPage;
-  c5 = selectedPage;
-  const isPaging = pageCount.isPaging;
-  jsx = isPaging;
-  let num3 = pageCount.renderAheadCount;
+  let num3 = firstPage.pageChangeVelocityThreshold;
   if (num3 === undefined) {
-    num3 = 1;
+    num3 = 500;
   }
-  c7 = num3;
-  ({ onRenderPage: c8, onPageChanged } = pageCount);
-  c9 = onPageChanged;
-  ({ onScroll, onBeginDrag } = pageCount);
-  c10 = onBeginDrag;
-  ({ onEndDrag, onMomentumBegin, onMomentumEnd, onCreateGesture } = pageCount);
-  c11 = onCreateGesture;
-  const gestureRef = pageCount.gestureRef;
-  c12 = gestureRef;
-  const gestureEnabled = pageCount.gestureEnabled;
-  c13 = gestureEnabled;
-  first = undefined;
-  closure_15 = undefined;
+  c3 = num3;
+  let width = firstPage.width;
+  noop = width;
+  const height = firstPage.height;
+  c5 = height;
+  const selectedPage = firstPage.selectedPage;
+  jsx = selectedPage;
+  const isPaging = firstPage.isPaging;
+  c7 = isPaging;
+  let num4 = firstPage.renderAheadCount;
+  if (num4 === undefined) {
+    num4 = 1;
+  }
+  c8 = num4;
+  ({ onRenderPage: c9, onPageChanged } = firstPage);
+  c10 = onPageChanged;
+  ({ onScroll, onBeginDrag } = firstPage);
+  c11 = onBeginDrag;
+  ({ onEndDrag, onMomentumBegin, onMomentumEnd, onCreateGesture } = firstPage);
+  c12 = onCreateGesture;
+  const gestureRef = firstPage.gestureRef;
+  c13 = gestureRef;
+  const gestureEnabled = firstPage.gestureEnabled;
+  c14 = gestureEnabled;
   let callback1;
   let callback2;
   let memo;
-  closure_23 = undefined;
-  closure_24 = undefined;
-  [first, closure_15] = noop.useState(() => _undefined4.get());
+  closure_25 = undefined;
+  closure_26 = undefined;
+  let tmp = c3(
+    noop.useState(() => _undefined5.get()),
+    2,
+  );
+  const first = tmp[0];
+  closure_16 = tmp[1];
   const sharedValue = require("../../../_runtime/metro/01659__.js").useSharedValue(first);
   const obj2 = require("../../../_runtime/metro/01659__.js");
   const sharedValue1 = require("../../../_runtime/metro/01659__.js").useSharedValue(first);
@@ -106,11 +114,12 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
   const sharedValue2 = require("../../../_runtime/metro/01659__.js").useSharedValue(first);
   const obj4 = require("../../../_runtime/metro/01659__.js");
   const sharedValue3 = require("../../../_runtime/metro/01659__.js").useSharedValue(false);
+  let bound = Math.max(num, num + pageCount - 1);
   items = [onPageChanged];
   const callback = noop.useCallback((arg0) => {
-    closure_15(arg0);
-    if (_undefined8 != null) {
-      _undefined8(arg0);
+    closure_16(arg0);
+    if (_undefined9 != null) {
+      _undefined9(arg0);
     }
   }, items);
   let items1 = [
@@ -125,10 +134,10 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
-  _slicedToArray = undefined;
+  c3 = undefined;
   noop = undefined;
   c5 = undefined;
-  [tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16] = items1;
+  [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17] = items1;
   class ZoomLayoutPagerNativeTsx1 {
     constructor() {
       tmp = closure_0(closure_1);
@@ -148,16 +157,17 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
       return;
     }
   }
-  let items2 = [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16];
+  let items2 = [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17];
   ZoomLayoutPagerNativeTsx1.__closure = items2;
   ZoomLayoutPagerNativeTsx1.__workletHash = 6784301185556;
-  ZoomLayoutPagerNativeTsx1.__initData = tmp10;
+  ZoomLayoutPagerNativeTsx1.__initData = tmp11;
   let items3 = [sharedValue1, sharedValue3, onEndDrag, onMomentumEnd, isPaging];
   callback1 = noop.useCallback(ZoomLayoutPagerNativeTsx1, items3);
   let items4 = [
     c10,
     callback1,
-    pageCount,
+    num,
+    bound,
     sharedValue,
     require("../../../_runtime/metro/01712__.js").scheduleOnRN,
     callback,
@@ -174,7 +184,7 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
-  _slicedToArray = undefined;
+  c3 = undefined;
   noop = undefined;
   c5 = undefined;
   jsx = undefined;
@@ -185,7 +195,9 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
   c11 = undefined;
   c12 = undefined;
   c13 = undefined;
-  [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32] = items4;
+  c14 = undefined;
+  [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34] =
+    items4;
   class ZoomLayoutPagerNativeTsx3 {
     constructor(arg0) {
       flag = arg1;
@@ -197,35 +209,35 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
         num = 0;
       }
       tmp = closure_0();
-      bound = Math.max(0, Math.min(closure_1 - 1, pageCount));
-      result = closure_2.set(bound);
-      tmp4 = closure_3(closure_4, bound);
+      bound = Math.max(closure_1, Math.min(closure_2, firstPage));
+      result = closure_3.set(bound);
+      tmp4 = closure_4(closure_5, bound);
       if (flag) {
         flag2 = true;
-        tmp9 = closure_5;
-        result1 = closure_5.set(true);
+        tmp9 = closure_6;
+        result1 = closure_6.set(true);
         tmp11 = null;
-        if (closure_6 != null) {
-          tmp12 = closure_6();
+        if (closure_7 != null) {
+          tmp12 = closure_7();
         }
         obj = {};
-        tmp15 = closure_9;
+        tmp15 = closure_10;
         tmp16 = obj;
-        tmp13 = closure_7;
-        tmp14 = closure_8;
-        merged = Object.assign(closure_9);
-        tmp18 = closure_10;
-        obj.velocity = -num / closure_10;
-        tmp19 = closure_11;
+        tmp13 = closure_8;
+        tmp14 = closure_9;
+        merged = Object.assign(closure_10);
+        tmp18 = closure_11;
+        obj.velocity = -num / closure_11;
+        tmp19 = closure_12;
         items = [, , , , ,];
-        items[0] = closure_11;
-        tmp20 = closure_12;
-        items[1] = closure_12;
+        items[0] = closure_12;
+        tmp20 = closure_13;
+        items[1] = closure_13;
         items[2] = bound;
-        items[3] = closure_10;
+        items[3] = closure_11;
         items[4] = tmp9;
-        tmp21 = closure_13;
-        items[5] = closure_13;
+        tmp21 = closure_14;
+        items[5] = closure_14;
         closure_0 = undefined;
         closure_1 = undefined;
         closure_2 = undefined;
@@ -235,7 +247,7 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
         [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28] = items;
         class ZoomLayoutPagerNativeTsx2 {
           constructor(arg0) {
-            if (pageCount) {
+            if (firstPage) {
               tmp2 = null;
               if (closure_0 != null) {
                 tmp3 = closure_1;
@@ -266,26 +278,43 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
         tmp29 = bound;
         tmp30 = obj;
         tmp31 = ZoomLayoutPagerNativeTsx2;
-        result2 = closure_7.set(tmp14(bound, obj, "respect-motion-settings", ZoomLayoutPagerNativeTsx2));
+        result2 = closure_8.set(tmp14(bound, obj, "respect-motion-settings", ZoomLayoutPagerNativeTsx2));
       } else {
-        tmp5 = closure_7;
-        result3 = closure_7.set(bound);
+        tmp5 = closure_8;
+        result3 = closure_8.set(bound);
         tmp8 = null;
-        if (closure_12 != null) {
-          tmp33 = closure_10;
-          tmp7Result = tmp7(bound * closure_10);
+        if (closure_13 != null) {
+          tmp33 = closure_11;
+          tmp7Result = tmp7(bound * closure_11);
         }
       }
       return;
     }
   }
-  let items5 = [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32];
+  let items5 = [
+    tmp20,
+    tmp21,
+    tmp22,
+    tmp23,
+    tmp24,
+    tmp25,
+    tmp26,
+    tmp27,
+    tmp28,
+    tmp29,
+    tmp30,
+    tmp31,
+    tmp32,
+    tmp33,
+    tmp34,
+  ];
   ZoomLayoutPagerNativeTsx3.__closure = items5;
-  ZoomLayoutPagerNativeTsx3.__workletHash = 7244134514037;
-  ZoomLayoutPagerNativeTsx3.__initData = tmp18;
+  ZoomLayoutPagerNativeTsx3.__workletHash = 14913875245269;
+  ZoomLayoutPagerNativeTsx3.__initData = tmp19;
   let items6 = [
     callback1,
-    pageCount,
+    num,
+    bound,
     sharedValue,
     callback,
     isPaging,
@@ -305,19 +334,20 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
     sharedValue3,
     isPaging,
     onBeginDrag,
-    pageCount,
-    width,
     num,
+    bound,
+    width,
     num2,
+    num3,
     callback2,
   ];
   memo = obj.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
-    const withRefResult = Gesture.Pan().withRef(c12);
-    const maxPointersResult = Gesture.Pan().withRef(c12).maxPointers(1);
-    const activeOffsetXResult = Gesture.Pan().withRef(c12).maxPointers(1).activeOffsetX([-10, 10]);
-    items = [closure_11, c13];
+    const withRefResult = Gesture.Pan().withRef(c13);
+    const maxPointersResult = Gesture.Pan().withRef(c13).maxPointers(1);
+    const activeOffsetXResult = Gesture.Pan().withRef(c13).maxPointers(1).activeOffsetX([-10, 10]);
+    items = [closure_11, c14];
     c0 = undefined;
     [tmp, tmp2] = items;
     class ZoomLayoutPagerNativeTsx4 {
@@ -333,8 +363,8 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
     ZoomLayoutPagerNativeTsx4.__closure = items1;
     ZoomLayoutPagerNativeTsx4.__workletHash = 8449633442098;
     ZoomLayoutPagerNativeTsx4.__initData = tmp;
-    const failOffsetYResult = Gesture.Pan().withRef(c12).maxPointers(1).activeOffsetX([-10, 10]).failOffsetY([-10, 10]);
-    const items2 = [closure_12, callback1, sharedValue2, sharedValue1, sharedValue3, c6, c10];
+    const failOffsetYResult = Gesture.Pan().withRef(c13).maxPointers(1).activeOffsetX([-10, 10]).failOffsetY([-10, 10]);
+    const items2 = [closure_12, callback1, sharedValue2, sharedValue1, sharedValue3, c7, c11];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -359,53 +389,55 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
     ZoomLayoutPagerNativeTsx5.__workletHash = 5067106881246;
     ZoomLayoutPagerNativeTsx5.__initData = tmp6;
     const onTouchesDownResult = Gesture.Pan()
-      .withRef(c12)
+      .withRef(c13)
       .maxPointers(1)
       .activeOffsetX([-10, 10])
       .failOffsetY([-10, 10])
       .onTouchesDown(ZoomLayoutPagerNativeTsx4);
-    const items4 = [closure_13, sharedValue2, c3, c0, sharedValue1];
-    c0 = undefined;
-    c1 = undefined;
-    c2 = undefined;
-    c3 = undefined;
-    [tmp13, tmp14, tmp15, tmp16, tmp17] = items4;
-    class ZoomLayoutPagerNativeTsx6 {
-      constructor(arg0) {
-        diff = closure_0.get() - arg0.translationX / closure_1;
-        bound = Math.max(0, closure_2 - 1);
-        if (diff < 0) {
-          num2 = 0.3;
-          result = diff * 0.3;
-        } else {
-          result = diff;
-          if (diff > bound) {
-            num = 0.3;
-            result = bound + 0.3 * (diff - bound);
-          }
-        }
-        result1 = closure_3.set(result);
-        return;
-      }
-    }
-    const items5 = [tmp14, tmp15, tmp16, tmp17];
-    ZoomLayoutPagerNativeTsx6.__closure = items5;
-    ZoomLayoutPagerNativeTsx6.__workletHash = 475393423423;
-    ZoomLayoutPagerNativeTsx6.__initData = tmp13;
-    const onStartResult = Gesture.Pan()
-      .withRef(c12)
-      .maxPointers(1)
-      .activeOffsetX([-10, 10])
-      .failOffsetY([-10, 10])
-      .onTouchesDown(ZoomLayoutPagerNativeTsx4)
-      .onStart(ZoomLayoutPagerNativeTsx5);
-    const items6 = [closure_14, sharedValue1, sharedValue2, c2, c1, callback2];
+    const items4 = [closure_13, sharedValue2, c4, c0, bound, sharedValue1];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     c3 = undefined;
     c4 = undefined;
-    [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24] = items6;
+    [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items4;
+    class ZoomLayoutPagerNativeTsx6 {
+      constructor(arg0) {
+        diff = closure_0.get() - arg0.translationX / closure_1;
+        tmp2 = closure_2;
+        if (diff < closure_2) {
+          num2 = 0.3;
+          sum = tmp2 + 0.3 * (diff - tmp2);
+        } else {
+          tmp3 = closure_3;
+          sum = diff;
+          if (diff > closure_3) {
+            num = 0.3;
+            sum = tmp3 + 0.3 * (diff - tmp3);
+          }
+        }
+        result = closure_4.set(sum);
+        return;
+      }
+    }
+    const items5 = [tmp14, tmp15, tmp16, tmp17, tmp18];
+    ZoomLayoutPagerNativeTsx6.__closure = items5;
+    ZoomLayoutPagerNativeTsx6.__workletHash = 7656086723157;
+    ZoomLayoutPagerNativeTsx6.__initData = tmp13;
+    const onStartResult = Gesture.Pan()
+      .withRef(c13)
+      .maxPointers(1)
+      .activeOffsetX([-10, 10])
+      .failOffsetY([-10, 10])
+      .onTouchesDown(ZoomLayoutPagerNativeTsx4)
+      .onStart(ZoomLayoutPagerNativeTsx5);
+    const items6 = [closure_14, sharedValue1, sharedValue2, c3, c2, callback2];
+    c0 = undefined;
+    c1 = undefined;
+    c2 = undefined;
+    c3 = undefined;
+    c4 = undefined;
+    [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items6;
     class ZoomLayoutPagerNativeTsx7 {
       constructor(arg0, arg1) {
         value = closure_0.get();
@@ -454,12 +486,12 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
         return;
       }
     }
-    const items7 = [tmp20, tmp21, tmp22, tmp23, tmp24];
+    const items7 = [tmp21, tmp22, tmp23, tmp24, tmp25];
     ZoomLayoutPagerNativeTsx7.__closure = items7;
     ZoomLayoutPagerNativeTsx7.__workletHash = 15334797036292;
-    ZoomLayoutPagerNativeTsx7.__initData = tmp19;
+    ZoomLayoutPagerNativeTsx7.__initData = tmp20;
     const onUpdateResult = Gesture.Pan()
-      .withRef(c12)
+      .withRef(c13)
       .maxPointers(1)
       .activeOffsetX([-10, 10])
       .failOffsetY([-10, 10])
@@ -470,7 +502,7 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
-    [tmp25, tmp26, tmp27, tmp28] = items8;
+    [tmp26, tmp27, tmp28, tmp29] = items8;
     class ZoomLayoutPagerNativeTsx8 {
       constructor() {
         if (closure_0.get()) {
@@ -483,12 +515,12 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
         return;
       }
     }
-    const items9 = [tmp26, tmp27, tmp28];
+    const items9 = [tmp27, tmp28, tmp29];
     ZoomLayoutPagerNativeTsx8.__closure = items9;
     ZoomLayoutPagerNativeTsx8.__workletHash = 7617006614372;
-    ZoomLayoutPagerNativeTsx8.__initData = tmp25;
+    ZoomLayoutPagerNativeTsx8.__initData = tmp26;
     return Gesture.Pan()
-      .withRef(c12)
+      .withRef(c13)
       .maxPointers(1)
       .activeOffsetX([-10, 10])
       .failOffsetY([-10, 10])
@@ -501,7 +533,7 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
   let items8 = [onCreateGesture, memo];
   const memo1 = obj.useMemo(() => {
     let tmpResult;
-    if (c11 != null) {
+    if (c12 != null) {
       tmpResult = tmp(memo);
     }
     if (tmpResult == null) {
@@ -510,94 +542,96 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
     return tmpResult;
   }, items8);
   const obj5 = require("../../../_runtime/metro/01659__.js");
-  let items9 = [sharedValue, sharedValue1];
+  let items9 = [closure_16, sharedValue1];
   _require = undefined;
-  [tmp36, tmp37] = items9;
+  [tmp38, tmp39] = items9;
   class ZoomLayoutPagerNativeTsx9 {
     constructor() {
       return closure_0.get();
     }
   }
-  const items10 = [tmp37];
+  const items10 = [tmp39];
   ZoomLayoutPagerNativeTsx9.__closure = items10;
   ZoomLayoutPagerNativeTsx9.__workletHash = 13462531897028;
-  ZoomLayoutPagerNativeTsx9.__initData = tmp36;
-  const items11 = [sharedValue1, isPaging, onScroll, width];
+  ZoomLayoutPagerNativeTsx9.__initData = tmp38;
+  const items11 = [sharedValue, isPaging, onScroll, width];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
-  [tmp38, tmp39, tmp40, tmp41] = items11;
+  [tmp40, tmp41, tmp42, tmp43] = items11;
   class ZoomLayoutPagerNativeTsx10 {
     constructor(arg0) {
       if (closure_0.get()) {
         tmp2 = null;
         if (closure_1 != null) {
-          tmp3 = pageCount;
+          tmp3 = firstPage;
           tmp4 = closure_2;
-          tmpResult = tmp(pageCount * closure_2);
+          tmpResult = tmp(firstPage * closure_2);
         }
       }
       return;
     }
   }
-  const items12 = [tmp39, tmp40, tmp41];
+  const items12 = [tmp41, tmp42, tmp43];
   ZoomLayoutPagerNativeTsx10.__closure = items12;
   ZoomLayoutPagerNativeTsx10.__workletHash = 6537398792622;
-  ZoomLayoutPagerNativeTsx10.__initData = tmp38;
+  ZoomLayoutPagerNativeTsx10.__initData = tmp40;
   const animatedReaction = require("../../../_runtime/metro/01659__.js").useAnimatedReaction(
     ZoomLayoutPagerNativeTsx9,
     ZoomLayoutPagerNativeTsx10,
   );
   const tmp3Result = require("../../../_runtime/metro/01659__.js");
-  const items13 = [sharedValue2, selectedPage, isPaging];
+  const items13 = [sharedValue1, selectedPage, isPaging];
   _require = undefined;
   c1 = undefined;
-  [tmp43, tmp44, tmp45] = items13;
+  [tmp45, tmp46, tmp47] = items13;
   class ZoomLayoutPagerNativeTsx11 {
     constructor() {
       obj = { page: closure_0.get(), paging: closure_1.get() };
       return obj;
     }
   }
-  const items14 = [tmp44, tmp45];
+  const items14 = [tmp46, tmp47];
   ZoomLayoutPagerNativeTsx11.__closure = items14;
   ZoomLayoutPagerNativeTsx11.__workletHash = 12937330645255;
-  ZoomLayoutPagerNativeTsx11.__initData = tmp43;
-  const items15 = [sharedValue3, sharedValue, pageCount, callback2];
+  ZoomLayoutPagerNativeTsx11.__initData = tmp45;
+  const items15 = [sharedValue2, sharedValue, num, pageCount, callback2];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
-  [tmp46, tmp47, tmp48, tmp49] = items15;
+  c3 = undefined;
+  [tmp48, tmp49, tmp50, tmp51, tmp52] = items15;
   class ZoomLayoutPagerNativeTsx12 {
     constructor(arg0) {
-      ({ page, paging } = pageCount);
+      ({ page, paging } = firstPage);
       tmp = !paging;
       if (!paging) {
         tmp2 = closure_0;
         tmp3 = page !== closure_0.get();
         if (!tmp3) {
           tmp4 = closure_1;
-          tmp3 = page >= closure_1;
+          tmp5 = closure_2;
+          tmp3 = page >= closure_1 + closure_2;
         }
         tmp = tmp3;
       }
       if (tmp) {
-        tmp5 = closure_2;
+        tmp6 = closure_3;
         flag = false;
-        tmp6 = closure_2(page, false);
+        tmp7 = closure_3(page, false);
       }
       return;
     }
   }
-  const items16 = [tmp47, tmp48, tmp49];
+  const items16 = [tmp49, tmp50, tmp51, tmp52];
   ZoomLayoutPagerNativeTsx12.__closure = items16;
-  ZoomLayoutPagerNativeTsx12.__workletHash = 2393209054503;
-  ZoomLayoutPagerNativeTsx12.__initData = tmp46;
+  ZoomLayoutPagerNativeTsx12.__workletHash = 13333240995776;
+  ZoomLayoutPagerNativeTsx12.__initData = tmp48;
   const animatedReaction1 = require("../../../_runtime/metro/01659__.js").useAnimatedReaction(
     ZoomLayoutPagerNativeTsx11,
     ZoomLayoutPagerNativeTsx12,
   );
-  const imperativeHandle = obj.useImperativeHandle(pageCount.ref, () => ({
+  const imperativeHandle = obj.useImperativeHandle(firstPage.ref, () => ({
     goToPage(arg0) {
       let flag = arg1;
       if (arg1 === undefined) {
@@ -609,17 +643,17 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
       return sharedValue.get();
     },
   }));
-  const items17 = [first, num3, pageCount];
+  const items17 = [first, num4, num, pageCount];
   const memo2 = obj.useMemo(() => {
     let bound1;
     items = [];
-    let bound = Math.max(0, first - c7);
-    if (bound <= Math.min(c0 - 1, first + c7)) {
+    bound = Math.max(c0, first - c8);
+    if (bound <= Math.min(c0 + c1 - 1, first + c8)) {
       do {
         let arr = items.push(bound);
         bound = bound + 1;
         let _Math = Math;
-        bound1 = Math.min(c0 - 1, first + c7);
+        bound1 = Math.min(c0 + c1 - 1, first + c8);
       } while (bound <= bound1);
     }
     return items;
@@ -630,14 +664,14 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
     const size = { overflow: "hidden", width, height };
     return size;
   }, items18);
-  closure_23 = obj.useMemo(() => {
+  closure_25 = obj.useMemo(() => {
     const size = { position: "absolute", top: 0, width, height };
     return size;
   }, items19);
   const tmp3Result3 = require("../../../_runtime/metro/01659__.js");
-  const items20 = [callback1, sharedValue1];
+  const items20 = [sharedValue3, sharedValue1];
   _require = undefined;
-  [tmp53, tmp54] = items20;
+  [tmp56, tmp57] = items20;
   class ZoomLayoutPagerNativeTsx13 {
     constructor() {
       obj = { transform: null };
@@ -648,11 +682,11 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
       return obj;
     }
   }
-  const items21 = [tmp54];
+  const items21 = [tmp57];
   ZoomLayoutPagerNativeTsx13.__closure = items21;
   ZoomLayoutPagerNativeTsx13.__workletHash = 935818257811;
-  ZoomLayoutPagerNativeTsx13.__initData = tmp53;
-  closure_24 = require("../../../_runtime/metro/01659__.js").useAnimatedStyle(ZoomLayoutPagerNativeTsx13);
+  ZoomLayoutPagerNativeTsx13.__initData = tmp56;
+  closure_26 = require("../../../_runtime/metro/01659__.js").useAnimatedStyle(ZoomLayoutPagerNativeTsx13);
   const obj6 = { gesture: memo1, children: null };
   const tmp3Result4 = require("../../../_runtime/metro/01659__.js");
   obj6.children = (
@@ -669,9 +703,9 @@ export default noop.memo(function ZoomLayoutPager(pageCount) {
           str = "auto";
         }
         obj.importantForAccessibility = str;
-        items = [closure_23, { left: item * c3 }, closure_24];
+        items = [closure_25, { left: item * c4 }, closure_26];
         obj.style = items;
-        obj.children = _undefined7(item);
+        obj.children = _undefined8(item);
         return jsx(
           _modDef1659.View,
           { accessibilityElementsHidden: item !== first, importantForAccessibility: null, style: null, children: null },

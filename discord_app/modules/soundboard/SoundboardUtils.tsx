@@ -13,6 +13,7 @@ import SoundboardActionCreators from "SoundboardActionCreators.tsx";
 import useMuteStates from "../video_calls/useMuteStates.tsx";
 import VoiceChannelEffectsActionCreators from "../voice_channel_effects/VoiceChannelEffectsActionCreators.tsx";
 import getCurrentVoiceChannelDefault from "../rpc/helpers/getCurrentVoiceChannel.tsx";
+import getSoundboardSectionKindDefault from "getSoundboardSectionKind.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import UserSettingsProtoStore from "../user_settings/UserSettingsProtoStore.tsx";
 import PermissionStore from "../../stores/PermissionStore.tsx";
@@ -43,58 +44,58 @@ function hasPermissionToPlaySound(guildId, guild_id) {
   }
   return canResult;
 }
-function canUseSoundboardSound(stateFromStores, available, guild_id) {
+function canUseSoundboardSound(currentUser, sound, channel) {
   let flag = arg3;
   if (arg3 === undefined) {
     flag = true;
   }
-  let isNitroPremiumSoundResult = NitroPremiumSoundUtils.isNitroPremiumSound(available);
+  let isNitroPremiumSoundResult = NitroPremiumSoundUtils.isNitroPremiumSound(sound);
   if (isNitroPremiumSoundResult) {
-    const result = PremiumUtilsDefault.canUseSoundboardEverywhere(stateFromStores);
+    const result = PremiumUtilsDefault.canUseSoundboardEverywhere(currentUser);
     let tmp5 = !result;
     if (result) {
-      tmp5 = !available.available;
+      tmp5 = !sound.available;
     }
     isNitroPremiumSoundResult = tmp5;
   }
   let tmp6 = !isNitroPremiumSoundResult;
   if (!isNitroPremiumSoundResult) {
-    let result1 = PremiumUtilsDefault.canUseSoundboardEverywhere(stateFromStores);
+    let result1 = PremiumUtilsDefault.canUseSoundboardEverywhere(currentUser);
     if (!result1) {
-      guild_id = undefined;
-      if (guild_id != null) {
-        guild_id = guild_id.guild_id;
+      let guild_id;
+      if (channel != null) {
+        guild_id = channel.guild_id;
       }
-      result1 = available.guildId === guild_id;
+      result1 = sound.guildId === guild_id;
     }
     if (!result1) {
-      result1 = available.guildId === refs;
+      result1 = sound.guildId === refs;
     }
     if (result1) {
       let guild_id1;
-      if (guild_id != null) {
-        guild_id1 = guild_id.guild_id;
+      if (channel != null) {
+        guild_id1 = channel.guild_id;
       }
       let canResult = null == guild_id1;
       if (!canResult) {
-        canResult = PermissionStore.can(constants.USE_EXTERNAL_SOUNDS, guild_id);
+        canResult = PermissionStore.can(constants.USE_EXTERNAL_SOUNDS, channel);
       }
       if (!canResult) {
-        canResult = available.guildId === refs;
+        canResult = sound.guildId === refs;
       }
       if (!canResult) {
         let guild_id2;
-        if (guild_id != null) {
-          guild_id2 = guild_id.guild_id;
+        if (channel != null) {
+          guild_id2 = channel.guild_id;
         }
-        canResult = available.guildId === guild_id2;
+        canResult = sound.guildId === guild_id2;
       }
       result1 = canResult;
     }
     if (result1) {
-      available = !flag;
+      let available = !flag;
       if (flag) {
-        available = available.available;
+        available = sound.available;
       }
       result1 = available;
     }
@@ -193,9 +194,9 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
               tmp26 = null;
               if (closure_130_16(closure_129_1)) {
                 (function playCustomJoinSound(sound, id) {
-                  closure_1_0(11863).playSoundLocally(id, sound);
-                  const obj = closure_1_0(11863);
-                  const result = closure_1_0(14484).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                  closure_1_0(11933).playSoundLocally(id, sound);
+                  const obj = closure_1_0(11933);
+                  const result = closure_1_0(14558).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                 })(closure_129_4, closure_129_1.id);
               }
             }
@@ -213,8 +214,8 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
     }
   }
 };
-let closure_5 = fn(5097).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
-const SoundboardConstants = fn(6745);
+let closure_5 = fn(5158).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
+const SoundboardConstants = fn(6809);
 ({ CUSTOM_CALL_SOUND_GLOBAL_GUILD_ID: closure_9, DEFAULT_SOUND_GUILD_ID: closure_10 } = SoundboardConstants);
 const Constants = fn(1071);
 ({ Permissions: closure_11, AnalyticEvents: closure_12 } = Constants);
@@ -361,9 +362,9 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
         tmp6 = require;
       }
       if (null != joinSound.joinSound) {
-        let ADDED = tmp6(6747).AnalyticsChangeType.UPDATED;
+        let ADDED = tmp6(6811).AnalyticsChangeType.UPDATED;
       } else {
-        ADDED = tmp6(6747).AnalyticsChangeType.ADDED;
+        ADDED = tmp6(6811).AnalyticsChangeType.ADDED;
       }
       joinSound.joinSound = { soundId: guildId.soundId, guildId: guildId.guildId === refs ? React6 : guildId.guildId };
       const obj2 = { location_stack, guild_id: null, change_type: null, sound_type: null, sound_source: null };
@@ -374,7 +375,7 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
       }
       obj2.guild_id = num;
       obj2.change_type = ADDED;
-      obj2.sound_type = tmp6(6747).AnalyticsSoundType.ENTRY;
+      obj2.sound_type = tmp6(6811).AnalyticsSoundType.ENTRY;
       obj2.sound_source = CUSTOM;
       AnalyticsUtilsDefault.track(constants2.USER_CUSTOM_CALL_SOUND_SETTING_UPDATED, obj2);
     },
@@ -387,12 +388,19 @@ export function trackCustomCallSoundExternallyDeleted(location_stack) {
   });
 }
 export function trackSoundFavorited(location) {
-  const sound = location.sound;
-  AppAnalyticsUtilsDefault.trackWithMetadata(constants2.EXPRESSION_FAVORITED, {
+  ({ sound, section } = location);
+  const obj2 = {
     location: location.location,
     expression_type: ExpressionPickerViewType.SOUNDBOARD,
     expression_id: sound.soundId,
     expression_name: sound.name,
     expression_guild_id: sound.guildId,
-  });
+    expression_picker_section: null,
+  };
+  let tmp3;
+  if (null != section) {
+    tmp3 = getSoundboardSectionKindDefault(section);
+  }
+  obj2.expression_picker_section = tmp3;
+  AppAnalyticsUtilsDefault.trackWithMetadata(constants2.EXPRESSION_FAVORITED, obj2);
 }

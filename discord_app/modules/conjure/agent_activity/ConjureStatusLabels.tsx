@@ -1,78 +1,124 @@
 // discord_app/modules/conjure/agent_activity/ConjureStatusLabels.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import ConjureUsageTypes from "../usage/ConjureUsageTypes.tsx";
 
 require = fn;
-function thinkingLabel(saving) {
-  ({ activity, compacting } = saving);
+function thinkingLabel(retry) {
+  ({ activity, compacting } = retry);
   if (compacting === undefined) {
     compacting = false;
   }
-  let flag = saving.saving;
+  retry = retry.retry;
+  if (retry === undefined) {
+    retry = null;
+  }
+  let flag = retry.saving;
   if (flag === undefined) {
     flag = false;
   }
-  let flag2 = saving.restoring;
+  let flag2 = retry.restoring;
   if (flag2 === undefined) {
     flag2 = false;
   }
-  let flag3 = saving.remixing;
+  let flag3 = retry.remixing;
   if (flag3 === undefined) {
     flag3 = false;
   }
-  let flag4 = saving.recalling;
+  let flag4 = retry.recalling;
   if (flag4 === undefined) {
     flag4 = false;
   }
-  let flag5 = saving.controlling;
+  let flag5 = retry.controlling;
   if (flag5 === undefined) {
     flag5 = false;
   }
-  let flag6 = saving.publishPending;
+  let flag6 = retry.publishPending;
   if (flag6 === undefined) {
     flag6 = false;
   }
-  let flag7 = saving.publishing;
+  let flag7 = retry.publishing;
   if (flag7 === undefined) {
     flag7 = false;
   }
-  let flag8 = saving.publishAdds;
+  let flag8 = retry.publishAdds;
   if (flag8 === undefined) {
     flag8 = false;
   }
-  let tmp = null != activity;
-  if (tmp) {
-    tmp = "end" !== activity.phase;
+  let tmp2 = null != activity;
+  if (tmp2) {
+    tmp2 = "end" !== activity.phase;
   }
   if (flag5) {
-    let xnCAaP = _modDef4381["1jqaAc"];
+    let xnCAaP = _modDef4443["1jqaAc"];
   } else if (flag6) {
   } else if (flag7) {
   } else if (flag2) {
-    xnCAaP = _modDef4381.M4KI5F;
+    xnCAaP = _modDef4443.M4KI5F;
   } else if (flag3) {
-    xnCAaP = _modDef4381.j8tmjK;
+    xnCAaP = _modDef4443.j8tmjK;
   } else if (flag4) {
     xnCAaP = items[0];
+  } else if (flag) {
+    xnCAaP = _modDef4443.mKK6wB;
+  } else if (null != retry) {
+    xnCAaP = _modDef4443.rOmyii;
   } else {
-    const tmp4 = _modDef4381;
-    if (flag) {
-      xnCAaP = tmp4.mKK6wB;
-    } else if (compacting) {
-      xnCAaP = tmp4.xnCAaP;
+    const tmp5 = _modDef4443;
+    if (compacting) {
+      xnCAaP = tmp5.xnCAaP;
     } else {
-      xnCAaP = tmp ? tmp4.izrt52 : tmp4.L9EDub;
+      xnCAaP = tmp2 ? tmp5.izrt52 : tmp5.L9EDub;
     }
   }
   return xnCAaP;
 }
+function thinkingLabelText(rOmyii, retry, arg2) {
+  let nowResult = arg2;
+  if (arg2 === undefined) {
+    const _performance = performance;
+    nowResult = performance.now();
+  }
+  if (rOmyii === _modDef4443.rOmyii) {
+    let num;
+    if (retry != null) {
+      num = retry.attempt;
+    }
+    if (num == null) {
+      num = 1;
+    }
+    let num3 = 0;
+    if (null != retry) {
+      const _Math = Math;
+      const bound = Math.min(retry.backoffMs, retry.retryAt - nowResult);
+      let num4 = 0;
+      if (bound > 0) {
+        const _Math2 = Math;
+        num4 = Math.ceil(bound / 1000);
+      }
+      num3 = num4;
+    }
+    if (num3 > 0) {
+      const intl3 = util.intl;
+      const obj2 = { attempt: num, seconds: num3 };
+      let formatToPlainStringResult = intl3.formatToPlainString(rOmyii, obj2);
+    } else {
+      const intl2 = util.intl;
+      const obj = { attempt: num };
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4443.QCyJyp, obj);
+    }
+    return formatToPlainStringResult;
+  } else {
+    const intl = util.intl;
+    return intl.string(rOmyii);
+  }
+}
 const items = [
-  _modDef4381["AX+5lk"],
-  _modDef4381.VAU6A7,
-  _modDef4381["1emysd"],
-  _modDef4381.EXHX3L,
-  _modDef4381.ChslmX,
+  _modDef4443["AX+5lk"],
+  _modDef4443.VAU6A7,
+  _modDef4443["1emysd"],
+  _modDef4443.EXHX3L,
+  _modDef4443.ChslmX,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureStatusLabels.tsx");
@@ -82,32 +128,32 @@ export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
 export function isPublishLineSwitch(line, text) {
   const intl = util.intl;
-  let tmp4 = line === intl.string(_modDef4381.xCdlEF);
+  let tmp4 = line === intl.string(_modDef4443.xCdlEF);
   if (!tmp4) {
     const intl2 = util.intl;
-    tmp4 = line === intl2.string(_modDef4381["igiq+L"]);
+    tmp4 = line === intl2.string(_modDef4443["igiq+L"]);
   }
   if (!tmp4) {
     const intl3 = util.intl;
-    tmp4 = line === intl3.string(_modDef4381.Rhx0rn);
+    tmp4 = line === intl3.string(_modDef4443.Rhx0rn);
   }
   if (!tmp4) {
     const intl4 = util.intl;
-    tmp4 = line === intl4.string(_modDef4381.ygxMYI);
+    tmp4 = line === intl4.string(_modDef4443.ygxMYI);
   }
   const intl5 = util.intl;
-  let tmp5 = text === intl5.string(_modDef4381.xCdlEF);
+  let tmp5 = text === intl5.string(_modDef4443.xCdlEF);
   if (!tmp5) {
     const intl6 = util.intl;
-    tmp5 = text === intl6.string(_modDef4381["igiq+L"]);
+    tmp5 = text === intl6.string(_modDef4443["igiq+L"]);
   }
   if (!tmp5) {
     const intl7 = util.intl;
-    tmp5 = text === intl7.string(_modDef4381.Rhx0rn);
+    tmp5 = text === intl7.string(_modDef4443.Rhx0rn);
   }
   if (!tmp5) {
     const intl8 = util.intl;
-    tmp5 = text === intl8.string(_modDef4381.ygxMYI);
+    tmp5 = text === intl8.string(_modDef4443.ygxMYI);
   }
   return tmp4 !== tmp5;
 }
@@ -122,29 +168,42 @@ export function isRecallingLine(current) {
     return intl.string(item) === closure_0;
   });
 }
-export function connectionLabel(stateFromStores8) {
-  if ("connecting" === stateFromStores8) {
+export function connectionLabel(stateFromStores9) {
+  if ("connecting" === stateFromStores9) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4381["ECl+Dx"]);
-  } else if ("closed" === stateFromStores8) {
+    return intl3.string(_modDef4443["ECl+Dx"]);
+  } else if ("closed" === stateFromStores9) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4381.mQZSp1);
-  } else if ("failed" === stateFromStores8) {
+    return intl2.string(_modDef4443.mQZSp1);
+  } else if ("failed" === stateFromStores9) {
     const intl = util.intl;
-    return intl.string(_modDef4381.xzJSZ6);
+    return intl.string(_modDef4443.xzJSZ6);
   }
 }
 export { thinkingLabel };
-export function thinkingLine(saving) {
+export function retrySecondsLeft(backoffMs, arg1) {
+  const bound = Math.min(backoffMs.backoffMs, backoffMs.retryAt - arg1);
+  let num = 0;
+  if (bound > 0) {
+    const _Math = Math;
+    num = Math.ceil(bound / 1000);
+  }
+  return num;
+}
+export { thinkingLabelText };
+export function retrySpokenLine(retry) {
   const intl = util.intl;
-  return intl.string(thinkingLabel(saving));
+  return intl.formatToPlainString(_modDef4443.KlMGai, { attempt: retry.attempt });
+}
+export function thinkingLine(retry, arg1) {
+  return thinkingLabelText(thinkingLabel(retry), retry.retry, arg1);
 }
 export function runesUsedLabels(projectUsage) {
   const runesFromUsdResult = ConjureUsageTypes.runesFromUsd(projectUsage.cost_usd);
   const obj2 = { text: null, aria: null };
   const intl = util.intl;
-  obj2.text = intl.formatToPlainString(_modDef4381.gMuw5d, { mp: runesFromUsdResult.toLocaleString() });
+  obj2.text = intl.formatToPlainString(_modDef4443.gMuw5d, { mp: runesFromUsdResult.toLocaleString() });
   const intl2 = util.intl;
-  obj2.aria = intl2.formatToPlainString(_modDef4381.Z4LvGa, { mp: runesFromUsdResult, turns: projectUsage.turns });
+  obj2.aria = intl2.formatToPlainString(_modDef4443.Z4LvGa, { mp: runesFromUsdResult, turns: projectUsage.turns });
   return obj2;
 }

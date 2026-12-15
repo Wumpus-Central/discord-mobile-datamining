@@ -18,7 +18,7 @@ function addConjureViewAppChannelForView(appChannels, views1, id) {
       let found1 = items1.find((item) => {
         let tmp2 = "" !== conjureAppChannelNameDefault(item);
         if (tmp2) {
-          tmp2 = item.length <= id(7829).CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH;
+          tmp2 = item.length <= id(7893).CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH;
         }
         return tmp2;
       });
@@ -267,7 +267,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               items1 = [obj];
             }
             return items1;
-          }).slice(0, id2(7829).CONJURE_MAX_VIEW_APP_CHANNELS);
+          }).slice(0, id2(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
           const flatMapResult = obj2.flatMap((name) => {
             items = [name.name.trim(), name.id];
             const found = items.find((item) => {
@@ -403,7 +403,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               const merged1 = Object.assign(obj6);
               let items1 = [];
               HermesBuiltin.arraySpread(flatMapResult1, HermesBuiltin.arraySpread(obj6.appChannels, 0));
-              obj7.appChannels = items1.slice(0, id2(7829).CONJURE_MAX_VIEW_APP_CHANNELS);
+              obj7.appChannels = items1.slice(0, id2(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
               tmp20 = obj7;
             }
             tmp18 = tmp20;
@@ -417,7 +417,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
   closure_129_0 = channelName;
   const obj8 = { activity: mounts.activity, voiceChannel: mounts.voiceChannel, appChannels: null };
   const appChannels1 = mounts.appChannels;
-  const substr = appChannels1.slice(0, id2(7829).CONJURE_MAX_VIEW_APP_CHANNELS);
+  const substr = appChannels1.slice(0, id2(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
   obj8.appChannels = substr.map((name) => {
     name = name.name;
     let tmp = id2(name.id);
@@ -455,7 +455,7 @@ export function withConjureNewViewChannels(appChannels, views) {
       obj.key = "channel-" + sum;
       return obj;
     }), HermesBuiltin.arraySpread(appChannels.appChannels, 0));
-    obj.appChannels = items.slice(0, set(7829).CONJURE_MAX_VIEW_APP_CHANNELS);
+    obj.appChannels = items.slice(0, set(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
     tmp2 = obj;
     const arraySpreadResult = HermesBuiltin.arraySpread(appChannels.appChannels, 0);
   }

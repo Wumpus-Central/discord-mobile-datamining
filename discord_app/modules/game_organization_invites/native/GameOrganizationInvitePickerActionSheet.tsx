@@ -5,7 +5,7 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import useTrackImpressionDefault from "../../app_analytics/useTrackImpression.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import _modDef7681 from "../../../../_runtime/metro/07681__.js";
+import _modDef7745 from "../../../../_runtime/metro/07745__.js";
 import useGameOrganizationGameDefault from "../../game_organizations/useGameOrganizationGame.tsx";
 import getGameOrganizationGameDisplay from "../../game_organizations/getGameOrganizationGameDisplay.tsx";
 import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow.tsx";
@@ -29,7 +29,7 @@ function GameSection(arg0) {
     const obj4 = { uri: gameOrganizationGameIconURL };
     let tmp2Result = obj4;
   } else {
-    tmp2Result = _modDef7681;
+    tmp2Result = _modDef7745;
   }
   items = [closure_5(FastImageDefault, { source: tmp2Result, style: tmp.gameIcon })];
   const obj6 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-muted", children: null };
@@ -49,10 +49,10 @@ function GameSection(arg0) {
   return closure_6(Stack_Stack.Stack, obj2);
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const days = fn(11589).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11659).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   header: { paddingTop: nativeDefault.space.PX_8 },
   centeredText: { textAlign: "center" },
@@ -96,7 +96,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       obj2.style = items;
       const intl2 = tmp6(1113).intl;
       obj2.children = intl2.string(tmp6(1113).t.fEptJP);
-      let tmp13 = closure_5(tmp6(5762).Text, obj2);
+      let tmp13 = closure_5(tmp6(5826).Text, obj2);
     } else {
       const obj3 = { style: tmp.status };
       tmp13 = closure_5(ActivityIndicator, obj3);
@@ -109,7 +109,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
       obj4.style = items1;
       const intl = tmp6(1113).intl;
       obj4.children = intl.string(tmp2(2685).v7A3HG);
-      let tmp9 = closure_5(tmp6(5762).Text, obj4);
+      let tmp9 = closure_5(tmp6(5826).Text, obj4);
       let tmp8 = closure_5;
     } else {
       tmp8 = closure_5;
@@ -118,7 +118,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
         style: tmp.sections,
         children: groups.map((group) => hasOwnProperty(GameSection, { group, userId, onInvite }, group.application.id)),
       };
-      tmp9 = closure_5(tmp6(5761).Stack, obj5);
+      tmp9 = closure_5(tmp6(5825).Stack, obj5);
     }
     const obj6 = { scrollable: true, dismissAccessibilityLabel: null, header: null, children: null };
     const intl3 = tmp6(1113).intl;
@@ -132,19 +132,19 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     };
     const intl4 = tmp6(1113).intl;
     obj8.children = intl4.string(tmp2(2685)["v5/qxX"]);
-    const items2 = [tmp8(tmp6(5762).Heading, obj8)];
+    const items2 = [tmp8(tmp6(5826).Heading, obj8)];
     const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: null };
     const intl5 = tmp6(1113).intl;
-    let str = tmp2(5299).getName(user);
+    let str = tmp2(5362).getName(user);
     if (str == null) {
       str = "";
     }
     const obj10 = { username: str, days };
     obj9.children = intl5.formatToPlainString(tmp2(2685).txHfjn, obj10);
-    items2[1] = tmp8(tmp6(5762).Text, obj9);
+    items2[1] = tmp8(tmp6(5826).Text, obj9);
     obj7.children = items2;
-    obj6.header = closure_6(tmp6(5761).Stack, obj7);
+    obj6.header = closure_6(tmp6(5825).Stack, obj7);
     obj6.children = tmp9;
-    return tmp8(tmp6(7709).ActionSheet, obj6);
+    return tmp8(tmp6(7773).ActionSheet, obj6);
   }
 }

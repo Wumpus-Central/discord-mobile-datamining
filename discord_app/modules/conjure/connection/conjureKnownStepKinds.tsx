@@ -39,6 +39,7 @@ let closure_0 = {
   reply: true,
   restart_sandbox_result: true,
   reaction: true,
+  retry: true,
   restore_proposal: true,
   safety_recheck: true,
   saving: true,

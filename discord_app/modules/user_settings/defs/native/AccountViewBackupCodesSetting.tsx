@@ -6,14 +6,14 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const Constants = fn(1071);
 ({ NOOP_NULL: closure_4, UserSettingsSections } = Constants);
-const SettingBuilders = fn(11884);
+const SettingBuilders = fn(11954);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.xZEzbu);
   },
-  parent: fn(8486).MobileUserSettings.ACCOUNT,
-  usePredicate: fn(16745).useIs2FAEnabled,
+  parent: fn(8555).MobileUserSettings.ACCOUNT,
+  usePredicate: fn(16821).useIs2FAEnabled,
   usePreNavigationAction: function useOnViewBackups() {
     return noop.useCallback((arg0) => {
       closure_0 = arg0;
@@ -45,7 +45,7 @@ const route = SettingBuilders.createRoute({
             const intl4 = onSuccess(1113).intl;
             obj.actionText = intl4.string(onSuccess(1113).t.geKm7t);
             obj.confirmColor = onSuccess(1188).ButtonColors.BRAND;
-            closure_2_1(16836)(obj);
+            closure_2_1(16912)(obj);
           });
         },
         onSuccess,
@@ -63,7 +63,7 @@ const route = SettingBuilders.createRoute({
       let intl3 = closure_0(1113).intl;
       obj.actionText = intl3.string(closure_0(1113).t.PDTjLN);
       obj.confirmColor = closure_0(1188).ButtonColors.BRAND;
-      closure_1(16836)(obj);
+      closure_1(16912)(obj);
       return false;
     }, []);
   },

@@ -156,7 +156,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
       let handleContactSupportClick;
       if (!noRecentViolations) {
         handleContactSupportClick = function handleContactSupportClick() {
-          const tmp = onEligibilityBecameStale(5946);
+          const tmp = onEligibilityBecameStale(6010);
           return tmp(onEligibilityBecameStale(2195).getSubmitRequestURL());
         };
       }

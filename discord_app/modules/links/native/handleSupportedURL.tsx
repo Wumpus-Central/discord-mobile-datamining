@@ -38,8 +38,8 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
 let closure_4 = ["code", "state"];
-fn(5814).addPostConnectionCallback;
-let closure_9 = fn(6023).handleMobileWebCheckoutStatus;
+fn(5878).addPostConnectionCallback;
+let closure_9 = fn(6087).handleMobileWebCheckoutStatus;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_12,
@@ -49,14 +49,14 @@ const Constants = fn(1071);
   PlatformTypes: closure_16,
   ME: closure_17,
 } = Constants);
-const StaticChannelRoute = fn(5100).StaticChannelRoute;
-const StreamTypes = fn(5819).StreamTypes;
-const NativePermissionTypes = fn(6582).NativePermissionTypes;
-let closure_21 = fn(12414).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_22 = fn(8348).FAMILY_CENTER_LINK_REQUEST_REGEX;
-let closure_23 = fn(5988).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15322).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8486).MobileUserSettings;
+const StaticChannelRoute = fn(5161).StaticChannelRoute;
+const StreamTypes = fn(5883).StreamTypes;
+const NativePermissionTypes = fn(6646).NativePermissionTypes;
+let closure_21 = fn(12486).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_22 = fn(8414).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_23 = fn(6052).MobileWebRedirectCheckoutDeepLinkActions;
+const SHARE_SCREEN_MODAL_KEY = fn(15398).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8555).MobileUserSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
 
@@ -222,7 +222,7 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       payload(inviteCode[30]).startDiceRoll(channelId2, diceCount, diceSides);
-      const obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
+      const obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: null };
       const obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[31])(obj25);
@@ -260,19 +260,19 @@ export default function handleSupportedURL(payload) {
                 closure_128_0 = undefined;
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
-                tmp2(5809).popAll();
-                const tmp42 = tmp3(10555);
+                tmp2(5873).popAll();
+                const tmp42 = tmp3(10626);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
                 if (null != payload.skuId) {
-                  closure_128_2 = tmp3(6629).default;
+                  closure_128_2 = tmp3(6693).default;
                   ({ guildId, skuId } = payload);
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(10427).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10428).default()),
+                    value: tmp3(10498).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10499).default()),
                     done: false,
                   };
                   return obj4;
@@ -280,7 +280,7 @@ export default function handleSupportedURL(payload) {
                   const result = openSocialLayerStorefrontUnsupportedOnMobileAlert();
                   dependencyMap = 3;
                 }
-                const obj7 = tmp2(5809);
+                const obj7 = tmp2(5873);
               }
             } else if (arg0 === 1) {
               dependencyMap = 3;
@@ -292,7 +292,7 @@ export default function handleSupportedURL(payload) {
             } else if (null != closure_128_2.get(closure_129_0.skuId)) {
               if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-                items = [tmp2(7694).URI_SCHEME];
+                items = [tmp2(7758).URI_SCHEME];
                 obj.analyticsLocations = items;
                 closure_128_1(obj);
               }
@@ -392,7 +392,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15333, dependencyMap.paths),
+                    asyncRequireImpl(15409, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -763,15 +763,15 @@ export default function handleSupportedURL(payload) {
                         if (null != tmp19) {
                           obj7.openid_params = tmp19;
                         }
-                        closure_1(5809).popAll();
-                        const obj5 = closure_1(5809);
+                        closure_1(5873).popAll();
+                        const obj5 = closure_1(5873);
                         tmp10 = tmp50;
                         const obj10 = { screen: constants.CONNECTIONS };
-                        dependencyMap(8274).openUserSettings(obj10);
-                        const obj6 = dependencyMap(8274);
+                        dependencyMap(8340).openUserSettings(obj10);
+                        const obj6 = dependencyMap(8340);
                         c7 = 1;
                         c8 = 1;
-                        const obj11 = { value: closure_1(7690).callback(payload.provider, obj7), done: false };
+                        const obj11 = { value: closure_1(7754).callback(payload.provider, obj7), done: false };
                         return obj11;
                       } else {
                         c8 = 3;
@@ -789,8 +789,8 @@ export default function handleSupportedURL(payload) {
                     }
                     closure_133_1 = closure_1(1382).toURLSafe(redirect);
                     if (null != closure_133_1) {
-                      closure_1(5950).openURL(closure_133_1.toString());
-                      const obj13 = closure_1(5950);
+                      closure_1(6014).openURL(closure_133_1.toString());
+                      const obj13 = closure_1(6014);
                     }
                     const obj12 = closure_1(1382);
                   }

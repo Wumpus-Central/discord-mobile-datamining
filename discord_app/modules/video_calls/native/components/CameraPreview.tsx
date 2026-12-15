@@ -4,7 +4,7 @@ import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import usePreviousDefault from "../../../../hooks/usePrevious.tsx";
 import NavigatorConstants from "../../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07024_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
 import useIsActivityFocusedDefault from "../../../activities/useIsActivityFocused.tsx";
 import usePipPositionDefault from "usePipPosition.tsx";
 import PictureInPicture from "PictureInPicture.tsx";
@@ -145,7 +145,7 @@ function CameraPreview(arg0) {
     const obj8 = { text: null, onClick: null };
     const intl = tmp(1113).intl;
     obj8.text = intl.string(tmp(1113).t["1fRDnT"]);
-    obj8.onClick = tmp(9968).openIgnoreThermalStateAlert;
+    obj8.onClick = tmp(10039).openIgnoreThermalStateAlert;
     const items7 = [obj8];
     items8 = items7;
   } else {
@@ -158,7 +158,7 @@ function CameraPreview(arg0) {
     const obj9 = { gesture: tmp34, children: null };
     const obj10 = { style: closure_5.absoluteFill };
     obj9.children = closure_21(closure_6, obj10);
-    tmp37 = closure_21(tmp(7024).GestureDetector, obj9);
+    tmp37 = closure_21(tmp(7088).GestureDetector, obj9);
   }
   const items9 = [tmp37];
   const obj11 = { style: closure_5.absoluteFill, pointerEvents: "box-none", children: null };
@@ -209,9 +209,9 @@ function CameraPreview(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_9 = fn(9944).useBestActiveChatInputContainerHeight;
-const useChannelCallStore = fn(9925).useChannelCallStore;
-const ChannelCallConstants = fn(9926);
+let closure_9 = fn(10015).useBestActiveChatInputContainerHeight;
+const useChannelCallStore = fn(9996).useChannelCallStore;
+const ChannelCallConstants = fn(9997);
 ({
   VoiceChatDrawerState: closure_14,
   VOICE_CALL_OVERLAY_HORIZONTAL_MARGIN: closure_15,
@@ -219,7 +219,7 @@ const ChannelCallConstants = fn(9926);
   VoiceCallOverlayType: closure_17,
 } = ChannelCallConstants);
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const CallConstants = fn(5447);
+const CallConstants = fn(5510);
 ({ ParticipantTypes: closure_19, isStreamParticipant: closure_20 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, Fragment: closure_22, jsxs: closure_23 } = jsxProd);
@@ -246,7 +246,7 @@ export default function CameraPreviewContainer(channel) {
   }
   closure_3 = undefined;
   let id;
-  const tmp3 = flag(9928)(channel);
+  const tmp3 = flag(9999)(channel);
   dependencyMap = tmp3;
   items = [ChannelRTCStore, AuthenticationStore, ApplicationStreamingStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => {
@@ -312,11 +312,11 @@ export default function CameraPreviewContainer(channel) {
     tmp12 = stateFromStores1;
   }
   const obj3 = channel(504);
-  const isStreamFocused = channel(14390).useIsStreamFocused(channel.id);
-  const tmp4Result = channel(14390);
-  const isViewingActivity = channel(9952).useIsViewingActivity({ channelId: channel.id });
+  const isStreamFocused = channel(14464).useIsStreamFocused(channel.id);
+  const tmp4Result = channel(14464);
+  const isViewingActivity = channel(10023).useIsViewingActivity({ channelId: channel.id });
   const obj4 = { channelId: channel.id };
-  const tmp4Result7 = channel(9952);
+  const tmp4Result7 = channel(10023);
   const items2 = [ChannelRTCStore, AuthenticationStore];
   const stateFromStores2 = channel(504).useStateFromStores(items2, () => {
     id = AuthenticationStore.getId();
@@ -430,7 +430,7 @@ export default function CameraPreviewContainer(channel) {
   const stateFromStores5 = channel(504).useStateFromStores(items5, () =>
     ChannelRTCStore.getSelectedParticipant(channel.id),
   );
-  const tmp19 = flag(9949)(channel.id);
+  const tmp19 = flag(10020)(channel.id);
   let tmp20 = null;
   if (null != tmp19) {
     tmp20 = null;
@@ -473,7 +473,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  flag(14391)(channel);
+  flag(14465)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       let tmp25 = null;

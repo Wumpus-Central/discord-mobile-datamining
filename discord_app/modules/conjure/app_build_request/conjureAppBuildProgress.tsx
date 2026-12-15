@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/app_build_request/conjureAppBuildProgress.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -386,18 +386,18 @@ export function formatConjureAppBuildProgress(conjureAppBuildProgress) {
   if ("updating" === phase) {
     const intl4 = util.intl;
     const obj2 = { names: joined };
-    return intl4.formatToPlainString(_modDef4381.OMUkXO, obj2);
+    return intl4.formatToPlainString(_modDef4443.OMUkXO, obj2);
   } else if ("publishing" === phase) {
     const intl3 = util.intl;
     const obj3 = { names: joined };
-    return intl3.formatToPlainString(_modDef4381.sKTdqC, obj3);
+    return intl3.formatToPlainString(_modDef4443.sKTdqC, obj3);
   } else if ("connecting" === phase) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4381.DP2PAp);
+    return intl2.string(_modDef4443.DP2PAp);
   } else if ("publish_failed" === phase) {
     const intl = util.intl;
     const obj = { names: joined };
-    return intl.formatToPlainString(_modDef4381.lIpyky, obj);
+    return intl.formatToPlainString(_modDef4443.lIpyky, obj);
   }
 }
 export function useConjureAppBuildProgress(projectId) {

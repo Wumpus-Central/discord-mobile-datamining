@@ -516,24 +516,28 @@ export const previewStepHandlers = {
   preview_ready(integration_installed, projectId) {
     projectId = projectId.projectId;
     conjureChatConnection.appendTurnStep(projectId, integration_installed);
-    let tmp4;
-    if (null != integration_installed.integration_installed) {
-      if (null != integration_installed.bot_permissions_changed) {
-        ({ integration_installed: obj2.integrationInstalled, bot_permissions_changed: obj2.botPermissionsChanged } =
-          integration_installed);
-        tmp4 = { integrationInstalled: null, botPermissionsChanged: null };
-        const obj3 = { integrationInstalled: null, botPermissionsChanged: null };
-      }
-    }
-    if (tmp5) {
-      const obj5 = {};
-      const merged = Object.assign(tmp4);
-      ({ project: obj4.project, has_activity: obj4.hasActivity } = integration_installed);
-      const result = ConjureActionCreators.applyPublishedPreview(projectId, obj5);
+    if (tmp4) {
+      ({
+        integration_installed: obj3.integrationInstalled,
+        bot_permissions_changed: obj3.botPermissionsChanged,
+        project: obj3.project,
+        has_activity: obj3.hasActivity,
+      } = integration_installed);
+      const result = ConjureActionCreators.applyPublishedPreview(projectId, {
+        integrationInstalled: null,
+        botPermissionsChanged: null,
+        project: null,
+        hasActivity: null,
+      });
+      const obj2 = { integrationInstalled: null, botPermissionsChanged: null, project: null, hasActivity: null };
       const tmpResult = ConjureActionCreators;
     }
-    tmp5 = null != tmp4 && null != integration_installed.project && null != integration_installed.has_activity;
-    const result1 = ConjurePublishActionCreators.refreshPublishedProject(projectId, { isPreview: true, install: tmp4 });
+    tmp4 =
+      null != integration_installed.integration_installed &&
+      null != integration_installed.bot_permissions_changed &&
+      null != integration_installed.project &&
+      null != integration_installed.has_activity;
+    const result1 = ConjurePublishActionCreators.refreshPublishedProject(projectId, { isPreview: true });
     result1.catch(() => {});
     const tmpResult2 = ConjurePublishActionCreators;
   },

@@ -16,8 +16,8 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const dependencyMap = { header: 20, list: 32, card: 40, dialog: 48 };
-let createStyles = fn(5244);
+const dependencyMap = { header: 20, title: 24, list: 32, card: 40, dialog: 48 };
+let createStyles = fn(5307);
 let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
   const obj = {
     frame: { width, height: width, borderRadius, overflow: "hidden", alignItems: "center", justifyContent: "center" },
@@ -34,7 +34,7 @@ let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
   obj.glyph = { width: width2, height: width2 };
   return obj;
 });
-createStyles = fn(5244);
+createStyles = fn(5307);
 let closure_9 = createStyles.createStyles((backgroundColor) => {
   const obj = { tile: { backgroundColor } };
   return obj;

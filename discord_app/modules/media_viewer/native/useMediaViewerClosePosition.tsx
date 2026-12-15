@@ -17,8 +17,8 @@ const result = size.fileFinishedImporting("modules/media_viewer/native/useMediaV
 export default function useMediaViewerClosePosition(index) {
   index = index.index;
   _require = index;
-  const sources = index.sources;
-  importDefault = sources;
+  const getSource = index.getSource;
+  importDefault = getSource;
   let onClose = index.onClose;
   if (onClose === undefined) {
     onClose = closure_5;
@@ -29,7 +29,7 @@ export default function useMediaViewerClosePosition(index) {
   noop = tmp2;
   let tmp3 = windowWidth(
     noop.useState(() => {
-      const tmp3 = _undefined2[_undefined.get(_undefined)];
+      const tmp3 = _undefined2(_undefined.get());
       if (null != tmp3) {
         let obj = getMediaViewerStateForScreenDefault(windowWidth, windowHeight, tmp3);
       } else {
@@ -40,12 +40,13 @@ export default function useMediaViewerClosePosition(index) {
     2,
   );
   closure_5 = tmp3[1];
-  items = [tmp2, sources, windowHeight, windowWidth];
+  items = [tmp2, getSource, windowHeight, windowWidth];
   const callback = noop.useCallback((arg0) => {
-    if (null == _undefined2[arg0]) {
+    const tmp = _undefined2(arg0);
+    if (null == tmp) {
       closure_4();
     }
-    if (null != _undefined2[arg0]) {
+    if (null != tmp) {
       let obj = getMediaViewerStateForScreenDefault(tmp5, windowHeight, tmp);
     } else {
       obj = { height: windowHeight };

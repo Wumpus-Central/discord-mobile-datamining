@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/media_viewer/native/useMediaI
 export function useMediaItemHasSpoiler(index) {
   _require = index;
   const MediaViewerSourcesStore = require("useMediaViewerSources").MediaViewerSourcesStore;
-  state = MediaViewerSourcesStore.useState((arg0) => arg0.sources[closure_0]);
+  state = MediaViewerSourcesStore.useState((arg0) => arg0.sources[closure_0 - arg0.firstIndex]);
   const MediaViewerSourcesStore2 = require("useMediaViewerSources").MediaViewerSourcesStore;
   const state1 = MediaViewerSourcesStore2.useState((userRevealedIndexes) => {
     userRevealedIndexes = userRevealedIndexes.userRevealedIndexes;

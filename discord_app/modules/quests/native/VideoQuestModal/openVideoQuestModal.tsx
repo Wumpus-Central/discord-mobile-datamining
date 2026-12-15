@@ -21,12 +21,12 @@ export default function openVideoQuestModal(questId) {
       }
     }
     if (null == completedAt) {
-      sourceQuestContent(17269)();
+      sourceQuestContent(17343)();
     }
   }
   const v4Result = v1All.v4();
   importAll = v4Result;
-  const obj3 = sourceQuestContent(5809);
+  const obj3 = sourceQuestContent(5873);
   const obj4 = {
     questId,
     questContentPosition,
@@ -37,6 +37,6 @@ export default function openVideoQuestModal(questId) {
     },
     sourceQuestContent,
   };
-  const tmp8 = questId(2125)(17279, dependencyMap.paths);
-  return obj3.pushLazy(tmp8, obj4, questId(9906).getVideoQuestModalKey(questId));
+  const tmp8 = questId(2125)(17353, dependencyMap.paths);
+  return obj3.pushLazy(tmp8, obj4, questId(9977).getVideoQuestModalKey(questId));
 }

@@ -11,11 +11,11 @@ const jsx = fn(21).jsx;
 let items = [
   {
     input: "o",
-    modifierFlags: fn(5757).KeyModifierFlags.keyModifierControl,
+    modifierFlags: fn(5821).KeyModifierFlags.keyModifierControl,
     eventName: "keyCommandShowDevTools",
     discoverabilityTitle: "Open DevTools Panel",
     onKeyCommand() {
-      asyncRequireImpl(16563, dependencyMap.paths).then((navigateToDevTools) => {
+      asyncRequireImpl(16639, dependencyMap.paths).then((navigateToDevTools) => {
         navigateToDevTools.navigateToDevTools();
       });
       return true;
@@ -44,10 +44,10 @@ export default function DevToolsLazy() {
     obj = PlatformUtils;
   });
   const obj2 = stateFromStores(504);
-  const keyCommands = stateFromStores(5757).useKeyCommands(stateFromStores ? items : []);
+  const keyCommands = stateFromStores(5821).useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(18220).default, {});
+      return jsx(tmp(18305).default, {});
     }
   }
   return null;

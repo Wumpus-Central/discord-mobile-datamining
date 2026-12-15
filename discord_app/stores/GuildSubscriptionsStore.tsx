@@ -1,7 +1,7 @@
 // discord_app/stores/GuildSubscriptionsStore.tsx
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
-import FavoritesUtils from "../modules/favorites/FavoritesUtils.tsx";
+import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
 import GuildSubscriptionsDefault from "../lib/guild/GuildSubscriptions.tsx";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
 import ExperimentStore from "../modules/experiments/ExperimentStore.tsx";
@@ -67,7 +67,7 @@ function handleConnectionOpenOrResumed(type) {
   if (null != guildId) {
     const channelId = SelectedChannelStore.getChannelId(guildId);
     let tmp11 = guildId;
-    if (obj5.isFavoritesGuildId(guildId)) {
+    if (obj5.isPseudoGuildViewId(guildId)) {
       tmp11 = guildId;
       if (null != channelId) {
         const channel = ChannelStore.getChannel(channelId);
@@ -82,7 +82,7 @@ function handleConnectionOpenOrResumed(type) {
       }
     }
     closure_20.subscribeToGuild(tmp11);
-    obj5 = obj4(5118);
+    obj5 = obj4(5175);
   }
   obj4 = {};
   set = new Set(LurkingStore.lurkingGuildIds());
@@ -114,7 +114,7 @@ function handleChannelSelect(arg0) {
   let flag = !isUnavailableResult;
   if (!isUnavailableResult) {
     let tmp4 = guildId;
-    if (obj.isFavoritesGuildId(guildId)) {
+    if (obj.isPseudoGuildViewId(guildId)) {
       tmp4 = guildId;
       if (null != channelId) {
         const channel = ChannelStore.getChannel(channelId);
@@ -130,7 +130,7 @@ function handleChannelSelect(arg0) {
     }
     closure_20.subscribeToGuild(tmp4);
     flag = false;
-    obj = FavoritesUtils;
+    obj = PseudoGuildRegistry;
   }
   return flag;
 }
@@ -138,7 +138,7 @@ function resubscribe() {
   const guildId = SelectedGuildStore.getGuildId();
   const channelId = SelectedChannelStore.getChannelId();
   let tmp3 = guildId;
-  if (obj.isFavoritesGuildId(guildId)) {
+  if (obj.isPseudoGuildViewId(guildId)) {
     tmp3 = guildId;
     if (null != channelId) {
       const channel = ChannelStore.getChannel(channelId);
@@ -184,7 +184,7 @@ function handleSpotifyUpdate() {
   }
   return false;
 }
-const EVERYONE_CHANNEL_ID = fn(7801).EVERYONE_CHANNEL_ID;
+const EVERYONE_CHANNEL_ID = fn(7865).EVERYONE_CHANNEL_ID;
 const Constants = fn(1071);
 ({ ChannelSections, ChannelTypes: closure_19 } = Constants);
 let closure_20 = new GuildSubscriptionsDefault((subscriptions) => {
@@ -344,7 +344,7 @@ let subscriptions = {
       const guildId = SelectedGuildStore.getGuildId();
       const channelId = SelectedChannelStore.getChannelId();
       let tmp2 = guildId;
-      if (obj3.isFavoritesGuildId(guildId)) {
+      if (obj3.isPseudoGuildViewId(guildId)) {
         tmp2 = guildId;
         if (null != channelId) {
           const channel = ChannelStore.getChannel(channelId);
@@ -359,7 +359,7 @@ let subscriptions = {
         }
       }
       closure_20.subscribeToGuild(tmp2);
-      obj3 = FavoritesUtils;
+      obj3 = PseudoGuildRegistry;
     }
   },
   GUILD_DELETE: function handleGuildDelete(guild) {
@@ -396,11 +396,11 @@ let subscriptions = {
       flag3 = false;
       if (null != channel) {
         const guildId1 = channel.getGuildId();
-        let isFavoritesGuildIdResult = guildId1 !== guildId;
-        if (isFavoritesGuildIdResult) {
-          isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(guildId);
+        let isPseudoGuildViewIdResult = guildId1 !== guildId;
+        if (isPseudoGuildViewIdResult) {
+          isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(guildId);
         }
-        if (isFavoritesGuildIdResult) {
+        if (isPseudoGuildViewIdResult) {
           closure_20.subscribeToGuild(guildId1);
         }
         let isThreadResult;
@@ -433,7 +433,7 @@ let subscriptions = {
   CHANNEL_PRELOAD: function handleChannelPreload(arg0) {
     ({ guildId, channelId } = arg0);
     let tmp = guildId;
-    if (obj.isFavoritesGuildId(guildId)) {
+    if (obj.isPseudoGuildViewId(guildId)) {
       tmp = guildId;
       if (null != channelId) {
         const channel = ChannelStore.getChannel(channelId);
@@ -453,7 +453,7 @@ let subscriptions = {
   OVERLAY_TEXT_CHAT_SELECT_CHANNEL: function handleOverlayTextChatSelectChannel(arg0) {
     ({ guildId, channelId } = arg0);
     let tmp = guildId;
-    if (obj.isFavoritesGuildId(guildId)) {
+    if (obj.isPseudoGuildViewId(guildId)) {
       tmp = guildId;
       if (null != channelId) {
         const channel = ChannelStore.getChannel(channelId);

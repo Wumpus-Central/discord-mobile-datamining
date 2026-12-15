@@ -67,8 +67,8 @@ let obj = {
     return true;
   },
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8706).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8706).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8775).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8775).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -126,7 +126,7 @@ items[5] = {
     return tmp3;
   },
 };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj7 = {
   body: null,
   content: null,

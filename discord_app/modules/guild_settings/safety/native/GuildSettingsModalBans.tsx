@@ -1,7 +1,7 @@
 // discord_app/modules/guild_settings/safety/native/GuildSettingsModalBans.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import fuzzysearchDefault from "../../../../../_runtime/06632_fuzzysearch.js";
+import fuzzysearchDefault from "../../../../../_runtime/06696_fuzzysearch.js";
 import GuildActionCreatorsDefault from "../../../../actions/GuildActionCreators.tsx";
 import showSimpleActionSheet from "../../../action_sheet/native/showSimpleActionSheet.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { containerInner: { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 }, searchField: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 };
 obj2.searchField = { paddingVertical: nativeDefault.space.PX_16 };
@@ -247,7 +247,7 @@ export default function ConnectedGuildSettingsModalBans(guildId) {
   } else {
     if ("" === searchQuery) {
       if (0 === users.length) {
-        let obj4 = { Illustration: tmp(tmp2[26]).BansEmpty, title: null, body: null };
+        let obj4 = { Illustration: tmp(tmp2[26]).BansEmptyIllustration, title: null, body: null };
         let intl2 = tmp(tmp2[21]).intl;
         obj4.title = intl2.string(tmp(tmp2[21]).t.ZEiY1D);
         let intl3 = tmp(tmp2[21]).intl;

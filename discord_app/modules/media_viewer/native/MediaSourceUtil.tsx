@@ -636,13 +636,13 @@ const VideoSourceType = {
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/MediaSourceUtil.tsx");
 
-export function flattenSource(sources, arg1) {
-  if (!Array.isArray(sources)) {
-    return sources;
+export function flattenSource(result3, arg1) {
+  if (!Array.isArray(result3)) {
+    return result3;
   } else if (arg1) {
-    let first = sources[sources.length - 1];
+    let first = result3[result3.length - 1];
   } else {
-    first = sources[0];
+    first = result3[0];
   }
 }
 export { isValidImageAttachment };
@@ -984,46 +984,38 @@ export function setMediaSourcePortal(items1, portal) {
   }
 }
 export function getSelectedMediaSource(mediaViewerSyncer) {
-  const index = mediaViewerSyncer.index;
-  value = index.get();
-  if (value >= 0) {
-    if (value < mediaViewerSyncer.sources.length) {
-      let tmp2 = null;
-      if (null != mediaViewerSyncer.sources[value]) {
-        const _Array = Array;
-        let tmp4 = arr;
-        if (Array.isArray(arr)) {
-          tmp4 = arr[arr.length - 1];
-        }
-        tmp2 = tmp4;
-      }
-      return tmp2;
+  ({ index, getSource } = mediaViewerSyncer);
+  const source = getSource(index.get());
+  let tmp = null;
+  if (null != source) {
+    const _Array = Array;
+    let tmp3 = source;
+    if (Array.isArray(source)) {
+      tmp3 = source[source.length - 1];
     }
+    tmp = tmp3;
   }
-  return null;
+  return tmp;
 }
 export function useSelectedMediaSource(syncer) {
-  const tmp = useStateFromSharedValueDefault(syncer.index);
-  closure_1 = tmp;
-  items = [syncer.sources, tmp];
+  let tmp = useStateFromSharedValueDefault(syncer.index);
+  closure_0 = tmp;
+  const getSource = syncer.getSource;
+  items = [getSource, tmp];
   const items1 = [
     tmp,
     noop.useMemo(() => {
-      if (closure_1 >= 0) {
-        if (closure_1 < syncer.sources.length) {
-          let tmp2 = null;
-          if (null != syncer.sources[closure_1]) {
-            const _Array = Array;
-            let tmp4 = arr;
-            if (Array.isArray(arr)) {
-              tmp4 = arr[arr.length - 1];
-            }
-            tmp2 = tmp4;
-          }
-          return tmp2;
+      const arr = getSource(closure_0);
+      let tmp = null;
+      if (null != arr) {
+        const _Array = Array;
+        let tmp3 = arr;
+        if (Array.isArray(arr)) {
+          tmp3 = arr[arr.length - 1];
         }
+        tmp = tmp3;
       }
-      return null;
+      return tmp;
     }, items),
   ];
   return items1;

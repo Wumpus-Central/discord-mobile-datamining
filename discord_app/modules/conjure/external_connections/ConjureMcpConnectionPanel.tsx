@@ -33,8 +33,8 @@ const prototype = McpConnectionPanel.prototype;
 prototype["getState"] = function getState() {
   return this.state;
 };
-prototype["mint"] = function mint(dependencyMap) {
-  closure_0 = dependencyMap;
+prototype["mint"] = function mint(arg0) {
+  closure_0 = arg0;
   const self = this;
   return (async () => {
     if (c4 === 2) {
@@ -214,11 +214,11 @@ export function useMcpConnectionPanel(projectId) {
   }, items);
   const obj = {};
   let merged = Object.assign(tmp2);
-  obj.mint = noop.useCallback((dependencyMap) => {
+  obj.mint = noop.useCallback((arg0) => {
     const current = ref.current;
     if (current != null) {
-      current.mint(dependencyMap).catch(() => {});
-      const mintResult = current.mint(dependencyMap);
+      current.mint(arg0).catch(() => {});
+      const mintResult = current.mint(arg0);
     }
   }, []);
   return obj;

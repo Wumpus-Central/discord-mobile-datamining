@@ -22,7 +22,7 @@ const MediaModalPortalDefault = MediaModalPortal;
 const MediaModalTiktokDefault = MediaModalTiktok;
 const MediaModalWebVideoFileDefault = MediaModalWebVideoFile;
 
-const useVideoControls = obj(8918);
+const useVideoControls = obj(8987);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Modal: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
@@ -57,14 +57,19 @@ export default function MediaModal(originLayout) {
   const contextName = originLayout.contextName;
   const contextIcon = originLayout.contextIcon;
   const onIndexChange = originLayout.onIndexChange;
-  ({ onEndReached, onEndReachedThreshold } = originLayout);
+  ({ onStartReached, onEndReached, onEndReachedThreshold, thumbnailsPerMessage } = originLayout);
   let MediaViewerSourcesStore = num(onCloseCallback[6]).MediaViewerSourcesStore;
   const field = MediaViewerSourcesStore.useField("sources");
+  const MediaViewerSourcesStore2 = num(onCloseCallback[6]).MediaViewerSourcesStore;
+  const field1 = MediaViewerSourcesStore2.useField("firstIndex");
   const mediaViewerSyncer = num(onCloseCallback[7]).useMediaViewerSyncer({
     sources: field,
+    firstIndex: field1,
     initialIndex: num,
+    onStartReached,
     onEndReached,
     onEndReachedThreshold,
+    thumbnailsPerMessage,
   });
   let obj = num(onCloseCallback[7]);
   const videoStateStore = num(onCloseCallback[8]).useVideoStateStore((paused) => paused.paused);
@@ -198,7 +203,7 @@ export default function MediaModal(originLayout) {
         const tmp2Result = HapticUtils;
         const obj2 = { source: selectedMediaSource, disableDownload, shareable: tmp };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(8985, dependencyMap.paths),
+          asyncRequireImpl(9055, dependencyMap.paths),
           "MediaShareActionSheet",
           obj2,
         );
@@ -377,7 +382,7 @@ export default function MediaModal(originLayout) {
     }
     return tmp18;
   }, items7);
-  let tmp18 = mediaViewerSyncer(initialIndexVideoStartTime(onCloseCallback[29]), {
+  const tmp19 = mediaViewerSyncer(initialIndexVideoStartTime(onCloseCallback[29]), {
     originLayout: originLayout.originLayout,
     swipeVelocityThreshold: num2,
     onClose: callback,
@@ -386,7 +391,7 @@ export default function MediaModal(originLayout) {
     renderMedia: callback5,
     renderOverlay: callback4,
   });
-  let tmp17Result = tmp18;
+  let tmp18Result = tmp19;
   if (flag) {
     const obj5 = {
       transparent: true,
@@ -396,9 +401,9 @@ export default function MediaModal(originLayout) {
       statusBarTranslucent: true,
       children: null,
     };
-    let obj6 = { style: disableMediaOverlayButton.absoluteFill, children: tmp18 };
-    obj5.children = tmp17(disableMediaOverlayFooter, obj6);
-    tmp17Result = tmp17(disableDownload, obj5);
+    let obj6 = { style: disableMediaOverlayButton.absoluteFill, children: tmp19 };
+    obj5.children = tmp18(disableMediaOverlayFooter, obj6);
+    tmp18Result = tmp18(disableDownload, obj5);
   }
-  return tmp17Result;
+  return tmp18Result;
 }

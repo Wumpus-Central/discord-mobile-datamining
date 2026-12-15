@@ -1,6 +1,6 @@
 // discord_app/modules/media_viewer/native/components/MediaViewerPager.tsx
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07024_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
 import useMediaViewerSources from "../useMediaViewerSources.tsx";
 import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -32,7 +32,7 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   ({ panGestureConfig, renderMedia } = entranceAnimationDriver);
   const syncer = entranceAnimationDriver.syncer;
   const index = syncer.index;
-  const sources = syncer.sources;
+  const getSource = syncer.getSource;
   const zoomed = syncer.zoomed;
   pagerIndex = undefined;
   c11 = undefined;
@@ -46,19 +46,21 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   let callback1;
   let callback2;
   let callback3;
+  ({ sources, firstIndex, usePagerProps } = syncer);
   const size = require("MediaViewerDimensionsContext").useMediaViewerDimensions();
   const width = size.width;
   const height = size.height;
-  const pagerProps = syncer.usePagerProps();
+  const pagerProps = usePagerProps();
   ({ onScrollWorklets, pagerIndex } = pagerProps);
   const tmp4 = renderMedia(
     index.useState(() => pagerIndex.get()),
     2,
   );
   const first = tmp4[0];
+  const source = getSource(first);
   let flattenSourceResult;
-  if (null != sources[first]) {
-    flattenSourceResult = tmp(tmp2[4]).flattenSource(tmp6);
+  if (null != source) {
+    flattenSourceResult = tmp(tmp2[4]).flattenSource(source);
     const tmpResult = tmp(tmp2[4]);
   }
   c11 = flattenSourceResult;
@@ -76,10 +78,10 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
     width: width2,
     height: height2,
     maximumZoomScale,
-  } = require("getMediaViewerStateForScreen")(width, height, sources[first]));
+  } = require("getMediaViewerStateForScreen")(width, height, source));
   ref = obj2.useRef(null);
   ref1 = obj2.useRef(undefined);
-  const tmp13 = require("getMediaViewerStateForScreen")(width, height, sources[first]);
+  const tmp13 = require("getMediaViewerStateForScreen")(width, height, source);
   sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
   const tmpResult8 = require("../../../../../_runtime/metro/01659__.js");
   const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(1);
@@ -265,22 +267,31 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
     MediaViewerPagerTsx3,
     MediaViewerPagerTsx4,
   );
-  const items12 = [entranceAnimationDriver, originLayout, overlayEnabled, renderMedia, index, sources, width, height];
-  const callback5 = obj2.useCallback(
-    (index) =>
-      jsx(MediaViewerItemPresenterDefault, {
-        selectedIndex: index,
-        index,
-        source: sources[index],
-        originLayout,
-        renderMedia,
-        windowWidth: width,
-        windowHeight: height,
-        entranceAnimationDriver,
-        overlayEnabled,
-      }),
-    items12,
-  );
+  const items12 = [entranceAnimationDriver, getSource, originLayout, overlayEnabled, renderMedia, index, width, height];
+  const callback5 = obj2.useCallback((index) => {
+    const obj = {
+      selectedIndex: index,
+      index,
+      source: getSource(index),
+      originLayout,
+      renderMedia,
+      windowWidth: width,
+      windowHeight: height,
+      entranceAnimationDriver,
+      overlayEnabled,
+    };
+    return jsx(MediaViewerItemPresenterDefault, {
+      selectedIndex: index,
+      index,
+      source: getSource(index),
+      originLayout,
+      renderMedia,
+      windowWidth: width,
+      windowHeight: height,
+      entranceAnimationDriver,
+      overlayEnabled,
+    });
+  }, items12);
   const obj3 = {
     ref,
     zoomScale: sharedValue1,
@@ -298,6 +309,7 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   obj4.selectedPage = pagerIndex;
   obj4.onPageChanged = tmp4[1];
   obj4.isPaging = sharedValue;
+  obj4.firstPage = firstIndex;
   obj4.pageCount = sources.length;
   obj4.onCreateGesture = callback4;
   obj4.onRenderPage = callback5;
@@ -305,6 +317,6 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   obj4.height = height;
   obj4.gestureRef = ref1;
   obj4.gestureEnabled = derivedValue;
-  obj3.children = sources(require("ZoomLayoutPager"), obj4);
-  return sources(tmp9Result, obj3);
+  obj3.children = getSource(require("ZoomLayoutPager"), obj4);
+  return getSource(tmp9Result, obj3);
 });

@@ -43,18 +43,18 @@ function canFulfillStreamRequest(channel_id) {
     const tmp18 = null != obj.getCurrentUserActiveStream();
     const application = channel_id.application;
     id = undefined;
-    const videoPermission = flag(12314).getVideoPermission(channel);
+    const videoPermission = flag(12384).getVideoPermission(channel);
     if (application != null) {
       id = application.id;
     }
-    tmp19(7936).ActivityGamePlatforms.DESKTOP;
-    const obj8 = flag(12314);
+    tmp19(8002).ActivityGamePlatforms.DESKTOP;
+    const obj8 = flag(12384);
     const tmp19Result = flag(1381);
-    const ActivityGamePlatforms = tmp19(7936).ActivityGamePlatforms;
+    const ActivityGamePlatforms = tmp19(8002).ActivityGamePlatforms;
     dependencyMap = flag(1381).isAndroid() ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
     const isAndroidResult = flag(1381).isAndroid();
     const obj5 = { guildId: channel.guild_id, location: "canFulfillStreamRequest" };
-    const tmp5 = id(12261).getConfig(obj5).enabled && null == id;
+    const tmp5 = id(12331).getConfig(obj5).enabled && null == id;
     if (null == id) {
       if (!tmp5) {
         const items1 = [false, obj.NOT_RUNNING_GAME];

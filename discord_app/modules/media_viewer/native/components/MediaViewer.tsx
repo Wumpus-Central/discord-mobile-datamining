@@ -35,11 +35,11 @@ function MediaViewer(arg0) {
   let tmp5 = _slicedToArray(noop.useState(true), 2);
   const mediaViewerDimensions = MediaViewerDimensionsContext.useMediaViewerDimensions();
   ({ width, height } = mediaViewerDimensions);
-  ({ index, sources } = syncer);
+  ({ index, getSource } = syncer);
   const tmp10 = useMediaViewerClosePositionDefault({
     index,
     onClose,
-    sources,
+    getSource,
     windowHeight: height,
     windowWidth: width,
   });

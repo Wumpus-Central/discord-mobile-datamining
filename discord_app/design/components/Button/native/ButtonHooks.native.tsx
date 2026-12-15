@@ -167,11 +167,11 @@ function useButtonScaleStyles(sharedValue, sharedValue1, scaleAmountInPx) {
   return _mod1659.useAnimatedStyle(ButtonHooksNativeTsx3);
 }
 let c4 = "rgba(0,0,0,0.001)";
-let createStyles = fn(5244);
+let createStyles = fn(5307);
 const backgroundInactive = createStyles.experimental_createToken(() => "#161CBB");
-createStyles = fn(5244);
+createStyles = fn(5307);
 const backgroundPressed = createStyles.experimental_createToken(() => "#1318A0");
-createStyles = fn(5244);
+createStyles = fn(5307);
 const styleProperties = createStyles.createStyleProperties(getButtonColorTokens);
 let closure_9 = { code: "(function ButtonHooksNativeTsx1(){let[interpolateColor,pressed,inactiveColor,pressedColor]=this.__closure;return{tintColor:interpolateColor(pressed.get(),[0,1],[inactiveColor,pressedColor])};})" };
 let closure_10 = { code: "(function ButtonHooksNativeTsx2(){let[themedStyles,colors,interpolateColor,pressed]=this.__closure;var _themedStyles$backgro,_themedStyles,_themedStyles$borderC,_themedStyles2;const backgroundColor=(_themedStyles$backgro=(_themedStyles=themedStyles)===null||_themedStyles===void 0?void 0:_themedStyles.backgroundColor)!==null&&_themedStyles$backgro!==void 0?_themedStyles$backgro:[colors.backgroundInactive,colors.backgroundPressed];const borderColor=(_themedStyles$borderC=(_themedStyles2=themedStyles)===null||_themedStyles2===void 0?void 0:_themedStyles2.borderColor)!==null&&_themedStyles$borderC!==void 0?_themedStyles$borderC:[colors.borderInactive,colors.borderPressed];return{backgroundColor:interpolateColor(pressed.get(),[0,1],backgroundColor),borderColor:interpolateColor(pressed.get(),[0,1],borderColor)};})" };
@@ -439,12 +439,12 @@ export function useIconTintStyles(variant, sharedValue) {
 export function useGradientPillStyles(variant) {
   return { borderColor: styleProperties(variant).borderInactive };
 }
-export function useButtonPillStyles(variant, pressed) {
-  _require = variant;
+export function useButtonPillStyles(secondary, pressed) {
+  _require = secondary;
   const themeContext = require("native").useThemeContext();
   const primaryColor = themeContext.primaryColor;
   const theme = themeContext.theme;
-  items = [theme, primaryColor, variant];
+  items = [theme, primaryColor, secondary];
   const memo = noop.useMemo(() => {
     if (null == c1) {
       return null;
@@ -508,7 +508,7 @@ export function useButtonPillStyles(variant, pressed) {
     }
   }, items);
   let obj = require("native");
-  const tmp3 = styleProperties(variant);
+  const tmp3 = styleProperties(secondary);
   let items1 = [closure_10, memo, tmp3, require("../../../../../_runtime/metro/01659__.js").interpolateColor, pressed];
   _require = undefined;
   c1 = undefined;

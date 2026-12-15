@@ -253,6 +253,7 @@ class ChannelMessages {
       hasMoreBefore: true,
       hasMoreAfter: false,
       loadingMore: false,
+      isRecoveringFirstUnread: false,
       revealedMessageId: null,
       hasFetched: false,
       error: false,
@@ -263,7 +264,7 @@ class ChannelMessages {
     });
     merged[2] = {};
     merged[4] = closure_0(closure_3[6]).JumpType.ANIMATED;
-    merged[23] = [];
+    merged[24] = [];
     tmp2 = MessageCache;
     if (typeof MessageCache === "function") {
       obj = Object.create(tmp2.prototype);
@@ -273,7 +274,7 @@ class ChannelMessages {
       obj._wasAtEdge = false;
       flag2 = true;
       obj._isCacheBefore = true;
-      merged[24] = obj;
+      merged[25] = obj;
       tmp4 = new.target;
       if (typeof tmp2 === "function") {
         tmp5 = global;
@@ -282,8 +283,8 @@ class ChannelMessages {
         obj1._map = {};
         obj1._wasAtEdge = false;
         obj1._isCacheBefore = false;
-        merged[25] = obj1;
-        merged[26] = {};
+        merged[26] = obj1;
+        merged[27] = {};
         merged.channelId = global;
         return merged;
       } else {
@@ -387,6 +388,7 @@ prototype2["mutate"] = function mutate(ready) {
       hasMoreBefore: obj.hasMoreBefore,
       hasMoreAfter: obj.hasMoreAfter,
       loadingMore: obj.loadingMore,
+      isRecoveringFirstUnread: obj.isRecoveringFirstUnread,
       revealedMessageId: obj.revealedMessageId,
       cached: obj.cached,
       hasFetched: obj.hasFetched,
@@ -441,6 +443,8 @@ prototype2["mutate"] = function mutate(ready) {
     }
     obj.hasMoreAfter = hasMoreAfter;
     obj.loadingMore = undefined !== ready.loadingMore ? ready.loadingMore : self.loadingMore;
+    obj.isRecoveringFirstUnread =
+      undefined !== ready.isRecoveringFirstUnread ? ready.isRecoveringFirstUnread : self.isRecoveringFirstUnread;
     obj.revealedMessageId = undefined !== ready.revealedMessageId ? ready.revealedMessageId : self.revealedMessageId;
     obj.cached = undefined !== ready.cached ? ready.cached : self.cached;
     obj.hasFetched = undefined !== ready.hasFetched ? ready.hasFetched : self.hasFetched;
@@ -452,6 +456,9 @@ prototype2["mutate"] = function mutate(ready) {
       undefined !== ready.suppressRowAnimationSequenceId
         ? ready.suppressRowAnimationSequenceId
         : self.suppressRowAnimationSequenceId;
+  }
+  if (!tmp12) {
+    obj.isRecoveringFirstUnread = false;
   }
   return obj;
 };
@@ -1074,10 +1081,10 @@ prototype2["mergeDelta"] = function mergeDelta() {
     const item1 = items1.forEach((id) => set.add(id.id));
     const _array = _before._array;
     const found = _array.filter((id) => !set.has(id.id));
-    const mapped = items.map((item) => set(6170).createMessageRecord(item));
+    const mapped = items.map((item) => set(6234).createMessageRecord(item));
     const combined = found.concat(
       mapped,
-      items1.map((item) => set(6170).createMessageRecord(item)),
+      items1.map((item) => set(6234).createMessageRecord(item)),
     );
     _before._array = combined.sort((id, id2) => items1(11).compare(id.id, id2.id));
   });
@@ -1478,7 +1485,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
         jumpType = jump.jumpType;
       }
       if (jumpType == null) {
-        jumpType = id(6559).JumpType.ANIMATED;
+        jumpType = id(6623).JumpType.ANIMATED;
       }
       let obj2 = {
         ready: true,
@@ -1669,7 +1676,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
 };
 prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   const self = this;
-  const result = reversed(6560).requireSortedDescending(messages);
+  const result = reversed(6624).requireSortedDescending(messages);
   const mapped = messages.map((item) => mergeMessage(self, item));
   reversed = mapped.reverse();
   const _array = this._array;
@@ -1684,7 +1691,7 @@ prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   if (!stale) {
     cached = self.cached;
   }
-  const obj = reversed(6560);
+  const obj = reversed(6624);
   const obj2 = { ready: true, cached: stale, error: false, initialScrollSequenceId: null };
   const initialScrollSequenceId = self.initialScrollSequenceId;
   if (cached) {

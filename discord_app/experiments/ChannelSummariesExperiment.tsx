@@ -1,7 +1,7 @@
 // discord_app/experiments/ChannelSummariesExperiment.tsx
 import ChannelConstants from "../modules/channel/ChannelConstants.tsx";
 import GuildRecord from "../records/GuildRecord.tsx";
-import FavoritesUtils from "../modules/favorites/FavoritesUtils.tsx";
+import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
 import GuildStore from "../stores/GuildStore.tsx";
 import Constants from "../Constants.tsx";
 import size from "../../_runtime/metro/00002__.js";
@@ -58,11 +58,11 @@ function canSeeChannelSummaries(channel) {
           const id = guild1.id;
           let tmp15 = null != id;
           if (tmp15) {
-            let isFavoritesGuildIdResult = id === React4;
-            if (!isFavoritesGuildIdResult) {
-              isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(id);
+            let isPseudoGuildViewIdResult = id === React4;
+            if (!isPseudoGuildViewIdResult) {
+              isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
             }
-            tmp15 = isFavoritesGuildIdResult;
+            tmp15 = isPseudoGuildViewIdResult;
           }
           let tmp20 = !tmp15;
           if (!tmp15) {
@@ -112,11 +112,11 @@ export function canGuildUseConversationSummaries(guild, arg1) {
     const id = guild.id;
     let tmp2 = null != id;
     if (tmp2) {
-      let isFavoritesGuildIdResult = id === React4;
-      if (!isFavoritesGuildIdResult) {
-        isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(id);
+      let isPseudoGuildViewIdResult = id === React4;
+      if (!isPseudoGuildViewIdResult) {
+        isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
       }
-      tmp2 = isFavoritesGuildIdResult;
+      tmp2 = isPseudoGuildViewIdResult;
     }
     let tmp7 = !tmp2;
     if (!tmp2) {
@@ -162,11 +162,11 @@ export function useGuildEligibleForSummaries(arg0) {
         id = guild.id;
         let tmp5 = null != id;
         if (tmp5) {
-          let isFavoritesGuildIdResult = id === React4;
-          if (!isFavoritesGuildIdResult) {
-            isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(id);
+          let isPseudoGuildViewIdResult = id === React4;
+          if (!isPseudoGuildViewIdResult) {
+            isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
           }
-          tmp5 = isFavoritesGuildIdResult;
+          tmp5 = isPseudoGuildViewIdResult;
         }
         let tmp10 = !tmp5;
         if (!tmp5) {

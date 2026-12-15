@@ -15,13 +15,13 @@ function ConnectGuardianShareScreen() {
   const syncMessages = getLinkCode(1113).useSyncMessages(getLinkCode(2881).messagesLoader);
   const callback = noop.useCallback(() => {
     const intl = getLinkCode(1113).intl;
-    getLinkCode(5952).presentFailedToast(intl.string(getLinkCode(1113).t.R0RpRX));
-    const obj = getLinkCode(5952);
+    getLinkCode(6016).presentFailedToast(intl.string(getLinkCode(1113).t.R0RpRX));
+    const obj = getLinkCode(6016);
     ModalActionCreatorsDefault.pop();
   }, []);
   let obj = getLinkCode(1113);
-  getLinkCode = getLinkCode(12609).useFamilyCenterActions({ onError: callback }).getLinkCode;
-  const obj2 = getLinkCode(12609);
+  getLinkCode = getLinkCode(12681).useFamilyCenterActions({ onError: callback }).getLinkCode;
+  const obj2 = getLinkCode(12681);
   items = [FamilyCenterStore];
   const stateFromStores = getLinkCode(563).useStateFromStores(items, () => FamilyCenterStore.getLinkCode());
   const obj3 = getLinkCode(563);
@@ -43,13 +43,13 @@ function ConnectGuardianShareScreen() {
   };
   let intl = getLinkCode(1113).intl;
   obj7.children = intl.string(_modDef2881.ITlV6p);
-  const items2 = [closure_6(getLinkCode(5762).Text, obj7)];
+  const items2 = [closure_6(getLinkCode(5826).Text, obj7)];
   const obj8 = { style: tmp.body, variant: "body-sm/medium", color: "text-muted", children: null };
   const intl2 = getLinkCode(1113).intl;
   obj8.children = intl2.format(_modDef2881.F4GT2S, { link: "https://support.discord.com/hc/articles/14155060633623" });
-  items2[1] = closure_6(getLinkCode(5762).Text, obj8);
+  items2[1] = closure_6(getLinkCode(5826).Text, obj8);
   obj6.children = items2;
-  const items3 = [closure_7(getLinkCode(5761).Stack, obj6)];
+  const items3 = [closure_7(getLinkCode(5825).Stack, obj6)];
   const obj9 = { spacing: nativeDefault.space.PX_24, style: tmp.cardSection, children: null };
   const obj10 = {
     style: tmp.qrLabel,
@@ -59,7 +59,7 @@ function ConnectGuardianShareScreen() {
   };
   const intl3 = getLinkCode(1113).intl;
   obj10.children = intl3.string(_modDef2881.pojgfk);
-  const items4 = [closure_6(getLinkCode(5762).Text, obj10)];
+  const items4 = [closure_6(getLinkCode(5826).Text, obj10)];
   if (null != stateFromStores) {
     if (null != stateFromStores1) {
       const obj11 = {
@@ -68,25 +68,25 @@ function ConnectGuardianShareScreen() {
         expiresAt: stateFromStores1,
         onRefresh: getLinkCode,
       };
-      let tmp11Result = closure_6(tmp2(16962).ConnectGuardianCard, obj11);
+      let tmp11Result = closure_6(tmp2(17038).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: null };
     const obj13 = { children: null };
     items4[1] = tmp11Result;
     obj9.children = items4;
-    items3[1] = closure_7(getLinkCode(5761).Stack, obj9);
+    items3[1] = closure_7(getLinkCode(5825).Stack, obj9);
     obj5.children = items3;
-    obj13.children = closure_7(getLinkCode(5761).Stack, obj5);
-    obj12.children = closure_6(getLinkCode(8050).ModalContent, obj13);
-    return closure_6(getLinkCode(8048).ModalScreen, obj12);
+    obj13.children = closure_7(getLinkCode(5825).Stack, obj5);
+    obj12.children = closure_6(getLinkCode(8116).ModalContent, obj13);
+    return closure_6(getLinkCode(8114).ModalScreen, obj12);
   }
-  tmp11Result = closure_6(View, { style: tmp.loading, children: closure_6(getLinkCode(6702).ActivityIndicator, {}) });
-  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6702).ActivityIndicator, {}) };
+  tmp11Result = closure_6(View, { style: tmp.loading, children: closure_6(getLinkCode(6766).ActivityIndicator, {}) });
+  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6766).ActivityIndicator, {}) };
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   title: { textAlign: "center" },
   body: { textAlign: "center" },

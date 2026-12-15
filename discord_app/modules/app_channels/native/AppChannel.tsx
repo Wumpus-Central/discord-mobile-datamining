@@ -74,7 +74,7 @@ function OpenAppChannel(applicationId) {
     if (tmp16Result) {
       const obj5 = {
         onReload() {
-          return ConjurePreviewActionCreators.reloadConjureAppFrames(applicationId);
+          return ConjurePreviewActionCreators.reloadConjureAppFrames(applicationId, { refresh: true });
         },
       };
       tmp27Result = tmp27(tmp4(tmp2[18]).ConjureFrameUpdateBarContent, obj5);
@@ -182,15 +182,15 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19572).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19677).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let createStyles = fn(5244);
+let createStyles = fn(5307);
 let obj2 = { icon: null };
 let size = { width: 64, height: 64, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj2.icon = size;
 let closure_8 = createStyles.createStyles(obj2);
-createStyles = fn(5244);
+createStyles = fn(5307);
 let closure_9 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { flex: 1, paddingBottom } };
   return obj;

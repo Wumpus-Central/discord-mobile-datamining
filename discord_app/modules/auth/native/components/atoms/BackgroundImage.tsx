@@ -1,6 +1,6 @@
 // discord_app/modules/auth/native/components/atoms/BackgroundImage.tsx
 import shared from "../../../../../design/shared.tsx";
-import _modDef6699 from "../../../../../../_runtime/metro/06699__.js";
+import _modDef6763 from "../../../../../../_runtime/metro/06763__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,7 +16,7 @@ export default function BackgroundImage(backgroundImageSource) {
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = flag(6050)();
+  const tmp = flag(6114)();
   dependencyMap = tmp;
   items = [backgroundImageSource, flag, tmp];
   let obj = { style: absoluteFill.absoluteFill, children: null };
@@ -30,15 +30,15 @@ export default function BackgroundImage(backgroundImageSource) {
     } else {
       let tmp2 = dependencyMap;
       if (obj2.isThemeDark(closure_2)) {
-        tmp2 = 6698;
+        tmp2 = 6762;
         let tmp4Result = importDefault(tmp2);
       } else {
-        tmp4Result = _modDef6699;
+        tmp4Result = _modDef6763;
       }
       obj2 = shared;
     }
   }, items);
   const merged = Object.assign(memo);
-  obj.children = jsx(flag(5958), {});
+  obj.children = jsx(flag(6022), {});
   return <closure_4 style={absoluteFill.absoluteFill}>{null}</closure_4>;
 }

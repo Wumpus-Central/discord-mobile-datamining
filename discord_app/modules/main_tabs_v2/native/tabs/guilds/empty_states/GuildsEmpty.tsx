@@ -1,8 +1,8 @@
 // discord_app/modules/main_tabs_v2/native/tabs/guilds/empty_states/GuildsEmpty.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
-import FavoritesUtils from "../../../../../favorites/FavoritesUtils.tsx";
 import getInitialNavigationState from "../../../getInitialNavigationState.tsx";
+import FavoritesUtils from "../../../../../favorites/FavoritesUtils.tsx";
 import Stack_Stack from "../../../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../../../design/components/Button/native/Button.native.tsx";
@@ -82,12 +82,12 @@ class GuildsEmptyContent {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const isGuildLurker = fn(5111).isGuildLurker;
+const isGuildLurker = fn(5173).isGuildLurker;
 const Constants = fn(1071);
 ({ ME: closure_11, MOBILE_GUILD_UPSELL_LIST: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = {
   scrollView: { borderTopLeftRadius: nativeDefault.radii.xxl, borderTopRightRadius: nativeDefault.radii.sm },
   header: null,
@@ -138,7 +138,7 @@ let obj8 = {
 };
 obj.textWrapper = { marginHorizontal: nativeDefault.space.PX_16, marginVertical: nativeDefault.space.PX_24 };
 let obj10 = {};
-const merged = Object.assign(fn(5762).TextStyleSheet["heading-sm/semibold"]);
+const merged = Object.assign(fn(5826).TextStyleSheet["heading-sm/semibold"]);
 obj10.fontSize = 18;
 obj10.marginBottom = 8;
 obj.headerText = obj10;
@@ -166,7 +166,7 @@ export default noop.memo(function GuildsEmpty(arg0) {
   const obj2 = navigation(563);
   obj3.type = navigation(1266).ImpressionTypes.VIEW;
   obj3.name = navigation(1266).ImpressionNames.GUILDS_EMPTY_NUX;
-  selectedGuildId(5769)(obj3);
+  selectedGuildId(5833)(obj3);
   const items1 = [tmp6, navigation];
   const effect = noop.useEffect(() => {
     if (null != selectedGuildId) {
@@ -231,9 +231,9 @@ export default noop.memo(function GuildsEmpty(arg0) {
       }
     }
   }, items1);
-  const tmp7 = selectedGuildId(5769);
-  const isScreenLandscape = navigation(9966).useIsScreenLandscape();
-  navigation(17247);
+  const tmp7 = selectedGuildId(5833);
+  const isScreenLandscape = navigation(10037).useIsScreenLandscape();
+  navigation(17321);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: null, children: null };
@@ -250,7 +250,7 @@ export default noop.memo(function GuildsEmpty(arg0) {
     };
     const intl = tmp2(1113).intl;
     obj7.children = intl.string(tmp2(1113).t["7hB4kg"]);
-    obj6.children = closure_13(tmp2(5762).Text, obj7);
+    obj6.children = closure_13(tmp2(5826).Text, obj7);
     obj5.children = closure_13(closure_5, obj6);
     const items3 = [closure_13(closure_5, obj5)];
     let tmp18;

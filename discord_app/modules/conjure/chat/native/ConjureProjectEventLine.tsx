@@ -1,11 +1,12 @@
 // discord_app/modules/conjure/chat/native/ConjureProjectEventLine.tsx
+import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useConjureRemixSettingsRequestDefault from "../../remix/useConjureRemixSettingsRequest.tsx";
 import ConjureMessageActionSheet from "ConjureMessageActionSheet.tsx";
 import ConjureSelectedMentionDefault from "ConjureSelectedMention.tsx";
-import ConjureVoiceChannelPinCardDefault from "../../voice_channel_pin/native/ConjureVoiceChannelPinCard.tsx";
-import ConjureSetupAskCardDefault from "../../setup_asks/native/ConjureSetupAskCard.tsx";
+import useConjureProjectEventLineDefault from "../useConjureProjectEventLine.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
+import ConjureManagedCopyStore from "../../managed_copy/ConjureManagedCopyStore.tsx";
 
 require = fn;
 function renderMention(arg0, arg1, arg2) {
@@ -17,37 +18,82 @@ function renderMention(arg0, arg1, arg2) {
       return ConjureMessageActionSheet.openMessageAuthorProfile(closure_0);
     },
   };
-  return closure_3(ConjureSelectedMentionDefault, obj, arg2);
+  return closure_5(ConjureSelectedMentionDefault, obj, arg2);
 }
+const View = fn(17).View;
 const jsxProd = fn(21);
-({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
+({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
+const createStyles = fn(5307);
+let obj2 = {
+  bulletRow: { flexDirection: "row", gap: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_4 },
+  bulletText: { flex: 1 },
+};
+let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureProjectEventLine.tsx");
 
-export default function ConjureProjectEventLine(onInputFocusChange) {
-  ({ projectId, askId, event } = onInputFocusChange);
+export default function ConjureProjectEventLine(projectId) {
+  projectId = projectId.projectId;
+  ({ askId, event } = projectId);
+  importDefault = closure_8();
+  const tmp3 = useConjureProjectEventLineDefault(projectId, event, renderMention);
   const tmp4 = useConjureRemixSettingsRequestDefault(projectId, event, askId);
+  projectId(504);
+  [][0] = projectId;
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    let tmp8Result = React3(ConjureVoiceChannelPinCardDefault, obj2);
+    let tmp16Result2 = closure_5(tmp(19458), obj2);
   } else {
-    const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
-    items = [React3(Text_Text.Text, obj3)];
+    if ("remixed" === event.type) {
+      const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
+      items = [closure_5(tmp5(5826).Text, obj3)];
+      let tmp12 = true === event.copy;
+      if (!tmp12) {
+        tmp12 = tmp7;
+      }
+      const obj4 = { spacing: 8, children: null };
+      const obj5 = { spacing: 4, children: null };
+      const remixedEventBullets = tmp5(19456).getRemixedEventBullets(tmp12);
+      obj5.children = remixedEventBullets.map((children, index) => {
+        const obj = { style: closure_1.bulletRow, children: null };
+        items = [
+          hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-muted", children: "\u2022" }),
+          hasOwnProperty(Text_Text.Text, {
+            variant: "body-md/normal",
+            color: "text-default",
+            style: closure_1.bulletText,
+            children,
+          }),
+        ];
+        obj.children = items;
+        return timestampProducer(View, obj, index);
+      });
+      items[1] = closure_5(tmp5(5825).Stack, obj5);
+      obj4.children = items;
+      let tmp16Result = closure_6(tmp5(5825).Stack, obj4);
+      let tmp10 = closure_5;
+      const tmp5Result = tmp5(19456);
+    } else {
+      let obj = { variant: "body-md/normal", color: "text-default", children: tmp3 };
+      tmp16Result = closure_5(tmp5(5826).Text, obj);
+      tmp10 = closure_5;
+    }
+    const items1 = [tmp16Result];
     let tmp10Result = null;
     if (null != tmp4) {
-      const obj = {
+      const obj6 = {
         projectId,
         kind: "settings",
         request: tmp4.request,
         askId,
-        onInputFocusChange: onInputFocusChange.onInputFocusChange,
+        onInputFocusChange: projectId.onInputFocusChange,
       };
-      tmp10Result = React3(ConjureSetupAskCardDefault, obj);
+      tmp10Result = tmp10(tmp(19460), obj6);
     }
-    const obj4 = { children: null };
-    items[1] = tmp10Result;
-    obj4.children = items;
-    tmp8Result = hasOwnProperty(React4, obj4);
+    const obj7 = { children: null };
+    items1[1] = tmp10Result;
+    obj7.children = items1;
+    tmp16Result2 = closure_6(closure_7, obj7);
   }
-  return tmp8Result;
+  return tmp16Result2;
 }

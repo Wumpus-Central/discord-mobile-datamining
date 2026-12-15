@@ -3,7 +3,7 @@ import ZustandStore from "../../../lib/ZustandStore.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const zustandStore = ZustandStore.createZustandStore(() => {
-  const obj = { sources: [], userRevealedIndexes: new Set() };
+  const obj = { sources: [], firstIndex: 0, userRevealedIndexes: new Set() };
   return obj;
 });
 const result = size.fileFinishedImporting("modules/media_viewer/native/useMediaViewerSources.tsx");
@@ -22,7 +22,14 @@ export function setMediaViewerSources(sources) {
     const _Set = Set;
     set = new Set();
   }
-  zustandStore.setState({ sources: sources.sources, userRevealedIndexes: set });
+  zustandStore.setState({ sources: sources.sources, firstIndex: 0, userRevealedIndexes: set });
+}
+export function prependMediaViewerSources(arg0) {
+  state = zustandStore.getState();
+  const obj = { sources: null, firstIndex: state.firstIndex - arg0.length };
+  items = [...state.sources];
+  obj.sources = items;
+  zustandStore.setState(obj);
 }
 export function updateMediaViewerSources(mediaViewerSources) {
   zustandStore.setState({ sources: mediaViewerSources });

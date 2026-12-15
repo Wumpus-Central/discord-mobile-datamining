@@ -112,15 +112,15 @@ function handleEvent(projectId, pendingEvents, type) {
             messages = [];
           }
           obj3.entries = messages.slice();
-          let tmp62 = null;
+          let tmp61 = null;
           if (true === type.has_more) {
             let cursor = type.cursor;
             if (cursor == null) {
               cursor = null;
             }
-            tmp62 = cursor;
+            tmp61 = cursor;
           }
-          obj3.cursor = tmp62;
+          obj3.cursor = tmp61;
           DispatcherDefault.dispatch(obj3);
         }
       }
@@ -153,31 +153,31 @@ function handleEvent(projectId, pendingEvents, type) {
       }
       const substr = messages1.slice();
       let obj6 = { type: "CONJURE_CHAT_HISTORY_SET", projectId, entries: substr, cursor: null, degraded: null };
-      let tmp26 = null;
+      let tmp25 = null;
       if (true === type.has_more) {
         let cursor1 = type.cursor;
         if (cursor1 == null) {
           cursor1 = null;
         }
-        tmp26 = cursor1;
+        tmp25 = cursor1;
       }
-      obj6.cursor = tmp26;
+      obj6.cursor = tmp25;
       obj6.degraded = true === type.degraded;
       DispatcherDefault.dispatch(obj6);
       if (undefined !== type.active_turn_id) {
         setRunningTurn(projectId, pendingEvents, type.active_turn_id);
       }
-      if (tmp31) {
+      if (tmp30) {
         let obj7 = { type: "CONJURE_CHAT_TURN_FINISHING", projectId, turnId: type.active_turn_id, replayed: true };
         DispatcherDefault.dispatch(obj7);
-        const tmp24Result = DispatcherDefault;
+        const tmp23Result = DispatcherDefault;
       }
       map4.delete(projectId);
       pendingEvents = pendingEvents.pendingEvents;
       pendingEvents.pendingEvents = [];
       setConnState(projectId, "open");
-      for (const item10113 of pendingEvents) {
-        let tmp40 = handleEvent(arg0, arg1, item10113);
+      for (const item10114 of pendingEvents) {
+        let tmp39 = handleEvent(arg0, arg1, item10114);
         continue;
       }
       let num5 = map3.get(projectId);
@@ -226,7 +226,7 @@ function handleEvent(projectId, pendingEvents, type) {
           }
         }
       })(projectId, pendingEvents);
-      tmp31 = pendingEvents.turnReleaseSupported && null != type.active_turn_id && true !== type.active_turn_stopped;
+      tmp30 = pendingEvents.turnReleaseSupported && null != type.active_turn_id && true !== type.active_turn_stopped;
     } else if ("user_message" === type) {
       (function appendAcceptedUserMessage(projectId, content) {
         let hasItem = null != content.nonce;
@@ -333,20 +333,22 @@ function handleEvent(projectId, pendingEvents, type) {
       }
       if (undefined !== pendingEvents.runningTurnId) {
         if (null != turn_id) {
-          if ("turn_result" === type.kind) {
-            const endedTurnIds2 = pendingEvents.endedTurnIds;
-            endedTurnIds2.add(turn_id);
-            if (turn_id === pendingEvents.runningTurnId) {
-              setRunningTurn(projectId, pendingEvents, null);
-            }
-          } else {
-            let hasItem = turn_id === pendingEvents.runningTurnId;
-            if (!hasItem) {
-              const endedTurnIds = pendingEvents.endedTurnIds;
-              hasItem = endedTurnIds.has(turn_id);
-            }
-            if (!hasItem) {
-              setRunningTurn(projectId, pendingEvents, turn_id);
+          if ("retry" !== type.kind) {
+            if ("turn_result" === type.kind) {
+              const endedTurnIds2 = pendingEvents.endedTurnIds;
+              endedTurnIds2.add(turn_id);
+              if (turn_id === pendingEvents.runningTurnId) {
+                setRunningTurn(projectId, pendingEvents, null);
+              }
+            } else {
+              let hasItem = turn_id === pendingEvents.runningTurnId;
+              if (!hasItem) {
+                const endedTurnIds = pendingEvents.endedTurnIds;
+                hasItem = endedTurnIds.has(turn_id);
+              }
+              if (!hasItem) {
+                setRunningTurn(projectId, pendingEvents, turn_id);
+              }
             }
           }
         }
@@ -483,8 +485,8 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
             closure_132_14(closure_131_0, "failed");
             if (closure_131_6) {
               const obj15 = { type: "CONJURE_PROJECT_ACCESS_REFUSED", projectId: closure_131_0 };
-              closure_132_1(closure_132_2[18]).dispatch(obj15);
-              const obj3 = closure_132_1(closure_132_2[18]);
+              closure_132_1(closure_132_2[19]).dispatch(obj15);
+              const obj3 = closure_132_1(closure_132_2[19]);
             }
             const _Error = Error;
             let str = "ws open failed";
@@ -493,30 +495,30 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
             }
             closure_132_18(closure_131_0, closure_131_1, str);
             closure_131_1.pendingModelSettings = null;
-            closure_132_0(closure_132_2[28]).rejectPendingPublish(
+            closure_132_0(closure_132_2[29]).rejectPendingPublish(
               closure_131_0,
               "Connection failed before your app finished adding or updating",
             );
-            const obj5 = closure_132_0(closure_132_2[28]);
-            const result = closure_132_0(closure_132_2[30]).rejectPendingPublishSchedule(closure_131_0);
-            const obj6 = closure_132_0(closure_132_2[30]);
-            const result1 = closure_132_0(closure_132_2[29]).rejectPendingPublishEval(closure_131_0);
-            const obj7 = closure_132_0(closure_132_2[29]);
-            const result2 = closure_132_0(closure_132_2[29]).releasePublishEvalOnTicketRefused(
+            const obj5 = closure_132_0(closure_132_2[29]);
+            const result = closure_132_0(closure_132_2[31]).rejectPendingPublishSchedule(closure_131_0);
+            const obj6 = closure_132_0(closure_132_2[31]);
+            const result1 = closure_132_0(closure_132_2[30]).rejectPendingPublishEval(closure_131_0);
+            const obj7 = closure_132_0(closure_132_2[30]);
+            const result2 = closure_132_0(closure_132_2[30]).releasePublishEvalOnTicketRefused(
               closure_131_0,
               closure_131_7,
             );
-            const obj8 = closure_132_0(closure_132_2[29]);
-            const result3 = closure_132_0(closure_132_2[28]).rejectPendingPatchNotesDraft(
+            const obj8 = closure_132_0(closure_132_2[30]);
+            const result3 = closure_132_0(closure_132_2[29]).rejectPendingPatchNotesDraft(
               closure_131_0,
               "Connection failed before the draft arrived",
             );
-            const obj9 = closure_132_0(closure_132_2[28]);
-            const result4 = closure_132_0(closure_132_2[28]).failPendingSafetyRecheck(closure_131_0);
-            const obj10 = closure_132_0(closure_132_2[28]);
+            const obj9 = closure_132_0(closure_132_2[29]);
+            const result4 = closure_132_0(closure_132_2[29]).failPendingSafetyRecheck(closure_131_0);
+            const obj10 = closure_132_0(closure_132_2[29]);
             const obj16 = {
               location: "connection",
-              code: closure_132_0(closure_132_2[37]).ConjureErrorCodes.WS_OPEN_FAILED,
+              code: closure_132_0(closure_132_2[38]).ConjureErrorCodes.WS_OPEN_FAILED,
               message: null,
             };
             const _Error2 = Error;
@@ -525,9 +527,9 @@ let closure_26 = async function _openWithFreshTicket(arg0) {
               str2 = closure_131_7.message;
             }
             obj16.message = str2;
-            closure_132_0(closure_132_2[37]).trackConjureErrored(closure_131_0, obj16);
+            closure_132_0(closure_132_2[38]).trackConjureErrored(closure_131_0, obj16);
             c8 = 3;
-            const obj11 = closure_132_0(closure_132_2[37]);
+            const obj11 = closure_132_0(closure_132_2[38]);
           }
         } else if (arg0 === 1) {
           c8 = 3;
@@ -613,7 +615,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp28(15210).ConjureSocketHeartbeat(
+    const conjureSocketHeartbeat = new tmp28(15286).ConjureSocketHeartbeat(
       () => conjureWebSocket.sendPing(),
       () => {
         value = map.get(closure_0);
@@ -833,47 +835,48 @@ function closeAllConnections() {
   tmp2 = Array.from(map.keys())[Symbol.iterator]();
   conjureMediaTickets.clearMediaTickets();
 }
-const getOlderHistoryCursor = fn(7807).getOlderHistoryCursor;
-const ConjureBrowserSessionsStore = fn(7867);
-const ConjureActiveUsersStore = fn(7868);
-const ConjureDebugLogStore = fn(7869);
-const ConjureLiveReloadStore = fn(7871);
-const ConjureManagedCopyStore = fn(7872);
-const ConjureModelSettingsStore = fn(7873);
-const ConjureOverlayBackgroundStore = fn(7874);
-const ConjurePublishStatusStore = fn(7827);
-const ConjureRemixStore = fn(7875);
-const ConjureSettingsStore = fn(7876);
-const ConjureSpendLimitStore = fn(7877);
-const ConjureVoiceChannelPinStore = fn(7878);
+const getOlderHistoryCursor = fn(7871).getOlderHistoryCursor;
+const ConjureBrowserSessionsStore = fn(7932);
+const ConjureActiveUsersStore = fn(7933);
+const ConjureDebugLogStore = fn(7934);
+const ConjureLiveReloadStore = fn(7936);
+const ConjureManagedCopyStore = fn(7937);
+const ConjureModelSettingsStore = fn(7938);
+const ConjureOverlayBackgroundStore = fn(7939);
+const ConjureLastPublishStatusStore = fn(7940);
+const ConjurePublishStatusStore = fn(7891);
+const ConjureRemixStore = fn(7941);
+const ConjureSettingsStore = fn(7942);
+const ConjureSpendLimitStore = fn(7943);
+const ConjureVoiceChannelPinStore = fn(7944);
 const map = new Map();
 const map1 = new Map();
 let set = new Set();
 const set1 = new Set();
 const map2 = new Map();
 let obj = {};
-let merged = Object.assign(fn(7881).activeUsersFrameHandlers);
-let merged1 = Object.assign(fn(7882).browserSessionsFrameHandlers);
-const merged2 = Object.assign(fn(7879).chatFrameHandlers);
-const merged3 = Object.assign(fn(7883).debugFrameHandlers);
-const merged4 = Object.assign(fn(7886).hostAccessFrameHandlers);
-const merged5 = Object.assign(fn(7888).liveReloadFrameHandlers);
-const merged6 = Object.assign(fn(7889).managedCopyFrameHandlers);
-const merged7 = Object.assign(fn(7890).modelSettingsFrameHandlers);
-const merged8 = Object.assign(fn(7891).previewFrameHandlers);
-const merged9 = Object.assign(fn(10839).publishFrameHandlers);
-const merged10 = Object.assign(fn(10878).publishEvalFrameHandlers);
-const merged11 = Object.assign(fn(15201).publishScheduleFrameHandlers);
-const merged12 = Object.assign(fn(10826).remixFrameHandlers);
-const merged13 = Object.assign(fn(15203).settingsFrameHandlers);
+let merged = Object.assign(fn(7947).activeUsersFrameHandlers);
+let merged1 = Object.assign(fn(7948).browserSessionsFrameHandlers);
+const merged2 = Object.assign(fn(7945).chatFrameHandlers);
+const merged3 = Object.assign(fn(7949).debugFrameHandlers);
+const merged4 = Object.assign(fn(7952).hostAccessFrameHandlers);
+const merged5 = Object.assign(fn(7954).liveReloadFrameHandlers);
+const merged6 = Object.assign(fn(7955).managedCopyFrameHandlers);
+const merged7 = Object.assign(fn(7956).modelSettingsFrameHandlers);
+const merged8 = Object.assign(fn(7957).previewFrameHandlers);
+const merged9 = Object.assign(fn(10910).publishFrameHandlers);
+const merged10 = Object.assign(fn(10949).publishEvalFrameHandlers);
+const merged11 = Object.assign(fn(15277).publishScheduleFrameHandlers);
+const merged12 = Object.assign(fn(10897).remixFrameHandlers);
+const merged13 = Object.assign(fn(15279).settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(fn(15205).appBuildRequestStepHandlers);
-const merged15 = Object.assign(fn(7879).chatStepHandlers);
-const merged16 = Object.assign(fn(7883).debugStepHandlers);
-const merged17 = Object.assign(fn(7891).previewStepHandlers);
-const merged18 = Object.assign(fn(15206).projectStepHandlers);
-const merged19 = Object.assign(fn(10839).publishStepHandlers);
-const merged20 = Object.assign(fn(15207).usageStepHandlers);
+const merged14 = Object.assign(fn(15281).appBuildRequestStepHandlers);
+const merged15 = Object.assign(fn(7945).chatStepHandlers);
+const merged16 = Object.assign(fn(7949).debugStepHandlers);
+const merged17 = Object.assign(fn(7957).previewStepHandlers);
+const merged18 = Object.assign(fn(15282).projectStepHandlers);
+const merged19 = Object.assign(fn(10910).publishStepHandlers);
+const merged20 = Object.assign(fn(15283).usageStepHandlers);
 const set2 = new Set([
   "hello",
   "preview_bot_ready",
@@ -1123,8 +1126,8 @@ export function sendUserMessage(projectId, trimmed, arg2) {
       str3 = tmp30.message;
     }
     if (tmp5 == tmp6) {
-      tmp2(tmp[19]).sendFailedStep(tmp3, str3);
-      const tmp2Result = tmp2(tmp[19]);
+      tmp2(tmp[20]).sendFailedStep(tmp3, str3);
+      const tmp2Result = tmp2(tmp[20]);
     }
     return false;
   }

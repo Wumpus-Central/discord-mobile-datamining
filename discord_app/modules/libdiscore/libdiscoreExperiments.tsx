@@ -152,18 +152,18 @@ prototype3["getTreatments"] = function getTreatments() {
   items = [{ treatmentId: 0 }, { treatmentId: 1 }, { treatmentId: 2 }];
   return items;
 };
-const tmp13 = new "getEnabledFeatureName"(
+const tmp12 = new "getEnabledFeatureName"(
   "2026-01-libdiscore-batch-store-refactor",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
   tmp7,
+  tmp6,
   require,
   dependencyMap,
   items,
 );
-tmp13.storeName = "batch-store-refactor";
+tmp12.storeName = "batch-store-refactor";
 class LibdiscoreTelemetryExperiment extends LibdiscoreCachedExperiment {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -218,29 +218,28 @@ prototype4["shouldCollectMetrics"] = function shouldCollectMetrics() {
   return tmp2;
 };
 const libdiscoreTelemetryExperiment = new LibdiscoreTelemetryExperiment("2025-09-libdiscore-telemetry");
-const tmp15 = new "shouldCollectMetrics"(
+const tmp14 = new "shouldCollectMetrics"(
   "2026-09-react-compiler-mobile",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
-  tmp6,
   tmp5,
   tmp4,
   tmp3,
   tmp2,
   tmp,
 );
-tmp15.label = "React Compiler for mobile";
-tmp15.defaultValue = false;
+tmp14.label = "React Compiler for mobile";
+tmp14.defaultValue = false;
 class LibdiscoreCustomTreatmentsExperiment extends LibdiscoreCachedExperiment {
   constructor(arg0, arg1, arg2) {
     tmp1 = new tmp(global, new.target);
@@ -256,192 +255,174 @@ prototype5["getLabel"] = function getLabel() {
 prototype5["getTreatments"] = function getTreatments() {
   return Array.from({ length: this.treatmentCount }, (arg0, treatmentId) => ({ treatmentId }));
 };
-const tmp16 = new "getTreatments"("2026-01-android-rmle", undefined, tmp10, tmp9, tmp8, undefined, require);
-tmp16.label = "Android Pull Mode Rendering";
-tmp16.treatmentCount = 4;
-const tmp17 = new "getTreatments"("2026-02-android-fresco-cache", undefined, tmp10, tmp9, tmp8, undefined, require);
-tmp17.label = "Android Fresco Cache";
-tmp17.treatmentCount = 3;
-const tmp18 = new "getTreatments"(
+const tmp15 = new "getTreatments"("2026-02-android-fresco-cache", undefined, tmp9, tmp8, tmp7, undefined, require);
+tmp15.label = "Android Fresco Cache";
+tmp15.treatmentCount = 3;
+const tmp16 = new "getTreatments"(
   "2026-02-android-chat-mosaic-shared-pool",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
-  tmp16,
-  tmp17,
   tmp3,
   tmp2,
   tmp,
 );
-tmp18.label = "Android Chat Mosaic Shared Pool";
-tmp18.defaultValue = false;
-const tmp19 = new "getTreatments"(
+tmp16.label = "Android Chat Mosaic Shared Pool";
+tmp16.defaultValue = false;
+const tmp17 = new "getTreatments"(
   "2026-03-mobile-hermes-occupancy-target",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
   tmp16,
-  tmp17,
-  tmp18,
   tmp2,
   tmp,
 );
-tmp19.label = "Android Hermes Occupancy Target";
-tmp19.defaultValue = false;
-const tmp20 = new "getTreatments"(
+tmp17.label = "Android Hermes Occupancy Target";
+tmp17.defaultValue = false;
+const tmp18 = new "getTreatments"(
   "2026-08-android-jank-per-screen",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
   tmp16,
   tmp17,
-  tmp18,
-  tmp19,
   tmp,
 );
-tmp20.label = "Android Per-Screen Jank Aggregation";
-tmp20.defaultValue = false;
+tmp18.label = "Android Per-Screen Jank Aggregation";
+tmp18.defaultValue = false;
+const tmp19 = new "getTreatments"("2026-10-android-chat-preinflation", undefined, tmp9, tmp8, tmp7, undefined, require);
+tmp19.label = "Android Chat Preinflation";
+tmp19.treatmentCount = 3;
+const tmp20 = new "getTreatments"("2026-10-uimanager-experiments", undefined, tmp9, tmp8, tmp7, undefined, require);
+tmp20.label = "UIManager Experiments";
+tmp20.treatmentCount = 3;
 const tmp21 = new "getTreatments"(
-  "2026-10-android-chat-preinflation",
-  undefined,
-  tmp10,
-  tmp9,
-  tmp8,
-  undefined,
-  require,
-);
-tmp21.label = "Android Chat Preinflation";
-tmp21.treatmentCount = 3;
-const tmp22 = new "getTreatments"("2026-10-uimanager-experiments", undefined, tmp10, tmp9, tmp8, undefined, require);
-tmp22.label = "UIManager Experiments";
-tmp22.treatmentCount = 3;
-const tmp23 = new "getTreatments"(
   "2026-10-android-ui-manager-constants-cache",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
   tmp16,
   tmp17,
   tmp18,
-  tmp19,
-  tmp20,
 );
-tmp23.label = "Android UIManager Constants Cache";
-tmp23.defaultValue = false;
-const tmp24 = new "getTreatments"(
+tmp21.label = "Android UIManager Constants Cache";
+tmp21.defaultValue = false;
+const tmp22 = new "getTreatments"(
   "2026-09-ios-callkit-connected-on-rtc",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
   tmp16,
   tmp17,
   tmp18,
-  tmp19,
-  tmp20,
 );
-tmp24.label = "iOS: show CallKit connected only once voice flows";
-tmp24.defaultValue = false;
-const tmp25 = new "getTreatments"(
+tmp22.label = "iOS: show CallKit connected only once voice flows";
+tmp22.defaultValue = false;
+const tmp23 = new "getTreatments"(
   "2026-11-android-telecom",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
   tmp16,
   tmp17,
   tmp18,
-  tmp19,
-  tmp20,
 );
-tmp25.label = "Android: Support TelecomManager on Android";
-tmp25.defaultValue = false;
-const tmp82 = new tmp8(
+tmp23.label = "Android: Support TelecomManager on Android";
+tmp23.defaultValue = false;
+const tmp72 = new tmp7(
   "2026-10-ios-jank-per-screen",
   undefined,
-  tmp10,
   tmp9,
   tmp8,
+  tmp7,
   undefined,
   require,
   dependencyMap,
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
   tmp16,
   tmp17,
   tmp18,
-  tmp19,
-  tmp20,
 );
-tmp82.label = "iOS Per-Screen Jank Aggregation";
-tmp82.defaultValue = false;
-const tmp92 = new tmp9(
+tmp72.label = "iOS Per-Screen Jank Aggregation";
+tmp72.defaultValue = false;
+const tmp82 = new tmp8(
   "2026-08-android-rn-reparenting-flag",
   undefined,
-  tmp10,
   tmp9,
+  tmp8,
   new.target,
   undefined,
   require,
@@ -449,38 +430,36 @@ const tmp92 = new tmp9(
   items,
   LibdiscoreCachedExperiment,
   LibdiscoreWrapperSimpleExperiment,
-  tmp13,
+  tmp12,
   libdiscoreTelemetryExperiment,
+  tmp14,
   tmp15,
   tmp16,
   tmp17,
   tmp18,
-  tmp19,
-  tmp20,
 );
-tmp92.label = "RN Flag, was false on RN 0.81 and true in RN 0.86, suspect of causing RMLE regressions";
-tmp92.defaultValue = false;
+tmp82.label = "RN Flag, was false on RN 0.81 and true in RN 0.86, suspect of causing RMLE regressions";
+tmp82.defaultValue = false;
 let c7 = false;
 const result = size.fileFinishedImporting("modules/libdiscore/libdiscoreExperiments.tsx");
 
 export const ALL_LIBDISCORE_EXPERIMENTS = items;
 export { LibdiscoreCachedExperiment };
 export { LibdiscoreWrapperSimpleExperiment };
-export const LibdiscoreBatchStoreRefactorExperiment = tmp13;
+export const LibdiscoreBatchStoreRefactorExperiment = tmp12;
 export const TelemetryExperiment = libdiscoreTelemetryExperiment;
-export const ReactCompilerExperiment = tmp15;
-export const AndroidPullModeRenderingExperiment = tmp16;
-export const AndroidFrescoCacheExperiment = tmp17;
-export const AndroidChatMosaicSharedPoolExperiment = tmp18;
-export const AndroidHermesOccupancyTargetExperiment = tmp19;
-export const AndroidJankPerScreenExperiment = tmp20;
-export const AndroidChatPreinflationExperiment = tmp21;
-export const UIManagerExperiments = tmp22;
-export const AndroidUIManagerConstantsCacheExperiment = tmp23;
-export const IOSCallKitConnectedOnRTCExperiment = tmp24;
-export const AndroidTelecomCallsManagerExperiment = tmp25;
-export const IOSJankPerScreenExperiment = tmp82;
-export const AndroidRNFlagReparenting = tmp92;
+export const ReactCompilerExperiment = tmp14;
+export const AndroidFrescoCacheExperiment = tmp15;
+export const AndroidChatMosaicSharedPoolExperiment = tmp16;
+export const AndroidHermesOccupancyTargetExperiment = tmp17;
+export const AndroidJankPerScreenExperiment = tmp18;
+export const AndroidChatPreinflationExperiment = tmp19;
+export const UIManagerExperiments = tmp20;
+export const AndroidUIManagerConstantsCacheExperiment = tmp21;
+export const IOSCallKitConnectedOnRTCExperiment = tmp22;
+export const AndroidTelecomCallsManagerExperiment = tmp23;
+export const IOSJankPerScreenExperiment = tmp72;
+export const AndroidRNFlagReparenting = tmp82;
 export function isExperimentSyncDisabled() {
   return c7;
 }

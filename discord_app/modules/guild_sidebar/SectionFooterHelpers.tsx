@@ -1,11 +1,11 @@
 // discord_app/modules/guild_sidebar/SectionFooterHelpers.tsx
-import FavoritesUtils from "../favorites/FavoritesUtils.tsx";
+import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
 import ChannelListState from "ChannelListState.tsx";
 import CategoryCollapseStore from "../../stores/CategoryCollapseStore.tsx";
 import PermissionStore from "../../stores/PermissionStore.tsx";
 
 require = fn;
-const ChannelListGuildActionRow = fn(9802).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9874).ChannelListGuildActionRow;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/SectionFooterHelpers.tsx");
@@ -32,7 +32,7 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
     if (tmp7) {
       tmp6 = tmp7;
     } else {
-      if (tmpResult.isFavoritesGuildId(guildChannels.id)) {
+      if (tmpResult.isPseudoGuildViewId(guildChannels.id)) {
         let tmp8 = section !== guildChannels.getSections(false).length - 1;
       } else {
         tmp8 = section === ChannelListState.SECTION_INDEX_FAVORITES;
@@ -53,7 +53,7 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
           tmp8 = tmp10;
         }
       }
-      tmpResult = FavoritesUtils;
+      tmpResult = PseudoGuildRegistry;
     }
   }
   const obj = {

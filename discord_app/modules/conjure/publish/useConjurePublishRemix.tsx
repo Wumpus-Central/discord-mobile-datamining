@@ -7,25 +7,16 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishRemix.tsx");
 
 export default function useConjurePublishRemix(arg0) {
-  const tmp = useConjureSharingModeDefault(arg0);
-  [value, obj.setValue] = noop.useState(null);
-  const mode = tmp.mode;
+  const tmp = useConjureSharingModeDefault(arg0, { loadShareLinks: false });
+  const tmp2 = _slicedToArray(noop.useState(null), 2);
+  value = tmp2[0];
+  const access = tmp.access;
   let canChange = tmp.canChange;
   const changeMode = tmp.changeMode;
-  items = [value, mode, canChange, changeMode];
-  const obj = {
-    options: tmp.options,
-    value: null,
-    setValue: null,
-    canChange: null,
-    loading: null,
-    loadFailed: null,
-    reload: null,
-    save: null,
-  };
+  items = [value, access, canChange, changeMode];
   const callback = noop.useCallback(() => {
     if (null != first) {
-      if (first !== mode) {
+      if (first !== access) {
         if (canChange) {
           let resolved = changeMode(first);
         }
@@ -35,16 +26,13 @@ export default function useConjurePublishRemix(arg0) {
     resolved = Promise.resolve(true);
   }, items);
   if (value == null) {
-    value = mode;
+    value = access;
   }
-  obj.value = value;
+  const obj = { value, setValue: tmp2[1], canChange: null, save: null };
   if (canChange) {
     canChange = !tmp.changing;
   }
   obj.canChange = canChange;
-  obj.loading = null != tmp.project && null == mode && !tmp.loadFailed;
-  obj.loadFailed = tmp.loadFailed && null == mode;
-  obj.reload = tmp.reload;
   obj.save = callback;
   return obj;
 }

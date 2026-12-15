@@ -59,15 +59,15 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { screen_capture: fn(9590).ScreenIcon, connect_user_to_voice: fn(6826).VoiceNormalIcon };
-let obj2 = { app_channel: fn(6831).AppsIcon };
-obj2[fn(5424).ConjureSupportedSurface.BOT] = fn(12143).RobotIcon;
-obj2[fn(5424).ConjureSupportedSurface.ACTIVITY] = fn(18812).ActivitiesIcon;
-obj2[fn(5424).ConjureSupportedSurface.VOICE_CHANNEL] = fn(6826).VoiceNormalIcon;
-obj2[fn(5424).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19121).BadgeIcon;
-obj2[fn(5424).ConjureSupportedSurface.AUTOMOD] = fn(10895).ShieldIcon;
-obj2[fn(5424).ConjureSupportedSurface.OVERLAY] = fn(13917).WindowTopIcon;
-const createStyles = fn(5244);
+let obj = { screen_capture: fn(9661).ScreenIcon, connect_user_to_voice: fn(6890).VoiceNormalIcon };
+let obj2 = { app_channel: fn(6895).AppsIcon };
+obj2[fn(5487).ConjureSupportedSurface.BOT] = fn(12213).RobotIcon;
+obj2[fn(5487).ConjureSupportedSurface.ACTIVITY] = fn(18897).ActivitiesIcon;
+obj2[fn(5487).ConjureSupportedSurface.VOICE_CHANNEL] = fn(6890).VoiceNormalIcon;
+obj2[fn(5487).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19333).BadgeIcon;
+obj2[fn(5487).ConjureSupportedSurface.AUTOMOD] = fn(10966).ShieldIcon;
+obj2[fn(5487).ConjureSupportedSurface.OVERLAY] = fn(13989).WindowTopIcon;
+const createStyles = fn(5307);
 let obj4 = {
   section: { gap: nativeDefault.space.PX_4 },
   row: null,

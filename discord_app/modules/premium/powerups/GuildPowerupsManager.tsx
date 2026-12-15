@@ -1,5 +1,5 @@
 // discord_app/modules/premium/powerups/GuildPowerupsManager.tsx
-import FavoritesUtils from "../../favorites/FavoritesUtils.tsx";
+import PseudoGuildRegistry from "../../pseudo_guilds/PseudoGuildRegistry.tsx";
 import shared_PlatformUtils from "../../../../discord_common/js/shared/lib/PlatformUtils.tsx";
 import GameServerExperiment2 from "../../game_server/GameServerExperiment.tsx";
 import actions_BoostingActionCreators from "../../../actions/BoostingActionCreators.tsx";
@@ -37,7 +37,7 @@ const prototype = GuildPowerupsManager.prototype;
 prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
   const guildId = SelectedGuildStore.getGuildId();
   if (null != guildId) {
-    if (!obj6.isFavoritesGuildId(guildId)) {
+    if (!obj6.isPseudoGuildViewId(guildId)) {
       const guild = GuildStore.getGuild(guildId);
       if (null != guild) {
         const GameServerExperiment = GameServerExperiment2.GameServerExperiment;
@@ -67,7 +67,7 @@ prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
         tmp7Result = useHasAllocateBoostPermission;
       }
     }
-    obj6 = FavoritesUtils;
+    obj6 = PseudoGuildRegistry;
   }
 };
 prototype["handleEntitlementUpdate"] = function handleEntitlementUpdate(guildId) {

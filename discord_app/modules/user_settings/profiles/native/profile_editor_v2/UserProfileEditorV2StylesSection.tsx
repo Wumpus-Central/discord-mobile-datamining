@@ -15,10 +15,10 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   container: {
-    paddingHorizontal: fn(7719).PROFILE_SIDE_PADDING,
+    paddingHorizontal: fn(7783).PROFILE_SIDE_PADDING,
     paddingTop: nativeDefault.space.PX_24,
     gap: nativeDefault.space.PX_24,
   },

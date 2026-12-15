@@ -15,7 +15,7 @@ let result = size.fileFinishedImporting(
 
 export function receiveLocalNotification(getData) {
   if (null != getData.getData) {
-    data(9759).trackAppOpened("notification");
+    data(9830).trackAppOpened("notification");
     data = getData.getData();
     let type = data.type;
     function dispatch() {
@@ -35,25 +35,25 @@ export function receiveLocalNotification(getData) {
         const result = GuildActionCreatorsDefault.transitionToGuildSync(tmp4.guildId);
         const tmpResult = GuildActionCreatorsDefault;
       } else if (constants.CALL_RING === type) {
-        data(2125)(12304, dependencyMap.paths).then((result) => result.default(projectId.channelId));
-        const promise2 = data(2125)(12304, dependencyMap.paths);
+        data(2125)(12374, dependencyMap.paths).then((result) => result.default(projectId.channelId));
+        const promise2 = data(2125)(12374, dependencyMap.paths);
       } else if (constants.MESSAGE_SEND_FAILED === type) {
-        data(2125)(5802, dependencyMap.paths).then((transitionToMessage) => {
+        data(2125)(5866, dependencyMap.paths).then((transitionToMessage) => {
           ({ channelId, messageId } = projectId);
           return transitionToMessage.transitionToMessage(channelId, messageId, {
-            jumpType: data(6559).JumpType.INSTANT,
+            jumpType: data(6623).JumpType.INSTANT,
           });
         });
-        const promise = data(2125)(5802, dependencyMap.paths);
+        const promise = data(2125)(5866, dependencyMap.paths);
       } else if (constants.CONJURE === type) {
         projectId = tmp4.projectId;
-        data(2125)(10864, dependencyMap.paths).then((openConjureHomeScreenWhenReady) =>
+        data(2125)(10935, dependencyMap.paths).then((openConjureHomeScreenWhenReady) =>
           openConjureHomeScreenWhenReady.openConjureHomeScreenWhenReady(projectId),
         );
-        const promise3 = data(2125)(10864, dependencyMap.paths);
+        const promise3 = data(2125)(10935, dependencyMap.paths);
       }
     }
-    let obj2 = data(9759);
+    let obj2 = data(9830);
     if (obj.isDispatching()) {
       const _setImmediate = setImmediate;
       setImmediate(dispatch);

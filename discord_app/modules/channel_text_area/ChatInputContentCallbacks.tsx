@@ -68,9 +68,9 @@ export function useHereMentionCallback(arg0, arg1, arg2) {
             if (!(arr.length < 5 || arr.length > closure_1_3)) {
               let flag = -1 !== arr.indexOf(memo);
               if (flag) {
-                closure_0(12166).subscribeChannel(closure_1_1, dependencyMap, closure_0(12167).DEFAULT_RANGES);
+                closure_0(12236).subscribeChannel(closure_1_1, dependencyMap, closure_0(12237).DEFAULT_RANGES);
                 flag = true;
-                const obj = closure_0(12166);
+                const obj = closure_0(12236);
               }
               tmp9 = flag;
             }

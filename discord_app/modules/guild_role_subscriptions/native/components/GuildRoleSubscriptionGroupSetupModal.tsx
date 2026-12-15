@@ -166,8 +166,8 @@ class GuildRoleSubscriptionGroupSetupModal {
                       const intl = merged(1113).intl;
                       closure_1 = intl.string(merged(1113).t.ZUEGFn);
                     }
-                    merged(5952).presentError(closure_1);
-                    const obj8 = merged(5952);
+                    merged(6016).presentError(closure_1);
+                    const obj8 = merged(6016);
                   }
                   const obj5 = {
                     guildId: closure_131_1,
@@ -308,8 +308,8 @@ class GuildRoleSubscriptionGroupSetupModal {
     return closure_11(tmp3(tmp4[13]).EditStateContextProvider, obj1);
   }
 }
-const useRoleTierEditStore = fn(20950).useRoleTierEditStore;
-const GuildRoleSubscriptionsConstants = fn(17385);
+const useRoleTierEditStore = fn(21077).useRoleTierEditStore;
+const GuildRoleSubscriptionsConstants = fn(17459);
 ({ GuildRoleSubscriptionsTierScenes: closure_8, GUILD_ROLE_SUBSCRIPTION_GROUP_SETUP_KEY: closure_9 } =
   GuildRoleSubscriptionsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;

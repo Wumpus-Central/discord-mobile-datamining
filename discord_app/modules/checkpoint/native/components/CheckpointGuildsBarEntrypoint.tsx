@@ -1,12 +1,12 @@
 // discord_app/modules/checkpoint/native/components/CheckpointGuildsBarEntrypoint.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef3599 from "../../Checkpoint2026.messages.js";
+import _modDef3661 from "../../Checkpoint2026.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05853_LinearGradient.js";
 import GuildsBarAnimatedItemWrapperDefault from "../../../guilds_bar/native/GuildsBarAnimatedItemWrapper.tsx";
 import HomeDrawerShared from "../../../home_drawer/native/HomeDrawerShared.tsx";
-import _modDef18724 from "../../../../../_runtime/metro/18724__.js";
+import _modDef18809 from "../../../../../_runtime/metro/18809__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildsBarDnDStore from "../../../guilds_bar/native/GuildsBarDnDStore.tsx";
 
@@ -17,15 +17,15 @@ function ExpandedChildren() {
   const obj = { title: null, subtitle: null };
   const obj2 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef3599["8hclXY"]);
+  obj2.children = intl.string(_modDef3661["8hclXY"]);
   obj.title = refs(Text_Text.Text, obj2);
   return refs(HomeDrawerShared.HomeDrawerSharedItem, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6173).CHECKPOINT_PRIMARY;
-const ContentDismissActionType = fn(5090).ContentDismissActionType;
-const GUILD_ITEM_INSET_LEFT = fn(18665).GUILD_ITEM_INSET_LEFT;
+const CHECKPOINT_PRIMARY = fn(6237).CHECKPOINT_PRIMARY;
+const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const GUILD_ITEM_INSET_LEFT = fn(18750).GUILD_ITEM_INSET_LEFT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const colors = ["#000000", "rgba(0, 0, 0, 0.5)", "#000000"];
@@ -37,7 +37,7 @@ let closure_15 = {
 let closure_16 = {
   code: "(function CheckpointGuildsBarEntrypointTsx2(current){let[dismissed,initialScrollPosition,DISMISS_SCROLL_DISTANCE,scheduleOnRN,onScroll]=this.__closure;if(dismissed.get())return;const initial=initialScrollPosition.get();if(initial==null){initialScrollPosition.set(current);return;}if(Math.abs(current-initial)>=DISMISS_SCROLL_DISTANCE){dismissed.set(true);scheduleOnRN(onScroll);}})",
 };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_17 = createStyles.createStyles((width) => {
   const obj = {
     container: { position: "relative" },
@@ -168,16 +168,16 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
       onButtonPress: null,
     };
     const intl = util.intl;
-    obj.title = intl.string(_modDef3599.tgYaeZ);
+    obj.title = intl.string(_modDef3661.tgYaeZ);
     const intl2 = util.intl;
-    obj.description = intl2.string(_modDef3599.BFc4lY);
+    obj.description = intl2.string(_modDef3661.BFc4lY);
     obj.visible = !isModalOpen;
-    obj.graphic = { type: "image", src: _modDef18724, aspectRatio: "16/9" };
+    obj.graphic = { type: "image", src: _modDef18809, aspectRatio: "16/9" };
     obj.onDismiss = function onDismiss() {
       return _undefined(constants.USER_DISMISS);
     };
     const intl3 = util.intl;
-    obj.buttonLabel = intl3.string(_modDef3599.UjtEWE);
+    obj.buttonLabel = intl3.string(_modDef3661.UjtEWE);
     obj.onButtonPress = _undefined4;
     return obj;
   }, items7);
@@ -196,13 +196,13 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     styles: memo,
     overState: "y",
     config: memo1,
-    label: true,
-    expandedChildren: true,
-    children: true,
+    label: null,
+    expandedChildren: "Nitro Server Boost Monthly",
+    children: null,
   };
   const tmpResult2 = require("useCoachmark");
   let intl = tmp(1113).intl;
-  obj8.label = intl.string(_modDef3599["8hclXY"]);
+  obj8.label = intl.string(_modDef3661["8hclXY"]);
   obj8.expandedChildren = closure_10(ExpandedChildren, {});
   const items9 = [
     closure_10(LinearGradientDefault, { colors, start, end, style: isModalOpen.absoluteFill, pointerEvents: "none" }),

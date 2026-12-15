@@ -14,10 +14,10 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/guild_pickers/conjureGuildPickerSources.tsx");
 
-export function useConjureGuildRoles(arg0) {
-  _require = arg0;
+export function useConjureGuildRoles(guildId) {
+  _require = guildId;
   items = [GuildRoleStore];
-  const items1 = [arg0];
+  const items1 = [guildId];
   return require("initialize").useStateFromStoresArray(
     items,
     () => {
@@ -31,10 +31,10 @@ export function useConjureGuildRoles(arg0) {
     items1,
   );
 }
-export function useConjureGuildMemberUsers(arg0) {
-  _require = arg0;
+export function useConjureGuildMemberUsers(guildId) {
+  _require = guildId;
   items = [GuildMemberStore, UserStore];
-  const items1 = [arg0];
+  const items1 = [guildId];
   return require("initialize").useStateFromStoresArray(
     items,
     () => {

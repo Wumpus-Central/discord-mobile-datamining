@@ -40,8 +40,8 @@ export function isExternalAppProject(flags) {
   }
   return num & frozen1.EXTERNAL_APP;
 }
-export function isProjectPublic(flags) {
-  let num = flags.flags;
+export function isProjectPublic(stateFromStores) {
+  let num = stateFromStores.flags;
   if (num == null) {
     num = 0;
   }

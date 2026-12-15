@@ -19,7 +19,10 @@ export const LaunchStep = {
   IFRAME_LOAD: "iframe_load",
   HANDSHAKE: "handshake",
   SHIM_CONNECTED: "shim_connected",
-  READY: "ready",
+  SDK_READY: "sdk_ready",
+  FRAME_SHOWN: "frame_shown",
+  FRAME_PLACED: "frame_placed",
+  REVEALED: "revealed",
   FRAME_REPORT: "frame_report",
 };
 export const StepStatus = {
@@ -28,6 +31,8 @@ export const StepStatus = {
   SKIPPED: "skipped",
   PREFETCHED: "prefetched",
   IN_FLIGHT: "in_flight",
+  HOVER_PREFETCHED: "hover_prefetched",
+  HOVER_IN_FLIGHT: "hover_in_flight",
   FAILED: "failed",
   PENDING: "pending",
 };
@@ -58,4 +63,5 @@ export const FrameLaunchCloseType = {
   ABANDONED: "abandoned",
 };
 export const PageLoadSource = { HOST: "host", SHIM: "shim" };
+export const VisibleSource = { REVEALED: "revealed", APP_FIRST_PAINT: "app_first_paint" };
 export const FrameReportState = { NOT_REQUESTED: "not_requested", RECEIVED: "received", MISSING: "missing" };

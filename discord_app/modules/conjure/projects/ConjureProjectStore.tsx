@@ -184,6 +184,9 @@ prototype["getIntegrationStatus"] = function getIntegrationStatus(arg0) {
   }
   return value;
 };
+prototype["isCreatedProjectPendingList"] = function isCreatedProjectPendingList(arg0) {
+  return set1.has(arg0);
+};
 prototype["isProjectDeleting"] = function isProjectDeleting(c1) {
   return set.has(c1);
 };

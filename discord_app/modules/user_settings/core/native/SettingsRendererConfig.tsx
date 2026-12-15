@@ -229,6 +229,7 @@ import DesignSystemAIShimmerSettingDefault from "../../defs/native/DesignSystemA
 import PremiumProfileCustomizationTryItOutSettingDefault from "../../defs/native/PremiumProfileCustomizationTryItOutSetting.tsx";
 import CollectiblesShopSettingDefault from "../../defs/native/CollectiblesShopSetting.tsx";
 import CollectiblesShopViewAllCategoryItemsSettingDefault from "../../defs/native/CollectiblesShopViewAllCategoryItemsSetting.tsx";
+import CollectiblesShopSearchSettingDefault from "../../defs/native/CollectiblesShopSearchSetting.tsx";
 import EncryptionSettingDefault from "../../defs/native/EncryptionSetting.tsx";
 import SecureFramesPersistentCodesSettingDefault from "../../defs/native/SecureFramesPersistentCodesSetting.tsx";
 import SecureFramesVerifiedDevicesSettingDefault from "../../defs/native/SecureFramesVerifiedDevicesSetting.tsx";
@@ -550,6 +551,7 @@ const MobileUserSettings = SettingsConstants.MobileUserSettings;
   PREMIUM_PROFILE_CUSTOMIZATION_TRY_IT_OUT,
   COLLECTIBLES_SHOP,
   COLLECTIBLES_SHOP_VIEW_ALL_CATEGORY_ITEMS,
+  COLLECTIBLES_SHOP_SEARCH,
   ENCRYPTION_VERIFIED_DEVICES,
   DATA_AND_PRIVACY_SECURE_FRAMES_PERSISTENT_CODES,
   SECURE_FRAMES_VERIFIED_DEVICES,
@@ -577,7 +579,6 @@ const MobileUserSettings = SettingsConstants.MobileUserSettings;
   IN_GAME_DMS,
   DOUBLE_TAP_EMOJI,
   DOUBLE_TAP_TO_REACT_ENABLED,
-  PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
 } = MobileUserSettings);
 const merged = Object.assign(MobileNotifSettingsRendererConfig.MOBILE_NOTIF_SETTINGS_RENDERER_CONFIG);
 const frozen = Object.freeze({
@@ -842,6 +843,7 @@ const frozen = Object.freeze({
   [PREMIUM_PROFILE_CUSTOMIZATION_TRY_IT_OUT]: PremiumProfileCustomizationTryItOutSettingDefault,
   [COLLECTIBLES_SHOP]: CollectiblesShopSettingDefault,
   [COLLECTIBLES_SHOP_VIEW_ALL_CATEGORY_ITEMS]: CollectiblesShopViewAllCategoryItemsSettingDefault,
+  [COLLECTIBLES_SHOP_SEARCH]: CollectiblesShopSearchSettingDefault,
   [ENCRYPTION_VERIFIED_DEVICES]: EncryptionSettingDefault,
   [DATA_AND_PRIVACY_SECURE_FRAMES_PERSISTENT_CODES]: SecureFramesPersistentCodesSettingDefault,
   [SECURE_FRAMES_VERIFIED_DEVICES]: SecureFramesVerifiedDevicesSettingDefault,
@@ -869,7 +871,8 @@ const frozen = Object.freeze({
   [IN_GAME_DMS]: InGameDMsSettingDefault,
   [DOUBLE_TAP_EMOJI]: DoubleTapEmojiSettingDefault,
   [DOUBLE_TAP_TO_REACT_ENABLED]: DoubleTapToReactSettingDefault,
-  [PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS]: ParentalControlsSensitiveContentFilterSettingDefault,
+  [MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS]:
+    ParentalControlsSensitiveContentFilterSettingDefault,
   [MobileUserSettings.PARENTAL_CONTROLS_DIRECT_MESSAGES]: ParentalControlsDirectMessagesDefault,
   [MobileUserSettings.PARENTAL_CONTROLS_MESSAGE_REQUESTS]: ParentalControlsMessageRequestsDefault,
   [MobileUserSettings.PARENTAL_CONTROLS_FRIEND_REQUESTS_EVERYONE]: ParentalControlsFriendRequestsEveryoneSettingDefault,

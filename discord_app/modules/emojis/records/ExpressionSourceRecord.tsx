@@ -1,8 +1,8 @@
 // discord_app/modules/emojis/records/ExpressionSourceRecord.tsx
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
-import GuildRecordUtils from "../../../utils/GuildRecordUtils.tsx";
 import SetUtils from "../../../../discord_common/js/shared/utils/SetUtils.tsx";
+import GuildRecordUtils from "../../../utils/GuildRecordUtils.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import Record from "../../../lib/Record.tsx";
 

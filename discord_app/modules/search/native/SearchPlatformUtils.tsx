@@ -133,6 +133,7 @@ function getNextFetchLimit(arg0) {
 }
 function onInitialFetchMessagesSuccess(tabEntries) {
   tabEntries = tabEntries.tabEntries;
+  ({ searchContext, contextualProperties } = tabEntries);
   if (
     tabEntries.every((item) => {
       [, tmp] = item;
@@ -143,7 +144,7 @@ function onInitialFetchMessagesSuccess(tabEntries) {
       return tmp2;
     })
   ) {
-    const obj2 = { searchContext: tabEntries.searchContext };
+    const obj2 = { searchContext, contextualProperties };
     const result = TrackingDefault.trackSearchEmptyMessageResult(obj2);
   }
 }
@@ -163,12 +164,15 @@ function fetchInitialMessages(searchContext) {
   } else {
     const searchTabFetchId = require("SearchUtils").getSearchTabFetchId(searchContext, searchTabs[0], queryString);
     if (!SearchMessageStore.getIsFetching(searchTabFetchId)) {
-      const result = queryString(13368).clearAllSearchMesssages();
-      const obj3 = queryString(13368);
+      const result = queryString(13440).clearAllSearchMesssages();
+      const obj3 = queryString(13440);
       const obj5 = { searchContext };
-      queryString(13350).trackSearchStarted(obj5);
-      const obj4 = queryString(13350);
-      const obj7 = {
+      queryString(13422).trackSearchStarted(obj5);
+      const obj4 = queryString(13422);
+      const queryContextualProperties = queryString(13422).getQueryContextualProperties(searchContext);
+      const obj6 = queryString(13422);
+      const obj8 = {
+        contextualProperties: queryContextualProperties,
         searchContext,
         searchTabs,
         searchQueryString: queryString,
@@ -187,17 +191,21 @@ function fetchInitialMessages(searchContext) {
       if (cursor == null) {
         cursor = null;
       }
-      const obj8 = { cursor };
-      obj7.pagination = obj8;
-      const obj6 = queryString(13368);
-      obj7.trackExactTotalHits = tmp6(5068).SearchResultExactCountEnabled.getSetting();
-      obj7.searchMode = constants5.NEWEST;
-      const SearchResultExactCountEnabled = tmp6(5068).SearchResultExactCountEnabled;
-      obj7.searchAnalyticsIds = tmp6(13336).getSearchAnalyticsIds(searchContext, queryString(13351));
-      const tabMessages = obj6.fetchTabMessages(obj7);
-      const tmp6Result = tmp6(13336);
-      const obj9 = { searchContext, searchQueryString: queryString, SearchSessionAnalyticsManager: queryString(13351) };
-      const answer = SmartSearchActionCreatorsAll.fetchAnswer(obj9);
+      const obj9 = { cursor };
+      obj8.pagination = obj9;
+      const obj7 = queryString(13440);
+      obj8.trackExactTotalHits = tmp6(5130).SearchResultExactCountEnabled.getSetting();
+      obj8.searchMode = constants5.NEWEST;
+      const SearchResultExactCountEnabled = tmp6(5130).SearchResultExactCountEnabled;
+      obj8.searchAnalyticsIds = tmp6(13408).getSearchAnalyticsIds(searchContext, queryString(13423));
+      const tabMessages = obj7.fetchTabMessages(obj8);
+      const tmp6Result = tmp6(13408);
+      const obj10 = {
+        searchContext,
+        searchQueryString: queryString,
+        SearchSessionAnalyticsManager: queryString(13423),
+      };
+      const answer = SmartSearchActionCreatorsAll.fetchAnswer(obj10);
     }
     const obj = require("SearchUtils");
   }
@@ -218,7 +226,7 @@ function syncAutocomplete(searchContext) {
     queryString,
   });
 }
-const SearchConstants = fn(9111);
+const SearchConstants = fn(9182);
 ({
   CHANNEL_SEARCH_INITIAL_MESSAGE_TABS: metroImportDefault,
   MAX_SEARCH_RESULTS_LIMIT: closure_8,
@@ -229,11 +237,11 @@ const SearchConstants = fn(9111);
   SearchLinkTypes: map1,
   SearchMediaTypes: closure_14,
 } = SearchConstants);
-const SearchPlatformConstants = fn(13345);
+const SearchPlatformConstants = fn(13417);
 ({ PLATFORM_REGEX_ICON_PAIRS: closure_15, SEARCH_TEXT_INPUT_DEBOUNCE_TIME } = SearchPlatformConstants);
 const Constants = fn(1071);
 ({ MessageFlags: closure_16, SearchModes: closure_17, SearchTypes: closure_18 } = Constants);
-let closure_19 = fn(13330).SUGGESTED_SEARCHES_WINDOW_SIZE;
+let closure_19 = fn(13402).SUGGESTED_SEARCHES_WINDOW_SIZE;
 let obj = {
   performKeyboardAwareNavigation,
   delayUntilNavigationComplete,
@@ -269,6 +277,7 @@ obj.fetchNextMessages = function fetchNextMessages(searchContext, tab, onFetchSu
     let tabMessages = !flag;
     if (!flag) {
       const obj5 = {
+        contextualProperties: SearchMessageStore.getContextualProperties(searchTabFetchId),
         searchContext,
         searchTabs: null,
         searchQueryString: null,
@@ -296,14 +305,14 @@ obj.fetchNextMessages = function fetchNextMessages(searchContext, tab, onFetchSu
       }
       const obj6 = { cursor };
       obj5.pagination = obj6;
-      const obj4 = queryString(13368);
+      const obj4 = queryString(13440);
       const tmp17 = queryString;
-      obj5.trackExactTotalHits = tmp2(5068).SearchResultExactCountEnabled.getSetting();
+      obj5.trackExactTotalHits = tmp2(5130).SearchResultExactCountEnabled.getSetting();
       obj5.searchMode = constants5.NEWEST;
-      const SearchResultExactCountEnabled2 = tmp2(5068).SearchResultExactCountEnabled;
-      obj5.searchAnalyticsIds = tmp2(13336).getSearchAnalyticsIds(searchContext, tmp17(13351));
+      const SearchResultExactCountEnabled2 = tmp2(5130).SearchResultExactCountEnabled;
+      obj5.searchAnalyticsIds = tmp2(13408).getSearchAnalyticsIds(searchContext, tmp17(13423));
       tabMessages = obj4.fetchTabMessages(obj5);
-      const tmp2Result = tmp2(13336);
+      const tmp2Result = tmp2(13408);
     }
     return tabMessages;
   } else {
@@ -319,7 +328,7 @@ obj.fetchNextMessages = function fetchNextMessages(searchContext, tab, onFetchSu
     } else if (null == totalCount) {
       const tmp10 = null != cursor1;
     }
-    SearchResultExactCountEnabled = tmp2(5068).SearchResultExactCountEnabled;
+    SearchResultExactCountEnabled = tmp2(5130).SearchResultExactCountEnabled;
   }
   const obj2 = require("SearchUtils");
 };
@@ -356,10 +365,10 @@ obj.subscribeSearchQueryState = function subscribeSearchQueryState(c0, fn, fn2, 
   closure_2 = fn2;
   let tmp = arg3;
   function callback() {
-    const tmp = f105816(SearchQueryStore.getManager(closure_0));
+    const tmp = f106200(SearchQueryStore.getManager(closure_0));
     if (null == closure_3) {
       closure_3 = tmp;
-      f105817(tmp, closure_3);
+      f106201(tmp, closure_3);
     }
   }
   const tmp2 = fn(SearchQueryStore.getManager(c0));
@@ -376,11 +385,11 @@ obj.subscribeSearchQueryState = function subscribeSearchQueryState(c0, fn, fn2, 
 obj.subscribeTextInputValue = function subscribeTextInputValue(searchContext, debounceResult, arg2) {
   searchContext = debounceResult;
   let flag = arg2;
-  const f105816 = (getTextInputValue) => ({
+  const f106200 = (getTextInputValue) => ({
     textInputValue: getTextInputValue.getTextInputValue(),
     textInputChangedFromInput: getTextInputValue.getTextValueChangedFromInput(),
   });
-  const f105817 = (textInputValue, textInputValue2) => {
+  const f106201 = (textInputValue, textInputValue2) => {
     textInputValue = undefined;
     if (textInputValue2 != null) {
       textInputValue = textInputValue2.textInputValue;
@@ -388,10 +397,10 @@ obj.subscribeTextInputValue = function subscribeTextInputValue(searchContext, de
     searchContext(textInputValue.textInputValue, textInputValue, textInputValue.textInputChangedFromInput);
   };
   function callback() {
-    const tmp = f105816(SearchQueryStore.getManager(closure_0));
+    const tmp = f106200(SearchQueryStore.getManager(closure_0));
     if (null == closure_3) {
       closure_3 = tmp;
-      f105817(tmp, closure_3);
+      f106201(tmp, closure_3);
     }
   }
   const manager = SearchQueryStore.getManager(searchContext);
@@ -414,7 +423,7 @@ let result = size.fileFinishedImporting("modules/search/native/SearchPlatformUti
 
 export default obj;
 export function getMedia(searchContext, items1) {
-  guildIdFromSearchContext = guildIdFromSearchContext(13336).getGuildIdFromSearchContext(searchContext);
+  guildIdFromSearchContext = guildIdFromSearchContext(13408).getGuildIdFromSearchContext(searchContext);
   items = [];
   let item = items1.forEach((getContentMessage) => {
     closure_0 = getContentMessage;
@@ -490,13 +499,13 @@ export function getMedia(searchContext, items1) {
         obj = MediaSourceUtil;
       });
     }
-    let result = guildIdFromSearchContext(8921).extractMediaFromMessageComponents(
+    let result = guildIdFromSearchContext(8990).extractMediaFromMessageComponents(
       getContentMessage,
       contentMessage,
       closure_0,
     );
     const iter = result[Symbol.iterator]();
-    let obj = guildIdFromSearchContext(8921);
+    let obj = guildIdFromSearchContext(8990);
     while (iter !== undefined) {
       let obj6 = {
         type: constants.COMPONENT,

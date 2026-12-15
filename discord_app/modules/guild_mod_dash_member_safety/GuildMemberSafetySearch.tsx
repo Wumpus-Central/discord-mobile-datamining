@@ -23,9 +23,9 @@ let obj = {
   selectedRoleIds: new Set(),
   selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-  selectedJoinSourceType: "round",
-  selectedSourceInviteCode: "constructor",
-  selectedSort: "T",
+  selectedJoinSourceType: "flags",
+  selectedSourceInviteCode: "stringify",
+  selectedSort: "DARK",
 };
 let closure_4 = Object.freeze(obj);
 const size = fn(2);
@@ -43,9 +43,9 @@ class GuildMemberSafetySearch {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "round",
-      selectedSourceInviteCode: "constructor",
-      selectedSort: "T",
+      selectedJoinSourceType: "flags",
+      selectedSourceInviteCode: "stringify",
+      selectedSort: "DARK",
     };
     set = new Set();
     obj.selectedRoleIds = set;
@@ -73,9 +73,9 @@ prototype["reset"] = function reset() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "round",
-    selectedSourceInviteCode: "constructor",
-    selectedSort: "T",
+    selectedJoinSourceType: "flags",
+    selectedSourceInviteCode: "stringify",
+    selectedSort: "DARK",
   };
   this._searchState = obj;
   this.hasDefaultQuery = true;
@@ -101,9 +101,9 @@ prototype["resetSearchState"] = function resetSearchState() {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "round",
-      selectedSourceInviteCode: "constructor",
-      selectedSort: "T",
+      selectedJoinSourceType: "flags",
+      selectedSourceInviteCode: "stringify",
+      selectedSort: "DARK",
     };
     const _Set = Set;
     set = new Set();
@@ -299,9 +299,9 @@ export function getDefaultSearchState() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "round",
-    selectedSourceInviteCode: "constructor",
-    selectedSort: "T",
+    selectedJoinSourceType: "flags",
+    selectedSourceInviteCode: "stringify",
+    selectedSort: "DARK",
   };
   return obj;
 }

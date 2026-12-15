@@ -36,24 +36,24 @@ let closure_9 = async function _loadConjurePreviewDm() {
   closure_130_1(closure_130_2[7]).dispatch({ type: "CHANNEL_CREATE", channel: closure_129_1 });
   return closure_129_1.id;
 };
-let closure_4 = fn(5097).createChannelRecordFromServer;
+let closure_4 = fn(5158).createChannelRecordFromServer;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewActionCreators.tsx");
 
-export function reloadConjureAppFrames(applicationId) {
-  ConjurePlatformUtilsDefault.reloadAppFrames(applicationId);
+export function reloadConjureAppFrames(applicationId, arg1) {
+  ConjurePlatformUtilsDefault.reloadAppFrames(applicationId, arg1);
 }
 export function reloadConjureProjectFrames(projectId) {
   const project = ConjureProjectStore.getProject(projectId);
   if (null != project) {
-    ConjurePlatformUtilsDefault.reloadAppFrames(project.application_id);
+    ConjurePlatformUtilsDefault.reloadAppFrames(project.application_id, { refresh: true });
     if (obj2.usesPreviewApp(project)) {
       let prop = project.preview_application_id;
       if (prop == null) {
         prop = null;
       }
-      ConjurePlatformUtilsDefault.reloadAppFrames(prop);
+      ConjurePlatformUtilsDefault.reloadAppFrames(prop, undefined);
       const tmp2Result = ConjurePlatformUtilsDefault;
     }
     obj2 = ConjureProjectTypes;

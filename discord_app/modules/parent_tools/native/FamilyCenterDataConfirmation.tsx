@@ -10,6 +10,7 @@ import TableRow from "../../../design/components/TableRow/native/TableRow.native
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import CreditCardIcon from "../../../design/components/Icon/native/redesign/generated/CreditCardIcon.tsx";
+import useSubscriptionParentalConsentEnabledDefault from "../hooks/useSubscriptionParentalConsentEnabled.tsx";
 import SettingsIcon from "../../../design/components/Icon/native/redesign/generated/SettingsIcon.tsx";
 import ServerIcon from "../../../design/components/Icon/native/redesign/generated/ServerIcon.tsx";
 import FlagIcon from "../../../design/components/Icon/native/redesign/generated/FlagIcon.tsx";
@@ -54,6 +55,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterDataConfirmation.tsx");
 
 export default function FamilyCenterDataConfirmation() {
+  const tmp3 = useSubscriptionParentalConsentEnabledDefault();
   const intl = util.intl;
   const intl2 = util.intl;
   const stringResult = intl.string(_modDef2881.CI1Env);
@@ -79,138 +81,140 @@ export default function FamilyCenterDataConfirmation() {
   );
   const stringResult5 = intl8.string(_modDef2881["dES/2r"]);
   const intl10 = util.intl;
+  const tmp14 = _modDef2881;
   const obj4 = useAgeSpecificText;
   const intl11 = util.intl;
+  const tmpResult = _modDef2881;
   const ageSpecificText3 = obj4.useAgeSpecificText(
-    intl10.string(_modDef2881.GWPcQg),
-    intl11.string(_modDef2881.yFnKIg),
+    intl10.string(tmp3 ? tmp14.kV1E48 : tmp14.GWPcQg),
+    intl11.string(tmp3 ? tmpResult["2JzvO4"] : tmpResult.yFnKIg),
   );
-  const stringResult6 = intl10.string(_modDef2881.GWPcQg);
+  const stringResult6 = intl10.string(tmp3 ? tmp14.kV1E48 : tmp14.GWPcQg);
   const intl12 = util.intl;
-  const obj5 = useAgeSpecificText;
+  const tmp4Result = useAgeSpecificText;
   const intl13 = util.intl;
-  const ageSpecificText4 = obj5.useAgeSpecificText(
+  const ageSpecificText4 = tmp4Result.useAgeSpecificText(
     intl12.string(_modDef2881["30+sih"]),
     intl13.string(_modDef2881["0cuLn1"]),
   );
   const stringResult7 = intl12.string(_modDef2881["30+sih"]);
   const intl14 = util.intl;
-  const obj6 = useAgeSpecificText;
+  const tmp4Result7 = useAgeSpecificText;
   const intl15 = util.intl;
-  const ageSpecificText5 = obj6.useAgeSpecificText(
+  const ageSpecificText5 = tmp4Result7.useAgeSpecificText(
     intl14.string(_modDef2881.tHTyRh),
     intl15.string(_modDef2881.TeNlMb),
   );
   const stringResult8 = intl14.string(_modDef2881.tHTyRh);
   const intl16 = util.intl;
-  const obj7 = useAgeSpecificText;
+  const tmp4Result8 = useAgeSpecificText;
   const intl17 = util.intl;
-  const ageSpecificText6 = obj7.useAgeSpecificText(
+  const ageSpecificText6 = tmp4Result8.useAgeSpecificText(
     intl16.string(_modDef2881.PfveQ6),
     intl17.string(_modDef2881["f7ofm/"]),
   );
   const stringResult9 = intl16.string(_modDef2881.PfveQ6);
   const intl18 = util.intl;
-  const obj8 = useAgeSpecificText;
+  const tmp4Result9 = useAgeSpecificText;
   const intl19 = util.intl;
-  const ageSpecificText7 = obj8.useAgeSpecificText(
+  const ageSpecificText7 = tmp4Result9.useAgeSpecificText(
     intl18.string(_modDef2881.MKeCj3),
     intl19.string(_modDef2881.HdcGGl),
   );
   const stringResult10 = intl18.string(_modDef2881.MKeCj3);
   const intl20 = util.intl;
-  const obj9 = useAgeSpecificText;
+  const tmp4Result10 = useAgeSpecificText;
   const intl21 = util.intl;
-  const ageSpecificText8 = obj9.useAgeSpecificText(
+  const ageSpecificText8 = tmp4Result10.useAgeSpecificText(
     intl20.string(_modDef2881.wZejZr),
     intl21.string(_modDef2881.tdgcf1),
   );
   const stringResult11 = intl20.string(_modDef2881.wZejZr);
   const intl22 = util.intl;
-  const obj10 = useAgeSpecificText;
+  const tmp4Result11 = useAgeSpecificText;
   const intl23 = util.intl;
-  const ageSpecificText9 = obj10.useAgeSpecificText(
+  const ageSpecificText9 = tmp4Result11.useAgeSpecificText(
     intl22.string(_modDef2881.ASf7XN),
     intl23.string(_modDef2881["82y87X"]),
   );
   const stringResult12 = intl22.string(_modDef2881.ASf7XN);
   const intl24 = util.intl;
-  const obj11 = useAgeSpecificText;
+  const tmp4Result12 = useAgeSpecificText;
   const intl25 = util.intl;
-  const obj12 = { header: null, description: null, IconComponent: null };
-  const ageSpecificText10 = obj11.useAgeSpecificText(
+  const obj5 = { header: null, description: null, IconComponent: null };
+  const ageSpecificText10 = tmp4Result12.useAgeSpecificText(
     intl24.string(_modDef2881["0QDVFN"]),
     intl25.string(_modDef2881["1xBHHV"]),
   );
   const intl26 = util.intl;
-  obj12.header = intl26.string(_modDef2881["/zMYZX"]);
-  obj12.description = ageSpecificText;
-  obj12.IconComponent = UserPlusIcon.UserPlusIcon;
-  items = [obj12, , , , , ,];
-  const obj13 = { header: null, description: null, IconComponent: null };
+  obj5.header = intl26.string(_modDef2881["/zMYZX"]);
+  obj5.description = ageSpecificText;
+  obj5.IconComponent = UserPlusIcon.UserPlusIcon;
+  items = [obj5, , , , , ,];
+  const obj6 = { header: null, description: null, IconComponent: null };
   const intl27 = util.intl;
-  obj13.header = intl27.string(_modDef2881["44NEx6"]);
-  obj13.description = ageSpecificText1;
-  obj13.IconComponent = ServerIcon.ServerIcon;
-  items[1] = obj13;
-  const obj14 = { header: null, description: null, IconComponent: null };
+  obj6.header = intl27.string(_modDef2881["44NEx6"]);
+  obj6.description = ageSpecificText1;
+  obj6.IconComponent = ServerIcon.ServerIcon;
+  items[1] = obj6;
+  const obj7 = { header: null, description: null, IconComponent: null };
   const intl28 = util.intl;
-  obj14.header = intl28.string(_modDef2881["Z3G+8h"]);
+  obj7.header = intl28.string(_modDef2881["Z3G+8h"]);
   const intl29 = util.intl;
-  obj14.description = intl29.string(_modDef2881.KBgArX);
-  obj14.IconComponent = ForumIcon.ForumIcon;
-  items[2] = obj14;
-  const obj15 = { header: null, description: null, IconComponent: null };
+  obj7.description = intl29.string(_modDef2881.KBgArX);
+  obj7.IconComponent = ForumIcon.ForumIcon;
+  items[2] = obj7;
+  const obj8 = { header: null, description: null, IconComponent: null };
   const intl30 = util.intl;
-  obj15.header = intl30.string(_modDef2881.GNs2ZH);
+  obj8.header = intl30.string(_modDef2881.GNs2ZH);
   const intl31 = util.intl;
-  obj15.description = intl31.string(_modDef2881.Ief2xc);
-  obj15.IconComponent = PhoneIcon.PhoneIcon;
-  items[3] = obj15;
-  const obj16 = { header: null, description: null, IconComponent: null };
+  obj8.description = intl31.string(_modDef2881.Ief2xc);
+  obj8.IconComponent = PhoneIcon.PhoneIcon;
+  items[3] = obj8;
+  const obj9 = { header: null, description: null, IconComponent: null };
   const intl32 = util.intl;
-  obj16.header = intl32.string(_modDef2881.PjM3r5);
-  obj16.description = ageSpecificText2;
-  obj16.IconComponent = CreditCardIcon.CreditCardIcon;
-  items[4] = obj16;
-  const obj17 = { header: null, description: null, IconComponent: null };
+  obj9.header = intl32.string(_modDef2881.PjM3r5);
+  obj9.description = ageSpecificText2;
+  obj9.IconComponent = CreditCardIcon.CreditCardIcon;
+  items[4] = obj9;
+  const obj10 = { header: null, description: null, IconComponent: null };
   const intl33 = util.intl;
-  obj17.header = intl33.string(_modDef2881.Fv3n8L);
-  obj17.description = ageSpecificText3;
-  obj17.IconComponent = GiftIcon.GiftIcon;
-  items[5] = obj17;
+  obj10.header = intl33.string(_modDef2881.Fv3n8L);
+  obj10.description = ageSpecificText3;
+  obj10.IconComponent = GiftIcon.GiftIcon;
+  items[5] = obj10;
   const stringResult13 = intl24.string(_modDef2881["0QDVFN"]);
   items[6] = { header: ageSpecificText4, description: ageSpecificText5, IconComponent: FlagIcon.FlagIcon };
-  const obj19 = { header: null, description: null, IconComponent: null };
+  const obj12 = { header: null, description: null, IconComponent: null };
   const intl34 = util.intl;
-  obj19.header = intl34.string(_modDef2881.kyT6pZ);
-  obj19.description = ageSpecificText6;
-  obj19.IconComponent = ClockIcon.ClockIcon;
-  const items1 = [obj19, ,];
-  const obj20 = { header: null, description: null, IconComponent: null };
+  obj12.header = intl34.string(_modDef2881.kyT6pZ);
+  obj12.description = ageSpecificText6;
+  obj12.IconComponent = ClockIcon.ClockIcon;
+  const items1 = [obj12, ,];
+  const obj13 = { header: null, description: null, IconComponent: null };
   const intl35 = util.intl;
-  obj20.header = intl35.string(_modDef2881["52ld7c"]);
-  obj20.description = ageSpecificText7;
-  obj20.IconComponent = PiggyBankIcon.PiggyBankIcon;
-  items1[1] = obj20;
-  const obj21 = { header: null, description: null, IconComponent: null };
+  obj13.header = intl35.string(_modDef2881["52ld7c"]);
+  obj13.description = ageSpecificText7;
+  obj13.IconComponent = PiggyBankIcon.PiggyBankIcon;
+  items1[1] = obj13;
+  const obj14 = { header: null, description: null, IconComponent: null };
   const intl36 = util.intl;
-  obj21.header = intl36.string(_modDef2881.UCuHM8);
-  obj21.description = ageSpecificText8;
-  obj21.IconComponent = SettingsIcon.SettingsIcon;
-  items1[2] = obj21;
-  const obj22 = { spacing: 24, children: null };
+  obj14.header = intl36.string(_modDef2881.UCuHM8);
+  obj14.description = ageSpecificText8;
+  obj14.IconComponent = SettingsIcon.SettingsIcon;
+  items1[2] = obj14;
+  const obj15 = { spacing: 24, children: null };
   const items2 = [
     React3(RowGroup, { title: stringResult, rows: items }),
     React3(RowGroup, { title: stringResult1, rows: items1 }),
   ];
-  const obj23 = { title: stringResult2, rows: null };
-  const obj18 = { header: ageSpecificText4, description: ageSpecificText5, IconComponent: FlagIcon.FlagIcon };
+  const obj16 = { title: stringResult2, rows: null };
+  const obj11 = { header: ageSpecificText4, description: ageSpecificText5, IconComponent: FlagIcon.FlagIcon };
   const items3 = [
     { header: ageSpecificText9, description: ageSpecificText10, IconComponent: XSmallIcon.XSmallIcon, negative: true },
   ];
-  obj23.rows = items3;
-  items2[2] = React3(RowGroup, obj23);
-  obj22.children = items2;
-  return React4(Stack_Stack.Stack, obj22);
+  obj16.rows = items3;
+  items2[2] = React3(RowGroup, obj16);
+  obj15.children = items2;
+  return React4(Stack_Stack.Stack, obj15);
 }

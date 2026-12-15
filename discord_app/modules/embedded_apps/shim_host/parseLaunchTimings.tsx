@@ -1,6 +1,13 @@
 // discord_app/modules/embedded_apps/shim_host/parseLaunchTimings.tsx
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
+function readCount(droppedResources) {
+  let num = 0;
+  if (typeof droppedResources === "number") {
+    num = droppedResources;
+  }
+  return num;
+}
 function keepCheckedEntries(marks, arg1) {
   items = [];
   if (Array.isArray(marks)) {
@@ -69,25 +76,22 @@ export default function parseLaunchTimings(str) {
       const parsed = JSON.parse(str);
       if (typeof parsed === "object") {
         if (null != parsed) {
-          if (typeof parsed.timeOrigin !== "number") {
-            return null;
-          } else {
-            let num2 = 0;
-            if (typeof parsed.droppedResources === "number") {
-              num2 = parsed.droppedResources;
-            }
+          let tmp10 = null;
+          if (typeof parsed.timeOrigin === "number") {
             const obj = {
               timeOrigin: parsed.timeOrigin,
               navigation: keepCheckedEntries(parsed.navigation, closure_1),
               resources: keepCheckedEntries(parsed.resources, closure_1),
-              droppedResources: num2,
+              droppedResources: readCount(parsed.droppedResources),
+              skippedRequests: readCount(parsed.skippedRequests),
               paints: keepCheckedEntries(parsed.paints, closure_2),
               marks: keepCheckedEntries(parsed.marks, closure_2),
               largestContentfulPaints: keepCheckedOptionalEntries(parsed.largestContentfulPaints, closure_3),
               longAnimationFrames: keepCheckedOptionalEntries(parsed.longAnimationFrames, closure_4),
             };
-            return obj;
+            tmp10 = obj;
           }
+          return tmp10;
         }
       }
       return null;

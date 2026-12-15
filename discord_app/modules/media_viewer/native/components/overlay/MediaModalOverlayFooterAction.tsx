@@ -4,6 +4,7 @@ import PlatformUtils from "../../../../../utils/PlatformUtils.tsx";
 import VisualEffectViewDefault from "../../../../visual_effect_view/native/VisualEffectView.tsx";
 import components_Button_Button from "../../../../../design/components/Button/native/Button.native.tsx";
 import common_SafeAreaView from "../../../../../components_native/common/SafeAreaView.tsx";
+import useMediaViewerSyncer from "../../useMediaViewerSyncer.tsx";
 import MediaViewerThumbnailsDefault from "../MediaViewerThumbnails.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -12,7 +13,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   container: { paddingTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 },
   buttonContainer: null,
@@ -28,29 +29,30 @@ const result = size.fileFinishedImporting(
 export function MediaModalOverlayFooterAction(arg0) {
   ({ footerAction, sliderElement, syncer } = arg0);
   const tmp = closure_8();
+  const hasThumbnails = useMediaViewerSyncer.useHasThumbnails(syncer);
   const rect = { bottom: true, left: true, right: true, style: tmp.container, children: null };
   if (null != sliderElement) {
     let isIOSResult = PlatformUtils.isIOS();
     if (isIOSResult) {
-      const obj = { blurTheme: "dark", style: absoluteFill.absoluteFill };
-      isIOSResult = hasOwnProperty(VisualEffectViewDefault, obj);
+      const obj2 = { blurTheme: "dark", style: absoluteFill.absoluteFill };
+      isIOSResult = hasOwnProperty(VisualEffectViewDefault, obj2);
     }
     items = [isIOSResult, sliderElement];
     let tmp12 = null;
-    if (tmp2) {
-      const obj2 = { syncer };
-      tmp12 = hasOwnProperty(MediaViewerThumbnailsDefault, obj2);
+    if (hasThumbnails) {
+      const obj3 = { syncer };
+      tmp12 = hasOwnProperty(MediaViewerThumbnailsDefault, obj3);
     }
-    const obj3 = { children: null };
+    const obj4 = { children: null };
     items[2] = tmp12;
-    obj3.children = items;
-    let tmp3Result = metroImportDefault(timestampProducer, obj3);
-    const tmp4Result = PlatformUtils;
+    obj4.children = items;
+    let tmp5Result = metroImportDefault(timestampProducer, obj4);
+    const tmp2Result = PlatformUtils;
   } else {
-    tmp3Result = null;
+    tmp5Result = null;
   }
-  const items1 = [tmp3Result];
-  const obj4 = {
+  const items1 = [tmp5Result];
+  const obj5 = {
     style: tmp.buttonContainer,
     children: hasOwnProperty(components_Button_Button.Button, {
       size: "lg",
@@ -58,7 +60,7 @@ export function MediaModalOverlayFooterAction(arg0) {
       onPress: footerAction.onPress,
     }),
   };
-  items1[1] = hasOwnProperty(React4, obj4);
+  items1[1] = hasOwnProperty(React4, obj5);
   rect.children = items1;
   return metroImportDefault(common_SafeAreaView.SafeAreaPaddingView, rect);
 }

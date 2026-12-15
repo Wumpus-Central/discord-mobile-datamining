@@ -74,6 +74,8 @@ export default {
   SOUNDBOARD_GUILD_SOUNDS_SECTION: "soundboard guild sounds section",
   SOUNDBOARD_DEFAULT_SOUNDS_SECTION: "soundboard default sounds section",
   SOUNDBOARD_NITRO_SOUNDS_SECTION: "soundboard nitro sounds section",
+  SOUNDBOARD_NITRO_SOUNDS_CAROUSEL: "soundboard nitro sounds carousel",
+  SOUNDBOARD_NITRO_SOUNDS_QUICK_ACCESS_BANNER: "soundboard nitro sounds quick access banner",
   SOUNDBOARD_SEARCH_RESULTS_SECTION: "soundboard search results section",
   SOUNDBOARD_ACTION_SHEET: "soundboard action sheet",
   SOUNDBOARD_ECHO: "soundboard echo",

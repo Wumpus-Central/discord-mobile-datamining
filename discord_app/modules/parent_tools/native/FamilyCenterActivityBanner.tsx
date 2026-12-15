@@ -8,10 +8,10 @@ import assetHelpers from "../../../design/components/mana-assets/native/assetHel
 import useUserLinks from "../hooks/useUserLinks.tsx";
 import useAgeSpecificText from "../hooks/useAgeSpecificText.tsx";
 import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
-import _modDef16953 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_parent-2x.png.js";
-import _modDef16954 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_parent-3x.png.js";
-import _modDef16955 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_teen-2x.png.js";
-import _modDef16956 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_teen-3x.png.js";
+import _modDef17029 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_parent-2x.png.js";
+import _modDef17030 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_parent-3x.png.js";
+import _modDef17031 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_teen-2x.png.js";
+import _modDef17032 from "../../../../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_teen-3x.png.js";
 import FamilyCenterBannerButton from "FamilyCenterBannerButton.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -39,23 +39,23 @@ function FamilyCenterActivityBannerButton() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef16953 }, 3: null };
-let obj2 = { uri: _modDef16953 };
-obj[2] = { uri: _modDef16953 };
-let obj3 = { uri: _modDef16953 };
-obj[3] = { uri: _modDef16954 };
+let obj = { 1: null, 2: { uri: _modDef17029 }, 3: null };
+let obj2 = { uri: _modDef17029 };
+obj[2] = { uri: _modDef17029 };
+let obj3 = { uri: _modDef17029 };
+obj[3] = { uri: _modDef17030 };
 let obj5 = { 1: null, 2: null, 3: null };
-let obj4 = { uri: _modDef16954 };
-obj5[1] = { uri: _modDef16955 };
-const obj6 = { uri: _modDef16955 };
-obj5[2] = { uri: _modDef16955 };
-const obj7 = { uri: _modDef16955 };
-obj5[3] = { uri: _modDef16956 };
-let createStyles = fn(5244);
+let obj4 = { uri: _modDef17030 };
+obj5[1] = { uri: _modDef17031 };
+const obj6 = { uri: _modDef17031 };
+obj5[2] = { uri: _modDef17031 };
+const obj7 = { uri: _modDef17031 };
+obj5[3] = { uri: _modDef17032 };
+let createStyles = fn(5307);
 let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
-createStyles = fn(5244);
+createStyles = fn(5307);
 const obj11 = { container: null, art: null, header: null, description: null };
-const obj8 = { uri: _modDef16956 };
+const obj8 = { uri: _modDef17032 };
 obj11.container = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   marginTop: 16,

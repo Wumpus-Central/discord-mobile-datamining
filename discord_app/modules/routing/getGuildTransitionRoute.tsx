@@ -1,10 +1,9 @@
 // discord_app/modules/routing/getGuildTransitionRoute.tsx
-import FavoritesUtils from "../favorites/FavoritesUtils.tsx";
+import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
 import ConjureUtils from "../conjure/shared/ConjureUtils.tsx";
 import SlayerStorefrontUtils from "../slayer_storefront/SlayerStorefrontUtils.tsx";
 import OnboardingHomeUtils from "../guild_onboarding_home/OnboardingHomeUtils.tsx";
 import ConjureServerProjectRouteStore from "../conjure/server_workspace/ConjureServerProjectRouteStore.tsx";
-import FavoriteStore from "../favorites/FavoriteStore.tsx";
 import GuildOnboardingStore from "../guild_onboarding/GuildOnboardingStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import GuildChannelStore from "../../stores/GuildChannelStore.tsx";
@@ -14,14 +13,14 @@ import PrivateChannelSortStore from "../../stores/views/PrivateChannelSortStore.
 
 require = fn;
 const Constants = fn(1071);
-({ ME: closure_10, WATERWHEELS: closure_11 } = Constants);
-const StaticChannelRoute = fn(5100).StaticChannelRoute;
+({ ME: closure_9, WATERWHEELS: closure_10 } = Constants);
+const StaticChannelRoute = fn(5161).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");
 
 export function getGuildTransitionRoute(id) {
-  if (id === closure_1_11) {
+  if (id === refs) {
     return [null, null];
   } else {
     const channelId = SelectedChannelStore.getChannelId(id);
@@ -32,7 +31,7 @@ export function getGuildTransitionRoute(id) {
     }
     if (id == null) {
       let tmp3;
-      if (id === refs) {
+      if (id === React6) {
         const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
         let first;
         if (privateChannelIds.length > 0) {
@@ -60,13 +59,13 @@ export function getGuildTransitionRoute(id) {
       if (obj6.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
         items2[0] = channelId;
         items2[1] = null;
-        let tmp27 = items2;
+        let tmp25 = items2;
       } else {
         items2[0] = id;
         items2[1] = null;
-        tmp27 = items2;
+        tmp25 = items2;
       }
-      return tmp27;
+      return tmp25;
     } else {
       if (channelId === StaticChannelRoute.GAME_SHOP) {
         if (obj2.canSeeGameShop(id)) {
@@ -80,13 +79,19 @@ export function getGuildTransitionRoute(id) {
           const channel = ChannelStore.getChannel(channelId);
           if (null != channel) {
             if (!channel.isGuildVocal()) {
-              FavoritesUtils;
-              let items4 = [channelId, null];
+              const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(id);
+              if (null != pseudoGuild) {
+                if (!pseudoGuild.containsChannel(channel)) {
+                  let items4 = [id, null];
+                }
+                return items4;
+              }
+              const items5 = [channelId, null];
+              items4 = items5;
             }
-            return items4;
           }
-          const items5 = [id, null];
-          items4 = items5;
+          const items6 = [id, null];
+          return items6;
         }
       }
       const guild = GuildStore.getGuild(id);
@@ -100,15 +105,15 @@ export function getGuildTransitionRoute(id) {
           returnProjectId = ConjureServerProjectRouteStore.getReturnProjectId(id);
         }
         if (null != returnProjectId) {
-          const items6 = [StaticChannelRoute.CONJURE_PROJECT, returnProjectId];
-          let items7 = items6;
+          const items7 = [StaticChannelRoute.CONJURE_PROJECT, returnProjectId];
+          let items8 = items7;
         } else {
-          items7 = [CONJURE_PROJECT, null];
+          items8 = [CONJURE_PROJECT, null];
         }
-        return items7;
-      } else {
-        const items8 = [id, null];
         return items8;
+      } else {
+        const items9 = [id, null];
+        return items9;
       }
     }
   }

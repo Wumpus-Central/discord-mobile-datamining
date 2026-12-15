@@ -17,30 +17,34 @@ export default {
       onFetchStart,
       onFetchSuccess: dependencyMap,
       searchAnalyticsIds,
+      contextualProperties,
     } = searchContext);
+    ({ pagination, trackExactTotalHits, getLimit, searchMode } = searchContext);
+    if (contextualProperties === undefined) {
+      contextualProperties = null;
+    }
     let guildIdFromSearchContext;
     let mapped;
-    ({ pagination, trackExactTotalHits, getLimit, searchMode } = searchContext);
-    let obj = searchContext(13336);
-    const tokenizeQueryResult = searchContext(13336).tokenizeQuery(searchQueryString);
-    const searchQueryFromTokens = searchContext(13336).getSearchQueryFromTokens(tokenizeQueryResult);
+    let obj = searchContext(13408);
+    const tokenizeQueryResult = searchContext(13408).tokenizeQuery(searchQueryString);
+    const searchQueryFromTokens = searchContext(13408).getSearchQueryFromTokens(tokenizeQueryResult);
     if (Array.isArray(searchQueryFromTokens.pinned)) {
       const pinned = searchQueryFromTokens.pinned;
       searchQueryFromTokens.pinned = pinned.some((item) => true === item);
     }
-    const obj2 = searchContext(13336);
-    const result = searchContext(13336).searchModeToSearchQueryParams(searchMode);
+    let obj2 = searchContext(13408);
+    const result = searchContext(13408).searchModeToSearchQueryParams(searchMode);
     let obj3 = {};
     const merged = Object.assign(searchQueryFromTokens);
     const merged1 = Object.assign(result);
     const merged2 = Object.assign(searchAnalyticsIds);
-    const tmpResult = searchContext(13336);
-    guildIdFromSearchContext = searchContext(13336).getGuildIdFromSearchContext(searchContext);
+    const tmpResult = searchContext(13408);
+    guildIdFromSearchContext = searchContext(13408).getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      tmp(13336).setIncludeNSFW(obj3, guildIdFromSearchContext);
-      const tmpResult5 = tmp(13336);
+      tmp(13408).setIncludeNSFW(obj3, guildIdFromSearchContext);
+      const tmpResult5 = tmp(13408);
     }
-    const tmpResult4 = searchContext(13336);
+    const tmpResult4 = searchContext(13408);
     const obj4 = {
       id: null,
       searchContext: null,
@@ -51,14 +55,14 @@ export default {
       trackExactTotalHits: null,
     };
     const obj7 = SearchTabsFetchManagerDefault;
-    obj4.id = searchContext(13336).getSearchContextId(searchContext);
+    obj4.id = searchContext(13408).getSearchContextId(searchContext);
     obj4.searchContext = searchContext;
     obj4.searchQuery = obj3;
     obj4.searchTabs = searchTabs;
     obj4.getLimit = getLimit;
     obj4.pagination = pagination;
     obj4.trackExactTotalHits = trackExactTotalHits;
-    const tmpResult6 = searchContext(13336);
+    const tmpResult6 = searchContext(13408);
     if (onFetchStart != null) {
       const obj6 = { searchContext, searchQueryString, searchQuery: obj3 };
       onFetchStart(obj6);
@@ -80,6 +84,7 @@ export default {
             const obj = {
               id: closure_2_1(tmp),
               analyticsId: body.analytics_id,
+              contextualProperties,
               totalResults: tmp2.total_results,
               cursor: null,
               messages: null,
@@ -116,9 +121,54 @@ export default {
           }),
         });
         if (closure_2 != null) {
-          const obj3 = { searchContext: body, tabEntries: entries };
+          const obj3 = { searchContext: body, tabEntries: entries, contextualProperties };
           tmp2(obj3);
         }
+        const obj2 = {
+          type: "SEARCH_MESSAGES_SUCCESS",
+          guildId: guildIdFromSearchContext,
+          data: entries.map((item) => {
+            [tmp, tmp2] = item;
+            const cursor = tmp2.cursor;
+            const obj = {
+              id: closure_2_1(tmp),
+              analyticsId: body.analytics_id,
+              contextualProperties,
+              totalResults: tmp2.total_results,
+              cursor: null,
+              messages: null,
+              channels: null,
+              threads: null,
+              members: null,
+              doingHistoricalIndex: null,
+              documentsIndexed: null,
+            };
+            if (null == cursor) {
+              let tmp6 = cursor;
+            } else {
+              applyDefault;
+              tmp6 = null;
+            }
+            obj.cursor = tmp6;
+            ({ messages: obj.messages, channels } = tmp2);
+            if (channels == null) {
+              channels = [];
+            }
+            obj.channels = channels;
+            let threads = tmp2.threads;
+            if (threads == null) {
+              threads = [];
+            }
+            obj.threads = threads;
+            let members = tmp2.members;
+            if (members == null) {
+              members = [];
+            }
+            obj.members = members.map((item) => closure_1_1(closure_1_2[4])(item));
+            ({ doing_deep_historical_index: obj.doingHistoricalIndex, documents_indexed: obj.documentsIndexed } = body);
+            return obj;
+          }),
+        };
       },
       () => {
         DispatcherDefault.dispatch({ type: "SEARCH_MESSAGES_INDEXING", ids: mapped });
@@ -135,33 +185,33 @@ export default {
     let searchContextId;
     ({ pagination, searchMode, searchEverywhere } = arg0);
     let obj2 = {};
-    const obj = guildIdFromSearchContext(13336);
-    const tokenizeQueryResult = guildIdFromSearchContext(13336).tokenizeQuery(searchQueryString);
-    const merged = Object.assign(guildIdFromSearchContext(13336).getSearchQueryFromTokens(tokenizeQueryResult));
-    let obj3 = guildIdFromSearchContext(13336);
-    const merged1 = Object.assign(guildIdFromSearchContext(13336).searchModeToSearchQueryParams(searchMode));
+    const obj = guildIdFromSearchContext(13408);
+    const tokenizeQueryResult = guildIdFromSearchContext(13408).tokenizeQuery(searchQueryString);
+    const merged = Object.assign(guildIdFromSearchContext(13408).getSearchQueryFromTokens(tokenizeQueryResult));
+    let obj3 = guildIdFromSearchContext(13408);
+    const merged1 = Object.assign(guildIdFromSearchContext(13408).searchModeToSearchQueryParams(searchMode));
     const merged2 = Object.assign(searchAnalyticsIds);
     obj2.offset = pagination.offset;
-    const obj4 = guildIdFromSearchContext(13336);
-    guildIdFromSearchContext = guildIdFromSearchContext(13336).getGuildIdFromSearchContext(searchContext);
+    const obj4 = guildIdFromSearchContext(13408);
+    guildIdFromSearchContext = guildIdFromSearchContext(13408).getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      tmp(13336).setIncludeNSFW(obj2, guildIdFromSearchContext);
-      const tmpResult = tmp(13336);
+      tmp(13408).setIncludeNSFW(obj2, guildIdFromSearchContext);
+      const tmpResult = tmp(13408);
     }
     if (searchEverywhere) {
       obj2.search_everywhere = true;
     }
-    const obj5 = guildIdFromSearchContext(13336);
-    searchContextId = guildIdFromSearchContext(13336).getSearchContextId(searchContext);
+    const obj5 = guildIdFromSearchContext(13408);
+    searchContextId = guildIdFromSearchContext(13408).getSearchContextId(searchContext);
     const tmp10 = searchContextId;
-    const tmpResult2 = guildIdFromSearchContext(13336);
+    const tmpResult2 = guildIdFromSearchContext(13408);
     const obj6 = { id: searchContextId, searchType: searchContext.type, searchQuery: obj2 };
-    const obj8 = searchContextId(13372);
+    const obj8 = searchContextId(13444);
     if (onFetchStart != null) {
       const obj9 = { searchContext, searchQueryString, searchQuery: obj2 };
       onFetchStart(obj9);
     }
-    const obj7 = searchContextId(13372).create({
+    const obj7 = searchContextId(13444).create({
       id: searchContextId,
       searchType: searchContext.type,
       searchQuery: obj2,

@@ -12,21 +12,21 @@ import StarIcon from "../../../design/components/Icon/native/redesign/generated/
 import UploadIcon from "../../../design/components/Icon/native/redesign/generated/UploadIcon.tsx";
 import BoostGemIcon from "../../../design/components/Icon/native/redesign/generated/BoostGemIcon.tsx";
 import PremiumFeatureListDefault from "../../premium/native/components/PremiumFeatureList.tsx";
-import _modDef10321 from "../../../../_runtime/metro/10321__.js";
-import _modDef10324 from "../../../../_runtime/metro/10324__.js";
-import _modDef10325 from "../../../../_runtime/metro/10325__.js";
+import _modDef10392 from "../../../../_runtime/metro/10392__.js";
+import _modDef10395 from "../../../../_runtime/metro/10395__.js";
+import _modDef10396 from "../../../../_runtime/metro/10396__.js";
 import useSubscriptionPlansLoaded from "../../billing/hooks/useSubscriptionPlansLoaded.tsx";
 import StickerIcon from "../../../design/components/Icon/native/redesign/generated/StickerIcon.tsx";
 import HeadphonesIcon from "../../../design/components/Icon/native/redesign/generated/HeadphonesIcon.tsx";
-import _modDef14179 from "../../../../_runtime/metro/14179__.js";
-import _modDef14201 from "../../../../_runtime/metro/14201__.js";
+import _modDef14253 from "../../../../_runtime/metro/14253__.js";
+import _modDef14275 from "../../../../_runtime/metro/14275__.js";
 import BoostTier3Icon from "../../../design/components/Icon/native/redesign/generated/BoostTier3Icon.tsx";
-import _modDef14204 from "../../../../_runtime/metro/14204__.js";
-import _modDef14205 from "../../../../_runtime/metro/14205__.js";
-import _modDef14206 from "../../../../_runtime/metro/14206__.js";
-import _modDef14207 from "../../../../_runtime/metro/14207__.js";
-import _modDef14208 from "../../../../_runtime/metro/14208__.js";
-import _modDef14209 from "../../../../_runtime/metro/14209__.js";
+import _modDef14278 from "../../../../_runtime/metro/14278__.js";
+import _modDef14279 from "../../../../_runtime/metro/14279__.js";
+import _modDef14280 from "../../../../_runtime/metro/14280__.js";
+import _modDef14281 from "../../../../_runtime/metro/14281__.js";
+import _modDef14282 from "../../../../_runtime/metro/14282__.js";
+import _modDef14283 from "../../../../_runtime/metro/14283__.js";
 import GuildSubscriptionNoGuilds from "../../../design/components/Illustration/native/redesign/generated/GuildSubscriptionNoGuilds.tsx";
 import PremiumSubscriptionPricingUpsellDefault from "PremiumSubscriptionPricingUpsell.tsx";
 import GuildBoostingGuildListDefault from "GuildBoostingGuildList.tsx";
@@ -40,7 +40,7 @@ get_ActivityIndicator = fn(17);
 const FractionalPremiumStates = fn(1391).FractionalPremiumStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   root: { paddingHorizontal: 16, paddingVertical: 32 },
   title: { marginTop: 16 },
@@ -112,15 +112,15 @@ export default function GuildBoostingUpsell(arg0) {
   const obj5 = { style: tmp.header, children: null };
   const obj6 = { style: tmp.imgPremiumGuild, source: null };
   const tmp8 = useThemeDefault();
-  obj6.source = _modDef10321;
+  obj6.source = _modDef10392;
   const items1 = [timestampProducer(FastImageDefault, obj6), , ,];
   const obj7 = { style: tmp.logoPremiumGuild, source: null };
   const tmp7Result = FastImageDefault;
   const tmp7Result5 = FastImageDefault;
   if (tmp2Result.isThemeDark(tmp8)) {
-    let tmp7Result6 = _modDef10324;
+    let tmp7Result6 = _modDef10395;
   } else {
-    tmp7Result6 = _modDef10325;
+    tmp7Result6 = _modDef10396;
   }
   obj7.source = tmp7Result6;
   items1[1] = timestampProducer(tmp7Result5, obj7);
@@ -167,30 +167,30 @@ export default function GuildBoostingUpsell(arg0) {
   const obj13 = { style: tmp.features, features: null };
   const obj14 = { icon: null, label: null, IconComponent: null, color: null };
   const tmp7Result7 = PremiumFeatureListDefault;
-  obj14.icon = _modDef14205;
+  obj14.icon = _modDef14279;
   const intl5 = util.intl;
   obj14.label = intl5.string(util.t.Ts7BVI);
   obj14.IconComponent = ReactionIcon.ReactionIcon;
   obj14.color = nativeDefault.unsafe_rawColors.PREMIUM_PERK_YELLOW;
   const items3 = [obj14, , , ,];
-  const obj15 = { icon: _modDef14206, label: null, IconComponent: null, color: null };
+  const obj15 = { icon: _modDef14280, label: null, IconComponent: null, color: null };
   const intl6 = util.intl;
   obj15.label = intl6.string(util.t.QcJbt6);
   obj15.IconComponent = StickerIcon.StickerIcon;
   obj15.color = nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE;
   items3[1] = obj15;
-  const obj16 = { icon: _modDef14207, label: null, color: "#4173da", IconComponent: null };
+  const obj16 = { icon: _modDef14281, label: null, color: "#4173da", IconComponent: null };
   const intl7 = util.intl;
   obj16.label = intl7.string(util.t.rFNkf5);
   obj16.IconComponent = HeadphonesIcon.HeadphonesIcon;
   items3[2] = obj16;
-  const obj17 = { icon: _modDef14208, label: null, IconComponent: null, color: null };
+  const obj17 = { icon: _modDef14282, label: null, IconComponent: null, color: null };
   const intl8 = util.intl;
   obj17.label = intl8.string(util.t["BpjjS/"]);
   obj17.IconComponent = UploadIcon.UploadIcon;
   obj17.color = nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK;
   items3[3] = obj17;
-  const obj18 = { icon: _modDef14209, label: null, IconComponent: null, color: null };
+  const obj18 = { icon: _modDef14283, label: null, IconComponent: null, color: null };
   const intl9 = util.intl;
   obj18.label = intl9.string(util.t["9g5Lgb"]);
   obj18.IconComponent = StarIcon.StarIcon;

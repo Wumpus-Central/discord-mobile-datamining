@@ -94,13 +94,13 @@ function ImageInput(openImageInputActionSheet) {
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const DraftType = fn(8282).DraftType;
-const PollsConstants = fn(8459);
+const DraftType = fn(8348).DraftType;
+const PollsConstants = fn(8528);
 ({ MAX_POLL_ANSWER_LENGTH: closure_10, POLL_CREATION_IMAGE_INPUT_ACTION_SHEET_KEY: closure_11 } = PollsConstants);
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = {
   defaultContainer: { flexDirection: "row", alignItems: "center" },
   inputContainer: { flex: 1 },
@@ -180,7 +180,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13220, dependencyMap.paths), closure_2_11, {
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13292, dependencyMap.paths), closure_2_11, {
           channelId,
           index,
           answer,
@@ -208,14 +208,14 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: null,
     selectionColor: "code",
-    textContentType: -1370422365,
-    accessibilityLabel: 1090589184,
-    accessibilityHint: 92317,
-    maxLength: 7578993,
-    returnKeyType: 16777216,
-    required: 33554432,
-    autoCorrect: 1107296256,
-    "aria-invalid": 89878,
+    textContentType: "_meta",
+    accessibilityLabel: "is_dsa_eligible",
+    accessibilityHint: "ANTHROPIC_AI_INTEGRATION_NAME",
+    maxLength: "SEXUAL_CONTENT",
+    returnKeyType: "SentryError",
+    required: "t",
+    autoCorrect: "joining",
+    "aria-invalid": "#622a00",
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

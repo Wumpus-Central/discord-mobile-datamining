@@ -82,22 +82,6 @@ prototype["canQueueInteraction"] = function canQueueInteraction(arg0, arg1) {
 prototype["getIFrameModal"] = function getIFrameModal() {
   return obj;
 };
-prototype["getInteractionDebugContext"] = function getInteractionDebugContext(nonce) {
-  if (null != nonce) {
-    if (null != dependencyMap[nonce]) {
-      const obj2 = { interaction: tmp2, messageId: dependencyMap3[nonce] };
-      return obj2;
-    } else {
-      let tmp5;
-      if (null != dependencyMap4[nonce]) {
-        obj = { interaction: null, messageId: null };
-        ({ interaction: obj.interaction, messageId: obj.messageId } = tmp4);
-        tmp5 = obj;
-      }
-      return tmp5;
-    }
-  }
-};
 InteractionStore.displayName = "InteractionStore";
 obj = {
   LOGOUT: function handleInit() {
@@ -279,7 +263,7 @@ obj = {
       interactionId: applicationId.id,
       customId: applicationId.customId,
       channelId: applicationId.channelId,
-      modalKey: "getId",
+      modalKey: "getGuild",
     };
     if (null != nonce) {
       if (null != dependencyMap[nonce]) {

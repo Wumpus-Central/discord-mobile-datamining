@@ -4,6 +4,7 @@ import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../_runtime/00012_apply.js";
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
+import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
 import DatabaseDaosDefault from "../modules/app_database/DatabaseDaos.tsx";
 import ChannelReaderDefault from "../modules/app_database/modules/channels/ChannelReader.tsx";
 import deserializeChannels from "../modules/cache/deserializeChannels.tsx";
@@ -11,7 +12,6 @@ import isChangelogUserDefault from "../modules/changelog/utils/isChangelogUser.t
 import _slicedToArray from "../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import BasicChannelCacheStore from "../modules/app_database/stores/BasicChannelCacheStore.tsx";
-import FavoriteStore from "../modules/favorites/FavoriteStore.tsx";
 import AuthenticationStore from "AuthenticationStore.tsx";
 import GuildStore from "GuildStore.tsx";
 import UserStore from "UserStore.tsx";
@@ -24,12 +24,12 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
   if (null != guild_id) {
     if ("null" !== guild_id) {
       if (!set.has(guild_id)) {
-        if (Full !== closure_36.Basic) {
+        if (Full !== closure_35.Basic) {
           const databaseResult = DatabaseDaosDefault.database();
           importDefault = databaseResult;
           if (null != databaseResult) {
             const _HermesInternal4 = HermesInternal;
-            closure_18.verbose("hydrating guild (guild: " + guild_id + ", trace: " + getBasicChannel + ")");
+            closure_17.verbose("hydrating guild (guild: " + guild_id + ", trace: " + getBasicChannel + ")");
             const _HermesInternal5 = HermesInternal;
             const result = require("TryLoad").tryLoadOrResetCacheGateway(
               "ensureGuildLoaded(" + guild_id + ")",
@@ -40,14 +40,14 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               set.add(guild_id);
               BasicChannelCacheStore.restored(guild_id);
               const _HermesInternal3 = HermesInternal;
-              closure_18.log(
+              closure_17.log(
                 "load returned null; early returning (guild: " + guild_id + ", database: " + databaseResult + ")",
               );
             } else {
               [arr, tmp41] = result;
-              tmp4(5144)(arr);
+              tmp4(5208)(arr);
               if (Full !== tmp2.Basic) {
-                closure_35 = closure_35 + 1;
+                closure_34 = closure_34 + 1;
               }
               set.add(guild_id);
               BasicChannelCacheStore.restored(guild_id);
@@ -56,19 +56,19 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               tmp4(10).mark("\u2757", "loaded guild channels (guild: " + guild_id + ")", tmp41);
               for (const item10037 of arr) {
                 let _Object = Object;
-                if (!Object.hasOwn(closure_20, item10037.id)) {
-                  let tmp20 = setGuildChannel(closure_12(item10037));
+                if (!Object.hasOwn(closure_19, item10037.id)) {
+                  let tmp20 = setGuildChannel(closure_11(item10037));
                 }
                 continue;
               }
               const _HermesInternal2 = HermesInternal;
-              closure_18.verbose(
+              closure_17.verbose(
                 "hydration complete (guild: " +
                   guild_id +
                   ", channels: " +
                   arr.length +
                   ", guilds_loaded: " +
-                  closure_35 +
+                  closure_34 +
                   ")",
               );
               const tmp4Result = tmp4(10);
@@ -81,7 +81,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
   }
 }
 function deleteGuildChannels(id) {
-  closure_18.fileOnly("Deleting guild channels for " + id);
+  closure_17.fileOnly("Deleting guild channels for " + id);
   if (null != dependencyMap3[id]) {
     const keys = SnowflakeUtilsDefault.keys(dependencyMap3[id]);
     for (const item10024 of keys) {
@@ -95,7 +95,7 @@ function deleteGuildChannels(id) {
   }
 }
 function getBasicChannel(arg0) {
-  const Basic = closure_36.Basic;
+  const Basic = closure_35.Basic;
   if (!Object.hasOwn(dependencyMap2, arg0)) {
     const _Object = Object;
     if (!Object.hasOwn(dependencyMap4, arg0)) {
@@ -103,7 +103,7 @@ function getBasicChannel(arg0) {
       if (!Object.hasOwn(dependencyMap5, arg0)) {
         const _Object3 = Object;
         if (!Object.hasOwn(dependencyMap9, arg0)) {
-          if (Basic === closure_36.Full) {
+          if (Basic === closure_35.Full) {
             const basicChannel = BasicChannelCacheStore.getBasicChannel(arg0);
             let guild_id;
             if (basicChannel != null) {
@@ -133,7 +133,7 @@ function getBasicChannel(arg0) {
   return basicChannel1;
 }
 function getChannel(arg0) {
-  const Full = closure_36.Full;
+  const Full = closure_35.Full;
   if (!Object.hasOwn(dependencyMap2, arg0)) {
     const _Object = Object;
     if (!Object.hasOwn(dependencyMap4, arg0)) {
@@ -141,7 +141,7 @@ function getChannel(arg0) {
       if (!Object.hasOwn(dependencyMap5, arg0)) {
         const _Object3 = Object;
         if (!Object.hasOwn(dependencyMap9, arg0)) {
-          if (Full === closure_36.Full) {
+          if (Full === closure_35.Full) {
             const basicChannel = BasicChannelCacheStore.getBasicChannel(arg0);
             let guild_id;
             if (basicChannel != null) {
@@ -166,23 +166,23 @@ function getChannel(arg0) {
     tmp11 = dependencyMap9[arg0];
   }
   if (tmp11 == null) {
-    tmp11 = closure_33[arg0];
+    tmp11 = closure_32[arg0];
   }
   return tmp11;
 }
 function setChannel(isPrivate) {
   if (isPrivate.isPrivate()) {
     if (isPrivate.hasFlag(ChannelFlags.UNLISTED)) {
-      closure_33[isPrivate.id] = isPrivate;
+      closure_32[isPrivate.id] = isPrivate;
     } else {
       delete tmp2[tmp];
       const recipients = isPrivate.recipients;
       if (null == recipients.find((item) => isChangelogUserDefault(item))) {
-        closure_22[isPrivate.id] = isPrivate;
+        closure_21[isPrivate.id] = isPrivate;
         if (isPrivate.type === ChannelTypes.DM) {
-          closure_26[isPrivate.getRecipientId()] = isPrivate.id;
+          closure_25[isPrivate.getRecipientId()] = isPrivate.id;
         }
-        closure_27 = closure_27 + 1;
+        closure_26 = closure_26 + 1;
       }
     }
   } else if (isPrivate.isThread()) {
@@ -197,7 +197,7 @@ function setChannel(isPrivate) {
       type = tmp13.type;
     }
     obj2.parentChannelThreadType = type;
-    closure_24[id2] = merge(obj2);
+    closure_23[id2] = merge(obj2);
     if (isPrivate.isScheduledForDeletion()) {
       const obj3 = { type: "THREAD_DELETE", channel: isPrivate };
       DispatcherDefault.dispatch(obj3);
@@ -233,11 +233,11 @@ function setPrivateChannel(recipients) {
   if (null != recipients.find((item) => isChangelogUserDefault(item))) {
     return false;
   } else {
-    closure_22[recipients.id] = recipients;
+    closure_21[recipients.id] = recipients;
     if (recipients.type === ChannelTypes.DM) {
-      closure_26[recipients.getRecipientId()] = recipients.id;
+      closure_25[recipients.getRecipientId()] = recipients.id;
     }
-    closure_27 = closure_27 + 1;
+    closure_26 = closure_26 + 1;
   }
 }
 function setThread(isScheduledForDeletion) {
@@ -252,7 +252,7 @@ function setThread(isScheduledForDeletion) {
     type = tmp.type;
   }
   obj.parentChannelThreadType = type;
-  closure_24[id] = merge(obj);
+  closure_23[id] = merge(obj);
   if (isScheduledForDeletion.isScheduledForDeletion()) {
     const obj3 = { type: "THREAD_DELETE", channel: isScheduledForDeletion };
     DispatcherDefault.dispatch(obj3);
@@ -260,7 +260,7 @@ function setThread(isScheduledForDeletion) {
 }
 function setGuildChannel(item10028) {
   ({ id, guild_id } = item10028);
-  closure_20[id] = item10028;
+  closure_19[id] = item10028;
   let obj = dependencyMap3[guild_id];
   if (obj == null) {
     obj = {};
@@ -288,7 +288,7 @@ function handleOneGuildCreate(arg0) {
   const op = channels.op;
   if ("full_sync" === op) {
     const _HermesInternal = HermesInternal;
-    closure_18.fileOnly("ConnectionOpen contained full channels for " + id + " #:" + channels.items.length);
+    closure_17.fileOnly("ConnectionOpen contained full channels for " + id + " #:" + channels.items.length);
     deleteGuildChannels(id);
     set.add(id);
     BasicChannelCacheStore.restored(id);
@@ -346,22 +346,22 @@ function handleLoadArchivedThreadsSuccess(threads) {
   threads = threads.threads;
   const item = threads.forEach((type) => {
     if (set.has(type.type)) {
-      setChannel(closure_1_7(type));
+      setChannel(closure_1_6(type));
     }
   });
 }
 function deleteChannel(guild_id) {
   if (null != guild_id) {
     guild_id = guild_id.guild_id;
-    if (guild_id.id in closure_22) {
+    if (guild_id.id in closure_21) {
       const id = guild_id.id;
       delete tmp3[tmp];
     }
-    if (guild_id.id in closure_20) {
+    if (guild_id.id in closure_19) {
       const id2 = guild_id.id;
       delete tmp3[tmp];
     }
-    if (guild_id.id in closure_24) {
+    if (guild_id.id in closure_23) {
       const id3 = guild_id.id;
       delete tmp3[tmp];
     }
@@ -392,8 +392,8 @@ function deleteChannel(guild_id) {
         dependencyMap8[guild_id.guild_id] = num + 1;
       }
     }
-    if (React5(guild_id.type)) {
-      closure_27 = closure_27 + 1;
+    if (metroImportDefault(guild_id.type)) {
+      closure_26 = closure_26 + 1;
     }
   }
 }
@@ -426,13 +426,13 @@ function handleLoadMessages(arg0) {
     let tmp2 = nextResult;
     let hasItem = null != nextResult.thread;
     if (hasItem) {
-      hasItem = !(tmp2.thread.id in closure_24);
+      hasItem = !(tmp2.thread.id in closure_23);
     }
     if (hasItem) {
       hasItem = set3.has(tmp2.thread.type);
     }
     if (hasItem) {
-      let tmp11 = setThread(metroImportDefault(tmp2.thread));
+      let tmp11 = setThread(timestampProducer(tmp2.thread));
     }
     continue;
   }
@@ -443,33 +443,33 @@ function handleSearchMessagesSuccess(data) {
     ({ messages, threads, channels } = item);
     item = messages.forEach((arr) => {
       const item = arr.forEach((thread) => {
-        closure_1_47(thread.thread);
+        closure_1_46(thread.thread);
       });
     });
     const item1 = threads.forEach(addThreadIfMissing);
     const item2 = channels.forEach((id) => {
-      const obj = closure_1_7(id);
+      const obj = closure_1_6(id);
       if (!obj.isPrivate()) {
         if (!tmp) {
-          closure_1_41(obj);
+          closure_1_40(obj);
         }
       } else {
-        closure_1_33[obj.id] = obj;
+        closure_1_32[obj.id] = obj;
       }
-      tmp = null != closure_1_40(id.id);
+      tmp = null != closure_1_39(id.id);
     });
   });
 }
 function addThreadIfMissing(id) {
   let hasItem = null != id;
   if (hasItem) {
-    hasItem = !(id.id in closure_24);
+    hasItem = !(id.id in closure_23);
   }
   if (hasItem) {
     hasItem = set3.has(id.type);
   }
   if (hasItem) {
-    const obj = metroImportDefault(id);
+    const obj = timestampProducer(id);
     let nsfw;
     ({ id, merge } = obj);
     if (dependencyMap2[obj.parent_id] != null) {
@@ -481,21 +481,20 @@ function addThreadIfMissing(id) {
       type = tmp6.type;
     }
     obj2.parentChannelThreadType = type;
-    closure_24[id] = merge(obj2);
+    closure_23[id] = merge(obj2);
     if (obj.isScheduledForDeletion()) {
       const obj4 = { type: "THREAD_DELETE", channel: obj };
       DispatcherDefault.dispatch(obj4);
     }
   }
 }
-function handleFavoritesUpdate() {
-  closure_29 = {};
-  for (const key10006 in FavoriteStore.getFavoriteChannels()) {
-    let categoryRecord = FavoriteStore.getCategoryRecord(key10006);
-    if (null == categoryRecord) {
-      continue;
-    } else {
-      closure_29[key10006] = categoryRecord;
+function handlePseudoGuildsUpdate() {
+  closure_28 = {};
+  const pseudoGuilds = PseudoGuildRegistry.getPseudoGuilds();
+  for (const item10011 of pseudoGuilds) {
+    let categoryRecords = item10011.getCategoryRecords();
+    for (const item10018 of categoryRecords) {
+      closure_28[item10018.id] = item10018;
       continue;
     }
     continue;
@@ -509,35 +508,35 @@ function guildChannelCount(id) {
   }
   return length;
 }
-const ChannelRecord = fn(5097);
+const ChannelRecord = fn(5158);
 ({
-  createChannelRecordFromServer: metroImportDefault,
-  isPrivate: closure_8,
-  GUILD_CHANNEL_TYPES: closure_9,
-  THREAD_CHANNEL_TYPES: closure_10,
-  ALL_CHANNEL_TYPES: closure_11,
-  castChannelRecord: closure_12,
+  createChannelRecordFromServer: closure_6,
+  isPrivate: metroImportDefault,
+  GUILD_CHANNEL_TYPES: closure_8,
+  THREAD_CHANNEL_TYPES: closure_9,
+  ALL_CHANNEL_TYPES: closure_10,
+  castChannelRecord: closure_11,
 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5100).ChannelFlags;
-let closure_18 = new LoggerDefault("ChannelStore");
-let closure_19 = {};
+const ChannelFlags = fn(5161).ChannelFlags;
+let closure_17 = new LoggerDefault("ChannelStore");
+let closure_18 = {};
 let dependencyMap2 = {};
 const dependencyMap3 = {};
 const dependencyMap4 = {};
-let c23 = null;
+let c22 = null;
 const dependencyMap5 = {};
 const dependencyMap6 = {};
 const dependencyMap7 = {};
-let closure_27 = 0;
+let closure_26 = 0;
 const dependencyMap8 = {};
 const dependencyMap9 = {};
 let set = new Set();
-let closure_31 = {};
-let closure_32 = 0;
-let closure_33 = {};
-let closure_34 = 0;
-let c35 = 0;
+let closure_30 = {};
+let closure_31 = 0;
+let closure_32 = {};
+let closure_33 = 0;
+let c34 = 0;
 const prototype = function ChannelLoader() {
   return Object.create(new.target.prototype);
 }.prototype;
@@ -568,8 +567,8 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
     if (null == databaseResult) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
-      dependencyMap = closure_32;
-      return tmp(5142).tryLoadOrResetCacheGatewayAsync(
+      dependencyMap = closure_31;
+      return tmp(5206).tryLoadOrResetCacheGatewayAsync(
         "loadChannels",
         asyncGeneratorStep(async () => {
           if (c7 === 2) {
@@ -605,17 +604,17 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
                   let mapped = found.map((guildId) => {
                     if (set.has(guildId)) {
                       return null;
-                    } else if (null != closure_2_31[guildId]) {
+                    } else if (null != closure_2_30[guildId]) {
                       const _HermesInternal = HermesInternal;
-                      closure_2_18.fileOnly("Skipping loading " + guildId + " because a load is pending");
+                      closure_2_17.fileOnly("Skipping loading " + guildId + " because a load is pending");
                       return null;
                     } else {
-                      const async = closure_1(closure_2[14]).getAsync(closure_1_1, guildId);
+                      const async = closure_1(closure_2[13]).getAsync(closure_1_1, guildId);
                       const nextPromise = async.then((channels) => {
-                        closure_2_18.fileOnly("Lazy loaded channels for " + guildId + " #:" + channels.length);
+                        closure_2_17.fileOnly("Lazy loaded channels for " + guildId + " #:" + channels.length);
                         return { guildId, channels };
                       });
-                      closure_2_31[guildId] = nextPromise;
+                      closure_2_30[guildId] = nextPromise;
                       const obj2 = { guildId, promise: nextPromise };
                       return obj2;
                     }
@@ -632,7 +631,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
               } else if (1 === tmp6) {
                 c5 = 0;
                 closure_130_4 = asyncGeneratorStep;
-                let errorResult = closure_1_18.error(
+                let errorResult = closure_1_17.error(
                   `Failed to load channels from disk for ${closure_130_0.map((guildId) => guildId.guildId)}`,
                   closure_130_4,
                 );
@@ -658,8 +657,8 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
                   return obj6;
                 } else {
                   closure_130_1 = value;
-                  if (closure_1_32 !== closure_131_2) {
-                    let fileOnlyResult = closure_1_18.fileOnly(
+                  if (closure_1_31 !== closure_131_2) {
+                    let fileOnlyResult = closure_1_17.fileOnly(
                       `lastResetTime has changed, skipping loads for ${closure_130_0.map((guildId) => guildId.guildId)}`,
                     );
                     c5 = 0;
@@ -705,14 +704,13 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
   }
   tmp = found;
 };
-let closure_36 = { Basic: 0, [0]: "Basic", Full: 1, [1]: "Full" };
+let closure_35 = { Basic: 0, [0]: "Basic", Full: 1, [1]: "Full" };
 const Store = initializeDefault.Store;
 class ChannelStore extends Store {}
 const prototype2 = ChannelStore.prototype;
 prototype2["initialize"] = function initialize() {
-  this.waitFor(AuthenticationStore, BasicChannelCacheStore, FavoriteStore, GuildStore, UserStore);
-  items = [FavoriteStore];
-  this.syncWith(items, handleFavoritesUpdate);
+  this.waitFor(AuthenticationStore, BasicChannelCacheStore, GuildStore, UserStore);
+  this.syncWith(PseudoGuildRegistry.getPseudoGuildStores(), handlePseudoGuildsUpdate);
 };
 prototype2["hasChannel"] = function hasChannel(arg0) {
   return null != getBasicChannel(arg0);
@@ -730,65 +728,65 @@ prototype2["getChannel"] = function getChannel(arg0) {
 prototype2["loadAllGuildAndPrivateChannelsFromDisk"] = function loadAllGuildAndPrivateChannelsFromDisk() {
   const guildIds = GuildStore.getGuildIds();
   while (tmp2 !== undefined) {
-    let tmp6 = ensureGuildLoaded(tmp3, closure_36.Full, "loadAllGuildAndPrivateChannelsFromDisk");
+    let tmp6 = ensureGuildLoaded(tmp3, closure_35.Full, "loadAllGuildAndPrivateChannelsFromDisk");
     continue;
   }
-  const merged = Object.assign(closure_20);
-  const merged1 = Object.assign(closure_22);
+  const merged = Object.assign(closure_19);
+  const merged1 = Object.assign(closure_21);
   return {};
 };
 prototype2["getChannelIds"] = function getChannelIds(guild_id) {
-  ensureGuildLoaded(guild_id, closure_36.Basic, "getChannelIds");
+  ensureGuildLoaded(guild_id, closure_35.Basic, "getChannelIds");
   if (null == guild_id) {
-    let keys = SnowflakeUtilsDefault.keys(closure_22);
+    let keys = SnowflakeUtilsDefault.keys(closure_21);
   } else {
     let guildBasicChannels = BasicChannelCacheStore.getGuildBasicChannels(guild_id);
     if (guildBasicChannels == null) {
       guildBasicChannels = dependencyMap3[guild_id];
     }
     if (guildBasicChannels == null) {
-      guildBasicChannels = closure_19;
+      guildBasicChannels = closure_18;
     }
     keys = SnowflakeUtilsDefault.keys(guildBasicChannels);
   }
   return keys;
 };
 prototype2["getMutablePrivateChannels"] = function getMutablePrivateChannels() {
-  return closure_22;
+  return closure_21;
 };
 prototype2["getMutableBasicGuildChannelsForGuild"] = function getMutableBasicGuildChannelsForGuild(guildId) {
-  ensureGuildLoaded(guildId, closure_36.Basic, "getMutableBasicGuildChannelsForGuild");
+  ensureGuildLoaded(guildId, closure_35.Basic, "getMutableBasicGuildChannelsForGuild");
   let guildBasicChannels = BasicChannelCacheStore.getGuildBasicChannels(guildId);
   if (guildBasicChannels == null) {
     guildBasicChannels = dependencyMap3[guildId];
   }
   if (guildBasicChannels == null) {
-    guildBasicChannels = closure_19;
+    guildBasicChannels = closure_18;
   }
   return guildBasicChannels;
 };
 prototype2["getMutableGuildChannelsForGuild"] = function getMutableGuildChannelsForGuild(id) {
-  ensureGuildLoaded(id, closure_36.Full, "getMutableGuildChannelsForGuild");
+  ensureGuildLoaded(id, closure_35.Full, "getMutableGuildChannelsForGuild");
   let tmp2 = dependencyMap3[id];
   if (tmp2 == null) {
-    tmp2 = closure_19;
+    tmp2 = closure_18;
   }
   return tmp2;
 };
 prototype2["getSortedLinkedChannelsForGuild"] = function getSortedLinkedChannelsForGuild(guild_id) {
   let tmp = dependencyMap6[guild_id];
   if (tmp == null) {
-    tmp = closure_19;
+    tmp = closure_18;
   }
   const values = applyDefault.values(tmp);
   return values.sort((id, id2) => SnowflakeUtilsDefault.compare(id.id, id2.id));
 };
 prototype2["getSortedPrivateChannels"] = function getSortedPrivateChannels() {
-  const values = applyDefault(closure_22).values();
+  const values = applyDefault(closure_21).values();
   const sorted = values.sort((lastMessageId, lastMessageId2) =>
     SnowflakeUtilsDefault.compare(lastMessageId.lastMessageId, lastMessageId2.lastMessageId),
   );
-  const obj = applyDefault(closure_22);
+  const obj = applyDefault(closure_21);
   return sorted.reverse().value();
 };
 prototype2["getDMFromUserId"] = function getDMFromUserId(id) {
@@ -803,13 +801,13 @@ prototype2["getDMChannelFromUserId"] = function getDMChannelFromUserId(id) {
   }
 };
 prototype2["getMutableDMsByUserIds"] = function getMutableDMsByUserIds() {
-  return closure_26;
+  return closure_25;
 };
 prototype2["getDMUserIds"] = function getDMUserIds() {
-  return SnowflakeUtilsDefault.keys(closure_26);
+  return SnowflakeUtilsDefault.keys(closure_25);
 };
 prototype2["getPrivateChannelsVersion"] = function getPrivateChannelsVersion() {
-  return closure_27;
+  return closure_26;
 };
 prototype2["getGuildChannelsVersion"] = function getGuildChannelsVersion(arg0) {
   let num = dependencyMap8[arg0];
@@ -820,18 +818,18 @@ prototype2["getGuildChannelsVersion"] = function getGuildChannelsVersion(arg0) {
 };
 prototype2["getAllThreadsForParent"] = function getAllThreadsForParent(channelId) {
   closure_0 = channelId;
-  const values = applyDefault.values(closure_24);
+  const values = applyDefault.values(closure_23);
   return values.filter((parent_id) => parent_id.parent_id === closure_0);
 };
 prototype2["getAllThreadsForGuild"] = function getAllThreadsForGuild(guildId) {
   closure_0 = guildId;
-  const values = applyDefault.values(closure_24);
+  const values = applyDefault.values(closure_23);
   return values.filter((guild_id) => guild_id.guild_id === closure_0);
 };
 prototype2["getInitialOverlayState"] = function getInitialOverlayState() {
-  const merged = Object.assign(closure_20);
-  const merged1 = Object.assign(closure_22);
-  const merged2 = Object.assign(closure_24);
+  const merged = Object.assign(closure_19);
+  const merged1 = Object.assign(closure_21);
+  const merged2 = Object.assign(closure_23);
   return {};
 };
 prototype2["getDebugInfo"] = function getDebugInfo() {
@@ -840,7 +838,7 @@ prototype2["getDebugInfo"] = function getDebugInfo() {
     pendingGuildLoads: null,
     guildSizes: null,
   };
-  const keys = Object.keys(closure_31);
+  const keys = Object.keys(closure_30);
   obj.pendingGuildLoads = keys.sort(SnowflakeUtilsDefault.compare);
   const keys1 = Object.keys(dependencyMap);
   const sorted = keys1.sort(SnowflakeUtilsDefault.compare);
@@ -859,10 +857,10 @@ const channelStore = new ChannelStore(DispatcherDefault, {
   BACKGROUND_SYNC: function handleBackgroundSync(guilds) {
     guilds = guilds.guilds;
     dependencyMap = dependencyMap2;
-    closure_20 = {};
+    closure_19 = {};
     dependencyMap2 = {};
-    closure_28 = {};
-    closure_25 = {};
+    closure_27 = {};
+    closure_24 = {};
     let item = guilds.forEach((data_mode) => {
       dependencyMap = data_mode;
       if ("unavailable" === data_mode.data_mode) {
@@ -873,7 +871,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
           length = Object.keys(dependencyMap2[id2]).length;
         }
         const _HermesInternal2 = HermesInternal;
-        closure_18.fileOnly(
+        closure_17.fileOnly(
           "Restoring guild channels b/c unavailable in bg sync, for " + data_mode.id + " #:" + length,
         );
         const item = applyDefault.forEach(dependencyMap[data_mode.id], setGuildChannel);
@@ -885,7 +883,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
           length1 = Object.keys(dependencyMap2[id]).length;
         }
         const _HermesInternal = HermesInternal;
-        closure_18.fileOnly("Restoring guild channels b/c partial in bg sync, for " + data_mode.id + " #:" + length1);
+        closure_17.fileOnly("Restoring guild channels b/c partial in bg sync, for " + data_mode.id + " #:" + length1);
         const item1 = applyDefault.forEach(dependencyMap[data_mode.id], setGuildChannel);
         let deleted_channel_ids = data_mode.partial_updates.deleted_channel_ids;
         if (deleted_channel_ids == null) {
@@ -894,15 +892,15 @@ const channelStore = new ChannelStore(DispatcherDefault, {
         if (deleted_channel_ids.length > 0) {
           ensureGuildLoaded(data_mode.id, Full.Full, "handleBackgroundSync");
           const item2 = deleted_channel_ids.forEach((item) => {
-            closure_1_46(closure_1_20[item]);
+            closure_1_45(closure_1_19[item]);
           });
         }
         const channels = data_mode.partial_updates.channels;
         if (channels != null) {
           const item3 = channels.forEach((item) => {
-            const tmp3 = closure_2_7(item, data_mode.id);
+            const tmp3 = closure_2_6(item, data_mode.id);
             ({ id, guild_id } = tmp3);
-            closure_20[id] = tmp3;
+            closure_19[id] = tmp3;
             let obj = dependencyMap[guild_id];
             if (obj == null) {
               obj = {};
@@ -928,15 +926,15 @@ const channelStore = new ChannelStore(DispatcherDefault, {
         }
       } else {
         const _HermesInternal3 = HermesInternal;
-        closure_18.fileOnly("BG sync contained full channels for " + data_mode.id + " #:" + data_mode.channels.length);
+        closure_17.fileOnly("BG sync contained full channels for " + data_mode.id + " #:" + data_mode.channels.length);
         deleteGuildChannels(data_mode.id);
         set.add(data_mode.id);
         BasicChannelCacheStore.restored(data_mode.id);
         const channels1 = data_mode.channels;
         const item4 = channels1.forEach((item) => {
-          const tmp3 = closure_2_7(item, data_mode.id);
+          const tmp3 = closure_2_6(item, data_mode.id);
           ({ id, guild_id } = tmp3);
-          closure_20[id] = tmp3;
+          closure_19[id] = tmp3;
           let obj = dependencyMap[guild_id];
           if (obj == null) {
             obj = {};
@@ -963,17 +961,17 @@ const channelStore = new ChannelStore(DispatcherDefault, {
     });
   },
   CACHE_LOADED_LAZY: function handleLazyCacheLoaded(guilds) {
-    closure_34 = Math.max(closure_34, guilds.guilds.length);
+    closure_33 = Math.max(closure_33, guilds.guilds.length);
     while (tmp !== undefined) {
       let tmp4 = _slicedToArray(tmp2, 2);
       [tmp5, arr] = tmp4;
       let _HermesInternal = HermesInternal;
-      let fileOnlyResult = closure_18.fileOnly(
+      let fileOnlyResult = closure_17.fileOnly(
         "Lazy cache contained full guild channels for " + tmp5 + " #:" + arr.length,
       );
       let addResult = set.add(tmp5);
       for (const item10036 of arr) {
-        let tmp14 = setChannel(application_id(item10036));
+        let tmp14 = setChannel(closure_1_11(item10036));
         continue;
       }
       continue;
@@ -981,7 +979,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
     tmp = guilds.guildChannels[Symbol.iterator]();
   },
   CACHE_LOADED: function handleCacheLoaded(guilds) {
-    closure_34 = Math.max(closure_34, guilds.guilds.length);
+    closure_33 = Math.max(closure_33, guilds.guilds.length);
     const initialGuildChannels = guilds.initialGuildChannels;
     items = [guilds.privateChannels, initialGuildChannels];
     const iter = items[Symbol.iterator]();
@@ -989,7 +987,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
     while (iter !== undefined) {
       for (const item10021 of nextResult) {
         let obj = deserializeChannels;
-        let tmp8 = setChannel(obj.deserializeChannel(application_id(item10021)));
+        let tmp8 = setChannel(obj.deserializeChannel(closure_1_11(item10021)));
         continue;
       }
       continue;
@@ -1001,7 +999,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
     }
     if (null != guild_id) {
       const _HermesInternal = HermesInternal;
-      closure_18.fileOnly("Early cache contained full guild channels for " + guild_id);
+      closure_17.fileOnly("Early cache contained full guild channels for " + guild_id);
       set.add(guild_id);
     }
   },
@@ -1060,7 +1058,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
     }
     if (someResult) {
       const _Object = Object;
-      const values = Object.values(closure_24);
+      const values = Object.values(closure_23);
       const item = values.forEach((item) => setChannel(item));
     }
     tmp2 = channels2[Symbol.iterator]();
@@ -1068,22 +1066,22 @@ const channelStore = new ChannelStore(DispatcherDefault, {
   CONNECTION_OPEN_SUPPLEMENTAL: function handleConnectionOpenSupplemental(lazyPrivateChannels) {
     lazyPrivateChannels = lazyPrivateChannels.lazyPrivateChannels;
     if (null != _null) {
-      closure_22 = {};
+      closure_21 = {};
       const item = _null.forEach(setPrivateChannel);
     }
     const item1 = lazyPrivateChannels.forEach(setPrivateChannel);
   },
   CONNECTION_OPEN: function handleConnectionOpen(arg0) {
-    closure_26 = {};
-    closure_20 = {};
-    closure_21 = {};
     closure_25 = {};
+    closure_19 = {};
+    closure_20 = {};
     closure_24 = {};
-    closure_28 = {};
-    closure_33 = {};
-    closure_31 = {};
-    closure_32 = Date.now();
-    ({ initialPrivateChannels: c23, initialPrivateChannels } = arg0);
+    closure_23 = {};
+    closure_27 = {};
+    closure_32 = {};
+    closure_30 = {};
+    closure_31 = Date.now();
+    ({ initialPrivateChannels: c22, initialPrivateChannels } = arg0);
     const item = initialPrivateChannels.forEach(setPrivateChannel);
     const iter = arg0.guilds[Symbol.iterator]();
     const nextResult = iter.next();
@@ -1093,15 +1091,15 @@ const channelStore = new ChannelStore(DispatcherDefault, {
         let arr = applyDefault;
         let item1 = arr.forEach(tmp[tmp4.id], setGuildChannel);
         let _HermesInternal = HermesInternal;
-        let fileOnlyResult = closure_18.fileOnly(
+        let fileOnlyResult = closure_17.fileOnly(
           "Restoring guild channels for " + tmp4.id + " #:" + guildChannelCount(tmp4.id),
         );
       }
       let tmp15 = handleOneGuildCreate(tmp4);
       continue;
     }
-    handleFavoritesUpdate();
-    tmp = closure_21;
+    handlePseudoGuildsUpdate();
+    tmp = closure_20;
   },
   CHANNEL_PERMISSIONS_PUT_OVERWRITE_SUCCESS: function handlePutOverwriteSuccess(overwrite) {
     overwrite = overwrite.overwrite;
@@ -1130,7 +1128,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
     handleOneGuildCreate(guild.guild);
   },
   GUILD_DELETE: function handleGuildDelete(guild) {
-    closure_18.fileOnly("GuildDelete of " + guild.guild.id);
+    closure_17.fileOnly("GuildDelete of " + guild.guild.id);
     deleteGuildChannels(guild.guild.id);
     set.delete(guild.guild.id);
     BasicChannelCacheStore.invalidate(guild.guild.id);
@@ -1141,14 +1139,14 @@ const channelStore = new ChannelStore(DispatcherDefault, {
     while (iter !== undefined) {
       ({ guildId, channels } = nextResult);
       let _HermesInternal = HermesInternal;
-      let fileOnlyResult = closure_18.fileOnly("Lazy loaded guild channels for " + guildId);
+      let fileOnlyResult = closure_17.fileOnly("Lazy loaded guild channels for " + guildId);
       let tmp6 = deserializeChannelsDefault(channels);
       let addResult = set.add(guildId);
       let restoredResult = BasicChannelCacheStore.restored(guildId);
       for (const item10033 of channels) {
         let _Object = Object;
-        if (!Object.hasOwn(closure_20, item10033.id)) {
-          let tmp18 = setGuildChannel(application_id(item10033));
+        if (!Object.hasOwn(closure_19, item10033.id)) {
+          let tmp18 = setGuildChannel(closure_1_11(item10033));
         }
         continue;
       }
@@ -1160,23 +1158,23 @@ const channelStore = new ChannelStore(DispatcherDefault, {
   LOAD_MESSAGES_SUCCESS: handleLoadMessages,
   LOAD_THREADS_SUCCESS: handleLoadArchivedThreadsSuccess,
   LOGOUT: function handleLogout() {
-    closure_18.fileOnly("initializeClear()");
-    closure_26 = {};
-    closure_20 = {};
-    closure_21 = {};
-    closure_28 = {};
+    closure_17.fileOnly("initializeClear()");
     closure_25 = {};
-    closure_22 = {};
-    closure_33 = {};
+    closure_19 = {};
+    closure_20 = {};
+    closure_27 = {};
     closure_24 = {};
+    closure_21 = {};
+    closure_32 = {};
+    closure_23 = {};
     set = new Set();
-    closure_31 = {};
-    closure_32 = Date.now();
+    closure_30 = {};
+    closure_31 = Date.now();
   },
   OVERLAY_INITIALIZE: function handleInitialize(arg0) {
     while (tmp !== undefined) {
       let obj = deserializeChannels;
-      let tmp7 = setChannel(obj.deserializeChannel(application_id(tmp2)));
+      let tmp7 = setChannel(obj.deserializeChannel(closure_1_11(tmp2)));
       continue;
     }
     tmp = arg0.channels[Symbol.iterator]();

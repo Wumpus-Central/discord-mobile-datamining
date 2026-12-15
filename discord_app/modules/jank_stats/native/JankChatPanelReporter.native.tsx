@@ -25,13 +25,13 @@ export default function JankChatPanelReporter(channelId) {
     openAt: 0,
     closedAt: maxWidth,
     resolveOpenName: callback,
-    resolveClosedName: channelId(18306).getPanelListScreenName,
+    resolveClosedName: channelId(18391).getPanelListScreenName,
   };
-  return jsx(showCreateThread(18309), {
+  return jsx(showCreateThread(18394), {
     position: translateX,
     openAt: 0,
     closedAt: maxWidth,
     resolveOpenName: callback,
-    resolveClosedName: channelId(18306).getPanelListScreenName,
+    resolveClosedName: channelId(18391).getPanelListScreenName,
   });
 }

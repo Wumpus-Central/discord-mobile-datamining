@@ -51,6 +51,7 @@ import ForumPostMessagesStore from "../forums/ForumPostMessagesStore.tsx";
 import ForumPostRecentMessageStore from "../forums/ForumPostRecentMessageStore.tsx";
 import ForumPostUnreadCountStore from "../forums/ForumPostUnreadCountStore.tsx";
 import ForumSearchStore from "../forums/ForumSearchStore.tsx";
+import FramesStore from "../frames/FramesStore.tsx";
 import FriendGroupsStore from "../friend_groups/FriendGroupsStore.tsx";
 import FriendSuggestionStore from "../friend_suggestions/FriendSuggestionStore.tsx";
 import OnlineFriendsStore from "../friends/OnlineFriendsStore.tsx";

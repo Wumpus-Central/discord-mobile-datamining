@@ -13,7 +13,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/useMessagesSpecs.tsx");
 
 export default function useMessagesSpecs() {
-  fontScale = fontScale(5783).useFontScale();
+  fontScale = fontScale(5847).useFontScale();
   top = top(1634)().top;
   items = [fontScale, top];
   return noop.useMemo(() => {

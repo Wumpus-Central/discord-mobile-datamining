@@ -20,7 +20,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(9111).SearchTabs;
+const SearchTabs = fn(9182).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({
@@ -675,6 +675,13 @@ export function removeInvalidPrivateChannelSearchTokens(arg0) {
     closure_1 = closure_1 + getFullMatch.getFullMatch();
   });
   return importDefault.trim();
+}
+export function getSearchAnalyticsContext(searchContext, getSessionId) {
+  return {
+    search_session_id: getSessionId.getSessionId(searchContext),
+    search_query_id: getSessionId.getQueryId(searchContext),
+    search_location: getSessionId.getLocation(searchContext),
+  };
 }
 export function getSearchAnalyticsIds(guildId, getSessionId) {
   if (obj.isGuildLikeSearchContext(guildId)) {

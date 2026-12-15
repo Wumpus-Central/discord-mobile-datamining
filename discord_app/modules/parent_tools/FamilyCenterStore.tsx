@@ -140,16 +140,15 @@ function handleInitialLoad(linkedUsers) {
   processLinkedUsers(linkedUsers.linkedUsers);
   if (null != invoices) {
     closure_32 = invoices.reduce((acc, invoice_items) => {
-      if (null != invoice_items.invoice_items) {
-        if (invoice_items.invoice_items.length > 0) {
-          ({ sku_id, subscription_plan_id } = invoice_items.invoice_items[0]);
-          if (!tmp) {
-            const obj = { sku_id, subscription_plan_id, total: null, currency: null };
-            ({ total: obj.total, currency: obj.currency } = invoice_items);
-            acc[invoice_items.id] = obj;
-          }
-          tmp = null == sku_id && null == subscription_plan_id;
+      const primaryInvoiceItem = closure_0(dependencyMap[6]).getPrimaryInvoiceItem(invoice_items.invoice_items);
+      if (null != primaryInvoiceItem) {
+        ({ sku_id, subscription_plan_id } = primaryInvoiceItem);
+        if (!tmp2) {
+          const obj3 = { sku_id, subscription_plan_id, total: null, currency: null };
+          ({ total: obj2.total, currency: obj2.currency } = invoice_items);
+          acc[invoice_items.id] = obj3;
         }
+        tmp2 = null == sku_id && null == subscription_plan_id;
       }
       return acc;
     }, {});
@@ -238,16 +237,15 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
     }, closure_35);
     if (null != invoices) {
       closure_32 = invoices.reduce((acc, invoice_items) => {
-        if (null != invoice_items.invoice_items) {
-          if (invoice_items.invoice_items.length > 0) {
-            ({ sku_id, subscription_plan_id } = invoice_items.invoice_items[0]);
-            if (!tmp) {
-              const obj = { sku_id, subscription_plan_id, total: null, currency: null };
-              ({ total: obj.total, currency: obj.currency } = invoice_items);
-              acc[invoice_items.id] = obj;
-            }
-            tmp = null == sku_id && null == subscription_plan_id;
+        const primaryInvoiceItem = closure_0(dependencyMap[6]).getPrimaryInvoiceItem(invoice_items.invoice_items);
+        if (null != primaryInvoiceItem) {
+          ({ sku_id, subscription_plan_id } = primaryInvoiceItem);
+          if (!tmp2) {
+            const obj3 = { sku_id, subscription_plan_id, total: null, currency: null };
+            ({ total: obj2.total, currency: obj2.currency } = invoice_items);
+            acc[invoice_items.id] = obj3;
           }
+          tmp2 = null == sku_id && null == subscription_plan_id;
         }
         return acc;
       }, {});
@@ -422,8 +420,8 @@ function reset() {
   c34 = null;
   c20 = false;
 }
-const getCountryCodeByAlpha2 = fn(5890).getCountryCodeByAlpha2;
-const FamilyCenterConstants = fn(8348);
+const getCountryCodeByAlpha2 = fn(5954).getCountryCodeByAlpha2;
+const FamilyCenterConstants = fn(8414);
 ({ FAMILY_CENTER_REFETCH_COOLDOWN: closure_6, FAMILY_CENTER_SUB_ROUTES } = FamilyCenterConstants);
 const FamilyCenterSubPages = FamilyCenterConstants.FamilyCenterSubPages;
 const TeenActionDisplayType = FamilyCenterConstants.TeenActionDisplayType;

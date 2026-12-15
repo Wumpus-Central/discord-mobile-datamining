@@ -38,7 +38,11 @@ let closure_6 = async function _readPolicy(arg0) {
           let body;
           c4 = 2;
           const HTTP = HTTPUtils.HTTP;
-          const obj5 = { url: withTraceGrant.withTraceGrant(getEmbeddedAppCSPURL(closure_0)), rejectWithError: true };
+          const obj5 = {
+            url: withTraceGrant.withTraceGrant(getEmbeddedAppCSPURL(closure_0)),
+            rejectWithError: true,
+            timeout: 5000,
+          };
           c5 = 3;
           c6 = 1;
           const obj6 = { value: HTTP.get(obj5), done: false };
@@ -88,9 +92,10 @@ const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/embedded_apps/csp/EmbeddedAppCSPActionCreators.tsx");
 
+export const EMBEDDED_APP_CSP_READ_TIMEOUT_MS = 5000;
 export { getEmbeddedAppCSPURL };
-export function isEmbeddedAppCSPReadInFlight(arg0) {
-  return map.has(arg0);
+export function isEmbeddedAppCSPReadInFlight(applicationRouterOrigin) {
+  return map.has(applicationRouterOrigin);
 }
 export function fetchEmbeddedAppCSP(arg0) {
   value = map.get(arg0);

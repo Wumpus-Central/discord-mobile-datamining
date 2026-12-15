@@ -8,7 +8,7 @@ import SurveyStore from "../../stores/SurveyStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-const DraftType = fn(8282).DraftType;
+const DraftType = fn(8348).DraftType;
 class NPSTriggerManager extends tmp2 {
   constructor(arg0) {
     flag = global.enabled;

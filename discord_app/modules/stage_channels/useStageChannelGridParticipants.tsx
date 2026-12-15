@@ -276,7 +276,7 @@ export function useThrottledStageAudience(id) {
       return items;
     },
     items1,
-    stageParticipantsCount(6091).isVersionEqual,
+    stageParticipantsCount(6155).isVersionEqual,
   );
   const items2 = [stateFromStores];
   const memo = noop.useMemo(() => {
@@ -290,10 +290,10 @@ export function useThrottledStageAudience(id) {
   }, items2);
   const obj = stageParticipantsCount(504);
   stageParticipantsCount = undefined;
-  const obj2 = stageParticipantsCount(14439);
-  stageParticipantsCount = stageParticipantsCount(6090).useStageParticipantsCount(
+  const obj2 = stageParticipantsCount(14513);
+  stageParticipantsCount = stageParticipantsCount(6154).useStageParticipantsCount(
     id,
-    stageParticipantsCount(6084).StageChannelParticipantNamedIndex.AUDIENCE,
+    stageParticipantsCount(6148).StageChannelParticipantNamedIndex.AUDIENCE,
   );
   const tmp4 = _slicedToArray(noop.useState(false), 2);
   dependencyMap = tmp4[1];

@@ -6,7 +6,7 @@ import RoleSubscriptionEmojiUtils from "../../guild_role_subscriptions/RoleSubsc
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import GuildSettingsModalEmoji_EmojiRow from "GuildSettingsModalEmoji/EmojiRow.tsx";
 import HeaderRow from "GuildSettingsModalEmoji/HeaderRow.tsx";
-import EmptyServerSettingsEmoji from "../../../design/components/Illustration/native/redesign/generated/EmptyServerSettingsEmoji.tsx";
+import EmojiEmptyIllustration from "EmojiEmptyIllustration.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -153,7 +153,7 @@ class ManageEmojisModal {
     }, items5);
     callback2 = obj3.useCallback(() => {
       const obj = {
-        Illustration: EmptyServerSettingsEmoji.EmptyServerSettingsEmoji,
+        Illustration: EmojiEmptyIllustration.EmojiEmptyIllustration,
         style: closure_8.emptyState,
         title: null,
         body: null,
@@ -209,8 +209,8 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let apply = apply_mod;
-let closure_11 = apply.throttle(fn(11169).fetchEmoji, 1000);
-const createStyles = fn(5244);
+let closure_11 = apply.throttle(fn(11239).fetchEmoji, 1000);
+const createStyles = fn(5307);
 let obj = {
   loadingContainer: { flex: 1, paddingTop: 40 },
   emptyState: { paddingTop: 30 },

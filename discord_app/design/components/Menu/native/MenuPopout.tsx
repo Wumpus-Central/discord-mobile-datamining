@@ -58,8 +58,8 @@ export function MenuPopout(onRequestOpen) {
         children: menuItems.map((item, index) => {
           const obj = { children: null };
           const merged = Object.assign(item);
-          obj.children = offset(menuItems(15487).MenuItem, { showIconFirst: true });
-          return offset(menuItems(15486).MenuGroup, obj, "chat-context-menu-group-" + index);
+          obj.children = offset(menuItems(15563).MenuItem, { showIconFirst: true });
+          return offset(menuItems(15562).MenuGroup, obj, "chat-context-menu-group-" + index);
         }),
       }),
     items1,

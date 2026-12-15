@@ -24,10 +24,10 @@ let closure_17 = BigFlagUtils.combine(Permissions.VIEW_CHANNEL, Permissions.SEND
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureSettingPickerOptions.tsx");
 
-export default function useConjureSettingPickerOptions(arg0, type) {
-  _require = arg0;
+export default function useConjureSettingPickerOptions(guildId, type) {
+  _require = guildId;
   items = [GuildChannelStore];
-  const items1 = [arg0, type.type];
+  const items1 = [guildId, type.type];
   const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
@@ -45,13 +45,13 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   let obj = require("initialize");
   let tmp4 = null;
   if ("role" === type.type) {
-    tmp4 = arg0;
+    tmp4 = guildId;
   }
   conjureGuildRoles = require("conjureGuildPickerSources").useConjureGuildRoles(tmp4);
   let obj2 = require("conjureGuildPickerSources");
   let tmp6 = null;
   if ("user" === type.type) {
-    tmp6 = arg0;
+    tmp6 = guildId;
   }
   const conjureGuildMemberUsers = require("conjureGuildPickerSources").useConjureGuildMemberUsers(tmp6);
   const tmpResult = require("conjureGuildPickerSources");
@@ -62,7 +62,7 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   );
   const items3 = [stateFromStores, , , , , ,];
   ({ channel_filter: arr4[1], type: arr4[2] } = type);
-  items3[3] = arg0;
+  items3[3] = guildId;
   items3[4] = stateFromStores1;
   items3[5] = conjureGuildRoles;
   items3[6] = conjureGuildMemberUsers;
@@ -75,7 +75,7 @@ export default function useConjureSettingPickerOptions(arg0, type) {
         mapped = result.map((id) => {
           const obj = {
             id: id.id,
-            label: closure_1_0(conjureGuildRoles[18]).computeChannelName(id, closure_1_13, closure_1_11),
+            label: guildId(conjureGuildRoles[18]).computeChannelName(id, closure_1_13, closure_1_11),
           };
           return obj;
         });
@@ -88,7 +88,7 @@ export default function useConjureSettingPickerOptions(arg0, type) {
         const result = closure_0(conjureGuildRoles[17]).conjureMemberUsername(id, stateFromStores1);
         const obj2 = { id: id.id, label: null };
         const obj = closure_0(conjureGuildRoles[17]);
-        obj2.label = closure_0(conjureGuildRoles[19]).getName(closure_1_0, null, id);
+        obj2.label = closure_0(conjureGuildRoles[19]).getName(guildId, null, id);
         if ("" === result) {
           let obj4 = {};
         } else {

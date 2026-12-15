@@ -24,9 +24,9 @@ function VoicePanelAudioPhoneOutputSection() {
   }));
   availableDevices = stateFromStoresObject.availableDevices;
   closure_1 = noop.useCallback((arg0) => {
-    availableDevices(9315).setAudioOutputDevice(arg0);
-    const obj = availableDevices(9315);
-    closure_1(5671).hideActionSheet(closure_1_9);
+    availableDevices(9386).setAudioOutputDevice(arg0);
+    const obj = availableDevices(9386);
+    closure_1(5735).hideActionSheet(closure_1_9);
   }, []);
   let tmp5 = null;
   if (availableDevices.length > 0) {
@@ -46,14 +46,14 @@ function VoicePanelAudioPhoneOutputSection() {
       children: availableDevices.map((deviceId) => {
         const obj = {
           value: deviceId.deviceId,
-          icon: closure_1_11(availableDevices(6869).TableRowIcon, {
-            source: availableDevices(9305).audioDeviceToIconMap[deviceId.simpleDeviceType],
+          icon: closure_1_11(availableDevices(6933).TableRowIcon, {
+            source: availableDevices(9376).audioDeviceToIconMap[deviceId.simpleDeviceType],
           }),
           label: null,
           subLabel: null,
         };
-        const obj2 = { source: availableDevices(9305).audioDeviceToIconMap[deviceId.simpleDeviceType] };
-        obj.label = availableDevices(9305).getAudioDeviceToDisplayText(deviceId);
+        const obj2 = { source: availableDevices(9376).audioDeviceToIconMap[deviceId.simpleDeviceType] };
+        obj.label = availableDevices(9376).getAudioDeviceToDisplayText(deviceId);
         const deviceName = deviceId.deviceName;
         let length;
         if (deviceName != null) {
@@ -64,11 +64,11 @@ function VoicePanelAudioPhoneOutputSection() {
           deviceName1 = deviceId.deviceName;
         }
         obj.subLabel = deviceName1;
-        return closure_1_11(availableDevices(6949).TableRadioRow, obj, deviceId.deviceId);
+        return closure_1_11(availableDevices(7013).TableRadioRow, obj, deviceId.deviceId);
       }),
     };
-    obj2.children = closure_11(tmp2(6946).TableRadioGroup, obj3);
-    tmp5 = closure_11(tmp2(9316).VoicePanelFormSection, obj2);
+    obj2.children = closure_11(tmp2(7010).TableRadioGroup, obj3);
+    tmp5 = closure_11(tmp2(9387).VoicePanelFormSection, obj2);
   }
   return tmp5;
 }
@@ -76,8 +76,8 @@ function VoicePanelAudioConsoleSection(channel) {
   channel = channel.channel;
   let arr;
   let awaitingRemoteSessionInfo;
-  arr = arr(14510)();
-  dependencyMap = arr(14405)();
+  arr = arr(14586)();
+  dependencyMap = arr(14479)();
   let tmp = closure_13();
   items = [awaitingRemoteSessionInfo];
   const stateFromStores = channel(563).useStateFromStores(items, () =>
@@ -128,8 +128,8 @@ function VoicePanelAudioConsoleSection(channel) {
     }
   }, items3);
   let obj2 = channel(563);
-  const tmp8 = !channel(5275).useIsDismissibleContentDismissed_UNSAFE(
-    channel(5076).DismissibleContent.DONUT_MOBILE_NUX,
+  const tmp8 = !channel(5338).useIsDismissibleContentDismissed_UNSAFE(
+    channel(5138).DismissibleContent.DONUT_MOBILE_NUX,
   );
   awaitingRemoteSessionInfo = tmp8;
   const items4 = [arr, tmp8];
@@ -179,17 +179,17 @@ function VoicePanelAudioConsoleSection(channel) {
       return tmp5;
     });
     obj5.children = mapped.filter((item) => Boolean(item));
-    obj4.children = closure_11(tmp3(6946).TableRadioGroup, obj5);
-    tmp10 = closure_11(tmp3(9316).VoicePanelFormSection, obj4);
+    obj4.children = closure_11(tmp3(7010).TableRadioGroup, obj5);
+    tmp10 = closure_11(tmp3(9387).VoicePanelFormSection, obj4);
   }
   return tmp10;
 }
 const ScrollView = fn(17).ScrollView;
-let closure_9 = fn(9313).VOICE_PANEL_AUDIO_OUTPUT_ACTION_SHEET_KEY;
+let closure_9 = fn(9384).VOICE_PANEL_AUDIO_OUTPUT_ACTION_SHEET_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_13 = createStyles.createStyles({ sectionContainer: { marginTop: 0, marginBottom: 24 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/header/VoicePanelAudioOutputActionSheet.tsx");

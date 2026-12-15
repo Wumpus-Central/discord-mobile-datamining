@@ -156,7 +156,7 @@ export default function useConjureNativeHomeCreate(guildId) {
                             const timerId = setTimeout(function finish() { ... }, 10000);
                             closure_1_6.addChangeListener(check);
                             let messages = closure_1_6.getMessages(closure_0);
-                            if (messages.some(/* F147475 */ function() { ... })) {
+                            if (messages.some(/* F148070 */ function() { ... })) {
                               closure_1_6.removeChangeListener(check);
                               let _clearTimeout = clearTimeout;
                               clearTimeout(timerId);
