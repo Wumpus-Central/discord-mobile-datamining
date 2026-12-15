@@ -1,46 +1,32 @@
 // _runtime/metro/10772__.js
-function emptyFunction() {}
-function emptyFunctionWithReset() {}
-emptyFunctionWithReset.resetWarningCache = emptyFunction;
+import _slicedToArray from "00032__.js";
+import noop from "00019__.js";
 
-export default () => {
-  function shim(arg0, arg1, arg2, arg3, arg4, arg5) {
-    if (arg5 !== shim(dependencyMap[0])) {
-      const _Error = Error;
-      const error = new Error(
-        "Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types",
-      );
-      error.name = "Invariant Violation";
-      throw error;
+export function useDismissedRouteError(state) {
+  const setNextDismissedKey = _slicedToArray(noop.useState(null), 2);
+  const first = setNextDismissedKey[0];
+  let tmp3 = null;
+  if (first) {
+    const routes = state.routes;
+    const found = routes.find((key) => key.key === first);
+    let name;
+    if (found != null) {
+      name = found.name;
     }
+    tmp3 = name;
   }
-  function getShim() {
-    return shim;
-  }
-  shim.isRequired = shim;
-  const obj = {
-    array: shim,
-    bigint: shim,
-    bool: shim,
-    func: shim,
-    number: shim,
-    object: shim,
-    string: shim,
-    symbol: shim,
-    any: shim,
-    arrayOf: getShim,
-    element: shim,
-    elementType: shim,
-    instanceOf: getShim,
-    node: shim,
-    objectOf: getShim,
-    oneOf: getShim,
-    oneOfType: getShim,
-    shape: getShim,
-    exact: getShim,
-    checkPropTypes: emptyFunctionWithReset,
-    resetWarningCache: emptyFunction,
-  };
-  obj.PropTypes = obj;
-  return obj;
-};
+  name = tmp3;
+  items = [tmp3];
+  const effect = noop.useEffect(() => {
+    if (name) {
+      const _HermesInternal = HermesInternal;
+      const _console = console;
+      console.error(
+        "The screen '" +
+          tmp +
+          "' was removed natively but didn't get removed from JS state. This can happen if the action was prevented in a 'beforeRemove' listener, which is not fully supported in native-stack.\n\nConsider using a 'usePreventRemove' hook with 'headerBackButtonMenuEnabled: false' to prevent users from natively going back multiple screens.",
+      );
+    }
+  }, items);
+  return { setNextDismissedKey: setNextDismissedKey[1] };
+}

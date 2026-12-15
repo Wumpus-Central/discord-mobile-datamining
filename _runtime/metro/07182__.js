@@ -1,28 +1,17 @@
 // _runtime/metro/07182__.js
-import noop from "00019__.js";
+import ComposedGestureName from "../07150_ComposedGestureName.js";
+import resolveInternalConfigProps from "../07159_resolveInternalConfigProps.js";
+import _mod7176 from "07176__.js";
 
-({ useCallback: closure_0, useEffect: closure_1, useLayoutEffect: c2, useRef: c3 } = noop);
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
 
-export function useStableCallback(current) {
-  React3(undefined);
-  React2(() => {
-    closure_1.current = current;
-  });
-  duration(
-    () => () => {
-      ref.current = undefined;
-    },
-    [],
-  );
-  return React(() => {
-    items = [...arguments];
-    current = ref.current;
-    let applyResult;
-    if (current != null) {
-      const items1 = [];
-      HermesBuiltin.arraySpread(items, 0);
-      applyResult = HermesBuiltin.apply(items1, ref);
-    }
-    return applyResult;
-  }, []);
+export function useFlingGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7176.useGesture(ComposedGestureName.SingleGestureName.Fling, clonedAndRemappedConfig);
 }

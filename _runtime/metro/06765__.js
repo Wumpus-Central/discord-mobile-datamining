@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "1cfdcaa3b94766eef2db25157ec0c919",
-  name: "VoiceNormalIcon",
-  type: "png",
+  httpServerLocation: "/assets/modules/auth/native/images",
+  width: 615,
+  height: 545,
+  scales: [1],
+  hash: "d54710903433aefed46a1fbeef429df2",
+  name: "login-bg-square",
+  type: "webp",
 });

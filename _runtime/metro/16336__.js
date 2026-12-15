@@ -1,4 +1,25 @@
 // _runtime/metro/16336__.js
-import _mod16270 from "16270__.js";
+const require = globalThis.__r;
 
-export default _mod16270;
+const require = arg1;
+const dependencyMap = arg6;
+
+export function getSupportedTimeZones(locale) {
+  _require = locale;
+  const timezones = require("16337__.js").timezones;
+  return timezones.filter((item) =>
+    (function isSupported(timeZone, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { timeZone };
+        const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(str, obj);
+        return memoizedDateTimeFormat.resolvedOptions().timeZone === timeZone;
+      } catch (err) {
+        return false;
+      }
+    })(item, closure_0),
+  );
+}

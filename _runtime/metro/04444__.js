@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb25uZWN0ZWRfZGV2aWNlcw==",
+  httpServerLocation: "/assets/modules/conjure/intl",
   scales: [1],
-  hash: "cae447926ba6964f4da2a227e295db0f",
-  name: "zh-CN.messages.cae447926ba6964f4da2a227e295db0f.compiled.messages",
+  hash: "125423602899616595407faade6d0b1d",
+  name: "ConjureUntranslated.compiled.messages",
   type: "jsona",
 });

@@ -1,13 +1,18 @@
 // _runtime/metro/08140__.js
-import _mod17 from "00017__.js";
-import _mod26 from "00026__.js";
-import weakSet from "../00106_weakSet.js";
-import 00065__ from "00065__.js";
+import _mod514 from "00514__.js";
+import baseIteratee from "../00583_baseIteratee.js";
+import arrayAggregator from "../08141_arrayAggregator.js";
+import baseAggregator from "../08142_baseAggregator.js";
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGCircle", directEventTypes: { topSvgLayout: { registrationName: "onSvgLayout" } }, validAttributes: null };
-const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onSvgLayout: true }));
-__INTERNAL_VIEW_CONFIG.validAttributes = { name: true, opacity: true, matrix: true, mask: true, markerStart: true, markerMid: true, markerEnd: true, clipPath: true, clipRule: true, responsible: true, display: true, pointerEvents: true, color: _mod26.colorAttribute, fill: true, fillOpacity: true, fillRule: true, stroke: true, strokeOpacity: true, strokeWidth: true, strokeLinecap: true, strokeLinejoin: true, strokeDasharray: true, strokeDashoffset: true, strokeMiterlimit: true, vectorEffect: true, propList: true, filter: true, cx: true, cy: true, r: true };
-
-export default module_65.get("RNSVGCircle", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default function createAggregator(arg0, arg1) {
+  closure_0 = arg0;
+  closure_1 = arg1;
+  return (arg0, arg1) => {
+    if (_mod514(arg0)) {
+      let tmpResult = arrayAggregator;
+    } else {
+      tmpResult = baseAggregator;
+    }
+    return tmpResult(arg0, closure_0, baseIteratee(arg1, 2), closure_1 ? closure_1() : {});
+  };
+}

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "5dd78d279cf4e486538a5a399b9d186a",
-  name: "PlusMediumIcon",
+  hash: "80a1b67e775ddb8de80fde27e63a5302",
+  name: "CirclePlusIcon-secondary",
   type: "png",
 });

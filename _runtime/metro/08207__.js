@@ -1,13 +1,14 @@
 // _runtime/metro/08207__.js
-import _modDef8133 from "08133__.js";
+import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
+import _modDef8199 from "08199__.js";
+import _modDef8208 from "08208__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const Symbol = importDefault;
+const ClipPath = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -26,15 +27,16 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
+_possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class Symbol {
+class ClipPath {
   constructor() {
     self = this;
-    tmp = c2(this, Symbol);
-    tmp2 = closure_4;
-    obj = closure_4(Symbol);
-    tmp3 = closure_3;
-    if (closure_6()) {
+    tmp = closure_3(this, ClipPath);
+    tmp2 = hasOwnProperty;
+    obj = hasOwnProperty(ClipPath);
+    tmp3 = closure_4;
+    if (metroImportDefault()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -47,29 +49,19 @@ class Symbol {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Symbol, _modDef8133);
+_inherits(ClipPath, _modDef8199);
 const entry = {
   key: "render",
   value: function render() {
-    const self = this;
     const props = this.props;
-    const obj2 = {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      },
-    };
-    const merged = Object.assign({ name: props.id });
-    const merged1 = Object.assign(Symbol(8122)(props));
-    obj2.children = props.children;
-    return jsx(Symbol(8208), {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      },
-    });
+    const obj = { ref: this.refMethod };
+    const merged = Object.assign(ClipPath(8190).extract(this, props));
+    obj.children = props.children;
+    return <tmp ref={this.refMethod} />;
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Symbol, items);
-importDefaultResultResult.displayName = "Symbol";
+const importDefaultResultResult = _createClass(ClipPath, items);
+importDefaultResultResult.displayName = "ClipPath";
 
 export default importDefaultResultResult;

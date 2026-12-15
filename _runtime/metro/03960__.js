@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/call_feedback_tutorials/web",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9oYW5nb3V0X3dpbmRvdw==",
   scales: [1],
-  hash: "6bf699d007fd4cc9a9b5dc64ae78ee46",
-  name: "CallFeedbackTutorials.compiled.messages",
+  hash: "e7f80db929522398610bdc8b328162d5",
+  name: "bg.messages.e7f80db929522398610bdc8b328162d5.compiled.messages",
   type: "jsona",
 });

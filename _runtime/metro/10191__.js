@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 138,
-  height: 45,
-  scales: [1],
-  hash: "c342c66c44a770b032fc8c512e44c442",
-  name: "img_subheader_error_mobile",
+  httpServerLocation: "/assets/images/native/custom_app_icons/HoloWavesIcon",
+  width: 60,
+  height: 60,
+  scales: [2, 3],
+  hash: "88fd60fc6961a4cc52d32c54b3209f38",
+  name: "HoloWavesIcon",
   type: "png",
 });

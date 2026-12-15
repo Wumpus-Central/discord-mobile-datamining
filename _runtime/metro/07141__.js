@@ -1,14 +1,23 @@
 // _runtime/metro/07141__.js
-import ComposedGestureName from "../07086_ComposedGestureName.js";
-import _mod7140 from "07140__.js";
+import _mod19 from "00019__.js";
+import _modDef7124 from "07124__.js";
+import _mod7136 from "07136__.js";
 
-require = arg1;
-const dependencyMap = arg6;
+_mod19.useCallback;
 
-export function useExclusiveGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
-  const applyResult = _mod7140.useComposedGesture.apply(items1);
-  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
-  return applyResult;
+export function useViewRefHandler(current, detectorUpdater) {
+  const previousViewTag = current;
+  items = [current, detectorUpdater];
+  return useCallback((viewRef) => {
+    if (null !== viewRef) {
+      previousViewTag.viewRef = viewRef;
+      if (-1 === previousViewTag.previousViewTag) {
+        const tmp4 = _modDef7124;
+        previousViewTag.previousViewTag = tmp4(_mod7136.resolveHostInstance(previousViewTag.viewRef));
+      }
+      if (!previousViewTag.firstRender) {
+        detectorUpdater(true);
+      }
+    }
+  }, items);
 }

@@ -1,11 +1,4 @@
 // _runtime/metro/16157__.js
-import registerAsset from "01119__.js";
+import _mod16156 from "16156__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/intl/messages",
-  scales: [1],
-  hash: "4ad4ed11e57918ce816ef446bae0cee4",
-  name: "llm-pilot.compiled.messages",
-  type: "jsona",
-});
+export default (arg0, arg1, arg2) => _mod16156(arg0, arg1, ">", arg2);

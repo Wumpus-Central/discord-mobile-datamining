@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks",
-  width: 96,
-  height: 56,
-  scales: [1],
-  hash: "0d227e425a33c0967e05daca0d1c4d80",
-  name: "badge",
+  httpServerLocation: "/assets/images/native/premium/logos",
+  width: 101,
+  height: 19,
+  scales: [2, 3],
+  hash: "dc1cee3a8f17b01e1093a161d78cdfbe",
+  name: "img_logo_plus_boost",
   type: "png",
 });

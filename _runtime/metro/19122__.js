@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/guild_role_subscriptions/native/images",
+  width: 18,
+  height: 18,
   scales: [2, 3],
-  hash: "ac89766a028c9f052b0262b6a3fded9f",
-  name: "BadgeIcon",
+  hash: "ac1d1ee38d369222a757b30c5d2c8ed6",
+  name: "arrow",
   type: "png",
 });

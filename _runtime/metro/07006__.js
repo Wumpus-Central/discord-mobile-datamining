@@ -1,14 +1,13 @@
 // _runtime/metro/07006__.js
-import _mod19 from "00019__.js";
-import BottomSheetContext from "../07007_BottomSheetContext.js";
+import registerAsset from "01119__.js";
 
-const useContext = _mod19.useContext;
-
-export () => {
-  const tmp = useContext(BottomSheetContext.BottomSheetModalContext);
-  if (null === tmp) {
-    throw "'BottomSheetModalContext' cannot be null!";
-  } else {
-    return tmp;
-  }
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "1998c882c99c2bfa1f4c01d3c0fdc31d",
+  name: "XSmallIcon",
+  type: "png",
+});

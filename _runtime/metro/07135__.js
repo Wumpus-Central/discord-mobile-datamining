@@ -1,49 +1,49 @@
 // _runtime/metro/07135__.js
-import asyncGeneratorStep from "../00005_asyncGeneratorStep.js";
-import _slicedToArray from "00032__.js";
+import _mod19 from "00019__.js";
+import _modDef7124 from "07124__.js";
+import _mod7136 from "07136__.js";
+import needsToReattach from "../07137_needsToReattach.js";
+import dropHandlers from "../07138_dropHandlers.js";
+import attachHandlers from "../07139_attachHandlers.js";
+import _mod7140 from "07140__.js";
 
-const noop = fn(19);
-({ useEffect: c2, useState: c3 } = noop);
-const AccessibilityInfo = fn(17).AccessibilityInfo;
+const require = globalThis.__r;
 
-export function useIsScreenReaderEnabled() {
-  const tmp = _slicedToArray(closure_3(false), 2);
-  closure_0 = tmp[1];
-  closure_2(() => {
-    closure_129_0 = closure_0(function* () {
-      closure_1 = tmp3;
-      yield screenReaderEnabled.isScreenReaderEnabled();
-      if (1 === tmp7) {
-        c3 = 0;
-        const _console = console;
-        console.warn("Could not read accessibility info: defaulting to false");
-        c5 = 3;
-      } else if (arg0 === 1) {
-        c5 = 3;
-        throw value;
-      } else if (arg0 !== 2) {
-        closure_128_0 = value;
-        closure_0(closure_128_0);
-        c3 = 0;
+_mod19.useCallback;
+
+export function useDetectorUpdater(current, current2, gesturesToAttach, gesture, webEventHandlers) {
+  _require = current;
+  const preparedGesture = current2;
+  dependencyMap = gesturesToAttach;
+  const forceRender = require("convertToHandlerTag").useForceRender();
+  items = [forceRender, gesture, gesturesToAttach, current2, current, webEventHandlers];
+  return gesture((arg0) => {
+    const tmp2 = _modDef7124;
+    const tmp2Result = tmp2(_mod7136.resolveHostInstance(current.viewRef));
+    if (tmp2Result === current.previousViewTag) {
+      if (!tmp3Result.needsToReattach(preparedGesture, gesturesToAttach)) {
+        if (!arg0) {
+          _mod7140.updateHandlers(preparedGesture, gestureConfig, gesturesToAttach);
+          const tmp3Result4 = _mod7140;
+        }
       }
-      return value;
+      tmp3Result = needsToReattach;
+    }
+    dropHandlers.dropHandlers(preparedGesture);
+    const tmp3Result5 = dropHandlers;
+    attachHandlers.attachHandlers({
+      preparedGesture,
+      gestureConfig,
+      gesturesToAttach,
+      webEventHandlersRef,
+      viewTag: tmp2Result,
     });
-    (function checkStatus() {
-      const self = this;
-      const apply = closure_0.apply;
-      if (typeof apply === "unknown") {
-        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-      } else {
-        applyArgumentsResult = apply(self, arguments);
-      }
-      return applyArgumentsResult;
-    })();
-    closure_0 = AccessibilityInfo.addEventListener("screenReaderChanged", (event) => {
-      closure_0(event);
-    });
-    return () => {
-      closure_0.remove();
-    };
-  }, []);
-  return tmp[0];
+    if (tmp2Result !== current.previousViewTag) {
+      current.previousViewTag = tmp2Result;
+      current.forceRebuildReanimatedEvent = true;
+      forceRender();
+    }
+    const obj2 = { preparedGesture, gestureConfig, gesturesToAttach, webEventHandlersRef, viewTag: tmp2Result };
+    const tmp3Result6 = attachHandlers;
+  }, items);
 }

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting",
-  width: 80,
-  height: 80,
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/colored",
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "900d6a1aeefc6f4c571ad9d81203dc5c",
-  name: "img_premium_classic_icon_80px",
+  hash: "434b4bb837ba9a9866eda02df308d953",
+  name: "tier_0_48px_light",
   type: "png",
 });

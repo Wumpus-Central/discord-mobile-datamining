@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zbGF5ZXJfc3RvcmVmcm9udC9pbnRs",
+  httpServerLocation: "/assets/modules/partner_perks/xbox/game_pass_perks",
   scales: [1],
-  hash: "3c65651cd89bdfc832215ec34810bf23",
-  name: "zh-CN.messages.3c65651cd89bdfc832215ec34810bf23.compiled.messages",
+  hash: "8473193accc991433144e990c5a29063",
+  name: "XboxGamePassPerks.compiled.messages",
   type: "jsona",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels/native/images",
-  width: 32,
-  height: 32,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "a24521878217512e887a4fd4ad80e9a5",
-  name: "ic_stage_channel_32px",
+  hash: "1d8ebef8a3957ec5bd51e54121ce2c75",
+  name: "GlobeEarthIcon",
   type: "png",
 });

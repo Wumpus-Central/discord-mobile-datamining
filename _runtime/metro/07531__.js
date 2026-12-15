@@ -3,11 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/platforms",
-  width: 255,
-  height: 255,
+  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
   scales: [1],
-  hash: "412b00e0557a8edbc2c8786ed6908d87",
-  name: "img_account_sync_spotify_light_and_dark",
-  type: "png",
+  hash: "a2c13af4842f96250b032b9ee6a721c3",
+  name: "landing",
+  type: "lottiejson",
 });

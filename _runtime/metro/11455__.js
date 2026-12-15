@@ -1,14 +1,14 @@
 // _runtime/metro/11455__.js
-import repeatedTimeunitPattern from "../11285_repeatedTimeunitPattern.js";
-import AbstractParserWithWordBoundaryChecking from "../11292_AbstractParserWithWordBoundaryChecking.js";
-import _mod11454 from "11454__.js";
+import repeatedTimeunitPattern from "../11355_repeatedTimeunitPattern.js";
+import AbstractParserWithWordBoundaryChecking from "../11362_AbstractParserWithWordBoundaryChecking.js";
+import _mod11449 from "11449__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 
-const ENMonthNameLittleEndianParser = require;
+const NLCasualYearMonthDayParser = require;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -28,23 +28,17 @@ function _isNativeReflectConstruct() {
   } catch (err) {}
 }
 const regExp = new RegExp(
-  "(?:on\\s{0,3})?(" +
-    _mod11454.ORDINAL_NUMBER_PATTERN +
-    ")(?:\\s{0,3}(?:al|\\-|\\\u2013|fino|alle|allo)?\\s{0,3}(" +
-    _mod11454.ORDINAL_NUMBER_PATTERN +
-    "))?(?:-|/|\\s{0,3}(?:dal)?\\s{0,3})(" +
-    repeatedTimeunitPattern.matchAnyPattern(_mod11454.MONTH_DICTIONARY) +
-    ")(?:(?:-|/|,?\\s{0,3})(" +
-    _mod11454.YEAR_PATTERN +
-    "(?![^\\s]\\d)))?(?=\\W|$)",
+  "([0-9]{4})[\\.\\/\\s](?:(" +
+    repeatedTimeunitPattern.matchAnyPattern(_mod11449.MONTH_DICTIONARY) +
+    ")|([0-9]{1,2}))[\\.\\/\\s]([0-9]{1,2})(?=\\W|$)",
   "i",
 );
-class ENMonthNameLittleEndianParser {
+class NLCasualYearMonthDayParser {
   constructor() {
     self = this;
-    tmp = c2(this, ENMonthNameLittleEndianParser);
+    tmp = c2(this, NLCasualYearMonthDayParser);
     tmp2 = closure_4;
-    obj = closure_4(ENMonthNameLittleEndianParser);
+    obj = closure_4(NLCasualYearMonthDayParser);
     tmp3 = closure_3;
     if (hasOwnProperty()) {
       tmp7 = globalThis;
@@ -59,7 +53,7 @@ class ENMonthNameLittleEndianParser {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ENMonthNameLittleEndianParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+_inherits(NLCasualYearMonthDayParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
 const entry = {
   key: "innerPattern",
   value: function innerPattern() {
@@ -70,39 +64,28 @@ const items = [
   entry,
   {
     key: "innerExtract",
-    value: function innerExtract(createParsingResult, index) {
-      const parsingResult = createParsingResult.createParsingResult(index.index, index[0]);
-      const tmp4 = ENMonthNameLittleEndianParser(11454).MONTH_DICTIONARY[index[3].toLowerCase(index[3])];
-      const result = ENMonthNameLittleEndianParser(11454).parseOrdinalNumberPattern(index[1]);
-      if (result > 31) {
-        index.index = index.index + index[1].length;
-        return null;
+    value: function innerExtract(arg0, arg1) {
+      if (arg1[3]) {
+        const _parseInt = parseInt;
+        let parsed = parseInt(arg1[3]);
       } else {
-        const start4 = parsingResult.start;
-        start4.assign("month", tmp4);
-        const start5 = parsingResult.start;
-        start5.assign("day", result);
-        if (index[4]) {
-          const start2 = parsingResult.start;
-          start2.assign("year", ENMonthNameLittleEndianParser(11454).parseYear(index[4]));
-        } else {
-          const start = parsingResult.start;
-          start.imply(
-            "year",
-            ENMonthNameLittleEndianParser(11286).findYearClosestToRef(createParsingResult.refDate, result, tmp4),
-          );
-        }
-        if (index[2]) {
-          const start3 = parsingResult.start;
-          const result1 = ENMonthNameLittleEndianParser(11454).parseOrdinalNumberPattern(index[2]);
-          parsingResult.end = start3.clone();
-          const end = parsingResult.end;
-          end.assign("day", result1);
-        }
-        return parsingResult;
+        parsed = NLCasualYearMonthDayParser(11449).MONTH_DICTIONARY[str.toLowerCase(str)];
       }
+      if (parsed >= 1) {
+        if (parsed <= 12) {
+          const _parseInt2 = parseInt;
+          const date = { day: null, month: null, year: null };
+          const _parseInt3 = parseInt;
+          const parsed1 = parseInt(arg1[1]);
+          date.day = parseInt(arg1[4]);
+          date.month = parsed;
+          date.year = parsed1;
+          return date;
+        }
+      }
+      return null;
     },
   },
 ];
 
-export default _createClass(ENMonthNameLittleEndianParser, items);
+export default _createClass(NLCasualYearMonthDayParser, items);

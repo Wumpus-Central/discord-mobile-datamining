@@ -1,4 +1,9 @@
 // _runtime/metro/07310__.js
-import _modDef7311 from "07311__.js";
 
-export default _modDef7311;
+export default function _classCallCheck(arg0, arg1) {
+  if (!(arg0 instanceof arg1)) {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Cannot call a class as a function");
+    throw typeError;
+  }
+}

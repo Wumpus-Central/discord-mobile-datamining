@@ -1,9 +1,13 @@
 // _runtime/metro/08152__.js
-import _mod17 from "00017__.js";
-import 00065__ from "00065__.js";
+import registerAsset from "01119__.js";
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeColorMatrix", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, type: true, values: true } };
-
-export default module_65.get("RNSVGFeColorMatrix", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "48354bca4647923912a0392de88da6fa",
+  name: "IdCardIcon",
+  type: "png",
+});

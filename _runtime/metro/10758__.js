@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "a9bda86a153eecbc9eb21d6f5b6433f7",
-  name: "QrCodeIcon",
+  hash: "aeb97360fc8a478ac4fc8b1c1de862ea",
+  name: "UserCircleIcon",
   type: "png",
 });

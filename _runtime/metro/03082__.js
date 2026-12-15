@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL25pdHJvX3NvdW5kcw==",
+  httpServerLocation: "/assets/modules/premium/web",
   scales: [1],
-  hash: "af76d2ed38ddec136706440d3cc4182d",
-  name: "zh-CN.messages.af76d2ed38ddec136706440d3cc4182d.compiled.messages",
+  hash: "e931764a865c5951a80e5f48d1f7ba5b",
+  name: "BrandRefreshSubscription.compiled.messages",
   type: "jsona",
 });

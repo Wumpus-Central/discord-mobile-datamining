@@ -1,19 +1,30 @@
 // _runtime/metro/07304__.js
-import _mod19 from "00019__.js";
-import _mod7256 from "07256__.js";
+import _mod7305 from "07305__.js";
 
-_mod19.useCallback;
-
-export () => {
-  const recyclerViewContext = _mod7256.useRecyclerViewContext();
-  const obj2 = { getMappingKey: null };
-  items = [recyclerViewContext];
-  obj2.getMappingKey = useCallback((arg0, arg1) => {
-    let tmp = arg0;
-    if (recyclerViewContext) {
-      tmp = arg1;
+export default function _unsupportedIterableToArray(str, arg1) {
+  if (str) {
+    if (typeof str === "string") {
+      return _mod7305(str, arg1);
+    } else {
+      const toString = {}.toString;
+      const call = toString.call;
+      const substr = typeof call === "unknown" ? toString() : call(str).slice(8, -1);
+      let name = substr;
+      if (tmp3) {
+        name = str.constructor.name;
+      }
+      if ("Map" !== name) {
+        if ("Set" !== name) {
+          if ("Arguments" === name) {
+            let arr2 = _mod7305(str, arg1);
+          }
+        }
+        return arr2;
+      }
+      const _Array = Array;
+      arr2 = Array.from(str);
+      const arr = typeof call === "unknown" ? toString() : call(str);
+      tmp3 = "Object" === substr && "Object".constructor;
     }
-    return tmp;
-  }, items);
-  return obj2;
+  }
 }

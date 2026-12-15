@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
-  width: 137,
-  height: 107,
-  scales: [2, 3],
-  hash: "ce32488238d2e7b00e66ed407523473c",
-  name: "img_verify_phone_darker",
+  httpServerLocation: "/assets/modules/avatar/images",
+  width: 1024,
+  height: 1024,
+  scales: [1],
+  hash: "b225c92c2deab096557ce9aefaa47ba0",
+  name: "defaultAvatar2",
   type: "png",
 });

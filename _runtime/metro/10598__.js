@@ -1,11 +1,31 @@
 // _runtime/metro/10598__.js
-import registerAsset from "01119__.js";
+import Layouts5 from "../10599_Layouts.js";
+import noop from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/cake",
-  scales: [1],
-  hash: "66e0f05ad26e6d5a90bc966011b32e8a",
-  name: "cake-idle",
-  type: "lottiejson",
-});
+require = arg1;
+
+export function useLayoutConfig(size) {
+  size = size.size;
+  const vertical = size.vertical;
+  items = [, , ,];
+  ({ mode: arr[0], modeConfig: arr[1] } = size);
+  items[2] = size;
+  items[3] = vertical;
+  return vertical.useMemo(() => {
+    const obj = { size, vertical };
+    const mode = size.mode;
+    if ("parallax" === mode) {
+      const Layouts4 = Layouts5.Layouts;
+      return Layouts4.parallax(obj, size.modeConfig);
+    } else if ("horizontal-stack" === mode) {
+      const Layouts3 = Layouts5.Layouts;
+      return Layouts3.horizontalStack(size.modeConfig);
+    } else if ("vertical-stack" === mode) {
+      const Layouts2 = Layouts5.Layouts;
+      return Layouts2.verticalStack(size.modeConfig);
+    } else {
+      const Layouts = Layouts5.Layouts;
+      return Layouts.normal(obj);
+    }
+  }, items);
+}

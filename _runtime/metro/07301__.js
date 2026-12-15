@@ -1,22 +1,9 @@
 // _runtime/metro/07301__.js
+import _mod7302 from "07302__.js";
+import _mod7303 from "07303__.js";
+import _mod7304 from "07304__.js";
+import _mod7306 from "07306__.js";
 
-export function useDataMultiplier(arg0, arg1) {
-  const array = new Array(arg1);
-  let flag = false;
-  if (typeof arg0[0] === "object") {
-    flag = true;
-  }
-  for (let num = 0; num < arg1; num = num + 1) {
-    let tmp3 = arg0[num % tmp];
-    if (flag) {
-      let obj = {};
-      let merged = Object.assign(tmp3);
-      let tmp5 = obj;
-    } else {
-      tmp5 = tmp3;
-    }
-    array[num] = tmp5;
-  }
-  items = [array];
-  return items;
+export default function _slicedToArray(arg0, arg1) {
+  return _mod7302(arg0) || _mod7303(arg0, arg1) || _mod7304(arg0, arg1) || _mod7306();
 }

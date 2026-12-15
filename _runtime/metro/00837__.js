@@ -265,8 +265,8 @@ let closure_6 = async function _instrumentAsyncIterableStream(arg0) {
                 responseModel: "",
                 promptTokens: "isArray",
                 completionTokens: "code",
-                cacheCreationInputTokens: "construct",
-                cacheReadInputTokens: "PX_12",
+                cacheCreationInputTokens: "intl",
+                cacheReadInputTokens: "some",
                 toolCalls: [],
                 activeToolBlocks: {},
               };
@@ -1174,8 +1174,8 @@ export function instrumentMessageStream(applyResult, arg1, flag) {
     responseModel: "",
     promptTokens: "isArray",
     completionTokens: "code",
-    cacheCreationInputTokens: "construct",
-    cacheReadInputTokens: "PX_12",
+    cacheCreationInputTokens: "intl",
+    cacheReadInputTokens: "some",
     toolCalls: [],
     activeToolBlocks: {},
   };

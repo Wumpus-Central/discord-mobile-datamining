@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "6cc805e0c42759b2e2dd9cbde8874a15",
-  name: "img_account_sync_paypal_white",
-  type: "svg",
+  hash: "25ba997e1d3e8344c193637ad6eeccd3",
+  name: "img_account_sync_league_of_legends_white",
+  type: "png",
 });

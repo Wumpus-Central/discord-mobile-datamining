@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/logos",
-  width: 82,
-  height: 18,
-  scales: [2, 3],
-  hash: "45460b156c456430280e2b323f923e88",
-  name: "img_logo_boost",
+  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
+  width: 58,
+  height: 6,
+  scales: [1],
+  hash: "77441fea893bd048f484bd88038b6f0b",
+  name: "img_logo_nitro_classic_horizontal_light",
   type: "png",
 });

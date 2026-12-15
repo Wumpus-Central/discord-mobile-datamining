@@ -1,23 +1,17 @@
 // _runtime/metro/07077__.js
-import _mod19 from "00019__.js";
-import _modDef7060 from "07060__.js";
-import _mod7072 from "07072__.js";
+import normalizeSnapPoint from "../07078_normalizeSnapPoint.js";
+import animate from "../07079_animate.js";
+import getKeyboardAnimationConfigs from "../07080_getKeyboardAnimationConfigs.js";
+import _mod7081 from "07081__.js";
+import noop from "../07082_noop.js";
+import _mod7083 from "07083__.js";
+import _mod7084 from "07084__.js";
 
-_mod19.useCallback;
-
-export function useViewRefHandler(current, detectorUpdater) {
-  const previousViewTag = current;
-  items = [current, detectorUpdater];
-  return useCallback((viewRef) => {
-    if (null !== viewRef) {
-      previousViewTag.viewRef = viewRef;
-      if (-1 === previousViewTag.previousViewTag) {
-        const tmp4 = _modDef7060;
-        previousViewTag.previousViewTag = tmp4(_mod7072.resolveHostInstance(previousViewTag.viewRef));
-      }
-      if (!previousViewTag.firstRender) {
-        detectorUpdater(true);
-      }
-    }
-  }, items);
-}
+export const normalizeSnapPoint = normalizeSnapPoint.normalizeSnapPoint;
+export const animate = animate.animate;
+export const getKeyboardAnimationConfigs = getKeyboardAnimationConfigs.getKeyboardAnimationConfigs;
+export const print = _mod7081.print;
+export const noop = noop.noop;
+export const workletNoop = noop.workletNoop;
+export const isFabricInstalled = _mod7083.isFabricInstalled;
+export const findNodeHandle = _mod7084.findNodeHandle;

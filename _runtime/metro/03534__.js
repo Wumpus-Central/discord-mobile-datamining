@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/voice_panel/native/dock",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9yZXF1ZXN0X3RvX3N0cmVhbQ==",
   scales: [1],
-  hash: "212fde7ccf68920a5e54d657be598fbd",
-  name: "VoicePanelDock.compiled.messages",
+  hash: "5b81949d1c8b744c26904fd6eb71378d",
+  name: "bg.messages.5b81949d1c8b744c26904fd6eb71378d.compiled.messages",
   type: "jsona",
 });

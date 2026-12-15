@@ -1,11 +1,16 @@
 // _runtime/metro/07467__.js
-import registerAsset from "01119__.js";
+import CardAnimationContext from "../07461_CardAnimationContext.js";
+import noop from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
-  scales: [1],
-  hash: "a2c13af4842f96250b032b9ee6a721c3",
-  name: "landing",
-  type: "lottiejson",
-});
+require = arg1;
+
+export function useCardAnimation() {
+  const context = noop.useContext(CardAnimationContext.CardAnimationContext);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find values for card animation. Are you inside a screen in Stack?");
+    throw error;
+  } else {
+    return context;
+  }
+}

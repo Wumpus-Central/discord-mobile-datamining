@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 48,
-  height: 48,
+  httpServerLocation: "/assets/modules/contact_sync/native/images",
+  width: 215.5,
+  height: 135,
   scales: [2, 3],
-  hash: "0406d1cf6b9925d8481e48401f2fcd5a",
-  name: "ic_invites_disabled",
+  hash: "fad7ba73a3f13e1d6de72f833c30efc1",
+  name: "header-art-onboarding",
   type: "png",
 });

@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 128,
-  height: 128,
+  width: 255,
+  height: 255,
   scales: [1],
-  hash: "225899c5e4aed608789ba4cc4ca22578",
-  name: "img_meta_quest_dark",
+  hash: "108517ec1c0ebdbb7171adf1b1ef15b7",
+  name: "img_account_sync_xbox_custom",
   type: "png",
 });

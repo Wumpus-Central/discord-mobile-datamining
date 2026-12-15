@@ -3,11 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "f55d97ba12842f12a33d545b3d0fbaea",
-  name: "CrownIcon",
-  type: "png",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/cake",
+  scales: [1],
+  hash: "e7f9e70c28c400a96f0d558cf5e5f2c1",
+  name: "cake-idle",
+  type: "lottiejson",
 });

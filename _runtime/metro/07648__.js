@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "6b87bd10c997f01ea0ccd2cea57f04c5",
-  name: "ic_selection_none_24px",
+  httpServerLocation: "/assets/images/platforms",
+  width: 500,
+  height: 500,
+  scales: [1],
+  hash: "59966e5b844184ad532c25b89628277b",
+  name: "img_account_sync_letterboxd_dark",
   type: "png",
 });

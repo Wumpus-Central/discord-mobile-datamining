@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 65.5,
-  height: 29.5,
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "51756b74b0b3dcb31f8ea83114627168",
-  name: "krisp_logo_light",
+  hash: "0da055915e0ea2576a36bbbb9b75aee9",
+  name: "ic_stage_music",
   type: "png",
 });

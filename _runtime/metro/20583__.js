@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/verification",
-  width: 180,
-  height: 160,
+  httpServerLocation: "/assets/modules/avatar/images",
+  width: 1024,
+  height: 1024,
   scales: [1],
-  hash: "8bacf7b488464e86cb440cbf88ee8d5d",
-  name: "img_verify_phone_light_theme",
+  hash: "c27445f9c06d864fa415e9097c696c6c",
+  name: "defaultAvatar3",
   type: "png",
 });

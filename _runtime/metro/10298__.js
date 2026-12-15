@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/logos",
-  width: 101,
-  height: 19,
-  scales: [2, 3],
-  hash: "dc1cee3a8f17b01e1093a161d78cdfbe",
-  name: "img_logo_plus_boost",
+  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
+  width: 27,
+  height: 31,
+  scales: [1],
+  hash: "3bbd2db2e49ffdf03c65c4465a84539c",
+  name: "img_wumpus_lightro",
   type: "png",
 });

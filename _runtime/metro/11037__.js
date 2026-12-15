@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
-  height: 32,
+  height: 24,
   scales: [2, 3],
-  hash: "1014f7d349b1ba1c4bb3f422466328a7",
-  name: "ic_file_small_archive",
+  hash: "4e1581119cf1ddaae8c3aa4ebdd90f99",
+  name: "StickerIcon",
   type: "png",
 });

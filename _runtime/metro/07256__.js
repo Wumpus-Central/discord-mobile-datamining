@@ -1,13 +1,11 @@
 // _runtime/metro/07256__.js
-import noop from "00019__.js";
+import _mod17 from "00017__.js";
 
-const useContext = noop.useContext;
-const context = noop.createContext(undefined);
+const StyleSheet = _mod17.StyleSheet;
+const obj = { container: null };
+const obj2 = {};
+const merged = Object.assign(StyleSheet.absoluteFillObject);
+obj2.pointerEvents = "box-none";
+obj.container = obj2;
 
-export const RecyclerViewContextProvider = context.Provider;
-export function useRecyclerViewContext() {
-  return useContext(context);
-}
-export function useFlashListContext() {
-  return useContext(context);
-}
+export const styles = StyleSheet.create(obj);

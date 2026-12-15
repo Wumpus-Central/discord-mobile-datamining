@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hY3Rpdml0eV9wcml2YWN5",
+  httpServerLocation: "/assets/modules/report_to_mod",
   scales: [1],
-  hash: "ecca2f7a06071159ff0a4e723fcf4cec",
-  name: "zh-CN.messages.ecca2f7a06071159ff0a4e723fcf4cec.compiled.messages",
+  hash: "bf6f1b5385f6bca7167cd9a34f7d0a77",
+  name: "ReportToMod.compiled.messages",
   type: "jsona",
 });

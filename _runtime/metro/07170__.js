@@ -1,19 +1,18 @@
 // _runtime/metro/07170__.js
-import _modDef7167 from "07167__.js";
 import noop from "00019__.js";
 
-const jsx = fn(21).jsx;
+const use = noop.use;
+const context = noop.createContext(null);
 
-export default function _default(delayLongPress) {
-  let num = delayLongPress.delayLongPress;
-  if (num === undefined) {
-    num = 600;
-  }
-  let extraButtonProps = delayLongPress.extraButtonProps;
-  if (extraButtonProps === undefined) {
-    extraButtonProps = { rippleColor: "transparent", exclusive: true };
-  }
-  const merged = Object.assign(delayLongPress, Object.assign({ delayLongPress: 0, extraButtonProps: 0 }));
-  const merged1 = Object.assign(merged);
-  return jsx(_modDef7167, { delayLongPress: num, extraButtonProps });
+export const InterceptingDetectorMode = {
+  DEFAULT: 0,
+  [0]: "DEFAULT",
+  ANIMATED: 1,
+  [1]: "ANIMATED",
+  REANIMATED: 2,
+  [2]: "REANIMATED",
+};
+export const InterceptingDetectorContext = context;
+export function useInterceptingDetectorContext() {
+  return use(context);
 }

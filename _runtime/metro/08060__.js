@@ -1,21 +1,27 @@
 // _runtime/metro/08060__.js
-import _mod17 from "00017__.js";
+import baseFlatten from "../05592_baseFlatten.js";
+import baseRest from "../08061_baseRest.js";
+import _mod8062 from "08062__.js";
+import baseOrderBy from "../08063_baseOrderBy.js";
 
-const StyleSheet = _mod17.StyleSheet;
-
-export default StyleSheet.create({
-  container: { flex: 1, overflow: "hidden" },
-  loadingOrErrorView: {
-    position: "absolute",
-    flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
-    height: "100%",
-    width: "100%",
-    backgroundColor: "white",
-  },
-  loadingProgressBar: { height: 20 },
-  errorText: { fontSize: 14, textAlign: "center", marginBottom: 2 },
-  errorTextTitle: { fontSize: 15, fontWeight: "500", marginBottom: 10 },
-  webView: { backgroundColor: "#ffffff" },
+export default baseRest((arg0, arg1) => {
+  if (null == arg0) {
+    return [];
+  } else {
+    if (arg1.length > 1) {
+      if (_mod8062(arg0, arg1[0], arg1[1])) {
+        items = [];
+      }
+      return baseOrderBy(arg0, baseFlatten(items, 1), []);
+    }
+    let tmp3 = length > 2;
+    if (tmp3) {
+      tmp3 = _mod8062(arg1[0], arg1[1], arg1[2]);
+    }
+    items = arg1;
+    if (tmp3) {
+      const items1 = [arg1[0]];
+      items = items1;
+    }
+  }
 });

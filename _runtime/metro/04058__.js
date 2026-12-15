@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/logitech_3pp",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2NhbGxfb2ZfZHV0eV8zcHA=",
   scales: [1],
-  hash: "39de3f05cda017bedcf1869b9aca904b",
-  name: "Logitech3PP.compiled.messages",
+  hash: "e85a20ae727db1c0f38f570242ee252b",
+  name: "bg.messages.e85a20ae727db1c0f38f570242ee252b.compiled.messages",
   type: "jsona",
 });

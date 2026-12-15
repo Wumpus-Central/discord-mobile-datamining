@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/instant_invite/native/images",
+  width: 60,
+  height: 60,
   scales: [2, 3],
-  hash: "bc68703a8162a8cd77c8d9dee0d592a8",
-  name: "ic_input_clear_24px",
+  hash: "19a79c674ca352a1b9c59552160bbdc6",
+  name: "telegram",
   type: "png",
 });

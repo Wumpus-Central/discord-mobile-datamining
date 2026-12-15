@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/instant_invite/native/images",
-  width: 60,
-  height: 60,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 40,
+  height: 40,
   scales: [2, 3],
-  hash: "cc54bd683628b7a915bf80d8d6517c1e",
-  name: "mail",
+  hash: "4f313d20a75ee31cdb9d86573689a7a6",
+  name: "ic_upload_image_40px",
   type: "png",
 });

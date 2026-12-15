@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 30,
-  height: 30,
-  scales: [1],
-  hash: "0f0dadf38c5cc5402a36701732ec2e22",
-  name: "img_bundle_banner",
+  httpServerLocation: "/assets/images/native/custom_app_icons/MatteDarkIcon",
+  width: 60,
+  height: 60,
+  scales: [2, 3],
+  hash: "5e2f785032385a803c0dd3d91ffe95da",
+  name: "MatteDarkIcon",
   type: "png",
 });

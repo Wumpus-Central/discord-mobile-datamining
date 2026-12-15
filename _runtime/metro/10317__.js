@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 51,
-  height: 36,
+  width: 153,
+  height: 121,
   scales: [2, 3],
-  hash: "f2d705f9d582bb6c65065afe8639e152",
-  name: "img_classic_error_mobile",
+  hash: "285e979e530f2dfb10749ec34ebaf83a",
+  name: "img_tier_0_clouds",
   type: "png",
 });

@@ -1,4 +1,13 @@
 // _runtime/metro/06998__.js
-import BottomSheetDefault from "../06999_BottomSheet.js";
 
-export default BottomSheetDefault;
+export function getLabel(label, arg1) {
+  if (undefined !== label.label) {
+    let title = label.label;
+  } else {
+    title = arg1;
+    if (undefined !== label.title) {
+      title = label.title;
+    }
+  }
+  return title;
+}

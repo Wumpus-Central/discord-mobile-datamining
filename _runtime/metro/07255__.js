@@ -1,31 +1,80 @@
 // _runtime/metro/07255__.js
+import jsxProd from "../react/00021_jsxProd.js";
+import value2 from "../07061_value2.js";
 import _mod7256 from "07256__.js";
-import _slicedToArray from "07237__.js";
+import noop_mod from "00019__.js";
+import get_ActivityIndicator from "00017__.js";
 
-require = fn;
-const noop = fn(19);
-({ useState: c3, useCallback: closure_4 } = noop);
-
-export function useLayoutState(arg0) {
-  const tmp = _slicedToArray(React3(arg0), 2);
-  closure_0 = tmp[1];
-  const recyclerViewContext = _mod7256.useRecyclerViewContext();
-  items = [tmp[0]];
-  const items1 = [recyclerViewContext];
-  items[1] = React4((arg0, arg1) => {
-    closure_0 = arg0;
-    closure_0((arg0) => {
-      let tmpResult = closure_0;
-      if (typeof closure_0 === "function") {
-        tmpResult = tmp(arg0);
-      }
-      return tmpResult;
-    });
-    if (!arg1) {
-      if (recyclerViewContext != null) {
-        recyclerViewContext.layout();
-      }
+let noop = noop_mod;
+({ useMemo: c2, useRef: c3 } = noop);
+let noop = noop_mod;
+({ StatusBar: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
+const jsx = jsxProd.jsx;
+const memoResult = noop.memo(function BottomSheetHostingContainerComponent(bottomInset) {
+  ({ containerHeight: require, containerOffset: dependencyMap, topInset } = bottomInset);
+  if (topInset === undefined) {
+    topInset = 0;
+  }
+  let num = bottomInset.bottomInset;
+  if (num === undefined) {
+    num = 0;
+  }
+  let flag = bottomInset.shouldCalculateHeight;
+  if (flag === undefined) {
+    flag = true;
+  }
+  const detached = bottomInset.detached;
+  const style = bottomInset.style;
+  const tmp = num(null);
+  const ref = tmp;
+  items = [style, detached, topInset, num];
+  const tmp2 = topInset(() => {
+    items = [style, _mod7256.styles.container];
+    const rect = { top: topInset, bottom: num, overflow: null };
+    let str = "hidden";
+    if (detached) {
+      str = "visible";
     }
-  }, items1);
-  return items;
-}
+    rect.overflow = str;
+    items[2] = rect;
+    return items;
+  }, items);
+  const obj2 = { ref: tmp, pointerEvents: "box-none", onLayout: null, style: null, collapsable: true, children: null };
+  let stableCallback;
+  if (flag) {
+    stableCallback = obj.useStableCallback(function handleLayoutEvent(nativeEvent) {
+      const height = nativeEvent.nativeEvent.layout.height;
+      height.value = height;
+      const current = ref.current;
+      if (current != null) {
+        current.measure((arg0, arg1, arg2, arg3, arg4, arg5) => {
+          if (value.value) {
+            num = arg5;
+            let num2 = arg5;
+            if (arg5 == null) {
+              num2 = 0;
+            }
+            const rect = { top: num2, left: 0, right: 0, bottom: null };
+            if (num == null) {
+              num = 0;
+            }
+            let num3 = currentHeight.currentHeight;
+            const sum = num + height;
+            if (num3 == null) {
+              num3 = 0;
+            }
+            rect.bottom = Math.max(0, value2.WINDOW_HEIGHT - (sum + num3));
+            tmp.value = rect;
+          }
+        });
+      }
+    });
+  }
+  obj2.onLayout = stableCallback;
+  obj2.style = tmp2;
+  obj2.children = bottomInset.children;
+  return ref(style, obj2);
+});
+memoResult.displayName = "BottomSheetHostingContainer";
+
+export const BottomSheetHostingContainer = memoResult;
