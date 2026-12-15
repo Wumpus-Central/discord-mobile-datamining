@@ -1,16 +1,7 @@
 // === Module 7006: ? ===
 
 // Module 7006
-import _mod19 from "module_19" /* 19 */;
-import BottomSheetContext from "BottomSheetContext" /* 7007 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-const useContext = _mod19.useContext;
 
-export () => {
-  const tmp = useContext(BottomSheetContext.BottomSheetModalContext);
-  if (null === tmp) {
-    throw "'BottomSheetModalContext' cannot be null!";
-  } else {
-    return tmp;
-  }
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "1998c882c99c2bfa1f4c01d3c0fdc31d", name: "XSmallIcon", type: "png" });

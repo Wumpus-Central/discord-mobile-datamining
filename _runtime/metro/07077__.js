@@ -1,25 +1,20 @@
 // === Module 7077: ? ===
 
 // Module 7077
-import _mod19 from "module_19" /* 19 */;
-import _modDef7060 from "module_7060" /* 7060 */;
-import _mod7072 from "module_7072" /* 7072 */;
+import normalizeSnapPoint from "normalizeSnapPoint" /* 7078 */;
+import animate from "animate" /* 7079 */;
+import getKeyboardAnimationConfigs from "getKeyboardAnimationConfigs" /* 7080 */;
+import _mod7081 from "module_7081" /* 7081 */;
+import noop from "noop" /* 7082 */;
+import _mod7083 from "module_7083" /* 7083 */;
+import _mod7084 from "module_7084" /* 7084 */;
 
-_mod19.useCallback;
 
-export function useViewRefHandler(current, detectorUpdater) {
-  const previousViewTag = current;
-  items = [current, detectorUpdater];
-  return useCallback((viewRef) => {
-    if (null !== viewRef) {
-      previousViewTag.viewRef = viewRef;
-      if (-1 === previousViewTag.previousViewTag) {
-        const tmp4 = _modDef7060;
-        previousViewTag.previousViewTag = tmp4(_mod7072.resolveHostInstance(previousViewTag.viewRef));
-      }
-      if (!previousViewTag.firstRender) {
-        detectorUpdater(true);
-      }
-    }
-  }, items);
-}
+export const normalizeSnapPoint = normalizeSnapPoint.normalizeSnapPoint;
+export const animate = animate.animate;
+export const getKeyboardAnimationConfigs = getKeyboardAnimationConfigs.getKeyboardAnimationConfigs;
+export const print = _mod7081.print;
+export const noop = noop.noop;
+export const workletNoop = noop.workletNoop;
+export const isFabricInstalled = _mod7083.isFabricInstalled;
+export const findNodeHandle = _mod7084.findNodeHandle;

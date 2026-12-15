@@ -1,7 +1,10 @@
 // === Module 16137: ? ===
 
 // Module 16137
-import registerAsset from "module_1119" /* 1119 */;
+import _mod16136 from "module_16136" /* 16136 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/status", width: 16, height: 16, scales: [2, 3], hash: "7730e55139737e3f08bf4e9540ae6591", name: "StatusOffline", type: "png" });
+export default (arr, arg1) => {
+  closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16136(arg0, arg1, closure_0));
+};

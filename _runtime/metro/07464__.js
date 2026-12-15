@@ -1,7 +1,15 @@
 // === Module 7464: ? ===
 
 // Module 7464
-import registerAsset from "module_1119" /* 1119 */;
+import _mod17 from "module_17" /* 17 */;
 
+const Platform = _mod17.Platform;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "87455c29d9dd2f3e04ebd45e93b772ba", name: "ListViewIcon", type: "png" });
+export function getShadowStyle(color) {
+  let shadowColor = color.color;
+  ({ offset, radius, opacity } = color);
+  if (shadowColor === undefined) {
+    shadowColor = "#000";
+  }
+  return { shadowOffset, shadowRadius, shadowColor, shadowOpacity };
+}

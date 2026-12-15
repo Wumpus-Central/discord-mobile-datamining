@@ -1,126 +1,80 @@
 // === Module 16345: ? ===
 
 // Module 16345
-const SymbolResult = Symbol("wrapper");
-const SymbolResult1 = Symbol("impl");
-let closure_2 = Symbol("SameObject caches");
-const items = [];
-const forResult = Symbol.for("[webidl2js]  constructor registry");
-const prototypeOf = Object.getPrototypeOf(Object.getPrototypeOf(items[Symbol.iterator]()));
-const get = Object.getOwnPropertyDescriptor(ArrayBuffer.prototype, "byteLength").get;
-const SymbolResult2 = Symbol("internal");
-const SymbolResult3 = Symbol("supports property index");
-const SymbolResult4 = Symbol("supported property indices");
-const SymbolResult5 = Symbol("supports property name");
-const SymbolResult6 = Symbol("supported property names");
-const SymbolResult7 = Symbol("indexed property get");
-const SymbolResult8 = Symbol("indexed property set new");
-const SymbolResult9 = Symbol("indexed property set existing");
-const SymbolResult10 = Symbol("named property get");
-const SymbolResult11 = Symbol("named property set new");
-const SymbolResult12 = Symbol("named property set existing");
+import _mod16346 from "module_16346" /* 16346 */;
+import _mod16347 from "module_16347" /* 16347 */;
+import _mod16348 from "module_16348" /* 16348 */;
+import _mod16385 from "module_16385" /* 16385 */;
+import _mod16386 from "module_16386" /* 16386 */;
+import _mod16402 from "module_16402" /* 16402 */;
+import _mod16403 from "module_16403" /* 16403 */;
 
-export default {
-  isObject(obj) {
-    let tmp = typeof obj === "object";
-    if (typeof obj === "object") {
-      tmp = null !== obj;
-    }
-    if (!tmp) {
-      tmp = typeof obj === "function";
-    }
-    return tmp;
-  },
-  hasOwn(arg0, key10009) {
-    hasOwnProperty = Object.prototype.hasOwnProperty;
-    const call = hasOwnProperty.call;
-    return typeof call === "unknown" ? hasOwnProperty(key10009) : call(arg0, key10009);
-  },
-  wrapperSymbol: SymbolResult,
-  implSymbol: SymbolResult1,
-  getSameObject(self, searchParams, fn) {
-    if (!self[closure_2]) {
-      const _Object = Object;
-      self[closure_2] = Object.create(null);
-    }
-    if (!(searchParams in self[closure_2])) {
-      self[closure_2][searchParams] = fn();
-    }
-    return self[closure_2][searchParams];
-  },
-  ctorRegistrySymbol: forResult,
-  wrapperForImpl(arg0) {
-    let tmp = null;
-    if (arg0) {
-      tmp = arg0[SymbolResult];
-    }
-    return tmp;
-  },
-  implForWrapper(arg0) {
-    let tmp = null;
-    if (arg0) {
-      tmp = arg0[SymbolResult1];
-    }
-    return tmp;
-  },
-  tryWrapperForImpl(searchParams) {
-    let tmp = null;
-    if (searchParams) {
-      tmp = searchParams[SymbolResult];
-    }
-    if (!tmp) {
-      tmp = searchParams;
-    }
-    return tmp;
-  },
-  tryImplForWrapper(arg0) {
-    let tmp = null;
-    if (arg0) {
-      tmp = arg0[SymbolResult1];
-    }
-    if (!tmp) {
-      tmp = arg0;
-    }
-    return tmp;
-  },
-  iterInternalSymbol: SymbolResult2,
-  IteratorPrototype: prototypeOf,
-  isArrayBuffer(arg0) {
-    try {
-      const call = get.call;
-      if (typeof call === "unknown") {
-        get();
-      } else {
-        call(arg0);
+
+export default (dontCallGetSet, obj) => {
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16346;
+  if (_global) {
+    let prototype = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = _mod16347(target, {});
       }
-      return true;
-    } catch (err) {
-      return false;
-    }
-  },
-  isArrayIndexPropName(str) {
-    if (typeof str !== "string") {
-      return false;
+      prototype = tmp4;
     } else {
-      const _Math = Math;
-      const diff = Math.pow(2, 32) - 1;
-      let tmp = tmp2 !== diff;
-      if (str >>> 0 !== diff) {
-        const _HermesInternal = HermesInternal;
-        tmp = str === "" + tmp2;
+      prototype = tmp4;
+      if (tmp4) {
+        prototype = _mod16346[target].prototype;
       }
-      return tmp;
     }
-  },
-  supportsPropertyIndex: SymbolResult3,
-  supportedPropertyIndices: SymbolResult4,
-  supportsPropertyName: SymbolResult5,
-  supportedPropertyNames: SymbolResult6,
-  indexedGet: SymbolResult7,
-  indexedSetNew: SymbolResult8,
-  indexedSetExisting: SymbolResult9,
-  namedGet: SymbolResult10,
-  namedSetNew: SymbolResult11,
-  namedSetExisting: Symbol("named property set existing"),
-  namedDelete: Symbol("named property delete")
+  }
+  if (prototype) {
+    for (const key10024 in arg1) {
+      let tmp21 = arg1[key10024];
+      if (arg0.dontCallGetSet) {
+        obj = _mod16348;
+        let iter = obj.f(prototype, key10024);
+        value = iter;
+        if (iter) {
+          value = iter.value;
+        }
+        let tmp7 = value;
+      } else {
+        tmp7 = prototype[key10024];
+      }
+      let sum = key10024;
+      let tmp12 = _mod16385;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp12(sum, arg0.forced)) {
+        if (undefined !== tmp7) {
+          if (typeof tmp21 === typeof tmp7) {
+            continue;
+          } else {
+            let tmp22 = _mod16386(tmp21, tmp7);
+          }
+        }
+        continue;
+      }
+      let sham = arg0.sham;
+      if (!sham) {
+        let sham2 = tmp7;
+        if (tmp7) {
+          sham2 = tmp7.sham;
+        }
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp14 = _mod16402(tmp21, "sham", true);
+      }
+      let tmp19 = _mod16403(prototype, key10024, tmp21, arg0);
+      continue;
+    }
+  }
 };

@@ -1,16 +1,25 @@
 // === Module 7141: ? ===
 
 // Module 7141
-import ComposedGestureName from "ComposedGestureName" /* 7086 */;
-import _mod7140 from "module_7140" /* 7140 */;
+import _mod19 from "module_19" /* 19 */;
+import _modDef7124 from "module_7124" /* 7124 */;
+import _mod7136 from "module_7136" /* 7136 */;
 
-require = arg1;
-const dependencyMap = arg6;
+_mod19.useCallback;
 
-export function useExclusiveGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
-  const applyResult = _mod7140.useComposedGesture.apply(items1);
-  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
-  return applyResult;
+export function useViewRefHandler(current, detectorUpdater) {
+  const previousViewTag = current;
+  items = [current, detectorUpdater];
+  return useCallback((viewRef) => {
+    if (null !== viewRef) {
+      previousViewTag.viewRef = viewRef;
+      if (-1 === previousViewTag.previousViewTag) {
+        const tmp4 = _modDef7124;
+        previousViewTag.previousViewTag = tmp4(_mod7136.resolveHostInstance(previousViewTag.viewRef));
+      }
+      if (!previousViewTag.firstRender) {
+        detectorUpdater(true);
+      }
+    }
+  }, items);
 }

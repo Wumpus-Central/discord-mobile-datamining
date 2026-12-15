@@ -1,7 +1,7 @@
 // === Module 16157: ? ===
 
 // Module 16157
-import registerAsset from "module_1119" /* 1119 */;
+import _mod16156 from "module_16156" /* 16156 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/intl/messages", scales: [1], hash: "4ad4ed11e57918ce816ef446bae0cee4", name: "llm-pilot.compiled.messages", type: "jsona" });
+export default (arg0, arg1, arg2) => _mod16156(arg0, arg1, ">", arg2);

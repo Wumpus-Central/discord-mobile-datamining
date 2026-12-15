@@ -1,11 +1,7 @@
 // === Module 8152: ? ===
 
 // Module 8152
-import _mod17 from "module_17" /* 17 */;
-import module_65 from "module_65" /* 65 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeColorMatrix", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, type: true, values: true } };
 
-export default module_65.get("RNSVGFeColorMatrix", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "48354bca4647923912a0392de88da6fa", name: "IdCardIcon", type: "png" });

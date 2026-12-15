@@ -1,108 +1,196 @@
 // === Module 7098: ? ===
 
 // Module 7098
-import _mod19 from "module_19" /* 19 */;
-import TouchEventType from "TouchEventType" /* 7031 */;
-import CallbackType from "CallbackType" /* 7045 */;
+import ButtonComponentDefault from "ButtonComponent" /* 7190 */;
+import _mod7192 from "module_7192" /* 7192 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import noop from "module_19" /* 19 */;
+import module_7099 from "module_7099" /* 7099 */;
 
-const useMemo = _mod19.useMemo;
-let items = [{ code: "(function getHandler_Pnpm_eventHandlersUtilsTs1(type,callbacks){let[CallbackType]=this.__closure;switch(type){case CallbackType.BEGAN:return callbacks.onBegin;case CallbackType.START:return callbacks.onActivate;case CallbackType.UPDATE:return callbacks.onUpdate;case CallbackType.END:return callbacks.onDeactivate;case CallbackType.FINALIZE:return callbacks.onFinalize;case CallbackType.TOUCHES_DOWN:return callbacks.onTouchesDown;case CallbackType.TOUCHES_MOVE:return callbacks.onTouchesMove;case CallbackType.TOUCHES_UP:return callbacks.onTouchesUp;case CallbackType.TOUCHES_CANCEL:return callbacks.onTouchesCancel;}})" }, CallbackType.CallbackType];
-let closure_129_0;
-[tmp2, tmp3] = items;
-function getHandler(arg0, onBegin) {
-  if (useMemo.BEGAN === arg0) {
-    return onBegin.onBegin;
-  } else if (useMemo.START === arg0) {
-    return onBegin.onActivate;
-  } else if (useMemo.UPDATE === arg0) {
-    return onBegin.onUpdate;
-  } else if (useMemo.END === arg0) {
-    return onBegin.onDeactivate;
-  } else if (useMemo.FINALIZE === arg0) {
-    return onBegin.onFinalize;
-  } else if (useMemo.TOUCHES_DOWN === arg0) {
-    return onBegin.onTouchesDown;
-  } else if (useMemo.TOUCHES_MOVE === arg0) {
-    return onBegin.onTouchesMove;
-  } else if (useMemo.TOUCHES_UP === arg0) {
-    return onBegin.onTouchesUp;
-  } else {
-    return useMemo.TOUCHES_CANCEL === arg0 ? onBegin.onTouchesCancel : undefined;
+require = fn;
+let closure_2 = ["onLongPress", "onPress", "onActiveStateChange"];
+let closure_3 = ["children", "style", "activeOpacity", "underlayColor"];
+let closure_4 = ["children", "style", "ref"];
+const useRef = fn(19).useRef;
+get_ActivityIndicator = fn(17);
+const Animated = get_ActivityIndicator.Animated;
+({ Platform, StyleSheet } = get_ActivityIndicator);
+const jsxProd = fn(21);
+({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
+const ButtonComponent = module_7099(ButtonComponentDefault, { shouldCancelWhenOutside: false, shouldActivateOnStart: false });
+class RawButton {
+  constructor(arg0) {
+    obj = {};
+    merged = Object.assign(global);
+    obj.needsOffscreenAlphaCompositing = true;
+    return jsx(closure_11, obj);
   }
 }
-const items1 = [tmp3];
-getHandler.__closure = items1;
-getHandler.__workletHash = 13046541192109;
-getHandler.__initData = tmp2;
-const items2 = [{ code: "(function touchEventTypeToCallbackType_Pnpm_eventHandlersUtilsTs2(eventType){let[TouchEventType,CallbackType]=this.__closure;switch(eventType){case TouchEventType.TOUCHES_DOWN:return CallbackType.TOUCHES_DOWN;case TouchEventType.TOUCHES_MOVE:return CallbackType.TOUCHES_MOVE;case TouchEventType.TOUCHES_UP:return CallbackType.TOUCHES_UP;case TouchEventType.TOUCHES_CANCEL:return CallbackType.TOUCHES_CANCEL;}return CallbackType.UNDEFINED;})" }, TouchEventType.TouchEventType, CallbackType.CallbackType];
-let closure_130_0;
-let closure_130_1;
-[tmp4, tmp5, tmp6] = items2;
-function touchEventTypeToCallbackType(arg0) {
-  if (useMemo.TOUCHES_DOWN === arg0) {
-    return constants.TOUCHES_DOWN;
-  } else if (useMemo.TOUCHES_MOVE === arg0) {
-    return constants.TOUCHES_MOVE;
-  } else if (useMemo.TOUCHES_UP === arg0) {
-    return constants.TOUCHES_UP;
-  } else if (useMemo.TOUCHES_CANCEL === arg0) {
-    return constants.TOUCHES_CANCEL;
-  } else {
-    return constants.UNDEFINED;
+class BaseButton {
+  constructor(arg0) {
+    closure_0 = global;
+    closure_1 = useRef(false);
+    closure_2 = useRef(undefined);
+    num = global.delayLongPress;
+    if (num == null) {
+      num = 600;
+    }
+    c3 = num;
+    ({ onLongPress, onPress, onActiveStateChange } = global);
+    tmp = closure_5(global, closure_2);
+    wrappedLongPress = function wrappedLongPress() {
+      closure_1.current = true;
+      if (closure_1_4 != null) {
+        tmp();
+      }
+    };
+    obj = closure_0(closure_1[6]);
+    tVProps = obj.getTVProps(tmp);
+    obj1 = {};
+    merged = Object.assign(tmp);
+    merged1 = Object.assign(tVProps);
+    obj1.onBegin = function onBegin(pointerInside) {
+      if (pointerInside.pointerInside) {
+        if (useRef != null) {
+          tmp(true);
+        }
+        closure_1.current = false;
+        if (closure_1_4) {
+          const _setTimeout = setTimeout;
+          closure_2.current = setTimeout(wrappedLongPress, num);
+        }
+        const onBegin = delayLongPress.onBegin;
+        if (onBegin != null) {
+          onBegin(pointerInside);
+        }
+      }
+    };
+    obj1.onActivate = function onActivate(pointerInside) {
+      pointerInside = pointerInside.pointerInside;
+      if (!pointerInside) {
+        pointerInside = undefined === ref2.current;
+      }
+      if (!pointerInside) {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(ref2.current);
+        ref2.current = undefined;
+      }
+      const onActivate = delayLongPress.onActivate;
+      if (onActivate != null) {
+        onActivate(pointerInside);
+      }
+    };
+    obj1.onDeactivate = function onDeactivate(arg0) {
+      const onDeactivate = delayLongPress.onDeactivate;
+      if (onDeactivate != null) {
+        onDeactivate(arg0);
+      }
+    };
+    obj1.onFinalize = function onFinalize(canceled) {
+      if (useRef != null) {
+        tmp(false);
+      }
+      let current = canceled.canceled;
+      if (!current) {
+        current = ref.current;
+      }
+      if (!current) {
+        if (_objectWithoutProperties != null) {
+          tmp4(canceled.pointerInside);
+        }
+      }
+      if (undefined !== ref2.current) {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(ref2.current);
+        ref2.current = undefined;
+      }
+      const onFinalize = delayLongPress.onFinalize;
+      if (onFinalize != null) {
+        onFinalize(canceled);
+      }
+    };
+    return jsx(RawButton, obj1);
   }
 }
-const items3 = [tmp5, tmp6];
-touchEventTypeToCallbackType.__closure = items3;
-touchEventTypeToCallbackType.__workletHash = 6698033145431;
-touchEventTypeToCallbackType.__initData = tmp4;
-const items4 = [{ code: "(function runCallback_Pnpm_eventHandlersUtilsTs3(type,callbacks,event){let[getHandler]=this.__closure;const handler=getHandler(type,callbacks);if(!handler){return;}handler(event);})" }, getHandler];
-let closure_131_0;
-[tmp7, tmp8] = items4;
-function runCallback(arg0, arg1, arg2) {
-  const tmp = useMemo(arg0, arg1);
-  if (tmp) {
-    tmp(arg2);
-  }
-}
-const items5 = [tmp8];
-runCallback.__closure = items5;
-runCallback.__workletHash = 179583064692;
-runCallback.__initData = tmp7;
+let closure_14 = Animated.createAnimatedComponent(BaseButton);
+const underlay = StyleSheet.create({ underlay: { position: "absolute", left: 0, right: 0, bottom: 0, top: 0 } });
 
-export function useMemoizedGestureCallbacks(disableReanimated) {
-  items = [, , , , , , , , ];
-  ({ onActivate: arr[0], onBegin: arr[1], onDeactivate: arr[2], onFinalize: arr[3], onTouchesCancel: arr[4], onTouchesDown: arr[5], onTouchesMove: arr[6], onTouchesUp: arr[7], onUpdate: arr[8] } = disableReanimated);
-  return useMemo(() => {
-    const obj = {};
-    if (disableReanimated.onBegin) {
-      obj.onBegin = disableReanimated.onBegin;
+export { RawButton };
+export { BaseButton };
+export (children) => {
+  let onActiveStateChange = children;
+  ({ style, activeOpacity, underlayColor } = children);
+  let str = "black";
+  if (undefined !== underlayColor) {
+    str = underlayColor;
+  }
+  value = new Animated.Value(0);
+  if (style == null) {
+    style = {};
+  }
+  const flattenResult = StyleSheet.flatten(style);
+  const obj = {};
+  const merged = Object.assign(_objectWithoutProperties(children, closure_3));
+  obj.style = flattenResult;
+  obj.onActiveStateChange = function onActiveStateChange(arg0) {
+    onActiveStateChange = onActiveStateChange.onActiveStateChange;
+    if (onActiveStateChange != null) {
+      onActiveStateChange(arg0);
     }
-    if (disableReanimated.onActivate) {
-      obj.onActivate = disableReanimated.onActivate;
-    }
-    if (disableReanimated.onDeactivate) {
-      obj.onDeactivate = disableReanimated.onDeactivate;
-    }
-    if (disableReanimated.onFinalize) {
-      obj.onFinalize = disableReanimated.onFinalize;
-    }
-    if (disableReanimated.onUpdate) {
-      obj.onUpdate = disableReanimated.onUpdate;
-    }
-    if (disableReanimated.onTouchesDown) {
-      obj.onTouchesDown = disableReanimated.onTouchesDown;
-    }
-    if (disableReanimated.onTouchesMove) {
-      obj.onTouchesMove = disableReanimated.onTouchesMove;
-    }
-    if (disableReanimated.onTouchesUp) {
-      obj.onTouchesUp = disableReanimated.onTouchesUp;
-    }
-    if (disableReanimated.onTouchesCancel) {
-      obj.onTouchesCancel = disableReanimated.onTouchesCancel;
-    }
-    return obj;
-  }, items);
+  };
+  items = [underlay.underlay, { opacity: useRef(value).current }, ];
+  const obj2 = { backgroundColor: str, borderRadius: null, borderTopLeftRadius: null, borderTopRightRadius: null, borderBottomLeftRadius: null, borderBottomRightRadius: null };
+  let borderRadius;
+  if (flattenResult != null) {
+    borderRadius = flattenResult.borderRadius;
+  }
+  obj2.borderRadius = borderRadius;
+  let borderTopLeftRadius;
+  if (flattenResult != null) {
+    borderTopLeftRadius = flattenResult.borderTopLeftRadius;
+  }
+  obj2.borderTopLeftRadius = borderTopLeftRadius;
+  let borderTopRightRadius;
+  if (flattenResult != null) {
+    borderTopRightRadius = flattenResult.borderTopRightRadius;
+  }
+  obj2.borderTopRightRadius = borderTopRightRadius;
+  let prop;
+  if (flattenResult != null) {
+    prop = flattenResult.borderBottomLeftRadius;
+  }
+  obj2.borderBottomLeftRadius = prop;
+  let prop1;
+  if (flattenResult != null) {
+    prop1 = flattenResult.borderBottomRightRadius;
+  }
+  obj2.borderBottomRightRadius = prop1;
+  items[2] = obj2;
+  const items1 = [React6(Animated.View, { style: items }), children.children];
+  obj.children = items1;
+  return refs(BaseButton, obj);
 }
-export { touchEventTypeToCallbackType };
-export { runCallback };
+export (ref) => {
+  let onActiveStateChange = ref;
+  value = new Animated.Value(1);
+  const current = useRef(value).current;
+  ref = ref.ref;
+  ({ children, style } = ref);
+  const obj = { borderless: true };
+  const merged = Object.assign(_objectWithoutProperties(ref, closure_4));
+  if (ref == null) {
+    ref = null;
+  }
+  obj.ref = ref;
+  obj.onActiveStateChange = function onActiveStateChange(arg0) {
+    onActiveStateChange = onActiveStateChange.onActiveStateChange;
+    if (onActiveStateChange != null) {
+      onActiveStateChange(arg0);
+    }
+  };
+  items = [style, false];
+  obj.style = items;
+  obj.children = children;
+  return React6(closure_14, obj);
+}
+export const PureNativeButton = ButtonComponentDefault;

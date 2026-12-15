@@ -557,12 +557,12 @@ export function startBrowserTracingNavigationSpan(client, name, arg2) {
   }
   return client[_sentry_idleSpan];
 }
-export function startBrowserTracingPageLoadSpan(f125604, tmp2Result, arg2) {
-  f125604.emit("startPageLoadSpan", tmp2Result, arg2);
+export function startBrowserTracingPageLoadSpan(f126107, tmp2Result, arg2) {
+  f126107.emit("startPageLoadSpan", tmp2Result, arg2);
   const currentScope = _mod681.getCurrentScope();
   currentScope.setTransactionName(tmp2Result.name);
-  if (f125604[_sentry_idleSpan]) {
-    f125604.emit("afterStartPageLoadSpan", tmp3);
+  if (f126107[_sentry_idleSpan]) {
+    f126107.emit("afterStartPageLoadSpan", tmp3);
   }
-  return f125604[_sentry_idleSpan];
+  return f126107[_sentry_idleSpan];
 }

@@ -1,8 +1,7 @@
 // === Module 10725: ? ===
 
 // Module 10725
-import baseRest from "baseRest" /* 7995 */;
-import baseDelay from "baseDelay" /* 10726 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default baseRest((arg0, arg1) => baseDelay(arg0, 1, arg1));
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "4588b9ce3776c8bf8c8aad48652638ac", name: "XLargeIcon", type: "png" });

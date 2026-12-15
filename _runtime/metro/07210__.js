@@ -1,111 +1,65 @@
 // === Module 7210: ? ===
 
 // Module 7210
-import jsxProd from "jsxProd" /* 21 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import noop_mod from "module_19" /* 19 */;
+import tagMessage from "tagMessage" /* 7092 */;
+import _mod7093 from "module_7093" /* 7093 */;
 
-let noop = noop_mod;
-({ useCallback: c3, useMemo: closure_4, useRef: hasOwnProperty, memo } = noop);
-let noop = noop_mod;
-const jsx = jsxProd.jsx;
-const memoResult = memo(function BottomSheetHandleContainerComponent(simultaneousHandlers) {
-  simultaneousHandlers = simultaneousHandlers.simultaneousHandlers;
-  let DEFAULT_ENABLE_HANDLE_PANNING_GESTURE = simultaneousHandlers.enableHandlePanningGesture;
-  ({ animatedIndex, animatedPosition } = simultaneousHandlers);
-  if (DEFAULT_ENABLE_HANDLE_PANNING_GESTURE === undefined) {
-    DEFAULT_ENABLE_HANDLE_PANNING_GESTURE = simultaneousHandlers(handleHeight[2]).DEFAULT_ENABLE_HANDLE_PANNING_GESTURE;
+const items = [{ code: "(function pnpm_gestureStateManagerTs1(handlerTag,state){let[tagMessage]=this.__closure;if(globalThis._setGestureStateSync){globalThis._setGestureStateSync(handlerTag,state);}else if(globalThis._setGestureStateAsync){globalThis._setGestureStateAsync(handlerTag,state);}else{throw new Error(tagMessage('Failed to set gesture state'));}})" }, tagMessage.tagMessage];
+let c0;
+[tmp2, tmp3] = items;
+function pnpm_gestureStateManagerTs1(arg0, arg1) {
+  const _globalThis = globalThis;
+  if (globalThis._setGestureStateSync) {
+    _globalThis._setGestureStateSync(arg0, arg1);
+  } else if (_globalThis._setGestureStateAsync) {
+    const _globalThis2 = globalThis;
+    const result = globalThis._setGestureStateAsync(arg0, arg1);
+  } else {
+    const _Error = Error;
+    const error = new Error(_undefined("Failed to set gesture state"));
+    throw error;
   }
-  handleHeight = simultaneousHandlers.handleHeight;
-  let handleComponent = simultaneousHandlers.handleComponent;
-  let failOffsetX;
-  ({ handleStyle, handleIndicatorStyle } = simultaneousHandlers);
-  const tmp3 = failOffsetX(null);
-  const bottomSheetInternal = simultaneousHandlers(handleHeight[3]).useBottomSheetInternal();
-  const activeOffsetX = bottomSheetInternal.activeOffsetX;
-  const activeOffsetY = bottomSheetInternal.activeOffsetY;
-  failOffsetX = bottomSheetInternal.failOffsetX;
-  const failOffsetY = bottomSheetInternal.failOffsetY;
-  const waitFor = bottomSheetInternal.waitFor;
-  const simultaneousHandlers2 = bottomSheetInternal.simultaneousHandlers;
-  const obj = simultaneousHandlers(handleHeight[3]);
-  const tmp4 = simultaneousHandlers;
-  const handlePanGestureHandler = simultaneousHandlers(handleHeight[3]).useBottomSheetGestureHandlers().handlePanGestureHandler;
-  items = [simultaneousHandlers2, simultaneousHandlers];
-  const tmp7 = activeOffsetY(() => {
-    items = [];
-    if (simultaneousHandlers) {
-      items.push(tmp);
-    }
-    if (simultaneousHandlers2) {
-      const _Array = Array;
-      const push = items.push;
-      if (Array.isArray(simultaneousHandlers2)) {
-        const items1 = [];
-        HermesBuiltin.arraySpread(simultaneousHandlers2, 0);
-        HermesBuiltin.apply(items1, items);
-      } else {
-        push(simultaneousHandlers2);
-      }
-    }
-    return items;
-  }, items);
-  closure_10 = tmp7;
-  let items1 = [activeOffsetX, activeOffsetY, DEFAULT_ENABLE_HANDLE_PANNING_GESTURE, failOffsetX, failOffsetY, tmp7, waitFor, , , , ];
-  ({ handleOnChange: arr2[7], handleOnEnd: arr2[8], handleOnFinalize: arr2[9], handleOnStart: arr2[10] } = handlePanGestureHandler);
-  const items2 = [handleHeight];
-  const obj2 = simultaneousHandlers(handleHeight[3]);
-  const items3 = [handleHeight];
-  const tmp8 = activeOffsetY(() => {
-    const Gesture = LegacyBaseButton.Gesture;
-    const PanResult = Gesture.Pan();
-    const result = Gesture.Pan().enabled(DEFAULT_ENABLE_HANDLE_PANNING_GESTURE).shouldCancelWhenOutside(false);
-    const enabledResult = Gesture.Pan().enabled(DEFAULT_ENABLE_HANDLE_PANNING_GESTURE);
-    const runOnJSResult = result.runOnJS(false);
-    const onStartResult = result.runOnJS(false).onStart(handlePanGestureHandler.handleOnStart);
-    const onChangeResult = result.runOnJS(false).onStart(handlePanGestureHandler.handleOnStart).onChange(handlePanGestureHandler.handleOnChange);
-    const onFinalizeResult = result.runOnJS(false).onStart(handlePanGestureHandler.handleOnStart).onChange(handlePanGestureHandler.handleOnChange).onEnd(handlePanGestureHandler.handleOnEnd).onFinalize(handlePanGestureHandler.handleOnFinalize);
-    let result1 = onFinalizeResult;
-    if (waitFor) {
-      result1 = onFinalizeResult.requireExternalGestureToFail(tmp);
-    }
-    let result2 = result1;
-    if (closure_10) {
-      result2 = result1.simultaneousWithExternalGesture(tmp2);
-    }
-    let activeOffsetXResult = result2;
-    if (activeOffsetX) {
-      activeOffsetXResult = result2.activeOffsetX(tmp3);
-    }
-    let activeOffsetYResult = activeOffsetXResult;
-    if (activeOffsetY) {
-      activeOffsetYResult = activeOffsetXResult.activeOffsetY(tmp4);
-    }
-    let failOffsetXResult = activeOffsetYResult;
-    if (failOffsetX) {
-      failOffsetXResult = activeOffsetYResult.failOffsetX(tmp5);
-    }
-    let failOffsetYResult = failOffsetXResult;
-    if (failOffsetY) {
-      failOffsetYResult = failOffsetXResult.failOffsetY(tmp6);
-    }
-    return failOffsetYResult;
-  }, items1);
-  const tmp9 = activeOffsetX(function handleContainerLayout(nativeEvent) {
-    handleHeight.value = nativeEvent.nativeEvent.layout.height;
-  }, items2);
-  const tmp10 = activeOffsetX((height) => {
-    handleHeight.value = height.height;
-  }, items3);
-  const boundingClientRect = simultaneousHandlers(handleHeight[3]).useBoundingClientRect(tmp3, tmp10);
-  if (handleComponent == null) {
-    handleComponent = DEFAULT_ENABLE_HANDLE_PANNING_GESTURE(tmp5[5]);
-  }
-  const obj4 = { gesture: tmp8, children: null };
-  const obj3 = simultaneousHandlers(handleHeight[3]);
-  obj4.children = failOffsetY(DEFAULT_ENABLE_HANDLE_PANNING_GESTURE(handleHeight[6]).View, { ref: tmp3, onLayout: tmp9, children: failOffsetY(handleComponent, { animatedIndex, animatedPosition, style: handleStyle, indicatorStyle: handleIndicatorStyle }) }, "BottomSheetHandleContainer");
-  return failOffsetY(tmp4(handleHeight[4]).GestureDetector, obj4);
-});
-memoResult.displayName = "BottomSheetHandleContainer";
+}
+const items1 = [tmp3];
+pnpm_gestureStateManagerTs1.__closure = items1;
+pnpm_gestureStateManagerTs1.__workletHash = 7329582373210;
+pnpm_gestureStateManagerTs1.__initData = tmp2;
+const items2 = [{ code: "(function activate_Pnpm_gestureStateManagerTs2(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.ACTIVE);})" }, pnpm_gestureStateManagerTs1, _mod7093.State];
+let closure_129_0;
+let closure_129_1;
+[tmp4, tmp5, tmp6] = items2;
+const obj = { activate: null, fail: null, deactivate: null };
+function activate(arg0) {
+  _undefined(arg0, constants.ACTIVE);
+}
+const items3 = [tmp5, tmp6];
+activate.__closure = items3;
+activate.__workletHash = 1857335023251;
+activate.__initData = tmp4;
+obj.activate = activate;
+const items4 = [{ code: "(function fail_Pnpm_gestureStateManagerTs3(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.FAILED);})" }, pnpm_gestureStateManagerTs1, _mod7093.State];
+let closure_130_0;
+let closure_130_1;
+[tmp7, tmp8, tmp9] = items4;
+function fail(arg0) {
+  _undefined(arg0, constants.FAILED);
+}
+const items5 = [tmp8, tmp9];
+fail.__closure = items5;
+fail.__workletHash = 2377190791686;
+fail.__initData = tmp7;
+obj.fail = fail;
+const items6 = [{ code: "(function deactivate_Pnpm_gestureStateManagerTs4(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.END);})" }, pnpm_gestureStateManagerTs1, _mod7093.State];
+let closure_131_0;
+let closure_131_1;
+[tmp10, tmp11, tmp12] = items6;
+function deactivate(arg0) {
+  _undefined(arg0, constants.END);
+}
+const items7 = [tmp11, tmp12];
+deactivate.__closure = items7;
+deactivate.__workletHash = 3880091307703;
+deactivate.__initData = tmp10;
+obj.deactivate = deactivate;
 
-export default memoResult;
+export const GestureStateManager = obj;

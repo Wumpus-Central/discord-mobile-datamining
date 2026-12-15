@@ -1,7 +1,11 @@
 // === Module 16136: ? ===
 
 // Module 16136
-import registerAsset from "module_1119" /* 1119 */;
+import _mod16119 from "module_16119" /* 16119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/status", width: 16, height: 16, scales: [2, 3], hash: "89ef758cad16b0f89bf10bf57ab078db", name: "StatusDND", type: "png" });
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod16119(arg0, arg2);
+  const tmp = new _mod16119(arg1, arg2);
+  return obj.compare(tmp) || obj.compareBuild(tmp);
+};

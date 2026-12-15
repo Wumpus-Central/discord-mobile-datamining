@@ -1,17 +1,27 @@
 // === Module 16305: ? ===
 
 // Module 16305
-import _mod16274 from "module_16274" /* 16274 */;
-import element from "element" /* 16306 */;
-import getOwnPropertyDescriptor from "module_16273" /* 16273 */;
+import e from "e" /* 1160 */;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16274(() => 7 !== Object.defineProperty(element("div"), "a", {
-    get() {
-      return 7;
+e.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let tmp2 = null !== Error;
+  if (!tmp2) {
+    if (!tmp2) {
+      tmp2 = self;
     }
-  }).a);
-}
+    tmp2.type = "MISSING_LOCALE_DATA";
+    return tmp2;
+  } else {
+    const apply = Error.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    } else {
+      applyArgumentsResult = apply(self, arguments);
+    }
+  }
+}, Error);
 
-export default tmp2;
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

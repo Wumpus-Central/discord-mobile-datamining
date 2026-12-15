@@ -1,27 +1,19 @@
 // === Module 7182: ? ===
 
 // Module 7182
-import noop from "module_19" /* 19 */;
+import ComposedGestureName from "ComposedGestureName" /* 7150 */;
+import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7159 */;
+import _mod7176 from "module_7176" /* 7176 */;
 
-({ useCallback: closure_0, useEffect: closure_1, useLayoutEffect: c2, useRef: c3 } = noop);
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
 
-export function useStableCallback(current) {
-  React3(undefined);
-  React2(() => {
-    closure_1.current = current;
-  });
-  duration(() => () => {
-    ref.current = undefined;
-  }, []);
-  return React(() => {
-    items = [...arguments];
-    current = ref.current;
-    let applyResult;
-    if (current != null) {
-      const items1 = [];
-      HermesBuiltin.arraySpread(items, 0);
-      applyResult = HermesBuiltin.apply(items1, ref);
-    }
-    return applyResult;
-  }, []);
+export function useFlingGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7176.useGesture(ComposedGestureName.SingleGestureName.Fling, clonedAndRemappedConfig);
 }

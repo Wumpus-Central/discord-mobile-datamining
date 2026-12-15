@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/notifications_inbox", scales: [1], hash: "a40b6dce2cafa680be94490bd055d6f5", name: "NotificationsInbox.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ub3RpZmljYXRpb25z", scales: [1], hash: "5a7f2d3a6b59f19a7a948b60d26422c6", name: "bg.messages.5a7f2d3a6b59f19a7a948b60d26422c6.compiled.messages", type: "jsona" });

@@ -1,7 +1,11 @@
 // === Module 7310: ? ===
 
 // Module 7310
-import _modDef7311 from "module_7311" /* 7311 */;
 
-
-export default _modDef7311;
+export default function _classCallCheck(arg0, arg1) {
+  if (!(arg0 instanceof arg1)) {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Cannot call a class as a function");
+    throw typeError;
+  }
+};

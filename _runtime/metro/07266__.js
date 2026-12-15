@@ -1,13 +1,9 @@
 // === Module 7266: ? ===
 
 // Module 7266
+import BottomSheetFooter from "BottomSheetFooter" /* 7267 */;
+import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7269 */;
 
-export default function _assertThisInitialized(arg0) {
-  if (undefined === arg0) {
-    const _ReferenceError = ReferenceError;
-    const referenceError = new ReferenceError("this hasn't been initialised - super() hasn't been called");
-    throw referenceError;
-  } else {
-    return arg0;
-  }
-};
+
+export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
+export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;

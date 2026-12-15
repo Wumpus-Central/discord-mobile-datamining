@@ -1,7 +1,7 @@
 // === Module 5282: ? ===
 
 // Module 5282
-import _mod5283 from "module_5283" /* 5283 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default _mod5283;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "752e95e30d864d3a77fd270ba3427a81", name: "BurstReaction_Tube_v01_Lottie", type: "lottiejson" });

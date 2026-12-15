@@ -150,7 +150,7 @@ mutableGuestDecorator.__initData = tmp2;
 let closure_3 = { code: "(function pnpm_mutablesNativeTs5(shareableHost){let[mutableHostDecorator,dirtyFlag]=this.__closure;return mutableHostDecorator(shareableHost,dirtyFlag);})" };
 let closure_4 = { code: "(function pnpm_mutablesNativeTs6(shareableGuest){let[mutableGuestDecorator,initial,dirtyFlag]=this.__closure;return mutableGuestDecorator(initial,shareableGuest,dirtyFlag);})" };
 
-export function makeMutable(initialIndex) {
+export function makeMutable(c2) {
   const synchronizable = _mod1712.createSynchronizable(false, { fixedType: true });
   items = [closure_3, mutableHostDecorator.mutableHostDecorator, synchronizable];
   [tmp2, tmp3, tmp4] = items;
@@ -163,7 +163,7 @@ export function makeMutable(initialIndex) {
   pnpm_mutablesNativeTs5.__workletHash = 14979779596845;
   pnpm_mutablesNativeTs5.__initData = tmp2;
   obj3.hostDecorator = pnpm_mutablesNativeTs5;
-  const items2 = [closure_4, mutableGuestDecorator, initialIndex, synchronizable];
+  const items2 = [closure_4, mutableGuestDecorator, c2, synchronizable];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -176,5 +176,5 @@ export function makeMutable(initialIndex) {
   pnpm_mutablesNativeTs6.__workletHash = 14931621768142;
   pnpm_mutablesNativeTs6.__initData = tmp5;
   obj3.guestDecorator = pnpm_mutablesNativeTs6;
-  return _mod1712.createShareable(_mod1712.UIRuntimeId, initialIndex, obj3);
+  return _mod1712.createShareable(_mod1712.UIRuntimeId, c2, obj3);
 }

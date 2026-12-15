@@ -1,15 +1,13 @@
 // === Module 7256: ? ===
 
 // Module 7256
-import noop from "module_19" /* 19 */;
+import _mod17 from "module_17" /* 17 */;
 
-const useContext = noop.useContext;
-const context = noop.createContext(undefined);
+const StyleSheet = _mod17.StyleSheet;
+const obj = { container: null };
+const obj2 = {};
+const merged = Object.assign(StyleSheet.absoluteFillObject);
+obj2.pointerEvents = "box-none";
+obj.container = obj2;
 
-export const RecyclerViewContextProvider = context.Provider;
-export function useRecyclerViewContext() {
-  return useContext(context);
-}
-export function useFlashListContext() {
-  return useContext(context);
-}
+export const styles = StyleSheet.create(obj);

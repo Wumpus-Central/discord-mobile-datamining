@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "7130af78aa8ba064d8c79243ff2e60a2", name: "MobilePhoneXIcon", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/checkpoint/images", width: 160, height: 90, scales: [1, 2, 3], hash: "f404e1b294341c3b14b3f8f916c3a675", name: "checkpoint_2026_intro_graphic", type: "webp" });

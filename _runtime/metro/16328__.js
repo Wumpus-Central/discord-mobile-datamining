@@ -1,112 +1,30 @@
 // === Module 16328: ? ===
 
 // Module 16328
-import _mod16273 from "module_16273" /* 16273 */;
-import _mod16274 from "module_16274" /* 16274 */;
-import _mod16277 from "module_16277" /* 16277 */;
-import _mod16293 from "module_16293" /* 16293 */;
-import _mod16296 from "module_16296" /* 16296 */;
-import _mod16330 from "module_16330" /* 16330 */;
-import state from "state" /* 16331 */;
-import prop from "module_16329" /* 16329 */;
+const require = globalThis.__r;
 
-let closure_5 = _mod16277("".slice);
-let closure_6 = _mod16277("".replace);
-let closure_7 = _mod16277([].join);
-let closure_8 = _mod16273 && !_mod16274(() => 8 !== defineProperty(() => {
+const require = arg1;
+const dependencyMap = arg6;
 
-}, "length", { value: 8 }).length);
-const tmp = _mod16273 && !_mod16274(() => 8 !== defineProperty(() => {
-
-}, "length", { value: 8 }).length);
-let closure_9 = String(String).split("String");
-const fn = (toString, toString2, arg2) => {
-  let text = toString2;
-  if ("Symbol(" === closure_5(String(toString2), 0, 7)) {
-    text = `${"[" + closure_6(tmp(toString2), /^Symbol\(([^)]*)\).*$/, "$1")}]`;
-  }
-  let getter = arg2;
-  if (arg2) {
-    getter = arg2.getter;
-  }
-  let text1 = text;
-  if (getter) {
-    text1 = `get ${tmp2}`;
-  }
-  let setter = arg2;
-  if (arg2) {
-    setter = arg2.setter;
-  }
-  let text2 = text1;
-  if (setter) {
-    text2 = `set ${tmp4}`;
-  }
-  const tmp8 = _mod16293(toString, "name");
-  let tmp9 = !tmp8;
-  if (tmp8) {
-    tmp9 = _mod16330.CONFIGURABLE && toString.name !== text2;
-    const tmp10 = _mod16330.CONFIGURABLE && toString.name !== text2;
-  }
-  if (tmp9) {
-    if (_mod16273) {
-      const obj = { value: text2, configurable: true };
-      defineProperty(toString, "name", obj);
-    } else {
-      toString.name = text2;
+export function getSupportedCalendars(locale) {
+  _require = locale;
+  const calendars = require("module_16329").calendars;
+  return calendars.filter((item) => (function isSupportedCalendar(item, arg1) {
+    let str = arg1;
+    if (undefined === arg1) {
+      str = "en";
     }
-  }
-  let tmp13 = closure_8;
-  if (closure_8) {
-    tmp13 = arg2;
-  }
-  if (tmp13) {
-    tmp13 = _mod16293(arg2, "arity");
-  }
-  if (tmp13) {
-    tmp13 = toString.length !== arg2.arity;
-  }
-  if (tmp13) {
-    const obj2 = { value: arg2.arity };
-    defineProperty(toString, "length", obj2);
-  }
-  try {
-    if (arg2) {
-      if (_mod16293(arg2, "constructor")) {
-        if (arg2.constructor) {
-          if (_mod16273) {
-            defineProperty(toString, "prototype", { writable: false });
-          }
+    try {
+      const concat = "".concat;
+      const combined = "".concat(str, "-u-ca-");
+      const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(combined.concat(item));
+      if ("gregory" === item) {
+        if ("gregory" === memoizedDateTimeFormat.resolvedOptions().calendar) {
+          return false;
         }
-        const enforceResult = state.enforce(toString);
-        if (!_mod16293(enforceResult, "source")) {
-          let str11 = "";
-          if (typeof text2 === "string") {
-            str11 = text2;
-          }
-          enforceResult.source = closure_7(closure_9, str11);
-        }
-        return toString;
       }
+      return true;
+    } catch (err) {
     }
-    if (toString.prototype) {
-      toString.prototype = undefined;
-    }
-  } catch (err) {
-  }
-};
-function toString() {
-  const self = this;
-  let source = _mod16296(this);
-  if (source) {
-    source = state.get(self).source;
-    const tmpResult = state;
-  }
-  if (!source) {
-    source = prop(self);
-  }
-  return source;
+  })(item, closure_0));
 }
-fn(toString, "toString");
-Function.prototype.toString = toString;
-
-export default fn;

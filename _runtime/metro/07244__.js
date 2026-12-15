@@ -1,33 +1,16 @@
 // === Module 7244: ? ===
 
 // Module 7244
+import _mod19 from "module_19" /* 19 */;
+import _mod7072 from "module_7072" /* 7072 */;
 
-export default function _objectWithoutPropertiesLoose(obj, arr) {
-  if (null == obj) {
-    return {};
+const useContext = _mod19.useContext;
+
+export () => {
+  const tmp = useContext(_mod7072.BottomSheetGestureHandlersContext);
+  if (null === tmp) {
+    throw "'useBottomSheetGestureHandlers' cannot be used out of the BottomSheet!";
   } else {
-    obj = {};
-    for (const key10007 in arg0) {
-      hasOwnProperty = {}.hasOwnProperty;
-      let call = hasOwnProperty.call;
-      if (typeof call === "unknown") {
-        let hasOwnPropertyResult = hasOwnProperty(key10007);
-      } else {
-        hasOwnPropertyResult = call(arg0, key10007);
-      }
-      if (!hasOwnPropertyResult) {
-        continue;
-      } else {
-        if (-1 !== arg1.indexOf(key10007)) {
-          continue;
-        } else {
-          obj[key10007] = arg0[key10007];
-          continue;
-        }
-        continue;
-      }
-      continue;
-    }
-    return obj;
+    return tmp;
   }
-};
+}
