@@ -1,24 +1,24 @@
-// === Module 16815: UserSettingsAccountEditPassword ===
+// === Module 16891: UserSettingsAccountEditPassword ===
 
-// Module 16815 (UserSettingsAccountEditPassword)
+// Module 16891 (UserSettingsAccountEditPassword)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import TextInput from "TextInput" /* 6970 */;
-import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7356 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
-import showInvalidUsernameToastNative from "showInvalidUsernameToastNative" /* 7362 */;
-import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7367 */;
-import _modDef16816 from "module_16816" /* 16816 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import TextInput from "TextInput" /* 7034 */;
+import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7420 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7425 */;
+import showInvalidUsernameToastNative from "showInvalidUsernameToastNative" /* 7426 */;
+import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7431 */;
+import _modDef16892 from "module_16892" /* 16892 */;
 import noop from "module_19" /* 19 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5085 */;
-import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8275 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5147 */;
+import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8341 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const UserSettingsAccountUnverifiedHeaderDefault = UserSettingsAccountUnverifiedHeader;
@@ -31,7 +31,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const state = { newPassword: "code", password: 114 };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { onePass: { width: 20, height: 20 }, unverifiedWrapper: { overflow: "hidden", borderRadius: nativeDefault.radii.xs, marginVertical: 16 }, container: { padding: 16 }, header: { marginBottom: 20 }, requiredActionsSubtitle: { textAlign: "center", marginTop: 8 }, requiredActionsTitle: { flex: 1, textAlign: "center" }, image: { marginTop: 12, marginBottom: 16, alignSelf: "center" } };
 let closure_14 = createStyles.createLegacyClassComponentStyles(obj2);
 const Component = noop.Component;
@@ -149,7 +149,7 @@ prototype["render"] = function render() {
   let tmp4Result = showForcedPasswordUpdate;
   if (showForcedPasswordUpdate) {
     const obj3 = { style: tmp.header, children: null };
-    const obj4 = { source: _modDef16816, style: tmp.image };
+    const obj4 = { source: _modDef16892, style: tmp.image };
     const items1 = [closure_1_11(FastImageDefault, obj4), , ];
     const obj5 = { style: tmp.requiredActionsTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = util.intl;
@@ -207,12 +207,12 @@ prototype["render"] = function render() {
   obj13.children = application_id(React4, obj);
   return closure_1_11(hasOwnProperty, obj13);
 };
-EditPassword.contextType = fn(5304).ThemeContext;
+EditPassword.contextType = fn(5367).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/account/native/UserSettingsAccountEditPassword.tsx");
 
 export default function EditPasswordWrapper() {
-  const params = flag(7364).useSettingNavigationRoute().params;
+  const params = flag(7428).useSettingNavigationRoute().params;
   flag = undefined;
   if (params != null) {
     flag = params.isLoginRequiredAction;
@@ -220,7 +220,7 @@ export default function EditPasswordWrapper() {
   if (flag == null) {
     flag = false;
   }
-  let obj = flag(7364);
+  let obj = flag(7428);
   items = [UserStore, UserSettingsAccountStore, LoginRequiredActionStore];
   const stateFromStoresObject = flag(504).useStateFromStoresObject(items, () => {
     const currentUser = UserStore.getCurrentUser();

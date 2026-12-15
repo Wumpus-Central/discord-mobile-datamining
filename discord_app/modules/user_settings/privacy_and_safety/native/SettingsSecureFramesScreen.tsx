@@ -1,12 +1,12 @@
-// === Module 18126: SettingsSecureFramesScreen ===
+// === Module 18211: SettingsSecureFramesScreen ===
 
-// Module 18126 (SettingsSecureFramesScreen)
+// Module 18211 (SettingsSecureFramesScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import UserActionCreators from "UserActionCreators" /* 7862 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
+import UserActionCreators from "UserActionCreators" /* 7927 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9420 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -105,7 +105,7 @@ const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 }, header: null, list: null };
 let obj3 = { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
 obj2.header = { marginTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_8 };

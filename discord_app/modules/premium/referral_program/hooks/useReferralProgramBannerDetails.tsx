@@ -1,9 +1,10 @@
-// === Module 14084: useReferralProgramBannerDetails ===
+// === Module 14158: useReferralProgramBannerDetails ===
 
-// Module 14084 (useReferralProgramBannerDetails)
+// Module 14158 (useReferralProgramBannerDetails)
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6123 */;
 
 const require = fn;
 const size = fn(2);
@@ -21,8 +22,30 @@ export function useReferralProgramBannerDetails() {
     return mapped.filter((item) => null != item);
   });
   const effect = noop.useEffect(() => {
+    closure_0 = async function _fetchRecipient(arg0) {
+      await closure_0(c1[5]).getUser(closure_0);
+      if (1 === tmp6) {
+        c3 = 0;
+        c1 = 3;
+      } else if (arg0 === 1) {
+        c1 = 3;
+        throw value;
+      } else if (arg0 !== 2) {
+        c3 = 0;
+      }
+      return value;
+    };
     const item = stateFromStoresArray.forEach((item) => {
-      const user = stateFromStoresArray(closure_1_1[4]).getUser(item);
+      !(function fetchRecipient(item) {
+        const self = this;
+        const apply = closure_1_0.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      })(item);
     });
   }, items2);
   const obj3 = { referralSentUsers: stateFromStoresArray1, hasSentAllReferrals: 3 === stateFromStoresArray.length, refreshAt: null };

@@ -1,10 +1,10 @@
-// === Module 5195: EmojiPackStore ===
+// === Module 5258: EmojiPackStore ===
 
-// Module 5195 (EmojiPackStore)
+// Module 5258 (EmojiPackStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 5196 */;
-import emojiPacksFromServer from "emojiPacksFromServer" /* 5197 */;
+import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 5259 */;
+import emojiPacksFromServer from "emojiPacksFromServer" /* 5260 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 
 require = fn;
@@ -97,16 +97,16 @@ prototype["isPackEmojiUsable"] = function isPackEmojiUsable(emoji) {
 prototype["getPack"] = function getPack(arg0) {
   return obj.packsById[arg0];
 };
-prototype["getPackForEmoji"] = function getPackForEmoji(arg0) {
+prototype["getPackForEmoji"] = function getPackForEmoji(id) {
   let tmp2;
-  if (null != obj.packIdByEmojiId[arg0]) {
+  if (null != obj.packIdByEmojiId[id]) {
     tmp2 = obj.packsById[tmp];
   }
   return tmp2;
 };
-prototype["getEmoji"] = function getEmoji(arg0) {
-  closure_0 = arg0;
-  const packForEmoji = this.getPackForEmoji(arg0);
+prototype["getEmoji"] = function getEmoji(id) {
+  closure_0 = id;
+  const packForEmoji = this.getPackForEmoji(id);
   let found;
   if (packForEmoji != null) {
     const emojis = packForEmoji.emojis;

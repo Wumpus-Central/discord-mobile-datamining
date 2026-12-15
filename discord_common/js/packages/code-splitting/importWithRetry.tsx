@@ -1,6 +1,6 @@
-// === Module 5062: importWithRetry ===
+// === Module 5124: importWithRetry ===
 
-// Module 5062 (importWithRetry)
+// Module 5124 (importWithRetry)
 import retryAsyncDefault from "retryAsync" /* 1492 */;
 import size from "module_2" /* 2 */;
 

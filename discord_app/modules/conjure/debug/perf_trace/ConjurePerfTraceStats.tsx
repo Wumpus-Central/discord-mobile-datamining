@@ -1,8 +1,8 @@
-// === Module 19540: ConjurePerfTraceStats ===
+// === Module 19644: ConjurePerfTraceStats ===
 
-// Module 19540 (ConjurePerfTraceStats)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7884 */;
-import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19541 */;
+// Module 19644 (ConjurePerfTraceStats)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7950 */;
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19645 */;
 import size from "module_2" /* 2 */;
 
 function categoryTotals(item, perfTraceCategorySetResult) {

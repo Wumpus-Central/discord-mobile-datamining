@@ -1,13 +1,13 @@
-// === Module 10475: PerLetterEffect ===
+// === Module 10546: PerLetterEffect ===
 
-// Module 10475 (PerLetterEffect)
+// Module 10546 (PerLetterEffect)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Text: hasOwnProperty } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_7 = createStyles.createStyles({ container: { overflow: "hidden" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/display_name_styles/native/effects/PerLetterEffect.tsx");
@@ -21,10 +21,10 @@ export default function PerLetterEffect(name) {
   const items1 = [closure_7().container, containerStyle];
   obj.style = items1;
   const memo = noop.useMemo(() => {
-    regex = colors(10476)();
+    regex = colors(10547)();
     closure_1 = 0;
-    let obj = name(10477);
-    return name(10477).splitGraphemes(regex).map((children, index) => {
+    let obj = name(10548);
+    return name(10548).splitGraphemes(regex).map((children, index) => {
       regex.lastIndex = 0;
       const tmp = regex.test(children) || 0 === children.trim().length;
       let tmp2;
@@ -57,6 +57,6 @@ export default function PerLetterEffect(name) {
   const items2 = [textStyle, { lineHeight: "fileFinishedImporting" }];
   obj2.style = items2;
   obj2.children = memo;
-  obj.children = jsx(name(5762).Text, {});
+  obj.children = jsx(name(5826).Text, {});
   return <closure_4 style={null}>{null}</closure_4>;
 };

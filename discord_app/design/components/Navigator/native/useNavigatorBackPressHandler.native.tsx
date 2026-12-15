@@ -1,7 +1,7 @@
-// === Module 6891: useNavigatorBackPressHandler ===
+// === Module 6955: useNavigatorBackPressHandler ===
 
-// Module 6891 (useNavigatorBackPressHandler)
-import useBackPressHandler from "useBackPressHandler" /* 5756 */;
+// Module 6955 (useNavigatorBackPressHandler)
+import useBackPressHandler from "useBackPressHandler" /* 5820 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

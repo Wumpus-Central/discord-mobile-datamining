@@ -2,7 +2,7 @@
 
 // Module 2194 (PremiumGroupConstants)
 import util from "util" /* 1113 */;
-import _modDef3795 from "module_3795" /* 3795 */;
+import _modDef3857 from "module_3857" /* 3857 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtils from "HelpdeskUtils" /* 2195 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ export const HELP_CENTER_LINK = articleURL;
 export const CANNOT_INVITE_STATUSES = items;
 export function getPremiumGroupProductName() {
   const intl = util.intl;
-  return intl.string(_modDef3795.aFBQ3d);
+  return intl.string(_modDef3857.aFBQ3d);
 }
 export function getPremiumGroupCountryName() {
   const intl = util.intl;

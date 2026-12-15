@@ -1,17 +1,17 @@
-// === Module 10839: conjurePublishConnection ===
+// === Module 10910: conjurePublishConnection ===
 
-// Module 10839 (conjurePublishConnection)
+// Module 10910 (conjurePublishConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7828 */;
-import requestConjureDevicePermissionsDefault from "requestConjureDevicePermissions" /* 10840 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10842 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10848 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10849 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7887 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7892 */;
+import requestConjureDevicePermissionsDefault from "requestConjureDevicePermissions" /* 10911 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10913 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10919 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
 
 const require = globalThis.__r;
 
@@ -41,7 +41,7 @@ function rejectPendingPublishOptions(arg0, arg1) {
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
-let set = new Set(fn(10852).CONJURE_PUBLISH_PROGRESS_STAGES);
+let set = new Set(fn(10923).CONJURE_PUBLISH_PROGRESS_STAGES);
 const set1 = new Set(["activity", "automod", "widget", "bot"]);
 const map3 = new Map();
 const size = fn(2);
@@ -156,7 +156,7 @@ export function failPendingSafetyRecheck(projectId) {
                             closure_2_7.delete(closure_1_0);
                             if ("pending" === obj2.status) {
                               let _setTimeout = setTimeout;
-                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F100413 */ function() { ... }, 180000));
+                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F100797 */ function() { ... }, 180000));
                             }
                             let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                             closure_2_1(closure_2_2[4]).dispatch(obj3);
@@ -271,7 +271,7 @@ export function requestConjureSafetyRecheck(projectId) {
                             closure_2_7.delete(closure_1_0);
                             if ("pending" === obj2.status) {
                               let _setTimeout = setTimeout;
-                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F100413 */ function() { ... }, 180000));
+                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F100797 */ function() { ... }, 180000));
                             }
                             let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                             closure_2_1(closure_2_2[4]).dispatch(obj3);
@@ -400,7 +400,7 @@ export const publishStepHandlers = {
                                 closure_2_7.delete(closure_1_0);
                                 if ("pending" === obj2.status) {
                                   let _setTimeout = setTimeout;
-                                  let result = closure_2_7.set(closure_1_0, setTimeout(/* F100413 */ function() { ... }, 180000));
+                                  let result = closure_2_7.set(closure_1_0, setTimeout(/* F100797 */ function() { ... }, 180000));
                                 }
                                 let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                                 closure_2_1(closure_2_2[4]).dispatch(obj3);

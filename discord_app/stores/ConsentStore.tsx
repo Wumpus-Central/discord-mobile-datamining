@@ -1,6 +1,6 @@
-// === Module 5912: ConsentStore ===
+// === Module 5976: ConsentStore ===
 
-// Module 5912 (ConsentStore)
+// Module 5976 (ConsentStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

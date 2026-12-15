@@ -1,18 +1,18 @@
-// === Module 21030: ContentInventoryManager ===
+// === Module 21157: ContentInventoryManager ===
 
-// Module 21030 (ContentInventoryManager)
+// Module 21157 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15666 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 21031 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15742 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 21158 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
-import IdleStore from "IdleStore" /* 6073 */;
-import WindowStore from "WindowStore" /* 6680 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12634 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8987 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7540 */;
+import IdleStore from "IdleStore" /* 6137 */;
+import WindowStore from "WindowStore" /* 6744 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12706 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 9057 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 require = fn;
 function getBackoffJitter() {
@@ -363,7 +363,7 @@ function handleFetchGameProfileFeed() {
     fetchInventory(obj);
   }
 }
-const ContentInventoryFeedKey = fn(8994).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(9064).ContentInventoryFeedKey;
 const PlatformTypes = fn(1071).PlatformTypes;
 let closure_11 = 2 * DurationsDefault.Millis.MINUTE;
 const GLOBAL_FEED = ContentInventoryFeedKey.GLOBAL_FEED;
@@ -373,7 +373,7 @@ const set = new Set();
 const map1 = new Map();
 let closure_17 = null;
 let apply = fn(12);
-let closure_18 = apply.debounce(fn(15933).postTrackToContentInventory, 3000, { trailing: true });
+let closure_18 = apply.debounce(fn(16009).postTrackToContentInventory, 3000, { trailing: true });
 const prototype = function ContentInventoryManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { POST_CONNECTION_OPEN: handlePostConnectionOpen, CONNECTION_CLOSED: handleConnectionClosed, WINDOW_FOCUS: handleUpdatePollingState, IDLE: handleUpdatePollingState, CONTENT_INVENTORY_TOGGLE_FEED_HIDDEN: handleUpdatePollingState, CONTENT_INVENTORY_MANUAL_REFRESH: handleManualRefresh, CONTENT_INVENTORY_INBOX_STALE: handleInboxStale, SPOTIFY_NEW_TRACK: handleSpotifyNewTrack, GAME_PROFILE_OPEN: handleFetchGameProfileFeed };

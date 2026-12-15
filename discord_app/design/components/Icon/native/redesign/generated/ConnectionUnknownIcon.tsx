@@ -1,9 +1,9 @@
-// === Module 18785: ConnectionUnknownIcon ===
+// === Module 18870: ConnectionUnknownIcon ===
 
-// Module 18785 (ConnectionUnknownIcon)
+// Module 18870 (ConnectionUnknownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod18786 from "module_18786" /* 18786 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod18871 from "module_18871" /* 18871 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ConnectionUnknownIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18786, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18871, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

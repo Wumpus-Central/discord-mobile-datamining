@@ -1,18 +1,18 @@
-// === Module 18906: getNotificationCenterItemBody ===
+// === Module 18992: getNotificationCenterItemBody ===
 
-// Module 18906 (getNotificationCenterItemBody)
+// Module 18992 (getNotificationCenterItemBody)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1113 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9096 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9167 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5936 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const isGuildEventEnded = fn(5872).isGuildEventEnded;
+const isGuildEventEnded = fn(5936).isGuildEventEnded;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_8, RelationshipTypes: closure_9 } = Constants);
 const size = fn(2);

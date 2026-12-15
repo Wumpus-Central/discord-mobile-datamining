@@ -1,6 +1,6 @@
-// === Module 5184: ThreadActionUtils ===
+// === Module 5247: ThreadActionUtils ===
 
-// Module 5184 (ThreadActionUtils)
+// Module 5247 (ThreadActionUtils)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const size = fn(2);

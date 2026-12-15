@@ -1,9 +1,9 @@
-// === Module 6551: isMessageMentioned ===
+// === Module 6615: isMessageMentioned ===
 
-// Module 6551 (isMessageMentioned)
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 6615 (isMessageMentioned)
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
 
 function isMentioned(suppressRoles) {
   ({ userId, mentionUsers, mentionRoles, suppressEveryone } = suppressRoles);

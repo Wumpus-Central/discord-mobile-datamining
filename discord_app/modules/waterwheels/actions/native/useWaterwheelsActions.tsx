@@ -1,25 +1,25 @@
-// === Module 18587: useWaterwheelsActions ===
+// === Module 18672: useWaterwheelsActions ===
 
-// Module 18587 (useWaterwheelsActions)
+// Module 18672 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import openPrivacySettingsDefault from "openPrivacySettings" /* 6597 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9001 */;
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9002 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9011 */;
-import GameActionCreators from "GameActionCreators" /* 9380 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13433 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18588 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 18589 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
+import openPrivacySettingsDefault from "openPrivacySettings" /* 6661 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7981 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9071 */;
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9072 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9081 */;
+import GameActionCreators from "GameActionCreators" /* 9451 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13505 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18673 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 18674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2146 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5340 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13420 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13492 */;
 
 require = fn;
 function openErrorToast(text) {
@@ -2069,13 +2069,13 @@ let closure_28 = async function _runGuarded(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes, Endpoints: closure_10, JoinGuildSources: closure_11, PlatformTypes } = Constants);
-let closure_12 = fn(6582).NotificationAuthorizationStatus;
+let closure_12 = fn(6646).NotificationAuthorizationStatus;
 let items = [, , ];
 ({ USER_GUILD_JOIN_LARGE_GUILD_UNDERAGE_DISALLOWED: arr[0], TOO_MANY_USER_GUILDS: arr[1], GUILD_AT_CAPACITY: arr[2] } = AbortCodes);
 const set = new Set(items);
 const set1 = new Set(Object.values(PlatformTypes));
 const waterwheels = "waterwheels";
-const set2 = new Set(Object.values(fn(5279).GuildJoinRequestApplicationStatuses));
+const set2 = new Set(Object.values(fn(5342).GuildJoinRequestApplicationStatuses));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/actions/native/useWaterwheelsActions.tsx");
 
@@ -2111,7 +2111,7 @@ export function useWaterwheelsActions() {
         return intl.string(closure_1_1(2689)["rdTp+3"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
-      return runGuarded(() => type(7980).handleClick({ href: type.value.url }), () => {
+      return runGuarded(() => type(8046).handleClick({ href: type.value.url }), () => {
         const intl = type(1113).intl;
         return intl.string(closure_1_1(2689)["4a9Wgk"]);
       });

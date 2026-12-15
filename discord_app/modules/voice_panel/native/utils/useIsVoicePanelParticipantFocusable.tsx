@@ -1,11 +1,11 @@
-// === Module 20127: useIsVoicePanelParticipantFocusable ===
+// === Module 20232: useIsVoicePanelParticipantFocusable ===
 
-// Module 20127 (useIsVoicePanelParticipantFocusable)
+// Module 20232 (useIsVoicePanelParticipantFocusable)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import participantHasVideo from "participantHasVideo" /* 11696 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import participantHasVideo from "participantHasVideo" /* 11766 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ function isVoicePanelParticipantFocusable(c0, c1, id2) {
     }
   }
 }
-const CallConstants = fn(5447);
+const CallConstants = fn(5510);
 ({ isActivityParticipant: closure_6, isStreamParticipant: metroImportDefault, isUserParticipant: closure_8 } = CallConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/utils/useIsVoicePanelParticipantFocusable.tsx");

@@ -1,6 +1,6 @@
-// === Module 15847: getStreamURL ===
+// === Module 15923: getStreamURL ===
 
-// Module 15847 (getStreamURL)
+// Module 15923 (getStreamURL)
 import Constants from "Constants" /* 2150 */;
 import size from "module_2" /* 2 */;
 

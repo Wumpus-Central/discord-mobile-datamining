@@ -1,10 +1,10 @@
-// === Module 9370: useIsEmptyRTCConnection ===
+// === Module 9441: useIsEmptyRTCConnection ===
 
-// Module 9370 (useIsEmptyRTCConnection)
+// Module 9441 (useIsEmptyRTCConnection)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5882 */;
 
 const require = globalThis.__r;
 

@@ -1,7 +1,7 @@
-// === Module 11964: RecentChannelsActionCreators ===
+// === Module 12034: RecentChannelsActionCreators ===
 
-// Module 11964 (RecentChannelsActionCreators)
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
+// Module 12034 (RecentChannelsActionCreators)
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5135 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

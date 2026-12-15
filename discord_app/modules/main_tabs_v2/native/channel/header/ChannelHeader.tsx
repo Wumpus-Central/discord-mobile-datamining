@@ -1,22 +1,22 @@
-// === Module 14742: ChannelHeader ===
+// === Module 14818: ChannelHeader ===
 
-// Module 14742 (ChannelHeader)
+// Module 14818 (ChannelHeader)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11882 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14743 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14744 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14747 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14752 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14753 */;
+import RootNavigationRef from "RootNavigationRef" /* 5479 */;
+import ChatInputUtils from "ChatInputUtils" /* 5891 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11952 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14819 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14820 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14823 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14828 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14829 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;
-const StaticChannelRoute = fn(5100).StaticChannelRoute;
+const StaticChannelRoute = fn(5161).StaticChannelRoute;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/header/ChannelHeader.tsx");
@@ -38,7 +38,7 @@ export default function ChannelHeader(channelId) {
   items = [ChannelStore];
   const stateFromStores = channelId(563).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj = channelId(563);
-  const isChannelContentGated = channelId(5904).useIsChannelContentGated(stateFromStores);
+  const isChannelContentGated = channelId(5968).useIsChannelContentGated(stateFromStores);
   let tmp4 = !isChannelContentGated;
   if (!isChannelContentGated) {
     tmp4 = pressable;

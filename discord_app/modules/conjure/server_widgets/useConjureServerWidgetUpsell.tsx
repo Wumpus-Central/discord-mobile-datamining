@@ -1,23 +1,23 @@
-// === Module 15898: useConjureServerWidgetUpsell ===
+// === Module 15974: useConjureServerWidgetUpsell ===
 
-// Module 15898 (useConjureServerWidgetUpsell)
+// Module 15974 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7845 */;
-import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10856 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14997 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15899 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15904 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5426 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7910 */;
+import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10927 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15073 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15975 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15980 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7879 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7875 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10834 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7941 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10905 */;
 
 const require = globalThis.__r;
 
@@ -152,7 +152,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
     }
   }
 };
-const FetchState = fn(7815).FetchState;
+const FetchState = fn(7879).FetchState;
 const conjureServerWidgetUpsellDismissals = "conjureServerWidgetUpsellDismissals";
 let closure_14 = [];
 const size = fn(2);
@@ -369,7 +369,7 @@ export function useConjureCopyWidgetUpsellOffers() {
     if (!closure_1) {
       if (0 !== set.length) {
         const _Set = Set;
-        const found = dependencyMap.filter((item) => item instanceof set(7856).ApplicationWidget);
+        const found = dependencyMap.filter((item) => item instanceof set(7921).ApplicationWidget);
         set = new Set(found.map((applicationId) => applicationId.applicationId));
         const found1 = arr.filter((item) => {
           const hasItem = set.has(item);
@@ -380,7 +380,7 @@ export function useConjureCopyWidgetUpsellOffers() {
           return result;
         });
         return found1.map((applicationId) => {
-          const applicationWidget = new set(7856).ApplicationWidget({ applicationId });
+          const applicationWidget = new set(7921).ApplicationWidget({ applicationId });
           return applicationWidget;
         });
       }
@@ -499,8 +499,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(11928).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15106)(userId, applicationId);
+  const messageAuthorUser = tmp(11998).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15182)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

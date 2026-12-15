@@ -1,13 +1,13 @@
-// === Module 20751: AddCommandPermissionsSheet ===
+// === Module 20860: AddCommandPermissionsSheet ===
 
-// Module 20751 (AddCommandPermissionsSheet)
+// Module 20860 (AddCommandPermissionsSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6856 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20746 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6920 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8382 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20855 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5167 */;
 
 require = fn;
 function ChannelRow(arg0) {
@@ -70,7 +70,7 @@ function EntryRow(entry) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { flex: 1 }, search: { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 }, list: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
 obj2.list = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -91,7 +91,7 @@ export default function AddCommandPermissionsSheet(guildId) {
   items = [c4];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
-  const tmp6 = stateFromStores(20752)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
+  const tmp6 = stateFromStores(20861)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
   ({ filteredResults, onSelect: c2, isSelected } = tmp6);
   ({ submit: c4, maximumPermissionsSelected } = tmp6);
   if (null == stateFromStores) {
@@ -113,18 +113,18 @@ export default function AddCommandPermissionsSheet(guildId) {
       _undefined2();
       ActionSheetActionCreatorsDefault.hideActionSheet();
     };
-    obj2.trailing = maximumPermissionsSelected(tmp2(5776).Button, obj3);
-    obj4.header = maximumPermissionsSelected(tmp2(7652).BottomSheetTitleHeader, obj2);
+    obj2.trailing = maximumPermissionsSelected(tmp2(5840).Button, obj3);
+    obj4.header = maximumPermissionsSelected(tmp2(7716).BottomSheetTitleHeader, obj2);
     const obj5 = { style: tmp.container, children: null };
     const obj6 = { style: tmp.search, children: null };
     const obj7 = { size: "md", placeholder: searchPlaceholder, accessibilityLabel: searchPlaceholder, onChange: tmp7 };
-    const items2 = [maximumPermissionsSelected(tmp2(7421).SearchBar, obj7), ];
+    const items2 = [maximumPermissionsSelected(tmp2(7485).SearchBar, obj7), ];
     let tmp12Result = null;
     if (maximumPermissionsSelected) {
       const obj8 = { variant: "body-sm/medium", color: "text-muted", children: null };
       const intl = tmp2(1113).intl;
       obj8.children = intl.string(tmp2(1113).t["XTwtW/"]);
-      tmp12Result = tmp12(tmp2(5762).Text, obj8);
+      tmp12Result = tmp12(tmp2(5826).Text, obj8);
     }
     items2[1] = tmp12Result;
     obj6.children = items2;
@@ -140,7 +140,7 @@ export default function AddCommandPermissionsSheet(guildId) {
       renderItem: null
     };
     const items4 = [tmp.list, ];
-    const obj10 = { paddingBottom: tmp5(575).space.PX_16 + stateFromStores(7353)({ isKeyboardAwareOnAndroid: false }).insets.bottom };
+    const obj10 = { paddingBottom: tmp5(575).space.PX_16 + stateFromStores(7417)({ isKeyboardAwareOnAndroid: false }).insets.bottom };
     items4[1] = obj10;
     obj9.contentContainerStyle = items4;
     obj9.renderItem = function renderItem(item) {
@@ -160,10 +160,10 @@ export default function AddCommandPermissionsSheet(guildId) {
       };
       return maximumPermissionsSelected(EntryRow, obj);
     };
-    items3[1] = maximumPermissionsSelected(tmp2(7627).BottomSheetFlashList, obj9);
+    items3[1] = maximumPermissionsSelected(tmp2(7691).BottomSheetFlashList, obj9);
     obj5.children = items3;
     obj4.children = closure_6(isSelected, obj5);
-    return maximumPermissionsSelected(tmp2(7653).BottomSheet, obj4);
+    return maximumPermissionsSelected(tmp2(7717).BottomSheet, obj4);
   }
   let obj = guildId(504);
   tmp5 = stateFromStores;

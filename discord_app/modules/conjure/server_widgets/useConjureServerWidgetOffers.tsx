@@ -1,17 +1,17 @@
-// === Module 15899: useConjureServerWidgetOffers ===
+// === Module 15975: useConjureServerWidgetOffers ===
 
-// Module 15899 (useConjureServerWidgetOffers)
+// Module 15975 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7856 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10833 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 15900 */;
-import useAddableWidgets from "useAddableWidgets" /* 15901 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7921 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10904 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 15976 */;
+import useAddableWidgets from "useAddableWidgets" /* 15977 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7879 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10834 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10905 */;
 
 const require = globalThis.__r;
 

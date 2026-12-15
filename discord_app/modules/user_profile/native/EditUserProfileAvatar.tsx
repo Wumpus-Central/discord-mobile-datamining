@@ -1,18 +1,18 @@
-// === Module 16585: EditUserProfileAvatar ===
+// === Module 16661: EditUserProfileAvatar ===
 
-// Module 16585 (EditUserProfileAvatar)
+// Module 16661 (EditUserProfileAvatar)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8723 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8792 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/EditUserProfileAvatar.tsx");
@@ -129,7 +129,7 @@ export default function EditUserProfileAvatar(user) {
       }
     }
     obj2.handleEditAvatarDecorationSelect = editAvatarDecoration;
-    const tmp3 = asyncRequireImpl(16587, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(16663, dependencyMap.paths);
     if (null != guildId) {
       let avatar1;
       if (stateFromStores != null) {

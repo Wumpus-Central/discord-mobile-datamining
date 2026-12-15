@@ -1,6 +1,6 @@
-// === Module 13430: isStaffFromRawUser ===
+// === Module 13502: isStaffFromRawUser ===
 
-// Module 13430 (isStaffFromRawUser)
+// Module 13502 (isStaffFromRawUser)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// === Module 19298: ConjureAppBuildRequest ===
+// === Module 19405: ConjureAppBuildRequest ===
 
-// Module 19298 (ConjureAppBuildRequest)
+// Module 19405 (ConjureAppBuildRequest)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import createNonce from "createNonce" /* 10827 */;
-import conjureSendToProject from "conjureSendToProject" /* 10860 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19299 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import createNonce from "createNonce" /* 10898 */;
+import conjureSendToProject from "conjureSendToProject" /* 10931 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19406 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const canPublishProject = fn(5423).canPublishProject;
+const canPublishProject = fn(5486).canPublishProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_build_request/ConjureAppBuildRequest.tsx");
 
@@ -25,19 +25,19 @@ export function appBuildRequestSentToast(arr) {
   const obj = { names: null };
   const mapped = arr.map((name) => name.name);
   obj.names = mapped.join(", ");
-  return intl.formatToPlainString(_modDef4381.RZO35O, obj);
+  return intl.formatToPlainString(_modDef4443.RZO35O, obj);
 }
 export function appBuildRequestTitle(targets, summary) {
   if (1 === targets.length) {
     const intl2 = util.intl;
     const obj2 = { name: targets[0].name };
-    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4381["7QrosO"], obj2);
+    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4443["7QrosO"], obj2);
   } else {
     formatToPlainStringResult = summary;
     if (targets.length > 1) {
       const intl = util.intl;
       const obj = { count: targets.length };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4381["xFr/Q+"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4443["xFr/Q+"], obj);
     }
   }
   return formatToPlainStringResult;
@@ -45,10 +45,10 @@ export function appBuildRequestTitle(targets, summary) {
 export function appBuildRequestSubmitLabel(targets) {
   if (targets.length > 0) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4381.huArw2);
+    let stringResult = intl2.string(_modDef4443.huArw2);
   } else {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4381.gG4j6o);
+    stringResult = intl.string(_modDef4443.gG4j6o);
   }
   return stringResult;
 }
@@ -56,10 +56,10 @@ export function appBuildRequestPublishLabel(driftTargets) {
   if (1 === driftTargets.length) {
     const intl2 = util.intl;
     const obj = { name: driftTargets[0].name };
-    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4381.lOHlck, obj);
+    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4443.lOHlck, obj);
   } else {
     const intl = util.intl;
-    formatToPlainStringResult = intl.string(_modDef4381["6rbn4J"]);
+    formatToPlainStringResult = intl.string(_modDef4443["6rbn4J"]);
   }
   return formatToPlainStringResult;
 }
@@ -67,19 +67,19 @@ export function appBuildRequestPublishWarning(driftTargets) {
   if (1 === driftTargets.length) {
     const intl2 = util.intl;
     const obj = { name: driftTargets[0].name };
-    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4381.am3RPD, obj);
+    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4443.am3RPD, obj);
   } else {
     const intl = util.intl;
-    formatToPlainStringResult = intl.string(_modDef4381.PpgWc1);
+    formatToPlainStringResult = intl.string(_modDef4443.PpgWc1);
   }
   return formatToPlainStringResult;
 }
 export function appBuildRequestSeeMessageLabel(targets) {
   const intl = util.intl;
   if (1 === targets.length) {
-    let hGUZMk = _modDef4381.Yj0oT9;
+    let hGUZMk = _modDef4443.Yj0oT9;
   } else {
-    hGUZMk = _modDef4381.hGUZMk;
+    hGUZMk = _modDef4443.hGUZMk;
   }
   return intl.string(hGUZMk);
 }
@@ -87,12 +87,12 @@ export function appBuildRequestPreviewNote(targets) {
   if (1 === targets.length) {
     const intl2 = util.intl;
     const obj = { name: targets[0].name };
-    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4381["6HM3q+"], obj);
+    let formatToPlainStringResult = intl2.formatToPlainString(_modDef4443["6HM3q+"], obj);
   } else {
     formatToPlainStringResult = null;
     if (targets.length > 1) {
       const intl = util.intl;
-      formatToPlainStringResult = intl.string(_modDef4381["8uZLia"]);
+      formatToPlainStringResult = intl.string(_modDef4443["8uZLia"]);
     }
   }
   return formatToPlainStringResult;
@@ -273,11 +273,11 @@ export function useConjureAppBuildRequestForm(projectId, request, canSend, onDis
               [tmp, arr] = arg0;
               const mapped = arr.map((name) => {
                 const intl = closure_1_0(1113).intl;
-                return intl.formatToPlainString(closure_1_1(4381).tcDZw9, { name: name.name, projectId: name.projectId });
+                return intl.formatToPlainString(closure_1_1(4443).tcDZw9, { name: name.name, projectId: name.projectId });
               });
               const targets = mapped.join(", ");
               let intl = set(1113).intl;
-              return "" + intl.formatToPlainString(closure_1_1(4381).jZlNst, { targets }) + "\n\n" + tmp;
+              return "" + intl.formatToPlainString(closure_1_1(4443).jZlNst, { targets }) + "\n\n" + tmp;
             });
             return arr.join("\n\n");
           })(arr));

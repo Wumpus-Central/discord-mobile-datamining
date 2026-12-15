@@ -1,9 +1,9 @@
-// === Module 9269: BellIcon ===
+// === Module 9340: BellIcon ===
 
-// Module 9269 (BellIcon)
+// Module 9340 (BellIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod8451 from "module_8451" /* 8451 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod8520 from "module_8520" /* 8520 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BellIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8451, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8520, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

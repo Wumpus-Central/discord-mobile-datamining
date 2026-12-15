@@ -1,16 +1,16 @@
-// === Module 9578: useCollectiblesShopProducts ===
+// === Module 9649: useCollectiblesShopProducts ===
 
-// Module 9578 (useCollectiblesShopProducts)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9582 */;
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9583 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9585 */;
+// Module 9649 (useCollectiblesShopProducts)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9653 */;
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9654 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9656 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8780 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9579 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8353 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8354 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8849 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9650 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8420 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8421 */;
 
 const require = globalThis.__r;
 

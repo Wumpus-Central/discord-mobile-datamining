@@ -1,26 +1,26 @@
-// === Module 12571: ExplicitMediaLearnMoreActionSheet ===
+// === Module 12643: ExplicitMediaLearnMoreActionSheet ===
 
-// Module 12571 (ExplicitMediaLearnMoreActionSheet)
+// Module 12643 (ExplicitMediaLearnMoreActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef3699 from "module_3699" /* 3699 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8673 */;
+import _modDef3761 from "module_3761" /* 3761 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5962 */;
+import LinkingDefault from "Linking" /* 6014 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
+import openUserSettings from "openUserSettings" /* 8340 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8742 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(6563).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
+let closure_5 = fn(6627).EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_6, UserSettingsSections: metroImportDefault } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { paddingVertical: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_24, justifyContent: "center" }, art: null, infoHeader: null, info: null, infoDesc: null, buttonsContainer: null, linkSubtext: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_24, justifyContent: "center" };
 obj2.art = { alignSelf: "center", marginBottom: nativeDefault.space.PX_16 };
@@ -107,7 +107,7 @@ export default function ExplicitMediaLearnMoreActionSheet(channelId) {
       callback(ExplicitMediaRedactionUtils.TrackMediaRedactionActionType.EXPLICIT_MEDIA_LEARN_MORE_CLICK_AGE_VERIFY_LEARN_MORE);
       const obj = AgeVerificationActionCreatorsDefault;
       const intl = util.intl;
-      obj.openUrl(HelpdeskUtilsDefault.getArticleURL(intl.string(_modDef3699.agiNYw)));
+      obj.openUrl(HelpdeskUtilsDefault.getArticleURL(intl.string(_modDef3761.agiNYw)));
     }
     const intl5 = tmp4(tmp2[15]).intl;
     const obj8 = { handleOnTeenAgeGroupHook: handleNavigateToTeenAgeGroupArticle };

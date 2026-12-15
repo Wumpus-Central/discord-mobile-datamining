@@ -1,14 +1,14 @@
-// === Module 8411: FamilyCenterUtils ===
+// === Module 8480: FamilyCenterUtils ===
 
-// Module 8411 (FamilyCenterUtils)
+// Module 8480 (FamilyCenterUtils)
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8349 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8416 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
 
 require = fn;
-const FamilyCenterConstants = fn(8348);
+const FamilyCenterConstants = fn(8414);
 ({ ACTION_TO_TEXT: closure_4, FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty, FamilyCenterFailureCode: closure_6, TeenActionDisplayType: metroImportDefault, UserLinkStatus: closure_8, UserLinkType: closure_9 } = FamilyCenterConstants);
 let c10 = 86400;
 let c11 = 172800;
@@ -44,7 +44,7 @@ export function getActivityWindowTimestampFormatter(arg0) {
   }
   return tmp5;
 }
-export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
+export function formatUserActivityTimestamp(time, timestampFormatter, ACTIVITY_WINDOW_DAYS) {
   const diffResult = _modDef2175().diff(_modDef2175(time), "s");
   const tmp3 = timestampFormatter();
   const obj = _modDef2175();
@@ -54,11 +54,11 @@ export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
   } else if (diffResult < c11) {
     yesterday = tmp3.yesterday;
   } else {
-    let num = arg2;
+    let num = ACTIVITY_WINDOW_DAYS;
     const intl = util.intl;
     const _Math = Math;
     const rounded = Math.floor(diffResult / tmp5);
-    if (arg2 == null) {
+    if (ACTIVITY_WINDOW_DAYS == null) {
       num = 999;
     }
     const obj3 = { days: Math.min(rounded, num) };
@@ -129,6 +129,7 @@ export function getSortedActivityTypeConfigs() {
   }
   return items;
 }
+export const ACTIVITY_WINDOW_DAYS = 35;
 export function getActivityTypeTextConfigs() {
   return new Map(React4);
 }

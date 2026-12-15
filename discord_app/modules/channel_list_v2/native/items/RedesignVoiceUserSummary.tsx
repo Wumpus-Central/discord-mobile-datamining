@@ -1,10 +1,10 @@
-// === Module 18431: RedesignVoiceUserSummary ===
+// === Module 18516: RedesignVoiceUserSummary ===
 
-// Module 18431 (RedesignVoiceUserSummary)
-import ChannelUtils from "ChannelUtils" /* 5849 */;
+// Module 18516 (RedesignVoiceUserSummary)
+import ChannelUtils from "ChannelUtils" /* 5913 */;
 import noop from "module_19" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
 
 require = fn;
 const jsx = fn(21).jsx;

@@ -1,23 +1,23 @@
-// === Module 11181: EmojiPickerCategoryIcon ===
+// === Module 11251: EmojiPickerCategoryIcon ===
 
-// Module 11181 (EmojiPickerCategoryIcon)
-import ClockIcon from "ClockIcon" /* 5980 */;
-import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
-import HeartIcon from "HeartIcon" /* 8787 */;
-import TrophyIcon from "TrophyIcon" /* 9451 */;
-import ReactionIcon from "ReactionIcon" /* 9528 */;
-import StarIcon from "StarIcon" /* 9891 */;
-import LightbulbIcon from "LightbulbIcon" /* 11182 */;
-import NatureIcon from "NatureIcon" /* 11184 */;
-import FoodIcon from "FoodIcon" /* 11186 */;
-import BicycleIcon from "BicycleIcon" /* 11188 */;
-import ObjectIcon from "ObjectIcon" /* 11190 */;
-import FlagIcon from "FlagIcon" /* 11192 */;
+// Module 11251 (EmojiPickerCategoryIcon)
+import ClockIcon from "ClockIcon" /* 6044 */;
+import GameControllerIcon from "GameControllerIcon" /* 7990 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8834 */;
+import HeartIcon from "HeartIcon" /* 8856 */;
+import TrophyIcon from "TrophyIcon" /* 9522 */;
+import ReactionIcon from "ReactionIcon" /* 9599 */;
+import StarIcon from "StarIcon" /* 9962 */;
+import LightbulbIcon from "LightbulbIcon" /* 11252 */;
+import NatureIcon from "NatureIcon" /* 11254 */;
+import FoodIcon from "FoodIcon" /* 11256 */;
+import BicycleIcon from "BicycleIcon" /* 11258 */;
+import ObjectIcon from "ObjectIcon" /* 11260 */;
+import FlagIcon from "FlagIcon" /* 11262 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const EmojiCategories = fn(6121).EmojiCategories;
+const EmojiCategories = fn(6185).EmojiCategories;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/categories/EmojiPickerCategoryIcon.tsx");

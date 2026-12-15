@@ -1,53 +1,53 @@
-// === Module 20138: VoicePanelUI ===
+// === Module 20243: VoicePanelUI ===
 
-// Module 20138 (VoicePanelUI)
+// Module 20243 (VoicePanelUI)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import ExternalPipDefault from "ExternalPip" /* 5559 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5999 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9954 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11701 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11727 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13020 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14403 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20068 */;
-import PanelSizeUtils from "PanelSizeUtils" /* 20124 */;
-import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20140 */;
-import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20141 */;
-import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20143 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20144 */;
+import ExternalPipDefault from "ExternalPip" /* 5623 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6063 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10025 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11765 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11771 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11797 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13092 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13152 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14477 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20173 */;
+import PanelSizeUtils from "PanelSizeUtils" /* 20229 */;
+import utils_triggerIOSHapticDefault from "utils/triggerIOSHaptic" /* 20245 */;
+import VoicePanelDockSheet from "VoicePanelDockSheet" /* 20246 */;
+import VoicePanelDockSheetLayersDefault from "VoicePanelDockSheetLayers" /* 20248 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20249 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import AppFreezeStore from "AppFreezeStore" /* 8945 */;
-import VoicePanelStore from "VoicePanelStore" /* 8005 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+import AppFreezeStore from "AppFreezeStore" /* 9014 */;
+import VoicePanelStore from "VoicePanelStore" /* 8071 */;
 
 const require = globalThis.__r;
 const module_1659 = _mod1659;
 
-const closeVoicePanelsDefault = tmp2(9914);
-const calculateVoicePanelHeaderSpecsDefault = tmp2(11697);
-const useControlsLockDefault = tmp2(20139);
-const useControlsHoverGestureDefault = tmp2(20145);
-const VoicePanelHeaderDefault = tmp2(20146);
-const VoicePanelCardViewDefault = tmp2(20167);
-const VoicePanelPreJoinContentDefault = tmp2(20199);
-const VoicePanelVoiceChannelAppDefault = tmp2(20203);
-const VoicePanelSystemUIManagerDefault = tmp2(20206);
-const VoicePanelAccessibilityViewDefault = tmp2(20207);
-const VoicePanelDismissableContentDefault = tmp2(20208);
-const VoicePanelControlsDefault = tmp2(20229);
+const closeVoicePanelsDefault = tmp2(9985);
+const calculateVoicePanelHeaderSpecsDefault = tmp2(11767);
+const useControlsLockDefault = tmp2(20244);
+const useControlsHoverGestureDefault = tmp2(20250);
+const VoicePanelHeaderDefault = tmp2(20251);
+const VoicePanelCardViewDefault = tmp2(20272);
+const VoicePanelPreJoinContentDefault = tmp2(20304);
+const VoicePanelVoiceChannelAppDefault = tmp2(20308);
+const VoicePanelSystemUIManagerDefault = tmp2(20311);
+const VoicePanelAccessibilityViewDefault = tmp2(20312);
+const VoicePanelDismissableContentDefault = tmp2(20313);
+const VoicePanelControlsDefault = tmp2(20334);
 require = fn;
 function NOOP() {
 
@@ -636,20 +636,20 @@ function AnimatedWrapper(arg0) {
 get_ActivityIndicator = fn(17);
 let StyleSheet = get_ActivityIndicator.StyleSheet;
 ({ Pressable: closure_6, ScrollView } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11691);
+const VoicePanelConstants = fn(11761);
 ({ BORDER_RADIUS_PHYSICS: closure_10, DEFAULT_BORDER_RADIUS, DRAWER_SPRING_PHYSICS, IS_IOS: closure_11, MODE_CHANGE_PHYSICS, VOICE_PANEL_CHUNK_DIVISOR } = VoicePanelConstants);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ LAYOUT_PHYSICS, DRAWER_SPRING_PHYSICS_GESTURE_ACTIVE: closure_14, DEFAULT_BORDER_RADIUS_PIP } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11689).VoicePanelControlsModes;
-const isActivityParticipant = fn(5447).isActivityParticipant;
-const POP_RESISTANCE = fn(11692).POP_RESISTANCE;
+const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
+const isActivityParticipant = fn(5510).isActivityParticipant;
+const POP_RESISTANCE = fn(11762).POP_RESISTANCE;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
 log = new LoggerDefault("VoicePanelUI");
 let obj = {};
 let merged = Object.assign(LAYOUT_PHYSICS);
 obj.damping = 0;
-let items = [{ code: "(function scrollViewLayoutTransition_VoicePanelUITsx1(values){let[withSpring,LAYOUT_PHYSICS,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS]=this.__closure;return{animations:{originX:withSpring(values.targetOriginX,LAYOUT_PHYSICS,'respect-motion-settings'),originY:withSpring(values.targetOriginY,LAYOUT_PHYSICS,'respect-motion-settings'),width:withSpring(values.targetWidth,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS,'respect-motion-settings'),height:withSpring(values.targetHeight,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS,'respect-motion-settings')},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})" }, fn(5773).withSpring, LAYOUT_PHYSICS, obj];
+let items = [{ code: "(function scrollViewLayoutTransition_VoicePanelUITsx1(values){let[withSpring,LAYOUT_PHYSICS,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS]=this.__closure;return{animations:{originX:withSpring(values.targetOriginX,LAYOUT_PHYSICS,'respect-motion-settings'),originY:withSpring(values.targetOriginY,LAYOUT_PHYSICS,'respect-motion-settings'),width:withSpring(values.targetWidth,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS,'respect-motion-settings'),height:withSpring(values.targetHeight,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS,'respect-motion-settings')},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})" }, fn(5837).withSpring, LAYOUT_PHYSICS, obj];
 let closure_129_0;
 let closure_129_1;
 let closure_129_2;
@@ -690,7 +690,7 @@ let items3 = [tmp14];
 computeViewableChunksFromScrollPosition.__closure = items3;
 computeViewableChunksFromScrollPosition.__workletHash = 804730160053;
 computeViewableChunksFromScrollPosition.__initData = tmp13;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj4 = { accessibilityView: null, wrapper: null, maskDefaultBackground: null, scrollView: null, scrollViewContent: null, shade: null, shadePressable: null };
 let obj6 = {};
 const merged3 = Object.assign(StyleSheet.absoluteFillObject);
@@ -2049,12 +2049,12 @@ export default noop.memo(function VoicePanelUI() {
     let tmp105Result = tmp107;
     if (isDockEnabled) {
       const obj23 = { children: tmp107 };
-      tmp105Result = closure_18(tmp13(20141).VoicePanelContentWithDock, obj23);
+      tmp105Result = closure_18(tmp13(20246).VoicePanelContentWithDock, obj23);
     }
     obj22.children = tmp105Result;
     items37[1] = closure_18(AnimatedWrapper, obj22);
     const obj24 = { children: null };
-    items37[2] = closure_18(tmp2(isDockEnabled ? 20210 : 20220), {});
+    items37[2] = closure_18(tmp2(isDockEnabled ? 20315 : 20325), {});
     tmp2 = VoicePanelControlsDefault;
     const obj25 = { gestureState: sharedValue4 };
     tmp105Result3 = closure_18(tmp2, obj25);
@@ -2062,11 +2062,11 @@ export default noop.memo(function VoicePanelUI() {
     obj21.children = items37;
     obj21 = closure_19(VoicePanelAccessibilityViewDefault, obj21);
     obj20.children = obj21;
-    obj20 = closure_18(tmp13(7024).GestureDetector, obj20);
+    obj20 = closure_18(tmp13(7088).GestureDetector, obj20);
     items36[2] = obj20;
     obj24.children = items36;
-    obj18.children = closure_19(tmp13(7661).LayerScope, obj24);
-    closure_18(tmp13(7667).AnalyticsLocationProvider, obj18);
+    obj18.children = closure_19(tmp13(7725).LayerScope, obj24);
+    closure_18(tmp13(7731).AnalyticsLocationProvider, obj18);
     const tmp2Result2 = VoicePanelAccessibilityViewDefault;
   }
   const tmp2Result = VoicePanelHeaderDefault;

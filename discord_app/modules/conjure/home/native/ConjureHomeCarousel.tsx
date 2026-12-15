@@ -1,26 +1,26 @@
-// === Module 19498: ConjureHomeCarousel ===
+// === Module 19603: ConjureHomeCarousel ===
 
-// Module 19498 (ConjureHomeCarousel)
+// Module 19603 (ConjureHomeCarousel)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
-import LocalSvgDefault from "LocalSvg" /* 17088 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19499 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19502 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19503 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19511 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8947 */;
+import LocalSvgDefault from "LocalSvg" /* 17162 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19604 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19607 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19608 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19616 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
 
-const _modDef4381 = tmp7(4381);
+const _modDef4443 = tmp7(4443);
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
@@ -30,7 +30,7 @@ let closure_10 = 240 + nativeDefault.space.PX_24;
 const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" }, item: null, promptRow: null, avatar: null, bubble: null, card: null, thumbnail: null, backdrop: null, footer: null, categoryIcon: null, footerText: null };
 const rect = { position: "absolute", top: 0, left: 0, width: 240, gap: nativeDefault.space.PX_12 };
 obj.item = rect;
@@ -207,7 +207,7 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
   }, items4);
   const obj5 = { style: tmp.carousel, accessible: true, accessibilityLabel: null, ref: null, onLayout: null, children: null };
   const intl = tmp2(1113).intl;
-  obj5.accessibilityLabel = intl.string(_modDef4381.Qc4S39);
+  obj5.accessibilityLabel = intl.string(_modDef4443.Qc4S39);
   obj5.ref = ref;
   obj5.onLayout = onLayout;
   let mapped = null;

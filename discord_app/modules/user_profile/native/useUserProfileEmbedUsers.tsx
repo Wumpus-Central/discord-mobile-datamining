@@ -1,18 +1,18 @@
-// === Module 11893: useUserProfileEmbedUsers ===
+// === Module 11963: useUserProfileEmbedUsers ===
 
-// Module 11893 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11894 */;
+// Module 11963 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11964 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
+import SortedGuildStore from "SortedGuildStore" /* 6161 */;
+import StreamerModeStore from "StreamerModeStore" /* 5363 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserProfileStore from "UserProfileStore" /* 7917 */;
 
 const require = globalThis.__r;
 

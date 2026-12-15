@@ -1,16 +1,16 @@
-// === Module 17081: OrbWalletActionSheet ===
+// === Module 17155: OrbWalletActionSheet ===
 
-// Module 17081 (OrbWalletActionSheet)
+// Module 17155 (OrbWalletActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2421 from "module_2421" /* 2421 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15731 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15807 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15729 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15805 */;
 
 require = fn;
 function StatefulOrbChallengesCard(reopenWallet) {
@@ -168,12 +168,12 @@ function OrbWalletContent(reopenWallet) {
   return closure_11(hasFetchedChallenges, obj4);
 }
 const View = fn(17).View;
-let closure_7 = fn(15729).OrbChallengesDisplayErrorType;
-let closure_8 = fn(17079).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_7 = fn(15805).OrbChallengesDisplayErrorType;
+let closure_8 = fn(17153).ORB_WALLET_ACTION_SHEET_KEY;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { width: "100%", paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 }, section: null, tryAgainLink: null, divider: null };
 let obj3 = { width: "100%", paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
 obj2.section = { paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };

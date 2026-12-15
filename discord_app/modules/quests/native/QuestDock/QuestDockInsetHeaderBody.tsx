@@ -1,30 +1,31 @@
-// === Module 17361: QuestDockInsetHeaderBody ===
+// === Module 17436: QuestDockInsetHeaderBody ===
 
-// Module 17361 (QuestDockInsetHeaderBody)
+// Module 17436 (QuestDockInsetHeaderBody)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 14607 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14608 */;
-import QuestDockHooks from "QuestDockHooks" /* 17238 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17317 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17320 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17338 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17362 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 14683 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14684 */;
+import QuestDockHooks from "QuestDockHooks" /* 17312 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17391 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17394 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17412 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17437 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const QuestsExperimentLocations = fn(6106).QuestsExperimentLocations;
-const QuestDockConstants = fn(17241);
+const QuestsExperimentLocations = fn(6170).QuestsExperimentLocations;
+const QuestDockConstants = fn(17315);
 const QUEST_DOCK_EXPANDED_PADDING_BOTTOM = QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_BOTTOM;
+({ QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_80 = nativeDefault.space.PX_80;
-const createStyles = fn(5244);
-let obj = { rewardTile: { borderRadius: nativeDefault.radii.lg }, wrapper: { flexGrow: 1, flexShrink: 0, justifyContent: "flex-end", paddingHorizontal: QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, paddingBottom: QUEST_DOCK_EXPANDED_PADDING_BOTTOM, pointerEvents: "box-none" }, rewardContentContainer: { position: "relative" }, rewardContentWrapper: null, contentBadge: null, rewardContent: null, rewardContentCopy: null, premiumRewardPerkPill: null, titleRow: null, questDockCtaWrapper: null, questDockCta: null, questDockCtaStandardRadius: null, questDockCtaRow: null, questDockCtaSaparator: null };
+const createStyles = fn(5307);
+let obj = { rewardTile: { borderRadius: nativeDefault.radii.lg }, wrapper: { flexGrow: 1, flexShrink: 0, justifyContent: "flex-end", paddingHorizontal: QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, paddingBottom: QUEST_DOCK_EXPANDED_PADDING_BOTTOM, pointerEvents: "box-none" }, heroOverlay: { flex: 1, alignItems: "center", justifyContent: "center", paddingTop: QUEST_DOCK_COLLAPSED_HEIGHT + QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED, pointerEvents: "box-none" }, rewardContentContainer: { position: "relative" }, rewardContentWrapper: null, contentBadge: null, rewardContent: null, rewardContentCopy: null, premiumRewardPerkPill: null, titleRow: null, questDockCtaWrapper: null, questDockCta: null, questDockCtaStandardRadius: null, questDockCtaRow: null, questDockCtaSaparator: null };
 let obj3 = { borderRadius: nativeDefault.radii.lg };
 obj.rewardContentWrapper = { borderRadius: nativeDefault.modules.mobile.QUEST_DOCK_BORDER_RADIUS, overflow: "hidden", padding: 8, paddingRight: 16 };
 const rect = { position: "absolute", top: -10, right: nativeDefault.space.PX_12, zIndex: 1 };
@@ -49,7 +50,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockInsetHeaderBody.tsx");
 
 export default noop.memo(function QuestDockInsetHeaderBody(showBonusOrbsGradient) {
-  ({ premiumRewardPerkPill, contentBadge, ctaText, onCtaPress, renderCtaIcon, ctaButtonVariant } = showBonusOrbsGradient);
+  ({ heroOverlay, premiumRewardPerkPill, contentBadge, ctaText, onCtaPress, renderCtaIcon, ctaButtonVariant } = showBonusOrbsGradient);
   ({ rewardTile, title, description } = showBonusOrbsGradient);
   if (ctaButtonVariant === undefined) {
     ctaButtonVariant = "primary";
@@ -79,58 +80,64 @@ export default noop.memo(function QuestDockInsetHeaderBody(showBonusOrbsGradient
   obj4.paddingBottom = Math.max(useSafeAreaInsetsDefault().bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM);
   items[1] = obj4;
   obj3.style = items;
-  const obj5 = { style: tmp.rewardContentContainer, children: null };
-  const obj6 = { style: tmp.rewardContentWrapper, children: null };
-  const items1 = [metroImportDefault(QuestDockBlurredContentBackgroundDefault, {}), ];
-  const obj7 = { style: tmp.rewardContent, children: null };
-  const items2 = [rewardTile, ];
-  const obj8 = { style: tmp.rewardContentCopy, children: null };
-  let tmp9Result = null != premiumRewardPerkPill;
-  if (tmp9Result) {
-    const obj9 = { style: tmp.premiumRewardPerkPill, children: premiumRewardPerkPill };
-    tmp9Result = metroImportDefault(View, obj9);
+  let tmp8 = null != heroOverlay;
+  if (tmp8) {
+    const obj5 = { style: tmp.heroOverlay, children: heroOverlay };
+    tmp8 = metroImportDefault(View, obj5);
   }
-  const items3 = [tmp9Result, , ];
+  const items1 = [tmp8, , ];
+  const obj6 = { style: tmp.rewardContentContainer, children: null };
+  const obj7 = { style: tmp.rewardContentWrapper, children: null };
+  const items2 = [metroImportDefault(QuestDockBlurredContentBackgroundDefault, {}), ];
+  const obj8 = { style: tmp.rewardContent, children: null };
+  const items3 = [rewardTile, ];
+  const obj9 = { style: tmp.rewardContentCopy, children: null };
+  let tmp12Result = null != premiumRewardPerkPill;
+  if (tmp12Result) {
+    const obj10 = { style: tmp.premiumRewardPerkPill, children: premiumRewardPerkPill };
+    tmp12Result = metroImportDefault(View, obj10);
+  }
+  const items4 = [tmp12Result, , ];
   const tmp5Result = PremiumRewardGradientDefault;
-  items3[1] = metroImportDefault(View, { style: tmp.titleRow, children: metroImportDefault(Text_Text.Text, { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: title }) });
-  items3[2] = metroImportDefault(Text_Text.Text, { color: "text-default", variant: "body-sm/normal", children: description });
+  items4[1] = metroImportDefault(View, { style: tmp.titleRow, children: metroImportDefault(Text_Text.Text, { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: title }) });
+  items4[2] = metroImportDefault(Text_Text.Text, { color: "text-default", variant: "body-sm/normal", children: description });
+  obj9.children = items4;
+  items3[1] = React5(View, obj9);
   obj8.children = items3;
   items2[1] = React5(View, obj8);
   obj7.children = items2;
-  items1[1] = React5(View, obj7);
-  obj6.children = items1;
-  const items4 = [React5(View, obj6), ];
-  let tmp9Result3 = null != contentBadge;
-  if (tmp9Result3) {
-    const obj11 = { style: tmp.contentBadge, children: contentBadge };
-    tmp9Result3 = metroImportDefault(View, obj11);
+  const items5 = [React5(View, obj7), ];
+  let tmp12Result3 = null != contentBadge;
+  if (tmp12Result3) {
+    const obj12 = { style: tmp.contentBadge, children: contentBadge };
+    tmp12Result3 = metroImportDefault(View, obj12);
   }
-  items4[1] = tmp9Result3;
-  obj5.children = items4;
-  const items5 = [React5(View, obj5), ];
-  const obj12 = { style: tmp.questDockCtaWrapper, children: null };
+  items5[1] = tmp12Result3;
+  obj6.children = items5;
+  items1[1] = React5(View, obj6);
+  const obj13 = { style: tmp.questDockCtaWrapper, children: null };
   const items6 = [metroImportDefault(View, { style: tmp.questDockCtaSaparator }), ];
-  const obj14 = { style: tmp.questDockCtaRow, children: null };
+  const obj15 = { style: tmp.questDockCtaRow, children: null };
   const items7 = [secondaryCta, ];
   if ("primary" === ctaButtonVariant) {
-    const obj15 = { variant: "primary", grow: true, onPress: onCtaPress, loading: ctaLoading, icon: null, text: null };
+    const obj16 = { variant: "primary", grow: true, onPress: onCtaPress, loading: ctaLoading, icon: null, text: null };
     let renderCtaIconResult;
     if (renderCtaIcon != null) {
       renderCtaIconResult = renderCtaIcon();
     }
-    obj15.icon = renderCtaIconResult;
-    obj15.text = ctaText;
-    let tmp9Result4 = metroImportDefault(components_Button_Button.Button, obj15);
+    obj16.icon = renderCtaIconResult;
+    obj16.text = ctaText;
+    let tmp12Result4 = metroImportDefault(components_Button_Button.Button, obj16);
   } else {
-    const obj16 = { style: MobileQuestBarStandardCtaExperiment.useConfig(obj2, { autoTrackExposure: isVisibleToUser }).enabled ? tmp.questDockCtaStandardRadius : tmp.questDockCta, onPress: onCtaPress, loading: ctaLoading, renderIcon: renderCtaIcon, text: ctaText, shineDisabled: !isQuestDockExpanded };
-    tmp9Result4 = metroImportDefault(native.ShinyButton, obj16);
+    const obj17 = { style: MobileQuestBarStandardCtaExperiment.useConfig(obj2, { autoTrackExposure: isVisibleToUser }).enabled ? tmp.questDockCtaStandardRadius : tmp.questDockCta, onPress: onCtaPress, loading: ctaLoading, renderIcon: renderCtaIcon, text: ctaText, shineDisabled: !isQuestDockExpanded };
+    tmp12Result4 = metroImportDefault(native.ShinyButton, obj17);
   }
-  items7[1] = tmp9Result4;
-  obj14.children = items7;
-  items6[1] = React5(View, obj14);
-  obj12.children = items6;
-  items5[1] = React5(View, obj12);
-  obj3.children = items5;
+  items7[1] = tmp12Result4;
+  obj15.children = items7;
+  items6[1] = React5(View, obj15);
+  obj13.children = items6;
+  items1[2] = React5(View, obj13);
+  obj3.children = items1;
   return React5(tmp5Result, obj3);
 });
 export function QuestDockBodyRewardTile(arg0) {

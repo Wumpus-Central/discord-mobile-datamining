@@ -1,19 +1,19 @@
-// === Module 17657: SaveCameraUploadsToDeviceSetting ===
+// === Module 17731: SaveCameraUploadsToDeviceSetting ===
 
-// Module 17657 (SaveCameraUploadsToDeviceSetting)
+// Module 17731 (SaveCameraUploadsToDeviceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5694 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 
 require = fn;
-const SettingBuilders = fn(11884);
+const SettingBuilders = fn(11954);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["99tBAC"]);
   },
-  parent: fn(8486).MobileUserSettings.CHAT,
+  parent: fn(8555).MobileUserSettings.CHAT,
   useValue: function useSaveCameraUploadsToDeviceValue() {
     items = [UnsyncedUserSettingsStore];
     return initialize.useStateFromStores(items, () => UnsyncedUserSettingsStore.saveCameraUploadsToDevice);

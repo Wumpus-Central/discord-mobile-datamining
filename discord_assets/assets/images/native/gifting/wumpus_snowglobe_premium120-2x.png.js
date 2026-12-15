@@ -1,6 +1,6 @@
-// === Module 14918: ? ===
+// === Module 14994: ? ===
 
-// Module 14918
+// Module 14994
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/gifting/wumpus_snowglobe_premium120-2x.png.js");

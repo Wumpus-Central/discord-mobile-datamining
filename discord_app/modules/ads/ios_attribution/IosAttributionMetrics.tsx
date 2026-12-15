@@ -1,10 +1,10 @@
-// === Module 9904: IosAttributionMetrics ===
+// === Module 9975: IosAttributionMetrics ===
 
-// Module 9904 (IosAttributionMetrics)
+// Module 9975 (IosAttributionMetrics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

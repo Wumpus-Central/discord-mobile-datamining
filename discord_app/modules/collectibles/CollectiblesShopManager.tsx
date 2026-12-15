@@ -1,10 +1,10 @@
-// === Module 9582: CollectiblesShopManager ===
+// === Module 9653: CollectiblesShopManager ===
 
-// Module 9582 (CollectiblesShopManager)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9583 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9585 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8780 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9579 */;
+// Module 9653 (CollectiblesShopManager)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9654 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9656 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8849 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9650 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;

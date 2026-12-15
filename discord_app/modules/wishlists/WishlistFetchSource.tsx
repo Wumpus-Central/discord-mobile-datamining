@@ -1,6 +1,6 @@
-// === Module 8804: WishlistFetchSource ===
+// === Module 8873: WishlistFetchSource ===
 
-// Module 8804 (WishlistFetchSource)
+// Module 8873 (WishlistFetchSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/wishlists/WishlistFetchSource.tsx");

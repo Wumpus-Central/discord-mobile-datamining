@@ -4,11 +4,11 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import DiscordNativeDefault from "DiscordNative" /* 5054 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16023 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 16025 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16027 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16028 */;
+import DiscordNativeDefault from "DiscordNative" /* 5116 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16099 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 16101 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16103 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16104 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
@@ -283,11 +283,11 @@ function trackClipMessage(message) {
   }
   obj = DistributedClipsExperimentDefault;
 }
-const ClipsConstants = fn(6574);
+const ClipsConstants = fn(6638);
 ({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: metroImportDefault, ClipSaveTypes: closure_8, ClipsUserEducationType: closure_9, ClipsLogger: closure_10, MAX_SIMULTANEOUS_SAVE_CLIP_OPERATIONS: closure_11, ClipsHardwareClassification: closure_12, ClipsSaveNoOpReason: map1, ClipsEnabledSettingsSource: closure_14, ClipsAutoDeleteScope, ClipsLengthSettings, DEFAULT_CLIPS_AUTO_DELETE_DAYS, DEFAULT_CLIPS_BITRATE_PERCENT } = ClipsConstants);
 const Constants = fn(1071);
 ({ MessageAttachmentFlags: closure_15, MessageReferenceTypes: closure_16, VoiceFlags: closure_17 } = Constants);
-const StreamSettingsConstants = fn(5546);
+const StreamSettingsConstants = fn(5610);
 const ApplicationStreamFPS = StreamSettingsConstants.ApplicationStreamFPS;
 let c19 = "default";
 let c20 = "Discord Clips";
@@ -318,7 +318,7 @@ const map7 = new Map();
 let closure_45 = [];
 let clipsSettings = { clipsEnabled: false, storageLocation: "default", clipsQuality: { resolution: StreamSettingsConstants.ApplicationStreamResolutions.RESOLUTION_1080, frameRate: ApplicationStreamFPS.FPS_60, bitratePercent: DEFAULT_CLIPS_BITRATE_PERCENT }, clipsLength: ClipsLengthSettings.SECONDS_30, remindersEnabled: true, decoupledClipsEnabled: false, maxAutoClips: 20, clipSignals: { enableDistributedSignals: true, enableGameSignals: true }, debugTooltipsEnabled: false, enableAutoclipping: "String", showPovClipsInGallery: null, autoDeleteEnabled: null, autoDeleteScope: ClipsAutoDeleteScope.AUTO, autoDeleteAfterDays: DEFAULT_CLIPS_AUTO_DELETE_DAYS };
 let obj2 = { lastShownAt: null, dontShowAgain: false };
-obj2 = { clipsSettings, hardwareClassification: null, hardwareClassificationVersion: 0, clipsDefaultSettingsState: fn(16023).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE, hasAutoEnabledClipsForHardware: false, newClipIds: [], hasClips: false, hasTakenDecoupledClip: false, clipsEducationState: { dismissedAt: null, numberOfGamesLaunchedSinceDismissal: 0, numberOfTimesDismissed: 0 }, largeLibraryPromptState: obj2 };
+obj2 = { clipsSettings, hardwareClassification: null, hardwareClassificationVersion: 0, clipsDefaultSettingsState: fn(16099).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE, hasAutoEnabledClipsForHardware: false, newClipIds: [], hasClips: false, hasTakenDecoupledClip: false, clipsEducationState: { dismissedAt: null, numberOfGamesLaunchedSinceDismissal: 0, numberOfTimesDismissed: 0 }, largeLibraryPromptState: obj2 };
 const DeviceSettingsStore = initializeDefault.DeviceSettingsStore;
 class ClipsStoreClass extends DeviceSettingsStore {
 }

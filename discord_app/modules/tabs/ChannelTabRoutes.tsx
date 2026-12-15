@@ -1,17 +1,17 @@
-// === Module 13886: ChannelTabRoutes ===
+// === Module 13958: ChannelTabRoutes ===
 
-// Module 13886 (ChannelTabRoutes)
+// Module 13958 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import _modDef3439 from "module_3439" /* 3439 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import matchPathCompat from "matchPathCompat" /* 5281 */;
-import RouteUtils from "RouteUtils" /* 5294 */;
+import _modDef3501 from "module_3501" /* 3501 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import matchPathCompat from "matchPathCompat" /* 5344 */;
+import RouteUtils from "RouteUtils" /* 5357 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ChannelConstants from "ChannelConstants" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {
@@ -141,7 +141,7 @@ let obj3 = {
   },
   my_projects() {
     const intl = util.intl;
-    return intl.string(_modDef4381.uk6jhJ);
+    return intl.string(_modDef4443.uk6jhJ);
   },
   notifications() {
     const intl = util.intl;
@@ -150,11 +150,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4443.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4443.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = util.intl;
@@ -194,7 +194,7 @@ obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef3439.vCzwM7);
+  return intl.string(_modDef3501.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = util.intl;

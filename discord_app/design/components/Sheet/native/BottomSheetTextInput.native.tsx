@@ -1,9 +1,9 @@
-// === Module 9239: BottomSheetTextInput ===
+// === Module 9310: BottomSheetTextInput ===
 
-// Module 9239 (BottomSheetTextInput)
-import NativeTextInput from "NativeTextInput" /* 6993 */;
-import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6995 */;
-import TextInput_TextInputDefault from "TextInput/TextInput" /* 9240 */;
+// Module 9310 (BottomSheetTextInput)
+import NativeTextInput from "NativeTextInput" /* 7057 */;
+import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 7059 */;
+import TextInput_TextInputDefault from "TextInput/TextInput" /* 9311 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

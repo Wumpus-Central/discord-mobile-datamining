@@ -1,11 +1,11 @@
-// === Module 21060: AVErrorStreamSoundshareFailed ===
+// === Module 21187: AVErrorStreamSoundshareFailed ===
 
-// Module 21060 (AVErrorStreamSoundshareFailed)
-import AVError from "AVError" /* 5648 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import AVErrorContext from "AVErrorContext" /* 21052 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import HookErrorStore from "HookErrorStore" /* 5936 */;
+// Module 21187 (AVErrorStreamSoundshareFailed)
+import AVError from "AVError" /* 5712 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
+import AVErrorContext from "AVErrorContext" /* 21179 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
+import HookErrorStore from "HookErrorStore" /* 6000 */;
 
 require = fn;
 const MediaEngineHookTypes = fn(1071).MediaEngineHookTypes;

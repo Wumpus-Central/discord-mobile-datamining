@@ -1,10 +1,10 @@
-// === Module 6008: StripeUtils ===
+// === Module 6072: StripeUtils ===
 
-// Module 6008 (StripeUtils)
+// Module 6072 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import StripePaymentSettings from "StripePaymentSettings" /* 6009 */;
+import StripePaymentSettings from "StripePaymentSettings" /* 6073 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
@@ -54,7 +54,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   if (null != value) {
     return value;
   } else {
-    closure_1 = require("module_6010").loadStripe(tmp);
+    closure_1 = require("module_6074").loadStripe(tmp);
     const tmp6 = (async () => {
       if (c5 === 2) {
         c5 = 3;

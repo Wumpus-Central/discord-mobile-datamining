@@ -1,14 +1,14 @@
-// === Module 20758: CommandList ===
+// === Module 20867: CommandList ===
 
-// Module 20758 (CommandList)
+// Module 20867 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20675 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20781 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_5 = createStyles.createStyles({ title: { marginBottom: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/native/CommandList.tsx");
@@ -18,7 +18,7 @@ export default function CommandList(onPressCommand) {
   let TableRowGroup = onPressCommand;
   let obj = dependencyMap;
   const tmp = closure_5();
-  const integrationPermissionCommandSearch = onPressCommand(20759).useIntegrationPermissionCommandSearch();
+  const integrationPermissionCommandSearch = onPressCommand(20868).useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
     if (0 !== tmp4) {
@@ -27,24 +27,24 @@ export default function CommandList(onPressCommand) {
       const intl2 = TableRowGroup(1113).intl;
       obj4.title = intl2.string(TableRowGroup(1113).t["0hKkS+"]);
       obj4.style = tmp.title;
-      items = [closure_3(TableRowGroup(6948).TableRowGroupTitle, obj4), , ];
+      items = [closure_3(TableRowGroup(7012).TableRowGroupTitle, obj4), , ];
       const obj5 = { size: "md", accessibilityLabel: null, onChange: null };
       const intl3 = TableRowGroup(1113).intl;
       obj5.accessibilityLabel = intl3.string(TableRowGroup(1113).t["5h0QOP"]);
       obj5.onChange = tmp3;
-      items[1] = closure_3(TableRowGroup(7421).SearchBar, obj5);
+      items[1] = closure_3(TableRowGroup(7485).SearchBar, obj5);
       if (results.length > 0) {
-        TableRowGroup = TableRowGroup(6948).TableRowGroup;
+        TableRowGroup = TableRowGroup(7012).TableRowGroup;
         obj = {
           hasIcons: true,
           children: results.map((type) => {
                   closure_0 = type;
                   if (type.type === onPressCommand(2123).ApplicationCommandType.CHAT) {
-                    let PaperIcon = onPressCommand(12239).SlashBoxIcon;
+                    let PaperIcon = onPressCommand(12309).SlashBoxIcon;
                   } else {
-                    PaperIcon = onPressCommand(14718).PaperIcon;
+                    PaperIcon = onPressCommand(14794).PaperIcon;
                   }
-                  const obj = { icon: closure_1_3(onPressCommand(6857).TableRow.Icon, { IconComponent: PaperIcon }), label: onPressCommand(8315).commandName(type.type, type.displayName), trailing: null, arrow: true, onPress: null };
+                  const obj = { icon: closure_1_3(onPressCommand(6921).TableRow.Icon, { IconComponent: PaperIcon }), label: onPressCommand(8381).commandName(type.type, type.displayName), trailing: null, arrow: true, onPress: null };
                   let permissions = type.permissions;
                   if (permissions == null) {
                     permissions = {};
@@ -54,13 +54,13 @@ export default function CommandList(onPressCommand) {
                     const obj2 = { text: null };
                     const intl = onPressCommand(1113).intl;
                     obj2.text = intl.string(onPressCommand(1113).t.jH4B9O);
-                    tmpResult = closure_1_3(onPressCommand(6872).TableRowTrailingText, obj2);
+                    tmpResult = closure_1_3(onPressCommand(6936).TableRowTrailingText, obj2);
                   }
                   obj.trailing = tmpResult;
                   obj.onPress = function onPress() {
                     return onPressCommand(closure_0);
                   };
-                  return closure_1_3(onPressCommand(6857).TableRow, obj, type.id);
+                  return closure_1_3(onPressCommand(6921).TableRow, obj, type.id);
                 })
         };
         let tmp10Result = closure_3(TableRowGroup, obj);
@@ -73,10 +73,10 @@ export default function CommandList(onPressCommand) {
       }
       items[2] = tmp10Result;
       obj3.children = items;
-      closure_4(TableRowGroup(5761).Stack, obj3);
+      closure_4(TableRowGroup(5825).Stack, obj3);
     }
   }
-  let obj2 = onPressCommand(20759);
+  let obj2 = onPressCommand(20868);
   let intl = TableRowGroup(1113).intl;
   const string = intl.string;
   const t = TableRowGroup(1113).t;

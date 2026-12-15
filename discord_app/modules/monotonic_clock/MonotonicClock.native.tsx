@@ -1,6 +1,6 @@
-// === Module 15291: MonotonicClock ===
+// === Module 15367: MonotonicClock ===
 
-// Module 15291 (MonotonicClock)
+// Module 15367 (MonotonicClock)
 import clock from "clock" /* 1370 */;
 import size from "module_2" /* 2 */;
 

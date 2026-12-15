@@ -1,7 +1,7 @@
-// === Module 16521: isPostMessageDisconnect ===
+// === Module 16597: isPostMessageDisconnect ===
 
-// Module 16521 (isPostMessageDisconnect)
-import Constants from "Constants" /* 5920 */;
+// Module 16597 (isPostMessageDisconnect)
+import Constants from "Constants" /* 5984 */;
 import size from "module_2" /* 2 */;
 
 const TransportTypes = Constants.TransportTypes;

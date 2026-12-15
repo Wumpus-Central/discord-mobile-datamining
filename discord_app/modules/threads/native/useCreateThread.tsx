@@ -1,26 +1,26 @@
-// === Module 11073: useCreateThread ===
+// === Module 11144: useCreateThread ===
 
-// Module 11073 (useCreateThread)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import MessageParserDefault from "MessageParser" /* 8650 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9990 */;
+// Module 11144 (useCreateThread)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6127 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
+import MessageParserDefault from "MessageParser" /* 8719 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10059 */;
+import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10061 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8282).DraftType;
-const MessageSendLocation = fn(5249).MessageSendLocation;
+const DraftType = fn(8348).DraftType;
+const MessageSendLocation = fn(5312).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/threads/native/useCreateThread.tsx");
 
 export default function useCreateThread(arg0) {
   ({ parentChannel, parentMessageId, threadSettings, privateThreadMode, location: _location, onThreadCreated, useDefaultThreadName } = arg0);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  return analyticsLocations(9985).useCreateThreadCommon({
+  return analyticsLocations(10056).useCreateThreadCommon({
     parentChannel,
     parentMessageId,
     threadSettings,
@@ -52,7 +52,7 @@ export function useCreateForumPost(parentChannel) {
   const threadSettings = parentChannel.threadSettings;
   let analyticsLocations;
   ({ appliedTags, onThreadCreated } = parentChannel);
-  analyticsLocations = analyticsLocations(7667)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7731)().analyticsLocations;
   _require = asyncGeneratorStep(async (arg0) => {
     const guildId = arg0;
     c2 = 0;
@@ -60,22 +60,22 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11074)();
+      const obj7 = new analyticsLocations(11145)();
       closure_129_1 = obj7;
-      const maxFileSizeResult = guildId(6577).maxFileSize(guildId.getGuildId());
+      const maxFileSizeResult = guildId(6641).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;
-      const effectiveUploadLimit = guildId(6606).getEffectiveUploadLimit(maxFileSizeResult);
+      const effectiveUploadLimit = guildId(6670).getEffectiveUploadLimit(maxFileSizeResult);
       obj7.on("progress", (currentSize) => {
         if (currentSize.currentSize > closure_1_3) {
           analyticsLocations.cancel();
           const obj2 = { channelId: uploads.id, uploads, draftType: FirstThreadMessage.FirstThreadMessage, resetState: true };
-          analyticsLocations(9988).setUploads(obj2);
+          analyticsLocations(10059).setUploads(obj2);
           const obj3 = { file: currentSize, maxSize: tmp, baseMaxSize, guildId: null, analyticsLocations: null };
-          const obj = analyticsLocations(9988);
+          const obj = analyticsLocations(10059);
           obj3.guildId = uploads.getGuildId();
           obj3.analyticsLocations = analyticsLocations;
-          analyticsLocations(9991)(obj3);
-          const tmp10 = analyticsLocations(9991);
+          analyticsLocations(10062)(obj3);
+          const tmp10 = analyticsLocations(10062);
         }
       });
       await obj7.uploadFiles(guildId);

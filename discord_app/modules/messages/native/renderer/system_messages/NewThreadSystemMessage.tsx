@@ -1,13 +1,13 @@
-// === Module 8535: NewThreadSystemMessage ===
+// === Module 8604: NewThreadSystemMessage ===
 
-// Module 8535 (NewThreadSystemMessage)
+// Module 8604 (NewThreadSystemMessage)
 import util from "util" /* 1113 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import useChannelName from "useChannelName" /* 5922 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

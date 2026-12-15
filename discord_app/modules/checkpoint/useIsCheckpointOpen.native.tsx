@@ -1,8 +1,8 @@
-// === Module 18750: useIsCheckpointOpen ===
+// === Module 18835: useIsCheckpointOpen ===
 
-// Module 18750 (useIsCheckpointOpen)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12645 */;
+// Module 18835 (useIsCheckpointOpen)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5478 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12717 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;

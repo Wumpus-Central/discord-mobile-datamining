@@ -1,31 +1,31 @@
-// === Module 10681: ChannelRow ===
+// === Module 10752: ChannelRow ===
 
-// Module 10681 (ChannelRow)
+// Module 10752 (ChannelRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import DateUtils from "DateUtils" /* 5065 */;
-import shared_getNodeText from "shared/getNodeText" /* 5405 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import TextIcon2 from "TextIcon" /* 6805 */;
-import ForumIcon from "ForumIcon" /* 6813 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import GuildIconWithChannelType from "GuildIconWithChannelType" /* 13941 */;
+import DateUtils from "DateUtils" /* 5127 */;
+import shared_getNodeText from "shared/getNodeText" /* 5468 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import useChannelName from "useChannelName" /* 5922 */;
+import TextIcon2 from "TextIcon" /* 6869 */;
+import ForumIcon from "ForumIcon" /* 6877 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9333 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10753 */;
+import GuildIconWithChannelType from "GuildIconWithChannelType" /* 14015 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import ReadStateStore from "ReadStateStore" /* 5495 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let UserRowModes = fn(9028).UserRowModes;
-const ReadStateTypes = fn(6101).ReadStateTypes;
+let UserRowModes = fn(9098).UserRowModes;
+const ReadStateTypes = fn(6165).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { guildIcon: { flexShrink: 0, flexGrow: 0 }, subLabel: { display: "flex", flexDirection: "row", alignItems: "center" }, subLabelIcon: { width: 12, height: 12, marginRight: 2 }, subLabelSeparator: { marginHorizontal: nativeDefault.space.PX_4 }, threadName: { flexShrink: 1 } };
 let closure_15 = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: nativeDefault.space.PX_4 };

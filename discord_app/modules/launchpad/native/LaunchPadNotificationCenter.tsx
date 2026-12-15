@@ -1,11 +1,11 @@
-// === Module 20047: LaunchPadNotificationCenter ===
+// === Module 20152: LaunchPadNotificationCenter ===
 
-// Module 20047 (LaunchPadNotificationCenter)
-import notifications_NotificationsDefault from "notifications/Notifications" /* 18887 */;
+// Module 20152 (LaunchPadNotificationCenter)
+import notifications_NotificationsDefault from "notifications/Notifications" /* 18973 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_3 = createStyles.createStyles({ wrapper: { height: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/LaunchPadNotificationCenter.tsx");

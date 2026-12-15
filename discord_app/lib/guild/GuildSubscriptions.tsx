@@ -1,13 +1,13 @@
-// === Module 15218: GuildSubscriptions ===
+// === Module 15294: GuildSubscriptions ===
 
-// Module 15218 (GuildSubscriptions)
+// Module 15294 (GuildSubscriptions)
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5087 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12167 */;
-import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15219 */;
-import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15220 */;
+import Timers from "Timers" /* 5149 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12237 */;
+import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15295 */;
+import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15296 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;
@@ -170,7 +170,7 @@ prototype["subscribeUser"] = function subscribeUser(guildId, userId) {
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guildId);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -190,7 +190,7 @@ prototype["unsubscribeUser"] = function unsubscribeUser(guildId, userId) {
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guildId);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -214,7 +214,7 @@ prototype["subscribeChannel"] = function subscribeChannel(guildId, arg1, arg2) {
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guildId);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
   }
   let subscription = tmp;
   if (subscription) {
@@ -236,7 +236,7 @@ prototype["subscribeToMemberUpdates"] = function subscribeToMemberUpdates(guildI
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guildId);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -259,7 +259,7 @@ prototype["unsubscribeFromMemberUpdates"] = function unsubscribeFromMemberUpdate
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guildId);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -280,7 +280,7 @@ prototype["subscribeThreadMemberList"] = function subscribeThreadMemberList(guil
     tmp = "undefined" !== guildId1;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guildId1);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId1);
   }
   let subscription = tmp;
   if (subscription) {
@@ -302,7 +302,7 @@ prototype["unsubscribeThreadMemberList"] = function unsubscribeThreadMemberList(
     tmp = "undefined" !== guild_id;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guild_id);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guild_id);
   }
   let unsubscribeResult = tmp;
   if (unsubscribeResult) {
@@ -329,7 +329,7 @@ prototype["_subscribeToFeature"] = function _subscribeToFeature(guildId1, _activ
     tmp = "undefined" !== guildId1;
   }
   if (tmp) {
-    tmp = !FavoritesUtils.isFavoritesGuildId(guildId1);
+    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId1);
   }
   if (tmp) {
     if (!_activities.has(guildId1)) {

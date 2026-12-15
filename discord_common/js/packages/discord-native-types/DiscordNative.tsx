@@ -1,6 +1,6 @@
-// === Module 5452: discord_common/DiscordNative ===
+// === Module 5516: discord_common/DiscordNative ===
 
-// Module 5452 (discord_common/DiscordNative)
+// Module 5516 (discord_common/DiscordNative)
 import size from "module_2" /* 2 */;
 
 class SystemServiceNotAvailableError extends Error {

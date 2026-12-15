@@ -1,21 +1,21 @@
-// === Module 8661: GuildSpaceLeaderboardSystemMessage ===
+// === Module 8730: GuildSpaceLeaderboardSystemMessage ===
 
-// Module 8661 (GuildSpaceLeaderboardSystemMessage)
+// Module 8730 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5164 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8464 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
-import _modDef8662 from "module_8662" /* 8662 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5228 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8533 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
+import _modDef8731 from "module_8731" /* 8731 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_5 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_MUTED });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildSpaceLeaderboardSystemMessage.tsx");
@@ -103,7 +103,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           obj4.previousUsernameOnClick = tmp22Result2Result;
           obj7.content = intl.formatToParts(mobileLeaderboardSystemMessage.message, obj4);
           const tmp22Result3 = formatUsernameOnClickDefault;
-          obj7.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8662);
+          obj7.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8731);
           obj7.iconTintColor = tmp13.iconTintColor;
           const merged1 = Object.assign(createCommonMessageDefault(theme));
           return obj7;

@@ -1,17 +1,17 @@
-// === Module 19130: ConjureViewPlacementSection ===
+// === Module 19336: ConjureViewPlacementSection ===
 
-// Module 19130 (ConjureViewPlacementSection)
+// Module 19336 (ConjureViewPlacementSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import TrashIcon from "TrashIcon" /* 5978 */;
-import TextInput from "TextInput" /* 6970 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7829 */;
-import IconButton from "IconButton" /* 8106 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15248 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19123 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import TrashIcon from "TrashIcon" /* 6042 */;
+import TextInput from "TextInput" /* 7034 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7893 */;
+import IconButton from "IconButton" /* 8172 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15324 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19335 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ function StatusRow(row) {
   }
   const obj3 = { variant: "body-xs/medium", color: str2, children: null };
   const intl = util.intl;
-  const tmp8 = _modDef4381;
+  const tmp8 = _modDef4443;
   obj3.children = intl.string("cant_add" === row.status ? tmp8.TK2mQq : tmp8.IvElKv);
   items1[1] = hasOwnProperty(Text_Text.Text, obj3);
   obj.children = items1;
@@ -71,8 +71,8 @@ function ViewPicker(label) {
     str = "text-feedback-critical";
   }
   const items1 = [
-    label(label(5762).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
-    label(label(10052).ContextMenu, {
+    label(label(5826).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
+    label(label(10123).ContextMenu, {
       items: memo,
       title: label,
       enabled: !disabled,
@@ -109,7 +109,7 @@ function AppChannel(row) {
   const trimmed = row.name.trim();
   if ("" === trimmed) {
     const intl = util.intl;
-    let stringResult = intl.string(_modDef4381.xI4N6Q);
+    let stringResult = intl.string(_modDef4443.xI4N6Q);
   } else {
     const _HermesInternal = HermesInternal;
     stringResult = "#" + trimmed;
@@ -124,7 +124,7 @@ function AppChannel(row) {
   const obj = { style: tmp.channel, children: null };
   const obj2 = { label: null, value: null, onChange: null, maxLength: null, disabled: null, errorMessage: null };
   const intl2 = util.intl;
-  obj2.label = intl2.string(_modDef4381.RXXA5n);
+  obj2.label = intl2.string(_modDef4443.RXXA5n);
   obj2.value = row.name;
   obj2.onChange = function onChange(arg0) {
     return placement.renameAppChannel(row.key, arg0);
@@ -141,7 +141,7 @@ function AppChannel(row) {
   const obj4 = { style: tmp.channelPicker, children: null };
   const obj5 = { label: null, choices: null, value: null, missing: null, onChange: null, disabled: null };
   const intl3 = util.intl;
-  obj5.label = intl3.formatToPlainString(_modDef4381.oAyECS, { channel: stringResult });
+  obj5.label = intl3.formatToPlainString(_modDef4443.oAyECS, { channel: stringResult });
   obj5.choices = placement.channelChoices(row.view);
   obj5.value = row.view;
   obj5.missing = placement.isMissing(row.view);
@@ -165,7 +165,7 @@ function AppChannel(row) {
   items2[1] = tmp12Result;
   const obj13 = { variant: "tertiary", size: "sm", icon: hasOwnProperty(TrashIcon.TrashIcon, { size: "sm" }), disabled, accessibilityLabel: null, onPress: null };
   const intl4 = util.intl;
-  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef4381.B3mNv4, { channel: stringResult });
+  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef4443.B3mNv4, { channel: stringResult });
   obj13.onPress = function onPress() {
     return placement.removeAppChannel(row.key);
   };
@@ -178,7 +178,7 @@ function AppChannel(row) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { section: { gap: nativeDefault.space.PX_12 }, heading: null, pickerRow: null, pickerLabel: null, appChannels: null, channel: null, channelFooter: null, channelPicker: null, addRow: null, addHint: null, statusRow: null, cantAddRow: null, unplacedRow: null, statusName: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.heading = { gap: nativeDefault.space.PX_4 };
@@ -225,11 +225,11 @@ export default function ConjureViewPlacementSection(placement) {
     const obj3 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
     const intl = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
     let ksmlIO = importDefault;
-    obj3.children = intl.string(require("module_4381")["zI+Y/G"]);
+    obj3.children = intl.string(require("module_4443")["zI+Y/G"]);
     items = [closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj3), ];
     const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
     const intl2 = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
-    obj4.children = intl2.string(require("module_4381").yUT1lm);
+    obj4.children = intl2.string(require("module_4443").yUT1lm);
     items[1] = closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj4);
     obj2.children = items;
     const items1 = [closure_6(View, obj2), , , ];

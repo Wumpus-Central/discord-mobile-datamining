@@ -1,6 +1,6 @@
-// === Module 9714: QuestTaskConfigTypes ===
+// === Module 9785: QuestTaskConfigTypes ===
 
-// Module 9714 (QuestTaskConfigTypes)
+// Module 9785 (QuestTaskConfigTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestTaskConfigTypes.tsx");

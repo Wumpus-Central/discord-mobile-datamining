@@ -1,26 +1,26 @@
-// === Module 16804: SafetyHubPage ===
+// === Module 16880: SafetyHubPage ===
 
-// Module 16804 (SafetyHubPage)
+// Module 16880 (SafetyHubPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import _modDef3699 from "module_3699" /* 3699 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import InlineNotice from "InlineNotice" /* 8103 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8248 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12577 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12579 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16805 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16806 */;
+import _modDef3761 from "module_3761" /* 3761 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5974 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
+import InlineNotice from "InlineNotice" /* 8169 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8314 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12649 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12651 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16881 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16882 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 8072 */;
+import SafetyHubStore from "SafetyHubStore" /* 8138 */;
 
 const require = globalThis.__r;
 
@@ -66,7 +66,7 @@ function ManualOrAutomatedReviewBanner() {
   _require = closure_24();
   const obj = { type: "critical", message: null, role: "alert", action: null };
   const intl = require("util").intl;
-  obj.message = intl.format(_modDef3699.vPoM8y, {
+  obj.message = intl.format(_modDef3761.vPoM8y, {
     manualReviewHook(children, arg1) {
       return state(Text_Text.Text, { onPress: handleManualReviewClick, style: link.link, variant: "body-sm/normal", color: "text-default", children }, arg1);
     }
@@ -168,12 +168,12 @@ function AutomatedUnderageAppealStatus() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const AgeCheckStatus = fn(8046).AgeCheckStatus;
+const AgeCheckStatus = fn(8112).AgeCheckStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12 }, loadingIndicator: { display: "flex", justifyContent: "center", alignItems: "center" }, body: null, link: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12 };
 obj2.body = { gap: nativeDefault.space.PX_8 };
@@ -212,7 +212,7 @@ export default function SafetyHubPage(visible) {
   const effect = noop.useEffect(() => {
     if (visible) {
       if (null != safetyHubFetchError) {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16808, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16884, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     ActionSheetActionCreatorsDefault.hideActionSheet("SafetyHubErrorActionSheet");

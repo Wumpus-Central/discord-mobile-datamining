@@ -1,20 +1,20 @@
-// === Module 12452: FileUploadActionComponent ===
+// === Module 12524: FileUploadActionComponent ===
 
-// Module 12452 (FileUploadActionComponent)
+// Module 12524 (FileUploadActionComponent)
 import util from "util" /* 1113 */;
-import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
-import TableRow from "TableRow" /* 6857 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
-import IconButton from "IconButton" /* 8106 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import AttachmentPreview from "AttachmentPreview" /* 11036 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
-import FileUpIcon from "FileUpIcon" /* 12453 */;
+import FileSizeUtils from "FileSizeUtils" /* 5985 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6236 */;
+import TableRow from "TableRow" /* 6921 */;
+import XSmallIcon from "XSmallIcon" /* 7005 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7747 */;
+import IconButton from "IconButton" /* 8172 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10059 */;
+import AttachmentPreview from "AttachmentPreview" /* 11107 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11565 */;
+import FileUpIcon from "FileUpIcon" /* 12525 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 const require = globalThis.__r;
 const AttachmentPreviewDefault = AttachmentPreview;
@@ -71,11 +71,11 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8282).DraftType;
+const DraftType = fn(8348).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_11 = createStyles.createStyles({ defaultAttachmentIconWrapper: { width: 32, alignItems: "center" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/native/actions/FileUploadActionComponent.tsx");
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11496).hideMediaKeyboardActionSheet();
+        return InteractionModal(11566).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -291,7 +291,7 @@ export default function FileUploadActionComponent(maxValues) {
             item = item.item;
             const result = InteractionModal(customId[29]).hideMediaKeyboardActionSheet();
             if (item.isIncluded) {
-              const found = currentUploads.find((item) => InteractionModal(6579).doesImageMatchUpload(item.node.image, item));
+              const found = currentUploads.find((item) => InteractionModal(6643).doesImageMatchUpload(item.node.image, item));
               if (null != found) {
                 callback1(found.id);
               }
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11495);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11496).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11565);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11566).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

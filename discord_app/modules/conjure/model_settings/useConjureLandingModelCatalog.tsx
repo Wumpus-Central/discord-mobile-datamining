@@ -1,11 +1,11 @@
-// === Module 19217: useConjureLandingModelCatalog ===
+// === Module 19285: useConjureLandingModelCatalog ===
 
-// Module 19217 (useConjureLandingModelCatalog)
+// Module 19285 (useConjureLandingModelCatalog)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7873 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7938 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -103,8 +103,8 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-let obj = { tiers: fn(19218).CONJURE_LANDING_TIER_SEATS, choices: null };
-const ConjureLandingModelChoices = fn(19218);
+let obj = { tiers: fn(19286).CONJURE_LANDING_TIER_SEATS, choices: null };
+const ConjureLandingModelChoices = fn(19286);
 obj.choices = ConjureLandingModelChoices.landingModelChoices();
 let closure_9 = null;
 let closure_10 = 0;

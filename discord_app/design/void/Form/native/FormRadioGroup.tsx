@@ -1,9 +1,9 @@
-// === Module 8268: FormRadioGroup ===
+// === Module 8334: FormRadioGroup ===
 
-// Module 8268 (FormRadioGroup)
-import TableRadioGroup from "TableRadioGroup" /* 6946 */;
-import RedesignCompat from "RedesignCompat" /* 6947 */;
-import FormSectionDefault from "FormSection" /* 8262 */;
+// Module 8334 (FormRadioGroup)
+import TableRadioGroup from "TableRadioGroup" /* 7010 */;
+import RedesignCompat from "RedesignCompat" /* 7011 */;
+import FormSectionDefault from "FormSection" /* 8328 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

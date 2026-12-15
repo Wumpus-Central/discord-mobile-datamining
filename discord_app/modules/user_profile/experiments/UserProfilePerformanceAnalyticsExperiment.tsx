@@ -1,6 +1,6 @@
-// === Module 8913: UserProfilePerformanceAnalyticsExperiment ===
+// === Module 8982: UserProfilePerformanceAnalyticsExperiment ===
 
-// Module 8913 (UserProfilePerformanceAnalyticsExperiment)
+// Module 8982 (UserProfilePerformanceAnalyticsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

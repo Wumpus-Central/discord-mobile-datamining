@@ -1,9 +1,9 @@
-// === Module 18286: showPushNotificationPromptModal ===
+// === Module 18371: showPushNotificationPromptModal ===
 
-// Module 18286 (showPushNotificationPromptModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13420 */;
-import NUFConstants from "NUFConstants" /* 13745 */;
+// Module 18371 (showPushNotificationPromptModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13492 */;
+import NUFConstants from "NUFConstants" /* 13817 */;
 import size from "module_2" /* 2 */;
 
 const PermissionStateType = PushNotificationPermissionStore.PermissionStateType;
@@ -12,7 +12,7 @@ let result = size.fileFinishedImporting("modules/nuf/native/showPushNotification
 
 export function showPushNotificationPromptModal(onComplete) {
   onComplete = onComplete.onComplete;
-  ModalActionCreatorsDefault.pushLazy(onComplete(2125)(18287, dependencyMap.paths), {
+  ModalActionCreatorsDefault.pushLazy(onComplete(2125)(18372, dependencyMap.paths), {
     onComplete: function closeModal() {
       ModalActionCreatorsDefault.popWithKey(closure_4);
       onComplete();
@@ -24,5 +24,5 @@ export function showPushNotificationPromptModal(onComplete) {
       onComplete();
     }
   };
-  const result = onComplete(13427).setPushPermissionState(PermissionStateType.PROMPT_SEEN);
+  const result = onComplete(13499).setPushPermissionState(PermissionStateType.PROMPT_SEEN);
 }

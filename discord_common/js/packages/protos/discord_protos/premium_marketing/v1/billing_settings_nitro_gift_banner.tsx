@@ -1,11 +1,11 @@
-// === Module 9655: billing_settings_nitro_gift_banner ===
+// === Module 9726: billing_settings_nitro_gift_banner ===
 
-// Module 9655 (billing_settings_nitro_gift_banner)
+// Module 9726 (billing_settings_nitro_gift_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9641 */;
-import help_article from "help_article" /* 9642 */;
-import theme_aware_asset from "theme_aware_asset" /* 9645 */;
-import gradient from "gradient" /* 9651 */;
+import localized_string from "localized_string" /* 9712 */;
+import help_article from "help_article" /* 9713 */;
+import theme_aware_asset from "theme_aware_asset" /* 9716 */;
+import gradient from "gradient" /* 9722 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

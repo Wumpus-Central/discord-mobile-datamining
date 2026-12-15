@@ -1,15 +1,15 @@
-// === Module 16612: UserProfileEditorV2StylesSection ===
+// === Module 16688: UserProfileEditorV2StylesSection ===
 
-// Module 16612 (UserProfileEditorV2StylesSection)
+// Module 16688 (UserProfileEditorV2StylesSection)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import EditableTileGroup from "EditableTileGroup" /* 16613 */;
-import UserProfileEditableTileNameplateButtonDefault from "UserProfileEditableTileNameplateButton" /* 16614 */;
-import UserProfileEditableTileAvatarButtonDefault from "UserProfileEditableTileAvatarButton" /* 16621 */;
-import UserProfileEditableTileAvatarDecorationButtonDefault from "UserProfileEditableTileAvatarDecorationButton" /* 16624 */;
-import UserProfileEditableTileBannerImageButtonDefault from "UserProfileEditableTileBannerImageButton" /* 16625 */;
-import UserProfileEditableTileProfileEffectButtonDefault from "UserProfileEditableTileProfileEffectButton" /* 16628 */;
+import EditableTileGroup from "EditableTileGroup" /* 16689 */;
+import UserProfileEditableTileNameplateButtonDefault from "UserProfileEditableTileNameplateButton" /* 16690 */;
+import UserProfileEditableTileAvatarButtonDefault from "UserProfileEditableTileAvatarButton" /* 16697 */;
+import UserProfileEditableTileAvatarDecorationButtonDefault from "UserProfileEditableTileAvatarDecorationButton" /* 16700 */;
+import UserProfileEditableTileBannerImageButtonDefault from "UserProfileEditableTileBannerImageButton" /* 16701 */;
+import UserProfileEditableTileProfileEffectButtonDefault from "UserProfileEditableTileProfileEffectButton" /* 16704 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -17,8 +17,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
-let obj2 = { container: { paddingHorizontal: fn(7719).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };
+const createStyles = fn(5307);
+let obj2 = { container: { paddingHorizontal: fn(7783).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2StylesSection.tsx");

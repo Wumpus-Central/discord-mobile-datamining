@@ -1,8 +1,8 @@
-// === Module 5644: VoiceDuration ===
+// === Module 5708: VoiceDuration ===
 
-// Module 5644 (VoiceDuration)
-import TimeUtils from "TimeUtils" /* 5455 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5489 */;
+// Module 5708 (VoiceDuration)
+import TimeUtils from "TimeUtils" /* 5519 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5553 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = [1, 100, 1000, 10000];

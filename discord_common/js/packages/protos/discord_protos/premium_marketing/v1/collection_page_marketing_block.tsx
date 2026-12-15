@@ -1,10 +1,10 @@
-// === Module 9676: collection_page_marketing_block ===
+// === Module 9747: collection_page_marketing_block ===
 
-// Module 9676 (collection_page_marketing_block)
+// Module 9747 (collection_page_marketing_block)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9641 */;
-import cta_button from "cta_button" /* 9643 */;
-import theme_aware_asset from "theme_aware_asset" /* 9645 */;
+import localized_string from "localized_string" /* 9712 */;
+import cta_button from "cta_button" /* 9714 */;
+import theme_aware_asset from "theme_aware_asset" /* 9716 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

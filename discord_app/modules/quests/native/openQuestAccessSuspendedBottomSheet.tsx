@@ -1,14 +1,14 @@
-// === Module 17269: openQuestAccessSuspendedBottomSheet ===
+// === Module 17343: openQuestAccessSuspendedBottomSheet ===
 
-// Module 17269 (openQuestAccessSuspendedBottomSheet)
+// Module 17343 (openQuestAccessSuspendedBottomSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
 import size from "module_2" /* 2 */;
 
 const QuestAccessSuspendedBottomSheet = "QuestAccessSuspendedBottomSheet";
 const result = size.fileFinishedImporting("modules/quests/native/openQuestAccessSuspendedBottomSheet.tsx");
 
 export default function openQuestAccessSuspendedBottomSheet() {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17270, dependencyMap.paths), QuestAccessSuspendedBottomSheet, {});
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17344, dependencyMap.paths), QuestAccessSuspendedBottomSheet, {});
 };
 export const ACTION_SHEET_KEY = "QuestAccessSuspendedBottomSheet";

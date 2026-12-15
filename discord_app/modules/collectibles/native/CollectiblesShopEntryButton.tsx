@@ -1,24 +1,24 @@
-// === Module 14657: CollectiblesShopEntryButton ===
+// === Module 14733: CollectiblesShopEntryButton ===
 
-// Module 14657 (CollectiblesShopEntryButton)
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14635 */;
-import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14658 */;
+// Module 14733 (CollectiblesShopEntryButton)
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14711 */;
+import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14734 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8367 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8434 */;
 
 const require = fn;
 function CoachmarkVariant(shopButtonRef) {
   ({ marketing, navigateToShop } = shopButtonRef);
   shopButtonRef = shopButtonRef.shopButtonRef;
-  const tmp = _slicedToArray(navigateToShop(9720).useSelectedVersionedDismissibleContent(navigateToShop(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING, marketing.version, undefined, true), 2);
+  const tmp = _slicedToArray(navigateToShop(9791).useSelectedVersionedDismissibleContent(navigateToShop(5138).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING, marketing.version, undefined, true), 2);
   importDefault = tmp2;
-  const tmp3 = tmp[0] === navigateToShop(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+  const tmp3 = tmp[0] === navigateToShop(5138).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
   dependencyMap = tmp3;
   const obj2 = { children: null };
   const obj3 = { ref: shopButtonRef, IconComponent: null, accessibilityLabel: null, onPress: null, showRedDot: null };
-  const obj = navigateToShop(9720);
-  obj3.IconComponent = navigateToShop(13140).ShopIcon;
+  const obj = navigateToShop(9791);
+  obj3.IconComponent = navigateToShop(13212).ShopIcon;
   const intl = navigateToShop(1113).intl;
   obj3.accessibilityLabel = intl.string(navigateToShop(1113).t.pWG4ze);
   obj3.onPress = function onPress() {
@@ -32,7 +32,7 @@ function CoachmarkVariant(shopButtonRef) {
   obj2.children = items;
   return closure_8(closure_7, obj2);
 }
-const ContentDismissActionType = fn(5090).ContentDismissActionType;
+const ContentDismissActionType = fn(5152).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
@@ -42,26 +42,26 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
   navigateToShop = navigateToShop.navigateToShop;
   const shopButtonRef = navigateToShop.shopButtonRef;
   items = [CollectiblesMarketingsStore];
-  const stateFromStores = navigateToShop(563).useStateFromStores(items, () => marketingBySurface.getMarketingBySurface(navigateToShop(14659).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON));
+  const stateFromStores = navigateToShop(563).useStateFromStores(items, () => marketingBySurface.getMarketingBySurface(navigateToShop(14735).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON));
   let tmp4 = null != stateFromStores;
   if (tmp4) {
     tmp4 = "dismissibleContent" in stateFromStores;
   }
   if (tmp4) {
-    tmp4 = stateFromStores.dismissibleContent === tmp(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+    tmp4 = stateFromStores.dismissibleContent === tmp(5138).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
   }
   let type;
   if (stateFromStores != null) {
     type = stateFromStores.type;
   }
-  if (type === navigateToShop(8375).CollectiblesMarketingType.COACHMARK) {
+  if (type === navigateToShop(8442).CollectiblesMarketingType.COACHMARK) {
     const obj2 = { marketing: stateFromStores, navigateToShop, shopButtonRef };
     return closure_6(CoachmarkVariant, obj2);
   } else {
     function content(openReplyActionSheet) {
       const visibleContent = openReplyActionSheet.visibleContent;
       const markAsDismissed = openReplyActionSheet.markAsDismissed;
-      const obj = { ref: markAsDismissed, IconComponent: navigateToShop(13140).ShopIcon, accessibilityLabel: null, onPress: null, showRedDot: null };
+      const obj = { ref: markAsDismissed, IconComponent: navigateToShop(13212).ShopIcon, accessibilityLabel: null, onPress: null, showRedDot: null };
       const intl = navigateToShop(1113).intl;
       obj.accessibilityLabel = intl.string(navigateToShop(1113).t.pWG4ze);
       obj.onPress = function onPress() {
@@ -71,7 +71,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
         }
       };
       obj.showRedDot = null != visibleContent;
-      return closure_1_6(shopButtonRef(14635), obj);
+      return closure_1_6(shopButtonRef(14711), obj);
     }
     if (tmp4) {
       let type1;
@@ -79,8 +79,8 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
         type1 = stateFromStores.type;
       }
       let prop = null;
-      if (type1 === tmp(8375).CollectiblesMarketingType.BADGE) {
-        prop = tmp(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+      if (type1 === tmp(8442).CollectiblesMarketingType.BADGE) {
+        prop = tmp(5138).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
       }
       const obj3 = { contentType: prop, latestVersion: null, children: null };
       let num;
@@ -92,13 +92,13 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
       }
       obj3.latestVersion = num;
       obj3.children = content;
-      let tmp15Result = closure_6(tmp(11481).SelectedVersionedDismissibleContent, obj3);
+      let tmp15Result = closure_6(tmp(11551).SelectedVersionedDismissibleContent, obj3);
     } else {
       let type2;
       if (stateFromStores != null) {
         type2 = stateFromStores.type;
       }
-      if (type2 === tmp(8375).CollectiblesMarketingType.BADGE) {
+      if (type2 === tmp(8442).CollectiblesMarketingType.BADGE) {
         let dismissibleContent;
         if (stateFromStores != null) {
           dismissibleContent = stateFromStores.dismissibleContent;
@@ -111,7 +111,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
         tmp15Result = closure_6(tmp7, obj4);
       }
       items2 = [];
-      tmp7 = shopButtonRef(11481);
+      tmp7 = shopButtonRef(11551);
     }
     return tmp15Result;
   }

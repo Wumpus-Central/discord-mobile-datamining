@@ -1,8 +1,8 @@
-// === Module 9308: useChannelVideoLimit ===
+// === Module 9379: useChannelVideoLimit ===
 
-// Module 9308 (useChannelVideoLimit)
-import GuildStore from "GuildStore" /* 5115 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+// Module 9379 (useChannelVideoLimit)
+import GuildStore from "GuildStore" /* 5167 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
 
 const require = globalThis.__r;
 

@@ -1,14 +1,12 @@
-// === Module 9915: _launchFrame ===
+// === Module 9986: _launchFrame ===
 
-// Module 9915 (_launchFrame)
+// Module 9986 (_launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5442 */;
-import createProxyTicket from "createProxyTicket" /* 7844 */;
-import leaveFrame from "leaveFrame" /* 7850 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9916 */;
+import leaveFrame from "leaveFrame" /* 7915 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9987 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import FramesStore from "FramesStore" /* 5497 */;
 
 require = fn;
 let closure_13 = async function _launchFrame(arg0) {
@@ -115,11 +113,11 @@ let closure_13 = async function _launchFrame(arg0) {
                 closure_0 = closure_1_4(function*(arg0) {
                   closure_2 = tmp5;
                   closure_129_0 = closure_0;
-                  const proxyTicketChannelId = closure_0(5442).getProxyTicketChannelId(tmp2);
-                  yield closure_0(7844).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
+                  const proxyTicketChannelId = closure_0(5505).getProxyTicketChannelId(tmp2);
+                  yield closure_0(7909).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
                   closure_129_1 = value;
                   if (closure_129_1.prefetched) {
-                    closure_129_0.setStatus(closure_0(7841).StepStatus.PREFETCHED);
+                    closure_129_0.setStatus(closure_0(7906).StepStatus.PREFETCHED);
                   }
                   return closure_129_1.ticket;
                 });
@@ -258,7 +256,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7850);
+    obj2 = obj2(7915);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -271,8 +269,8 @@ function updateFrameLayoutMode(frameId) {
   }
 }
 let closure_18 = async function _refreshProxyTicket(arg0) {
-  if (c6 === 2) {
-    c6 = 3;
+  if (c7 === 2) {
+    c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp7 === 3) {
     if (arg0 === 1) {
@@ -285,115 +283,143 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
     }
   } else {
     try {
-      c6 = 2;
-      if (0 === c5) {
+      c7 = 2;
+      if (0 === c6) {
         if (arg0 === 1) {
-          c6 = 3;
+          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
+          c7 = 3;
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          closure_2 = tmp4;
-          closure_1 = tmp8;
-          let obj14 = closure_0;
-          closure_129_0 = closure_0;
-          closure_129_1 = undefined;
-          closure_129_2 = undefined;
-          closure_129_3 = undefined;
-          frame = frame.getFrame(closure_0);
-          if (null == frame) {
-            c6 = 3;
-            return { value: false, done: true };
-          } else {
-            const applicationId = frame.applicationId;
-            closure_129_1 = applicationId;
-            const surface = frame.surface;
-            if (React6(frame)) {
-              let invite = frame.data.invite;
-            } else {
-              invite = frame.invite;
-            }
-            const obj5 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: obj14, refreshing: true };
-            DispatcherDefault.dispatch(obj5);
-            c4 = 2;
-            const obj13 = createProxyTicket;
-            obj14 = getChannelIdForEmbeddedSurface;
-            frame = obj13.createProxyTicket(applicationId, obj14.getProxyTicketChannelId(surface), surface.type, invite);
-            c5 = 4;
-            c6 = 1;
+          closure_3 = tmp4;
+          closure_2 = tmp8;
+          closure_130_1 = undefined;
+          closure_130_0 = closure_0;
+          let obj5 = closure_1;
+          if (closure_1 === undefined) {
+            obj5 = {};
           }
+          let flag = obj5.refresh;
+          if (flag === undefined) {
+            flag = false;
+          }
+          closure_130_1 = flag;
+          let frame;
+          let applicationId;
+          let surface;
+          closure_130_5 = undefined;
+          closure_130_6 = undefined;
+          closure_130_7 = undefined;
+          c6 = 1;
+          c7 = 1;
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
-        c4 = 0;
-        const obj6 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId: closure_129_1, frameId: closure_129_0, refreshing: false };
-        closure_130_1(closure_130_2[8]).dispatch(obj6);
-        throw closure_3;
-      } else if (2 === tmp8) {
-        c4 = 1;
-        closure_129_4 = closure_3;
-        c5 = 3;
-        c6 = 1;
-        const obj8 = { value: closure_130_0(closure_130_2[12]).getActivityLaunchErrorInfo(closure_129_4, closure_129_1), done: false };
-        return obj8;
-      } else if (3 === tmp8) {
         if (arg0 === 1) {
-          c6 = 3;
+          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 0;
-          const obj10 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId: closure_129_1, frameId: closure_129_0, refreshing: false };
-          closure_130_1(closure_130_2[8]).dispatch(obj10);
-          c6 = 3;
-          const obj12 = { value, done: true };
-          return obj12;
+          c7 = 3;
+          const obj6 = { value, done: true };
+          return obj6;
         } else {
-          closure_129_3 = value;
-          closure_130_1(closure_130_2[13])(closure_129_3.message);
-          c4 = 0;
-          const obj15 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId: closure_129_1, frameId: closure_129_0, refreshing: false };
-          closure_130_1(closure_130_2[8]).dispatch(obj15);
-          c6 = 3;
+          frame = closure_131_5.getFrame(closure_130_0);
+          if (null == frame) {
+            c7 = 3;
+            return { value: false, done: true };
+          } else {
+            applicationId = frame.applicationId;
+            surface = frame.surface;
+            let tmp47 = frame;
+            if (closure_131_9(frame)) {
+              let invite = tmp47.data.invite;
+            } else {
+              invite = tmp47.invite;
+            }
+            closure_130_5 = invite;
+            const obj8 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: closure_130_0, refreshing: true };
+            closure_131_1(closure_131_2[8]).dispatch(obj8);
+            tmp47 = closure_2;
+            c5 = 2;
+            const obj13 = closure_131_0(closure_131_2[10]);
+            const obj11 = closure_131_1(closure_131_2[8]);
+            const proxyTicket = obj13.createProxyTicket(applicationId, closure_131_0(closure_131_2[9]).getProxyTicketChannelId(surface), surface.type, closure_130_5);
+            c6 = 5;
+            c7 = 1;
+            const obj14 = closure_131_0(closure_131_2[9]);
+          }
+        }
+      } else if (2 === tmp8) {
+        c5 = 0;
+        const obj10 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: closure_130_0, refreshing: false };
+        closure_131_1(closure_131_2[8]).dispatch(obj10);
+        throw closure_4;
+      } else if (3 === tmp8) {
+        c5 = 1;
+        closure_130_8 = closure_4;
+        c6 = 4;
+        c7 = 1;
+        const obj12 = { value: closure_131_0(closure_131_2[12]).getActivityLaunchErrorInfo(closure_130_8, applicationId), done: false };
+        return obj12;
+      } else if (4 === tmp8) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          const obj15 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: closure_130_0, refreshing: false };
+          closure_131_1(closure_131_2[8]).dispatch(obj15);
+          c7 = 3;
+          const obj16 = { value, done: true };
+          return obj16;
+        } else {
+          closure_130_7 = value;
+          closure_131_1(closure_131_2[13])(closure_130_7.message);
+          c5 = 0;
+          const obj17 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: closure_130_0, refreshing: false };
+          closure_131_1(closure_131_2[8]).dispatch(obj17);
+          c7 = 3;
           return { value: false, done: true };
         }
       } else if (arg0 === 1) {
-        c6 = 3;
+        c7 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c4 = 0;
-        const obj16 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId: closure_129_1, frameId: closure_129_0, refreshing: false };
-        closure_130_1(closure_130_2[8]).dispatch(obj16);
-        c6 = 3;
-        const obj18 = { value, done: true };
-        return obj18;
+        c5 = 0;
+        const obj18 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: closure_130_0, refreshing: false };
+        closure_131_1(closure_131_2[8]).dispatch(obj18);
+        c7 = 3;
+        const obj20 = { value, done: true };
+        return obj20;
       } else {
-        closure_129_2 = value;
-        const obj20 = { type: "FRAME_UPDATE_PROXY_TICKET", applicationId: closure_129_1, frameId: closure_129_0, proxyTicket: closure_129_2 };
-        closure_130_1(closure_130_2[8]).dispatch(obj20);
-        c4 = 0;
-        const obj17 = closure_130_1(closure_130_2[8]);
-        const obj22 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId: closure_129_1, frameId: closure_129_0, refreshing: false };
-        closure_130_1(closure_130_2[8]).dispatch(obj22);
-        c6 = 3;
+        closure_130_6 = value;
+        const obj22 = { type: "FRAME_UPDATE_PROXY_TICKET", applicationId, frameId: closure_130_0, proxyTicket: closure_130_6, refresh: closure_130_1 };
+        closure_131_1(closure_131_2[8]).dispatch(obj22);
+        c5 = 0;
+        const obj19 = closure_131_1(closure_131_2[8]);
+        const obj24 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: closure_130_0, refreshing: false };
+        closure_131_1(closure_131_2[8]).dispatch(obj24);
+        c7 = 3;
         return { value: true, done: true };
       }
-    } catch (tmp51) {
-      closure_3 = tmp51;
-      if (tmp5 === c4) {
-        c6 = tmp3;
-        throw tmp51;
-      } else if (tmp2 === tmp53) {
-        c5 = tmp2;
+    } catch (tmp61) {
+      closure_4 = tmp61;
+      if (tmp5 === c5) {
+        c7 = tmp3;
+        throw tmp61;
+      } else if (tmp2 === tmp63) {
+        c6 = tmp;
       } else {
-        c5 = tmp;
+        c6 = tmp3;
       }
     }
   }
 };
-const FramesConstants = fn(5435);
+const FramesConstants = fn(5498);
 ({ FrameIntent: closure_6, FrameLayoutModes: metroImportDefault, getFrameIntentForSurface: closure_8, isLaunched: closure_9, makeFrameId: closure_10 } = FramesConstants);
-const ActivityPanelModes = fn(5437).ActivityPanelModes;
+const ActivityPanelModes = fn(5500).ActivityPanelModes;
 let c12 = 0;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/FramesActionCreators.shared.tsx");

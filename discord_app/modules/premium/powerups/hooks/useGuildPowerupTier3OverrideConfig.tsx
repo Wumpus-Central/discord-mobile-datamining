@@ -1,8 +1,8 @@
-// === Module 13589: useGuildPowerupTier3OverrideConfig ===
+// === Module 13661: useGuildPowerupTier3OverrideConfig ===
 
-// Module 13589 (useGuildPowerupTier3OverrideConfig)
+// Module 13661 (useGuildPowerupTier3OverrideConfig)
 import _modDef2913 from "module_2913" /* 2913 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5167 */;
 
 const require = globalThis.__r;
 

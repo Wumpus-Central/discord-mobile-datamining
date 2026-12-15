@@ -1,35 +1,35 @@
-// === Module 16381: SystemTelecomManager ===
+// === Module 16457: SystemTelecomManager ===
 
-// Module 16381 (SystemTelecomManager)
+// Module 16457 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16383 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16384 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5666 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
+import useChannelName from "useChannelName" /* 5922 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6138 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8085 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11149 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16459 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16460 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
-import NativeSystemTelecomModule from "NativeSystemTelecomModule" /* 16382 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
+import NativeSystemTelecomModule from "NativeSystemTelecomModule" /* 16458 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 
 require = fn;
@@ -57,10 +57,10 @@ function toHandle(getGuildId) {
   return combined;
 }
 const AppState = fn(17).AppState;
-const isMultiUserDM = fn(5097).isMultiUserDM;
+const isMultiUserDM = fn(5158).isMultiUserDM;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_18, ChannelTypes: closure_19, AppStates: closure_20, ME: closure_21, RTCConnectionStates: closure_22 } = Constants);
-Constants = fn(5451);
+Constants = fn(5515);
 ({ Features: closure_23, MediaEngineContextTypes: closure_24 } = Constants);
 let obj = new LoggerDefault("SystemTelecomManager");
 obj.enableNativeLogger(true);
@@ -238,7 +238,7 @@ class SystemTelecomManager {
                     if (null != recipientId) {
                       dependencyMap = 2;
                       c4 = 1;
-                      const obj7 = { value: v0(8017).ensurePrivateChannel(recipientId), done: false };
+                      const obj7 = { value: v0(8083).ensurePrivateChannel(recipientId), done: false };
                       return obj7;
                     }
                   }
@@ -247,7 +247,7 @@ class SystemTelecomManager {
                     hasChannelResult = ChannelStore.hasChannel(channelId);
                   }
                   if (hasChannelResult) {
-                    const tmp55 = v0(8019);
+                    const tmp55 = v0(8085);
                     const call2 = tmp55.call;
                     if (typeof call2 === "unknown") {
                       tmp55(tmp57, true);
@@ -258,9 +258,9 @@ class SystemTelecomManager {
                     tmp56 = channelId;
                   }
                 } else {
-                  v0(5602).setVideoEnabled(closure_129_2);
+                  v0(5666).setVideoEnabled(closure_129_2);
                   closure_129_7();
-                  const obj2 = v0(5602);
+                  const obj2 = v0(5666);
                 }
                 c4 = 3;
               }
@@ -268,7 +268,7 @@ class SystemTelecomManager {
               c4 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              const tmp9 = v0(8019);
+              const tmp9 = v0(8085);
               const call = tmp9.call;
               if (typeof call === "unknown") {
                 tmp9(tmp11, true);
@@ -309,7 +309,7 @@ class SystemTelecomManager {
       }
     };
     obj.handleSessionStart = function handleSessionStart() {
-      obj = obj(16383);
+      obj = obj(16459);
       obj.flushCallPushToken();
     };
     obj.handleConnectionOpen = function handleConnectionOpen(user) {
@@ -417,7 +417,7 @@ class SystemTelecomManager {
       const item = voiceStates.forEach((channelId) => {
         channelId = channelId.channelId;
         ({ guildId, userId, sessionId, selfVideo } = channelId);
-        obj = obj(16384);
+        obj = obj(16460);
         if (obj.isSystemTelecomEnabledForChannel(guildId, channelId)) {
           if (null != channelId) {
             if (userId === currentUserId.currentUserId) {
@@ -584,21 +584,21 @@ prototype["startCall"] = function startCall(arg0) {
                 const result = self.updateActiveCallStatus();
                 const obj9 = tmp5(1271);
                 const _HermesInternal = HermesInternal;
-                tmp29(11078).setRequestedBy("call:" + obj6.uuid);
-                const obj10 = tmp29(11078);
+                tmp29(11149).setRequestedBy("call:" + obj6.uuid);
+                const obj10 = tmp29(11149);
                 if (obj11.isSystemTelecomEnabled()) {
-                  const obj2 = tmp3(16382);
+                  const obj2 = tmp3(16458);
                   ({ uuid, handle } = obj6);
-                  const tmp42Result = tmp5(5858);
-                  const startOutgoingCallResult = obj2.startOutgoingCall(uuid, handle, tmp5(5858).computeChannelName(obj6.channel, UserStore, RelationshipStore), obj6.video);
-                  tmp3(16382).setCallMuted(obj6.uuid, obj6.muted);
+                  const tmp42Result = tmp5(5922);
+                  const startOutgoingCallResult = obj2.startOutgoingCall(uuid, handle, tmp5(5922).computeChannelName(obj6.channel, UserStore, RelationshipStore), obj6.video);
+                  tmp3(16458).setCallMuted(obj6.uuid, obj6.muted);
                   dependencyMap = 1;
                   c4 = 2;
                   c5 = 1;
                   const obj7 = { value: startOutgoingCallResult, done: false };
                   return obj7;
                 }
-                obj11 = tmp5(16384);
+                obj11 = tmp5(16460);
               }
             }
           }

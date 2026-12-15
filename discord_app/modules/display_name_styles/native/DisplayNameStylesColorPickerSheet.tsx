@@ -1,16 +1,16 @@
-// === Module 17543: DisplayNameStylesColorPickerSheet ===
+// === Module 17617: DisplayNameStylesColorPickerSheet ===
 
-// Module 17543 (DisplayNameStylesColorPickerSheet)
+// Module 17617 (DisplayNameStylesColorPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef3375 from "module_3375" /* 3375 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10474 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12507 */;
-import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17528 */;
-import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17533 */;
-import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17537 */;
+import _modDef3437 from "module_3437" /* 3437 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10545 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12579 */;
+import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17602 */;
+import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17607 */;
+import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17611 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,11 +20,11 @@ get_ActivityIndicator = fn(17);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { sheetBackground: { borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg }, container: null, contentContainer: null, presetGrid: null, presetColor: null, presetColorSelected: null };
 let obj3 = { borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg };
 obj2.container = { flex: 1, paddingTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
-obj2.contentContainer = { alignSelf: "center", width: "100%", maxWidth: fn(17532).SHEET_CONTENT_MAX_WIDTH };
+obj2.contentContainer = { alignSelf: "center", width: "100%", maxWidth: fn(17606).SHEET_CONTENT_MAX_WIDTH };
 let obj4 = { flex: 1, paddingTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
 obj2.presetGrid = { flexDirection: "row", flexWrap: "wrap", justifyContent: "center", columnGap: nativeDefault.space.PX_24, rowGap: nativeDefault.space.PX_20, marginBottom: nativeDefault.space.PX_20 };
 let size = { width: 40, height: 40, borderRadius: nativeDefault.radii.sm, borderWidth: 2, borderColor: "transparent" };
@@ -50,7 +50,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const tmp8 = color !== tmp5[0] && !arr.some((item) => item.colors[0] === first);
   let obj3 = { colors: tmp5, a11yLabel: null };
   const intl = onSelectColor(1113).intl;
-  let obj = onSelectColor(8727);
+  let obj = onSelectColor(8796);
   const stringResult = intl.string(onSelectColor(1113).t.bBvAEH);
   obj3.a11yLabel = "" + stringResult + ", " + onSelectColor(1089).int2hex(tmp5[0]);
   items = [obj3, ...arr.filter((item) => item.colors[0] !== 32)];
@@ -70,7 +70,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
     showCustomColorPickerActionSheetDefault({
       color,
       onSelect(arg0) {
-        const result = onSelectColor(5673).triggerHapticFeedback(onSelectColor(5673).HapticFeedbackTypes.IMPACT_MEDIUM);
+        const result = onSelectColor(5737).triggerHapticFeedback(onSelectColor(5737).HapticFeedbackTypes.IMPACT_MEDIUM);
         closure_1_4(arg0);
       },
       actionButtonVariant: "primary"
@@ -91,12 +91,12 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const obj5 = { title: null, trailing: null };
   const tmp2Result = onSelectColor(1089);
   const intl2 = onSelectColor(1113).intl;
-  obj5.title = intl2.string(_modDef3375["6OxgN7"]);
+  obj5.title = intl2.string(_modDef3437["6OxgN7"]);
   const obj6 = { text: null, onPress: null, variant: "primary", size: "sm" };
   const intl3 = onSelectColor(1113).intl;
   obj6.text = intl3.string(onSelectColor(1113).t.XqMe3N);
   obj6.onPress = callback2;
-  obj5.trailing = closure_8(onSelectColor(5776).Button, obj6);
+  obj5.trailing = closure_8(onSelectColor(5840).Button, obj6);
   obj4.header = closure_8(DisplayNameStylesSheetHeaderDefault, obj5);
   const obj7 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.contentContainer, children: null };
@@ -132,9 +132,9 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const intl4 = onSelectColor(1113).intl;
   obj10.text = intl4.string(onSelectColor(1113).t.yBZMsQ);
   obj10.onPress = onPress;
-  items6[1] = closure_8(onSelectColor(5776).Button, obj10);
+  items6[1] = closure_8(onSelectColor(5840).Button, obj10);
   obj8.children = items6;
   obj7.children = closure_9(closure_5, obj8);
   obj4.children = closure_8(closure_5, obj7);
-  return closure_8(onSelectColor(7653).BottomSheet, obj4);
+  return closure_8(onSelectColor(7717).BottomSheet, obj4);
 };

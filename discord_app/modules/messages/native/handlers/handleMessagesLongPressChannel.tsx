@@ -1,8 +1,8 @@
-// === Module 12145: handleMessagesLongPressChannel ===
+// === Module 12215: handleMessagesLongPressChannel ===
 
-// Module 12145 (handleMessagesLongPressChannel)
-import ChannelUtils from "ChannelUtils" /* 5849 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12087 */;
+// Module 12215 (handleMessagesLongPressChannel)
+import ChannelUtils from "ChannelUtils" /* 5913 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12157 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesLongPressChannel.tsx");

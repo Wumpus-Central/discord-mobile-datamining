@@ -1,7 +1,7 @@
-// === Module 5931: AgeGroup ===
+// === Module 5995: AgeGroup ===
 
-// Module 5931 (AgeGroup)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+// Module 5995 (AgeGroup)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5952 */;
 import size from "module_2" /* 2 */;
 
 const AgeGroup = { ADULT: "adult", TEEN: "teen", UNVERIFIED: "unverified" };

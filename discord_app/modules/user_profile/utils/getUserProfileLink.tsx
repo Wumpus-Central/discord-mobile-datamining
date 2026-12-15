@@ -1,6 +1,6 @@
-// === Module 15792: getUserProfileLink ===
+// === Module 15868: getUserProfileLink ===
 
-// Module 15792 (getUserProfileLink)
+// Module 15868 (getUserProfileLink)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

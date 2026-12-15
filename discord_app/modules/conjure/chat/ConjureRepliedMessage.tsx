@@ -1,6 +1,6 @@
-// === Module 19304: ConjureRepliedMessage ===
+// === Module 19411: ConjureRepliedMessage ===
 
-// Module 19304 (ConjureRepliedMessage)
+// Module 19411 (ConjureRepliedMessage)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureRepliedMessage.tsx");

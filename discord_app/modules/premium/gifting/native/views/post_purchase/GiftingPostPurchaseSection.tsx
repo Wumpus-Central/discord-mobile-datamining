@@ -1,17 +1,17 @@
-// === Module 13995: GiftingPostPurchaseSection ===
+// === Module 14069: GiftingPostPurchaseSection ===
 
-// Module 13995 (GiftingPostPurchaseSection)
+// Module 14069 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ClockIcon from "ClockIcon" /* 5980 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13627 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13797 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import ClockIcon from "ClockIcon" /* 6044 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10577 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13699 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13869 */;
 import noop from "module_19" /* 19 */;
 
-const ChevronSmallDownIcon2 = ICON_SUBTLE(12955);
-const ChevronSmallUpIcon = ICON_SUBTLE(13996);
+const ChevronSmallDownIcon2 = ICON_SUBTLE(13027);
+const ChevronSmallUpIcon = ICON_SUBTLE(14070);
 require = fn;
 function ProgressRing(iconUrl) {
   iconUrl = iconUrl.iconUrl;
@@ -41,7 +41,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 let c9 = 50;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { card: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, overflow: "hidden" }, header: null, headerWithContent: null, headerContent: null, ring: null, ringLayer: null, ringTrack: null, ringFill: null, timeRemaining: null, clockIcon: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, overflow: "hidden" };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 };

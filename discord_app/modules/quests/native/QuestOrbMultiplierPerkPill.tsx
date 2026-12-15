@@ -1,18 +1,18 @@
-// === Module 17321: QuestOrbMultiplierPerkPill ===
+// === Module 17395: QuestOrbMultiplierPerkPill ===
 
-// Module 17321 (QuestOrbMultiplierPerkPill)
+// Module 17395 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import themes from "themes" /* 5266 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useTheme from "useTheme" /* 6050 */;
-import Pressables from "Pressables" /* 6866 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9859 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17322 */;
+import ColorUtils from "ColorUtils" /* 5304 */;
+import themes from "themes" /* 5329 */;
+import useToken from "useToken" /* 5817 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import useTheme from "useTheme" /* 6114 */;
+import Pressables from "Pressables" /* 6930 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8834 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9806 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9930 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17396 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const start = { x: 0, y: 0 };
 const end = { x: 1, y: 0 };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { fullGradientContainer: { borderRadius: nativeDefault.radii.round, overflow: "hidden", minHeight: 19, backgroundColor: "transparent" }, fullGradient: null, fullGradientContent: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -99,7 +99,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     obj16.style = items3;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(orbMultiplierEligibility(5789), obj18);
+      tmp21Result = tmp21(orbMultiplierEligibility(5853), obj18);
     }
     const items4 = [tmp21Result, ];
     const obj19 = { style: tmp.fullGradientContent, children: closure_8(closure_7, obj13) };

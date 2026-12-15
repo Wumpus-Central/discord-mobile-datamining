@@ -1,11 +1,11 @@
-// === Module 17395: LoadingIndicator ===
+// === Module 17469: LoadingIndicator ===
 
-// Module 17395 (LoadingIndicator)
+// Module 17469 (LoadingIndicator)
 import noop from "module_19" /* 19 */;
 
 const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_2 = createStyles.createStyles({ indicator: { margin: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/LoadingIndicator.tsx");

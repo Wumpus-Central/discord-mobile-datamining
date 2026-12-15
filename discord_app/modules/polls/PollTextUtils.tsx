@@ -1,8 +1,8 @@
-// === Module 8567: PollTextUtils ===
+// === Module 8636: PollTextUtils ===
 
-// Module 8567 (PollTextUtils)
-import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6851 */;
+// Module 8636 (PollTextUtils)
+import MarkupUtilsDefault from "MarkupUtils" /* 6788 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6915 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/PollTextUtils.tsx");

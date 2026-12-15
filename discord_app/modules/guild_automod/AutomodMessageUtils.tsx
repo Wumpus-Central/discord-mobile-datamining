@@ -1,27 +1,27 @@
-// === Module 8424: AutomodMessageUtils ===
+// === Module 8493: AutomodMessageUtils ===
 
-// Module 8424 (AutomodMessageUtils)
+// Module 8493 (AutomodMessageUtils)
 import util from "util" /* 1113 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import AutomodMessageEmbedKeys from "AutomodMessageEmbedKeys" /* 8425 */;
-import AutomodQuarantineUserActionMessageEmbedKeys from "AutomodQuarantineUserActionMessageEmbedKeys" /* 8426 */;
-import AutomodBlockProfileUpdateMessageEmbedKeys from "AutomodBlockProfileUpdateMessageEmbedKeys" /* 8427 */;
-import AutomodQuarantineEventMessageEmbedKeys from "AutomodQuarantineEventMessageEmbedKeys" /* 8428 */;
-import AutomodQuarantineUserMessageEmbedKeys from "AutomodQuarantineUserMessageEmbedKeys" /* 8431 */;
-import AutomodNotificationEmbedKeys from "AutomodNotificationEmbedKeys" /* 8432 */;
-import AutomodAlert from "AutomodAlert" /* 8433 */;
-import AutomodFeedback from "AutomodFeedback" /* 8434 */;
+import useChannelName from "useChannelName" /* 5922 */;
+import AutomodMessageEmbedKeys from "AutomodMessageEmbedKeys" /* 8494 */;
+import AutomodQuarantineUserActionMessageEmbedKeys from "AutomodQuarantineUserActionMessageEmbedKeys" /* 8495 */;
+import AutomodBlockProfileUpdateMessageEmbedKeys from "AutomodBlockProfileUpdateMessageEmbedKeys" /* 8496 */;
+import AutomodQuarantineEventMessageEmbedKeys from "AutomodQuarantineEventMessageEmbedKeys" /* 8497 */;
+import AutomodQuarantineUserMessageEmbedKeys from "AutomodQuarantineUserMessageEmbedKeys" /* 8500 */;
+import AutomodNotificationEmbedKeys from "AutomodNotificationEmbedKeys" /* 8501 */;
+import AutomodAlert from "AutomodAlert" /* 8502 */;
+import AutomodFeedback from "AutomodFeedback" /* 8503 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
-const AutomodInteractionCallbackTypeEmbedKeys = prop(8429);
-const AutomodDecisionOutcomeEmbedKeys = prop(8430);
+const AutomodInteractionCallbackTypeEmbedKeys = prop(8498);
+const AutomodDecisionOutcomeEmbedKeys = prop(8499);
 require = fn;
 function getDecisionOutcomeFromMessage(embeds) {
   const DECISION_OUTCOME = AutomodMessageEmbedKeys.AutomodMessageEmbedKeys.DECISION_OUTCOME;
@@ -688,7 +688,7 @@ export function getActionHeaderText(embeds, channel, arg2) {
   const tmp10 = getQuarantineActionFromMessage(embeds);
   const tmp11 = getQuarantineEventFromMessage(embeds);
   const tmp13 = getDecisionOutcomeFromMessage(embeds);
-  let GUILD_ROOM_NOTE_OUTCOME = v4xL9Sk(8425).AutomodMessageEmbedKeys.INTERACTION_CALLBACK_TYPE;
+  let GUILD_ROOM_NOTE_OUTCOME = v4xL9Sk(8494).AutomodMessageEmbedKeys.INTERACTION_CALLBACK_TYPE;
   embeds = embeds.embeds;
   if (embeds == null) {
     embeds = [];
@@ -710,7 +710,7 @@ export function getActionHeaderText(embeds, channel, arg2) {
     }
     const tmp16 = tmp18;
   }
-  GUILD_ROOM_NOTE_OUTCOME = v4xL9Sk(8425).AutomodMessageEmbedKeys.APPLICATION_NAME;
+  GUILD_ROOM_NOTE_OUTCOME = v4xL9Sk(8494).AutomodMessageEmbedKeys.APPLICATION_NAME;
   let embeds1 = embeds.embeds;
   if (embeds1 == null) {
     embeds1 = [];
@@ -744,7 +744,7 @@ export function getActionHeaderText(embeds, channel, arg2) {
       fn = refs;
     }
   }
-  GUILD_ROOM_NOTE_OUTCOME = format(8425).AutomodMessageEmbedKeys.VOICE_CHANNEL_STATUS_OUTCOME;
+  GUILD_ROOM_NOTE_OUTCOME = format(8494).AutomodMessageEmbedKeys.VOICE_CHANNEL_STATUS_OUTCOME;
   let embeds2 = embeds.embeds;
   if (embeds2 == null) {
     embeds2 = [];
@@ -771,7 +771,7 @@ export function getActionHeaderText(embeds, channel, arg2) {
     if (null != null) {
       return null;
     } else {
-      GUILD_ROOM_NOTE_OUTCOME = format(8425).AutomodMessageEmbedKeys.GUILD_ROOM_NOTE_OUTCOME;
+      GUILD_ROOM_NOTE_OUTCOME = format(8494).AutomodMessageEmbedKeys.GUILD_ROOM_NOTE_OUTCOME;
       let embeds3 = embeds.embeds;
       if (embeds3 == null) {
         embeds3 = [];
@@ -799,7 +799,7 @@ export function getActionHeaderText(embeds, channel, arg2) {
           return null;
         } else {
           if (null == tmp22) {
-            if (tmp13 !== v4xL9Sk(8430).AutomodDecisionOutcomeEmbedKeys.BLOCKED) {
+            if (tmp13 !== v4xL9Sk(8499).AutomodDecisionOutcomeEmbedKeys.BLOCKED) {
               intl = v4xL9Sk(1113).intl;
               const obj2 = { channelName, channelHook: fn };
               let formatResult = intl.format(v4xL9Sk(1113).t.IZg0VQ, obj2);
@@ -809,8 +809,8 @@ export function getActionHeaderText(embeds, channel, arg2) {
               formatResult = intl5.format(v4xL9Sk(1113).t.lOIOSK, obj4);
             }
           }
-          if (tmp16 !== v4xL9Sk(8429).AutomodInteractionCallbackTypeEmbedKeys.MODAL) {
-            if (tmp13 !== v4xL9Sk(8430).AutomodDecisionOutcomeEmbedKeys.BLOCKED) {
+          if (tmp16 !== v4xL9Sk(8498).AutomodInteractionCallbackTypeEmbedKeys.MODAL) {
+            if (tmp13 !== v4xL9Sk(8499).AutomodDecisionOutcomeEmbedKeys.BLOCKED) {
               const intl7 = v4xL9Sk(1113).intl;
               const obj5 = { applicationName: tmp22, channelName, channelHook: fn, integrationOwnerHook };
               let formatResult1 = intl7.format(v4xL9Sk(1113).t.AXQufN, obj5);
@@ -822,7 +822,7 @@ export function getActionHeaderText(embeds, channel, arg2) {
           } else {
             intl = arg4;
           }
-          if (tmp13 !== v4xL9Sk(8430).AutomodDecisionOutcomeEmbedKeys.BLOCKED) {
+          if (tmp13 !== v4xL9Sk(8499).AutomodDecisionOutcomeEmbedKeys.BLOCKED) {
             const intl9 = v4xL9Sk(1113).intl;
             v4xL9Sk = v4xL9Sk(1113).t["4xL9Sk"];
             obj7 = { applicationName: tmp22, interactionUserHook: intl, integrationOwnerHook };

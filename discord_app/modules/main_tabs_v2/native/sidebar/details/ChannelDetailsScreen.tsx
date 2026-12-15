@@ -1,9 +1,9 @@
-// === Module 19860: ChannelDetailsScreen ===
+// === Module 19965: ChannelDetailsScreen ===
 
-// Module 19860 (ChannelDetailsScreen)
+// Module 19965 (ChannelDetailsScreen)
 import Link from "Link" /* 1507 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5420 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 19585 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5483 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 19690 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

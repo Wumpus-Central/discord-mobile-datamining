@@ -1,10 +1,10 @@
-// === Module 5428: GuildOnboardingStore ===
+// === Module 5491: GuildOnboardingStore ===
 
-// Module 5428 (GuildOnboardingStore)
+// Module 5491 (GuildOnboardingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;
@@ -18,8 +18,8 @@ const prototype = GuildOnboardingStore.prototype;
 prototype["shouldShowOnboarding"] = function shouldShowOnboarding(id) {
   let tmp = id !== ME;
   if (tmp) {
-    const obj = FavoritesUtils;
-    tmp = !obj.isFavoritesGuildId(id);
+    const obj = PseudoGuildRegistry;
+    tmp = !obj.isPseudoGuildViewId(id);
   }
   if (tmp) {
     let hasItem = null != tmp5;

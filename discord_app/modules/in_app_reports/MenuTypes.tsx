@@ -1,7 +1,7 @@
-// === Module 8324: MenuTypes ===
+// === Module 8390: MenuTypes ===
 
-// Module 8324 (MenuTypes)
-import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5895 */;
+// Module 8390 (MenuTypes)
+import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5959 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/in_app_reports/MenuTypes.tsx");

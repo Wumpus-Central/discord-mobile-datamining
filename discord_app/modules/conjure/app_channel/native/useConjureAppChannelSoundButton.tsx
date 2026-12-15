@@ -1,19 +1,19 @@
-// === Module 14720: useConjureAppChannelSoundButton ===
+// === Module 14796: useConjureAppChannelSoundButton ===
 
-// Module 14720 (useConjureAppChannelSoundButton)
+// Module 14796 (useConjureAppChannelSoundButton)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
-import VoiceXIcon from "VoiceXIcon" /* 12937 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9984 */;
+import VoiceXIcon from "VoiceXIcon" /* 13009 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import FramesStore from "FramesStore" /* 5497 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isLaunched = fn(5435).isLaunched;
+const isLaunched = fn(5498).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_channel/native/useConjureAppChannelSoundButton.tsx");
 
@@ -62,7 +62,7 @@ export default function useConjureAppChannelSoundButton(application_id, arg1) {
           if (stateFromStores) {
             const obj = { text: null, icon: null };
             const intl = util.intl;
-            obj.text = intl.string(_modDef4381.W8Q9fy);
+            obj.text = intl.string(_modDef4443.W8Q9fy);
             obj.icon = VoiceXIcon.VoiceXIcon;
             ToastActionCreatorsDefault.open("CONJURE_APP_CHANNEL_DEVICE_SILENCED", obj);
             const tmpResult = ToastActionCreatorsDefault;

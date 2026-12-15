@@ -12,11 +12,11 @@ import DesignIds from "DesignIds" /* 1360 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1380 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import DeviceUtils from "DeviceUtils" /* 5201 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5999 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import AppCrashedReasons2 from "AppCrashedReasons" /* 16107 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 16108 */;
+import DeviceUtils from "DeviceUtils" /* 5264 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6063 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
+import AppCrashedReasons2 from "AppCrashedReasons" /* 16183 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 16184 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -554,8 +554,8 @@ function trackCrash(event, hint, arg2) {
   }
   items[1] = "level:" + level;
   obj6.tags = items;
-  tmp26(5998).increment(obj6, true);
-  const tmp26Result = tmp26(5998);
+  tmp26(6062).increment(obj6, true);
+  const tmp26Result = tmp26(6062);
 }
 const NativeModules = fn(17).NativeModules;
 const Constants = fn(1071);
@@ -636,7 +636,7 @@ export function initSentry() {
             if (tmp15Result14.isAndroid()) {
               str2 = "android";
             }
-            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "36020000000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@360.0.0-2+360200", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
+            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "36020100000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@360.1.0-2+360201", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
             items = [PRIMARY_DOMAIN];
             obj3.tracePropagationTargets = items;
             const items1 = [registerSpanErrorInstrumentation, , ];
@@ -667,7 +667,7 @@ export function initSentry() {
             };
             tmp15Result13.init(obj3);
             const tmp15Result16 = _mod674;
-            _mod674.setTag("buildNumber", "36020000000000");
+            _mod674.setTag("buildNumber", "36020100000000");
             const tmp15Result17 = _mod674;
             _mod674.setTag("appVersion", constants.Version);
             const tmp15Result18 = _mod674;

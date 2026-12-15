@@ -1,6 +1,6 @@
-// === Module 10038: ? ===
+// === Module 10109: ? ===
 
-// Module 10038
+// Module 10109
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ReactionsSpotIllustration-3x.png.js");

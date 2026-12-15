@@ -1,14 +1,14 @@
-// === Module 8310: SearchMessageStore ===
+// === Module 8376: SearchMessageStore ===
 
-// Module 8310 (SearchMessageStore)
+// Module 8376 (SearchMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ReactionUtils from "ReactionUtils" /* 5188 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import ReactionUtils from "ReactionUtils" /* 5251 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5979 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 
 require = fn;
 function handleReaction(optimistic) {
@@ -50,9 +50,9 @@ function handleReaction(optimistic) {
 const ChannelTypes = fn(1071).ChannelTypes;
 class SearchState {
   constructor() {
-    merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+    merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
     set = new Set();
-    merged[8] = set;
+    merged[9] = set;
     return merged;
   }
 }
@@ -80,18 +80,25 @@ prototype["handleSearchFailure"] = function handleSearchFailure(arg0) {
   this.analyticsId = null;
   this.documentsIndexed = 0;
 };
-prototype["handleSearchSuccess"] = function handleSearchSuccess(analyticsId, arr) {
+prototype["handleSearchSuccess"] = function handleSearchSuccess(contextualProperties, arr) {
   const self = this;
+  contextualProperties = contextualProperties.contextualProperties;
   items = undefined;
   let items1;
-  this.analyticsId = analyticsId.analyticsId;
-  this.isFetching = false;
-  this.isIndexing = false;
-  this.isInitialFetchComplete = true;
-  this.isHistoricalIndexing = analyticsId.doingHistoricalIndex;
-  this.error = null;
-  ({ documentsIndexed: this.documentsIndexed, cursor: this.cursor } = analyticsId);
-  let messages = this.messages;
+  this.analyticsId = contextualProperties.analyticsId;
+  ({ cursor, totalResults, doingHistoricalIndex, documentsIndexed } = contextualProperties);
+  if (contextualProperties == null) {
+    contextualProperties = null;
+  }
+  self.contextualProperties = contextualProperties;
+  self.isFetching = false;
+  self.isIndexing = false;
+  self.isInitialFetchComplete = true;
+  self.isHistoricalIndexing = doingHistoricalIndex;
+  self.error = null;
+  self.documentsIndexed = documentsIndexed;
+  self.cursor = cursor;
+  let messages = self.messages;
   if (messages == null) {
     messages = [];
   }
@@ -111,7 +118,7 @@ prototype["handleSearchSuccess"] = function handleSearchSuccess(analyticsId, arr
     }
   });
   self.messages = items;
-  self.totalResults = analyticsId.totalResults;
+  self.totalResults = totalResults;
   return items1;
 };
 let map = new Map();
@@ -131,10 +138,10 @@ prototype2["getTotalCount"] = function getTotalCount(searchTabFetchId) {
   value = map.get(searchTabFetchId);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -142,14 +149,29 @@ prototype2["getTotalCount"] = function getTotalCount(searchTabFetchId) {
   }
   return value.totalResults;
 };
+prototype2["getContextualProperties"] = function getContextualProperties(arg0) {
+  value = map.get(arg0);
+  if (value == null) {
+    if (typeof SearchState === "function") {
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const _Set = Set;
+      set = new Set();
+      merged[9] = set;
+      value = merged;
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  }
+  return value.contextualProperties;
+};
 prototype2["getIsInitialFetchComplete"] = function getIsInitialFetchComplete(arg0) {
   value = map.get(arg0);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -161,10 +183,10 @@ prototype2["getIsIndexing"] = function getIsIndexing(searchTabFetchId) {
   value = map.get(searchTabFetchId);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -176,10 +198,10 @@ prototype2["getIsHistoricalIndexing"] = function getIsHistoricalIndexing(searchT
   value = map.get(searchTabFetchId);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -191,10 +213,10 @@ prototype2["getDocumentsIndexed"] = function getDocumentsIndexed(searchTabFetchI
   value = map.get(searchTabFetchId);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -206,10 +228,10 @@ prototype2["getIsFetching"] = function getIsFetching(arg0) {
   value = map.get(arg0);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -221,10 +243,10 @@ prototype2["getError"] = function getError(arg0) {
   value = map.get(arg0);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -236,10 +258,10 @@ prototype2["getMessages"] = function getMessages(arg0) {
   value = map.get(arg0);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -251,10 +273,10 @@ prototype2["getCursor"] = function getCursor(searchTabFetchId) {
   value = map.get(searchTabFetchId);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -266,10 +288,10 @@ prototype2["getAnalyticsId"] = function getAnalyticsId(arg0) {
   value = map.get(arg0);
   if (value == null) {
     if (typeof SearchState === "function") {
-      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+      const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
       const _Set = Set;
       set = new Set();
-      merged[8] = set;
+      merged[9] = set;
       value = merged;
     } else {
       throw new TypeError("Trying to call a non-function");
@@ -288,10 +310,10 @@ const searchMessageStore = new SearchMessageStore(DispatcherDefault, {
       value = map.get(item);
       if (value == null) {
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           set = new Set();
-          merged[8] = set;
+          merged[9] = set;
           value = merged;
         } else {
           throw new TypeError("Trying to call a non-function");
@@ -308,10 +330,10 @@ const searchMessageStore = new SearchMessageStore(DispatcherDefault, {
       value = map.get(id);
       if (value == null) {
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           set = new Set();
-          merged[8] = set;
+          merged[9] = set;
           value = merged;
         } else {
           throw new TypeError("Trying to call a non-function");
@@ -338,10 +360,10 @@ const searchMessageStore = new SearchMessageStore(DispatcherDefault, {
       value = map.get(item);
       if (value == null) {
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           set = new Set();
-          merged[8] = set;
+          merged[9] = set;
           value = merged;
         } else {
           throw new TypeError("Trying to call a non-function");
@@ -357,10 +379,10 @@ const searchMessageStore = new SearchMessageStore(DispatcherDefault, {
       value = map.get(item);
       if (value == null) {
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           set = new Set();
-          merged[8] = set;
+          merged[9] = set;
           value = merged;
         } else {
           throw new TypeError("Trying to call a non-function");

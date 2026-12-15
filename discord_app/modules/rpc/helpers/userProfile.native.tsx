@@ -1,9 +1,9 @@
-// === Module 16465: userProfile ===
+// === Module 16541: userProfile ===
 
-// Module 16465 (userProfile)
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5813 */;
+// Module 16541 (userProfile)
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5877 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ActionSheetStore from "ActionSheetStore" /* 5736 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -45,7 +45,7 @@ export function openUserProfile(arg0) {
             if (null == authStore.getUser(require)) {
               v2 = 3;
               c3 = 1;
-              const obj4 = { value: tmp3(7862).getUser(require), done: false };
+              const obj4 = { value: tmp3(7927).getUser(require), done: false };
               return obj4;
             }
           }
@@ -85,7 +85,7 @@ export function openUserProfile(arg0) {
             const obj7 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_4 };
             v2 = 2;
             c3 = 1;
-            const obj8 = { value: v2(5813)(obj7), done: false };
+            const obj8 = { value: v2(5877)(obj7), done: false };
             return obj8;
           }
         }

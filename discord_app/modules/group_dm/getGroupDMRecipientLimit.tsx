@@ -1,11 +1,11 @@
-// === Module 12180: getGroupDMRecipientLimit ===
+// === Module 12250: getGroupDMRecipientLimit ===
 
-// Module 12180 (getGroupDMRecipientLimit)
-import PremiumPerkGates from "PremiumPerkGates" /* 12182 */;
+// Module 12250 (getGroupDMRecipientLimit)
+import PremiumPerkGates from "PremiumPerkGates" /* 12252 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_3 = fn(12181).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+let closure_3 = fn(12251).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const Constants = fn(1071);
 ({ MAX_GROUP_DM_PARTICIPANTS: closure_4, MAX_GROUP_DM_STAFF_PARTICIPANTS: hasOwnProperty } = Constants);
 const size = fn(2);

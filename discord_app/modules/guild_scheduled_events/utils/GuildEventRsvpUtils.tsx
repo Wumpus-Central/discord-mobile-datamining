@@ -1,17 +1,17 @@
-// === Module 9163: GuildEventRsvpUtils ===
+// === Module 9234: GuildEventRsvpUtils ===
 
-// Module 9163 (GuildEventRsvpUtils)
+// Module 9234 (GuildEventRsvpUtils)
 import util from "util" /* 1113 */;
-import _modDef4989 from "module_4989" /* 4989 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
-import ScheduleUtils from "ScheduleUtils" /* 9146 */;
-import useEventSchedule from "useEventSchedule" /* 9149 */;
-import useEventException from "useEventException" /* 9150 */;
+import _modDef5051 from "module_5051" /* 5051 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6747 */;
+import ScheduleUtils from "ScheduleUtils" /* 9217 */;
+import useEventSchedule from "useEventSchedule" /* 9220 */;
+import useEventException from "useEventException" /* 9221 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5936 */;
 
 require = fn;
-const GuildScheduledEventsConstants = fn(5099);
+const GuildScheduledEventsConstants = fn(5160);
 ({ GuildScheduledEventUserResponses: hasOwnProperty, GuildScheduledEventStatusDone: closure_6 } = GuildScheduledEventsConstants);
 const ResponseOptions = { SERIES: 0, [0]: "SERIES", RECURRENCE: 1, [1]: "RECURRENCE" };
 const size = fn(2);
@@ -24,12 +24,12 @@ export { ResponseOptions };
 export function getResponseOptions() {
   const obj = { name: null, value: null };
   const intl = util.intl;
-  obj.name = intl.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.uoorxi, _modDef4989.kTCAOR));
+  obj.name = intl.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.uoorxi, _modDef5051.kTCAOR));
   obj.value = obj.SERIES;
   items = [obj, ];
   const obj3 = { name: null, value: null };
   const intl2 = util.intl;
-  obj3.name = intl2.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.lwZCFT, _modDef4989.hMtFpI));
+  obj3.name = intl2.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.lwZCFT, _modDef5051.hMtFpI));
   obj3.value = obj.RECURRENCE;
   items[1] = obj3;
   return items;

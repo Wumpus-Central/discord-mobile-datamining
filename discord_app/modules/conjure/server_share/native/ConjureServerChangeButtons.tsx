@@ -1,8 +1,8 @@
-// === Module 19472: ConjureServerChangeButtons ===
+// === Module 19576: ConjureServerChangeButtons ===
 
-// Module 19472 (ConjureServerChangeButtons)
-import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19474 */;
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19477 */;
+// Module 19576 (ConjureServerChangeButtons)
+import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19578 */;
+import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19581 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,7 +16,7 @@ export default function ConjureServerChangeButtons(projectId) {
   ({ change, current, onReply } = projectId);
   dependencyMap = undefined;
   action = undefined;
-  const iter = onReply(19473)(projectId, change);
+  const iter = onReply(19577)(projectId, change);
   ({ project: c2, action } = iter);
   let done = iter.done;
   const keep_label = change.keep_label;
@@ -55,7 +55,7 @@ export default function ConjureServerChangeButtons(projectId) {
           }
         }
       };
-      tmp8 = action(tmp7(5776).Button, obj);
+      tmp8 = action(tmp7(5840).Button, obj);
     }
     items = [tmp8, , ];
     let tmp10 = null;
@@ -73,7 +73,7 @@ export default function ConjureServerChangeButtons(projectId) {
                           return onReply(keep_label);
                         }
             };
-            tmp10 = action(tmp7(5776).Button, obj2);
+            tmp10 = action(tmp7(5840).Button, obj2);
           }
         }
       }
@@ -82,12 +82,12 @@ export default function ConjureServerChangeButtons(projectId) {
     let tmp12 = null;
     if (null != done) {
       const obj3 = { variant: "body-sm/normal", color: "text-muted", children: done };
-      tmp12 = action(tmp7(5762).Text, obj3);
+      tmp12 = action(tmp7(5826).Text, obj3);
     }
     const obj4 = { direction: "vertical", spacing: 8, children: null };
     items[2] = tmp12;
     obj4.children = items;
-    let tmp6Result = keep_label(projectId(5761).Stack, obj4);
+    let tmp6Result = keep_label(projectId(5825).Stack, obj4);
   } else {
     tmp6Result = null;
   }

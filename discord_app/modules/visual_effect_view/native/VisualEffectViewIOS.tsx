@@ -1,9 +1,9 @@
-// === Module 5750: VisualEffectViewIOS ===
+// === Module 5814: VisualEffectViewIOS ===
 
-// Module 5750 (VisualEffectViewIOS)
-import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5752 */;
-import DeviceUtils from "DeviceUtils" /* 5201 */;
-import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5751 */;
+// Module 5814 (VisualEffectViewIOS)
+import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5816 */;
+import DeviceUtils from "DeviceUtils" /* 5264 */;
+import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5815 */;
 import size from "module_2" /* 2 */;
 
 const obj = { componentName: "DCDVisualEffectView", componentFoundInstance: null };

@@ -1,17 +1,17 @@
-// === Module 10250: PremiumFeatureList ===
+// === Module 10321: PremiumFeatureList ===
 
-// Module 10250 (PremiumFeatureList)
+// Module 10321 (PremiumFeatureList)
 import nativeDefault from "native" /* 575 */;
-import Form from "Form" /* 8253 */;
-import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10251 */;
+import Form from "Form" /* 8319 */;
+import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10322 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5846 */;
+import TextStyles from "TextStyles" /* 5910 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { item: { backgroundColor: "transparent", paddingHorizontal: 0, paddingVertical: 8, flexDirection: "row", alignItems: "center" }, label: null, iconMargin: null };
 const merged = Object.assign(TextStyles(fn(1071).Fonts.PRIMARY_NORMAL, nativeDefault.colors.TEXT_DEFAULT, 14));
 obj2.label = {};

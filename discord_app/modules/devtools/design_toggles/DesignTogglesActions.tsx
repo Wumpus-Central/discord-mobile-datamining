@@ -1,8 +1,8 @@
-// === Module 17930: DesignTogglesActions ===
+// === Module 18004: DesignTogglesActions ===
 
-// Module 17930 (DesignTogglesActions)
+// Module 18004 (DesignTogglesActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DesignTogglesStore from "DesignTogglesStore" /* 6888 */;
+import DesignTogglesStore from "DesignTogglesStore" /* 6952 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/devtools/design_toggles/DesignTogglesActions.tsx");

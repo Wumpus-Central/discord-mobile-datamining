@@ -1,18 +1,18 @@
-// === Module 11248: StickersPremiumUpsellAlert ===
+// === Module 11318: StickersPremiumUpsellAlert ===
 
-// Module 11248 (StickersPremiumUpsellAlert)
+// Module 11318 (StickersPremiumUpsellAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import Pressables from "Pressables" /* 6866 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import _modDef11249 from "module_11249" /* 11249 */;
-import _modDef11250 from "module_11250" /* 11250 */;
-import _modDef11251 from "module_11251" /* 11251 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import Pressables from "Pressables" /* 6930 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10323 */;
+import _modDef11319 from "module_11319" /* 11319 */;
+import _modDef11320 from "module_11320" /* 11320 */;
+import _modDef11321 from "module_11321" /* 11321 */;
 import noop from "module_19" /* 19 */;
-import IAPStore from "IAPStore" /* 6040 */;
+import IAPStore from "IAPStore" /* 6104 */;
 
 require = fn;
 function PerkRow(perk) {
@@ -39,7 +39,7 @@ const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [
   {
-    icon: _modDef11249,
+    icon: _modDef11319,
     description() {
       const intl = util.intl;
       return intl.string(util.t.uAfKTe);
@@ -50,7 +50,7 @@ let items = [
 
 ];
 let obj = {
-  icon: _modDef11249,
+  icon: _modDef11319,
   description() {
     const intl = util.intl;
     return intl.string(util.t.uAfKTe);
@@ -58,31 +58,31 @@ let obj = {
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE
 };
 items[1] = {
-  icon: _modDef11250,
+  icon: _modDef11320,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   }
 };
 let obj2 = {
-  icon: _modDef11250,
+  icon: _modDef11320,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   }
 };
 items[2] = {
-  icon: _modDef11251,
+  icon: _modDef11321,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
   },
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_GREEN
 };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj5 = { alert: { paddingTop: 18 }, shortHeightAlert: { height: 500 }, content: { alignItems: "center" }, closeContainer: { flexDirection: "row-reverse", width: "100%", marginBottom: 16 }, description: { textAlign: "center", lineHeight: 20 }, perks: null, perkRow: null, lastPerkRow: null, perkIcon: null, perkText: null, imageHeader: null };
 let obj3 = {
-  icon: _modDef11251,
+  icon: _modDef11321,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -110,12 +110,12 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const obj = analyticsLocations(dependencyMap[14]);
     }
   }, []);
-  const tmp5 = analyticsLocations(10131)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(10202)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
   }
-  analyticsLocations = tmp3(7667)().analyticsLocations;
+  analyticsLocations = tmp3(7731)().analyticsLocations;
   let obj = { cancelText: null, confirmColor: null, confirmText: null, onConfirm: null, onClose: null, onCancel: null, style: null, children: null };
   const intl = util.intl;
   obj.cancelText = intl.string(util.t.f3Pet9);
@@ -143,8 +143,8 @@ export default function StickersPremiumUpsellAlert(arg0) {
   obj.style = items;
   let obj2 = { style: tmp.closeContainer, children: null };
   let obj3 = { accessibilityRole: "button", accessibilityLabel: "close", onPress: onClose, children: null };
-  const tmp3Result = analyticsLocations(5794);
-  obj3.children = closure_13(native.Icon, { source: analyticsLocations(7920) });
+  const tmp3Result = analyticsLocations(5858);
+  obj3.children = closure_13(native.Icon, { source: analyticsLocations(7986) });
   obj2.children = closure_13(Pressables.PressableOpacity, obj3);
   const items1 = [closure_13(closure_4, obj2), ];
   const obj5 = {
@@ -155,10 +155,10 @@ export default function StickersPremiumUpsellAlert(arg0) {
     children: null
   };
   const obj6 = { source: null, style: null };
-  const obj4 = { source: analyticsLocations(7920) };
-  obj6.source = analyticsLocations(11252);
+  const obj4 = { source: analyticsLocations(7986) };
+  obj6.source = analyticsLocations(11322);
   obj6.style = tmp.imageHeader;
-  const items2 = [closure_13(analyticsLocations(5958), obj6), , ];
+  const items2 = [closure_13(analyticsLocations(6022), obj6), , ];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };
   const intl3 = util.intl;
   if (priceString == null) {
@@ -167,7 +167,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
   const obj8 = { children: null };
   obj7.children = intl3.format(util.t.TBsJfQ, { monthlyPrice: priceString });
   items2[1] = closure_13(Text_Text.Text, obj7);
-  const tmp3Result2 = analyticsLocations(5958);
+  const tmp3Result2 = analyticsLocations(6022);
   items2[2] = closure_13(closure_4, { style: tmp.perks, children: items.map((perk, index) => closure_1_13(PerkRow, { perk, isLastPerk: index === length.length - 1 }, index)) });
   obj5.children = items2;
   obj8.children = closure_14(closure_4, obj5);

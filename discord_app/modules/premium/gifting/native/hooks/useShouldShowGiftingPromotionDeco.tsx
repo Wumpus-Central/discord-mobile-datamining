@@ -1,8 +1,8 @@
-// === Module 10509: useShouldShowGiftingPromotionDeco ===
+// === Module 10580: useShouldShowGiftingPromotionDeco ===
 
-// Module 10509 (useShouldShowGiftingPromotionDeco)
+// Module 10580 (useShouldShowGiftingPromotionDeco)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import NativeGiftContext from "NativeGiftContext" /* 10481 */;
+import NativeGiftContext from "NativeGiftContext" /* 10552 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

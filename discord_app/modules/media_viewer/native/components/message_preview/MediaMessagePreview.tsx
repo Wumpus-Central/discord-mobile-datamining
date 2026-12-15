@@ -1,26 +1,26 @@
-// === Module 14795: MediaMessagePreview ===
+// === Module 14871: MediaMessagePreview ===
 
-// Module 14795 (MediaMessagePreview)
+// Module 14871 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import RowGeneratorDefault from "RowGenerator" /* 8416 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8457 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11540 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11949 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12017 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14797 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import RowGeneratorDefault from "RowGenerator" /* 8485 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8526 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8767 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11610 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12019 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12087 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14873 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8284 */;
-import SearchMessageStore from "SearchMessageStore" /* 8310 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9013 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8350 */;
+import SearchMessageStore from "SearchMessageStore" /* 8376 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import MessageStore from "MessageStore" /* 6232 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9083 */;
 
 require = fn;
 function MeasureMessage(message) {
@@ -148,13 +148,13 @@ const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 let obj = new RowGeneratorDefault();
 obj.setOptions({ renderCodedLinks: false, renderGiftCode: false, renderActivityInstanceEmbed: false, renderActivityInviteEmbed: false, renderComponents: false, renderEmbeds: false, ignoreMentioned: true, inlineAttachmentMedia: false, inlineEmbedMedia: false, renderReactions: true, renderAttachments: false, renderReplies: false, renderThreadEmbeds: false, renderPolls: false, renderForumPostActions: false, forcedTheme: ThemeTypes.DARK, forceHideSimpleEmbedContent: true });
-let createStyles = fn(5244);
+let createStyles = fn(5307);
 let closure_17 = createStyles.createStyles({ dummyLayout: { position: "absolute", top: 0, left: -9999, width: "100%", opacity: 0 } });
 let closure_19 = { code: "(function MediaMessagePreviewTsx1(){let[entranceAnimationDriver]=this.__closure;return entranceAnimationDriver.get()>=1;})" };
 let closure_20 = { code: "(function MediaMessagePreviewTsx2(isFinished){let[scheduleOnRN,setHasEntranceFinished]=this.__closure;if(isFinished){scheduleOnRN(setHasEntranceFinished,true);}})" };
-createStyles = fn(5244);
+createStyles = fn(5307);
 let closure_22 = createStyles.createNativeStyleProperties({ reactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, reactionBorderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, reactionTextColor: nativeDefault.colors.REACTION_TEXT_DEFAULT, activeReactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_REACTED_DEFAULT, activeReactionBorderColor: nativeDefault.colors.REACTION_BORDER_REACTED_DEFAULT, activeReactionTextColor: nativeDefault.colors.REACTION_TEXT_REACTED_DEFAULT });
-createStyles = fn(5244);
+createStyles = fn(5307);
 let obj2 = { renderCodedLinks: false, renderGiftCode: false, renderActivityInstanceEmbed: false, renderActivityInviteEmbed: false, renderComponents: false, renderEmbeds: false, ignoreMentioned: true, inlineAttachmentMedia: false, inlineEmbedMedia: false, renderReactions: true, renderAttachments: false, renderReplies: false, renderThreadEmbeds: false, renderPolls: false, renderForumPostActions: false, forcedTheme: ThemeTypes.DARK, forceHideSimpleEmbedContent: true };
 let obj5 = { reactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, reactionBorderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, reactionTextColor: nativeDefault.colors.REACTION_TEXT_DEFAULT, activeReactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_REACTED_DEFAULT, activeReactionBorderColor: nativeDefault.colors.REACTION_BORDER_REACTED_DEFAULT, activeReactionTextColor: nativeDefault.colors.REACTION_TEXT_REACTED_DEFAULT };
 let closure_23 = createStyles.createNativeStyleProperties({ editedColor: nativeDefault.colors.TEXT_MUTED, seeMoreLabelColor: nativeDefault.colors.TEXT_DEFAULT });
@@ -204,6 +204,7 @@ export default function MediaMessagePreview(channelId) {
   const callback = full.useCallback((message) => {
     message.canAddNewReactions = !disableReactionCreates;
     message.contextType = RowGeneratorTypes.MessageContextType.MEDIA_VIEWER;
+    message.publishHeightBeforeDraw = true;
     message.reactTag = reactTag;
     message.canAddNewReactions = !disableReactionCreates;
     message.message.feedbackColor = undefined;

@@ -1,8 +1,8 @@
-// === Module 6124: EmojiTerms ===
+// === Module 6188: EmojiTerms ===
 
-// Module 6124 (EmojiTerms)
-import LazyPromiseInitializerDefault from "LazyPromiseInitializer" /* 6125 */;
-import EmojiTermsImporter from "EmojiTermsImporter" /* 6126 */;
+// Module 6188 (EmojiTerms)
+import LazyPromiseInitializerDefault from "LazyPromiseInitializer" /* 6189 */;
+import EmojiTermsImporter from "EmojiTermsImporter" /* 6190 */;
 
 require = fn;
 let closure_2 = new LazyPromiseInitializerDefault(function loadEmoji(arg0) {

@@ -1,6 +1,6 @@
-// === Module 13717: ContactSyncConstants ===
+// === Module 13789: ContactSyncConstants ===
 
-// Module 13717 (ContactSyncConstants)
+// Module 13789 (ContactSyncConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/contact_sync/native/ContactSyncConstants.tsx");

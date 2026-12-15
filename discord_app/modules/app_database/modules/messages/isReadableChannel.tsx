@@ -1,9 +1,9 @@
-// === Module 9768: isReadableChannel ===
+// === Module 9839: isReadableChannel ===
 
-// Module 9768 (isReadableChannel)
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 9839 (isReadableChannel)
+import ChannelRecord from "ChannelRecord" /* 5158 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

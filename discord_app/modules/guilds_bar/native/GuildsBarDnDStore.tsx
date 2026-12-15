@@ -1,10 +1,10 @@
-// === Module 18668: GuildsBarDnDStore ===
+// === Module 18753: GuildsBarDnDStore ===
 
-// Module 18668 (GuildsBarDnDStore)
+// Module 18753 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod5159 from "module_5159" /* 5159 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import _mod5223 from "module_5223" /* 5223 */;
+import SortedGuildStore from "SortedGuildStore" /* 6161 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1659").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 120000, scrollPosition: null, windowSize: "\u{1F9C5}", setStateShallow: 12, dropStart: 497, dropComplete: 900000 };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1659").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 120000, scrollPosition: null, windowSize: "\u{1F34D}", setStateShallow: 6, dropStart: 481, dropComplete: 900000 };
   let obj2 = require("module_1659");
   obj.gestureState = require("module_1659").makeMutable(obj);
   let obj3 = require("module_1659");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
+      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "isArray", overSpecs: "backgroundColor" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5159.shallow);
+  }, _mod5223.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

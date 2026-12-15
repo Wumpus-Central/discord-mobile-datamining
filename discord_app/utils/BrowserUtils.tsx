@@ -1,16 +1,16 @@
-// === Module 5556: BrowserUtils ===
+// === Module 5620: BrowserUtils ===
 
-// Module 5556 (BrowserUtils)
-import _modDef5557 from "module_5557" /* 5557 */;
+// Module 5620 (BrowserUtils)
+import _modDef5621 from "module_5621" /* 5621 */;
 
-let str = _modDef5557.name;
+let str = _modDef5621.name;
 if (str == null) {
   str = "unknown";
 }
 const str2 = str.toLowerCase();
 let num = -1;
 if ("chrome" === str2.toLowerCase()) {
-  let str3 = _modDef5557.version;
+  let str3 = _modDef5621.version;
   if (str3 == null) {
     str3 = "";
   }
@@ -18,7 +18,7 @@ if ("chrome" === str2.toLowerCase()) {
 }
 let parsed = num;
 if ("electron" === str2.toLowerCase()) {
-  let str4 = _modDef5557.version;
+  let str4 = _modDef5621.version;
   if (str4 == null) {
     str4 = "";
   }
@@ -26,7 +26,7 @@ if ("electron" === str2.toLowerCase()) {
 }
 let parsed1 = num;
 if ("firefox" === str2.toLowerCase()) {
-  let str5 = _modDef5557.version;
+  let str5 = _modDef5621.version;
   if (str5 == null) {
     str5 = "";
   }
@@ -34,14 +34,14 @@ if ("firefox" === str2.toLowerCase()) {
 }
 let parsed2 = num;
 if ("edge" === str2.toLowerCase()) {
-  let str6 = _modDef5557.version;
+  let str6 = _modDef5621.version;
   if (str6 == null) {
     str6 = "";
   }
   parsed2 = parseInt(str6, 10);
 }
 if ("safari" === str2.toLowerCase()) {
-  let str7 = _modDef5557.version;
+  let str7 = _modDef5621.version;
   if (str7 == null) {
     str7 = "";
   }

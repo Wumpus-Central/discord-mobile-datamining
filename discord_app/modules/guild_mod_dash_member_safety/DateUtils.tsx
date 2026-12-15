@@ -1,8 +1,8 @@
-// === Module 9782: guild_mod_dash_member_safety/DateUtils ===
+// === Module 9854: guild_mod_dash_member_safety/DateUtils ===
 
-// Module 9782 (guild_mod_dash_member_safety/DateUtils)
+// Module 9854 (guild_mod_dash_member_safety/DateUtils)
 import util from "util" /* 1113 */;
-import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8318 */;
+import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8384 */;
 import size from "module_2" /* 2 */;
 
 function getJoinedAtDateFormatter() {

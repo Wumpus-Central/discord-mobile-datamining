@@ -1,6 +1,6 @@
-// === Module 5808: RegexUtils ===
+// === Module 5872: RegexUtils ===
 
-// Module 5808 (RegexUtils)
+// Module 5872 (RegexUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/RegexUtils.tsx");

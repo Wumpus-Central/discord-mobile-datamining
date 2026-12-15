@@ -1,14 +1,14 @@
-// === Module 20313: CaptchaUtils ===
+// === Module 20418: CaptchaUtils ===
 
-// Module 20313 (CaptchaUtils)
+// Module 20418 (CaptchaUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import V8APIError from "V8APIError" /* 1340 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import siteKeyDefault from "siteKey" /* 20314 */;
-import NativeCaptchaManagerModuleDefault from "NativeCaptchaManagerModule" /* 20315 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6060 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
+import siteKeyDefault from "siteKey" /* 20419 */;
+import NativeCaptchaManagerModuleDefault from "NativeCaptchaManagerModule" /* 20420 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
@@ -114,7 +114,7 @@ export default {
       let obj = self(1271);
       AnalyticsUtilsDefault.track(constants.CAPTCHA_EVENT, { captcha_event_name: "initial-load", captcha_service: HCAPTCHA, sitekey, captcha_flow_key: v4Result });
       let obj3 = { captcha_event_name: "initial-load", captcha_service: HCAPTCHA, sitekey, captcha_flow_key: v4Result };
-      const obj5 = { name: self(6003).MetricEvents.CAPTCHA_EVENT, tags: null };
+      const obj5 = { name: self(6067).MetricEvents.CAPTCHA_EVENT, tags: null };
       items = ["event_name:" + "initial-load", "captcha_service:" + HCAPTCHA];
       obj5.tags = items;
       MonitoringAgentDefault.increment(obj5);

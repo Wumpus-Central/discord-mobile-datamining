@@ -1,6 +1,6 @@
-// === Module 19770: profileModalTransition ===
+// === Module 19875: profileModalTransition ===
 
-// Module 19770 (profileModalTransition)
+// Module 19875 (profileModalTransition)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

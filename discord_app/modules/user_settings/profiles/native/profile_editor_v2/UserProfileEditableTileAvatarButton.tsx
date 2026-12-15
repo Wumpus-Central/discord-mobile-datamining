@@ -1,9 +1,9 @@
-// === Module 16621: UserProfileEditableTileAvatarButton ===
+// === Module 16697: UserProfileEditableTileAvatarButton ===
 
-// Module 16621 (UserProfileEditableTileAvatarButton)
+// Module 16697 (UserProfileEditableTileAvatarButton)
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/user_settings/profiles/native
 
 export default function UserProfileEditableTileAvatarButton(disabled) {
   ({ user, guildId } = disabled);
-  const tmp = guildId(7667);
+  const tmp = guildId(7731);
   items = [UserProfileSettingsStore, GuildMemberStore];
   const items1 = [guildId, user];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => {
@@ -32,7 +32,7 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
   }, items1);
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
   let obj = user(504);
-  const accessibilityValue = user(16619).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(16622)({ user, guildId, analyticsLocations: tmp(guildId(7694).EDIT_AVATAR).analyticsLocations, isTryItOut: false });
-  return jsx(guildId(16623), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
+  const accessibilityValue = user(16695).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
+  const onPress = guildId(16698)({ user, guildId, analyticsLocations: tmp(guildId(7758).EDIT_AVATAR).analyticsLocations, isTryItOut: false });
+  return jsx(guildId(16699), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
 };

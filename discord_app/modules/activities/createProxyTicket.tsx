@@ -1,20 +1,19 @@
-// === Module 7844: createProxyTicket ===
+// === Module 7909: createProxyTicket ===
 
-// Module 7844 (createProxyTicket)
+// Module 7909 (createProxyTicket)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5438 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5501 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-let closure_9 = async function _createProxyTicket() {
+let closure_8 = async function _createProxyTicket() {
   await takeProxyTicket(closure_0, closure_1, closure_2, closure_3);
   return value.ticket;
 };
 function takeProxyTicket() {
   const self = this;
-  const apply = closure_11.apply;
+  const apply = closure_10.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -22,7 +21,7 @@ function takeProxyTicket() {
   }
   return applyArgumentsResult;
 }
-let closure_11 = async function _takeProxyTicket(arg0) {
+let closure_10 = async function _takeProxyTicket(arg0) {
   if (c10 === 2) {
     c10 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -129,7 +128,7 @@ let closure_11 = async function _takeProxyTicket(arg0) {
         return obj11;
       }
       value = {};
-      closure_135_14(closure_134_0, closure_134_1, closure_134_2);
+      closure_135_13(closure_134_0, closure_134_1, closure_134_2);
       c9 = 3;
       c10 = 1;
     } catch (tmp28) {
@@ -142,7 +141,7 @@ let closure_11 = async function _takeProxyTicket(arg0) {
     }
   }
 };
-let closure_12 = async function _prefetchProxyTicket(arg0) {
+let closure_11 = async function _prefetchProxyTicket(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -197,8 +196,8 @@ let closure_12 = async function _prefetchProxyTicket(arg0) {
       } else if (1 === tmp7) {
         c6 = 0;
         closure_131_2 = closure_5;
-        if (closure_132_8.get(closure_131_0) === closure_131_1) {
-          closure_132_8.delete(closure_131_0);
+        if (closure_132_7.get(closure_131_0) === closure_131_1) {
+          closure_132_7.delete(closure_131_0);
         }
         throw closure_131_2;
       } else if (arg0 === 1) {
@@ -242,7 +241,7 @@ function prefetchKey(arg0, arg1, arg2) {
 }
 function mintProxyTicket() {
   const self = this;
-  const apply = closure_15.apply;
+  const apply = closure_14.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -250,7 +249,7 @@ function mintProxyTicket() {
   }
   return applyArgumentsResult;
 }
-let closure_15 = async function _mintProxyTicket(arg0) {
+let closure_14 = async function _mintProxyTicket(arg0) {
   closure_0 = arg0;
   closure_2 = arg2;
   closure_3 = arg3;
@@ -258,12 +257,12 @@ let closure_15 = async function _mintProxyTicket(arg0) {
   c4 = 0;
   return (async (arg0, value, arg2, arg3) => {
     (function prewarmApplication(arg0) {
-      const tmp = closure_1_16(arg0);
+      const tmp = closure_1_15(arg0);
       if (null != tmp) {
         const _fetch = fetch;
-        const obj = closure_1_0(5363);
-        obj.ignoreErrors(fetch(closure_1_0(7837).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
-        const obj2 = closure_1_0(7837);
+        const obj = closure_1_0(5426);
+        obj.ignoreErrors(fetch(closure_1_0(7901).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
+        const obj2 = closure_1_0(7901);
       }
     })(closure_0);
     const obj4 = { use_stateless_ticket: true };
@@ -281,12 +280,13 @@ let closure_15 = async function _mintProxyTicket(arg0) {
       url: Endpoints.APPLICATION_PROXY_TICKET(closure_0),
       body: obj4,
       headers: (function getTraceGrantHeaders() {
-        grant = grant.getGrant();
-        if (null != grant) {
-          const obj = {};
-          obj[closure_1_7] = grant;
-          return obj;
+        const launchTraceGrant = closure_1_0(7903).getLaunchTraceGrant();
+        if (null != launchTraceGrant) {
+          const obj2 = {};
+          obj2[closure_1_6] = launchTraceGrant;
+          return obj2;
         }
+        const obj = closure_1_0(7903);
       })(),
       rejectWithError: true
     };
@@ -309,14 +309,14 @@ function getPrewarmURL(arg0) {
   }
 }
 const Endpoints = fn(1071).Endpoints;
-const TRACE_GRANT_HEADER = fn(7839).TRACE_GRANT_HEADER;
+const TRACE_GRANT_HEADER = fn(7902).TRACE_GRANT_HEADER;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/createProxyTicket.tsx");
 
 export function createProxyTicket() {
   const self = this;
-  const apply = closure_9.apply;
+  const apply = closure_8.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -327,7 +327,7 @@ export function createProxyTicket() {
 export { takeProxyTicket };
 export function prefetchProxyTicket() {
   const self = this;
-  const apply = closure_12.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

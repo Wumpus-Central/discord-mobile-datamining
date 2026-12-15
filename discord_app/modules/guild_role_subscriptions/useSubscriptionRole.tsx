@@ -1,7 +1,7 @@
-// === Module 17408: useSubscriptionRole ===
+// === Module 17482: useSubscriptionRole ===
 
-// Module 17408 (useSubscriptionRole)
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+// Module 17482 (useSubscriptionRole)
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
 
 const require = globalThis.__r;
 

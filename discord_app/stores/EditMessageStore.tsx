@@ -1,12 +1,12 @@
-// === Module 11848: EditMessageStore ===
+// === Module 11918: EditMessageStore ===
 
-// Module 11848 (EditMessageStore)
+// Module 11918 (EditMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import MessageParserDefault from "MessageParser" /* 8650 */;
-import SlateUtils from "SlateUtils" /* 11272 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import MessageParserDefault from "MessageParser" /* 8719 */;
+import SlateUtils from "SlateUtils" /* 11342 */;
+import MessageStore from "MessageStore" /* 6232 */;
 
 require = fn;
 const dependencyMap = {};

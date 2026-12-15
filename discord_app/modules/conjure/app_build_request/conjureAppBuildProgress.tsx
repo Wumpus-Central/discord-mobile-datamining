@@ -1,9 +1,9 @@
-// === Module 19300: conjureAppBuildProgress ===
+// === Module 19407: conjureAppBuildProgress ===
 
-// Module 19300 (conjureAppBuildProgress)
+// Module 19407 (conjureAppBuildProgress)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+import _modDef4443 from "module_4443" /* 4443 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -368,18 +368,18 @@ export function formatConjureAppBuildProgress(conjureAppBuildProgress) {
   if ("updating" === phase) {
     const intl4 = util.intl;
     const obj2 = { names: joined };
-    return intl4.formatToPlainString(_modDef4381.OMUkXO, obj2);
+    return intl4.formatToPlainString(_modDef4443.OMUkXO, obj2);
   } else if ("publishing" === phase) {
     const intl3 = util.intl;
     const obj3 = { names: joined };
-    return intl3.formatToPlainString(_modDef4381.sKTdqC, obj3);
+    return intl3.formatToPlainString(_modDef4443.sKTdqC, obj3);
   } else if ("connecting" === phase) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4381.DP2PAp);
+    return intl2.string(_modDef4443.DP2PAp);
   } else if ("publish_failed" === phase) {
     const intl = util.intl;
     const obj = { names: joined };
-    return intl.formatToPlainString(_modDef4381.lIpyky, obj);
+    return intl.formatToPlainString(_modDef4443.lIpyky, obj);
   }
 }
 export function useConjureAppBuildProgress(projectId) {

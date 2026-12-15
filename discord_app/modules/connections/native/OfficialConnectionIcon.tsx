@@ -1,13 +1,13 @@
-// === Module 11970: OfficialConnectionIcon ===
+// === Module 12040: OfficialConnectionIcon ===
 
-// Module 11970 (OfficialConnectionIcon)
+// Module 12040 (OfficialConnectionIcon)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import native from "native" /* 1188 */;
-import useRoleIconProps from "useRoleIconProps" /* 7699 */;
-import RoleIconDefault from "RoleIcon" /* 7717 */;
-import _modDef11971 from "module_11971" /* 11971 */;
-import _modDef11972 from "module_11972" /* 11972 */;
+import useRoleIconProps from "useRoleIconProps" /* 7763 */;
+import RoleIconDefault from "RoleIcon" /* 7781 */;
+import _modDef12041 from "module_12041" /* 12041 */;
+import _modDef12042 from "module_12042" /* 12042 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const Constants = fn(1071);
 ({ DEFAULT_ROLE_COLOR_HEX: closure_4, EMPTY_STRING_SNOWFLAKE_ID: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_8 = createStyles.createStyles({ verifiedCheck: { position: "absolute", left: 0, top: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/native/OfficialConnectionIcon.tsx");
@@ -70,11 +70,11 @@ export default function OfficialConnectionIcon(arg0) {
   const obj5 = { style: null, children: null };
   const items1 = [style, size1];
   obj5.style = items1;
-  const obj6 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef11971, color: roleColor };
+  const obj6 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef12041, color: roleColor };
   const items2 = [tmp.verifiedCheck, size1];
   obj6.style = items2;
   const items3 = [timestampProducer(native.Icon, obj6), ];
-  const obj7 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef11972, color: PRIMARY_630 };
+  const obj7 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef12042, color: PRIMARY_630 };
   const items4 = [tmp.verifiedCheck, size1];
   obj7.style = items4;
   items3[1] = timestampProducer(native.Icon, obj7);

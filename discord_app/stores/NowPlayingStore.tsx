@@ -1,11 +1,11 @@
-// === Module 15739: NowPlayingStore ===
+// === Module 15815: NowPlayingStore ===
 
-// Module 15739 (NowPlayingStore)
+// Module 15815 (NowPlayingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15740 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15816 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
+import PresenceStore from "PresenceStore" /* 5687 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;

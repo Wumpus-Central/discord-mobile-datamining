@@ -1,13 +1,13 @@
-// === Module 10501: PremiumGiftingIntentActionCreators ===
+// === Module 10572: PremiumGiftingIntentActionCreators ===
 
-// Module 10501 (PremiumGiftingIntentActionCreators)
+// Module 10572 (PremiumGiftingIntentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import MessageStore from "MessageStore" /* 6232 */;
 
 const require = globalThis.__r;
 

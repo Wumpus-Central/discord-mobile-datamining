@@ -1,7 +1,7 @@
-// === Module 19926: ActivityPanelNativeConstants ===
+// === Module 20031: ActivityPanelNativeConstants ===
 
-// Module 19926 (ActivityPanelNativeConstants)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
+// Module 20031 (ActivityPanelNativeConstants)
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5500 */;
 import size from "module_2" /* 2 */;
 
 const obj = { top: { disable: false, override: ActivityPanelConstants.ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT } };

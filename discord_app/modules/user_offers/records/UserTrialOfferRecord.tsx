@@ -1,8 +1,8 @@
-// === Module 6061: UserTrialOfferRecord ===
+// === Module 6125: UserTrialOfferRecord ===
 
-// Module 6061 (UserTrialOfferRecord)
+// Module 6125 (UserTrialOfferRecord)
 import Record from "Record" /* 1409 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6062 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6126 */;
 
 let closure_1 = fn(1391).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 let UserTrialOfferRecord;

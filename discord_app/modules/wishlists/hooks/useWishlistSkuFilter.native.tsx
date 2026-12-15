@@ -1,10 +1,10 @@
-// === Module 10553: useWishlistSkuFilter ===
+// === Module 10624: useWishlistSkuFilter ===
 
-// Module 10553 (useWishlistSkuFilter)
+// Module 10624 (useWishlistSkuFilter)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_3 = fn(7752).WishlistRecommendationReason;
+let closure_3 = fn(7816).WishlistRecommendationReason;
 const SKUProductLines = fn(1071).SKUProductLines;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/wishlists/hooks/useWishlistSkuFilter.native.tsx");

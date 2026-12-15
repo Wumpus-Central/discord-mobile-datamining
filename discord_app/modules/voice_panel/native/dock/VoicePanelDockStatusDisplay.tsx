@@ -1,18 +1,18 @@
-// === Module 18824: VoicePanelDockStatusDisplay ===
+// === Module 18909: VoicePanelDockStatusDisplay ===
 
-// Module 18824 (VoicePanelDockStatusDisplay)
+// Module 18909 (VoicePanelDockStatusDisplay)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import _modDef3503 from "module_3503" /* 3503 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18826 */;
+import _modDef3565 from "module_3565" /* 3565 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18911 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CallStore from "CallStore" /* 8035 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import CallStore from "CallStore" /* 8101 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
 
 const _modDef1659 = _mod1659;
 
@@ -38,16 +38,16 @@ function StatusText(status) {
       if ("speaker" !== kind) {
         if ("self-joined" === kind) {
           const intl4 = require("util").intl;
-          stringResult = intl4.string(_modDef3503.ITAyPA);
+          stringResult = intl4.string(_modDef3565.ITAyPA);
         } else if ("joined" === kind) {
           const intl3 = require("util").intl;
-          stringResult = intl3.string(_modDef3503.f9Cdb5);
+          stringResult = intl3.string(_modDef3565.f9Cdb5);
         } else if ("left" === kind) {
           const intl2 = require("util").intl;
-          stringResult = intl2.string(_modDef3503.aZoM2c);
+          stringResult = intl2.string(_modDef3565.aZoM2c);
         } else if ("streaming" === kind) {
           const intl = require("util").intl;
-          stringResult = intl.string(_modDef3503.syN59i);
+          stringResult = intl.string(_modDef3565.syN59i);
         }
       }
     }
@@ -73,16 +73,16 @@ function StatusText(status) {
       if ("speaker" !== kind2) {
         if ("self-joined" === kind2) {
           const intl8 = require("util").intl;
-          stringResult1 = intl8.string(_modDef3503.ITAyPA);
+          stringResult1 = intl8.string(_modDef3565.ITAyPA);
         } else if ("joined" === kind2) {
           const intl7 = require("util").intl;
-          stringResult1 = intl7.string(_modDef3503.f9Cdb5);
+          stringResult1 = intl7.string(_modDef3565.f9Cdb5);
         } else if ("left" === kind2) {
           const intl6 = require("util").intl;
-          stringResult1 = intl6.string(_modDef3503.aZoM2c);
+          stringResult1 = intl6.string(_modDef3565.aZoM2c);
         } else if ("streaming" === kind2) {
           const intl5 = require("util").intl;
-          stringResult1 = intl5.string(_modDef3503.syN59i);
+          stringResult1 = intl5.string(_modDef3565.syN59i);
         }
       }
     }
@@ -169,7 +169,7 @@ function StatusText(status) {
     const obj5 = { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: null };
     const intl9 = tmp32(1113).intl;
     obj5.children = intl9.string(tmp32(1113).t.LuZzxn);
-    let tmp59Result = closure_11(tmp32(5762).Text, obj5);
+    let tmp59Result = closure_11(tmp32(5826).Text, obj5);
   } else if (null != status.userId) {
     const obj6 = { userId: status.userId, dimmed: null, ringing: null };
     let tmp62 = "left" === status.kind;
@@ -188,9 +188,9 @@ function StatusText(status) {
       ringing = dm2.ringing;
     }
     obj6.ringing = ringing;
-    tmp59Result = closure_11(tmp32(18826).DockUserTitle, obj6);
+    tmp59Result = closure_11(tmp32(18911).DockUserTitle, obj6);
   } else {
-    tmp59Result = closure_11(tmp32(18826).DockChannelTitle, {});
+    tmp59Result = closure_11(tmp32(18911).DockChannelTitle, {});
   }
   obj4.children = tmp59Result;
   const items7 = [closure_11(c5, obj4), ];
@@ -205,7 +205,7 @@ function StatusText(status) {
       str4 = "text-muted";
     }
     const obj8 = { variant: "body-xs/medium", color: str4, lineClamp: 1, children: stringResult1 };
-    obj7.children = closure_11(tmp32(5762).Text, obj8);
+    obj7.children = closure_11(tmp32(5826).Text, obj8);
     tmp59Result2 = closure_11(_modDef1659.View, obj7);
   }
   items7[1] = tmp59Result2;
@@ -514,11 +514,11 @@ function StatusLayer(exit) {
   }
   if (moment) {
     let obj4 = { glyph: status.transfer.glyph };
-    let tmp31Result = tmp33(tmp3(18830).TransferTile, obj4);
+    let tmp31Result = tmp33(tmp3(18915).TransferTile, obj4);
   } else if ("self-joined" === status.kind) {
     let obj5 = { children: null };
     let obj6 = { size: "xs", color: tmp34(575).colors.ICON_VOICE_CONNECTED, accessible: false };
-    const items6 = [tmp33(tmp3(18851).ArrowLargeRightIcon, obj6), ];
+    const items6 = [tmp33(tmp3(18936).ArrowLargeRightIcon, obj6), ];
     const obj7 = { style: tmp.selfJoinTileBorder, pointerEvents: "none" };
     items6[1] = tmp33(tmp32, obj7);
     obj5.children = items6;
@@ -531,10 +531,10 @@ function StatusLayer(exit) {
     }
     obj8.dimmed = tmp37;
     obj8.entered = tmp13[0];
-    tmp31Result = tmp33(tmp3(18826).DockFace, obj8);
+    tmp31Result = tmp33(tmp3(18911).DockFace, obj8);
   } else {
     const obj9 = { streaming: status.streaming };
-    tmp31Result = tmp33(tmp3(18826).DockChannelIcon, obj9);
+    tmp31Result = tmp33(tmp3(18911).DockChannelIcon, obj9);
   }
   obj3.children = tmp31Result;
   const items7 = [sharedValue5(_modDef1659.View, obj3), ];
@@ -572,16 +572,16 @@ function getStatusItemKey(status) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(18825);
+const VoicePanelDockStatusStore = fn(18910);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
-const VoicePanelDockConstants = fn(11715);
+const VoicePanelDockConstants = fn(11785);
 ({ DOCK_TILE_RADIUS, DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const spring = { mass: 0.6, stiffness: 560, damping: 24 };
-fn(5762).TextStyleSheet["body-md/medium"].lineHeight;
-const lineHeight = fn(5762).TextStyleSheet["body-xs/medium"].lineHeight;
-const createStyles = fn(5244);
+fn(5826).TextStyleSheet["body-md/medium"].lineHeight;
+const lineHeight = fn(5826).TextStyleSheet["body-xs/medium"].lineHeight;
+const createStyles = fn(5307);
 let obj = { display: { flexGrow: 1, flexShrink: 1, height: DOCK_TILE_SIZE }, layer: null, tile: null, selfJoinTile: null, selfJoinTileBorder: null, textSlot: null, subtext: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

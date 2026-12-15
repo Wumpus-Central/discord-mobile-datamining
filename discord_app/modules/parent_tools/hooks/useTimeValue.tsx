@@ -1,6 +1,6 @@
-// === Module 17022: useTimeValue ===
+// === Module 17096: useTimeValue ===
 
-// Module 17022 (useTimeValue)
+// Module 17096 (useTimeValue)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);
@@ -19,4 +19,4 @@ export default function useTimeValue(arg0) {
     return tmp2;
   });
 };
-export const timeToMinutes = fn(10927).timeToMinutes;
+export const timeToMinutes = fn(10998).timeToMinutes;

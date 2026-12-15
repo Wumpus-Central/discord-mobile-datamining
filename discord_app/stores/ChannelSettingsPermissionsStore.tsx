@@ -1,15 +1,15 @@
-// === Module 19825: ChannelSettingsPermissionsStore ===
+// === Module 19930: ChannelSettingsPermissionsStore ===
 
-// Module 19825 (ChannelSettingsPermissionsStore)
+// Module 19930 (ChannelSettingsPermissionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12202 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12272 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8278 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8344 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 require = fn;
 function init() {
@@ -88,7 +88,7 @@ function syncChannelUpdates(id) {
           }
           const obj5 = PermissionUtilsAll;
           tmp = null != guildId1 && null == obj2[guildId1];
-          closure_4 = obj5.areChannelsLocked(channel, category, obj4(12202).getAppChannelBotUserId(channel));
+          closure_4 = obj5.areChannelsLocked(channel, category, obj4(12272).getAppChannelBotUserId(channel));
           return true;
         }
       }
@@ -98,7 +98,7 @@ function syncChannelUpdates(id) {
 }
 const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_9, ChannelTypes: closure_10, FormStates } = Constants);
-const ADVANCED_MODE_ON_KEY = fn(8012).ADVANCED_MODE_ON_KEY;
+const ADVANCED_MODE_ON_KEY = fn(8078).ADVANCED_MODE_ON_KEY;
 const set = new Set();
 let CLOSED = FormStates.CLOSED;
 let c15 = false;

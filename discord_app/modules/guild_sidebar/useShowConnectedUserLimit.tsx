@@ -1,8 +1,8 @@
-// === Module 13283: useShowConnectedUserLimit ===
+// === Module 13355: useShowConnectedUserLimit ===
 
-// Module 13283 (useShowConnectedUserLimit)
+// Module 13355 (useShowConnectedUserLimit)
 import Constants from "Constants" /* 1071 */;
-import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 9308 */;
+import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 9379 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.MAX_STAGE_VOICE_USER_LIMIT;

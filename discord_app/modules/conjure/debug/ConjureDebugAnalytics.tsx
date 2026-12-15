@@ -1,11 +1,11 @@
-// === Module 19556: ConjureDebugAnalytics ===
+// === Module 19661: ConjureDebugAnalytics ===
 
-// Module 19556 (ConjureDebugAnalytics)
+// Module 19661 (ConjureDebugAnalytics)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19550 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19551 */;
-import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19555 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19655 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19656 */;
+import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19660 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,9 +19,9 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
   if ("ok" !== analytics.status) {
     const obj2 = { label: null, value: null, hint: null };
     const intl4 = util.intl;
-    obj2.label = intl4.string(_modDef4381.SXP7pD);
+    obj2.label = intl4.string(_modDef4443.SXP7pD);
     const intl5 = util.intl;
-    obj2.value = intl5.string(_modDef4381.E5hKVi);
+    obj2.value = intl5.string(_modDef4443.E5hKVi);
     obj2.hint = ConjureDebugLabels.analyticsUnavailableReason(analytics);
     return React3(debug_ConjureDebugPrimitives.DebugStatRow, obj2);
   } else {
@@ -33,22 +33,22 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
     if (null == found) {
       const obj3 = { label: null, value: "\u2014", hint: null };
       const intl2 = util.intl;
-      obj3.label = intl2.string(_modDef4381.SXP7pD);
+      obj3.label = intl2.string(_modDef4443.SXP7pD);
       const intl3 = util.intl;
-      obj3.hint = intl3.string(_modDef4381.AGvoMJ);
+      obj3.hint = intl3.string(_modDef4443.AGvoMJ);
       return React3(debug_ConjureDebugPrimitives.DebugStatRow, obj3);
     } else {
       const analyticsMemoryValueResult = ConjureDebugLabels.analyticsMemoryValue(found);
       const obj4 = { label: null, value: null };
       const intl6 = util.intl;
-      obj4.label = intl6.string(_modDef4381["H/X+FI"]);
+      obj4.label = intl6.string(_modDef4443["H/X+FI"]);
       obj4.value = ConjureDebugFormat.formatMs(found.cpu_ms);
       items = [React3(debug_ConjureDebugPrimitives.DebugStatRow, obj4), ];
       let tmp17Result = null;
       if (null != analyticsMemoryValueResult) {
         const obj = { label: null, value: null };
         const intl = util.intl;
-        obj.label = intl.string(_modDef4381.lmFmMO);
+        obj.label = intl.string(_modDef4443.lmFmMO);
         obj.value = analyticsMemoryValueResult;
         tmp17Result = React3(debug_ConjureDebugPrimitives.DebugStatRow, obj);
       }
@@ -62,7 +62,7 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
 export function ConjureDebugWorkerAnalyticsSection(analytics) {
   analytics = analytics.analytics;
   let intl = util.intl;
-  const stringResult = intl.string(_modDef4381.LoZwWn);
+  const stringResult = intl.string(_modDef4443.LoZwWn);
   if ("ok" !== analytics.status) {
     let obj2 = { title: stringResult, children: null };
     let obj3 = { children: ConjureDebugLabels.analyticsUnavailableReason(analytics) };
@@ -82,7 +82,7 @@ export function ConjureDebugWorkerAnalyticsSection(analytics) {
     if (0 === found.length) {
       let obj4 = { children: null };
       const intl2 = util.intl;
-      obj4.children = intl2.string(_modDef4381.AGvoMJ);
+      obj4.children = intl2.string(_modDef4443.AGvoMJ);
       let mapped1 = React3(debug_ConjureDebugPrimitives.DebugNote, obj4);
     } else {
       mapped1 = found.map((label) => {
@@ -90,7 +90,7 @@ export function ConjureDebugWorkerAnalyticsSection(analytics) {
         const obj = { label: label.label, value: null, hint: null };
         const intl = util.intl;
         const obj2 = { cpu: ConjureDebugFormat.formatMs(object.cpu_ms) };
-        obj.value = intl.formatToPlainString(_modDef4381["w/2voO"], obj2);
+        obj.value = intl.formatToPlainString(_modDef4443["w/2voO"], obj2);
         obj.hint = ConjureDebugLabels.analyticsMemoryValue(object);
         return closure_1_3(debug_ConjureDebugPrimitives.DebugStatRow, obj, object.role);
       });

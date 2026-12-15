@@ -1,19 +1,19 @@
-// === Module 9251: GuildSettingsActionCreators ===
+// === Module 9322: GuildSettingsActionCreators ===
 
-// Module 9251 (GuildSettingsActionCreators)
+// Module 9322 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8036 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5978 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8102 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5149 */;
-import LurkingStore from "LurkingStore" /* 5177 */;
+import ImpersonateStore from "ImpersonateStore" /* 5213 */;
+import LurkingStore from "LurkingStore" /* 5240 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9323 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -206,7 +206,7 @@ let body = {
     obj(572).dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
     const obj5 = obj(572);
-    const obj6 = obj(6614);
+    const obj6 = obj(6678);
     const headersForMd5 = obj6.buildHeadersForMd5({ [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash });
     const HTTP = require("HTTPUtils").HTTP;
     const request = { url: closure_10.GUILD(id), query: { for_discovery: obj.isForDiscovery }, body: obj2, headers: headersForMd5, oldFormErrors: true, rejectWithError: null };
@@ -322,7 +322,7 @@ let body = {
               c3 = 1;
               const obj6 = {
                 value: HTTP.del(request).then(() => {
-                          const AccessibilityAnnouncer = closure_1_0(5252).AccessibilityAnnouncer;
+                          const AccessibilityAnnouncer = closure_1_0(5315).AccessibilityAnnouncer;
                           const intl = closure_1_0(1113).intl;
                           AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t["7iPyVW"]));
                         }),

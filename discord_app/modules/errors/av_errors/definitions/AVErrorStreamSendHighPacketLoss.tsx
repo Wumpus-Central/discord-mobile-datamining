@@ -1,12 +1,12 @@
-// === Module 21057: AVErrorStreamSendHighPacketLoss ===
+// === Module 21184: AVErrorStreamSendHighPacketLoss ===
 
-// Module 21057 (AVErrorStreamSendHighPacketLoss)
-import AVError from "AVError" /* 5648 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import AVErrorContext from "AVErrorContext" /* 21052 */;
-import AVErrorUtils from "AVErrorUtils" /* 21055 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
+// Module 21184 (AVErrorStreamSendHighPacketLoss)
+import AVError from "AVError" /* 5712 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
+import AVErrorContext from "AVErrorContext" /* 21179 */;
+import AVErrorUtils from "AVErrorUtils" /* 21182 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5882 */;
 
 require = fn;
 const size = fn(2);

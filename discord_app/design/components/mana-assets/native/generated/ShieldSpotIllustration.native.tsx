@@ -1,19 +1,19 @@
-// === Module 8051: ShieldSpotIllustration ===
+// === Module 8117: ShieldSpotIllustration ===
 
-// Module 8051 (ShieldSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef8052 from "module_8052" /* 8052 */;
-import _modDef8053 from "module_8053" /* 8053 */;
-import _modDef8054 from "module_8054" /* 8054 */;
+// Module 8117 (ShieldSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7021 */;
+import _modDef8118 from "module_8118" /* 8118 */;
+import _modDef8119 from "module_8119" /* 8119 */;
+import _modDef8120 from "module_8120" /* 8120 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef8052 }, 3: null };
-let obj2 = { uri: _modDef8052 };
-obj[2] = { uri: _modDef8053 };
-const obj3 = { uri: _modDef8053 };
-obj[3] = { uri: _modDef8054 };
+let obj = { 1: null, 2: { uri: _modDef8118 }, 3: null };
+let obj2 = { uri: _modDef8118 };
+obj[2] = { uri: _modDef8119 };
+const obj3 = { uri: _modDef8119 };
+obj[3] = { uri: _modDef8120 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShieldSpotIllustration.native.tsx");
 

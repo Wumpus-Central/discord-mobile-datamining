@@ -1,10 +1,10 @@
-// === Module 10627: GameRelationshipActionCreators ===
+// === Module 10698: GameRelationshipActionCreators ===
 
-// Module 10627 (GameRelationshipActionCreators)
+// Module 10698 (GameRelationshipActionCreators)
 import util from "util" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
+import shared from "shared" /* 5314 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5979 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -116,7 +116,7 @@ let closure_9 = async function _removeGameFriend() {
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5251).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = closure_1_0(5314).AccessibilityAnnouncer;
       const intl = closure_1_0(1113).intl;
       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.zRf8cO));
     }
@@ -131,7 +131,7 @@ let closure_10 = async function _cancelGameFriendRequest() {
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5251).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = closure_1_0(5314).AccessibilityAnnouncer;
       const intl = closure_1_0(1113).intl;
       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.XMf21q));
     }
@@ -170,7 +170,7 @@ export default {
       const intl = util.intl;
       AccessibilityAnnouncer.announce(intl.string(util.t.taJiuc));
     }).catch((error) => {
-      const aPIError = new onSuccess(5915).APIError(error);
+      const aPIError = new onSuccess(5979).APIError(error);
       let anyErrorMessage = aPIError.getAnyErrorMessage();
       const obj = { title: null, body: null };
       const intl = onSuccess(1113).intl;

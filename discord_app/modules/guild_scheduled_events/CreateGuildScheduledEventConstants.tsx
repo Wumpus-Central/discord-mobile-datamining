@@ -1,6 +1,6 @@
-// === Module 9147: CreateGuildScheduledEventConstants ===
+// === Module 9218: CreateGuildScheduledEventConstants ===
 
-// Module 9147 (CreateGuildScheduledEventConstants)
+// Module 9218 (CreateGuildScheduledEventConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/CreateGuildScheduledEventConstants.tsx");

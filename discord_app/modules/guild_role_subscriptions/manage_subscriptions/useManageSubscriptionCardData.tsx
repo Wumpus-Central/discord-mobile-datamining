@@ -1,10 +1,10 @@
-// === Module 17402: useManageSubscriptionCardData ===
+// === Module 17476: useManageSubscriptionCardData ===
 
-// Module 17402 (useManageSubscriptionCardData)
+// Module 17476 (useManageSubscriptionCardData)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5169 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5233 */;
 
 const require = globalThis.__r;
 

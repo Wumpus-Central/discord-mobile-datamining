@@ -1,20 +1,20 @@
-// === Module 13767: BookIllocon ===
+// === Module 13839: BookIllocon ===
 
-// Module 13767 (BookIllocon)
-import FastImageDefault from "FastImage" /* 5958 */;
-import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef13768 from "module_13768" /* 13768 */;
-import _modDef13769 from "module_13769" /* 13769 */;
-import _modDef13770 from "module_13770" /* 13770 */;
+// Module 13839 (BookIllocon)
+import FastImageDefault from "FastImage" /* 6022 */;
+import assetHelpers from "assetHelpers" /* 7021 */;
+import _modDef13840 from "module_13840" /* 13840 */;
+import _modDef13841 from "module_13841" /* 13841 */;
+import _modDef13842 from "module_13842" /* 13842 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13768 }, 3: null };
-const obj2 = { uri: _modDef13768 };
-obj[2] = { uri: _modDef13769 };
-const obj3 = { uri: _modDef13769 };
-obj[3] = { uri: _modDef13770 };
+let obj = { 1: null, 2: { uri: _modDef13840 }, 3: null };
+const obj2 = { uri: _modDef13840 };
+obj[2] = { uri: _modDef13841 };
+const obj3 = { uri: _modDef13841 };
+obj[3] = { uri: _modDef13842 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BookIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function BookIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6957).getAssetSource(obj);
+  obj.source = num(7021).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

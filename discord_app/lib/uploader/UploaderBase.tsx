@@ -1,15 +1,15 @@
-// === Module 11075: UploaderBase ===
+// === Module 11146: UploaderBase ===
 
-// Module 11075 (UploaderBase)
+// Module 11146 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6579 */;
-import UploadTargets from "UploadTargets" /* 6618 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6643 */;
+import UploadTargets from "UploadTargets" /* 6682 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
 const AbortCodes = fn(1071).AbortCodes;
-const FileUploadErrorTypes = fn(5249).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5312).FileUploadErrorTypes;
 const logger = new LoggerDefault("UploaderBase.tsx");
 const EventEmitter = fn(568).EventEmitter;
 class UploaderBase extends EventEmitter {
@@ -78,7 +78,7 @@ class UploaderBase extends EventEmitter {
     };
     obj = closure_1(closure_2[5]);
     tmp3.id = obj.uniqueId("Uploader");
-    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "code" };
+    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "round" };
     return tmp3;
   }
 }

@@ -1,9 +1,9 @@
-// === Module 15666: ContentInventoryExperiments ===
+// === Module 15742: ContentInventoryExperiments ===
 
-// Module 15666 (ContentInventoryExperiments)
-import ExperimentConstants from "ExperimentConstants" /* 5661 */;
+// Module 15742 (ContentInventoryExperiments)
+import ExperimentConstants from "ExperimentConstants" /* 5725 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
-import createExperiment from "module_5658" /* 5658 */;
+import createExperiment from "module_5722" /* 5722 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-03-content-inventory-memberlist-and-ranker", defaultConfig: { enabled: true, impressionCappingEnabled: true }, variations: { 0: { enabled: false, impressionCappingEnabled: false } } });

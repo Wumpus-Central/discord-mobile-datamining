@@ -1,18 +1,18 @@
-// === Module 20013: useHexagonCampaignExpirySheetEligibility ===
+// === Module 20118: useHexagonCampaignExpirySheetEligibility ===
 
-// Module 20013 (useHexagonCampaignExpirySheetEligibility)
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5272 */;
-import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 19997 */;
+// Module 20118 (useHexagonCampaignExpirySheetEligibility)
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5335 */;
+import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 20102 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16368 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16444 */;
 
 require = fn;
-const HexagonCampaignConstants = fn(5269);
+const HexagonCampaignConstants = fn(5332);
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_9, HexagonCampaignPerk: closure_10 } = HexagonCampaignConstants);
 const SystemTheme = fn(1196).SystemTheme;
 const size = fn(2);

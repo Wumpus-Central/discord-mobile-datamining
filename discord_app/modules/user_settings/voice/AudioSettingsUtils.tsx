@@ -1,10 +1,10 @@
-// === Module 5610: AudioSettingsUtils ===
+// === Module 5674: AudioSettingsUtils ===
 
-// Module 5610 (AudioSettingsUtils)
+// Module 5674 (AudioSettingsUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 5611 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5536 */;
+import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 5675 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5676 */;
 import size from "module_2" /* 2 */;
 
 const constants = UserSettingsConstants.ProtoAudioSettingsContextTypes;

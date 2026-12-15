@@ -1,6 +1,6 @@
-// === Module 8923: useStateFromSharedValue ===
+// === Module 8992: useStateFromSharedValue ===
 
-// Module 8923 (useStateFromSharedValue)
+// Module 8992 (useStateFromSharedValue)
 import _mod1712 from "module_1712" /* 1712 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -46,8 +46,8 @@ export default function useStateFromSharedValue(tmp12Result5) {
     listeners.add(callback);
     if (1 === value.listeners.size) {
       const result = map.set(tmp, value);
-      const obj3 = activeIndex(callback[3]);
-      items = [closure_1_6, activeIndex(callback[3]).scheduleOnRN];
+      const obj3 = selectedIndex(callback[3]);
+      items = [closure_1_6, selectedIndex(callback[3]).scheduleOnRN];
       c0 = undefined;
       [tmp11, tmp12] = items;
       function useStateFromSharedValueTsx1(arg0, arg1, addListener) {
@@ -78,8 +78,8 @@ export default function useStateFromSharedValue(tmp12Result5) {
   }, items);
   return tmp[0];
 };
-export function useDerivedStateFromSharedValue(activeIndex, current) {
-  [tmp2, _slicedToArray] = noop.useState(() => callback(activeIndex.get(), undefined));
+export function useDerivedStateFromSharedValue(selectedIndex, current) {
+  [tmp2, _slicedToArray] = noop.useState(() => callback(selectedIndex.get(), undefined));
   noop = noop.useRef(current);
   const layoutEffect = noop.useLayoutEffect(() => {
     closure_3.current = current;
@@ -88,7 +88,7 @@ export function useDerivedStateFromSharedValue(activeIndex, current) {
     closure_0 = arg0;
     return closure_2((items1) => ref.current(closure_0, items1));
   }, []);
-  items = [activeIndex, current];
+  items = [selectedIndex, current];
   const layoutEffect1 = noop.useLayoutEffect(() => {
     value = map.get(c0);
     if (value == null) {
@@ -118,8 +118,8 @@ export function useDerivedStateFromSharedValue(activeIndex, current) {
     listeners.add(callback);
     if (1 === value.listeners.size) {
       const result = map.set(tmp, value);
-      const obj3 = activeIndex(callback[3]);
-      items = [closure_1_6, activeIndex(callback[3]).scheduleOnRN];
+      const obj3 = selectedIndex(callback[3]);
+      items = [closure_1_6, selectedIndex(callback[3]).scheduleOnRN];
       c0 = undefined;
       [tmp11, tmp12] = items;
       function useStateFromSharedValueTsx1(arg0, arg1, addListener) {

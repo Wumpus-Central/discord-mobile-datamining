@@ -1,19 +1,19 @@
-// === Module 20345: VoicePermissionManager ===
+// === Module 20450: VoicePermissionManager ===
 
-// Module 20345 (VoicePermissionManager)
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5851 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6589 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5446 */;
+// Module 20450 (VoicePermissionManager)
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5915 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6653 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6146 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5509 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 require = fn;
 const InputModes = fn(1071).InputModes;
-const NativePermissionTypes = fn(6582).NativePermissionTypes;
+const NativePermissionTypes = fn(6646).NativePermissionTypes;
 let c11 = null;
 class VoicePermissionManager extends tmp2 {
   constructor() {

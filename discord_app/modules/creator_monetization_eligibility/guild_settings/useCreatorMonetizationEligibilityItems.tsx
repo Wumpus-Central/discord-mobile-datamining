@@ -1,9 +1,9 @@
-// === Module 20883: useCreatorMonetizationEligibilityItems ===
+// === Module 21010: useCreatorMonetizationEligibilityItems ===
 
-// Module 20883 (useCreatorMonetizationEligibilityItems)
+// Module 21010 (useCreatorMonetizationEligibilityItems)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import formatDurationFromDaysDefault from "formatDurationFromDays" /* 20886 */;
+import formatDurationFromDaysDefault from "formatDurationFromDays" /* 21013 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -135,7 +135,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
       let handleContactSupportClick;
       if (!noRecentViolations) {
         handleContactSupportClick = function handleContactSupportClick() {
-          const tmp = onEligibilityBecameStale(5946);
+          const tmp = onEligibilityBecameStale(6010);
           return tmp(onEligibilityBecameStale(2195).getSubmitRequestURL());
         };
       }

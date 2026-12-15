@@ -1,19 +1,19 @@
-// === Module 15372: ShareScreen ===
+// === Module 15448: ShareScreen ===
 
-// Module 15372 (ShareScreen)
+// Module 15448 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6866 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15378 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15379 */;
+import Pressables from "Pressables" /* 6930 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15454 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15455 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13428 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15373 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import MultiAccountStore from "MultiAccountStore" /* 13500 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15449 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -32,15 +32,15 @@ function getAttachmentsRestriction(type) {
   }
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5097);
+const ChannelRecord = fn(5158);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9027).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9028).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9097).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9098).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);

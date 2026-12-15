@@ -1,9 +1,9 @@
-// === Module 8381: HeroBlockRecord ===
+// === Module 8448: HeroBlockRecord ===
 
-// Module 8381 (HeroBlockRecord)
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
-import ShopBlockType from "ShopBlockType" /* 8382 */;
-import ShopBlockRecordFactory from "ShopBlockRecordFactory" /* 8383 */;
+// Module 8448 (HeroBlockRecord)
+import CollectiblesUtils from "CollectiblesUtils" /* 8431 */;
+import ShopBlockType from "ShopBlockType" /* 8449 */;
+import ShopBlockRecordFactory from "ShopBlockRecordFactory" /* 8450 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function HeroBlockRecord(foreground_block) {

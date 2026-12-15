@@ -1,17 +1,17 @@
-// === Module 13970: CollectiblesShopGiftBadgePostPurchaseModal ===
+// === Module 14044: CollectiblesShopGiftBadgePostPurchaseModal ===
 
-// Module 13970 (CollectiblesShopGiftBadgePostPurchaseModal)
+// Module 14044 (CollectiblesShopGiftBadgePostPurchaseModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef2977 from "module_2977" /* 2977 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import ModalScreen from "ModalScreen" /* 8048 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
-import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 13971 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import XSmallIcon from "XSmallIcon" /* 7005 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import ModalScreen from "ModalScreen" /* 8114 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
+import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 14045 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_8 = createStyles.createStyles((paddingTop) => {
   const obj = { header: null, closeButton: null, closeIcon: null };
   const rect = { position: "absolute", top: 0, left: 0, right: 0, height: paddingTop + 56, paddingTop, zIndex: 1, flexDirection: "row", alignItems: "center", justifyContent: "center" };

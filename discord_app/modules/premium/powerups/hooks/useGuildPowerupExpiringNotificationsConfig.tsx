@@ -1,12 +1,12 @@
-// === Module 13590: useGuildPowerupExpiringNotificationsConfig ===
+// === Module 13662: useGuildPowerupExpiringNotificationsConfig ===
 
-// Module 13590 (useGuildPowerupExpiringNotificationsConfig)
+// Module 13662 (useGuildPowerupExpiringNotificationsConfig)
 import util from "util" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import _modDef3439 from "module_3439" /* 3439 */;
-import Powerups from "Powerups" /* 8445 */;
-import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13591 */;
-import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13592 */;
+import _modDef3501 from "module_3501" /* 3501 */;
+import Powerups from "Powerups" /* 8514 */;
+import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13663 */;
+import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13664 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupExpiringNotificationsConfig.tsx");
@@ -18,7 +18,7 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     let stringResult;
     if (arr2.length > 0) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef3439["B3OfL/"]);
+      stringResult = intl.string(_modDef3501["B3OfL/"]);
     }
     items = [];
     const arraySpreadResult = HermesBuiltin.arraySpread(arr.map((title) => title.title), 0);
@@ -36,7 +36,7 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     }
     if (arr2.length > 0) {
       const intl3 = util.intl;
-      items3.push(intl3.string(_modDef3439.wiungr));
+      items3.push(intl3.string(_modDef3501.wiungr));
     }
     const obj2 = { shouldShow: tmp3, expiringPowerups: arr, expiringPowerupNames: items, warnings: items3 };
     return obj2;

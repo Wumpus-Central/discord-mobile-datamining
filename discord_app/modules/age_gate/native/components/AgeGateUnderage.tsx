@@ -1,8 +1,8 @@
-// === Module 18274: AgeGateUnderage ===
+// === Module 18359: AgeGateUnderage ===
 
-// Module 18274 (AgeGateUnderage)
+// Module 18359 (AgeGateUnderage)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import NavigatorHeader from "NavigatorHeader" /* 6949 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -10,7 +10,7 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_9 = createStyles.createStyles((arg0) => {
   let num = 0;
   if (arg0) {

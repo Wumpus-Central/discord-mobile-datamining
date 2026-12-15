@@ -1,6 +1,6 @@
-// === Module 17866: useStateFromStoresPerformanceDebugging ===
+// === Module 17940: useStateFromStoresPerformanceDebugging ===
 
-// Module 17866 (useStateFromStoresPerformanceDebugging)
+// Module 17940 (useStateFromStoresPerformanceDebugging)
 import Storage2 from "Storage" /* 510 */;
 import _slicedToArray from "module_32" /* 32 */;
 

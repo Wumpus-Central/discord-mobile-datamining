@@ -1,6 +1,6 @@
-// === Module 13408: ApplicationCommandDiscoveryManager ===
+// === Module 13480: ApplicationCommandDiscoveryManager ===
 
-// Module 13408 (ApplicationCommandDiscoveryManager)
+// Module 13480 (ApplicationCommandDiscoveryManager)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

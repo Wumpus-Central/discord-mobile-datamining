@@ -1,7 +1,7 @@
-// === Module 7768: guildHasOnboardingHome ===
+// === Module 7832: guildHasOnboardingHome ===
 
-// Module 7768 (guildHasOnboardingHome)
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+// Module 7832 (guildHasOnboardingHome)
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -9,24 +9,24 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/guildHasOnboardingHome.tsx");
 
 export default function guildHasOnboardingHome(id) {
-  let isFavoritesGuildIdResult = null == id;
-  if (!isFavoritesGuildIdResult) {
-    isFavoritesGuildIdResult = id.id === React3;
+  let isPseudoGuildViewIdResult = null == id;
+  if (!isPseudoGuildViewIdResult) {
+    isPseudoGuildViewIdResult = id.id === React3;
   }
-  if (!isFavoritesGuildIdResult) {
-    isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(id.id);
+  if (!isPseudoGuildViewIdResult) {
+    isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id.id);
   }
-  if (!isFavoritesGuildIdResult) {
+  if (!isPseudoGuildViewIdResult) {
     const features = id.features;
-    isFavoritesGuildIdResult = !features.has(constants.COMMUNITY);
+    isPseudoGuildViewIdResult = !features.has(constants.COMMUNITY);
   }
-  if (!isFavoritesGuildIdResult) {
+  if (!isPseudoGuildViewIdResult) {
     const features2 = id.features;
-    isFavoritesGuildIdResult = !features2.has(constants.GUILD_SERVER_GUIDE);
+    isPseudoGuildViewIdResult = !features2.has(constants.GUILD_SERVER_GUIDE);
   }
-  if (!isFavoritesGuildIdResult) {
+  if (!isPseudoGuildViewIdResult) {
     const features3 = id.features;
-    isFavoritesGuildIdResult = !features3.has(constants.GUILD_ONBOARDING);
+    isPseudoGuildViewIdResult = !features3.has(constants.GUILD_ONBOARDING);
   }
-  return !isFavoritesGuildIdResult;
+  return !isPseudoGuildViewIdResult;
 };

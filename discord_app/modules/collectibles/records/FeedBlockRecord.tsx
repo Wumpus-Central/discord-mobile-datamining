@@ -1,7 +1,7 @@
-// === Module 8388: FeedBlockRecord ===
+// === Module 8455: FeedBlockRecord ===
 
-// Module 8388 (FeedBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8382 */;
+// Module 8455 (FeedBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8449 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function FeedBlockRecord(arg0) {

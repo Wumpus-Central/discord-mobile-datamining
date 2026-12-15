@@ -1,10 +1,10 @@
-// === Module 21019: ClipsManager ===
+// === Module 21146: ClipsManager ===
 
-// Module 21019 (ClipsManager)
+// Module 21146 (ClipsManager)
 import util from "util" /* 1113 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import ClipsConstants from "ClipsConstants" /* 6574 */;
-import ClipsManager from "clips/ClipsManager" /* 21020 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
+import ClipsConstants from "ClipsConstants" /* 6638 */;
+import ClipsManager from "clips/ClipsManager" /* 21147 */;
 import size from "module_2" /* 2 */;
 
 const CLIPS_TOAST_DURATION = ClipsConstants.CLIPS_TOAST_DURATION;

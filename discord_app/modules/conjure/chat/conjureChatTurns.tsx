@@ -1,8 +1,8 @@
-// === Module 7808: conjureChatTurns ===
+// === Module 7872: conjureChatTurns ===
 
-// Module 7808 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7809 */;
-import conjureChatHistory from "conjureChatHistory" /* 7810 */;
+// Module 7872 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7873 */;
+import conjureChatHistory from "conjureChatHistory" /* 7874 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {
@@ -213,13 +213,13 @@ export function replaceAt(value, diff, arg2) {
   substr[diff] = arg2;
   return substr;
 }
-export function isOutsideTurn(value) {
-  let tmp = "side_reply" === value.kind;
+export function isOutsideTurn(items2) {
+  let tmp = "side_reply" === items2.kind;
   if (!tmp) {
-    tmp = "publish_notice" === value.kind;
+    tmp = "publish_notice" === items2.kind;
   }
   if (!tmp) {
-    tmp = "project_event" === value.kind;
+    tmp = "project_event" === items2.kind;
   }
   return tmp;
 }

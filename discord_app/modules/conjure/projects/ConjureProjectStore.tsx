@@ -1,9 +1,9 @@
-// === Module 5423: ConjureProjectStore ===
+// === Module 5486: ConjureProjectStore ===
 
-// Module 5423 (ConjureProjectStore)
+// Module 5486 (ConjureProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -185,6 +185,9 @@ prototype["getIntegrationStatus"] = function getIntegrationStatus(arg0) {
     value = null;
   }
   return value;
+};
+prototype["isCreatedProjectPendingList"] = function isCreatedProjectPendingList(arg0) {
+  return set1.has(arg0);
 };
 prototype["isProjectDeleting"] = function isProjectDeleting(c1) {
   return set.has(c1);

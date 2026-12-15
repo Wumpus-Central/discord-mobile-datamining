@@ -1,7 +1,7 @@
-// === Module 18467: GuildPowerupsBoostToUnlockCoachmark ===
+// === Module 18552: GuildPowerupsBoostToUnlockCoachmark ===
 
-// Module 18467 (GuildPowerupsBoostToUnlockCoachmark)
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13527 */;
+// Module 18552 (GuildPowerupsBoostToUnlockCoachmark)
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13599 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,6 +14,6 @@ export default function GuildPowerupsBoostToUnlockCoachmark(powerup) {
   items = [powerup, markAsDismissed];
   ({ guildId, targetRef } = powerup);
   const memo = noop.useMemo(() => ({ type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType.BOOST_TO_UNLOCK, powerup, markAsDismissed }), items);
-  markAsDismissed(18468)(targetRef, guildId, memo);
+  markAsDismissed(18553)(targetRef, guildId, memo);
   return null;
 };

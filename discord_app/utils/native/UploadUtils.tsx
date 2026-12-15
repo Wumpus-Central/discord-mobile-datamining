@@ -1,24 +1,24 @@
-// === Module 6581: utils/UploadUtils ===
+// === Module 6645: utils/UploadUtils ===
 
-// Module 6581 (utils/UploadUtils)
+// Module 6645 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1149 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1445 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import UploadPlatform from "UploadPlatform" /* 6570 */;
-import UploadUtils from "UploadUtils" /* 6571 */;
-import FileUtils from "FileUtils" /* 6577 */;
-import ImagePickerDefault from "ImagePicker" /* 6583 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6589 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6603 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6605 */;
-import UploadLimits from "UploadLimits" /* 6606 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6613 */;
+import UploadPlatform from "UploadPlatform" /* 6634 */;
+import UploadUtils from "UploadUtils" /* 6635 */;
+import FileUtils from "FileUtils" /* 6641 */;
+import ImagePickerDefault from "ImagePicker" /* 6647 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6653 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6667 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6669 */;
+import UploadLimits from "UploadLimits" /* 6670 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6677 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1195 */;
-import NetworkStore from "NetworkStore" /* 5588 */;
+import NetworkStore from "NetworkStore" /* 5652 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -1269,7 +1269,7 @@ function convertVideo(videoMetadata) {
                   } else {
                     isVideo2 = null != uri.match(/^assets-library:\/\/.+&ext=mp4$/i);
                     if (isVideo2) {
-                      obj8 = { uri, overrideType: "isArray" };
+                      obj8 = { uri, overrideType: "t" };
                       isVideo2 = UploadUtils.getFile(obj8).isVideo;
                       const tmp12Result10 = UploadUtils;
                     }
@@ -1288,7 +1288,7 @@ function convertVideo(videoMetadata) {
               } else {
                 isVideo = null != uri.match(/^assets-library:\/\/.+&ext=(mov|qt)$/i);
                 if (isVideo) {
-                  const obj9 = { uri, overrideType: "isArray" };
+                  const obj9 = { uri, overrideType: "t" };
                   isVideo = UploadUtils.getFile(obj9).isVideo;
                   const tmp12Result12 = UploadUtils;
                 }
@@ -1947,7 +1947,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
                       } else {
                         tmp7 = null != str.match(/^assets-library:\/\/.+&ext=gif$/i);
                       }
-                      tmpResult = closure_1_0(6603);
+                      tmpResult = closure_1_0(6667);
                     }
                     const obj = closure_1_0(1381);
                   })(closure_130_0, closure_130_1)) {
@@ -2596,7 +2596,7 @@ let UnsyncedUserSettingsStore = UnsyncedUserSettingsStore_mod;
 const Constants = fn(1071);
 ({ Base64PNGPrefix: closure_12, Base64GIFPrefix } = Constants);
 ({ NetworkConnectionTypes: closure_14, CompressionQuality: closure_15, Base64WEBPPrefix: closure_16, Base64AVIFPrefix: closure_17, Base64JPEGPrefix } = Constants);
-const NativePermissionTypes = fn(6582).NativePermissionTypes;
+const NativePermissionTypes = fn(6646).NativePermissionTypes;
 let closure_19 = new LoggerDefault("UploadUtils.tsx");
 const regExp = new RegExp("^" + Base64JPEGPrefix, "i");
 const regExp1 = new RegExp("^" + Base64GIFPrefix, "i");
@@ -2665,8 +2665,8 @@ export function getFileSize(uri) {
 }
 export { getAppDir };
 export { getFileInfo };
-export const shouldConvertToJPG = fn(6603).shouldConvertToJPG;
-export const shouldForceConvertToJPG = fn(6603).shouldForceConvertToJPG;
+export const shouldConvertToJPG = fn(6667).shouldConvertToJPG;
+export const shouldForceConvertToJPG = fn(6667).shouldForceConvertToJPG;
 export function shouldResolveToMediaFilePath(str) {
   let isAndroidResult = PlatformUtils.isAndroid();
   if (isAndroidResult) {

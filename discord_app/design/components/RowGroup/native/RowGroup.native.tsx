@@ -1,16 +1,16 @@
-// === Module 15474: RowGroup ===
+// === Module 15550: RowGroup ===
 
-// Module 15474 (RowGroup)
+// Module 15550 (RowGroup)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import TableRowGroup from "TableRowGroup" /* 6948 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import TableRowGroup from "TableRowGroup" /* 7012 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { overflow: "hidden" }, content: { backgroundColor: nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT, borderRadius: nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS, padding: nativeDefault.modules.mobile.TABLE_ROW_PADDING } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

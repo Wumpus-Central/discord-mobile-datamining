@@ -1,9 +1,9 @@
-// === Module 20547: SearchTokensManager ===
+// === Module 20652: SearchTokensManager ===
 
-// Module 20547 (SearchTokensManager)
+// Module 20652 (SearchTokensManager)
 import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
-import SearchUtils from "SearchUtils" /* 13336 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import SearchUtils from "SearchUtils" /* 13408 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = IntlLoaderStore.subscribeToIntlLoadingSuccess;

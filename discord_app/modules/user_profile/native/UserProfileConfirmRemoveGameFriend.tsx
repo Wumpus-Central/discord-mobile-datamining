@@ -1,8 +1,8 @@
-// === Module 13664: UserProfileConfirmRemoveGameFriend ===
+// === Module 13736: UserProfileConfirmRemoveGameFriend ===
 
-// Module 13664 (UserProfileConfirmRemoveGameFriend)
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10626 */;
+// Module 13736 (UserProfileConfirmRemoveGameFriend)
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8975 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10697 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,12 +29,12 @@ export default function UserProfileConfirmRemoveGameFriend(gameName) {
   const intl3 = userId(1113).intl;
   obj3.text = intl3.string(userId(1113).t.RLcE6x);
   obj3.onPress = callback;
-  const items1 = [closure_4(userId(5688).AlertActionButton, obj3, "confirm-remove"), ];
+  const items1 = [closure_4(userId(5752).AlertActionButton, obj3, "confirm-remove"), ];
   const obj4 = { variant: "secondary", text: null };
   const intl4 = userId(1113).intl;
   obj4.text = intl4.string(userId(1113).t["eN6+rI"]);
-  items1[1] = closure_4(userId(5688).AlertActionButton, obj4, "nevermind");
+  items1[1] = closure_4(userId(5752).AlertActionButton, obj4, "nevermind");
   obj2.children = items1;
-  obj.actions = closure_5(userId(5688).AlertActions, obj2);
-  return closure_4(userId(5688).AlertModal, obj);
+  obj.actions = closure_5(userId(5752).AlertActions, obj2);
+  return closure_4(userId(5752).AlertModal, obj);
 };

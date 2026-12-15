@@ -1,19 +1,19 @@
-// === Module 17235: QuestHooks ===
+// === Module 17309: QuestHooks ===
 
-// Module 17235 (QuestHooks)
-import QuestTypes from "QuestTypes" /* 6109 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
-import AssetUtils from "AssetUtils" /* 9851 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17267 */;
+// Module 17309 (QuestHooks)
+import QuestTypes from "QuestTypes" /* 6173 */;
+import AdCreativeType from "AdCreativeType" /* 6177 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7732 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9820 */;
+import AssetUtils from "AssetUtils" /* 9922 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17341 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ActionSheetStore from "ActionSheetStore" /* 5736 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import BountyStore from "BountyStore" /* 9737 */;
-import QuestStore from "QuestStore" /* 9702 */;
-import PlayableStore from "PlayableStore" /* 17236 */;
+import BountyStore from "BountyStore" /* 9808 */;
+import QuestStore from "QuestStore" /* 9773 */;
+import PlayableStore from "PlayableStore" /* 17310 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ require = fn;
 function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   _require = mobileQuestDock;
   const questDockQuest = require("AdCreativeUtils").getQuestDockQuest(mobileQuestDock);
-  const tmp4 = questDockAdCreativeId(7326)();
+  const tmp4 = questDockAdCreativeId(7390)();
   const obj = require("AdCreativeUtils");
   items = [QuestStore];
   let userStatus1;
@@ -31,8 +31,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    isDismissedResult = tmp(9746).isDismissed(questDockQuest.userStatus, tmp(6109).QuestContent.QUEST_BAR_MOBILE);
-    const tmpResult = tmp(9746);
+    isDismissedResult = tmp(9817).isDismissed(questDockQuest.userStatus, tmp(6173).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9817);
   }
   let claimedAt;
   if (questDockQuest != null) {
@@ -80,7 +80,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }, items6);
   if (require("AdCreativeType").AdCreativeType.NO_FILL === type) {
     return false;
-  } else if (tmp(6113).AdCreativeType.BOUNTY === type) {
+  } else if (tmp(6177).AdCreativeType.BOUNTY === type) {
     if (isEligibleForQuests) {
       isEligibleForQuests = !stateFromStores1;
     }
@@ -91,7 +91,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       isEligibleForQuests = !tmp4;
     }
     return isEligibleForQuests;
-  } else if (tmp(6113).AdCreativeType.PLAYABLE === type) {
+  } else if (tmp(6177).AdCreativeType.PLAYABLE === type) {
     let tmp19 = isEligibleForQuests;
     if (isEligibleForQuests) {
       tmp19 = !stateFromStores1;
@@ -103,7 +103,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       tmp19 = !tmp4;
     }
     return tmp19;
-  } else if (tmp(6113).AdCreativeType.QUEST === type) {
+  } else if (tmp(6177).AdCreativeType.QUEST === type) {
     if (stateFromStores) {
       if (!tmp10) {
         let tmp17 = null != questDockQuest && !tmp4;
@@ -115,9 +115,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   const tmpResult12 = require("initialize");
 }
-const QuestConstants = fn(6106);
+const QuestConstants = fn(6170);
 ({ QUEST_REWARD_CODE_CLAIM_BOTTOM_SHEET_KEY: closure_10, QuestVariants: closure_11 } = QuestConstants);
-const CAPTCHA_MODAL_KEY = fn(6004).CAPTCHA_MODAL_KEY;
+const CAPTCHA_MODAL_KEY = fn(6068).CAPTCHA_MODAL_KEY;
 const ThemeTypes = fn(1082).ThemeTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestHooks.native.tsx");

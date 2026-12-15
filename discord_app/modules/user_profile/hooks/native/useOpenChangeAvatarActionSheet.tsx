@@ -1,11 +1,11 @@
-// === Module 16622: useOpenChangeAvatarActionSheet ===
+// === Module 16698: useOpenChangeAvatarActionSheet ===
 
-// Module 16622 (useOpenChangeAvatarActionSheet)
+// Module 16698 (useOpenChangeAvatarActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8723 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8792 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 
 require = fn;
 const size = fn(2);
@@ -97,7 +97,7 @@ export default function useOpenChangeAvatarActionSheet(user) {
       };
     }
     obj2.handleEditAvatarDecorationSelect = editAvatarDecoration;
-    const tmp3 = asyncRequireImpl(16587, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(16663, dependencyMap.paths);
     obj2.showRemoveAvatar = ProfileCustomizationUtils.showRemoveAvatar(pendingAvatar, avatar);
     obj2.guildId = guildId;
     obj2.analyticsLocations = analyticsLocations;

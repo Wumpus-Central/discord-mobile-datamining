@@ -1,6 +1,6 @@
-// === Module 7726: Constants ===
+// === Module 7790: Constants ===
 
-// Module 7726 (Constants)
+// Module 7790 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hotspot/Constants.tsx");

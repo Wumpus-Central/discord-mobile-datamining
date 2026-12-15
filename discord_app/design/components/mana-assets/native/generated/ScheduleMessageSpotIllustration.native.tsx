@@ -1,19 +1,19 @@
-// === Module 10070: ScheduleMessageSpotIllustration ===
+// === Module 10141: ScheduleMessageSpotIllustration ===
 
-// Module 10070 (ScheduleMessageSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef10071 from "module_10071" /* 10071 */;
-import _modDef10072 from "module_10072" /* 10072 */;
-import _modDef10073 from "module_10073" /* 10073 */;
+// Module 10141 (ScheduleMessageSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7021 */;
+import _modDef10142 from "module_10142" /* 10142 */;
+import _modDef10143 from "module_10143" /* 10143 */;
+import _modDef10144 from "module_10144" /* 10144 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10071 }, 3: null };
-let obj2 = { uri: _modDef10071 };
-obj[2] = { uri: _modDef10072 };
-const obj3 = { uri: _modDef10072 };
-obj[3] = { uri: _modDef10073 };
+let obj = { 1: null, 2: { uri: _modDef10142 }, 3: null };
+let obj2 = { uri: _modDef10142 };
+obj[2] = { uri: _modDef10143 };
+const obj3 = { uri: _modDef10143 };
+obj[3] = { uri: _modDef10144 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ScheduleMessageSpotIllustration.native.tsx");
 

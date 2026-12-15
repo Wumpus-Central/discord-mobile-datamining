@@ -1,12 +1,12 @@
-// === Module 6723: TermsFieldList ===
+// === Module 6787: TermsFieldList ===
 
-// Module 6723 (TermsFieldList)
+// Module 6787 (TermsFieldList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
-import MentionPillOffset from "MentionPillOffset" /* 6853 */;
-import TableRowDivider from "TableRowDivider" /* 6854 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6788 */;
+import MentionPillOffset from "MentionPillOffset" /* 6917 */;
+import TableRowDivider from "TableRowDivider" /* 6918 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,7 +30,7 @@ function TermsFieldListItem(rowNumber) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { termsContainer: { padding: 16, flexDirection: "column", justifyContent: "space-between", backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT }, firstItem: null, lastItem: null, termsRow: null, termsRowContent: null, termsRowNumber: null, title: null };
 let obj3 = { padding: 16, flexDirection: "column", justifyContent: "space-between", backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT };
 obj2.firstItem = { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };
@@ -54,7 +54,7 @@ export default function TermsFieldList(rules) {
   const intl = rules(1113).intl;
   obj2.children = intl.string(rules(1113).t.prJqwT);
   items = [
-    closure_5(rules(5762).Text, obj2),
+    closure_5(rules(5826).Text, obj2),
     closure_5(View, {
       accessibilityRole: "list",
       children: rules.map((rule, index) => {

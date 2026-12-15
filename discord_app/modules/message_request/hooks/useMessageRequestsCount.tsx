@@ -1,8 +1,8 @@
-// === Module 19886: useMessageRequestsCount ===
+// === Module 19991: useMessageRequestsCount ===
 
-// Module 19886 (useMessageRequestsCount)
+// Module 19991 (useMessageRequestsCount)
 import initialize from "initialize" /* 504 */;
-import MessageRequestStore from "MessageRequestStore" /* 5430 */;
+import MessageRequestStore from "MessageRequestStore" /* 5493 */;
 
 require = fn;
 const size = fn(2);

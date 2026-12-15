@@ -1,9 +1,9 @@
-// === Module 5435: FramesConstants ===
+// === Module 5498: FramesConstants ===
 
-// Module 5435 (FramesConstants)
+// Module 5498 (FramesConstants)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;
@@ -14,6 +14,7 @@ const result = size.fileFinishedImporting("modules/frames/FramesConstants.tsx");
 export const FrameLayoutModes = { FOCUSED: 0, [0]: "FOCUSED", PIP: 1, [1]: "PIP" };
 export const MAIN_SURFACE = obj;
 export const OVERLAY_SURFACE = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY };
+export const FRAME_HOST_STATE_MAX_AGE_MS = 5000;
 export const FrameIntent = obj3;
 export function getFrameIntentForSurface(type) {
   type = type.type;

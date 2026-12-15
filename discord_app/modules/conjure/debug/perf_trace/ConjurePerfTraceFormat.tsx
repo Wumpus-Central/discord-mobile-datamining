@@ -1,11 +1,11 @@
-// === Module 19537: ConjurePerfTraceFormat ===
+// === Module 19641: ConjurePerfTraceFormat ===
 
-// Module 19537 (ConjurePerfTraceFormat)
+// Module 19641 (ConjurePerfTraceFormat)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7884 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19538 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19539 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7950 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19642 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19643 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -157,7 +157,7 @@ export function perfNodeTimeLabel(marker) {
 }
 export function perfSmallerLabel(row) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4381.nGUkob, { count: row.count });
+  return intl.formatToPlainString(_modDef4443.nGUkob, { count: row.count });
 }
 export function perfTickLabel(totalMs) {
   if (0 === totalMs) {
@@ -293,23 +293,30 @@ export function perfCategoryTotal(categories, id) {
 }
 export { formatUsd };
 export function perfTraceDuration(trace) {
-  const perfTraceRootResult = ConjurePerfTraceLayout.perfTraceRoot(trace);
-  let end;
-  if (perfTraceRootResult != null) {
-    end = perfTraceRootResult.end;
-  }
-  if (null != end) {
-    const result = end / 1000;
-    const _HermesInternal = HermesInternal;
-    let str = "" + result.toFixed(2) + "s";
+  if (null != trace.headline) {
+    const label = trace.headline.label;
+    const result = trace.headline.ms / 1000;
+    const _HermesInternal2 = HermesInternal;
+    return "" + label + " " + result.toFixed(2) + "s";
   } else {
-    str = "still running";
-    if (tmpResult.perfTraceInterrupted(trace)) {
-      str = "interrupted";
+    const perfTraceRootResult = ConjurePerfTraceLayout.perfTraceRoot(trace);
+    let end;
+    if (perfTraceRootResult != null) {
+      end = perfTraceRootResult.end;
     }
-    tmpResult = ConjurePerfTraceLayout;
+    if (null != end) {
+      const result1 = end / 1000;
+      const _HermesInternal = HermesInternal;
+      let str = "" + result1.toFixed(2) + "s";
+    } else {
+      str = "still running";
+      if (tmp5Result.perfTraceInterrupted(trace)) {
+        str = "interrupted";
+      }
+      tmp5Result = ConjurePerfTraceLayout;
+    }
+    return str;
   }
-  return str;
 }
 export function perfTraceSummary(trace) {
   const obj = ConjureTimeFormat;

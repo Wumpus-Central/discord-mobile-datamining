@@ -1,15 +1,15 @@
-// === Module 18620: WaterwheelsDiscoverHeader ===
+// === Module 18705: WaterwheelsDiscoverHeader ===
 
-// Module 18620 (WaterwheelsDiscoverHeader)
+// Module 18705 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2689 from "module_2689" /* 2689 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import useGameRecordsDefault from "useGameRecords" /* 14999 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18621 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import GameControllerIcon from "GameControllerIcon" /* 7990 */;
+import useGameRecordsDefault from "useGameRecords" /* 15075 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18706 */;
 import noop from "module_19" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9069 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_11 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOWER = arg0;
   const obj = { header: null, title: null, picks: null, icon: null, ring: null, overflowChip: null, overflowBacking: null, overflowBase: null, overflowFill: null, overlap: null, image: null, placeholder: null };
@@ -89,9 +89,9 @@ export default function WaterwheelsDiscoverHeader(status) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1113).intl;
     obj4.accessibilityLabel = intl2.string(tmp4(2689).SCFT8N);
-    obj4.icon = closure_7(tmp(7924).GameControllerIcon, { size: "sm" });
+    obj4.icon = closure_7(tmp(7990).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8106).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8172).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = { style: tmp3.picks, accessibilityRole: "button", accessibilityLabel: null, accessibilityValue: null, onPress: null, children: null };
@@ -189,7 +189,7 @@ export default function WaterwheelsDiscoverHeader(status) {
       const intl = tmp(1113).intl;
       const obj16 = { count: diff };
       obj15.children = intl.formatToPlainString(tmp4(2689)["OxfP+s"], obj16);
-      items6[3] = closure_7(tmp(5762).Text, obj15);
+      items6[3] = closure_7(tmp(5826).Text, obj15);
       obj11.children = items6;
       items4[1] = closure_8(closure_5, obj11);
       obj9.children = items4;

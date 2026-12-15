@@ -1,7 +1,7 @@
-// === Module 10506: GiftingBadgeIcon ===
+// === Module 10577: GiftingBadgeIcon ===
 
-// Module 10506 (GiftingBadgeIcon)
-import FastImageDefault from "FastImage" /* 5958 */;
+// Module 10577 (GiftingBadgeIcon)
+import FastImageDefault from "FastImage" /* 6022 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

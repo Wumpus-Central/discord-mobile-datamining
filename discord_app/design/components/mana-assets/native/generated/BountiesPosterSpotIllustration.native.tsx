@@ -1,19 +1,19 @@
-// === Module 17171: BountiesPosterSpotIllustration ===
+// === Module 17245: BountiesPosterSpotIllustration ===
 
-// Module 17171 (BountiesPosterSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef17172 from "module_17172" /* 17172 */;
-import _modDef17173 from "module_17173" /* 17173 */;
-import _modDef17174 from "module_17174" /* 17174 */;
+// Module 17245 (BountiesPosterSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7021 */;
+import _modDef17246 from "module_17246" /* 17246 */;
+import _modDef17247 from "module_17247" /* 17247 */;
+import _modDef17248 from "module_17248" /* 17248 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17172 }, 3: null };
-let obj2 = { uri: _modDef17172 };
-obj[2] = { uri: _modDef17173 };
-const obj3 = { uri: _modDef17173 };
-obj[3] = { uri: _modDef17174 };
+let obj = { 1: null, 2: { uri: _modDef17246 }, 3: null };
+let obj2 = { uri: _modDef17246 };
+obj[2] = { uri: _modDef17247 };
+const obj3 = { uri: _modDef17247 };
+obj[3] = { uri: _modDef17248 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BountiesPosterSpotIllustration.native.tsx");
 

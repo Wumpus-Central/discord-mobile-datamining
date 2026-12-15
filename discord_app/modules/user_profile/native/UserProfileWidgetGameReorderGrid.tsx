@@ -1,23 +1,23 @@
-// === Module 15041: UserProfileWidgetGameReorderGrid ===
+// === Module 15117: UserProfileWidgetGameReorderGrid ===
 
-// Module 15041 (UserProfileWidgetGameReorderGrid)
+// Module 15117 (UserProfileWidgetGameReorderGrid)
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15015 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15030 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import timingPresets from "timingPresets" /* 6760 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15091 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15106 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = tmp2(1659);
 require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_6 = createStyles.createStyles({ grid: { position: "relative", width: "100%" }, tile: { position: "absolute" }, unmeasured: { opacity: 0 } });
 let items = [{ code: "(function getSlotOffset_UserProfileWidgetGameReorderGridTsx1(index,columns,itemWidth,itemHeight,gap){return{x:index%columns*(itemWidth+gap),y:Math.floor(index/columns)*(itemHeight+gap)};})" }];
 [tmp2] = items;
@@ -142,7 +142,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx2.__closure = items1;
     UserProfileWidgetGameReorderGridTsx2.__workletHash = 9447519573608;
     UserProfileWidgetGameReorderGridTsx2.__initData = tmp18;
-    let items2 = [c9, sharedValue, sharedValue4, sharedValue5, tmp5(5788).withTiming, tmp5(6696).timingStandard];
+    let items2 = [c9, sharedValue, sharedValue4, sharedValue5, tmp5(5852).withTiming, tmp5(6760).timingStandard];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -186,7 +186,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx3.__workletHash = 9299530621583;
     UserProfileWidgetGameReorderGridTsx3.__initData = tmp28;
     const animatedReaction = tmp5(1659).useAnimatedReaction(UserProfileWidgetGameReorderGridTsx2, UserProfileWidgetGameReorderGridTsx3);
-    let items4 = [c10, orderShared, tmp5(1659).clamp, sharedValue4, itemWidth, gap, columns, sharedValue5, itemHeight, tmp5(15030).moveItem, gameId, tmp5(1712).scheduleOnRN, tmp5(5673).triggerHapticFeedback, tmp5(5673).HapticFeedbackTypes];
+    let items4 = [c10, orderShared, tmp5(1659).clamp, sharedValue4, itemWidth, gap, columns, sharedValue5, itemHeight, tmp5(15106).moveItem, gameId, tmp5(1712).scheduleOnRN, tmp5(5737).triggerHapticFeedback, tmp5(5737).HapticFeedbackTypes];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -603,7 +603,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     const obj12 = { "aria-hidden": true, children: renderGame(gameId, handleGesture) };
     obj9.children = jsx(c4, obj12);
     obj8.children = jsx(_modDef1659.View, obj9);
-    return jsx(tmp5(7024).GestureDetector, obj8);
+    return jsx(tmp5(7088).GestureDetector, obj8);
   } else {
     throw new TypeError("Trying to call a non-function");
   }
@@ -625,7 +625,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   const sharedValue = gameIds(1659).useSharedValue(gameIds);
   const obj = gameIds(1659);
   const sharedValue1 = gameIds(1659).useSharedValue(false);
-  const onCommitOrder = columns(7345)(gameIds.onCommitOrder);
+  const onCommitOrder = columns(7409)(gameIds.onCommitOrder);
   items = [gameIds, sharedValue1, sharedValue];
   const effect = itemHeight.useEffect(() => {
     if (!sharedValue1.get()) {
@@ -633,7 +633,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
     }
   }, items);
   const obj2 = gameIds(1659);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15030)(scrollRef));
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15106)(scrollRef));
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

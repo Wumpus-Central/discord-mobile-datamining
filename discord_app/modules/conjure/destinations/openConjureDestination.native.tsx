@@ -1,14 +1,14 @@
-// === Module 10831: openConjureDestination ===
+// === Module 10902: openConjureDestination ===
 
-// Module 10831 (openConjureDestination)
+// Module 10902 (openConjureDestination)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 10832 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 10903 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const UserProfileSections = fn(8791).UserProfileSections;
+const UserProfileSections = fn(8860).UserProfileSections;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 
@@ -33,5 +33,5 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
   obj = openConjureDestinationShared;
 }
 export function openConjurePatchNotesEditor(editorProps) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10836, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10907, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
 }

@@ -1,29 +1,29 @@
-// === Module 11264: AutocompleteOptions ===
+// === Module 11334: AutocompleteOptions ===
 
-// Module 11264 (AutocompleteOptions)
+// Module 11334 (AutocompleteOptions)
 import util from "util" /* 1113 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
-import StickersActionCreators from "StickersActionCreators" /* 11226 */;
-import executeCommandDefault from "executeCommand" /* 11266 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8307 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
-import StickersStore from "StickersStore" /* 6159 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6168 */;
+import StickersActionCreators from "StickersActionCreators" /* 11296 */;
+import executeCommandDefault from "executeCommand" /* 11336 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8373 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8374 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6897 */;
+import StickersStore from "StickersStore" /* 6223 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_10, MAX_AUTOCOMPLETE_RESULTS: closure_11 } = Constants);
-const ChannelAutocompleteConstants = fn(6731);
+const ChannelAutocompleteConstants = fn(6795);
 ({ MENTION_SENTINEL: closure_12, EMOJI_SENTINEL: map1, CHANNEL_SENTINEL: closure_14, COMMAND_SENTINEL: closure_15 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11265).AutocompleteTypes;
+const AutocompleteTypes = fn(11335).AutocompleteTypes;
 const EmojiConstants = fn(1392);
 ({ EmojiIntention: closure_17, EMOJI_MAX_LENGTH: closure_18, EMOJI_URL_BASE_SIZE: closure_19 } = EmojiConstants);
 let c20 = false;
-const executeCommand = apply.debounce(executeCommandDefault, fn(6730).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, { leading: true, trailing: true });
+const executeCommand = apply.debounce(executeCommandDefault, fn(6794).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, { leading: true, trailing: true });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/native/AutocompleteOptions.tsx");
 
@@ -282,7 +282,7 @@ export function getAutocompleteOptions(channel, arg1) {
                 const stickerPacks = StickersActionCreators.fetchStickerPacks();
               }
               const items2 = [query];
-              const items3 = [channel, (arg0, arg1) => arg1 === channel(11227).StickerSendability.SENDABLE];
+              const items3 = [channel, (arg0, arg1) => arg1 === channel(11297).StickerSendability.SENDABLE];
               items1 = AutocompleteUtilsDefault.queryStickers(items2, true, items3);
               const tmp2Result = AutocompleteUtilsDefault;
             }

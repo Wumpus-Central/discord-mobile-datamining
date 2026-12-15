@@ -1,8 +1,8 @@
-// === Module 14597: KeybindRouterStore ===
+// === Module 14673: KeybindRouterStore ===
 
-// Module 14597 (KeybindRouterStore)
-import matchPathCompat from "matchPathCompat" /* 5281 */;
-import RouteUtils from "RouteUtils" /* 5294 */;
+// Module 14673 (KeybindRouterStore)
+import matchPathCompat from "matchPathCompat" /* 5344 */;
+import RouteUtils from "RouteUtils" /* 5357 */;
 import Constants from "Constants" /* 1071 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;

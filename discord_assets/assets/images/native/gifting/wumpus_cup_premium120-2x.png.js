@@ -1,6 +1,6 @@
-// === Module 14916: ? ===
+// === Module 14992: ? ===
 
-// Module 14916
+// Module 14992
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/gifting/wumpus_cup_premium120-2x.png.js");

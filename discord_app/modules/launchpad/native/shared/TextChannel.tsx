@@ -1,21 +1,21 @@
-// === Module 20037: shared/TextChannel ===
+// === Module 20142: shared/TextChannel ===
 
-// Module 20037 (shared/TextChannel)
+// Module 20142 (shared/TextChannel)
 import nativeDefault from "native" /* 575 */;
-import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18535 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19628 */;
+import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18620 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19733 */;
 import noop from "module_19" /* 19 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6228 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 const require = fn;
 const View = fn(17).View;
 const getThemedRippleConfig = fn(1192).getThemedRippleConfig;
-const UnreadSetting = fn(6101).UnreadSetting;
+const UnreadSetting = fn(6165).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_12 = createStyles.createStyles(() => {
   const obj = { pressable: { flex: 1, borderRadius: getLayoutStylesDefault().container.borderRadius, marginBottom: 1 }, selectedBorder: null, rowSelected: null };
   const rect = { position: "absolute", top: 0, bottom: 0, left: 0, right: 0, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.md };
@@ -44,45 +44,45 @@ export default noop.memo(function TextChannel(subtitle) {
   let arr4;
   dependencyMap = undefined;
   const isForumLikeChannelResult = channel.isForumLikeChannel();
-  const channelUnreadBadgeState = channel(18722).useChannelUnreadBadgeState(channel, flag);
+  const channelUnreadBadgeState = channel(18807).useChannelUnreadBadgeState(channel, flag);
   ({ newChannel, unread, resolvedUnreadSetting, mentionCount } = channelUnreadBadgeState);
   ({ optInEnabled, isMentionLowImportance } = channelUnreadBadgeState);
   const tmp5 = closure_12(flag, unread);
-  let obj = channel(18722);
-  const obj2 = channel(7775);
+  let obj = channel(18807);
+  const obj2 = channel(7839);
   items = [ActiveJoinedThreadsStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => ActiveJoinedThreadsStore.getNewThreadCount(channel.guild_id, channel.id));
   const obj3 = channel(504);
   const items1 = [ChannelStore];
   const stateFromStores1 = channel(504).useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
   const obj4 = channel(504);
-  const tmp9 = arr4(5858)(stateFromStores1);
-  const unreadThreadsCountForParent = channel(9120).useUnreadThreadsCountForParent(channel.guild_id, channel.id);
+  const tmp9 = arr4(5922)(stateFromStores1);
+  const unreadThreadsCountForParent = channel(9191).useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   let tmp12 = unread;
-  const tmp2Result = channel(9120);
+  const tmp2Result = channel(9191);
   if (unread) {
     tmp12 = !flag;
   }
-  const tmp8ResultResult = arr4(17505)(channel, { unread: tmp12 });
-  const tmp8Result = arr4(17505);
-  const isChannelSpoilerGated = channel(5933).useIsChannelSpoilerGated(channel);
-  const tmp2Result8 = channel(5933);
-  const fontScale = channel(5783).useFontScale();
-  const tmp2Result9 = channel(5783);
+  const tmp8ResultResult = arr4(17579)(channel, { unread: tmp12 });
+  const tmp8Result = arr4(17579);
+  const isChannelSpoilerGated = channel(5997).useIsChannelSpoilerGated(channel);
+  const tmp2Result8 = channel(5997);
+  const fontScale = channel(5847).useFontScale();
+  const tmp2Result9 = channel(5847);
   const items2 = [LocaleStore];
   const stateFromStores2 = channel(504).useStateFromStores(items2, () => locale.locale);
-  const tmp17 = arr4(20038)();
+  const tmp17 = arr4(20143)();
   const tmp2Result10 = channel(504);
-  ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(6738)(channel.id));
-  arr4 = tmp8(13047)(channel);
+  ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(6802)(channel.id));
+  arr4 = tmp8(13119)(channel);
   if (null != tmp8ResultResult) {
     if (!isChannelSpoilerGated) {
-      const obj5 = { channel, message: tmp8ResultResult, color: "text-muted", muted: flag, layout: tmp2(9112).ChannelListLayoutTypes.COMPACT };
-      let result = closure_10(tmp2(10962).ChannelRowPreview, obj5);
+      const obj5 = { channel, message: tmp8ResultResult, color: "text-muted", muted: flag, layout: tmp2(9183).ChannelListLayoutTypes.COMPACT };
+      let result = closure_10(tmp2(11033).ChannelRowPreview, obj5);
     }
     dependencyMap = tmp22;
     const items3 = [arr4.length > 0, arr4];
-    const isActivitiesInTextEnabled = tmp2(12299).useIsActivitiesInTextEnabled(channel.id);
+    const isActivitiesInTextEnabled = tmp2(12369).useIsActivitiesInTextEnabled(channel.id);
     const memo = noop.useMemo(() => {
       let tmp = null;
       if (closure_2) {
@@ -91,7 +91,7 @@ export default noop.memo(function TextChannel(subtitle) {
       }
       return tmp;
     }, items3);
-    const tmp2Result11 = tmp2(12299);
+    const tmp2Result11 = tmp2(12369);
     const items4 = [tmp5.pressable, ];
     let rowSelected;
     if (selected) {
@@ -103,21 +103,21 @@ export default noop.memo(function TextChannel(subtitle) {
     obj6.underlayColor = tmp17;
     const obj7 = { color: tmp17 };
     obj6.androidRippleConfig = getThemedRippleConfig(obj7);
-    const tmp8Result4 = tmp8(20034);
-    const merged = Object.assign(tmp2(20041).useTextChannelPressEvents(channel, flag2));
-    const tmp2Result12 = tmp2(20041);
+    const tmp8Result4 = tmp8(20139);
+    const merged = Object.assign(tmp2(20146).useTextChannelPressEvents(channel, flag2));
+    const tmp2Result12 = tmp2(20146);
     const obj8 = { channel, unread, mentionCount };
-    const merged1 = Object.assign(tmp2(19627).getChannelAccessibilityProps(obj8));
+    const merged1 = Object.assign(tmp2(19732).getChannelAccessibilityProps(obj8));
     if (selected) {
       const obj9 = { style: tmp5.selectedBorder, pointerEvents: "none" };
       selected = closure_10(View, obj9);
     }
     const items5 = [selected, ];
     const obj10 = { channel, channelCategoryName: tmp9, subtitle: result, hasActiveThreads: obj2.useHasActiveThreads(channel).hasActiveThreads, unreadBadge: null, mentionBadge: null, unread: null, resolvedUnreadSetting: null, mentionCount: null, muted: null, channelName: null, fontScale: null, isSubscriptionGated: null, needSubscriptionToAccess: null, showGuildBadgeIcon: null, end: null };
-    const tmp2Result13 = tmp2(19627);
+    const tmp2Result13 = tmp2(19732);
     const obj11 = { unread, resolvedUnreadSetting, muted: flag };
-    obj10.unreadBadge = closure_10(tmp8(20035), obj11);
-    const tmp8Result5 = tmp8(19627);
+    obj10.unreadBadge = closure_10(tmp8(20140), obj11);
+    const tmp8Result5 = tmp8(19732);
     if (newChannel) {
       newChannel = optInEnabled;
     }
@@ -143,12 +143,12 @@ export default noop.memo(function TextChannel(subtitle) {
     }
     obj12.newPostCount = tmp40;
     obj12.locale = stateFromStores2;
-    obj10.mentionBadge = tmp8(20036)(obj12);
+    obj10.mentionBadge = tmp8(20141)(obj12);
     obj10.unread = unread;
     obj10.resolvedUnreadSetting = resolvedUnreadSetting;
     obj10.mentionCount = mentionCount;
     obj10.muted = flag;
-    obj10.channelName = tmp8(5858)(channel);
+    obj10.channelName = tmp8(5922)(channel);
     obj10.fontScale = fontScale;
     obj10.isSubscriptionGated = isSubscriptionGated;
     obj10.needSubscriptionToAccess = needSubscriptionToAccess;
@@ -160,9 +160,9 @@ export default noop.memo(function TextChannel(subtitle) {
     obj10.end = tmp41;
     items5[1] = tmp8Result5(obj10);
     obj6.children = items5;
-    return tmp8Result4(closure_11(tmp2(6866).PressableHighlight, obj6));
+    return tmp8Result4(closure_11(tmp2(6930).PressableHighlight, obj6));
   }
-  const tmp18 = arr4(6738)(channel.id);
-  result = channel(20040).renderChannelSubtitle({ subtitle: subtitle.subtitle, muted: flag, channelId: channel.id, guildId: channel.guild_id });
-  const tmp2Result14 = channel(20040);
+  const tmp18 = arr4(6802)(channel.id);
+  result = channel(20145).renderChannelSubtitle({ subtitle: subtitle.subtitle, muted: flag, channelId: channel.id, guildId: channel.guild_id });
+  const tmp2Result14 = channel(20145);
 });

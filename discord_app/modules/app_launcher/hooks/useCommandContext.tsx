@@ -1,8 +1,8 @@
-// === Module 12498: useCommandContext ===
+// === Module 12570: useCommandContext ===
 
-// Module 12498 (useCommandContext)
+// Module 12570 (useCommandContext)
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5167 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useCommandContext.tsx");

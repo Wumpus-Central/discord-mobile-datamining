@@ -1,10 +1,10 @@
-// === Module 19323: askConjureToRemoveBotPermissions ===
+// === Module 19430: askConjureToRemoveBotPermissions ===
 
-// Module 19323 (askConjureToRemoveBotPermissions)
+// Module 19430 (askConjureToRemoveBotPermissions)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7881 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7928 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -15,5 +15,5 @@ export default function askConjureToRemoveBotPermissions(arg0, allowableBotPermi
   const obj = { permissions: null };
   const result = conjureBotPermissions.conjureBotPermissionNames(allowableBotPermissions);
   obj.permissions = result.join(", ");
-  return sendUserMessage(arg0, intl.formatToPlainString(_modDef4381.tPn7DK, obj));
+  return sendUserMessage(arg0, intl.formatToPlainString(_modDef4443.tPn7DK, obj));
 };

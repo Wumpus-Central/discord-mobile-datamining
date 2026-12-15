@@ -1,6 +1,6 @@
-// === Module 12024: InviteAcceptAgeGroupErrorsExperiment ===
+// === Module 12094: InviteAcceptAgeGroupErrorsExperiment ===
 
-// Module 12024 (InviteAcceptAgeGroupErrorsExperiment)
+// Module 12094 (InviteAcceptAgeGroupErrorsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

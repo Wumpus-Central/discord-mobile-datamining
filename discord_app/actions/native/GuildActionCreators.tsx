@@ -1,6 +1,6 @@
-// === Module 20782: actions/GuildActionCreators ===
+// === Module 20891: actions/GuildActionCreators ===
 
-// Module 20782 (actions/GuildActionCreators)
+// Module 20891 (actions/GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

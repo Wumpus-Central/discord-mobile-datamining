@@ -1,8 +1,8 @@
-// === Module 14119: useMaybeFetchTieredTenureBadgeData ===
+// === Module 14193: useMaybeFetchTieredTenureBadgeData ===
 
-// Module 14119 (useMaybeFetchTieredTenureBadgeData)
-import useMountEffectDefault from "useMountEffect" /* 5771 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
+// Module 14193 (useMaybeFetchTieredTenureBadgeData)
+import useMountEffectDefault from "useMountEffect" /* 5835 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8876 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

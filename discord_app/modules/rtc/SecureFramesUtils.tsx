@@ -1,27 +1,27 @@
-// === Module 9349: SecureFramesUtils ===
+// === Module 9420: SecureFramesUtils ===
 
-// Module 9349 (SecureFramesUtils)
+// Module 9420 (SecureFramesUtils)
 import _modDef38 from "module_38" /* 38 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import _mod9334 from "module_9334" /* 9334 */;
-import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9351 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9352 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9353 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
+import _mod9405 from "module_9405" /* 9405 */;
+import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9422 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9423 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9424 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5882 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5465 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5529 */;
 
 const require = globalThis.__r;
 
@@ -419,7 +419,7 @@ function getIsSecureFramesKeyInconsistent(userId, items) {
   }
   const tmp = _slicedToArray(items, 2);
 }
-const SecureFramesConstants = fn(9350);
+const SecureFramesConstants = fn(9421);
 ({ AnalyticsSecureFramesUserVerification: closure_11, SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_12 } = SecureFramesConstants);
 const Constants = fn(1071);
 ({ LinkingTypes: map1, Routes: closure_14, Endpoints: closure_15, HelpdeskArticles: closure_16 } = Constants);
@@ -449,7 +449,7 @@ export function deleteVerification(userId, arg1, isOtherUserKeyPersistent) {
   if (isOtherUserKeyPersistent) {
     const _Uint8Array = Uint8Array;
     const uint8Array = new Uint8Array(arg1);
-    const serializeKeyResult = _mod9334.serializeKey(uint8Array);
+    const serializeKeyResult = _mod9405.serializeKey(uint8Array);
     const result = SecureFramesActionCreatorsDefault.deleteSecureFramesVerifiedKey(userId, serializeKeyResult);
   } else {
     const result1 = SecureFramesActionCreatorsDefault.deleteSecureFramesTransientKey(userId);

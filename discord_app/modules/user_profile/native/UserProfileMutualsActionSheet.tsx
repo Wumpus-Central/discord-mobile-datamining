@@ -1,20 +1,20 @@
-// === Module 13647: UserProfileMutualsActionSheet ===
+// === Module 13719: UserProfileMutualsActionSheet ===
 
-// Module 13647 (UserProfileMutualsActionSheet)
+// Module 13719 (UserProfileMutualsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import TableRow from "TableRow" /* 6857 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10631 */;
-import useUserProfileMutualsDefault from "useUserProfileMutuals" /* 11898 */;
-import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 11899 */;
-import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 11900 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 13642 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
+import GuildIcon from "GuildIcon" /* 6772 */;
+import TableRow from "TableRow" /* 6921 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8947 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10702 */;
+import useUserProfileMutualsDefault from "useUserProfileMutuals" /* 11968 */;
+import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 11969 */;
+import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 11970 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 13714 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import PresenceStore from "PresenceStore" /* 5687 */;
 
 require = fn;
 function MutualFriendRow(mutualFriend) {
@@ -22,8 +22,8 @@ function MutualFriendRow(mutualFriend) {
   const guildId = mutualFriend.guildId;
   ({ onPress, start, end } = mutualFriend);
   const tmp = closure_9();
-  const avatarDecoration = user(9939).useAvatarDecoration(user);
-  const obj = user(9939);
+  const avatarDecoration = user(10010).useAvatarDecoration(user);
+  const obj = user(10010);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ status: PresenceStore.getStatus(user.id), isMobileOnline: PresenceStore.isMobileOnline(user.id), isVROnline: PresenceStore.isVROnline(user.id) }));
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
@@ -35,7 +35,7 @@ function MutualFriendRow(mutualFriend) {
   obj3.subLabel = closure_7(ActivityStatusDefault, { userId: user.id, guildId, textStyle: tmp.activityStatusText });
   obj3.start = start;
   obj3.end = end;
-  return closure_7(user(6857).TableRow, obj3, user.id);
+  return closure_7(user(6921).TableRow, obj3, user.id);
 }
 class MutualGuildRow {
   constructor(arg0) {
@@ -89,10 +89,10 @@ class MutualGuildRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ActivityIndicator: closure_4 } = get_ActivityIndicator);
-const UserProfileSections = fn(8791).UserProfileSections;
+const UserProfileSections = fn(8860).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { flex: 1, gap: 20, paddingTop: nativeDefault.space.PX_8 }, loadingState: null, emptyState: null, activityStatusText: null, mutualGuildSubLabel: null };
 let obj3 = { flex: 1, gap: 20, paddingTop: nativeDefault.space.PX_8 };
 obj2.loadingState = { paddingTop: nativeDefault.space.PX_8, alignItems: "center" };
@@ -125,7 +125,7 @@ export default function UserProfileMutualsActionSheet(user) {
   }
   obj2.defaultIndex = num2;
   let length;
-  const obj = user(9286);
+  const obj = user(9357);
   if (mutualFriends != null) {
     length = mutualFriends.length;
   }
@@ -135,7 +135,7 @@ export default function UserProfileMutualsActionSheet(user) {
     let tmp10 = closure_7(closure_3, obj4);
     let tmp9 = closure_7;
   } else if (0 === mutualFriends.length) {
-    const obj5 = { style: tmp.emptyState, children: closure_7(tmp6(13648).NoMutualFriends, {}) };
+    const obj5 = { style: tmp.emptyState, children: closure_7(tmp6(13720).NoMutualFriends, {}) };
     tmp10 = closure_7(closure_3, obj5);
     tmp9 = closure_7;
   } else {
@@ -158,7 +158,7 @@ export default function UserProfileMutualsActionSheet(user) {
           });
         }
     };
-    tmp10 = closure_7(tmp6(13642).UserProfileStackedActionSheetList, obj6);
+    tmp10 = closure_7(tmp6(13714).UserProfileStackedActionSheetList, obj6);
   }
   obj3.page = tmp10;
   items = [obj3, ];
@@ -172,7 +172,7 @@ export default function UserProfileMutualsActionSheet(user) {
     const obj8 = { style: tmp.loadingState, children: tmp9(closure_4, {}) };
     let tmp9Result = tmp9(closure_3, obj8);
   } else if (0 === mutualGuilds.length) {
-    const obj9 = { style: tmp.emptyState, children: tmp9(tmp6(13643).NoMutualServers, {}) };
+    const obj9 = { style: tmp.emptyState, children: tmp9(tmp6(13715).NoMutualServers, {}) };
     tmp9Result = tmp9(closure_3, obj9);
   } else {
     const obj10 = {
@@ -193,7 +193,7 @@ export default function UserProfileMutualsActionSheet(user) {
           });
         }
     };
-    tmp9Result = tmp9(tmp6(13642).UserProfileStackedActionSheetList, obj10);
+    tmp9Result = tmp9(tmp6(13714).UserProfileStackedActionSheetList, obj10);
   }
   obj7.page = tmp9Result;
   items[1] = obj7;
@@ -205,7 +205,7 @@ export default function UserProfileMutualsActionSheet(user) {
   obj11.title = intl.string(user(1113).t["l2/aLi"]);
   const obj12 = { style: tmp.container, ref, onLayout, children: null };
   const tmp2Result4 = UserProfileStackedActionSheetDefault;
-  const items1 = [tmp9(closure_3, { children: tmp9(user(13652).Tabs, { state: segmentedControlState }) }), tmp9(user(13655).SegmentedControlPages, { state: segmentedControlState, bounces: false })];
+  const items1 = [tmp9(closure_3, { children: tmp9(user(13724).Tabs, { state: segmentedControlState }) }), tmp9(user(13727).SegmentedControlPages, { state: segmentedControlState, bounces: false })];
   obj12.children = items1;
   obj11.children = closure_8(closure_3, obj12);
   return tmp9(tmp2Result4, obj11);

@@ -1,6 +1,6 @@
-// === Module 16105: SentryTelemetry ===
+// === Module 16181: SentryTelemetry ===
 
-// Module 16105 (SentryTelemetry)
+// Module 16181 (SentryTelemetry)
 import TelemetryRingNative2 from "TelemetryRingNative" /* 2132 */;
 import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2131 */;
 

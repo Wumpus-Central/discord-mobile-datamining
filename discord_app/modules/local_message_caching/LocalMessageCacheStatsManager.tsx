@@ -1,10 +1,10 @@
-// === Module 21106: LocalMessageCacheStatsManager ===
+// === Module 21233: LocalMessageCacheStatsManager ===
 
-// Module 21106 (LocalMessageCacheStatsManager)
+// Module 21233 (LocalMessageCacheStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9772 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9843 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 function makeLogLine(channelId) {

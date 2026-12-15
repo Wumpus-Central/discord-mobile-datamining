@@ -1,8 +1,8 @@
-// === Module 20951: FormStyles ===
+// === Module 21078: FormStyles ===
 
-// Module 20951 (FormStyles)
+// Module 21078 (FormStyles)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const obj = { container: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };

@@ -1,27 +1,27 @@
-// === Module 16964: FamilyCenterFeatureRow ===
+// === Module 17040: FamilyCenterFeatureRow ===
 
-// Module 16964 (FamilyCenterFeatureRow)
+// Module 17040 (FamilyCenterFeatureRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import TableRow from "TableRow" /* 6857 */;
-import TableRowGroup from "TableRowGroup" /* 6948 */;
-import EyeIcon from "EyeIcon" /* 6986 */;
-import _modDef10757 from "module_10757" /* 10757 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12612 */;
-import _modDef13381 from "module_13381" /* 13381 */;
-import QrCodeIcon from "QrCodeIcon" /* 16963 */;
-import _modDef16965 from "module_16965" /* 16965 */;
-import ChatCheckIcon from "ChatCheckIcon" /* 16966 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import TableRow from "TableRow" /* 6921 */;
+import TableRowGroup from "TableRowGroup" /* 7012 */;
+import EyeIcon from "EyeIcon" /* 7050 */;
+import _modDef10828 from "module_10828" /* 10828 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12684 */;
+import _modDef13453 from "module_13453" /* 13453 */;
+import QrCodeIcon from "QrCodeIcon" /* 17039 */;
+import _modDef17041 from "module_17041" /* 17041 */;
+import ChatCheckIcon from "ChatCheckIcon" /* 17042 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { tableGroup: { marginTop: 20, marginBottom: nativeDefault.space.PX_24 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -44,18 +44,18 @@ export default function FamilyCenterFeatureRows() {
   const intl6 = util.intl;
   const obj4 = { icon: null, IconComponent: null, header: null, description: null };
   const ageSpecificText2 = obj3.useAgeSpecificText(intl5.string(_modDef2881["+pi4Yt"]), intl6.string(_modDef2881["1xPTwE"]));
-  obj4.icon = _modDef16965;
+  obj4.icon = _modDef17041;
   obj4.IconComponent = ChatCheckIcon.ChatCheckIcon;
   const intl7 = util.intl;
   obj4.header = intl7.string(_modDef2881["001l3m"]);
   obj4.description = ageSpecificText;
   items = [obj4, , ];
-  const obj5 = { icon: _modDef13381, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
+  const obj5 = { icon: _modDef13453, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
   const intl8 = util.intl;
   obj5.header = intl8.string(_modDef2881.yipAeP);
   obj5.description = ageSpecificText1;
   items[1] = obj5;
-  const obj6 = { icon: _modDef10757, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
+  const obj6 = { icon: _modDef10828, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
   const intl9 = util.intl;
   obj6.header = intl9.string(_modDef2881.hhOuMe);
   obj6.description = ageSpecificText2;

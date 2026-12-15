@@ -1,19 +1,19 @@
-// === Module 19468: ConjureIdeaCards ===
+// === Module 19572: ConjureIdeaCards ===
 
-// Module 19468 (ConjureIdeaCards)
+// Module 19572 (ConjureIdeaCards)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import Card from "Card" /* 6859 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import Card from "Card" /* 6923 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5244);
-let obj2 = { ideaCards: { gap: fn(19333).BLOCK_GAP } };
+const createStyles = fn(5307);
+let obj2 = { ideaCards: { gap: fn(19440).BLOCK_GAP } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/plan/native/ConjureIdeaCards.tsx");
@@ -23,7 +23,7 @@ export default function ConjureIdeaCards(arg0) {
   let obj = { style: closure_6().ideaCards, children: null };
   const obj2 = { variant: "body-sm/semibold", color: "text-muted", children: null };
   let intl = util.intl;
-  obj2.children = intl.string(_modDef4381["wx/o8Y"]);
+  obj2.children = intl.string(_modDef4443["wx/o8Y"]);
   items = [
     closure_4(Text_Text.Text, obj2),
     ideas.map((title) => {
@@ -42,7 +42,7 @@ export default function ConjureIdeaCards(arg0) {
       };
       let tmpResult = null;
       const intl = util.intl;
-      obj.accessibilityLabel = intl.formatToPlainString(_modDef4381.H8G39M, { title: title.title });
+      obj.accessibilityLabel = intl.formatToPlainString(_modDef4443.H8G39M, { title: title.title });
       items = [closure_1_4(Text_Text.Text, { variant: "body-md/semibold", color: "text-default", children: title.title }), ];
       if ("" !== title.value) {
         const obj4 = { variant: "body-sm/normal", color: "text-muted", children: title.value };

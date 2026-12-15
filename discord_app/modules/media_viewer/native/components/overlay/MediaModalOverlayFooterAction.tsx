@@ -1,12 +1,13 @@
-// === Module 14792: MediaModalOverlayFooterAction ===
+// === Module 14868: MediaModalOverlayFooterAction ===
 
-// Module 14792 (MediaModalOverlayFooterAction)
+// Module 14868 (MediaModalOverlayFooterAction)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
-import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 14785 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5812 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7689 */;
+import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9015 */;
+import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 14861 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +15,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, buttonContainer: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.buttonContainer = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -25,30 +26,31 @@ const result = size.fileFinishedImporting("modules/media_viewer/native/component
 export function MediaModalOverlayFooterAction(arg0) {
   ({ footerAction, sliderElement, syncer } = arg0);
   const tmp = closure_8();
+  const hasThumbnails = useMediaViewerSyncer.useHasThumbnails(syncer);
   const rect = { bottom: true, left: true, right: true, style: tmp.container, children: null };
   if (null != sliderElement) {
     let isIOSResult = PlatformUtils.isIOS();
     if (isIOSResult) {
-      const obj = { blurTheme: "dark", style: absoluteFill.absoluteFill };
-      isIOSResult = hasOwnProperty(VisualEffectViewDefault, obj);
+      const obj2 = { blurTheme: "dark", style: absoluteFill.absoluteFill };
+      isIOSResult = hasOwnProperty(VisualEffectViewDefault, obj2);
     }
     items = [isIOSResult, sliderElement, ];
     let tmp12 = null;
-    if (tmp2) {
-      const obj2 = { syncer };
-      tmp12 = hasOwnProperty(MediaViewerThumbnailsDefault, obj2);
+    if (hasThumbnails) {
+      const obj3 = { syncer };
+      tmp12 = hasOwnProperty(MediaViewerThumbnailsDefault, obj3);
     }
-    const obj3 = { children: null };
+    const obj4 = { children: null };
     items[2] = tmp12;
-    obj3.children = items;
-    let tmp3Result = metroImportDefault(timestampProducer, obj3);
-    const tmp4Result = PlatformUtils;
+    obj4.children = items;
+    let tmp5Result = metroImportDefault(timestampProducer, obj4);
+    const tmp2Result = PlatformUtils;
   } else {
-    tmp3Result = null;
+    tmp5Result = null;
   }
-  const items1 = [tmp3Result, ];
-  const obj4 = { style: tmp.buttonContainer, children: hasOwnProperty(components_Button_Button.Button, { size: "lg", text: footerAction.text, onPress: footerAction.onPress }) };
-  items1[1] = hasOwnProperty(React4, obj4);
+  const items1 = [tmp5Result, ];
+  const obj5 = { style: tmp.buttonContainer, children: hasOwnProperty(components_Button_Button.Button, { size: "lg", text: footerAction.text, onPress: footerAction.onPress }) };
+  items1[1] = hasOwnProperty(React4, obj5);
   rect.children = items1;
   return metroImportDefault(common_SafeAreaView.SafeAreaPaddingView, rect);
 }

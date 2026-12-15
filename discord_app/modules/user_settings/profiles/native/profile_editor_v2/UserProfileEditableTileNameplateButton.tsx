@@ -1,12 +1,12 @@
-// === Module 16614: UserProfileEditableTileNameplateButton ===
+// === Module 16690: UserProfileEditableTileNameplateButton ===
 
-// Module 16614 (UserProfileEditableTileNameplateButton)
+// Module 16690 (UserProfileEditableTileNameplateButton)
 import utils from "utils" /* 2115 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -64,7 +64,7 @@ export default function UserProfileEditableTileNameplateButton(disabled) {
   }
   const items3 = [user, tmp5, guildId];
   const callback = obj3.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16615, dependencyMap.paths), "Edit Nameplate", { user, currentNameplate: guildNameplate, guildId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16691, dependencyMap.paths), "Edit Nameplate", { user, currentNameplate: guildNameplate, guildId });
   }, items3);
   const obj2 = { variant: "bar", onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
   const tmpResult4 = user(guildNameplate[7]);

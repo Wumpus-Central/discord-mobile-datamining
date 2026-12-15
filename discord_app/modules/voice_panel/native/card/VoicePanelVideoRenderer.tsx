@@ -1,14 +1,14 @@
-// === Module 20169: VoicePanelVideoRenderer ===
+// === Module 20274: VoicePanelVideoRenderer ===
 
-// Module 20169 (VoicePanelVideoRenderer)
+// Module 20274 (VoicePanelVideoRenderer)
 import _mod1712 from "module_1712" /* 1712 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
-import useVideoSpinnerTimerDefault from "useVideoSpinnerTimer" /* 14293 */;
-import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14300 */;
-import VideoActionCreators from "VideoActionCreators" /* 20066 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11765 */;
+import useVideoSpinnerTimerDefault from "useVideoSpinnerTimer" /* 14367 */;
+import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14374 */;
+import VideoActionCreators from "VideoActionCreators" /* 20171 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
@@ -17,12 +17,12 @@ const require = globalThis.__r;
 
 require = fn;
 let PixelRatio = fn(17).PixelRatio;
-const VoicePanelConstants = fn(11691);
+const VoicePanelConstants = fn(11761);
 let VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
-const VoicePanelControlsModes = fn(11689).VoicePanelControlsModes;
-const VoicePanelPIPModes = fn(20069).VoicePanelPIPModes;
-const SCALE_PHYSICS = fn(11692).SCALE_PHYSICS;
+const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
+const VoicePanelPIPModes = fn(20174).VoicePanelPIPModes;
+const SCALE_PHYSICS = fn(11762).SCALE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const DCDVideoRenderer = module_1659.createAnimatedComponent(DCDVideoRendererDefault);
@@ -44,7 +44,7 @@ let items1 = [tmp5, tmp6];
 getScaleChangeWithOverscroll.__closure = items1;
 getScaleChangeWithOverscroll.__workletHash = 15489655629569;
 getScaleChangeWithOverscroll.__initData = tmp4;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_15 = createStyles.createStyles({ wrapper: { position: "absolute", top: 0, left: 0, width: "100%", height: "100%", alignItems: "center", justifyContent: "center" }, animatedWrapperStyles: { position: "absolute" }, video: { width: "100%", height: "100%" }, spinner: { position: "absolute", top: "50%", left: "50%", marginTop: -16, marginLeft: -16, height: 32, width: 32 } });
 let closure_16 = { code: "(function VoicePanelVideoRendererTsx2(){let[containerLayout,videoDimensions]=this.__closure;return Math.max(containerLayout.get().width/videoDimensions.get().width,containerLayout.get().height/videoDimensions.get().height);})" };
 let closure_17 = { code: "(function VoicePanelVideoRendererTsx3(){let[containerLayout,videoDimensions]=this.__closure;return Math.min(containerLayout.get().width/videoDimensions.get().width,containerLayout.get().height/videoDimensions.get().height);})" };
@@ -175,7 +175,7 @@ export default noop.memo(function VideoRenderer(id) {
       _undefined4(c0);
     }
   });
-  onReady = tmp5(14295)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
+  onReady = tmp5(14369)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
   useVideoSpinnerTimerDefault({ location: "VideoRenderer", videoSpinnerContext, userId, streamId, loading: tmp13 });
   items = [onReady];
   const callback = obj2.useCallback(() => {
@@ -303,7 +303,7 @@ export default noop.memo(function VideoRenderer(id) {
   closure_130_19 = undefined;
   closure_130_20 = undefined;
   closure_130_21 = undefined;
-  const context1 = obj2.useContext(tmp5(11690));
+  const context1 = obj2.useContext(tmp5(11760));
   ({ windowDimensions: windowDimensions2, dismissToPIPGestureRef } = context1);
   closure_130_4 = dismissToPIPGestureRef;
   const setFocused = context1.setFocused;
@@ -1583,7 +1583,7 @@ export default noop.memo(function VideoRenderer(id) {
   const items74 = [onReady(module_1659.View, obj9), ];
   if (tmp13) {
     const obj11 = { animate: true, style: tmp.spinner };
-    let tmp205Result = tmp205(tmp5(14297), obj11);
+    let tmp205Result = tmp205(tmp5(14371), obj11);
   } else {
     const obj12 = { style: animatedStyle1, layout: callback7, pointerEvents: "none" };
     tmp205Result = tmp205(tmp5(1659).View, obj12);

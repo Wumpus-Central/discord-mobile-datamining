@@ -1,6 +1,6 @@
-// === Module 5863: CodedLink ===
+// === Module 5927: CodedLink ===
 
-// Module 5863 (CodedLink)
+// Module 5927 (CodedLink)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/coded_links/CodedLink.tsx");

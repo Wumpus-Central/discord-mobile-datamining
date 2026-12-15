@@ -1,20 +1,20 @@
-// === Module 7891: conjurePreviewConnection ===
+// === Module 7957: conjurePreviewConnection ===
 
-// Module 7891 (conjurePreviewConnection)
+// Module 7957 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7826 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7846 */;
-import conjureChatConnection from "conjureChatConnection" /* 7879 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7892 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7894 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10849 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15190 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15198 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7887 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7890 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7911 */;
+import conjureChatConnection from "conjureChatConnection" /* 7945 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7958 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7960 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10920 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15266 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15274 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 
 const require = globalThis.__r;
 
@@ -494,23 +494,14 @@ export const previewStepHandlers = {
   preview_ready(integration_installed, projectId) {
     projectId = projectId.projectId;
     conjureChatConnection.appendTurnStep(projectId, integration_installed);
-    let tmp4;
-    if (null != integration_installed.integration_installed) {
-      if (null != integration_installed.bot_permissions_changed) {
-        ({ integration_installed: obj2.integrationInstalled, bot_permissions_changed: obj2.botPermissionsChanged } = integration_installed);
-        tmp4 = { integrationInstalled: null, botPermissionsChanged: null };
-        const obj3 = { integrationInstalled: null, botPermissionsChanged: null };
-      }
-    }
-    if (tmp5) {
-      const obj5 = {};
-      const merged = Object.assign(tmp4);
-      ({ project: obj4.project, has_activity: obj4.hasActivity } = integration_installed);
-      const result = ConjureActionCreators.applyPublishedPreview(projectId, obj5);
+    if (tmp4) {
+      ({ integration_installed: obj3.integrationInstalled, bot_permissions_changed: obj3.botPermissionsChanged, project: obj3.project, has_activity: obj3.hasActivity } = integration_installed);
+      const result = ConjureActionCreators.applyPublishedPreview(projectId, { integrationInstalled: null, botPermissionsChanged: null, project: null, hasActivity: null });
+      const obj2 = { integrationInstalled: null, botPermissionsChanged: null, project: null, hasActivity: null };
       const tmpResult = ConjureActionCreators;
     }
-    tmp5 = null != tmp4 && null != integration_installed.project && null != integration_installed.has_activity;
-    const result1 = ConjurePublishActionCreators.refreshPublishedProject(projectId, { isPreview: true, install: tmp4 });
+    tmp4 = null != integration_installed.integration_installed && null != integration_installed.bot_permissions_changed && null != integration_installed.project && null != integration_installed.has_activity;
+    const result1 = ConjurePublishActionCreators.refreshPublishedProject(projectId, { isPreview: true });
     result1.catch(() => {
 
     });

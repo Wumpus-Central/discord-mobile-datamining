@@ -1,10 +1,10 @@
-// === Module 11708: ChannelSummariesExperiment ===
+// === Module 11778: ChannelSummariesExperiment ===
 
-// Module 11708 (ChannelSummariesExperiment)
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 11778 (ChannelSummariesExperiment)
+import ChannelConstants from "ChannelConstants" /* 5161 */;
+import GuildRecord from "GuildRecord" /* 5173 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,11 +52,11 @@ function canSeeChannelSummaries(channel) {
           const id = guild1.id;
           let tmp15 = null != id;
           if (tmp15) {
-            let isFavoritesGuildIdResult = id === React4;
-            if (!isFavoritesGuildIdResult) {
-              isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(id);
+            let isPseudoGuildViewIdResult = id === React4;
+            if (!isPseudoGuildViewIdResult) {
+              isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
             }
-            tmp15 = isFavoritesGuildIdResult;
+            tmp15 = isPseudoGuildViewIdResult;
           }
           let tmp20 = !tmp15;
           if (!tmp15) {
@@ -101,11 +101,11 @@ export function canGuildUseConversationSummaries(guild, arg1) {
     const id = guild.id;
     let tmp2 = null != id;
     if (tmp2) {
-      let isFavoritesGuildIdResult = id === React4;
-      if (!isFavoritesGuildIdResult) {
-        isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(id);
+      let isPseudoGuildViewIdResult = id === React4;
+      if (!isPseudoGuildViewIdResult) {
+        isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
       }
-      tmp2 = isFavoritesGuildIdResult;
+      tmp2 = isPseudoGuildViewIdResult;
     }
     let tmp7 = !tmp2;
     if (!tmp2) {
@@ -149,11 +149,11 @@ export function useGuildEligibleForSummaries(arg0) {
       id = guild.id;
       let tmp5 = null != id;
       if (tmp5) {
-        let isFavoritesGuildIdResult = id === React4;
-        if (!isFavoritesGuildIdResult) {
-          isFavoritesGuildIdResult = FavoritesUtils.isFavoritesGuildId(id);
+        let isPseudoGuildViewIdResult = id === React4;
+        if (!isPseudoGuildViewIdResult) {
+          isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
         }
-        tmp5 = isFavoritesGuildIdResult;
+        tmp5 = isPseudoGuildViewIdResult;
       }
       let tmp10 = !tmp5;
       if (!tmp5) {

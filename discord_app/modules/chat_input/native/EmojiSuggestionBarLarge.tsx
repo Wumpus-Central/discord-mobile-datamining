@@ -1,13 +1,13 @@
-// === Module 13440: EmojiSuggestionBarLarge ===
+// === Module 13512: EmojiSuggestionBarLarge ===
 
-// Module 13440 (EmojiSuggestionBarLarge)
+// Module 13512 (EmojiSuggestionBarLarge)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5304 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11138 */;
-import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11160 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13441 */;
+import native from "native" /* 5367 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8947 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11208 */;
+import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11230 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13513 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,9 +84,9 @@ function renderEmojiSuggestionBarLargeItem(key, arg1, transitionState, cleanUp) 
   return <EmojiSuggestionBarLargeAnimated key={key} />;
 }
 const View = fn(17).View;
-const IMAGE_SIZE = fn(11120).IMAGE_SIZE;
+const IMAGE_SIZE = fn(11190).IMAGE_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { containerLargeWrapper: { overflow: "hidden" }, containerLarge: null, emptySlot: null };
   let str = "space-between";

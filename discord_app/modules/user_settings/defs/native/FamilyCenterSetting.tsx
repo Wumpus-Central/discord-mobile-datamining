@@ -1,24 +1,24 @@
-// === Module 16936: FamilyCenterSetting ===
+// === Module 17012: FamilyCenterSetting ===
 
-// Module 16936 (FamilyCenterSetting)
+// Module 17012 (FamilyCenterSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import WarningIcon from "WarningIcon" /* 8104 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16937 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 16938 */;
+import WarningIcon from "WarningIcon" /* 8170 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17013 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 17014 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11884);
+const SettingBuilders = fn(11954);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(_modDef2881.RZqaJn);
   },
   parent: null,
-  IconComponent: fn(6814).GroupIcon,
+  IconComponent: fn(6878).GroupIcon,
   useTrailing: function useFamilyCenterTrailing() {
     const isParentalConsentBannerActive = useIsParentalConsentBannerActive.useIsParentalConsentBannerActive();
     const parentalConsentWarning = useParentalConsentWarning.useParentalConsentWarning();

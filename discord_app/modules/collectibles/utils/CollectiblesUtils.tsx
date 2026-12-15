@@ -1,9 +1,9 @@
-// === Module 8397: utils/CollectiblesUtils ===
+// === Module 8464: utils/CollectiblesUtils ===
 
-// Module 8397 (utils/CollectiblesUtils)
-import DateUtils from "DateUtils" /* 5065 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8398 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8399 */;
+// Module 8464 (utils/CollectiblesUtils)
+import DateUtils from "DateUtils" /* 5127 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8465 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8466 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesUtils.tsx");

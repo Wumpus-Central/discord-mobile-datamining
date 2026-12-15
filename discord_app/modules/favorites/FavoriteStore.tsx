@@ -1,6 +1,6 @@
-// === Module 5096: FavoriteStore ===
+// === Module 5177: FavoriteStore ===
 
-// Module 5096 (FavoriteStore)
+// Module 5177 (FavoriteStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -120,8 +120,8 @@ function initializeFromUserSettings() {
     return flag3;
   }
 }
-const createChannelRecord = fn(5097).createChannelRecord;
-const FavoritesConstants = fn(5106);
+const createChannelRecord = fn(5158).createChannelRecord;
+const FavoritesConstants = fn(5178);
 const FAVORITES_AUTO_ADD_THREADS_NEVER = FavoritesConstants.FAVORITES_AUTO_ADD_THREADS_NEVER;
 ({ FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: hasOwnProperty, FAVORITES_AUTO_ADD_THREADS_PER_GUILD: closure_6, FAVORITES_PRUNE_SCOPE_ALL: metroImportDefault, FAVORITES_PRUNE_SCOPE_AUTO_ADDED } = FavoritesConstants);
 const FAVORITES_PRUNE_WHEN_ARCHIVED = FavoritesConstants.FAVORITES_PRUNE_WHEN_ARCHIVED;
@@ -192,12 +192,12 @@ prototype["isFavorite"] = function isFavorite(arg0) {
   }
   return tmp;
 };
-prototype["isChannelOrParentFavorited"] = function isChannelOrParentFavorited(channel) {
+prototype["isChannelOrParentFavorited"] = function isChannelOrParentFavorited(id) {
   const self = this;
-  let isFavoriteResult = this.isFavorite(channel.id);
+  let isFavoriteResult = this.isFavorite(id.id);
   if (!isFavoriteResult) {
-    isFavoriteResult = channel.isThread() && self.isFavorite(channel.parent_id);
-    const tmp2 = channel.isThread() && self.isFavorite(channel.parent_id);
+    isFavoriteResult = id.isThread() && self.isFavorite(id.parent_id);
+    const tmp2 = id.isThread() && self.isFavorite(id.parent_id);
   }
   return isFavoriteResult;
 };

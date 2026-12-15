@@ -1,14 +1,14 @@
-// === Module 14850: UserProfileAboutMeCardCommand ===
+// === Module 14926: UserProfileAboutMeCardCommand ===
 
-// Module 14850 (UserProfileAboutMeCardCommand)
+// Module 14926 (UserProfileAboutMeCardCommand)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
-import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12238 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12244 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8380 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8382 */;
+import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12308 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12314 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxs = fn(21).jsxs;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { commandClickable: { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, marginEnd: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_12 } };
 let closure_5 = createStyles.createStyles(obj);
 let obj3 = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, marginEnd: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_12 };

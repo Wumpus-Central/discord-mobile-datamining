@@ -1,86 +1,113 @@
-// === Module 17359: QuestDockUnenrolledBody ===
+// === Module 17433: QuestDockUnenrolledBody ===
 
-// Module 17359 (QuestDockUnenrolledBody)
-import QuestTypes from "QuestTypes" /* 6109 */;
-import QuestUtils from "QuestUtils" /* 9732 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
+// Module 17433 (QuestDockUnenrolledBody)
+import nativeDefault from "native" /* 575 */;
+import QuestTypes from "QuestTypes" /* 6173 */;
+import PlayIcon from "PlayIcon" /* 8032 */;
+import QuestUtils from "QuestUtils" /* 9803 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9949 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17391 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QuestsExperimentLocations = fn(6106).QuestsExperimentLocations;
-const jsx = fn(21).jsx;
-const size = fn(2);
+function QuestDockHeroPlayButton() {
+  const obj = { pointerEvents: "none", style: closure_8().playButtonWrapper, children: null };
+  items = [timestampProducer(QuestDockBlurredContentBackgroundDefault, { blurTheme: "light" }), timestampProducer(PlayIcon.PlayIcon, { color: nativeDefault.colors.WHITE })];
+  obj.children = items;
+  return metroImportDefault(View, obj);
+}
+const View = fn(17).View;
+const QuestsExperimentLocations = fn(6170).QuestsExperimentLocations;
+const jsxProd = fn(21);
+({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+const createStyles = fn(5307);
+let obj = { playButtonWrapper: null };
+let size = { alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, overflow: "hidden", width: 60, height: 60 };
+obj.playButtonWrapper = size;
+let closure_8 = createStyles.createStyles(obj);
+size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBody.tsx");
 
 export default noop.memo(function QuestDockUnenrolledBody() {
-  questDockQuest = questDockQuest(getQuestImpressionId[3]).useQuestDockQuest();
-  const isRendered = noop.useContext(handleAcceptQuest(getQuestImpressionId[4])).isRendered;
-  let obj = questDockQuest(getQuestImpressionId[3]);
-  let isQuestDockExpanded = questDockQuest(getQuestImpressionId[5]).useIsQuestDockExpanded();
-  const obj3 = questDockQuest(getQuestImpressionId[5]);
-  const questDockAcceptQuest = questDockQuest(getQuestImpressionId[6]).useQuestDockAcceptQuest();
+  questDockQuest = questDockQuest(getQuestImpressionId[8]).useQuestDockQuest();
+  const isRendered = noop.useContext(handleAcceptQuest(getQuestImpressionId[9])).isRendered;
+  let obj = questDockQuest(getQuestImpressionId[8]);
+  let isQuestDockExpanded = questDockQuest(getQuestImpressionId[10]).useIsQuestDockExpanded();
+  const obj3 = questDockQuest(getQuestImpressionId[10]);
+  const autoTrackExposure = questDockQuest(getQuestImpressionId[11]).useHasWatchVideoOnMobileTasks(questDockQuest.config);
+  const QuestBarStartQuestOnClickExperiment = questDockQuest(getQuestImpressionId[12]).QuestBarStartQuestOnClickExperiment;
+  const obj4 = questDockQuest(getQuestImpressionId[11]);
+  const obj5 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
+  const questDockAcceptQuest = questDockQuest(getQuestImpressionId[13]).useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   items = [handleAcceptQuest];
   ({ isEnrolling, primaryCtaCopy } = questDockAcceptQuest);
   const callback = noop.useCallback(() => {
     handleAcceptQuest(AnalyticsTypes.QuestContentCTA.ACCEPT_QUEST);
   }, items);
-  const obj4 = questDockQuest(getQuestImpressionId[6]);
-  const questTaskDetails = questDockQuest(getQuestImpressionId[8]).useQuestTaskDetails(questDockQuest);
-  const obj5 = questDockQuest(getQuestImpressionId[8]);
-  getQuestImpressionId = questDockQuest(getQuestImpressionId[9]).useGetQuestImpressionId();
-  const QuestMobileBarSecondaryCtaExperiment = questDockQuest(getQuestImpressionId[10]).QuestMobileBarSecondaryCtaExperiment;
-  const obj6 = questDockQuest(getQuestImpressionId[9]);
-  const obj7 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const questOrbMultiplierEligibility = questDockQuest(getQuestImpressionId[11]).useQuestOrbMultiplierEligibility();
-  const obj8 = questDockQuest(getQuestImpressionId[11]);
-  const shouldShowBonusOrbsUX = questDockQuest(getQuestImpressionId[8]).useShouldShowBonusOrbsUX(questDockQuest, questOrbMultiplierEligibility);
-  let tmp13 = shouldShowBonusOrbsUX;
+  const obj6 = questDockQuest(getQuestImpressionId[13]);
+  const questTaskDetails = questDockQuest(getQuestImpressionId[15]).useQuestTaskDetails(questDockQuest);
+  const obj7 = questDockQuest(getQuestImpressionId[15]);
+  getQuestImpressionId = questDockQuest(getQuestImpressionId[16]).useGetQuestImpressionId();
+  const QuestMobileBarSecondaryCtaExperiment = questDockQuest(getQuestImpressionId[17]).QuestMobileBarSecondaryCtaExperiment;
+  const obj8 = questDockQuest(getQuestImpressionId[16]);
+  const obj9 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
+  const questOrbMultiplierEligibility = questDockQuest(getQuestImpressionId[18]).useQuestOrbMultiplierEligibility();
+  const obj10 = questDockQuest(getQuestImpressionId[18]);
+  const shouldShowBonusOrbsUX = questDockQuest(getQuestImpressionId[15]).useShouldShowBonusOrbsUX(questDockQuest, questOrbMultiplierEligibility);
+  let tmp14 = shouldShowBonusOrbsUX;
   if (shouldShowBonusOrbsUX) {
-    tmp13 = questOrbMultiplierEligibility === tmp(tmp2[12]).QuestOrbMultiplierEligibilityType.NITRO;
+    tmp14 = questOrbMultiplierEligibility === tmp(tmp2[19]).QuestOrbMultiplierEligibilityType.NITRO;
   }
-  const obj9 = questDockQuest(getQuestImpressionId[8]);
-  const tmpResult = questDockQuest(getQuestImpressionId[13]);
+  const obj11 = questDockQuest(getQuestImpressionId[15]);
+  const tmpResult = questDockQuest(getQuestImpressionId[20]);
   const items1 = [questDockQuest];
-  const questsInstructionsToWinReward = tmpResult.useQuestsInstructionsToWinReward({ quest: questDockQuest, location: QuestsExperimentLocations.QUESTS_BAR_MOBILE, taskDetails: questTaskDetails, sourceQuestContent: questDockQuest(getQuestImpressionId[14]).QuestContent.QUEST_BAR_MOBILE });
+  const questsInstructionsToWinReward = tmpResult.useQuestsInstructionsToWinReward({ quest: questDockQuest, location: QuestsExperimentLocations.QUESTS_BAR_MOBILE, taskDetails: questTaskDetails, sourceQuestContent: questDockQuest(getQuestImpressionId[21]).QuestContent.QUEST_BAR_MOBILE });
   const items2 = [questDockQuest, getQuestImpressionId];
   const callback1 = noop.useCallback(() => QuestUtils.getPrimaryCtaIcon(questDockQuest, true), items1);
   const callback2 = noop.useCallback(() => {
     const obj = QuestPlatformUtils;
     obj.openGameLinkDirectly(questDockQuest, { content: QuestTypes.QuestContent.QUEST_BAR_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.OPEN_GAME_LINK, impressionId: getQuestImpressionId(), sourceQuestContent: QuestTypes.QuestContent.QUEST_BAR_MOBILE });
   }, items2);
-  const obj10 = { quest: questDockQuest, location: QuestsExperimentLocations.QUESTS_BAR_MOBILE, taskDetails: questTaskDetails, sourceQuestContent: questDockQuest(getQuestImpressionId[14]).QuestContent.QUEST_BAR_MOBILE };
-  let tmp19 = !isQuestDockExpanded;
-  if (isQuestDockExpanded) {
-    tmp19 = !isRendered;
+  let tmp18Result;
+  const obj12 = { quest: questDockQuest, location: QuestsExperimentLocations.QUESTS_BAR_MOBILE, taskDetails: questTaskDetails, sourceQuestContent: questDockQuest(getQuestImpressionId[21]).QuestContent.QUEST_BAR_MOBILE };
+  if (QuestBarStartQuestOnClickExperiment.useConfig(obj5, { autoTrackExposure }).enabled) {
+    if (autoTrackExposure) {
+      tmp18Result = closure_6(QuestDockHeroPlayButton, {});
+    }
   }
-  const obj11 = { paused: tmp19, quest: questDockQuest, withAnimation: null };
+  const obj13 = { heroOverlay: tmp18Result, rewardTile: null, premiumRewardPerkPill: null, title: null, description: null, ctaText: null, onCtaPress: null, renderCtaIcon: null, ctaButtonVariant: "shiny", ctaLoading: null, showBonusOrbsGradient: null, secondaryCta: null };
+  let tmp22 = !isQuestDockExpanded;
+  if (isQuestDockExpanded) {
+    tmp22 = !isRendered;
+  }
+  const obj14 = { paused: tmp22, quest: questDockQuest, withAnimation: null };
   if (isQuestDockExpanded) {
     isQuestDockExpanded = isRendered;
   }
-  const obj12 = { rewardTile: jsx(questDockQuest(getQuestImpressionId[17]).QuestDockBodyQuestRewardTile, { paused: tmp19, quest: questDockQuest, withAnimation: null }), premiumRewardPerkPill: null, title: null, description: null, ctaText: null, onCtaPress: null, renderCtaIcon: null, ctaButtonVariant: "shiny", ctaLoading: null, showBonusOrbsGradient: null, secondaryCta: null };
-  obj11.withAnimation = isQuestDockExpanded;
-  let tmp17Result;
+  obj14.withAnimation = isQuestDockExpanded;
+  obj13.rewardTile = closure_6(questDockQuest(getQuestImpressionId[24]).QuestDockBodyQuestRewardTile, obj14);
+  let tmp18Result3;
   if (shouldShowBonusOrbsUX) {
-    const obj13 = { questId: questDockQuest.config.id, orbMultiplierEligibility: questOrbMultiplierEligibility };
-    tmp17Result = jsx(tmp(tmp2[18]).QuestOrbMultiplierPerkPill, { questId: questDockQuest.config.id, orbMultiplierEligibility: questOrbMultiplierEligibility });
+    const obj15 = { questId: questDockQuest.config.id, orbMultiplierEligibility: questOrbMultiplierEligibility };
+    tmp18Result3 = closure_6(tmp(tmp2[25]).QuestOrbMultiplierPerkPill, obj15);
   }
-  obj12.premiumRewardPerkPill = tmp17Result;
-  const intl = tmp(tmp2[19]).intl;
-  obj12.title = intl.format(questDockQuest(getQuestImpressionId[19]).t.EQa7os, { questName: questDockQuest.config.messages.questName });
-  obj12.description = questsInstructionsToWinReward;
-  obj12.ctaText = primaryCtaCopy;
-  obj12.onCtaPress = callback;
-  obj12.renderCtaIcon = callback1;
-  obj12.ctaLoading = isEnrolling;
-  obj12.showBonusOrbsGradient = tmp13;
-  let tmp17Result2;
-  if (QuestMobileBarSecondaryCtaExperiment.useConfig(obj7).enabled) {
-    const obj15 = { variant: "secondary", size: "md", icon: tmp4(tmp2[21]), accessibilityLabel: tmp(tmp2[22]).getExternalCtaLabel(questDockQuest), onPress: callback2 };
-    tmp17Result2 = jsx(tmp(tmp2[20]).IconButton, { variant: "secondary", size: "md", icon: tmp4(tmp2[21]), accessibilityLabel: tmp(tmp2[22]).getExternalCtaLabel(questDockQuest), onPress: callback2 });
-    const tmpResult2 = tmp(tmp2[22]);
+  obj13.premiumRewardPerkPill = tmp18Result3;
+  const intl = tmp(tmp2[26]).intl;
+  obj13.title = intl.format(questDockQuest(getQuestImpressionId[26]).t.EQa7os, { questName: questDockQuest.config.messages.questName });
+  obj13.description = questsInstructionsToWinReward;
+  obj13.ctaText = primaryCtaCopy;
+  obj13.onCtaPress = callback;
+  obj13.renderCtaIcon = callback1;
+  obj13.ctaLoading = isEnrolling;
+  obj13.showBonusOrbsGradient = tmp14;
+  let tmp18Result4;
+  if (QuestMobileBarSecondaryCtaExperiment.useConfig(obj9).enabled) {
+    const obj17 = { variant: "secondary", size: "md", icon: tmp4(tmp2[28]), accessibilityLabel: tmp(tmp2[29]).getExternalCtaLabel(questDockQuest), onPress: callback2 };
+    tmp18Result4 = closure_6(tmp(tmp2[27]).IconButton, obj17);
+    const tmpResult2 = tmp(tmp2[29]);
   }
-  obj12.secondaryCta = tmp17Result2;
-  return jsx(handleAcceptQuest(getQuestImpressionId[17]), { rewardTile: jsx(questDockQuest(getQuestImpressionId[17]).QuestDockBodyQuestRewardTile, { paused: tmp19, quest: questDockQuest, withAnimation: null }), premiumRewardPerkPill: null, title: null, description: null, ctaText: null, onCtaPress: null, renderCtaIcon: null, ctaButtonVariant: "shiny", ctaLoading: null, showBonusOrbsGradient: null, secondaryCta: null });
+  obj13.secondaryCta = tmp18Result4;
+  return closure_6(handleAcceptQuest(getQuestImpressionId[24]), obj13);
 });

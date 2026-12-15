@@ -1,10 +1,10 @@
-// === Module 18163: ReactCompilerSetting ===
+// === Module 18248: ReactCompilerSetting ===
 
-// Module 18163 (ReactCompilerSetting)
-import UserSettings from "UserSettings" /* 5068 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 16108 */;
-import WrenchIcon from "WrenchIcon" /* 17763 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+// Module 18248 (ReactCompilerSetting)
+import UserSettings from "UserSettings" /* 5130 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 16184 */;
+import WrenchIcon from "WrenchIcon" /* 17837 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

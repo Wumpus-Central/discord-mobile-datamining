@@ -1,7 +1,7 @@
-// === Module 20574: VoiceProcessingErrorManager ===
+// === Module 20679: VoiceProcessingErrorManager ===
 
-// Module 20574 (VoiceProcessingErrorManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20679 (VoiceProcessingErrorManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 let require = fn;
 const prototype = function VoiceProcessingErrorManager() {
@@ -16,10 +16,10 @@ const prototype = function VoiceProcessingErrorManager() {
     }
   };
   applyArgumentsResult.handleNoiseCancellationError = function handleNoiseCancellationError() {
-    const result = applyArgumentsResult(5952).presentNoiseCancellationError();
+    const result = applyArgumentsResult(6016).presentNoiseCancellationError();
   };
   applyArgumentsResult.handleVoiceActivityDetectionError = function handleVoiceActivityDetectionError() {
-    const result = applyArgumentsResult(5952).presentVoiceActivityDetectionError();
+    const result = applyArgumentsResult(6016).presentVoiceActivityDetectionError();
   };
   return applyArgumentsResult;
 }.prototype;

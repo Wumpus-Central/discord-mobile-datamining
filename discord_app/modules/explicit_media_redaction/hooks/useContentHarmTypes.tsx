@@ -1,11 +1,11 @@
-// === Module 11003: useContentHarmTypes ===
+// === Module 11074: useContentHarmTypes ===
 
-// Module 11003 (useContentHarmTypes)
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
+// Module 11074 (useContentHarmTypes)
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8736 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -58,10 +58,10 @@ function useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId) {
     }
   }, items4);
   if (0 === memo.length) {
-    let NONE = tmp(8670).ContentHarmTypeBitMask.NONE;
+    let NONE = tmp(8739).ContentHarmTypeBitMask.NONE;
   } else {
-    NONE = tmp(8667).contentHarmTypesToFlags(memo);
-    const tmpResult = tmp(8667);
+    NONE = tmp(8736).contentHarmTypesToFlags(memo);
+    const tmpResult = tmp(8736);
   }
   return NONE;
 }

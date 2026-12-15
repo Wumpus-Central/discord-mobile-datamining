@@ -1,17 +1,17 @@
-// === Module 11518: MediaKeyboardEmptyState ===
+// === Module 11588: MediaKeyboardEmptyState ===
 
-// Module 11518 (MediaKeyboardEmptyState)
+// Module 11588 (MediaKeyboardEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import SettingsIcon from "SettingsIcon" /* 10750 */;
-import CameraIcon from "CameraIcon" /* 11513 */;
-import _modDef11519 from "module_11519" /* 11519 */;
-import _modDef11520 from "module_11520" /* 11520 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import BottomSheetModal from "BottomSheetModal" /* 7060 */;
+import SettingsIcon from "SettingsIcon" /* 10821 */;
+import CameraIcon from "CameraIcon" /* 11583 */;
+import _modDef11589 from "module_11589" /* 11589 */;
+import _modDef11590 from "module_11590" /* 11590 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,10 +90,10 @@ class MediaKeyboardEmptyState {
   }
 }
 const View = fn(17).View;
-const NativePermissionStatus = fn(6582).NativePermissionStatus;
+const NativePermissionStatus = fn(6646).NativePermissionStatus;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { marginHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_24 }, stack: null, label: null };
 let obj3 = { marginHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_24 };
 obj2.stack = { gap: nativeDefault.space.PX_16, alignItems: "center" };
@@ -117,7 +117,7 @@ export function getMediaEmptyStateComponentOrNull(photosEmpty) {
           const intl3 = util.intl;
           obj2.actionLabel = intl3.string(util.t.JuXTi6);
           obj2.actionPress = tmp2;
-          obj2.imageSource = _modDef11519;
+          obj2.imageSource = _modDef11589;
           const intl4 = util.intl;
           obj2.label = intl4.string(util.t["5g7NcN"]);
           return hasOwnProperty(MediaKeyboardEmptyState, obj2);
@@ -126,7 +126,7 @@ export function getMediaEmptyStateComponentOrNull(photosEmpty) {
           const intl = util.intl;
           obj.actionLabel = intl.string(util.t.tpoWUd);
           obj.actionPress = tmp;
-          obj.imageSource = _modDef11520;
+          obj.imageSource = _modDef11590;
           const intl2 = util.intl;
           obj.label = intl2.string(util.t.YOvRBZ);
           return hasOwnProperty(MediaKeyboardEmptyState, obj);
@@ -138,7 +138,7 @@ export function getMediaEmptyStateComponentOrNull(photosEmpty) {
   const intl5 = util.intl;
   obj3.actionLabel = intl5.string(util.t["457oeG"]);
   obj3.actionPress = photosEmpty.onPressPrivacySettings;
-  obj3.imageSource = _modDef11519;
+  obj3.imageSource = _modDef11589;
   const intl6 = util.intl;
   obj3.label = intl6.string(util.t["8p9jGu"]);
   return hasOwnProperty(MediaKeyboardEmptyState, obj3);

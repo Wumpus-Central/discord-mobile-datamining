@@ -1,6 +1,6 @@
-// === Module 17675: ContextualOptInNudgeHoldoutExperiment ===
+// === Module 17749: ContextualOptInNudgeHoldoutExperiment ===
 
-// Module 17675 (ContextualOptInNudgeHoldoutExperiment)
+// Module 17749 (ContextualOptInNudgeHoldoutExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

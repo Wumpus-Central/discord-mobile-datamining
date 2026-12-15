@@ -1,10 +1,10 @@
-// === Module 9879: AppStoreOverlayTelemetryManager ===
+// === Module 9950: AppStoreOverlayTelemetryManager ===
 
-// Module 9879 (AppStoreOverlayTelemetryManager)
+// Module 9950 (AppStoreOverlayTelemetryManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

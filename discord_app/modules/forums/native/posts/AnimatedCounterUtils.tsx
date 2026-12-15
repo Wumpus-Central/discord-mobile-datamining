@@ -1,6 +1,6 @@
-// === Module 11606: AnimatedCounterUtils ===
+// === Module 11676: AnimatedCounterUtils ===
 
-// Module 11606 (AnimatedCounterUtils)
+// Module 11676 (AnimatedCounterUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/native/posts/AnimatedCounterUtils.tsx");

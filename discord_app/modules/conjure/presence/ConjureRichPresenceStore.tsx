@@ -1,24 +1,24 @@
-// === Module 7806: ConjureRichPresenceStore ===
+// === Module 7870: ConjureRichPresenceStore ===
 
-// Module 7806 (ConjureRichPresenceStore)
+// Module 7870 (ConjureRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import conjureServerProject from "conjureServerProject" /* 5425 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
-import conjureChatTurns from "conjureChatTurns" /* 7808 */;
+import conjureServerProject from "conjureServerProject" /* 5488 */;
+import ActivityTypes from "ActivityTypes" /* 5688 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5689 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5691 */;
+import conjureChatTurns from "conjureChatTurns" /* 7872 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6073 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import ConjureChatStore from "ConjureChatStore" /* 7807 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7813 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import IdleStore from "IdleStore" /* 6137 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import ConjureChatStore from "ConjureChatStore" /* 7871 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7877 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 
 require = fn;
 function updateActivity(withGracePeriod) {
@@ -303,7 +303,7 @@ function updateActivity(withGracePeriod) {
                       let merged = Object.assign(closure_1_16);
                       details = closure_1_16.details;
                       let prop = closure_1_0(closure_1_1[11]).CONJURE_PRESENCE_ACTIVITY_LINES;
-                      let found = prop.filter(/* F94270 */ function() { ... });
+                      let found = prop.filter(/* F94643 */ function() { ... });
                       let _Math = Math;
                       let _Math2 = Math;
                       obj.details = found[Math.floor(Math, Math.random(Math) * found.length)];
@@ -314,7 +314,7 @@ function updateActivity(withGracePeriod) {
                         timeout = null;
                       }
                       let _setTimeout = setTimeout;
-                      timeout = setTimeout(/* F94271 */ function() { ... }, closure_1_14);
+                      timeout = setTimeout(/* F94644 */ function() { ... }, closure_1_14);
                       closure_1_24.emitChange();
                     }
                   }, closure_1_14);
@@ -534,7 +534,7 @@ let closure_23 = async function _resumeRunningProjects() {
   }
 };
 let closure_2 = ["party"];
-const StaticChannelRoute = fn(5100).StaticChannelRoute;
+const StaticChannelRoute = fn(5161).StaticChannelRoute;
 let c14 = 300000;
 let c15 = null;
 let c16 = null;

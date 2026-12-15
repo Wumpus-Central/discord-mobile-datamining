@@ -1,15 +1,15 @@
-// === Module 14751: GroupDMNitroCapCoachmark ===
+// === Module 14827: GroupDMNitroCapCoachmark ===
 
-// Module 14751 (GroupDMNitroCapCoachmark)
+// Module 14827 (GroupDMNitroCapCoachmark)
 import util from "util" /* 1113 */;
-import _modDef10898 from "module_10898" /* 10898 */;
+import _modDef10969 from "module_10969" /* 10969 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(12181).MAX_GROUP_DM_NITRO_PARTICIPANTS;
-const ContentDismissActionType = fn(5090).ContentDismissActionType;
+let closure_6 = fn(12251).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const ContentDismissActionType = fn(5152).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/native/GroupDMNitroCapCoachmark.tsx");
@@ -20,16 +20,16 @@ export default function GroupDMNitroCapCoachmark(channelId) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   const ref = noop.useRef(null);
-  const groupDMNitroAudience = channelId(12179).useGroupDMNitroAudience();
-  const obj2 = channelId(12179);
-  channelId(9720);
+  const groupDMNitroAudience = channelId(12249).useGroupDMNitroAudience();
+  const obj2 = channelId(12249);
+  channelId(9791);
   if (obj3.useConfig({ location: _location }).enabled) {
     if ("entitled" === groupDMNitroAudience) {
-      items = [tmp2(5076).DismissibleContent.NITRO_GDM_CAP_COACHMARK];
+      items = [tmp2(5138).DismissibleContent.NITRO_GDM_CAP_COACHMARK];
     }
     const tmp9 = _slicedToArray(tmp6([]), 2);
     dependencyMap = tmp10;
-    const tmp11 = tmp9[0] === tmp2(5076).DismissibleContent.NITRO_GDM_CAP_COACHMARK;
+    const tmp11 = tmp9[0] === tmp2(5138).DismissibleContent.NITRO_GDM_CAP_COACHMARK;
     _slicedToArray = tmp11;
     const items1 = [tmp11, tmp9[1], channelId, _location];
     const memo = noop.useMemo(() => {
@@ -44,16 +44,16 @@ export default function GroupDMNitroCapCoachmark(channelId) {
       };
       const intl3 = util.intl;
       obj.buttonLabel = intl3.string(util.t.yZOtoD);
-      obj.buttonIcon = _modDef10898;
+      obj.buttonIcon = _modDef10969;
       obj.onButtonPress = function onButtonPress() {
-        _location(12178)(channelId, closure_1_1);
+        _location(12248)(channelId, closure_1_1);
         dependencyMap(constants.TAKE_ACTION);
       };
       return obj;
     }, items1);
-    const coachmark = tmp2(11559).useCoachmark(ref, memo);
+    const coachmark = tmp2(11629).useCoachmark(ref, memo);
     const obj4 = { ref, collapsable: false, children: channelId.children };
     return <View ref={ref} collapsable={false}>{channelId.children}</View>;
   }
-  obj3 = _location(12184);
+  obj3 = _location(12254);
 };

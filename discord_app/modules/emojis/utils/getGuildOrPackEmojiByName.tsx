@@ -1,7 +1,7 @@
-// === Module 8653: getGuildOrPackEmojiByName ===
+// === Module 8722: getGuildOrPackEmojiByName ===
 
-// Module 8653 (getGuildOrPackEmojiByName)
-import EmojiTypes from "EmojiTypes" /* 5193 */;
+// Module 8722 (getGuildOrPackEmojiByName)
+import EmojiTypes from "EmojiTypes" /* 5256 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/utils/getGuildOrPackEmojiByName.tsx");

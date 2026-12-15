@@ -1,8 +1,8 @@
-// === Module 18071: CollectiblesShopOpenTriggerPoint ===
+// === Module 18145: CollectiblesShopOpenTriggerPoint ===
 
-// Module 18071 (CollectiblesShopOpenTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5661 */;
-import Helpers from "Helpers" /* 10308 */;
+// Module 18145 (CollectiblesShopOpenTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5725 */;
+import Helpers from "Helpers" /* 10379 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.COLLECTIBLES_SHOP_OPEN, { location: "collectibles shop open" });

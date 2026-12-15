@@ -1,15 +1,15 @@
-// === Module 9088: SearchableDestinationListHeader ===
+// === Module 9159: SearchableDestinationListHeader ===
 
-// Module 9088 (SearchableDestinationListHeader)
+// Module 9159 (SearchableDestinationListHeader)
 import nativeDefault from "native" /* 575 */;
-import HeaderShared from "HeaderShared" /* 9089 */;
+import HeaderShared from "HeaderShared" /* 9160 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { headerLeftContainer: { paddingLeft: nativeDefault.space.PX_16 }, headerRightContainer: null, header: null };
 const obj3 = { paddingLeft: nativeDefault.space.PX_16 };
 obj2.headerRightContainer = { paddingRight: nativeDefault.space.PX_16 };
@@ -109,7 +109,7 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight = num + require("native").space.PX_8;
   }
   obj4.headerStatusBarHeight = headerStatusBarHeight;
-  return jsx(require("module_6892").Header, {
+  return jsx(require("module_6956").Header, {
     headerStyle: tmp7.header,
     title,
     headerTitle(children) {

@@ -1,9 +1,9 @@
-// === Module 10665: GuildLeaderboardStatCopy ===
+// === Module 10736: GuildLeaderboardStatCopy ===
 
-// Module 10665 (GuildLeaderboardStatCopy)
+// Module 10736 (GuildLeaderboardStatCopy)
 import util from "util" /* 1113 */;
 import _modDef2753 from "module_2753" /* 2753 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5164 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5228 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_space/gaming_leaderboard/GuildLeaderboardStatCopy.tsx");

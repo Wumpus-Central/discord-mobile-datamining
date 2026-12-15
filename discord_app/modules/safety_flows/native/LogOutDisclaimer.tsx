@@ -1,12 +1,12 @@
-// === Module 21088: LogOutDisclaimer ===
+// === Module 21215: LogOutDisclaimer ===
 
-// Module 21088 (LogOutDisclaimer)
+// Module 21215 (LogOutDisclaimer)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
-import _modDef3247 from "module_3247" /* 3247 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15553 */;
+import _modDef3309 from "module_3309" /* 3309 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5974 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15629 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -16,7 +16,7 @@ export default function LogOutDisclaimer() {
   const obj = { children: null };
   const obj2 = { variant: "body-xs/medium", children: null };
   const intl = util.intl;
-  obj2.children = intl.format(_modDef3247["0DHxym"], {
+  obj2.children = intl.format(_modDef3309["0DHxym"], {
     handleLogOut() {
       AuthenticationActionCreatorsDefault.logout("safety_flows_enter_email_screen");
     }

@@ -1,8 +1,8 @@
-// === Module 6683: CopyRefreshV3Split ===
+// === Module 6747: CopyRefreshV3Split ===
 
-// Module 6683 (CopyRefreshV3Split)
+// Module 6747 (CopyRefreshV3Split)
 import util from "util" /* 1113 */;
-import CopyRefreshV2Locale from "CopyRefreshV2Locale" /* 6684 */;
+import CopyRefreshV2Locale from "CopyRefreshV2Locale" /* 6748 */;
 import size from "module_2" /* 2 */;
 
 let c2 = false;

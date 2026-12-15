@@ -1,6 +1,6 @@
-// === Module 16600: BadgeSettingsActionCreators ===
+// === Module 16676: BadgeSettingsActionCreators ===
 
-// Module 16600 (BadgeSettingsActionCreators)
+// Module 16676 (BadgeSettingsActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

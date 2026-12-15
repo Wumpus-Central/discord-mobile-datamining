@@ -1,36 +1,36 @@
-// === Module 20563: TelecomManager ===
+// === Module 20668: TelecomManager ===
 
-// Module 20563 (TelecomManager)
+// Module 20668 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
-import SoundUtils from "SoundUtils" /* 10950 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12314 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12315 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16517 */;
-import NativeTelecomModuleDefault from "NativeTelecomModule" /* 20564 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5666 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6138 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8085 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9200 */;
+import SoundUtils from "SoundUtils" /* 11021 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12384 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12385 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16593 */;
+import NativeTelecomModuleDefault from "NativeTelecomModule" /* 20669 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SoundpackStore from "SoundpackStore" /* 10951 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import SoundpackStore from "SoundpackStore" /* 11022 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8035 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import CallStore from "CallStore" /* 8101 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10996 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
+import StreamerModeStore from "StreamerModeStore" /* 5363 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ DeviceEventEmitter: closure_4, NativeEventEmitter } = get_ActivityIndicator);
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const MediaEngineContextTypes = fn(5451).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5515).MediaEngineContextTypes;
 let c18 = "telecom-end-call-requested";
 let c19 = "telecom-set-foreground-requested";
 let c20 = "telecom-mic-mute-requested";
@@ -360,9 +360,9 @@ prototype["reportIncomingCall"] = function reportIncomingCall(channelId) {
       const obj3 = { guildId };
       tmp19 = obj3;
     }
-    const obj4 = self(20564);
-    const reportIncomingCallResult = self(20564).reportIncomingCall(channelId, channelName, tmp19);
-    self(20564).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
+    const obj4 = self(20669);
+    const reportIncomingCallResult = self(20669).reportIncomingCall(channelId, channelName, tmp19);
+    self(20669).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
       if (!result) {
         obj.warn("Failed to report incoming call: resolved false");
         self.clearCall(closure_0);
@@ -371,7 +371,7 @@ prototype["reportIncomingCall"] = function reportIncomingCall(channelId) {
       obj.warn("Failed to report incoming call:", error);
       self.clearCall(closure_0);
     });
-    const nextPromise = self(20564).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
+    const nextPromise = self(20669).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
       if (!result) {
         obj.warn("Failed to report incoming call: resolved false");
         self.clearCall(closure_0);
@@ -385,7 +385,7 @@ prototype["cancelIncomingCall"] = function cancelIncomingCall(channelId) {
   const self = this;
   closure_0 = channelId;
   obj.info("Cancelling incoming call:", channelId);
-  obj = self(20564);
+  obj = self(20669);
   const cancelIncomingCallResult = obj.cancelIncomingCall(channelId);
   return obj.cancelIncomingCall(channelId).then(() => {
     self.clearCall(closure_0);
@@ -805,7 +805,7 @@ prototype["startCall"] = function startCall(arg0) {
 prototype["endCall"] = function endCall(channelId) {
   const self = this;
   obj.info("Ending call:", channelId.channelId);
-  obj = self(20564);
+  obj = self(20669);
   const endCallResult = obj.endCall(channelId.channelId);
   return obj.endCall(channelId.channelId).then((result) => {
     self.clearCall(channelId.channelId);
@@ -958,7 +958,7 @@ prototype["handleScreenShareStoreChange"] = function handleScreenShareStoreChang
           const result = self.clearPendingScreenShareOffSync();
           if (tmp3) {
             obj.info("Syncing Discord -> Call Bar screen share state: true");
-            obj = self(20564);
+            obj = self(20669);
             obj.setScreenShareState(self.currentCall.channelId, true, true);
           } else {
             let channelId = self.currentCall.channelId;

@@ -1,13 +1,13 @@
-// === Module 18340: usePrivateChannelWaveEligible ===
+// === Module 18425: usePrivateChannelWaveEligible ===
 
-// Module 18340 (usePrivateChannelWaveEligible)
-import MessageStore from "MessageStore" /* 6168 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+// Module 18425 (usePrivateChannelWaveEligible)
+import MessageStore from "MessageStore" /* 6232 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelFlags = fn(5100).ChannelFlags;
+const ChannelFlags = fn(5161).ChannelFlags;
 const MessageTypes = fn(1071).MessageTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/usePrivateChannelWaveEligible.tsx");

@@ -1,13 +1,13 @@
-// === Module 17697: InAppMessageSoundsSetting ===
+// === Module 17771: InAppMessageSoundsSetting ===
 
-// Module 17697 (InAppMessageSoundsSetting)
+// Module 17771 (InAppMessageSoundsSetting)
 import util from "util" /* 1113 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16391 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
-import InAppMessageSoundsStore from "InAppMessageSoundsStore" /* 10949 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16467 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17754 */;
+import InAppMessageSoundsStore from "InAppMessageSoundsStore" /* 11020 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 ({ setInAppMessageSoundsEnabled, useInAppMessageSoundsEnabled } = InAppMessageSoundsStore);

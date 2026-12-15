@@ -1,14 +1,14 @@
-// === Module 19543: ConjurePerfTraceLaunchCategories ===
+// === Module 19647: ConjurePerfTraceLaunchCategories ===
 
-// Module 19543 (ConjurePerfTraceLaunchCategories)
-import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7885 */;
+// Module 19647 (ConjurePerfTraceLaunchCategories)
+import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7951 */;
 import size from "module_2" /* 2 */;
 
-const LaunchCategory = { CLIENT: "client", API: "api", APPLICATION_ROUTER: "application_router", CONJURE_ROUTER: "conjure_router", APP: "app", NETWORK: "network", BROWSER_CACHE: "browser_cache", UNATTRIBUTED: "unattributed" };
+const LaunchCategory = { CLIENT: "client", API: "api", APPLICATION_ROUTER: "application_router", CONJURE_ROUTER: "conjure_router", APP: "app", NETWORK: "network", BROWSER_CACHE: "browser_cache", CONJURE_MARK: "conjure_mark", UNATTRIBUTED: "unattributed" };
 const obj2 = { categories: null, colorSlots: null, categorize: null, summary: null };
-const items = [{ id: LaunchCategory.CLIENT, label: "Discord client" }, { id: LaunchCategory.API, label: "Discord API" }, { id: LaunchCategory.APPLICATION_ROUTER, label: "Application router" }, { id: LaunchCategory.CONJURE_ROUTER, label: "Conjure router" }, { id: LaunchCategory.APP, label: "App" }, { id: LaunchCategory.NETWORK, label: "Network" }, { id: LaunchCategory.BROWSER_CACHE, label: "Browser cache" }, { id: LaunchCategory.UNATTRIBUTED, label: "Unattributed" }];
+const items = [{ id: LaunchCategory.CLIENT, label: "Discord client" }, { id: LaunchCategory.API, label: "Discord API" }, { id: LaunchCategory.APPLICATION_ROUTER, label: "Application router" }, { id: LaunchCategory.CONJURE_ROUTER, label: "Conjure router" }, { id: LaunchCategory.APP, label: "App" }, { id: LaunchCategory.NETWORK, label: "Network" }, { id: LaunchCategory.BROWSER_CACHE, label: "Browser cache" }, { id: LaunchCategory.CONJURE_MARK, label: "Conjure marks" }, { id: LaunchCategory.UNATTRIBUTED, label: "Unattributed" }];
 obj2.categories = items;
-const items1 = [0, 7, 2, 4, 1, 6, 3, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
+const items1 = [0, 7, 2, 4, 1, 6, 3, 5, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
 obj2.colorSlots = items1;
 obj2.categorize = function categorize(category) {
   let UNATTRIBUTED = category.category;

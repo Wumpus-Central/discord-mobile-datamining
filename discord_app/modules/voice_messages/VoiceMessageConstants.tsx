@@ -1,6 +1,6 @@
-// === Module 12985: VoiceMessageConstants ===
+// === Module 13057: VoiceMessageConstants ===
 
-// Module 12985 (VoiceMessageConstants)
+// Module 13057 (VoiceMessageConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_messages/VoiceMessageConstants.tsx");

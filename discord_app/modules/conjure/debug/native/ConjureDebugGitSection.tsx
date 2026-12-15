@@ -1,13 +1,13 @@
-// === Module 19559: ConjureDebugGitSection ===
+// === Module 19664: ConjureDebugGitSection ===
 
-// Module 19559 (ConjureDebugGitSection)
+// Module 19664 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import AlertModal from "AlertModal" /* 5688 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19553 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19566 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import AlertModal from "AlertModal" /* 5752 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19658 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19671 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,24 +18,24 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { controls: { gap: nativeDefault.space.PX_8 }, restartAgentRow: null, clearAlarm: null, disabled: null };
 let obj3 = { gap: nativeDefault.space.PX_8 };
 obj2.restartAgentRow = { flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 };
 obj2.clearAlarm = { flexShrink: 1 };
 obj2.disabled = { opacity: 0.5 };
 let closure_9 = createStyles.createStyles(obj2);
-let obj5 = { checkout: fn(6799).FolderIcon, edit: fn(10051).PencilIcon, remote: fn(14626).CloudIcon, commits: fn(19560).ListNumberedIcon, calendar: fn(9278).CalendarIcon, save: fn(19562).SaveIcon, objects: fn(10799).ServerIcon, download: fn(19564).CloudDownloadIcon, size: fn(12322).SpeedometerIcon, file: fn(10984).FileIcon };
+let obj5 = { checkout: fn(6863).FolderIcon, edit: fn(10122).PencilIcon, remote: fn(14702).CloudIcon, commits: fn(19665).ListNumberedIcon, calendar: fn(9349).CalendarIcon, save: fn(19667).SaveIcon, objects: fn(10870).ServerIcon, download: fn(19669).CloudDownloadIcon, size: fn(12392).SpeedometerIcon, file: fn(11055).FileIcon };
 let obj6 = { ok: null, warning: null, error: null, ahead: null, behind: null };
-let items = [fn(7683).CircleCheckIcon, nativeDefault.colors.ICON_FEEDBACK_POSITIVE];
+let items = [fn(7747).CircleCheckIcon, nativeDefault.colors.ICON_FEEDBACK_POSITIVE];
 obj6.ok = items;
-let items1 = [fn(8104).WarningIcon, nativeDefault.colors.ICON_FEEDBACK_WARNING];
+let items1 = [fn(8170).WarningIcon, nativeDefault.colors.ICON_FEEDBACK_WARNING];
 obj6.warning = items1;
-let items2 = [fn(6980).CircleXIcon, nativeDefault.colors.ICON_FEEDBACK_CRITICAL];
+let items2 = [fn(7044).CircleXIcon, nativeDefault.colors.ICON_FEEDBACK_CRITICAL];
 obj6.error = items2;
-let items3 = [fn(17977).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
+let items3 = [fn(18051).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
 obj6.ahead = items3;
-let items4 = [fn(17979).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
+let items4 = [fn(18053).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
 obj6.behind = items4;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/debug/native/ConjureDebugGitSection.tsx");
@@ -46,7 +46,7 @@ export function ConjureDebugGitSection(projectId) {
   const gitInfoStatusResult = ConjureDebugGit.gitInfoStatus(state);
   let obj3 = { title: null, children: null };
   const intl = util.intl;
-  obj3.title = intl.string(_modDef4381.yMn68a);
+  obj3.title = intl.string(_modDef4443.yMn68a);
   const obj4 = { style: tmp.controls, children: null };
   let tmp6Result = null;
   if ("" !== gitInfoStatusResult.line) {

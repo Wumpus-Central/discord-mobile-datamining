@@ -1,8 +1,8 @@
-// === Module 16761: UserSettingSearchManager ===
+// === Module 16837: UserSettingSearchManager ===
 
-// Module 16761 (UserSettingSearchManager)
-import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
-import StringMatchUtils from "StringMatchUtils" /* 16762 */;
+// Module 16837 (UserSettingSearchManager)
+import fuzzysearchDefault from "fuzzysearch" /* 6696 */;
+import StringMatchUtils from "StringMatchUtils" /* 16838 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_settings/UserSettingSearchManager.tsx");

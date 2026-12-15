@@ -1,7 +1,7 @@
-// === Module 15389: useIsServerThemeAvailableForGuild ===
+// === Module 15465: useIsServerThemeAvailableForGuild ===
 
-// Module 15389 (useIsServerThemeAvailableForGuild)
-import GuildThemeResolver from "GuildThemeResolver" /* 15390 */;
+// Module 15465 (useIsServerThemeAvailableForGuild)
+import GuildThemeResolver from "GuildThemeResolver" /* 15466 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useIsServerThemeAvailableForGuild.tsx");

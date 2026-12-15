@@ -1,9 +1,9 @@
-// === Module 9579: StorefrontProductStore ===
+// === Module 9650: StorefrontProductStore ===
 
-// Module 9579 (StorefrontProductStore)
+// Module 9650 (StorefrontProductStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GenericIAPStore from "GenericIAPStore" /* 9580 */;
+import GenericIAPStore from "GenericIAPStore" /* 9651 */;
 
 require = fn;
 function handleNativeStorefront() {

@@ -1,22 +1,22 @@
-// === Module 7764: OnboardingHomeUtils ===
+// === Module 7828: OnboardingHomeUtils ===
 
-// Module 7764 (OnboardingHomeUtils)
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7475 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7766 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7767 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7768 */;
-import ImpersonateStore from "ImpersonateStore" /* 5149 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+// Module 7828 (OnboardingHomeUtils)
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7539 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7830 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7831 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7832 */;
+import ImpersonateStore from "ImpersonateStore" /* 5213 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7829 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, ME: closure_8 } = Constants);
-const ChannelFlags = fn(5100).ChannelFlags;
+const ChannelFlags = fn(5161).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_onboarding_home/OnboardingHomeUtils.tsx");
 
@@ -30,7 +30,7 @@ export function useCanSeeOnboardingHome(guild_id) {
     if (closure_0 !== React5) {
       let enabled = require;
       let hasItem1 = dependencyMap;
-      if (!obj2.isFavoritesGuildId(closure_0)) {
+      if (!obj2.isPseudoGuildViewId(closure_0)) {
         let has = GuildStore.getGuild(closure_0);
         let hasItem;
         if (has != null) {
@@ -41,7 +41,7 @@ export function useCanSeeOnboardingHome(guild_id) {
           return tmp7;
         } else if (ImpersonateStore.isFullServerPreview(closure_0)) {
           const id = has.id;
-          const isSettingsEmptyResult = enabled(7766).isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
+          const isSettingsEmptyResult = enabled(7830).isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
           hasItem1 = !isSettingsEmptyResult;
           enabled = GuildOnboardingHomeSettingsStore.getEnabled(id);
           if (!isSettingsEmptyResult) {
@@ -55,7 +55,7 @@ export function useCanSeeOnboardingHome(guild_id) {
             const tmp23 = has(constants.GUILD_ONBOARDING) && !enabled;
           }
           let tmp10 = hasItem1;
-          const enabledResult = enabled(7766);
+          const enabledResult = enabled(7830);
         } else {
           tmp10 = guildHasOnboardingHomeDefault(has);
           if (tmp10) {
@@ -80,7 +80,7 @@ export function useCanSeeOnboardingHome(guild_id) {
           }
         }
       }
-      obj2 = FavoritesUtils;
+      obj2 = PseudoGuildRegistry;
     }
     return false;
   }, items1);
@@ -91,7 +91,7 @@ export function canSeeOnboardingHome(id) {
     return false;
   } else {
     if (id !== React5) {
-      if (!obj3.isFavoritesGuildId(id)) {
+      if (!obj3.isPseudoGuildViewId(id)) {
         if (tmp2) {
           id = guild.id;
           const isSettingsEmptyResult = GuildOnboardingHomeTypes.isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
@@ -133,7 +133,7 @@ export function canSeeOnboardingHome(id) {
           return hasItem1;
         }
       }
-      obj3 = FavoritesUtils;
+      obj3 = PseudoGuildRegistry;
     }
     return false;
   }

@@ -1,22 +1,23 @@
-// === Module 7837: withTraceGrant ===
+// === Module 7901: withTraceGrant ===
 
-// Module 7837 (withTraceGrant)
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
+// Module 7901 (withTraceGrant)
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7902 */;
+import frameLaunchTracing from "frameLaunchTracing" /* 7903 */;
+import size from "module_2" /* 2 */;
 
-const TRACE_GRANT_PARAM = fn(7839).TRACE_GRANT_PARAM;
-const size = fn(2);
+const TRACE_GRANT_PARAM = FrameTraceGrantConstants.TRACE_GRANT_PARAM;
 let result = size.fileFinishedImporting("modules/frames/timing/withTraceGrant.tsx");
 
 export function withTraceGrant(embeddedAppCSPURL) {
-  const grant = FrameTraceGrantStore.getGrant();
-  if (null == grant) {
+  const launchTraceGrant = frameLaunchTracing.getLaunchTraceGrant();
+  if (null == launchTraceGrant) {
     return embeddedAppCSPURL;
   } else {
     try {
       const _URL = URL;
       const str = new URL(embeddedAppCSPURL);
       const searchParams = str.searchParams;
-      const result = searchParams.set(TRACE_GRANT_PARAM, grant);
+      const result = searchParams.set(TRACE_GRANT_PARAM, launchTraceGrant);
       return str.toString();
     } catch (err) {
       return tmp;

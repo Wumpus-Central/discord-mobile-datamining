@@ -1,8 +1,8 @@
-// === Module 16446: activityShareLink ===
+// === Module 16522: activityShareLink ===
 
-// Module 16446 (activityShareLink)
+// Module 16522 (activityShareLink)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import findCodedLinks from "findCodedLinks" /* 5859 */;
+import findCodedLinks from "findCodedLinks" /* 5923 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

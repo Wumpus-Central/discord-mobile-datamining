@@ -1,6 +1,6 @@
-// === Module 12289: getShelfItemData ===
+// === Module 12359: getShelfItemData ===
 
-// Module 12289 (getShelfItemData)
+// Module 12359 (getShelfItemData)
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
 const size = fn(2);

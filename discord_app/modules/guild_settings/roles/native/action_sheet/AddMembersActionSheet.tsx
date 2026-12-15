@@ -1,18 +1,18 @@
-// === Module 20781: action_sheet/AddMembersActionSheet ===
+// === Module 20890: action_sheet/AddMembersActionSheet ===
 
-// Module 20781 (action_sheet/AddMembersActionSheet)
+// Module 20890 (action_sheet/AddMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import RegexUtilsDefault from "RegexUtils" /* 5808 */;
-import GuildUtilsDefault from "GuildUtils" /* 6634 */;
-import FormCheckbox from "FormCheckbox" /* 6876 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10723 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20780 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5368 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import RegexUtilsDefault from "RegexUtils" /* 5872 */;
+import GuildUtilsDefault from "GuildUtils" /* 6698 */;
+import FormCheckbox from "FormCheckbox" /* 6940 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10794 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20889 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -214,10 +214,10 @@ class AddMembersBody {
   }
 }
 const View = fn(17).View;
-const MAX_BULK_ROLE_MEMBERS_ADD = fn(20775).MAX_BULK_ROLE_MEMBERS_ADD;
+const MAX_BULK_ROLE_MEMBERS_ADD = fn(20884).MAX_BULK_ROLE_MEMBERS_ADD;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 }, inputContainer: null, tagAvatar: null, emptyStateText: null, addMembersDescription: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 };
 obj2.inputContainer = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12 };

@@ -1,6 +1,6 @@
-// === Module 9470: ? ===
+// === Module 9541: ? ===
 
-// Module 9470
+// Module 9541
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/game-profile/opencritic-strong.png.js");

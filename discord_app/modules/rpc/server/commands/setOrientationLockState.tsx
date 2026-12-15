@@ -1,12 +1,12 @@
-// === Module 16453: setOrientationLockState ===
+// === Module 16529: setOrientationLockState ===
 
-// Module 16453 (setOrientationLockState)
+// Module 16529 (setOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7784 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7785 */;
-import RPCErrorDefault from "RPCError" /* 7791 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7848 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7849 */;
+import RPCErrorDefault from "RPCError" /* 7855 */;
 import Constants from "Constants" /* 1082 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16411 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16487 */;
 import size from "module_2" /* 2 */;
 
 ({ RPCCommands, RPCErrors: c2 } = Constants);

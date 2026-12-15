@@ -1,9 +1,9 @@
-// === Module 12359: useTrackGameOrganizationInviteJoinImpression ===
+// === Module 12429: useTrackGameOrganizationInviteJoinImpression ===
 
-// Module 12359 (useTrackGameOrganizationInviteJoinImpression)
+// Module 12429 (useTrackGameOrganizationInviteJoinImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
-import getGameOrganizationInviteAnalyticsPropertiesDefault from "getGameOrganizationInviteAnalyticsProperties" /* 12349 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5833 */;
+import getGameOrganizationInviteAnalyticsPropertiesDefault from "getGameOrganizationInviteAnalyticsProperties" /* 12419 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/useTrackGameOrganizationInviteJoinImpression.tsx");

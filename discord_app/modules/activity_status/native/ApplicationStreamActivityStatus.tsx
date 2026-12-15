@@ -1,9 +1,9 @@
-// === Module 10636: ApplicationStreamActivityStatus ===
+// === Module 10707: ApplicationStreamActivityStatus ===
 
-// Module 10636 (ApplicationStreamActivityStatus)
+// Module 10707 (ApplicationStreamActivityStatus)
 import util from "util" /* 1113 */;
-import ActivityStatusIconDefault from "ActivityStatusIcon" /* 10637 */;
-import ActivityStatusTextDefault from "ActivityStatusText" /* 10640 */;
+import ActivityStatusIconDefault from "ActivityStatusIcon" /* 10708 */;
+import ActivityStatusTextDefault from "ActivityStatusText" /* 10711 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default function ApplicationStreamActivityStatus(hideText) {
   }
   let tmp12 = !hideIcon;
   if (!hideIcon) {
-    const obj2 = { icon: tmp7(10638).TvIcon, style: iconStyle };
+    const obj2 = { icon: tmp7(10709).TvIcon, style: iconStyle };
     tmp12 = React3(ActivityStatusIconDefault, obj2);
   }
   const children = [tmp12, ];

@@ -1,18 +1,18 @@
-// === Module 12589: AppealIngestionPolicySummary ===
+// === Module 12661: AppealIngestionPolicySummary ===
 
-// Module 12589 (AppealIngestionPolicySummary)
+// Module 12661 (AppealIngestionPolicySummary)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
+import ColorUtils from "ColorUtils" /* 5304 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8111 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { sectionTitle: { marginBottom: 8 }, policy: { marginBottom: 16 }, borderColor: { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, userContainer: null };
 let obj3 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
 obj2.userContainer = { marginTop: 8, justifyContent: "flex-start", minHeight: 40, borderRadius: nativeDefault.radii.sm, borderWidth: 1, padding: 18 };

@@ -1,14 +1,14 @@
-// === Module 19516: createConjureProjectFromPrompt ===
+// === Module 19621: createConjureProjectFromPrompt ===
 
-// Module 19516 (createConjureProjectFromPrompt)
+// Module 19621 (createConjureProjectFromPrompt)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7822 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19517 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7886 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19622 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const sendUserMessage = fn(7863).sendUserMessage;
+const sendUserMessage = fn(7928).sendUserMessage;
 const prototype = function ConjurePromptUploadError() {
   return HermesBuiltin.applyArguments(new.target, new.target);
 }.prototype;
@@ -121,7 +121,7 @@ export default function createConjureProjectFromPrompt(arg0) {
 export function describeConjurePromptCreateFailure(reason) {
   if (reason instanceof prototype) {
     const intl = util.intl;
-    let stringResult = intl.string(_modDef4381["903H7m"]);
+    let stringResult = intl.string(_modDef4443["903H7m"]);
   } else {
     stringResult = ConjureCreateErrors.getConjureCreateErrorMessage(reason);
     const tmpResult = ConjureCreateErrors;

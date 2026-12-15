@@ -1,6 +1,6 @@
-// === Module 13929: conjureShareLinkMaxAges ===
+// === Module 14001: conjureShareLinkMaxAges ===
 
-// Module 13929 (conjureShareLinkMaxAges)
+// Module 14001 (conjureShareLinkMaxAges)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
@@ -11,18 +11,18 @@ const result = size.fileFinishedImporting("modules/conjure/share/conjureShareLin
 
 export const CONJURE_SHARE_LINK_MAX_AGES = items;
 export const CONJURE_SHARE_LINK_DEFAULT_MAX_AGE = 604800;
-export function conjureShareLinkMaxAgeLabel(value) {
-  if (value < c2) {
+export function conjureShareLinkMaxAgeLabel(maxAge) {
+  if (maxAge < c2) {
     const intl3 = util.intl;
-    const obj2 = { minutes: value / 60 };
+    const obj2 = { minutes: maxAge / 60 };
     let formatToPlainStringResult = intl3.formatToPlainString(util.t.iXLF9W, obj2);
-  } else if (value < c3) {
+  } else if (maxAge < c3) {
     const intl2 = util.intl;
-    const obj3 = { hours: value / tmp };
+    const obj3 = { hours: maxAge / tmp };
     formatToPlainStringResult = intl2.formatToPlainString(util.t.xCjYxK, obj3);
   } else {
     const intl = util.intl;
-    const obj = { days: value / tmp9 };
+    const obj = { days: maxAge / tmp9 };
     formatToPlainStringResult = intl.formatToPlainString(util.t["k2UNz+"], obj);
   }
   return formatToPlainStringResult;

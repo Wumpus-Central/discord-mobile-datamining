@@ -1,42 +1,43 @@
-// === Module 17272: QuestJoinServerSheet ===
+// === Module 17346: QuestJoinServerSheet ===
 
-// Module 17272 (QuestJoinServerSheet)
+// Module 17346 (QuestJoinServerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityAnnouncer4 from "AccessibilityAnnouncer" /* 5253 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import captureAdUserAction from "captureAdUserAction" /* 9740 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
+import AccessibilityAnnouncer4 from "AccessibilityAnnouncer" /* 5316 */;
+import LinkingDefault from "Linking" /* 6014 */;
+import QuestTypes from "QuestTypes" /* 6173 */;
+import AdCreativeType from "AdCreativeType" /* 6177 */;
+import captureAdUserAction from "captureAdUserAction" /* 9811 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9913 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
-let closure_8 = createStyles.createStyles((arg0) => {
-  const obj = { header: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_30, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_20 }, title: null, menu: null, surface: null, rewardArt: null, ring: null, content: null, actions: null, notice: null };
-  const obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_30, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_20 };
-  obj.title = { flex: 1, gap: nativeDefault.space.PX_4 };
-  obj.menu = { alignSelf: "flex-start" };
-  const obj3 = { flex: 1, gap: nativeDefault.space.PX_4 };
-  obj.surface = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
-  const obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
-  obj.rewardArt = { borderRadius: nativeDefault.radii.round };
-  const size = { width: nativeDefault.space.PX_64 + nativeDefault.space.PX_8, height: nativeDefault.space.PX_64 + nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.round, borderWidth: 3, borderColor: null, alignItems: "center", justifyContent: "center" };
-  colors = nativeDefault.colors;
-  size.borderColor = arg0 ? colors.BORDER_FEEDBACK_POSITIVE : colors.BORDER_SUBTLE;
-  obj.ring = size;
-  const obj5 = { borderRadius: nativeDefault.radii.round };
+const createStyles = fn(5307);
+let closure_8 = createStyles.createStyles(() => {
+  const obj = { header: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_24, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_20 }, title: { flex: 1 }, menu: { alignSelf: "flex-start" }, surface: null, content: null, actions: null, actionsWithNotice: null, buttons: null, notice: null, noticeContent: null, noticeIcon: null, noticeCopy: null };
+  const obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_24, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_20 };
+  obj.surface = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+  const obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
   obj.content = { paddingHorizontal: nativeDefault.space.PX_24 };
-  const obj6 = { paddingHorizontal: nativeDefault.space.PX_24 };
-  obj.actions = { paddingTop: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
-  const obj7 = { paddingTop: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
-  obj.notice = { paddingBottom: nativeDefault.space.PX_16 };
+  const obj4 = { paddingHorizontal: nativeDefault.space.PX_24 };
+  obj.actions = { paddingTop: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_24, alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+  const obj5 = { paddingTop: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_24, alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+  obj.actionsWithNotice = { paddingTop: nativeDefault.space.PX_16 };
+  const obj6 = { paddingTop: nativeDefault.space.PX_16 };
+  obj.buttons = { width: "100%", maxWidth: 375, gap: nativeDefault.space.PX_8 };
+  const obj7 = { width: "100%", maxWidth: 375, gap: nativeDefault.space.PX_8 };
+  obj.notice = { marginTop: nativeDefault.space.PX_24, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12 };
+  const obj8 = { marginTop: nativeDefault.space.PX_24, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12 };
+  obj.noticeContent = { flexDirection: "row", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_24 };
+  const size = { width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20 };
+  obj.noticeIcon = size;
+  const obj9 = { flexDirection: "row", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_24 };
+  obj.noticeCopy = { flex: 1, gap: nativeDefault.space.PX_4 };
   return obj;
 });
 let size = fn(2);
@@ -54,7 +55,7 @@ export default function QuestJoinServerSheet(quest) {
   closure_10 = undefined;
   c11 = undefined;
   let notice;
-  const questJoinServer = quest(17273).useQuestJoinServer(quest);
+  const questJoinServer = quest(17347).useQuestJoinServer(quest);
   ({ checkState, checkStatus: c2, complete } = questJoinServer);
   let claimed = questJoinServer.claimed;
   const ACHIEVEMENT_IN_PLATFORM = quest.config.taskConfigV2.tasks.ACHIEVEMENT_IN_PLATFORM;
@@ -62,46 +63,43 @@ export default function QuestJoinServerSheet(quest) {
   if (ACHIEVEMENT_IN_PLATFORM != null) {
     first = ACHIEVEMENT_IN_PLATFORM.entityIds[0];
   }
-  let obj = quest(17273);
-  const guildProfile1 = quest(9222).useGuildProfile(first);
+  let obj = quest(17347);
+  const guildProfile1 = quest(9293).useGuildProfile(first);
   ({ guildProfile, fetchGuildProfile } = guildProfile1);
   let tmp6 = null;
   if (null != guildProfile) {
-    const VISIBLE = tmp(6664).GuildProfileVisibilitySets.VISIBLE;
+    const VISIBLE = tmp(6728).GuildProfileVisibilitySets.VISIBLE;
     tmp6 = null;
     if (VISIBLE.has(guildProfile.visibility)) {
       tmp6 = guildProfile;
     }
   }
-  const QuestJoinServerBannerExperiment = tmp(17274).QuestJoinServerBannerExperiment;
-  let tmp8 = complete;
-  if (!complete) {
-    tmp8 = claimed;
-  }
-  const tmp7Result = isQuestAccessSuspended(tmp8);
-  const tmpResult = quest(9222);
-  const questCreative = quest(17275).useQuestCreative(quest);
-  const tmpResult8 = quest(17275);
-  const tmpResult9 = quest(17238);
-  let obj2 = { surfaceId: quest(6109).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent };
-  const actionSheetPressHandler = tmpResult9.useActionSheetPressHandler(questCreative, "stack", { surfaceId: quest(6109).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent });
-  const bottomSheetWidth = quest(7653).useBottomSheetWidth();
-  const tmpResult10 = quest(7653);
-  closure_7 = quest(9876).useGetQuestImpressionId();
-  const tmpResult11 = quest(9876);
-  isQuestAccessSuspended = quest(9735).useIsQuestAccessSuspended();
-  const tmpResult12 = quest(9735);
-  const questRewardClaimHandler = quest(17276).useQuestRewardClaimHandler({ quest, sourceQuestContent });
-  ({ claim: c9, isClaiming } = questRewardClaimHandler);
+  const QuestJoinServerBannerExperiment = tmp(17348).QuestJoinServerBannerExperiment;
+  const tmp7 = isQuestAccessSuspended();
+  const tmpResult = quest(9293);
+  const questCreative = quest(17349).useQuestCreative(quest);
+  const tmpResult9 = quest(17349);
+  const tmpResult10 = quest(17312);
+  let obj2 = { surfaceId: quest(6173).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent };
+  const actionSheetPressHandler = tmpResult10.useActionSheetPressHandler(questCreative, "stack", { surfaceId: quest(6173).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent });
+  const bottomSheetWidth = quest(7717).useBottomSheetWidth();
+  const tmpResult11 = quest(7717);
+  closure_7 = quest(9947).useGetQuestImpressionId();
+  const tmpResult12 = quest(9947);
+  isQuestAccessSuspended = quest(9806).useIsQuestAccessSuspended();
+  const tmpResult13 = quest(9806);
+  const tmpResult14 = quest(17350);
+  ({ claim: c9, isClaiming, isLoading } = quest(17350).useQuestRewardClaimHandler({ quest, sourceQuestContent }));
+  const questRewardClaimHandler = quest(17350).useQuestRewardClaimHandler({ quest, sourceQuestContent });
   items = [fetchGuildProfile];
   const effect = complete.useEffect(() => {
     fetchGuildProfile();
   }, items);
-  let tmp16 = "checking" === checkState;
-  closure_10 = tmp16;
-  const obj10 = complete;
-  const tmpResult13 = quest(17276);
-  const hasQuestRewardCodeResult = quest(9856).hasQuestRewardCode(quest.config);
+  let tmp14 = "checking" === checkState;
+  closure_10 = tmp14;
+  const obj11 = complete;
+  const tmpResult15 = quest(9806);
+  const hasQuestRewardCodeResult = quest(9927).hasQuestRewardCode(quest.config);
   c11 = hasQuestRewardCodeResult;
   let intl = tmp(1113).intl;
   const string = intl.string;
@@ -143,8 +141,8 @@ export default function QuestJoinServerSheet(quest) {
   notice = obj9.notice;
   const intl7 = tmp(1113).intl;
   if (!claimed) {
-    const items1 = [tmp16, notice, complete];
-    const effect1 = obj10.useEffect(() => {
+    const items1 = [tmp14, notice, complete];
+    const effect1 = obj11.useEffect(() => {
       let str = "polite";
       if (obj.isAndroid()) {
         str = "assertive";
@@ -163,73 +161,88 @@ export default function QuestJoinServerSheet(quest) {
       }
       obj = PlatformUtils;
     }, items1);
-    const obj11 = { startExpanded: true, backgroundStyles: tmp7Result.surface, dismissAccessibilityLabel: null, children: null };
+    const obj10 = { startExpanded: true, backgroundStyles: tmp7.surface, dismissAccessibilityLabel: null, children: null };
     const intl9 = tmp(1113).intl;
-    obj11.dismissAccessibilityLabel = intl9.string(tmp(1113).t.vYpV58);
-    const obj12 = { style: tmp7Result.header, children: null };
-    const obj13 = { style: tmp7Result.ring, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-    const size = { quest, height: 56, width: 56, style: tmp7Result.rewardArt, withAnimation: false };
-    obj13.children = ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(14607), size);
-    const items2 = [ACHIEVEMENT_IN_PLATFORM(claimed, obj13), , ];
-    const obj14 = { style: tmp7Result.title, children: null };
-    const obj15 = { quest, width: bottomSheetWidth - 60 - 72 - 24 - 32 };
-    const items3 = [ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(17312), obj15), ];
-    const obj16 = { variant: "body-sm/normal", color: "text-muted", children: obj9.subtitle };
-    items3[1] = ACHIEVEMENT_IN_PLATFORM(tmp(5762).Text, obj16);
+    obj10.dismissAccessibilityLabel = intl9.string(tmp(1113).t.vYpV58);
+    const obj12 = { style: tmp7.header, children: null };
+    const obj13 = { quest, size: "md", progress: tmpResult15.useQuestCompletionDetails(quest).completedRatio, withAnimation: false };
+    const items2 = [ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(17359), obj13), , ];
+    const obj14 = { style: tmp7.title, children: null };
+    const obj15 = { quest, width: bottomSheetWidth - 48 - 72 - 24 - 32 };
+    const items3 = [ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(17386), obj15), ];
+    const obj16 = { variant: "body-sm/normal", color: "text-subtle", children: obj9.subtitle };
+    items3[1] = ACHIEVEMENT_IN_PLATFORM(tmp(5826).Text, obj16);
     obj14.children = items3;
     items2[1] = fetchGuildProfile(claimed, obj14);
-    const obj17 = { style: tmp7Result.menu, children: null };
+    const obj17 = { style: tmp7.menu, children: null };
     const obj18 = { size: "sm", variant: "tertiary", accessibilityLabel: null, icon: null, onPress: null };
     const intl10 = tmp(1113).intl;
     obj18.accessibilityLabel = intl10.string(tmp(1113).t["UKOtz+"]);
     const obj19 = { size: "xs", color: sourceQuestContent(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    obj18.icon = ACHIEVEMENT_IN_PLATFORM(tmp(7913).MoreHorizontalIcon, obj19);
+    obj18.icon = ACHIEVEMENT_IN_PLATFORM(tmp(7979).MoreHorizontalIcon, obj19);
     obj18.onPress = actionSheetPressHandler;
-    obj17.children = ACHIEVEMENT_IN_PLATFORM(tmp(8106).IconButton, obj18);
+    obj17.children = ACHIEVEMENT_IN_PLATFORM(tmp(8172).IconButton, obj18);
     items2[2] = ACHIEVEMENT_IN_PLATFORM(claimed, obj17);
     obj12.children = items2;
-    const items4 = [fetchGuildProfile(claimed, obj12), , ];
-    const obj20 = { style: tmp7Result.content, children: null };
-    let tmp24Result = null != tmp6;
-    if (tmp24Result) {
+    const items4 = [fetchGuildProfile(claimed, obj12), , , ];
+    const obj20 = { style: tmp7.content, children: null };
+    let tmp22Result = null != tmp6;
+    if (tmp22Result) {
       const obj21 = { profile: tmp6, joined: null, showBanner: null };
-      let tmp28 = complete;
+      let tmp26 = complete;
       if (!complete) {
-        tmp28 = claimed;
+        tmp26 = claimed;
       }
-      obj21.joined = tmp28;
+      obj21.joined = tmp26;
       obj21.showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
-      tmp24Result = tmp24(tmp25(17313), obj21);
-      const tmp25Result = tmp25(17313);
+      tmp22Result = tmp22(tmp23(17387), obj21);
+      const tmp23Result = tmp23(17387);
     }
-    obj20.children = tmp24Result;
+    obj20.children = tmp22Result;
     items4[1] = ACHIEVEMENT_IN_PLATFORM(claimed, obj20);
-    const obj22 = { style: tmp7Result.actions, children: null };
-    let tmp24Result2 = null != notice;
-    if (tmp24Result2) {
-      const obj23 = { style: tmp7Result.notice, children: null };
-      let stringResult1;
-      if ("notJoined" === checkState) {
+    let tmp22Result4 = null != notice;
+    if (tmp22Result4) {
+      const obj22 = { style: tmp7.notice, children: null };
+      const obj23 = { style: tmp7.noticeContent, children: null };
+      const obj24 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
+      const obj25 = { size: "custom", style: tmp7.noticeIcon, color: tmp23(575).colors.ICON_FEEDBACK_INFO, accessible: false };
+      obj24.children = tmp22(tmp(6039).CircleInformationIcon, obj25);
+      const items5 = [tmp22(tmp21, obj24), ];
+      const obj26 = { style: tmp7.noticeCopy, children: null };
+      let tmp22Result3 = "notJoined" === checkState;
+      if (tmp22Result3) {
+        const obj27 = { variant: "body-md/medium", color: "text-strong", children: null };
         const intl11 = tmp(1113).intl;
-        stringResult1 = intl11.string(tmp(1113).t.I1oAQ8);
+        obj27.children = intl11.string(tmp(1113).t.I1oAQ8);
+        tmp22Result3 = tmp22(tmp(5826).Text, obj27);
       }
-      const obj24 = { role: "none", type: "info", title: stringResult1, message: notice };
-      obj23.children = tmp24(tmp(8103).InlineNotice, obj24);
-      tmp24Result2 = tmp24(tmp23, obj23);
+      const items6 = [tmp22Result3, ];
+      const obj28 = { variant: "body-sm/normal", color: "text-subtle", children: notice };
+      items6[1] = tmp22(tmp(5826).Text, obj28);
+      obj26.children = items6;
+      items5[1] = tmp20(tmp21, obj26);
+      obj23.children = items5;
+      obj22.children = tmp20(tmp21, obj23);
+      tmp22Result4 = tmp22(tmp21, obj22);
     }
-    const items5 = [tmp24Result2, ];
+    items4[2] = tmp22Result4;
+    const items7 = [tmp7.actions, ];
+    const obj29 = { style: null, children: null };
+    items7[1] = null != notice && tmp7.actionsWithNotice;
+    obj29.style = items7;
+    const obj30 = { style: tmp7.buttons, children: null };
     if (!claimed) {
       if (!complete) {
-        const obj25 = { size: "lg", grow: true, text: null, disabled: null, onPressDisabled: null, onPress: null };
+        const obj31 = { size: "lg", grow: true, text: null, disabled: null, onPressDisabled: null, onPress: null };
         const intl12 = tmp(1113).intl;
-        obj25.text = intl12.string(tmp(1113).t.bnuYkB);
-        obj25.disabled = null == ACHIEVEMENT_IN_PLATFORM || isQuestAccessSuspended;
-        let tmp25Result4;
+        obj31.text = intl12.string(tmp(1113).t.bnuYkB);
+        obj31.disabled = null == ACHIEVEMENT_IN_PLATFORM || isQuestAccessSuspended;
+        let tmp23Result4;
         if (isQuestAccessSuspended) {
-          tmp25Result4 = tmp25(17269);
+          tmp23Result4 = tmp23(17343);
         }
-        obj25.onPressDisabled = tmp25Result4;
-        obj25.onPress = function onPress() {
+        obj31.onPressDisabled = tmp23Result4;
+        obj31.onPress = function onPress() {
           let tmp2 = null == ACHIEVEMENT_IN_PLATFORM;
           if (!tmp2) {
             tmp2 = isQuestAccessSuspended;
@@ -240,24 +253,24 @@ export default function QuestJoinServerSheet(quest) {
             LinkingDefault.openURL(ACHIEVEMENT_IN_PLATFORM.deepLink);
           }
         };
-        const items6 = [tmp24(tmp(5776).Button, obj25), ];
-        const obj26 = { size: "lg", grow: true, variant: "secondary", text: null, icon: null, loading: null, disabled: null, onPressDisabled: null, onPress: null };
+        const items8 = [tmp22(tmp(5840).Button, obj31), ];
+        const obj32 = { size: "lg", grow: true, variant: "secondary", text: null, icon: null, loading: null, disabled: null, onPressDisabled: null, onPress: null };
         const intl13 = tmp(1113).intl;
-        obj26.text = intl13.string(tmp(1113).t.NO0i5i);
-        const obj27 = { color: tmp25(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-        obj26.icon = tmp24(tmp(13932).RefreshIcon, obj27);
-        obj26.loading = tmp16;
-        if (!tmp16) {
-          tmp16 = isQuestAccessSuspended;
+        obj32.text = intl13.string(tmp(1113).t.NO0i5i);
+        const obj33 = { color: tmp23(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
+        obj32.icon = tmp22(tmp(14006).RefreshIcon, obj33);
+        obj32.loading = tmp14;
+        if (!tmp14) {
+          tmp14 = isQuestAccessSuspended;
         }
-        obj26.disabled = tmp16;
-        let tmp25Result5;
+        obj32.disabled = tmp14;
+        let tmp23Result5;
         if (isQuestAccessSuspended) {
-          tmp25Result5 = tmp25(17269);
+          tmp23Result5 = tmp23(17343);
         }
-        const obj28 = { children: null };
-        obj26.onPressDisabled = tmp25Result5;
-        obj26.onPress = function onPress() {
+        const obj34 = { children: null };
+        obj32.onPressDisabled = tmp23Result5;
+        obj32.onPress = function onPress() {
           let tmp = closure_10;
           if (!closure_10) {
             tmp = isQuestAccessSuspended;
@@ -268,29 +281,29 @@ export default function QuestJoinServerSheet(quest) {
             _undefined();
           }
         };
-        items6[1] = tmp24(tmp(5776).Button, obj26);
-        obj28.children = items6;
-        let tmp24Result3 = tmp22(closure_7, obj28);
+        items8[1] = tmp22(tmp(5840).Button, obj32);
+        obj34.children = items8;
+        let tmp22Result5 = tmp20(closure_7, obj34);
       }
-      items5[1] = tmp24Result3;
-      obj22.children = items5;
-      items4[2] = tmp22(tmp23, obj22);
-      obj11.children = items4;
-      return tmp22(tmp(7653).BottomSheet, obj11);
+      obj30.children = tmp22Result5;
+      obj29.children = tmp22(tmp21, obj30);
+      items4[3] = tmp22(tmp21, obj29);
+      obj10.children = items4;
+      return tmp20(tmp(7717).BottomSheet, obj10);
     }
-    const obj29 = { size: "lg", grow: true, text: tmp19, disabled: null, loading: null, onPress: null, onPressDisabled: null };
+    const obj35 = { size: "lg", grow: true, text: tmp17, disabled: null, loading: null, onPress: null, onPressDisabled: null };
     if (claimed) {
       claimed = !hasQuestRewardCodeResult;
     }
     if (!claimed) {
       claimed = isQuestAccessSuspended;
     }
-    obj29.disabled = claimed;
+    obj35.disabled = claimed;
     if (!isClaiming) {
-      isClaiming = questRewardClaimHandler.isLoading;
+      isClaiming = isLoading;
     }
-    obj29.loading = isClaiming;
-    obj29.onPress = function onPress() {
+    obj35.loading = isClaiming;
+    obj35.onPress = function onPress() {
       let tmp = isQuestAccessSuspended;
       if (!isQuestAccessSuspended) {
         let tmp2 = claimed;
@@ -305,12 +318,13 @@ export default function QuestJoinServerSheet(quest) {
         _undefined2();
       }
     };
-    let tmp25Result6;
+    let tmp23Result6;
     if (isQuestAccessSuspended) {
-      tmp25Result6 = tmp25(17269);
+      tmp23Result6 = tmp23(17343);
     }
-    obj29.onPressDisabled = tmp25Result6;
-    tmp24Result3 = tmp24(tmp(5776).Button, obj29);
+    obj35.onPressDisabled = tmp23Result6;
+    tmp22Result5 = tmp22(tmp(5840).Button, obj35);
+    const tmp29 = null != notice && tmp7.actionsWithNotice;
   } else {
     const intl8 = tmp(1113).intl;
     const t2 = tmp(1113).t;

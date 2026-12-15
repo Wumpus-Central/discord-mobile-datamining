@@ -1,17 +1,17 @@
-// === Module 5200: EmojiUtilsPlatformed ===
+// === Module 5263: EmojiUtilsPlatformed ===
 
-// Module 5200 (EmojiUtilsPlatformed)
+// Module 5263 (EmojiUtilsPlatformed)
 import applyDefault from "apply" /* 12 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2029 */;
-import DeviceUtils from "DeviceUtils" /* 5201 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5202 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5243 */;
+import DeviceUtils from "DeviceUtils" /* 5264 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5265 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5306 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5191 */;
-import MemoizerUtils from "MemoizerUtils" /* 16011 */;
+import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5254 */;
+import MemoizerUtils from "MemoizerUtils" /* 16087 */;
 
 require = fn;
 function getURL(name) {

@@ -1,15 +1,15 @@
-// === Module 18200: MobileNotifSettingsRoutes ===
+// === Module 18285: MobileNotifSettingsRoutes ===
 
-// Module 18200 (MobileNotifSettingsRoutes)
+// Module 18285 (MobileNotifSettingsRoutes)
 import util from "util" /* 1113 */;
-import _modDef3279 from "module_3279" /* 3279 */;
-import BellIcon from "BellIcon" /* 9269 */;
-import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15626 */;
-import NotifSettings from "NotifSettings" /* 16388 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16391 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
-import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18201 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
+import _modDef3341 from "module_3341" /* 3341 */;
+import BellIcon from "BellIcon" /* 9340 */;
+import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15702 */;
+import NotifSettings from "NotifSettings" /* 16464 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16467 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17754 */;
+import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18286 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,11 +37,11 @@ let SettingBuilders = SettingBuilders_mod;
 const obj3 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3279.gbaIfD);
+    return intl.string(_modDef3341.gbaIfD);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3279.EDuIWR);
+    return intl.string(_modDef3341.EDuIWR);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -66,11 +66,11 @@ let SettingBuilders = SettingBuilders_mod;
 const obj5 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3279["ZwNQS+"]);
+    return intl.string(_modDef3341["ZwNQS+"]);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3279["/8n8hE"]);
+    return intl.string(_modDef3341["/8n8hE"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -95,11 +95,11 @@ let SettingBuilders = SettingBuilders_mod;
 const obj7 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3279.BBcVf5);
+    return intl.string(_modDef3341.BBcVf5);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3279.F8hJUK);
+    return intl.string(_modDef3341.F8hJUK);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -124,7 +124,7 @@ let SettingBuilders = SettingBuilders_mod;
 const obj9 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3279.vcrTV5);
+    return intl.string(_modDef3341.vcrTV5);
   },
   unsearchable: true,
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY,
@@ -150,11 +150,11 @@ let SettingBuilders = SettingBuilders_mod;
 const obj11 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3279.qxdDqr);
+    return intl.string(_modDef3341.qxdDqr);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3279.fEt8MH);
+    return intl.string(_modDef3341.fEt8MH);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -179,19 +179,19 @@ let SettingBuilders = SettingBuilders_mod;
 const obj13 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3279.sMUINc);
+    return intl.string(_modDef3341.sMUINc);
   },
   useTrailing() {
     const notifSettingRadioValue = settings_NotifSettingsUtils.useNotifSettingRadioValue(NotifSettings.NotifSettings.REACTIONS_CHOICE);
     if (2 === notifSettingRadioValue) {
       const intl3 = util.intl;
-      return intl3.string(_modDef3279.Lq41PP);
+      return intl3.string(_modDef3341.Lq41PP);
     } else if (1 === notifSettingRadioValue) {
       const intl2 = util.intl;
-      return intl2.string(_modDef3279.RoC4aT);
+      return intl2.string(_modDef3341.RoC4aT);
     } else if (0 === notifSettingRadioValue) {
       const intl = util.intl;
-      return intl.string(_modDef3279.kKc6Gs);
+      return intl.string(_modDef3341.kKc6Gs);
     } else {
       return null;
     }

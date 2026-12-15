@@ -1,6 +1,6 @@
-// === Module 7881: conjureActiveUsersConnection ===
+// === Module 7947: conjureActiveUsersConnection ===
 
-// Module 7881 (conjureActiveUsersConnection)
+// Module 7947 (conjureActiveUsersConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

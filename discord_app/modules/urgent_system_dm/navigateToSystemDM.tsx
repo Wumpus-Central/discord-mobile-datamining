@@ -1,10 +1,10 @@
-// === Module 20569: navigateToSystemDM ===
+// === Module 20674: navigateToSystemDM ===
 
-// Module 20569 (navigateToSystemDM)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+// Module 20674 (navigateToSystemDM)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6138 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
-const SYSTEM_USER = fn(20568).SYSTEM_USER;
+const SYSTEM_USER = fn(20673).SYSTEM_USER;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/urgent_system_dm/navigateToSystemDM.tsx");
 

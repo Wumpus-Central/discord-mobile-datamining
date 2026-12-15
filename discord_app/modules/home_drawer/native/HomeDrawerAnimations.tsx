@@ -1,6 +1,6 @@
-// === Module 18319: HomeDrawerAnimations ===
+// === Module 18404: HomeDrawerAnimations ===
 
-// Module 18319 (HomeDrawerAnimations)
+// Module 18404 (HomeDrawerAnimations)
 import _mod1659 from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 

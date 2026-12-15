@@ -1,6 +1,6 @@
-// === Module 12209: getGameOrganizationGameDisplay ===
+// === Module 12279: getGameOrganizationGameDisplay ===
 
-// Module 12209 (getGameOrganizationGameDisplay)
+// Module 12279 (getGameOrganizationGameDisplay)
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
 import size from "module_2" /* 2 */;
 

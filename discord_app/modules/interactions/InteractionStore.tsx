@@ -1,15 +1,15 @@
-// === Module 8436: InteractionStore ===
+// === Module 8505: InteractionStore ===
 
-// Module 8436 (InteractionStore)
+// Module 8505 (InteractionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import InteractionTypes from "InteractionTypes" /* 6177 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6178 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6127 */;
+import InteractionTypes from "InteractionTypes" /* 6241 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6242 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 require = fn;
 function deleteNonce(nonce) {
@@ -84,22 +84,6 @@ prototype["canQueueInteraction"] = function canQueueInteraction(arg0, arg1) {
 };
 prototype["getIFrameModal"] = function getIFrameModal() {
   return obj;
-};
-prototype["getInteractionDebugContext"] = function getInteractionDebugContext(nonce) {
-  if (null != nonce) {
-    if (null != dependencyMap[nonce]) {
-      const obj2 = { interaction: tmp2, messageId: dependencyMap3[nonce] };
-      return obj2;
-    } else {
-      let tmp5;
-      if (null != dependencyMap4[nonce]) {
-        obj = { interaction: null, messageId: null };
-        ({ interaction: obj.interaction, messageId: obj.messageId } = tmp4);
-        tmp5 = obj;
-      }
-      return tmp5;
-    }
-  }
 };
 InteractionStore.displayName = "InteractionStore";
 obj = {
@@ -263,7 +247,7 @@ obj = {
   },
   INTERACTION_IFRAME_MODAL_CREATE: function handleIFrameModalCreate(applicationId) {
     const nonce = applicationId.nonce;
-    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "getId" };
+    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "getGuild" };
     if (null != nonce) {
       if (null != dependencyMap[nonce]) {
         const onSuccess = tmp16.onSuccess;

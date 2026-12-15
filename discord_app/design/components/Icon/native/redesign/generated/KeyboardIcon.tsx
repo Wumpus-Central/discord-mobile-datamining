@@ -1,9 +1,9 @@
-// === Module 11534: KeyboardIcon ===
+// === Module 11604: KeyboardIcon ===
 
-// Module 11534 (KeyboardIcon)
+// Module 11604 (KeyboardIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod11535 from "module_11535" /* 11535 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod11605 from "module_11605" /* 11605 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function KeyboardIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11535, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11605, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

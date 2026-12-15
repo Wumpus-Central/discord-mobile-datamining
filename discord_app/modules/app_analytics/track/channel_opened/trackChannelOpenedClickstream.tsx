@@ -1,13 +1,13 @@
-// === Module 8300: trackChannelOpenedClickstream ===
+// === Module 8366: trackChannelOpenedClickstream ===
 
-// Module 8300 (trackChannelOpenedClickstream)
-import Clickstream from "Clickstream" /* 8301 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+// Module 8366 (trackChannelOpenedClickstream)
+import Clickstream from "Clickstream" /* 8367 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ChannelTypes: c3, AnalyticEvents: closure_4 } = Constants);
-const StaticChannelRoute = fn(5100).StaticChannelRoute;
+const StaticChannelRoute = fn(5161).StaticChannelRoute;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_analytics/track/channel_opened/trackChannelOpenedClickstream.tsx");
 

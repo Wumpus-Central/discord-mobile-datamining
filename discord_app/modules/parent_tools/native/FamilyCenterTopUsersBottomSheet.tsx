@@ -1,15 +1,15 @@
-// === Module 16976: FamilyCenterTopUsersBottomSheet ===
+// === Module 17052: FamilyCenterTopUsersBottomSheet ===
 
-// Module 16976 (FamilyCenterTopUsersBottomSheet)
+// Module 17052 (FamilyCenterTopUsersBottomSheet)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import TableRow from "TableRow" /* 6857 */;
-import TableRowGroup from "TableRowGroup" /* 6948 */;
-import ActionSheet from "ActionSheet" /* 7709 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import TableRow from "TableRow" /* 6921 */;
+import TableRowGroup from "TableRowGroup" /* 7012 */;
+import ActionSheet from "ActionSheet" /* 7773 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8480 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -31,7 +31,7 @@ function UserRow(userActivity) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_6 = createStyles.createStyles({ header: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterTopUsersBottomSheet.tsx");

@@ -1,6 +1,6 @@
-// === Module 12422: GiftIntentMessagePlaceholder ===
+// === Module 12494: GiftIntentMessagePlaceholder ===
 
-// Module 12422 (GiftIntentMessagePlaceholder)
+// Module 12494 (GiftIntentMessagePlaceholder)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

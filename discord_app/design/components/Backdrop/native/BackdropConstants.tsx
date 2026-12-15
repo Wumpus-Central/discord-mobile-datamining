@@ -1,6 +1,6 @@
-// === Module 15480: BackdropConstants ===
+// === Module 15556: BackdropConstants ===
 
-// Module 15480 (BackdropConstants)
+// Module 15556 (BackdropConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Backdrop/native/BackdropConstants.tsx");

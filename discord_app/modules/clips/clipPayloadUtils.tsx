@@ -1,8 +1,8 @@
-// === Module 6573: clipPayloadUtils ===
+// === Module 6637: clipPayloadUtils ===
 
-// Module 6573 (clipPayloadUtils)
+// Module 6637 (clipPayloadUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ClipsSpeakerVolume from "ClipsSpeakerVolume" /* 6575 */;
+import ClipsSpeakerVolume from "ClipsSpeakerVolume" /* 6639 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = globalThis.__r;
@@ -163,10 +163,10 @@ function getClipSpeakingEvents(editMetadata) {
   }
   return items;
 }
-const ClipsConstants = fn(6574);
+const ClipsConstants = fn(6638);
 ({ CLIPS_MAX_PARTICIPANTS: closure_4, CLIPS_MAX_TIMELINE_EVENTS: hasOwnProperty, ClipSignalTypes: closure_6, GameEventType: metroImportDefault, CLIP_RUNTIME: closure_8 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SpeakingFlags = fn(5451).SpeakingFlags;
+const SpeakingFlags = fn(5515).SpeakingFlags;
 const ServerClipGameEventType = { UNKNOWN: 0, [0]: "UNKNOWN", KILL: 1, [1]: "KILL", MULTIKILL: 2, [2]: "MULTIKILL", DEATH: 3, [3]: "DEATH" };
 let obj2 = { UNKNOWN: 0, [0]: "UNKNOWN", LAUGHTER: 1, [1]: "LAUGHTER", SHOUTING: 2, [2]: "SHOUTING" };
 const size = fn(2);

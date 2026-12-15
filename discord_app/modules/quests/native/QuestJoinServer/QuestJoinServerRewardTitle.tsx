@@ -1,13 +1,13 @@
-// === Module 17312: QuestJoinServerRewardTitle ===
+// === Module 17386: QuestJoinServerRewardTitle ===
 
-// Module 17312 (QuestJoinServerRewardTitle)
+// Module 17386 (QuestJoinServerRewardTitle)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useFontScale from "useFontScale" /* 5783 */;
-import OrbsIcon from "OrbsIcon" /* 8769 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9856 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import useFontScale from "useFontScale" /* 5847 */;
+import OrbsIcon from "OrbsIcon" /* 8838 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9927 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -66,9 +66,11 @@ function FittedRewardName(name) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_9 = createStyles.createStyles((width) => {
-  const obj = { title: { flexShrink: 1 }, container: { width }, uppercase: { textTransform: "uppercase" }, orbs: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, orbIcon: null, measure: null };
+  const obj = { title: { flexShrink: 1 }, container: { width }, uppercase: { textTransform: "uppercase" }, orbs: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, orbIconWrapper: null, orbIcon: null, measure: null };
+  const obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+  obj.orbIconWrapper = { paddingBottom: nativeDefault.space.PX_4 };
   const size = { width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20 };
   obj.orbIcon = size;
   obj.measure = { position: "absolute", width, opacity: 0, pointerEvents: "none" };
@@ -86,23 +88,25 @@ export default function QuestJoinServerRewardTitle(arg0) {
   const defaultRewardName = QuestRewardUtils.getDefaultRewardName(quest.config, stateFromStores);
   if (obj4.hasVirtualCurrencyReward(quest.config)) {
     const obj5 = { style: tmp.orbs, accessible: true, accessibilityLabel: defaultRewardName, accessibilityRole: "header", children: null };
-    const obj6 = { size: "custom", color: "text-strong", style: tmp.orbIcon };
-    const items1 = [metroImportDefault(OrbsIcon.OrbsIcon, obj6), ];
-    const obj7 = { variant: "display-sm", color: "text-strong", lineClamp: 1, style: tmp.title, children: null };
+    const obj6 = { style: tmp.orbIconWrapper, children: null };
+    const obj7 = { size: "custom", color: "text-strong", style: tmp.orbIcon };
+    obj6.children = metroImportDefault(OrbsIcon.OrbsIcon, obj7);
+    const items1 = [metroImportDefault(View, obj6), ];
+    const obj8 = { variant: "display-sm", color: "text-strong", lineClamp: 1, style: tmp.title, children: null };
     const data = util.intl.data;
     let num = QuestRewardUtils.getQuestOrbRewardQuantityForUser(quest.config, stateFromStores);
     if (num == null) {
       num = 0;
     }
-    obj7.children = data.formatNumber(num);
-    items1[1] = metroImportDefault(Text_Text.Text, obj7);
+    obj8.children = data.formatNumber(num);
+    items1[1] = metroImportDefault(Text_Text.Text, obj8);
     obj5.children = items1;
     let tmp14Result = React5(View, obj5);
     const tmp2Result = QuestRewardUtils;
   } else {
-    const obj8 = { width, name: defaultRewardName };
+    const obj9 = { width, name: defaultRewardName };
     const _HermesInternal = HermesInternal;
-    tmp14Result = metroImportDefault(FittedRewardName, obj8, "" + width + ":" + fontScale + ":" + defaultRewardName);
+    tmp14Result = metroImportDefault(FittedRewardName, obj9, "" + width + ":" + fontScale + ":" + defaultRewardName);
   }
   return tmp14Result;
 };

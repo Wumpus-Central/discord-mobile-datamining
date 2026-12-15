@@ -1,14 +1,14 @@
-// === Module 13569: useAvailableBoostCountForPowerup ===
+// === Module 13641: useAvailableBoostCountForPowerup ===
 
-// Module 13569 (useAvailableBoostCountForPowerup)
+// Module 13641 (useAvailableBoostCountForPowerup)
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8594 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8526);
+const GuildPowerupsConstants = fn(8595);
 ({ GuildPowerupType: closure_6, POWERUPS_INCLUDED_IN_LEVEL: metroImportDefault, LEVEL_SKU_ID_TO_BOOSTING_TIER: closure_8 } = GuildPowerupsConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useAvailableBoostCountForPowerup.tsx");

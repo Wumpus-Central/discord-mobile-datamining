@@ -1,8 +1,8 @@
-// === Module 20756: DefaultMemberPermissionsSheet ===
+// === Module 20865: DefaultMemberPermissionsSheet ===
 
-// Module 20756 (DefaultMemberPermissionsSheet)
+// Module 20865 (DefaultMemberPermissionsSheet)
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5167 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -20,11 +20,11 @@ export default function DefaultMemberPermissionsSheet(guildId) {
     const obj3 = { title: null };
     const intl = tmp(1113).intl;
     obj3.title = intl.string(tmp(1113).t["4gMlpQ"]);
-    obj2.header = jsx(tmp(7652).BottomSheetTitleHeader, { title: null });
-    const obj4 = { guild: stateFromStores, permissions: tmp(8315).getRequiredPermissions(guildId.defaultMemberPermissions), granted: true };
-    obj2.children = jsx(tmp(20757).PermissionItems, { guild: stateFromStores, permissions: tmp(8315).getRequiredPermissions(guildId.defaultMemberPermissions), granted: true });
-    tmp4 = jsx(tmp(7709).ActionSheet, { header: null, children: null });
-    const tmpResult = tmp(8315);
+    obj2.header = jsx(tmp(7716).BottomSheetTitleHeader, { title: null });
+    const obj4 = { guild: stateFromStores, permissions: tmp(8381).getRequiredPermissions(guildId.defaultMemberPermissions), granted: true };
+    obj2.children = jsx(tmp(20866).PermissionItems, { guild: stateFromStores, permissions: tmp(8381).getRequiredPermissions(guildId.defaultMemberPermissions), granted: true });
+    tmp4 = jsx(tmp(7773).ActionSheet, { header: null, children: null });
+    const tmpResult = tmp(8381);
   }
   return tmp4;
 };

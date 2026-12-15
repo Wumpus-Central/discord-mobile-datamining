@@ -1,6 +1,6 @@
-// === Module 8921: MediaSourceUtil ===
+// === Module 8990: MediaSourceUtil ===
 
-// Module 8921 (MediaSourceUtil)
+// Module 8990 (MediaSourceUtil)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
@@ -9,25 +9,25 @@ import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1445 *
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1496 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1499 */;
 import Server from "Server" /* 2123 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5933 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
-import MediaTypes from "MediaTypes" /* 6180 */;
-import EmbedUtils from "EmbedUtils" /* 6553 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8593 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
-import transformMessageComponents from "transformMessageComponents" /* 8682 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8917 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8922 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8923 */;
-import MediaModalPortal from "MediaModalPortal" /* 8924 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5734 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5918 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5997 */;
+import ToastUtils from "ToastUtils" /* 6016 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6236 */;
+import MediaTypes from "MediaTypes" /* 6244 */;
+import EmbedUtils from "EmbedUtils" /* 6617 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8662 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8736 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8741 */;
+import transformMessageComponents from "transformMessageComponents" /* 8751 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8767 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8986 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8991 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8992 */;
+import MediaModalPortal from "MediaModalPortal" /* 8993 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 const require = globalThis.__r;
 
@@ -462,13 +462,13 @@ const VideoSourceType = { PORTAL: 0, [0]: "PORTAL", TIKTOK_IFRAME: 1, [1]: "TIKT
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/MediaSourceUtil.tsx");
 
-export function flattenSource(sources, arg1) {
-  if (!Array.isArray(sources)) {
-    return sources;
+export function flattenSource(result3, arg1) {
+  if (!Array.isArray(result3)) {
+    return result3;
   } else if (arg1) {
-    let first = sources[sources.length - 1];
+    let first = result3[result3.length - 1];
   } else {
-    first = sources[0];
+    first = result3[0];
   }
 }
 export { isValidImageAttachment };
@@ -744,46 +744,38 @@ export function setMediaSourcePortal(items1, portal) {
   }
 }
 export function getSelectedMediaSource(mediaViewerSyncer) {
-  const index = mediaViewerSyncer.index;
-  value = index.get();
-  if (value >= 0) {
-    if (value < mediaViewerSyncer.sources.length) {
-      let tmp2 = null;
-      if (null != mediaViewerSyncer.sources[value]) {
-        const _Array = Array;
-        let tmp4 = arr;
-        if (Array.isArray(arr)) {
-          tmp4 = arr[arr.length - 1];
-        }
-        tmp2 = tmp4;
-      }
-      return tmp2;
+  ({ index, getSource } = mediaViewerSyncer);
+  const source = getSource(index.get());
+  let tmp = null;
+  if (null != source) {
+    const _Array = Array;
+    let tmp3 = source;
+    if (Array.isArray(source)) {
+      tmp3 = source[source.length - 1];
     }
+    tmp = tmp3;
   }
-  return null;
+  return tmp;
 }
 export function useSelectedMediaSource(syncer) {
-  const tmp = useStateFromSharedValueDefault(syncer.index);
-  closure_1 = tmp;
-  items = [syncer.sources, tmp];
+  let tmp = useStateFromSharedValueDefault(syncer.index);
+  closure_0 = tmp;
+  const getSource = syncer.getSource;
+  items = [getSource, tmp];
   const items1 = [
     tmp,
     noop.useMemo(() => {
-      if (closure_1 >= 0) {
-        if (closure_1 < syncer.sources.length) {
-          let tmp2 = null;
-          if (null != syncer.sources[closure_1]) {
-            const _Array = Array;
-            let tmp4 = arr;
-            if (Array.isArray(arr)) {
-              tmp4 = arr[arr.length - 1];
-            }
-            tmp2 = tmp4;
-          }
-          return tmp2;
+      const arr = getSource(closure_0);
+      let tmp = null;
+      if (null != arr) {
+        const _Array = Array;
+        let tmp3 = arr;
+        if (Array.isArray(arr)) {
+          tmp3 = arr[arr.length - 1];
         }
+        tmp = tmp3;
       }
-      return null;
+      return tmp;
     }, items)
   ];
   return items1;

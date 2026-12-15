@@ -1,17 +1,17 @@
-// === Module 12663: CheckpointShareCardStats ===
+// === Module 12735: CheckpointShareCardStats ===
 
-// Module 12663 (CheckpointShareCardStats)
+// Module 12735 (CheckpointShareCardStats)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2028 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import ChatIcon from "ChatIcon" /* 6796 */;
-import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8223 */;
-import ReactionIcon from "ReactionIcon" /* 9528 */;
-import ServerIcon from "ServerIcon" /* 10799 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12664 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import ChatIcon from "ChatIcon" /* 6860 */;
+import GameControllerIcon from "GameControllerIcon" /* 7990 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8289 */;
+import ReactionIcon from "ReactionIcon" /* 9599 */;
+import ServerIcon from "ServerIcon" /* 10870 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12736 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -58,7 +58,7 @@ function StatRow(stat) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { statRow: { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_4 }, statText: null, statImage: null, guildAcronym: null, unicodeEmoji: null };
 let obj3 = { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_4 };
 obj2.statText = { flexShrink: 1, color: nativeDefault.colors.BLACK };

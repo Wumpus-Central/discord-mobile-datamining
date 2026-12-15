@@ -1,15 +1,15 @@
-// === Module 18520: GuildPowerupsProgressBar ===
+// === Module 18605: GuildPowerupsProgressBar ===
 
-// Module 18520 (GuildPowerupsProgressBar)
+// Module 18605 (GuildPowerupsProgressBar)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13511 */;
-import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 18523 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import LinearGradientDefault from "LinearGradient" /* 5853 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13583 */;
+import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 18608 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18521 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18606 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import module_1659 from "module_1659" /* 1659 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ const jsxProd = fn(21);
 const colors = ["rgba(255, 115, 250, 0.4)", "rgba(255, 115, 250, 0.1)"];
 let result = 2 * nativeDefault.space.PX_4;
 const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { container: { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16 }, track: null, fillContainer: null, fill: null, fillShadow: null, textContainer: null, headerText: null, rightContent: null, descriptionText: null };
 const obj3 = { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.track = { height: 30, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, justifyContent: "center" };

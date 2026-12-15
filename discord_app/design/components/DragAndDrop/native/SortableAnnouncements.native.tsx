@@ -1,10 +1,10 @@
-// === Module 15036: SortableAnnouncements ===
+// === Module 15112: SortableAnnouncements ===
 
-// Module 15036 (SortableAnnouncements)
+// Module 15112 (SortableAnnouncements)
 import debounceDefault from "debounce" /* 551 */;
 import util from "util" /* 1113 */;
 import _modDef2265 from "module_2265" /* 2265 */;
-import shared from "shared" /* 5251 */;
+import shared from "shared" /* 5314 */;
 
 require = fn;
 let closure_3 = debounceDefault((intl) => {

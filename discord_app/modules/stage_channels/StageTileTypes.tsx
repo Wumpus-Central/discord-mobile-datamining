@@ -1,6 +1,6 @@
-// === Module 14561: StageTileTypes ===
+// === Module 14637: StageTileTypes ===
 
-// Module 14561 (StageTileTypes)
+// Module 14637 (StageTileTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/StageTileTypes.tsx");

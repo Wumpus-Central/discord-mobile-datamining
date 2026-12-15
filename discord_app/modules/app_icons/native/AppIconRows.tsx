@@ -1,14 +1,14 @@
-// === Module 17727: AppIconRows ===
+// === Module 17801: AppIconRows ===
 
-// Module 17727 (AppIconRows)
+// Module 17801 (AppIconRows)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import AppIconTypes from "AppIconTypes" /* 5270 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5272 */;
-import AppIconUtils from "AppIconUtils" /* 14106 */;
-import AppIconRowDefault from "AppIconRow" /* 17728 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17729 */;
+import AppIconTypes from "AppIconTypes" /* 5333 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5335 */;
+import AppIconUtils from "AppIconUtils" /* 14180 */;
+import AppIconRowDefault from "AppIconRow" /* 17802 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17803 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -44,7 +44,7 @@ function BackwardsCompatibleAppIconRows(arg0) {
       obj.onLongPress = onLongPress;
       return createElement(AppIconRowDefault, {});
     });
-    obj.children = closure_8(merged(6948).TableRowGroup, obj2);
+    obj.children = closure_8(merged(7012).TableRowGroup, obj2);
     return closure_8(View, obj);
   }
 }
@@ -52,7 +52,7 @@ const View = fn(17).View;
 const createElement = fn(19).createElement;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_11 = createStyles.createStyles({ container: { padding: 16 }, bottomUpsellPadding: { paddingBottom: 56 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_icons/native/AppIconRows.tsx");

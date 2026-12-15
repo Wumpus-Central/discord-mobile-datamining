@@ -1,8 +1,8 @@
-// === Module 6726: MarkupParser ===
+// === Module 6790: MarkupParser ===
 
-// Module 6726 (MarkupParser)
+// Module 6790 (MarkupParser)
 import _modDef2074 from "module_2074" /* 2074 */;
-import MarkupASTUtils from "MarkupASTUtils" /* 6727 */;
+import MarkupASTUtils from "MarkupASTUtils" /* 6791 */;
 import size from "module_2" /* 2 */;
 
 function saferParse(fn, arg1, inline, arg3, arg4) {

@@ -1,21 +1,21 @@
-// === Module 17287: useVideoQuestPlayerAnalytics ===
+// === Module 17361: useVideoQuestPlayerAnalytics ===
 
-// Module 17287 (useVideoQuestPlayerAnalytics)
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import QuestContent from "QuestContent" /* 6111 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9705 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import AdDataUtils from "AdDataUtils" /* 9753 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17128 */;
+// Module 17361 (useVideoQuestPlayerAnalytics)
+import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
+import QuestTypes from "QuestTypes" /* 6173 */;
+import QuestContent from "QuestContent" /* 6175 */;
+import AdCreativeType from "AdCreativeType" /* 6177 */;
+import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9776 */;
+import AnalyticsActions from "AnalyticsActions" /* 9812 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
+import AdDataUtils from "AdDataUtils" /* 9824 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9977 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17190 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17202 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5588 */;
+import NetworkStore from "NetworkStore" /* 5652 */;
 
 require = fn;
 const AppState = fn(17).AppState;
@@ -78,14 +78,14 @@ export default function useVideoQuestPlayerAnalytics(duration) {
               closure_131_1 = undefined;
               closure_131_2 = undefined;
               closure_131_3 = undefined;
-              const VIDEO_MODAL_MOBILE = closure_0(6111).QuestContent.VIDEO_MODAL_MOBILE;
+              const VIDEO_MODAL_MOBILE = closure_0(6175).QuestContent.VIDEO_MODAL_MOBILE;
               closure_131_1 = VIDEO_MODAL_MOBILE;
               c6 = 1;
               closure_131_2 = getQuestImpressionId();
               if (null == ref.current) {
-                const obj8 = closure_0(9753);
-                ref.current = obj8.getAdUser(closure_0(9752).getQuestContentName(VIDEO_MODAL_MOBILE));
-                const obj9 = closure_0(9752);
+                const obj8 = closure_0(9824);
+                ref.current = obj8.getAdUser(closure_0(9823).getQuestContentName(VIDEO_MODAL_MOBILE));
+                const obj9 = closure_0(9823);
               }
               c7 = 2;
               c8 = 1;
@@ -95,7 +95,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
           } else if (1 === tmp8) {
             c6 = 0;
             closure_131_4 = closure_5;
-            const questLogger = closure_0(9710).getQuestLogger();
+            const questLogger = closure_0(9781).getQuestLogger();
             questLogger.warn("[EngagedView] failed to emit quest_content_engaged_viewed", closure_131_4);
             throw closure_131_4;
           } else if (arg0 === 1) {
@@ -110,9 +110,9 @@ export default function useVideoQuestPlayerAnalytics(duration) {
             closure_131_3 = value;
             const obj12 = { questId, event: constants.QUEST_CONTENT_ENGAGED_VIEWED, properties: null, sourceQuestContent: null };
             const obj14 = {};
-            const obj13 = closure_0(9741);
-            const merged = Object.assign(closure_0(9752).getContentProperties(closure_131_1));
-            const merged1 = Object.assign(engagedViewEmitter(9758)());
+            const obj13 = closure_0(9812);
+            const merged = Object.assign(closure_0(9823).getContentProperties(closure_131_1));
+            const merged1 = Object.assign(engagedViewEmitter(9829)());
             obj14.impression_id = closure_131_2;
             obj14.video_watch_seconds = closure_131_0.video_watch_seconds;
             obj14.video_position_seconds = closure_131_0.video_position_seconds;
@@ -135,15 +135,15 @@ export default function useVideoQuestPlayerAnalytics(duration) {
               obj2 = closure_0(1381);
             }
             obj14.android_advertising_id = advertisingId1;
-            const obj16 = closure_0(9752);
-            const adMetadataSealed = closure_0(9746).getAdMetadataSealed(sourceQuestContent, questId);
+            const obj16 = closure_0(9823);
+            const adMetadataSealed = closure_0(9817).getAdMetadataSealed(sourceQuestContent, questId);
             let metadata_sealed = adMetadataSealed;
             if (adMetadataSealed == null) {
               metadata_sealed = null;
             }
             obj14.metadata_sealed = metadata_sealed;
-            const obj3 = closure_0(9746);
-            const adTrafficMetadataSealed = closure_0(9746).getAdTrafficMetadataSealed(sourceQuestContent, questId);
+            const obj3 = closure_0(9817);
+            const adTrafficMetadataSealed = closure_0(9817).getAdTrafficMetadataSealed(sourceQuestContent, questId);
             let traffic_metadata_sealed = adTrafficMetadataSealed;
             if (adTrafficMetadataSealed == null) {
               traffic_metadata_sealed = null;

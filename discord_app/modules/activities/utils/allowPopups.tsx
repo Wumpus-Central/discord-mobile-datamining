@@ -1,6 +1,6 @@
-// === Module 14387: allowPopups ===
+// === Module 14461: allowPopups ===
 
-// Module 14387 (allowPopups)
+// Module 14461 (allowPopups)
 import Constants from "Constants" /* 2150 */;
 import size from "module_2" /* 2 */;
 

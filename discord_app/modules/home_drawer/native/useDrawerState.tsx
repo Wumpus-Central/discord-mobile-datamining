@@ -1,7 +1,7 @@
-// === Module 18327: useDrawerState ===
+// === Module 18412: useDrawerState ===
 
-// Module 18327 (useDrawerState)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
+// Module 18412 (useDrawerState)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5478 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

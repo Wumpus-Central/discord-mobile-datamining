@@ -1,8 +1,8 @@
-// === Module 16746: AgeNoticeSettingsPredicate ===
+// === Module 16822: AgeNoticeSettingsPredicate ===
 
-// Module 16746 (AgeNoticeSettingsPredicate)
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5907 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5908 */;
+// Module 16822 (AgeNoticeSettingsPredicate)
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5971 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5972 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = AgeNoticeConstants.AGE_NOTICE_SETTINGS_LOCATION;

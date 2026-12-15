@@ -1,40 +1,40 @@
-// === Module 11067: ForumComposer ===
+// === Module 11138: ForumComposer ===
 
-// Module 11067 (ForumComposer)
+// Module 11138 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import transitionToChannel from "transitionToChannel" /* 5802 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5829 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import Tracking from "Tracking" /* 8281 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
-import MessageParser from "MessageParser" /* 8650 */;
-import TagIcon from "TagIcon" /* 8875 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9212 */;
-import useFocusHandlers from "useFocusHandlers" /* 11088 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11096 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11100 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11482 */;
-import ImageCarouselDefault from "ImageCarousel" /* 11487 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
+import dismissible_content from "dismissible_content" /* 5138 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import transitionToChannel from "transitionToChannel" /* 5866 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5893 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7417 */;
+import Tracking from "Tracking" /* 8347 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8371 */;
+import MessageParser from "MessageParser" /* 8719 */;
+import TagIcon from "TagIcon" /* 8944 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9283 */;
+import useFocusHandlers from "useFocusHandlers" /* 11159 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11167 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11171 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11552 */;
+import ImageCarouselDefault from "ImageCarousel" /* 11557 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11565 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import DraftStore from "DraftStore" /* 8282 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SlowmodeStore from "SlowmodeStore" /* 9986 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
+import DraftStore from "DraftStore" /* 8348 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import SlowmodeStore from "SlowmodeStore" /* 10057 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8355 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -122,7 +122,7 @@ function ActionBar(channel) {
       const items5 = [, ];
       ({ actionButton: arr9[0], mediaButton: arr9[1] } = tmp);
       obj6.style = items5;
-      obj6.IconComponent = tmp2(8875).TagIcon;
+      obj6.IconComponent = tmp2(8944).TagIcon;
       obj6.onPress = function handlePressTagsButton() {
         timestampProducer.dismiss();
         const obj2 = {
@@ -148,20 +148,20 @@ function ActionBar(channel) {
           }
           tmp4 = closure_1_7 !== channel(1632).KeyboardTypes.SYSTEM && closure_1_7 !== channel(1632).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11536, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11606, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
-      tmp10 = closure_29(tmp2(7919).HeaderActionButton, obj6);
+      tmp10 = closure_29(tmp2(7985).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(11088).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(11159).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = { accessibilityLabel: null, style: null, IconComponent: null, onPress: null, foregroundRipple: true };
       const intl3 = tmp2(1113).intl;
       obj7.accessibilityLabel = intl3.string(tmp2(1113).t.iZ7Mz9);
       obj7.style = tmp.actionButton;
-      obj7.IconComponent = tmp2(9528).ReactionIcon;
+      obj7.IconComponent = tmp2(9599).ReactionIcon;
       obj7.onPress = onShowExpressionPicker;
-      tmp18 = closure_29(tmp2(7919).HeaderActionButton, obj7);
+      tmp18 = closure_29(tmp2(7985).HeaderActionButton, obj7);
     }
     items4[2] = tmp18;
     const obj8 = { style: tmp.postButtonWrapper, children: null };
@@ -179,13 +179,13 @@ function ActionBar(channel) {
     }
     obj9.disabled = submitting;
     const obj10 = { size: "sm", color: nativeDefault.colors.WHITE };
-    obj9.icon = closure_29(tmp2(6796).ChatIcon, obj10);
+    obj9.icon = closure_29(tmp2(6860).ChatIcon, obj10);
     obj9.onPress = function handleSubmit() {
       if (canPost) {
         _slicedToArray({});
       }
     };
-    obj8.children = closure_29(tmp2(5776).Button, obj9);
+    obj8.children = closure_29(tmp2(5840).Button, obj9);
     items4[3] = closure_29(closure_9, obj8);
     obj5.children = items4;
     items3[1] = closure_30(closure_9, obj5);
@@ -199,9 +199,9 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11534).KeyboardIcon;
+      let ImageIcon = tmp2(11604).KeyboardIcon;
     } else {
-      ImageIcon = tmp2(6812).ImageIcon;
+      ImageIcon = tmp2(6876).ImageIcon;
     }
     obj11.IconComponent = ImageIcon;
     obj11.onPress = function handlePressMediaButton() {
@@ -213,18 +213,18 @@ function ActionBar(channel) {
       }
       const result1 = Tracking.trackForumChannelMediaUploaderClicked({ isMobile: true });
     };
-    closure_29(tmp2(7919).HeaderActionButton, obj11);
+    closure_29(tmp2(7985).HeaderActionButton, obj11);
   }
   let obj2 = channel(504);
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_6, Pressable: metroImportDefault, StyleSheet, Text: closure_8, View: closure_9 } = get_ActivityIndicator);
-const DraftType = fn(8282).DraftType;
-const SlowmodeType = fn(9986).SlowmodeType;
+const DraftType = fn(8348).DraftType;
+const SlowmodeType = fn(10057).SlowmodeType;
 let Constants = fn(1071);
 ({ AbortCodes: closure_21, MAX_CHANNEL_NAME_LENGTH: closure_22, Permissions: closure_23 } = Constants);
-const ChannelFlags = fn(5100).ChannelFlags;
-const ContentDismissActionType = fn(5090).ContentDismissActionType;
+const ChannelFlags = fn(5161).ChannelFlags;
+const ContentDismissActionType = fn(5152).ContentDismissActionType;
 const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
 let closure_27 = fn(1112).OpenThreadAnalyticsLocations;
 Constants = fn(1082);
@@ -232,7 +232,7 @@ Constants = fn(1082);
 const jsxProd = fn(21);
 ({ jsx: closure_29, jsxs: closure_30, Fragment: closure_31 } = jsxProd);
 const re32 = /(#"[^"]*"|[@#]\S+|:[\w+-]+:)/g;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, position: "relative" }, scrollViewContentContainer: { paddingBottom: 16 }, avatarContainer: { height: 40 }, avatar: { marginRight: 12 }, titleInput: { padding: 8 }, titleInputText: null, contentInput: null, mentionText: null, postButtonWrapper: null, tags: null, tagIcon: null, editor: null, editorBody: null, usernameToChannel: null, channelName: null, actionsContainer: null, actions: null, actionButton: null, mediaButton: null, horizontalAutocomplete: null, nameError: null, messageError: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, position: "relative" };
 obj2.titleInputText = { minHeight: 40, height: "auto", fontFamily: Fonts.DISPLAY_SEMIBOLD, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };

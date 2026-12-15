@@ -1,15 +1,15 @@
-// === Module 12573: ClassificationDetailModal ===
+// === Module 12645: ClassificationDetailModal ===
 
-// Module 12573 (ClassificationDetailModal)
+// Module 12645 (ClassificationDetailModal)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12577 */;
+import NavigatorHeader from "NavigatorHeader" /* 6949 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12649 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 const constants = { CLASSIFICATION_DETAIL: "CLASSIFICATION_DETAIL" };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -24,14 +24,14 @@ export default function ClassificationDetailModal(classificationId) {
   }
   const tmp = closure_7();
   dependencyMap = tmp;
-  const safetyHubInitialized = classificationId(12599).useSafetyHubInitialized();
+  const safetyHubInitialized = classificationId(12671).useSafetyHubInitialized();
   items = [safetyHubInitialized];
   const effect = safetyHubInitialized.useEffect(() => {
     if (!safetyHubInitialized) {
       const safetyHubData = SafetyHubActionCreatorsAll.getSafetyHubData();
     }
   }, items);
-  let obj = classificationId(12599);
+  let obj = classificationId(12671);
   const isFocused = classificationId(1507).useIsFocused();
   const items1 = [classificationId, flag, tmp, source];
   const memo = safetyHubInitialized.useMemo(() => {
@@ -43,24 +43,24 @@ export default function ClassificationDetailModal(classificationId) {
         return null;
       },
       headerLeft: NavigatorHeader.getHeaderCloseButton(function closeModal() {
-        return closure_1(5809).pop();
+        return closure_1(5873).pop();
       }),
       render() {
-        return jsx(source(12574), {
+        return jsx(source(12646), {
           classificationId,
           source,
           onClose() {
-            closure_1(5809).pop();
+            closure_1(5873).pop();
             if (closure_1_1) {
-              closure_0(12598).openAccountStanding();
-              const obj = closure_0(12598);
+              closure_0(12670).openAccountStanding();
+              const obj = closure_0(12670);
             }
-            const arr = closure_1(5809);
+            const arr = closure_1(5873);
           },
           onError() {
-            closure_1_1(5809).pop();
-            const arr = closure_1_1(5809);
-            classificationId(12598).openAccountStanding();
+            closure_1_1(5873).pop();
+            const arr = closure_1_1(5873);
+            classificationId(12670).openAccountStanding();
           }
         });
       }
@@ -71,5 +71,5 @@ export default function ClassificationDetailModal(classificationId) {
   const obj3 = { screens: memo, initialRouteName: constants.CLASSIFICATION_DETAIL, headerBackTitle: null };
   const intl = classificationId(1113).intl;
   obj3.headerBackTitle = intl.string(classificationId(1113).t["13/7kX"]);
-  return jsx(classificationId(7369).Navigator, { screens: memo, initialRouteName: constants.CLASSIFICATION_DETAIL, headerBackTitle: null });
+  return jsx(classificationId(7433).Navigator, { screens: memo, initialRouteName: constants.CLASSIFICATION_DETAIL, headerBackTitle: null });
 };

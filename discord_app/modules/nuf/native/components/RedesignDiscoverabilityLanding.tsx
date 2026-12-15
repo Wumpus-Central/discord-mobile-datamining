@@ -1,14 +1,14 @@
-// === Module 20503: RedesignDiscoverabilityLanding ===
+// === Module 20608: RedesignDiscoverabilityLanding ===
 
-// Module 20503 (RedesignDiscoverabilityLanding)
+// Module 20608 (RedesignDiscoverabilityLanding)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13719 */;
-import LanternSpotIllustration from "LanternSpotIllustration" /* 20504 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import NavigatorConstants from "NavigatorConstants" /* 7007 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13791 */;
+import LanternSpotIllustration from "LanternSpotIllustration" /* 20609 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, topContainer: null, growContainer: null, illustration: null, title: null, subtitle: null, info: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.topContainer = { paddingTop: nativeDefault.space.PX_16 };

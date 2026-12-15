@@ -1,15 +1,15 @@
-// === Module 10866: publishConjureCopy ===
+// === Module 10937: publishConjureCopy ===
 
-// Module 10866 (publishConjureCopy)
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import openConjureDestination from "openConjureDestination" /* 10831 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10867 */;
-import pickPrimaryRemixDestination from "pickPrimaryRemixDestination" /* 10882 */;
+// Module 10937 (publishConjureCopy)
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+import openConjureDestination from "openConjureDestination" /* 10902 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10938 */;
+import pickPrimaryRemixDestination from "pickPrimaryRemixDestination" /* 10953 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 
 require = fn;
 function needsInstallConsent(arg0) {

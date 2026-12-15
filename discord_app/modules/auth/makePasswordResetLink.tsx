@@ -1,6 +1,6 @@
-// === Module 7337: makePasswordResetLink ===
+// === Module 7401: makePasswordResetLink ===
 
-// Module 7337 (makePasswordResetLink)
+// Module 7401 (makePasswordResetLink)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

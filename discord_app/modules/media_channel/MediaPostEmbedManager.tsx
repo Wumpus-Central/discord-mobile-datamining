@@ -1,15 +1,15 @@
-// === Module 21018: MediaPostEmbedManager ===
+// === Module 21145: MediaPostEmbedManager ===
 
-// Module 21018 (MediaPostEmbedManager)
+// Module 21145 (MediaPostEmbedManager)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5852 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12570 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20462 */;
-import GatedChannelStore from "GatedChannelStore" /* 5148 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5916 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12642 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20567 */;
+import GatedChannelStore from "GatedChannelStore" /* 5212 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import MediaPostEmbedStore from "MediaPostEmbedStore" /* 11843 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import MediaPostEmbedStore from "MediaPostEmbedStore" /* 11913 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 require = fn;
 function resolveMediaPostEmbeds(embeds) {
@@ -78,7 +78,7 @@ function resolveMediaPostEmbeds(embeds) {
     });
   }
 }
-const FetchState = fn(11843).FetchState;
+const FetchState = fn(11913).FetchState;
 const MessageFlags = fn(1071).MessageFlags;
 const set = new Set();
 class MediaPostEmbedManager extends tmp7 {

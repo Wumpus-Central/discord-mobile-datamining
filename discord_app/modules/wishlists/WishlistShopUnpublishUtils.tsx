@@ -1,9 +1,9 @@
-// === Module 8822: WishlistShopUnpublishUtils ===
+// === Module 8891: WishlistShopUnpublishUtils ===
 
-// Module 8822 (WishlistShopUnpublishUtils)
+// Module 8891 (WishlistShopUnpublishUtils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8431 */;
 import size from "module_2" /* 2 */;
 
 const SKUProductLines = Constants.SKUProductLines;

@@ -1,8 +1,8 @@
-// === Module 18562: ChannelListLegendList ===
+// === Module 18647: ChannelListLegendList ===
 
-// Module 18562 (ChannelListLegendList)
-import FastList from "FastList" /* 7443 */;
-import useChannelListFlatDataDefault from "useChannelListFlatData" /* 18563 */;
+// Module 18647 (ChannelListLegendList)
+import FastList from "FastList" /* 7507 */;
+import useChannelListFlatDataDefault from "useChannelListFlatData" /* 18648 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -333,7 +333,7 @@ export default noop.memo(function ChannelListLegendList(listViewportHeight) {
   obj4.onScroll = require("module_1659").useAnimatedScrollHandler(ChannelListLegendListTsx1);
   obj4.renderItem = callback;
   obj4.scrollIndicatorInsets = memo4;
-  const items8 = [renderItem(tmp5(13944).AnimatedLegendList, obj4), renderAccessory(memo1)];
+  const items8 = [renderItem(tmp5(14018).AnimatedLegendList, obj4), renderAccessory(memo1)];
   obj5.children = items8;
   return renderSectionFooter(renderHeader, obj5);
 });

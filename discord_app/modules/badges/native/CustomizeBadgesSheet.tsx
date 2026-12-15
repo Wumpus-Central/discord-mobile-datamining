@@ -1,42 +1,42 @@
-// === Module 16644: CustomizeBadgesSheet ===
+// === Module 16720: CustomizeBadgesSheet ===
 
-// Module 16644 (CustomizeBadgesSheet)
+// Module 16720 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import Card from "Card" /* 6859 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 6984 */;
-import EyeIcon from "EyeIcon" /* 6986 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useStableCallbackDefault from "useStableCallback" /* 7345 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
-import native from "native" /* 9168 */;
-import ContextMenu from "ContextMenu" /* 10052 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
-import ContextMenuState from "ContextMenuState" /* 10054 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14014 */;
-import BadgeUtils from "BadgeUtils" /* 14016 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15942 */;
-import BadgeGrid from "BadgeGrid" /* 16645 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6039 */;
+import timingPresets from "timingPresets" /* 6760 */;
+import Card from "Card" /* 6923 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 7048 */;
+import EyeIcon from "EyeIcon" /* 7050 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import useStableCallbackDefault from "useStableCallback" /* 7409 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8975 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8981 */;
+import native from "native" /* 9239 */;
+import ContextMenu from "ContextMenu" /* 10123 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10124 */;
+import ContextMenuState from "ContextMenuState" /* 10125 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10200 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10323 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13152 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14088 */;
+import BadgeUtils from "BadgeUtils" /* 14090 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16018 */;
+import BadgeGrid from "BadgeGrid" /* 16721 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
 
 const require = globalThis.__r;
 
@@ -122,11 +122,11 @@ get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_4 } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, AnalyticsObjects: closure_9, AnalyticsPages: closure_10, AnalyticsSections: closure_11 } = Constants);
-const constants3 = fn(7654).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+const constants3 = fn(7718).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-let createStyles = fn(5244);
+let createStyles = fn(5307);
 let obj = { gridInset: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 }, grid: null, upsell: null, upsellCard: null, upsellContent: null, upsellCta: null, upsellText: null, message: null, messageText: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
 obj.grid = { position: "relative", width: "100%", marginTop: nativeDefault.space.PX_8 };
@@ -143,7 +143,7 @@ let obj8 = { marginTop: nativeDefault.space.PX_12, borderRadius: nativeDefault.r
 obj.message = { alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_32 };
 obj.messageText = { textAlign: "center" };
 let closure_16 = createStyles.createStyles(obj);
-createStyles = fn(5244);
+createStyles = fn(5307);
 let obj10 = { position: { position: "absolute" }, fill: { flex: 1 }, card: { flex: 1, alignItems: "center", justifyContent: "center", padding: 0 }, icon: null, name: null, indicator: null, iconHidden: null };
 let obj9 = { alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_32 };
 obj10.icon = { marginBottom: nativeDefault.space.PX_12 };
@@ -153,7 +153,7 @@ let size = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeDef
 obj10.indicator = size;
 obj10.iconHidden = { opacity: 0.3 };
 let closure_18 = createStyles.createStyles(obj10);
-let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(16645).BADGE_GRID_COLUMNS, fn(16645).BADGE_GRID_GAP];
+let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(16721).BADGE_GRID_COLUMNS, fn(16721).BADGE_GRID_GAP];
 let closure_129_0;
 let closure_129_1;
 [tmp5, tmp6, tmp7] = items;
@@ -335,7 +335,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx2.__closure = items1;
     CustomizeBadgesSheetTsx2.__workletHash = 10350129315381;
     CustomizeBadgesSheetTsx2.__initData = tmp15;
-    let items2 = [closure_23, sharedValue, sharedValue2, tmp2(5788).withTiming, tmp2(6696).timingStandard, sharedValue3];
+    let items2 = [closure_23, sharedValue, sharedValue2, tmp2(5852).withTiming, tmp2(6760).timingStandard, sharedValue3];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -380,7 +380,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__workletHash = 7747025592280;
     CustomizeBadgesSheetTsx3.__initData = tmp23;
     const animatedReaction = tmp2(1659).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
-    let items4 = [items15, orderShared, tileSize, tmp2(16645).BADGE_GRID_GAP, tmp2(1659).clamp, sharedValue2, tmp2(16645).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(15942).moveBadgeInDisplayOrder, badge_id, tmp2(1712).scheduleOnRN, tmp2(5673).triggerHapticFeedback, tmp2(5673).HapticFeedbackTypes];
+    let items4 = [items15, orderShared, tileSize, tmp2(16721).BADGE_GRID_GAP, tmp2(1659).clamp, sharedValue2, tmp2(16721).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16018).moveBadgeInDisplayOrder, badge_id, tmp2(1712).scheduleOnRN, tmp2(5737).triggerHapticFeedback, tmp2(5737).HapticFeedbackTypes];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -837,9 +837,9 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   if (analyticsLocations1 == null) {
     analyticsLocations1 = [];
   }
-  analyticsLocations = useAnalyticsLocationsDefault(analyticsLocations1, tmp2(7694).BADGES_REORDER_ACTION_SHEET).analyticsLocations;
+  analyticsLocations = useAnalyticsLocationsDefault(analyticsLocations1, tmp2(7758).BADGES_REORDER_ACTION_SHEET).analyticsLocations;
   dependencyMap = analyticsLocations;
-  const context = noop.useContext(tmp2(7656));
+  const context = noop.useContext(tmp2(7720));
   noop = context;
   const items2 = [context, analyticsLocations];
   const callback = noop.useCallback(() => {
@@ -914,7 +914,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   memo2 = noop.useMemo(() => reorderableBadges.map((badge_id) => badge_id.badge_id), items12);
   const tmp5Result14 = require("initialize");
   sharedValue = require("module_1659").useSharedValue(memo2);
-  onCommitOrder = tmp2(7345)((arr) => {
+  onCommitOrder = tmp2(7409)((arr) => {
     const result = _undefined(_undefined2[28]).setPendingBadgeDisplayOrder(arr);
   });
   const tmp5Result15 = require("module_1659");
@@ -925,14 +925,14 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       const result = sharedValue.set(memo2);
     }
   }, items13);
-  closure_16 = tmp2(7345)((badgeId) => {
+  closure_16 = tmp2(7409)((badgeId) => {
     const obj = PendingBadgeSettings;
     const result = obj.setPendingBadgeVisibility({ badgeId: badgeId.badge_id, hidden: false, reorderableBadgeIds: memo2, hiddenBadgeIds: hiddenBadges.map((badge_id) => badge_id.badge_id), canReorder });
     const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
     const intl = util.intl;
     AccessibilityAnnouncer.announce(intl.formatToPlainString(util.t.mehuPg, { badgeName: badgeId.name }));
   });
-  onPress = tmp2(7345)((badge_id) => {
+  onPress = tmp2(7409)((badge_id) => {
     if (hiddenBadges.some((badge_id) => badge_id.badge_id === badge_id.badge_id)) {
       closure_16(badge_id);
     } else {
@@ -949,14 +949,14 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       }
     }
   });
-  closure_18 = tmp2(7345)((badgeId) => {
+  closure_18 = tmp2(7409)((badgeId) => {
     const obj = PendingBadgeSettings;
     const result = obj.setPendingBadgeVisibility({ badgeId: badgeId.badge_id, hidden: true, reorderableBadgeIds: memo2, hiddenBadgeIds: hiddenBadges.map((badge_id) => badge_id.badge_id), canReorder });
     const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
     const intl = util.intl;
     AccessibilityAnnouncer.announce(intl.formatToPlainString(util.t.q3t0Ht, { count: 1 }));
   });
-  onSetHidden = tmp2(7345)((arg0, arg1) => {
+  onSetHidden = tmp2(7409)((arg0, arg1) => {
     if (arg1) {
       closure_18(arg0);
     } else {
@@ -968,12 +968,12 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   const tmp5Result17 = require("Sheet/BottomSheet");
   badgeTileSize = require("BadgeGrid").getBadgeTileSize(bottomSheetWidth);
   const sum1 = fixedBadges.length + reorderableBadges.length + hiddenBadges.length;
-  const rounded = Math.ceil(sum1 / tmp5(16645).BADGE_GRID_COLUMNS);
+  const rounded = Math.ceil(sum1 / tmp5(16721).BADGE_GRID_COLUMNS);
   let num = 0;
   if (rounded > 0) {
     let result = rounded * badgeTileSize;
     const diff = rounded - 1;
-    num = result + diff * tmp5(16645).BADGE_GRID_GAP;
+    num = result + diff * tmp5(16721).BADGE_GRID_GAP;
   }
   const tmp5Result18 = require("BadgeGrid");
   animatedRef = require("module_1659").useAnimatedRef();
@@ -1085,9 +1085,9 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       const obj6 = { variant: "body-sm/normal", style: tmp.upsellText, children: null };
       const intl3 = tmp5(1113).intl;
       obj6.children = intl3.string(tmp5(1113).t.JrOki0);
-      obj5.children = onCommitOrder(tmp5(5762).Text, obj6);
-      tmp56 = onCommitOrder(tmp2(16646), obj5);
-      const tmp2Result = tmp2(16646);
+      obj5.children = onCommitOrder(tmp5(5826).Text, obj6);
+      tmp56 = onCommitOrder(tmp2(16722), obj5);
+      const tmp2Result = tmp2(16722);
     }
     const items21 = [tmp56, ];
     const obj7 = { accessibilityRole: "list", style: null, children: null };
@@ -1146,10 +1146,10 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       const obj10 = { variant: "body-md/normal", color: "text-muted", style: tmp.messageText, children: null };
       let intl = tmp5(1113).intl;
       obj10.children = intl.string(tmp5(1113).t["rTU7/z"]);
-      obj9.children = tmp51(tmp5(5762).Text, obj10);
+      obj9.children = tmp51(tmp5(5826).Text, obj10);
       let obj11 = obj9;
     } else {
-      obj11 = { style: tmp.message, children: tmp51(tmp5(6702).ActivityIndicator, { animating: true, size: "large" }) };
+      obj11 = { style: tmp.message, children: tmp51(tmp5(6766).ActivityIndicator, { animating: true, size: "large" }) };
     }
     tmp51Result = tmp51(c4, obj11);
   }

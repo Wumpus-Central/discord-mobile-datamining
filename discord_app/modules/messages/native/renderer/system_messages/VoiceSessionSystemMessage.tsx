@@ -1,11 +1,11 @@
-// === Module 8636: VoiceSessionSystemMessage ===
+// === Module 8705: VoiceSessionSystemMessage ===
 
-// Module 8636 (VoiceSessionSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8493 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+// Module 8705 (VoiceSessionSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8562 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 const require = globalThis.__r;
 

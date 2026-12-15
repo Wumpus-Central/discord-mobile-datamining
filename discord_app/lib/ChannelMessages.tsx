@@ -1,13 +1,13 @@
-// === Module 6557: ChannelMessages ===
+// === Module 6621: ChannelMessages ===
 
-// Module 6557 (ChannelMessages)
+// Module 6621 (ChannelMessages)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6558 */;
-import Client from "Client" /* 6559 */;
-import SortedArrayUtilsAll from "SortedArrayUtils" /* 6561 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6234 */;
+import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6622 */;
+import Client from "Client" /* 6623 */;
+import SortedArrayUtilsAll from "SortedArrayUtils" /* 6625 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -227,10 +227,10 @@ prototype["extract"] = function extract(arg0) {
 let ChannelMessages;
 class ChannelMessages {
   constructor(arg0) {
-    merged = Object.assign({ ready: false, cacheLoadSequenceId: 0, membershipVersion: null, cached: false, jumpType: null, jumpTargetId: null, jumpTargetOffset: 0, jumpSequenceId: 1, jumped: false, jumpedToPresent: false, jumpFlash: true, jumpReturnTargetId: null, onJumpComplete: null, focusTargetId: null, focusSequenceId: 1, initialScrollSequenceId: 0, suppressRowAnimationSequenceId: 0, hasMoreBefore: true, hasMoreAfter: false, loadingMore: false, revealedMessageId: null, hasFetched: false, error: false, _array: null, _before: null, _after: null, _map: null });
+    merged = Object.assign({ ready: false, cacheLoadSequenceId: 0, membershipVersion: null, cached: false, jumpType: null, jumpTargetId: null, jumpTargetOffset: 0, jumpSequenceId: 1, jumped: false, jumpedToPresent: false, jumpFlash: true, jumpReturnTargetId: null, onJumpComplete: null, focusTargetId: null, focusSequenceId: 1, initialScrollSequenceId: 0, suppressRowAnimationSequenceId: 0, hasMoreBefore: true, hasMoreAfter: false, loadingMore: false, isRecoveringFirstUnread: false, revealedMessageId: null, hasFetched: false, error: false, _array: null, _before: null, _after: null, _map: null });
     merged[2] = {};
     merged[4] = closure_0(closure_3[6]).JumpType.ANIMATED;
-    merged[23] = [];
+    merged[24] = [];
     tmp2 = MessageCache;
     if (typeof MessageCache === "function") {
       obj = Object.create(tmp2.prototype);
@@ -240,7 +240,7 @@ class ChannelMessages {
       obj._wasAtEdge = false;
       flag2 = true;
       obj._isCacheBefore = true;
-      merged[24] = obj;
+      merged[25] = obj;
       tmp4 = new.target;
       if (typeof tmp2 === "function") {
         tmp5 = global;
@@ -249,8 +249,8 @@ class ChannelMessages {
         obj1._map = {};
         obj1._wasAtEdge = false;
         obj1._isCacheBefore = false;
-        merged[25] = obj1;
-        merged[26] = {};
+        merged[26] = obj1;
+        merged[27] = {};
         merged.channelId = global;
         return merged;
       } else {
@@ -338,7 +338,7 @@ prototype2["mutate"] = function mutate(ready) {
   }
   obj._before = cloneResult1;
   if (ready instanceof Function) {
-    ({ ready: obj.ready, jumpType: obj.jumpType, jumpTargetId: obj.jumpTargetId, jumpTargetOffset: obj.jumpTargetOffset, jumpSequenceId: obj.jumpSequenceId, jumped: obj.jumped, jumpedToPresent: obj.jumpedToPresent, jumpFlash: obj.jumpFlash, jumpReturnTargetId: obj.jumpReturnTargetId, onJumpComplete: obj.onJumpComplete, focusTargetId: obj.focusTargetId, focusSequenceId: obj.focusSequenceId, hasMoreBefore: obj.hasMoreBefore, hasMoreAfter: obj.hasMoreAfter, loadingMore: obj.loadingMore, revealedMessageId: obj.revealedMessageId, cached: obj.cached, hasFetched: obj.hasFetched, error: obj.error, initialScrollSequenceId: obj.initialScrollSequenceId, suppressRowAnimationSequenceId: obj.suppressRowAnimationSequenceId } = self);
+    ({ ready: obj.ready, jumpType: obj.jumpType, jumpTargetId: obj.jumpTargetId, jumpTargetOffset: obj.jumpTargetOffset, jumpSequenceId: obj.jumpSequenceId, jumped: obj.jumped, jumpedToPresent: obj.jumpedToPresent, jumpFlash: obj.jumpFlash, jumpReturnTargetId: obj.jumpReturnTargetId, onJumpComplete: obj.onJumpComplete, focusTargetId: obj.focusTargetId, focusSequenceId: obj.focusSequenceId, hasMoreBefore: obj.hasMoreBefore, hasMoreAfter: obj.hasMoreAfter, loadingMore: obj.loadingMore, isRecoveringFirstUnread: obj.isRecoveringFirstUnread, revealedMessageId: obj.revealedMessageId, cached: obj.cached, hasFetched: obj.hasFetched, error: obj.error, initialScrollSequenceId: obj.initialScrollSequenceId, suppressRowAnimationSequenceId: obj.suppressRowAnimationSequenceId } = self);
     ready(obj);
   } else if (typeof ready === "object") {
     if (undefined !== ready.ready) {
@@ -385,6 +385,7 @@ prototype2["mutate"] = function mutate(ready) {
     }
     obj.hasMoreAfter = hasMoreAfter;
     obj.loadingMore = undefined !== ready.loadingMore ? ready.loadingMore : self.loadingMore;
+    obj.isRecoveringFirstUnread = undefined !== ready.isRecoveringFirstUnread ? ready.isRecoveringFirstUnread : self.isRecoveringFirstUnread;
     obj.revealedMessageId = undefined !== ready.revealedMessageId ? ready.revealedMessageId : self.revealedMessageId;
     obj.cached = undefined !== ready.cached ? ready.cached : self.cached;
     obj.hasFetched = undefined !== ready.hasFetched ? ready.hasFetched : self.hasFetched;
@@ -392,6 +393,9 @@ prototype2["mutate"] = function mutate(ready) {
     obj.onJumpComplete = undefined !== ready.onJumpComplete ? ready.onJumpComplete : self.onJumpComplete;
     obj.initialScrollSequenceId = undefined !== ready.initialScrollSequenceId ? ready.initialScrollSequenceId : self.initialScrollSequenceId;
     obj.suppressRowAnimationSequenceId = undefined !== ready.suppressRowAnimationSequenceId ? ready.suppressRowAnimationSequenceId : self.suppressRowAnimationSequenceId;
+  }
+  if (!tmp12) {
+    obj.isRecoveringFirstUnread = false;
   }
   return obj;
 };
@@ -1014,8 +1018,8 @@ prototype2["mergeDelta"] = function mergeDelta() {
     const item1 = items1.forEach((id) => set.add(id.id));
     const _array = _before._array;
     const found = _array.filter((id) => !set.has(id.id));
-    const mapped = items.map((item) => set(6170).createMessageRecord(item));
-    const combined = found.concat(mapped, items1.map((item) => set(6170).createMessageRecord(item)));
+    const mapped = items.map((item) => set(6234).createMessageRecord(item));
+    const combined = found.concat(mapped, items1.map((item) => set(6234).createMessageRecord(item)));
     _before._array = combined.sort((id, id2) => items1(11).compare(id.id, id2.id));
   });
 };
@@ -1397,7 +1401,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
         jumpType = jump.jumpType;
       }
       if (jumpType == null) {
-        jumpType = id(6559).JumpType.ANIMATED;
+        jumpType = id(6623).JumpType.ANIMATED;
       }
       let obj2 = { ready: true, loadingMore: false, jumpType, jumpFlash: null, jumped: null, jumpedToPresent: null, jumpTargetId: null, jumpTargetOffset: null, jumpSequenceId: null, jumpReturnTargetId: null, onJumpComplete: null, hasMoreBefore: null, hasMoreAfter: null, cached: null, hasFetched: null, error: false, initialScrollSequenceId: null, suppressRowAnimationSequenceId: null };
       let flag8;
@@ -1564,7 +1568,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
 };
 prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   const self = this;
-  const result = reversed(6560).requireSortedDescending(messages);
+  const result = reversed(6624).requireSortedDescending(messages);
   const mapped = messages.map((item) => mergeMessage(self, item));
   reversed = mapped.reverse();
   const _array = this._array;
@@ -1577,7 +1581,7 @@ prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   if (!stale) {
     cached = self.cached;
   }
-  const obj = reversed(6560);
+  const obj = reversed(6624);
   const obj2 = { ready: true, cached: stale, error: false, initialScrollSequenceId: null };
   const initialScrollSequenceId = self.initialScrollSequenceId;
   if (cached) {

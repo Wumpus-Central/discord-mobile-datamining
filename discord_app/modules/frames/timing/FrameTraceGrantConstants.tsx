@@ -1,6 +1,6 @@
-// === Module 7839: FrameTraceGrantConstants ===
+// === Module 7902: FrameTraceGrantConstants ===
 
-// Module 7839 (FrameTraceGrantConstants)
+// Module 7902 (FrameTraceGrantConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameTraceGrantConstants.tsx");

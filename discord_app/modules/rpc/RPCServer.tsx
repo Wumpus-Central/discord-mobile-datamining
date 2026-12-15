@@ -1,16 +1,16 @@
-// === Module 7788: RPCServer ===
+// === Module 7852: RPCServer ===
 
-// Module 7788 (RPCServer)
+// Module 7852 (RPCServer)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import transformUserDefault from "transformUser" /* 7789 */;
-import RPCErrorDefault from "RPCError" /* 7791 */;
-import validateScopeDefault from "validateScope" /* 7793 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7796 */;
+import transformUserDefault from "transformUser" /* 7853 */;
+import RPCErrorDefault from "RPCError" /* 7855 */;
+import validateScopeDefault from "validateScope" /* 7857 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7860 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const TransportTypes = fn(5920).TransportTypes;
+const TransportTypes = fn(5984).TransportTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, RPCCloseCodes: closure_6, RPCCommands: metroImportDefault, RPCErrors: closure_8, RPCEvents: closure_9 } = Constants);
 const RPC_STORE_WAIT = "RPC_STORE_WAIT";

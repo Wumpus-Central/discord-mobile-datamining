@@ -1,9 +1,9 @@
-// === Module 19882: useMutualGuilds ===
+// === Module 19987: useMutualGuilds ===
 
-// Module 19882 (useMutualGuilds)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
+// Module 19987 (useMutualGuilds)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8876 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserProfileStore from "UserProfileStore" /* 7917 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

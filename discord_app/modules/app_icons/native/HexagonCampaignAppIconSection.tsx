@@ -1,22 +1,22 @@
-// === Module 17729: HexagonCampaignAppIconSection ===
+// === Module 17803: HexagonCampaignAppIconSection ===
 
-// Module 17729 (HexagonCampaignAppIconSection)
+// Module 17803 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
-import _modDef4765 from "module_4765" /* 4765 */;
-import AppIconTypes from "AppIconTypes" /* 5270 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16710 */;
-import HexagonCampaignDaysLeftBadgeDefault from "HexagonCampaignDaysLeftBadge" /* 16716 */;
-import AppIconDefault from "AppIcon" /* 17545 */;
+import _modDef4827 from "module_4827" /* 4827 */;
+import AppIconTypes from "AppIconTypes" /* 5333 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16786 */;
+import HexagonCampaignDaysLeftBadgeDefault from "HexagonCampaignDaysLeftBadge" /* 16792 */;
+import AppIconDefault from "AppIcon" /* 17619 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
-const HexagonCampaignConstants = fn(5269);
+const HexagonCampaignConstants = fn(5332);
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: hasOwnProperty, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: closure_6, HexagonCampaignPerk: metroImportDefault, HexagonCampaignPerkAvailability: closure_8 } = HexagonCampaignConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { section: { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_16, paddingBottom: 0 }, header: null, row: null, icon: null, label: null, legal: null };
 let obj3 = { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_16, paddingBottom: 0 };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -38,22 +38,22 @@ export default function HexagonCampaignAppIconSection(isPending) {
   }
   const onSelect = isPending.onSelect;
   const tmp = closure_11();
-  const hexagonCampaignPerkAvailability = onSelect(5273).useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
-  const obj = onSelect(5273);
-  const trackHexagonCampaignContentViewed = onSelect(16598).useTrackHexagonCampaignContentViewed(onSelect(6109).QuestContent.APP_ICON_SETTINGS, onSelect(16598).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
-  const tmp7 = isPending.currentAppIcon === onSelect(5270).LimitedTimeAppIconIds.HEXAGON;
-  const obj2 = onSelect(16598);
-  const radioA11yNative = onSelect(5305).useRadioA11yNative({ selected: tmp7, busy: flag });
+  const hexagonCampaignPerkAvailability = onSelect(5336).useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
+  const obj = onSelect(5336);
+  const trackHexagonCampaignContentViewed = onSelect(16674).useTrackHexagonCampaignContentViewed(onSelect(6173).QuestContent.APP_ICON_SETTINGS, onSelect(16674).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
+  const tmp7 = isPending.currentAppIcon === onSelect(5333).LimitedTimeAppIconIds.HEXAGON;
+  const obj2 = onSelect(16674);
+  const radioA11yNative = onSelect(5368).useRadioA11yNative({ selected: tmp7, busy: flag });
   const intl = onSelect(1113).intl;
-  const stringResult = intl.string(_modDef4765.JC4Pii);
-  const obj3 = onSelect(5305);
+  const stringResult = intl.string(_modDef4827.JC4Pii);
+  const obj3 = onSelect(5368);
   const obj5 = { style: tmp.section, children: null };
   const obj6 = { style: tmp.header, children: null };
-  const token = onSelect(5753).useToken(nativeDefault.colors.WHITE);
+  const token = onSelect(5817).useToken(nativeDefault.colors.WHITE);
   const obj7 = { variant: "body-sm/semibold", color: "text-subtle", children: null };
   const intl2 = onSelect(1113).intl;
-  obj7.children = intl2.string(_modDef4765["2UCcmW"]);
-  items = [closure_9(onSelect(5762).Text, obj7), ];
+  obj7.children = intl2.string(_modDef4827["2UCcmW"]);
+  items = [closure_9(onSelect(5826).Text, obj7), ];
   let tmp14Result = hexagonCampaignPerkAvailability !== constants2.LOCKED;
   if (tmp14Result) {
     const obj8 = { perk: constants.APP_ICON };
@@ -62,7 +62,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
   items[1] = tmp14Result;
   obj6.children = items;
   const items1 = [closure_10(closure_4, obj6), ];
-  const obj9 = { theme: onSelect(16709).ThemeTypes.DARK, children: null };
+  const obj9 = { theme: onSelect(16785).ThemeTypes.DARK, children: null };
   const obj10 = {
     onPress() {
       return onSelect(AppIconTypes.LimitedTimeAppIconIds.HEXAGON);
@@ -73,34 +73,34 @@ export default function HexagonCampaignAppIconSection(isPending) {
   obj10.accessibilityLabel = stringResult;
   const items2 = [closure_9(HexagonCampaignPromoGradientDefault, { angle: 164 }), , , ];
   const obj11 = { id: null, size: 48, style: null };
-  const obj4 = onSelect(5753);
-  obj11.id = onSelect(5270).LimitedTimeAppIconIds.HEXAGON;
+  const obj4 = onSelect(5817);
+  obj11.id = onSelect(5333).LimitedTimeAppIconIds.HEXAGON;
   obj11.style = tmp.icon;
   items2[1] = closure_9(AppIconDefault, obj11);
-  items2[2] = closure_9(onSelect(5762).Text, { variant: "body-md/semibold", color: "text-strong", style: tmp.label, children: stringResult });
+  items2[2] = closure_9(onSelect(5826).Text, { variant: "body-md/semibold", color: "text-strong", style: tmp.label, children: stringResult });
   if (flag) {
     const obj13 = { size: "small", color: token };
-    let tmp14Result2 = closure_9(tmp2(6702).ActivityIndicator, obj13);
+    let tmp14Result2 = closure_9(tmp2(6766).ActivityIndicator, obj13);
   } else {
     const obj14 = { selected: tmp7 };
-    tmp14Result2 = closure_9(tmp2(6950).FormRadio, obj14);
+    tmp14Result2 = closure_9(tmp2(7014).FormRadio, obj14);
   }
   const obj15 = { children: null };
   items2[3] = tmp14Result2;
   obj10.children = items2;
   obj9.children = closure_10(closure_3, obj10);
-  const items3 = [closure_9(onSelect(5304).ThemeContextProvider, obj9), ];
+  const items3 = [closure_9(onSelect(5367).ThemeContextProvider, obj9), ];
   const obj16 = { style: tmp.legal, children: null };
   const obj17 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const intl3 = tmp2(1113).intl;
-  obj17.children = intl3.format(_modDef4765.y2YmJv, {
+  obj17.children = intl3.format(_modDef4827.y2YmJv, {
     nonPremiumEndDate,
     premiumEndDate,
     learnMoreHook(children, arg1) {
-      return closure_1_9(onSelect(5762).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: onSelect(16712).openHexagonCampaignLearnMore, children }, arg1);
+      return closure_1_9(onSelect(5826).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: onSelect(16788).openHexagonCampaignLearnMore, children }, arg1);
     }
   });
-  obj16.children = closure_9(onSelect(5762).Text, obj17);
+  obj16.children = closure_9(onSelect(5826).Text, obj17);
   items3[1] = closure_9(closure_4, obj16);
   obj15.children = items3;
   items1[1] = closure_10(closure_4, obj15);

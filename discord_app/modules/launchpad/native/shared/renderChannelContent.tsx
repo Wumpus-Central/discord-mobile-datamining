@@ -1,13 +1,13 @@
-// === Module 19631: renderChannelContent ===
+// === Module 19736: renderChannelContent ===
 
-// Module 19631 (renderChannelContent)
-import Text_Text from "Text/Text" /* 5762 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6787 */;
-import LockIcon from "LockIcon" /* 6820 */;
-import WarningIcon from "WarningIcon" /* 8104 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18420 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19628 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19632 */;
+// Module 19736 (renderChannelContent)
+import Text_Text from "Text/Text" /* 5826 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6851 */;
+import LockIcon from "LockIcon" /* 6884 */;
+import WarningIcon from "WarningIcon" /* 8170 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18505 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19733 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19737 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -150,11 +150,11 @@ function ChannelContent(arg0) {
   return metroImportDefault(View, obj2);
 }
 const View = fn(17).View;
-const SUBTITLE_OPACITY_NORMAL = fn(5799).SUBTITLE_OPACITY_NORMAL;
-const UnreadSetting = fn(6101).UnreadSetting;
+const SUBTITLE_OPACITY_NORMAL = fn(5863).SUBTITLE_OPACITY_NORMAL;
+const UnreadSetting = fn(6165).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let PlatformUtils = fn(1381);
 let num = -1;
 if (PlatformUtils.isIOS()) {

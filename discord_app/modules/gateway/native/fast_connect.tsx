@@ -8,16 +8,16 @@ import _mod17 from "module_17" /* 17 */;
 import KvCacheVersionConstants from "KvCacheVersionConstants" /* 499 */;
 import QosToken from "QosToken" /* 500 */;
 import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 1266 */;
-import isCacheEnabled from "isCacheEnabled" /* 9812 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
-import GatewayCapabilities from "GatewayCapabilities" /* 15616 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16166 */;
+import isCacheEnabled from "isCacheEnabled" /* 9884 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11149 */;
+import GatewayCapabilities from "GatewayCapabilities" /* 15692 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16242 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 
 function createFastConnectSocket() {
   if (null != window.WebSocket) {
-    let obj = obj3(15598);
+    let obj = obj3(15674);
     constants = obj.getConstants();
     let flag;
     if (constants != null) {
@@ -37,14 +37,14 @@ function createFastConnectSocket() {
     obj.log(`[FAST CONNECT] ${tmp7}`);
     const _Date = Date;
     closure_0 = Date.now();
-    const tmp9 = obj3(15586)(combined);
+    const tmp9 = obj3(15662)(combined);
     const _parseFloat = parseFloat;
     const parsed = parseFloat(tmp9._socketId);
     const _isNaN = isNaN;
     if (isNaN(parsed)) {
       obj2.log("[FAST CONNECT] Unable to create socketId from NaN value ", tmp9._socketId);
     } else {
-      const tmp3Result = tmp3(15598);
+      const tmp3Result = tmp3(15674);
       if (flag) {
         const result = tmp3Result.enableZstdStreamSupport(parsed);
       } else {
@@ -112,21 +112,21 @@ export function identifyWebSocket() {
       }
       if (null != token) {
         if ("" !== token) {
-          const _window = window;
+          const _window3 = window;
           state = _ws.state;
-          let tmp7 = str2;
+          let tmp5 = str4;
           if (measureResult.userId == null) {
-            tmp7 = null;
+            tmp5 = null;
           }
-          c7 = tmp7;
-          let tmp8 = str2;
+          c7 = tmp5;
+          let tmp6 = str4;
           if (measureResult.userId == null) {
-            tmp8 = null;
+            tmp6 = null;
           }
-          state.userId = tmp8;
+          state.userId = tmp6;
           let derivedQosData = null;
           if (null != measureResult.userId) {
-            derivedQosData = NativeFastConnectModuleDefault.getDerivedQosData(str2);
+            derivedQosData = NativeFastConnectModuleDefault.getDerivedQosData(str4);
             const tmpResult = NativeFastConnectModuleDefault;
           }
           let prop = measureResult.analyticsInstallation;
@@ -159,25 +159,32 @@ export function identifyWebSocket() {
           const tmpResult2 = NativeFastConnectModuleDefault;
           let str1;
           if (measureResult.userId != null) {
-            str1 = str2.toString();
+            str1 = str4.toString();
           }
           if (str1 == null) {
             str1 = null;
           }
           const _parseFloat = parseFloat;
           const parsed = parseFloat(_ws.ws._socketId);
-          const tmp11Result = GatewayCapabilities;
-          let tmp25;
-          if (tmp11Result2.isCacheEnabled()) {
-            tmp25 = closure_1_5;
+          const tmp9Result = GatewayCapabilities;
+          let tmp23;
+          if (tmp9Result2.isCacheEnabled()) {
+            tmp23 = closure_1_5;
           }
-          tmpResult2.prepareIdentify(str1, json, parsed, tmp25);
+          tmpResult2.prepareIdentify(str1, json, parsed, tmp23);
           state.identify = true;
           state.clientState = d.client_state;
-          tmp11Result2 = isCacheEnabled;
+          tmp9Result2 = isCacheEnabled;
         }
       }
       logger.log("Skipping fast_connect because we could not find a token to connect with.");
+      if (null != window._ws) {
+        const _window = window;
+        ws.close();
+        const _window2 = window;
+        window._ws = null;
+        c7 = null;
+      }
     });
   } else {
     obj.log("Skipping identifyWebSocket because socket is null");

@@ -1,8 +1,8 @@
-// === Module 21162: GenerateInvite ===
+// === Module 21289: GenerateInvite ===
 
-// Module 21162 (GenerateInvite)
+// Module 21289 (GenerateInvite)
 import _mod17 from "module_17" /* 17 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8054 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;
@@ -12,11 +12,11 @@ export default (channelId) => {
   channelId = channelId.channelId;
   return new Promise((arg0) => {
     closure_0 = arg0;
-    channelId(21154).awaitStorage(() => {
+    channelId(21281).awaitStorage(() => {
       const invite = InstantInviteActionCreatorsDefault.createInvite(channelId, {}, "Mobile Voice Overlay");
       invite.then((code) => {
         RNCClipboard = RNCClipboard.RNCClipboard;
-        RNCClipboard.setString(channelId(10727)(code.code));
+        RNCClipboard.setString(channelId(10798)(code.code));
         closure_1_0(true);
       });
     });

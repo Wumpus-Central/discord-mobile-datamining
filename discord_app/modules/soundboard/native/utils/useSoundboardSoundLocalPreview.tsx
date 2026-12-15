@@ -1,10 +1,10 @@
-// === Module 20712: useSoundboardSoundLocalPreview ===
+// === Module 20821: useSoundboardSoundLocalPreview ===
 
-// Module 20712 (useSoundboardSoundLocalPreview)
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11863 */;
+// Module 20821 (useSoundboardSoundLocalPreview)
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11933 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SoundboardStore from "SoundboardStore" /* 5448 */;
+import SoundboardStore from "SoundboardStore" /* 5511 */;
 
 const require = globalThis.__r;
 

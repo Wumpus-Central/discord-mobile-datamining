@@ -1,6 +1,6 @@
-// === Module 11979: ConnectionsRoleActionCreators ===
+// === Module 12049: ConnectionsRoleActionCreators ===
 
-// Module 11979 (ConnectionsRoleActionCreators)
+// Module 12049 (ConnectionsRoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

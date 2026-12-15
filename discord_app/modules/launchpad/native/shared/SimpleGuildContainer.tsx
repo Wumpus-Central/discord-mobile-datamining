@@ -1,13 +1,13 @@
-// === Module 20029: SimpleGuildContainer ===
+// === Module 20134: SimpleGuildContainer ===
 
-// Module 20029 (SimpleGuildContainer)
+// Module 20134 (SimpleGuildContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import MaskedBadgeDefault from "MaskedBadge" /* 9101 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18711 */;
-import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 20028 */;
-import CutoutImageDefault from "CutoutImage" /* 20030 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import MaskedBadgeDefault from "MaskedBadge" /* 9172 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18796 */;
+import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 20133 */;
+import CutoutImageDefault from "CutoutImage" /* 20135 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { mass: 0.2, damping: 40, stiffness: 300, overshootClamping: true };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_10 = createStyles.createStyles({ badgeWrapper: { position: "absolute", right: -4, bottom: 0 } });
 let closure_11 = noop.memo(function SimpleGuildContainerBadge(backgroundColor) {
   ({ badge, unread } = backgroundColor);

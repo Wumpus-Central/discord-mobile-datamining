@@ -1,8 +1,8 @@
-// === Module 10157: PremiumImage ===
+// === Module 10228: PremiumImage ===
 
-// Module 10157 (PremiumImage)
-import FastImageDefault from "FastImage" /* 5958 */;
-import assetHelpers from "assetHelpers" /* 6957 */;
+// Module 10228 (PremiumImage)
+import FastImageDefault from "FastImage" /* 6022 */;
+import assetHelpers from "assetHelpers" /* 7021 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

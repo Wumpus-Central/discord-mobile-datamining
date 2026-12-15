@@ -1,38 +1,38 @@
-// === Module 15844: UserProfileActivityButtons ===
+// === Module 15920: UserProfileActivityButtons ===
 
-// Module 15844 (UserProfileActivityButtons)
+// Module 15920 (UserProfileActivityButtons)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8003 */;
-import isStreamingDefault from "isStreaming" /* 8904 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12280 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 15845 */;
-import getActivityJoinability from "getActivityJoinability" /* 15846 */;
-import getStreamURLDefault from "getStreamURL" /* 15847 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5229 */;
+import RootNavigationRef from "RootNavigationRef" /* 5479 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import LinkingDefault from "Linking" /* 6014 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7981 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8069 */;
+import isStreamingDefault from "isStreaming" /* 8973 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9200 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12350 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 15921 */;
+import getActivityJoinability from "getActivityJoinability" /* 15922 */;
+import getStreamURLDefault from "getStreamURL" /* 15923 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import LocalActivityStore from "LocalActivityStore" /* 7803 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7540 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5686 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import LocalActivityStore from "LocalActivityStore" /* 7867 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
 
 const require = globalThis.__r;
 const getActivityJoinabilityDefault = getActivityJoinability;
@@ -40,10 +40,10 @@ const getActivityJoinabilityDefault = getActivityJoinability;
 require = fn;
 const Constants = fn(1071);
 ({ PlatformTypes: closure_15, UserSettingsSections: closure_16 } = Constants);
-const SpotifyConstants = fn(7779);
+const SpotifyConstants = fn(7843);
 ({ SpotifyEndpoints: closure_17, SpotifyResourceTypes: closure_18 } = SpotifyConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { icon: { tintColor: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT } };
 let closure_20 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -158,21 +158,21 @@ export function PlayOnSpotifyButton(arg0) {
   ({ activity, onAction: require } = arg0);
   const sync_id = activity.sync_id;
   let tmp4 = null;
-  if (sync_id(10647)(activity)) {
+  if (sync_id(10718)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       let obj = { text: null, icon: null, variant: "secondary", onPress: null };
       const intl = util.intl;
       const obj2 = { platform: activity.name };
       obj.text = intl.formatToPlainString(util.t.LEgD7t, obj2);
-      const obj3 = { size: native.Icon.Sizes.SMALL, source: sync_id(8710), disableColor: true, style: tmp.icon };
-      obj.icon = jsx(native.Icon, { size: native.Icon.Sizes.SMALL, source: sync_id(8710), disableColor: true, style: tmp.icon });
+      const obj3 = { size: native.Icon.Sizes.SMALL, source: sync_id(8779), disableColor: true, style: tmp.icon };
+      obj.icon = jsx(native.Icon, { size: native.Icon.Sizes.SMALL, source: sync_id(8779), disableColor: true, style: tmp.icon });
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12256).attributeInstall();
-          const obj = v3(12256);
-          closure_1_1(5950).openURL(constants.APP_STORE);
+          v3(12326).attributeInstall();
+          const obj = v3(12326);
+          closure_1_1(6014).openURL(constants.APP_STORE);
         });
         await "JSON";
         return value;

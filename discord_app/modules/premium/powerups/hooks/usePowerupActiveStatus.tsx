@@ -1,16 +1,16 @@
-// === Module 13547: usePowerupActiveStatus ===
+// === Module 13619: usePowerupActiveStatus ===
 
-// Module 13547 (usePowerupActiveStatus)
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
+// Module 13619 (usePowerupActiveStatus)
+import GuildStore from "GuildStore" /* 5167 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8594 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8526);
+const GuildPowerupsConstants = fn(8595);
 ({ GUILD_POWERUP_TIER_3_OVERRIDDEN_SKUS: closure_4, PowerupActiveStatusType: hasOwnProperty, POWERUPS_INCLUDED_IN_LEVEL: closure_6, BOOSTING_TIER_TO_LEVEL_SKU_ID: metroImportDefault } = GuildPowerupsConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
-let closure_9 = fn(8527).GAME_SERVER_POWERUP_SKU_ID;
+let closure_9 = fn(8596).GAME_SERVER_POWERUP_SKU_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/usePowerupActiveStatus.tsx");
 
@@ -114,7 +114,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
     }
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "JSON" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "isArray", sourcePowerup: "backgroundColor" };
     let first = obj3;
   } else {
     first = mapped[0];

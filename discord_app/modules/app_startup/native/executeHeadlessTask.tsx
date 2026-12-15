@@ -1,13 +1,13 @@
-// === Module 21150: executeHeadlessTask ===
+// === Module 21277: executeHeadlessTask ===
 
-// Module 21150 (executeHeadlessTask)
+// Module 21277 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15615 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11149 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15691 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -367,7 +367,7 @@ let closure_10 = async function _executeHeadlessTask() {
   })();
 };
 const AppState = fn(17).AppState;
-const NativeAppStartup = fn(20294);
+const NativeAppStartup = fn(20399);
 ({ initHeadlessTask: metroImportDefault, applicationReady: closure_8 } = NativeAppStartup);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

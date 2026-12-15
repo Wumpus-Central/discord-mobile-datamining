@@ -1,6 +1,6 @@
-// === Module 15673: NativeAppRatingRequestModule ===
+// === Module 15749: NativeAppRatingRequestModule ===
 
-// Module 15673 (NativeAppRatingRequestModule)
+// Module 15749 (NativeAppRatingRequestModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

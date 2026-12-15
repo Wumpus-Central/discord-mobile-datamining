@@ -1,6 +1,6 @@
-// === Module 8524: gameServerResponseToInstance ===
+// === Module 8593: gameServerResponseToInstance ===
 
-// Module 8524 (gameServerResponseToInstance)
+// Module 8593 (gameServerResponseToInstance)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_server/utils/gameServerResponseToInstance.tsx");

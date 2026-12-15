@@ -1,6 +1,6 @@
-// === Module 6989: IconSize ===
+// === Module 7053: IconSize ===
 
-// Module 6989 (IconSize)
+// Module 7053 (IconSize)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Icon/IconSize.tsx");

@@ -1,7 +1,7 @@
-// === Module 16023: ClipsDefaultSettingsUtils ===
+// === Module 16099: ClipsDefaultSettingsUtils ===
 
-// Module 16023 (ClipsDefaultSettingsUtils)
-import ClipsConstants from "ClipsConstants" /* 6574 */;
+// Module 16099 (ClipsDefaultSettingsUtils)
+import ClipsConstants from "ClipsConstants" /* 6638 */;
 import size from "module_2" /* 2 */;
 
 ({ CLIPS_DEFAULT_SETTINGS_VERSION: closure_0, ClipsEnabledSettingsSource } = ClipsConstants);

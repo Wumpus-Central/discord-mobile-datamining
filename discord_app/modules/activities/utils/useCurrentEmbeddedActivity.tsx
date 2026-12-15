@@ -1,8 +1,8 @@
-// === Module 13048: useCurrentEmbeddedActivity ===
+// === Module 13120: useCurrentEmbeddedActivity ===
 
-// Module 13048 (useCurrentEmbeddedActivity)
+// Module 13120 (useCurrentEmbeddedActivity)
 import initialize from "initialize" /* 504 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
 
 require = fn;
 const size = fn(2);

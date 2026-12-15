@@ -1,31 +1,31 @@
-// === Module 10507: PremiumGiftFeaturesCard ===
+// === Module 10578: PremiumGiftFeaturesCard ===
 
-// Module 10507 (PremiumGiftFeaturesCard)
+// Module 10578 (PremiumGiftFeaturesCard)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import native from "native" /* 5304 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import TextStylesDefault from "TextStyles" /* 5846 */;
-import ClockIcon from "ClockIcon" /* 5980 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9638 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10138 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10151 */;
-import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10153 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10155 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10250 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10500 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10508 */;
-import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10509 */;
-import MarketingComponentHooks from "MarketingComponentHooks" /* 10510 */;
-import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10511 */;
-import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10512 */;
-import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10513 */;
+import native from "native" /* 5367 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import LinearGradientDefault from "LinearGradient" /* 5853 */;
+import TextStylesDefault from "TextStyles" /* 5910 */;
+import ClockIcon from "ClockIcon" /* 6044 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9709 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10209 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10222 */;
+import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10224 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10226 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10321 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10571 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10579 */;
+import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10580 */;
+import MarketingComponentHooks from "MarketingComponentHooks" /* 10581 */;
+import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10582 */;
+import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10583 */;
+import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10584 */;
 import noop from "module_19" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9634 */;
+import PromotionsStore from "PromotionsStore" /* 9705 */;
 
 require = fn;
 function PremiumGiftPlanSelectPromotionDetails(config) {
@@ -115,7 +115,7 @@ const obj13 = { marginTop: nativeDefault.space.PX_24 };
 obj12.compact = { marginTop: nativeDefault.space.PX_12 };
 const obj14 = { marginTop: nativeDefault.space.PX_12 };
 obj12.smallCompact = { marginTop: nativeDefault.space.PX_8 };
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_15 = createStyles.createStyles(() => {
   obj = { card: null, logo: null, pricing: null, featureTitle: null, features: null, button: null, featureIcon: null, featureText: null, promotionDetailsContainer: null, countdownBadge: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);

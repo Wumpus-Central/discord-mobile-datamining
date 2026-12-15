@@ -1,9 +1,9 @@
-// === Module 13138: BillIcon ===
+// === Module 13210: BillIcon ===
 
-// Module 13138 (BillIcon)
+// Module 13210 (BillIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod13139 from "module_13139" /* 13139 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod13211 from "module_13211" /* 13211 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BillIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13139, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13211, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

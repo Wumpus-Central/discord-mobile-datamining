@@ -1,22 +1,22 @@
-// === Module 18361: MessagesItemHappeningNow ===
+// === Module 18446: MessagesItemHappeningNow ===
 
-// Module 18361 (MessagesItemHappeningNow)
+// Module 18446 (MessagesItemHappeningNow)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5753 */;
-import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8844 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13196 */;
-import HappeningNowDefault from "HappeningNow" /* 18362 */;
+import useToken from "useToken" /* 5817 */;
+import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8913 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13268 */;
+import HappeningNowDefault from "HappeningNow" /* 18447 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const HappeningNowConstants = fn(17483);
+const HappeningNowConstants = fn(17557);
 ({ HAPPENING_NOW_CARD_HEIGHT: closure_4, HappeningNowItem } = HappeningNowConstants);
 const jsx = fn(21).jsx;
 const items = [, , , , , , ];
 ({ LIVE_GUILD_STAGE: arr[0], VOICES: arr[1], EMBEDDED_ACTIVITY: arr[2], STREAMS: arr[3], ACTIVITIES: arr[4], USER_CUSTOM_STATUS: arr[5], USER: arr[6] } = HappeningNowItem);
 const set = new Set(items);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_7 = createStyles.createStyles((height) => {
   const obj = { container: { height, paddingStart: nativeDefault.space.PX_8, overflow: "hidden" } };
   return obj;

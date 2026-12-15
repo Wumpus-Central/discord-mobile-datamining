@@ -1,6 +1,6 @@
-// === Module 8299: GuildOnboardingMemberActionStore ===
+// === Module 8365: GuildOnboardingMemberActionStore ===
 
-// Module 8299 (GuildOnboardingMemberActionStore)
+// Module 8365 (GuildOnboardingMemberActionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

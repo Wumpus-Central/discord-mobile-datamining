@@ -1,7 +1,7 @@
-// === Module 12358: useGameOrganizationApplicationConfig ===
+// === Module 12428: useGameOrganizationApplicationConfig ===
 
-// Module 12358 (useGameOrganizationApplicationConfig)
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
+// Module 12428 (useGameOrganizationApplicationConfig)
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11662 */;
 
 const require = globalThis.__r;
 
@@ -9,9 +9,9 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/useGameOrganizationApplicationConfig.tsx");
 
-export default function useGameOrganizationApplicationConfig(id) {
-  _require = id;
+export default function useGameOrganizationApplicationConfig(officialApplicationId) {
+  _require = officialApplicationId;
   items = [GameOrganizationApplicationConfigStore];
-  const items1 = [id];
+  const items1 = [officialApplicationId];
   return require("initialize").useStateFromStores(items, () => GameOrganizationApplicationConfigStore.getConfig(closure_0), items1);
 };

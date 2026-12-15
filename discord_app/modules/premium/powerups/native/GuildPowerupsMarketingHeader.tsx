@@ -1,16 +1,16 @@
-// === Module 15231: GuildPowerupsMarketingHeader ===
+// === Module 15307: GuildPowerupsMarketingHeader ===
 
-// Module 15231 (GuildPowerupsMarketingHeader)
+// Module 15307 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13520 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13541 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15232 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15233 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13592 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13613 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15308 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15309 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8594 */;
 
 require = fn;
 function PerkText(children) {
@@ -18,7 +18,7 @@ function PerkText(children) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: null, text: null };
 let obj3 = { padding: nativeDefault.space.PX_12, backgroundColor: null };
 let obj4 = _modDef671("#000000");
@@ -78,7 +78,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
       }
       const obj7 = { perks: str2 };
       obj2.children = intl.format(_modDef2913["7lwpzR"], obj7);
-      obj.children = jsx(guild(5762).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
+      obj.children = jsx(guild(5826).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
       return <View style={tmp.container}>{null}</View>;
     }
   }

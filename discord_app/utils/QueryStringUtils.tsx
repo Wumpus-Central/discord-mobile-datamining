@@ -1,6 +1,6 @@
-// === Module 5862: QueryStringUtils ===
+// === Module 5926: QueryStringUtils ===
 
-// Module 5862 (QueryStringUtils)
+// Module 5926 (QueryStringUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/QueryStringUtils.tsx");

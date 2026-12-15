@@ -1,13 +1,13 @@
-// === Module 15308: PoggermodeStore ===
+// === Module 15384: PoggermodeStore ===
 
-// Module 15308 (PoggermodeStore)
+// Module 15384 (PoggermodeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import PoggermodeUtils from "PoggermodeUtils" /* 15309 */;
+import PoggermodeUtils from "PoggermodeUtils" /* 15385 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15296 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15372 */;
 
 require = fn;
 function updateCombo(userId) {
@@ -45,7 +45,7 @@ function updateCombo(userId) {
     decayInterval1 = iter.decayInterval;
   }
   if (decayInterval1 == null) {
-    decayInterval1 = new obj2(5087).Interval();
+    decayInterval1 = new obj2(5149).Interval();
   }
   obj2.decayInterval = decayInterval1;
   const result = secondaryIndexMap.set("" + userId.userId + "-" + userId.channelId, obj2);
@@ -82,18 +82,18 @@ function updateCombo(userId) {
     }
   }
 }
-const PoggermodeConstants = fn(15297);
+const PoggermodeConstants = fn(15373);
 ({ ShakeLevel: hasOwnProperty, ShakeLocation: closure_6 } = PoggermodeConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const set = new Set();
-const secondaryIndexMap = new fn(5171).SecondaryIndexMap(function indexedBy(arg0) {
+const secondaryIndexMap = new fn(5235).SecondaryIndexMap(function indexedBy(arg0) {
   items = [, ];
   ({ userId: arr[0], channelId: arr[1] } = arg0);
   return items;
 }, function sortBy(channelId) {
   return "" + channelId.channelId + "-" + channelId.userId;
 });
-const secondaryIndexMap1 = new fn(5171).SecondaryIndexMap(function indexedBy(combo) {
+const secondaryIndexMap1 = new fn(5235).SecondaryIndexMap(function indexedBy(combo) {
   items = [, , ];
   ({ messageId: arr[0], channelId: arr[1] } = combo);
   items[2] = combo.combo.userId;

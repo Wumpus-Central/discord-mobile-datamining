@@ -1,10 +1,10 @@
-// === Module 13371: SearchFetcher ===
+// === Module 13443: SearchFetcher ===
 
-// Module 13371 (SearchFetcher)
+// Module 13443 (SearchFetcher)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef1493 from "module_1493" /* 1493 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 require = fn;
 const Constants = fn(1071);

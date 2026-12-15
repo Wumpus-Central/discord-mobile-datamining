@@ -1,12 +1,12 @@
-// === Module 12331: AcceptGuildTemplateModal ===
+// === Module 12401: AcceptGuildTemplateModal ===
 
-// Module 12331 (AcceptGuildTemplateModal)
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12343 */;
+// Module 12401 (AcceptGuildTemplateModal)
+import NavigatorHeader from "NavigatorHeader" /* 6949 */;
+import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12413 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6130 */;
 
 require = fn;
 function ConnectedAcceptGuildTemplate(code) {
@@ -20,11 +20,11 @@ function ConnectedAcceptGuildTemplate(code) {
   items = [GuildTemplateStore];
   const stateFromStores = code(504).useStateFromStores(items, () => GuildTemplateStore.getGuildTemplate(code));
   let obj = code(504);
-  [name, dependencyMap] = noop.useState(name(6634).getGuildNameSuggestion());
+  [name, dependencyMap] = noop.useState(name(6698).getGuildNameSuggestion());
   [first1, _slicedToArray] = noop.useState(null);
   const tmp7 = _slicedToArray(noop.useState(null), 2);
   noop = tmp7[1];
-  stateFromStores(12332)(stateFromStores);
+  stateFromStores(12402)(stateFromStores);
   let obj3 = { top: true, style: tmp.container, children: null };
   let obj4 = {
     code,
@@ -38,7 +38,7 @@ function ConnectedAcceptGuildTemplate(code) {
     chooseIcon: null,
     createServer: null
   };
-  const obj2 = name(6634);
+  const obj2 = name(6698);
   obj4.chooseIcon = first1(function*() {
     if (dependencyMap === 2) {
       dependencyMap = 3;
@@ -99,7 +99,7 @@ function ConnectedAcceptGuildTemplate(code) {
       const acceptGuildTemplateResult = AcceptGuildTemplateActionCreatorsDefault.acceptGuildTemplate(tmp.code, first, first1);
     }
   };
-  obj3.children = jsx(stateFromStores(12333), {
+  obj3.children = jsx(stateFromStores(12403), {
     code,
     guildTemplate: stateFromStores,
     name,
@@ -111,12 +111,12 @@ function ConnectedAcceptGuildTemplate(code) {
     chooseIcon: null,
     createServer: null
   });
-  return jsx(code(7625).SafeAreaPaddingView, { top: true, style: tmp.container, children: null });
+  return jsx(code(7689).SafeAreaPaddingView, { top: true, style: tmp.container, children: null });
 }
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
-let obj2 = { container: { flex: 1, marginTop: fn(6943).NAV_BAR_HEIGHT } };
+const createStyles = fn(5307);
+let obj2 = { container: { flex: 1, marginTop: fn(7007).NAV_BAR_HEIGHT } };
 let closure_10 = createStyles.createStyles(obj2);
 const ACCEPT_GUILD_TEMPLATE = "ACCEPT_GUILD_TEMPLATE";
 const size = fn(2);
@@ -141,5 +141,5 @@ export default function AcceptGuildTemplateModal(code) {
     obj2[ACCEPT_GUILD_TEMPLATE] = obj3;
     return obj2;
   }, items);
-  return jsx(code(7369).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
+  return jsx(code(7433).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
 };

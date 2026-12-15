@@ -1,9 +1,9 @@
-// === Module 19362: StopIcon ===
+// === Module 19380: StopIcon ===
 
-// Module 19362 (StopIcon)
+// Module 19380 (StopIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod19363 from "module_19363" /* 19363 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod19381 from "module_19381" /* 19381 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StopIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19363, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19381, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

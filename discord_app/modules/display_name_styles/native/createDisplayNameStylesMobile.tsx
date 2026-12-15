@@ -1,9 +1,9 @@
-// === Module 8475: createDisplayNameStylesMobile ===
+// === Module 8544: createDisplayNameStylesMobile ===
 
-// Module 8475 (createDisplayNameStylesMobile)
+// Module 8544 (createDisplayNameStylesMobile)
 import DisplayNameFont from "DisplayNameFont" /* 1399 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

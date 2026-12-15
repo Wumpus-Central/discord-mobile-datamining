@@ -1,6 +1,6 @@
-// === Module 15285: ? ===
+// === Module 15361: ? ===
 
-// Module 15285
+// Module 15361
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HoldingGemSpotIllustration-1x.png.js");

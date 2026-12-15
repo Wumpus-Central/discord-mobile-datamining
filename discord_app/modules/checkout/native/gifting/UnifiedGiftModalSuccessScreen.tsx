@@ -1,36 +1,46 @@
-// === Module 13958: UnifiedGiftModalSuccessScreen ===
+// === Module 14032: UnifiedGiftModalSuccessScreen ===
 
-// Module 13958 (UnifiedGiftModalSuccessScreen)
+// Module 14032 (UnifiedGiftModalSuccessScreen)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import openUserSettings from "openUserSettings" /* 8340 */;
+import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
+const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
-({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
-let obj2 = { alertContainer: { paddingHorizontal: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_24, alignItems: "center" }, image: { position: "relative", top: -50 }, title: null, description: null };
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
+const createStyles = fn(5307);
+let obj2 = { alertContainer: { paddingHorizontal: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_24, alignItems: "center" }, image: { position: "relative", top: -50 }, imageLoading: null, art: null, artLoading: null, title: null, description: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_24, alignItems: "center" };
+obj2.imageLoading = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
+obj2.art = { width: 216, height: 115 };
+let obj4 = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
+obj2.artLoading = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
+let obj5 = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj2.title = { marginTop: -nativeDefault.space.PX_24, marginBottom: nativeDefault.space.PX_8 };
-let obj4 = { marginTop: -nativeDefault.space.PX_24, marginBottom: nativeDefault.space.PX_8 };
+let obj6 = { marginTop: -nativeDefault.space.PX_24, marginBottom: nativeDefault.space.PX_8 };
 obj2.description = { marginBottom: nativeDefault.space.PX_24 };
-let closure_7 = createStyles.createStyles(obj2);
+let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkout/native/gifting/UnifiedGiftModalSuccessScreen.tsx");
 
 export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   giftBadgeProgress = giftBadgeProgress.giftBadgeProgress;
   const onClose = giftBadgeProgress.onClose;
-  const tmp = closure_7();
+  dependencyMap = undefined;
+  const tmp = closure_9();
+  [tmp3, c2] = noop.useState(false);
+  const tmp6 = giftBadgeProgress(14033).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
   items = [giftBadgeProgress, onClose];
   const callback = noop.useCallback(() => {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13970, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14044, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
     }
   }, items);
   const items1 = [onClose];
@@ -39,26 +49,51 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     openUserSettings.openUserSettings({ screen: UserSettingsSections.PREMIUM_GIFTING, params: {} });
   }, items1);
   let obj = { onClose: callback, noDefaultButtons: true, style: tmp.alertContainer, children: null };
-  const tmp4 = giftBadgeProgress(13959).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
-  const tmp8 = onClose(5794);
-  const items2 = [closure_5(onClose(5958), { source: tmp4, style: tmp.image }), , , ];
-  const obj3 = { variant: "heading-lg/semibold", style: tmp.title, children: null };
-  const intl = tmp2(1113).intl;
-  obj3.children = intl.string(giftBadgeProgress(1113).t.MqZXbv);
-  items2[1] = closure_5(giftBadgeProgress(5762).Text, obj3);
-  const obj4 = { variant: "body-md/medium", style: tmp.description, children: null };
-  const intl2 = tmp2(1113).intl;
-  obj4.children = intl2.format(giftBadgeProgress(1113).t.YS2J4S, { onClick: callback1 });
-  items2[2] = closure_5(giftBadgeProgress(5762).Text, obj4);
-  const obj5 = { onPress: callback, text: null, textVariant: "body-md/semibold", grow: true };
-  const intl3 = tmp2(1113).intl;
-  if (null != giftBadgeProgress) {
-    let cpT0Cq = tmp2(1113).t.PDTjLN;
-  } else {
-    cpT0Cq = tmp2(1113).t.cpT0Cq;
+  let tmp13Result = null != tmp6;
+  const tmp10 = onClose;
+  const tmp2 = _slicedToArray(noop.useState(false), 2);
+  if (tmp13Result) {
+    const items2 = [tmp.image, ];
+    let imageLoading = !tmp3;
+    if (!tmp3) {
+      imageLoading = tmp.imageLoading;
+    }
+    let obj2 = { style: null, children: null };
+    items2[1] = imageLoading;
+    obj2.style = items2;
+    const obj3 = { source: tmp6, style: null, fadeDuration: 0, onLoad: null };
+    const items3 = [tmp.art, ];
+    let artLoading = !tmp3;
+    if (!tmp3) {
+      artLoading = tmp.artLoading;
+    }
+    items3[1] = artLoading;
+    obj3.style = items3;
+    obj3.onLoad = function onLoad() {
+      return _undefined(true);
+    };
+    obj2.children = closure_7(tmp10(6022), obj3);
+    tmp13Result = closure_7(View, obj2);
+    const tmp10Result = tmp10(6022);
   }
-  obj5.text = intl3.string(cpT0Cq);
-  items2[3] = closure_5(giftBadgeProgress(5777).BaseTextButton, obj5);
-  obj.children = items2;
-  return closure_6(tmp8, obj);
+  const items4 = [tmp13Result, , , ];
+  const obj4 = { variant: "heading-lg/semibold", style: tmp.title, children: null };
+  const intl = tmp4(1113).intl;
+  obj4.children = intl.string(giftBadgeProgress(1113).t.MqZXbv);
+  items4[1] = closure_7(giftBadgeProgress(5826).Text, obj4);
+  const obj5 = { variant: "body-md/medium", style: tmp.description, children: null };
+  const intl2 = tmp4(1113).intl;
+  obj5.children = intl2.format(giftBadgeProgress(1113).t.YS2J4S, { onClick: callback1 });
+  items4[2] = closure_7(giftBadgeProgress(5826).Text, obj5);
+  const obj6 = { onPress: callback, text: null, textVariant: "body-md/semibold", grow: true };
+  const intl3 = tmp4(1113).intl;
+  if (null != giftBadgeProgress) {
+    let cpT0Cq = tmp4(1113).t.PDTjLN;
+  } else {
+    cpT0Cq = tmp4(1113).t.cpT0Cq;
+  }
+  obj6.text = intl3.string(cpT0Cq);
+  items4[3] = closure_7(giftBadgeProgress(5841).BaseTextButton, obj6);
+  obj.children = items4;
+  return closure_8(onClose(5858), obj);
 };

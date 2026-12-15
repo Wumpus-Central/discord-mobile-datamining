@@ -1,11 +1,11 @@
-// === Module 18140: ManageSponsoredContentSetting ===
+// === Module 18225: ManageSponsoredContentSetting ===
 
-// Module 18140 (ManageSponsoredContentSetting)
+// Module 18225 (ManageSponsoredContentSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import _modDef2322 from "module_2322" /* 2322 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

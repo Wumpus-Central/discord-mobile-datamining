@@ -1,17 +1,17 @@
-// === Module 16487: conjureBackgroundFrames ===
+// === Module 16563: conjureBackgroundFrames ===
 
-// Module 16487 (conjureBackgroundFrames)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
-import leaveFrame from "leaveFrame" /* 7850 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16404 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16488 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16490 */;
+// Module 16563 (conjureBackgroundFrames)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5505 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7894 */;
+import leaveFrame from "leaveFrame" /* 7915 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9984 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16480 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16564 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16566 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5434 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import FramesStore from "FramesStore" /* 5497 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 require = fn;
 function isRunningInBackground(surface) {
@@ -68,7 +68,7 @@ function closeBackgroundedConjureAppFrames(applicationId, arg1) {
   }
   obj = validateConjureAppFrame;
 }
-const FramesConstants = fn(5435);
+const FramesConstants = fn(5498);
 ({ FrameIntent: closure_6, makeFrameId: metroImportDefault } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFrames.tsx");

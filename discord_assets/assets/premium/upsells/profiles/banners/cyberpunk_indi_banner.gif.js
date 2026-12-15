@@ -1,6 +1,6 @@
-// === Module 16667: ? ===
+// === Module 16743: ? ===
 
-// Module 16667
+// Module 16743
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/banners/cyberpunk_indi_banner.gif.js");

@@ -1,6 +1,6 @@
-// === Module 15831: getActivityPlatformDisplayName ===
+// === Module 15907: getActivityPlatformDisplayName ===
 
-// Module 15831 (getActivityPlatformDisplayName)
+// Module 15907 (getActivityPlatformDisplayName)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;

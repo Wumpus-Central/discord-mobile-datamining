@@ -1,15 +1,15 @@
-// === Module 20801: RolePermissionTemplatesActionSheet ===
+// === Module 20910: RolePermissionTemplatesActionSheet ===
 
-// Module 20801 (RolePermissionTemplatesActionSheet)
+// Module 20910 (RolePermissionTemplatesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
-import ActionSheet from "ActionSheet" /* 7709 */;
-import GuildSettingsRoleTemplateDefault from "GuildSettingsRoleTemplate" /* 20779 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import ToastUtils from "ToastUtils" /* 6016 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7716 */;
+import ActionSheet from "ActionSheet" /* 7773 */;
+import GuildSettingsRoleTemplateDefault from "GuildSettingsRoleTemplate" /* 20888 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { templateContainer: { paddingVertical: 16, flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -50,12 +50,12 @@ export default function RolePermissionTemplatesActionSheet(guildId) {
           obj4.confirmText = intl4.string(util.t.p89ACt);
           obj4.onConfirm = function onConfirm() {
             importDefault(closure_0);
-            closure_1_1(5671).hideActionSheet();
-            const obj = closure_1_1(5671);
-            const result = closure_0(5952).roleTemplateAppliedToast();
+            closure_1_1(5735).hideActionSheet();
+            const obj = closure_1_1(5735);
+            const result = closure_0(6016).roleTemplateAppliedToast();
           };
           obj4.onCancel = function onCancel() {
-            closure_1_1(5671).hideActionSheet();
+            closure_1_1(5735).hideActionSheet();
           };
           AlertActionCreatorsDefault.show(obj4);
         } else {
@@ -83,12 +83,12 @@ export default function RolePermissionTemplatesActionSheet(guildId) {
         obj4.confirmText = intl4.string(util.t.p89ACt);
         obj4.onConfirm = function onConfirm() {
           importDefault(closure_0);
-          closure_1_1(5671).hideActionSheet();
-          const obj = closure_1_1(5671);
-          const result = closure_0(5952).roleTemplateAppliedToast();
+          closure_1_1(5735).hideActionSheet();
+          const obj = closure_1_1(5735);
+          const result = closure_0(6016).roleTemplateAppliedToast();
         };
         obj4.onCancel = function onCancel() {
-          closure_1_1(5671).hideActionSheet();
+          closure_1_1(5735).hideActionSheet();
         };
         AlertActionCreatorsDefault.show(obj4);
       } else {

@@ -1,9 +1,9 @@
-// === Module 5865: ExperimentEmbedUtils ===
+// === Module 5929: ExperimentEmbedUtils ===
 
-// Module 5865 (ExperimentEmbedUtils)
-import ExperimentManager from "ExperimentManager" /* 5664 */;
-import ExperimentUtilsDefault from "ExperimentUtils" /* 5866 */;
-import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5867 */;
+// Module 5929 (ExperimentEmbedUtils)
+import ExperimentManager from "ExperimentManager" /* 5728 */;
+import ExperimentUtilsDefault from "ExperimentUtils" /* 5930 */;
+import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5931 */;
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("^dev://experiment/([-\\w._0-9]+)(?:/([0-9]+))?$", "i");

@@ -1,11 +1,11 @@
-// === Module 14372: useEmbeddedAppCSP ===
+// === Module 14446: useEmbeddedAppCSP ===
 
-// Module 14372 (useEmbeddedAppCSP)
-import getURLForApplication from "getURLForApplication" /* 5438 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7835 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7836 */;
+// Module 14446 (useEmbeddedAppCSP)
+import getURLForApplication from "getURLForApplication" /* 5501 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7899 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7900 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7834 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7898 */;
 
 require = fn;
 const initialize = fn(504);
@@ -18,10 +18,10 @@ let obj2 = {
     }
     return combined;
   },
-  get(arg0) {
+  get(applicationRouterOrigin) {
     let policy = null;
-    if (null != arg0) {
-      policy = EmbeddedAppCSPStore.getPolicy(arg0);
+    if (null != applicationRouterOrigin) {
+      policy = EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
     }
     return policy;
   },

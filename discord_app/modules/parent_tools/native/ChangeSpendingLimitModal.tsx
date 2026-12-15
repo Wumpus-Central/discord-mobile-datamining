@@ -1,10 +1,10 @@
-// === Module 16986: ChangeSpendingLimitModal ===
+// === Module 17062: ChangeSpendingLimitModal ===
 
-// Module 16986 (ChangeSpendingLimitModal)
+// Module 17062 (ChangeSpendingLimitModal)
 import nativeDefault from "native" /* 575 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import NavigatorHeader from "NavigatorHeader" /* 6949 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,9 +19,9 @@ function ChangeSpendingLimitScreen(teenId) {
     if (1 === tmp7) {
       dependencyMap = 0;
       const intl = tmp3(1113).intl;
-      tmp3(5952).presentFailedToast(intl.string(v2(2881).Wu8BK2));
+      tmp3(6016).presentFailedToast(intl.string(v2(2881).Wu8BK2));
       c3 = 3;
-      tmp3(5952);
+      tmp3(6016);
     } else if (dependencyMap === 1) {
       c3 = 3;
       throw value;
@@ -29,11 +29,11 @@ function ChangeSpendingLimitScreen(teenId) {
       const obj7 = { text: null, variant: "success" };
       const intl2 = tmp3(1113).intl;
       obj7.text = intl2.string(v2(2881)["2WKfG1"]);
-      v2(5953).open("SPENDING_CONTROLS_CHANGED", obj7);
-      v2(5953);
-      v2(5809).pop();
+      v2(6017).open("SPENDING_CONTROLS_CHANGED", obj7);
+      v2(6017);
+      v2(5873).pop();
       dependencyMap = 0;
-      v2(5809);
+      v2(5873);
     }
     return value;
   };
@@ -45,20 +45,20 @@ function ChangeSpendingLimitScreen(teenId) {
     if (null != monthlySpend) {
       formatPriceResult = null;
       if (monthlySpend > 0) {
-        formatPriceResult = tmp2(6030).formatPrice(monthlySpend, tmp6);
-        const tmp2Result = tmp2(6030);
+        formatPriceResult = tmp2(6094).formatPrice(monthlySpend, tmp6);
+        const tmp2Result = tmp2(6094);
       }
     }
     const obj2 = { spacing: nativeDefault.space.PX_16, children: null };
     const obj3 = { variant: "body-sm/normal", children: null };
     let intl2 = tmp2(1113).intl;
     obj3.children = intl2.string(_modDef2881.IFguF2);
-    items = [closure_7(tmp2(5762).Text, obj3), ];
+    items = [closure_7(tmp2(5826).Text, obj3), ];
     const obj4 = { spacing: nativeDefault.space.PX_8, children: null };
     const obj5 = { variant: "body-sm/semibold", color: "text-subtle", children: null };
     const intl3 = tmp2(1113).intl;
     obj5.children = intl3.string(_modDef2881["1fHSu2"]);
-    const items1 = [closure_7(tmp2(5762).Text, obj5), , ];
+    const items1 = [closure_7(tmp2(5826).Text, obj5), , ];
     const obj6 = { accessibilityLabel: null, value: null, onChange: null, leadingText: null, placeholder: null, keyboardType: "number-pad", clearable: true };
     const intl4 = tmp2(1113).intl;
     obj6.accessibilityLabel = intl4.string(_modDef2881["1fHSu2"]);
@@ -71,7 +71,7 @@ function ChangeSpendingLimitScreen(teenId) {
     obj6.leadingText = tmp21;
     const intl5 = tmp2(1113).intl;
     obj6.placeholder = intl5.string(_modDef2881.DjSv82);
-    const items2 = [closure_7(tmp2(6970).TextInput, obj6), ];
+    const items2 = [closure_7(tmp2(7034).TextInput, obj6), ];
     let tmp18Result = null;
     if (isOverspending) {
       let obj7 = { style: formatToPlainStringResult.warningOverlay, pointerEvents: "none" };
@@ -95,10 +95,10 @@ function ChangeSpendingLimitScreen(teenId) {
       const obj9 = { children: null };
       items1[2] = null;
       obj4.children = items1;
-      items[1] = closure_8(tmp2(5761).Stack, obj4);
+      items[1] = closure_8(tmp2(5825).Stack, obj4);
       obj2.children = items;
-      obj9.children = closure_8(tmp2(5761).Stack, obj2);
-      const items3 = [closure_7(tmp2(8050).ModalContent, obj9), ];
+      obj9.children = closure_8(tmp2(5825).Stack, obj2);
+      const items3 = [closure_7(tmp2(8116).ModalContent, obj9), ];
       if (tmp8) {
         const obj10 = { variant: "destructive", text: null, onPress: null, disabled: null, loading: null };
         const intl9 = tmp2(1113).intl;
@@ -122,27 +122,27 @@ function ChangeSpendingLimitScreen(teenId) {
       const obj12 = { children: null };
       const obj13 = { children: null };
       const obj14 = { children: null };
-      const items4 = [closure_7(tmp2(5776).Button, obj11), ];
+      const items4 = [closure_7(tmp2(5840).Button, obj11), ];
       const obj15 = { variant: "tertiary", text: null, onPress: null };
       const intl10 = tmp2(1113).intl;
       obj15.text = intl10.string(tmp2(1113).t["ETE/oC"]);
-      obj15.onPress = tmp19(5809).pop;
-      items4[1] = closure_7(tmp2(5776).Button, obj15);
+      obj15.onPress = tmp19(5873).pop;
+      items4[1] = closure_7(tmp2(5840).Button, obj15);
       obj14.children = items4;
-      obj13.children = closure_8(tmp2(6092).ButtonGroup, obj14);
-      items3[1] = closure_7(tmp2(12366).ModalFooter, obj13);
+      obj13.children = closure_8(tmp2(6156).ButtonGroup, obj14);
+      items3[1] = closure_7(tmp2(12436).ModalFooter, obj13);
       obj12.children = items3;
-      return closure_8(tmp2(8048).ModalScreen, obj12);
+      return closure_8(tmp2(8114).ModalScreen, obj12);
     } else if (isOverspending) {
       const obj16 = { style: formatToPlainStringResult.warningRow, children: null };
       const obj17 = { size: "xs", color: tmp19(575).colors.ICON_FEEDBACK_WARNING };
-      const items5 = [closure_7(tmp2(8104).WarningIcon, obj17), ];
+      const items5 = [closure_7(tmp2(8170).WarningIcon, obj17), ];
       const obj18 = { variant: "body-sm/normal", style: formatToPlainStringResult.warningText, children: null };
       const intl7 = tmp2(1113).intl;
       const obj19 = { amount: formatPriceResult, date: tmp9 };
       formatToPlainStringResult = intl7.formatToPlainString(tmp19(2881).Tk6x4X, obj19);
       obj18.children = formatToPlainStringResult;
-      items5[1] = closure_7(tmp2(5762).Text, obj18);
+      items5[1] = closure_7(tmp2(5826).Text, obj18);
       obj16.children = items5;
       let tmp18Result1 = closure_8(closure_5, obj16);
     } else {
@@ -150,33 +150,33 @@ function ChangeSpendingLimitScreen(teenId) {
       const intl6 = tmp2(1113).intl;
       const obj21 = { amount: formatPriceResult };
       obj20.children = intl6.formatToPlainString(tmp19(2881).pfAlRY, obj21);
-      tmp18Result1 = closure_7(tmp2(5762).Text, obj20);
+      tmp18Result1 = closure_7(tmp2(5826).Text, obj20);
     }
     tmp16 = amountInput.length > 0;
   } else {
     const obj22 = { children: null };
     const obj23 = { children: null };
-    const obj24 = { style: formatToPlainStringResult.loading, children: closure_7(tmp2(6702).ActivityIndicator, {}) };
+    const obj24 = { style: formatToPlainStringResult.loading, children: closure_7(tmp2(6766).ActivityIndicator, {}) };
     obj23.children = closure_7(closure_5, obj24);
-    const items6 = [closure_7(tmp2(8050).ModalContent, obj23), ];
+    const items6 = [closure_7(tmp2(8116).ModalContent, obj23), ];
     const obj25 = { children: null };
     const obj26 = { variant: "tertiary", text: null, onPress: null };
     let intl = tmp2(1113).intl;
     obj26.text = intl.string(tmp2(1113).t["ETE/oC"]);
     obj26.onPress = ModalActionCreatorsDefault.pop;
-    obj25.children = closure_7(tmp2(5776).Button, obj26);
-    items6[1] = closure_7(tmp2(12366).ModalFooter, obj25);
+    obj25.children = closure_7(tmp2(5840).Button, obj26);
+    items6[1] = closure_7(tmp2(12436).ModalFooter, obj25);
     obj22.children = items6;
-    return closure_8(tmp2(8048).ModalScreen, obj22);
+    return closure_8(tmp2(8114).ModalScreen, obj22);
   }
   const obj = require("ChangeSpendingLimitFormState");
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(8348).CHANGE_SPENDING_LIMIT_MODAL_KEY;
+let closure_6 = fn(8414).CHANGE_SPENDING_LIMIT_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { warningOverlay: null, warningRow: null, warningText: null, loading: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -206,7 +206,7 @@ export default function ChangeSpendingLimitModal(teenId) {
         const obj = { variant: "body-md/semibold", children: null };
         const intl = teenId(1113).intl;
         obj.children = intl.string(closure_1_1(2881).xMRO6A);
-        return closure_1_7(teenId(5762).Text, obj);
+        return closure_1_7(teenId(5826).Text, obj);
       },
       render() {
         return closure_2_7(ChangeSpendingLimitScreen, { teenId });
@@ -218,5 +218,5 @@ export default function ChangeSpendingLimitModal(teenId) {
   let obj = { initialRouteName: "CHANGE_SPENDING_LIMIT", screens: memo, headerBackTitle: null };
   let intl = teenId(1113).intl;
   obj.headerBackTitle = intl.string(teenId(1113).t["13/7kX"]);
-  return closure_7(teenId(12163).Modal, obj);
+  return closure_7(teenId(12233).Modal, obj);
 };

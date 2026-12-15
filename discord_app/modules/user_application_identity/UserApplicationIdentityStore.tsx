@@ -1,6 +1,6 @@
-// === Module 7847: UserApplicationIdentityStore ===
+// === Module 7912: UserApplicationIdentityStore ===
 
-// Module 7847 (UserApplicationIdentityStore)
+// Module 7912 (UserApplicationIdentityStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

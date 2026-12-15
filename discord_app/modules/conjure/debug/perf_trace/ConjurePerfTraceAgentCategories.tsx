@@ -1,7 +1,7 @@
-// === Module 19542: ConjurePerfTraceAgentCategories ===
+// === Module 19646: ConjurePerfTraceAgentCategories ===
 
-// Module 19542 (ConjurePerfTraceAgentCategories)
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19537 */;
+// Module 19646 (ConjurePerfTraceAgentCategories)
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19641 */;
 import size from "module_2" /* 2 */;
 
 function numberAttr(attrs, cache_read) {
@@ -57,16 +57,16 @@ let obj = {
   },
   summary: function modelSummary(arr) {
     const mapped = arr.map(traceModelUsage);
-    let f138005 = (calls) => calls.calls;
-    const reduced = mapped.reduce((acc, item) => acc + f138005(item), 0);
-    f138005 = (output) => output.output;
-    const reduced1 = mapped.reduce((acc, item) => acc + f138005(item), 0);
-    f138005 = (cacheRead) => cacheRead.cacheRead;
-    const reduced2 = mapped.reduce((acc, item) => acc + f138005(item), 0);
-    f138005 = (cacheWrite) => cacheWrite.cacheWrite;
-    const reduced3 = mapped.reduce((acc, item) => acc + f138005(item), 0);
-    f138005 = (costUsd) => costUsd.costUsd;
-    const reduced4 = mapped.reduce((acc, item) => acc + f138005(item), 0);
+    let f138566 = (calls) => calls.calls;
+    const reduced = mapped.reduce((acc, item) => acc + f138566(item), 0);
+    f138566 = (output) => output.output;
+    const reduced1 = mapped.reduce((acc, item) => acc + f138566(item), 0);
+    f138566 = (cacheRead) => cacheRead.cacheRead;
+    const reduced2 = mapped.reduce((acc, item) => acc + f138566(item), 0);
+    f138566 = (cacheWrite) => cacheWrite.cacheWrite;
+    const reduced3 = mapped.reduce((acc, item) => acc + f138566(item), 0);
+    f138566 = (costUsd) => costUsd.costUsd;
+    const reduced4 = mapped.reduce((acc, item) => acc + f138566(item), 0);
     let joined = null;
     if (0 !== reduced) {
       items = [ConjurePerfTraceFormat.formatSpanCount(reduced, "model call"), , , , , ];

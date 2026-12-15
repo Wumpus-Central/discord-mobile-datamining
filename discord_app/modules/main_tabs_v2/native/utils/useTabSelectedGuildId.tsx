@@ -1,9 +1,9 @@
-// === Module 16602: useTabSelectedGuildId ===
+// === Module 16678: useTabSelectedGuildId ===
 
-// Module 16602 (useTabSelectedGuildId)
+// Module 16678 (useTabSelectedGuildId)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import SortedGuildStore from "SortedGuildStore" /* 6161 */;
 
 require = fn;
 const size = fn(2);

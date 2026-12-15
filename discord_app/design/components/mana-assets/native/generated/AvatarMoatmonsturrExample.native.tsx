@@ -1,19 +1,19 @@
-// === Module 20914: AvatarMoatmonsturrExample ===
+// === Module 21041: AvatarMoatmonsturrExample ===
 
-// Module 20914 (AvatarMoatmonsturrExample)
-import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef20915 from "module_20915" /* 20915 */;
-import _modDef20916 from "module_20916" /* 20916 */;
-import _modDef20917 from "module_20917" /* 20917 */;
+// Module 21041 (AvatarMoatmonsturrExample)
+import assetHelpers from "assetHelpers" /* 7021 */;
+import _modDef21042 from "module_21042" /* 21042 */;
+import _modDef21043 from "module_21043" /* 21043 */;
+import _modDef21044 from "module_21044" /* 21044 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20915 }, 3: null };
-let obj2 = { uri: _modDef20915 };
-obj[2] = { uri: _modDef20916 };
-const obj3 = { uri: _modDef20916 };
-obj[3] = { uri: _modDef20917 };
+let obj = { 1: null, 2: { uri: _modDef21042 }, 3: null };
+let obj2 = { uri: _modDef21042 };
+obj[2] = { uri: _modDef21043 };
+const obj3 = { uri: _modDef21043 };
+obj[3] = { uri: _modDef21044 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarMoatmonsturrExample.native.tsx");
 

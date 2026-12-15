@@ -1,14 +1,14 @@
-// === Module 14550: ChannelCallHeaderButtons ===
+// === Module 14626: ChannelCallHeaderButtons ===
 
-// Module 14550 (ChannelCallHeaderButtons)
+// Module 14626 (ChannelCallHeaderButtons)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9928 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14443 */;
-import _modDef14551 from "module_14551" /* 14551 */;
-import _modDef14552 from "module_14552" /* 14552 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5666 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5869 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 9999 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14517 */;
+import _modDef14627 from "module_14627" /* 14627 */;
+import _modDef14628 from "module_14628" /* 14628 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
@@ -26,7 +26,7 @@ export function CameraButton() {
     const obj2 = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
     const intl = util.intl;
     obj2.accessibilityLabel = intl.string(util.t["t9eQ/g"]);
-    obj2.source = _modDef14551;
+    obj2.source = _modDef14627;
     obj2.onPress = function handleCamera() {
       const keys = Object.keys(closure_1_1);
       const found = keys.find((item) => item !== closure_1_0);
@@ -47,7 +47,7 @@ export function GridButton(channel) {
       const obj = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
       const intl = channel(1113).intl;
       obj.accessibilityLabel = intl.string(channel(1113).t.HK4JIu);
-      obj.source = _modDef14552;
+      obj.source = _modDef14628;
       obj.onPress = function onPress() {
         return ChannelRTCActionCreatorsDefault.selectParticipant(channel.id, null);
       };

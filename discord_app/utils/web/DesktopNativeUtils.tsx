@@ -1,14 +1,14 @@
-// === Module 6673: DesktopNativeUtils ===
+// === Module 6737: DesktopNativeUtils ===
 
-// Module 6673 (DesktopNativeUtils)
+// Module 6737 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5452 */;
-import Client from "Client" /* 6559 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 6674 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6676 */;
-import IPCEvents from "IPCEvents" /* 6677 */;
-import FileExtensionUtils from "FileExtensionUtils" /* 6678 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5516 */;
+import Client from "Client" /* 6623 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 6738 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6740 */;
+import IPCEvents from "IPCEvents" /* 6741 */;
+import FileExtensionUtils from "FileExtensionUtils" /* 6742 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -835,7 +835,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             return obj5;
           } else {
             closure_129_0 = value;
-            closure_129_1 = closure_0(6678).decideFileExtension(closure_130_0, closure_130_1);
+            closure_129_1 = closure_0(6742).decideFileExtension(closure_130_0, closure_130_1);
             if (null != closure_129_1) {
               if (set2.has(closure_129_1)) {
                 closure_0 = closure_130_1;
@@ -872,7 +872,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             }
             const _HermesInternal = HermesInternal;
             combined = "image." + closure_129_1;
-            const obj11 = closure_0(6678);
+            const obj11 = closure_0(6742);
           }
         } else if (2 === tmp5) {
           if (arg0 === 1) {
@@ -1069,7 +1069,7 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const str3 = str2.replace(closure_1_21, "");
               } else if (!str.includes(".")) {
-                const decideFileExtensionResult = unknown(6678).decideFileExtension(tmp54, closure_1);
+                const decideFileExtensionResult = unknown(6742).decideFileExtension(tmp54, closure_1);
                 dependencyMap = decideFileExtensionResult;
                 png = dependencyMap;
                 if (dependencyMap == null) {
@@ -1077,7 +1077,7 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const _HermesInternal = HermesInternal;
                 closure_133_0 = "" + str + "." + png;
-                const obj9 = unknown(6678);
+                const obj9 = unknown(6742);
               }
               tmp54 = getImageData(tmp54);
               c9 = 1;
@@ -1824,13 +1824,13 @@ obj2.canSwitchDistribution = function canSwitchDistribution() {
   }
   return typeof prop === "function";
 };
-obj2.beginDistributionSwitch = function beginDistributionSwitch(arg0) {
+obj2.beginDistributionSwitch = function beginDistributionSwitch(arg0, arg1) {
   let result;
   if (DiscordNative != null) {
     const app = DiscordNative.app;
     const beginDistributionSwitch = app.beginDistributionSwitch;
     if (beginDistributionSwitch != null) {
-      result = beginDistributionSwitch(arg0);
+      result = beginDistributionSwitch(arg0, arg1);
     }
   }
   if (result == null) {

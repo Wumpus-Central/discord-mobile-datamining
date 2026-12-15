@@ -1,10 +1,10 @@
-// === Module 20372: ConversationPreviewStore ===
+// === Module 20477: ConversationPreviewStore ===
 
-// Module 20372 (ConversationPreviewStore)
+// Module 20477 (ConversationPreviewStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1457 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 11909 */;
-import ConversationStore from "ConversationStore" /* 8440 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11979 */;
+import ConversationStore from "ConversationStore" /* 8509 */;
 
 function removeMissingConversations() {
   let flag = false;
@@ -25,8 +25,8 @@ function removeMissingConversations() {
   }
   return flag;
 }
-const obj = { max: fn(5807).MAX_PREVIEW_CONVERSATIONS };
-const navigation = new privDefault({ max: fn(5807).MAX_PREVIEW_CONVERSATIONS });
+const obj = { max: fn(5871).MAX_PREVIEW_CONVERSATIONS };
+const navigation = new privDefault({ max: fn(5871).MAX_PREVIEW_CONVERSATIONS });
 class ConversationPreviewStore extends tmp2 {
 }
 const prototype = ConversationPreviewStore.prototype;

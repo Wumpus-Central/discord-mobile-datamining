@@ -1,6 +1,6 @@
-// === Module 18840: DeviceType ===
+// === Module 18925: DeviceType ===
 
-// Module 18840 (DeviceType)
+// Module 18925 (DeviceType)
 import size from "module_2" /* 2 */;
 
 const obj = { PHONE: "phone", TABLET: "tablet", LAPTOP: "laptop", DESKTOP: "desktop", COMPUTER: "computer", VR_HEADSET: "vr_headset" };

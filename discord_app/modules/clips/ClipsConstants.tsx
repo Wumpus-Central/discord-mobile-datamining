@@ -1,6 +1,6 @@
-// === Module 6574: ClipsConstants ===
+// === Module 6638: ClipsConstants ===
 
-// Module 6574 (ClipsConstants)
+// Module 6638 (ClipsConstants)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 

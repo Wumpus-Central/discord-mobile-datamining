@@ -1,16 +1,16 @@
-// === Module 5852: MediaPostEmbedUtils ===
+// === Module 5916: MediaPostEmbedUtils ===
 
-// Module 5852 (MediaPostEmbedUtils)
+// Module 5916 (MediaPostEmbedUtils)
 import util from "util" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import LinkUtils from "LinkUtils" /* 5806 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5853 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import findCodedLinks from "findCodedLinks" /* 5859 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import LinkUtils from "LinkUtils" /* 5870 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5917 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
+import useChannelName from "useChannelName" /* 5922 */;
+import findCodedLinks from "findCodedLinks" /* 5923 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

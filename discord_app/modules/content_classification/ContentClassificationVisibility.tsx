@@ -1,9 +1,9 @@
-// === Module 12962: ContentClassificationVisibility ===
+// === Module 13034: ContentClassificationVisibility ===
 
-// Module 12962 (ContentClassificationVisibility)
+// Module 13034 (ContentClassificationVisibility)
 import initialize from "initialize" /* 504 */;
-import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 6838 */;
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6840 */;
+import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 6902 */;
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6904 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

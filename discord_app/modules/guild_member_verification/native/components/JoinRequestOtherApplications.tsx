@@ -1,13 +1,13 @@
-// === Module 19077: JoinRequestOtherApplications ===
+// === Module 19163: JoinRequestOtherApplications ===
 
-// Module 19077 (JoinRequestOtherApplications)
+// Module 19163 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5065 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import CircleXIcon from "CircleXIcon" /* 6980 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19074 */;
+import DateUtils from "DateUtils" /* 5127 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5342 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import CircleXIcon from "CircleXIcon" /* 7044 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7747 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19160 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { label: { marginHorizontal: 16, marginBottom: 8 }, container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, marginHorizontal: 16, marginBottom: 12, borderRadius: nativeDefault.radii.md }, row: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", padding: 16 }, divider: null };
 let size = { width: "100%", height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj.divider = size;
@@ -49,7 +49,7 @@ export default noop.memo(function JoinRequestOtherApplications(arg0) {
     let obj3 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: null };
     const intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t["hxa+G3"]);
-    items = [closure_6(tmp2(5762).Text, obj3), ];
+    items = [closure_6(tmp2(5826).Text, obj3), ];
     let obj4 = {
       style: tmp.container,
       children: otherGuildJoinRequestsForUser.map((createdAt, index) => {

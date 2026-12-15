@@ -1,6 +1,6 @@
-// === Module 5267: shared/Colors ===
+// === Module 5330: shared/Colors ===
 
-// Module 5267 (shared/Colors)
+// Module 5330 (shared/Colors)
 import _modDef671 from "module_671" /* 671 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -79,8 +79,8 @@ export function brightenColor(profilePrimaryColor, arg1) {
   const tmp = _slicedToArray(_modDef671(profilePrimaryColor).brighten(arg1).rgba(), 4);
   return "rgba(" + tmp[0] + ", " + tmp[1] + ", " + tmp[2] + ", " + tmp[3] + ")";
 }
-export function setColorOpacity(white, alphaResult) {
-  alphaResult = _modDef671(white).alpha(alphaResult);
-  const tmp = _slicedToArray(alphaResult.rgba(), 4);
+export function setColorOpacity(white, ROLE_ICON_BACKGROUND_ALPHA) {
+  const obj = _modDef671(white);
+  const tmp = _slicedToArray(_modDef671(white).alpha(ROLE_ICON_BACKGROUND_ALPHA).rgba(), 4);
   return "rgba(" + tmp[0] + ", " + tmp[1] + ", " + tmp[2] + ", " + tmp[3] + ")";
 }

@@ -1,8 +1,8 @@
-// === Module 13952: useCollectiblesExternalGatewayFacet ===
+// === Module 14026: useCollectiblesExternalGatewayFacet ===
 
-// Module 13952 (useCollectiblesExternalGatewayFacet)
+// Module 14026 (useCollectiblesExternalGatewayFacet)
 import _mod19 from "module_19" /* 19 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9623 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// === Module 20373: CustomStatusManager ===
+// === Module 20478: CustomStatusManager ===
 
-// Module 20373 (CustomStatusManager)
-import setUserStatusDefault from "setUserStatus" /* 10939 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20478 (CustomStatusManager)
+import setUserStatusDefault from "setUserStatus" /* 11010 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 let require = fn;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_4, StatusTypes: hasOwnProperty } = Constants);
-const timeout = new fn(5087).Timeout();
-const timeout1 = new fn(5087).Timeout();
-const timeout2 = new fn(5087).Timeout();
+const timeout = new fn(5149).Timeout();
+const timeout1 = new fn(5149).Timeout();
+const timeout2 = new fn(5149).Timeout();
 const prototype = function CustomStatusManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;
@@ -35,7 +35,7 @@ const prototype = function CustomStatusManager() {
     const result2 = applyArgumentsResult.manageExpiringFocusMode();
   };
   applyArgumentsResult.manageExpiringCustomStatus = function manageExpiringCustomStatus() {
-    let CustomStatusSetting = applyArgumentsResult(5068).CustomStatusSetting;
+    let CustomStatusSetting = applyArgumentsResult(5130).CustomStatusSetting;
     const setting = CustomStatusSetting.getSetting();
     if (null == setting) {
       timeout2.stop();
@@ -55,7 +55,7 @@ const prototype = function CustomStatusManager() {
               CustomStatusSetting.updateSetting(undefined);
             }, true);
           } else {
-            const CustomStatusSetting2 = applyArgumentsResult(5068).CustomStatusSetting;
+            const CustomStatusSetting2 = applyArgumentsResult(5130).CustomStatusSetting;
             CustomStatusSetting2.updateSetting(undefined);
             timeout2.stop();
           }
@@ -67,7 +67,7 @@ const prototype = function CustomStatusManager() {
     }
   };
   applyArgumentsResult.manageExpiringStatus = function manageExpiringStatus() {
-    const StatusExpiresAtSetting = applyArgumentsResult(5068).StatusExpiresAtSetting;
+    const StatusExpiresAtSetting = applyArgumentsResult(5130).StatusExpiresAtSetting;
     const setting = StatusExpiresAtSetting.getSetting();
     if (null != setting) {
       if ("0" !== setting) {
@@ -105,19 +105,19 @@ const prototype = function CustomStatusManager() {
   applyArgumentsResult.lazilyMigrateStatusCreatedAt = function lazilyMigrateStatusCreatedAt() {
     let tmp = SelfPresenceStore.getStatus() !== constants2.ONLINE;
     if (tmp) {
-      const StatusCreatedAtSetting = applyArgumentsResult(5068).StatusCreatedAtSetting;
+      const StatusCreatedAtSetting = applyArgumentsResult(5130).StatusCreatedAtSetting;
       tmp = null == StatusCreatedAtSetting.getSetting();
     }
     if (tmp) {
-      const PreloadedUserSettingsActionCreators = applyArgumentsResult(5073).PreloadedUserSettingsActionCreators;
+      const PreloadedUserSettingsActionCreators = applyArgumentsResult(5135).PreloadedUserSettingsActionCreators;
       PreloadedUserSettingsActionCreators.updateAsync("status", async (arg0) => {
         const UInt64Value = closure_1_0(dependencyMap[7]).UInt64Value;
         arg0.statusCreatedAtMs = UInt64Value.create({ value: "" + Date.now() });
-      }, applyArgumentsResult(5073).UserSettingsDelay.INFREQUENT_USER_ACTION);
+      }, applyArgumentsResult(5135).UserSettingsDelay.INFREQUENT_USER_ACTION);
     }
   };
   applyArgumentsResult.manageExpiringFocusMode = function manageExpiringFocusMode() {
-    const FocusModeExpiresAtSetting = applyArgumentsResult(5068).FocusModeExpiresAtSetting;
+    const FocusModeExpiresAtSetting = applyArgumentsResult(5130).FocusModeExpiresAtSetting;
     const setting = FocusModeExpiresAtSetting.getSetting();
     if (null != setting) {
       if ("0" !== setting) {
@@ -133,9 +133,9 @@ const prototype = function CustomStatusManager() {
             closure_1_0(dependencyMap[8]).setFocusMode(false);
           }, true);
         } else {
-          applyArgumentsResult(10938).setFocusMode(false);
+          applyArgumentsResult(11009).setFocusMode(false);
           timeout1.stop();
-          const tmpResult = applyArgumentsResult(10938);
+          const tmpResult = applyArgumentsResult(11009);
         }
       }
     }

@@ -1,14 +1,14 @@
-// === Module 12959: CheckpointUnavailableModal ===
+// === Module 13031: CheckpointUnavailableModal ===
 
-// Module 12959 (CheckpointUnavailableModal)
+// Module 13031 (CheckpointUnavailableModal)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
-import _modDef3599 from "module_3599" /* 3599 */;
-import useCheckpointStartedAnalyticsDefault from "useCheckpointStartedAnalytics" /* 12668 */;
-import useCheckpointStepAnalytics from "useCheckpointStepAnalytics" /* 12670 */;
-import useCheckpointForegroundTrackingDefault from "useCheckpointForegroundTracking" /* 12672 */;
-import useCheckpointMusicDefault from "useCheckpointMusic" /* 12684 */;
-import CheckpointMessageModalDefault from "CheckpointMessageModal" /* 12958 */;
+import _modDef3661 from "module_3661" /* 3661 */;
+import useCheckpointStartedAnalyticsDefault from "useCheckpointStartedAnalytics" /* 12740 */;
+import useCheckpointStepAnalytics from "useCheckpointStepAnalytics" /* 12742 */;
+import useCheckpointForegroundTrackingDefault from "useCheckpointForegroundTracking" /* 12744 */;
+import useCheckpointMusicDefault from "useCheckpointMusic" /* 12756 */;
+import CheckpointMessageModalDefault from "CheckpointMessageModal" /* 13030 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -21,6 +21,6 @@ export default function CheckpointUnavailableModal(source) {
   useCheckpointForegroundTrackingDefault();
   const obj2 = { message: null };
   const intl = util.intl;
-  obj2.message = intl.string(_modDef3599.IaTl5H);
+  obj2.message = intl.string(_modDef3661.IaTl5H);
   return jsx(CheckpointMessageModalDefault, { message: null });
 };

@@ -1,10 +1,10 @@
-// === Module 20032: isGuildSelectable ===
+// === Module 20137: isGuildSelectable ===
 
-// Module 20032 (isGuildSelectable)
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+// Module 20137 (isGuildSelectable)
+import StageInstanceStore from "StageInstanceStore" /* 5159 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9163 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/isGuildSelectable.tsx");

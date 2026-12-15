@@ -1,11 +1,11 @@
-// === Module 14478: VolumeSlider ===
+// === Module 14552: VolumeSlider ===
 
-// Module 14478 (VolumeSlider)
+// Module 14552 (VolumeSlider)
 import util from "util" /* 1113 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6826 */;
-import VoiceXIcon from "VoiceXIcon" /* 12937 */;
-import Slider from "Slider" /* 14479 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5676 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6890 */;
+import VoiceXIcon from "VoiceXIcon" /* 13009 */;
+import Slider from "Slider" /* 14553 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ function formatVolume(arg0) {
   return "" + Math.round(arg0) + "%";
 }
 const View = fn(17).View;
-let closure_3 = fn(5451).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+let closure_3 = fn(5515).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/common/VolumeSlider.tsx");

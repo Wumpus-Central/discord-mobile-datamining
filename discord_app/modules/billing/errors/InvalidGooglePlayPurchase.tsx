@@ -1,7 +1,7 @@
-// === Module 10487: InvalidGooglePlayPurchase ===
+// === Module 10558: InvalidGooglePlayPurchase ===
 
-// Module 10487 (InvalidGooglePlayPurchase)
-import BillingError from "BillingError" /* 5917 */;
+// Module 10558 (InvalidGooglePlayPurchase)
+import BillingError from "BillingError" /* 5981 */;
 
 const prototype = function InvalidGooglePlayPurchase() {
   return HermesBuiltin.applyArguments(new.target, new.target);

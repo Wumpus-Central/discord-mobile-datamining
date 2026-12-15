@@ -1,14 +1,14 @@
-// === Module 9386: RestrictedGuildProfileView ===
+// === Module 9457: RestrictedGuildProfileView ===
 
-// Module 9386 (RestrictedGuildProfileView)
+// Module 9457 (RestrictedGuildProfileView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import GuildProfileView from "GuildProfileView" /* 9387 */;
+import useToken from "useToken" /* 5817 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import LinearGradientDefault from "LinearGradient" /* 5853 */;
+import useThemeDefault from "useTheme" /* 6114 */;
+import GuildIcon from "GuildIcon" /* 6772 */;
+import GuildProfileView from "GuildProfileView" /* 9458 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;

@@ -1,16 +1,16 @@
-// === Module 13005: SlowModeIndicator ===
+// === Module 13077: SlowModeIndicator ===
 
-// Module 13005 (SlowModeIndicator)
+// Module 13077 (SlowModeIndicator)
 import nativeDefault from "native" /* 575 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9048 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9118 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SlowmodeStore from "SlowmodeStore" /* 9986 */;
+import SlowmodeStore from "SlowmodeStore" /* 10057 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { container: { alignItems: "center", flexDirection: "row" }, icon: { marginLeft: nativeDefault.space.PX_4 } };
 let closure_7 = createStyles.createStyles(obj);
 const obj3 = { marginLeft: nativeDefault.space.PX_4 };

@@ -1,6 +1,6 @@
-// === Module 16428: createSocketGate ===
+// === Module 16504: createSocketGate ===
 
-// Module 16428 (createSocketGate)
+// Module 16504 (createSocketGate)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const size = fn(2);

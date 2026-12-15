@@ -1,19 +1,17 @@
-// === Module 10849: ConjurePublishActionCreators ===
+// === Module 10920: ConjurePublishActionCreators ===
 
-// Module 10849 (ConjurePublishActionCreators)
+// Module 10920 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7845 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7846 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7880 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7892 */;
-import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10851 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7910 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7911 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7946 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7879 */;
+import FramesStore from "FramesStore" /* 5497 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
 
 require = fn;
 function unpublishProject() {
@@ -212,197 +210,149 @@ let closure_12 = async function _unpublishLiveApp(arg0) {
     }
   }
 };
-let closure_13 = async function _refreshPublishedProject(arg0) {
-  if (c5 === 2) {
-    c5 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
-    } else {
-      return { value: "JSON", done: "JSON" };
-    }
-  } else {
-    try {
-      c5 = 2;
-      if (0 === c4) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          closure_3 = tmp5;
-          closure_2 = tmp2;
-          closure_130_1 = undefined;
-          closure_130_2 = undefined;
-          closure_130_0 = closure_0;
-          ({ isPreview: closure_130_1, install: closure_130_2 } = closure_1);
-          let project;
-          closure_130_4 = undefined;
-          closure_130_5 = undefined;
-          closure_130_6 = undefined;
-          closure_130_7 = undefined;
-          closure_130_8 = undefined;
-          let body;
-          closure_130_10 = undefined;
-          closure_130_11 = undefined;
-          let project2;
-          closure_130_13 = undefined;
-          closure_130_14 = undefined;
-          closure_130_15 = undefined;
-          c4 = 1;
-          c5 = 1;
-          return { value: "formatToPlainString", done: true };
-        }
-      } else if (1 === tmp5) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
-        } else {
-          project = closure_131_7.getProject(closure_130_0);
-          if (null == project) {
-            closure_130_4 = null;
-            let someResult = !closure_130_1;
-            if (closure_130_1) {
-              const allFrames = closure_131_5.getAllFrames();
-              someResult = allFrames.some((applicationId) => applicationId.applicationId === closure_1_4);
-            }
-            closure_130_5 = someResult;
-            let tmp59 = closure_130_5;
-            if (closure_130_5) {
-              let tmp61 = !closure_130_1;
-              if (closure_130_1) {
-                tmp61 = null != closure_130_2;
-              }
-              tmp59 = tmp61;
-            }
-            closure_130_6 = tmp59;
-            closure_130_7 = closure_131_14(closure_130_0, closure_130_2);
-            let tmp73Result = null;
-            if (null != closure_130_4) {
-              let tmp77 = null;
-              if (closure_130_6) {
-                tmp77 = closure_130_7;
-              }
-              tmp73Result = closure_131_15(closure_130_4, closure_130_1, tmp77);
-            }
-            closure_130_8 = tmp73Result;
-            c4 = 2;
-            c5 = 1;
-            const obj5 = { value: closure_131_0(closure_131_2[12]).queueConjureProjectSave(closure_130_0, () => closure_0(closure_2[9]).getProject(closure_1_0)), done: false };
-            return obj5;
-          } else if (closure_130_1) {
-            let application_id2 = tmp50.preview_application_id;
-          } else {
-            application_id2 = tmp50.application_id;
-          }
-        }
+let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
+  closure_0 = arg0;
+  let isPreview = arg1;
+  c4 = 0;
+  c5 = 0;
+  let iter = (async (arg0, value) => {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        if (2 === tmp5) {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        c5 = 2;
+        if (0 === c4) {
           if (arg0 === 1) {
             c5 = 3;
             throw value;
           } else if (arg0 === 2) {
             c5 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            body = value.body;
-            closure_130_10 = body.bot_permissions_changed;
-            closure_130_11 = body.integration_installed;
-            project2 = body.project;
-            if (closure_130_1) {
-              application_id = tmp95.preview_application_id;
-            } else {
-              application_id = tmp95.application_id;
-            }
-            closure_130_13 = application_id;
-            if (null != closure_130_13) {
-              const obj7 = { integrationInstalled: closure_130_11, botPermissionsChanged: closure_130_10 };
-              closure_130_14 = closure_131_14(closure_130_0, obj7);
-              if (closure_130_13 === closure_130_4) {
-                if (null != closure_130_8) {
-                  c4 = 3;
-                  c5 = 1;
-                  const obj9 = { value: closure_130_8, done: false };
-                  return obj9;
-                }
-              }
-              let tmp47 = null;
-              if (closure_130_5) {
-                tmp47 = closure_130_14;
-              }
-              c4 = 4;
-              c5 = 1;
-              const obj10 = { value: closure_131_15(closure_130_13, closure_130_1, tmp47), done: false };
-              return obj10;
-            } else {
-              c5 = 3;
-            }
+            closure_3 = tmp5;
+            closure_2 = tmp2;
+            let isPreview2;
+            closure_130_0 = closure_0;
+            isPreview2 = isPreview.isPreview;
+            let project2;
+            closure_130_3 = undefined;
+            closure_130_4 = undefined;
+            closure_130_5 = undefined;
+            closure_130_6 = undefined;
+            closure_130_7 = undefined;
+            c4 = 1;
+            c5 = 1;
+            return { value: "formatToPlainString", done: true };
           }
-        } else if (3 === tmp5) {
+        } else if (1 === tmp5) {
           if (arg0 === 1) {
             c5 = 3;
             throw value;
-          } else if (arg0 !== 2) {
-            let tmp9 = closure_130_1;
-            if (closure_130_1) {
-              tmp9 = !closure_131_19(closure_130_7);
-            }
-            if (tmp9) {
-              tmp9 = closure_131_19(closure_130_14);
-            }
-            closure_130_15 = tmp9;
-            let tmp16 = !closure_130_5;
-            if (closure_130_5) {
-              let tmp18 = closure_130_6;
-              if (closure_130_6) {
-                tmp18 = !closure_130_15;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            project2 = closure_131_7.getProject(closure_130_0);
+            if (null == project2) {
+              closure_130_3 = null;
+              let someResult = !isPreview2;
+              if (isPreview2) {
+                const allFrames = closure_131_5.getAllFrames();
+                someResult = allFrames.some((applicationId) => applicationId.applicationId === closure_1_3);
               }
-              tmp16 = tmp18;
-            }
-            if (!tmp16) {
-              closure_131_18(closure_130_13, closure_130_1, closure_130_14);
+              closure_130_4 = someResult;
+              let tmp32 = null;
+              if (null != closure_130_3) {
+                tmp32 = closure_131_14(closure_130_3, isPreview2, closure_130_4);
+              }
+              closure_130_5 = tmp32;
+              c4 = 2;
+              c5 = 1;
+              const obj5 = { value: closure_131_0(closure_131_2[12]).queueConjureProjectSave(closure_130_0, () => closure_0(closure_2[9]).getProject(closure_1_0)), done: false };
+              return obj5;
+            } else if (isPreview2) {
+              let application_id2 = tmp22.preview_application_id;
+            } else {
+              application_id2 = tmp22.application_id;
             }
           }
-        } else if (arg0 === 1) {
+        } else {
+          if (2 === tmp5) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            } else {
+              closure_130_6 = value;
+              const project = closure_130_6.body.project;
+              if (isPreview2) {
+                application_id = project.preview_application_id;
+              } else {
+                application_id = project.application_id;
+              }
+              closure_130_7 = application_id;
+              if (null != closure_130_7) {
+                if (closure_130_7 === closure_130_3) {
+                  if (null != closure_130_5) {
+                    c4 = 3;
+                    c5 = 1;
+                    const obj8 = { value: closure_130_5, done: false };
+                    return obj8;
+                  }
+                }
+                c4 = 4;
+                c5 = 1;
+                const obj9 = { value: closure_131_14(closure_130_7, isPreview2, closure_130_4), done: false };
+                return obj9;
+              }
+            }
+          } else if (3 === tmp5) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj10 = { value, done: true };
+              return obj10;
+            }
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj = { value, done: true };
+            return obj;
+          }
           c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj = { value, done: true };
-          return obj;
+          return { value: "JSON", done: "JSON" };
         }
-        c5 = 3;
-        const obj11 = { value, done: true };
-        return obj11;
+      } catch (tmp46) {
+        c5 = tmp;
+        throw tmp46;
       }
-    } catch (tmp83) {
-      c5 = tmp;
-      throw tmp83;
     }
-  }
+  })();
+  iter.next();
+  return iter;
 };
-function previewInstallFacts(arg0, arg1) {
-  let obj = arg1;
-  if (obj2.approvesConjureProjectPermissions(ConjureProjectStore.getIntegrationStatus(arg0))) {
-    obj = { integrationInstalled: true, botPermissionsChanged: false };
-  }
-  return obj;
-}
 function refreshPublishedApplication() {
   const self = this;
-  const apply = closure_16.apply;
+  const apply = closure_15.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -410,7 +360,7 @@ function refreshPublishedApplication() {
   }
   return applyArgumentsResult;
 }
-let closure_16 = async function _refreshPublishedApplication() {
+let closure_15 = async function _refreshPublishedApplication() {
   closure_1 = arg1;
   closure_2 = arg2;
   c5 = 0;
@@ -419,12 +369,12 @@ let closure_16 = async function _refreshPublishedApplication() {
     if (c6 === 2) {
       c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp5 === 3) {
+    } else if (tmp4 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj = { value, done: true };
+        return obj;
       } else {
         return { value: "JSON", done: "JSON" };
       }
@@ -437,17 +387,17 @@ let closure_16 = async function _refreshPublishedApplication() {
             throw value;
           } else if (arg0 === 2) {
             c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj2 = { value, done: true };
+            return obj2;
           } else {
             closure_4 = tmp2;
-            closure_3 = tmp3;
+            closure_3 = tmp5;
             closure_131_0 = applicationId;
             closure_131_1 = closure_1;
             closure_131_2 = closure_2;
             closure_131_3 = undefined;
-            const obj4 = { type: "APPLICATION_COMMAND_INDEX_APPLICATION_STALE", applicationId };
-            DispatcherDefault.dispatch(obj4);
+            const obj3 = { type: "APPLICATION_COMMAND_INDEX_APPLICATION_STALE", applicationId };
+            DispatcherDefault.dispatch(obj3);
             items = [ConjureActionCreators.fetchConjureApplication(applicationId), ];
             const widgetConfigs = ApplicationWidgetConfigActions.fetchWidgetConfigs(applicationId, { force: true });
             items[1] = widgetConfigs.catch(() => {
@@ -455,19 +405,25 @@ let closure_16 = async function _refreshPublishedApplication() {
             });
             c5 = 1;
             c6 = 1;
-            const obj6 = { value: Promise.all(items), done: false };
-            return obj6;
+            const obj4 = { value: Promise.all(items), done: false };
+            return obj4;
           }
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
         } else if (arg0 === 2) {
           c6 = 3;
-          const obj = { value, done: true };
-          return obj;
+          const obj5 = { value, done: true };
+          return obj5;
         } else {
-          if (null !== closure_131_2) {
-            closure_132_18(closure_131_0, closure_131_1, closure_131_2);
+          if (closure_131_2) {
+            if (closure_131_1) {
+              const result = closure_132_0(closure_132_2[14]).reloadAppFramesAfterDeploy(closure_131_0);
+              const tmp8Result = closure_132_0(closure_132_2[14]);
+            } else {
+              const result1 = closure_132_0(closure_132_2[15]).reloadConjureAppFrames(closure_131_0, { refresh: true });
+              const tmp8Result2 = closure_132_0(closure_132_2[15]);
+            }
           }
           const currentUser = closure_132_6.getCurrentUser();
           let id;
@@ -475,14 +431,14 @@ let closure_16 = async function _refreshPublishedApplication() {
             id = currentUser.id;
           }
           closure_131_3 = id;
-          let tmp19 = null != closure_131_3;
-          if (tmp19) {
-            tmp19 = null != closure_132_4.getConfig(closure_131_0);
+          let tmp21 = null != closure_131_3;
+          if (tmp21) {
+            tmp21 = null != closure_132_4.getConfig(closure_131_0);
           }
-          if (tmp19) {
+          if (tmp21) {
             (function refreshUserApplicationIdentities() {
               const self = this;
-              const apply = closure_1_17.apply;
+              const apply = closure_1_16.apply;
               if (typeof apply === "unknown") {
                 let applyArgumentsResult = HermesBuiltin.applyArguments(self);
               } else {
@@ -494,14 +450,14 @@ let closure_16 = async function _refreshPublishedApplication() {
           c6 = 3;
           return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp27) {
+      } catch (tmp29) {
         c6 = tmp;
-        throw tmp27;
+        throw tmp29;
       }
     }
   })();
 };
-let closure_17 = async function _refreshUserApplicationIdentities(arg0) {
+let closure_16 = async function _refreshUserApplicationIdentities(arg0) {
   await UserApplicationIdentityActionCreatorsDefault.fetchUserApplicationIdentitiesWithProfiles(closure_0);
   if (1 === tmp6) {
     c3 = 0;
@@ -514,27 +470,6 @@ let closure_17 = async function _refreshUserApplicationIdentities(arg0) {
   }
   return value;
 };
-function reloadAfterPublish(applicationId, arg1, integrationInstalled) {
-  if (arg1) {
-    integrationInstalled = undefined;
-    if (integrationInstalled != null) {
-      integrationInstalled = integrationInstalled.integrationInstalled;
-    }
-    if (tmp7) {
-      const result = conjureLiveRelaunch.reloadAppFramesAfterDeploy(applicationId);
-    }
-    tmp7 = true === integrationInstalled && !integrationInstalled.botPermissionsChanged;
-  } else {
-    const result1 = ConjurePreviewActionCreators.reloadConjureAppFrames(applicationId);
-  }
-}
-function isPreviewInstallCurrent(integrationInstalled) {
-  integrationInstalled = undefined;
-  if (integrationInstalled != null) {
-    integrationInstalled = integrationInstalled.integrationInstalled;
-  }
-  return true === integrationInstalled && !integrationInstalled.botPermissionsChanged;
-}
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/ConjurePublishActionCreators.tsx");
@@ -572,5 +507,5 @@ export function refreshPublishedProject() {
   return applyArgumentsResult;
 }
 export function refreshPreviewApplication(prop) {
-  return refreshPublishedApplication(prop, true, null);
+  return refreshPublishedApplication(prop, true, false);
 }

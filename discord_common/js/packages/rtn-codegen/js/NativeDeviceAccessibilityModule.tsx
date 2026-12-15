@@ -1,6 +1,6 @@
-// === Module 5686: NativeDeviceAccessibilityModule ===
+// === Module 5750: NativeDeviceAccessibilityModule ===
 
-// Module 5686 (NativeDeviceAccessibilityModule)
+// Module 5750 (NativeDeviceAccessibilityModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

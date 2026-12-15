@@ -1,16 +1,16 @@
-// === Module 18085: HeroBlock ===
+// === Module 18159: HeroBlock ===
 
-// Module 18085 (HeroBlock)
+// Module 18159 (HeroBlock)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8751 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9535 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9576 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17092 */;
-import HeroBlockHeaderDefault from "HeroBlockHeader" /* 18086 */;
-import HeroBlockOrbsArcadeHeaderDefault from "HeroBlockOrbsArcadeHeader" /* 18089 */;
-import FeaturedFirstCardCoachmarkAnchorDefault from "FeaturedFirstCardCoachmarkAnchor" /* 18095 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8820 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9606 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9647 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17166 */;
+import HeroBlockHeaderDefault from "HeroBlockHeader" /* 18160 */;
+import HeroBlockOrbsArcadeHeaderDefault from "HeroBlockOrbsArcadeHeader" /* 18163 */;
+import FeaturedFirstCardCoachmarkAnchorDefault from "FeaturedFirstCardCoachmarkAnchor" /* 18169 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
 
 require = fn;
 function SkeletonLoading(accessibilityLabel) {
@@ -43,7 +43,7 @@ const View = fn(17).View;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { heroContainer: { width: "100%" }, productCardsContainer: { zIndex: 1 }, skeletonContainer: { flexDirection: "row", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

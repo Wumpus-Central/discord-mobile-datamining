@@ -1,10 +1,10 @@
-// === Module 6680: WindowStore ===
+// === Module 6744: WindowStore ===
 
-// Module 6680 (WindowStore)
+// Module 6744 (WindowStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WindowIdUtils from "WindowIdUtils" /* 6681 */;
+import WindowIdUtils from "WindowIdUtils" /* 6745 */;
 
 require = fn;
 let c3 = null;

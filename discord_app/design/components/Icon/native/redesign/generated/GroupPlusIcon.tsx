@@ -1,9 +1,9 @@
-// === Module 10897: GroupPlusIcon ===
+// === Module 10968: GroupPlusIcon ===
 
-// Module 10897 (GroupPlusIcon)
+// Module 10968 (GroupPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod10898 from "module_10898" /* 10898 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod10969 from "module_10969" /* 10969 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GroupPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10898, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10969, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

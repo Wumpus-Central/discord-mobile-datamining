@@ -1,7 +1,7 @@
-// === Module 9961: useIsActivitiesEnabledForCurrentPlatform ===
+// === Module 10032: useIsActivitiesEnabledForCurrentPlatform ===
 
-// Module 9961 (useIsActivitiesEnabledForCurrentPlatform)
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
+// Module 10032 (useIsActivitiesEnabledForCurrentPlatform)
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5717 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/useIsActivitiesEnabledForCurrentPlatform.tsx");

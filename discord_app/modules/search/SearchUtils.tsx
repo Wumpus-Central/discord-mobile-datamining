@@ -1,28 +1,28 @@
-// === Module 13336: SearchUtils ===
+// === Module 13408: SearchUtils ===
 
-// Module 13336 (SearchUtils)
+// Module 13408 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 13334 */;
-import SearchTokens from "SearchTokens" /* 13337 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import useChannelName from "useChannelName" /* 5922 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 13406 */;
+import SearchTokens from "SearchTokens" /* 13409 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5905 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildChannelStore from "GuildChannelStore" /* 5238 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5969 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(9111).SearchTabs;
+const SearchTabs = fn(9182).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({ SearchPopoutModes: map1, IS_SEARCH_ANSWER_TOKEN: closure_14, IS_SEARCH_FILTER_TOKEN: closure_15, SearchModes: closure_16, ME, GuildFeatures: closure_17 } = Constants);
@@ -664,6 +664,9 @@ export function removeInvalidPrivateChannelSearchTokens(arg0) {
     closure_1 = closure_1 + getFullMatch.getFullMatch();
   });
   return importDefault.trim();
+}
+export function getSearchAnalyticsContext(searchContext, getSessionId) {
+  return { search_session_id: getSessionId.getSessionId(searchContext), search_query_id: getSessionId.getQueryId(searchContext), search_location: getSessionId.getLocation(searchContext) };
 }
 export function getSearchAnalyticsIds(guildId, getSessionId) {
   if (obj.isGuildLikeSearchContext(guildId)) {

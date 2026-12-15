@@ -1,10 +1,10 @@
-// === Module 19705: NoSearchResultsScreen ===
+// === Module 19810: NoSearchResultsScreen ===
 
-// Module 19705 (NoSearchResultsScreen)
-import SmartSearchUtils from "SmartSearchUtils" /* 13331 */;
-import TrackingDefault from "Tracking" /* 13350 */;
+// Module 19810 (NoSearchResultsScreen)
+import SmartSearchUtils from "SmartSearchUtils" /* 13403 */;
+import TrackingDefault from "Tracking" /* 13422 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13343 */;
+import SearchQueryStore from "SearchQueryStore" /* 13415 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -13,22 +13,24 @@ let result = size.fileFinishedImporting("modules/search/native/components/tabs/p
 
 export default function NoSearchResultsScreen(searchContext) {
   searchContext = searchContext.searchContext;
+  const contextualProperties = searchContext.contextualProperties;
+  let stateFromStores;
   items = [SearchQueryStore];
   const items1 = [searchContext];
-  const stateFromStores = searchContext(504).useStateFromStores(items, () => SearchQueryStore.getSearchResultsQuery(searchContext), items1);
+  stateFromStores = searchContext(stateFromStores[3]).useStateFromStores(items, () => SearchQueryStore.getSearchResultsQuery(searchContext), items1);
   const items2 = [searchContext, stateFromStores];
   const memo = noop.useMemo(() => SmartSearchUtils.getSmartSearchQuery(searchContext, stateFromStores), items2);
-  const obj = searchContext(504);
-  const smartSearchStatus = searchContext(19701).useSmartSearchStatus(memo);
-  const obj3 = searchContext(19701);
+  const obj = searchContext(stateFromStores[3]);
+  const smartSearchStatus = searchContext(stateFromStores[5]).useSmartSearchStatus(memo);
+  const obj3 = searchContext(stateFromStores[5]);
   let guildId;
   if (memo != null) {
     guildId = memo.guildId;
   }
-  const isNlpSearchEnabled = searchContext(13354).useIsNlpSearchEnabled(guildId, "fetch_answer");
+  const isNlpSearchEnabled = searchContext(stateFromStores[6]).useIsNlpSearchEnabled(guildId, "fetch_answer");
   const obj5 = { searchContext, session: null, renderedQueryId: null, queryString: null, isVisible: true, hasValidResults: false, hasKeywordResults: false, smartSearchStatus: null };
-  const obj4 = searchContext(13354);
-  obj5.session = stateFromStores(13351);
+  const obj4 = searchContext(stateFromStores[6]);
+  obj5.session = contextualProperties(stateFromStores[8]);
   obj5.queryString = stateFromStores;
   let tmp10 = null;
   if (isNlpSearchEnabled) {
@@ -38,22 +40,22 @@ export default function NoSearchResultsScreen(searchContext) {
     }
   }
   obj5.smartSearchStatus = tmp10;
-  stateFromStores(19685)(obj5);
-  const items3 = [searchContext];
+  contextualProperties(stateFromStores[7])(obj5);
+  const items3 = [searchContext, contextualProperties];
   const effect = noop.useEffect(() => {
-    const result = TrackingDefault.trackSearchEmptyResult({ searchContext });
+    const result = TrackingDefault.trackSearchEmptyResult({ searchContext, contextualProperties });
   }, items3);
   if (null != memo) {
     if (tmpResult.isSmartSearchEmptyOrErrored(smartSearchStatus)) {
       const obj6 = { smartSearchQuery: memo };
-      let tmp14 = jsx(tmp8(19706), { smartSearchQuery: memo });
+      let tmp14 = jsx(tmp8(tmp2[10]), { smartSearchQuery: memo });
     }
     return tmp14;
   }
   const obj7 = { text: null };
-  const tmp9 = stateFromStores(19685);
-  const intl = tmp(1113).intl;
-  obj7.text = intl.string(searchContext(1113).t.V6nAfF);
-  tmp14 = jsx(stateFromStores(19671), { text: null });
-  const tmp8Result = stateFromStores(19671);
+  const tmp9 = contextualProperties(stateFromStores[7]);
+  const intl = tmp(tmp2[12]).intl;
+  obj7.text = intl.string(searchContext(stateFromStores[12]).t.V6nAfF);
+  tmp14 = jsx(contextualProperties(stateFromStores[11]), { text: null });
+  const tmp8Result = contextualProperties(stateFromStores[11]);
 };

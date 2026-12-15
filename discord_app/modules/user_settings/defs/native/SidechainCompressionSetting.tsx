@@ -1,20 +1,20 @@
-// === Module 17440: SidechainCompressionSetting ===
+// === Module 17514: SidechainCompressionSetting ===
 
-// Module 17440 (SidechainCompressionSetting)
+// Module 17514 (SidechainCompressionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5666 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
 require = fn;
-const Features = fn(5451).Features;
-const SettingBuilders = fn(11884);
+const Features = fn(5515).Features;
+const SettingBuilders = fn(11954);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["/jwMtn"]);
   },
-  parent: fn(8486).MobileUserSettings.VOICE,
+  parent: fn(8555).MobileUserSettings.VOICE,
   usePredicate() {
     return MediaEngineStore.supports(Features.SIDECHAIN_COMPRESSION);
   },

@@ -1,14 +1,14 @@
-// === Module 5762: Text/Text ===
+// === Module 5826: Text/Text ===
 
-// Module 5762 (Text/Text)
+// Module 5826 (Text/Text)
 import applyDefault from "apply" /* 12 */;
 import NativeText2 from "NativeText" /* 299 */;
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import useManaTextMigrationHighlight2 from "useManaTextMigrationHighlight" /* 5764 */;
-import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5766 */;
-import PlainTextEligibility from "PlainTextEligibility" /* 5767 */;
-import _modDef5768 from "module_5768" /* 5768 */;
+import useManaTextMigrationHighlight2 from "useManaTextMigrationHighlight" /* 5828 */;
+import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5830 */;
+import PlainTextEligibility from "PlainTextEligibility" /* 5831 */;
+import _modDef5832 from "module_5832" /* 5832 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
@@ -152,7 +152,7 @@ obj3[700] = Fonts.GINTO_DISCORD_NORD_BOLD;
 ({ GINTO_DISCORD_NORD_BOLD_ITALIC: obj5[700], GINTO_DISCORD_NORD_BLACK_ITALIC: obj5[900] } = Fonts);
 let closure_13 = { nitro: obj3, primary: { 400: null, 500: null, 600: null, 700: null, 800: null }, code: { 400: null, 700: null } };
 let closure_14 = { nitro: { 700: null, 900: null } };
-const TextVariantsFlat = fn(5763).TextVariantsFlat;
+const TextVariantsFlat = fn(5827).TextVariantsFlat;
 const mapped = TextVariantsFlat.map((fontSize) => {
   const letterSpacing = fontSize.letterSpacing;
   items = [fontSize.name, ];
@@ -188,9 +188,9 @@ const mapped = TextVariantsFlat.map((fontSize) => {
   return items;
 });
 const fromEntriesResult = Object.fromEntries(mapped.filter(Boolean));
-const useManaTextMigrationHighlight = fn(5764);
+const useManaTextMigrationHighlight = fn(5828);
 let result = useManaTextMigrationHighlight.withManaTextMigrationHighlight(fromEntriesResult);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_16 = createStyles.createStyles((arg0, arg1) => {
   let tmp;
   if ("none" !== arg0) {

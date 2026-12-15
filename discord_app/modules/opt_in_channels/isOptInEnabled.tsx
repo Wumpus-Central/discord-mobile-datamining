@@ -1,9 +1,9 @@
-// === Module 9098: isOptInEnabled ===
+// === Module 9169: isOptInEnabled ===
 
-// Module 9098 (isOptInEnabled)
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+// Module 9169 (isOptInEnabled)
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

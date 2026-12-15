@@ -1,10 +1,10 @@
-// === Module 17647: ChatSetting ===
+// === Module 17721: ChatSetting ===
 
-// Module 17647 (ChatSetting)
+// Module 17721 (ChatSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import ImageTextIcon from "ImageTextIcon" /* 17648 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import ImageTextIcon from "ImageTextIcon" /* 17722 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

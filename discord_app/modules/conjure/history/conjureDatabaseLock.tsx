@@ -1,6 +1,6 @@
-// === Module 19192: conjureDatabaseLock ===
+// === Module 19260: conjureDatabaseLock ===
 
-// Module 19192 (conjureDatabaseLock)
+// Module 19260 (conjureDatabaseLock)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

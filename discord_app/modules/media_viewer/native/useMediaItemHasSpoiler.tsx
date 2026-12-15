@@ -1,9 +1,9 @@
-// === Module 8920: useMediaItemHasSpoiler ===
+// === Module 8989: useMediaItemHasSpoiler ===
 
-// Module 8920 (useMediaItemHasSpoiler)
-import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
+// Module 8989 (useMediaItemHasSpoiler)
+import MediaSourceUtil from "MediaSourceUtil" /* 8990 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 const require = globalThis.__r;
 
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/media_viewer/native/useMediaI
 export function useMediaItemHasSpoiler(index) {
   _require = index;
   const MediaViewerSourcesStore = require("useMediaViewerSources").MediaViewerSourcesStore;
-  state = MediaViewerSourcesStore.useState((arg0) => arg0.sources[closure_0]);
+  state = MediaViewerSourcesStore.useState((arg0) => arg0.sources[closure_0 - arg0.firstIndex]);
   const MediaViewerSourcesStore2 = require("useMediaViewerSources").MediaViewerSourcesStore;
   const state1 = MediaViewerSourcesStore2.useState((userRevealedIndexes) => {
     userRevealedIndexes = userRevealedIndexes.userRevealedIndexes;

@@ -1,7 +1,7 @@
-// === Module 18974: useICYMIEmptyLoadingAnalytics ===
+// === Module 19060: useICYMIEmptyLoadingAnalytics ===
 
-// Module 18974 (useICYMIEmptyLoadingAnalytics)
-import ICYMIAnalytics3 from "ICYMIAnalytics" /* 16373 */;
+// Module 19060 (useICYMIEmptyLoadingAnalytics)
+import ICYMIAnalytics3 from "ICYMIAnalytics" /* 16449 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

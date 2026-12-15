@@ -1,16 +1,16 @@
-// === Module 6861: DragHandle ===
+// === Module 6925: DragHandle ===
 
-// Module 6861 (DragHandle)
+// Module 6925 (DragHandle)
 import apply from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import BaseIconButton from "BaseIconButton" /* 6862 */;
-import DragIcon from "DragIcon" /* 6863 */;
+import BaseIconButton from "BaseIconButton" /* 6926 */;
+import DragIcon from "DragIcon" /* 6927 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 let closure_3 = ["onPress", "onPressIn", "onPressOut", "onLongPress"];
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_4 = createStyles.createStyles({ stretchButton: { flexDirection: "row", alignItems: "stretch", alignSelf: "stretch" }, stretchPill: { height: "100%", alignSelf: "stretch" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/DragHandle/native/DragHandle.native.tsx");

@@ -1,18 +1,18 @@
-// === Module 5990: GiftCodeUtils ===
+// === Module 6054: GiftCodeUtils ===
 
-// Module 5990 (GiftCodeUtils)
+// Module 6054 (GiftCodeUtils)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
-import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 6014 */;
-import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6016 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5717 */;
+import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 6078 */;
+import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6080 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 5991 */;
+import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 6055 */;
 import UserStore from "UserStore" /* 1389 */;
-import RegexUtils from "RegexUtils" /* 5808 */;
+import RegexUtils from "RegexUtils" /* 5872 */;
 
 const require = globalThis.__r;
 
@@ -440,9 +440,9 @@ export function getButtonText(arg0, giftStyle, isCustomGift) {
 }
 export function getSubscriptionGiftSuccessText(getOrFetchSubscriptionPlan) {
   _require = getOrFetchSubscriptionPlan;
-  const match = require("module_6015").match(getOrFetchSubscriptionPlan);
+  const match = require("module_6079").match(getOrFetchSubscriptionPlan);
   const obj = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 };
-  const str = require("module_6015");
+  const str = require("module_6079");
   const obj2 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };
   const withResult = match.with({ interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 }, () => {
     const intl = util.intl;
@@ -500,9 +500,9 @@ export function getSubscriptionGiftStartHeaderText(getOrFetchSubscriptionPlan, s
   } else {
     intervalCount = getOrFetchSubscriptionPlan.intervalCount;
     if (null != sender) {
-      const match = require("module_6015").match(getOrFetchSubscriptionPlan);
+      const match = require("module_6079").match(getOrFetchSubscriptionPlan);
       const obj2 = { interval: constants6.MONTH };
-      const str = require("module_6015");
+      const str = require("module_6079");
       const obj3 = { interval: constants6.YEAR };
       const withResult = match.with(obj2, () => {
         const intl = util.intl;
@@ -526,9 +526,9 @@ export function getSubscriptionGiftStartHeaderText(getOrFetchSubscriptionPlan, s
         return intl.formatToPlainString(util.t["3CX6Ev"], { username: sender, skuName, intervalCount });
       });
     } else {
-      const match1 = require("module_6015").match(getOrFetchSubscriptionPlan);
+      const match1 = require("module_6079").match(getOrFetchSubscriptionPlan);
       const obj4 = { interval: constants6.MONTH };
-      const str2 = require("module_6015");
+      const str2 = require("module_6079");
       const obj5 = { interval: constants6.YEAR };
       const withResult2 = match1.with(obj4, () => {
         const intl = util.intl;
@@ -581,9 +581,9 @@ export function getBodyText(arg0) {
     return formatResult;
   } else if (constants3.SUCCESS === step) {
     if (null != subscriptionPlan) {
-      const match = subscriptionPlan(6015).match(subscriptionPlan);
+      const match = subscriptionPlan(6079).match(subscriptionPlan);
       const obj3 = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 };
-      const str = subscriptionPlan(6015);
+      const str = subscriptionPlan(6079);
       const obj4 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };
       const withResult = match.with(obj3, () => {
         const intl = util.intl;

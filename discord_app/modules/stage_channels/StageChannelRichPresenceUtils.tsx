@@ -1,11 +1,11 @@
-// === Module 10648: StageChannelRichPresenceUtils ===
+// === Module 10719: StageChannelRichPresenceUtils ===
 
-// Module 10648 (StageChannelRichPresenceUtils)
+// Module 10719 (StageChannelRichPresenceUtils)
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6146 */;
 
 function unpackStageChannelParty(party) {
   if (null != party) {
@@ -26,7 +26,7 @@ function unpackStageChannelParty(party) {
     }
   }
 }
-const STAGE_APPLICATION_ID = fn(6077).STAGE_APPLICATION_ID;
+const STAGE_APPLICATION_ID = fn(6141).STAGE_APPLICATION_ID;
 const GuildFeatures = fn(1071).GuildFeatures;
 let c7 = "stage:";
 const size = fn(2);

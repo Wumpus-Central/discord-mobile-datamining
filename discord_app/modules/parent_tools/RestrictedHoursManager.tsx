@@ -1,16 +1,16 @@
-// === Module 21107: RestrictedHoursManager ===
+// === Module 21234: RestrictedHoursManager ===
 
-// Module 21107 (RestrictedHoursManager)
+// Module 21234 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import FamilyCenterModels from "FamilyCenterModels" /* 1414 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10927 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20318 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10998 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20423 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10996 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 require = fn;
 function scheduleUpcomingWarning() {

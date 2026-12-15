@@ -1,6 +1,6 @@
-// === Module 13910: useConjureAppProfileActions ===
+// === Module 13982: useConjureAppProfileActions ===
 
-// Module 13910 (useConjureAppProfileActions)
+// Module 13982 (useConjureAppProfileActions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureAppProfileActions.tsx");

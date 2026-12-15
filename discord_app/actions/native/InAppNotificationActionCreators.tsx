@@ -1,6 +1,6 @@
-// === Module 10944: InAppNotificationActionCreators ===
+// === Module 11015: InAppNotificationActionCreators ===
 
-// Module 10944 (InAppNotificationActionCreators)
+// Module 11015 (InAppNotificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

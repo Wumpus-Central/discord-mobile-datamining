@@ -1,6 +1,6 @@
-// === Module 9704: VideoQuestUIStore ===
+// === Module 9775: VideoQuestUIStore ===
 
-// Module 9704 (VideoQuestUIStore)
+// Module 9775 (VideoQuestUIStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
@@ -39,14 +39,14 @@ function _toPropertyKey(obj) {
 const VideoProgressState = { UNKNOWN: "UNKNOWN", NOT_STARTED: "NOT_STARTED", IN_PROGRESS: "IN_PROGRESS", COMPLETED: "COMPLETED" };
 let identity = fn(1260);
 identity = identity.createWithEqualityFn();
-fn(5832);
+fn(5896);
 const obj4 = { name: "videoQuestUIState", storage: null, partialize: null, version: 0 };
-const module_5832 = fn(5832);
-obj4.storage = module_5832.createJSONStorage(() => require("LocalStorageWrapper"));
+const module_5896 = fn(5896);
+obj4.storage = module_5896.createJSONStorage(() => require("LocalStorageWrapper"));
 obj4.partialize = function partialize(volume) {
   return { volume: volume.volume, muted: volume.muted, videoProgress: volume.videoProgress };
 };
-const withEqualityFnResult = identity(module_5832.persist((arg0, arg1) => {
+const withEqualityFnResult = identity(module_5896.persist((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
   return {

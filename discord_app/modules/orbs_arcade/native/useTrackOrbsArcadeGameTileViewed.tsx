@@ -1,15 +1,15 @@
-// === Module 17199: useTrackOrbsArcadeGameTileViewed ===
+// === Module 17273: useTrackOrbsArcadeGameTileViewed ===
 
-// Module 17199 (useTrackOrbsArcadeGameTileViewed)
-import useTimeoutDefault from "useTimeout" /* 14039 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17200 */;
+// Module 17273 (useTrackOrbsArcadeGameTileViewed)
+import useTimeoutDefault from "useTimeout" /* 14113 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17274 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const AppStates = fn(1071).AppStates;
-let closure_5 = fn(14615).MIN_QUEST_VIEW_TIME_SECONDS;
+let closure_5 = fn(14691).MIN_QUEST_VIEW_TIME_SECONDS;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/useTrackOrbsArcadeGameTileViewed.tsx");
 

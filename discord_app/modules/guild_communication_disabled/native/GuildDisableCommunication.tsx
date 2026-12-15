@@ -1,17 +1,17 @@
-// === Module 12530: GuildDisableCommunication ===
+// === Module 12602: GuildDisableCommunication ===
 
-// Module 12530 (GuildDisableCommunication)
+// Module 12602 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useMountEffectDefault from "useMountEffect" /* 5771 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import TableRadioGroup from "TableRadioGroup" /* 6946 */;
-import TableRadioRow from "TableRadioRow" /* 6949 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import TextArea from "TextArea" /* 7455 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11531 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import useMountEffectDefault from "useMountEffect" /* 5835 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import TableRadioGroup from "TableRadioGroup" /* 7010 */;
+import TableRadioRow from "TableRadioRow" /* 7013 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7417 */;
+import TextArea from "TextArea" /* 7519 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11601 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildDisableCommunicationConstants = fn(5158);
+const GuildDisableCommunicationConstants = fn(5222);
 ({ DisableCommunicationDuration, GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8, SET_COMMUNICATION_DISABLED_MODAL_NAME: closure_9 } = GuildDisableCommunicationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -68,7 +68,7 @@ let items = [
     }
   }
 ];
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, reasonTextArea: null, buttonContainer: null };
 let obj = {
   value: DisableCommunicationDuration.DURATION_60_SEC,
@@ -90,12 +90,13 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
   ({ user: require, guildId: importDefault, onClose: dependencyMap } = arg0);
   c3 = undefined;
   _slicedToArray = undefined;
-  noop = undefined;
-  closure_6 = async function _handleSubmitButtonPressed() {
-    if (c3 === 2) {
-      c3 = 3;
+  loading = undefined;
+  closure_6 = undefined;
+  helpdeskArticle = async function _handleSubmitButtonPressed() {
+    if (c4 === 2) {
+      c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    } else if (tmp6 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
@@ -106,56 +107,75 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
       }
     } else {
       try {
-        c3 = 2;
+        c4 = 2;
         if (0 === dependencyMap) {
           if (arg0 === 1) {
-            c3 = 3;
+            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c3 = 3;
+            c4 = 3;
             const obj3 = { value, done: true };
             return obj3;
+          } else if (loading) {
+            c4 = 3;
           } else {
-            const obj4 = tmp4(12531);
-            dependencyMap = 1;
+            timestampProducer(true);
             c3 = 1;
-            const obj5 = { value: obj4.setCommunicationDisabledDuration(guild_id, id.id, items[asyncGeneratorStep].value, ref.current), done: false };
+            const obj7 = tmp3(12603);
+            dependencyMap = 2;
+            c4 = 1;
+            const obj5 = { value: obj7.setCommunicationDisabledDuration(guild_id, id.id, items[asyncGeneratorStep].value, ref.current), done: false };
             return obj5;
           }
-        } else if (arg0 === 1) {
-          c3 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c3 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
-        } else {
+        } else if (1 === tmp7) {
+          c3 = 0;
+          const obj6 = { text: null, variant: "critical" };
           const intl = user(1113).intl;
-          const obj8 = tmp4(5953);
-          const name = tmp4(5857).getName(closure_129_1, null, closure_129_0);
+          obj6.text = intl.string(user(1113).t.fEptJP);
+          tmp3(6017).open("GUILD_COMMUNICATION_DISABLED_ERROR", obj6);
+          closure_129_6(false);
+          c4 = 3;
+          const obj8 = { value: undefined, done: true };
+          return obj8;
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 !== 2) {
+          c3 = 0;
+          const intl2 = user(1113).intl;
+          const obj11 = tmp3(6017);
+          const name = tmp3(5921).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";
           }
           const obj = { text: null, variant: "success" };
-          const obj7 = { user };
-          obj.text = intl.formatToPlainString(user(1113).t.O9C3Nt, obj7);
-          obj8.open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
+          const obj9 = { user };
+          obj.text = intl2.formatToPlainString(user(1113).t.O9C3Nt, obj9);
+          obj11.open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
           closure_129_2();
-          c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          const obj12 = tmp3(5921);
         }
-      } catch (tmp18) {
-        c3 = tmp;
-        throw tmp18;
+        c3 = 0;
+        c4 = 3;
+        const obj10 = { value, done: true };
+        return obj10;
+      } catch (tmp33) {
+        if (tmp4 === c3) {
+          c4 = tmp2;
+          throw tmp33;
+        } else {
+          dependencyMap = tmp;
+        }
       }
     }
   };
   const tmp = closure_15();
-  [c3, c4] = noop.useState(0);
-  noop = noop.useRef("");
-  const ref = noop.useRef(null);
-  const ref1 = noop.useRef(null);
+  [c3, c4] = loading.useState(0);
+  [loading, closure_6] = loading.useState(false);
+  closure_7 = loading.useRef("");
+  const ref = loading.useRef(null);
+  const ref1 = loading.useRef(null);
   const insets = useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: true }).insets;
   let obj = { insets, inputs: null, scrollViewRef: ref };
   items = [{ ref: ref1, offset: { type: "toBottom" } }];
@@ -165,9 +185,9 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
     AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_MODAL, { type, guild_id, other_user_id: require.id });
   });
   let obj2 = { style: tmp.container, ref, contentContainerStyle: null, children: null };
-  const tmp2 = _slicedToArray(noop.useState(0), 2);
+  const tmp2 = _slicedToArray(loading.useState(0), 2);
   obj2.contentContainerStyle = { paddingHorizontal: nativeDefault.space.PX_12, paddingBottom: insets.bottom };
-  let obj4 = { children: null };
+  const obj4 = { children: null };
   let obj5 = { style: null, variant: "heading-sm/semibold", children: null };
   let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, paddingBottom: insets.bottom };
   obj5.style = { marginVertical: nativeDefault.space.PX_16 };
@@ -175,29 +195,30 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
   obj5.children = intl.format(util.t.Ns83GT, { helpdeskArticle });
   const items1 = [closure_11(Text_Text.Text, obj5), , , ];
   let obj8 = { title: null, defaultValue: 0, onChange: null, hasIcons: false, children: null };
-  const intl2 = util.intl;
+  let intl2 = util.intl;
   obj8.title = intl2.string(util.t["9XsExm"]);
   obj8.onChange = function onChange(arg0) {
     _undefined(arg0);
   };
   obj8.children = items.map((getLabel, value) => closure_1_11(TableRadioRow.TableRadioRow, { value, label: getLabel.getLabel() }, value));
   items1[1] = closure_11(TableRadioGroup.TableRadioGroup, obj8);
-  const obj9 = { ref: ref1, containerStyle: tmp.reasonTextArea, placeholder: null, label: null, maxLength: 512, onChange: null };
+  let obj9 = { ref: ref1, containerStyle: tmp.reasonTextArea, placeholder: null, label: null, maxLength: 512, onChange: null };
   const intl3 = util.intl;
   obj9.placeholder = intl3.string(util.t.GakiH1);
   const intl4 = util.intl;
   obj9.label = intl4.string(util.t.ewHW15);
   obj9.onChange = function onChange(current) {
-    closure_5.current = current;
+    closure_7.current = current;
   };
   items1[2] = closure_11(TextArea.TextArea, obj9);
-  const obj10 = { style: tmp.buttonContainer, children: null };
-  const obj11 = { variant: "primary", text: null, onPress: null };
+  let obj10 = { style: tmp.buttonContainer, children: null };
+  let obj11 = { variant: "primary", text: null, loading: null, onPress: null };
   const intl5 = util.intl;
   obj11.text = intl5.string(util.t.MlPTIi);
+  obj11.loading = loading;
   obj11.onPress = function handleSubmitButtonPressed() {
     const self = this;
-    const apply = closure_6.apply;
+    const apply = closure_8.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {

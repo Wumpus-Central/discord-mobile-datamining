@@ -1,16 +1,16 @@
-// === Module 18332: MessagesItemChannel ===
+// === Module 18417: MessagesItemChannel ===
 
-// Module 18332 (MessagesItemChannel)
+// Module 18417 (MessagesItemChannel)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
-import _mod7627 from "module_7627" /* 7627 */;
-import _mod13945 from "module_13945" /* 13945 */;
-import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18333 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18342 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5864 */;
+import _mod7691 from "module_7691" /* 7691 */;
+import _mod14019 from "module_14019" /* 14019 */;
+import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18418 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 const MessagesItemChannelBaseDefault = MessagesItemChannelBase;
 
@@ -44,7 +44,7 @@ const memoResult = noop.memo(function MessagesItemChannelFast(arg0) {
 });
 const memoResult1 = noop.memo(function MessagesItemChannelFlash(channelId) {
   items = [channelId.channelId];
-  const tmp = _slicedToArray(_mod7627.useRecyclingState(false, items), 2);
+  const tmp = _slicedToArray(_mod7691.useRecyclingState(false, items), 2);
   closure_0 = tmp2;
   const items1 = [tmp[1]];
   const obj2 = {};
@@ -74,7 +74,7 @@ export const MessagesItemChannelFast = memoResult;
 export const MessagesItemChannelFlash = memoResult1;
 export const MessagesItemChannelLegend = noop.memo(function MessagesItemChannelLegend(arg0) {
   const obj2 = {};
-  [tmp2, tmp3] = _mod13945.useRecyclingState(false);
+  [tmp2, tmp3] = _mod14019.useRecyclingState(false);
   const merged = Object.assign(arg0);
   obj2.isPressed = tmp2;
   obj2.setIsPressed = tmp3;

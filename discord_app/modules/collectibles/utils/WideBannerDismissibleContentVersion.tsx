@@ -1,8 +1,8 @@
-// === Module 16015: WideBannerDismissibleContentVersion ===
+// === Module 16091: WideBannerDismissibleContentVersion ===
 
-// Module 16015 (WideBannerDismissibleContentVersion)
-import ShopBlockType from "ShopBlockType" /* 8382 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8394 */;
+// Module 16091 (WideBannerDismissibleContentVersion)
+import ShopBlockType from "ShopBlockType" /* 8449 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8461 */;
 
 require = fn;
 const CollectibleShopTab = fn(1073).CollectibleShopTab;

@@ -1,9 +1,9 @@
-// === Module 13902: useFrameRunsInBackground ===
+// === Module 13974: useFrameRunsInBackground ===
 
-// Module 13902 (useFrameRunsInBackground)
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7849 */;
+// Module 13974 (useFrameRunsInBackground)
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7914 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import FramesStore from "FramesStore" /* 5497 */;
 
 const require = globalThis.__r;
 

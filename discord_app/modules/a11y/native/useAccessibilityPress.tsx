@@ -1,6 +1,6 @@
-// === Module 9242: useAccessibilityPress ===
+// === Module 9313: useAccessibilityPress ===
 
-// Module 9242 (useAccessibilityPress)
+// Module 9313 (useAccessibilityPress)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

@@ -1,14 +1,14 @@
-// === Module 15225: searchSounds ===
+// === Module 15301: searchSounds ===
 
-// Module 15225 (searchSounds)
+// Module 15301 (searchSounds)
 import debounceDefault from "debounce" /* 551 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6748 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11110 */;
-import SoundboardUtils from "SoundboardUtils" /* 14483 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5253 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6696 */;
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6812 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11181 */;
+import SoundboardUtils from "SoundboardUtils" /* 14557 */;
+import EmojiStore from "EmojiStore" /* 6182 */;
 
 require = fn;
 function trackSearchStart(location_stack, channel_id) {

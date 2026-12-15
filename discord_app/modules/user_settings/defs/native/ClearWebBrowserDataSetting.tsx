@@ -1,20 +1,20 @@
-// === Module 17671: ClearWebBrowserDataSetting ===
+// === Module 17745: ClearWebBrowserDataSetting ===
 
-// Module 17671 (ClearWebBrowserDataSetting)
+// Module 17745 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BrowserManager from "BrowserManager" /* 5982 */;
+import BrowserManager from "BrowserManager" /* 6046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const SettingBuilders = fn(11884);
+const SettingBuilders = fn(11954);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.HNqvOh);
   },
-  parent: fn(8486).MobileUserSettings.WEB_BROWSER,
+  parent: fn(8555).MobileUserSettings.WEB_BROWSER,
   variant: "danger",
   onPress: function showClearWebBrowserDataAlert() {
     const obj2 = { key: "clear-web-browser-data", title: null, content: null, confirmText: null, onConfirm: null };
@@ -51,7 +51,7 @@ const pressable = SettingBuilders.createPressable({
             } else {
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp4(5982).browserManagerClearWebsiteData(), done: false };
+              const obj5 = { value: tmp4(6046).browserManagerClearWebsiteData(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -65,7 +65,7 @@ const pressable = SettingBuilders.createPressable({
             const obj7 = { text: null };
             const intl = tmp4(1113).intl;
             obj7.text = intl.string(tmp4(1113).t["zaEQz+"]);
-            v1(5953).open("web-browser-data-cleared", obj7);
+            v1(6017).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
             return { value: "JSON", done: "JSON" };
           }

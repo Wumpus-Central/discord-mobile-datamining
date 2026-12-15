@@ -1,22 +1,22 @@
-// === Module 12271: AppLauncherUtils ===
+// === Module 12341: AppLauncherUtils ===
 
-// Module 12271 (AppLauncherUtils)
+// Module 12341 (AppLauncherUtils)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2123 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
-import getPlatformDefault from "getPlatform" /* 12273 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12275 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7972 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8380 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12312 */;
+import getPlatformDefault from "getPlatform" /* 12343 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12345 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10042 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import AppLauncherStore from "AppLauncherStore" /* 12272 */;
+import AppLauncherStore from "AppLauncherStore" /* 12342 */;
 
 const require = globalThis.__r;
 
@@ -67,8 +67,8 @@ function getShelfBadgeTypeIfActive(application) {
 }
 let closure_3 = ["fakeAppIconURL"];
 const ApplicationFlags = fn(1071).ApplicationFlags;
-const BuiltInSectionId = fn(6730).BuiltInSectionId;
-const MessageSendLocation = fn(5249).MessageSendLocation;
+const BuiltInSectionId = fn(6794).BuiltInSectionId;
+const MessageSendLocation = fn(5312).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherUtils.tsx");
 

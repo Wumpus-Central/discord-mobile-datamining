@@ -1,6 +1,6 @@
-// === Module 20308: useCaptchaModalEffects ===
+// === Module 20413: useCaptchaModalEffects ===
 
-// Module 20308 (useCaptchaModalEffects)
+// Module 20413 (useCaptchaModalEffects)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ export default function useCaptchaModalEffects(arg0) {
     analyticsType = "Guild Join Captcha";
   }
   dependencyMap = noop.useRef(true);
-  analyticsType(5771)(() => () => {
+  analyticsType(5835)(() => () => {
     if (ref.current) {
       if (closure_1_0 != null) {
         tmp(require("SharedCaptchaUtils").CaptchaError.CANCEL);

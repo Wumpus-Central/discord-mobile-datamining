@@ -1,13 +1,13 @@
-// === Module 19265: useConjureProfileWidgetAction ===
+// === Module 19351: useConjureProfileWidgetAction ===
 
-// Module 19265 (useConjureProfileWidgetAction)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
-import UserActionCreators from "UserActionCreators" /* 7862 */;
+// Module 19351 (useConjureProfileWidgetAction)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5426 */;
+import UserActionCreators from "UserActionCreators" /* 7927 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserProfileStore from "UserProfileStore" /* 7917 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7819 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7883 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ const result = size.fileFinishedImporting("modules/conjure/preview/useConjurePro
 
 export default function useConjureProfileWidgetAction(install_scope, arg1) {
   _require = install_scope;
-  let tmp2 = stateFromStores(13911)(install_scope);
+  let tmp2 = stateFromStores(13983)(install_scope);
   items = [AuthenticationStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => id.getId());
   let tmp5 = arg1;
@@ -30,7 +30,7 @@ export default function useConjureProfileWidgetAction(install_scope, arg1) {
     const supported_surfaces = install_scope.supported_surfaces;
     let hasItem;
     if (supported_surfaces != null) {
-      hasItem = supported_surfaces.includes(tmp3(5424).ConjureSupportedSurface.PROFILE_WIDGET);
+      hasItem = supported_surfaces.includes(tmp3(5487).ConjureSupportedSurface.PROFILE_WIDGET);
     }
     tmp7 = true === hasItem;
   }

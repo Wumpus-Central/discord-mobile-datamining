@@ -1,16 +1,16 @@
-// === Module 11156: PremiumExpressionPickerFeatureUpsell ===
+// === Module 11226: PremiumExpressionPickerFeatureUpsell ===
 
-// Module 11156 (PremiumExpressionPickerFeatureUpsell)
+// Module 11226 (PremiumExpressionPickerFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 6994 */;
-import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11157 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7058 */;
+import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11227 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_5 = createStyles.createStyles((arg0) => {
   const obj = { container: null };
   const rect = { position: "absolute", bottom: arg0 + nativeDefault.space.PX_12, left: 0, right: 0 };

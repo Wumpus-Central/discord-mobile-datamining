@@ -1,23 +1,23 @@
-// === Module 9259: EditGuildEventDetails ===
+// === Module 9330: EditGuildEventDetails ===
 
-// Module 9259 (EditGuildEventDetails)
+// Module 9330 (EditGuildEventDetails)
 import util from "util" /* 1113 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import ScheduleUtils from "ScheduleUtils" /* 9146 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9159 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import ScheduleUtils from "ScheduleUtils" /* 9217 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9230 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5872).isGuildScheduledEventActive;
-let constants = fn(5099).GuildScheduledEventEntityTypes;
+let closure_6 = fn(5936).isGuildScheduledEventActive;
+let constants = fn(5160).GuildScheduledEventEntityTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_11 = createStyles.createStyles({ error: { paddingVertical: 8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/EditGuildEventDetails.tsx");

@@ -1,8 +1,8 @@
-// === Module 15415: GuildBadgePsychic ===
+// === Module 15491: GuildBadgePsychic ===
 
-// Module 15415 (GuildBadgePsychic)
-import inlineStyles from "inlineStyles" /* 8109 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15399 */;
+// Module 15491 (GuildBadgePsychic)
+import inlineStyles from "inlineStyles" /* 8175 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15475 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,7 +1,7 @@
-// === Module 9263: guildEventDetailsParser ===
+// === Module 9334: guildEventDetailsParser ===
 
-// Module 9263 (guildEventDetailsParser)
-import MarkupUtils from "MarkupUtils" /* 6724 */;
+// Module 9334 (guildEventDetailsParser)
+import MarkupUtils from "MarkupUtils" /* 6788 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/guildEventDetailsParser.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 8609: parsePollResultSystemMessageEmbed ===
+// === Module 8678: parsePollResultSystemMessageEmbed ===
 
-// Module 8609 (parsePollResultSystemMessageEmbed)
+// Module 8678 (parsePollResultSystemMessageEmbed)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/parsePollResultSystemMessageEmbed.tsx");

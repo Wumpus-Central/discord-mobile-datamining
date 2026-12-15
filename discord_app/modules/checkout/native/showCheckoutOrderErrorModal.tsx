@@ -1,9 +1,9 @@
-// === Module 6039: showCheckoutOrderErrorModal ===
+// === Module 6103: showCheckoutOrderErrorModal ===
 
-// Module 6039 (showCheckoutOrderErrorModal)
+// Module 6103 (showCheckoutOrderErrorModal)
 import util from "util" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import AlertModal from "AlertModal" /* 5688 */;
+import useAlertStore from "useAlertStore" /* 5748 */;
+import AlertModal from "AlertModal" /* 5752 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -191,6 +191,6 @@ export function showCheckoutOrderErrorModal(arg0, c6) {
     ({ key, onCloseCallback } = obj);
     const merged = Object.assign(obj, Object.assign({ key: 0, onCloseCallback: 0, dismissable: 0 }));
     const merged1 = Object.assign(merged);
-    closure_0(5684).openAlert(key, closure_1_5(SyncedLoadingAlertModal, {}), onCloseCallback, { dismissable: obj.dismissable });
+    closure_0(5748).openAlert(key, closure_1_5(SyncedLoadingAlertModal, {}), onCloseCallback, { dismissable: obj.dismissable });
   });
 }

@@ -1,6 +1,6 @@
-// === Module 8560: PublicGuildsConstants ===
+// === Module 8629: PublicGuildsConstants ===
 
-// Module 8560 (PublicGuildsConstants)
+// Module 8629 (PublicGuildsConstants)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

@@ -1,21 +1,21 @@
-// === Module 19696: ThreadBrowserRowSubtext ===
+// === Module 19801: ThreadBrowserRowSubtext ===
 
-// Module 19696 (ThreadBrowserRowSubtext)
+// Module 19801 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6546 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6734 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8473 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8593 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6610 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6798 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8542 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8662 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 import UserStore from "UserStore" /* 1389 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8354 */;
 
 require = fn;
 function MessageContent(arg0) {
@@ -26,8 +26,8 @@ function MessageContent(arg0) {
   let roleStyle;
   const tmp = closure_13();
   items = [message.author.id];
-  const subscribeGuildMembers = message(12491).useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
-  let obj = message(12491);
+  const subscribeGuildMembers = message(12563).useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
+  let obj = message(12563);
   const items1 = [UserStore];
   const stateFromStores = message(504).useStateFromStores(items1, () => {
     let author = UserStore.getUser(message.author.id);
@@ -43,9 +43,9 @@ function MessageContent(arg0) {
   ({ nick: c2, colorString: c3, colorStrings: c4 } = useMessageAuthorDefault(message));
   let tmp4 = useMessageAuthorDefault(message);
   const extractTimestampResult = SnowflakeUtilsDefault.extractTimestamp(message.id);
-  const timestampString = message(8317).getTimestampString(extractTimestampResult);
-  const obj5 = message(8317);
-  const timestampAccessibilityLabel = message(8317).getTimestampAccessibilityLabel(extractTimestampResult);
+  const timestampString = message(8383).getTimestampString(extractTimestampResult);
+  const obj5 = message(8383);
+  const timestampAccessibilityLabel = message(8383).getTimestampAccessibilityLabel(extractTimestampResult);
   roleStyle = useHasEnhancedRoleColorsDefault(thread.guild_id, stateFromStores.id);
   const obj7 = { user: stateFromStores, timestamp: timestampString, accessibilityLabel: timestampAccessibilityLabel, children: null };
   const obj8 = { lineClamp: 1, ellipsizeMode: "tail", lineBreakMode: "tail", style: tmp.subtextContent, variant: "body-sm/medium", color: "text-default", children: null };
@@ -75,7 +75,7 @@ function MessageContent(arg0) {
       return React6(native.LegacyText, { children: renderMessageMarkupDefault(message, { formatInline: true, allowGameMentions: true }).content }, arg1);
     }
   });
-  obj7.children = closure_9(message(5762).Text, obj8);
+  obj7.children = closure_9(message(5826).Text, obj8);
   return closure_9(SubstringRow, obj7);
 }
 function SubstringRow(arg0) {
@@ -143,7 +143,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 let items = [, ];
 ({ CHANNEL_NAME_CHANGE: arr[0], THREAD_STARTER_MESSAGE: arr[1] } = fn(1071).MessageTypes);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { row: { flexDirection: "row" }, subtextContent: { lineHeight: 18, flexShrink: 1 }, timestamp: { lineHeight: 18 }, username: { fontSize: 14, lineHeight: 18, fontFamily: fn(1082).Fonts.PRIMARY_SEMIBOLD, color: nativeDefault.colors.TEXT_SUBTLE }, dividerDot: null };
 let size = { width: 4, height: 4, marginHorizontal: 4, borderRadius: 2, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, alignSelf: "center" };
 obj.dividerDot = size;
@@ -240,7 +240,7 @@ export function ThreadSubtext(thread) {
   const items1 = [id];
   const stateFromStores = id(504).useStateFromStores(items, () => ThreadMessageStore.getMostRecentMessage(id), items1);
   const obj = id(504);
-  const lastMessageTimestamp = id(8317).useLastMessageTimestamp(thread);
+  const lastMessageTimestamp = id(8383).useLastMessageTimestamp(thread);
   if (null != stateFromStores) {
     if (!items.includes(stateFromStores.type)) {
       if (!thread.isArchivedThread()) {
@@ -249,9 +249,9 @@ export function ThreadSubtext(thread) {
       }
     }
   }
-  const obj2 = id(8317);
-  const timestampString = id(8317).getTimestampString(lastMessageTimestamp);
-  const tmpResult = id(8317);
-  const tmpResult2 = id(8317);
-  return closure_9(closure_14, { thread, timestamp: timestampString, accessibilityLabel: id(8317).getTimestampAccessibilityLabel(lastMessageTimestamp) });
+  const obj2 = id(8383);
+  const timestampString = id(8383).getTimestampString(lastMessageTimestamp);
+  const tmpResult = id(8383);
+  const tmpResult2 = id(8383);
+  return closure_9(closure_14, { thread, timestamp: timestampString, accessibilityLabel: id(8383).getTimestampAccessibilityLabel(lastMessageTimestamp) });
 }

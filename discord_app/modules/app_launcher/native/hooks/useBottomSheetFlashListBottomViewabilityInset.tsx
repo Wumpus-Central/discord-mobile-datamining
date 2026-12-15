@@ -1,9 +1,9 @@
-// === Module 13095: useBottomSheetFlashListBottomViewabilityInset ===
+// === Module 13167: useBottomSheetFlashListBottomViewabilityInset ===
 
-// Module 13095 (useBottomSheetFlashListBottomViewabilityInset)
+// Module 13167 (useBottomSheetFlashListBottomViewabilityInset)
 import applyDefault from "apply" /* 12 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11725 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11795 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

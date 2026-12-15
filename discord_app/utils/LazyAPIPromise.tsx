@@ -1,6 +1,6 @@
-// === Module 9156: LazyAPIPromise ===
+// === Module 9227: LazyAPIPromise ===
 
-// Module 9156 (LazyAPIPromise)
+// Module 9227 (LazyAPIPromise)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

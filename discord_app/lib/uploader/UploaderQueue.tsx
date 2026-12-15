@@ -1,6 +1,6 @@
-// === Module 11083: UploaderQueue ===
+// === Module 11154: UploaderQueue ===
 
-// Module 11083 (UploaderQueue)
+// Module 11154 (UploaderQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

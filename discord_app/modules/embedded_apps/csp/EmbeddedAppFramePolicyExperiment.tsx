@@ -1,6 +1,6 @@
-// === Module 7835: EmbeddedAppFramePolicyExperiment ===
+// === Module 7899: EmbeddedAppFramePolicyExperiment ===
 
-// Module 7835 (EmbeddedAppFramePolicyExperiment)
+// Module 7899 (EmbeddedAppFramePolicyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
@@ -15,6 +15,6 @@ export const EMBEDDED_APP_FRAME_POLICY_EXPERIMENT = "2026-10-embedded-app-frame-
 export function useIsEmbeddedAppFramePolicyEnabled(useEmbeddedAppCSP) {
   return closure_0.useConfig({ location: useEmbeddedAppCSP }).enabled;
 }
-export function getIsEmbeddedAppFramePolicyEnabled(loadEmbeddedAppCSPForLaunch) {
-  return closure_0.getConfig({ location: loadEmbeddedAppCSPForLaunch }).enabled;
+export function getIsEmbeddedAppFramePolicyEnabled(loadEmbeddedAppCSPForLaunch, arg1) {
+  return closure_0.getConfig({ location: loadEmbeddedAppCSPForLaunch }, arg1).enabled;
 }

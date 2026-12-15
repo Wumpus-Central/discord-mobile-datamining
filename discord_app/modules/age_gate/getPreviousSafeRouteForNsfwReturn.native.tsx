@@ -1,13 +1,13 @@
-// === Module 15222: getPreviousSafeRouteForNsfwReturn ===
+// === Module 15298: getPreviousSafeRouteForNsfwReturn ===
 
-// Module 15222 (getPreviousSafeRouteForNsfwReturn)
-import AgeGateUtils from "AgeGateUtils" /* 5904 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5933 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10934 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+// Module 15298 (getPreviousSafeRouteForNsfwReturn)
+import AgeGateUtils from "AgeGateUtils" /* 5968 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5997 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11005 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildChannelStore from "GuildChannelStore" /* 5238 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

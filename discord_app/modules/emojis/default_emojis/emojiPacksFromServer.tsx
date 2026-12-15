@@ -1,7 +1,7 @@
-// === Module 5197: emojiPacksFromServer ===
+// === Module 5260: emojiPacksFromServer ===
 
-// Module 5197 (emojiPacksFromServer)
-import EmojiTypes from "EmojiTypes" /* 5193 */;
+// Module 5260 (emojiPacksFromServer)
+import EmojiTypes from "EmojiTypes" /* 5256 */;
 import size from "module_2" /* 2 */;
 
 function indexEmojiPacks(arg0) {

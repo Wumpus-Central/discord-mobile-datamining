@@ -1,9 +1,9 @@
-// === Module 18264: WumpTrash ===
+// === Module 18349: WumpTrash ===
 
-// Module 18264 (WumpTrash)
-import shared from "shared" /* 5251 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import _mod9244 from "module_9244" /* 9244 */;
+// Module 18349 (WumpTrash)
+import shared from "shared" /* 5314 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import _mod9315 from "module_9315" /* 9315 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,43 +14,43 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/WumpTrash.tsx");
 
 export function getWumpTrashSource(theme) {
-  return _mod9244.getIllustrationSource(theme, {
+  return _mod9315.getIllustrationSource(theme, {
     dark() {
-      return require("module_18265");
+      return require("module_18350");
     },
     darker() {
-      return require("module_18266");
+      return require("module_18351");
     }
   });
 }
 export function useWumpTrashSource() {
   const obj = shared;
-  return _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9315.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_18265");
+      return require("module_18350");
     },
     darker() {
-      return require("module_18266");
+      return require("module_18351");
     }
   });
 }
 export function WumpTrash(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9315.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_18265");
+      return require("module_18350");
     },
     darker() {
-      return require("module_18266");
+      return require("module_18351");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_18265");
+      return require("module_18350");
     },
     darker() {
-      return require("module_18266");
+      return require("module_18351");
     }
   };
   const merged = Object.assign(arg0);

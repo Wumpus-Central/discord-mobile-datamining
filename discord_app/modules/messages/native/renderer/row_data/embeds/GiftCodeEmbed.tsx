@@ -1,43 +1,43 @@
-// === Module 14913: GiftCodeEmbed ===
+// === Module 14989: GiftCodeEmbed ===
 
-// Module 14913 (GiftCodeEmbed)
+// Module 14989 (GiftCodeEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import _modDef2945 from "module_2945" /* 2945 */;
-import shared from "shared" /* 5251 */;
-import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6016 */;
-import assetHelpers from "assetHelpers" /* 6957 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8420 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import _modDef12407 from "module_12407" /* 12407 */;
-import _modDef12408 from "module_12408" /* 12408 */;
-import _modDef13965 from "module_13965" /* 13965 */;
-import _modDef14249 from "module_14249" /* 14249 */;
-import _modDef14253 from "module_14253" /* 14253 */;
-import _modDef14254 from "module_14254" /* 14254 */;
-import _modDef14255 from "module_14255" /* 14255 */;
-import _modDef14256 from "module_14256" /* 14256 */;
-import _modDef14257 from "module_14257" /* 14257 */;
-import _modDef14258 from "module_14258" /* 14258 */;
-import _modDef14259 from "module_14259" /* 14259 */;
-import _modDef14260 from "module_14260" /* 14260 */;
-import _modDef14261 from "module_14261" /* 14261 */;
-import _modDef14262 from "module_14262" /* 14262 */;
-import _modDef14914 from "module_14914" /* 14914 */;
-import _modDef14915 from "module_14915" /* 14915 */;
-import _modDef14916 from "module_14916" /* 14916 */;
-import _modDef14917 from "module_14917" /* 14917 */;
-import _modDef14918 from "module_14918" /* 14918 */;
-import _modDef14919 from "module_14919" /* 14919 */;
-import _modDef14920 from "module_14920" /* 14920 */;
-import _modDef14921 from "module_14921" /* 14921 */;
+import shared from "shared" /* 5314 */;
+import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6080 */;
+import assetHelpers from "assetHelpers" /* 7021 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8489 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8515 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
+import _modDef12479 from "module_12479" /* 12479 */;
+import _modDef12480 from "module_12480" /* 12480 */;
+import _modDef14039 from "module_14039" /* 14039 */;
+import _modDef14323 from "module_14323" /* 14323 */;
+import _modDef14327 from "module_14327" /* 14327 */;
+import _modDef14328 from "module_14328" /* 14328 */;
+import _modDef14329 from "module_14329" /* 14329 */;
+import _modDef14330 from "module_14330" /* 14330 */;
+import _modDef14331 from "module_14331" /* 14331 */;
+import _modDef14332 from "module_14332" /* 14332 */;
+import _modDef14333 from "module_14333" /* 14333 */;
+import _modDef14334 from "module_14334" /* 14334 */;
+import _modDef14335 from "module_14335" /* 14335 */;
+import _modDef14336 from "module_14336" /* 14336 */;
+import _modDef14990 from "module_14990" /* 14990 */;
+import _modDef14991 from "module_14991" /* 14991 */;
+import _modDef14992 from "module_14992" /* 14992 */;
+import _modDef14993 from "module_14993" /* 14993 */;
+import _modDef14994 from "module_14994" /* 14994 */;
+import _modDef14995 from "module_14995" /* 14995 */;
+import _modDef14996 from "module_14996" /* 14996 */;
+import _modDef14997 from "module_14997" /* 14997 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GiftCodeStore from "GiftCodeStore" /* 11849 */;
+import GiftCodeStore from "GiftCodeStore" /* 11919 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6629 */;
+import SKUStore from "SKUStore" /* 6693 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
@@ -52,50 +52,50 @@ function getGiftStyleUrl(giftStyle) {
   } else if (constants3.SNOWGLOBE === giftStyle) {
     return assetHelpers.getAssetSource(obj9);
   } else if (constants3.STANDARD_BOX === giftStyle) {
-    return _modDef14253;
+    return _modDef14327;
   } else if (constants3.COFFEE === giftStyle) {
-    return _modDef14256;
+    return _modDef14330;
   } else if (constants3.CAKE === giftStyle) {
-    return _modDef14254;
+    return _modDef14328;
   } else if (constants3.CHEST === giftStyle) {
-    return _modDef14255;
+    return _modDef14329;
   } else if (constants3.SEASONAL_STANDARD_BOX === giftStyle) {
-    return _modDef14257;
+    return _modDef14331;
   } else if (constants3.SEASONAL_CAKE === giftStyle) {
-    return _modDef14258;
+    return _modDef14332;
   } else if (constants3.SEASONAL_CHEST === giftStyle) {
-    return _modDef14259;
+    return _modDef14333;
   } else if (constants3.SEASONAL_COFFEE === giftStyle) {
-    return _modDef14260;
+    return _modDef14334;
   } else if (constants3.NITROWEEN_STANDARD === giftStyle) {
-    obj = { uri: _modDef13965 };
+    obj = { uri: _modDef14039 };
     return obj;
   } else {
-    return _modDef14253;
+    return _modDef14327;
   }
 }
 ({ Image: c3, processColor: closure_4 } = get_ActivityIndicator);
 ({ AbortCodes: closure_9, MessageTypes: closure_10 } = Constants);
 ({ PremiumGiftStyles: closure_11, PremiumSubscriptionSKUs: closure_12 } = PremiumConstants);
-let obj = { 1: null, 2: { uri: _modDef14914 }, 3: null };
-let obj2 = { uri: _modDef14914 };
-obj[2] = { uri: _modDef14914 };
-let obj3 = { uri: _modDef14914 };
-obj[3] = { uri: _modDef14915 };
+let obj = { 1: null, 2: { uri: _modDef14990 }, 3: null };
+let obj2 = { uri: _modDef14990 };
+obj[2] = { uri: _modDef14990 };
+let obj3 = { uri: _modDef14990 };
+obj[3] = { uri: _modDef14991 };
 let obj5 = { 1: null, 2: null, 3: null };
-let obj4 = { uri: _modDef14915 };
-obj5[1] = { uri: _modDef14916 };
-let obj6 = { uri: _modDef14916 };
-obj5[2] = { uri: _modDef14916 };
-let obj7 = { uri: _modDef14916 };
-obj5[3] = { uri: _modDef14917 };
+let obj4 = { uri: _modDef14991 };
+obj5[1] = { uri: _modDef14992 };
+let obj6 = { uri: _modDef14992 };
+obj5[2] = { uri: _modDef14992 };
+let obj7 = { uri: _modDef14992 };
+obj5[3] = { uri: _modDef14993 };
 let obj9 = { 1: null, 2: null, 3: null };
-let obj8 = { uri: _modDef14917 };
-obj9[1] = { uri: _modDef14918 };
-let obj10 = { uri: _modDef14918 };
-obj9[2] = { uri: _modDef14918 };
-let obj11 = { uri: _modDef14918 };
-obj9[3] = { uri: _modDef14919 };
+let obj8 = { uri: _modDef14993 };
+obj9[1] = { uri: _modDef14994 };
+let obj10 = { uri: _modDef14994 };
+obj9[2] = { uri: _modDef14994 };
+let obj11 = { uri: _modDef14994 };
+obj9[3] = { uri: _modDef14995 };
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/GiftCodeEmbed.tsx");
 
 export function createGiftCodeEmbed(message, forcedTheme) {
@@ -135,10 +135,10 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                 code = error.code;
               }
               if (obj27.isThemeDark(closure_1)) {
-                let tmp120Result = _modDef12407;
+                let tmp120Result = _modDef12479;
                 let tmp122 = importDefault;
               } else {
-                tmp120Result = _modDef12408;
+                tmp120Result = _modDef12480;
                 tmp122 = importDefault;
               }
               const obj2 = { thumbnailUrl: React3.resolveAssetSource(tmp120Result).uri, headerText: null, titleText: null, titleColor: null, headerColor: null, thumbnailBackgroundColor: null, subtitle: null, subtitleColor: null };
@@ -268,14 +268,14 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                   if (tmp31) {
                     let tmp83 = getGiftStyleUrl(value.giftStyle);
                   } else {
-                    tmp83 = _modDef14261;
+                    tmp83 = _modDef14335;
                   }
                   const assetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed(tmp83);
                   const tmp80Result = renderer_EmbedUtils;
                   if (tmp80Result2.isThemeDark(closure_1)) {
-                    let tmp87Result = _modDef14920;
+                    let tmp87Result = _modDef14996;
                   } else {
-                    tmp87Result = _modDef14921;
+                    tmp87Result = _modDef14997;
                   }
                   const assetUriForEmbed1 = tmp80Result.getAssetUriForEmbed(tmp87Result);
                   tmp80Result2 = shared;
@@ -284,15 +284,15 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                     if (tmp31) {
                       let tmp73 = getGiftStyleUrl(value.giftStyle);
                     } else {
-                      tmp73 = _modDef14262;
+                      tmp73 = _modDef14336;
                     }
                     const assetUriForEmbed2 = renderer_EmbedUtils.getAssetUriForEmbed(tmp73);
                     const tmp70Result = renderer_EmbedUtils;
                     if (tmp70Result2.isThemeDark(closure_1)) {
-                      let tmp77Result = _modDef14920;
+                      let tmp77Result = _modDef14996;
                       let tmp79 = importDefault;
                     } else {
-                      tmp77Result = _modDef14921;
+                      tmp77Result = _modDef14997;
                       tmp79 = importDefault;
                     }
                     let assetUriForEmbed3 = tmp70Result.getAssetUriForEmbed(tmp77Result);
@@ -305,10 +305,10 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                       if (TIER_0.LEGACY !== skuId) {
                         const obj30 = renderer_EmbedUtils;
                         if (obj31.isThemeDark(closure_1)) {
-                          let tmp138Result = _modDef14920;
+                          let tmp138Result = _modDef14996;
                           tmp53 = importDefault;
                         } else {
-                          tmp138Result = _modDef14921;
+                          tmp138Result = _modDef14997;
                           tmp53 = importDefault;
                         }
                         const assetUriForEmbed4 = obj30.getAssetUriForEmbed(tmp138Result);
@@ -322,15 +322,15 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                     if (tmp31) {
                       let tmp62 = getGiftStyleUrl(value.giftStyle);
                     } else {
-                      tmp62 = _modDef14249;
+                      tmp62 = _modDef14323;
                     }
                     const assetUriForEmbed6 = renderer_EmbedUtils.getAssetUriForEmbed(tmp62);
                     const tmp59Result = renderer_EmbedUtils;
                     if (tmp59Result2.isThemeDark(closure_1)) {
-                      let tmp66Result = _modDef14920;
+                      let tmp66Result = _modDef14996;
                       let tmp68 = importDefault;
                     } else {
-                      tmp66Result = _modDef14921;
+                      tmp66Result = _modDef14997;
                       tmp68 = importDefault;
                     }
                     assetUriForEmbed3 = tmp59Result.getAssetUriForEmbed(tmp66Result);
@@ -341,7 +341,7 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                   }
                   let tmp96 = assetUriForEmbed5;
                   if (tmp56Result.isGameItemSKU(value2)) {
-                    const str3 = tmp56(7751).getGameItemThumbnailUrl(value2);
+                    const str3 = tmp56(7815).getGameItemThumbnailUrl(value2);
                     let str1;
                     if (str3 != null) {
                       str1 = str3.toString();
@@ -350,19 +350,19 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                       str1 = assetUriForEmbed5;
                     }
                     tmp96 = str1;
-                    const tmp56Result2 = tmp56(7751);
+                    const tmp56Result2 = tmp56(7815);
                   }
                   const obj8 = {};
                   const merged1 = Object.assign(GiftCodeStore);
                   if (message.type === constants2.CUSTOM_GIFT) {
                     if (!tmp13) {
                       const intl11 = tmp56(1113).intl;
-                      let str4 = tmp53(5299).getName(currentUser);
+                      let str4 = tmp53(5362).getName(currentUser);
                       if (str4 == null) {
                         str4 = "";
                       }
                       const obj10 = { recipientDisplayName: str4 };
-                      const tmp53Result = tmp53(5299);
+                      const tmp53Result = tmp53(5362);
                       obj8.headerText = intl11.formatToPlainString(tmp56(1113).t.t1SOId, obj10).toUpperCase();
                       let formatToPlainStringResult2;
                       if (null != value) {
@@ -375,13 +375,13 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                         } else {
                           const user = UserStore.getUser(value.userId);
                           const intl13 = tmp56(1113).intl;
-                          let str7 = tmp53(5299).getName(user);
+                          let str7 = tmp53(5362).getName(user);
                           if (str7 == null) {
                             str7 = "";
                           }
                           const obj11 = { sender: str7 };
                           formatToPlainStringResult2 = intl13.formatToPlainString(tmp56(1113).t.DDO4Wz, obj11);
-                          const tmp53Result4 = tmp53(5299);
+                          const tmp53Result4 = tmp53(5362);
                         }
                       }
                       obj8.titleText = formatToPlainStringResult2;
@@ -431,7 +431,7 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                   }
                   toUpperCase = str6.toUpperCase;
                   const formatted = toUpperCase();
-                  tmp56Result = tmp56(7751);
+                  tmp56Result = tmp56(7815);
                 }
               }
             }

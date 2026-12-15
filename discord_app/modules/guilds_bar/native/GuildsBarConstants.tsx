@@ -1,8 +1,8 @@
-// === Module 18665: GuildsBarConstants ===
+// === Module 18750: GuildsBarConstants ===
 
-// Module 18665 (GuildsBarConstants)
+// Module 18750 (GuildsBarConstants)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5753 */;
+import useToken from "useToken" /* 5817 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarConstants.tsx");

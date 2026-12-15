@@ -1,9 +1,9 @@
-// === Module 12602: AgeVerificationSystemNotificationUtils ===
+// === Module 12674: AgeVerificationSystemNotificationUtils ===
 
-// Module 12602 (AgeVerificationSystemNotificationUtils)
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8071 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11844 */;
-import MessageStore from "MessageStore" /* 6168 */;
+// Module 12674 (AgeVerificationSystemNotificationUtils)
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8137 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11914 */;
+import MessageStore from "MessageStore" /* 6232 */;
 
 require = fn;
 const MessageEmbedTypes = fn(1071).MessageEmbedTypes;

@@ -1,9 +1,9 @@
-// === Module 9711: QuestServerUtils ===
+// === Module 9782: QuestServerUtils ===
 
-// Module 9711 (QuestServerUtils)
-import _mod6015 from "module_6015" /* 6015 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9707 */;
-import Quest from "Quest" /* 9712 */;
+// Module 9782 (QuestServerUtils)
+import _mod6079 from "module_6079" /* 6079 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9778 */;
+import Quest from "Quest" /* 9783 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -80,14 +80,14 @@ const result = size.fileFinishedImporting("modules/quests/utils/QuestServerUtils
 
 export function isQuestWithKnownConfigVersion(config) {
   try {
-    const match = _mod6015.match(config.config);
+    const match = _mod6079.match(config.config);
     return match.with({ config_version: 2 }, () => true).exhaustive();
   } catch (err) {
     return false;
   }
 }
 export function questConfigFromServer(body) {
-  const match = _mod6015.match(body);
+  const match = _mod6079.match(body);
   return match.with({ config_version: 2 }, (id) => Quest.questFromServerV2(id)).exhaustive();
 }
 export function questUserStatusFromServer(body) {
@@ -108,7 +108,7 @@ export function questUserStatusFromServer(body) {
 }
 export function questWithUserStatusFromServer(body) {
   const obj = { id: body.id, preview: body.preview, config: null, userStatus: null, targetedContent: null, trafficMetadataSealed: null };
-  const match = _mod6015.match(body.config);
+  const match = _mod6079.match(body.config);
   obj.config = match.with({ config_version: 2 }, (id) => Quest.questFromServerV2(id)).exhaustive();
   let tmp = null;
   if (null != body.user_status) {

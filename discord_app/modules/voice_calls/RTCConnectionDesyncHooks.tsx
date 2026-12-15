@@ -1,13 +1,13 @@
-// === Module 18538: RTCConnectionDesyncHooks ===
+// === Module 18623: RTCConnectionDesyncHooks ===
 
-// Module 18538 (RTCConnectionDesyncHooks)
-import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 18539 */;
+// Module 18623 (RTCConnectionDesyncHooks)
+import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 18624 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15747 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15823 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
 
 const require = globalThis.__r;
 

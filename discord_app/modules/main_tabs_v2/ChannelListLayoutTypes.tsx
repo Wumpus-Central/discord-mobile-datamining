@@ -1,6 +1,6 @@
-// === Module 9112: ChannelListLayoutTypes ===
+// === Module 9183: ChannelListLayoutTypes ===
 
-// Module 9112 (ChannelListLayoutTypes)
+// Module 9183 (ChannelListLayoutTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/ChannelListLayoutTypes.tsx");

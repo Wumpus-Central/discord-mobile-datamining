@@ -1,15 +1,15 @@
-// === Module 14793: MediaModalOverlayFooter ===
+// === Module 14869: MediaModalOverlayFooter ===
 
-// Module 14793 (MediaModalOverlayFooter)
+// Module 14869 (MediaModalOverlayFooter)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11934 */;
-import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 14794 */;
-import MediaMessagePreviewDefault from "MediaMessagePreview" /* 14795 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12004 */;
+import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 14870 */;
+import MediaMessagePreviewDefault from "MediaMessagePreview" /* 14871 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,8 +20,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
-let obj2 = { drawerContainer: { overflow: "hidden", backgroundColor: "catch" }, drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 }, drawerHeader: { backgroundColor: "fileFinishedImporting" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+const createStyles = fn(5307);
+let obj2 = { drawerContainer: { overflow: "hidden", backgroundColor: "Date" }, drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 }, drawerHeader: { backgroundColor: "fileFinishedImporting" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
 let c9 = -1;
 let items = [{ code: "(function clamp_MediaModalOverlayFooterTsx1(value,min,max){return Math.max(Math.min(value,max),min);})" }];
@@ -54,44 +54,54 @@ export function MediaModalOverlayFooter(channelId) {
   const onFullViewToggled = channelId.onFullViewToggled;
   _require = onFullViewToggled;
   ({ overlayEnabled, syncer } = channelId);
-  let tmp81Result = syncer.sources.length > 1;
+  const hasThumbnails = require("useMediaViewerSyncer").useHasThumbnails(syncer);
   let num = 20;
-  if (tmp81Result) {
+  if (hasThumbnails) {
     num = 60;
   }
   importDefault = num;
   let num2 = 0;
-  if (tmp81Result) {
+  if (hasThumbnails) {
     num2 = 60;
   }
+  dependencyMap = num2;
+  let obj = require("useMediaViewerSyncer");
   const sharedValue = require("module_1659").useSharedValue(true);
   c3 = sharedValue;
-  let obj = require("module_1659");
+  const tmp2Result = require("module_1659");
   const sharedValue1 = require("module_1659").useSharedValue(c9);
   noop = sharedValue1;
   const tmp8 = c3(noop.useState(false), 2);
   const first = tmp8[0];
+  c5 = first;
+  c6 = tmp8[1];
   const tmp10 = c3(noop.useState(0), 2);
   const first1 = tmp10[0];
+  c7 = first1;
+  c8 = tmp12;
   const tmp13 = c3(noop.useState(0), 2);
   const first2 = tmp13[0];
+  c9 = first2;
   const easing2 = tmp15;
-  let tmp16 = c3(noop.useState(0), 2);
-  const first3 = tmp16[0];
-  closure_12 = tmp18;
-  items = [first3, first2];
-  const effect = noop.useEffect(() => {
-    const result = useMessagePreviewHeight.setMesssagePreviewHeight({ collapsedHeight: first3, expandedHeight });
+  const tmp2Result8 = require("module_1659");
+  const tmp7 = c3;
+  [tmp17, tmp18] = c3(noop.useState(0), 2);
+  let num3 = 0;
+  if (tmp17 > 0) {
+    num3 = tmp17 + num2;
+  }
+  items = [num3, first2];
+  const effect = obj4.useEffect(() => {
+    const result = useMessagePreviewHeight.setMesssagePreviewHeight({ collapsedHeight: num3, expandedHeight });
   }, items);
   let items1 = [first, onFullViewToggled];
-  const effect1 = noop.useEffect(() => {
+  const effect1 = obj4.useEffect(() => {
     _undefined(c5);
   }, items1);
-  let obj2 = require("module_1659");
-  const tmp7 = c3;
+  let tmp16 = c3(noop.useState(0), 2);
   const sharedValue2 = require("module_1659").useSharedValue(0);
   let items2 = [sharedValue2, sharedValue1, sharedValue];
-  const callback = noop.useCallback(() => {
+  const callback = obj4.useCallback(() => {
     let result = easing.set(1);
     _undefined6(true);
     const obj = timing_timing;
@@ -115,7 +125,7 @@ export function MediaModalOverlayFooter(channelId) {
     const obj2 = { duration: 250, easing: native.STANDARD_EASING };
   }, items2);
   let items3 = [sharedValue2, sharedValue1, sharedValue];
-  const callback1 = noop.useCallback(() => {
+  const callback1 = obj4.useCallback(() => {
     let result = easing.set(0);
     _undefined6(false);
     const obj = timing_timing;
@@ -139,7 +149,7 @@ export function MediaModalOverlayFooter(channelId) {
     const obj2 = { duration: 250, easing: native.STANDARD_EASING };
   }, items3);
   let items4 = [sharedValue1, sharedValue, first2, first1, callback, callback1];
-  const callback2 = noop.useCallback(() => {
+  const callback2 = obj4.useCallback(() => {
     if (easing.get() === c9) {
       value = _undefined4.get();
       if (value) {
@@ -156,14 +166,14 @@ export function MediaModalOverlayFooter(channelId) {
   }, items4);
   const items5 = [tmp13[1]];
   const items6 = [tmp10[1]];
-  const callback3 = noop.useCallback((arg0) => {
+  const callback3 = obj4.useCallback((arg0) => {
     easing2(arg0 + 17);
   }, items5);
-  const callback4 = noop.useCallback((arg0) => {
+  const callback4 = obj4.useCallback((arg0) => {
     _undefined8(arg0 + 17);
   }, items6);
-  const obj4 = require("module_1659");
-  const items7 = [sharedValue2, first3, sharedValue1, 2, sharedValue2, 0, require("module_1659").interpolate, 1, 2, first2, 40];
+  const tmp2Result9 = require("module_1659");
+  const items7 = [sharedValue2, num3, sharedValue1, 2, sharedValue2, 0, require("module_1659").interpolate, 1, 2, first2, 40];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -220,7 +230,7 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx4.__workletHash = 14957520672262;
   MediaModalOverlayFooterTsx4.__initData = tmp27;
   const animatedStyle = require("module_1659").useAnimatedStyle(MediaModalOverlayFooterTsx4);
-  const obj5 = require("module_1659");
+  const tmp2Result10 = require("module_1659");
   const items9 = [callback, require("module_1659").interpolate, sharedValue2, 0, 1, num2];
   _require = undefined;
   importDefault = undefined;
@@ -248,9 +258,9 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx5.__closure = items10;
   MediaModalOverlayFooterTsx5.__workletHash = 3232524289494;
   MediaModalOverlayFooterTsx5.__initData = tmp39;
-  const items11 = [tmp16[1], num, sharedValue, sharedValue1];
+  const items11 = [tmp18, num, num2, sharedValue, sharedValue1];
   const animatedStyle1 = require("module_1659").useAnimatedStyle(MediaModalOverlayFooterTsx5);
-  const callback5 = obj3.useCallback((nativeEvent) => {
+  const callback5 = obj4.useCallback((nativeEvent) => {
     const height = nativeEvent.nativeEvent.layout.height;
     value = height > c1;
     if (value) {
@@ -260,10 +270,10 @@ export function MediaModalOverlayFooter(channelId) {
       value = easing.get() === c9;
     }
     if (value) {
-      closure_12(height);
+      tmp18(height - c2);
     }
   }, items11);
-  const tmp3Result = require("module_1659");
+  const tmp2Result11 = require("module_1659");
   const items12 = [callback1, require("module_1659").interpolate, sharedValue2, 0, 1];
   _require = undefined;
   importDefault = undefined;
@@ -287,7 +297,7 @@ export function MediaModalOverlayFooter(channelId) {
   const animatedStyle2 = require("module_1659").useAnimatedStyle(MediaModalOverlayFooterTsx6);
   const tmp54 = useMediaModalFooterBackgroundDefault();
   ({ r, g, b, a } = tmp54.mediaModalFooterBackgroundColorRgba);
-  const tmp3Result4 = require("module_1659");
+  const tmp2Result12 = require("module_1659");
   const items14 = [callback2, r, g, b, require("module_1659").interpolate, sharedValue2, 0, 1, a, -1];
   _require = undefined;
   importDefault = undefined;
@@ -329,12 +339,12 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx7.__workletHash = 8200199729064;
   MediaModalOverlayFooterTsx7.__initData = tmp55;
   const animatedStyle3 = require("module_1659").useAnimatedStyle(MediaModalOverlayFooterTsx7);
-  const ref = obj3.useRef(undefined);
-  const ref1 = obj3.useRef(undefined);
+  const ref = obj4.useRef(undefined);
+  const ref1 = obj4.useRef(undefined);
   const tmp7Result = tmp7(noop.useState(true), 2);
-  const first4 = tmp7Result[0];
+  const first3 = tmp7Result[0];
   const items16 = [first1, first2, first, callback2];
-  const memo = obj3.useMemo(() => {
+  const memo = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const FlingResult = Gesture.Fling();
     items = [closure_17, _mod1712.scheduleOnRN, callback2];
@@ -359,8 +369,8 @@ export function MediaModalOverlayFooter(channelId) {
     }
     return Gesture.Fling().direction(LegacyBaseButton.Directions.UP).onStart(MediaModalOverlayFooterTsx8).withRef(ref).enabled(tmp4);
   }, items16);
-  const items17 = [sharedValue2, first, callback2, first4];
-  const memo1 = obj3.useMemo(() => {
+  const items17 = [sharedValue2, first, callback2, first3];
+  const memo1 = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const FlingResult = Gesture.Fling();
     items = [closure_19, c5, sharedValue2, timing_timing.withTiming, -1, native.STANDARD_EASING, closure_18, 0, _mod1712.scheduleOnRN, callback2];
@@ -424,10 +434,10 @@ export function MediaModalOverlayFooter(channelId) {
     MediaModalOverlayFooterTsx10.__initData = tmp;
     const directionResult = Gesture.Fling().direction(LegacyBaseButton.Directions.DOWN);
     const onStartResult = Gesture.Fling().direction(LegacyBaseButton.Directions.DOWN).onStart(MediaModalOverlayFooterTsx10);
-    return Gesture.Fling().direction(LegacyBaseButton.Directions.DOWN).onStart(MediaModalOverlayFooterTsx10).withRef(ref1).enabled(first4);
+    return Gesture.Fling().direction(LegacyBaseButton.Directions.DOWN).onStart(MediaModalOverlayFooterTsx10).withRef(ref1).enabled(first3);
   }, items17);
-  const items18 = [sharedValue2, sharedValue1, first1, first2, first, sharedValue, first4, num2];
-  const memo2 = obj3.useMemo(() => {
+  const items18 = [sharedValue2, sharedValue1, first1, first2, first, sharedValue, first3, num2];
+  const memo2 = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const maxPointersResult = Gesture.Pan().maxPointers(1);
@@ -619,11 +629,11 @@ export function MediaModalOverlayFooter(channelId) {
     const onUpdateResult = Gesture.Pan().maxPointers(1).activeOffsetY(10).onUpdate(MediaModalOverlayFooterTsx11);
     let tmp37 = c5;
     if (c5) {
-      tmp37 = first4;
+      tmp37 = first3;
     }
     return Gesture.Pan().maxPointers(1).activeOffsetY(10).onUpdate(MediaModalOverlayFooterTsx11).onEnd(MediaModalOverlayFooterTsx14).enabled(tmp37);
   }, items18);
-  const tmp3Result5 = require("module_1659");
+  const tmp2Result13 = require("module_1659");
   const items19 = [closure_24, overlayEnabled, sharedValue2];
   _require = undefined;
   importDefault = undefined;
@@ -665,35 +675,36 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx16.__initData = tmp76;
   const animatedReaction = require("module_1659").useAnimatedReaction(MediaModalOverlayFooterTsx15, MediaModalOverlayFooterTsx16);
   const items23 = [memo2, memo1, memo];
-  const memo3 = obj3.useMemo(() => {
+  const memo3 = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     return Gesture.Exclusive(memo, memo2, memo1);
   }, items23);
-  const obj6 = { gesture: memo3, children: null };
-  const obj7 = { style: animatedStyle3, children: null };
+  let obj2 = { gesture: memo3, children: null };
+  let obj3 = { style: animatedStyle3, children: null };
   const items24 = [tmp54.MediaModalFooterUnderlay, ];
-  const obj8 = { style: null, children: c6(require("ActionSheetHeaderBar").ActionSheetHeaderBar, { tabStyle: tmp.drawerHeaderTab, style: tmp.drawerHeader }) };
+  const obj5 = { style: null, children: c6(require("ActionSheetHeaderBar").ActionSheetHeaderBar, { tabStyle: tmp.drawerHeaderTab, style: tmp.drawerHeader }) };
   const items25 = [animatedStyle2, tmp.drawerContainer];
-  obj8.style = items25;
-  const items26 = [c6(_modDef1659.View, obj8), channelId.sliderElement, ];
-  const obj10 = { onLayout: callback5, style: animatedStyle, children: null };
-  const obj11 = { style: tmp.messagePreviewContainer, children: c6(MediaMessagePreviewDefault, { channelId: channelId.channelId, messageId: channelId.messageId, onClose: channelId.onClose, onTapMessage: callback2, onMeasureFullHeight: callback3, onMeasureCollapsedHeight: callback4, full: first, canExpand: first2 > first1, setScrollViewIsAtTop: tmp7Result[1], flingUpRef: ref, flingDownRef: ref1, animationDriver: sharedValue2, entranceAnimationDriver: channelId.entranceAnimationDriver }) };
-  const items27 = [c6(c5, obj11), ];
-  if (tmp81Result) {
-    const obj13 = { style: null, children: null };
+  obj5.style = items25;
+  const items26 = [c6(_modDef1659.View, obj5), channelId.sliderElement, ];
+  const obj7 = { onLayout: callback5, style: animatedStyle, children: null };
+  const obj8 = { style: tmp.messagePreviewContainer, children: c6(MediaMessagePreviewDefault, { channelId: channelId.channelId, messageId: channelId.messageId, onClose: channelId.onClose, onTapMessage: callback2, onMeasureFullHeight: callback3, onMeasureCollapsedHeight: callback4, full: first, canExpand: first2 > first1, setScrollViewIsAtTop: tmp7Result[1], flingUpRef: ref, flingDownRef: ref1, animationDriver: sharedValue2, entranceAnimationDriver: channelId.entranceAnimationDriver }) };
+  const items27 = [c6(c5, obj8), ];
+  let tmp81Result = hasThumbnails;
+  if (hasThumbnails) {
+    const obj10 = { style: null, children: null };
     const items28 = [animatedStyle1, tmp.thumbnailsContainer];
-    obj13.style = items28;
-    const obj14 = { syncer };
-    obj13.children = tmp81(tmp53(14785), obj14);
-    tmp81Result = tmp81(tmp53(1659).View, obj13);
+    obj10.style = items28;
+    const obj11 = { syncer };
+    obj10.children = tmp81(tmp53(14861), obj11);
+    tmp81Result = tmp81(tmp53(1659).View, obj10);
   }
   const rect = { bottom: true, left: true, right: true, children: null };
   items27[1] = tmp81Result;
-  obj10.children = items27;
-  items26[2] = c7(_modDef1659.View, obj10);
+  obj7.children = items27;
+  items26[2] = c7(_modDef1659.View, obj7);
   rect.children = items26;
   items24[1] = c7(require("common/SafeAreaView").SafeAreaPaddingView, rect);
-  obj7.children = items24;
-  obj6.children = c7(_modDef1659.View, obj7);
-  return c6(require("LegacyBaseButton").GestureDetector, obj6);
+  obj3.children = items24;
+  obj2.children = c7(_modDef1659.View, obj3);
+  return c6(require("LegacyBaseButton").GestureDetector, obj2);
 }

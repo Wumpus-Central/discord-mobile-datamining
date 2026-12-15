@@ -1,13 +1,13 @@
-// === Module 16535: SessionAdManager ===
+// === Module 16611: SessionAdManager ===
 
-// Module 16535 (SessionAdManager)
+// Module 16611 (SessionAdManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Timers from "Timers" /* 5087 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9744 */;
-import SessionForegroundUtils from "SessionForegroundUtils" /* 9846 */;
+import Timers from "Timers" /* 5149 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9815 */;
+import SessionForegroundUtils from "SessionForegroundUtils" /* 9917 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 

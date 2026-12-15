@@ -1,9 +1,9 @@
-// === Module 13878: openFavoritesGuildAddChannelModal ===
+// === Module 13950: openFavoritesGuildAddChannelModal ===
 
-// Module 13878 (openFavoritesGuildAddChannelModal)
+// Module 13950 (openFavoritesGuildAddChannelModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9025 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9095 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildAddChannelModal = "FavoritesGuildAddChannelModal";
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/favorites/utils/openFavorites
 
 export default function openFavoritesGuildAddChannelModal(arg0) {
   ({ parentId, source } = arg0);
-  showSearchableDestinationListModalDefault(asyncRequireImpl(13879, dependencyMap.paths), { parentId, source }, FavoritesGuildAddChannelModal);
+  showSearchableDestinationListModalDefault(asyncRequireImpl(13951, dependencyMap.paths), { parentId, source }, FavoritesGuildAddChannelModal);
 };
 export const FAVORITES_GUILD_ADD_CHANNEL_MODAL_KEY = "FavoritesGuildAddChannelModal";
 export function closeFavoritesGuildAddChannelModal() {

@@ -1,9 +1,9 @@
-// === Module 18634: InterestReviewGamesSheet ===
+// === Module 18719: InterestReviewGamesSheet ===
 
-// Module 18634 (InterestReviewGamesSheet)
+// Module 18719 (InterestReviewGamesSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef2689 from "module_2689" /* 2689 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9459 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9530 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { header: { alignItems: "center", gap: nativeDefault.space.PX_4 }, content: null, carousel: null, cards: null, card: null, art: null, remove: null };
 let obj3 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.content = { gap: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16 };
@@ -43,11 +43,11 @@ export default function InterestReviewGamesSheet(onRemove) {
   let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: null };
   const intl2 = onRemove(1113).intl;
   obj4.children = intl2.string(_modDef2689.FMkmoG);
-  items = [closure_6(onRemove(5762).Heading, obj4), ];
+  items = [closure_6(onRemove(5826).Heading, obj4), ];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl3 = onRemove(1113).intl;
   obj5.children = intl3.format(onRemove(1113).t.DbUmqv, { num: arr.length });
-  items[1] = closure_6(onRemove(5762).Text, obj5);
+  items[1] = closure_6(onRemove(5826).Text, obj5);
   obj3.children = items;
   const items1 = [closure_7(View, obj3), ];
   const obj7 = { style: tmp.carousel, contentContainerStyle: tmp.cards, showsHorizontalScrollIndicator: false, children: null };
@@ -74,5 +74,5 @@ export default function InterestReviewGamesSheet(onRemove) {
   items1[1] = closure_6(GameProfileHorizontalScrollViewDefault, obj7);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
-  return closure_6(onRemove(7709).ActionSheet, obj);
+  return closure_6(onRemove(7773).ActionSheet, obj);
 };

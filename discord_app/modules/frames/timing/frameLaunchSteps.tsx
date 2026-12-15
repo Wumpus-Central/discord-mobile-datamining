@@ -1,19 +1,21 @@
-// === Module 7832: frameLaunchSteps ===
+// === Module 7896: frameLaunchSteps ===
 
-// Module 7832 (frameLaunchSteps)
+// Module 7896 (frameLaunchSteps)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import FramesStore from "FramesStore" /* 5497 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const makeFrameId = fn(5435).makeFrameId;
+const makeFrameId = fn(5498).makeFrameId;
 let obj = {};
-obj[fn(7833).EmbeddedAppCSPSource.SKIPPED] = fn(7841).StepStatus.SKIPPED;
-obj[fn(7833).EmbeddedAppCSPSource.CACHED] = fn(7841).StepStatus.CACHED;
-obj[fn(7833).EmbeddedAppCSPSource.IN_FLIGHT] = fn(7841).StepStatus.IN_FLIGHT;
-obj[fn(7833).EmbeddedAppCSPSource.FETCHED] = fn(7841).StepStatus.OK;
+obj[fn(7897).EmbeddedAppCSPSource.SKIPPED] = fn(7906).StepStatus.SKIPPED;
+obj[fn(7897).EmbeddedAppCSPSource.CACHED] = fn(7906).StepStatus.CACHED;
+obj[fn(7897).EmbeddedAppCSPSource.IN_FLIGHT] = fn(7906).StepStatus.IN_FLIGHT;
+obj[fn(7897).EmbeddedAppCSPSource.FETCHED] = fn(7906).StepStatus.OK;
+obj[fn(7897).EmbeddedAppCSPSource.HOVER_PREFETCHED] = fn(7906).StepStatus.HOVER_PREFETCHED;
+obj[fn(7897).EmbeddedAppCSPSource.HOVER_IN_FLIGHT] = fn(7906).StepStatus.HOVER_IN_FLIGHT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/timing/frameLaunchSteps.tsx");
 
@@ -48,7 +50,7 @@ export function loadLaunchCSP(span, arg1) {
             closure_129_1 = undefined;
             c3 = 1;
             c4 = 1;
-            const obj4 = { value: tmp2(7833)(closure_0), done: false };
+            const obj4 = { value: tmp2(7897)(closure_0), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -122,10 +124,10 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
           } else {
             closure_2 = tmp5;
             closure_129_0 = closure_0;
-            const tmp21 = tmp2(5442)(tmp2);
+            const tmp21 = tmp2(5505)(tmp2);
             c3 = 1;
             c4 = 1;
-            const obj4 = { value: closure_0(7844).prefetchProxyTicket(closure_0, tmp21, tmp2.type), done: false };
+            const obj4 = { value: closure_0(7909).prefetchProxyTicket(closure_0, tmp21, tmp2.type), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -137,7 +139,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
           return obj;
         } else {
           if (value.alreadyPrefetched) {
-            closure_129_0.setStatus(closure_0(7841).StepStatus.PREFETCHED);
+            closure_129_0.setStatus(closure_0(7906).StepStatus.PREFETCHED);
           }
           c4 = 3;
           return { value: "JSON", done: "JSON" };
@@ -179,7 +181,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
             closure_129_1 = undefined;
             c3 = 1;
             c4 = 1;
-            const obj4 = { value: tmp2(7833)(closure_0), done: false };
+            const obj4 = { value: tmp2(7897)(closure_0), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -201,7 +203,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
       }
     }
   });
-  const spanResult = NOOP_FRAME_LAUNCH_TIMING.span(tmp13(7841).LaunchStep.PROXY_TICKET, function() {
+  const spanResult = NOOP_FRAME_LAUNCH_TIMING.span(tmp13(7906).LaunchStep.PROXY_TICKET, function() {
     const self = this;
     const apply = closure_0.apply;
     if (typeof apply === "unknown") {
@@ -241,9 +243,9 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
               return obj3;
             } else {
               if (hydrated.isHydrated(status)) {
-                status.setStatus(status(7841).StepStatus.CACHED);
+                status.setStatus(status(7906).StepStatus.CACHED);
               }
-              const useApplication = status(7668).useApplication;
+              const useApplication = status(7732).useApplication;
               items = [status];
               c2 = 1;
               c1 = 1;
@@ -270,7 +272,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
   });
   items = [
     spanResult,
-    NOOP_FRAME_LAUNCH_TIMING.span(tmp11(7841).LaunchStep.CSP, function() {
+    NOOP_FRAME_LAUNCH_TIMING.span(tmp11(7906).LaunchStep.CSP, function() {
       const self = this;
       const apply = closure_0.apply;
       if (typeof apply === "unknown") {
@@ -280,7 +282,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
       }
       return applyArgumentsResult;
     }),
-    NOOP_FRAME_LAUNCH_TIMING.span(tmp13(7841).LaunchStep.APPLICATION, function() {
+    NOOP_FRAME_LAUNCH_TIMING.span(tmp13(7906).LaunchStep.APPLICATION, function() {
       const self = this;
       const apply = closure_0.apply;
       if (typeof apply === "unknown") {
@@ -292,7 +294,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
     })
   ];
   Promise.allSettled(items);
-  const spanResult1 = NOOP_FRAME_LAUNCH_TIMING.span(tmp11(7841).LaunchStep.CSP, function() {
+  const spanResult1 = NOOP_FRAME_LAUNCH_TIMING.span(tmp11(7906).LaunchStep.CSP, function() {
     const self = this;
     const apply = closure_0.apply;
     if (typeof apply === "unknown") {

@@ -1,14 +1,14 @@
-// === Module 8877: ProductDetailsActionSheetPreview ===
+// === Module 8946: ProductDetailsActionSheetPreview ===
 
-// Module 8877 (ProductDetailsActionSheetPreview)
+// Module 8946 (ProductDetailsActionSheetPreview)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
-import BundleProductDetailsActionSheetPreviewDefault from "BundleProductDetailsActionSheetPreview" /* 8879 */;
-import IndividualProductPreview from "IndividualProductPreview" /* 8881 */;
-import createStyles from "createStyles" /* 5244 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8947 */;
+import BundleProductDetailsActionSheetPreviewDefault from "BundleProductDetailsActionSheetPreview" /* 8948 */;
+import IndividualProductPreview from "IndividualProductPreview" /* 8950 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

@@ -1,8 +1,8 @@
-// === Module 16532: GameRelationshipManager ===
+// === Module 16608: GameRelationshipManager ===
 
-// Module 16532 (GameRelationshipManager)
+// Module 16608 (GameRelationshipManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9893 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 
 const RelationshipTypes = fn(1071).RelationshipTypes;

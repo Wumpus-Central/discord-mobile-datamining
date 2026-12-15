@@ -1,23 +1,23 @@
-// === Module 14611: QuestCopyHooks ===
+// === Module 14687: QuestCopyHooks ===
 
-// Module 14611 (QuestCopyHooks)
+// Module 14687 (QuestCopyHooks)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import NumberUtils from "NumberUtils" /* 2031 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9404 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9747 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
-import QuestType from "QuestType" /* 9751 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9856 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9861 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14339 */;
-import SponsoredQuestUtils from "SponsoredQuestUtils" /* 14612 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14613 */;
+import QuestTypes from "QuestTypes" /* 6173 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9475 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9484 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9806 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9818 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9820 */;
+import QuestType from "QuestType" /* 9822 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9927 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9932 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14413 */;
+import SponsoredQuestUtils from "SponsoredQuestUtils" /* 14688 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14689 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -438,7 +438,7 @@ function useQuestsInstructionsToWinReward(arg0) {
   obj7.needsToConnect = false === inGameQuestConnectState;
   return _getQuestsInstructionsToWinReward(obj7);
 }
-const QuestConstants = fn(6106);
+const QuestConstants = fn(6170);
 ({ QuestsExperimentLocations: closure_8, ORBS_INTRO_QUEST_ID: closure_9, QuestVariants: closure_10 } = QuestConstants);
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const PremiumTypes = fn(1391).PremiumTypes;
@@ -661,8 +661,8 @@ export function usePrimaryCtaCopy(arg0) {
     PLAY = constants.PLAY;
     obj = QuestTaskUtils;
   }, items);
-  const questTaskDetails = quest(9735).useQuestTaskDetails(quest);
-  let obj = quest(9735);
+  const questTaskDetails = quest(9806).useQuestTaskDetails(quest);
+  let obj = quest(9806);
   if (obj2.hasAchievementInPlatformTask(quest)) {
     const intl7 = quest(1113).intl;
     return intl7.string(quest(1113).t.bnuYkB);
@@ -694,7 +694,7 @@ export function usePrimaryCtaCopy(arg0) {
           const t2 = quest(1113).t;
           return intl5.string(shortText ? t2.E4kW5O : t2["Ie9++s"]);
         }
-        tmp2Result = quest(9747);
+        tmp2Result = quest(9818);
       }
     }
     const intl4 = quest(1113).intl;
@@ -703,7 +703,7 @@ export function usePrimaryCtaCopy(arg0) {
     const intl3 = quest(1113).intl;
     return intl3.string(quest(1113).t.l7E81v);
   } else if (constants3.WATCH_VIDEO === memo) {
-    return quest(9907).getVideoQuestWatchCtaText(questTaskDetails);
+    return quest(9978).getVideoQuestWatchCtaText(questTaskDetails);
   } else if (constants3.IN_GAME === memo) {
     if (tmp2Result4.canLaunchActivity(quest)) {
       const features = quest.config.features;
@@ -731,7 +731,7 @@ export function usePrimaryCtaCopy(arg0) {
     const intl = quest(1113).intl;
     return intl.string(quest(1113).t.l7E81v);
   }
-  obj2 = quest(9749);
+  obj2 = quest(9820);
 }
 export function getRewardCodeRedemptionInstructions(arg0) {
   ({ quest, rewardCode } = arg0);
@@ -824,14 +824,14 @@ export function useModalCtaConfig(quest) {
           const obj = { value, done: true };
           return obj;
         } else {
-          const obj6 = { content: closure_128_1, ctaContent: tmp4(9752).QuestContentCTA.OPEN_GAME_LINK, impressionId: null, sourceQuestContent: null };
+          const obj6 = { content: closure_128_1, ctaContent: tmp4(9823).QuestContentCTA.OPEN_GAME_LINK, impressionId: null, sourceQuestContent: null };
           let tmp5;
           if (closure_128_3 != null) {
             tmp5 = closure_128_3();
           }
           obj6.impressionId = tmp5;
           obj6.sourceQuestContent = closure_128_4;
-          tmp4(9878).openGameLinkDirectly(closure_128_0, obj6);
+          tmp4(9949).openGameLinkDirectly(closure_128_0, obj6);
           dependencyMap = 3;
           return { value: "JSON", done: "JSON" };
         }
@@ -875,7 +875,7 @@ export function useModalCtaConfig(quest) {
       obj3 = QuestTaskUtils;
     }
   }, items);
-  obj.ctaText = quest(9861).getExternalCtaLabel(quest);
+  obj.ctaText = quest(9932).getExternalCtaLabel(quest);
   obj.onClickCta = function defaultOnClickCta() {
     const self = this;
     const apply = closure_5.apply;

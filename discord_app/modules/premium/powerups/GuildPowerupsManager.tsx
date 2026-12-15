@@ -1,18 +1,18 @@
-// === Module 20423: GuildPowerupsManager ===
+// === Module 20528: GuildPowerupsManager ===
 
-// Module 20423 (GuildPowerupsManager)
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
-import GameServerExperiment2 from "GameServerExperiment" /* 7772 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8518 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13520 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13541 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18465 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20528 (GuildPowerupsManager)
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5717 */;
+import GameServerExperiment2 from "GameServerExperiment" /* 7836 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8587 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13592 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13613 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18550 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8594 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 require = fn;
 class GuildPowerupsManager extends tmp2 {
@@ -35,7 +35,7 @@ const prototype = GuildPowerupsManager.prototype;
 prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
   const guildId = SelectedGuildStore.getGuildId();
   if (null != guildId) {
-    if (!obj6.isFavoritesGuildId(guildId)) {
+    if (!obj6.isPseudoGuildViewId(guildId)) {
       const guild = GuildStore.getGuild(guildId);
       if (null != guild) {
         const GameServerExperiment = GameServerExperiment2.GameServerExperiment;
@@ -64,7 +64,7 @@ prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
         tmp7Result = useHasAllocateBoostPermission;
       }
     }
-    obj6 = FavoritesUtils;
+    obj6 = PseudoGuildRegistry;
   }
 };
 prototype["handleEntitlementUpdate"] = function handleEntitlementUpdate(guildId) {

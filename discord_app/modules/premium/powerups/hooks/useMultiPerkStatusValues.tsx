@@ -1,10 +1,10 @@
-// === Module 13606: useMultiPerkStatusValues ===
+// === Module 13678: useMultiPerkStatusValues ===
 
-// Module 13606 (useMultiPerkStatusValues)
+// Module 13678 (useMultiPerkStatusValues)
 import util from "util" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
-import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13547 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8595 */;
+import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13619 */;
 import size from "module_2" /* 2 */;
 
 const PowerupActiveStatusType = GuildPowerupsConstants.PowerupActiveStatusType;

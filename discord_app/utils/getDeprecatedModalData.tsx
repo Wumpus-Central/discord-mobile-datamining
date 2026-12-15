@@ -1,7 +1,7 @@
-// === Module 5810: getDeprecatedModalData ===
+// === Module 5874: getDeprecatedModalData ===
 
-// Module 5810 (getDeprecatedModalData)
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+// Module 5874 (getDeprecatedModalData)
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 
 const ModalAnimation = fn(1071).ModalAnimation;
 const size = fn(2);

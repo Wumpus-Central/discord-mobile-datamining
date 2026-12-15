@@ -1,14 +1,14 @@
-// === Module 20115: VoicePanelContainer ===
+// === Module 20220: VoicePanelContainer ===
 
-// Module 20115 (VoicePanelContainer)
-import _mod5159 from "module_5159" /* 5159 */;
-import native from "native" /* 5304 */;
-import CallTransferDock from "CallTransferDock" /* 18830 */;
-import VoicePanelControllerDefault from "VoicePanelController" /* 20116 */;
-import VoicePanelUIDefault from "VoicePanelUI" /* 20138 */;
+// Module 20220 (VoicePanelContainer)
+import _mod5223 from "module_5223" /* 5223 */;
+import native from "native" /* 5367 */;
+import CallTransferDock from "CallTransferDock" /* 18915 */;
+import VoicePanelControllerDefault from "VoicePanelController" /* 20221 */;
+import VoicePanelUIDefault from "VoicePanelUI" /* 20243 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import VoicePanelStore from "VoicePanelStore" /* 8005 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import VoicePanelStore from "VoicePanelStore" /* 8071 */;
 
 require = fn;
 function VoicePanel(arg0) {
@@ -41,6 +41,6 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanel
 
 export default noop.memo(function VoicePanelContainer() {
   const callTransferPanel = CallTransferDock.useCallTransferPanel();
-  const tmp2 = VoicePanelStore((channels) => Array.from(channels.channels), _mod5159.shallow);
-  return jsx(native.TransitionGroup, { items: VoicePanelStore((channels) => Array.from(channels.channels), _mod5159.shallow), getItemKey: getChannelKey, renderItem: renderVoicePanel });
+  const tmp2 = VoicePanelStore((channels) => Array.from(channels.channels), _mod5223.shallow);
+  return jsx(native.TransitionGroup, { items: VoicePanelStore((channels) => Array.from(channels.channels), _mod5223.shallow), getItemKey: getChannelKey, renderItem: renderVoicePanel });
 });

@@ -1,15 +1,15 @@
-// === Module 7619: CategoryCollapseStore ===
+// === Module 7683: CategoryCollapseStore ===
 
-// Module 7619 (CategoryCollapseStore)
+// Module 7683 (CategoryCollapseStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
+import GuildChannelStore from "GuildChannelStore" /* 5238 */;
 
 require = fn;
 function incrementVersion() {
@@ -213,7 +213,7 @@ const categoryCollapseStore = new CategoryCollapseStore(DispatcherDefault, {
   },
   CATEGORY_COLLAPSE_ALL: function handleCategoryCollapseAll(guildId) {
     guildId = guildId.guildId;
-    if (obj.isFavoritesGuildId(guildId)) {
+    if (obj.isPseudoGuildViewId(guildId)) {
       return false;
     } else {
       const item = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY].forEach((channel) => {
@@ -224,11 +224,11 @@ const categoryCollapseStore = new CategoryCollapseStore(DispatcherDefault, {
       });
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];
     }
-    obj = FavoritesUtils;
+    obj = PseudoGuildRegistry;
   },
   CATEGORY_EXPAND_ALL: function handleCategoryExpandAll(guildId) {
     guildId = guildId.guildId;
-    if (obj.isFavoritesGuildId(guildId)) {
+    if (obj.isPseudoGuildViewId(guildId)) {
       return false;
     } else {
       const item = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY].forEach((item) => {
@@ -236,7 +236,7 @@ const categoryCollapseStore = new CategoryCollapseStore(DispatcherDefault, {
       });
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];
     }
-    obj = FavoritesUtils;
+    obj = PseudoGuildRegistry;
   },
   CHANNEL_DELETE: function handleChannelDelete(arg0) {
     if (null != dependencyMap[arg0.channel.id]) {

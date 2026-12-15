@@ -1,10 +1,10 @@
-// === Module 12016: isNewMessageGroup ===
+// === Module 12086: isNewMessageGroup ===
 
-// Module 12016 (isNewMessageGroup)
+// Module 12086 (isNewMessageGroup)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import DateUtils from "DateUtils" /* 5065 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
+import DateUtils from "DateUtils" /* 5127 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6691 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,28 +1,28 @@
-// === Module 12870: CheckpointIntroScreen ===
+// === Module 12942: CheckpointIntroScreen ===
 
-// Module 12870 (CheckpointIntroScreen)
+// Module 12942 (CheckpointIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import _modDef3599 from "module_3599" /* 3599 */;
-import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12871 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12872 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12873 */;
-import CheckpointTextDefault from "CheckpointText" /* 12874 */;
+import _modDef3661 from "module_3661" /* 3661 */;
+import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12943 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12944 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12945 */;
+import CheckpointTextDefault from "CheckpointText" /* 12946 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const CheckpointConstants = fn(6173);
+const CheckpointConstants = fn(6237);
 ({ CHECKPOINT_CONTROL_SIZE: metroImportDefault, CHECKPOINT_INTRODUCTION_FADE_IN_DURATION_MS: closure_8, CHECKPOINT_INTRODUCTION_REVEAL_DURATION_MS: closure_9, CHECKPOINT_NAV_HEIGHT: closure_10 } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { flexGrow: 1, justifyContent: "flex-end", gap: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_64 }, year: null, yearRow: null, globe: null, descriptions: null, landscapeContent: null, landscapeContainer: null };
 let obj3 = { flexGrow: 1, justifyContent: "flex-end", gap: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_64 };
 obj2.year = { marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_4 };
@@ -127,7 +127,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp20Result = !tmp8;
   if (!tmp8) {
     const obj8 = { style: tmp.globe };
-    tmp20Result = closure_11(tmp2(12875), obj8);
+    tmp20Result = closure_11(tmp2(12947), obj8);
   }
   items6[1] = tmp20Result;
   obj7.children = items6;
@@ -138,16 +138,16 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   obj9.style = items8;
   const tmp2Result = CheckpointScreenDefault;
   const intl = tmp9(1113).intl;
-  const tmp2Result5 = _modDef3599;
+  const tmp2Result5 = _modDef3661;
   const tmp2Result4 = CheckpointTextDefault;
   const items9 = [closure_11(tmp2Result4, { variant: "heading-lg/medium", children: intl.string(tmp8 ? tmp2Result5["7YmUVu"] : tmp2Result5["Fyr+NW"]) }), ];
   let tmp20Result2 = !tmp8;
   if (!tmp8) {
     const obj11 = { variant: "heading-lg/medium", children: null };
     const intl2 = tmp9(1113).intl;
-    obj11.children = intl2.string(tmp2(3599)["2GRr6H"]);
-    tmp20Result2 = closure_11(tmp2(12874), obj11);
-    const tmp2Result6 = tmp2(12874);
+    obj11.children = intl2.string(tmp2(3661)["2GRr6H"]);
+    tmp20Result2 = closure_11(tmp2(12946), obj11);
+    const tmp2Result6 = tmp2(12946);
   }
   items9[1] = tmp20Result2;
   obj9.children = items9;

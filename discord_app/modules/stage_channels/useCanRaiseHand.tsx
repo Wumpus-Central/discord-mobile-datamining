@@ -1,7 +1,7 @@
-// === Module 14451: useCanRaiseHand ===
+// === Module 14525: useCanRaiseHand ===
 
-// Module 14451 (useCanRaiseHand)
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 14525 (useCanRaiseHand)
+import PermissionStore from "PermissionStore" /* 5239 */;
 
 const require = globalThis.__r;
 

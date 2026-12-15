@@ -1,19 +1,19 @@
-// === Module 20339: AppIconPremiumManager ===
+// === Module 20444: AppIconPremiumManager ===
 
-// Module 20339 (AppIconPremiumManager)
+// Module 20444 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16368 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16444 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 let require = fn;
-const getIconById = fn(10100).getIconById;
+const getIconById = fn(10171).getIconById;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const HexagonCampaignPerk = fn(5269).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5332).HexagonCampaignPerk;
 let closure_9 = new LoggerDefault("AppIconPremiumManager");
-const DEFAULT = fn(5270).FreemiumAppIconIds.DEFAULT;
+const DEFAULT = fn(5333).FreemiumAppIconIds.DEFAULT;
 let closure_11 = { ORPHANED: "orphaned", PREMIUM_LOST: "premium_lost", CAMPAIGN_EXPIRED: "campaign_expired" };
 class AppIconPremiumManager extends tmp3 {
   constructor() {

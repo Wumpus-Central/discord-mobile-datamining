@@ -1,39 +1,39 @@
-// === Module 20229: VoicePanelControls ===
+// === Module 20334: VoicePanelControls ===
 
-// Module 20229 (VoicePanelControls)
+// Module 20334 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5304 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import useRefValueDefault from "useRefValue" /* 6710 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import native2 from "native" /* 9168 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11697 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13020 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
-import VoicePanelControlsUtils from "VoicePanelControlsUtils" /* 13269 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18807 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18883 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20120 */;
-import useControlsLockDefault from "useControlsLock" /* 20139 */;
-import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20207 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20230 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20232 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20236 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20237 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20238 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 20241 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20266 */;
-import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20268 */;
-import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20269 */;
-import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20270 */;
+import native from "native" /* 5367 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import useRefValueDefault from "useRefValue" /* 6774 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import native2 from "native" /* 9239 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11767 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13092 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13152 */;
+import VoicePanelControlsUtils from "VoicePanelControlsUtils" /* 13341 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18892 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18969 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20225 */;
+import useControlsLockDefault from "useControlsLock" /* 20244 */;
+import VoicePanelAccessibilityViewDefault from "VoicePanelAccessibilityView" /* 20312 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20335 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20337 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20341 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20342 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20343 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20346 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20371 */;
+import useControlAccessoryHeightDefault from "useControlAccessoryHeight" /* 20373 */;
+import VoicePanelControlsDimOverlayDefault from "VoicePanelControlsDimOverlay" /* 20374 */;
+import VoicePanelControlsDrawerDefault from "VoicePanelControlsDrawer" /* 20375 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
@@ -41,17 +41,17 @@ const _modDef1659 = _mod1659;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11691);
+const VoicePanelConstants = fn(11761);
 ({ UI_SHOW_HIDE_PHYSICS: metroImportDefault, MODE_CHANGE_PHYSICS: closure_8, BORDER_RADIUS_PHYSICS: closure_9, PANEL_CONTROLS_HEIGHT_PHYSICS: closure_10, VoicePanelModes: closure_11 } = VoicePanelConstants);
-const VoicePanelCardConstants = fn(11694);
+const VoicePanelCardConstants = fn(11764);
 ({ CALL_TILE_GUTTER: closure_12, EDGE_GUTTER: map1 } = VoicePanelCardConstants);
-const VoicePanelControlsConstants = fn(11689);
+const VoicePanelControlsConstants = fn(11759);
 ({ CONTROLS_DRAWER_HEADER_EXPANDED_SIZE: closure_14, VoicePanelControlsModes: closure_15 } = VoicePanelControlsConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_16, ThemeTypes: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { accessibilityWrapper: null, wrapper: null, buttonsWrapper: null, actionSheetDragHandleWrapper: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -322,7 +322,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(18807).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(18892).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "chat", source });
     }
@@ -332,7 +332,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(18807).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(18892).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "app_launcher", source });
     }
@@ -572,7 +572,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   closure_129_2 = sharedValue1;
   closure_129_3 = callback;
   ({ hiddenProps, hiddenStyles } = useControlsHiddenPresentationDefault(mode, sharedValue1));
-  const context1 = obj2.useContext(tmp4(11690));
+  const context1 = obj2.useContext(tmp4(11760));
   const controlsSpecs2 = context1.controlsSpecs;
   closure_129_4 = controlsSpecs2;
   const windowDimensions = context1.windowDimensions;
@@ -1007,7 +1007,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   const tmpResult25 = require("module_1659");
   const isScreenReaderEnabled1 = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   const tmpResult26 = require("useIsScreenReaderEnabled");
-  const context2 = obj2.useContext(tmp4(11690));
+  const context2 = obj2.useContext(tmp4(11760));
   ({ controlsSpecs: controlsSpecs3, windowDimensions: windowDimensions2, mode: mode2, setControlsMode: setControlsMode2, safeArea: safeArea2, connected } = context2);
   const tmp74 = useWindowDimensionsSharedValueDefault({ ignoreKeyboard: true });
   const items17 = [closure_35, connected, controlsSpecs3, mode2, windowDimensions2, tmp74, safeArea2];

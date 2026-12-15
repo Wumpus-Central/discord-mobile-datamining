@@ -1,7 +1,7 @@
-// === Module 7978: FederatedSocialModal ===
+// === Module 8044: FederatedSocialModal ===
 
-// Module 7978 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 7478 */;
+// Module 8044 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7542 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -147,7 +147,7 @@ function FederatedSocialModalScreen(onClose) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_8 = createStyles.createStyles({ container: { padding: 16 }, description: { textAlign: "center" }, input: { paddingHorizontal: 0, paddingVertical: 0, marginVertical: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/native/FederatedSocialModal.tsx");

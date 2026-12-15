@@ -1,8 +1,8 @@
-// === Module 5593: SystemResponsiveness ===
+// === Module 5657: SystemResponsiveness ===
 
-// Module 5593 (SystemResponsiveness)
+// Module 5657 (SystemResponsiveness)
 import applyDefault from "apply" /* 12 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5536 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/SystemResponsiveness.tsx");

@@ -1,6 +1,6 @@
-// === Module 20320: useFormattedEndTime ===
+// === Module 20425: useFormattedEndTime ===
 
-// Module 20320 (useFormattedEndTime)
+// Module 20425 (useFormattedEndTime)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import UserStore from "UserStore" /* 1389 */;

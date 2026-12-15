@@ -1,10 +1,10 @@
-// === Module 18313: YouBarStackNavigator ===
+// === Module 18398: YouBarStackNavigator ===
 
-// Module 18313 (YouBarStackNavigator)
-import notifications_Notifications from "notifications/Notifications" /* 18887 */;
+// Module 18398 (YouBarStackNavigator)
+import notifications_Notifications from "notifications/Notifications" /* 18973 */;
 import noop from "module_19" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
 
 require = fn;
 function getGuildsComponent() {
@@ -18,10 +18,10 @@ function getICYMIComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const YouBarNavigatorScreens = fn(10440).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10511).YouBarNavigatorScreens;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const NativeStackNavigator = fn(10694);
+const NativeStackNavigator = fn(10765);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/YouBarStackNavigator.tsx");

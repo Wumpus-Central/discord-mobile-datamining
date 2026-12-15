@@ -1,6 +1,6 @@
-// === Module 7947: useConnectRetry ===
+// === Module 8013: useConnectRetry ===
 
-// Module 7947 (useConnectRetry)
+// Module 8013 (useConnectRetry)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

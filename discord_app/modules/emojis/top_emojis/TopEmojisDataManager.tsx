@@ -1,9 +1,9 @@
-// === Module 20383: TopEmojisDataManager ===
+// === Module 20488: TopEmojisDataManager ===
 
-// Module 20383 (TopEmojisDataManager)
-import TopEmojisUtils from "TopEmojisUtils" /* 11107 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20488 (TopEmojisDataManager)
+import TopEmojisUtils from "TopEmojisUtils" /* 11178 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 
 require = fn;
 const EmojiInteractionPoint = fn(1392).EmojiInteractionPoint;

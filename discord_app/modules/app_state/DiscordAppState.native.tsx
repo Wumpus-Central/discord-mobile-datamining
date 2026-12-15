@@ -1,6 +1,6 @@
-// === Module 9867: DiscordAppState ===
+// === Module 9938: DiscordAppState ===
 
-// Module 9867 (DiscordAppState)
+// Module 9938 (DiscordAppState)
 import initialize from "initialize" /* 504 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 

@@ -1,8 +1,8 @@
-// === Module 18769: DiscordVariants ===
+// === Module 18854: DiscordVariants ===
 
-// Module 18769 (DiscordVariants)
-import NativeIntentsModuleDefault from "NativeIntentsModule" /* 5945 */;
-import DiscordVariantTypes from "DiscordVariantTypes" /* 18770 */;
+// Module 18854 (DiscordVariants)
+import NativeIntentsModuleDefault from "NativeIntentsModule" /* 6009 */;
+import DiscordVariantTypes from "DiscordVariantTypes" /* 18855 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/links/native/DiscordVariants.android.tsx");

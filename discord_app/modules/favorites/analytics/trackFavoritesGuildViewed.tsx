@@ -1,11 +1,11 @@
-// === Module 19732: trackFavoritesGuildViewed ===
+// === Module 19837: trackFavoritesGuildViewed ===
 
-// Module 19732 (trackFavoritesGuildViewed)
+// Module 19837 (trackFavoritesGuildViewed)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2114 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10815 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10886 */;
 import UserStore from "UserStore" /* 1389 */;
-import FavoriteStore from "FavoriteStore" /* 5096 */;
+import FavoriteStore from "FavoriteStore" /* 5177 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

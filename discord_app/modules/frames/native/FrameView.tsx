@@ -1,19 +1,18 @@
-// === Module 20053: FrameView ===
+// === Module 20158: FrameView ===
 
-// Module 20053 (FrameView)
+// Module 20158 (FrameView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import leaveFrame from "leaveFrame" /* 7850 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16494 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20055 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5734 */;
+import leaveFrame from "leaveFrame" /* 7915 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16570 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20160 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 
 require = fn;
-const FrameLayoutModes = fn(5435).FrameLayoutModes;
+const FrameLayoutModes = fn(5498).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
@@ -24,11 +23,11 @@ export default function FrameView(frame) {
   const presentation = frame.presentation;
   const layoutMode = presentation.layoutMode;
   let landscapeSafeAreasConfig = presentation.portraitSafeAreasConfig;
-  const data = frame(layoutMode[6]).useApplication(frame.applicationId).data;
+  const data = frame(layoutMode[5]).useApplication(frame.applicationId).data;
   const orientationLock = frame.data.orientationLock;
-  let obj = frame(layoutMode[6]);
+  let obj = frame(layoutMode[5]);
   items = [ConjureProjectStore];
-  let stateFromStores = frame(layoutMode[7]).useStateFromStores(items, () => ConjureProjectStore.isConjureProjectApplication(frame.applicationId));
+  let stateFromStores = frame(layoutMode[6]).useStateFromStores(items, () => ConjureProjectStore.isConjureProjectApplication(frame.applicationId));
   if (!stateFromStores) {
     let conjureProjectId;
     if (data != null) {
@@ -36,11 +35,11 @@ export default function FrameView(frame) {
     }
     stateFromStores = null != conjureProjectId;
   }
-  const tmpResult = frame(layoutMode[7]);
+  const tmpResult = frame(layoutMode[6]);
   [tmp6, tmp7] = noop.useState(true);
   const tmp5 = _slicedToArray(noop.useState(true), 2);
   const items1 = [frame.data.proxyTicket];
-  const memoOne = frame(layoutMode[8]).useMemoOne(() => grant.getGrant(), items1);
+  const memoOne = frame(layoutMode[7]).useMemoOne(() => frame(layoutMode[8]).getLaunchTraceGrant(), items1);
   const items2 = [layoutMode, , ];
   ({ applicationId: arr3[1], id: arr3[2] } = frame);
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -52,7 +51,7 @@ export default function FrameView(frame) {
     leaveFrame.leaveFrame(frame.id);
   }, items3);
   const callback1 = noop.useCallback((application, arg1) => frames_getDefaultOrientationLockState.setOrientationLockState(frame.id, application, arg1), items4);
-  const tmpResult4 = frame(layoutMode[8]);
+  const tmpResult4 = frame(layoutMode[7]);
   const baseActivityView = frame(layoutMode[12]).useBaseActivityView({ orientationLockState: orientationLock, showLoadingIndicator: tmp6, setShowLoadingStateForLockingOrientation: tmp7, application: data, setOrientationLockState: callback1 });
   ({ isResetting, isLandscape } = baseActivityView);
   const obj2 = { showLoadingIndicator: tmp6, isResetting, children: null };

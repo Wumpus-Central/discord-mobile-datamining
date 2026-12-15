@@ -1,10 +1,10 @@
-// === Module 16025: clipPOVOverlap ===
+// === Module 16101: clipPOVOverlap ===
 
-// Module 16025 (clipPOVOverlap)
+// Module 16101 (clipPOVOverlap)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ClipsConstants from "ClipsConstants" /* 6574 */;
-import getPOVExportTargetDefault from "getPOVExportTarget" /* 16026 */;
+import ClipsConstants from "ClipsConstants" /* 6638 */;
+import getPOVExportTargetDefault from "getPOVExportTarget" /* 16102 */;
 import size from "module_2" /* 2 */;
 
 const ClipType = ClipsConstants.ClipType;

@@ -1,10 +1,10 @@
-// === Module 9103: PressableNavigatorModalIcon ===
+// === Module 9174: PressableNavigatorModalIcon ===
 
-// Module 9103 (PressableNavigatorModalIcon)
+// Module 9174 (PressableNavigatorModalIcon)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
-import HeaderShared from "HeaderShared" /* 9089 */;
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9099 */;
+import HeaderShared from "HeaderShared" /* 9160 */;
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9170 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -19,7 +19,7 @@ export default function PressableNavigatorModalIcon(onPress) {
   if (str === undefined) {
     str = "back";
   }
-  const obj = { source: importDefault("back" === str ? 9100 : 9104), onPress: goBack, accessibilityLabel: null };
+  const obj = { source: importDefault("back" === str ? 9171 : 9175), onPress: goBack, accessibilityLabel: null };
   const intl = util.intl;
   const string = intl.string;
   const t = util.t;
@@ -29,5 +29,5 @@ export default function PressableNavigatorModalIcon(onPress) {
     stringResult = string(t.cpT0Cq);
   }
   obj.accessibilityLabel = stringResult;
-  return <tmp4 isModal>{jsx(HeaderShared.HeaderIconButton, { source: importDefault("back" === str ? 9100 : 9104), onPress: goBack, accessibilityLabel: null })}</tmp4>;
+  return <tmp4 isModal>{jsx(HeaderShared.HeaderIconButton, { source: importDefault("back" === str ? 9171 : 9175), onPress: goBack, accessibilityLabel: null })}</tmp4>;
 };

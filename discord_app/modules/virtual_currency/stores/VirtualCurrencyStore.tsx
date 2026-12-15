@@ -1,6 +1,6 @@
-// === Module 9558: VirtualCurrencyStore ===
+// === Module 9629: VirtualCurrencyStore ===
 
-// Module 9558 (VirtualCurrencyStore)
+// Module 9629 (VirtualCurrencyStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

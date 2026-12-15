@@ -1,6 +1,6 @@
-// === Module 16528: VoiceMessagesPlaybackManager ===
+// === Module 16604: VoiceMessagesPlaybackManager ===
 
-// Module 16528 (VoiceMessagesPlaybackManager)
+// Module 16604 (VoiceMessagesPlaybackManager)
 import _mod17 from "module_17" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,18 +8,18 @@ import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
-import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5686 */;
-import TextVariants from "TextVariants" /* 5763 */;
-import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 11935 */;
-import NativeAudioPlayerModuleDefault from "NativeAudioPlayerModule" /* 11936 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12985 */;
-import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16529 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
+import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5750 */;
+import TextVariants from "TextVariants" /* 5827 */;
+import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 12005 */;
+import NativeAudioPlayerModuleDefault from "NativeAudioPlayerModule" /* 12006 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13057 */;
+import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16605 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import createStyles from "createStyles" /* 5244 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import createStyles from "createStyles" /* 5307 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 
@@ -44,8 +44,8 @@ class VoiceMessagesPlaybackManager extends tmp2 {
         num = playbackRate;
       }
       const result = (PLAYBACK_RATES.indexOf(num) + 1) % PLAYBACK_RATES.length;
-      applyArgumentsResult(16530).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
-      const obj = applyArgumentsResult(16530);
+      applyArgumentsResult(16606).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
+      const obj = applyArgumentsResult(16606);
     };
     applyArgumentsResult.syncPlaybackRate = function syncPlaybackRate() {
       _modDef38(null != closure_13, "Playback speed typography must exist");

@@ -1,11 +1,11 @@
-// === Module 5178: JoinedThreadsStore ===
+// === Module 5241: JoinedThreadsStore ===
 
-// Module 5178 (JoinedThreadsStore)
+// Module 5241 (JoinedThreadsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import MuteTimersDefault from "MuteTimers" /* 5179 */;
+import ChannelRecord from "ChannelRecord" /* 5158 */;
+import MuteTimersDefault from "MuteTimers" /* 5242 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

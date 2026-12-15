@@ -1,15 +1,15 @@
-// === Module 20198: GameTagChiplet ===
+// === Module 20303: GameTagChiplet ===
 
-// Module 20198 (GameTagChiplet)
-import FastImageDefault from "FastImage" /* 5958 */;
-import GuildTag from "GuildTag" /* 9382 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9404 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
+// Module 20303 (GameTagChiplet)
+import FastImageDefault from "FastImage" /* 6022 */;
+import GuildTag from "GuildTag" /* 9453 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9475 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9484 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_4 = createStyles.createStyles({ container: { flexShrink: 1, minWidth: 0, overflow: "hidden" }, text: { flexShrink: 1, minWidth: 0 }, image: { width: 12, height: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/native/components/GameTagChiplet.tsx");

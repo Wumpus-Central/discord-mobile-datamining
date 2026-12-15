@@ -1,11 +1,11 @@
-// === Module 20703: GuildSettingsModalStickerInfoActionSheet ===
+// === Module 20812: GuildSettingsModalStickerInfoActionSheet ===
 
-// Module 20703 (GuildSettingsModalStickerInfoActionSheet)
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20695 */;
+// Module 20812 (GuildSettingsModalStickerInfoActionSheet)
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20804 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6159 */;
+import StickersStore from "StickersStore" /* 6223 */;
 
 const require = globalThis.__r;
 

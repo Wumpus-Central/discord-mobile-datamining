@@ -1,11 +1,11 @@
-// === Module 18484: useLiveStageChannels ===
+// === Module 18569: useLiveStageChannels ===
 
-// Module 18484 (useLiveStageChannels)
+// Module 18569 (useLiveStageChannels)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import StageInstanceStore from "StageInstanceStore" /* 5159 */;
 
 const require = globalThis.__r;
 

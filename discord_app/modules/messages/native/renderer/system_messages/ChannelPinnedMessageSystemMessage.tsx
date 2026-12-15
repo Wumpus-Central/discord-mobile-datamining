@@ -1,11 +1,11 @@
-// === Module 8497: ChannelPinnedMessageSystemMessage ===
+// === Module 8566: ChannelPinnedMessageSystemMessage ===
 
-// Module 8497 (ChannelPinnedMessageSystemMessage)
+// Module 8566 (ChannelPinnedMessageSystemMessage)
 import util from "util" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8479 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8548 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChannelPinnedMessageSystemMessage.tsx");

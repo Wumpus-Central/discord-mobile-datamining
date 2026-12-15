@@ -1,6 +1,6 @@
-// === Module 5563: DesktopGamePerfExperiment ===
+// === Module 5627: DesktopGamePerfExperiment ===
 
-// Module 5563 (DesktopGamePerfExperiment)
+// Module 5627 (DesktopGamePerfExperiment)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;

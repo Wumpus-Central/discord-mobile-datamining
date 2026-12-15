@@ -1,13 +1,13 @@
-// === Module 7879: conjureChatConnection ===
+// === Module 7945: conjureChatConnection ===
 
-// Module 7879 (conjureChatConnection)
+// Module 7945 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7811 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7880 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7875 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7887 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7946 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {
@@ -105,7 +105,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4381["913RMa"]);
+      const stringResult = intl.string(_modDef4443["913RMa"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -160,13 +160,39 @@ let obj2 = {
       DispatcherDefault.dispatch(obj2);
     }
   },
-  saving(phase, projectId) {
-    let tmp = "start" !== phase.phase;
+  retry(phase, projectId) {
+    projectId = projectId.projectId;
+    ({ turn_id, seq } = phase);
+    if ("start" === phase.phase) {
+      if (null != phase.attempt) {
+        let num = phase.backoff_ms;
+        if (num == null) {
+          num = 0;
+        }
+        const obj2 = { type: "CONJURE_CHAT_RETRY_SET", projectId, retry: null, turnId: null, seq: null };
+        obj3 = { attempt: phase.attempt, backoffMs: num, retryAt: null, turnId: null, seq: null };
+        const _performance = performance;
+        obj3.retryAt = performance.now() + num;
+        obj3.turnId = turn_id;
+        obj3.seq = seq;
+        obj2.retry = obj3;
+        obj2.turnId = turn_id;
+        obj2.seq = seq;
+        DispatcherDefault.dispatch(obj2);
+      }
+    }
+    if ("end" === phase.phase) {
+      obj5 = { type: "CONJURE_CHAT_RETRY_SET", projectId, retry: null, turnId: turn_id, seq };
+      DispatcherDefault.dispatch(obj5);
+    }
+  },
+  saving(handleRoleSelectionChange, projectId) {
+    let tmp = "start" !== handleRoleSelectionChange.phase;
     if (tmp) {
-      tmp = "end" !== phase.phase;
+      tmp = "end" !== handleRoleSelectionChange.phase;
     }
     if (!tmp) {
-      const obj2 = { type: "CONJURE_CHAT_SAVING_SET", projectId: projectId.projectId, saving: "start" === phase.phase };
+      const obj2 = { type: "CONJURE_CHAT_SAVING_SET", projectId: projectId.projectId, saving: "start" === handleRoleSelectionChange.phase };
       DispatcherDefault.dispatch(obj2);
     }
   },
@@ -194,7 +220,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4381["0+RUWx"]);
+      const stringResult = intl.string(_modDef4443["0+RUWx"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;

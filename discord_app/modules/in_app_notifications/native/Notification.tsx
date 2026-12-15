@@ -1,26 +1,26 @@
-// === Module 10998: Notification ===
+// === Module 11069: Notification ===
 
-// Module 10998 (Notification)
+// Module 11069 (Notification)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10942 */;
-import NotificationContentDefault from "NotificationContent" /* 10999 */;
-import NotificationProgressDefault from "NotificationProgress" /* 11001 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11013 */;
+import NotificationContentDefault from "NotificationContent" /* 11070 */;
+import NotificationProgressDefault from "NotificationProgress" /* 11072 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
 
 require = fn;
-const InAppNotificationConstants = fn(10943);
+const InAppNotificationConstants = fn(11014);
 ({ MIN_SWIPE_VELOCITY: closure_4, STARTED_SWIPE_THRESHOLD: hasOwnProperty, NOTIFICATION_MAX_WIDTH } = InAppNotificationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { shadow: null, container: null };
 let obj3 = {};
 let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);

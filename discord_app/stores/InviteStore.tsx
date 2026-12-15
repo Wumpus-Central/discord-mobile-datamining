@@ -1,10 +1,10 @@
-// === Module 5860: InviteStore ===
+// === Module 5924: InviteStore ===
 
-// Module 5860 (InviteStore)
+// Module 5924 (InviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5925 */;
 import size from "module_2" /* 2 */;
 
 function updateInvite(code, fn) {

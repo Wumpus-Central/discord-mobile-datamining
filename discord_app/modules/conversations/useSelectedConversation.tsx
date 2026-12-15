@@ -1,8 +1,8 @@
-// === Module 11907: useSelectedConversation ===
+// === Module 11977: useSelectedConversation ===
 
-// Module 11907 (useSelectedConversation)
-import ConversationStore from "ConversationStore" /* 8440 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11908 */;
+// Module 11977 (useSelectedConversation)
+import ConversationStore from "ConversationStore" /* 8509 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11978 */;
 
 const require = globalThis.__r;
 

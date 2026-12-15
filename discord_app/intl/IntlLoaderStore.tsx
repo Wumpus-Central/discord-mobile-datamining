@@ -2,8 +2,8 @@
 
 // Module 2197 (IntlLoaderStore)
 import util from "util" /* 1113 */;
-import formatjs from "formatjs" /* 4993 */;
-import moment from "moment" /* 5024 */;
+import formatjs from "formatjs" /* 5055 */;
+import moment from "moment" /* 5086 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import module_2032 from "module_2032" /* 2032 */;
 
@@ -323,8 +323,8 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   let obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "code",
-    localeData: "user",
+    error: "backgroundColor",
+    localeData: "pos",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },

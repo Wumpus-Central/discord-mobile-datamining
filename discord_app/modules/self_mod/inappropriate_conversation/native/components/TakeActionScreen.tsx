@@ -1,25 +1,24 @@
-// === Module 17938: TakeActionScreen ===
+// === Module 18012: TakeActionScreen ===
 
-// Module 17938 (TakeActionScreen)
+// Module 18012 (TakeActionScreen)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11747 */;
+import LinkingDefault from "Linking" /* 6014 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8086 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11817 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 let useState = fn(19).useState;
 const View = fn(17).View;
-const Constants = fn(11734);
+const Constants = fn(11804);
 ({ MODAL_LOCATION_CONTEXT_MOBILE: closure_10, NOFILTR_URL: closure_11, THROUGHLINE_URL: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { container: { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 }, helplineGroup: null, textCenter: null };
 let obj3 = { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 };
 obj2.helplineGroup = { display: "flex", alignSelf: "stretch", gap: nativeDefault.space.PX_4 };
@@ -59,9 +58,14 @@ export default function TakeActionButtons(senderId) {
   }, items2);
   const items3 = [senderId, channelId, trackAnalyticsEvent];
   const callback1 = noop.useCallback(() => {
-    RelationshipActionCreatorsDefault.unblockUser(senderId, { location: _location }, channelId);
-    const obj2 = { location: _location };
-    const result = SafetyToastsActionCreatorsDefault.showUnblockSuccessToast(senderId, channelId);
+    RelationshipActionCreatorsDefault.unblockUser(senderId, { location: _location }, channelId, {
+      onSuccess() {
+        return channelId(setReported[15]).showUnblockSuccessToast(senderId, closure_1_1);
+      },
+      onError() {
+        return channelId(setReported[15]).showFailedToast();
+      }
+    });
     trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_UNBLOCK);
   }, items3);
   const items4 = [senderId, channelId, setReported, lastChannelMessage, trackAnalyticsEvent];
@@ -94,12 +98,12 @@ export default function TakeActionButtons(senderId) {
             c1 = 1;
             dependencyMap = 1;
             const obj5 = {
-              value: tmp4(8323).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
+              value: tmp4(8389).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
                         dependencyMap(true);
-                        const result = c1(8015).showReportSuccessToast(closure_1_0, closure_1_1);
+                        const result = c1(8081).showReportSuccessToast(closure_1_0, closure_1_1);
                       }, () => {
                         const intl = closure_1_0(1113).intl;
-                        closure_1_0(5952).presentFailedToast(intl.string(closure_1_0(1113).t["0YV04/"]));
+                        closure_1_0(6016).presentFailedToast(intl.string(closure_1_0(1113).t["0YV04/"]));
                       }),
               done: false
             };
@@ -112,7 +116,7 @@ export default function TakeActionButtons(senderId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_5(false);
-          closure_128_3(tmp4(11747).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
+          closure_128_3(tmp4(11817).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         dependencyMap = 3;
         const obj = { value, done: true };

@@ -1,7 +1,7 @@
-// === Module 7345: useStableCallback ===
+// === Module 7409: useStableCallback ===
 
-// Module 7345 (useStableCallback)
-import hooks_useStableCallbackDefault from "hooks/useStableCallback" /* 7346 */;
+// Module 7409 (useStableCallback)
+import hooks_useStableCallbackDefault from "hooks/useStableCallback" /* 7410 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("hooks/useStableCallback.tsx");

@@ -1,8 +1,8 @@
-// === Module 9964: useIsRemote ===
+// === Module 10035: useIsRemote ===
 
-// Module 9964 (useIsRemote)
+// Module 10035 (useIsRemote)
 import initialize from "initialize" /* 504 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import GameConsoleStore from "GameConsoleStore" /* 5506 */;
 
 require = fn;
 const size = fn(2);

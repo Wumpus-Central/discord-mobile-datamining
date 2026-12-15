@@ -1,7 +1,7 @@
-// === Module 10860: conjureSendToProject ===
+// === Module 10931: conjureSendToProject ===
 
-// Module 10860 (conjureSendToProject)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
+// Module 10931 (conjureSendToProject)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7888 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

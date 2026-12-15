@@ -1,7 +1,7 @@
-// === Module 7762: useGuildShopPreviewVisible ===
+// === Module 7826: useGuildShopPreviewVisible ===
 
-// Module 7762 (useGuildShopPreviewVisible)
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 7826 (useGuildShopPreviewVisible)
+import PermissionStore from "PermissionStore" /* 5239 */;
 
 const require = globalThis.__r;
 
@@ -39,9 +39,9 @@ export function useGuildShopPreviewVisible(features) {
   }
   const items1 = [, , ];
   ({ CREATOR_MONETIZABLE: arr2[0], CREATOR_MONETIZABLE_PROVISIONAL: arr2[1], ROLE_SUBSCRIPTIONS_ENABLED: arr2[2] } = constants2);
-  const guildEligibleForGuildProducts = tmp(7747).useGuildEligibleForGuildProducts(id);
+  const guildEligibleForGuildProducts = tmp(7811).useGuildEligibleForGuildProducts(id);
   let tmp9 = null != features;
-  const tmpResult = tmp(7747);
+  const tmpResult = tmp(7811);
   if (tmp9) {
     tmp9 = stateFromStores;
   }

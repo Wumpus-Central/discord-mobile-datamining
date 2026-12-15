@@ -1,19 +1,19 @@
-// === Module 16854: SecurityKeySpotIllustration ===
+// === Module 16930: SecurityKeySpotIllustration ===
 
-// Module 16854 (SecurityKeySpotIllustration)
-import assetHelpers from "assetHelpers" /* 6957 */;
-import _modDef16855 from "module_16855" /* 16855 */;
-import _modDef16856 from "module_16856" /* 16856 */;
-import _modDef16857 from "module_16857" /* 16857 */;
+// Module 16930 (SecurityKeySpotIllustration)
+import assetHelpers from "assetHelpers" /* 7021 */;
+import _modDef16931 from "module_16931" /* 16931 */;
+import _modDef16932 from "module_16932" /* 16932 */;
+import _modDef16933 from "module_16933" /* 16933 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef16855 }, 3: null };
-let obj2 = { uri: _modDef16855 };
-obj[2] = { uri: _modDef16856 };
-const obj3 = { uri: _modDef16856 };
-obj[3] = { uri: _modDef16857 };
+let obj = { 1: null, 2: { uri: _modDef16931 }, 3: null };
+let obj2 = { uri: _modDef16931 };
+obj[2] = { uri: _modDef16932 };
+const obj3 = { uri: _modDef16932 };
+obj[3] = { uri: _modDef16933 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SecurityKeySpotIllustration.native.tsx");
 

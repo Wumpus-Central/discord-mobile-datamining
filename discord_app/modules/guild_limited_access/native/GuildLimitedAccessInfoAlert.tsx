@@ -1,20 +1,20 @@
-// === Module 5844: GuildLimitedAccessInfoAlert ===
+// === Module 5908: GuildLimitedAccessInfoAlert ===
 
-// Module 5844 (GuildLimitedAccessInfoAlert)
+// Module 5908 (GuildLimitedAccessInfoAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import common_AlertDefault from "common/Alert" /* 5794 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import common_AlertDefault from "common/Alert" /* 5858 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import TextStyles from "TextStyles" /* 5846 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import TextStyles from "TextStyles" /* 5910 */;
 
 require = fn;
-const helpdeskArticle = fn(5845).GUILD_LIMITED_ACCESS_HC_LINK;
+const helpdeskArticle = fn(5909).GUILD_LIMITED_ACCESS_HC_LINK;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { header: null, text: null };
 let obj3 = {};
 const merged = Object.assign(TextStyles(fn(1071).Fonts.PRIMARY_BOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24));

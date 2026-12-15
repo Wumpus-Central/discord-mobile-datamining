@@ -1,10 +1,10 @@
-// === Module 8349: FamilyCenterActionCreators ===
+// === Module 8416: FamilyCenterActionCreators ===
 
-// Module 8349 (FamilyCenterActionCreators)
+// Module 8416 (FamilyCenterActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8081 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8350 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8417 */;
 
 const require = globalThis.__r;
 
@@ -46,20 +46,21 @@ let closure_10 = async function _maybeFetchCollectiblesForInvoices(arg0) {
         } else {
           const _Set = Set;
           set = new Set();
-          const item = _require.forEach((invoice_items) => {
-            if (null != invoice_items.invoice_items) {
-              if (invoice_items.invoice_items.length > 0) {
-                const first = invoice_items.invoice_items[0];
-                if (null != first.sku_id) {
-                  set.add(first.sku_id);
-                }
-              }
+          const item = set.forEach((invoice_items) => {
+            const primaryInvoiceItem = set(8415).getPrimaryInvoiceItem(invoice_items.invoice_items);
+            let sku_id;
+            if (primaryInvoiceItem != null) {
+              sku_id = primaryInvoiceItem.sku_id;
             }
+            if (null != sku_id) {
+              set.add(sku_id);
+            }
+            const obj = set(8415);
           });
           const _Array = Array;
           c2 = 1;
           c1 = 1;
-          const obj4 = { value: Promise.all(Array.from(set).map((item) => set(closure_1_2[5]).maybeFetchCollectiblesProduct(item))), done: false };
+          const obj4 = { value: Promise.all(Array.from(set).map((item) => set(8418).maybeFetchCollectiblesProduct(item))), done: false };
           return obj4;
         }
       } else if (arg0 === 1) {
@@ -67,7 +68,7 @@ let closure_10 = async function _maybeFetchCollectiblesForInvoices(arg0) {
         throw value;
       } else if (arg0 === 2) {
         c1 = 3;
-        const obj = { value, done: true };
+        let obj = { value, done: true };
         return obj;
       } else {
         c1 = 3;
@@ -124,7 +125,7 @@ let closure_12 = async function _maybeFetchCollectiblesForGifts(arg0) {
           const _Array = Array;
           c2 = 1;
           c1 = 1;
-          const obj4 = { value: Promise.all(Array.from(set).map((item) => set(closure_1_2[5]).maybeFetchCollectiblesProduct(item))), done: false };
+          const obj4 = { value: Promise.all(Array.from(set).map((item) => set(closure_1_2[6]).maybeFetchCollectiblesProduct(item))), done: false };
           return obj4;
         }
       } else if (arg0 === 1) {
@@ -169,9 +170,9 @@ let closure_16 = async function _requestTeenSettingsAndConsents(arg0) {
     const body = value.body;
     const settings = body.settings;
     const consents = body.consents;
-    closure_130_1(closure_130_2[8]).dispatch({ type: "FAMILY_CENTER_TEEN_SETTINGS_AND_CONSENTS_FETCH_SUCCESS", userId: closure_129_0, settings, consents });
+    closure_130_1(closure_130_2[9]).dispatch({ type: "FAMILY_CENTER_TEEN_SETTINGS_AND_CONSENTS_FETCH_SUCCESS", userId: closure_129_0, settings, consents });
     c3 = 0;
-    closure_130_1(closure_130_2[8]);
+    closure_130_1(closure_130_2[9]);
   }
   return value;
 };
@@ -214,7 +215,7 @@ let closure_17 = async function _updateLinkForUserId() {
             const obj5 = {
               value: HTTP.patch(request).then((body) => {
                         body = body.body;
-                        link_status(closure_1_2[8]).dispatch({ type: "FAMILY_CENTER_REQUEST_LINK_UPDATE_SUCCESS", linkedUsers: body });
+                        link_status(closure_1_2[9]).dispatch({ type: "FAMILY_CENTER_REQUEST_LINK_UPDATE_SUCCESS", linkedUsers: body });
                         return body;
                       }),
               done: false
@@ -278,7 +279,7 @@ let closure_18 = async function _removeLinkForUserId() {
             const obj5 = {
               value: HTTP.del(request).then((body) => {
                         body = body.body;
-                        c1(c2[8]).dispatch({ type: "FAMILY_CENTER_REQUEST_LINK_REMOVE_SUCCESS", linkedUsers: body, deletedUserId });
+                        c1(c2[9]).dispatch({ type: "FAMILY_CENTER_REQUEST_LINK_REMOVE_SUCCESS", linkedUsers: body, deletedUserId });
                         return body;
                       }),
               done: false
@@ -337,7 +338,7 @@ let closure_19 = async function _getLinkCodeForCurrentUser() {
             value: value.then((body) => {
                       body = body.body;
                       const link_code = body.link_code;
-                      closure_1_1(closure_1_2[8]).dispatch({ type: "FAMILY_CENTER_LINK_CODE_FETCH_SUCCESS", linkCode: link_code, expiresAt: body.expires_at });
+                      closure_1_1(closure_1_2[9]).dispatch({ type: "FAMILY_CENTER_LINK_CODE_FETCH_SUCCESS", linkCode: link_code, expiresAt: body.expires_at });
                       return link_code;
                     }),
             done: false
@@ -410,10 +411,10 @@ let closure_20 = async function _shareIarWithParents() {
     }
   }
 };
-const FamilyCenterAction = fn(8348).FamilyCenterAction;
+const FamilyCenterAction = fn(8414).FamilyCenterAction;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, Endpoints: metroImportDefault } = Constants);
-const SafetyToastType = fn(8010).SafetyToastType;
+const SafetyToastType = fn(8076).SafetyToastType;
 const map = new Map();
 const map1 = new Map();
 const size = fn(2);
@@ -464,12 +465,12 @@ export default {
               let age_group;
               closure_141_6 = undefined;
               if (flag) {
-                actions(users[8]).dispatch({ type: "FAMILY_CENTER_FETCH_START" });
-                const obj13 = actions(users[8]);
+                actions(users[9]).dispatch({ type: "FAMILY_CENTER_FETCH_START" });
+                const obj13 = actions(users[9]);
               }
               c15 = 1;
-              const HTTP = totals(users[7]).HTTP;
-              const obj5 = { url: totalSpendCurrency.FAMILY_CENTER_TEEN_ACTIVITY_ME, rejectWithError: totals(users[7]).rejectWithMigratedError() };
+              const HTTP = totals(users[8]).HTTP;
+              const obj5 = { url: totalSpendCurrency.FAMILY_CENTER_TEEN_ACTIVITY_ME, rejectWithError: totals(users[8]).rejectWithMigratedError() };
               c16 = 2;
               c17 = 1;
               const obj7 = { value: HTTP.get(obj5), done: false };
@@ -477,7 +478,7 @@ export default {
             }
           } else if (1 === tmp7) {
             c15 = 0;
-            actions(users[8]).dispatch({ type: "FAMILY_CENTER_INITIAL_LOAD_FAILURE" });
+            actions(users[9]).dispatch({ type: "FAMILY_CENTER_INITIAL_LOAD_FAILURE" });
             c17 = 3;
             return { value: null, done: true };
           } else {
@@ -647,15 +648,15 @@ export default {
                 return obj;
               }
               const obj14 = { type: "FAMILY_CENTER_INITIAL_LOAD", familyCenterTeenActivity: closure_141_6, linkedUsers: linked_users, users: users2, ageGroup: age_group };
-              actions(users[8]).dispatch(obj14);
+              actions(users[9]).dispatch(obj14);
               let tmp70 = null != body.restricted_schedule;
               if (tmp70) {
                 tmp70 = null != closure_141_6.teenId;
               }
               if (tmp70) {
                 const obj16 = { type: "USER_RESTRICTED_SCHEDULE_UPDATE", userId: closure_141_6.teenId, restrictedSchedule: body.restricted_schedule };
-                actions(users[8]).dispatch(obj16);
-                const obj6 = actions(users[8]);
+                actions(users[9]).dispatch(obj16);
+                const obj6 = actions(users[9]);
               }
               c17 = 3;
               const obj17 = { value: closure_141_6, done: true };
@@ -692,7 +693,7 @@ export default {
       const body = value.body;
       closure_128_1 = { linkedUsers: body.linked_users, users: body.users };
       const merged = Object.assign(closure_128_1);
-      closure_129_1(closure_129_2[8]).dispatch({ type: "FAMILY_CENTER_LINKED_USERS_FETCH_SUCCESS" });
+      closure_129_1(closure_129_2[9]).dispatch({ type: "FAMILY_CENTER_LINKED_USERS_FETCH_SUCCESS" });
       return closure_128_1;
     })();
   },
@@ -700,7 +701,7 @@ export default {
     closure_0 = arg0;
     closure_1 = arg1;
     return (async () => {
-      const HTTP = teen_id(dependencyMap[7]).HTTP;
+      const HTTP = teen_id(dependencyMap[8]).HTTP;
       const request = { url: constants.FAMILY_CENTER_CONNECTION_PREREQUISITES, query: { teen_id, link_code }, rejectWithError: true };
       await HTTP.get(request);
       return value.body;
@@ -761,13 +762,13 @@ export default {
               let body;
               let teen_audit_log;
               closure_137_3 = undefined;
-              topGuildActivities(totalSpendAmount[8]).dispatch({ type: "FAMILY_CENTER_FETCH_START" });
+              topGuildActivities(totalSpendAmount[9]).dispatch({ type: "FAMILY_CENTER_FETCH_START" });
               c12 = 1;
               const result = invoices.FAMILY_CENTER_TEEN_ACTIVITY(topUserActivities);
-              const HTTP = topUserActivities(totalSpendAmount[7]).HTTP;
+              const HTTP = topUserActivities(totalSpendAmount[8]).HTTP;
               const obj6 = { url: result, rejectWithError: null };
-              const obj16 = topGuildActivities(totalSpendAmount[8]);
-              obj6.rejectWithError = topUserActivities(totalSpendAmount[7]).rejectWithMigratedError();
+              const obj16 = topGuildActivities(totalSpendAmount[9]);
+              obj6.rejectWithError = topUserActivities(totalSpendAmount[8]).rejectWithMigratedError();
               c13 = 2;
               c14 = 1;
               const obj7 = { value: HTTP.get(obj6), done: false };
@@ -776,7 +777,7 @@ export default {
           } else if (1 === tmp7) {
             c12 = 0;
             closure_137_4 = tmp72;
-            topGuildActivities(totalSpendAmount[8]).dispatch({ type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_FAILURE" });
+            topGuildActivities(totalSpendAmount[9]).dispatch({ type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_FAILURE" });
             throw closure_137_4;
           } else {
             if (2 === tmp7) {
@@ -897,11 +898,11 @@ export default {
                 return obj;
               }
               const obj13 = { type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_SUCCESS", familyCenterTeenActivity: closure_137_3 };
-              topGuildActivities(totalSpendAmount[8]).dispatch(obj13);
+              topGuildActivities(totalSpendAmount[9]).dispatch(obj13);
               if (null != body.restricted_schedule) {
                 const obj14 = { type: "USER_RESTRICTED_SCHEDULE_UPDATE", userId: closure_138_0, restrictedSchedule: body.restricted_schedule };
-                topGuildActivities(totalSpendAmount[8]).dispatch(obj14);
-                const obj5 = topGuildActivities(totalSpendAmount[8]);
+                topGuildActivities(totalSpendAmount[9]).dispatch(obj14);
+                const obj5 = topGuildActivities(totalSpendAmount[9]);
               }
               c14 = 3;
               const obj15 = { value: closure_137_3, done: true };
@@ -935,8 +936,8 @@ export default {
     closure_2 = startId;
     asyncGeneratorStep = event_id;
     return (async () => {
-      const HTTP = topUserActivities(totalSpendAmount[7]).HTTP;
-      await HTTP.get({ url: tmp2.FAMILY_CENTER_TEEN_ACTIVITY_MORE(topUserActivities, topGuildActivities, closure_2, closure_3), rejectWithError: topUserActivities(totalSpendAmount[7]).rejectWithMigratedError() });
+      const HTTP = topUserActivities(totalSpendAmount[8]).HTTP;
+      await HTTP.get({ url: tmp2.FAMILY_CENTER_TEEN_ACTIVITY_MORE(topUserActivities, topGuildActivities, closure_2, closure_3), rejectWithError: topUserActivities(totalSpendAmount[8]).rejectWithMigratedError() });
       const teen_audit_log = value.body.teen_audit_log;
       const obj8 = { teenId: teen_audit_log.teen_user_id, rangeStartId: teen_audit_log.range_start_id, actions: teen_audit_log.actions, users: teen_audit_log.users, guilds: teen_audit_log.guilds, topUserActivities: null, topGuildActivities: null, totalSpendAmount: null, totalSpendCurrency: null, invoices: null, gifts: null };
       const top_user_activities = teen_audit_log.top_user_activities;
@@ -988,9 +989,9 @@ export default {
       }
       obj8.gifts = gifts;
       closure_134_1 = obj8;
-      topGuildActivities(totalSpendAmount[9]).track(tmp5.FAMILY_CENTER_ACTION, { action: gifts.LoadMore, selected_teen_id: closure_135_0, action_display_type: closure_135_1 });
-      topGuildActivities(totalSpendAmount[9]);
-      topGuildActivities(totalSpendAmount[8]).dispatch({ type: "FAMILY_CENTER_TEEN_ACTIVITY_MORE_FETCH_SUCCESS", familyCenterTeenActivity: closure_134_1 });
+      topGuildActivities(totalSpendAmount[10]).track(tmp5.FAMILY_CENTER_ACTION, { action: gifts.LoadMore, selected_teen_id: closure_135_0, action_display_type: closure_135_1 });
+      topGuildActivities(totalSpendAmount[10]);
+      topGuildActivities(totalSpendAmount[9]).dispatch({ type: "FAMILY_CENTER_TEEN_ACTIVITY_MORE_FETCH_SUCCESS", familyCenterTeenActivity: closure_134_1 });
       return teen_audit_log;
     })();
   },
@@ -1128,13 +1129,13 @@ export default {
               return obj3;
             } else {
               let settings2;
-              const protoFieldClass = tmp5(5074).getProtoFieldClass(tmp5(1197).PreloadedUserSettings, tmp2);
+              const protoFieldClass = tmp5(5136).getProtoFieldClass(tmp5(1197).PreloadedUserSettings, tmp2);
               settings = settings.getSettings(tmp5);
               let tmp13;
               if (settings != null) {
                 tmp13 = settings[tmp2];
               }
-              const tmp33Result = tmp5(5074);
+              const tmp33Result = tmp5(5136);
               const modifiedProto = tmp33Result.createModifiedProto(tmp13, closure_2, protoFieldClass, tmp5(1197).PreloadedUserSettings, tmp2);
               if (null != modifiedProto) {
                 const HTTP = tmp5(1287).HTTP;
@@ -1150,7 +1151,7 @@ export default {
               } else {
                 c3 = 3;
               }
-              const obj12 = tmp5(5074);
+              const obj12 = tmp5(5136);
             }
           } else if (arg0 === 1) {
             c3 = 3;

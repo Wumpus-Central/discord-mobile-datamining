@@ -1,18 +1,18 @@
-// === Module 18221: VEVOO ===
+// === Module 18306: VEVOO ===
 
-// Module 18221 (VEVOO)
+// Module 18306 (VEVOO)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import springPresets from "springPresets" /* 5779 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import Form from "Form" /* 8253 */;
-import ActionButtonDefault from "ActionButton" /* 10652 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18222 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18224 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18225 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import springPresets from "springPresets" /* 5843 */;
+import XSmallIcon from "XSmallIcon" /* 7005 */;
+import Form from "Form" /* 8319 */;
+import ActionButtonDefault from "ActionButton" /* 10723 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18307 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18309 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18310 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
+import DevSettingsStore from "DevSettingsStore" /* 5829 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
@@ -60,9 +60,9 @@ const ScrollView = fn(17).ScrollView;
 const DEV_WIDGET_SIZE = fn(573).DEV_WIDGET_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let createStyles = fn(5244);
+let createStyles = fn(5307);
 const styles = createStyles.createStyles({ zeroPadding: { paddingVertical: 0, paddingHorizontal: 0 }, zeroPaddingVertical: { paddingVertical: 0 }, zeroPaddingHorizontal: { paddingHorizontal: 0 }, zeroHeight: { height: 0 }, enabledSwitchStyle: { alignSelf: "flex-start" } });
-createStyles = fn(5244);
+createStyles = fn(5307);
 let obj = { wrapper: null, scrollView: null, scrollViewContent: null, close: null };
 let size = { borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 1, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_660, borderRadius: nativeDefault.radii.lg, position: "absolute", top: 0, left: 0, width: 300, height: 400 };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_MOBILE_NAVIGATOR_X);

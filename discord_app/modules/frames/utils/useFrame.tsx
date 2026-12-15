@@ -1,7 +1,7 @@
-// === Module 19574: useFrame ===
+// === Module 19679: useFrame ===
 
-// Module 19574 (useFrame)
-import FramesStore from "FramesStore" /* 5434 */;
+// Module 19679 (useFrame)
+import FramesStore from "FramesStore" /* 5497 */;
 
 const require = globalThis.__r;
 

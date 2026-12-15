@@ -1,9 +1,9 @@
-// === Module 14032: ExperimentalMythicIcon ===
+// === Module 14106: ExperimentalMythicIcon ===
 
-// Module 14032 (ExperimentalMythicIcon)
+// Module 14106 (ExperimentalMythicIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod14033 from "module_14033" /* 14033 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod14107 from "module_14107" /* 14107 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalMythicIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14033, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14107, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

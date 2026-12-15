@@ -1,13 +1,13 @@
-// === Module 19475: useConjureMakePersonal ===
+// === Module 19579: useConjureMakePersonal ===
 
-// Module 19475 (useConjureMakePersonal)
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureChangeRows from "conjureChangeRows" /* 19223 */;
+// Module 19579 (useConjureMakePersonal)
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+import conjureChangeRows from "conjureChangeRows" /* 19291 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
 
 const require = globalThis.__r;
 
@@ -129,19 +129,19 @@ export default function useConjureMakePersonal(id) {
             dependencyMap(null);
             const obj5 = { target: conjureRemoveTarget, hasPreviewBuild: stateFromStores };
             noop(obj5);
-            const result = user(10862).startConjureMoveSettling(user.id);
+            const result = user(10933).startConjureMoveSettling(user.id);
             dependencyMap = 1;
-            const obj8 = user(10862);
+            const obj8 = user(10933);
             c3 = 2;
             c4 = 1;
-            const obj6 = { value: user(7814).makeConjureProjectPersonal(user.id), done: false };
+            const obj6 = { value: user(7878).makeConjureProjectPersonal(user.id), done: false };
             return obj6;
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
-          const result1 = user(10862).cancelConjureMoveSettling(closure_129_0.id);
+          const result1 = user(10933).cancelConjureMoveSettling(closure_129_0.id);
           const intl2 = user(1113).intl;
-          closure_129_2(intl2.string(tmp3(4381)["d+wTRF"]));
+          closure_129_2(intl2.string(tmp3(4443)["d+wTRF"]));
           closure_129_5(null);
           closure_129_1(false);
           c4 = 3;
@@ -157,7 +157,7 @@ export default function useConjureMakePersonal(id) {
         } else {
           dependencyMap = 0;
           closure_129_1(false);
-          tmp3(10858)(closure_129_0, "removed");
+          tmp3(10929)(closure_129_0, "removed");
           integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
           let prop;
           if (integrationStatus != null) {
@@ -165,7 +165,7 @@ export default function useConjureMakePersonal(id) {
           }
           closure_128_0 = true === prop;
           const intl = user(1113).intl;
-          let obj = tmp3(4381);
+          let obj = tmp3(4443);
           if (closure_128_0) {
             let TWYUzf = obj.tOu7uv;
           } else {
@@ -191,8 +191,8 @@ export default function useConjureMakePersonal(id) {
   obj4.destructive = tmp13;
   let result = null;
   if (null != target) {
-    result = tmp4(12544).conjureRemoveAppKeptChannels(target);
-    const tmp4Result = tmp4(12544);
+    result = tmp4(12616).conjureRemoveAppKeptChannels(target);
+    const tmp4Result = tmp4(12616);
   }
   obj4.keptChannels = result;
   obj4.pending = tmp[0];

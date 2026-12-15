@@ -1,15 +1,15 @@
-// === Module 15487: MenuItem ===
+// === Module 15563: MenuItem ===
 
-// Module 15487 (MenuItem)
-import IconDefault from "Icon" /* 5778 */;
-import FormRowDefault from "FormRow" /* 7640 */;
-import FormLabelDefault from "FormLabel" /* 7642 */;
-import Menu from "Menu" /* 15481 */;
+// Module 15563 (MenuItem)
+import IconDefault from "Icon" /* 5842 */;
+import FormRowDefault from "FormRow" /* 7704 */;
+import FormLabelDefault from "FormLabel" /* 7706 */;
+import Menu from "Menu" /* 15557 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_5 = createStyles.createStyles({ formIcon: { width: 20, height: 20 }, formLabel: { fontSize: 14, fontWeight: "500" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Menu/native/MenuItem.tsx");

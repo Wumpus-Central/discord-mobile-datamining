@@ -1,17 +1,17 @@
-// === Module 18830: CallTransferDock ===
+// === Module 18915: CallTransferDock ===
 
-// Module 18830 (CallTransferDock)
+// Module 18915 (CallTransferDock)
 import nativeDefault from "native" /* 575 */;
-import _modDef3535 from "module_3535" /* 3535 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18827 */;
-import _modDef18838 from "module_18838" /* 18838 */;
-import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 18843 */;
+import _modDef3597 from "module_3597" /* 3597 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18912 */;
+import _modDef18923 from "module_18923" /* 18923 */;
+import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 18928 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 8005 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import VoicePanelStore from "VoicePanelStore" /* 8071 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
 
 const require = globalThis.__r;
 
@@ -44,7 +44,7 @@ function useCallTransferStatus(channelId) {
       if (null != first.remoteSessionId) {
         const obj6 = { text: null, glyph: "phone" };
         const intl2 = tmp(1113).intl;
-        obj6.text = intl2.string(first1(3535).tiCyVr);
+        obj6.text = intl2.string(first1(3597).tiCyVr);
         tmp12(obj6);
       }
     }
@@ -59,7 +59,7 @@ function useCallTransferStatus(channelId) {
       const obj7 = { text: null, glyph: null };
       const intl = tmp(1113).intl;
       const obj8 = { deviceName: name };
-      obj7.text = intl.formatToPlainString(first1(3535).dEp6yI, obj8);
+      obj7.text = intl.formatToPlainString(first1(3597).dEp6yI, obj8);
       obj7.glyph = glyph;
       tmp12(obj7);
     }
@@ -92,7 +92,7 @@ function useCallTransferStatus(channelId) {
       const obj10 = { text: null, glyph: null, moment: false };
       const intl3 = tmp(1113).intl;
       const obj11 = { deviceName: name };
-      obj10.text = intl3.formatToPlainString(first1(3535).TeD6sn, obj11);
+      obj10.text = intl3.formatToPlainString(first1(3597).TeD6sn, obj11);
       obj10.glyph = glyph;
       tmp25 = obj10;
     }
@@ -100,11 +100,11 @@ function useCallTransferStatus(channelId) {
   return tmp25;
 }
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11715);
+const VoicePanelDockConstants = fn(11785);
 ({ DOCK_TILE_SIZE, DOCK_TILE_RADIUS } = VoicePanelDockConstants);
 const jsx = fn(21).jsx;
-let obj = { browser: fn(18831).ExperimentalBrowserTransferIcon, computer: fn(18833).ExperimentalScreenTransferIcon, laptop: fn(18835).ExperimentalLaptopTransferIcon, phone: fn(18837).ExperimentalMobilePhoneTransferIcon };
-const createStyles = fn(5244);
+let obj = { browser: fn(18916).ExperimentalBrowserTransferIcon, computer: fn(18918).ExperimentalScreenTransferIcon, laptop: fn(18920).ExperimentalLaptopTransferIcon, phone: fn(18922).ExperimentalMobilePhoneTransferIcon };
+const createStyles = fn(5307);
 let obj3 = { tile: null, button: null };
 let size = { width: DOCK_TILE_SIZE, height: DOCK_TILE_SIZE, borderRadius: DOCK_TILE_RADIUS, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj3.tile = size;
@@ -214,15 +214,15 @@ export function CallTransferButton(arg0) {
   const obj2 = { style: null, children: null };
   items = [tmp.button, { boxShadow: useDockBoxShadowDefault(require("native").Shadow.SHADOW_LOW) }];
   obj2.style = items;
-  const obj3 = { variant: "active", size: "sm", icon: _modDef18838, accessibilityLabel: null, accessibilityHint: null, onPress: null };
+  const obj3 = { variant: "active", size: "sm", icon: _modDef18923, accessibilityLabel: null, accessibilityHint: null, onPress: null };
   const intl = require("util").intl;
-  obj3.accessibilityLabel = intl.string(_modDef3535["4nIedb"]);
+  obj3.accessibilityLabel = intl.string(_modDef3597["4nIedb"]);
   const intl2 = require("util").intl;
-  obj3.accessibilityHint = intl2.formatToPlainString(_modDef3535.tz2XvI, { deviceName: obj.useTransferDevice(sessionId).name });
+  obj3.accessibilityHint = intl2.formatToPlainString(_modDef3597.tz2XvI, { deviceName: obj.useTransferDevice(sessionId).name });
   obj3.onPress = function handlePress() {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     closure_0();
   };
-  obj2.children = jsx(require("IconButton").IconButton, { variant: "active", size: "sm", icon: _modDef18838, accessibilityLabel: null, accessibilityHint: null, onPress: null });
+  obj2.children = jsx(require("IconButton").IconButton, { variant: "active", size: "sm", icon: _modDef18923, accessibilityLabel: null, accessibilityHint: null, onPress: null });
   return <View style={null}>{null}</View>;
 }

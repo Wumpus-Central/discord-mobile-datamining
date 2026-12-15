@@ -1,15 +1,15 @@
-// === Module 10754: icons/Share ===
+// === Module 10825: icons/Share ===
 
-// Module 10754 (icons/Share)
-import _modDef10755 from "module_10755" /* 10755 */;
-import _modDef10756 from "module_10756" /* 10756 */;
+// Module 10825 (icons/Share)
+import _modDef10826 from "module_10826" /* 10826 */;
+import _modDef10827 from "module_10827" /* 10827 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 if (PlatformUtils.isIOS()) {
-  let importDefaultResult = _modDef10755;
+  let importDefaultResult = _modDef10826;
 } else {
-  importDefaultResult = _modDef10756;
+  importDefaultResult = _modDef10827;
 }
 const result = size.fileFinishedImporting("modules/icons/native/Share.tsx");
 

@@ -1,19 +1,19 @@
-// === Module 20261: VoicePanelDrawerToggleButton ===
+// === Module 20366: VoicePanelDrawerToggleButton ===
 
-// Module 20261 (VoicePanelDrawerToggleButton)
+// Module 20366 (VoicePanelDrawerToggleButton)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6711 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12955 */;
-import ChevronSmallUpIcon2 from "ChevronSmallUpIcon" /* 13996 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20230 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20243 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20244 */;
+import NativeViewDefault from "NativeView" /* 6775 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13027 */;
+import ChevronSmallUpIcon2 from "ChevronSmallUpIcon" /* 14070 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20335 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20348 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20349 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { circle: null, iconContainer: null };
 let size = { width: "100%", height: "100%", borderRadius: nativeDefault.radii.round };
 obj2.circle = size;

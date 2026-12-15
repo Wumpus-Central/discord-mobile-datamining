@@ -1,12 +1,12 @@
-// === Module 8774: CollectiblesPromoPriceUtils ===
+// === Module 8843: CollectiblesPromoPriceUtils ===
 
-// Module 8774 (CollectiblesPromoPriceUtils)
+// Module 8843 (CollectiblesPromoPriceUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import StorefrontTypes from "StorefrontTypes" /* 7758 */;
+import StorefrontTypes from "StorefrontTypes" /* 7822 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SKUPricesStore from "SKUPricesStore" /* 7757 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8741 */;
+import SKUPricesStore from "SKUPricesStore" /* 7821 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8810 */;
 
 require = fn;
 function getListedPromotions(pricingPromotionIds, promotions) {
@@ -64,7 +64,7 @@ function getNextStorefrontPromotionBoundary(pricingPromotionIds) {
   }
   return tmp2;
 }
-let closure_6 = fn(8742).doesStorefrontPromotionCoverSku;
+let closure_6 = fn(8811).doesStorefrontPromotionCoverSku;
 const Constants = fn(1071);
 ({ COLLECTIBLES_APPLICATION_ID: metroImportDefault, CurrencyCodes: closure_8, PriceTypes: closure_9 } = Constants);
 const result = 10 * DurationsDefault.Millis.MINUTE;
@@ -214,8 +214,8 @@ export function areStorefrontPricingPromotionsActive(arg0) {
 export { getNextStorefrontPromotionBoundary };
 export function useCollectiblesStorefrontPrices(skuId, c7) {
   stateFromStores2 = skuId;
-  stateFromStores2(8775).useCollectiblesStorefrontPricingIntegrationEnabled(c7);
-  const obj = stateFromStores2(8775);
+  stateFromStores2(8844).useCollectiblesStorefrontPricingIntegrationEnabled(c7);
+  const obj = stateFromStores2(8844);
   items = [SKUPricesStore];
   const stateFromStores = stateFromStores2(504).useStateFromStores(items, () => {
     let pricesForSkuId;

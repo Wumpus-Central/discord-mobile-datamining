@@ -1,6 +1,6 @@
-// === Module 8775: CollectiblesStorefrontPricingIntegrationExperiment ===
+// === Module 8844: CollectiblesStorefrontPricingIntegrationExperiment ===
 
-// Module 8775 (CollectiblesStorefrontPricingIntegrationExperiment)
+// Module 8844 (CollectiblesStorefrontPricingIntegrationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,11 @@
-// === Module 5803: useGuildIdForChannelRoute ===
+// === Module 5867: useGuildIdForChannelRoute ===
 
-// Module 5803 (useGuildIdForChannelRoute)
+// Module 5867 (useGuildIdForChannelRoute)
 import initialize from "initialize" /* 504 */;
-import FavoriteStore from "FavoriteStore" /* 5096 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
 
 require = fn;
-const FAVORITES = fn(1071).FAVORITES;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/useGuildIdForChannelRoute.tsx");
 
@@ -19,10 +18,12 @@ export default function useGuildIdForChannelRoute(getGuildId) {
   return stateFromStores;
 };
 export function getGuildIdForGenericRedirect(channel) {
-  if (!obj.isFavoritesGuildId(SelectedGuildStore.getGuildId())) {
-    let guildId = channel.getGuildId();
-  } else if (FavoriteStore.isFavorite(channel.id)) {
-    guildId = FAVORITES;
+  const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(SelectedGuildStore.getGuildId());
+  if (null != pseudoGuild) {
+    if (pseudoGuild.containsChannel(channel)) {
+      let id = pseudoGuild.id;
+    }
+    return id;
   }
-  return guildId;
+  id = channel.getGuildId();
 }

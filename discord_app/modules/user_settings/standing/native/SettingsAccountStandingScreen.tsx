@@ -1,8 +1,8 @@
-// === Module 16803: SettingsAccountStandingScreen ===
+// === Module 16879: SettingsAccountStandingScreen ===
 
-// Module 16803 (SettingsAccountStandingScreen)
+// Module 16879 (SettingsAccountStandingScreen)
 import jsxProd from "jsxProd" /* 21 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16804 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16880 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

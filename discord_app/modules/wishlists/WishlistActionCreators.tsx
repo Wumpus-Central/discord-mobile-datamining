@@ -1,16 +1,16 @@
-// === Module 8805: WishlistActionCreators ===
+// === Module 8874: WishlistActionCreators ===
 
-// Module 8805 (WishlistActionCreators)
+// Module 8874 (WishlistActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import StorefrontUtils from "StorefrontUtils" /* 7756 */;
+import StorefrontUtils from "StorefrontUtils" /* 7820 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserProfileStore from "UserProfileStore" /* 7917 */;
 import UserStore from "UserStore" /* 1389 */;
 import BillingInfoStore from "BillingInfoStore" /* 2181 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7752 */;
-import WishlistRecord from "WishlistRecord" /* 8799 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7816 */;
+import WishlistRecord from "WishlistRecord" /* 8868 */;
 
 require = fn;
 function extraWishlistParams() {
@@ -44,7 +44,7 @@ function maybeDispatchAdditionalActions(wishlist_items) {
     const tmpResult = StorefrontUtils;
   }
 }
-const getWishlistSkuIds = fn(8799).getWishlistSkuIds;
+const getWishlistSkuIds = fn(8868).getWishlistSkuIds;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, Endpoints: closure_11, PaymentGateways: closure_12 } = Constants);
 const size = fn(2);

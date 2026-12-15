@@ -1,9 +1,9 @@
-// === Module 15587: GatewaySocketOpCodes ===
+// === Module 15663: GatewaySocketOpCodes ===
 
-// Module 15587 (GatewaySocketOpCodes)
+// Module 15663 (GatewaySocketOpCodes)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2135 */;
-import RTCRegionStore from "RTCRegionStore" /* 5545 */;
+import RTCRegionStore from "RTCRegionStore" /* 5609 */;
 
 require = fn;
 const EventEmitter = fn(568).EventEmitter;

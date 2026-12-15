@@ -1,10 +1,10 @@
-// === Module 19581: useAppChannelClosed ===
+// === Module 19686: useAppChannelClosed ===
 
-// Module 19581 (useAppChannelClosed)
+// Module 19686 (useAppChannelClosed)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const FramesConstants = fn(5435);
+const FramesConstants = fn(5498);
 ({ isLaunched: closure_4, makeFrameId: hasOwnProperty } = FramesConstants);
 const set = new Set();
 const size = fn(2);
@@ -14,7 +14,7 @@ export default function useAppChannelClosed(shouldStartClosed) {
   ({ applicationId, surface } = shouldStartClosed);
   first = undefined;
   let tmp = closure_5(applicationId, surface);
-  const tmp2 = first(14721)(applicationId, surface);
+  const tmp2 = first(14797)(applicationId, surface);
   [first] = noop.useState(null);
   dependencyMap = tmp5;
   let frameId;

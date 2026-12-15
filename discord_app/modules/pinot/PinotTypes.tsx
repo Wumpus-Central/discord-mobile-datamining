@@ -1,6 +1,6 @@
-// === Module 9230: PinotTypes ===
+// === Module 9301: PinotTypes ===
 
-// Module 9230 (PinotTypes)
+// Module 9301 (PinotTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { CHANNEL_SUMMARIES: "channel_summaries", CHANNEL_MESSAGES: "channel_messages" };

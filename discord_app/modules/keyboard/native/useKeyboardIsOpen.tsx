@@ -1,6 +1,6 @@
-// === Module 6994: useKeyboardIsOpen ===
+// === Module 7058: useKeyboardIsOpen ===
 
-// Module 6994 (useKeyboardIsOpen)
+// Module 7058 (useKeyboardIsOpen)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1504 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;

@@ -1,6 +1,6 @@
-// === Module 5424: ConjureProjectTypes ===
+// === Module 5487: ConjureProjectTypes ===
 
-// Module 5424 (ConjureProjectTypes)
+// Module 5487 (ConjureProjectTypes)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ APP_CHANNEL: 1, VOICE_CHANNEL: 2, PROFILE_WIDGET: 3, AUTOMOD: 4, BOT: 5, APPLICATION_COMMANDS: 6, OVERLAY: 7, ACTIVITY: 8 });
@@ -33,8 +33,8 @@ export function isExternalAppProject(flags) {
   }
   return num & frozen1.EXTERNAL_APP;
 }
-export function isProjectPublic(flags) {
-  let num = flags.flags;
+export function isProjectPublic(stateFromStores) {
+  let num = stateFromStores.flags;
   if (num == null) {
     num = 0;
   }

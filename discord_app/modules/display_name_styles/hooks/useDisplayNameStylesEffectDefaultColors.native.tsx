@@ -1,10 +1,10 @@
-// === Module 10474: useDisplayNameStylesEffectDefaultColors ===
+// === Module 10545: useDisplayNameStylesEffectDefaultColors ===
 
-// Module 10474 (useDisplayNameStylesEffectDefaultColors)
+// Module 10545 (useDisplayNameStylesEffectDefaultColors)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import useToken from "useToken" /* 5753 */;
+import useToken from "useToken" /* 5817 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

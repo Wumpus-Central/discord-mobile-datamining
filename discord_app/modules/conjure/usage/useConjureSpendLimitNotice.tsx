@@ -1,9 +1,9 @@
-// === Module 19277: useConjureSpendLimitNotice ===
+// === Module 19384: useConjureSpendLimitNotice ===
 
-// Module 19277 (useConjureSpendLimitNotice)
+// Module 19384 (useConjureSpendLimitNotice)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7877 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7943 */;
 
 const require = globalThis.__r;
 
@@ -29,11 +29,11 @@ export default function useConjureSpendLimitNotice(arg0) {
       if (null == formatResult) {
         const intl2 = tmp(1113).intl;
         const obj3 = { helpdeskURL: submitRequestURL };
-        let formatResult1 = intl2.format(_modDef4381["bw/n4C"], obj3);
+        let formatResult1 = intl2.format(_modDef4443["bw/n4C"], obj3);
       } else {
         const intl = tmp(1113).intl;
         const obj4 = { limit: formatResult, helpdeskURL: submitRequestURL };
-        formatResult1 = intl.format(_modDef4381.GYqJXH, obj4);
+        formatResult1 = intl.format(_modDef4443.GYqJXH, obj4);
       }
       const obj5 = { blocked: true, message: formatResult1 };
       return obj5;
@@ -47,7 +47,7 @@ export default function useConjureSpendLimitNotice(arg0) {
             const bound = Math.min(99, Math.floor(stateFromStores.spentUsd / stateFromStores.limitUsd * 100));
             const intl3 = tmp(1113).intl;
             const obj7 = { percent: bound, limit: formatResult };
-            obj6.message = intl3.formatToPlainString(_modDef4381.GHgG2B, obj7);
+            obj6.message = intl3.formatToPlainString(_modDef4443.GHgG2B, obj7);
             return obj6;
           }
         }

@@ -1,14 +1,14 @@
-// === Module 18223: VEVOOSlider ===
+// === Module 18308: VEVOOSlider ===
 
-// Module 18223 (VEVOOSlider)
+// Module 18308 (VEVOOSlider)
 import nativeDefault from "native" /* 575 */;
-import Slider from "Slider" /* 14479 */;
+import Slider from "Slider" /* 14553 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 const PlatformUtils = fn(1381);
 let num = 0;
 if (PlatformUtils.isAndroid()) {

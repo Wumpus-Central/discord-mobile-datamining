@@ -1,6 +1,6 @@
-// === Module 10135: useStoreFrontPrice ===
+// === Module 10206: useStoreFrontPrice ===
 
-// Module 10135 (useStoreFrontPrice)
+// Module 10206 (useStoreFrontPrice)
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import noop from "module_19" /* 19 */;
 

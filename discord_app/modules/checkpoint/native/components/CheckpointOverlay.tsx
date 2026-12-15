@@ -1,29 +1,29 @@
-// === Module 12880: CheckpointOverlay ===
+// === Module 12952: CheckpointOverlay ===
 
-// Module 12880 (CheckpointOverlay)
+// Module 12952 (CheckpointOverlay)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
-import _modDef3567 from "module_3567" /* 3567 */;
-import _modDef3599 from "module_3599" /* 3599 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
-import CheckpointNavigation from "CheckpointNavigation" /* 6543 */;
-import ChatIcon from "ChatIcon" /* 6796 */;
-import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import ServerIcon from "ServerIcon" /* 10799 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12656 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12664 */;
-import CheckpointWelcomeScreenDefault from "CheckpointWelcomeScreen" /* 12881 */;
-import CheckpointCharacterUnavailableScreenDefault from "CheckpointCharacterUnavailableScreen" /* 12896 */;
-import CheckpointStatsIntroScreenDefault from "CheckpointStatsIntroScreen" /* 12898 */;
-import CheckpointVoiceStatsScreenDefault from "CheckpointVoiceStatsScreen" /* 12899 */;
-import CheckpointMessagesStatsScreenDefault from "CheckpointMessagesStatsScreen" /* 12906 */;
-import CheckpointServersStatsScreenDefault from "CheckpointServersStatsScreen" /* 12909 */;
-import CheckpointTopServerStatsScreenDefault from "CheckpointTopServerStatsScreen" /* 12915 */;
-import CheckpointEmojiStatsScreenDefault from "CheckpointEmojiStatsScreen" /* 12916 */;
-import CheckpointGamesStatsScreenDefault from "CheckpointGamesStatsScreen" /* 12921 */;
-import CheckpointGameTimeStatsScreenDefault from "CheckpointGameTimeStatsScreen" /* 12923 */;
-import CheckpointFriendsStatsScreenDefault from "CheckpointFriendsStatsScreen" /* 12926 */;
-import CheckpointSummaryStatsScreenDefault from "CheckpointSummaryStatsScreen" /* 12934 */;
+import _modDef3629 from "module_3629" /* 3629 */;
+import _modDef3661 from "module_3661" /* 3661 */;
+import CheckpointConstants from "CheckpointConstants" /* 6237 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6607 */;
+import ChatIcon from "ChatIcon" /* 6860 */;
+import GameControllerIcon from "GameControllerIcon" /* 7990 */;
+import ServerIcon from "ServerIcon" /* 10870 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12728 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12736 */;
+import CheckpointWelcomeScreenDefault from "CheckpointWelcomeScreen" /* 12953 */;
+import CheckpointCharacterUnavailableScreenDefault from "CheckpointCharacterUnavailableScreen" /* 12968 */;
+import CheckpointStatsIntroScreenDefault from "CheckpointStatsIntroScreen" /* 12970 */;
+import CheckpointVoiceStatsScreenDefault from "CheckpointVoiceStatsScreen" /* 12971 */;
+import CheckpointMessagesStatsScreenDefault from "CheckpointMessagesStatsScreen" /* 12978 */;
+import CheckpointServersStatsScreenDefault from "CheckpointServersStatsScreen" /* 12981 */;
+import CheckpointTopServerStatsScreenDefault from "CheckpointTopServerStatsScreen" /* 12987 */;
+import CheckpointEmojiStatsScreenDefault from "CheckpointEmojiStatsScreen" /* 12988 */;
+import CheckpointGamesStatsScreenDefault from "CheckpointGamesStatsScreen" /* 12993 */;
+import CheckpointGameTimeStatsScreenDefault from "CheckpointGameTimeStatsScreen" /* 12995 */;
+import CheckpointFriendsStatsScreenDefault from "CheckpointFriendsStatsScreen" /* 12998 */;
+import CheckpointSummaryStatsScreenDefault from "CheckpointSummaryStatsScreen" /* 13006 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_PRIMARY = CheckpointConstants.CHECKPOINT_PRIMARY;
@@ -44,9 +44,9 @@ export default function CheckpointOverlay(route) {
       const obj3 = { size: "xs", color: CHECKPOINT_PRIMARY };
       obj2.icon = jsx(MicrophoneIcon.MicrophoneIcon, { size: "xs", color: CHECKPOINT_PRIMARY });
       const intl9 = util.intl;
-      obj2.title = intl9.string(_modDef3599["/7XYsa"]);
+      obj2.title = intl9.string(_modDef3661["/7XYsa"]);
       const intl10 = util.intl;
-      obj2.description = intl10.string(_modDef3599["X8/G/o"]);
+      obj2.description = intl10.string(_modDef3661["X8/G/o"]);
       return jsx(CheckpointStatsIntroScreenDefault, { icon: null, title: null, description: null });
     } else if (CheckpointNavigation.CheckpointStatsScreen.VOICE === statsScreen) {
       return jsx(CheckpointVoiceStatsScreenDefault, {});
@@ -55,9 +55,9 @@ export default function CheckpointOverlay(route) {
       const obj5 = { size: "xs", color: CHECKPOINT_PRIMARY };
       obj4.icon = jsx(ChatIcon.ChatIcon, { size: "xs", color: CHECKPOINT_PRIMARY });
       const intl7 = util.intl;
-      obj4.title = intl7.string(_modDef3599["2BuyVC"]);
+      obj4.title = intl7.string(_modDef3661["2BuyVC"]);
       const intl8 = util.intl;
-      obj4.description = intl8.string(_modDef3599["kF+Y3a"]);
+      obj4.description = intl8.string(_modDef3661["kF+Y3a"]);
       return jsx(CheckpointStatsIntroScreenDefault, { icon: null, title: null, description: null });
     } else if (CheckpointNavigation.CheckpointStatsScreen.MESSAGES === statsScreen) {
       return jsx(CheckpointMessagesStatsScreenDefault, {});
@@ -66,9 +66,9 @@ export default function CheckpointOverlay(route) {
       const obj7 = { size: "refresh_sm", color: CHECKPOINT_PRIMARY };
       obj6.icon = jsx(ServerIcon.ServerIcon, { size: "refresh_sm", color: CHECKPOINT_PRIMARY });
       const intl5 = util.intl;
-      obj6.title = intl5.string(_modDef3567.F0fkrh);
+      obj6.title = intl5.string(_modDef3629.F0fkrh);
       const intl6 = util.intl;
-      obj6.description = intl6.string(_modDef3599.Xg82Gy);
+      obj6.description = intl6.string(_modDef3661.Xg82Gy);
       return jsx(CheckpointStatsIntroScreenDefault, { icon: null, title: null, description: null });
     } else if (CheckpointNavigation.CheckpointStatsScreen.SERVERS === statsScreen) {
       return jsx(CheckpointServersStatsScreenDefault, {});
@@ -79,9 +79,9 @@ export default function CheckpointOverlay(route) {
       const obj9 = { size: "xs", color: CHECKPOINT_PRIMARY };
       obj8.icon = jsx(EmojiSlightlySmilingFaceIcon.EmojiSlightlySmilingFaceIcon, { size: "xs", color: CHECKPOINT_PRIMARY });
       const intl3 = util.intl;
-      obj8.title = intl3.string(_modDef3599.ZTDCIv);
+      obj8.title = intl3.string(_modDef3661.ZTDCIv);
       const intl4 = util.intl;
-      obj8.description = intl4.string(_modDef3599.y8Sr8J);
+      obj8.description = intl4.string(_modDef3661.y8Sr8J);
       return jsx(CheckpointStatsIntroScreenDefault, { icon: null, title: null, description: null });
     } else if (CheckpointNavigation.CheckpointStatsScreen.EMOJI === statsScreen) {
       return jsx(CheckpointEmojiStatsScreenDefault, {});
@@ -90,9 +90,9 @@ export default function CheckpointOverlay(route) {
       const obj11 = { size: "refresh_sm", color: CHECKPOINT_PRIMARY };
       obj10.icon = jsx(GameControllerIcon.GameControllerIcon, { size: "refresh_sm", color: CHECKPOINT_PRIMARY });
       const intl = util.intl;
-      obj10.title = intl.string(_modDef3599.HM2fjf);
+      obj10.title = intl.string(_modDef3661.HM2fjf);
       const intl2 = util.intl;
-      obj10.description = intl2.string(_modDef3599.LQiFqJ);
+      obj10.description = intl2.string(_modDef3661.LQiFqJ);
       return jsx(CheckpointStatsIntroScreenDefault, { icon: null, title: null, description: null });
     } else if (CheckpointNavigation.CheckpointStatsScreen.GAMES === statsScreen) {
       return jsx(CheckpointGamesStatsScreenDefault, {});

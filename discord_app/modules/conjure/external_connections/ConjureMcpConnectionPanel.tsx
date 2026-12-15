@@ -1,6 +1,6 @@
-// === Module 19228: ConjureMcpConnectionPanel ===
+// === Module 19296: ConjureMcpConnectionPanel ===
 
-// Module 19228 (ConjureMcpConnectionPanel)
+// Module 19296 (ConjureMcpConnectionPanel)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -35,8 +35,8 @@ const prototype = McpConnectionPanel.prototype;
 prototype["getState"] = function getState() {
   return this.state;
 };
-prototype["mint"] = function mint(dependencyMap) {
-  closure_0 = dependencyMap;
+prototype["mint"] = function mint(arg0) {
+  closure_0 = arg0;
   const self = this;
   return (async () => {
     if (c4 === 2) {
@@ -217,13 +217,13 @@ export function useMcpConnectionPanel(projectId) {
   }, items);
   const obj = {};
   let merged = Object.assign(tmp2);
-  obj.mint = noop.useCallback((dependencyMap) => {
+  obj.mint = noop.useCallback((arg0) => {
     const current = ref.current;
     if (current != null) {
-      current.mint(dependencyMap).catch(() => {
+      current.mint(arg0).catch(() => {
 
       });
-      const mintResult = current.mint(dependencyMap);
+      const mintResult = current.mint(arg0);
     }
   }, []);
   return obj;

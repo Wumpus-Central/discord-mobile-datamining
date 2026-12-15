@@ -1,8 +1,8 @@
-// === Module 7744: GuildRoleSubscriptionsActionCreators ===
+// === Module 7808: GuildRoleSubscriptionsActionCreators ===
 
-// Module 7744 (GuildRoleSubscriptionsActionCreators)
+// Module 7808 (GuildRoleSubscriptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7745 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7809 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

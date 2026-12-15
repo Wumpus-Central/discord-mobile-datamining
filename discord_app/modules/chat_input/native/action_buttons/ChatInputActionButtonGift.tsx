@@ -1,23 +1,23 @@
-// === Module 13242: ChatInputActionButtonGift ===
+// === Module 13314: ChatInputActionButtonGift ===
 
-// Module 13242 (ChatInputActionButtonGift)
+// Module 13314 (ChatInputActionButtonGift)
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5077 */;
+import dismissible_content from "dismissible_content" /* 5138 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5139 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import PromotionsStore from "PromotionsStore" /* 9634 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import PromotionsStore from "PromotionsStore" /* 9705 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ChatInputActionType = fn(12986).ChatInputActionType;
-const ContentDismissActionType = fn(5090).ContentDismissActionType;
+const ChatInputActionType = fn(13058).ChatInputActionType;
+const ContentDismissActionType = fn(5152).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_12 = createStyles.createStyles(() => {
   const obj = { gradientContainerRefresh: null, transparentBackground: null };
   const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderRadius: nativeDefault.radii.sm };

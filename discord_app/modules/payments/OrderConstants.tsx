@@ -1,6 +1,6 @@
-// === Module 6033: OrderConstants ===
+// === Module 6097: OrderConstants ===
 
-// Module 6033 (OrderConstants)
+// Module 6097 (OrderConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/payments/OrderConstants.tsx");

@@ -1,8 +1,8 @@
-// === Module 20390: createEmbeddedAppShimHost ===
+// === Module 20495: createEmbeddedAppShimHost ===
 
-// Module 20390 (createEmbeddedAppShimHost)
+// Module 20495 (createEmbeddedAppShimHost)
 import apply from "apply" /* 12 */;
-import protocol from "protocol" /* 20385 */;
+import protocol from "protocol" /* 20490 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

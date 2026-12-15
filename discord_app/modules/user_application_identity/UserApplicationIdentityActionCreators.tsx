@@ -1,8 +1,8 @@
-// === Module 7846: UserApplicationIdentityActionCreators ===
+// === Module 7911: UserApplicationIdentityActionCreators ===
 
-// Module 7846 (UserApplicationIdentityActionCreators)
+// Module 7911 (UserApplicationIdentityActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 7847 */;
+import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 7912 */;
 
 const require = fn;
 const Constants = fn(1071);

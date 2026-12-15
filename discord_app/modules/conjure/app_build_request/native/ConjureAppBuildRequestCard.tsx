@@ -1,13 +1,13 @@
-// === Module 19465: ConjureAppBuildRequestCard ===
+// === Module 19569: ConjureAppBuildRequestCard ===
 
-// Module 19465 (ConjureAppBuildRequestCard)
+// Module 19569 (ConjureAppBuildRequestCard)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AppsIcon from "AppsIcon" /* 6831 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10886 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19298 */;
-import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19466 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import AppsIcon from "AppsIcon" /* 6895 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10957 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19405 */;
+import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19570 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_12 }, header: null, heading: null, targets: null, targetChip: null, iconPlaceholder: null, footer: null, footerRightOnly: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_12 };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -65,7 +65,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
     publishAfterUpdate = conjureAppBuildRequestForm.publishAfterUpdate;
   }
   const intl = require("util").intl;
-  const stringResult = intl.string(require("module_4381")["29gr8j"]);
+  const stringResult = intl.string(require("module_4443")["29gr8j"]);
   noop = stringResult;
   if (failed) {
     if (0 === conjureAppBuildRequestForm.targets.length) {

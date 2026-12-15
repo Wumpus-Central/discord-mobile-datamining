@@ -1,6 +1,6 @@
-// === Module 7790: transformAvatarDecoration ===
+// === Module 7854: transformAvatarDecoration ===
 
-// Module 7790 (transformAvatarDecoration)
+// Module 7854 (transformAvatarDecoration)
 import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
 import size from "module_2" /* 2 */;
 

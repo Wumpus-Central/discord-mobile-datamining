@@ -1,12 +1,13 @@
-// === Module 16981: FamilyCenterActivityPurchaseRowUtils ===
+// === Module 17057: FamilyCenterActivityPurchaseRowUtils ===
 
-// Module 16981 (FamilyCenterActivityPurchaseRowUtils)
+// Module 17057 (FamilyCenterActivityPurchaseRowUtils)
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8357 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8358 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8424 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8425 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +33,7 @@ function getCollectibleTypeName(type) {
 }
 const isAvatarDecorationRecord = AvatarDecorationRecord.isAvatarDecorationRecord;
 const isProfileEffectRecord = ProfileEffectRecord.isProfileEffectRecord;
-({ PremiumSubscriptionSKUs: hasOwnProperty, SubscriptionPlanInfo: closure_6 } = PremiumConstants);
+({ PREMIUM_GUILD_SUBSCRIPTION_PLANS: hasOwnProperty, PREMIUM_PLANS: closure_6, PremiumSubscriptionSKUs: metroImportDefault, SubscriptionPlanInfo: closure_8 } = PremiumConstants);
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityPurchaseRowUtils.tsx");
 
 export const PREVIEW_SIZE = 40;
@@ -79,16 +80,24 @@ export function isGuildBoostSubscription(subscriptionPlanId) {
 export function getPurchaseDisplayInfo(name, subscriptionPlanId) {
   const isSubscription = null != subscriptionPlanId;
   if (null != name) {
-    let displayName = name.name;
+    let displayName2 = name.name;
     const typeName = getCollectibleTypeName(name.type);
-  } else if (isSubscription) {
-    if (null != subscriptionPlanId) {
+  } else {
+    let tmp2 = isSubscription;
+    if (isSubscription) {
+      tmp2 = null != subscriptionPlanId;
+    }
+    if (tmp2) {
+      if (set2.has(subscriptionPlanId)) {
+        let displayName = PremiumUtils.getDisplayName(subscriptionPlanId);
+        displayName2 = displayName;
+      }
       let name1;
       if (dependencyMap[subscriptionPlanId] != null) {
-        name1 = tmp4.name;
+        name1 = tmp10.name;
       }
       displayName = name1;
     }
   }
-  return { displayName, typeName, isSubscription };
+  return { displayName: displayName2, typeName, isSubscription };
 }

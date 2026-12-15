@@ -1,17 +1,17 @@
-// === Module 8581: ChangeLogActionCreators ===
+// === Module 8650: ChangeLogActionCreators ===
 
-// Module 8581 (ChangeLogActionCreators)
+// Module 8650 (ChangeLogActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UserSettings from "UserSettings" /* 5068 */;
+import UserSettings from "UserSettings" /* 5130 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8018 */;
+import ChangelogStore from "ChangelogStore" /* 8084 */;
 
 require = fn;
 function cacheBustParam() {
   return "x=" + Math.floor(new Date().getMinutes() / 5);
 }
-const ChangelogPlatforms = fn(5146).ChangelogPlatforms;
+const ChangelogPlatforms = fn(5210).ChangelogPlatforms;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/ChangeLogActionCreators.tsx");
 

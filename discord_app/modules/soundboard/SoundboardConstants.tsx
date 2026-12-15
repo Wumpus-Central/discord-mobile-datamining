@@ -1,6 +1,6 @@
-// === Module 6745: SoundboardConstants ===
+// === Module 6809: SoundboardConstants ===
 
-// Module 6745 (SoundboardConstants)
+// Module 6809 (SoundboardConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { SUCCESS: 0, [0]: "SUCCESS", INTERRUPTED: 1, [1]: "INTERRUPTED" };

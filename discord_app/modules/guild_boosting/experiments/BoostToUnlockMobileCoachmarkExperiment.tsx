@@ -1,6 +1,6 @@
-// === Module 13532: BoostToUnlockMobileCoachmarkExperiment ===
+// === Module 13604: BoostToUnlockMobileCoachmarkExperiment ===
 
-// Module 13532 (BoostToUnlockMobileCoachmarkExperiment)
+// Module 13604 (BoostToUnlockMobileCoachmarkExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 
 const size = fn(2);

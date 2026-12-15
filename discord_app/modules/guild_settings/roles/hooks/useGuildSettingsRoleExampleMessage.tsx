@@ -1,10 +1,10 @@
-// === Module 20797: useGuildSettingsRoleExampleMessage ===
+// === Module 20906: useGuildSettingsRoleExampleMessage ===
 
-// Module 20797 (useGuildSettingsRoleExampleMessage)
+// Module 20906 (useGuildSettingsRoleExampleMessage)
 import util from "util" /* 1113 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7862 */;
-import createMessageDefault from "createMessage" /* 11276 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6234 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7927 */;
+import createMessageDefault from "createMessage" /* 11346 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 

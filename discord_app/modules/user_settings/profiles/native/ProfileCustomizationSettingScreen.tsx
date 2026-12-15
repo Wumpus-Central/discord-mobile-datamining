@@ -1,17 +1,17 @@
-// === Module 16696: ProfileCustomizationSettingScreen ===
+// === Module 16772: ProfileCustomizationSettingScreen ===
 
-// Module 16696 (ProfileCustomizationSettingScreen)
+// Module 16772 (ProfileCustomizationSettingScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10448 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16697 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16734 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10519 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16773 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16810 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10447 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
-import WidgetStore from "WidgetStore" /* 14996 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10518 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
+import WidgetStore from "WidgetStore" /* 15072 */;
 
 const require = globalThis.__r;
 
@@ -34,10 +34,10 @@ const View = fn(17).View;
 const ProfileCustomizationSubsection = fn(1081).ProfileCustomizationSubsection;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1 } = Constants);
-const UserProfileSections = fn(8791).UserProfileSections;
+const UserProfileSections = fn(8860).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { container: { height: "100%" }, controls: { paddingTop: 4 }, page: { flex: 1 }, profileSelector: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_18 = createStyles.createStyles(obj);
 let items = [

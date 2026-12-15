@@ -1,18 +1,18 @@
-// === Module 17756: LogoutSetting ===
+// === Module 17830: LogoutSetting ===
 
-// Module 17756 (LogoutSetting)
+// Module 17830 (LogoutSetting)
 import Storage2 from "Storage" /* 510 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import AlertModal from "AlertModal" /* 5688 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
-import PushNotificationDefault from "PushNotification" /* 13421 */;
-import DoorExitIcon from "DoorExitIcon" /* 13871 */;
+import useAlertStore from "useAlertStore" /* 5748 */;
+import AlertModal from "AlertModal" /* 5752 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5974 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6138 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7425 */;
+import PushNotificationDefault from "PushNotification" /* 13493 */;
+import DoorExitIcon from "DoorExitIcon" /* 13943 */;
 import jsxProd from "jsxProd" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 function handleLogout() {

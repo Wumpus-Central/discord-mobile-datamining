@@ -1,15 +1,15 @@
-// === Module 17115: BountiesScrollVideoItem ===
+// === Module 17189: BountiesScrollVideoItem ===
 
-// Module 17115 (BountiesScrollVideoItem)
-import QuestContent from "QuestContent" /* 6111 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14614 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
+// Module 17189 (BountiesScrollVideoItem)
+import QuestContent from "QuestContent" /* 6175 */;
+import AdCreativeType from "AdCreativeType" /* 6177 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14690 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17190 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9558 */;
-import BountyStore from "BountyStore" /* 9737 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9629 */;
+import BountyStore from "BountyStore" /* 9808 */;
 
 require = fn;
 function BountiesScrollVideoItemInner(bounty) {
@@ -278,7 +278,7 @@ function BountiesScrollVideoItemInner(bounty) {
   return handleVideoProgressAnalytics(closure_6, obj6);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6106).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6170).BOUNTY_ORB_AMOUNT;
 const jsx = fn(21).jsx;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountiesScrollVideoItem.tsx");
@@ -310,10 +310,10 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(14614).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(14690).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
-    adCreativeType: bounty(6113).AdCreativeType.BOUNTY,
-    questContent: bounty(6111).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6177).AdCreativeType.BOUNTY,
+    questContent: bounty(6175).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {

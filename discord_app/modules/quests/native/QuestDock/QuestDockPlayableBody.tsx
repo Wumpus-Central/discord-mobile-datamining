@@ -1,15 +1,15 @@
-// === Module 17378: QuestDockPlayableBody ===
+// === Module 17452: QuestDockPlayableBody ===
 
-// Module 17378 (QuestDockPlayableBody)
-import QuestTypes from "QuestTypes" /* 6109 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
+// Module 17452 (QuestDockPlayableBody)
+import QuestTypes from "QuestTypes" /* 6173 */;
+import AdCreativeType from "AdCreativeType" /* 6177 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9949 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QuestDockMode = fn(6106).QuestDockMode;
+const QuestDockMode = fn(6170).QuestDockMode;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockPlayableBody.tsx");
@@ -53,12 +53,12 @@ export default noop.memo(function QuestDockPlayableBody() {
             return obj3;
           } else {
             const tmp11 = getQuestImpressionId();
-            const obj4 = { type: v3(9842).AdUserActionType.CLICK_INTERNAL, adCreativeType: v3(6113).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: v3(9752).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: v3(6109).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: v3(6109).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp11 };
-            v3(9740).captureAdUserAction(obj4);
+            const obj4 = { type: v3(9913).AdUserActionType.CLICK_INTERNAL, adCreativeType: v3(6177).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: v3(9823).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: v3(6173).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: v3(6173).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp11 };
+            v3(9811).captureAdUserAction(obj4);
             setRestingQuestDockMode(constants.COLLAPSED);
             v1 = 1;
             v3 = 1;
-            const obj6 = { value: v1(17379)(questDockPlayable, analyticsLocations, tmp11), done: false };
+            const obj6 = { value: v1(17453)(questDockPlayable, analyticsLocations, tmp11), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {

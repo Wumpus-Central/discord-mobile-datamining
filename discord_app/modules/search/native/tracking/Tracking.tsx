@@ -1,27 +1,40 @@
-// === Module 13350: Tracking ===
+// === Module 13422: Tracking ===
 
-// Module 13350 (Tracking)
+// Module 13422 (Tracking)
 import v1 from "v1" /* 1271 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import SearchUtils from "SearchUtils" /* 13336 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13351 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13355 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13356 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13357 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import SearchQueryStore from "SearchQueryStore" /* 13343 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import FavoritesUtils from "FavoritesUtils" /* 5514 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
+import SearchUtils from "SearchUtils" /* 13408 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13423 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13427 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13428 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13429 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import SearchQueryStore from "SearchQueryStore" /* 13415 */;
 
 require = fn;
-let closure_6 = fn(9110).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
+let closure_6 = fn(9181).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 const Constants = fn(1071);
 ({ SearchTokenTypes: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/tracking/Tracking.tsx");
 
 export default {
+  getQueryContextualProperties(searchContext) {
+    let tmp = null;
+    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+      const obj2 = {};
+      const merged = Object.assign(SearchUtils.getSearchAnalyticsContext(searchContext, SearchSessionAnalyticsManagerDefault));
+      obj2.search_query_length = SearchQueryStore.getQueryString(searchContext).trim().length;
+      const str = SearchQueryStore.getQueryString(searchContext);
+      obj2.search_query_content_length = SearchQueryStore.getTextInputValue(searchContext).trim().length;
+      tmp = obj2;
+      const str2 = SearchQueryStore.getTextInputValue(searchContext);
+    }
+    return tmp;
+  },
   trackSearchOpened(arg0) {
     ({ searchContext, searchLocation } = arg0);
     SearchSessionAnalyticsManagerDefault.initialize(searchContext, searchLocation);
@@ -111,90 +124,69 @@ export default {
       obj4.trackWithMetadata(React5.SEARCH_RESULT_CLICKED_MOBILE, obj5);
     }
   },
-  trackSearchResultReturned(searchContext) {
-    searchContext = searchContext.searchContext;
-    ({ searchResultTotalCount, numMemberTabReturnedResults, numChannelTabReturnedResults, numPeopleTabReturnedResults, numMessageTabReturnedResults, numMediaTabReturnedResults, numFileTabReturnedResults, numLinkTabReturnedResults } = searchContext);
-    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+  trackSearchResultReturned(arg0) {
+    ({ contextualProperties, searchContext } = arg0);
+    if (null != contextualProperties) {
       const guildIdFromSearchContext = SearchUtils.getGuildIdFromSearchContext(searchContext);
       const channelIdFromSearchContext = SearchUtils.getChannelIdFromSearchContext(searchContext);
       const channel = ChannelStore.getChannel(channelIdFromSearchContext);
-      const str = SearchQueryStore.getQueryString(searchContext);
-      const str2 = SearchQueryStore.getTextInputValue(searchContext);
-      const obj5 = { search_session_id: null, search_location: null, search_query_id: null, search_query_length: null, search_query_content_length: null, search_result_total_count: null, num_member_tab_returned_results: null, num_channel_tab_returned_results: null, num_people_tab_returned_results: null, num_message_tab_returned_results: null, num_media_tab_returned_results: null, num_file_tab_returned_results: null, num_link_tab_returned_results: null, exact_search_result_count_setting_enabled: null, guild_id: null, channel_id: null, channel_type: null };
-      const obj4 = AppAnalyticsUtilsDefault;
-      obj5.search_session_id = SearchSessionAnalyticsManagerDefault.getSessionId(searchContext);
-      obj5.search_location = SearchSessionAnalyticsManagerDefault.getLocation(searchContext);
-      obj5.search_query_id = SearchSessionAnalyticsManagerDefault.getQueryId(searchContext);
-      obj5.search_query_length = str.trim().length;
-      obj5.search_query_content_length = str2.trim().length;
-      obj5.search_result_total_count = searchResultTotalCount;
-      obj5.num_member_tab_returned_results = numMemberTabReturnedResults;
-      obj5.num_channel_tab_returned_results = numChannelTabReturnedResults;
-      obj5.num_people_tab_returned_results = numPeopleTabReturnedResults;
-      obj5.num_message_tab_returned_results = numMessageTabReturnedResults;
-      obj5.num_media_tab_returned_results = numMediaTabReturnedResults;
-      obj5.num_file_tab_returned_results = numFileTabReturnedResults;
-      obj5.num_link_tab_returned_results = numLinkTabReturnedResults;
-      obj5.exact_search_result_count_setting_enabled = UserSettings.SearchResultExactCountEnabled.getSetting();
-      obj5.guild_id = guildIdFromSearchContext;
-      obj5.channel_id = channelIdFromSearchContext;
+      const obj4 = {};
+      const merged = Object.assign(contextualProperties);
+      obj4.search_result_total_count = tmp;
+      obj4.num_member_tab_returned_results = tmp2;
+      obj4.num_channel_tab_returned_results = tmp3;
+      obj4.num_people_tab_returned_results = tmp4;
+      obj4.num_message_tab_returned_results = tmp5;
+      obj4.num_media_tab_returned_results = tmp6;
+      obj4.num_file_tab_returned_results = tmp7;
+      obj4.num_link_tab_returned_results = tmp8;
+      const obj3 = AppAnalyticsUtilsDefault;
+      obj4.exact_search_result_count_setting_enabled = UserSettings.SearchResultExactCountEnabled.getSetting();
+      obj4.guild_id = guildIdFromSearchContext;
+      obj4.channel_id = channelIdFromSearchContext;
       let type;
       if (channel != null) {
         type = channel.type;
       }
-      obj5.channel_type = type;
-      obj4.trackWithMetadata(React5.SEARCH_RESULT_RETURNED_MOBILE, obj5);
+      obj4.channel_type = type;
+      obj3.trackWithMetadata(React5.SEARCH_RESULT_RETURNED_MOBILE, obj4);
       const SearchResultExactCountEnabled = UserSettings.SearchResultExactCountEnabled;
     }
   },
-  trackSearchEmptyResult(searchContext) {
-    searchContext = searchContext.searchContext;
-    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+  trackSearchEmptyResult(arg0) {
+    ({ searchContext, contextualProperties } = arg0);
+    if (null != contextualProperties) {
       const guildIdFromSearchContext = SearchUtils.getGuildIdFromSearchContext(searchContext);
       const channelIdFromSearchContext = SearchUtils.getChannelIdFromSearchContext(searchContext);
       const channel = ChannelStore.getChannel(channelIdFromSearchContext);
-      const str = SearchQueryStore.getQueryString(searchContext);
-      const str2 = SearchQueryStore.getTextInputValue(searchContext);
-      const obj5 = { search_session_id: null, search_location: null, search_query_id: null, search_query_length: null, search_query_content_length: null, guild_id: null, channel_id: null, channel_type: null };
-      const obj4 = AppAnalyticsUtilsDefault;
-      obj5.search_session_id = SearchSessionAnalyticsManagerDefault.getSessionId(searchContext);
-      obj5.search_location = SearchSessionAnalyticsManagerDefault.getLocation(searchContext);
-      obj5.search_query_id = SearchSessionAnalyticsManagerDefault.getQueryId(searchContext);
-      obj5.search_query_length = str.trim().length;
-      obj5.search_query_content_length = str2.trim().length;
-      obj5.guild_id = guildIdFromSearchContext;
-      obj5.channel_id = channelIdFromSearchContext;
+      const obj4 = {};
+      const merged = Object.assign(contextualProperties);
+      obj4.guild_id = guildIdFromSearchContext;
+      obj4.channel_id = channelIdFromSearchContext;
       let type;
       if (channel != null) {
         type = channel.type;
       }
-      obj5.channel_type = type;
-      obj4.trackWithMetadata(React5.SEARCH_EMPTY_RESULT_MOBILE, obj5);
+      obj4.channel_type = type;
+      AppAnalyticsUtilsDefault.trackWithMetadata(React5.SEARCH_EMPTY_RESULT_MOBILE, obj4);
     }
   },
-  trackSearchEmptyMessageResult(searchContext) {
-    searchContext = searchContext.searchContext;
-    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+  trackSearchEmptyMessageResult(arg0) {
+    ({ searchContext, contextualProperties } = arg0);
+    if (null != contextualProperties) {
       const guildIdFromSearchContext = SearchUtils.getGuildIdFromSearchContext(searchContext);
       const channelIdFromSearchContext = SearchUtils.getChannelIdFromSearchContext(searchContext);
       const channel = ChannelStore.getChannel(channelIdFromSearchContext);
-      const str = SearchQueryStore.getQueryString(searchContext);
-      const str2 = SearchQueryStore.getTextInputValue(searchContext);
-      const obj5 = { search_session_id: null, search_location: null, search_query_id: null, search_query_length: null, search_query_content_length: null, guild_id: null, channel_id: null, channel_type: null };
-      const obj4 = AppAnalyticsUtilsDefault;
-      obj5.search_session_id = SearchSessionAnalyticsManagerDefault.getSessionId(searchContext);
-      obj5.search_location = SearchSessionAnalyticsManagerDefault.getLocation(searchContext);
-      obj5.search_query_id = SearchSessionAnalyticsManagerDefault.getQueryId(searchContext);
-      obj5.search_query_length = str.trim().length;
-      obj5.search_query_content_length = str2.trim().length;
-      obj5.guild_id = guildIdFromSearchContext;
-      obj5.channel_id = channelIdFromSearchContext;
+      const obj4 = {};
+      const merged = Object.assign(contextualProperties);
+      obj4.guild_id = guildIdFromSearchContext;
+      obj4.channel_id = channelIdFromSearchContext;
       let type;
       if (channel != null) {
         type = channel.type;
       }
-      obj5.channel_type = type;
-      obj4.trackWithMetadata(React5.SEARCH_EMPTY_MESSAGE_RESULT_MOBILE, obj5);
+      obj4.channel_type = type;
+      AppAnalyticsUtilsDefault.trackWithMetadata(React5.SEARCH_EMPTY_MESSAGE_RESULT_MOBILE, obj4);
     }
   },
   trackSearchClosed(searchContext) {

@@ -1,64 +1,103 @@
-// === Module 15498: ActionSheetPresenter ===
+// === Module 15574: ActionSheetPresenter ===
 
-// Module 15498 (ActionSheetPresenter)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+// Module 15574 (ActionSheetPresenter)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ActionSheetStore from "ActionSheetStore" /* 5736 */;
 
 const require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const NOOP = fn(1071).NOOP;
-const jsx = fn(21).jsx;
+let jsx = fn(21).jsx;
 function TrackedWrapperInner(sheetKey) {
   sheetKey = sheetKey.sheetKey;
   transitionState = undefined;
   dependencyMap = undefined;
-  let registerDismissHandler;
-  let callback2;
+  noop = undefined;
   ({ content, impressionName, impressionProperties, zIndex, ref } = sheetKey);
-  [transitionState, dependencyMap] = registerDismissHandler.useState("visible");
-  _slicedToArray = registerDismissHandler.useRef(callback2);
-  registerDismissHandler = registerDismissHandler.useCallback((current) => {
-    closure_3.current = current;
+  [transitionState, dependencyMap] = noop.useState("visible");
+  _slicedToArray = noop.useRef(new Set());
+  noop = noop.useRef(false);
+  closure_5 = noop.useRef(false);
+  const callback = noop.useCallback(() => {
+    closure_4.current = true;
+    for (const item10008 of tmp) {
+      let item10008Result = item10008();
+      continue;
+    }
+    const current = ref.current;
+    current.clear();
   }, []);
-  registerDismissHandler.useRef(callback2);
-  const callback1 = registerDismissHandler.useCallback(() => {
-    ref2.current();
+  const callback1 = noop.useCallback(() => {
+    if (ref2.current) {
+      let resolveResult = _Promise.resolve();
+    } else {
+      resolveResult = new _Promise((arg0) => {
+        const current = ref.current;
+        return current.add(arg0);
+      });
+    }
+    return resolveResult;
   }, []);
-  const obj = { type: sheetKey(1266).ImpressionTypes.HALFSHEET, name: impressionName, properties: impressionProperties };
-  transitionState(5769)(obj);
-  const imperativeHandle = registerDismissHandler.useImperativeHandle(ref, () => ({
+  items = [callback];
+  const effect = noop.useEffect(() => {
+    closure_4.current = false;
+    return callback;
+  }, items);
+  jsx = noop.useRef(callback1);
+  const callback2 = noop.useCallback((current) => {
+    closure_8.current = current;
+  }, []);
+  noop.useRef(callback1);
+  const callback3 = noop.useCallback(() => {
+    ref4.current();
+  }, []);
+  const obj = { type: null, name: null, properties: null };
+  set = new Set();
+  obj.type = sheetKey(1266).ImpressionTypes.HALFSHEET;
+  obj.name = impressionName;
+  obj.properties = impressionProperties;
+  transitionState(5833)(obj);
+  const items1 = [callback];
+  const imperativeHandle = noop.useImperativeHandle(ref, () => ({
     componentDidEnter() {
+      if (ref.current) {
+        callback();
+      }
+      ref.current = false;
+      ref2.current = false;
       closure_1_2("visible");
     },
     componentWillLeave(current) {
+      ref.current = true;
       closure_1_2("exiting");
-      ref2.current = current;
+      ref4.current = current;
     },
     componentDidLeave() {
+      callback();
       closure_1_2("exited");
-      ref2.current = callback2;
+      ref4.current = callback1;
     }
-  }), []);
-  items = [sheetKey];
-  callback2 = registerDismissHandler.useCallback(() => {
+  }), items1);
+  const items2 = [sheetKey];
+  const callback4 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet(sheetKey);
-  }, items);
-  const items1 = [transitionState, callback2, callback1, registerDismissHandler];
-  const items2 = [callback2];
-  const memo = registerDismissHandler.useMemo(() => ({ transitionState, close: callback2, onLeave: callback1, registerDismissHandler }), items1);
-  const callback3 = registerDismissHandler.useCallback(() => {
-    const current = ref.current;
+  }, items2);
+  const items3 = [transitionState, callback4, callback1, callback3, callback2];
+  const items4 = [callback4];
+  const memo = noop.useMemo(() => ({ transitionState, close: callback4, waitForClose: callback1, onLeave: callback3, registerDismissHandler: callback2 }), items3);
+  const callback5 = noop.useCallback(() => {
+    const current = ref3.current;
     if (current != null) {
       current();
     }
-    callback2();
+    callback4();
     return true;
-  }, items2);
-  transitionState(5756)(callback3);
-  const tmp5 = transitionState(5769);
-  return jsx(transitionState(7656).Provider, { value: memo, children: jsx(sheetKey(5741).Dialog, { dialogKey: sheetKey, onDismiss: callback2, zIndex, children: content }) });
+  }, items4);
+  transitionState(5820)(callback5);
+  const tmp9 = transitionState(5833);
+  return jsx(transitionState(7720).Provider, { value: memo, children: jsx(sheetKey(5805).Dialog, { dialogKey: sheetKey, onDismiss: callback4, zIndex, children: content }) });
 }
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/Sheet/native/ActionSheetPresenter.native.tsx");
@@ -74,5 +113,5 @@ export function ActionSheetPresenter(appEntryKey) {
   const found = stateFromStoresArray.filter((appEntryKey) => appEntryKey.appEntryKey === appEntryKey);
   const mapped = found.map((content) => <TrackedWrapperInner key={content.key} sheetKey={content.key} content={content.content} impressionName={content.impressionName} impressionProperties={content.impressionProperties} zIndex={content.zIndex} />);
   const obj = appEntryKey(504);
-  return jsx(appEntryKey(13438).TransitionGroup, { style: StyleSheet.absoluteFill, component: appEntryKey(5689).TransitionGroupOverlayView, children: mapped });
+  return jsx(appEntryKey(13510).TransitionGroup, { style: StyleSheet.absoluteFill, component: appEntryKey(5753).TransitionGroupOverlayView, children: mapped });
 }

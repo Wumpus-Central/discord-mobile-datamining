@@ -1,14 +1,14 @@
-// === Module 5115: GuildStore ===
+// === Module 5167: GuildStore ===
 
-// Module 5115 (GuildStore)
+// Module 5167 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FavoritesConstants from "FavoritesConstants" /* 5106 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5107 */;
-import SetUtils from "SetUtils" /* 5110 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5116 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
-import PlainRecord from "PlainRecord" /* 5108 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
+import SetUtils from "SetUtils" /* 5170 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5171 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5179 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5183 */;
+import PlainRecord from "PlainRecord" /* 5168 */;
+import GuildRecord from "GuildRecord" /* 5173 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,6 @@ function createGuildRecordFromRust(features) {
 ({ constructInPlace: closure_4, set: hasOwnProperty } = PlainRecord);
 const LibdiscoreStore = LibdiscoreStore2.LibdiscoreStore;
 ({ GuildRecordTypeTag: closure_6, updateJoinedAt: metroImportDefault, updateGameApplications: closure_8 } = GuildRecord);
-const FAVORITES_GUILD_RECORD = FavoritesConstants.FAVORITES_GUILD_RECORD;
 class GuildStore extends LibdiscoreStore {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -41,13 +40,14 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        if (obj.isFavoritesGuildId(guildId)) {
-          value = FAVORITES_GUILD_RECORD;
+        const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(guildId);
+        if (null != pseudoGuild) {
+          let guildRecord = pseudoGuild.getGuildRecord();
         } else {
           const database = applyArgumentsResult.database;
-          value = database.get(guildId);
+          guildRecord = database.get(guildId);
         }
-        return value;
+        return guildRecord;
       }
     };
     database = applyArgumentsResult.database;

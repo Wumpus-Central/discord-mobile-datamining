@@ -1,6 +1,6 @@
-// === Module 6844: ContentRatingGOPClassification ===
+// === Module 6908: ContentRatingGOPClassification ===
 
-// Module 6844 (ContentRatingGOPClassification)
+// Module 6908 (ContentRatingGOPClassification)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1]), IS_ADULT: null };

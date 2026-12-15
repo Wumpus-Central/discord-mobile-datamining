@@ -1,13 +1,13 @@
-// === Module 18544: SectionFooterHelpers ===
+// === Module 18629: SectionFooterHelpers ===
 
-// Module 18544 (SectionFooterHelpers)
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import ChannelListState from "ChannelListState" /* 9796 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 18629 (SectionFooterHelpers)
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import ChannelListState from "ChannelListState" /* 9868 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7683 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 
 require = fn;
-const ChannelListGuildActionRow = fn(9802).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9874).ChannelListGuildActionRow;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/SectionFooterHelpers.tsx");
@@ -34,7 +34,7 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
     if (tmp7) {
       tmp6 = tmp7;
     } else {
-      if (tmpResult.isFavoritesGuildId(guildChannels.id)) {
+      if (tmpResult.isPseudoGuildViewId(guildChannels.id)) {
         let tmp8 = section !== guildChannels.getSections(false).length - 1;
       } else {
         tmp8 = section === ChannelListState.SECTION_INDEX_FAVORITES;
@@ -55,7 +55,7 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
           tmp8 = tmp10;
         }
       }
-      tmpResult = FavoritesUtils;
+      tmpResult = PseudoGuildRegistry;
     }
   }
   const obj = { hasDivider: tmp6, canHaveVoiceSummary: !(section === ChannelListState.SECTION_INDEX_GUILD_ACTIONS || section === ChannelListState.SECTION_INDEX_FAVORITES || section === ChannelListState.SECTION_INDEX_UNCATEGORIZED_CHANNELS || section === guildChannels.recentsSectionNumber || section === guildChannels.voiceChannelsSectionNumber) };

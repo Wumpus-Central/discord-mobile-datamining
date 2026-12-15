@@ -1,9 +1,9 @@
-// === Module 5830: PortalKeyboardUIStore ===
+// === Module 5894: PortalKeyboardUIStore ===
 
-// Module 5830 (PortalKeyboardUIStore)
+// Module 5894 (PortalKeyboardUIStore)
 import v1 from "v1" /* 1271 */;
-import ZustandStore from "ZustandStore" /* 5831 */;
-import PortalKeyboard from "PortalKeyboard" /* 5833 */;
+import ZustandStore from "ZustandStore" /* 5895 */;
+import PortalKeyboard from "PortalKeyboard" /* 5897 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ keyboard: null, state: PortalKeyboard.PortalKeyboardState.EMPTY, renderers: [] }));

@@ -1,20 +1,20 @@
-// === Module 5818: StreamRTCConnectionStore ===
+// === Module 5882: StreamRTCConnectionStore ===
 
-// Module 5818 (StreamRTCConnectionStore)
+// Module 5882 (StreamRTCConnectionStore)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import StreamRTCConnection from "StreamRTCConnection" /* 5821 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import canSpectateDefault from "canSpectate" /* 5935 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9373 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5536 */;
+import StreamRTCConnection from "StreamRTCConnection" /* 5885 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
+import canSpectateDefault from "canSpectate" /* 5999 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9444 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import PresenceStore from "PresenceStore" /* 5687 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const StreamRTCConnectionDefault = StreamRTCConnection;
@@ -22,7 +22,7 @@ const StreamRTCConnectionDefault = StreamRTCConnection;
 require = fn;
 const Constants = fn(1071);
 ({ RTCConnectionQuality: closure_9, StreamLayouts } = Constants);
-const StreamTypes = fn(5819).StreamTypes;
+const StreamTypes = fn(5883).StreamTypes;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};
@@ -296,7 +296,7 @@ if (MediaEngineStore.isSupported()) {
     STREAM_STOP: function handleStreamStop(appContext) {
         appContext = appContext.appContext;
         const streamKey = appContext.streamKey;
-        closure_11[streamKey] = { appContext, analyticsLocations: "isArray" };
+        closure_11[streamKey] = { appContext, analyticsLocations: "t" };
         const item = applyDefault.forEach(closure_18, (analyticsContext) => {
           analyticsContext = analyticsContext.analyticsContext;
           analyticsContext.setActionContext(appContext);

@@ -1,7 +1,7 @@
-// === Module 11928: conjureMessageAuthors ===
+// === Module 11998: conjureMessageAuthors ===
 
-// Module 11928 (conjureMessageAuthors)
-import UserActionCreatorsAll from "UserActionCreators" /* 7862 */;
+// Module 11998 (conjureMessageAuthors)
+import UserActionCreatorsAll from "UserActionCreators" /* 7927 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;

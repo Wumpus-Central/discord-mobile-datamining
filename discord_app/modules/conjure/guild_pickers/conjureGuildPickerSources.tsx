@@ -1,13 +1,13 @@
-// === Module 19148: conjureGuildPickerSources ===
+// === Module 19202: conjureGuildPickerSources ===
 
-// Module 19148 (conjureGuildPickerSources)
+// Module 19202 (conjureGuildPickerSources)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import UserUtils from "UserUtils" /* 5299 */;
-import GuildUtilsDefault from "GuildUtils" /* 6634 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import UserUtils from "UserUtils" /* 5362 */;
+import GuildUtilsDefault from "GuildUtils" /* 6698 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -16,10 +16,10 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/guild_pickers/conjureGuildPickerSources.tsx");
 
-export function useConjureGuildRoles(arg0) {
-  _require = arg0;
+export function useConjureGuildRoles(guildId) {
+  _require = guildId;
   items = [GuildRoleStore];
-  const items1 = [arg0];
+  const items1 = [guildId];
   return require("initialize").useStateFromStoresArray(items, () => {
     if (null != closure_0) {
       let sortedRoles = GuildRoleStore.getSortedRoles(tmp);
@@ -29,10 +29,10 @@ export function useConjureGuildRoles(arg0) {
     return sortedRoles;
   }, items1);
 }
-export function useConjureGuildMemberUsers(arg0) {
-  _require = arg0;
+export function useConjureGuildMemberUsers(guildId) {
+  _require = guildId;
   items = [GuildMemberStore, UserStore];
-  const items1 = [arg0];
+  const items1 = [guildId];
   return require("initialize").useStateFromStoresArray(items, () => {
     if (null != closure_0) {
       const memberIds = GuildMemberStore.getMemberIds(tmp);

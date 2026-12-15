@@ -1,14 +1,14 @@
-// === Module 5150: GuildRoleStore ===
+// === Module 5214: GuildRoleStore ===
 
-// Module 5150 (GuildRoleStore)
+// Module 5214 (GuildRoleStore)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PlainRecord from "PlainRecord" /* 5108 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5116 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5151 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5152 */;
-import GuildRoleUtilsAll from "GuildRoleUtils" /* 5154 */;
+import PlainRecord from "PlainRecord" /* 5168 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5171 */;
+import GuildRecord from "GuildRecord" /* 5173 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5183 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5215 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5216 */;
+import GuildRoleUtilsAll from "GuildRoleUtils" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 function createGuildRoleRecordFromRust(permissions) {

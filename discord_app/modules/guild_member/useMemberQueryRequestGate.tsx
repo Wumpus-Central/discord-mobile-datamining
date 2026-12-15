@@ -1,6 +1,6 @@
-// === Module 12432: useMemberQueryRequestGate ===
+// === Module 12504: useMemberQueryRequestGate ===
 
-// Module 12432 (useMemberQueryRequestGate)
+// Module 12504 (useMemberQueryRequestGate)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import Dispatcher from "Dispatcher" /* 572 */;

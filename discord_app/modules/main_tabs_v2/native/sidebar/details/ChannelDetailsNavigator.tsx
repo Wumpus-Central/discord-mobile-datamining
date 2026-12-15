@@ -1,14 +1,14 @@
-// === Module 19800: ChannelDetailsNavigator ===
+// === Module 19905: ChannelDetailsNavigator ===
 
-// Module 19800 (ChannelDetailsNavigator)
+// Module 19905 (ChannelDetailsNavigator)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HeaderShared from "HeaderShared" /* 9089 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11521 */;
-import _modDef13859 from "module_13859" /* 13859 */;
-import ChannelSettingsModal from "ChannelSettingsModal" /* 19801 */;
+import HeaderShared from "HeaderShared" /* 9160 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11591 */;
+import _modDef13931 from "module_13931" /* 13931 */;
+import ChannelSettingsModal from "ChannelSettingsModal" /* 19906 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 require = fn;
 function ConnectedCreateThreadHeaderButton(channelId) {
@@ -25,26 +25,26 @@ function ConnectedCreateThreadHeaderButton(channelId) {
 function CreateThreadHeaderButton(channel) {
   channel = channel.channel;
   [][0] = channel;
-  const canStartThread = channel(7775).useCanStartThread(channel);
+  const canStartThread = channel(7839).useCanStartThread(channel);
   let tmp5 = null;
   if (canStartThread) {
     const obj2 = { accessibilityLabel: null, onPress: null, source: null };
     const intl = tmp(1113).intl;
     obj2.accessibilityLabel = intl.string(tmp(1113).t.rBIGBL);
     obj2.onPress = tmp4;
-    obj2.source = _modDef13859;
-    tmp5 = closure_9(tmp(9089).HeaderIconButton, obj2);
+    obj2.source = _modDef13931;
+    tmp5 = closure_9(tmp(9160).HeaderIconButton, obj2);
   }
   return tmp5;
 }
 const View = fn(17).View;
-const constants = fn(10685).ChannelDetailsNavigatorScreens;
+const constants = fn(10756).ChannelDetailsNavigatorScreens;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SearchNavigatorScreens = fn(19606).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(19711).SearchNavigatorScreens;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = Object.freeze({});
-const NativeStackNavigator = fn(10694);
+const NativeStackNavigator = fn(10765);
 let closure_12 = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/ChannelDetailsNavigator.tsx");
@@ -131,7 +131,7 @@ export default noop.memo(function ChannelDetailsNavigator(navigation) {
           header(arg0) {
             const obj2 = {};
             const merged = Object.assign(arg0);
-            const obj = route(9089);
+            const obj = route(9160);
             obj2.shouldHandleSafeArea = route(1381).isAndroid();
             return obj.renderHeader(obj2);
           },
@@ -169,7 +169,7 @@ export default noop.memo(function ChannelDetailsNavigator(navigation) {
         header(arg0) {
           const obj2 = {};
           const merged = Object.assign(arg0);
-          const obj = route(9089);
+          const obj = route(9160);
           obj2.shouldHandleSafeArea = route(1381).isAndroid();
           return obj.renderHeader(obj2);
         },

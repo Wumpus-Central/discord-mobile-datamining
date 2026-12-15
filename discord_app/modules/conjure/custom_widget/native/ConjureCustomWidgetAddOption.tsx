@@ -1,22 +1,22 @@
-// === Module 15929: ConjureCustomWidgetAddOption ===
+// === Module 16005: ConjureCustomWidgetAddOption ===
 
-// Module 15929 (ConjureCustomWidgetAddOption)
+// Module 16005 (ConjureCustomWidgetAddOption)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import RowButton from "RowButton" /* 8255 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9730 */;
-import MagicWandIcon from "MagicWandIcon" /* 10892 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 15922 */;
-import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 15924 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
+import RowButton from "RowButton" /* 8321 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9801 */;
+import MagicWandIcon from "MagicWandIcon" /* 10963 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 15998 */;
+import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 16000 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const ConjureCustomWidgetAddOption = "ConjureCustomWidgetAddOption";
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 const obj2 = { container: { marginBottom: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -33,9 +33,9 @@ export default function ConjureCustomWidgetAddOption() {
     const obj5 = { IconComponent: MagicWandIcon.MagicWandIcon, variant: "default" };
     obj4.icon = jsx(RowButton.RowButton.Icon, { IconComponent: MagicWandIcon.MagicWandIcon, variant: "default" });
     const intl = util.intl;
-    obj4.label = intl.string(_modDef4381["5WHmVU"]);
+    obj4.label = intl.string(_modDef4443["5WHmVU"]);
     const intl2 = util.intl;
-    obj4.subLabel = intl2.string(_modDef4381.yI85oV);
+    obj4.subLabel = intl2.string(_modDef4443.yI85oV);
     obj4.onPress = tmp6;
     obj3.children = jsx(RowButton.RowButton, { icon: null, label: null, subLabel: null, onPress: null });
     tmp7 = <View style={tmp.container}>{null}</View>;

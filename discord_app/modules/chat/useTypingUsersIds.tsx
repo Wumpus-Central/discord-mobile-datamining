@@ -1,8 +1,8 @@
-// === Module 12482: useTypingUsersIds ===
+// === Module 12554: useTypingUsersIds ===
 
-// Module 12482 (useTypingUsersIds)
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import TypingStore from "TypingStore" /* 12483 */;
+// Module 12554 (useTypingUsersIds)
+import RelationshipStore from "RelationshipStore" /* 5249 */;
+import TypingStore from "TypingStore" /* 12555 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

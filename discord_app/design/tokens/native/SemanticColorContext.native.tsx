@@ -1,11 +1,11 @@
-// === Module 5403: SemanticColorContext ===
+// === Module 5466: SemanticColorContext ===
 
-// Module 5403 (SemanticColorContext)
+// Module 5466 (SemanticColorContext)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import native from "native" /* 5404 */;
-import getGradientThemeFromFlags from "getGradientThemeFromFlags" /* 5408 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5409 */;
+import native from "native" /* 5467 */;
+import getGradientThemeFromFlags from "getGradientThemeFromFlags" /* 5471 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5472 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/tokens/native/SemanticColorContext.native.tsx");

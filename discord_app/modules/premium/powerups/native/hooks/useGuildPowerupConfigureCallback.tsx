@@ -1,12 +1,12 @@
-// === Module 13577: useGuildPowerupConfigureCallback ===
+// === Module 13649: useGuildPowerupConfigureCallback ===
 
-// Module 13577 (useGuildPowerupConfigureCallback)
+// Module 13649 (useGuildPowerupConfigureCallback)
 import _modDef38 from "module_38" /* 38 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Powerups from "Powerups" /* 8445 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9254 */;
-import openGuildPowerupsBottomSheet from "openGuildPowerupsBottomSheet" /* 13545 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import Powerups from "Powerups" /* 8514 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9325 */;
+import openGuildPowerupsBottomSheet from "openGuildPowerupsBottomSheet" /* 13617 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

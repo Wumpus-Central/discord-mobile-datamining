@@ -1,7 +1,7 @@
-// === Module 21014: useInviteApplicationBypassInfo ===
+// === Module 21141: useInviteApplicationBypassInfo ===
 
-// Module 21014 (useInviteApplicationBypassInfo)
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 21141 (useInviteApplicationBypassInfo)
+import PermissionStore from "PermissionStore" /* 5239 */;
 
 const require = globalThis.__r;
 

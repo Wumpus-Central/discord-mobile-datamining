@@ -1,6 +1,6 @@
-// === Module 5432: ReadStateStore ===
+// === Module 5495: ReadStateStore ===
 
-// Module 5432 (ReadStateStore)
+// Module 5495 (ReadStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,49 +10,49 @@ import HTTPUtils from "HTTPUtils" /* 1287 */;
 import networkAwareRetryDefault from "networkAwareRetry" /* 1481 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import TypeUtils from "TypeUtils" /* 5105 */;
-import ThreadActionUtils from "ThreadActionUtils" /* 5184 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5185 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import NSFWContentGate from "NSFWContentGate" /* 5932 */;
-import isMessageMentioned from "isMessageMentioned" /* 6551 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7984 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import isOptInEnabled from "isOptInEnabled" /* 9098 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10932 */;
-import isChannelFocused from "isChannelFocused" /* 10933 */;
-import OverlaySupported from "OverlaySupported" /* 16002 */;
-import OverlayVisibility from "OverlayVisibility" /* 16003 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16004 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16006 */;
+import TypeUtils from "TypeUtils" /* 5166 */;
+import ThreadActionUtils from "ThreadActionUtils" /* 5247 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5248 */;
+import RootNavigationRef from "RootNavigationRef" /* 5479 */;
+import NSFWContentGate from "NSFWContentGate" /* 5996 */;
+import isMessageMentioned from "isMessageMentioned" /* 6615 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8050 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9163 */;
+import isOptInEnabled from "isOptInEnabled" /* 9169 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9938 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11003 */;
+import isChannelFocused from "isChannelFocused" /* 11004 */;
+import OverlaySupported from "OverlaySupported" /* 16078 */;
+import OverlayVisibility from "OverlayVisibility" /* 16079 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16080 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16082 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import GatedChannelStore from "GatedChannelStore" /* 5148 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
-import MessageRequestStore from "MessageRequestStore" /* 5430 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9095 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+import GatedChannelStore from "GatedChannelStore" /* 5212 */;
+import ExperimentStore from "ExperimentStore" /* 5724 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5936 */;
+import MessageRequestStore from "MessageRequestStore" /* 5493 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5494 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9166 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6229 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import DimensionStore from "DimensionStore" /* 6556 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import IdleStore from "IdleStore" /* 6073 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8375 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import DimensionStore from "DimensionStore" /* 6620 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import IdleStore from "IdleStore" /* 6137 */;
+import MessageStore from "MessageStore" /* 6232 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
 import UserStore from "UserStore" /* 1389 */;
-import WindowStore from "WindowStore" /* 6680 */;
+import WindowStore from "WindowStore" /* 6744 */;
 
 const isMessageMentionedDefault = isMessageMentioned;
 
@@ -336,25 +336,39 @@ function shouldAutomaticallyAck(value, arg1) {
           if (null != messages) {
             if (messages.ready) {
               if (!messages.loadingMore) {
-                const result = isChannelFocused.isChannelFocusedForReadStateAck(value.channelId, arg1);
-                const currentUser9 = UserStore.getCurrentUser();
-                if (result) {
-                  let hasAnyStaffLevelResult9;
-                  if (!tmp37) {
-                    hasAnyStaffLevelResult9 = currentUser9.hasAnyStaffLevel();
+                if (messages.isRecoveringFirstUnread) {
+                  if (messages.hasMoreAfter) {
+                    const currentUser9 = UserStore.getCurrentUser();
+                    let hasAnyStaffLevelResult9;
+                    if (currentUser9 != null) {
+                      hasAnyStaffLevelResult9 = currentUser9.hasAnyStaffLevel();
+                    }
+                    let flag6 = false;
+                    if (hasAnyStaffLevelResult9) {
+                      logger.log("STAFF-ACK-LOG:", "Newer messages not loaded", value.channelId);
+                      flag6 = false;
+                    }
                   }
-                  let flag6 = true;
-                  if (hasAnyStaffLevelResult9) {
+                }
+                const result = isChannelFocused.isChannelFocusedForReadStateAck(value.channelId, arg1);
+                const currentUser10 = UserStore.getCurrentUser();
+                if (result) {
+                  let hasAnyStaffLevelResult10;
+                  if (!tmp37) {
+                    hasAnyStaffLevelResult10 = currentUser10.hasAnyStaffLevel();
+                  }
+                  flag6 = true;
+                  if (hasAnyStaffLevelResult10) {
                     logger.log("STAFF-ACK-LOG:", "Acked", value.channelId);
                     flag6 = true;
                   }
                 } else {
-                  let hasAnyStaffLevelResult10;
+                  let hasAnyStaffLevelResult11;
                   if (!tmp37) {
-                    hasAnyStaffLevelResult10 = currentUser9.hasAnyStaffLevel();
+                    hasAnyStaffLevelResult11 = currentUser10.hasAnyStaffLevel();
                   }
                   flag6 = false;
-                  if (hasAnyStaffLevelResult10) {
+                  if (hasAnyStaffLevelResult11) {
                     logger.log("STAFF-ACK-LOG:", "Chat not focused", value.channelId);
                     flag6 = false;
                   }
@@ -363,35 +377,35 @@ function shouldAutomaticallyAck(value, arg1) {
               return flag6;
             }
           }
-          const currentUser10 = UserStore.getCurrentUser();
-          let hasAnyStaffLevelResult11;
-          if (currentUser10 != null) {
-            hasAnyStaffLevelResult11 = currentUser10.hasAnyStaffLevel();
+          const currentUser11 = UserStore.getCurrentUser();
+          let hasAnyStaffLevelResult12;
+          if (currentUser11 != null) {
+            hasAnyStaffLevelResult12 = currentUser11.hasAnyStaffLevel();
           }
           flag6 = false;
-          if (hasAnyStaffLevelResult11) {
+          if (hasAnyStaffLevelResult12) {
             logger.log("STAFF-ACK-LOG:", "Still loading messages", value.channelId);
             flag6 = false;
           }
         }
       } else {
-        const currentUser11 = UserStore.getCurrentUser();
-        let hasAnyStaffLevelResult12;
-        if (currentUser11 != null) {
-          hasAnyStaffLevelResult12 = currentUser11.hasAnyStaffLevel();
+        const currentUser12 = UserStore.getCurrentUser();
+        let hasAnyStaffLevelResult13;
+        if (currentUser12 != null) {
+          hasAnyStaffLevelResult13 = currentUser12.hasAnyStaffLevel();
         }
-        if (hasAnyStaffLevelResult12) {
+        if (hasAnyStaffLevelResult13) {
           logger.log("STAFF-ACK-LOG:", "No unread or mentions", value.channelId);
         }
         return false;
       }
     } else {
-      const currentUser12 = UserStore.getCurrentUser();
-      let hasAnyStaffLevelResult13;
-      if (currentUser12 != null) {
-        hasAnyStaffLevelResult13 = currentUser12.hasAnyStaffLevel();
+      const currentUser13 = UserStore.getCurrentUser();
+      let hasAnyStaffLevelResult14;
+      if (currentUser13 != null) {
+        hasAnyStaffLevelResult14 = currentUser13.hasAnyStaffLevel();
       }
-      if (hasAnyStaffLevelResult13) {
+      if (hasAnyStaffLevelResult14) {
         logger.log("STAFF-ACK-LOG:", "Cannot track unreads", value.channelId);
       }
       return false;
@@ -820,18 +834,18 @@ function handleGuildFeatureAck(id) {
   }
   return tmp;
 }
-const isEventUpcoming = fn(5872).isEventUpcoming;
-const ChannelRecord = fn(5097);
+const isEventUpcoming = fn(5936).isEventUpcoming;
+const ChannelRecord = fn(5158);
 ({ isChannelChatInSidebar: closure_17, isReadableType: closure_18, isThread: closure_19, isPrivate: closure_20, ALL_CHANNEL_TYPES: closure_21, THREAD_CHANNEL_TYPES: closure_22 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_37, AnalyticsObjects: closure_38, AnalyticsSections: closure_39, Endpoints: closure_40, ChannelLayouts: closure_41, OverlayWidgets, CURRENT_APP_CONTEXT: closure_42, ChannelTypes: closure_43, BasicPermissions } = Constants);
 ({ Permissions: closure_45, MessageTypes: closure_46, MessageStates: closure_47, RelationshipTypes: closure_48, ChannelTypesSets: closure_49, UserNotificationSettings: closure_50, MessageTypesSets: closure_51, AppStates: closure_52 } = Constants);
-const ActivityPanelConstants = fn(5437);
+const ActivityPanelConstants = fn(5500);
 ({ ActivityPanelModes: closure_53, FocusedActivityLayouts: closure_54 } = ActivityPanelConstants);
-const ChannelConstants = fn(5100);
+const ChannelConstants = fn(5161);
 ({ ChannelFlags: closure_55, isStaticChannelRoute: closure_56 } = ChannelConstants);
-const GuildScheduledEventStatus = fn(5099).GuildScheduledEventStatus;
-const ReadStateTypes = fn(6101).ReadStateTypes;
+const GuildScheduledEventStatus = fn(5160).GuildScheduledEventStatus;
+const ReadStateTypes = fn(6165).ReadStateTypes;
 const ThreadMemberFlags = fn(1112).ThreadMemberFlags;
 const logger = new LoggerDefault("ReadStateStore");
 let closure_61 = BasicPermissions.VIEW_CHANNEL | BasicPermissions.READ_MESSAGE_HISTORY;
@@ -1925,14 +1939,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(16005, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(16081, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(16005, dependencyMap.paths);
+          const promise = asyncRequireImpl(16081, dependencyMap.paths);
         }
       }
     });
@@ -2356,12 +2370,12 @@ prototype3["hasUnreadOrMentions"] = function hasUnreadOrMentions(arg0) {
   }
   return ReadState.getValue(arg0, CHANNEL, (canBeUnread) => canBeUnread.canBeUnread() && canBeUnread.hasUnreadOrMentions(), false);
 };
-prototype3["hasTrackedUnread"] = function hasTrackedUnread(id) {
+prototype3["hasTrackedUnread"] = function hasTrackedUnread(channelId) {
   let CHANNEL = arg1;
   if (arg1 === undefined) {
     CHANNEL = ReadStateTypes.CHANNEL;
   }
-  return ReadState.getValue(id, CHANNEL, (canTrackUnreads) => canTrackUnreads.canTrackUnreads() && canTrackUnreads.hasUnread(), false);
+  return ReadState.getValue(channelId, CHANNEL, (canTrackUnreads) => canTrackUnreads.canTrackUnreads() && canTrackUnreads.hasUnread(), false);
 };
 prototype3["isForumPostUnread"] = function isForumPostUnread(arg0) {
   let CHANNEL = arg1;
@@ -2472,12 +2486,12 @@ prototype3["lastMessageTimestamp"] = function lastMessageTimestamp(arg0) {
 prototype3["lastPinTimestamp"] = function lastPinTimestamp(arg0) {
   return ReadState.getValue(arg0, ReadStateTypes.CHANNEL, (lastPinTimestamp) => lastPinTimestamp.lastPinTimestamp, null);
 };
-prototype3["getOldestUnreadMessageId"] = function getOldestUnreadMessageId(id) {
+prototype3["getOldestUnreadMessageId"] = function getOldestUnreadMessageId(channelId) {
   let CHANNEL = arg1;
   if (arg1 === undefined) {
     CHANNEL = ReadStateTypes.CHANNEL;
   }
-  return ReadState.getValue(id, CHANNEL, (canTrackUnreads) => {
+  return ReadState.getValue(channelId, CHANNEL, (canTrackUnreads) => {
     let prop = null;
     if (canTrackUnreads.canTrackUnreads()) {
       prop = canTrackUnreads.oldestUnreadMessageId;
@@ -2946,10 +2960,13 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
             isAfter = messages1.has(value.ackMessageId, true);
           }
           if (isAfter) {
-            value.unreadCount = value.unreadCount + messages.length;
+            if (!tmp4) {
+              value.unreadCount = value.unreadCount + messages.length;
+            }
             if (null == value.oldestUnreadMessageId) {
               value.rebuildChannelState();
             }
+            tmp4 = messages1.isRecoveringFirstUnread && !value.estimated;
           }
         }
       }
@@ -3257,7 +3274,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "stack", isExplicitUserAction: null, trackAnalytics: null });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: Infinity, isExplicitUserAction: 0, trackAnalytics: Infinity });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3644,7 +3661,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "motorcycle", trackAnalytics: "racing_motorcycle" });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: 4, trackAnalytics: "source_run_id" });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

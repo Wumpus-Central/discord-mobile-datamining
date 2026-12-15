@@ -1,9 +1,9 @@
-// === Module 6978: useTextField ===
+// === Module 7042: useTextField ===
 
-// Module 6978 (useTextField)
+// Module 7042 (useTextField)
 import util from "util" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5755 */;
+import shared from "shared" /* 5314 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5819 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -88,6 +88,10 @@ export function useTextField(merged, ref) {
     const current = ref.current;
     if (current != null) {
       current.clear();
+    }
+    const current2 = ref.current;
+    if (current2 != null) {
+      current2.setNativeProps({ text: "" });
     }
     const onClear = merged.onClear;
     if (onClear != null) {

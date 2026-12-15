@@ -1,16 +1,16 @@
-// === Module 14669: GuildProfileCreateTagUpsell ===
+// === Module 14745: GuildProfileCreateTagUpsell ===
 
-// Module 14669 (GuildProfileCreateTagUpsell)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14673 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14674 */;
+// Module 14745 (GuildProfileCreateTagUpsell)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14749 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14750 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_5 = createStyles.createStyles({ upsell: { minHeight: 44, alignItems: "center", justifyContent: "center" } });
 const GuildProfileCreateTagUpsell = "GuildProfileCreateTagUpsell";
 const size = fn(2);
@@ -20,7 +20,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(14670).useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, creatableGuilds(14672));
+  const guildTagCreationUpsell = guildId(14746).useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, creatableGuilds(14748));
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {
@@ -37,7 +37,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t.J0YWRq);
-    obj2.children = jsx(tmp2(5762).Text, { variant: "body-md/medium", color: "text-muted", children: null });
+    obj2.children = jsx(tmp2(5826).Text, { variant: "body-md/medium", color: "text-muted", children: null });
     tmp5 = <Pressable style={tmp.upsell} role="button" onPress={function handlePress() {
       const result = GuildTagAnalytics.trackServerTagCreateClicked(GuildProfileCreateTagUpsell, false);
       ActionSheetActionCreatorsDefault.hideActionSheet("GuildProfileActionSheet:" + guildId);

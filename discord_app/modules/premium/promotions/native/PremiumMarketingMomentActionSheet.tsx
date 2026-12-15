@@ -1,35 +1,16 @@
-// === Module 17926: PremiumMarketingMomentActionSheet ===
+// === Module 18000: PremiumMarketingMomentActionSheet ===
 
-// Module 17926 (PremiumMarketingMomentActionSheet)
+// Module 18000 (PremiumMarketingMomentActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import PremiumMarketingButtonActions from "PremiumMarketingButtonActions" /* 10425 */;
+import LinkingDefault from "Linking" /* 6014 */;
+import ActionSheetContextDefault from "ActionSheetContext" /* 7720 */;
+import PremiumMarketingButtonActions from "PremiumMarketingButtonActions" /* 10496 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 
 require = fn;
-const View = fn(17).View;
-const AnalyticsPages = fn(1071).AnalyticsPages;
-const ContentDismissActionType = fn(5090).ContentDismissActionType;
-const jsxProd = fn(21);
-({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5244);
-let obj2 = { container: { display: "flex", flexDirection: "column", alignItems: "center", paddingVertical: 12, paddingHorizontal: 20, borderRadius: nativeDefault.radii.lg }, buttonContainer: null, header: null, body: null, image: null, video: null };
-let size = { marginTop: nativeDefault.space.PX_24, width: 335, height: 48 };
-obj2.buttonContainer = size;
-let obj3 = { display: "flex", flexDirection: "column", alignItems: "center", paddingVertical: 12, paddingHorizontal: 20, borderRadius: nativeDefault.radii.lg };
-obj2.header = { marginBottom: nativeDefault.space.PX_8, textAlign: "center" };
-obj2.body = { textAlign: "center" };
-const size1 = { height: 188, width: 335, borderRadius: nativeDefault.radii.md, marginBottom: nativeDefault.space.PX_24 };
-obj2.image = size1;
-let obj4 = { marginBottom: nativeDefault.space.PX_8, textAlign: "center" };
-obj2.video = { borderRadius: nativeDefault.radii.md, marginBottom: nativeDefault.space.PX_24 };
-let closure_10 = createStyles.createStyles(obj2);
-size = fn(2);
-const result = size.fileFinishedImporting("modules/premium/promotions/native/PremiumMarketingMomentActionSheet.tsx");
-
-export default function PremiumMarketingMomentActionSheet(markAsDismissed) {
+function PremiumMarketingMomentActionSheetContent(markAsDismissed) {
   markAsDismissed = markAsDismissed.markAsDismissed;
   const bottomSheetData = markAsDismissed.bottomSheetData;
   ({ copy, promotionId } = markAsDismissed);
@@ -37,8 +18,8 @@ export default function PremiumMarketingMomentActionSheet(markAsDismissed) {
   ({ componentId, componentType } = markAsDismissed);
   const tmp = closure_10();
   items = [helpArticleLink];
-  const stateFromStores = markAsDismissed(promotionId[8]).useStateFromStores(items, () => helpArticleLink.useReducedMotion);
-  const analyticsLocations = bottomSheetData(promotionId[9])().analyticsLocations;
+  const stateFromStores = markAsDismissed(promotionId[9]).useStateFromStores(items, () => helpArticleLink.useReducedMotion);
+  const analyticsLocations = bottomSheetData(promotionId[10])().analyticsLocations;
   const items1 = [markAsDismissed, promotionId];
   const callback = analyticsLocations.useCallback((arg0) => {
     markAsDismissed(arg0);
@@ -113,31 +94,31 @@ export default function PremiumMarketingMomentActionSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items3);
   const obj3 = { type: null, name: null, properties: null };
-  let obj = markAsDismissed(promotionId[8]);
-  obj3.type = markAsDismissed(promotionId[13]).ImpressionTypes.HALFSHEET;
-  obj3.name = markAsDismissed(promotionId[13]).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
+  let obj = markAsDismissed(promotionId[9]);
+  obj3.type = markAsDismissed(promotionId[14]).ImpressionTypes.HALFSHEET;
+  obj3.name = markAsDismissed(promotionId[14]).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, dismissible_content: bottomSheetData.dismissibleContent, promotion_id: promotionId };
-  bottomSheetData(promotionId[12])(obj3);
+  bottomSheetData(promotionId[13])(obj3);
   helpArticleLink = copy.helpArticleLink;
   const obj4 = { onDismiss: callback2, children: null };
   const obj5 = { style: tmp.container, children: null };
-  const tmp5Result = bottomSheetData(promotionId[12]);
+  const tmp5Result = bottomSheetData(promotionId[13]);
   if (tmp2Result.getFile(obj6).isVideo) {
     const size = { src: null, style: null, muted: true, height: 188, width: 335, paused: null, resizeMode: "contain" };
     ({ assetUrl: obj11.videoURI, assetUrl: obj11.uri } = bottomSheetData);
     size.src = { videoURI: null, uri: null };
     size.style = tmp.video;
     size.paused = stateFromStores;
-    let tmp15Result = closure_8(tmp5(promotionId[16]), size);
+    let tmp15Result = closure_8(tmp5(promotionId[17]), size);
     const obj7 = { videoURI: null, uri: null };
   } else {
     const obj8 = { source: null, style: null, resizeMode: "contain" };
     const obj9 = { uri: bottomSheetData.assetUrl };
     obj8.source = obj9;
     obj8.style = tmp.image;
-    tmp15Result = closure_8(tmp5(promotionId[17]), obj8);
+    tmp15Result = closure_8(tmp5(promotionId[18]), obj8);
   }
-  const items4 = [tmp15Result, closure_8(markAsDismissed(promotionId[18]).Text, { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: copy.header }), , ];
+  const items4 = [tmp15Result, closure_8(markAsDismissed(promotionId[19]).Text, { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: copy.header }), , ];
   const obj12 = { style: tmp.body, color: "text-default", variant: "body-sm/normal", children: null };
   const items5 = [copy.body, " ", ];
   let tmp15Result2 = null != helpArticleLink;
@@ -151,23 +132,82 @@ export default function PremiumMarketingMomentActionSheet(markAsDismissed) {
         },
       children: helpArticleLink.linkText
     };
-    tmp15Result2 = closure_8(tmp2(promotionId[18]).Text, obj13);
+    tmp15Result2 = closure_8(tmp2(promotionId[19]).Text, obj13);
   }
   items5[2] = tmp15Result2;
   obj12.children = items5;
-  items4[2] = closure_9(markAsDismissed(promotionId[18]).Text, obj12);
+  items4[2] = closure_9(markAsDismissed(promotionId[19]).Text, obj12);
   const obj14 = { style: tmp.buttonContainer, children: null };
   let buttonCopy = copy.buttonCopy;
   const obj10 = { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: copy.header };
   obj6 = { uri: bottomSheetData.assetUrl };
-  tmp2Result = markAsDismissed(promotionId[15]);
+  tmp2Result = markAsDismissed(promotionId[16]);
   if (buttonCopy == null) {
-    const intl = tmp2(promotionId[21]).intl;
-    buttonCopy = intl.string(tmp2(promotionId[21]).t.J61px0);
+    const intl = tmp2(promotionId[22]).intl;
+    buttonCopy = intl.string(tmp2(promotionId[22]).t.J61px0);
   }
-  obj14.children = closure_8(bottomSheetData(promotionId[20]), { text: buttonCopy, onPress: callback1 });
+  obj14.children = closure_8(bottomSheetData(promotionId[21]), { text: buttonCopy, onPress: callback1 });
   items4[3] = closure_8(callback, obj14);
   obj5.children = items4;
   obj4.children = closure_9(callback, obj5);
-  return closure_8(markAsDismissed(promotionId[14]).BottomSheet, obj4);
+  return closure_8(markAsDismissed(promotionId[15]).BottomSheet, obj4);
+}
+const View = fn(17).View;
+const AnalyticsPages = fn(1071).AnalyticsPages;
+const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const jsxProd = fn(21);
+({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
+const createStyles = fn(5307);
+let obj2 = { container: { display: "flex", flexDirection: "column", alignItems: "center", paddingVertical: 12, paddingHorizontal: 20, borderRadius: nativeDefault.radii.lg }, buttonContainer: null, header: null, body: null, image: null, video: null };
+let size = { marginTop: nativeDefault.space.PX_24, width: 335, height: 48 };
+obj2.buttonContainer = size;
+let obj3 = { display: "flex", flexDirection: "column", alignItems: "center", paddingVertical: 12, paddingHorizontal: 20, borderRadius: nativeDefault.radii.lg };
+obj2.header = { marginBottom: nativeDefault.space.PX_8, textAlign: "center" };
+obj2.body = { textAlign: "center" };
+const size1 = { height: 188, width: 335, borderRadius: nativeDefault.radii.md, marginBottom: nativeDefault.space.PX_24 };
+obj2.image = size1;
+let obj4 = { marginBottom: nativeDefault.space.PX_8, textAlign: "center" };
+obj2.video = { borderRadius: nativeDefault.radii.md, marginBottom: nativeDefault.space.PX_24 };
+let closure_10 = createStyles.createStyles(obj2);
+size = fn(2);
+const result = size.fileFinishedImporting("modules/premium/promotions/native/PremiumMarketingMomentActionSheet.tsx");
+
+export default function PremiumMarketingMomentActionSheet(bottomSheetData) {
+  bottomSheetData = bottomSheetData.bottomSheetData;
+  const copy = bottomSheetData.copy;
+  let context = noop.useContext(ActionSheetContextDefault);
+  if (context == null) {
+    context = {};
+  }
+  const transitionState = context.transitionState;
+  const close = context.close;
+  const onLeave = context.onLeave;
+  items = [bottomSheetData, copy, transitionState, close, onLeave];
+  const effect = noop.useEffect(() => {
+    let tmp = null != bottomSheetData;
+    if (tmp) {
+      tmp = null != copy;
+    }
+    if (!tmp) {
+      if ("exiting" === transitionState) {
+        if (onLeave != null) {
+          tmp6();
+        }
+      } else if (close != null) {
+        tmp4();
+      }
+    }
+  }, items);
+  let tmp2 = null;
+  if (null != bottomSheetData) {
+    tmp2 = null;
+    if (null != copy) {
+      const obj2 = {};
+      const merged = Object.assign(bottomSheetData);
+      obj2.bottomSheetData = bottomSheetData;
+      obj2.copy = copy;
+      tmp2 = React5(PremiumMarketingMomentActionSheetContent, obj2);
+    }
+  }
+  return tmp2;
 };

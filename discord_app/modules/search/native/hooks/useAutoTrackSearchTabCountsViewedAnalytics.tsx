@@ -1,24 +1,25 @@
-// === Module 19712: useAutoTrackSearchTabCountsViewedAnalytics ===
+// === Module 19817: useAutoTrackSearchTabCountsViewedAnalytics ===
 
-// Module 19712 (useAutoTrackSearchTabCountsViewedAnalytics)
-import TrackingDefault from "Tracking" /* 13350 */;
+// Module 19817 (useAutoTrackSearchTabCountsViewedAnalytics)
+import TrackingDefault from "Tracking" /* 13422 */;
 import noop from "module_19" /* 19 */;
 
-const SearchTabs = fn(9111).SearchTabs;
+const SearchTabs = fn(9182).SearchTabs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoTrackSearchTabCountsViewedAnalytics.tsx");
 
 export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
   searchContext = searchContext.searchContext;
+  const contextualProperties = searchContext.contextualProperties;
   const visibleTabCounts = searchContext.visibleTabCounts;
   const visibleTabs = searchContext.visibleTabs;
-  closure_3 = visibleTabs.useRef(visibleTabs);
+  closure_4 = visibleTabCounts.useRef(visibleTabs);
   items = [visibleTabs];
-  const effect = visibleTabs.useEffect(() => {
-    closure_3.current = visibleTabs;
+  const effect = visibleTabCounts.useEffect(() => {
+    closure_4.current = visibleTabs;
   }, items);
-  const items1 = [searchContext, visibleTabCounts];
-  const effect1 = visibleTabs.useEffect(() => {
+  const items1 = [searchContext, contextualProperties, visibleTabCounts];
+  const effect1 = visibleTabCounts.useEffect(() => {
     if (null != visibleTabCounts) {
       const _Object = Object;
       const keys = Object.keys(visibleTabCounts);
@@ -38,7 +39,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
         return acc + num;
       }, 0);
       if (reduced > 0) {
-        const obj2 = { searchContext, searchResultTotalCount: reduced, numMemberTabReturnedResults: null, numChannelTabReturnedResults: null, numPeopleTabReturnedResults: null, numMessageTabReturnedResults: null, numMediaTabReturnedResults: null, numFileTabReturnedResults: null, numLinkTabReturnedResults: null };
+        const obj2 = { searchContext, contextualProperties, searchResultTotalCount: reduced, numMemberTabReturnedResults: null, numChannelTabReturnedResults: null, numPeopleTabReturnedResults: null, numMessageTabReturnedResults: null, numMediaTabReturnedResults: null, numFileTabReturnedResults: null, numLinkTabReturnedResults: null };
         const MEMBERS = SearchTabs.MEMBERS;
         let tmp4 = null;
         if (null != visibleTabCounts) {

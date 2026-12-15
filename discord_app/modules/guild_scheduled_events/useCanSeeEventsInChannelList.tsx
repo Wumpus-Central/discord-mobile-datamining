@@ -1,8 +1,8 @@
-// === Module 13377: useCanSeeEventsInChannelList ===
+// === Module 13449: useCanSeeEventsInChannelList ===
 
-// Module 13377 (useCanSeeEventsInChannelList)
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9282 */;
-import useIsHubForGuildDefault from "useIsHubForGuild" /* 13378 */;
+// Module 13449 (useCanSeeEventsInChannelList)
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9353 */;
+import useIsHubForGuildDefault from "useIsHubForGuild" /* 13450 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useCanSeeEventsInChannelList.tsx");

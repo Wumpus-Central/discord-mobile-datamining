@@ -1,9 +1,9 @@
-// === Module 13592: useGameServerGetExpiringEntitlements ===
+// === Module 13664: useGameServerGetExpiringEntitlements ===
 
-// Module 13592 (useGameServerGetExpiringEntitlements)
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13525 */;
+// Module 13664 (useGameServerGetExpiringEntitlements)
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13597 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8522 */;
+import GameServerStore from "GameServerStore" /* 8591 */;
 
 const require = globalThis.__r;
 

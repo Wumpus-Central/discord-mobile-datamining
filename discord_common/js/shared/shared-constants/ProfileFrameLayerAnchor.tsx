@@ -1,6 +1,6 @@
-// === Module 8861: ProfileFrameLayerAnchor ===
+// === Module 8930: ProfileFrameLayerAnchor ===
 
-// Module 8861 (ProfileFrameLayerAnchor)
+// Module 8930 (ProfileFrameLayerAnchor)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileFrameLayerAnchor.tsx");

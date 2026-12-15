@@ -1,10 +1,10 @@
-// === Module 8532: GuildDiscoverySystemMessage ===
+// === Module 8601: GuildDiscoverySystemMessage ===
 
-// Module 8532 (GuildDiscoverySystemMessage)
+// Module 8601 (GuildDiscoverySystemMessage)
 import util from "util" /* 1113 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
 
 require = fn;
 const size = fn(2);

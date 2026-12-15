@@ -1,9 +1,9 @@
-// === Module 16966: ChatCheckIcon ===
+// === Module 17042: ChatCheckIcon ===
 
-// Module 16966 (ChatCheckIcon)
+// Module 17042 (ChatCheckIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod16967 from "module_16967" /* 16967 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod17043 from "module_17043" /* 17043 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChatCheckIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16967, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17043, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

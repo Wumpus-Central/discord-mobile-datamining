@@ -1,6 +1,6 @@
-// === Module 14345: UIDensityConstants ===
+// === Module 14419: UIDensityConstants ===
 
-// Module 14345 (UIDensityConstants)
+// Module 14419 (UIDensityConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;
 

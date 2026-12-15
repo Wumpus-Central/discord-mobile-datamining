@@ -1,14 +1,14 @@
-// === Module 20252: useSoundboardCoachmark ===
+// === Module 20357: useSoundboardCoachmark ===
 
-// Module 20252 (useSoundboardCoachmark)
-import dismissible_content from "dismissible_content" /* 5076 */;
-import useControlsLockDefault from "useControlsLock" /* 20139 */;
+// Module 20357 (useSoundboardCoachmark)
+import dismissible_content from "dismissible_content" /* 5138 */;
+import useControlsLockDefault from "useControlsLock" /* 20244 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
 
 const require = globalThis.__r;
 
@@ -16,7 +16,7 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/useSoundboardCoachmark.tsx");
 
-export default function useSoundboardCoachmark(arg0, activeIndex) {
+export default function useSoundboardCoachmark(arg0, selectedIndex) {
   _require = arg0;
   closure_129_0 = arg0;
   let enabled = require("SoundboardMobileNUXExperiment").useSoundboardMobileNUXConfig({ location: "useIsSoundboardNuxEligible" }).enabled;
@@ -67,7 +67,7 @@ export default function useSoundboardCoachmark(arg0, activeIndex) {
   const floatingCTAProps = require("VoicePanelFloatingCTAUtils").useFloatingCTAProps(stateFromStores4);
   const tmpResult6 = require("VoicePanelFloatingCTAUtils");
   if (enabled) {
-    enabled = tmpResult7.useDerivedStateFromSharedValue(activeIndex, (hidden) => {
+    enabled = tmpResult7.useDerivedStateFromSharedValue(selectedIndex, (hidden) => {
       hidden = hidden.hidden;
       let tmp = !hidden;
       if (!hidden) {

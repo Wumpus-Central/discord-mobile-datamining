@@ -1,7 +1,7 @@
-// === Module 10712: LobbyUtils ===
+// === Module 10783: LobbyUtils ===
 
-// Module 10712 (LobbyUtils)
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 10783 (LobbyUtils)
+import PermissionStore from "PermissionStore" /* 5239 */;
 
 const require = globalThis.__r;
 

@@ -1,10 +1,10 @@
-// === Module 11878: ActivityLauncherStore ===
+// === Module 11948: ActivityLauncherStore ===
 
-// Module 11878 (ActivityLauncherStore)
+// Module 11948 (ActivityLauncherStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocalActivityStore from "LocalActivityStore" /* 7803 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import LocalActivityStore from "LocalActivityStore" /* 7867 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
 
 const require = fn;
 function handleActivityStateChanged(COMPLETE, JOIN, type) {
@@ -31,7 +31,7 @@ function handleActivityStateChanged(COMPLETE, JOIN, type) {
       if (null != dependencyMap[applicationId]) {
         dependencyMap[applicationId].stop();
       }
-      const timeout = new applicationId(5087).Timeout();
+      const timeout = new applicationId(5149).Timeout();
       timeout.start(c9, () => DispatcherDefault.dispatch({ type: "ACTIVITY_LAUNCH_FAIL", applicationId, activityType }));
       dependencyMap[applicationId] = timeout;
     } else if (COMPLETE === constants.LOADING) {
@@ -43,7 +43,7 @@ function handleActivityStateChanged(COMPLETE, JOIN, type) {
       if (null != dependencyMap[applicationId]) {
         dependencyMap[applicationId].stop();
       }
-      const timeout1 = new applicationId(5087).Timeout();
+      const timeout1 = new applicationId(5149).Timeout();
       timeout1.start(num, () => DispatcherDefault.dispatch({ type: "ACTIVITY_LAUNCH_FAIL", applicationId, activityType }));
       dependencyMap[applicationId] = timeout1;
     }

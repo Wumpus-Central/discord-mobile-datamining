@@ -1,17 +1,17 @@
-// === Module 10494: GPlayManager ===
+// === Module 10565: GPlayManager ===
 
-// Module 10494 (GPlayManager)
+// Module 10565 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10133 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6057 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10204 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10261 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10332 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import IAPStore from "IAPStore" /* 6040 */;
+import IAPStore from "IAPStore" /* 6104 */;
 
 require = fn;
 function handleConnectionStateUpdated(connectionState) {
@@ -81,7 +81,7 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
               let planIdForGift;
               closure_130_6 = undefined;
               closure_130_7 = undefined;
-              let id;
+              closure_130_8 = undefined;
               closure_130_9 = undefined;
               closure_130_10 = undefined;
               closure_130_11 = undefined;
@@ -104,7 +104,7 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
             } else {
               closure_130_1 = closure_131_12.getState().analyticsByProductId[purchase2.productId];
               giftOptionsForKey = closure_131_25[purchase2.productId];
-              closure_130_3 = closure_131_1(closure_131_2[19]).v3(purchase2.purchaseToken);
+              closure_130_3 = closure_131_1(closure_131_2[20]).v3(purchase2.purchaseToken);
               if (null != giftOptionsForKey) {
                 const obj9 = { type: "GIFT_PROMOTION_GIFT_OPTIONS_CACHE_ACTION", key: closure_130_3, giftOptions: null };
                 const obj10 = {};
@@ -116,32 +116,32 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
                 giftOptionsForKey = closure_131_6.getGiftOptionsForKey(closure_130_3);
               }
               c5 = 2;
-              const obj38 = closure_131_1(closure_131_2[19]);
+              const obj38 = closure_131_1(closure_131_2[20]);
               const obj12 = { type: "GPLAY_VERIFICATION_START", productId: purchase2.productId };
               closure_131_1(closure_131_2[17]).dispatch(obj12);
               const IAPProductIds = closure_131_0(closure_131_2[16]).IAPProductIds;
               if (IAPProductIds.includes(purchase2.productId)) {
-                const AndroidNitroGiftOrdersExperiment = closure_131_0(closure_131_2[20]).AndroidNitroGiftOrdersExperiment;
+                const AndroidNitroGiftOrdersExperiment = closure_131_0(closure_131_2[21]).AndroidNitroGiftOrdersExperiment;
                 if (!AndroidNitroGiftOrdersExperiment.getConfig({ location: "GPlayManager" }).enabled) {
                   c5 = 3;
-                  const obj44 = closure_131_1(closure_131_2[21])();
-                  closure_130_4 = closure_131_1(closure_131_2[21])().subtract(closure_131_0(closure_131_2[22]).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
-                  const subtractResult = closure_131_1(closure_131_2[21])().subtract(closure_131_0(closure_131_2[22]).DRAFT_ORDER_LOOKBACK_DAYS, "days");
+                  const obj44 = closure_131_1(closure_131_2[22])();
+                  closure_130_4 = closure_131_1(closure_131_2[22])().subtract(closure_131_0(closure_131_2[23]).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
+                  const subtractResult = closure_131_1(closure_131_2[22])().subtract(closure_131_0(closure_131_2[23]).DRAFT_ORDER_LOOKBACK_DAYS, "days");
                   planIdForGift = closure_131_0(closure_131_2[16]).getPlanIdForGift(purchase2.productId);
-                  let tmp189;
+                  let tmp190;
                   if (null != planIdForGift) {
                     let skuId;
                     if (closure_131_20[planIdForGift] != null) {
-                      skuId = tmp194.skuId;
+                      skuId = tmp195.skuId;
                     }
-                    tmp189 = skuId;
+                    tmp190 = skuId;
                   }
-                  closure_130_6 = tmp189;
+                  closure_130_6 = tmp190;
                   const obj46 = closure_131_0(closure_131_2[16]);
                   const obj14 = { status: closure_131_19.DRAFT, createdAfter: closure_130_4, skuId: closure_130_6, paymentGateway: closure_131_18.GOOGLE, isGift: true };
                   c6 = 5;
                   c7 = 1;
-                  const obj16 = { value: closure_131_0(closure_131_2[22]).getOrders(obj14), done: false };
+                  const obj16 = { value: closure_131_0(closure_131_2[23]).getOrders(obj14), done: false };
                   return obj16;
                 }
               }
@@ -171,10 +171,10 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
             const obj20 = { tags: null };
             const obj22 = { productId: purchase2.productId };
             obj20.tags = obj22;
-            const result = closure_131_0(closure_131_2[23]).captureBillingException(closure_130_13, obj20);
+            const result = closure_131_0(closure_131_2[24]).captureBillingException(closure_130_13, obj20);
             const _HermesInternal3 = HermesInternal;
             closure_131_22.error("[handlePurchaseUpdated] Error verifying purchase " + purchase2.productId + ": " + closure_130_13.message);
-            const obj29 = closure_131_0(closure_131_2[23]);
+            const obj29 = closure_131_0(closure_131_2[24]);
             const obj24 = { type: "GPLAY_PURCHASE_VERIFICATION_FAILED", productId: purchase2.productId };
             closure_131_1(closure_131_2[17]).dispatch(obj24);
             closure_1 = closure_130_1;
@@ -191,9 +191,9 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
             obj25.product_id = purchase2.productId;
             obj25.purchase_token = purchase2.purchaseToken;
             obj25.error = closure_130_13.message;
-            closure_131_1(closure_131_2[25]).track(closure_131_16.GPLAY_PURCHASE_FAILED, obj25);
+            closure_131_1(closure_131_2[26]).track(closure_131_16.GPLAY_PURCHASE_FAILED, obj25);
             c5 = 0;
-            const obj34 = closure_131_1(closure_131_2[25]);
+            const obj34 = closure_131_1(closure_131_2[26]);
             const obj27 = { type: "GPLAY_VERIFICATION_END", productId: purchase2.productId };
             closure_131_1(closure_131_2[17]).dispatch(obj27);
             const obj56 = closure_131_1(closure_131_2[17]);
@@ -204,10 +204,10 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
             const obj28 = { tags: { source: "GPlayManager_handlePurchaseUpdated_sign" }, extra: null };
             const obj30 = { productId: purchase2.productId };
             obj28.extra = obj30;
-            const result1 = closure_131_0(closure_131_2[23]).captureBillingException(closure_130_12, obj28);
+            const result1 = closure_131_0(closure_131_2[24]).captureBillingException(closure_130_12, obj28);
             const _HermesInternal2 = HermesInternal;
             closure_131_22.error("[handlePurchaseUpdated] Failed to find or sign order: " + closure_130_12.message);
-            const obj26 = closure_131_0(closure_131_2[23]);
+            const obj26 = closure_131_0(closure_131_2[24]);
           break;
           case 5:
             if (arg0 === 1) {
@@ -222,17 +222,17 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
               return obj33;
             } else {
               closure_130_7 = value;
-              if (closure_130_7.length > 0) {
-                id = closure_130_7[0].id;
-                const obj35 = { orderId: id, productId: purchase2.productId, skuId: closure_130_6 };
+              closure_130_8 = closure_130_7.find((id) => closure_1(closure_2[19]).extractTimestamp(id.id) <= purchaseTime.purchaseTime);
+              if (null != closure_130_8) {
+                const obj35 = { orderId: closure_130_8.id, productId: purchase2.productId, skuId: closure_130_6 };
                 closure_131_22.info("[handlePurchaseUpdated] Signing order from backend query", obj35);
                 c6 = 6;
                 c7 = 1;
-                const obj37 = { value: closure_131_0(closure_131_2[22]).markOrderAsSigningInProgress(id), done: false };
+                const obj37 = { value: closure_131_0(closure_131_2[23]).markOrderAsSigningInProgress(closure_130_8.id), done: false };
                 return obj37;
               } else {
-                const obj40 = { productId: purchase2.productId, skuId: closure_130_6 };
-                closure_131_22.warn("[handlePurchaseUpdated] No draft order found for signing", obj40);
+                const obj40 = { productId: purchase2.productId, skuId: closure_130_6, draftOrderCount: closure_130_7.length, isActive: purchase2.isActive };
+                closure_131_22.warn("[handlePurchaseUpdated] No draft order created before the purchase found for signing", obj40);
                 c5 = 2;
               }
             }
@@ -296,7 +296,7 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
                   const obj11 = closure_131_1(closure_131_2[17]);
                   c6 = 8;
                   c7 = 1;
-                  const obj54 = { value: closure_131_0(closure_131_2[24]).fetchSubscriptions(), done: false };
+                  const obj54 = { value: closure_131_0(closure_131_2[25]).fetchSubscriptions(), done: false };
                   return obj54;
                 }
               }
@@ -308,7 +308,7 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
               } else {
                 c6 = 9;
                 c7 = 1;
-                const obj57 = { value: closure_131_0(closure_131_2[24]).fetchSubscriptions(), done: false };
+                const obj57 = { value: closure_131_0(closure_131_2[25]).fetchSubscriptions(), done: false };
                 return obj57;
               }
             }
@@ -352,14 +352,14 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
               return obj65;
             }
         }
-      } catch (tmp233) {
-        closure_4 = tmp233;
+      } catch (tmp234) {
+        closure_4 = tmp234;
         if (tmp5 === c5) {
           c7 = tmp3;
-          throw tmp233;
-        } else if (tmp2 === tmp235) {
+          throw tmp234;
+        } else if (tmp2 === tmp236) {
           c6 = tmp;
-        } else if (tmp === tmp235) {
+        } else if (tmp === tmp236) {
           c6 = tmp3;
         } else {
           c6 = tmp6;
@@ -475,15 +475,15 @@ let closure_38 = async function _executePendingDowngrade() {
         if (2 === tmp8) {
           c3 = 1;
           closure_128_1 = closure_2;
-          const result = closure_129_0(closure_129_2[23]).captureBillingException(closure_128_1);
-          const obj6 = closure_129_0(closure_129_2[23]);
+          const result = closure_129_0(closure_129_2[24]).captureBillingException(closure_128_1);
+          const obj6 = closure_129_0(closure_129_2[24]);
           const obj8 = { title: null, body: null };
-          const intl = closure_129_0(closure_129_2[27]).intl;
-          obj8.title = intl.string(closure_129_0(closure_129_2[27]).t["U+H+kd"]);
-          const intl2 = closure_129_0(closure_129_2[27]).intl;
-          obj8.body = intl2.string(closure_129_0(closure_129_2[27]).t.LFFx5G);
-          closure_129_1(closure_129_2[26]).show(obj8);
-          const obj7 = closure_129_1(closure_129_2[26]);
+          const intl = closure_129_0(closure_129_2[28]).intl;
+          obj8.title = intl.string(closure_129_0(closure_129_2[28]).t["U+H+kd"]);
+          const intl2 = closure_129_0(closure_129_2[28]).intl;
+          obj8.body = intl2.string(closure_129_0(closure_129_2[28]).t.LFFx5G);
+          closure_129_1(closure_129_2[27]).show(obj8);
+          const obj7 = closure_129_1(closure_129_2[27]);
           let newSubscriptionSkuId;
           if (closure_128_0 != null) {
             newSubscriptionSkuId = closure_128_0.newSubscriptionSkuId;
@@ -495,8 +495,8 @@ let closure_38 = async function _executePendingDowngrade() {
           }
           obj10.purchase_token = purchaseToken;
           obj10.error = closure_128_1.message;
-          closure_129_1(closure_129_2[25]).track(closure_129_16.GPLAY_PURCHASE_FAILED, obj10);
-          const obj9 = closure_129_1(closure_129_2[25]);
+          closure_129_1(closure_129_2[26]).track(closure_129_16.GPLAY_PURCHASE_FAILED, obj10);
+          const obj9 = closure_129_1(closure_129_2[26]);
         } else if (3 === tmp8) {
           if (arg0 === 1) {
             c5 = 3;
@@ -603,15 +603,15 @@ let closure_41 = async function _fetchAndAlertActiveSubscription() {
         premiumTypeSubscription = closure_129_10.getPremiumTypeSubscription();
         if (null == premiumTypeSubscription) {
           const _Error = Error;
-          const intl = closure_129_0(closure_129_2[27]).intl;
-          const error = new Error(intl.string(closure_129_0(closure_129_2[27]).t.PjfUXe));
+          const intl = closure_129_0(closure_129_2[28]).intl;
+          const error = new Error(intl.string(closure_129_0(closure_129_2[28]).t.PjfUXe));
           throw error;
         } else {
           closure_129_7();
           closure_129_8(() => {
-            closure_1(paths[26]).openLazy({
+            closure_1(paths[27]).openLazy({
               importer() {
-                return closure_2_0(paths[29])(paths[28], paths.paths).then((result) => {
+                return closure_2_0(paths[30])(paths[29], paths.paths).then((result) => {
                   closure_0 = result.default;
                   return (arg0) => {
                     closure_0 = arg0;
@@ -739,14 +739,14 @@ let closure_43 = async function _handleAppStateUpdated(arg0) {
 let closure_3 = ["succeededOnlyFields"];
 get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
-const PremiumPlanPurchasedStore = fn(6023);
+const PremiumPlanPurchasedStore = fn(6087);
 ({ setPaymentSuccess: metroImportDefault, showOldPaymentFlowSuccess: closure_8 } = PremiumPlanPurchasedStore);
-const useGPlayAnalyticsStore = fn(10134).useGPlayAnalyticsStore;
-let Constants = fn(6041);
+const useGPlayAnalyticsStore = fn(10205).useGPlayAnalyticsStore;
+let Constants = fn(6105);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AppStates: closure_17, PaymentGateways: closure_18 } = Constants);
-const OrderStatus = fn(5988).OrderStatus;
+const OrderStatus = fn(6052).OrderStatus;
 const SubscriptionPlanInfo = fn(1391).SubscriptionPlanInfo;
 const jsx = fn(21).jsx;
 let closure_22 = new LoggerDefault("GPlayManager.android");
@@ -757,7 +757,7 @@ let closure_26 = null;
 let closure_27 = null;
 let closure_28 = null;
 let closure_29 = null;
-const items = [fn(8621).ProductIds.PREMIUM_TIER_2_MONTHLY];
+const items = [fn(8690).ProductIds.PREMIUM_TIER_2_MONTHLY];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gplay/native/GPlayManager.android.tsx");
 

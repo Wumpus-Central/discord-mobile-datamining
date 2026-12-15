@@ -1,12 +1,12 @@
-// === Module 18742: GuildsBarDragPreview ===
+// === Module 18827: GuildsBarDragPreview ===
 
-// Module 18742 (GuildsBarDragPreview)
+// Module 18827 (GuildsBarDragPreview)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import _mod5159 from "module_5159" /* 5159 */;
-import native from "native" /* 5304 */;
+import _mod5223 from "module_5223" /* 5223 */;
+import native from "native" /* 5367 */;
 import noop from "module_19" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18753 */;
 
 require = fn;
 function PreviewItem(overState) {
@@ -167,7 +167,7 @@ function PreviewItem(overState) {
   const memo = noop.useMemo(() => {
     if ("convert-after" === c1) {
       if (null != c0) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "backgroundColor", expanded: "isArray", children: "AnalyticEvents" };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "backgroundColor", expanded: -1068433406, children: 60768879 };
         items = [tmp2];
         element.children = items;
         return element;
@@ -359,26 +359,26 @@ function AnimatedItemPreview(cleanUp) {
     let obj5 = { id: null, expanded: null, color: null, name: null, childNodes: null, isDragPreview: true, hideExpandedChildren: null };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(18676), obj5);
+    let tmp22Result = tmp22(tmp4(18761), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
     if (isHomeDrawerEnabled) {
-      tmp25 = transitionState === tmp2(5304).TransitionStates.YEETED;
+      tmp25 = transitionState === tmp2(5367).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(18696), obj6);
-    const tmp4Result = tmp4(18696);
+    tmp22Result = tmp22(tmp4(18781), obj6);
+    const tmp4Result = tmp4(18781);
   }
   obj4.children = tmp22Result;
   return jsx(_modDef1659.View, obj4);
 }
-let GuildsNodeType = fn(6097).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(18665).GUILD_ITEM_INSET_LEFT;
+let GuildsNodeType = fn(6161).GuildsNodeType;
+const GUILD_ITEM_INSET_LEFT = fn(18750).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
-let createStyles = fn(5244);
+let createStyles = fn(5307);
 let closure_8 = createStyles.createStyles({ dragPreview: { position: "absolute", left: 0 }, animatedPreviewStyle: { position: "absolute" }, dragPreviewHome: { right: 0 } });
-createStyles = fn(5244);
+createStyles = fn(5307);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { animatedPreviewStyleHome: null };
   const rect = { left: 0, right: 0, transformOrigin: null };
@@ -422,7 +422,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       if (null != dragSpecs) {
         if (null != overSpecs) {
           state = overSpecs.state;
-          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: "Button", scrollPosition: "Button", dragRegion: "Button", windowSize: "Button", dropComplete: "Button", listInsets: "Button" };
+          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/images/platforms", dragRegion: 255, windowSize: 255, dropComplete: null, listInsets: "6aac6dfb7a93b44151193b49a9d5adfb" };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;
           let node;
@@ -441,7 +441,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       }
       return null;
     }
-  }, _mod5159.shallow);
+  }, _mod5223.shallow);
   let tmp2 = null;
   if (null != tmp) {
     let obj = {};

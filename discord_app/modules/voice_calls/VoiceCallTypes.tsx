@@ -1,6 +1,6 @@
-// === Module 5468: VoiceCallTypes ===
+// === Module 5532: VoiceCallTypes ===
 
-// Module 5468 (VoiceCallTypes)
+// Module 5532 (VoiceCallTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_calls/VoiceCallTypes.tsx");

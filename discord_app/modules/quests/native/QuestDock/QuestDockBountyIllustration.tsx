@@ -1,20 +1,20 @@
-// === Module 17349: QuestDockBountyIllustration ===
+// === Module 17423: QuestDockBountyIllustration ===
 
-// Module 17349 (QuestDockBountyIllustration)
+// Module 17423 (QuestDockBountyIllustration)
 import initialize from "initialize" /* 504 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import QuestDockHooks from "QuestDockHooks" /* 17238 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17350 */;
-import _modDef17351 from "module_17351" /* 17351 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import QuestDockHooks from "QuestDockHooks" /* 17312 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17424 */;
+import _modDef17425 from "module_17425" /* 17425 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 
 require = fn;
 const View = fn(17).View;
-const QuestDockConstants = fn(17241);
+const QuestDockConstants = fn(17315);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT, QUEST_DOCK_COLLAPSED_HEIGHT } = QuestDockConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let obj = { illustration: null, fill: { flex: 1 } };
 let size = { marginRight: -QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT + 5, width: 120, height: 70, marginBottom: QUEST_DOCK_COLLAPSED_HEIGHT - 70 };
 obj.illustration = size;
@@ -31,7 +31,7 @@ export default noop.memo(function QuestDockBountyIllustration() {
   const isQuestDockExpanded = QuestDockHooks.useIsQuestDockExpanded();
   const obj4 = { source: null, style: null, resizeMode: "contain", enableAnimation: null, paused: null, accessible: false };
   const obj5 = { uri: null };
-  obj5.uri = _modDef17351;
+  obj5.uri = _modDef17425;
   obj4.source = obj5;
   obj4.style = tmp.fill;
   obj4.enableAnimation = !stateFromStores;

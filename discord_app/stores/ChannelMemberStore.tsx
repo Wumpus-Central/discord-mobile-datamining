@@ -1,22 +1,22 @@
-// === Module 7801: ChannelMemberStore ===
+// === Module 7865: ChannelMemberStore ===
 
-// Module 7801 (ChannelMemberStore)
+// Module 7865 (ChannelMemberStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import MurmurHashV3Default from "MurmurHashV3" /* 1253 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
+import ExperimentStore from "ExperimentStore" /* 5724 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5686 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PresenceStore from "PresenceStore" /* 5687 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
 import UserStore from "UserStore" /* 1389 */;
 
 let require = fn;

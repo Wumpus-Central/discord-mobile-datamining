@@ -1,21 +1,21 @@
-// === Module 21099: pendingRequestTimestamp ===
+// === Module 21226: pendingRequestTimestamp ===
 
-// Module 21099 (pendingRequestTimestamp)
+// Module 21226 (pendingRequestTimestamp)
 import util from "util" /* 1113 */;
-import _modDef3247 from "module_3247" /* 3247 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
+import _modDef3309 from "module_3309" /* 3309 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8480 */;
 import size from "module_2" /* 2 */;
 
 function SENT_TIMESTAMP_FORMATTER() {
   const time = { seconds: null, minutes: null, hours: null, yesterday: null, days: null, date: null };
   const intl = util.intl;
-  time.seconds = intl.string(_modDef3247.M4NOO3);
-  time.minutes = _modDef3247["9nem85"];
-  time.hours = _modDef3247.sJjWRY;
+  time.seconds = intl.string(_modDef3309.M4NOO3);
+  time.minutes = _modDef3309["9nem85"];
+  time.hours = _modDef3309.sJjWRY;
   const intl2 = util.intl;
-  time.yesterday = intl2.string(_modDef3247["7SxW32"]);
-  time.days = _modDef3247.tVHevX;
-  time.date = _modDef3247.q6jzya;
+  time.yesterday = intl2.string(_modDef3309["7SxW32"]);
+  time.days = _modDef3309.tVHevX;
+  time.date = _modDef3309.q6jzya;
   return time;
 }
 const result = size.fileFinishedImporting("modules/safety_flows/pendingRequestTimestamp.tsx");

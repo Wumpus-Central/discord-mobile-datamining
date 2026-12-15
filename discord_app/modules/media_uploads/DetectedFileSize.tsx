@@ -1,6 +1,6 @@
-// === Module 6622: DetectedFileSize ===
+// === Module 6686: DetectedFileSize ===
 
-// Module 6622 (DetectedFileSize)
+// Module 6686 (DetectedFileSize)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_1 = async function _getDetectedFileSize(arg0) {

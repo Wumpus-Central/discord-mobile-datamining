@@ -1,14 +1,14 @@
-// === Module 19310: useConjureTips ===
+// === Module 19417: useConjureTips ===
 
-// Module 19310 (useConjureTips)
-import conjureTipDismissals from "conjureTipDismissals" /* 19313 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19315 */;
+// Module 19417 (useConjureTips)
+import conjureTipDismissals from "conjureTipDismissals" /* 19420 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19422 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let items = [fn(19311).CONJURE_TIP_IDEAS_INTRO_IDLE_MS, fn(19311).CONJURE_TIP_IDEAS_INTRO_UNPUBLISHED_IDLE_MS, fn(19314).CONJURE_TIP_LIVE_BEHIND_IDLE_MS];
+let items = [fn(19418).CONJURE_TIP_IDEAS_INTRO_IDLE_MS, fn(19418).CONJURE_TIP_IDEAS_INTRO_UNPUBLISHED_IDLE_MS, fn(19421).CONJURE_TIP_LIVE_BEHIND_IDLE_MS];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTips.tsx");
 

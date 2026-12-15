@@ -1,20 +1,20 @@
-// === Module 8645: GiftIntentEmbed ===
+// === Module 8714: GiftIntentEmbed ===
 
-// Module 8645 (GiftIntentEmbed)
+// Module 8714 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import _modDef5960 from "module_5960" /* 5960 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8649 */;
-import _modDef8655 from "module_8655" /* 8655 */;
-import _modDef8656 from "module_8656" /* 8656 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8646 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import _modDef6024 from "module_6024" /* 6024 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8718 */;
+import _modDef8724 from "module_8724" /* 8724 */;
+import _modDef8725 from "module_8725" /* 8725 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8715 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const GiftIntentType = fn(1391).GiftIntentType;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_6 = createStyles.createNativeStyleProperties({ headerTextColor: nativeDefault.colors.TEXT_STRONG, subHeaderTextColor: nativeDefault.colors.TEXT_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderColor: nativeDefault.colors.BORDER_MUTED });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/GiftIntentEmbed.tsx");
@@ -65,11 +65,11 @@ export function createGiftIntentEmbed(message, theme) {
         obj9.giftIntentType = giftIntentType;
         ({ headerTextColor: obj4.headerTextColor, subHeaderTextColor: obj4.subHeaderTextColor, backgroundColor: obj4.backgroundColor, borderColor: obj4.borderColor } = closure_6(theme));
         const tmp6 = closure_6(theme);
-        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef5960);
+        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6024);
         const intl3 = util.intl;
         obj9.primaryCtaLabel = intl3.string(util.t.ilhtIa);
-        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8655);
-        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8656);
+        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8724);
+        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8725);
         const intl4 = util.intl;
         obj9.secondaryCtaAccessibilityLabel = intl4.string(util.t.I5gL2H);
         return obj9;

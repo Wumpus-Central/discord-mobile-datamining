@@ -1,14 +1,14 @@
-// === Module 19213: ConjureEffortPicker ===
+// === Module 19281: ConjureEffortPicker ===
 
-// Module 19213 (ConjureEffortPicker)
+// Module 19281 (ConjureEffortPicker)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import TableRadioRow from "TableRadioRow" /* 6949 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
-import ActionSheet from "ActionSheet" /* 7709 */;
-import ConjureEffortTiers from "ConjureEffortTiers" /* 19214 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19215 */;
-import useConjureLandingModelCatalogDefault from "useConjureLandingModelCatalog" /* 19217 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import TableRadioRow from "TableRadioRow" /* 7013 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7716 */;
+import ActionSheet from "ActionSheet" /* 7773 */;
+import ConjureEffortTiers from "ConjureEffortTiers" /* 19282 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19283 */;
+import useConjureLandingModelCatalogDefault from "useConjureLandingModelCatalog" /* 19285 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -44,13 +44,9 @@ class ConjureEffortPicker {
     obj14 = {
       hasIcons: false,
       value: settings.tier,
-      onChange(value) {
-            let conjureTierAvailableResult = value !== settings.tier;
-            if (conjureTierAvailableResult) {
-              conjureTierAvailableResult = ConjureEffortTiers.conjureTierAvailable(value);
-            }
-            if (conjureTierAvailableResult) {
-              const conjureWithTierResult = ConjureEffortTiers.conjureWithTier(settings, value);
+      onChange(tier2) {
+            if (tier2 !== settings.tier) {
+              const conjureWithTierResult = ConjureEffortTiers.conjureWithTier(tmp, tier2);
               dependencyMap(ConjureEffortTiers.conjureNormalizeFast(conjureWithTierResult));
             }
           },
@@ -67,21 +63,9 @@ class ConjureEffortPicker {
     CONJURE_MODEL_TIERS = tmp4(tmp5[10]).CONJURE_MODEL_TIERS;
     obj14.children = CONJURE_MODEL_TIERS.map((value) => {
       const obj = { label: ConjureEffortTiers.conjureTierLabel(value), subLabel: null, value: null, disabled: null };
-      if (obj3.conjureTierAvailable(value)) {
-        let result = ConjureEffortTiers.conjureTierDescription(value);
-        const tmp2Result = ConjureEffortTiers;
-      } else {
-        const intl = util.intl;
-        result = intl.string(_modDef4381["17yEQw"]);
-      }
-      obj.subLabel = result;
+      obj.subLabel = ConjureEffortTiers.conjureTierDescription(value);
       obj.value = value;
-      let tmp6 = disabled;
-      if (!disabled) {
-        tmp6 = !ConjureEffortTiers.conjureTierAvailable(value);
-        const tmp2Result2 = ConjureEffortTiers;
-      }
-      obj.disabled = tmp6;
+      obj.disabled = disabled;
       return timestampProducer(TableRadioRow.TableRadioRow, obj, value);
     });
     items = [, , ];
@@ -184,7 +168,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);
-let result = size.fileFinishedImporting("modules/conjure/model_settings/native/ConjureEffortPicker.tsx");
+const result = size.fileFinishedImporting("modules/conjure/model_settings/native/ConjureEffortPicker.tsx");
 
 export default ConjureEffortPicker;
 export const CONJURE_EFFORT_PICKER_SHEET_KEY = "ConjureEffortPickerSheet";
@@ -201,7 +185,7 @@ export function ConjureEffortPickerSheet(initialSettings) {
   const obj = { header: null, children: null };
   const obj2 = { title: null };
   const intl = util.intl;
-  obj2.title = intl.string(_modDef4381.aBPQxX);
+  obj2.title = intl.string(_modDef4443.aBPQxX);
   obj.header = timestampProducer(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
   const obj3 = { settings: tmp2[0], tiers: null, choices: null, disabled: false, onChange: null, hideTitle: true };
   if (tiers == null) {

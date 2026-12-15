@@ -1,6 +1,6 @@
-// === Module 9842: captureAdUserActionTypes ===
+// === Module 9913: captureAdUserActionTypes ===
 
-// Module 9842 (captureAdUserActionTypes)
+// Module 9913 (captureAdUserActionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/analytics/captureAdUserActionTypes.tsx");

@@ -156,7 +156,8 @@ export function int2hsl(color, arg1) {
   return combined;
 }
 export function hex2rgb(PRIMARY_200) {
-  if (alphaResult === undefined) {
+  let alphaResult = ROLE_ICON_BACKGROUND_ALPHA;
+  if (ROLE_ICON_BACKGROUND_ALPHA === undefined) {
     alphaResult = null;
   }
   if (obj.valid(PRIMARY_200)) {

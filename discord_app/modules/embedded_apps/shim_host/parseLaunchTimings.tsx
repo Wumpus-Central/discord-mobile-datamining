@@ -1,8 +1,15 @@
-// === Module 20389: parseLaunchTimings ===
+// === Module 20494: parseLaunchTimings ===
 
-// Module 20389 (parseLaunchTimings)
+// Module 20494 (parseLaunchTimings)
 import _slicedToArray from "module_32" /* 32 */;
 
+function readCount(droppedResources) {
+  let num = 0;
+  if (typeof droppedResources === "number") {
+    num = droppedResources;
+  }
+  return num;
+}
 function keepCheckedEntries(marks, arg1) {
   items = [];
   if (Array.isArray(marks)) {
@@ -62,16 +69,12 @@ export default function parseLaunchTimings(str) {
       const parsed = JSON.parse(str);
       if (typeof parsed === "object") {
         if (null != parsed) {
-          if (typeof parsed.timeOrigin !== "number") {
-            return null;
-          } else {
-            let num2 = 0;
-            if (typeof parsed.droppedResources === "number") {
-              num2 = parsed.droppedResources;
-            }
-            const obj = { timeOrigin: parsed.timeOrigin, navigation: keepCheckedEntries(parsed.navigation, closure_1), resources: keepCheckedEntries(parsed.resources, closure_1), droppedResources: num2, paints: keepCheckedEntries(parsed.paints, closure_2), marks: keepCheckedEntries(parsed.marks, closure_2), largestContentfulPaints: keepCheckedOptionalEntries(parsed.largestContentfulPaints, closure_3), longAnimationFrames: keepCheckedOptionalEntries(parsed.longAnimationFrames, closure_4) };
-            return obj;
+          let tmp10 = null;
+          if (typeof parsed.timeOrigin === "number") {
+            const obj = { timeOrigin: parsed.timeOrigin, navigation: keepCheckedEntries(parsed.navigation, closure_1), resources: keepCheckedEntries(parsed.resources, closure_1), droppedResources: readCount(parsed.droppedResources), skippedRequests: readCount(parsed.skippedRequests), paints: keepCheckedEntries(parsed.paints, closure_2), marks: keepCheckedEntries(parsed.marks, closure_2), largestContentfulPaints: keepCheckedOptionalEntries(parsed.largestContentfulPaints, closure_3), longAnimationFrames: keepCheckedOptionalEntries(parsed.longAnimationFrames, closure_4) };
+            tmp10 = obj;
           }
+          return tmp10;
         }
       }
       return null;

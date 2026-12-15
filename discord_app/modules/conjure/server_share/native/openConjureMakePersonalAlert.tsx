@@ -1,10 +1,10 @@
-// === Module 19474: openConjureMakePersonalAlert ===
+// === Module 19578: openConjureMakePersonalAlert ===
 
-// Module 19474 (openConjureMakePersonalAlert)
-import _modDef4381 from "module_4381" /* 4381 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import useConjureMakePersonalDefault from "useConjureMakePersonal" /* 19475 */;
-import ConjureChangeListDefault from "ConjureChangeList" /* 19476 */;
+// Module 19578 (openConjureMakePersonalAlert)
+import _modDef4443 from "module_4443" /* 4443 */;
+import useAlertStore from "useAlertStore" /* 5748 */;
+import useConjureMakePersonalDefault from "useConjureMakePersonal" /* 19579 */;
+import ConjureChangeListDefault from "ConjureChangeList" /* 19580 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -56,10 +56,10 @@ function ConjureMakePersonalAlert(project) {
             const error = new Error("make personal failed");
             throw error;
           } else {
-            tmp5(5671).hideAllActionSheets();
-            const obj = tmp5(5671);
+            tmp5(5735).hideAllActionSheets();
+            const obj = tmp5(5735);
             const obj7 = { text: closure_128_0, variant: "success" };
-            tmp5(5953).open("CONJURE_MADE_PERSONAL", obj7);
+            tmp5(6017).open("CONJURE_MADE_PERSONAL", obj7);
             c3 = 3;
             return { value: "JSON", done: "JSON" };
           }
@@ -76,18 +76,18 @@ function ConjureMakePersonalAlert(project) {
   ({ appName, rows, destructive } = tmp3);
   let obj = { title: null, extraContent: null, actions: null };
   const intl = require("util").intl;
-  obj.title = intl.formatToPlainString(_modDef4381.cAxBIL, { app: appName });
+  obj.title = intl.formatToPlainString(_modDef4443.cAxBIL, { app: appName });
   items = [closure_4(ConjureChangeListDefault, { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     const obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = closure_4(tmp5(5762).Text, obj2);
+    tmp4Result = closure_4(tmp5(5826).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = closure_4(tmp5(5762).Text, obj3);
+    tmp4Result2 = closure_4(tmp5(5826).Text, obj3);
   }
   items[2] = tmp4Result2;
   obj.extraContent = closure_5(require("Stack/Stack").Stack, { spacing: 12, children: items });
@@ -98,7 +98,7 @@ function ConjureMakePersonalAlert(project) {
   let obj4 = { children: null };
   let obj5 = { variant: str, text: null, onPress: null };
   const intl2 = tmp5(1113).intl;
-  obj5.text = intl2.string(_modDef4381.ErhKil);
+  obj5.text = intl2.string(_modDef4443.ErhKil);
   obj5.onPress = function submit() {
     const self = this;
     const apply = closure_1.apply;

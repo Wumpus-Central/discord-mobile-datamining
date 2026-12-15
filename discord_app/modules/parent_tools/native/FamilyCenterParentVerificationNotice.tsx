@@ -1,16 +1,16 @@
-// === Module 16951: FamilyCenterParentVerificationNotice ===
+// === Module 17027: FamilyCenterParentVerificationNotice ===
 
-// Module 16951 (FamilyCenterParentVerificationNotice)
+// Module 17027 (FamilyCenterParentVerificationNotice)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
-import InlineNotice from "InlineNotice" /* 8103 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8409 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 16942 */;
-import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 16948 */;
-import createStyles from "createStyles" /* 5244 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5962 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
+import InlineNotice from "InlineNotice" /* 8169 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8476 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17018 */;
+import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 17024 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 function handleConfirmAge() {

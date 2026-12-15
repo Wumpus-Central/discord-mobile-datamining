@@ -1,7 +1,7 @@
-// === Module 8818: isCrunchyrollActivity ===
+// === Module 8887: isCrunchyrollActivity ===
 
-// Module 8818 (isCrunchyrollActivity)
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7970 */;
+// Module 8887 (isCrunchyrollActivity)
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 8036 */;
 import size from "module_2" /* 2 */;
 
 const CRUNCHYROLL_CLIENT_ID = CrunchyrollConnectionConstants.CRUNCHYROLL_CLIENT_ID;

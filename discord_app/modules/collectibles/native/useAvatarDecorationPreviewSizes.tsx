@@ -1,8 +1,8 @@
-// === Module 10434: useAvatarDecorationPreviewSizes ===
+// === Module 10505: useAvatarDecorationPreviewSizes ===
 
-// Module 10434 (useAvatarDecorationPreviewSizes)
+// Module 10505 (useAvatarDecorationPreviewSizes)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8840 */;
+import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8909 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/native/useAvatarDecorationPreviewSizes.tsx");

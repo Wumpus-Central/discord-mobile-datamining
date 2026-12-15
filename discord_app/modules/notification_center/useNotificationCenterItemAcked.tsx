@@ -1,7 +1,7 @@
-// === Module 18903: useNotificationCenterItemAcked ===
+// === Module 18989: useNotificationCenterItemAcked ===
 
-// Module 18903 (useNotificationCenterItemAcked)
-import NotificationCenterStore from "NotificationCenterStore" /* 18896 */;
+// Module 18989 (useNotificationCenterItemAcked)
+import NotificationCenterStore from "NotificationCenterStore" /* 18982 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 15598: NativeCompressionModule ===
+// === Module 15674: NativeCompressionModule ===
 
-// Module 15598 (NativeCompressionModule)
+// Module 15674 (NativeCompressionModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

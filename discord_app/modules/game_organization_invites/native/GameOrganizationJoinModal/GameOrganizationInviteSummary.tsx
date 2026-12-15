@@ -1,22 +1,22 @@
-// === Module 12363: GameOrganizationInviteSummary ===
+// === Module 12433: GameOrganizationInviteSummary ===
 
-// Module 12363 (GameOrganizationInviteSummary)
+// Module 12433 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GroupIcon from "GroupIcon" /* 6814 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12208 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12209 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12212 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12358 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import GroupIcon from "GroupIcon" /* 6878 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12278 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12279 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12282 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12428 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_5 = createStyles.createStyles({ text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationInviteSummary.tsx");

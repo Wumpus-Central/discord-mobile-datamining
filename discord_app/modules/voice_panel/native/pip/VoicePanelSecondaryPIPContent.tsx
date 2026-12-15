@@ -1,27 +1,27 @@
-// === Module 20225: VoicePanelSecondaryPIPContent ===
+// === Module 20330: VoicePanelSecondaryPIPContent ===
 
-// Module 20225 (VoicePanelSecondaryPIPContent)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
+// Module 20330 (VoicePanelSecondaryPIPContent)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13152 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import FramesStore from "FramesStore" /* 5434 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import FramesStore from "FramesStore" /* 5497 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 
 const require = globalThis.__r;
 
 const _modDef1659 = tmp(1659);
-const isVoiceEmbeddedActivityDefault = tmp(11837);
-const EmbeddedActivityViewDefault = tmp(14342);
-const FrameRenderTargetDefault = tmp(19258);
-const getActivityContainerPIPStylesSpecDefault = tmp(20089);
+const isVoiceEmbeddedActivityDefault = tmp(11907);
+const EmbeddedActivityViewDefault = tmp(14416);
+const FrameRenderTargetDefault = tmp(19344);
+const getActivityContainerPIPStylesSpecDefault = tmp(20194);
 const require = fn;
-const ActivityPanelModes = fn(5437).ActivityPanelModes;
-const FramesConstants = fn(5435);
+const ActivityPanelModes = fn(5500).ActivityPanelModes;
+const FramesConstants = fn(5498);
 ({ asLaunched: closure_8, FrameLayoutModes: closure_9, getPipOrientationLockStateForFrame: closure_10 } = FramesConstants);
-const ActivityLayoutMode = fn(12281).ActivityLayoutMode;
+const ActivityLayoutMode = fn(12351).ActivityLayoutMode;
 const jsx = fn(21).jsx;
-const createStyles = fn(5244);
+const createStyles = fn(5307);
 let closure_13 = createStyles.createStyles({ activityContainer: { flex: 1 }, wrapper: { position: "absolute", left: "50%", top: "50%" } });
 let closure_14 = { code: "(function VoicePanelSecondaryPIPContentTsx1(){let[pipState,roundToNearestPixel]=this.__closure;const scale=pipState.scale.get();const width=pipState.width*scale;const height=pipState.height*scale;return{width:width,height:height,marginLeft:roundToNearestPixel(width/2)*-1,marginTop:roundToNearestPixel(height/2)*-1};})" };
 let closure_15 = { code: "(function VoicePanelSecondaryPIPContentTsx2(){let[pipState,getActivityContainerPipStylesSpec,activePipOrientationLockState,windowDimensions]=this.__closure;const scale=pipState.scale.get();const{width:width,height:height,shouldVerticallyCenter:shouldVerticallyCenter,shouldHorizontallyCenter:shouldHorizontallyCenter,marginLeft:marginLeft,marginTop:marginTop}=getActivityContainerPipStylesSpec({pipWidth:pipState.width*scale,pipHeight:pipState.height*scale,pipOrientationLockState:activePipOrientationLockState,isLandscape:windowDimensions.get().landscape});return{width:width,height:height,left:shouldHorizontallyCenter?'50%':'0%',top:shouldVerticallyCenter?'50%':'0%',marginLeft:marginLeft,marginTop:marginTop};})" };

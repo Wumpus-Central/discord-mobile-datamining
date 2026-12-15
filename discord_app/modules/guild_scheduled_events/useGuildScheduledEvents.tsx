@@ -1,22 +1,22 @@
-// === Module 9143: useGuildScheduledEvents ===
+// === Module 9214: useGuildScheduledEvents ===
 
-// Module 9143 (useGuildScheduledEvents)
+// Module 9214 (useGuildScheduledEvents)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5872 */;
-import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9144 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5936 */;
+import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9215 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let GuildScheduledEventStore = fn(5872);
+let GuildScheduledEventStore = fn(5936);
 ({ isGuildScheduledEventActive: metroImportDefault, StaticGuildEventIndexes: closure_8 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-const GuildScheduledEventsConstants = fn(5099);
+const GuildScheduledEventsConstants = fn(5160);
 ({ GuildScheduledEventEntityTypes: closure_11, GuildScheduledEventStatus: closure_12 } = GuildScheduledEventsConstants);
 const Constants = fn(1071);
 ({ BasicPermissions: map1, GuildFeatures: closure_14 } = Constants);
@@ -326,11 +326,11 @@ export function useImminentUpcomingGuildEvents(id) {
   }, items1);
   const items2 = [stateFromStores];
   return noop.useMemo(() => stateFromStores.filter((status) => {
-    const eventSchedule = id(9149).getEventSchedule(status);
+    const eventSchedule = id(9220).getEventSchedule(status);
     ({ startTime, endTime } = eventSchedule);
-    const obj = id(9149);
+    const obj = id(9220);
     let toISOStringResult1;
-    const obj2 = id(9146);
+    const obj2 = id(9217);
     if (endTime != null) {
       toISOStringResult1 = endTime.toISOString();
     }

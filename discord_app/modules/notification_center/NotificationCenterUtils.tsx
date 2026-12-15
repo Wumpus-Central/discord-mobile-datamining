@@ -1,10 +1,10 @@
-// === Module 9097: NotificationCenterUtils ===
+// === Module 9168: NotificationCenterUtils ===
 
-// Module 9097 (NotificationCenterUtils)
+// Module 9168 (NotificationCenterUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import getTimestampString from "getTimestampString" /* 6184 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9096 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import getTimestampString from "getTimestampString" /* 6248 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9167 */;
 import size from "module_2" /* 2 */;
 
 const getTimestampStringDefault = getTimestampString;

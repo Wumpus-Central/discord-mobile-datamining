@@ -1,14 +1,14 @@
-// === Module 16889: ParentalControlledUserSettings ===
+// === Module 16965: ParentalControlledUserSettings ===
 
-// Module 16889 (ParentalControlledUserSettings)
+// Module 16965 (ParentalControlledUserSettings)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5070 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16891 */;
-import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16890 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5132 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16967 */;
+import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16966 */;
 import size from "module_2" /* 2 */;
 
 const constants = DMSafetyConstants.ExplicitContentFilterTypes;

@@ -1,6 +1,6 @@
-// === Module 10552: useWishlistApplicationIds ===
+// === Module 10623: useWishlistApplicationIds ===
 
-// Module 10552 (useWishlistApplicationIds)
+// Module 10623 (useWishlistApplicationIds)
 import noop from "module_19" /* 19 */;
 
 let closure_1 = fn(1071).COLLECTIBLES_APPLICATION_ID;

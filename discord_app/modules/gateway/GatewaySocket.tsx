@@ -1,6 +1,6 @@
-// === Module 15583: GatewaySocket ===
+// === Module 15659: GatewaySocket ===
 
-// Module 15583 (GatewaySocket)
+// Module 15659 (GatewaySocket)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -12,16 +12,16 @@ import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1355 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import GatewayEncodingDefault from "GatewayEncoding" /* 15584 */;
-import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15587 */;
-import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15588 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15593 */;
-import ConnectionStateDefault from "ConnectionState" /* 15594 */;
-import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15596 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15615 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5313 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
+import GatewayEncodingDefault from "GatewayEncoding" /* 15660 */;
+import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15663 */;
+import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15664 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15669 */;
+import ConnectionStateDefault from "ConnectionState" /* 15670 */;
+import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15672 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15691 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
@@ -188,27 +188,26 @@ prototype["handleUpdateTimeSpentSessionId"] = function handleUpdateTimeSpentSess
 };
 prototype["_connect"] = function _connect() {
   const self = this;
-  let identify = this;
   if (this.willReconnect()) {
     if (obj.getIsPaused()) {
-      logger.info("Skipping _connect because socket is paused");
+      closure_9.info("Skipping _connect because socket is paused");
     } else {
-      self.connectionState = identify(15594).CONNECTING;
+      self.connectionState = self(15670).CONNECTING;
       self.nextReconnectIsImmediate = false;
       const algorithm = self.compressionHandler.getAlgorithm();
       name = name.getName();
       const _getGatewayUrlResult = self._getGatewayUrl();
       const _window = window;
       self.receivedHelloThisAttempt = false;
-      identify(10).mark("\u{1F310}", "Socket._connect");
+      self(10).mark("\u{1F310}", "Socket._connect");
       let str5 = algorithm;
       if (algorithm == null) {
         str5 = "none";
       }
       let _HermesInternal = HermesInternal;
-      logger.info("[CONNECT] " + _getGatewayUrlResult + ", encoding: " + name + ", version: " + window.GLOBAL_ENV.API_VERSION + ", compression: " + str5);
+      closure_9.info("[CONNECT] " + _getGatewayUrlResult + ", encoding: " + name + ", version: " + window.GLOBAL_ENV.API_VERSION + ", compression: " + str5);
       if (null !== self.webSocket) {
-        logger.error("_connect called with already existing websocket");
+        closure_9.error("_connect called with already existing websocket");
         self._cleanup((close) => close.close(4000));
       }
       const _Date = Date;
@@ -218,12 +217,11 @@ prototype["_connect"] = function _connect() {
       }
       const _setTimeout = setTimeout;
       self.helloTimeout = setTimeout(() => {
-        identify._handleClose(false, 0, "The connection timed out after " + Date.now() - identify.connectionStartTime + " ms - did not receive OP_HELLO in time.");
-        identify.setResumeUrl(null);
+        self._handleClose(false, 0, "The connection timed out after " + Date.now() - self.connectionStartTime + " ms - did not receive OP_HELLO in time.");
+        self.setResumeUrl(null);
       }, closure_14);
       const _URL = URL;
       const str11 = new URL(_getGatewayUrlResult);
-      let onOpen = str11;
       const searchParams = str11.searchParams;
       searchParams.append("encoding", name);
       const searchParams2 = str11.searchParams;
@@ -232,7 +230,27 @@ prototype["_connect"] = function _connect() {
         const searchParams3 = str11.searchParams;
         searchParams3.append("compress", algorithm);
       }
-      const str1 = str11.toString();
+      let obj4 = {
+        gatewayURL: str11.toString(),
+        newCallback(webSocket) {
+              self.webSocket = webSocket;
+              self.compressionHandler.bindWebSocket(webSocket);
+            },
+        onOpen(isFastConnect) {
+              AppStartPerformanceDefault.mark("\u{1F310}", "GatewaySocket.onOpen " + isFastConnect);
+              const diff = Date.now() - self.connectionStartTime;
+              closure_9.info("[CONNECTED] " + str11.toString() + " in " + diff + " ms");
+              self.isFastConnect = isFastConnect;
+              if (isFastConnect) {
+                const result = self._doFastConnectIdentify();
+              } else {
+                self._doResumeOrIdentify();
+              }
+            },
+        onMessage: null,
+        onError: null,
+        onClose: null
+      };
       ({ compressionHandler: compressionHandler2, _handleClose } = self);
       closure_129_0 = compressionHandler2;
       closure_129_1 = _handleClose.bind(self);
@@ -249,10 +267,10 @@ prototype["_connect"] = function _connect() {
             items.push(t);
           }
           items.push(d);
-          const verboseDangerously = logger.verboseDangerously;
+          const verboseDangerously = closure_9.verboseDangerously;
           const items1 = ["<~"];
           HermesBuiltin.arraySpread(items, 1);
-          HermesBuiltin.apply(items1, logger);
+          HermesBuiltin.apply(items1, closure_9);
         }
         const diff = Date.now() - timestamp;
         if ("READY" === t) {
@@ -265,38 +283,38 @@ prototype["_connect"] = function _connect() {
           AppStartPerformanceDefault.mark("\u{1F310}", `Parse ${t}`, diff);
         }
         if (null != s) {
-          identify.seq = s;
+          self.seq = s;
         }
         if (GatewaySocketOpCodes2.Opcode.HELLO === op) {
-          identify._clearHelloTimeout();
-          identify._handleHello(d);
+          self._clearHelloTimeout();
+          self._handleHello(d);
         } else if (GatewaySocketOpCodes2.Opcode.RECONNECT === op) {
-          identify._handleReconnect();
+          self._handleReconnect();
         } else if (GatewaySocketOpCodes2.Opcode.INVALID_SESSION === op) {
-          const result2 = identify._handleInvalidSession(d);
+          const result2 = self._handleInvalidSession(d);
         } else if (GatewaySocketOpCodes2.Opcode.HEARTBEAT === op) {
-          const result3 = identify._handleHeartbeatReceive();
+          const result3 = self._handleHeartbeatReceive();
         } else if (GatewaySocketOpCodes2.Opcode.HEARTBEAT_ACK === op) {
-          identify._handleHeartbeatAck(d);
+          self._handleHeartbeatAck(d);
         } else if (GatewaySocketOpCodes2.Opcode.DISPATCH === op) {
           let tmp29 = null;
           if (tmp18) {
             const obj4 = { compressed_byte_size, uncompressed_byte_size: null, compression_algorithm: null, packing_algorithm: null, unpack_duration_ms: null };
             if (null == byteLength) {
               obj4.uncompressed_byte_size = 0;
-              obj4.compression_algorithm = identify.compressionHandler.getAlgorithm();
+              obj4.compression_algorithm = self.compressionHandler.getAlgorithm();
               obj4.packing_algorithm = closure_10.getName();
               obj4.unpack_duration_ms = diff;
               tmp29 = obj4;
-              const compressionHandler = identify.compressionHandler;
+              const compressionHandler = self.compressionHandler;
             }
           }
-          identify._handleDispatch(d, t, tmp29);
+          self._handleDispatch(d, t, tmp29);
         } else {
           const _HermesInternal2 = HermesInternal;
-          logger.info("Unhandled op " + op);
+          closure_9.info("Unhandled op " + op);
         }
-        identify._sendHeartbeatIfDue();
+        self._sendHeartbeatIfDue();
         const unpackResult = closure_10.unpack(byteLength);
       };
       closure_129_3 = 0;
@@ -310,103 +328,7 @@ prototype["_connect"] = function _connect() {
         }
       });
       closure_129_4 = false;
-      onOpen = function onOpen(arg0) {
-
-      };
-      logger.enableNativeLogger(true);
-      const _window2 = window;
-      identify = false;
-      const _window3 = window;
-      window._ws = null;
-      let messages2 = null;
-      let flag3 = false;
-      let flag4 = false;
-      let tmp32;
-      if (null != _ws) {
-        const ws = _ws.ws;
-        const userId = _ws.state.userId;
-        let tmp33 = null != userId;
-        if (tmp33) {
-          tmp33 = null != global;
-        }
-        if (tmp33) {
-          tmp33 = userId !== global;
-        }
-        if (_ws.state.gateway !== str1) {
-          const _HermesInternal3 = HermesInternal;
-          logger.verbose("[FAST CONNECT] gatewayURL mismatch: " + _ws.state.gateway + " !== " + str1);
-          ws.close(1000);
-          messages2 = null;
-          flag3 = false;
-          flag4 = false;
-          tmp32 = null;
-        } else if (tmp33) {
-          let _HermesInternal2 = HermesInternal;
-          logger.log("[FAST CONNECT] refusing to adopt socket: identified user " + userId + " does not match switch target " + global);
-          ws.close(1000);
-          messages2 = null;
-          flag3 = false;
-          flag4 = false;
-          tmp32 = null;
-        } else {
-          let obj4 = {};
-          let merged = Object.assign(_ws.state);
-          if (null != obj4.messages) {
-            const messages = obj4.messages;
-            obj4.messages = messages.map((data) => {
-              let tmp = data;
-              if (null != data.data) {
-                tmp = data;
-                if (typeof data.data === "string") {
-                  const obj = {};
-                  const merged = Object.assign(data);
-                  obj.data = data.data.substring(0, 100);
-                  tmp = obj;
-                }
-              }
-              return tmp;
-            });
-          }
-          const obj5 = {};
-          const merged1 = Object.assign(obj4);
-          const messages1 = obj4.messages;
-          let length;
-          if (messages1 != null) {
-            length = messages1.length;
-          }
-          obj5.messages = length;
-          logger.log("[FAST CONNECT] successfully took over websocket, state:", obj5);
-          flag4 = _ws.state.open;
-          identify = _ws.state.identify;
-          messages2 = _ws.state.messages;
-          const clientState = _ws.state.clientState;
-          flag3 = identify;
-          tmp32 = ws;
-        }
-      }
-      if (null == tmp32) {
-        const tmp48 = tmp5(15586)(str1);
-        tmp48.binaryType = "arraybuffer";
-        tmp32 = tmp48;
-      }
-      self.webSocket = tmp32;
-      self.compressionHandler.bindWebSocket(tmp32);
-      if (flag4) {
-        const _HermesInternal4 = HermesInternal;
-        tmp5(10).mark("\u{1F310}", "GatewaySocket.onOpen " + flag3);
-        const _Date2 = Date;
-        let diff = Date.now() - self.connectionStartTime;
-        const _HermesInternal5 = HermesInternal;
-        logger.info("[CONNECTED] " + str11.toString() + " in " + diff + " ms");
-        self.isFastConnect = flag3;
-        if (flag3) {
-          let result = self._doFastConnectIdentify();
-        } else {
-          self._doResumeOrIdentify();
-        }
-        const tmp5Result = tmp5(10);
-      }
-      const fn = (data) => {
+      obj4.onMessage = (data) => {
         let feedResult = data;
         data = data.data;
         if (null != data.raw_length) {
@@ -415,60 +337,150 @@ prototype["_connect"] = function _connect() {
           closure_3 = closure_3 + byteSize(data);
         }
         try {
-          feedResult = onOpen.feed(data);
+          feedResult = str11.feed(data);
         } catch (tmp6) {
           if (!c4) {
             c4 = true;
-            identify(false, 0, "A decompression error occurred");
+            self(false, 0, "A decompression error occurred");
           }
           throw tmp6;
         }
       };
-      if (null != messages2) {
-        const item = messages2.forEach(fn);
-      }
-      tmp32.onopen = () => {
-        identify(dependencyMap[14]).mark("\u{1F310}", "GatewaySocket.onOpen " + identify);
-        const diff = Date.now() - importDefault.connectionStartTime;
-        logger.info("[CONNECTED] " + require.toString() + " in " + diff + " ms");
-        importDefault.isFastConnect = identify;
-        if (identify) {
-          const result = importDefault._doFastConnectIdentify();
-        } else {
-          importDefault._doResumeOrIdentify();
-        }
-        const obj = identify(dependencyMap[14]);
-      };
-      tmp32.onmessage = fn;
-      tmp32.onclose = function onClose(wasClean) {
-        return identify._handleClose(wasClean.wasClean, wasClean.code, wasClean.reason);
-      };
-      tmp32.onerror = function onError() {
-        identify.setResumeUrl(null);
+      obj4.onError = function onError() {
+        self.setResumeUrl(null);
         CrossPlatformNativeUtilsDefault.flushDNSCache();
-        identify._handleClose(false, 0, "An error with the websocket occurred");
+        self._handleClose(false, 0, "An error with the websocket occurred");
       };
+      obj4.onClose = function onClose(wasClean) {
+        return self._handleClose(wasClean.wasClean, wasClean.code, wasClean.reason);
+      };
+      (function newOrTakeoverWebSocket(arg0) {
+        ({ gatewayURL, onOpen } = arg0);
+        ({ newCallback, onMessage, onError, onClose } = arg0);
+        closure_1_9.enableNativeLogger(true);
+        let identify = false;
+        let clientState = null;
+        window._ws = null;
+        let tmp2 = null;
+        let messages2 = null;
+        let flag = false;
+        let flag2 = false;
+        let tmp4;
+        if (null != _ws) {
+          const ws = _ws.ws;
+          const userId = _ws.state.userId;
+          let tmp5 = null != userId;
+          if (tmp5) {
+            tmp5 = null != global;
+          }
+          if (tmp5) {
+            tmp5 = userId !== global;
+          }
+          if (_ws.state.gateway !== gatewayURL) {
+            const _HermesInternal2 = HermesInternal;
+            closure_1_9.verbose("[FAST CONNECT] gatewayURL mismatch: " + _ws.state.gateway + " !== " + gatewayURL);
+            ws.close(1000);
+            tmp2 = null;
+            messages2 = null;
+            flag = false;
+            flag2 = false;
+            tmp4 = null;
+          } else if (tmp5) {
+            const _HermesInternal = HermesInternal;
+            closure_1_9.log("[FAST CONNECT] refusing to adopt socket: identified user " + userId + " does not match switch target " + global);
+            ws.close(1000);
+            tmp2 = null;
+            messages2 = null;
+            flag = false;
+            flag2 = false;
+            tmp4 = null;
+          } else {
+            const obj2 = {};
+            let merged = Object.assign(_ws.state);
+            if (null != obj2.messages) {
+              const messages = obj2.messages;
+              obj2.messages = messages.map((data) => {
+                let tmp = data;
+                if (null != data.data) {
+                  tmp = data;
+                  if (typeof data.data === "string") {
+                    const obj = {};
+                    const merged = Object.assign(data);
+                    obj.data = data.data.substring(0, 100);
+                    tmp = obj;
+                  }
+                }
+                return tmp;
+              });
+            }
+            const obj3 = {};
+            const merged1 = Object.assign(obj2);
+            const messages1 = obj2.messages;
+            let length;
+            if (messages1 != null) {
+              length = messages1.length;
+            }
+            obj3.messages = length;
+            closure_1_9.log("[FAST CONNECT] successfully took over websocket, state:", obj3);
+            flag2 = _ws.state.open;
+            identify = _ws.state.identify;
+            messages2 = _ws.state.messages;
+            clientState = _ws.state.clientState;
+            tmp2 = clientState;
+            flag = identify;
+            tmp4 = ws;
+          }
+        }
+        if (null == tmp4) {
+          const tmp22 = self(closure_3[6])(gatewayURL);
+          tmp22.binaryType = "arraybuffer";
+          tmp4 = tmp22;
+        }
+        newCallback(tmp4);
+        tmp4.onopen = () => onOpen(identify, clientState);
+        tmp4.onmessage = onMessage;
+        tmp4.onclose = onClose;
+        tmp4.onerror = onError;
+        if (flag2) {
+          onOpen(flag, tmp2);
+        }
+        if (null != messages2) {
+          for (const item10093 of messages2) {
+            let onmessage = tmp4.onmessage;
+            if (onmessage != null) {
+              let onmessageResult = onmessage(tmp27);
+            }
+            continue;
+          }
+        }
+      })(obj4);
       let compressionHandler = self.compressionHandler;
-      const compressionHandler3 = self.compressionHandler;
-      let obj2 = identify(10);
+      let obj2 = self(10);
     }
     obj = PauseGatewaySocketAll;
   } else {
-    logger.verbose("Skipping _connect because willReconnect is false");
+    closure_9.verbose("Skipping _connect because willReconnect is false");
   }
 };
 prototype["_handleHello"] = function _handleHello(d) {
-  const heartbeat_interval = d.heartbeat_interval;
-  this.heartbeatInterval = heartbeat_interval;
-  const timestamp = Date.now();
-  const diff = timestamp - this.connectionStartTime;
-  closure_9.verbose("[HELLO] via " + GatewaySocketAnalytics.getConnectionPath(d) + ", heartbeat interval: " + heartbeat_interval + ", took " + diff + " ms");
-  const obj2 = GatewaySocketAnalytics;
-  obj2.logGatewayConnected({ socket: this, gatewayUrl: this._getGatewayUrl(), now: timestamp });
-  this.receivedHelloThisAttempt = true;
-  this.failedConnectAttempts = 0;
-  this.firstConnectAttemptStartTime = 0;
-  this._startHeartbeater();
+  const self = this;
+  if (!this.isClosed()) {
+    if (null != self.webSocket) {
+      const heartbeat_interval = d.heartbeat_interval;
+      self.heartbeatInterval = heartbeat_interval;
+      const _Date = Date;
+      const timestamp = Date.now();
+      const diff = timestamp - self.connectionStartTime;
+      const _HermesInternal = HermesInternal;
+      closure_9.verbose("[HELLO] via " + GatewaySocketAnalytics.getConnectionPath(d) + ", heartbeat interval: " + heartbeat_interval + ", took " + diff + " ms");
+      const obj3 = { socket: self, gatewayUrl: self._getGatewayUrl(), now: timestamp };
+      GatewaySocketAnalytics.logGatewayConnected(obj3);
+      self.receivedHelloThisAttempt = true;
+      self.failedConnectAttempts = 0;
+      self.firstConnectAttemptStartTime = 0;
+      self._startHeartbeater();
+    }
+  }
 };
 prototype["_handleReconnect"] = function _handleReconnect() {
   closure_9.verbose("[RECONNECT] gateway requested I reconnect.");
@@ -800,31 +812,31 @@ prototype["_doIdentify"] = function _doIdentify() {
             const handleIdentifyResult = self.handleIdentify();
             closure_128_0 = handleIdentifyResult;
             if (null !== handleIdentifyResult) {
-              self.connectionState = tmp2(15594).IDENTIFYING;
+              self.connectionState = tmp2(15670).IDENTIFYING;
               const _Date = Date;
               const timestamp = Date.now();
               closure_128_1 = timestamp;
               self.identifyStartTime = timestamp;
               if (obj8.isCacheEnabled()) {
-                let committedVersions = tmp2(9816).getCommittedVersions();
-                const obj10 = tmp2(9816);
+                let committedVersions = tmp2(9888).getCommittedVersions();
+                const obj10 = tmp2(9888);
               } else {
                 committedVersions = {};
               }
               items = [committedVersions, , ];
-              obj8 = tmp3(9812);
+              obj8 = tmp3(9884);
               if (obj11.isCacheEnabled()) {
-                let committedVersions1 = tmp2(9819).getCommittedVersions();
-                const obj13 = tmp2(9819);
+                let committedVersions1 = tmp2(9891).getCommittedVersions();
+                const obj13 = tmp2(9891);
               } else {
                 committedVersions1 = {};
               }
               items[1] = committedVersions1;
-              obj11 = tmp3(9812);
-              let canUseGuildVersionsResult = tmp3(9812).isCacheEnabled();
+              obj11 = tmp3(9884);
+              let canUseGuildVersionsResult = tmp3(9884).isCacheEnabled();
               if (canUseGuildVersionsResult) {
-                canUseGuildVersionsResult = tmp2(9817).canUseGuildVersions();
-                const obj15 = tmp2(9817);
+                canUseGuildVersionsResult = tmp2(9889).canUseGuildVersions();
+                const obj15 = tmp2(9889);
               }
               items[2] = canUseGuildVersionsResult;
               v1 = 1;
@@ -859,7 +871,7 @@ prototype["_doIdentify"] = function _doIdentify() {
               obj = { guild_versions: {} };
             }
             closure_128_8 = obj;
-            if (closure_129_0.connectionState !== tmp2(15594).IDENTIFYING) {
+            if (closure_129_0.connectionState !== tmp2(15670).IDENTIFYING) {
               closure_1_9.warn("Skipping identify because connectionState or identifyStartTime has changed");
             }
             token = closure_128_0.token;
@@ -875,7 +887,7 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_1_9.verbose("[IDENTIFY]");
             const obj16 = { token, capabilities: null, properties: null, presence: null, compress: null, client_state: null, qos_token: null };
             const obj19 = tmp3(500);
-            obj16.capabilities = tmp3(15616).getClientCapabilities();
+            obj16.capabilities = tmp3(15692).getClientCapabilities();
             obj16.properties = closure_128_11;
             obj16.presence = presence;
             obj16.compress = closure_129_0.compressionHandler.usesLegacyCompression();
@@ -886,14 +898,14 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_128_14 = JSON.stringify(closure_128_13);
             closure_129_0.identifyUncompressedByteSize = closure_128_14.length;
             const compressionHandler = closure_129_0.compressionHandler;
-            const obj5 = tmp3(15616);
-            closure_129_0.identifyCompressedByteSize = v1(15599).deflate(closure_128_14).length;
+            const obj5 = tmp3(15692);
+            closure_129_0.identifyCompressedByteSize = v1(15675).deflate(closure_128_14).length;
             closure_129_0.identifyCount = closure_129_0.identifyCount + num3;
             num3 = closure_129_0;
-            closure_129_0.send(tmp3(15587).Opcode.IDENTIFY, closure_128_13, false);
+            closure_129_0.send(tmp3(15663).Opcode.IDENTIFY, closure_128_13, false);
             tmp63 = tmp2(1258);
             tmp63.track(constants.SESSION_START_CLIENT, {});
-            const obj6 = v1(15599);
+            const obj6 = v1(15675);
           }
         }
         dependencyMap = 3;

@@ -1,8 +1,8 @@
-// === Module 19193: conjureHistoryRestore ===
+// === Module 19261: conjureHistoryRestore ===
 
-// Module 19193 (conjureHistoryRestore)
-import conjureHistoryRequests from "conjureHistoryRequests" /* 19188 */;
-import conjureDatabaseLock from "conjureDatabaseLock" /* 19192 */;
+// Module 19261 (conjureHistoryRestore)
+import conjureHistoryRequests from "conjureHistoryRequests" /* 19256 */;
+import conjureDatabaseLock from "conjureDatabaseLock" /* 19260 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

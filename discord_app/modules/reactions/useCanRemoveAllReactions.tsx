@@ -1,7 +1,7 @@
-// === Module 11566: useCanRemoveAllReactions ===
+// === Module 11636: useCanRemoveAllReactions ===
 
-// Module 11566 (useCanRemoveAllReactions)
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 11636 (useCanRemoveAllReactions)
+import PermissionStore from "PermissionStore" /* 5239 */;
 
 const require = globalThis.__r;
 

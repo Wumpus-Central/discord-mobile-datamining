@@ -1,9 +1,9 @@
-// === Module 19449: allowConjurePlanPermissions ===
+// === Module 19553: allowConjurePlanPermissions ===
 
-// Module 19449 (allowConjurePlanPermissions)
+// Module 19553 (allowConjurePlanPermissions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 
 const require = fn;
 let closure_9 = async function _allowConjurePlanPermissions(arg0) {
@@ -28,7 +28,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          let obj3 = { value, done: true };
+          const obj3 = { value, done: true };
           return obj3;
         } else {
           closure_3 = tmp3;
@@ -62,8 +62,8 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                       throw value;
                     } else if (arg0 === 2) {
                       c6 = 3;
-                      let obj5 = { value, done: true };
-                      return obj5;
+                      const obj4 = { value, done: true };
+                      return obj4;
                     } else {
                       closure_1 = tmp7;
                       closure_129_0 = undefined;
@@ -75,15 +75,15 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                       if (0 !== closure_0.length) {
                         project = project.getProject(closure_2_0);
                         if (null == project) {
-                          if (null == obj3.getIntegrationStatus(closure_2_0)) {
-                            c4 = 1;
-                            project = 2;
-                            c6 = 1;
-                            const obj7 = { value: closure_0(tmp3[9]).getProject(closure_2_0), done: false };
-                            return obj7;
+                          if (null != project) {
+                            closure_0(tmp3[5]);
                           }
+                          c4 = 1;
+                          project = 2;
+                          c6 = 1;
+                          const obj6 = { value: closure_0(tmp3[9]).getProject(closure_2_0), done: false };
+                          return obj6;
                         }
-                        obj3 = project;
                       }
                       c6 = 3;
                       c4 = 0;
@@ -102,8 +102,8 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                     } else if (arg0 === 2) {
                       c4 = 0;
                       c6 = 3;
-                      const obj8 = { value, done: true };
-                      return obj8;
+                      const obj7 = { value, done: true };
+                      return obj7;
                     } else {
                       c4 = 0;
                     }
@@ -155,7 +155,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             }
                             closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                             const str3 = bot_permissions.reduce((acc, item) => {
-                              const result = closure_2_0(19428).conjurePlanPermissionFlag(item);
+                              const result = closure_2_0(19532).conjurePlanPermissionFlag(item);
                               let addResult = acc;
                               if (null != result) {
                                 addResult = acc;
@@ -174,12 +174,12 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             const deserializeResult = deserializer.deserialize(str);
                             let result = null;
                             if (!tmp6Result.equals(str3, closure_1(1083).EMPTY_FLAG)) {
-                              result = tmp9(7851).conjureChangeableBotPermissions(project, guild, str3.toString());
-                              const tmp9Result = tmp9(7851);
+                              result = tmp9(7916).conjureChangeableBotPermissions(project, guild, str3.toString());
+                              const tmp9Result = tmp9(7916);
                             }
                             return result;
                           }
-                          obj5 = closure_0(7817);
+                          obj5 = closure_0(7881);
                           tmp9 = closure_0;
                         }
                       }
@@ -190,15 +190,15 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                     c4 = 2;
                     project = 4;
                     c6 = 1;
-                    const obj9 = { value: closure_0(tmp3[9]).approveConjureBotPermissions(closure_130_0, closure_129_0), done: false };
-                    return obj9;
+                    const obj8 = { value: closure_0(tmp3[9]).approveConjureBotPermissions(closure_130_0, closure_129_0), done: false };
+                    return obj8;
                   }
-                } catch (tmp40) {
-                  closure_3 = tmp40;
+                } catch (tmp37) {
+                  closure_3 = tmp37;
                   if (tmp4 === c4) {
                     c6 = tmp2;
-                    throw tmp40;
-                  } else if (tmp === tmp42) {
+                    throw tmp37;
+                  } else if (tmp === tmp39) {
                     project = tmp;
                   } else {
                     project = tmp2;
@@ -211,7 +211,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
             c5 = 1;
             c6 = 2;
             c7 = 1;
-            const obj4 = { value: tmp41, done: false };
+            let obj4 = { value: tmp41, done: false };
             return obj4;
           }
         }

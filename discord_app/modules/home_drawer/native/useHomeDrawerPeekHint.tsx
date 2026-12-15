@@ -1,24 +1,24 @@
-// === Module 18326: useHomeDrawerPeekHint ===
+// === Module 18411: useHomeDrawerPeekHint ===
 
-// Module 18326 (useHomeDrawerPeekHint)
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18324 */;
+// Module 18411 (useHomeDrawerPeekHint)
+import spring_spring from "spring/spring" /* 5837 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18409 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18318 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18403 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const ME = fn(1071).ME;
-const ContentDismissActionType = fn(5090).ContentDismissActionType;
+const ContentDismissActionType = fn(5152).ContentDismissActionType;
 let c8 = 2000;
 const Easing = fn(1659).Easing;
 let closure_9 = Easing.inOut(fn(1659).Easing.cubic);
 let closure_10 = [];
-let items = [fn(5076).DismissibleContent.HOME_DRAWER_SWIPE_PEEK_NUX];
+let items = [fn(5138).DismissibleContent.HOME_DRAWER_SWIPE_PEEK_NUX];
 let closure_12 = { code: "(function useHomeDrawerPeekHintTsx1(){let[gestureState,panelX,PEEK_HINT_DRAWER_DRAG_THRESHOLD]=this.__closure;return gestureState.get().active&&panelX.get()>PEEK_HINT_DRAWER_DRAG_THRESHOLD;})" };
 let closure_13 = { code: "(function useHomeDrawerPeekHintTsx2(isDragged,wasDragged){let[isPeekGranted,scheduleOnRN,handleDrawerDragged]=this.__closure;if(!isPeekGranted||wasDragged==null)return;if(isDragged&&!wasDragged){scheduleOnRN(handleDrawerDragged);}})" };
 const size = fn(2);
@@ -96,17 +96,17 @@ export function useHomeDrawerPeekHint(enablePeekHint, sharedValue8) {
       closure_11.current = setTimeout(() => {
         ref3.current = null;
         ref4.current = false;
-        const result = _undefined.set(c0(5773).withSpring(0, c0(18324).HOME_DRAWER_FLING_PHYSICS));
+        const result = _undefined.set(c0(5837).withSpring(0, c0(18409).HOME_DRAWER_FLING_PHYSICS));
         const current = ref.current;
         if (current != null) {
           current(first1.AUTO_DISMISS);
         }
         closure_1_8(false);
-        const obj = c0(5773);
+        const obj = c0(5837);
       }, 2500);
       const obj2 = { duration: 1500, easing };
     }, items1);
-    const tmp25 = tmp8Result2[0] === tmp3(5076).DismissibleContent.HOME_DRAWER_SWIPE_PEEK_NUX;
+    const tmp25 = tmp8Result2[0] === tmp3(5138).DismissibleContent.HOME_DRAWER_SWIPE_PEEK_NUX;
     closure_15 = tmp25;
     const items2 = [tmp25, callback, tmp8Result2[1]];
     const effect = obj6.useEffect(() => {

@@ -1,8 +1,62 @@
-// === Module 10852: ConjurePublishTypes ===
+// === Module 10923: ConjurePublishTypes ===
 
-// Module 10852 (ConjurePublishTypes)
+// Module 10923 (ConjurePublishTypes)
 import size from "module_2" /* 2 */;
 
+function inferConjurePublishStatus(supported_surfaces, preview_ready) {
+  if (null != supported_surfaces) {
+    preview_ready = undefined;
+    if (preview_ready != null) {
+      preview_ready = preview_ready.preview_ready;
+    }
+    if (false !== preview_ready) {
+      supported_surfaces = supported_surfaces.supported_surfaces;
+      let num;
+      if (supported_surfaces != null) {
+        num = supported_surfaces.length;
+      }
+      if (num == null) {
+        num = 0;
+      }
+      const prop = supported_surfaces.preview_supported_surfaces;
+      let num3;
+      if (prop != null) {
+        num3 = prop.length;
+      }
+      if (num3 == null) {
+        num3 = 0;
+      }
+      let tmp3 = num3 > 0;
+      if (!tmp3) {
+        let preview_ready1;
+        if (preview_ready != null) {
+          preview_ready1 = preview_ready.preview_ready;
+        }
+        tmp3 = true === preview_ready1;
+      }
+      if (num > 0) {
+        let str = "not_live";
+        if (tmp2) {
+          str = "live_current";
+        }
+        const obj = { publishState: str, surface: null, previewAppChannels: null };
+        let preview_app_channels;
+        if (preview_ready != null) {
+          preview_app_channels = preview_ready.preview_app_channels;
+        }
+        if (preview_app_channels == null) {
+          preview_app_channels = [];
+        }
+        obj.previewAppChannels = preview_app_channels;
+        let tmp5 = obj;
+      } else {
+        tmp5 = null;
+      }
+      return tmp5;
+    }
+  }
+  return null;
+}
 const result = size.fileFinishedImporting("modules/conjure/publish/ConjurePublishTypes.tsx");
 
 export function isConjureLive(publishState) {
@@ -60,5 +114,21 @@ export function conjureProjectHasBuild(preview_supported_surfaces, publishState)
     }
   }
   return tmp2;
+}
+export { inferConjurePublishStatus };
+export function resolveFallbackConjurePublishStatus(liveStatus, cachedStatus, project, integrationStatus) {
+  if (null != liveStatus) {
+    return liveStatus;
+  } else {
+    if (null == cachedStatus) {
+      let tmp6 = tmp5;
+    } else {
+      tmp6 = cachedStatus;
+      if ("nothing_built" === cachedStatus.publishState) {
+        tmp6 = cachedStatus;
+      }
+    }
+    return tmp6;
+  }
 }
 export const CONJURE_PUBLISH_PROGRESS_STAGES = ["preparing", "approval", "approved_by_grant", "setup", "build", "deploy", "discord", "activating"];

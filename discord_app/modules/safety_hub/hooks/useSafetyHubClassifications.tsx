@@ -1,16 +1,16 @@
-// === Module 12576: useSafetyHubClassifications ===
+// === Module 12648: useSafetyHubClassifications ===
 
-// Module 12576 (useSafetyHubClassifications)
+// Module 12648 (useSafetyHubClassifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12577 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12649 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8072 */;
+import SafetyHubStore from "SafetyHubStore" /* 8138 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ViolationType = fn(8046).ViolationType;
+const ViolationType = fn(8112).ViolationType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHubClassifications.tsx");
 
@@ -57,7 +57,7 @@ export function useSafetyHubClassification(stateFromStores) {
         member_type = guild_metadata.member_type;
       }
     }
-    if (member_type === tmp(8047).MemberType.OWNER) {
+    if (member_type === tmp(8113).MemberType.OWNER) {
       let GUILD_MEMBER = ViolationType.GUILD_OWNER;
     } else {
       GUILD_MEMBER = ViolationType.GUILD_MEMBER;

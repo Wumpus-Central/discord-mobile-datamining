@@ -1,22 +1,51 @@
-// === Module 19159: useConjureDeepLinkAction ===
+// === Module 19227: useConjureDeepLinkAction ===
 
-// Module 19159 (useConjureDeepLinkAction)
+// Module 19227 (useConjureDeepLinkAction)
+import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureAppInServer from "conjureAppInServer" /* 7851 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10869 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 19160 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import conjureAppInServer from "conjureAppInServer" /* 7916 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10940 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 19228 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const canPublishProject = fn(5423).canPublishProject;
+function areResolvedDeepLinksEqual(kind, kind2) {
+  if (kind.kind !== kind2.kind) {
+    return false;
+  } else {
+    kind = kind.kind;
+    if ("destination" === kind) {
+      let tmp7 = "destination" === kind2.kind;
+      if (tmp7) {
+        tmp7 = discord_common_shallowEqualDefault(kind.destination, kind2.destination);
+      }
+      return tmp7;
+    } else if ("patch_notes_offer" === kind) {
+      let tmp4 = "patch_notes_offer" === kind2.kind;
+      if (tmp4) {
+        tmp4 = discord_common_shallowEqualDefault(kind.editorProps, kind2.editorProps);
+      }
+      return tmp4;
+    } else if ("patch_notes_sent" === kind) {
+      let tmp = "patch_notes_sent" === kind2.kind;
+      if (tmp) {
+        tmp = discord_common_shallowEqualDefault(kind.sent, kind2.sent);
+      }
+      return tmp;
+    } else {
+      return true;
+    }
+  }
+}
+const canPublishProject = fn(5486).canPublishProject;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/useConjureDeepLinkAction.tsx");
@@ -24,7 +53,7 @@ const result = size.fileFinishedImporting("modules/conjure/destinations/useConju
 export default function useConjureDeepLinkAction(projectId, arg1) {
   _require = projectId;
   let type = arg1;
-  const context = noop.useContext(require("useConjurePublishAction").ConjurePublishActionContext);
+  const context = stateFromStores.useContext(require("useConjurePublishAction").ConjurePublishActionContext);
   guildId = undefined;
   if (context != null) {
     guildId = context.guildId;
@@ -34,19 +63,17 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
   }
   items = [ConjureProjectStore, ConjurePublishStatusStore, ChannelStore, GuildStore, PermissionStore];
   const items1 = [projectId, arg1, guildId];
-  value = require("initialize").useStateFromStoresObject(items, () => {
+  stateFromStores = require("initialize").useStateFromStores(items, () => {
     if ("overlay" === type.type) {
-      if (obj43.canOpenConjureOverlay()) {
+      if (obj24.canOpenConjureOverlay()) {
         const obj2 = { kind: "destination", destination: { type: "overlay" } };
-        let obj3 = obj2;
+        let obj4 = obj2;
       } else {
-        obj3 = { kind: "unavailable" };
+        obj4 = { kind: "unavailable" };
       }
-      const obj5 = { value: obj3 };
-      return obj5;
+      return obj4;
     } else if (null == projectId) {
-      const obj6 = { value: "patch_notes" === tmp.type ? { kind: "hidden" } : { kind: "unavailable" } };
-      return obj6;
+      return "patch_notes" === tmp.type ? { kind: "hidden" } : { kind: "unavailable" };
     } else {
       const project = ConjureProjectStore.getProject(projectId);
       type = tmp.type;
@@ -54,45 +81,36 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
         if ("voice_channel" !== type) {
           if ("profile_widget" === type) {
             if (null == project) {
-              const obj7 = { value: { kind: "unavailable" } };
-              let obj8 = obj7;
+              let obj7 = { kind: "unavailable" };
             } else {
-              let tmp24;
+              let tmp26;
               if ("guild" === project.install_scope) {
                 const guild_id2 = project.guild_id;
-                tmp24 = guild_id2;
+                tmp26 = guild_id2;
               }
-              obj8 = { value: null };
-              const obj11 = { kind: "destination", destination: null };
-              const obj12 = { type: "profile_widget", guildId: tmp24, applicationId: project.application_id };
-              obj11.destination = obj12;
-              obj8.value = obj11;
+              obj7 = { kind: "destination", destination: null };
+              const obj9 = { type: "profile_widget", guildId: tmp26, applicationId: project.application_id };
+              obj7.destination = obj9;
             }
-            return obj8;
+            return obj7;
           } else if ("bot_dm" === type) {
             if (null == project) {
-              const obj13 = { value: { kind: "unavailable" } };
-              let obj15 = obj13;
+              let obj10 = { kind: "unavailable" };
             } else {
-              obj15 = { value: null };
-              const obj16 = { kind: "destination", destination: null };
-              const obj17 = { type: "bot_dm", botUserId: conjureAppInServer.conjureProductionBotUserId(project) };
-              obj16.destination = obj17;
-              obj15.value = obj16;
+              obj10 = { kind: "destination", destination: null };
+              const obj11 = { type: "bot_dm", botUserId: conjureAppInServer.conjureProductionBotUserId(project) };
+              obj10.destination = obj11;
             }
-            return obj15;
+            return obj10;
           } else if ("activity" === type) {
             if (null == project) {
-              const obj18 = { value: { kind: "unavailable" } };
-              let obj19 = obj18;
+              let obj12 = { kind: "unavailable" };
             } else {
-              obj19 = { value: null };
-              const obj20 = { kind: "destination", destination: null };
-              const obj21 = { type: "activity", applicationId: project.application_id };
-              obj20.destination = obj21;
-              obj19.value = obj20;
+              obj12 = { kind: "destination", destination: null };
+              const obj13 = { type: "activity", applicationId: project.application_id };
+              obj12.destination = obj13;
             }
-            return obj19;
+            return obj12;
           } else if ("automod" === type) {
             if (null != project) {
               if ("guild" === project.install_scope) {
@@ -100,38 +118,32 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
                   const guild = GuildStore.getGuild(project.guild_id);
                   if (null != guild) {
                     if (PermissionStore.can(Permissions.MANAGE_GUILD, guild)) {
-                      const obj22 = { value: null };
-                      const obj23 = { kind: "destination", destination: null };
-                      const obj24 = { type: "automod", guildId: project.guild_id };
-                      obj23.destination = obj24;
-                      obj22.value = obj23;
-                      let obj25 = obj22;
+                      const obj14 = { kind: "destination", destination: null };
+                      const obj15 = { type: "automod", guildId: project.guild_id };
+                      obj14.destination = obj15;
+                      let obj16 = obj14;
                     }
-                    return obj25;
+                    return obj16;
                   }
-                  obj25 = { value: { kind: "unavailable" } };
+                  obj16 = { kind: "unavailable" };
                 }
               }
             }
-            const obj26 = { value: { kind: "unavailable" } };
-            return obj26;
+            return { kind: "unavailable" };
           } else if ("server" === type) {
             if (null != project) {
               if ("guild" === project.install_scope) {
                 if (null != project.guild_id) {
                   if (null != GuildStore.getGuild(project.guild_id)) {
-                    let obj27 = { value: null };
-                    const obj28 = { kind: "destination", destination: null };
-                    const obj29 = { type: "server", guildId: project.guild_id };
-                    obj28.destination = obj29;
-                    obj27.value = obj28;
+                    let obj17 = { kind: "destination", destination: null };
+                    const obj19 = { type: "server", guildId: project.guild_id };
+                    obj17.destination = obj19;
                   }
-                  return obj27;
+                  return obj17;
                 }
               }
             }
-            const obj30 = { value: { kind: "unavailable" } };
-            obj27 = obj30;
+            obj17 = { kind: "unavailable" };
           } else if ("rail_pin" === type) {
             const publishStatus = ConjurePublishStatusStore.getPublishStatus(projectId);
             let views;
@@ -142,24 +154,20 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
             if (tmp13) {
               tmp13 = publishStatus.views.views.length > 0;
             }
-            if (obj9.canPinConjureAppToRail()) {
-              if (obj10.canPinConjureProjectToRail(project, tmp13)) {
+            if (obj5.canPinConjureAppToRail()) {
+              if (obj6.canPinConjureProjectToRail(project, tmp13)) {
                 if (null == project) {
-                  const obj31 = { value: { kind: "unavailable" } };
-                  let obj33 = obj31;
+                  let obj20 = { kind: "unavailable" };
                 } else {
-                  obj33 = { value: null };
-                  const obj34 = { kind: "destination", destination: null };
-                  ({ id: obj14.projectId, name: obj14.projectName } = project);
-                  obj34.destination = { type: "rail_pin", projectId: null, projectName: null };
-                  obj33.value = obj34;
-                  const obj35 = { type: "rail_pin", projectId: null, projectName: null };
+                  obj20 = { kind: "destination", destination: null };
+                  ({ id: obj8.projectId, name: obj8.projectName } = project);
+                  obj20.destination = { type: "rail_pin", projectId: null, projectName: null };
+                  const obj21 = { type: "rail_pin", projectId: null, projectName: null };
                 }
               }
-              obj10 = conjurePinnableProject;
+              obj6 = conjurePinnableProject;
             }
-            const obj36 = { value: { kind: "unavailable" } };
-            return obj36;
+            return { kind: "unavailable" };
           } else if ("patch_notes" === type) {
             const publishStatus1 = ConjurePublishStatusStore.getPublishStatus(projectId);
             let found;
@@ -173,10 +181,8 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
               found = null;
             }
             if (null != found) {
-              const obj37 = { value: null };
-              const obj38 = { kind: "patch_notes_sent", sent: found };
-              obj37.value = obj38;
-              return obj37;
+              const obj22 = { kind: "patch_notes_sent", sent: found };
+              return obj22;
             } else {
               if (null != project) {
                 if ("guild" === project.install_scope) {
@@ -195,24 +201,20 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
                         guild_id = publishGuildIdResult;
                       }
                       if (null == guild_id) {
-                        const obj39 = { value: { kind: "hidden" } };
-                        let obj40 = obj39;
+                        let obj23 = { kind: "hidden" };
                       } else {
-                        obj40 = { value: null };
-                        const obj41 = { kind: "patch_notes_offer", editorProps: null };
-                        const obj42 = { projectId, guildId: guild_id, applicationId: null, projectName: null, publishedRevision: null };
-                        ({ application_id: obj4.applicationId, name: obj4.projectName } = project);
-                        obj42.publishedRevision = tmp.revision;
-                        obj41.editorProps = obj42;
-                        obj40.value = obj41;
+                        obj23 = { kind: "patch_notes_offer", editorProps: null };
+                        const obj25 = { projectId, guildId: guild_id, applicationId: null, projectName: null, publishedRevision: null };
+                        ({ application_id: obj3.applicationId, name: obj3.projectName } = project);
+                        obj25.publishedRevision = tmp.revision;
+                        obj23.editorProps = obj25;
                       }
-                      return obj40;
+                      return obj23;
                     }
                   }
                 }
               }
-              const obj44 = { value: { kind: "hidden" } };
-              return obj44;
+              return { kind: "hidden" };
             }
           }
         }
@@ -235,28 +237,25 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
       if (null != channel) {
         if (null != guild_id1) {
           if (PermissionStore.can(Permissions.VIEW_CHANNEL, channel)) {
-            const obj45 = { value: null };
-            const obj46 = { kind: "destination", destination: null };
-            const obj87 = { type: tmp.type, guildId: guild_id1, channelId: tmp.channelId };
-            obj46.destination = obj87;
-            obj45.value = obj46;
-            let obj88 = obj45;
+            const obj26 = { kind: "destination", destination: null };
+            const obj47 = { type: tmp.type, guildId: guild_id1, channelId: tmp.channelId };
+            obj26.destination = obj47;
+            let obj48 = obj26;
           }
-          return obj88;
+          return obj48;
         }
       }
-      obj88 = { value: { kind: "unavailable" } };
+      obj48 = { kind: "unavailable" };
     }
-  }, items1).value;
-  noop = value;
-  const items2 = [value];
-  return noop.useMemo(() => {
-    const kind = value.kind;
+  }, items1, areResolvedDeepLinksEqual);
+  const items2 = [stateFromStores];
+  return stateFromStores.useMemo(() => {
+    const kind = stateFromStores.kind;
     if ("destination" === kind) {
       const obj2 = {
         status: "ready",
         onPress() {
-            return closure_0(guildId[9]).openConjureDestination(closure_1_3.destination);
+            return closure_0(guildId[9]).openConjureDestination(stateFromStores.destination);
           }
       };
       return obj2;
@@ -264,7 +263,7 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
       const obj3 = {
         status: "ready",
         onPress() {
-            return closure_0(guildId[9]).openConjurePatchNotesEditor(closure_1_3.editorProps);
+            return closure_0(guildId[9]).openConjurePatchNotesEditor(stateFromStores.editorProps);
           }
       };
       return obj3;
@@ -276,9 +275,9 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
             return arg0;
           }
       };
-      obj.labelOverride = intl.formatToPlainString(_modDef4381["35VEu5"], obj4);
+      obj.labelOverride = intl.formatToPlainString(_modDef4443["35VEu5"], obj4);
       obj.onPress = function onPress() {
-        return closure_0(guildId[14]).openConjureSentPatchNotes(closure_1_3.sent);
+        return closure_0(guildId[14]).openConjureSentPatchNotes(stateFromStores.sent);
       };
       return obj;
     } else if ("unavailable" === kind) {

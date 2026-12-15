@@ -1,6 +1,6 @@
-// === Module 9974: Future ===
+// === Module 10045: Future ===
 
-// Module 9974 (Future)
+// Module 10045 (Future)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/Future.tsx");

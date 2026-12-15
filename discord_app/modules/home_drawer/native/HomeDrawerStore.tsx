@@ -1,10 +1,10 @@
-// === Module 18318: HomeDrawerStore ===
+// === Module 18403: HomeDrawerStore ===
 
-// Module 18318 (HomeDrawerStore)
+// Module 18403 (HomeDrawerStore)
 import Constants from "Constants" /* 1071 */;
-import _mod5159 from "module_5159" /* 5159 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18319 */;
+import _mod5223 from "module_5223" /* 5223 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18404 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     closure_1().lastInteractionAt.current = Date.now();
   };
   return obj;
-}, _mod5159.shallow);
+}, _mod5223.shallow);
 let result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerStore.tsx");
 
 export default withEqualityFn;

@@ -1,6 +1,6 @@
-// === Module 17079: OrbWalletConstants ===
+// === Module 17153: OrbWalletConstants ===
 
-// Module 17079 (OrbWalletConstants)
+// Module 17153 (OrbWalletConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletConstants.tsx");

@@ -1,8 +1,8 @@
-// === Module 13535: useCanPurchaseBoosts ===
+// === Module 13607: useCanPurchaseBoosts ===
 
-// Module 13535 (useCanPurchaseBoosts)
+// Module 13607 (useCanPurchaseBoosts)
 import initialize from "initialize" /* 504 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8399 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8466 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

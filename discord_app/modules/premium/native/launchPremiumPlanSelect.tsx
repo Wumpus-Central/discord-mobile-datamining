@@ -1,11 +1,11 @@
-// === Module 10344: launchPremiumPlanSelect ===
+// === Module 10415: launchPremiumPlanSelect ===
 
-// Module 10344 (launchPremiumPlanSelect)
+// Module 10415 (launchPremiumPlanSelect)
 import Constants from "Constants" /* 1071 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10148 */;
-import PremiumModal from "PremiumModal" /* 10253 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7429 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10219 */;
+import PremiumModal from "PremiumModal" /* 10324 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;
@@ -46,9 +46,9 @@ export function launchPremiumPlanSelect(isBoostPurchaseFlow) {
     navigation.push(PREMIUM_PLAN_SELECT, obj);
   } else {
     const obj4 = { initialRoute: PREMIUM_PLAN_SELECT, analyticsLocation, analyticsLocations, predicate: wrappedPredicate, showCurrentPlan, isBoostPurchaseFlow: flag, planId, applicationId, guildId, onBack: tmp, onPaymentSuccess, onPaymentDismiss };
-    const obj3 = flag2(5809);
-    obj3.pushLazy(asyncRequireImpl(10253, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
-    const tmp7 = asyncRequireImpl(10253, dependencyMap.paths);
+    const obj3 = flag2(5873);
+    obj3.pushLazy(asyncRequireImpl(10324, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
+    const tmp7 = asyncRequireImpl(10324, dependencyMap.paths);
   }
   let result = UserSettingsUtils.trackUserSettingsPaneViewed({ destinationPane: PREMIUM_PLAN_SELECT });
 }

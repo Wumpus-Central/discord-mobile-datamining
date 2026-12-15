@@ -1,21 +1,21 @@
-// === Module 19457: ConjureClarificationEntityPicker ===
+// === Module 19561: ConjureClarificationEntityPicker ===
 
-// Module 19457 (ConjureClarificationEntityPicker)
+// Module 19561 (ConjureClarificationEntityPicker)
 import util from "util" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import TableRow from "TableRow" /* 6857 */;
-import TableRowGroup from "TableRowGroup" /* 6948 */;
-import ConjureUtils from "ConjureUtils" /* 7737 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10853 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10884 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19178 */;
-import ConjureClarification from "ConjureClarification" /* 19282 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19299 */;
-import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19458 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
+import TableRow from "TableRow" /* 6921 */;
+import TableRowGroup from "TableRowGroup" /* 7012 */;
+import ConjureUtils from "ConjureUtils" /* 7801 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10924 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10955 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19246 */;
+import ConjureClarification from "ConjureClarification" /* 19389 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19406 */;
+import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19562 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildChannelStore from "GuildChannelStore" /* 5238 */;
+import GuildStore from "GuildStore" /* 5167 */;
 
 require = fn;
 function ServerPicker(onChange) {
@@ -207,7 +207,7 @@ function GuildEntityPicker(value) {
                                     let obj = { content: null, key: null, stackingBehavior: "stack" };
                                     obj4.selectedChannel = found;
                                     const intl = util.intl;
-                                    obj4.noChannelOptionLabel = intl.string(_modDef4381["jtBVV+"]);
+                                    obj4.noChannelOptionLabel = intl.string(_modDef4443["jtBVV+"]);
                                     obj4.onSelect = function onSelect(stateFromStores1) {
                                       if (null == stateFromStores1) {
                                         items = [];

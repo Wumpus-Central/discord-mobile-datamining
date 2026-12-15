@@ -1,6 +1,6 @@
-// === Module 20376: NativeDeviceSilentModeModule ===
+// === Module 20481: NativeDeviceSilentModeModule ===
 
-// Module 20376 (NativeDeviceSilentModeModule)
+// Module 20481 (NativeDeviceSilentModeModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

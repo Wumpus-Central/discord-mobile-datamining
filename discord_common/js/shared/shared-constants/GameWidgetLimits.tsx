@@ -1,6 +1,6 @@
-// === Module 6835: GameWidgetLimits ===
+// === Module 6899: GameWidgetLimits ===
 
-// Module 6835 (GameWidgetLimits)
+// Module 6899 (GameWidgetLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameWidgetLimits.tsx");

@@ -1,20 +1,20 @@
-// === Module 10262: IAPUtils ===
+// === Module 10333: IAPUtils ===
 
-// Module 10262 (IAPUtils)
+// Module 10333 (IAPUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import v1 from "v1" /* 1271 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1380 */;
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5201 */;
-import ProductIds from "ProductIds" /* 8621 */;
-import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10283 */;
-import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10284 */;
+import DeviceUtils from "DeviceUtils" /* 5264 */;
+import ProductIds from "ProductIds" /* 8690 */;
+import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10354 */;
+import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10355 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
+import DevSettingsStore from "DevSettingsStore" /* 5829 */;
 import UserStore from "UserStore" /* 1389 */;
-import IAPStore from "IAPStore" /* 6040 */;
+import IAPStore from "IAPStore" /* 6104 */;
 
 const require = globalThis.__r;
 
@@ -78,7 +78,7 @@ let closure_16 = async function _makeIAPRequest() {
               const obj6 = { requestJSONString, sku, appAccountToken: convertToUUID(currentUser.id), andDangerouslyFinishTransactionAutomaticallyIOS: false, useACOM };
               c7 = 2;
               c8 = 1;
-              const obj7 = { value: require("module_10264").requestPurchase(obj6), done: false };
+              const obj7 = { value: require("module_10335").requestPurchase(obj6), done: false };
               return obj7;
             }
           }
@@ -168,7 +168,7 @@ let closure_17 = async function _purchaseProduct(arg0) {
           } else {
             c5 = 1;
             c6 = 1;
-            const obj5 = { value: require("module_10264").clearTransactionIOS(), done: false };
+            const obj5 = { value: require("module_10335").clearTransactionIOS(), done: false };
             return obj5;
           }
         }
@@ -446,7 +446,7 @@ let closure_21 = async function _fetchStoreFront() {
             c3 = 1;
             c4 = 2;
             c5 = 1;
-            const obj6 = { value: require("module_10264").getStorefront(), done: false };
+            const obj6 = { value: require("module_10335").getStorefront(), done: false };
             return obj6;
           } else {
             c5 = 3;
@@ -486,7 +486,7 @@ let closure_21 = async function _fetchStoreFront() {
     }
   }
 };
-const convertToAlpha2 = fn(5890).convertToAlpha2;
+const convertToAlpha2 = fn(5954).convertToAlpha2;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_8, IOS_BUNDLE_ID } = Constants);
 const NAMESPACE_SNOWFLAKE_UUID = fn(1391).NAMESPACE_SNOWFLAKE_UUID;
@@ -494,9 +494,9 @@ const RNIapIosSk2 = fn(17).NativeModules.RNIapIosSk2;
 let PlatformUtils = fn(1381);
 let _default = null;
 if (PlatformUtils.isIOS()) {
-  _default = fn(10263).default;
+  _default = fn(10334).default;
 }
-let items = [fn(10264).ErrorCode.E_USER_CANCELLED, Constants.StoreKitErrors.PAYMENT_CANCELED, fn(10264).ErrorCode.E_UNKNOWN];
+let items = [fn(10335).ErrorCode.E_USER_CANCELLED, Constants.StoreKitErrors.PAYMENT_CANCELED, fn(10335).ErrorCode.E_UNKNOWN];
 let set = new Set(items);
 new LoggerDefault("IAPUtils.tsx");
 let obj = {
@@ -581,8 +581,8 @@ if (PlatformUtils) {
     let _HermesInternal = HermesInternal;
     let isRunningOnSimulator = Identifier.startsWith("" + IOS_BUNDLE_ID + ".local");
     if (!isRunningOnSimulator) {
-      isRunningOnSimulator = fn(5201).getIsRunningOnSimulator();
-      let obj7 = fn(5201);
+      isRunningOnSimulator = fn(5264).getIsRunningOnSimulator();
+      let obj7 = fn(5264);
     }
     isIOSResult1 = isRunningOnSimulator;
     const importAllResult = ClientInfoUtilsAll;
@@ -595,7 +595,7 @@ if (PlatformUtils) {
   let obj5 = fn(1381);
 }
 if (PlatformUtils) {
-  obj = fn(10285).default;
+  obj = fn(10356).default;
 }
 function shouldMockIAPForceEnable() {
   let isIOSResult = PlatformUtils2.isIOS();

@@ -1,16 +1,16 @@
-// === Module 20472: AddAvatarModalActionCreators ===
+// === Module 20577: AddAvatarModalActionCreators ===
 
-// Module 20472 (AddAvatarModalActionCreators)
+// Module 20577 (AddAvatarModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7356 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8721 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8723 */;
-import NUFActionCreators from "NUFActionCreators" /* 13744 */;
-import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20473 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7420 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8790 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8792 */;
+import NUFActionCreators from "NUFActionCreators" /* 13816 */;
+import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20578 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,5 +60,5 @@ export function showSkipAvatarModal(arg0) {
   AlertActionCreatorsDefault.show(obj3);
 }
 export function openAddAvatarModal() {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20474, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20579, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
 }

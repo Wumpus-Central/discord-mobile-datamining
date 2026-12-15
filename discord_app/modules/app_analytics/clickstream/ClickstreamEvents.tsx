@@ -1,6 +1,6 @@
-// === Module 8303: ClickstreamEvents ===
+// === Module 8369: ClickstreamEvents ===
 
-// Module 8303 (ClickstreamEvents)
+// Module 8369 (ClickstreamEvents)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

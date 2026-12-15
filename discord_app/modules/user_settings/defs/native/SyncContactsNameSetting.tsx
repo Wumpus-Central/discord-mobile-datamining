@@ -1,14 +1,14 @@
-// === Module 16918: SyncContactsNameSetting ===
+// === Module 16994: SyncContactsNameSetting ===
 
-// Module 16918 (SyncContactsNameSetting)
+// Module 16994 (SyncContactsNameSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13719 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13791 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -20,7 +20,7 @@ const pressable = SettingBuilders.createPressable({
   parent: SettingsConstants.MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   onPress: function onContactSyncNamePress() {
     AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_MODAL, { type: "Change Name", location: { page: "User Settings" } });
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16917, dependencyMap.paths), "Contact Sync Name Update Modal");
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16993, dependencyMap.paths), "Contact Sync Name Update Modal");
   },
   withArrow: true,
   usePredicate: function useHasContactSyncAccount() {

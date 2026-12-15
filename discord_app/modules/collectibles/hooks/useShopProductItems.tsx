@@ -1,6 +1,6 @@
-// === Module 8728: useShopProductItems ===
+// === Module 8797: useShopProductItems ===
 
-// Module 8728 (useShopProductItems)
+// Module 8797 (useShopProductItems)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

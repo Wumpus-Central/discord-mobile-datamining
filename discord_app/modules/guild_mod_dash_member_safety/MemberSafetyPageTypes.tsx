@@ -1,7 +1,7 @@
-// === Module 19065: MemberSafetyPageTypes ===
+// === Module 19151: MemberSafetyPageTypes ===
 
-// Module 19065 (MemberSafetyPageTypes)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
+// Module 19151 (MemberSafetyPageTypes)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5342 */;
 import size from "module_2" /* 2 */;
 
 const obj = { ALL_MEMBERS: "ALL_MEMBERS" };

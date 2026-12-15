@@ -1,9 +1,9 @@
-// === Module 14655: QuestsIcon ===
+// === Module 14731: QuestsIcon ===
 
-// Module 14655 (QuestsIcon)
+// Module 14731 (QuestsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod14656 from "module_14656" /* 14656 */;
+import BaseIconImage from "BaseIconImage" /* 6021 */;
+import _mod14732 from "module_14732" /* 14732 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function QuestsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14656, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14732, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

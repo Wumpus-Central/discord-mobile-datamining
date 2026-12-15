@@ -1,6 +1,6 @@
-// === Module 7957: ? ===
+// === Module 8023: ? ===
 
-// Module 7957
+// Module 8023
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/ps_discord_link.png.js");

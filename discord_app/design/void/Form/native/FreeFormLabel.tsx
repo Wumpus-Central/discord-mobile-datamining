@@ -1,7 +1,7 @@
-// === Module 7319: FreeFormLabel ===
+// === Module 7383: FreeFormLabel ===
 
-// Module 7319 (FreeFormLabel)
-import Text_Text from "Text/Text" /* 5762 */;
+// Module 7383 (FreeFormLabel)
+import Text_Text from "Text/Text" /* 5826 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
