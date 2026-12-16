@@ -1,20 +1,19 @@
 // _runtime/metro/16387__.js
-import _mod16359 from "16359__.js";
-import _mod16385 from "16385__.js";
-
-export default (arg0, arg1) => {
-  if (arguments.length < 2) {
-    const tmp7 = _mod16359[arg0];
-    let tmp8;
-    if (_mod16385(tmp7)) {
-      tmp8 = tmp7;
-    }
-    let tmp3 = tmp8;
-  } else {
-    tmp3 = _mod16359[arg0];
-    if (tmp3) {
-      tmp3 = _mod16359[arg0][arg1];
-    }
+let all = typeof document === "object";
+if (typeof document === "object") {
+  const _document = document;
+  all = document.all;
+}
+if (undefined === all) {
+  if (undefined !== all) {
+    let fn = (fn) => {
+      let tmp = typeof fn === "function";
+      if (typeof fn !== "function") {
+        tmp = fn === all;
+      }
+      return tmp;
+    };
   }
-  return tmp3;
-};
+  module.exports = fn;
+}
+fn = (fn) => typeof fn === "function";

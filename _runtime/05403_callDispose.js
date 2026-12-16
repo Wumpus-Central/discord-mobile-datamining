@@ -24,7 +24,7 @@ export function callDispose(current) {
             let definePropertyResult = Object.defineProperty(arg0, key10006, {
               value: "format",
               enumerable: true,
-              configurable: "/assets/.cache/intl/ZGVzaWdu",
+              configurable: null,
             });
             continue;
           } catch (err) {

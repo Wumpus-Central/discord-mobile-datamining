@@ -1,7 +1,25 @@
 // _runtime/metro/16368__.js
-import _mod16366 from "16366__.js";
+import module_16369_mod from "16369__.js";
 
-let closure_0 = _mod16366({}.toString);
-let closure_1 = _mod16366("".slice);
+const call = prototype.call;
+let module_16369 = module_16369_mod;
+if (module_16369) {
+  const bind = prototype.bind;
+  module_16369 = bind.bind(call, call);
+}
+if (!module_16369) {
+  module_16369 = (arg0) => {
+    closure_0 = arg0;
+    return () => {
+      const apply = call.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
+      } else {
+        applyArgumentsResult = apply(closure_0, arguments);
+      }
+      return applyArgumentsResult;
+    };
+  };
+}
 
-export default (arg0) => closure_1(closure_0(arg0), 8, -1);
+export default module_16369;

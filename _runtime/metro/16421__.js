@@ -1,12 +1,26 @@
 // _runtime/metro/16421__.js
-import _mod16359 from "16359__.js";
-import all from "16385__.js";
+import _mod16384 from "16384__.js";
+import getOwnPropertyDescriptor_mod from "16364__.js";
 
-let _moduleResult = all(_mod16359.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16359.WeakMap));
-  const obj = /native code/;
+let getOwnPropertyDescriptor = getOwnPropertyDescriptor_mod;
+if (getOwnPropertyDescriptor) {
+  const _Object = Object;
+  getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
+}
+const tmp = _mod16384(prototype, "name");
+let tmp2 = tmp;
+if (tmp) {
+  tmp2 = "something" === function something() {}.name;
+}
+let tmp3 = tmp;
+if (tmp) {
+  const _module = getOwnPropertyDescriptor;
+  let tmp5 = !_module;
+  if (_module) {
+    tmp5 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
+    const tmp6 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
+  }
+  tmp3 = tmp5;
 }
 
-export default _moduleResult;
+export default { EXISTS: tmp, PROPER: tmp2, CONFIGURABLE: tmp3 };

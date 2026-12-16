@@ -55,7 +55,7 @@ class VBox {
 }
 class CMap {
   constructor() {
-    f126528 = (vbox, vbox2) => {
+    f126577 = (vbox, vbox2) => {
       vbox = vbox.vbox;
       vbox2 = vbox.vbox;
       const vbox3 = vbox2.vbox;

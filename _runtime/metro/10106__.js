@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/premium/upsell",
-  width: 49,
-  height: 48.5,
+  width: 120,
+  height: 80,
   scales: [2, 3],
-  hash: "6922badb2f007833b3becc6f00bcb5a4",
-  name: "img_custom_app_icons",
+  hash: "0e96bcd2b2f1118c31b249938bd6d191",
+  name: "img_nitro_animated_avatar",
   type: "png",
 });

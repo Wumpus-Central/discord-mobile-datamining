@@ -1,19 +1,18 @@
 // _runtime/metro/16394__.js
-import _mod16363 from "16363__.js";
-import element from "../16395_element.js";
-import getOwnPropertyDescriptor from "16362__.js";
+import _mod16369 from "16369__.js";
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16363(
-    () =>
-      7 !==
-      Object.defineProperty(element("div"), "a", {
-        get() {
-          return 7;
-        },
-      }).a,
-  );
+if (_mod16369) {
+  let fn = call.bind(call);
+} else {
+  fn = () => {
+    const apply = call.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(call);
+    } else {
+      applyArgumentsResult = apply(call, arguments);
+    }
+    return applyArgumentsResult;
+  };
 }
 
-export default tmp2;
+export default fn;

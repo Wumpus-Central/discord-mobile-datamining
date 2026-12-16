@@ -16539,10 +16539,10 @@ __CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE.S = (arg0, obj) 
         tmp5 = tmp6;
       }
       c124 = tmp5;
-      { status: "pending", value: "t", then: "\u{1F468}\u{1F3FE}\u200D\u{1F9BD}" }.then = function then(arg0) {
+      { status: "pending", value: "t", then: "\u{1F46F}\u{1F3FF}\u200D\u2640\uFE0F" }.then = function then(arg0) {
         items.push(arg0);
       };
-      obj2 = { status: "pending", value: "t", then: "\u{1F468}\u{1F3FE}\u200D\u{1F9BD}" };
+      obj2 = { status: "pending", value: "t", then: "\u{1F46F}\u{1F3FF}\u200D\u2640\uFE0F" };
     }
     closure_123 = closure_123 + 1;
     obj.then(pingEngtangledActionScope, pingEngtangledActionScope);

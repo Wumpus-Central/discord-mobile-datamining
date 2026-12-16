@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 640,
   height: 360,
   scales: [1],
-  hash: "5bc764754b2550fc4b93c5fb5c51008c",
-  name: "conjure-home-movie-night",
+  hash: "b7d8034000724df39458c6a12db85b86",
+  name: "conjure-home-raid-calendar",
   type: "svg",
 });

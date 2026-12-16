@@ -1,10 +1,11 @@
 // _runtime/metro/16382__.js
-import _mod16366 from "16366__.js";
-import _mod16383 from "16383__.js";
+import _mod16361 from "16361__.js";
 
-let closure_2 = _mod16366({}.hasOwnProperty);
+const tmp = _mod16361.navigator && _mod16361.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export default Object.hasOwn ||
-  function hasOwn(arg0, arg1) {
-    return closure_2(_mod16383(arg0), arg1);
-  };
+export default str;

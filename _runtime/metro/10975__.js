@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "97b88511d0fe85beb9ea20d66572b94a",
-  name: "GroupPlusIcon",
+  hash: "9710a1ee79723d3b78a21470e6bc1f77",
+  name: "ShieldIcon",
   type: "png",
 });
