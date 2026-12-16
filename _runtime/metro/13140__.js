@@ -1,25 +1,7 @@
 // === Module 13140: ? ===
 
 // Module 13140
+import registerAsset from "module_1120" /* 1120 */;
 
-export default (promise, arg1) => {
-  let fn = arg1;
-  if (!arg1) {
-    fn = () => {
 
-    };
-  }
-  return promise.then((result) => {
-    closure_0 = result;
-    return new Promise((fn) => {
-      fn(closure_0());
-    }).then(() => closure_0);
-  }, (arg0) => {
-    closure_0 = arg0;
-    return new Promise((fn) => {
-      fn(closure_0());
-    }).then(() => {
-      throw closure_0;
-    });
-  });
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/chat_input/native/images", width: 160, height: 120, scales: [2, 3], hash: "145762114c01b711fbf68400d2eda882", name: "omnibutton_coachmark_static", type: "png" });

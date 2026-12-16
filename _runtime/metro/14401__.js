@@ -1,7 +1,7 @@
 // === Module 14401: ? ===
 
 // Module 14401
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "adaf23021620dd1ac4e6bc0535bc6201", name: "FrameEffect09_2", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "d8addf2cf3b9de39530496e7ab672bd7", name: "FrameEffect02_3", type: "lottiejson" });

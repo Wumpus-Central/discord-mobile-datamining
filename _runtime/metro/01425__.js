@@ -1,7 +1,7 @@
 // === Module 1425: ? ===
 
 // Module 1425
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/avatars", width: 96, height: 96, scales: [1], hash: "ea727f585e25b141c8e14b47348c4dca", name: "default_avatar_0_small", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/avatars", width: 256, height: 256, scales: [1], hash: "4c1b599b1ef5b9f1874fdb9933f3e03b", name: "default_avatar_5", type: "png" });

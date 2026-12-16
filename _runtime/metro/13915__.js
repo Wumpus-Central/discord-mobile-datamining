@@ -1,7 +1,7 @@
 // === Module 13915: ? ===
 
 // Module 13915
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/directory_channels/native/images", width: 32, height: 32, scales: [2, 3], hash: "cf9fbd33b5f8251873e494b446828ceb", name: "invite", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/nuf/native/images", width: 220, height: 195, scales: [2, 3], hash: "28cf5aaea8f55e841b8cddb982845546", name: "discoverability-header", type: "png" });

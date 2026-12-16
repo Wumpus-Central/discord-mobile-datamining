@@ -1,7 +1,7 @@
 // === Module 16907: ? ===
 
 // Module 16907
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 288, height: 128, scales: [2, 3], hash: "eadd5a45fc81983d8eab2051527e663f", name: "img_security", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/user_settings/account/native/images", width: 121, height: 90, scales: [2, 3], hash: "091e4fb930f3d257c3c3b7687c422334", name: "lock", type: "png" });

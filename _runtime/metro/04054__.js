@@ -1,7 +1,7 @@
 // === Module 4054: ? ===
 
 // Module 4054
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/favorites/intl", scales: [1], hash: "d8a5a90fa621c529fc94efd0ae82f2ff", name: "FavoritesGuild.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9mYXZvcml0ZXMvaW50bA==", scales: [1], hash: "a3233eb21bd945a992247f5187563844", name: "ru.messages.a3233eb21bd945a992247f5187563844.compiled.messages", type: "jsona" });

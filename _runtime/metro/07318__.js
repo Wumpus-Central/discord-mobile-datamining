@@ -1,12 +1,14 @@
 // === Module 7318: ? ===
 
 // Module 7318
-import PlatformConfig2 from "PlatformConfig" /* 7316 */;
+import _mod7319 from "module_7319" /* 7319 */;
 
-require = arg1;
-const dependencyMap = arg6;
 
-export function getInvertedTransformStyle(horizontal) {
-  const PlatformConfig = PlatformConfig2.PlatformConfig;
-  return horizontal ? PlatformConfig.invertedTransformStyleHorizontal : PlatformConfig.invertedTransformStyle;
-}
+export default function toPropertyKey(arg0) {
+  const tmp = _mod7319(arg0, "string");
+  let text = tmp;
+  if ("symbol" != obj.default(tmp)) {
+    text = `${tmp}`;
+  }
+  return text;
+};

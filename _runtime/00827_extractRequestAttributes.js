@@ -127,7 +127,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                   let obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -149,7 +149,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                       closure_129_4 = undefined;
                       c3 = 1;
                       c4 = 1;
-                      return { value: "formatToPlainString", done: true };
+                      return { value: "format", done: true };
                     }
                   } else if (arg0 === 1) {
                     c4 = 3;
@@ -178,8 +178,8 @@ export function instrumentOpenAiClient(arg0, arg1) {
                       obj9.op = str(tmp2[2]).getSpanOperation(tmp2);
                       obj9.attributes = closure_129_1;
                       obj5.startSpanManual(obj9, (() => {
-                        closure_0 = closure_2(/* F147426 */ function() { ... });
-                        return /* F147427 */ function() { ... };
+                        closure_0 = closure_2(/* F147527 */ function() { ... });
+                        return /* F147528 */ function() { ... };
                       })());
                       let obj7 = str(tmp2[2]);
                     }
@@ -191,8 +191,8 @@ export function instrumentOpenAiClient(arg0, arg1) {
                     obj10.op = str(tmp2[2]).getSpanOperation(tmp2);
                     obj10.attributes = closure_129_1;
                     obj2.startSpan(obj10, (() => {
-                      closure_0 = closure_2(/* F147428 */ function() { ... });
-                      return /* F147429 */ function() { ... };
+                      closure_0 = closure_2(/* F147529 */ function() { ... });
+                      return /* F147530 */ function() { ... };
                     })());
                     let obj4 = str(tmp2[2]);
                   }
@@ -250,7 +250,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                   let obj3 = { value, done: true };
                                   return obj3;
                                 } else {
-                                  return { value: "JSON", done: "JSON" };
+                                  return { value: "IconComponent", done: "IconComponent" };
                                 }
                               } else {
                                 try {
@@ -272,7 +272,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                       closure_129_4 = undefined;
                                       c3 = 1;
                                       c4 = 1;
-                                      return { value: "formatToPlainString", done: true };
+                                      return { value: "format", done: true };
                                     }
                                   } else if (arg0 === 1) {
                                     c4 = 3;
@@ -300,7 +300,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                       let obj5 = str(tmp2[5]);
                                       obj9.op = str(tmp2[2]).getSpanOperation(tmp2);
                                       obj9.attributes = closure_129_1;
-                                      obj5.startSpanManual(obj9, (/* F145871 */ function() { ... })());
+                                      obj5.startSpanManual(obj9, (/* F145982 */ function() { ... })());
                                       let obj7 = str(tmp2[2]);
                                     }
                                     let obj = str(tmp2[2]);
@@ -310,7 +310,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                     let obj2 = str(tmp2[5]);
                                     obj10.op = str(tmp2[2]).getSpanOperation(tmp2);
                                     obj10.attributes = closure_129_1;
-                                    obj2.startSpan(obj10, (/* F145872 */ function() { ... })());
+                                    obj2.startSpan(obj10, (/* F145983 */ function() { ... })());
                                     let obj4 = str(tmp2[2]);
                                   }
                                 } catch (tmp40) {
@@ -356,7 +356,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                             closure_0 = [...arguments];
                                             c3 = 0;
                                             c4 = 0;
-                                            const iter = (/* F140761 */ function*() { ... })();
+                                            const iter = (/* F140877 */ function*() { ... })();
                                             iter.next();
                                             return iter;
                                           });
@@ -390,7 +390,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                                           closure_1 = methodPath;
                                                           closure_2 = self;
                                                           closure_3 = closure_1_1;
-                                                          closure_2_2(/* F125884 */ function() { ... });
+                                                          closure_2_2(/* F125981 */ function() { ... });
                                                           function instrumentedMethod() { ... }
                                                         }
                                                         return instrumentedMethod;

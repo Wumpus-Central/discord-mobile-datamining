@@ -1,7 +1,7 @@
 // === Module 2575: ? ===
 
 // Module 2575
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb2xsZWN0aWJsZXMvd2Vi", scales: [1], hash: "0c62f737c8b39f6c664c49c834971011", name: "ro.messages.0c62f737c8b39f6c664c49c834971011.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb2xsZWN0aWJsZXMvd2Vi", scales: [1], hash: "8afdafdfff238f2e9568a28dbf6130ab", name: "it.messages.8afdafdfff238f2e9568a28dbf6130ab.compiled.messages", type: "jsona" });

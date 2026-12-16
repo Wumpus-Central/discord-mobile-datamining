@@ -1,7 +1,7 @@
 // === Module 10461: ? ===
 
 // Module 10461
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks", width: 96, height: 56, scales: [1], hash: "75324d728758b3cc565629475a610bc4", name: "entrance_sounds", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks", width: 108, height: 59, scales: [1], hash: "77b221eb1d7a4c1235887bcd96bc0e24", name: "early_access", type: "png" });

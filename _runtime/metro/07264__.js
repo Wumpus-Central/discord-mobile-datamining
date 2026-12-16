@@ -1,7 +1,8 @@
 // === Module 7264: ? ===
 
 // Module 7264
-import _modDef7265 from "module_7265" /* 7265 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
 
-export default _modDef7265;
+export const styles = StyleSheet.create({ container: { flexDirection: "column-reverse", position: "absolute", top: 0, left: 0, right: 0 } });

@@ -1,8 +1,25 @@
 // === Module 16351: ? ===
 
 // Module 16351
-import _mod16352 from "module_16352" /* 16352 */;
-import _mod16356 from "module_16356" /* 16356 */;
+const require = globalThis.__r;
 
+const require = arg1;
+const dependencyMap = arg6;
 
-export default (arg0) => _mod16352(_mod16356(arg0));
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("module_16352").units;
+  return units.filter((item) => (function isSupported(unit, arg1) {
+    let str = arg1;
+    if (undefined === arg1) {
+      str = "en";
+    }
+    try {
+      const obj = { style: "unit", unit };
+      const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+      return memoizedNumberFormat.resolvedOptions().unit === unit;
+    } catch (err) {
+      return false;
+    }
+  })(item, closure_0));
+}

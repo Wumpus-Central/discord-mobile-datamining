@@ -1,7 +1,7 @@
 // === Module 10667: ? ===
 
 // Module 10667
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box", scales: [1], hash: "d39cc96091eed83286d751e1626388c0", name: "box-loop", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest", scales: [1], hash: "28e1d6a69cba3ceb29d2f4964573a814", name: "chest-loop", type: "lottiejson" });

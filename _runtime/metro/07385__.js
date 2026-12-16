@@ -1,7 +1,13 @@
 // === Module 7385: ? ===
 
 // Module 7385
-import registerAsset from "module_1119" /* 1119 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
+const obj = { backdrop: null };
+const obj2 = {};
+const merged = Object.assign(StyleSheet.absoluteFillObject);
+obj2.backgroundColor = "black";
+obj.backdrop = obj2;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "2f67acde4c60441cfd2d6684d11b6d76", name: "ic_close_circle_24px", type: "png" });
+export const styles = StyleSheet.create(obj);

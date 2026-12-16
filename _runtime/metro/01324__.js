@@ -2,4 +2,4 @@
 
 // Module 1324
 
-export default Math.max;
+export default Math.floor;

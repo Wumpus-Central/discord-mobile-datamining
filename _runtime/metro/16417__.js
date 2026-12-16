@@ -1,34 +1,112 @@
 // === Module 16417: ? ===
 
 // Module 16417
-import _mod17 from "module_17" /* 17 */;
-import replaceByteInByteSequence from "replaceByteInByteSequence" /* 16418 */;
+import _mod16362 from "module_16362" /* 16362 */;
+import _mod16363 from "module_16363" /* 16363 */;
+import _mod16366 from "module_16366" /* 16366 */;
+import _mod16382 from "module_16382" /* 16382 */;
+import _mod16385 from "module_16385" /* 16385 */;
+import _mod16419 from "module_16419" /* 16419 */;
+import state from "state" /* 16420 */;
+import prop from "module_16418" /* 16418 */;
 
-let closure_0 = null;
-const BlobModule = _mod17.NativeModules.BlobModule;
-let tmp2 = BlobModule;
-if (BlobModule) {
-  tmp2 = typeof BlobModule.BLOB_URI_SCHEME === "string";
-}
-if (tmp2) {
-  closure_0 = `${BlobModule.BLOB_URI_SCHEME}:`;
-  if (typeof BlobModule.BLOB_URI_HOST === "string") {
-    let _HermesInternal = HermesInternal;
-    closure_0 = `${BlobModule.BLOB_URI_SCHEME}:` + "//" + BlobModule.BLOB_URI_HOST + "/";
+let closure_5 = _mod16366("".slice);
+let closure_6 = _mod16366("".replace);
+let closure_7 = _mod16366([].join);
+let closure_8 = _mod16362 && !_mod16363(() => 8 !== defineProperty(() => {
+
+}, "length", { value: 8 }).length);
+const tmp = _mod16362 && !_mod16363(() => 8 !== defineProperty(() => {
+
+}, "length", { value: 8 }).length);
+let closure_9 = String(String).split("String");
+const fn = (toString, toString2, arg2) => {
+  let text = toString2;
+  if ("Symbol(" === closure_5(String(toString2), 0, 7)) {
+    text = `${"[" + closure_6(tmp(toString2), /^Symbol\(([^)]*)\).*$/, "$1")}]`;
   }
-}
-replaceByteInByteSequence.URL.createObjectURL = function createObjectURL(data) {
-  if (null === closure_0) {
-    const _Error = Error;
-    const error = new Error("Cannot create URL for blob!");
-    throw error;
-  } else {
-    const _HermesInternal = HermesInternal;
-    return "" + closure_0 + data.data.blobId + "?offset=" + data.data.offset + "&size=" + data.size;
+  let getter = arg2;
+  if (arg2) {
+    getter = arg2.getter;
+  }
+  let text1 = text;
+  if (getter) {
+    text1 = `get ${tmp2}`;
+  }
+  let setter = arg2;
+  if (arg2) {
+    setter = arg2.setter;
+  }
+  let text2 = text1;
+  if (setter) {
+    text2 = `set ${tmp4}`;
+  }
+  const tmp8 = _mod16382(toString, "name");
+  let tmp9 = !tmp8;
+  if (tmp8) {
+    tmp9 = _mod16419.CONFIGURABLE && toString.name !== text2;
+    const tmp10 = _mod16419.CONFIGURABLE && toString.name !== text2;
+  }
+  if (tmp9) {
+    if (_mod16362) {
+      const obj = { value: text2, configurable: true };
+      defineProperty(toString, "name", obj);
+    } else {
+      toString.name = text2;
+    }
+  }
+  let tmp13 = closure_8;
+  if (closure_8) {
+    tmp13 = arg2;
+  }
+  if (tmp13) {
+    tmp13 = _mod16382(arg2, "arity");
+  }
+  if (tmp13) {
+    tmp13 = toString.length !== arg2.arity;
+  }
+  if (tmp13) {
+    const obj2 = { value: arg2.arity };
+    defineProperty(toString, "length", obj2);
+  }
+  try {
+    if (arg2) {
+      if (_mod16382(arg2, "constructor")) {
+        if (arg2.constructor) {
+          if (_mod16362) {
+            defineProperty(toString, "prototype", { writable: false });
+          }
+        }
+        const enforceResult = state.enforce(toString);
+        if (!_mod16382(enforceResult, "source")) {
+          let str11 = "";
+          if (typeof text2 === "string") {
+            str11 = text2;
+          }
+          enforceResult.source = closure_7(closure_9, str11);
+        }
+        return toString;
+      }
+    }
+    if (toString.prototype) {
+      toString.prototype = undefined;
+    }
+  } catch (err) {
   }
 };
-replaceByteInByteSequence.URL.revokeObjectURL = function revokeObjectURL(arg0) {
+function toString() {
+  const self = this;
+  let source = _mod16385(this);
+  if (source) {
+    source = state.get(self).source;
+    const tmpResult = state;
+  }
+  if (!source) {
+    source = prop(self);
+  }
+  return source;
+}
+fn(toString, "toString");
+Function.prototype.toString = toString;
 
-};
-
-export const URL = replaceByteInByteSequence.URL;
+export default fn;

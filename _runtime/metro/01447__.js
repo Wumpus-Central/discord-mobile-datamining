@@ -1,7 +1,7 @@
 // === Module 1447: ? ===
 
 // Module 1447
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images", width: 400, height: 400, scales: [1], hash: "7614aa337918064c198fc8b166e4d0af", name: "nitro_wumpus_avatar", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images", width: 498, height: 498, scales: [1], hash: "3cf765b0220220c40aa4cd0ea0bf5fd2", name: "clyde-avatar", type: "png" });

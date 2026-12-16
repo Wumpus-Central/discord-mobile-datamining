@@ -1,7 +1,7 @@
 // === Module 4548: ? ===
 
 // Module 4548
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "61f93d3595e49d597c734a50dc2dd372", name: "es-419.messages.61f93d3595e49d597c734a50dc2dd372.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/friends", scales: [1], hash: "5f21e108a3d9801673c368eded39e38f", name: "Friends.compiled.messages", type: "jsona" });

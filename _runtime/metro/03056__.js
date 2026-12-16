@@ -1,7 +1,7 @@
 // === Module 3056: ? ===
 
 // Module 3056
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3dlYg==", scales: [1], hash: "f82913e322059dfaaff31bb41e7e12b9", name: "el.messages.f82913e322059dfaaff31bb41e7e12b9.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3N1YnNjcmliZV9idXR0b24=", scales: [1], hash: "06a1cb94f4cb8d6a4a4c61ce69060555", name: "zh-CN.messages.06a1cb94f4cb8d6a4a4c61ce69060555.compiled.messages", type: "jsona" });

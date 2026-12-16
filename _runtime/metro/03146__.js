@@ -1,7 +1,7 @@
 // === Module 3146: ? ===
 
 // Module 3146
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/marketing", scales: [1], hash: "ea56683ec7f52ef5bcce304eb784629f", name: "PhoenixNitroMarketing.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL21hcmtldGluZw==", scales: [1], hash: "87659bf792e92a873d81de2b12f374bb", name: "ru.messages.87659bf792e92a873d81de2b12f374bb.compiled.messages", type: "jsona" });

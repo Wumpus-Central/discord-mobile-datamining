@@ -1,7 +1,7 @@
 // === Module 2520: ? ===
 
 // Module 2520
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/checkout/messages", scales: [1], hash: "58a00e3ed4eb8a8907f069eb7bb500ca", name: "GiftCard.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jaGVja291dC9tZXNzYWdlcw==", scales: [1], hash: "b0228c2fef6303f75acb381fd6d58980", name: "uk.messages.b0228c2fef6303f75acb381fd6d58980.compiled.messages", type: "jsona" });

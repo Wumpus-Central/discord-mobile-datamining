@@ -1,7 +1,7 @@
 // === Module 5287: ? ===
 
 // Module 5287
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "d3b1a93b6c403640de12e8cae649e581", name: "SuperReactions_Mobile_BlackHoles_v1", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "4841a56e2c6bd8ce1e9a052520296d0b", name: "BurstReaction_Whirlwind_v01_Lottie", type: "lottiejson" });

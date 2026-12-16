@@ -1,7 +1,7 @@
 // === Module 8040: ? ===
 
 // Module 8040
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/user_settings", width: 224, height: 104, scales: [2, 3], hash: "a2009aeba6d9e049dbc8c9ac25b7dc92", name: "crunchyroll_link_success", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/user_settings", width: 234, height: 147.5, scales: [2, 3], hash: "251353afd104effe8e007def09df8df2", name: "crunchyroll_link_intro", type: "png" });

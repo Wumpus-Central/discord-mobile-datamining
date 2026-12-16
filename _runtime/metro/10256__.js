@@ -1,7 +1,7 @@
 // === Module 10256: ? ===
 
 // Module 10256
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 58, height: 10, scales: [1], hash: "1742372fcd43fe8204a61c6570d2de7c", name: "img_logo_bundle_horizontal", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 30, height: 30, scales: [1], hash: "0f0dadf38c5cc5402a36701732ec2e22", name: "img_bundle_banner", type: "png" });

@@ -1,7 +1,7 @@
 // === Module 6846: ? ===
 
 // Module 6846
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "b84343ac07458c13e43241d47e243dd3", name: "AppsWarningIcon", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "97a83fa92aca73b91331f0f57ecb4c27", name: "ForumIcon", type: "png" });

@@ -1,7 +1,7 @@
 // === Module 11118: ? ===
 
 // Module 11118
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 32, scales: [2, 3], hash: "b2b262da8e9da03733e525a860cacb6d", name: "ic_file_small_spreadsheet", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 32, scales: [2, 3], hash: "e608917fa673d64bfa291e353107626b", name: "ic_file_small_audio", type: "png" });

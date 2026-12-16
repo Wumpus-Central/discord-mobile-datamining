@@ -1,19 +1,25 @@
 // === Module 7187: ? ===
 
 // Module 7187
-import ComposedGestureName from "ComposedGestureName" /* 7150 */;
-import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7159 */;
-import _mod7176 from "module_7176" /* 7176 */;
+import reanimatedWrapper from "reanimatedWrapper" /* 7138 */;
 
 require = arg1;
 const dependencyMap = arg6;
-let closure_2 = {};
 
-export function useManualGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export function createLastUpdateEventMap() {
+  const Worklets = reanimatedWrapper.Worklets;
+  let createShareable;
+  if (Worklets != null) {
+    createShareable = Worklets.createShareable;
   }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod7176.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+  if (undefined !== createShareable) {
+    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
+      if (undefined !== reanimatedWrapper.Reanimated) {
+        const Worklets2 = reanimatedWrapper.Worklets;
+        const _Map = Map;
+        const map = new Map();
+        return Worklets2.createShareable(reanimatedWrapper.Worklets.UIRuntimeId, map);
+      }
+    }
+  }
 }

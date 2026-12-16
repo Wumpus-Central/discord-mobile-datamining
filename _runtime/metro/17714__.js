@@ -1,7 +1,7 @@
 // === Module 17714: ? ===
 
 // Module 17714
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/images/flags", width: 70, height: 47, scales: [1], hash: "2ac1239c26c4ae1d27817a9d7b85dc53", name: "sv-SE", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/images/flags", width: 70, height: 47, scales: [1], hash: "bc8d5a7de7b6616a15f5787a611aac52", name: "es-419", type: "png" });

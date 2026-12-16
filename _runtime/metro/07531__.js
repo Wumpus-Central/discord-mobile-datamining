@@ -1,7 +1,7 @@
 // === Module 7531: ? ===
 
 // Module 7531
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_onboarding/native/animations", scales: [1], hash: "a2c13af4842f96250b032b9ee6a721c3", name: "landing", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_member_verification/images", width: 88, height: 80, scales: [2, 3], hash: "09e26e901d7a526750ca45756111519a", name: "updateAppIcon", type: "png" });

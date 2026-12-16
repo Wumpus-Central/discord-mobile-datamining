@@ -1,7 +1,7 @@
 // === Module 10095: ? ===
 
 // Module 10095
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 98, height: 57, scales: [1], hash: "0329afa6216fbd67aa77a59bda7a4c32", name: "img_nitro_longer_message_upsell_light_placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 101, height: 66, scales: [1], hash: "057972d3e261e9df4e35d232305547cc", name: "guild_identity_education_light_placeholder", type: "png" });

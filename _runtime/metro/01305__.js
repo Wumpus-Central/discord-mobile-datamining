@@ -1,7 +1,13 @@
 // === Module 1305: ? ===
 
 // Module 1305
-import _mod1306 from "module_1306" /* 1306 */;
+let getPrototypeOf = typeof Reflect !== "undefined";
+if (typeof Reflect !== "undefined") {
+  const _Reflect = Reflect;
+  getPrototypeOf = Reflect.getPrototypeOf;
+}
+if (!getPrototypeOf) {
+  getPrototypeOf = null;
+}
 
-
-export default _mod1306.getPrototypeOf || null;
+export default getPrototypeOf;

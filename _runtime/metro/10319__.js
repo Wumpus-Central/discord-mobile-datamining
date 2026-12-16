@@ -1,7 +1,7 @@
 // === Module 10319: ? ===
 
 // Module 10319
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/illustrations", width: 189, height: 163, scales: [2, 3], hash: "b5d60c4f52c2e5640ed435ba1b0b3fc3", name: "img_tier_2_clouds", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 37, height: 28, scales: [1], hash: "299f636eb73073e7cb520c2965129e47", name: "img_wumpus_nitro_rev", type: "png" });

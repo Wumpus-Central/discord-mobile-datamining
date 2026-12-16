@@ -1,0 +1,5 @@
+// === Module 1770: ANIMATION_NAME_PREFIX ===
+
+// Module 1770 (ANIMATION_NAME_PREFIX)
+
+export const ANIMATION_NAME_PREFIX = "REA-CSS-";

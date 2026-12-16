@@ -1,7 +1,7 @@
 // === Module 10077: ? ===
 
 // Module 10077
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 39, height: 26, scales: [1], hash: "f9e30b8abab92c376664c5bf26cd4785", name: "img_nitro_file_upload_placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 39, height: 26, scales: [1], hash: "ce490cf736b28b2b70639ec756b1bd68", name: "img_nitro_animated_emoji_placeholder", type: "png" });

@@ -1,127 +1,180 @@
 // === Module 5105: ? ===
 
 // Module 5105
-import _mod2175 from "module_2175" /* 2175 */;
+import _mod2176 from "module_2176" /* 2176 */;
 
+const fn = function n(moment) {
+  function translate(arg0, arg1, arg2, arg3) {
+    switch (arg2) {
+      case "s":
+        if (arg3) {
+          let str17 = "n\u00E9h\u00E1ny m\u00E1sodperc";
+        } else {
+          str17 = "n\u00E9h\u00E1ny m\u00E1sodperce";
+        }
+        return str17;
+      case "ss":
+        let tmp = arg3;
+        if (!arg3) {
+          tmp = arg1;
+        }
+        let str16 = " m\u00E1sodperce";
+        if (arg0 + tmp) {
+          str16 = " m\u00E1sodperc";
+        }
+        return str16;
+      case "m":
+        if (arg3) {
+          let str14 = " perc";
+        } else {
+          str14 = " perce";
+        }
+        return "egy" + str14;
+      case "mm":
+        if (arg3) {
+          let str13 = " perc";
+        } else {
+          str13 = " perce";
+        }
+        return arg0 + str13;
+      case "h":
+        if (arg3) {
+          let str11 = " \u00F3ra";
+        } else {
+          str11 = " \u00F3r\u00E1ja";
+        }
+        return "egy" + str11;
+      case "hh":
+        if (arg3) {
+          let str10 = " \u00F3ra";
+        } else {
+          str10 = " \u00F3r\u00E1ja";
+        }
+        return arg0 + str10;
+      case "d":
+        if (arg3) {
+          let str8 = " nap";
+        } else {
+          str8 = " napja";
+        }
+        return "egy" + str8;
+      case "dd":
+        if (arg3) {
+          let str7 = " nap";
+        } else {
+          str7 = " napja";
+        }
+        return arg0 + str7;
+      case "M":
+        if (arg3) {
+          let str5 = " h\u00F3nap";
+        } else {
+          str5 = " h\u00F3napja";
+        }
+        return "egy" + str5;
+      case "MM":
+        if (arg3) {
+          let str4 = " h\u00F3nap";
+        } else {
+          str4 = " h\u00F3napja";
+        }
+        return arg0 + str4;
+      case "y":
+        if (arg3) {
+          let str2 = " \u00E9v";
+        } else {
+          str2 = " \u00E9ve";
+        }
+        return "egy" + str2;
+      case "yy":
+        if (arg3) {
+          let str = " \u00E9v";
+        } else {
+          str = " \u00E9ve";
+        }
+        return arg0 + str;
+      default:
+        return "";
+    }
+  }
+  function week(arg0) {
+    let str = "[m\u00FAlt] ";
+    if (arg0) {
+      str = "";
+    }
+    return str + "[" + dependencyMap[this.day(this)] + "] LT[-kor]";
+  }
+  dependencyMap = "vas\u00E1rnap h\u00E9tf\u0151n kedden szerd\u00E1n cs\u00FCt\u00F6rt\u00F6k\u00F6n p\u00E9nteken szombaton".split(" ");
+  return moment.defineLocale("hu", {
+    months: "janu\u00E1r_febru\u00E1r_m\u00E1rcius_\u00E1prilis_m\u00E1jus_j\u00FAnius_j\u00FAlius_augusztus_szeptember_okt\u00F3ber_november_december".split("_"),
+    monthsShort: "jan._feb._m\u00E1rc._\u00E1pr._m\u00E1j._j\u00FAn._j\u00FAl._aug._szept._okt._nov._dec.".split("_"),
+    monthsParseExact: true,
+    weekdays: "vas\u00E1rnap_h\u00E9tf\u0151_kedd_szerda_cs\u00FCt\u00F6rt\u00F6k_p\u00E9ntek_szombat".split("_"),
+    weekdaysShort: "vas_h\u00E9t_kedd_sze_cs\u00FCt_p\u00E9n_szo".split("_"),
+    weekdaysMin: "v_h_k_sze_cs_p_szo".split("_"),
+    longDateFormat: { LT: "H:mm", LTS: "H:mm:ss", L: "YYYY.MM.DD.", LL: "YYYY. MMMM D.", LLL: "YYYY. MMMM D. H:mm", LLLL: "YYYY. MMMM D., dddd H:mm" },
+    meridiemParse: /de|du/i,
+    isPM(str) {
+      str = str.charAt(1);
+      return "u" === str.toLowerCase();
+    },
+    meridiem(arg0, arg1, arg2) {
+      if (arg0 < 12) {
+        let str2 = "DE";
+        if (true === arg2) {
+          str2 = "de";
+        }
+        let str = str2;
+      } else {
+        str = "DU";
+        if (true === arg2) {
+          str = "du";
+        }
+      }
+      return str;
+    },
+    calendar: {
+      sameDay: "[ma] LT[-kor]",
+      nextDay: "[holnap] LT[-kor]",
+      nextWeek() {
+        const self = this;
+        const call = week.call;
+        if (typeof call === "unknown") {
+          let text = `${"[" + closure_0[self.day(self)]}] LT[-kor]`;
+        } else {
+          text = call(self, true);
+        }
+        return text;
+      },
+      lastDay: "[tegnap] LT[-kor]",
+      lastWeek() {
+        const self = this;
+        const call = week.call;
+        if (typeof call === "unknown") {
+          let text = `${"[m\u00FAlt] [" + closure_0[self.day(self)]}] LT[-kor]`;
+        } else {
+          text = call(self, false);
+        }
+        return text;
+      },
+      sameElse: "L"
+    },
+    relativeTime: { future: "%s m\u00FAlva", past: "%s", s: translate, ss: translate, m: translate, mm: translate, h: translate, hh: translate, d: translate, dd: translate, M: translate, MM: translate, y: translate, yy: translate },
+    dayOfMonthOrdinalParse: /\d{1,2}\./,
+    ordinal: "%d.",
+    week: { dow: 1, doy: 4 }
+  });
+};
 if (typeof exports === "object") {
   if (undefined !== module) {
     if (typeof require === "function") {
-      const _module = _mod2175;
-      const obj2 = { months: null, monthsShort: null, weekdays: null, weekdaysShort: null, weekdaysMin: null, weekdaysParseExact: true, longDateFormat: null, calendar: null, relativeTime: null, dayOfMonthOrdinalParse: null, ordinal: "%d\u00BA", invalidDate: "Data inv\u00E1lida" };
-      const split = "janeiro_fevereiro_mar\u00E7o_abril_maio_junho_julho_agosto_setembro_outubro_novembro_dezembro".split;
-      obj2.months = "janeiro_fevereiro_mar\u00E7o_abril_maio_junho_julho_agosto_setembro_outubro_novembro_dezembro".split("_");
-      const split2 = "jan_fev_mar_abr_mai_jun_jul_ago_set_out_nov_dez".split;
-      obj2.monthsShort = "jan_fev_mar_abr_mai_jun_jul_ago_set_out_nov_dez".split("_");
-      const split3 = "domingo_segunda-feira_ter\u00E7a-feira_quarta-feira_quinta-feira_sexta-feira_s\u00E1bado".split;
-      obj2.weekdays = "domingo_segunda-feira_ter\u00E7a-feira_quarta-feira_quinta-feira_sexta-feira_s\u00E1bado".split("_");
-      const split4 = "dom_seg_ter_qua_qui_sex_s\u00E1b".split;
-      obj2.weekdaysShort = "dom_seg_ter_qua_qui_sex_s\u00E1b".split("_");
-      const split5 = "do_2\u00AA_3\u00AA_4\u00AA_5\u00AA_6\u00AA_s\u00E1".split;
-      obj2.weekdaysMin = "do_2\u00AA_3\u00AA_4\u00AA_5\u00AA_6\u00AA_s\u00E1".split("_");
-      obj2.longDateFormat = { LT: "HH:mm", LTS: "HH:mm:ss", L: "DD/MM/YYYY", LL: "D [de] MMMM [de] YYYY", LLL: "D [de] MMMM [de] YYYY [\u00E0s] HH:mm", LLLL: "dddd, D [de] MMMM [de] YYYY [\u00E0s] HH:mm" };
-      const obj3 = {
-        sameDay: "[Hoje \u00E0s] LT",
-        nextDay: "[Amanh\u00E3 \u00E0s] LT",
-        nextWeek: "dddd [\u00E0s] LT",
-        lastDay: "[Ontem \u00E0s] LT",
-        lastWeek() {
-                const self = this;
-                if (0 === this.day()) {
-                  let str = "[\u00DAltimo] dddd [\u00E0s] LT";
-                } else {
-                  str = "[\u00DAltima] dddd [\u00E0s] LT";
-                }
-                return str;
-              },
-        sameElse: "L"
-      };
-      obj2.calendar = obj3;
-      obj2.relativeTime = { future: "em %s", past: "h\u00E1 %s", s: "poucos segundos", ss: "%d segundos", m: "um minuto", mm: "%d minutos", h: "uma hora", hh: "%d horas", d: "um dia", dd: "%d dias", M: "um m\u00EAs", MM: "%d meses", y: "um ano", yy: "%d anos" };
-      obj2.dayOfMonthOrdinalParse = /\d{1,2}º/;
-      _module.defineLocale("pt-br", obj2);
+      fn(_mod2176);
     }
   }
 }
 if (typeof globalThis.define === "function") {
   if (globalThis.define.amd) {
-    globalThis.define(["../moment"], function t(defineLocale) {
-      const obj = {
-        months: "janeiro_fevereiro_mar\u00E7o_abril_maio_junho_julho_agosto_setembro_outubro_novembro_dezembro".split("_"),
-        monthsShort: "jan_fev_mar_abr_mai_jun_jul_ago_set_out_nov_dez".split("_"),
-        weekdays: "domingo_segunda-feira_ter\u00E7a-feira_quarta-feira_quinta-feira_sexta-feira_s\u00E1bado".split("_"),
-        weekdaysShort: "dom_seg_ter_qua_qui_sex_s\u00E1b".split("_"),
-        weekdaysMin: "do_2\u00AA_3\u00AA_4\u00AA_5\u00AA_6\u00AA_s\u00E1".split("_"),
-        weekdaysParseExact: true,
-        longDateFormat: { LT: "HH:mm", LTS: "HH:mm:ss", L: "DD/MM/YYYY", LL: "D [de] MMMM [de] YYYY", LLL: "D [de] MMMM [de] YYYY [\u00E0s] HH:mm", LLLL: "dddd, D [de] MMMM [de] YYYY [\u00E0s] HH:mm" },
-        calendar: {
-          sameDay: "[Hoje \u00E0s] LT",
-          nextDay: "[Amanh\u00E3 \u00E0s] LT",
-          nextWeek: "dddd [\u00E0s] LT",
-          lastDay: "[Ontem \u00E0s] LT",
-          lastWeek() {
-            const self = this;
-            if (0 === this.day()) {
-              let str = "[\u00DAltimo] dddd [\u00E0s] LT";
-            } else {
-              str = "[\u00DAltima] dddd [\u00E0s] LT";
-            }
-            return str;
-          },
-          sameElse: "L"
-        },
-        relativeTime: { future: "em %s", past: "h\u00E1 %s", s: "poucos segundos", ss: "%d segundos", m: "um minuto", mm: "%d minutos", h: "uma hora", hh: "%d horas", d: "um dia", dd: "%d dias", M: "um m\u00EAs", MM: "%d meses", y: "um ano", yy: "%d anos" },
-        dayOfMonthOrdinalParse: /\d{1,2}º/,
-        ordinal: "%d\u00BA",
-        invalidDate: "Data inv\u00E1lida"
-      };
-      return defineLocale.defineLocale("pt-br", obj);
-    });
+    globalThis.define(["../moment"], fn);
   }
 }
-const moment = this.moment;
-let obj = {
-  months: "janeiro_fevereiro_mar\u00E7o_abril_maio_junho_julho_agosto_setembro_outubro_novembro_dezembro".split("_"),
-  monthsShort: "jan_fev_mar_abr_mai_jun_jul_ago_set_out_nov_dez".split("_"),
-  weekdays: "domingo_segunda-feira_ter\u00E7a-feira_quarta-feira_quinta-feira_sexta-feira_s\u00E1bado".split("_"),
-  weekdaysShort: "dom_seg_ter_qua_qui_sex_s\u00E1b".split("_"),
-  weekdaysMin: "do_2\u00AA_3\u00AA_4\u00AA_5\u00AA_6\u00AA_s\u00E1".split("_"),
-  weekdaysParseExact: true,
-  longDateFormat: { LT: "HH:mm", LTS: "HH:mm:ss", L: "DD/MM/YYYY", LL: "D [de] MMMM [de] YYYY", LLL: "D [de] MMMM [de] YYYY [\u00E0s] HH:mm", LLLL: "dddd, D [de] MMMM [de] YYYY [\u00E0s] HH:mm" },
-  calendar: {
-    sameDay: "[Hoje \u00E0s] LT",
-    nextDay: "[Amanh\u00E3 \u00E0s] LT",
-    nextWeek: "dddd [\u00E0s] LT",
-    lastDay: "[Ontem \u00E0s] LT",
-    lastWeek() {
-      const self = this;
-      if (0 === this.day()) {
-        let str = "[\u00DAltimo] dddd [\u00E0s] LT";
-      } else {
-        str = "[\u00DAltima] dddd [\u00E0s] LT";
-      }
-      return str;
-    },
-    sameElse: "L"
-  },
-  relativeTime: { future: "em %s", past: "h\u00E1 %s", s: "poucos segundos", ss: "%d segundos", m: "um minuto", mm: "%d minutos", h: "uma hora", hh: "%d horas", d: "um dia", dd: "%d dias", M: "um m\u00EAs", MM: "%d meses", y: "um ano", yy: "%d anos" },
-  dayOfMonthOrdinalParse: /\d{1,2}º/,
-  ordinal: "%d\u00BA",
-  invalidDate: "Data inv\u00E1lida"
-};
-moment.defineLocale("pt-br", obj);
-const obj4 = {
-  sameDay: "[Hoje \u00E0s] LT",
-  nextDay: "[Amanh\u00E3 \u00E0s] LT",
-  nextWeek: "dddd [\u00E0s] LT",
-  lastDay: "[Ontem \u00E0s] LT",
-  lastWeek() {
-    const self = this;
-    if (0 === this.day()) {
-      let str = "[\u00DAltimo] dddd [\u00E0s] LT";
-    } else {
-      str = "[\u00DAltima] dddd [\u00E0s] LT";
-    }
-    return str;
-  },
-  sameElse: "L"
-};
+fn(this.moment);

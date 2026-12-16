@@ -1,7 +1,7 @@
 // === Module 2944: ? ===
 
 // Module 2944
-import registerAsset from "module_1119" /* 1119 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/powerups", scales: [1], hash: "2ab639d7c44fc48282fac05c74360d7a", name: "GuildPowerups.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Bvd2VydXBz", scales: [1], hash: "037d757ad03aefc888f9f702672555d6", name: "ru.messages.037d757ad03aefc888f9f702672555d6.compiled.messages", type: "jsona" });
