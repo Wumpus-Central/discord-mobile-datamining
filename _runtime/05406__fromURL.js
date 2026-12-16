@@ -43,7 +43,7 @@ let closure_0 = async function _fromURL(arg0) {
           closure_131_2 = flag;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (arg0 === 1) {
         c6 = 3;
@@ -107,7 +107,7 @@ let asyncGeneratorStep = function _fromFileURL() {
             closure_131_2 = flag;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -177,7 +177,7 @@ const Image = async function _fromResource(arg0) {
           closure_131_2 = flag;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (arg0 === 1) {
         c6 = 3;
@@ -238,7 +238,7 @@ let closure_3 = async function _fromBytes(arg0) {
           closure_131_2 = flag;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (arg0 === 1) {
         c6 = 3;
@@ -304,7 +304,7 @@ let closure_4 = async function _fromSource(arg0) {
           closure_131_6 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

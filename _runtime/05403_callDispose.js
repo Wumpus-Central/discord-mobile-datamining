@@ -23,7 +23,7 @@ export function callDispose(current) {
         } else {
           try {
             let _Object = Object;
-            let definePropertyResult = Object.defineProperty(arg0, key10006, { value: "format", enumerable: true, configurable: "/assets/.cache/intl/ZGVzaWdu" });
+            let definePropertyResult = Object.defineProperty(arg0, key10006, { value: "format", enumerable: true, configurable: null });
             continue;
           } catch (err) {
             continue;

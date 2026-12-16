@@ -1,11 +1,13 @@
 // === Module 16382: ? ===
 
 // Module 16382
-import _mod16366 from "module_16366" /* 16366 */;
-import _mod16383 from "module_16383" /* 16383 */;
+import _mod16361 from "module_16361" /* 16361 */;
 
-let closure_2 = _mod16366({}.hasOwnProperty);
+const tmp = _mod16361.navigator && _mod16361.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export default Object.hasOwn || (function hasOwn(arg0, arg1) {
-  return closure_2(_mod16383(arg0), arg1);
-});
+export default str;

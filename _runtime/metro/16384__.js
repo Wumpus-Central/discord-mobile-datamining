@@ -1,14 +1,11 @@
 // === Module 16384: ? ===
 
 // Module 16384
+import _mod16368 from "module_16368" /* 16368 */;
 import _mod16385 from "module_16385" /* 16385 */;
 
+let closure_2 = _mod16368({}.hasOwnProperty);
 
-export default (obj) => {
-  if (typeof obj === "object") {
-    let tmp2 = null !== obj;
-  } else {
-    tmp2 = _mod16385(obj);
-  }
-  return tmp2;
-};
+export default Object.hasOwn || (function hasOwn(arg0, arg1) {
+  return closure_2(_mod16385(arg0), arg1);
+});

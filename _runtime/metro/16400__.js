@@ -1,20 +1,44 @@
 // === Module 16400: ? ===
 
 // Module 16400
-import _mod16366 from "module_16366" /* 16366 */;
+import _mod16365 from "module_16365" /* 16365 */;
 import _mod16387 from "module_16387" /* 16387 */;
-import f2 from "f" /* 16401 */;
-import _mod16411 from "module_16411" /* 16411 */;
-import _mod16412 from "module_16412" /* 16412 */;
 
-let closure_2 = _mod16366([].concat);
-
-export default _mod16387("Reflect", "ownKeys") || (function ownKeys(arg0) {
-  const fResult = f2.f(_mod16411(arg0));
-  const f = _mod16412.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
+const re2 = /#|\.prototype\./;
+function isForced(arg0, arg1) {
+  if (typeof fn === "function") {
+    const _String = String;
+    const str3 = String(arg0).replace(re2, ".");
+    const tmp5 = tmp[str3.toLowerCase(str3)];
+    let tmp7 = tmp5 === P;
+    if (!tmp7) {
+      if (tmp5 === N) {
+        tmp7 = tmp9;
+      } else {
+        let tmp11Result = dependencyMap;
+        if (_mod16387(arg1)) {
+          tmp11Result = _mod16365;
+          let tmp11ResultResult = tmp11Result(arg1);
+        } else {
+          tmp11ResultResult = arg1;
+        }
+      }
+    }
+    return tmp7;
+  } else {
+    throw new TypeError("Trying to call a non-function");
   }
-  return tmp2;
-});
+}
+const normalize = (arg0) => {
+  const str = String(arg0);
+  return String(arg0).replace(re2, ".").toLowerCase();
+};
+isForced.normalize = normalize;
+const data = {};
+isForced.data = data;
+isForced.NATIVE = "N";
+const N = "N";
+isForced.POLYFILL = "P";
+const P = "P";
+
+export default isForced;

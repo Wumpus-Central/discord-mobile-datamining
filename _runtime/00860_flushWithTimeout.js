@@ -73,7 +73,7 @@ let closure_5 = async function _flushIfServerless() {
           closure_129_2 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

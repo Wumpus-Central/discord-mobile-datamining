@@ -2,7 +2,10 @@
 
 // Module 16364
 import _mod16365 from "module_16365" /* 16365 */;
-import _mod16369 from "module_16369" /* 16369 */;
 
 
-export default (arg0) => _mod16365(_mod16369(arg0));
+export default !_mod16365(() => 7 !== Object.defineProperty({}, 1, {
+  get() {
+    return 7;
+  }
+})[1]);

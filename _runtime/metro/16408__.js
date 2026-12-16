@@ -4,13 +4,4 @@
 import _mod16409 from "module_16409" /* 16409 */;
 
 
-export default (arg0) => {
-  let num = 0;
-  {
-    num = 0;
-    if (0 !== tmp) {
-      num = _mod16409(tmp);
-    }
-  }
-  return num;
-};
+export default (arg0) => _mod16409(arg0.length);

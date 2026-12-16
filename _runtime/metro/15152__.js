@@ -1,23 +1,7 @@
 // === Module 15152: ? ===
 
 // Module 15152
-import _mod950 from "module_950" /* 950 */;
 import _mod15153 from "module_15153" /* 15153 */;
-import finalizeParams from "finalizeParams" /* 15155 */;
-import node from "node" /* 15156 */;
-import _validateAsync from "_validateAsync" /* 15157 */;
-import _mod15158 from "module_15158" /* 15158 */;
-import _mod15159 from "module_15159" /* 15159 */;
-import _mod15160 from "module_15160" /* 15160 */;
-import Doc from "Doc" /* 15161 */;
-import _mod15162 from "module_15162" /* 15162 */;
-import $output from "$output" /* 15163 */;
-import _mod15164 from "module_15164" /* 15164 */;
-import _mod15165 from "module_15165" /* 15165 */;
-import assignProps from "assignProps" /* 15166 */;
-import _mod15169 from "module_15169" /* 15169 */;
-
-const require = globalThis.__r;
 
 const self = this;
 let self2 = this;
@@ -32,39 +16,10 @@ if (self2) {
   if (__setModuleDefault) {
     let fn = self;
     if (self) {
-      fn = self.__exportStar;
+      fn = self.__importStar;
     }
     if (!fn) {
-      fn = (obj, exports) => {
-        for (const key10007 in arg0) {
-          let tmp6 = "default" === key10007;
-          if (tmp6) {
-            if (tmp6) {
-              continue;
-            } else {
-              let tmp4 = self2(arg1, arg0, key10007);
-              continue;
-            }
-            continue;
-          } else {
-            let _Object = Object;
-            hasOwnProperty = Object.prototype.hasOwnProperty;
-            let call = hasOwnProperty.call;
-            if (typeof call === "unknown") {
-              let hasOwnPropertyResult = hasOwnProperty(key10007);
-            } else {
-              hasOwnPropertyResult = call(arg1, key10007);
-            }
-          }
-        }
-      };
-    }
-    let fn2 = self;
-    if (self) {
-      fn2 = self.__importStar;
-    }
-    if (!fn2) {
-      fn2 = (__esModule) => {
+      fn = (__esModule) => {
         if (__esModule) {
           if (__esModule.__esModule) {
             return __esModule;
@@ -98,54 +53,42 @@ if (self2) {
         return obj;
       };
     }
+    let fn2 = self;
+    if (self) {
+      fn2 = self.__exportStar;
+    }
+    if (!fn2) {
+      fn2 = (obj, exports) => {
+        for (const key10007 in arg0) {
+          let tmp6 = "default" === key10007;
+          if (tmp6) {
+            if (tmp6) {
+              continue;
+            } else {
+              let tmp4 = self2(arg1, arg0, key10007);
+              continue;
+            }
+            continue;
+          } else {
+            let _Object = Object;
+            hasOwnProperty = Object.prototype.hasOwnProperty;
+            let call = hasOwnProperty.call;
+            if (typeof call === "unknown") {
+              let hasOwnPropertyResult = hasOwnProperty(key10007);
+            } else {
+              hasOwnPropertyResult = call(arg1, key10007);
+            }
+          }
+        }
+      };
+    }
     const _Object3 = Object;
-    exports.util = undefined;
-    exports.toZod = undefined;
-    exports.regexes = undefined;
-    exports.locales = undefined;
-    exports.toJSONSchema = undefined;
-    exports.JSONSchemaGenerator = undefined;
-    exports.JSONSchema = undefined;
-    fn(_mod15153, exports);
-    fn(finalizeParams, exports);
-    fn(node, exports);
-    fn(_validateAsync, exports);
-    fn(_mod15162, exports);
-    fn(_mod15158, exports);
-    fn(_mod15160, exports);
-    exports.util = fn2(require("sourceShape"));
-    const _Object4 = Object;
-    let obj = {
-      enumerable: true,
-      get() {
-            return require("sourceShape").toZod;
-          }
-    };
-    Object.defineProperty(exports, "toZod", obj);
-    exports.regexes = fn2(_mod15159);
-    exports.locales = fn2(_mod950);
-    fn($output, exports);
-    fn(Doc, exports);
-    fn(_mod15164, exports);
-    fn(_mod15165, exports);
-    fn(assignProps, exports);
-    const _Object5 = Object;
-    const obj2 = {
-      enumerable: true,
-      get() {
-            return require("aggregateChecks").toJSONSchema;
-          }
-    };
-    Object.defineProperty(exports, "toJSONSchema", obj2);
-    const _Object6 = Object;
-    const obj3 = {
-      enumerable: true,
-      get() {
-            return require("JSONSchemaGenerator").JSONSchemaGenerator;
-          }
-    };
-    Object.defineProperty(exports, "JSONSchemaGenerator", obj3);
-    exports.JSONSchema = fn2(_mod15169);
+    exports.z = undefined;
+    exports.default = undefined;
+    const fnResult = fn(_mod15153);
+    exports.z = fnResult;
+    exports.default = fnResult;
+    fn2(_mod15153, exports);
     (() => {
       let tmp = exports;
       const ownPropertyNames = Object.getOwnPropertyNames(exports);

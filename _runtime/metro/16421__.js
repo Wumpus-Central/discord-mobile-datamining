@@ -1,14 +1,30 @@
 // === Module 16421: ? ===
 
 // Module 16421
-import _mod16359 from "module_16359" /* 16359 */;
-import all from "module_16385" /* 16385 */;
+import _mod16384 from "module_16384" /* 16384 */;
+import getOwnPropertyDescriptor_mod from "module_16364" /* 16364 */;
 
-let _moduleResult = all(_mod16359.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16359.WeakMap));
-  const obj = /native code/;
+let getOwnPropertyDescriptor = getOwnPropertyDescriptor_mod;
+if (getOwnPropertyDescriptor) {
+  const _Object = Object;
+  getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
+}
+const tmp = _mod16384(prototype, "name");
+let tmp2 = tmp;
+if (tmp) {
+  tmp2 = "something" === function something() {
+
+  }.name;
+}
+let tmp3 = tmp;
+if (tmp) {
+  const _module = getOwnPropertyDescriptor;
+  let tmp5 = !_module;
+  if (_module) {
+    tmp5 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
+    const tmp6 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
+  }
+  tmp3 = tmp5;
 }
 
-export default _moduleResult;
+export default { EXISTS: tmp, PROPER: tmp2, CONFIGURABLE: tmp3 };

@@ -2,5 +2,8 @@
 
 // Module 16428
 import _mod17 from "module_17" /* 17 */;
+import setupURLPolyfill_mod from "setupURLPolyfill" /* 16429 */;
 
-const parsed = parseInt(_mod17.Platform.Version, 10);
+const Platform = _mod17.Platform;
+let setupURLPolyfill = setupURLPolyfill_mod;
+setupURLPolyfill = setupURLPolyfill.setupURLPolyfill();

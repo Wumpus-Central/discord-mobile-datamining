@@ -134,7 +134,7 @@ export function useViewModelInstance(arg0, instanceName) {
         }
       }
     } else {
-      obj11 = { instance: "format", needsDispose: true };
+      obj11 = { instance: "format", needsDispose: 1 };
     }
     let current = obj11.instance;
     if (current) {

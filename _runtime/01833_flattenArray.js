@@ -20,7 +20,7 @@ export function flattenArray(style) {
                       let item = arr.forEach((arr) => {
                         if (Array.isArray(arr)) {
                           if (typeof closure_1_1 === "function") {
-                            let item = arr.forEach(/* F126843 */ function() { ... });
+                            let item = arr.forEach(/* F126892 */ function() { ... });
                           } else {
                             throw new TypeError("Trying to call a non-function");
                           }

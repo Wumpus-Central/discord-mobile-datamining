@@ -1,21 +1,7 @@
 // === Module 16385: ? ===
 
 // Module 16385
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  if (undefined !== all) {
-    let fn = (fn) => {
-      let tmp = typeof fn === "function";
-      if (typeof fn !== "function") {
-        tmp = fn === all;
-      }
-      return tmp;
-    };
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16371 from "module_16371" /* 16371 */;
+
+
+export default (arg0) => Object(_mod16371(arg0));

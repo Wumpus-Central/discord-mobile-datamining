@@ -1,19 +1,7 @@
 // === Module 20070: ? ===
 
 // Module 20070
-import baseFlatten from "baseFlatten" /* 5597 */;
-import baseRest from "baseRest" /* 8067 */;
-import _mod20071 from "module_20071" /* 20071 */;
-import baseDifference from "baseDifference" /* 20072 */;
+import registerAsset from "module_1120" /* 1120 */;
 
 
-export default baseRest((arg0, arg1) => {
-  if (_mod20071(arg0)) {
-    const tmpResult = baseDifference;
-    let tmpResultResult = tmpResult(arg0, baseFlatten(arg1, 1, _mod20071, true));
-    const tmpResult2 = baseFlatten;
-  } else {
-    tmpResultResult = [];
-  }
-  return tmpResultResult;
-});
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 60, height: 60, scales: [2, 3], hash: "ed431a42081d7323282ce4207b41689a", name: "icon-afk", type: "png" });

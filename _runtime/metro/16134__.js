@@ -1,18 +1,22 @@
 // === Module 16134: ? ===
 
 // Module 16134
-let closure_0 = Object.freeze({ loose: true });
-let closure_1 = Object.freeze({});
+import _mod16135 from "module_16135" /* 16135 */;
 
-export default (arg0) => {
-  let tmp = arg0;
-  if (arg0) {
-    if (typeof tmp !== "object") {
-      tmp = closure_0;
-    }
-    let tmp2 = tmp;
+
+export default (arg0, arg1) => {
+  if (arg0 instanceof _mod16135) {
+    return arg0;
   } else {
-    tmp2 = closure_1;
+    try {
+      const tmp8 = new _mod16135(arg0, arg1);
+      return tmp8;
+    } catch (tmp10) {
+      if (tmp) {
+        throw tmp10;
+      } else {
+        return null;
+      }
+    }
   }
-  return tmp2;
 };
