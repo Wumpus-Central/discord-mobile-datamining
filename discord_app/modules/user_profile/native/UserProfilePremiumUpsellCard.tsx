@@ -1,14 +1,14 @@
-// === Module 16809: UserProfilePremiumUpsellCard ===
+// === Module 16824: UserProfilePremiumUpsellCard ===
 
-// Module 16809 (UserProfilePremiumUpsellCard)
-import Text_Text from "Text/Text" /* 5826 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7425 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10200 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10323 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16722 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16808 */;
+// Module 16824 (UserProfilePremiumUpsellCard)
+import Text_Text from "Text/Text" /* 5831 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7431 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10206 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16737 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16823 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,22 +18,22 @@ function UpsellCardLayout(arg0) {
   return jsx(UserProfileUpsellCardDefault, { ctaText, showLinearGradient: true, onPress, children: jsx(Text_Text.Text, { variant: "body-sm/normal", maxFontSizeMultiplier: 2.5, children: description }) });
 }
 function PreviewNitroCard() {
-  navigation = navigation(1506).useNavigation();
+  navigation = navigation(1507).useNavigation();
   items = [navigation];
   const obj2 = { ctaText: null, description: null, onPress: null };
   const callback = noop.useCallback(() => {
     UserSettingsModalActionCreatorsDefault.setSection(constants4.PROFILE_CUSTOMIZATION_TRY_IT_OUT);
     navigation.push(constants4.PROFILE_CUSTOMIZATION_TRY_IT_OUT);
   }, items);
-  const intl = navigation(1113).intl;
-  obj2.ctaText = intl.string(navigation(1113).t.PxUx8e);
-  const intl2 = navigation(1113).intl;
-  obj2.description = intl2.string(navigation(1113).t.Tii53U);
+  const intl = navigation(1114).intl;
+  obj2.ctaText = intl.string(navigation(1114).t.PxUx8e);
+  const intl2 = navigation(1114).intl;
+  obj2.description = intl2.string(navigation(1114).t.Tii53U);
   obj2.onPress = callback;
   return <UpsellCardLayout ctaText={null} description={null} onPress={null} />;
 }
 function GetNitroCard() {
-  const nitroTrialCtaOverride = analyticsLocations(6117).useNitroTrialCtaOverride();
+  const nitroTrialCtaOverride = analyticsLocations(6123).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   let stringResult = nitroTrialCtaOverride;
@@ -42,12 +42,12 @@ function GetNitroCard() {
     openPremiumModalDefault(obj);
   }, items);
   if (nitroTrialCtaOverride == null) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.pj0XBN);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.pj0XBN);
   }
   const obj2 = { ctaText: stringResult, description: null, onPress: null };
-  const intl2 = tmp(1113).intl;
-  obj2.description = intl2.string(analyticsLocations(1113).t.ZFR9LF);
+  const intl2 = tmp(1114).intl;
+  obj2.description = intl2.string(analyticsLocations(1114).t.ZFR9LF);
   obj2.onPress = callback;
   return <UpsellCardLayout ctaText={stringResult} description={null} onPress={null} />;
 }

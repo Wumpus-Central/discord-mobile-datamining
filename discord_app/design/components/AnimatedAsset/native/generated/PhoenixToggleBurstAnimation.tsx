@@ -1,7 +1,7 @@
-// === Module 18123: PhoenixToggleBurstAnimation ===
+// === Module 18139: PhoenixToggleBurstAnimation ===
 
-// Module 18123 (PhoenixToggleBurstAnimation)
-import AnimatedAsset from "AnimatedAsset" /* 18124 */;
+// Module 18139 (PhoenixToggleBurstAnimation)
+import AnimatedAsset from "AnimatedAsset" /* 18140 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,28 +1,28 @@
-// === Module 6769: useKeyboardAnimatedValue ===
+// === Module 6775: useKeyboardAnimatedValue ===
 
-// Module 6769 (useKeyboardAnimatedValue)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import useKeyboardDuration from "useKeyboardDuration" /* 6770 */;
+// Module 6775 (useKeyboardAnimatedValue)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import useKeyboardDuration from "useKeyboardDuration" /* 6776 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const Easing = fn(1659).Easing;
+const Easing = fn(1660).Easing;
 const bezierResult = Easing.bezier(0.2, 0, 0, 1);
 let c3 = bezierResult;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/keyboard/native/useKeyboardAnimatedValue.tsx");
 
-export default function useKeyboardAnimatedValue(point) {
-  _require = point;
+export default function useKeyboardAnimatedValue(UNDETERMINED) {
+  _require = UNDETERMINED;
   let flag = arg1;
   if (arg1 === undefined) {
     flag = true;
   }
-  const sharedValue = require("module_1659").useSharedValue(point);
-  items = [sharedValue, point, flag];
+  const sharedValue = require("module_1660").useSharedValue(UNDETERMINED);
+  items = [sharedValue, UNDETERMINED, flag];
   const effect = sharedValue.useEffect(() => {
     if (flag) {
       if (!obj.isAndroid()) {

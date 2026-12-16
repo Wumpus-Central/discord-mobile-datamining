@@ -1,6 +1,6 @@
-// === Module 5829: DevSettingsStore ===
+// === Module 5834: DevSettingsStore ===
 
-// Module 5829 (DevSettingsStore)
+// Module 5834 (DevSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

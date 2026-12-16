@@ -1,17 +1,17 @@
-// === Module 17200: useBountiesModalVideoAnalytics ===
+// === Module 17215: useBountiesModalVideoAnalytics ===
 
-// Module 17200 (useBountiesModalVideoAnalytics)
-import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
-import MetricEvents from "MetricEvents" /* 6067 */;
-import AdCreativeType from "AdCreativeType" /* 6177 */;
-import AnalyticsActions from "AnalyticsActions" /* 9812 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9977 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17190 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17202 */;
+// Module 17215 (useBountiesModalVideoAnalytics)
+import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
+import MetricEvents from "MetricEvents" /* 6072 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9983 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17205 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17217 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5652 */;
+import NetworkStore from "NetworkStore" /* 5657 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -98,7 +98,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               closure_129_3 = undefined;
               let impressionId;
               closure_129_5 = undefined;
-              VIDEO_MODAL_MOBILE = closure_0(6175).QuestContent.VIDEO_MODAL_MOBILE;
+              VIDEO_MODAL_MOBILE = closure_0(6181).QuestContent.VIDEO_MODAL_MOBILE;
               ({ bountyId: closure_129_2, sourceQuestContent: closure_129_3 } = ref.current);
               c4 = 1;
               const current = ref.current;
@@ -133,7 +133,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           } else if (1 === tmp8) {
             c4 = 0;
             closure_129_6 = closure_3;
-            const questLogger = closure_0(9781).getQuestLogger();
+            const questLogger = closure_0(9787).getQuestLogger();
             questLogger.warn("[EngagedView] failed to emit quest_content_engaged_viewed", closure_129_6);
             throw closure_129_6;
           } else if (arg0 === 1) {
@@ -146,11 +146,11 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             return obj7;
           } else {
             closure_129_5 = value;
-            const obj8 = { adContentId: closure_129_2, adCreativeType: closure_0(6177).AdCreativeType.BOUNTY, event: constants.QUEST_CONTENT_ENGAGED_VIEWED, properties: null, sourceQuestContent: null };
+            const obj8 = { adContentId: closure_129_2, adCreativeType: closure_0(6183).AdCreativeType.BOUNTY, event: constants.QUEST_CONTENT_ENGAGED_VIEWED, properties: null, sourceQuestContent: null };
             const obj10 = {};
-            const obj9 = closure_0(9812);
-            const merged = Object.assign(closure_0(9823).getContentProperties(VIDEO_MODAL_MOBILE));
-            const merged1 = Object.assign(sourceQuestContent(9829)());
+            const obj9 = closure_0(9818);
+            const merged = Object.assign(closure_0(9829).getContentProperties(VIDEO_MODAL_MOBILE));
+            const merged1 = Object.assign(sourceQuestContent(9835)());
             obj10.impression_id = impressionId;
             obj10.video_watch_seconds = closure_129_0.video_watch_seconds;
             obj10.video_position_seconds = closure_129_0.video_position_seconds;
@@ -161,7 +161,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               if (obj.isIOS()) {
                 advertisingId = closure_129_5.advertisingId;
               }
-              obj = closure_0(1381);
+              obj = closure_0(1382);
             }
             obj10.apple_advertising_id = advertisingId;
             let advertisingId1 = null;
@@ -170,7 +170,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               if (obj2.isAndroid()) {
                 advertisingId1 = closure_129_5.advertisingId;
               }
-              obj2 = closure_0(1381);
+              obj2 = closure_0(1382);
             }
             obj10.android_advertising_id = advertisingId1;
             obj8.properties = obj10;
@@ -178,7 +178,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             obj9.trackAdContentEvent(obj8);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp35) {
           closure_3 = tmp35;

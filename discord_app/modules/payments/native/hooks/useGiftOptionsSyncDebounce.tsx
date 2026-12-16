@@ -1,8 +1,8 @@
-// === Module 10554: useGiftOptionsSyncDebounce ===
+// === Module 10560: useGiftOptionsSyncDebounce ===
 
-// Module 10554 (useGiftOptionsSyncDebounce)
+// Module 10560 (useGiftOptionsSyncDebounce)
 import applyDefault from "apply" /* 12 */;
-import useInitialValueDefault from "useInitialValue" /* 6783 */;
+import useInitialValueDefault from "useInitialValue" /* 6789 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

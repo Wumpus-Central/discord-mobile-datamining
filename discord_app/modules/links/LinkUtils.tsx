@@ -1,17 +1,17 @@
-// === Module 5870: LinkUtils ===
+// === Module 5875: LinkUtils ===
 
-// Module 5870 (LinkUtils)
+// Module 5875 (LinkUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import RegexUtilsDefault from "RegexUtils" /* 5872 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import RegexUtilsDefault from "RegexUtils" /* 5877 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const Constants = fn(1071);
 const ME = Constants.ME;
 const Permissions = Constants.Permissions;
-const CONVERSATION_QUERY_PARAM = fn(5871).CONVERSATION_QUERY_PARAM;
-const mapped = Array.from(fn(5161).StaticChannelRoutes).map((item) => RegexUtilsDefault.escape(item));
+const CONVERSATION_QUERY_PARAM = fn(5876).CONVERSATION_QUERY_PARAM;
+const mapped = Array.from(fn(5168).StaticChannelRoutes).map((item) => RegexUtilsDefault.escape(item));
 const joined = mapped.join("|");
 const regExp = new RegExp("^/channels/(\\d+|" + ME + ")(?:/)?(\\d+|" + joined + ")?");
 const regExp1 = new RegExp("^/channels/(\\d+|" + ME + ")(?:/)(\\d+|" + joined + ")(?:/)(\\d+)");

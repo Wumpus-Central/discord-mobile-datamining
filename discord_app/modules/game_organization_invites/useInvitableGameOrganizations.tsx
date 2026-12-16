@@ -1,13 +1,13 @@
-// === Module 12242: useInvitableGameOrganizations ===
+// === Module 12301: useInvitableGameOrganizations ===
 
-// Module 12242 (useInvitableGameOrganizations)
+// Module 12301 (useInvitableGameOrganizations)
 import DurationsDefault from "Durations" /* 1088 */;
-import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12240 */;
-import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization" /* 12241 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12244 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12245 */;
+import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12299 */;
+import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization" /* 12300 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12303 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12304 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12243 */;
+import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12302 */;
 
 let closure_4 = [];
 const initialize = fn(504);
@@ -32,7 +32,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -60,7 +60,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp8) {
       c1 = tmp;

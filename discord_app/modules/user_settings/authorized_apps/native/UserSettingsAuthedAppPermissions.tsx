@@ -1,9 +1,9 @@
-// === Module 17116: UserSettingsAuthedAppPermissions ===
+// === Module 17131: UserSettingsAuthedAppPermissions ===
 
-// Module 17116 (UserSettingsAuthedAppPermissions)
-import Text_Text from "Text/Text" /* 5826 */;
-import disclosures from "disclosures" /* 7968 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17110 */;
+// Module 17131 (UserSettingsAuthedAppPermissions)
+import Text_Text from "Text/Text" /* 5831 */;
+import disclosures from "disclosures" /* 7974 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17125 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,7 +11,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles({ container: { paddingHorizontal: 16, paddingVertical: 24 }, permissionContainer: { flexDirection: "row", marginTop: 8 }, permissionIcon: { marginTop: 1 }, permissionText: { flexShrink: 1, marginLeft: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/authorized_apps/native/UserSettingsAuthedAppPermissions.tsx");
@@ -49,8 +49,8 @@ export default function UserSettingsAuthedAppPermissions(oauth2Token) {
       children[2] = items.map((children, index) => {
         const obj = { style: items.permissionContainer, children: null };
         items = [, ];
-        items[0] = closure_2_5(items(7747).CircleCheckIcon, { style: items.permissionIcon, size: "xs", color: c1(575).colors.STATUS_POSITIVE });
-        items[1] = closure_2_5(items(5826).Text, { style: items.permissionText, variant: "body-sm/normal", color: "text-default", children });
+        items[0] = closure_2_5(items(7753).CircleCheckIcon, { style: items.permissionIcon, size: "xs", color: c1(575).colors.STATUS_POSITIVE });
+        items[1] = closure_2_5(items(5831).Text, { style: items.permissionText, variant: "body-sm/normal", color: "text-default", children });
         obj.children = items;
         return closure_2_6(closure_2_4, obj, index);
       });

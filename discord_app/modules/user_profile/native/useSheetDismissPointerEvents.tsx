@@ -1,12 +1,12 @@
-// === Module 15857: useSheetDismissPointerEvents ===
+// === Module 15871: useSheetDismissPointerEvents ===
 
-// Module 15857 (useSheetDismissPointerEvents)
-import _mod1659 from "module_1659" /* 1659 */;
-import BottomSheetModal from "BottomSheetModal" /* 7060 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+// Module 15871 (useSheetDismissPointerEvents)
+import _mod1660 from "module_1660" /* 1660 */;
+import BottomSheetModal from "BottomSheetModal" /* 7066 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = { code: "(function useSheetDismissPointerEventsTsx1(){let[contentGestureState,State,handleGestureState]=this.__closure;var _contentGestureState,_handleGestureState;const isDragging=((_contentGestureState=contentGestureState)===null||_contentGestureState===void 0?void 0:_contentGestureState.get())===State.ACTIVE||((_handleGestureState=handleGestureState)===null||_handleGestureState===void 0?void 0:_handleGestureState.get())===State.ACTIVE;return{pointerEvents:isDragging?'none':'box-none'};})" };
+let closure_2 = { code: "(function useSheetDismissPointerEventsTsx1(){let[contentGestureState,workletStateActive,handleGestureState]=this.__closure;var _contentGestureState,_handleGestureState;const isDragging=((_contentGestureState=contentGestureState)===null||_contentGestureState===void 0?void 0:_contentGestureState.get())===workletStateActive||((_handleGestureState=handleGestureState)===null||_handleGestureState===void 0?void 0:_handleGestureState.get())===workletStateActive;return{pointerEvents:isDragging?'none':'box-none'};})" };
 const result = size.fileFinishedImporting("modules/user_profile/native/useSheetDismissPointerEvents.tsx");
 
 export default function useSheetDismissPointerEvents() {
@@ -19,7 +19,7 @@ export default function useSheetDismissPointerEvents() {
   if (bottomSheetInternal != null) {
     prop1 = bottomSheetInternal.animatedHandleGestureState;
   }
-  items = [_undefined2, prop, LegacyBaseButton.State, prop1];
+  items = [_undefined2, prop, LegacyBaseButton.State.ACTIVE, prop1];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -29,7 +29,7 @@ export default function useSheetDismissPointerEvents() {
     if (_undefined != null) {
       value = _undefined.get();
     }
-    if (value === _undefined.ACTIVE) {
+    if (value === c1) {
       let pointerEvents = "none";
     } else {
       let value2;
@@ -42,7 +42,7 @@ export default function useSheetDismissPointerEvents() {
   }
   const items1 = [tmp7, tmp8, tmp9];
   useSheetDismissPointerEventsTsx1.__closure = items1;
-  useSheetDismissPointerEventsTsx1.__workletHash = 6909948922505;
+  useSheetDismissPointerEventsTsx1.__workletHash = 5436989139417;
   useSheetDismissPointerEventsTsx1.__initData = tmp6;
-  return _mod1659.useAnimatedStyle(useSheetDismissPointerEventsTsx1);
+  return _mod1660.useAnimatedStyle(useSheetDismissPointerEventsTsx1);
 };

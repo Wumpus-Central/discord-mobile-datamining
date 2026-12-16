@@ -1,17 +1,17 @@
-// === Module 14899: UserProfileCustomStatusBubble ===
+// === Module 14909: UserProfileCustomStatusBubble ===
 
-// Module 14899 (UserProfileCustomStatusBubble)
+// Module 14909 (UserProfileCustomStatusBubble)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import EmojiDefault from "Emoji" /* 7697 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import inlineStyles from "inlineStyles" /* 8175 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14900 */;
+import PlatformUtils2 from "PlatformUtils" /* 1382 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import EmojiDefault from "Emoji" /* 7703 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import inlineStyles from "inlineStyles" /* 8181 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14910 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -144,16 +144,16 @@ function EmojiOnlyStatusContent(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const PlatformUtils = fn(1381);
+const PlatformUtils = fn(1382);
 let str = "";
 if (PlatformUtils.isAndroid()) {
   str = "\u00A0";
 }
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_13 = createStyles.createStyles((arg0) => {
   const obj = { container: { position: "relative" }, bubble: null, statusBubble: null, statusBubbleMeasureable: null, smallCircle: null, largeCircle: null, addStatusIconSpacer: null, statusBubbleLeftAligned: null };
   colors = nativeDefault.colors;
@@ -182,8 +182,8 @@ let closure_13 = createStyles.createStyles((arg0) => {
   return obj;
 });
 let closure_15 = { textVariant: "body-md/normal", emojiOnlyEmojiSize: 32, textMinWidth: 42, statusBubblePaddingHorizontal: 12, statusBubblePaddingVertical: 7 };
-let closure_16 = { [fn(7783).UserProfileThemeTypes.PREVIEW]: { textVariant: "body-sm/normal", emojiOnlyEmojiSize: 26, textMinWidth: 53, statusBubblePaddingHorizontal: 10, statusBubblePaddingVertical: 6 } };
-createStyles = fn(5307);
+let closure_16 = { [fn(7789).UserProfileThemeTypes.PREVIEW]: { textVariant: "body-sm/normal", emojiOnlyEmojiSize: 26, textMinWidth: 53, statusBubblePaddingHorizontal: 10, statusBubblePaddingVertical: 6 } };
+createStyles = fn(5310);
 let closure_19 = createStyles.createStyles(() => ({ container: { alignItems: "center" } }));
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileCustomStatusBubble.tsx");

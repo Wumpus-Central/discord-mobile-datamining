@@ -1,9 +1,9 @@
-// === Module 9699: LanguageIcon ===
+// === Module 9705: LanguageIcon ===
 
-// Module 9699 (LanguageIcon)
+// Module 9705 (LanguageIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod9700 from "module_9700" /* 9700 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod9706 from "module_9706" /* 9706 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LanguageIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9700, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9706, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

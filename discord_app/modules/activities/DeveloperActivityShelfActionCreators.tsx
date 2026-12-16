@@ -1,6 +1,6 @@
-// === Module 12381: DeveloperActivityShelfActionCreators ===
+// === Module 12440: DeveloperActivityShelfActionCreators ===
 
-// Module 12381 (DeveloperActivityShelfActionCreators)
+// Module 12440 (DeveloperActivityShelfActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// === Module 6059: ClientBillingError ===
+// === Module 6064: ClientBillingError ===
 
-// Module 6059 (ClientBillingError)
+// Module 6064 (ClientBillingError)
 import LoggerDefault from "Logger" /* 3 */;
-import util from "util" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import BillingUtils from "BillingUtils" /* 5118 */;
-import BillingErrorDefault from "BillingError" /* 5981 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6060 */;
+import util from "util" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import BillingUtils from "BillingUtils" /* 5126 */;
+import BillingErrorDefault from "BillingError" /* 5986 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6065 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -24,6 +24,8 @@ const set2 = new Set(items);
 let closure_10 = ["google_pay.", "apple_pay."];
 const set3 = new Set(["BraintreeError", "AdyenCheckoutError"]);
 const re12 = /Failed to fetch|NetworkError|Load failed|Failed to load Stripe\.js/;
+const LinkJsError = "LinkJsError";
+const ljs002 = "ljs002";
 const set4 = new Set(["PAYPAL_TOKENIZATION_REQUEST_ACTIVE", "VENMO_TOKENIZATION_REQUEST_ACTIVE", "PAYPAL_POPUP_OPEN_FAILED", "CLIENT_GATEWAY_NETWORK"]);
 let items1 = [/authentication/gi, "verification"];
 const items2 = [items1, , , ];
@@ -366,54 +368,63 @@ prototype["getShouldReport"] = function getShouldReport() {
   } else {
     const shape = classification.shape;
     if ("billing_error" === shape) {
-      const error = classification.error;
-      let tmp15 = error.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
-      if (tmp15) {
-        const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(error);
+      const error2 = classification.error;
+      let tmp18 = error2.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
+      if (tmp18) {
+        const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(error2);
         let someResult = billingErrorFieldNames.some((item) => !set.has(item));
         if (!someResult) {
-          someResult = !BillingUtils.isExpectedHttpClientError(error);
+          someResult = !BillingUtils.isExpectedHttpClientError(error2);
         }
-        tmp15 = someResult;
+        tmp18 = someResult;
       }
-      return tmp15;
+      return tmp18;
     } else if ("stripe_error" === shape) {
-      let str7 = classification.error;
+      let str5 = classification.error;
       const STRIPE_ERROR_TYPES = ClientBillingError.STRIPE_ERROR_TYPES;
-      const hasItem = STRIPE_ERROR_TYPES.has(str7.type);
-      let tmp7 = !hasItem;
+      const hasItem = STRIPE_ERROR_TYPES.has(str5.type);
+      let tmp10 = !hasItem;
       if (!hasItem) {
-        let tmp8 = "invalid_request_error" !== str7.type;
-        if (!tmp8) {
-          let tmp10 = null == str7.code;
-          if (!tmp10) {
+        let tmp11 = "invalid_request_error" !== str5.type;
+        if (!tmp11) {
+          let tmp13 = null == str5.code;
+          if (!tmp13) {
             const STRIPE_ERROR_CODES = ClientBillingError.STRIPE_ERROR_CODES;
-            tmp10 = !STRIPE_ERROR_CODES.has(str7.code);
+            tmp13 = !STRIPE_ERROR_CODES.has(str5.code);
           }
-          if (!tmp10) {
-            tmp8 = tmp10;
+          if (!tmp13) {
+            tmp11 = tmp13;
           } else {
-            if ("setup_intent_unexpected_state" !== str7.code) {
-              if ("payment_intent_unexpected_state" === str7.code) {
-                if (null != str7.payment_intent) {
-                  let tmp11 = "canceled" !== str7.payment_intent.status;
+            if ("setup_intent_unexpected_state" !== str5.code) {
+              if ("payment_intent_unexpected_state" === str5.code) {
+                if (null != str5.payment_intent) {
+                  let tmp14 = "canceled" !== str5.payment_intent.status;
                 }
               }
-              tmp11 = null != str7.code || !self.isStripeWalletSelected();
+              tmp14 = null != str5.code || !self.isStripeWalletSelected();
             }
-            str7 = "canceled";
-            tmp11 = "canceled" !== str7.setup_intent.status;
+            str5 = "canceled";
+            tmp14 = "canceled" !== str5.setup_intent.status;
           }
         }
-        tmp7 = tmp8;
+        tmp10 = tmp11;
       }
-      return tmp7;
+      return tmp10;
     } else if ("http_error" === shape) {
       return !BillingUtils.isExpectedHttpClientError(classification.error);
     } else if ("stripe_wallet_exception" === shape) {
       return false;
     } else if ("error" === shape) {
-      return !re12.test(classification.error.message);
+      const error = classification.error;
+      const message = error.message;
+      let tmp3 = error.name !== LinkJsError;
+      if (!tmp3) {
+        tmp3 = !message.includes(ljs002);
+      }
+      if (tmp3) {
+        tmp3 = !re12.test(message);
+      }
+      return tmp3;
     } else if ("gateway_sdk_error" === shape) {
       return !set4.has(classification.error.code);
     } else {
@@ -523,7 +534,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_14.reduce((acc, item) => {
+              reduced = closure_1_16.reduce((acc, item) => {
                 [tmp, ] = item;
                 return acc.replace(tmp, (str) => {
                   if (str === str.toUpperCase()) {
@@ -577,7 +588,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_14.reduce((acc, item) => {
+              reduced = closure_1_16.reduce((acc, item) => {
                 [tmp, ] = item;
                 return acc.replace(tmp, (str) => {
                   if (str === str.toUpperCase()) {
@@ -631,7 +642,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_14.reduce((acc, item) => {
+              reduced = closure_1_16.reduce((acc, item) => {
                 [tmp, ] = item;
                 return acc.replace(tmp, (str) => {
                   if (str === str.toUpperCase()) {
@@ -685,7 +696,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_14.reduce((acc, item) => {
+              reduced = closure_1_16.reduce((acc, item) => {
                 [tmp, ] = item;
                 return acc.replace(tmp, (str) => {
                   if (str === str.toUpperCase()) {
@@ -739,7 +750,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_14.reduce((acc, item) => {
+              reduced = closure_1_16.reduce((acc, item) => {
                 [tmp, ] = item;
                 return acc.replace(tmp, (str) => {
                   if (str === str.toUpperCase()) {
@@ -793,7 +804,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_14.reduce((acc, item) => {
+              reduced = closure_1_16.reduce((acc, item) => {
                 [tmp, ] = item;
                 return acc.replace(tmp, (str) => {
                   if (str === str.toUpperCase()) {
@@ -865,7 +876,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
             items1[1] = arr.map((item) => {
               let reduced = item;
               if (typeof item === "string") {
-                reduced = closure_1_14.reduce((acc, item) => {
+                reduced = closure_1_16.reduce((acc, item) => {
                   [tmp, ] = item;
                   return acc.replace(tmp, (str) => {
                     if (str === str.toUpperCase()) {

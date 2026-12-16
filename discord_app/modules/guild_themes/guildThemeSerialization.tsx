@@ -1,6 +1,6 @@
-// === Module 5181: guildThemeSerialization ===
+// === Module 5185: guildThemeSerialization ===
 
-// Module 5181 (guildThemeSerialization)
+// Module 5185 (guildThemeSerialization)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_themes/guildThemeSerialization.tsx");

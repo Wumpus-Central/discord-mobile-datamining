@@ -1,33 +1,33 @@
-// === Module 12498: ConnectionsRoleMessageBadgeActionSheet ===
+// === Module 12557: ConnectionsRoleMessageBadgeActionSheet ===
 
-// Module 12498 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 12557 (ConnectionsRoleMessageBadgeActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5314 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import useThemeDefault from "useTheme" /* 6114 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6944 */;
-import PlatformsDefault from "Platforms" /* 7542 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7755 */;
-import BotTagDefault from "BotTag" /* 9372 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12040 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12044 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import shared from "shared" /* 5317 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import useThemeDefault from "useTheme" /* 6120 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6950 */;
+import PlatformsDefault from "Platforms" /* 7548 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7761 */;
+import BotTagDefault from "BotTag" /* 9378 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12100 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12104 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserRecord from "UserRecord" /* 1408 */;
+import UserRecord from "UserRecord" /* 1409 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12499 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12558 */;
 
 require = fn;
 function PopoutCheck(arg0) {
@@ -184,12 +184,12 @@ class PopoutChecks {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const OperatorTypes = fn(7756).OperatorTypes;
+const OperatorTypes = fn(7762).OperatorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, EMPTY_STRING_SNOWFLAKE_ID: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { flexDirection: "column", alignItems: "center", padding: 16 }, header: { width: "100%", flexDirection: "row", alignItems: "center", paddingBottom: 16, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: nativeDefault.space.PX_24 }, verifiedContainer: { marginRight: 8, height: 24, width: 24 }, headerTextContainer: { flexShrink: 1, flexDirection: "column" }, verifiedCheck: { position: "absolute", left: 0, top: 0 }, loadingSpinner: { marginVertical: 40 }, popoutCheck: { flexDirection: "row", alignItems: "center", marginTop: 8, marginLeft: 32, paddingRight: 20 }, popoutCheckIcon: null, popoutChecksGroup: null, popoutChecksGroupBottomMargin: null, popoutCheckGroupName: null, popoutCheckGroupPlatformIcon: null, button: null, botTag: null };
 let obj3 = { width: "100%", flexDirection: "row", alignItems: "center", paddingBottom: 16, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: nativeDefault.space.PX_24 };
 obj2.popoutCheckIcon = { marginRight: 8, tintColor: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE };

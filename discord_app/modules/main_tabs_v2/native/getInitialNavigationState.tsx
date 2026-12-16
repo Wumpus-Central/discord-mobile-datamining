@@ -1,18 +1,18 @@
-// === Module 5480: getInitialNavigationState ===
+// === Module 5483: getInitialNavigationState ===
 
-// Module 5480 (getInitialNavigationState)
+// Module 5483 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
-import router_utils from "router_utils" /* 1099 */;
-import matchPathCompat from "matchPathCompat" /* 5344 */;
-import RouteUtils from "RouteUtils" /* 5357 */;
-import useChatLayout from "useChatLayout" /* 5481 */;
-import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5484 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6138 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16083 */;
+import router_utils from "router_utils" /* 1100 */;
+import matchPathCompat from "matchPathCompat" /* 5347 */;
+import RouteUtils from "RouteUtils" /* 5360 */;
+import useChatLayout from "useChatLayout" /* 5484 */;
+import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5487 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16097 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5343 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5346 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 
 require = fn;
 function getInitialGuildState(guildId, channelId, flag) {

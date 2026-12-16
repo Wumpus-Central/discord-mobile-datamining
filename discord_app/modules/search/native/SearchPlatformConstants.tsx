@@ -1,12 +1,12 @@
-// === Module 13417: SearchPlatformConstants ===
+// === Module 12045: SearchPlatformConstants ===
 
-// Module 13417 (SearchPlatformConstants)
-import LinkingWhitelist from "LinkingWhitelist" /* 6015 */;
-import FacebookNeutralIcon from "FacebookNeutralIcon" /* 8658 */;
-import InstagramNeutralIcon from "InstagramNeutralIcon" /* 8660 */;
-import YoutubeNeutralIcon from "YoutubeNeutralIcon" /* 9670 */;
-import TiktokNeutralIcon from "TiktokNeutralIcon" /* 13418 */;
-import TwitterNeutralIcon from "TwitterNeutralIcon" /* 13420 */;
+// Module 12045 (SearchPlatformConstants)
+import LinkingWhitelist from "LinkingWhitelist" /* 6020 */;
+import FacebookNeutralIcon from "FacebookNeutralIcon" /* 8664 */;
+import InstagramNeutralIcon from "InstagramNeutralIcon" /* 8666 */;
+import YoutubeNeutralIcon from "YoutubeNeutralIcon" /* 9676 */;
+import TiktokNeutralIcon from "TiktokNeutralIcon" /* 12046 */;
+import TwitterNeutralIcon from "TwitterNeutralIcon" /* 12048 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ REGEX: LinkingWhitelist.LINKING_WHITELIST.tiktok.regex, Icon: TiktokNeutralIcon.TiktokNeutralIcon }, , , , ];

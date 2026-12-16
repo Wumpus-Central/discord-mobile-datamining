@@ -1,20 +1,20 @@
-// === Module 2685: ? ===
+// === Module 2693: ? ===
 
-// Module 2685
-import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
-import _mod2686 from "module_2686" /* 2686 */;
-import module_1153_mod from "module_1153" /* 1153 */;
+// Module 2693
+import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
+import _mod2694 from "module_2694" /* 2694 */;
+import module_1154_mod from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;
 
-let module_1153 = module_1153_mod;
-const loader = module_1153.createLoader({
+let module_1154 = module_1154_mod;
+const loader = module_1154.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2686);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2694);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1153 = module_1153_mod;
-const messagesProxy = module_1153.makeMessagesProxy(loader);
+let module_1154 = module_1154_mod;
+const messagesProxy = module_1154.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/game_organization_invites/GameOrganizationInvitesUntranslated.messages.js");
 
 export default messagesProxy;

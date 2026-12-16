@@ -1,13 +1,13 @@
-// === Module 17463: UserSettingsGuildRoleSubscriptions ===
+// === Module 17479: UserSettingsGuildRoleSubscriptions ===
 
-// Module 17463 (UserSettingsGuildRoleSubscriptions)
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useRestorePurchasesDefault from "useRestorePurchases" /* 17464 */;
-import useActiveGuildSubscriptionsDefault from "useActiveGuildSubscriptions" /* 17465 */;
-import LoadingIndicatorDefault from "LoadingIndicator" /* 17469 */;
-import ManageSubscriptionCardDefault from "ManageSubscriptionCard" /* 17470 */;
+// Module 17479 (UserSettingsGuildRoleSubscriptions)
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useRestorePurchasesDefault from "useRestorePurchases" /* 17480 */;
+import useActiveGuildSubscriptionsDefault from "useActiveGuildSubscriptions" /* 17481 */;
+import LoadingIndicatorDefault from "LoadingIndicator" /* 17485 */;
+import ManageSubscriptionCardDefault from "ManageSubscriptionCard" /* 17486 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,7 +40,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let c7 = "role-subscriptions";
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({ container: { flex: 1 }, list: { flex: 1 }, listContentContainer: { paddingHorizontal: 16 }, sectionHeader: { paddingVertical: 24 }, sectionSubtitle: { marginTop: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/manage_subscriptions/UserSettingsGuildRoleSubscriptions.tsx");

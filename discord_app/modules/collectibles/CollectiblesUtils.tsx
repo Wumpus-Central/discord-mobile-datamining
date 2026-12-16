@@ -1,22 +1,22 @@
-// === Module 8431: CollectiblesUtils ===
+// === Module 8437: CollectiblesUtils ===
 
-// Module 8431 (CollectiblesUtils)
+// Module 8437 (CollectiblesUtils)
 import apply from "apply" /* 12 */;
 import Constants2 from "Constants" /* 1082 */;
-import util from "util" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import PerksStateUtils from "PerksStateUtils" /* 1395 */;
-import user from "user" /* 1402 */;
-import NameplateRecord from "NameplateRecord" /* 2116 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import PriceUtils from "PriceUtils" /* 6094 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8424 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8425 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8426 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8430 */;
-import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8432 */;
+import util from "util" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PerksStateUtils from "PerksStateUtils" /* 1396 */;
+import user from "user" /* 1403 */;
+import NameplateRecord from "NameplateRecord" /* 2117 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import EntitlementTypes from "EntitlementTypes" /* 2180 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import PriceUtils from "PriceUtils" /* 6099 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8430 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8431 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8432 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
+import ShopAssetConfigRecord from "ShopAssetConfigRecord" /* 8438 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -275,7 +275,7 @@ export function getBundleItemsPriceSum(bundledProducts, arg1) {
         return acc + num;
       }, 0);
     } else {
-      tmp(1381);
+      tmp(1382);
     }
     DEFAULT = constants2.DEFAULT;
     obj = require("PlatformUtils");
@@ -384,7 +384,7 @@ export function getProductDiscount(product, hasShopDiscount, DISCORD_ORB) {
           return acc + num;
         }, 0);
       } else {
-        tmp(1381);
+        tmp(1382);
       }
       DEFAULT = constants2.DEFAULT;
       obj = require("PlatformUtils");
@@ -615,17 +615,17 @@ export const LOGO_ASPECT_RATIO = 3.8;
 export function getLogoSize(arg0) {
   return 3.8 * arg0;
 }
-export function getDaysRemaining(date) {
+export function getDaysRemaining(getFullYear) {
   if (timestamp === undefined) {
     const _Date = Date;
     timestamp = Date.now();
   }
-  date = new Date(timestamp);
+  const date = new Date(timestamp);
   const fullYear = date.getFullYear();
   const month = date.getMonth();
-  const fullYear1 = date.getFullYear();
-  const month1 = date.getMonth();
-  return Math.floor((Date.UTC(fullYear1, month1, date.getDate()) - Date.UTC(fullYear, month, date.getDate())) / 86400000);
+  const fullYear1 = getFullYear.getFullYear();
+  const month1 = getFullYear.getMonth();
+  return Math.floor((Date.UTC(fullYear1, month1, getFullYear.getDate()) - Date.UTC(fullYear, month, date.getDate())) / 86400000);
 }
 export function shouldShowLimitedTimeBadge(categoryWillUnpublishAt) {
   let tmp = null != categoryWillUnpublishAt;

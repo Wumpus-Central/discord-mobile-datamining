@@ -1,10 +1,10 @@
-// === Module 18946: TopSoundboardSoundsActionCreators ===
+// === Module 18962: TopSoundboardSoundsActionCreators ===
 
-// Module 18946 (TopSoundboardSoundsActionCreators)
+// Module 18962 (TopSoundboardSoundsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserStore from "UserStore" /* 1389 */;
-import SoundboardStore from "SoundboardStore" /* 5511 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16077 */;
+import UserStore from "UserStore" /* 1390 */;
+import SoundboardStore from "SoundboardStore" /* 5514 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16091 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ export function maybeFetchTopSoundboardSoundsByGuild(id) {
         if (!obj.isPseudoGuildId(id)) {
           const obj3 = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH", guildId: id };
           DispatcherDefault.dispatch(obj3);
-          const HTTP = tmp2(1287).HTTP;
+          const HTTP = tmp2(1288).HTTP;
           const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(id), oldFormErrors: true, rejectWithError: true };
           value = HTTP.get(obj4);
           value.then((body) => {
@@ -50,7 +50,7 @@ export function fetchTopSoundboardSounds(guildId) {
   if (!obj.isPseudoGuildId(guildId)) {
     const obj3 = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH", guildId };
     DispatcherDefault.dispatch(obj3);
-    const HTTP = tmp(1287).HTTP;
+    const HTTP = tmp(1288).HTTP;
     const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(guildId), oldFormErrors: true, rejectWithError: true };
     value = HTTP.get(obj4);
     value.then((body) => {

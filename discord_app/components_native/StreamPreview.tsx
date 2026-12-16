@@ -1,23 +1,23 @@
-// === Module 14648: StreamPreview ===
+// === Module 14658: StreamPreview ===
 
-// Module 14648 (StreamPreview)
+// Module 14658 (StreamPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import Pressables from "Pressables" /* 6930 */;
-import _modDef14649 from "module_14649" /* 14649 */;
-import _modDef14650 from "module_14650" /* 14650 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14651 */;
+import util from "util" /* 1114 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import Pressables from "Pressables" /* 6936 */;
+import _modDef14659 from "module_14659" /* 14659 */;
+import _modDef14660 from "module_14660" /* 14660 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14661 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let obj2 = { wrapper: null, text: null, fallbackImage: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -38,18 +38,18 @@ DefaultFallback.prototype["render"] = function render() {
   const obj2 = { resizeMode: "contain", style: tmp.fallbackImage, source: null };
   const tmp6 = FastImageDefault;
   if (obj3.isThemeDark(this.props.theme)) {
-    let tmp4Result = _modDef14649;
+    let tmp4Result = _modDef14659;
   } else {
-    tmp4Result = _modDef14650;
+    tmp4Result = _modDef14660;
   }
   obj2.source = tmp4Result;
   obj.children = hasOwnProperty(tmp6, obj2);
   return hasOwnProperty(React3, obj);
 };
-DefaultFallback.contextType = fn(5367).ThemeContext;
-createStyles = fn(5307);
+DefaultFallback.contextType = fn(5370).ThemeContext;
+createStyles = fn(5310);
 const obj6 = { touchable: null, imageContainer: null, image: null };
-let size = { flex: 1, width: "100%", height: "_desired", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
+let size = { flex: 1, width: "100%", height: "set", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj6.touchable = size;
 let obj4 = { textAlign: "center", fontSize: 14, lineHeight: 18, marginTop: 16, color: nativeDefault.colors.TEXT_MUTED };
 obj6.imageContainer = { flex: 1, backgroundColor: nativeDefault.unsafe_rawColors.BLACK };
@@ -111,7 +111,7 @@ StreamPreview.prototype["render"] = function render() {
   }
   tmp8 = renderFallbackResult1;
 };
-StreamPreview.contextType = fn(5367).ThemeContext;
+StreamPreview.contextType = fn(5370).ThemeContext;
 StreamPreview.defaultProps = {
   renderFallback: function defaultRenderFallback(arg0, theme) {
     const obj = { theme, caption: null };

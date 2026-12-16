@@ -1,25 +1,25 @@
-// === Module 20387: StreamVolumeMovedNotice ===
+// === Module 20407: StreamVolumeMovedNotice ===
 
-// Module 20387 (StreamVolumeMovedNotice)
+// Module 20407 (StreamVolumeMovedNotice)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9791 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
+import util from "util" /* 1114 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const showStreamVolumeMovedHint = fn(15932).showStreamVolumeMovedHint;
-const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const showStreamVolumeMovedHint = fn(15946).showStreamVolumeMovedHint;
+const VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/stream_volume_moved/StreamVolumeMovedNotice.tsx");

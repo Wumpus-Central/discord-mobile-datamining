@@ -1,9 +1,9 @@
-// === Module 20805: GuildSettingsStickerCreateModal ===
+// === Module 20825: GuildSettingsStickerCreateModal ===
 
-// Module 20805 (GuildSettingsStickerCreateModal)
-import util from "util" /* 1113 */;
-import Link from "Link" /* 1507 */;
-import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20806 */;
+// Module 20825 (GuildSettingsStickerCreateModal)
+import util from "util" /* 1114 */;
+import Link from "Link" /* 1508 */;
+import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20826 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,10 +15,10 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ guildId: require, stickerId } = arg0);
   dependencyMap = undefined;
   c3 = undefined;
-  ({ onGoBack: c2, ref: c3 } = stickerId(10761)());
-  const tmp2 = stickerId(10761)();
+  ({ onGoBack: c2, ref: c3 } = stickerId(10767)());
+  const tmp2 = stickerId(10767)();
   const isFocused = Link.useIsFocused();
-  stickerId(5820)(() => {
+  stickerId(5825)(() => {
     onFinish(true);
     return true;
   }, isFocused);
@@ -29,7 +29,7 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   } else {
     tdhW5b = util.t["3DzNjU"];
   }
-  const tmp7 = stickerId(10764);
+  const tmp7 = stickerId(10770);
   return tmp6(tmp7, {
     screenKey: "guild-settings-sticker-create",
     title: intl.string(tdhW5b),

@@ -1,9 +1,9 @@
-// === Module 19884: ShopCoachmark ===
+// === Module 19901: ShopCoachmark ===
 
-// Module 19884 (ShopCoachmark)
+// Module 19901 (ShopCoachmark)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,9 +12,9 @@ function CoachmarkImg(arg0) {
   const tmp = closure_6();
   return jsx(native.Avatar, { style: closure_6().image, source, avatarDecoration: { asset: decorationAsset }, size: native.AvatarSizes.XXLARGE });
 }
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_6 = createStyles.createStyles({ image: { marginTop: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/ShopCoachmark.tsx");

@@ -1,9 +1,9 @@
-// === Module 15466: GuildThemeResolver ===
+// === Module 15479: GuildThemeResolver ===
 
-// Module 15466 (GuildThemeResolver)
+// Module 15479 (GuildThemeResolver)
 import initialize from "initialize" /* 504 */;
-import GuildThemePresets from "GuildThemePresets" /* 5475 */;
-import GuildThemePreviewStore from "GuildThemePreviewStore" /* 15467 */;
+import GuildThemePresets from "GuildThemePresets" /* 5478 */;
+import GuildThemePreviewStore from "GuildThemePreviewStore" /* 15480 */;
 
 require = fn;
 const size = fn(2);

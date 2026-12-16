@@ -1,16 +1,16 @@
-// === Module 19341: useInlineFrameOAuthNavigation ===
+// === Module 19358: useInlineFrameOAuthNavigation ===
 
-// Module 19341 (useInlineFrameOAuthNavigation)
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+// Module 19358 (useInlineFrameOAuthNavigation)
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5497 */;
+import FramesStore from "FramesStore" /* 5500 */;
 
 require = fn;
-const isLaunched = fn(5498).isLaunched;
+const isLaunched = fn(5501).isLaunched;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_8 = fn(12486).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_8 = fn(12545).OAUTH2_AUTHORIZE_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/useInlineFrameOAuthNavigation.tsx");
 
@@ -49,7 +49,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {

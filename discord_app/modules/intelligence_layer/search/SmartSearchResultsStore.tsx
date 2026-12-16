@@ -1,18 +1,18 @@
-// === Module 13404: SmartSearchResultsStore ===
+// === Module 12032: SmartSearchResultsStore ===
 
-// Module 13404 (SmartSearchResultsStore)
+// Module 12032 (SmartSearchResultsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import privDefault from "priv" /* 1457 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13405 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import privDefault from "priv" /* 1458 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 12033 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function handleReset() {
   closure_6.reset();
 }
-const SmartSearchConstants = fn(13402);
+const SmartSearchConstants = fn(12030);
 ({ MAX_CACHED_ANSWERS_PER_GUILD: hasOwnProperty, MAX_CACHED_ANSWER_GUILDS } = SmartSearchConstants);
 let closure_6 = new privDefault({ max: MAX_CACHED_ANSWER_GUILDS });
 const Store = initializeDefault.Store;

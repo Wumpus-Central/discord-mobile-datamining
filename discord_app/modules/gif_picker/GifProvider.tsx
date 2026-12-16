@@ -1,7 +1,7 @@
-// === Module 11273: GifProvider ===
+// === Module 11279: GifProvider ===
 
-// Module 11273 (GifProvider)
-import util from "util" /* 1113 */;
+// Module 11279 (GifProvider)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gif_picker/GifProvider.tsx");

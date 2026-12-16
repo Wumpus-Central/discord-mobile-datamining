@@ -1,13 +1,13 @@
-// === Module 12537: ForumChannelStore ===
+// === Module 12596: ForumChannelStore ===
 
-// Module 12537 (ForumChannelStore)
+// Module 12596 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8357 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8363 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = fn;
 let set = new Set();
-let obj = { layoutType: fn(5164).ForumLayout.LIST, sortOrder: fn(5163).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(5165).ThreadSearchTagSetting.MATCH_SOME };
+let obj = { layoutType: fn(5171).ForumLayout.LIST, sortOrder: fn(5170).ThreadSortOrder.CREATION_DATE, tagFilter: set, tagSetting: fn(5172).ThreadSearchTagSetting.MATCH_SOME };
 let closure_6 = function ForumChannelStoreState(set, get) {
   obj = Object.create(new.target.prototype);
   obj.channelStates = {};

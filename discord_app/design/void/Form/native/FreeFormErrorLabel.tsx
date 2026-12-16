@@ -1,7 +1,7 @@
-// === Module 7386: FreeFormErrorLabel ===
+// === Module 7392: FreeFormErrorLabel ===
 
-// Module 7386 (FreeFormErrorLabel)
-import shared from "shared" /* 5314 */;
+// Module 7392 (FreeFormErrorLabel)
+import shared from "shared" /* 5317 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("design/void/Form/native/FreeFormError
 export default function Label(style) {
   const children = style.children;
   let nodeText;
-  nodeText = nodeText(5467).getNodeText(children);
+  nodeText = nodeText(5470).getNodeText(children);
   items = [nodeText];
   const effect = noop.useEffect(() => {
     let tmp2 = null != nodeText;
@@ -24,5 +24,5 @@ export default function Label(style) {
       AccessibilityAnnouncer.announce(nodeText);
     }
   }, items);
-  return jsx(nodeText(5826).Text, { style: style.style, variant: "body-xs/medium", color: "text-feedback-critical", children });
+  return jsx(nodeText(5831).Text, { style: style.style, variant: "body-xs/medium", color: "text-feedback-critical", children });
 };

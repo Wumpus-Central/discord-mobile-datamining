@@ -1,18 +1,18 @@
-// === Module 11903: ChatBanner ===
+// === Module 11909: ChatBanner ===
 
-// Module 11903 (ChatBanner)
+// Module 11909 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7676 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7679 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8345 */;
-import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11905 */;
-import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11906 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7682 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7685 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8351 */;
+import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11911 */;
+import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11912 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
 
 require = fn;
 class OptInChannelBanner {
@@ -81,25 +81,25 @@ function ArchivedLockedThreadChatBanner(channel) {
     obj2.banner_type = "thread";
     obj.track(constants3.CHANNEL_BANNER_VIEWED, obj2);
   }, items);
-  let canUnarchiveThread = channel(7839).useCanUnarchiveThread(channel);
+  let canUnarchiveThread = channel(7845).useCanUnarchiveThread(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: null };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: null };
-  let obj = channel(7839);
-  const intl = channel(1113).intl;
+  let obj = channel(7845);
+  const intl = channel(1114).intl;
   const string = intl.string;
-  const t = channel(1113).t;
+  const t = channel(1114).t;
   if (isForumPostResult) {
     let stringResult = string(t["833FDn"]);
   } else {
     stringResult = string(t.rEeodK);
   }
   obj3.children = stringResult;
-  const items1 = [closure_12(channel(5826).Text, obj3), ];
+  const items1 = [closure_12(channel(5831).Text, obj3), ];
   if (canUnarchiveThread) {
     let obj4 = { style: tmp.threadBannerButton, children: null };
     const obj5 = { variant: "secondary", size: "sm", text: null, onPress: null };
-    const intl2 = tmp3(1113).intl;
-    obj5.text = intl2.string(tmp3(1113).t["0dvvEi"]);
+    const intl2 = tmp3(1114).intl;
+    obj5.text = intl2.string(tmp3(1114).t["0dvvEi"]);
     obj5.onPress = function handleClick() {
       const obj2 = {};
       const obj = AnalyticsUtilsDefault;
@@ -110,7 +110,7 @@ function ArchivedLockedThreadChatBanner(channel) {
       obj.track(constants3.CHANNEL_BANNER_CTA_CLICKED, obj2);
       ThreadActionCreatorsDefault.unarchiveThread(channel, false);
     };
-    obj4.children = closure_12(tmp3(5840).Button, obj5);
+    obj4.children = closure_12(tmp3(5845).Button, obj5);
     canUnarchiveThread = closure_12(closure_4, obj4);
   }
   items1[1] = canUnarchiveThread;
@@ -129,25 +129,25 @@ function LockedThreadChatBanner(channel) {
     obj2.banner_type = "thread";
     obj.track(constants3.CHANNEL_BANNER_VIEWED, obj2);
   }, items);
-  let isThreadModerator = channel(7839).useIsThreadModerator(channel);
+  let isThreadModerator = channel(7845).useIsThreadModerator(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: null };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: null };
-  let obj = channel(7839);
-  const intl = channel(1113).intl;
+  let obj = channel(7845);
+  const intl = channel(1114).intl;
   const string = intl.string;
-  const t = channel(1113).t;
+  const t = channel(1114).t;
   if (isForumPostResult) {
     let stringResult = string(t.E7oO8u);
   } else {
     stringResult = string(t["V/JF2N"]);
   }
   obj3.children = stringResult;
-  const items1 = [closure_12(channel(5826).Text, obj3), ];
+  const items1 = [closure_12(channel(5831).Text, obj3), ];
   if (isThreadModerator) {
     let obj4 = { style: tmp.threadBannerButton, children: null };
     const obj5 = { variant: "secondary", size: "sm", text: null, onPress: null };
-    const intl2 = tmp3(1113).intl;
-    obj5.text = intl2.string(tmp3(1113).t.zA9d1J);
+    const intl2 = tmp3(1114).intl;
+    obj5.text = intl2.string(tmp3(1114).t.zA9d1J);
     obj5.onPress = function handleClick() {
       const obj2 = {};
       const obj = AnalyticsUtilsDefault;
@@ -158,7 +158,7 @@ function LockedThreadChatBanner(channel) {
       obj.track(constants3.CHANNEL_BANNER_CTA_CLICKED, obj2);
       ThreadActionCreatorsDefault.unlockThread(channel);
     };
-    obj4.children = closure_12(tmp3(5840).Button, obj5);
+    obj4.children = closure_12(tmp3(5845).Button, obj5);
     isThreadModerator = closure_12(closure_4, obj4);
   }
   items1[1] = isThreadModerator;
@@ -177,25 +177,25 @@ function NewMessagesChatBar(channel) {
     if (unreadCount <= 0) {
       tmp2 = null;
     } else {
-      XSmallBoldIcon(1113).t;
+      XSmallBoldIcon(1114).t;
       const isEstimatedResult = ReadStateStore.isEstimated(channel.id);
       const t = { style: stringResult.newMessageBar, children: null };
       const obj2 = { accessibilityRole: "button", style: stringResult.newMessageBarTextContainer, onPress: handleScrollToNewMessages, children: null };
       const obj3 = { variant: "body-sm/semibold", color: "text-overlay-light", children: null };
-      const intl = XSmallBoldIcon(1113).intl;
+      const intl = XSmallBoldIcon(1114).intl;
       const obj4 = { count: unreadCount, timestamp: channel.oldestUnreadTimestamp };
       obj3.children = intl.format(ReadStateStore.isEstimated(channel.id) ? t.wvtbbG : t["BctFH/"], obj4);
-      obj2.children = closure_12(XSmallBoldIcon(5826).Text, obj3);
-      const items1 = [closure_12(XSmallBoldIcon(6930).PressableOpacity, obj2), ];
-      handleScrollToNewMessages = XSmallBoldIcon(6930).PressableOpacity;
+      obj2.children = closure_12(XSmallBoldIcon(5831).Text, obj3);
+      const items1 = [closure_12(XSmallBoldIcon(6936).PressableOpacity, obj2), ];
+      handleScrollToNewMessages = XSmallBoldIcon(6936).PressableOpacity;
       const obj5 = { style: stringResult.newMessageBarCloseButton, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
-      const intl2 = XSmallBoldIcon(1113).intl;
-      stringResult = intl2.string(XSmallBoldIcon(1113).t.e6RscS);
+      const intl2 = XSmallBoldIcon(1114).intl;
+      stringResult = intl2.string(XSmallBoldIcon(1114).t.e6RscS);
       obj5.accessibilityLabel = stringResult;
       obj5.onPress = function onPress() {
         return ReadStateActionCreators.ack(channel.id, { section: constants4.NEW_MESSAGES_BANNER, object: constants2.MARK_CHANNEL_AS_READ_BUTTON, objectType: constants.ACK_MANUAL });
       };
-      XSmallBoldIcon = XSmallBoldIcon(11908).XSmallBoldIcon;
+      XSmallBoldIcon = XSmallBoldIcon(11914).XSmallBoldIcon;
       const obj6 = { size: "sm", color: null };
       WHITE = nativeDefault.colors.WHITE;
       obj6.color = WHITE;
@@ -210,12 +210,12 @@ function NewMessagesChatBar(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
-const ChatOverlays = fn(11904).ChatOverlays;
+const ChatOverlays = fn(11910).ChatOverlays;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_8, AnalyticsObjects: closure_9, AnalyticEvents: closure_10, AnalyticsSections: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { threadBannerContainer: { alignSelf: "stretch", minHeight: 60, flexDirection: "row", paddingHorizontal: 16, paddingVertical: 12, alignItems: "center", flexGrow: 0, zIndex: 100, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, threadBannerTitle: { flex: 1, lineHeight: 18 }, threadBannerButton: { flexGrow: 0, paddingVertical: 7, paddingHorizontal: 16, marginLeft: 16 }, newMessageBar: null, newMessageBarTextContainer: null, newMessageBarCloseButton: null, optInChannelBannerContainer: null, topBorder: null, optInChannelBannerText: null, optInChannelBannerButtonContainer: null };
 let obj3 = { alignSelf: "stretch", minHeight: 60, flexDirection: "row", paddingHorizontal: 16, paddingVertical: 12, alignItems: "center", flexGrow: 0, zIndex: 100, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.newMessageBar = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, flexDirection: "row", justifyContent: "center", alignItems: "center", overflow: "hidden", zIndex: 100, minHeight: 45 };

@@ -1,7 +1,7 @@
-// === Module 10329: BlockedPaymentsCountryExperiment ===
+// === Module 10335: BlockedPaymentsCountryExperiment ===
 
-// Module 10329 (BlockedPaymentsCountryExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 10335 (BlockedPaymentsCountryExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-03-block-purchases", kind: "user", defaultConfig: { enabled: false }, variations: null };

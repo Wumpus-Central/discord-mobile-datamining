@@ -1,9 +1,9 @@
-// === Module 1368: LIBDISCORE_JSI ===
+// === Module 1369: LIBDISCORE_JSI ===
 
-// Module 1368 (LIBDISCORE_JSI)
+// Module 1369 (LIBDISCORE_JSI)
 import _mod17 from "module_17" /* 17 */;
-import global_types from "global_types" /* 1369 */;
-import clock from "clock" /* 1370 */;
+import global_types from "global_types" /* 1370 */;
+import clock from "clock" /* 1371 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;

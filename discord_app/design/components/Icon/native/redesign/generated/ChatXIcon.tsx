@@ -1,9 +1,9 @@
-// === Module 13565: ChatXIcon ===
+// === Module 13574: ChatXIcon ===
 
-// Module 13565 (ChatXIcon)
+// Module 13574 (ChatXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod13566 from "module_13566" /* 13566 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod13575 from "module_13575" /* 13575 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChatXIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13566, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13575, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

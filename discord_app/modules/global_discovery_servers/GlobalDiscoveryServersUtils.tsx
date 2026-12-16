@@ -1,11 +1,11 @@
-// === Module 21173: GlobalDiscoveryServersUtils ===
+// === Module 21201: GlobalDiscoveryServersUtils ===
 
-// Module 21173 (GlobalDiscoveryServersUtils)
-import util from "util" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import v1 from "v1" /* 1271 */;
+// Module 21201 (GlobalDiscoveryServersUtils)
+import util from "util" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import v1 from "v1" /* 1272 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
 
 require = fn;
 let closure_13 = async function _navigateToGuild() {
@@ -15,12 +15,12 @@ let closure_13 = async function _navigateToGuild() {
   closure_129_6 = obj6;
   await closure_130_2(closure_130_3[6]).startLurking(closure_129_1, closure_129_4, closure_129_6);
   closure_130_1(closure_130_3[7]).track(closure_130_12.GUILD_DISCOVERY_GUILD_SELECTED, { guild_id: closure_129_1, load_id: closure_129_0, card_index: closure_129_2, category_id: closure_129_3, location: closure_129_4 });
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({ loadId: closure_129_0, guildId: closure_129_1, index: closure_129_2, categoryId: closure_129_3, analyticsLocation: closure_129_4, options: closure_129_5 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
-const GlobalDiscoveryServersConstants = fn(9324);
+const GlobalDiscoveryServersConstants = fn(9330);
 ({ GlobalDiscoveryServerTab: closure_6, FEATURED_GUILDS_CACHE_DURATION: metroImportDefault, CategoryId: closure_8, DISCOVERY_ALL_CATEGORIES_ID: closure_9, getLanguageOptions: closure_10, HUBS_CATEGORY_ID: closure_11 } = GlobalDiscoveryServersConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -164,7 +164,7 @@ export function fromDiscoverableGuildServer(id) {
   return obj;
 }
 export function fromDiscoverableGuildSearchResult(id) {
-  const obj = { id: id.id, name: id.name, description: id.description, splash: id.splash, banner: id.banner, icon: id.icon, features: new Set(id.features), presenceCount: null, memberCount: null, premiumSubscriptionCount: "isArray", preferredLocale: "color", discoverySplash: 1376347936, emojis: 157757156 };
+  const obj = { id: id.id, name: id.name, description: id.description, splash: id.splash, banner: id.banner, icon: id.icon, features: new Set(id.features), presenceCount: null, memberCount: null, premiumSubscriptionCount: "isArray", preferredLocale: "code", discoverySplash: true, emojis: true };
   ({ approximate_presence_count: obj.presenceCount, approximate_member_count: obj.memberCount, discovery_splash: obj.discoverySplash } = id);
   obj.emojis = [];
   return obj;

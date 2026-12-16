@@ -1,12 +1,12 @@
-// === Module 18146: useMaybeFetchShopHome ===
+// === Module 18162: useMaybeFetchShopHome ===
 
-// Module 18146 (useMaybeFetchShopHome)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8465 */;
+// Module 18162 (useMaybeFetchShopHome)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5724 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8461 */;
+import ExperimentStore from "ExperimentStore" /* 5729 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8467 */;
 
 const require = globalThis.__r;
 

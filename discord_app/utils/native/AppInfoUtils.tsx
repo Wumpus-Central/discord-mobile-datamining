@@ -1,7 +1,7 @@
-// === Module 20461: AppInfoUtils ===
+// === Module 20481: AppInfoUtils ===
 
-// Module 20461 (AppInfoUtils)
-import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
+// Module 20481 (AppInfoUtils)
+import ClientInfoUtils from "ClientInfoUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const constants = ClientInfoUtils.getConstants();

@@ -1,14 +1,14 @@
-// === Module 11986: useSocialLayerStorefrontEmbedData ===
+// === Module 11992: useSocialLayerStorefrontEmbedData ===
 
-// Module 11986 (useSocialLayerStorefrontEmbedData)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import CodedLink from "CodedLink" /* 5927 */;
+// Module 11992 (useSocialLayerStorefrontEmbedData)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import CodedLink from "CodedLink" /* 5932 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SKUStore from "SKUStore" /* 6693 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7817 */;
-import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 11987 */;
+import SKUStore from "SKUStore" /* 6699 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
+import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 11993 */;
 
 const require = globalThis.__r;
 

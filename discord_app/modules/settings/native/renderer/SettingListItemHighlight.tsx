@@ -1,21 +1,21 @@
-// === Module 16833: SettingListItemHighlight ===
+// === Module 16848: SettingListItemHighlight ===
 
-// Module 16833 (SettingListItemHighlight)
+// Module 16848 (SettingListItemHighlight)
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
+import _modDef1660 from "module_1660" /* 1660 */;
 import noop from "module_19" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16828 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16843 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 let StyleSheet = fn(17).StyleSheet;
 let jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { background: { backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_HOVER } };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = { code: "(function SettingListItemHighlightTsx1(finished){let[scheduleOnRN,clearSelectedSearchResult]=this.__closure;if(finished){scheduleOnRN(clearSelectedSearchResult);}})" };
-let closure_9 = { code: "(function SettingListItemHighlightTsx2(){let[withSequence,withDelay,withTiming,Easing,_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]=this.__closure;return{opacity:withSequence(withDelay(500,withTiming(0,{duration:0})),withTiming(0.2,{duration:300,easing:Easing.ease}),withTiming(0,{duration:300,easing:Easing.ease},'respect-motion-settings',function SettingListItemHighlightTsx1Factory([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]){const SettingListItemHighlightTsx1=function(finished){if(finished){scheduleOnRN(clearSelectedSearchResult);}};SettingListItemHighlightTsx1.__closure=[scheduleOnRN,clearSelectedSearchResult];SettingListItemHighlightTsx1.__workletHash=13822801574758;SettingListItemHighlightTsx1.__initData=_worklet_13822801574758_init_data;return SettingListItemHighlightTsx1;}([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult])))};})" };
+let closure_9 = { code: "(function SettingListItemHighlightTsx2(){let[withSequence,withDelay,withTiming,workletEasingEase,_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]=this.__closure;return{opacity:withSequence(withDelay(500,withTiming(0,{duration:0})),withTiming(0.2,{duration:300,easing:workletEasingEase}),withTiming(0,{duration:300,easing:workletEasingEase},'respect-motion-settings',function SettingListItemHighlightTsx1Factory([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]){const SettingListItemHighlightTsx1=function(finished){if(finished){scheduleOnRN(clearSelectedSearchResult);}};SettingListItemHighlightTsx1.__closure=[scheduleOnRN,clearSelectedSearchResult];SettingListItemHighlightTsx1.__workletHash=13822801574758;SettingListItemHighlightTsx1.__initData=_worklet_13822801574758_init_data;return SettingListItemHighlightTsx1;}([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult])))};})" };
 let obj3 = { backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_HOVER };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/settings/native/renderer/SettingListItemHighlight.tsx");
@@ -25,7 +25,7 @@ export default noop.memo(function SettingListItemHighlight(start) {
   _require = start;
   const end = start.end;
   items = [end, start];
-  const memo = noop.useMemo(() => {
+  const memo = easing.useMemo(() => {
     let lg;
     if (c0) {
       lg = nativeDefault.radii.lg;
@@ -48,15 +48,15 @@ export default noop.memo(function SettingListItemHighlight(start) {
     obj.borderBottomEndRadius = lg3;
     return obj;
   }, items);
-  const callback = noop.useCallback(() => {
-    _undefined5.setState({ selected: null });
+  const callback = easing.useCallback(() => {
+    _undefined4.setState({ selected: null });
   }, []);
   let tmp = closure_7();
-  let items1 = [closure_9, require("module_1659").withSequence, require("module_1659").withDelay, require("timing/timing").withTiming, require("module_1659").Easing, closure_8, require("module_1712").scheduleOnRN, callback];
+  let items1 = [closure_9, require("module_1660").withSequence, require("module_1660").withDelay, require("timing/timing").withTiming, require("module_1660").Easing.ease, closure_8, require("module_1713").scheduleOnRN, callback];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  noop = undefined;
+  easing = undefined;
   StyleSheet = undefined;
   c5 = undefined;
   jsx = undefined;
@@ -65,9 +65,9 @@ export default noop.memo(function SettingListItemHighlight(start) {
     constructor() {
       tmp = closure_0;
       tmp2 = closure_2;
-      obj = { duration: 300, easing: closure_3.ease };
+      obj = { duration: 300, easing: closure_3 };
       tmp3 = closure_1(500, closure_2(0, { duration: 0 }));
-      obj1 = { duration: 300, easing: closure_3.ease };
+      obj1 = { duration: 300, easing: closure_3 };
       items = [, , ];
       items[0] = closure_4;
       items[1] = closure_5;
@@ -99,11 +99,11 @@ export default noop.memo(function SettingListItemHighlight(start) {
   }
   const items2 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
   SettingListItemHighlightTsx2.__closure = items2;
-  SettingListItemHighlightTsx2.__workletHash = 15031503673005;
+  SettingListItemHighlightTsx2.__workletHash = 8242422817891;
   SettingListItemHighlightTsx2.__initData = tmp5;
-  const animatedStyle = require("module_1659").useAnimatedStyle(SettingListItemHighlightTsx2);
+  const animatedStyle = require("module_1660").useAnimatedStyle(SettingListItemHighlightTsx2);
   let obj2 = { pointerEvents: "none", style: null };
   const items3 = [StyleSheet.absoluteFill, tmp.background, memo, animatedStyle, start.style];
   obj2.style = items3;
-  return jsx(_modDef1659.View, { pointerEvents: "none", style: null });
+  return jsx(_modDef1660.View, { pointerEvents: "none", style: null });
 });

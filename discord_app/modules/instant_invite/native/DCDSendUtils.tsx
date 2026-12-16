@@ -1,7 +1,7 @@
-// === Module 6008: DCDSendUtils ===
+// === Module 6013: DCDSendUtils ===
 
-// Module 6008 (DCDSendUtils)
-import NativeIntentsModuleDefault from "NativeIntentsModule" /* 6009 */;
+// Module 6013 (DCDSendUtils)
+import NativeIntentsModuleDefault from "NativeIntentsModule" /* 6014 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ let closure_5 = async function _sendSMS(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -121,7 +121,7 @@ let closure_6 = async function _sendMail(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

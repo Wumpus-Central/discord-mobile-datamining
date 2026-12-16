@@ -1,11 +1,11 @@
-// === Module 11271: GIFPickerViewStore ===
+// === Module 11277: GIFPickerViewStore ===
 
-// Module 11271 (GIFPickerViewStore)
+// Module 11277 (GIFPickerViewStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1113 */;
-import frecency_user_settings from "frecency_user_settings" /* 1234 */;
+import util from "util" /* 1114 */;
+import frecency_user_settings from "frecency_user_settings" /* 1235 */;
 import size from "module_2" /* 2 */;
 
 function getFormatFromUrl(src) {

@@ -1,15 +1,15 @@
-// === Module 19460: ConjureSetupAskCard ===
+// === Module 19477: ConjureSetupAskCard ===
 
-// Module 19460 (ConjureSetupAskCard)
+// Module 19477 (ConjureSetupAskCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import springPresets from "springPresets" /* 5843 */;
-import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 19215 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19462 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import springPresets from "springPresets" /* 5848 */;
+import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 19231 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19479 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ function InlineSettingsForm(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -60,7 +60,7 @@ function InlineSettingsForm(projectId) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp5) {
         c0 = tmp;
         throw tmp5;
@@ -74,7 +74,7 @@ function InlineSettingsForm(projectId) {
   items = [tmp.fields, ];
   let obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = require("util").intl;
-  obj3.text = intl.string(_modDef4443.A7dQd9);
+  obj3.text = intl.string(_modDef4451.A7dQd9);
   obj3.loading = tmp.saving;
   obj3.disabled = !tmp.canSave;
   obj3.onPress = function handleSave() {
@@ -94,7 +94,7 @@ function InlineSettingsForm(projectId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, cardAwaiting: null, status: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.cardAwaiting = { borderColor: nativeDefault.colors.BACKGROUND_BRAND };
@@ -122,7 +122,7 @@ export default function ConjureSetupAskCard(projectId) {
   items = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = require("initialize");
-  const sharedValue = require("module_1659").useSharedValue(1);
+  const sharedValue = require("module_1660").useSharedValue(1);
   const items1 = [sharedValue, entering, status, stateFromStores, conjureSetupAskCard.transitionId];
   const layoutEffect = stateFromStores.useLayoutEffect(() => {
     if (entering) {
@@ -133,7 +133,7 @@ export default function ConjureSetupAskCard(projectId) {
     }
     const result2 = sharedValue.set(1);
   }, items1);
-  const obj3 = require("module_1659");
+  const obj3 = require("module_1660");
   const items2 = [closure_11, sharedValue, require("native")];
   _require = undefined;
   importDefault = undefined;
@@ -152,8 +152,8 @@ export default function ConjureSetupAskCard(projectId) {
   ConjureSetupAskCardTsx1.__closure = items3;
   ConjureSetupAskCardTsx1.__workletHash = 11158670898070;
   ConjureSetupAskCardTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1659").useAnimatedStyle(ConjureSetupAskCardTsx1);
-  const obj4 = require("module_1659");
+  const animatedStyle = require("module_1660").useAnimatedStyle(ConjureSetupAskCardTsx1);
+  const obj4 = require("module_1660");
   const items4 = [closure_12, sharedValue];
   _require = undefined;
   [tmp14, tmp15] = items4;
@@ -172,7 +172,7 @@ export default function ConjureSetupAskCard(projectId) {
   ConjureSetupAskCardTsx2.__workletHash = 4768574487471;
   ConjureSetupAskCardTsx2.__initData = tmp14;
   let tmp17 = null;
-  const animatedStyle1 = require("module_1659").useAnimatedStyle(ConjureSetupAskCardTsx2);
+  const animatedStyle1 = require("module_1660").useAnimatedStyle(ConjureSetupAskCardTsx2);
   if (conjureSetupAskCard.tags.length > 0) {
     const obj5 = { label: copy.title, size: "xs", items: null };
     const tags = conjureSetupAskCard.tags;

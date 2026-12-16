@@ -1,7 +1,7 @@
-// === Module 6714: MemberVerificationAlertPending ===
+// === Module 6720: MemberVerificationAlertPending ===
 
-// Module 6714 (MemberVerificationAlertPending)
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6705 */;
+// Module 6720 (MemberVerificationAlertPending)
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6711 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,23 +23,23 @@ export default function MemberVerificationAlertPending(guildId) {
   }, items);
   const obj = {};
   const merged1 = Object.assign(merged);
-  obj.icon = guildId(6716).ClipboardListIcon;
-  const intl = guildId(1113).intl;
-  obj.header = intl.string(guildId(1113).t.zhfXbs);
-  const intl2 = guildId(1113).intl;
-  obj.subtitle = intl2.string(guildId(1113).t["SRM/e/"]);
+  obj.icon = guildId(6722).ClipboardListIcon;
+  const intl = guildId(1114).intl;
+  obj.header = intl.string(guildId(1114).t.zhfXbs);
+  const intl2 = guildId(1114).intl;
+  obj.subtitle = intl2.string(guildId(1114).t["SRM/e/"]);
   const obj2 = { children: null };
   const obj3 = { variant: "secondary", text: null, onPress: null };
-  const intl3 = guildId(1113).intl;
-  obj3.text = intl3.string(guildId(1113).t.f293OM);
+  const intl3 = guildId(1114).intl;
+  obj3.text = intl3.string(guildId(1114).t.f293OM);
   obj3.onPress = onClose;
-  const items1 = [closure_4(guildId(5840).Button, obj3), ];
+  const items1 = [closure_4(guildId(5845).Button, obj3), ];
   const obj4 = { text: null, variant: "destructive", onPress: null };
-  const intl4 = guildId(1113).intl;
-  obj4.text = intl4.string(guildId(1113).t.mqtdmQ);
+  const intl4 = guildId(1114).intl;
+  obj4.text = intl4.string(guildId(1114).t.mqtdmQ);
   obj4.onPress = callback;
-  items1[1] = closure_4(guildId(5840).Button, obj4);
+  items1[1] = closure_4(guildId(5845).Button, obj4);
   obj2.children = items1;
   obj.buttons = closure_6(closure_5, obj2);
-  return closure_4(onClose(6715), obj);
+  return closure_4(onClose(6721), obj);
 };

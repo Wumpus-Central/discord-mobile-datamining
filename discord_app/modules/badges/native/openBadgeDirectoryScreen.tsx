@@ -1,10 +1,10 @@
-// === Module 14085: openBadgeDirectoryScreen ===
+// === Module 14092: openBadgeDirectoryScreen ===
 
-// Module 14085 (openBadgeDirectoryScreen)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7390 */;
+// Module 14092 (openBadgeDirectoryScreen)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7396 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "badge-directory";
@@ -26,7 +26,7 @@ export function openBadgeDirectoryScreen(arg0) {
   }
   const obj2 = ModalActionCreatorsDefault;
   const obj3 = { targetUserId: obj.targetUserId };
-  const tmp3 = asyncRequireImpl(14086, dependencyMap.paths);
+  const tmp3 = asyncRequireImpl(14093, dependencyMap.paths);
   if (!obj4.isIOS()) {
     const obj5 = { presentation: "modal" };
   } else {

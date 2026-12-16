@@ -1,22 +1,22 @@
-// === Module 13866: AcceptInviteContainer ===
+// === Module 13873: AcceptInviteContainer ===
 
-// Module 13866 (AcceptInviteContainer)
+// Module 13873 (AcceptInviteContainer)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import InviteStore from "InviteStore" /* 5924 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import InviteStore from "InviteStore" /* 5929 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ InviteStates: closure_8, ThemeTypes: closure_9 } = Constants);
-const GuildMemberFlags = fn(5226).GuildMemberFlags;
+const GuildMemberFlags = fn(5229).GuildMemberFlags;
 const jsx = fn(21).jsx;
 let closure_12 = new LoggerDefault("AcceptInviteContainer");
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { flex: { flex: 1 }, paddingContainer: null };
 const tmp3 = new LoggerDefault("AcceptInviteContainer");
 obj2.paddingContainer = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -107,7 +107,7 @@ export default function AcceptInviteContainer(code) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -169,7 +169,7 @@ export default function AcceptInviteContainer(code) {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp14) {
         c3 = tmp;
         throw tmp14;
@@ -188,7 +188,7 @@ export default function AcceptInviteContainer(code) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ export default function AcceptInviteContainer(code) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -250,7 +250,7 @@ export default function AcceptInviteContainer(code) {
                             }
                             if (null == prop) {
                               c6 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "IconComponent", done: "IconComponent" };
                             } else {
                               closure_1();
                               const result = v3(transitionToInviteChannel[18]).transitionToEventDetailsFromInvite(prop);
@@ -345,7 +345,7 @@ export default function AcceptInviteContainer(code) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -370,10 +370,10 @@ export default function AcceptInviteContainer(code) {
                             }
                             if (state === constants.ACCEPTING) {
                               c5 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "IconComponent", done: "IconComponent" };
                             } else {
                               c3 = 1;
-                              let acceptInvite = invite(8054).acceptInvite;
+                              let acceptInvite = invite(8060).acceptInvite;
                               const obj4 = { inviteKey: tmp47, context: null, preserveResolvedInviteOnTransientFailure: true, callback: null };
                               if (null != closure_2) {
                                 const obj5 = { invite_instance_id: tmp52 };
@@ -390,7 +390,7 @@ export default function AcceptInviteContainer(code) {
                               acceptInvite = acceptInvite(obj4);
                               c4 = 3;
                               c5 = 1;
-                              const tmp51 = invite(8054);
+                              const tmp51 = invite(8060);
                             }
                             tmp47 = closure_0;
                           }
@@ -416,9 +416,9 @@ export default function AcceptInviteContainer(code) {
                         if (2 === tmp7) {
                           c3 = 0;
                           closure_128_0 = closure_2;
-                          let tmp15 = closure_128_0 instanceof invite(5126);
+                          let tmp15 = closure_128_0 instanceof invite(5134);
                           if (!tmp15) {
-                            tmp15 = closure_128_0 instanceof v3(8054).InviteAcceptQuarantinedError;
+                            tmp15 = closure_128_0 instanceof v3(8060).InviteAcceptQuarantinedError;
                           }
                           if (!tmp15) {
                             const obj10 = { error: closure_128_0 };
@@ -476,7 +476,7 @@ export default function AcceptInviteContainer(code) {
           return obj;
         }
         v3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp5) {
         v3 = tmp;
         throw tmp5;

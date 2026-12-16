@@ -1,19 +1,19 @@
-// === Module 20153: useLaunchPadState ===
+// === Module 20173: useLaunchPadState ===
 
-// Module 20153 (useLaunchPadState)
-import _mod1712 from "module_1712" /* 1712 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11765 */;
-import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11792 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13092 */;
-import LaunchPadPullTabCache2 from "LaunchPadPullTabCache" /* 20127 */;
+// Module 20173 (useLaunchPadState)
+import _mod1713 from "module_1713" /* 1713 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11771 */;
+import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11798 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13152 */;
+import LaunchPadPullTabCache2 from "LaunchPadPullTabCache" /* 20147 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const LaunchPadConstants = fn(11950);
+const LaunchPadConstants = fn(11956);
 ({ LAUNCH_PAD_PULL_TAB_MAX_POSITION: closure_4, LAUNCH_PAD_PULL_TAB_SCALE_OFFSET: hasOwnProperty } = LaunchPadConstants);
 let closure_6 = { active: false, initialLaunchPadPosition: 0, initialPullTabPosition: 0, initialTouchX: 0, initialTouchY: 0, positionOffsetX: 0, positionOffsetY: 0, startTime: -1, requiresPop: false, startShown: false };
 let obj = { position: null, scale: 1, offset: 0, minimized: false };
-const LaunchPadPullTabCache = fn(20127);
+const LaunchPadPullTabCache = fn(20147);
 obj.position = LaunchPadPullTabCache.getLaunchPadPullTabPositionCached();
 let closure_8 = { code: "(function setLaunchPadShown_useLaunchPadStateNativeTsx1(shown){let[launchPadShown]=this.__closure;launchPadShown.set(shown);})" };
 let closure_9 = { code: "(function setLaunchPadPosition_useLaunchPadStateNativeTsx2(value){let[launchPadSharedState]=this.__closure;launchPadSharedState.set(Math.max(Math.min(value,1),0));})" };
@@ -60,7 +60,7 @@ export default function useLaunchPadState() {
       setLaunchPadPosition.__closure = items3;
       setLaunchPadPosition.__workletHash = 13366630538162;
       setLaunchPadPosition.__initData = tmp3;
-      const items4 = [closure_10, useWindowDimensionsSharedValue.getWindowDimensionsWorklet, sharedValue1, React4, useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet, hasOwnProperty, updateSharedValueIfChangedDefault, _mod1712.scheduleOnRN, LaunchPadPullTabCache2.persistLaunchPadPullTabPosition];
+      const items4 = [closure_10, useWindowDimensionsSharedValue.getWindowDimensionsWorklet, sharedValue1, React4, useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet, hasOwnProperty, updateSharedValueIfChangedDefault, _mod1713.scheduleOnRN, LaunchPadPullTabCache2.persistLaunchPadPullTabPosition];
       c2 = undefined;
       c3 = undefined;
       c4 = undefined;
@@ -79,7 +79,7 @@ export default function useLaunchPadState() {
       setLaunchPadPullTabBoundedPosition.__closure = items5;
       setLaunchPadPullTabBoundedPosition.__workletHash = 13803366335425;
       setLaunchPadPullTabBoundedPosition.__initData = tmp8;
-      const items6 = [scale, sharedValue, setLaunchPadPullTabBoundedPosition];
+      const items6 = [closure_11, sharedValue, setLaunchPadPullTabBoundedPosition];
       [tmp17, tmp18, tmp19] = items6;
       function setLaunchPadPullTabTranslation(translationY) {
         _undefined2(_undefined.get().initialPullTabPosition + translationY);
@@ -97,9 +97,9 @@ export default function useLaunchPadState() {
       setLaunchPadPullTabPosition.__closure = items9;
       setLaunchPadPullTabPosition.__workletHash = 12903570360774;
       setLaunchPadPullTabPosition.__initData = tmp20;
-      const items10 = [closure_13, updateSharedValueIfChangedDefault, sharedValue1];
+      const items10 = [scale, updateSharedValueIfChangedDefault, sharedValue1];
       [tmp23, tmp24, tmp25] = items10;
-      function setLaunchPadPullTabScale(c11) {
+      function setLaunchPadPullTabScale(c13) {
         _undefined(c1, { scale });
       }
       const items11 = [tmp24, tmp25];

@@ -1,14 +1,14 @@
-// === Module 9748: game_exit_panel ===
+// === Module 9754: game_exit_panel ===
 
-// Module 9748 (game_exit_panel)
-import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9712 */;
-import cta_button from "cta_button" /* 9714 */;
-import theme_aware_asset from "theme_aware_asset" /* 9716 */;
+// Module 9754 (game_exit_panel)
+import _mod1199 from "module_1199" /* 1199 */;
+import localized_string from "localized_string" /* 9718 */;
+import cta_button from "cta_button" /* 9720 */;
+import theme_aware_asset from "theme_aware_asset" /* 9722 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const MessageType = fn(1198).MessageType;
+const MessageType = fn(1199).MessageType;
 class GameExitPanel$Type extends MessageType {
   constructor() {
     items = [, , , , ];
@@ -46,10 +46,10 @@ const prototype = GameExitPanel$Type.prototype;
 prototype["create"] = function create(partialSettings) {
   const obj = { triggerApplicationId: "", body: "" };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1198;
+    const result = _mod1199.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1199;
   }
   return obj;
 };
@@ -94,7 +94,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1198.UnknownFieldHandler.onRead;
+              onRead = _mod1199.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -106,35 +106,35 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(triggerApplicationId, tag, writeUnknownFields) {
   if ("" !== triggerApplicationId.triggerApplicationId) {
-    tag.tag(6, _mod1198.WireType.LengthDelimited).string(triggerApplicationId.triggerApplicationId);
-    const tagResult = tag.tag(6, _mod1198.WireType.LengthDelimited);
+    tag.tag(6, _mod1199.WireType.LengthDelimited).string(triggerApplicationId.triggerApplicationId);
+    const tagResult = tag.tag(6, _mod1199.WireType.LengthDelimited);
   }
   if (triggerApplicationId.bodyLocalized) {
     const LocalizedString = localized_string.LocalizedString;
-    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
-    const joined = LocalizedString.internalBinaryWrite(triggerApplicationId.bodyLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult = LocalizedString.internalBinaryWrite(triggerApplicationId.bodyLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult1 = tag.tag(2, _mod1199.WireType.LengthDelimited);
+    const joined = LocalizedString.internalBinaryWrite(triggerApplicationId.bodyLocalized, tag.tag(2, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult = LocalizedString.internalBinaryWrite(triggerApplicationId.bodyLocalized, tag.tag(2, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if ("" !== triggerApplicationId.body) {
-    tag.tag(3, _mod1198.WireType.LengthDelimited).string(triggerApplicationId.body);
-    const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+    tag.tag(3, _mod1199.WireType.LengthDelimited).string(triggerApplicationId.body);
+    const tagResult2 = tag.tag(3, _mod1199.WireType.LengthDelimited);
   }
   if (triggerApplicationId.cta) {
     const CTAButton = cta_button.CTAButton;
-    const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
-    const joined1 = CTAButton.internalBinaryWrite(triggerApplicationId.cta, tag.tag(4, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult1 = CTAButton.internalBinaryWrite(triggerApplicationId.cta, tag.tag(4, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult3 = tag.tag(4, _mod1199.WireType.LengthDelimited);
+    const joined1 = CTAButton.internalBinaryWrite(triggerApplicationId.cta, tag.tag(4, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult1 = CTAButton.internalBinaryWrite(triggerApplicationId.cta, tag.tag(4, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (triggerApplicationId.image) {
     const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
-    const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
-    const joined2 = ThemeAwareAsset.internalBinaryWrite(triggerApplicationId.image, tag.tag(5, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult2 = ThemeAwareAsset.internalBinaryWrite(triggerApplicationId.image, tag.tag(5, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult4 = tag.tag(5, _mod1199.WireType.LengthDelimited);
+    const joined2 = ThemeAwareAsset.internalBinaryWrite(triggerApplicationId.image, tag.tag(5, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult2 = ThemeAwareAsset.internalBinaryWrite(triggerApplicationId.image, tag.tag(5, _mod1199.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1198.UnknownFieldHandler.onWrite;
+      onWrite = _mod1199.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, triggerApplicationId, tag);

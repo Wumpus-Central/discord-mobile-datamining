@@ -1,9 +1,9 @@
-// === Module 13126: BotsBanner ===
+// === Module 13186: BotsBanner ===
 
-// Module 13126 (BotsBanner)
-import util from "util" /* 1113 */;
-import BannerBaseDefault from "BannerBase" /* 13123 */;
-import useBannerBots from "useBannerBots" /* 13127 */;
+// Module 13186 (BotsBanner)
+import util from "util" /* 1114 */;
+import BannerBaseDefault from "BannerBase" /* 13183 */;
+import useBannerBots from "useBannerBots" /* 13187 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,25 +1,25 @@
-// === Module 14825: ChatLoadingIndicator ===
+// === Module 14835: ChatLoadingIndicator ===
 
-// Module 14825 (ChatLoadingIndicator)
+// Module 14835 (ChatLoadingIndicator)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5734 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import Pressables from "Pressables" /* 6930 */;
+import util from "util" /* 1114 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import Pressables from "Pressables" /* 6936 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
-import MessageStore from "MessageStore" /* 6232 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import UserStore from "UserStore" /* 1389 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserStore from "UserStore" /* 1390 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
 
 const require = globalThis.__r;
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function openLoadingIndicatorDebugBody() {
@@ -58,7 +58,7 @@ const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { container: { flexDirection: "row", alignItems: "center", gap: 4 }, pulse: null };
 let size = { height: 8, width: 8, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj.pulse = size;
@@ -237,7 +237,7 @@ export function ChannelHeaderLoadingIndicator() {
     }
     return isStaffResult;
   });
-  const items2 = [closure_19, stateFromStores, _mod1659.withRepeat, _mod1659.withSequence, timing_timing.withTiming, _mod1659.Easing];
+  const items2 = [closure_19, stateFromStores, _mod1660.withRepeat, _mod1660.withSequence, timing_timing.withTiming, _mod1660.Easing];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -289,11 +289,11 @@ export function ChannelHeaderLoadingIndicator() {
   ChatLoadingIndicatorTsx1.__workletHash = 6182376502575;
   ChatLoadingIndicatorTsx1.__initData = tmp6;
   let obj4 = { style: tmp.container, children: null };
-  const animatedStyle = _mod1659.useAnimatedStyle(ChatLoadingIndicatorTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(ChatLoadingIndicatorTsx1);
   const obj5 = { style: null };
   const items4 = [tmp.pulse, animatedStyle];
   obj5.style = items4;
-  const items5 = [state(_modDef1659.View, obj5), ];
+  const items5 = [state(_modDef1660.View, obj5), ];
   const obj6 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const intl = util.intl;
   obj6.children = intl.string(util.t.JwIJMV);

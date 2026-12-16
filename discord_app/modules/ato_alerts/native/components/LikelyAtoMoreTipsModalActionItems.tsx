@@ -1,9 +1,9 @@
-// === Module 11832: LikelyAtoMoreTipsModalActionItems ===
+// === Module 11838: LikelyAtoMoreTipsModalActionItems ===
 
-// Module 11832 (LikelyAtoMoreTipsModalActionItems)
-import UserUtilsDefault from "UserUtils" /* 5362 */;
+// Module 11838 (LikelyAtoMoreTipsModalActionItems)
+import UserUtilsDefault from "UserUtils" /* 5365 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -19,12 +19,12 @@ export default function LikelyAtoMoreTipsModalActionItems(senderId) {
   const memo = noop.useMemo(() => UserUtilsDefault.getName(stateFromStores), items2);
   const obj2 = { hasIcons: true, children: null };
   const obj3 = { label: null, subLabel: null, onPress: null, icon: null };
-  const intl = senderId(1113).intl;
-  obj3.label = intl.formatToPlainString(senderId(1113).t["F/ID+9"], { username: memo });
-  const intl2 = senderId(1113).intl;
-  obj3.subLabel = intl2.string(senderId(1113).t.w2ve0t);
+  const intl = senderId(1114).intl;
+  obj3.label = intl.formatToPlainString(senderId(1114).t["F/ID+9"], { username: memo });
+  const intl2 = senderId(1114).intl;
+  obj3.subLabel = intl2.string(senderId(1114).t.w2ve0t);
   obj3.onPress = senderId.handleMutePressed;
-  obj3.icon = jsx(senderId(10983).BellSlashIcon, {});
-  obj2.children = jsx(senderId(6921).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
-  return jsx(senderId(7012).TableRowGroup, { hasIcons: true, children: null });
+  obj3.icon = jsx(senderId(10989).BellSlashIcon, {});
+  obj2.children = jsx(senderId(6927).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
+  return jsx(senderId(7018).TableRowGroup, { hasIcons: true, children: null });
 };

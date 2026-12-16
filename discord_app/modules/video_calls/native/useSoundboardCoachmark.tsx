@@ -1,14 +1,14 @@
-// === Module 20357: useSoundboardCoachmark ===
+// === Module 20377: useSoundboardCoachmark ===
 
-// Module 20357 (useSoundboardCoachmark)
-import dismissible_content from "dismissible_content" /* 5138 */;
-import useControlsLockDefault from "useControlsLock" /* 20244 */;
+// Module 20377 (useSoundboardCoachmark)
+import dismissible_content from "dismissible_content" /* 5146 */;
+import useControlsLockDefault from "useControlsLock" /* 20264 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
 
 const require = globalThis.__r;
 

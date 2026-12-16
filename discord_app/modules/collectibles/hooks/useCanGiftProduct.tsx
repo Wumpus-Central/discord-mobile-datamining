@@ -1,12 +1,12 @@
-// === Module 14956: useCanGiftProduct ===
+// === Module 14967: useCanGiftProduct ===
 
-// Module 14956 (useCanGiftProduct)
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8430 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8431 */;
-import useCurrentUser from "useCurrentUser" /* 8804 */;
+// Module 14967 (useCanGiftProduct)
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2194 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8437 */;
+import useCurrentUser from "useCurrentUser" /* 8810 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/hooks/useCanGiftProduct.tsx");

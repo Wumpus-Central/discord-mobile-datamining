@@ -1,20 +1,20 @@
-// === Module 17686: AnimateStickersSetting ===
+// === Module 17702: AnimateStickersSetting ===
 
-// Module 17686 (AnimateStickersSetting)
-import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5130 */;
+// Module 17702 (AnimateStickersSetting)
+import util from "util" /* 1114 */;
+import UserSettings from "UserSettings" /* 5138 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const StickerAnimationSettings = fn(5133).StickerAnimationSettings;
-const SettingBuilders = fn(11954);
+const StickerAnimationSettings = fn(5141).StickerAnimationSettings;
+const SettingBuilders = fn(11960);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.R5nQkS);
   },
-  parent: fn(8555).MobileUserSettings.ACCESSIBILITY,
-  useValue: fn(5130).AnimateStickers.useSetting,
+  parent: fn(8561).MobileUserSettings.ACCESSIBILITY,
+  useValue: fn(5138).AnimateStickers.useSetting,
   onValueChange: function onAnimateStickerSettingValueChange(arg0) {
     const AnimateStickers = UserSettings.AnimateStickers;
     AnimateStickers.updateSetting(Number(arg0));

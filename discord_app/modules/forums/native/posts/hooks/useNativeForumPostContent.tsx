@@ -1,11 +1,11 @@
-// === Module 12565: useNativeForumPostContent ===
+// === Module 12624: useNativeForumPostContent ===
 
-// Module 12565 (useNativeForumPostContent)
+// Module 12624 (useNativeForumPostContent)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1113 */;
-import StickersUtils from "StickersUtils" /* 6619 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6691 */;
-import createStyles from "createStyles" /* 5307 */;
+import util from "util" /* 1114 */;
+import StickersUtils from "StickersUtils" /* 6625 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6697 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const MessageFlags = Constants.MessageFlags;

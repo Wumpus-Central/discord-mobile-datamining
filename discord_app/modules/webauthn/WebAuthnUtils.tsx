@@ -1,6 +1,6 @@
-// === Module 5992: WebAuthnUtils ===
+// === Module 5997: WebAuthnUtils ===
 
-// Module 5992 (WebAuthnUtils)
+// Module 5997 (WebAuthnUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webauthn/WebAuthnUtils.tsx");

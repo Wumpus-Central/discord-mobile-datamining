@@ -1,10 +1,10 @@
-// === Module 9118: SlowmodeUtils ===
+// === Module 9124: SlowmodeUtils ===
 
-// Module 9118 (SlowmodeUtils)
+// Module 9124 (SlowmodeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import util from "util" /* 1113 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import util from "util" /* 1114 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const require = globalThis.__r;
 
@@ -29,20 +29,20 @@ export function getSlowmodeIndicatorText(stateFromStores, canBypassSlowmode) {
     const intl2 = util.intl;
     return intl2.string(util.t["8+NidX"]);
   } else if (stateFromStores >= DurationsDefault.Millis.HOUR) {
-    const time2 = _modDef2175.duration(stateFromStores);
+    const time2 = _modDef2176.duration(stateFromStores);
     const _HermesInternal3 = HermesInternal;
     const combined = "" + time2.minutes();
-    const tmp2Result = _modDef2175;
+    const tmp2Result = _modDef2176;
     const _HermesInternal4 = HermesInternal;
     const combined1 = "" + time2.seconds();
     const padStartResult = combined.padStart(2, "0");
     const _HermesInternal5 = HermesInternal;
     return "" + time2.hours() + ":" + padStartResult + ":" + combined1.padStart(2, "0");
   } else if (stateFromStores > 0) {
-    const time = _modDef2175.duration(stateFromStores);
+    const time = _modDef2176.duration(stateFromStores);
     const _HermesInternal = HermesInternal;
     const combined2 = "" + time.seconds();
-    const tmp2Result2 = _modDef2175;
+    const tmp2Result2 = _modDef2176;
     const _HermesInternal2 = HermesInternal;
     return "" + time.minutes() + ":" + combined2.padStart(2, "0");
   } else {

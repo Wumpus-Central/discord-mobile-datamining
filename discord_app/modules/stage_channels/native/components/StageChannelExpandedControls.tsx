@@ -1,21 +1,21 @@
-// === Module 14607: StageChannelExpandedControls ===
+// === Module 14617: StageChannelExpandedControls ===
 
-// Module 14607 (StageChannelExpandedControls)
+// Module 14617 (StageChannelExpandedControls)
 import nativeDefault from "native" /* 575 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10036 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10042 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
-const useChannelVideoLimitDefault = tmp2(9379);
+const useChannelVideoLimitDefault = tmp2(9385);
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { container: null };
 let obj3 = { backgroundColor: null, borderRadius: null, overflow: "hidden" };
-const ColorUtils = fn(5304);
+const ColorUtils = fn(5307);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.24);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.container = obj3;
@@ -28,8 +28,8 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
   importDefault = undefined;
   const tmp = closure_8();
   const tmp4 = useCanSpeakInChannelDefault(channel.id);
-  const isConnectedToVoiceChannel = channel(10000).useIsConnectedToVoiceChannel(channel);
-  const obj = channel(10000);
+  const isConnectedToVoiceChannel = channel(10006).useIsConnectedToVoiceChannel(channel);
+  const obj = channel(10006);
   items = [GuildStore];
   const items1 = [channel.guild_id];
   const stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id), items1);
@@ -48,9 +48,9 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
     num = 0;
   }
   const obj4 = channel(504);
-  const stageHasMedia = channel(6143).useStageHasMedia(channel.id);
+  const stageHasMedia = channel(6149).useStageHasMedia(channel.id);
   const items5 = [];
-  items5.push(jsx(channel(14608).StreamVolumeItem, {}));
+  items5.push(jsx(channel(14618).StreamVolumeItem, {}));
   if (tmp11) {
     const obj5 = { channel, disabled: null };
     let tmp12 = stateFromStoresArray.length > 0;
@@ -65,12 +65,12 @@ export default noop.memo(function StageChannelExpandedControls(channel) {
       tmp12 = reachedLimit;
     }
     obj5.disabled = tmp12;
-    items5.push(jsx(tmp5(14608).ScreenshareButton, { channel, disabled: null }));
+    items5.push(jsx(tmp5(14618).ScreenshareButton, { channel, disabled: null }));
   }
-  items5.push(jsx(channel(14608).AudioRouteButton, { channelId: channel.id, isConnectedToVoiceChannel }));
-  items5.push(jsx(channel(14608).DeafenButton, { channel }));
+  items5.push(jsx(channel(14618).AudioRouteButton, { channelId: channel.id, isConnectedToVoiceChannel }));
+  items5.push(jsx(channel(14618).DeafenButton, { channel }));
   const obj6 = { channelId: channel.id, isConnectedToVoiceChannel };
   tmp11 = num > 0 && tmp4;
-  const tmp5Result = channel(6143);
+  const tmp5Result = channel(6149);
   return <View style={tmp.container}>{items5.map((children, index) => <View key={index}>{children}</View>)}</View>;
 });

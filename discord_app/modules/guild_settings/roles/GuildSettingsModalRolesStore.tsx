@@ -1,14 +1,14 @@
-// === Module 20879: GuildSettingsModalRolesStore ===
+// === Module 20899: GuildSettingsModalRolesStore ===
 
-// Module 20879 (GuildSettingsModalRolesStore)
+// Module 20899 (GuildSettingsModalRolesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import util from "util" /* 1113 */;
-import shared from "shared" /* 5314 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13503 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import util from "util" /* 1114 */;
+import shared from "shared" /* 5317 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13512 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 require = fn;
 function handleGuildRoleCreateOrUpdate(arg0) {

@@ -1,9 +1,9 @@
-// === Module 17274: OrbsArcadeAnalytics ===
+// === Module 17289: OrbsArcadeAnalytics ===
 
-// Module 17274 (OrbsArcadeAnalytics)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9629 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17265 */;
+// Module 17289 (OrbsArcadeAnalytics)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9635 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17280 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

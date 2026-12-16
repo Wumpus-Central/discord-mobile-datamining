@@ -1,15 +1,15 @@
-// === Module 18681: WaterwheelsSectionLabel ===
+// === Module 18696: WaterwheelsSectionLabel ===
 
-// Module 18681 (WaterwheelsSectionLabel)
+// Module 18696 (WaterwheelsSectionLabel)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
+import Text_Text from "Text/Text" /* 5831 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { label: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, text: { flexShrink: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

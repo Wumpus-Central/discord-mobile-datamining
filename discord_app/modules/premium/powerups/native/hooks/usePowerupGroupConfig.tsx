@@ -1,14 +1,14 @@
-// === Module 13654: usePowerupGroupConfig ===
+// === Module 13661: usePowerupGroupConfig ===
 
-// Module 13654 (usePowerupGroupConfig)
-import util from "util" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import _modDef2913 from "module_2913" /* 2913 */;
-import GuildTagUtils from "GuildTagUtils" /* 8791 */;
-import _modDef13655 from "module_13655" /* 13655 */;
-import _modDef13656 from "module_13656" /* 13656 */;
+// Module 13661 (usePowerupGroupConfig)
+import util from "util" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import _modDef2921 from "module_2921" /* 2921 */;
+import GuildTagUtils from "GuildTagUtils" /* 8797 */;
+import _modDef13662 from "module_13662" /* 13662 */;
+import _modDef13663 from "module_13663" /* 13663 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 const require = globalThis.__r;
 
@@ -31,17 +31,17 @@ export default function usePowerupGroupConfig(arg0, arg1) {
   const items1 = [arg1, stateFromStores];
   return noop.useMemo(() => {
     if ("guildTagsBadgePacks" === group.group) {
-      const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "JSON", forceStaticImages: "no-hide-descendants" };
+      const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "IconComponent", forceStaticImages: "no-hide-descendants" };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef2913.KC9HRW);
+      obj2.title = intl.string(_modDef2921.KC9HRW);
       const intl2 = util.intl;
-      obj2.description = intl2.string(_modDef2913.GJiSmP);
-      const obj3 = { staticUrl: _modDef13655, animatedUrl: _modDef13656 };
+      obj2.description = intl2.string(_modDef2921.GJiSmP);
+      const obj3 = { staticUrl: _modDef13662, animatedUrl: _modDef13663 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {
         const intl3 = util.intl;
-        stringResult = intl3.string(_modDef2913.lvk1Gc);
+        stringResult = intl3.string(_modDef2921.lvk1Gc);
       }
       obj2.disabledReason = stringResult;
       return obj2;

@@ -1,7 +1,7 @@
-// === Module 10501: ProductPurchaseSuccessActionCreators ===
+// === Module 10507: ProductPurchaseSuccessActionCreators ===
 
-// Module 10501 (ProductPurchaseSuccessActionCreators)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+// Module 10507 (ProductPurchaseSuccessActionCreators)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

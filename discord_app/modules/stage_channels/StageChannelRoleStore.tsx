@@ -1,19 +1,19 @@
-// === Module 6146: StageChannelRoleStore ===
+// === Module 6152: StageChannelRoleStore ===
 
-// Module 6146 (StageChannelRoleStore)
+// Module 6152 (StageChannelRoleStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5162 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5915 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6147 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5169 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6153 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 
 require = fn;
 function buildStageChannelUserRoles(user, id2) {

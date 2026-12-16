@@ -1,16 +1,16 @@
-// === Module 20843: GuildSettingsModalIntegrationApplication ===
+// === Module 20863: GuildSettingsModalIntegrationApplication ===
 
-// Module 20843 (GuildSettingsModalIntegrationApplication)
+// Module 20863 (GuildSettingsModalIntegrationApplication)
 import nativeDefault from "native" /* 575 */;
-import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20873 */;
+import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20893 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const require = fn;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, formContent: null, icon: null, headerText: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.formContent = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };

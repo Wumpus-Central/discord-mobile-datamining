@@ -1,10 +1,10 @@
-// === Module 13377: GuildDirectoryActionCreators ===
+// === Module 13433: GuildDirectoryActionCreators ===
 
-// Module 13377 (GuildDirectoryActionCreators)
+// Module 13433 (GuildDirectoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5978 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13364 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13420 */;
 import "debounce";
 import debounce_mod from "debounce" /* 551 */;
 
@@ -15,7 +15,7 @@ let closure_7 = async function _addDirectoryGuildEntry() {
   await closure_133_1(closure_133_2[7]).post(request);
   closure_132_4 = value;
   closure_133_1(closure_133_2[5]).dispatch({ type: "GUILD_DIRECTORY_ENTRY_CREATE", channelId: closure_132_0, entry: closure_132_4.body });
-  await "JSON";
+  await "IconComponent";
   closure_5 = tmp3;
   closure_4 = tmp2;
   closure_132_0 = closure_0;
@@ -26,7 +26,7 @@ let closure_7 = async function _addDirectoryGuildEntry() {
     UNCATEGORIZED = constants.UNCATEGORIZED;
   }
   closure_132_3 = UNCATEGORIZED;
-  return "formatToPlainString";
+  return "format";
 };
 let closure_8 = async function _updateDirectoryEntry() {
   const HTTP = closure_133_0(closure_133_2[6]).HTTP;
@@ -34,7 +34,7 @@ let closure_8 = async function _updateDirectoryEntry() {
   await HTTP.patch(request);
   closure_132_4 = value;
   closure_133_1(closure_133_2[5]).dispatch({ type: "GUILD_DIRECTORY_ENTRY_UPDATE", channelId: closure_132_0, entry: closure_132_4.body });
-  await "JSON";
+  await "IconComponent";
   closure_5 = tmp3;
   closure_4 = tmp2;
   closure_132_0 = closure_0;
@@ -45,7 +45,7 @@ let closure_8 = async function _updateDirectoryEntry() {
     UNCATEGORIZED = constants.UNCATEGORIZED;
   }
   closure_132_3 = UNCATEGORIZED;
-  return "formatToPlainString";
+  return "format";
 };
 let closure_9 = async function _fetchGuildEntriesForIds(arg0) {
   closure_0 = arg0;
@@ -73,7 +73,7 @@ let closure_9 = async function _fetchGuildEntriesForIds(arg0) {
     return value;
   })();
 };
-const DirectoryEntryCategories = fn(13366).DirectoryEntryCategories;
+const DirectoryEntryCategories = fn(13422).DirectoryEntryCategories;
 let Endpoints = fn(1071).Endpoints;
 asyncGeneratorStep(async (arg0, category_id) => {
   closure_0 = arg0;
@@ -84,7 +84,7 @@ asyncGeneratorStep(async (arg0, category_id) => {
     closure_3 = tmp3;
     closure_130_0 = closure_0;
     category_id(572).dispatch({ type: "GUILD_DIRECTORY_FETCH_START" });
-    const HTTP = closure_0(1287).HTTP;
+    const HTTP = closure_0(1288).HTTP;
     const request = { url: c6.DIRECTORY_CHANNEL_ENTRIES(closure_0), query: { category_id }, rejectWithError: true };
     await HTTP.get(request);
     if (1 === tmp7) {
@@ -149,7 +149,7 @@ let closure_0 = asyncGeneratorStep(async (channelId, query) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -172,7 +172,7 @@ let closure_0 = asyncGeneratorStep(async (channelId, query) => {
               c5 = 1;
               const obj6 = { type: "GUILD_DIRECTORY_SEARCH_START", channelId, query };
               query(572).dispatch(obj6);
-              const HTTP = channelId(1287).HTTP;
+              const HTTP = channelId(1288).HTTP;
               const request = { url: c6.DIRECTORY_ENTRIES_SEARCH(channelId), query: null, rejectWithError: true };
               const obj8 = { query };
               request.query = obj8;
@@ -246,9 +246,9 @@ export function addDirectoryGuildEntry() {
 export function removeDirectoryGuildEntry(channelId, guildId) {
   const obj2 = { url: Endpoints.DIRECTORY_CHANNEL_ENTRY(channelId, guildId), trackedActionData: null, rejectWithError: true };
   const obj = TrackedHTTPUtilsDefault;
-  obj2.trackedActionData = { event: closure_0(1266).NetworkActionNames.DIRECTORY_GUILD_ENTRY_DELETE, properties: { directory_channel_id: channelId, guild_id: guildId } };
+  obj2.trackedActionData = { event: closure_0(1267).NetworkActionNames.DIRECTORY_GUILD_ENTRY_DELETE, properties: { directory_channel_id: channelId, guild_id: guildId } };
   obj.delete(obj2);
-  const obj3 = { event: closure_0(1266).NetworkActionNames.DIRECTORY_GUILD_ENTRY_DELETE, properties: { directory_channel_id: channelId, guild_id: guildId } };
+  const obj3 = { event: closure_0(1267).NetworkActionNames.DIRECTORY_GUILD_ENTRY_DELETE, properties: { directory_channel_id: channelId, guild_id: guildId } };
   DispatcherDefault.dispatch({ type: "GUILD_DIRECTORY_ENTRY_DELETE", channelId, guildId });
 }
 export const searchDirectoryEntries = debounce(function() {

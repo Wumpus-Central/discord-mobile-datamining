@@ -1,9 +1,9 @@
-// === Module 17185: useVisibilityTransition ===
+// === Module 17200: useVisibilityTransition ===
 
-// Module 17185 (useVisibilityTransition)
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5852 */;
+// Module 17200 (useVisibilityTransition)
+import _mod1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import timing_timing from "timing/timing" /* 5857 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,7 +32,7 @@ export function useVisibilityTransition(visible) {
   if (visible) {
     num = 1;
   }
-  items = [closure_5, timing_timing.withTiming, num, visible, entranceTiming, exitTiming, closure_4, _mod1712.scheduleOnRN, callback];
+  items = [closure_5, timing_timing.withTiming, num, visible, entranceTiming, exitTiming, closure_4, _mod1713.scheduleOnRN, callback];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -60,7 +60,7 @@ export function useVisibilityTransition(visible) {
   useVisibilityTransitionTsx2.__closure = items1;
   useVisibilityTransitionTsx2.__workletHash = 9776140762994;
   useVisibilityTransitionTsx2.__initData = tmp7;
-  const obj3 = { opacityStyle: _mod1659.useAnimatedStyle(useVisibilityTransitionTsx2), shouldRender: null };
+  const obj3 = { opacityStyle: _mod1660.useAnimatedStyle(useVisibilityTransitionTsx2), shouldRender: null };
   if (!visible) {
     visible = tmp[0];
   }

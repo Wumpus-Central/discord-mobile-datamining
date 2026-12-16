@@ -1,7 +1,7 @@
-// === Module 2149: CompanyRecord ===
+// === Module 2150: CompanyRecord ===
 
-// Module 2149 (CompanyRecord)
-import Record from "Record" /* 1409 */;
+// Module 2150 (CompanyRecord)
+import Record from "Record" /* 1410 */;
 
 const prototype = function CompanyRecord(arg0) {
   const tmp = new prototype(new.target, new.target);

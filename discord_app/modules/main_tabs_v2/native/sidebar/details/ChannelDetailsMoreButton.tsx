@@ -1,9 +1,9 @@
-// === Module 19824: ChannelDetailsMoreButton ===
+// === Module 19841: ChannelDetailsMoreButton ===
 
-// Module 19824 (ChannelDetailsMoreButton)
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9170 */;
-import _modDef9365 from "module_9365" /* 9365 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10753 */;
+// Module 19841 (ChannelDetailsMoreButton)
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9176 */;
+import _modDef9371 from "module_9371" /* 9371 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10759 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,11 +19,11 @@ export default function MoreButton(channel) {
     if (channel.isDM()) {
       const obj = { children: null };
       let obj2 = { accessibilityLabel: null, source: null, onPress: null };
-      const intl = channel(1113).intl;
-      obj2.accessibilityLabel = intl.string(channel(1113).t["UKOtz+"]);
-      obj2.source = _modDef9365;
+      const intl = channel(1114).intl;
+      obj2.accessibilityLabel = intl.string(channel(1114).t["UKOtz+"]);
+      obj2.source = _modDef9371;
       obj2.onPress = tmp;
-      obj.children = jsx(channel(9160).HeaderIconButton, { accessibilityLabel: null, source: null, onPress: null });
+      obj.children = jsx(channel(9166).HeaderIconButton, { accessibilityLabel: null, source: null, onPress: null });
       tmp2 = jsx(PressableNavigatorButtonWrapperDefault, { children: null });
     } else {
       tmp2 = null;

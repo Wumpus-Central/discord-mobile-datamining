@@ -1,11 +1,11 @@
-// === Module 13623: GuildPowerupsBoostGem ===
+// === Module 13630: GuildPowerupsBoostGem ===
 
-// Module 13623 (GuildPowerupsBoostGem)
+// Module 13630 (GuildPowerupsBoostGem)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BoostGemDefault from "BoostGem" /* 13624 */;
-import createStyles from "createStyles" /* 5307 */;
+import BoostGemDefault from "BoostGem" /* 13631 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = _mod17.View;

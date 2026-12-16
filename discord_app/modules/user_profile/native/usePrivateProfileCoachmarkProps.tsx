@@ -1,9 +1,9 @@
-// === Module 18836: usePrivateProfileCoachmarkProps ===
+// === Module 18852: usePrivateProfileCoachmarkProps ===
 
-// Module 18836 (usePrivateProfileCoachmarkProps)
-import util from "util" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18837 */;
+// Module 18852 (usePrivateProfileCoachmarkProps)
+import util from "util" /* 1114 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18853 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,9 +12,9 @@ function PrivateProfileCoachmarkImage() {
 }
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/usePrivateProfileCoachmarkProps.tsx");

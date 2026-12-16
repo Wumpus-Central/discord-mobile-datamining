@@ -1,13 +1,13 @@
-// === Module 19736: renderChannelContent ===
+// === Module 19753: renderChannelContent ===
 
-// Module 19736 (renderChannelContent)
-import Text_Text from "Text/Text" /* 5826 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6851 */;
-import LockIcon from "LockIcon" /* 6884 */;
-import WarningIcon from "WarningIcon" /* 8170 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18505 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19733 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19737 */;
+// Module 19753 (renderChannelContent)
+import Text_Text from "Text/Text" /* 5831 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6857 */;
+import LockIcon from "LockIcon" /* 6890 */;
+import WarningIcon from "WarningIcon" /* 8176 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18521 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19750 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19754 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -150,19 +150,19 @@ function ChannelContent(arg0) {
   return metroImportDefault(View, obj2);
 }
 const View = fn(17).View;
-const SUBTITLE_OPACITY_NORMAL = fn(5863).SUBTITLE_OPACITY_NORMAL;
-const UnreadSetting = fn(6165).UnreadSetting;
+const SUBTITLE_OPACITY_NORMAL = fn(5868).SUBTITLE_OPACITY_NORMAL;
+const UnreadSetting = fn(6171).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
-let PlatformUtils = fn(1381);
+const createStyles = fn(5310);
+let PlatformUtils = fn(1382);
 let num = -1;
 if (PlatformUtils.isIOS()) {
   num = 2;
 }
 let obj3 = { channelContent: { flex: 1, marginTop: num }, channelContainer: { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, leftBox: { flexDirection: "column", alignItems: "flex-start", flexShrink: 1 }, rightBox: { flexDirection: "column", alignItems: "flex-end" }, rightContentAbsolute: { position: "absolute", right: 0, top: 0 }, channelTraits: { display: "flex", flexDirection: "row", alignItems: "center" }, channelTraitIcon: null };
 let obj4 = { opacity: SUBTITLE_OPACITY_NORMAL, marginRight: 4, marginTop: null };
-PlatformUtils = fn(1381);
+PlatformUtils = fn(1382);
 let num2 = 0;
 if (PlatformUtils.isAndroid()) {
   num2 = 2;

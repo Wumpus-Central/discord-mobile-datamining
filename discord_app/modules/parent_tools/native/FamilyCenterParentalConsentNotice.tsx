@@ -1,16 +1,16 @@
-// === Module 17025: FamilyCenterParentalConsentNotice ===
+// === Module 17040: FamilyCenterParentalConsentNotice ===
 
-// Module 17025 (FamilyCenterParentalConsentNotice)
+// Module 17040 (FamilyCenterParentalConsentNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17026 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17041 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { container: { marginTop: nativeDefault.space.PX_16 }, link: { textDecorationLine: "underline" } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -40,13 +40,13 @@ export default function FamilyCenterParentalConsentNotice() {
         }
         const obj3 = { style: tmp.container, text: null };
         if (0 === daysRemaining) {
-          const intl2 = tmp2(1113).intl;
+          const intl2 = tmp2(1114).intl;
           const obj4 = { learnMoreHook };
-          let formatResult = intl2.format(tmp9(2881).S5kmfO, obj4);
+          let formatResult = intl2.format(tmp9(2889).S5kmfO, obj4);
         } else {
-          const intl = tmp2(1113).intl;
+          const intl = tmp2(1114).intl;
           const obj5 = { count: daysRemaining, learnMoreHook };
-          formatResult = intl.format(tmp9(2881)["5jm+T3"], obj5);
+          formatResult = intl.format(tmp9(2889)["5jm+T3"], obj5);
         }
         obj3.text = formatResult;
         return jsx(FamilyCenterInlineWarningNoticeDefault, { style: tmp.container, text: null });

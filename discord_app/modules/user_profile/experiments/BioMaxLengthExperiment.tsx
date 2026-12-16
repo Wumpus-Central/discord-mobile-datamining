@@ -1,8 +1,8 @@
-// === Module 8788: BioMaxLengthExperiment ===
+// === Module 8794: BioMaxLengthExperiment ===
 
-// Module 8788 (BioMaxLengthExperiment)
+// Module 8794 (BioMaxLengthExperiment)
 import Constants from "Constants" /* 1071 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 ({ BIO_MAX_LENGTH, BIO_MAX_LENGTH_INCREASED } = Constants);

@@ -1,18 +1,18 @@
-// === Module 16445: ShareStore ===
+// === Module 16458: ShareStore ===
 
-// Module 16445 (ShareStore)
+// Module 16458 (ShareStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9085 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9091 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function handleTokenUpdated(token) {

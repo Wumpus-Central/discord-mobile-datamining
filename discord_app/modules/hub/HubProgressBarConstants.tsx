@@ -1,7 +1,7 @@
-// === Module 10810: HubProgressBarConstants ===
+// === Module 10816: HubProgressBarConstants ===
 
-// Module 10810 (HubProgressBarConstants)
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+// Module 10816 (HubProgressBarConstants)
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import size from "module_2" /* 2 */;
 
 const items = [preloaded_user_settings.HubProgressStep.JOIN_GUILD, preloaded_user_settings.HubProgressStep.INVITE_USER, preloaded_user_settings.HubProgressStep.CONTACT_SYNC];

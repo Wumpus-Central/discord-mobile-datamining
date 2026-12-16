@@ -1,33 +1,33 @@
-// === Module 13885: HubEmailConnectionContent ===
+// === Module 13892: HubEmailConnectionContent ===
 
-// Module 13885 (HubEmailConnectionContent)
+// Module 13892 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5321 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import TextInput from "TextInput" /* 7034 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13881 */;
-import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13888 */;
+import util from "util" /* 1114 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5324 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import TextInput from "TextInput" /* 7040 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13888 */;
+import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13895 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(13871);
+const HubConstants = fn(13878);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = { container: { paddingHorizontal: 16 }, header: { marginTop: 16, marginBottom: 16, alignSelf: "center" }, scrollViewContainer: { flexGrow: 2 }, title: { textAlign: "center", marginBottom: 8 }, description: { alignItems: "center", marginBottom: 24 }, descriptionText: { textAlign: "center" }, learnMore: null, input: null, growSpacing: null, buttonContainer: null };
   let str = "none";
@@ -51,7 +51,7 @@ export default function HubEmailConnectionContent(arg0) {
   c6 = undefined;
   let obj4;
   function handleLearnMore() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13886, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13893, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", {
       onClose() {
         return require("setAccessibilityFocus").setAccessibilityFocus({ ref, delay: 100 });
       }
@@ -68,7 +68,7 @@ export default function HubEmailConnectionContent(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -277,10 +277,10 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(7417)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(7423)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(7417)().insets.bottom + invite(575).space.PX_16 };
+  let obj7 = { paddingBottom: invite(7423)().insets.bottom + invite(575).space.PX_16 };
   const tmp19 = ref;
   const items2 = [closure_12(c6, { style: tmp3.header, children: closure_12(InkQuillSpotIllustration.InkQuillSpotIllustration, { scale: 0.75 }) }), closure_12(Text_Text.Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp3.title, accessibilityRole: "header", children: formatToPlainStringResult }), , ];
   let obj11 = { style: tmp3.description, children: null };

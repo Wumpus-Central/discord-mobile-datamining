@@ -1,7 +1,7 @@
-// === Module 20863: IntegrationPermissionSearchUtils ===
+// === Module 20883: IntegrationPermissionSearchUtils ===
 
-// Module 20863 (IntegrationPermissionSearchUtils)
-import fuzzysearchDefault from "fuzzysearch" /* 6696 */;
+// Module 20883 (IntegrationPermissionSearchUtils)
+import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/IntegrationPermissionSearchUtils.tsx");

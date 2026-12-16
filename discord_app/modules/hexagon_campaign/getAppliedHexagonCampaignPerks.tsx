@@ -1,14 +1,14 @@
-// === Module 20103: getAppliedHexagonCampaignPerks ===
+// === Module 20123: getAppliedHexagonCampaignPerks ===
 
-// Module 20103 (getAppliedHexagonCampaignPerks)
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5335 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 20123 (getAppliedHexagonCampaignPerks)
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5338 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
-const HexagonCampaignPerk = fn(5332).HexagonCampaignPerk;
-const SystemTheme = fn(1196).SystemTheme;
+const HexagonCampaignPerk = fn(5335).HexagonCampaignPerk;
+const SystemTheme = fn(1197).SystemTheme;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/getAppliedHexagonCampaignPerks.tsx");
 

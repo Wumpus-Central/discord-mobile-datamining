@@ -1,6 +1,6 @@
-// === Module 6533: ? ===
+// === Module 6539: ? ===
 
-// Module 6533
+// Module 6539
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/banana_peel.png.js");

@@ -1,13 +1,13 @@
-// === Module 17065: SpendingLimitDisplay ===
+// === Module 17080: SpendingLimitDisplay ===
 
-// Module 17065 (SpendingLimitDisplay)
+// Module 17080 (SpendingLimitDisplay)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import PriceUtils from "PriceUtils" /* 6094 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 6095 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16967 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
+import util from "util" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import PriceUtils from "PriceUtils" /* 6099 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 6100 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16982 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
 
 require = fn;
 function getSpendingLimitDisplayState(currency, arg1) {
@@ -42,7 +42,7 @@ function getSpendingLimitDisplayState(currency, arg1) {
           obj5 = { maximumFractionDigits: 0 };
         }
         const obj6 = { amount: PriceUtils.formatPrice(diff, currency, obj5) };
-        obj4.remainingText = intl.formatToPlainString(_modDef2881["+Q+bU1"], obj6);
+        obj4.remainingText = intl.formatToPlainString(_modDef2889["+Q+bU1"], obj6);
         let obj7 = obj4;
         const tmp7Result4 = PriceUtils;
       } else {
@@ -53,7 +53,7 @@ function getSpendingLimitDisplayState(currency, arg1) {
     const tmp7Result3 = PriceUtils;
   }
 }
-const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
+const SubscriptionIntervalTypes = fn(1392).SubscriptionIntervalTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitDisplay.tsx");
 

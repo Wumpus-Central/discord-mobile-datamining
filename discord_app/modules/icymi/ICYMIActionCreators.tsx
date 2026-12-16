@@ -1,16 +1,16 @@
-// === Module 9068: ICYMIActionCreators ===
+// === Module 9074: ICYMIActionCreators ===
 
-// Module 9068 (ICYMIActionCreators)
+// Module 9074 (ICYMIActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import DiscoverRequestState from "DiscoverRequestState" /* 9065 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9066 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 9074 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import DiscoverRequestState from "DiscoverRequestState" /* 9071 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9072 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 9080 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9069 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9075 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -164,7 +164,7 @@ function fetchDiscoverDehydrated(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -358,7 +358,7 @@ function fetchDiscoverDehydrated(arg0) {
                   const obj4 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
                 }
                 c11 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
           } else if (8 === tmp12) {
@@ -532,7 +532,7 @@ function fetchDiscoverDehydrated(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -936,7 +936,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1041,7 +1041,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1083,11 +1083,11 @@ export default {
                 }
                 closure_19 = {};
                 { picks: null }.picks = tmp3.getPicks();
-                const discoverRequestGuard = _null(9065).discoverRequestGuard;
-                discoverRequestGuard.observeGate(_null(9066).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
-                const discoverRequestGuard2 = _null(9065).discoverRequestGuard;
+                const discoverRequestGuard = _null(9071).discoverRequestGuard;
+                discoverRequestGuard.observeGate(_null(9072).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+                const discoverRequestGuard2 = _null(9071).discoverRequestGuard;
                 discoverRequestGuard2.commitPicker();
-                const discoverRequestGuard3 = _null(9065).discoverRequestGuard;
+                const discoverRequestGuard3 = _null(9071).discoverRequestGuard;
                 authSessionIdHash = tmp48.getAuthSessionIdHash();
                 let _null2 = authSessionIdHash;
                 if (authSessionIdHash == null) {
@@ -1096,7 +1096,7 @@ export default {
                 const clearDiscoverSnapshot = tmp66.clearDiscoverSnapshot;
                 dependencyMap = clearDiscoverSnapshot;
                 const obj7 = { picks: null };
-                const obj8 = _null(9066);
+                const obj8 = _null(9072);
                 if (clearDiscoverSnapshot == null) {
                   dependencyMap = false;
                 }
@@ -1116,7 +1116,7 @@ export default {
                 if (tmp38Result.getWaterwheelsDiscoverEnabled("fetchDehydrated")) {
                   if (tmp66.isDiscoverBackground) {
                     c8 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                   c8 = 3;
                   const obj10 = { value: fetchDiscoverDehydrated(tmp66), done: true };
@@ -1129,7 +1129,7 @@ export default {
                   currentUser = 1;
                   const _Date = Date;
                   closure_131_2 = Date.now();
-                  const HTTP = tmp38(1287).HTTP;
+                  const HTTP = tmp38(1288).HTTP;
                   const request = { url: constants.GRAVITY_ITEMS_DEHYDRATED, query: null, rejectWithError: false };
                   const obj12 = { refresh: obj.forceRefresh };
                   request.query = obj12;
@@ -1138,16 +1138,16 @@ export default {
                   const obj13 = { value: HTTP.get(request), done: false };
                   return obj13;
                 }
-                tmp38Result = tmp38(9066);
+                tmp38Result = tmp38(9072);
               }
-              obj9 = _null(9074);
+              obj9 = _null(9080);
             }
           } else {
             if (1 === tmp8) {
               currentUser = 0;
               closure_131_4 = tmp48;
-              _null2(1244).captureException(closure_131_4);
-              const obj4 = _null2(1244);
+              _null2(1245).captureException(closure_131_4);
+              const obj4 = _null2(1245);
             } else if (2 === tmp8) {
               if (arg0 === 1) {
                 c8 = 3;
@@ -1201,7 +1201,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1231,7 +1231,7 @@ export default {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (1 === tmp7) {
             c3 = 0;
@@ -1277,7 +1277,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1337,7 +1337,7 @@ export default {
             }
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
           c5 = 3;
         } catch (tmp26) {
@@ -1373,7 +1373,7 @@ export default {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1467,7 +1467,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1541,7 +1541,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1615,7 +1615,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

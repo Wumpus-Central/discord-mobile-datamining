@@ -1,15 +1,15 @@
-// === Module 20514: VoiceFeedbackActionSheet ===
+// === Module 20534: VoiceFeedbackActionSheet ===
 
-// Module 20514 (VoiceFeedbackActionSheet)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import _modDef3277 from "module_3277" /* 3277 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import FeedbackUtils from "FeedbackUtils" /* 12137 */;
-import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 20508 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20509 */;
-import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 20515 */;
+// Module 20534 (VoiceFeedbackActionSheet)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import _modDef3285 from "module_3285" /* 3285 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import FeedbackUtils from "FeedbackUtils" /* 12196 */;
+import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 20528 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20529 */;
+import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 20535 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ function trackOpen() {
   AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_POPOUT, { type: "Call Session Feedback" });
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Constants = fn(12134);
+const Constants = fn(12193);
 ({ AudioFeedbackOption: closure_4, ConnectionFeedbackOption: hasOwnProperty, FeedbackCategory: closure_6, FeedbackType: metroImportDefault, PeopleFeedbackOption: closure_8, VideoFeedbackOption: closure_9 } = Constants);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -25,57 +25,57 @@ const result = size.fileFinishedImporting("modules/voice_calls/native/action_she
 
 export default function VoiceFeedbackActionSheet(analyticsData) {
   analyticsData = analyticsData.analyticsData;
-  const intl = analyticsData(1113).intl;
-  const intl2 = analyticsData(1113).intl;
+  const intl = analyticsData(1114).intl;
+  const intl2 = analyticsData(1114).intl;
   let obj = { value: constants3.CONNECTION, label: null, problemsHeader: null, problemOptions: null, freeformConfig: null };
-  const stringResult = intl.string(analyticsData(1113).t.Ss6tlb);
-  const intl3 = analyticsData(1113).intl;
-  obj.label = intl3.string(_modDef3277.FVhMw6);
-  const intl4 = analyticsData(1113).intl;
-  obj.problemsHeader = intl4.string(analyticsData(1113).t.FJmoxF);
-  const stringResult1 = intl2.string(analyticsData(1113).t.tLi4cR);
-  obj.problemOptions = analyticsData(12137).getConnectionFeedbackOptions();
+  const stringResult = intl.string(analyticsData(1114).t.Ss6tlb);
+  const intl3 = analyticsData(1114).intl;
+  obj.label = intl3.string(_modDef3285.FVhMw6);
+  const intl4 = analyticsData(1114).intl;
+  obj.problemsHeader = intl4.string(analyticsData(1114).t.FJmoxF);
+  const stringResult1 = intl2.string(analyticsData(1114).t.tLi4cR);
+  obj.problemOptions = analyticsData(12196).getConnectionFeedbackOptions();
   let obj3 = { value: constants2.FREEFORM, label: null };
-  const intl5 = analyticsData(1113).intl;
-  obj3.label = intl5.string(analyticsData(1113).t.emlT91);
+  const intl5 = analyticsData(1114).intl;
+  obj3.label = intl5.string(analyticsData(1114).t.emlT91);
   obj.freeformConfig = obj3;
   let obj4 = { value: constants3.AUDIO, label: null, problemsHeader: null, problemOptions: null, freeformConfig: null };
-  const intl6 = analyticsData(1113).intl;
-  obj4.label = intl6.string(_modDef3277.PL2l6A);
-  const intl7 = analyticsData(1113).intl;
-  obj4.problemsHeader = intl7.string(analyticsData(1113).t.FJmoxF);
-  let obj2 = analyticsData(12137);
-  obj4.problemOptions = analyticsData(12137).getAudioFeedbackOptions({ isMobile: true });
+  const intl6 = analyticsData(1114).intl;
+  obj4.label = intl6.string(_modDef3285.PL2l6A);
+  const intl7 = analyticsData(1114).intl;
+  obj4.problemsHeader = intl7.string(analyticsData(1114).t.FJmoxF);
+  let obj2 = analyticsData(12196);
+  obj4.problemOptions = analyticsData(12196).getAudioFeedbackOptions({ isMobile: true });
   const obj6 = { value: constants.FREEFORM, label: null };
-  const intl8 = analyticsData(1113).intl;
-  obj6.label = intl8.string(analyticsData(1113).t.emlT91);
+  const intl8 = analyticsData(1114).intl;
+  obj6.label = intl8.string(analyticsData(1114).t.emlT91);
   obj4.freeformConfig = obj6;
   let obj7 = { value: constants3.VIDEO, label: null, problemsHeader: null, problemOptions: null, freeformConfig: null };
-  const intl9 = analyticsData(1113).intl;
-  obj7.label = intl9.string(_modDef3277["0WFzPh"]);
-  const intl10 = analyticsData(1113).intl;
-  obj7.problemsHeader = intl10.string(analyticsData(1113).t.FJmoxF);
-  let obj5 = analyticsData(12137);
-  obj7.problemOptions = analyticsData(12137).getVideoFeedbackOptions();
+  const intl9 = analyticsData(1114).intl;
+  obj7.label = intl9.string(_modDef3285["0WFzPh"]);
+  const intl10 = analyticsData(1114).intl;
+  obj7.problemsHeader = intl10.string(analyticsData(1114).t.FJmoxF);
+  let obj5 = analyticsData(12196);
+  obj7.problemOptions = analyticsData(12196).getVideoFeedbackOptions();
   const obj9 = { value: constants6.FREEFORM, label: null };
-  const intl11 = analyticsData(1113).intl;
-  obj9.label = intl11.string(analyticsData(1113).t.emlT91);
+  const intl11 = analyticsData(1114).intl;
+  obj9.label = intl11.string(analyticsData(1114).t.emlT91);
   obj7.freeformConfig = obj9;
   const obj10 = { value: constants3.PEOPLE, label: null, problemsHeader: null, problemOptions: null, freeformConfig: null };
-  const intl12 = analyticsData(1113).intl;
-  obj10.label = intl12.string(_modDef3277.Moa3W9);
-  const intl13 = analyticsData(1113).intl;
-  obj10.problemsHeader = intl13.string(analyticsData(1113).t.FJmoxF);
-  const obj8 = analyticsData(12137);
-  obj10.problemOptions = analyticsData(12137).getPeopleFeedbackOptions();
+  const intl12 = analyticsData(1114).intl;
+  obj10.label = intl12.string(_modDef3285.Moa3W9);
+  const intl13 = analyticsData(1114).intl;
+  obj10.problemsHeader = intl13.string(analyticsData(1114).t.FJmoxF);
+  const obj8 = analyticsData(12196);
+  obj10.problemOptions = analyticsData(12196).getPeopleFeedbackOptions();
   const obj12 = { value: constants5.FREEFORM, label: null };
-  const intl14 = analyticsData(1113).intl;
-  obj12.label = intl14.string(analyticsData(1113).t.emlT91);
+  const intl14 = analyticsData(1114).intl;
+  obj12.label = intl14.string(analyticsData(1114).t.emlT91);
   obj10.freeformConfig = obj12;
   const obj13 = { headerLabel: stringResult, showHeaderCloseButton: true, ratingBody: stringResult1, categoriesHeader: null, optionsTree: null, trackOpen: null, trackReport: null };
-  const obj11 = analyticsData(12137);
-  const intl15 = analyticsData(1113).intl;
-  obj13.categoriesHeader = intl15.string(_modDef3277.tq8598);
+  const obj11 = analyticsData(12196);
+  const intl15 = analyticsData(1114).intl;
+  obj13.categoriesHeader = intl15.string(_modDef3285.tq8598);
   items = [obj, obj4, obj7, obj10];
   obj13.optionsTree = items;
   obj13.trackOpen = trackOpen;
@@ -112,7 +112,7 @@ export default function VoiceFeedbackActionSheet(analyticsData) {
       if (null != reason) {
         if (obj3.shouldShowLogUploadForCategory(rating, category, reason)) {
           ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = analyticsData);
-          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20510, dependencyMap.paths), "UploadLogs", { mediaSessionId: null, rtcConnectionId: null });
+          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20530, dependencyMap.paths), "UploadLogs", { mediaSessionId: null, rtcConnectionId: null });
           const obj7 = { mediaSessionId: null, rtcConnectionId: null };
           const tmp20Result = ActionSheetActionCreatorsDefault;
         }

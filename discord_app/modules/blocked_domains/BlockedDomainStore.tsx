@@ -1,9 +1,9 @@
-// === Module 8047: BlockedDomainStore ===
+// === Module 8053: BlockedDomainStore ===
 
-// Module 8047 (BlockedDomainStore)
+// Module 8053 (BlockedDomainStore)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import js_shim_shim from "js_shim/shim" /* 1367 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import js_shim_shim from "js_shim/shim" /* 1368 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

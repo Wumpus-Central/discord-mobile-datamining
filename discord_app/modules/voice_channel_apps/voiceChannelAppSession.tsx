@@ -1,7 +1,7 @@
-// === Module 12375: voiceChannelAppSession ===
+// === Module 12434: voiceChannelAppSession ===
 
-// Module 12375 (voiceChannelAppSession)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+// Module 12434 (voiceChannelAppSession)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_apps/voiceChannelAppSession.tsx");

@@ -1,25 +1,25 @@
-// === Module 19933: ChannelSettingsPermissionsOverview ===
+// === Module 19950: ChannelSettingsPermissionsOverview ===
 
-// Module 19933 (ChannelSettingsPermissionsOverview)
+// Module 19950 (ChannelSettingsPermissionsOverview)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import Server from "Server" /* 2123 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import TableRow from "TableRow" /* 6921 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10794 */;
-import RoleLabel from "RoleLabel" /* 11170 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17574 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19934 */;
+import util from "util" /* 1114 */;
+import Server from "Server" /* 2124 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import TableRow from "TableRow" /* 6927 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10800 */;
+import RoleLabel from "RoleLabel" /* 11176 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17590 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19951 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function ChannelPermissionSyncModule(channel) {
@@ -28,19 +28,19 @@ function ChannelPermissionSyncModule(channel) {
   items = [channel, category];
   const callback = noop.useCallback(() => {
     let obj2 = { title: null, body: null, confirmText: null, cancelText: null, onConfirm: null };
-    const intl = channel(1113).intl;
-    obj2.title = intl.string(channel(1113).t.YWMtRe);
-    const intl2 = channel(1113).intl;
+    const intl = channel(1114).intl;
+    obj2.title = intl.string(channel(1114).t.YWMtRe);
+    const intl2 = channel(1114).intl;
     let obj3 = { channelName: null, categoryName: null };
-    let obj = category(5733);
-    obj3.channelName = channel(5922).computeChannelName(closure_0, UserStore, RelationshipStore, true);
-    let obj4 = channel(5922);
-    obj3.categoryName = channel(5922).computeChannelName(category, UserStore, RelationshipStore);
-    obj2.body = intl2.format(channel(1113).t["iKW+jY"], obj3);
-    const intl3 = channel(1113).intl;
-    obj2.confirmText = intl3.string(channel(1113).t.eW8Gy4);
-    const intl4 = channel(1113).intl;
-    obj2.cancelText = intl4.string(channel(1113).t.s4uM3b);
+    let obj = category(5738);
+    obj3.channelName = channel(5927).computeChannelName(closure_0, UserStore, RelationshipStore, true);
+    let obj4 = channel(5927);
+    obj3.categoryName = channel(5927).computeChannelName(category, UserStore, RelationshipStore);
+    obj2.body = intl2.format(channel(1114).t["iKW+jY"], obj3);
+    const intl3 = channel(1114).intl;
+    obj2.confirmText = intl3.string(channel(1114).t.eW8Gy4);
+    const intl4 = channel(1114).intl;
+    obj2.cancelText = intl4.string(channel(1114).t.s4uM3b);
     closure_0 = asyncGeneratorStep(async () => {
       if (c3 === 2) {
         c3 = 3;
@@ -52,7 +52,7 @@ function ChannelPermissionSyncModule(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -69,12 +69,12 @@ function ChannelPermissionSyncModule(channel) {
               closure_128_0 = undefined;
               const guild_id = tmp5.guild_id;
               const obj8 = PermissionUtilsAll;
-              const syncedPermissionOverwrites = obj8.getSyncedPermissionOverwrites(tmp5, tmp2(12272).getAppChannelBotUserId(tmp2));
+              const syncedPermissionOverwrites = obj8.getSyncedPermissionOverwrites(tmp5, tmp2(12331).getAppChannelBotUserId(tmp2));
               closure_128_0 = syncedPermissionOverwrites;
-              const obj9 = tmp2(12272);
+              const obj9 = tmp2(12331);
               c2 = 1;
               c3 = 1;
-              const obj5 = { value: tmp2(9278).checkChattableChannelThresholdMetAfterChannelPermissionDeny(tmp2, syncedPermissionOverwrites[guild_id].deny, syncedPermissionOverwrites[guild_id].allow), done: false };
+              const obj5 = { value: tmp2(9284).checkChattableChannelThresholdMetAfterChannelPermissionDeny(tmp2, syncedPermissionOverwrites[guild_id].deny, syncedPermissionOverwrites[guild_id].allow), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -87,13 +87,13 @@ function ChannelPermissionSyncModule(channel) {
           } else {
             if (value) {
               const obj7 = { permissionOverwrites: null };
-              const obj = tmp2(8343);
+              const obj = tmp2(8349);
               obj7.permissionOverwrites = category(12).values(closure_128_0);
               obj.saveChannel(tmp2.id, obj7);
               const obj3 = category(12);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp15) {
           c3 = tmp;
@@ -114,11 +114,11 @@ function ChannelPermissionSyncModule(channel) {
     obj.show(obj2);
   }, items);
   const tmp = closure_18();
-  const channelName = channel(5922).computeChannelName(category, UserStore, RelationshipStore);
+  const channelName = channel(5927).computeChannelName(category, UserStore, RelationshipStore);
   let obj2 = { style: tmp.tableRowGroupContainer, children: null };
-  let intl = channel(1113).intl;
+  let intl = channel(1114).intl;
   const formatToPlainString = intl.formatToPlainString;
-  const t = channel(1113).t;
+  const t = channel(1114).t;
   if (channel.locked) {
     let obj3 = { categoryName: channelName };
     let formatToPlainStringResult = formatToPlainString(t.ETJqLl, obj3);
@@ -127,12 +127,12 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   let obj5 = { title: formatToPlainStringResult, hasIcons: true, children: null };
-  let obj6 = { icon: closure_16(channel(14006).RefreshIcon, {}), label: null, onPress: null };
-  let intl2 = tmp3(1113).intl;
-  obj6.label = intl2.string(channel(1113).t.NVwuHq);
+  let obj6 = { icon: closure_16(channel(14013).RefreshIcon, {}), label: null, onPress: null };
+  let intl2 = tmp3(1114).intl;
+  obj6.label = intl2.string(channel(1114).t.NVwuHq);
   obj6.onPress = callback;
-  obj5.children = closure_16(channel(6921).TableRow, obj6);
-  obj2.children = closure_16(channel(7012).TableRowGroup, obj5);
+  obj5.children = closure_16(channel(6927).TableRow, obj6);
+  obj2.children = closure_16(channel(7018).TableRowGroup, obj5);
   return closure_16(View, obj2);
 }
 function AddPermission() {
@@ -206,8 +206,8 @@ function RoleOverwrites(guild) {
   });
   const obj4 = { style: tmp.tableRowGroupContainer, children: null };
   const obj5 = { title: null, hasIcons: true, children: null };
-  const intl = tmp2(1113).intl;
-  obj5.title = intl.string(guild(1113).t["LPJmL/"]);
+  const intl = tmp2(1114).intl;
+  obj5.title = intl.string(guild(1114).t["LPJmL/"]);
   obj5.children = found.map((role) => {
     const user = role;
     return closure_1_16(RoleRow, {
@@ -221,7 +221,7 @@ function RoleOverwrites(guild) {
       }
     }, role.id);
   });
-  obj4.children = closure_16(guild(7012).TableRowGroup, obj5);
+  obj4.children = closure_16(guild(7018).TableRowGroup, obj5);
   return closure_16(View, obj4);
 }
 function MemberRow(arg0) {
@@ -255,8 +255,8 @@ function MemberOverwrites(channel) {
   if (valueResult.length > 0) {
     const obj2 = { style: tmp.tableRowGroupContainer, children: null };
     const obj3 = { title: null, hasIcons: true, children: null };
-    const intl = guild_id(1113).intl;
-    obj3.title = intl.string(guild_id(1113).t["9Oq93m"]);
+    const intl = guild_id(1114).intl;
+    obj3.title = intl.string(guild_id(1114).t["9Oq93m"]);
     obj3.children = valueResult.map((user) => {
       guildId = user;
       return closure_1_16(MemberRow, {
@@ -271,18 +271,18 @@ function MemberOverwrites(channel) {
         }
       }, user.id);
     });
-    obj2.children = closure_16(guild_id(7012).TableRowGroup, obj3);
+    obj2.children = closure_16(guild_id(7018).TableRowGroup, obj3);
     tmp4 = closure_16(View, obj2);
   }
   return tmp4;
 }
 const View = fn(17).View;
-const isEveryoneRole = fn(5215).isEveryoneRole;
+const isEveryoneRole = fn(5218).isEveryoneRole;
 const Constants = fn(1071);
 ({ PermissionOverrideType: closure_14, ChannelSettingsSections: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { tableRowGroupContainer: { marginBottom: nativeDefault.space.PX_16 }, tableContainer: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_16 };
 obj2.tableContainer = { marginHorizontal: nativeDefault.space.PX_12 };

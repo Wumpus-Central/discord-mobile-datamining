@@ -1,22 +1,22 @@
-// === Module 14643: StageSectionHeader ===
+// === Module 14653: StageSectionHeader ===
 
-// Module 14643 (StageSectionHeader)
+// Module 14653 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import _modDef7727 from "module_7727" /* 7727 */;
+import native from "native" /* 1189 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import _modDef7733 from "module_7733" /* 7733 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsxs: hasOwnProperty, jsx: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { section: { height: 48, paddingHorizontal: 4 }, children: { marginLeft: 12 }, collapseButton: { marginLeft: "auto" }, collapseIcon: { tintColor: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, audience: null };
 let obj3 = { tintColor: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
 obj2.audience = { height: 48, flex: 1, flexDirection: "row", alignItems: "center", borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, paddingHorizontal: 4, borderRadius: nativeDefault.radii.xs };
@@ -54,7 +54,7 @@ export default function StageSectionHeader(children) {
   StageSectionHeaderTsx1.__initData = tmp4;
   const obj2 = { style: tmp.section, children: null };
   const obj3 = { style: tmp.audience, onPress: onToggleCollapse, children: null };
-  const animatedStyle = _mod1659.useAnimatedStyle(StageSectionHeaderTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(StageSectionHeaderTsx1);
   const obj4 = { variant: "body-md/semibold", color: "text-overlay-light", accessibilityRole: "header", children: null };
   const items2 = [label, " \u2014 ", count];
   obj4.children = items2;
@@ -67,8 +67,8 @@ export default function StageSectionHeader(children) {
   items3[1] = tmp8Result;
   const obj6 = { style: tmp.collapseButton, children: null };
   const obj7 = { style: animatedStyle, children: null };
-  obj7.children = timestampProducer(native.Icon, { source: _modDef7727, style: tmp.collapseIcon });
-  obj6.children = timestampProducer(_modDef1659.View, obj7);
+  obj7.children = timestampProducer(native.Icon, { source: _modDef7733, style: tmp.collapseIcon });
+  obj6.children = timestampProducer(_modDef1660.View, obj7);
   items3[2] = timestampProducer(React4, obj6);
   obj3.children = items3;
   obj2.children = hasOwnProperty(React3, obj3);

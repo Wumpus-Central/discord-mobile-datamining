@@ -1,12 +1,12 @@
-// === Module 17570: SettingsAppearanceDarkModeThemePickerScreen ===
+// === Module 17586: SettingsAppearanceDarkModeThemePickerScreen ===
 
-// Module 17570 (SettingsAppearanceDarkModeThemePickerScreen)
-import util from "util" /* 1113 */;
-import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17524 */;
+// Module 17586 (SettingsAppearanceDarkModeThemePickerScreen)
+import util from "util" /* 1114 */;
+import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17540 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SystemTheme = fn(1196).SystemTheme;
+const SystemTheme = fn(1197).SystemTheme;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceDarkModeThemePickerScreen.tsx");

@@ -1,9 +1,9 @@
-// === Module 5977: PushNotificationConstants ===
+// === Module 5982: PushNotificationConstants ===
 
-// Module 5977 (PushNotificationConstants)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ClientInfoUtils_mod from "ClientInfoUtils" /* 1380 */;
-import MetaQuestUtils_mod from "MetaQuestUtils" /* 1631 */;
+// Module 5982 (PushNotificationConstants)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import ClientInfoUtils_mod from "ClientInfoUtils" /* 1381 */;
+import MetaQuestUtils_mod from "MetaQuestUtils" /* 1632 */;
 import size from "module_2" /* 2 */;
 
 let ClientInfoUtils = ClientInfoUtils_mod;

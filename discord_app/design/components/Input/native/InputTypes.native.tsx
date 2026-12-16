@@ -1,6 +1,6 @@
-// === Module 7055: InputTypes ===
+// === Module 7061: InputTypes ===
 
-// Module 7055 (InputTypes)
+// Module 7061 (InputTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Input/native/InputTypes.native.tsx");

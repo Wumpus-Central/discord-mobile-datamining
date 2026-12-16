@@ -1,6 +1,6 @@
-// === Module 6568: ? ===
+// === Module 6574: ? ===
 
-// Module 6568
+// Module 6574
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/magical_staff.png.js");

@@ -1,16 +1,16 @@
-// === Module 11311: StickerPickerListRow ===
+// === Module 11317: StickerPickerListRow ===
 
-// Module 11311 (StickerPickerListRow)
+// Module 11317 (StickerPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import HapticUtils from "HapticUtils" /* 5737 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5738 */;
-import StickersUtils from "StickersUtils" /* 6619 */;
-import LockIcon from "LockIcon" /* 6884 */;
-import StickerSendability from "StickerSendability" /* 11297 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
+import StickersUtils from "StickersUtils" /* 6625 */;
+import LockIcon from "LockIcon" /* 6890 */;
+import StickerSendability from "StickerSendability" /* 11303 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function StickerItemLockedOverlay() {
@@ -20,13 +20,13 @@ function StickerItemLockedOverlay() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const StickerAnimationSettings = fn(5133).StickerAnimationSettings;
-const StickerPickerConstants = fn(11173);
+const StickerAnimationSettings = fn(5141).StickerAnimationSettings;
+const StickerPickerConstants = fn(11179);
 const STICKER_SIZE = StickerPickerConstants.STICKER_SIZE;
-const PADDING_VERTICAL = fn(1229).PADDING_VERTICAL;
+const PADDING_VERTICAL = fn(1230).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { row: { height: StickerPickerConstants.ROW_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "space-between", overflow: "hidden" }, stickerImage: { height: STICKER_SIZE, width: STICKER_SIZE }, disabledOverlay: { borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, lockContainer: null, lock: null };
 const obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -50,8 +50,8 @@ export default function StickerPickerListRow(stickers) {
   }
   ({ onPressSticker: dependencyMap, onLongPressStickerDetail: closure_3, focusedSticker: UserStore, setFocusedSticker: StickerAnimationSettings, channel: STICKER_SIZE, nativeRow } = stickers);
   if (nativeRow === undefined) {
-    nativeRow = stickers(1381).isAndroid();
-    let obj = stickers(1381);
+    nativeRow = stickers(1382).isAndroid();
+    let obj = stickers(1382);
   }
   items = undefined;
   c11 = undefined;
@@ -87,7 +87,7 @@ export default function StickerPickerListRow(stickers) {
   }
   const tmp6 = items();
   rowContentPaddingVertical = tmp6;
-  let AnimateStickers = stickers(5130).AnimateStickers;
+  let AnimateStickers = stickers(5138).AnimateStickers;
   closure_8 = AnimateStickers.useSetting();
   items = [];
   if (nativeRow) {
@@ -101,7 +101,7 @@ export default function StickerPickerListRow(stickers) {
           let obj2 = { stickerId: null, stickerName: null, stickerType: null, stickerUrl: null, stickerAnimated: null, stickerDisabled: null, stickerOpaque: null, stickerLocked: null };
           ({ id: obj4.stickerId, name: obj4.stickerName, format_type: obj4.stickerType } = tmp12);
           ({ isOpaque, isDisabled, isLocked } = rowTraitsResult);
-          let obj5 = stickers(11075);
+          let obj5 = stickers(11081);
           obj2.stickerUrl = obj5.getStickerAssetUrl(tmp12, STICKER_SIZE, isAnimated);
           obj2.stickerAnimated = isAnimated;
           obj2.stickerDisabled = isDisabled;
@@ -110,7 +110,7 @@ export default function StickerPickerListRow(stickers) {
           let arr2 = items.push(obj2);
         } else {
           let obj3 = { stickerId: "", stickerName: "", stickerType: null, stickerUrl: "", stickerAnimated: false, stickerDisabled: true, stickerOpaque: false, stickerLocked: false };
-          obj3.stickerType = stickers(6225).StickerFormat.PNG;
+          obj3.stickerType = stickers(6231).StickerFormat.PNG;
           let arr3 = items.push(obj3);
         }
         num4 = num4 + 1;
@@ -137,7 +137,7 @@ export default function StickerPickerListRow(stickers) {
           handleOnLongPressSticker(found);
         }
       };
-      return closure_8(isSectionNitroLocked(11312), obj6);
+      return closure_8(isSectionNitroLocked(11318), obj6);
     } catch (tmp26) {
       const obj9 = { message: "Error in StickerPickerListRowNativeComponent", category: "sticker", data: null };
       const obj10 = { itemLength: arr.length, items: null };
@@ -164,13 +164,13 @@ export default function StickerPickerListRow(stickers) {
               id = currentUser.id;
             }
             let isSendableStickerResult = isSectionNitroLocked;
-            const obj5 = stickers(6619);
+            const obj5 = stickers(6625);
             if (!isSectionNitroLocked) {
               isSendableStickerResult = null == closure_6;
             }
             if (!isSendableStickerResult) {
-              isSendableStickerResult = tmp25(11297).isSendableSticker(tmp2, currentUser.getCurrentUser(), closure_6);
-              const tmp25Result = tmp25(11297);
+              isSendableStickerResult = tmp25(11303).isSendableSticker(tmp2, currentUser.getCurrentUser(), closure_6);
+              const tmp25Result = tmp25(11303);
             }
             let disabledOverlay = !isSendableStickerResult;
             const obj2 = { accessibilityRole: "button", accessibilityLabel: tmp2.name, style: null, disabled: null, onPress: null, onLongPress: null, children: null };
@@ -182,25 +182,25 @@ export default function StickerPickerListRow(stickers) {
             obj2.style = items;
             obj2.disabled = null == dependencyMap;
             obj2.onPress = function onPress() {
-              const result = closure_0(5737).triggerHapticFeedback(isSectionNitroLocked(5738).IMPACT_LIGHT);
+              const result = closure_0(5742).triggerHapticFeedback(isSectionNitroLocked(5743).IMPACT_LIGHT);
               if (dependencyMap != null) {
                 dependencyMap(closure_0);
               }
-              const obj = closure_0(5737);
+              const obj = closure_0(5742);
             };
             obj2.onLongPress = function onLongPress() {
               return handleOnLongPressSticker(closure_0);
             };
-            const obj3 = { sticker: tmp2, size, animated: stickers(6619).shouldAnimateSticker(closure_8, tmp2.id === id), opaque: isSendableStickerResult };
-            const items1 = [closure_8(isSectionNitroLocked(11075), obj3, c11), ];
+            const obj3 = { sticker: tmp2, size, animated: stickers(6625).shouldAnimateSticker(closure_8, tmp2.id === id), opaque: isSendableStickerResult };
+            const items1 = [closure_8(isSectionNitroLocked(11081), obj3, c11), ];
             let tmp16 = null;
             if (!isSendableStickerResult) {
               tmp16 = closure_8(c11, {});
             }
             items1[1] = tmp16;
             obj2.children = items1;
-            items.push(handleOnLongPressSticker(stickers(6930).PressableOpacity, obj2, tmp2.id));
-            const shouldAnimateStickerResult = stickers(6619).shouldAnimateSticker(closure_8, tmp2.id === id);
+            items.push(handleOnLongPressSticker(stickers(6936).PressableOpacity, obj2, tmp2.id));
+            const shouldAnimateStickerResult = stickers(6625).shouldAnimateSticker(closure_8, tmp2.id === id);
             const tmp10 = null == dependencyMap;
           }
         })();

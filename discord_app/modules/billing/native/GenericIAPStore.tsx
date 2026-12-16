@@ -1,10 +1,10 @@
-// === Module 9651: GenericIAPStore ===
+// === Module 9657: GenericIAPStore ===
 
-// Module 9651 (GenericIAPStore)
+// Module 9657 (GenericIAPStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ProductIds from "ProductIds" /* 8690 */;
+import ProductIds from "ProductIds" /* 8696 */;
 
 require = fn;
 let c3 = null;

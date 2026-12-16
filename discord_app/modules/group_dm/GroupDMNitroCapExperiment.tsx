@@ -1,7 +1,7 @@
-// === Module 12254: GroupDMNitroCapExperiment ===
+// === Module 12313: GroupDMNitroCapExperiment ===
 
-// Module 12254 (GroupDMNitroCapExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
+// Module 12313 (GroupDMNitroCapExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/GroupDMNitroCapExperiment.tsx");

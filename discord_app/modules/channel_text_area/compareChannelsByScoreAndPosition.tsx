@@ -1,7 +1,7 @@
-// === Module 15300: compareChannelsByScoreAndPosition ===
+// === Module 15313: compareChannelsByScoreAndPosition ===
 
-// Module 15300 (compareChannelsByScoreAndPosition)
-import ChannelStore from "ChannelStore" /* 5155 */;
+// Module 15313 (compareChannelsByScoreAndPosition)
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

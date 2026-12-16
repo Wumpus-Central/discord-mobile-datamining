@@ -1,8 +1,8 @@
-// === Module 12644: useUserIsConsideredAdult ===
+// === Module 12703: useUserIsConsideredAdult ===
 
-// Module 12644 (useUserIsConsideredAdult)
+// Module 12703 (useUserIsConsideredAdult)
 import initialize from "initialize" /* 504 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const size = fn(2);

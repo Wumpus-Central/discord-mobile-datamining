@@ -1,9 +1,9 @@
-// === Module 2187: SubscriptionActiveDiscountRecord ===
+// === Module 2188: SubscriptionActiveDiscountRecord ===
 
-// Module 2187 (SubscriptionActiveDiscountRecord)
-import Record from "Record" /* 1409 */;
+// Module 2188 (SubscriptionActiveDiscountRecord)
+import Record from "Record" /* 1410 */;
 
-const constants = fn(1391).DiscountUserUsageLimitIntervalTypes;
+const constants = fn(1392).DiscountUserUsageLimitIntervalTypes;
 let SubscriptionActiveDiscountRecord;
 class SubscriptionActiveDiscountRecord extends tmp2 {
   constructor(arg0) {

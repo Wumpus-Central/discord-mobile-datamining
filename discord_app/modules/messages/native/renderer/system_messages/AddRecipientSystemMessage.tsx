@@ -1,13 +1,13 @@
-// === Module 8559: AddRecipientSystemMessage ===
+// === Module 8565: AddRecipientSystemMessage ===
 
-// Module 8559 (AddRecipientSystemMessage)
-import util from "util" /* 1113 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 8565 (AddRecipientSystemMessage)
+import util from "util" /* 1114 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const THREAD_CHANNEL_TYPES = ChannelRecord.THREAD_CHANNEL_TYPES;

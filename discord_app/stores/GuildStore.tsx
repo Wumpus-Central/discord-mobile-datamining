@@ -1,14 +1,14 @@
-// === Module 5167: GuildStore ===
+// === Module 5174: GuildStore ===
 
-// Module 5167 (GuildStore)
+// Module 5174 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import SetUtils from "SetUtils" /* 5170 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5171 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5179 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5183 */;
-import PlainRecord from "PlainRecord" /* 5168 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
+import SetUtils from "SetUtils" /* 5177 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5178 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5183 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5186 */;
+import PlainRecord from "PlainRecord" /* 5175 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -40,9 +40,10 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(guildId);
+        const pseudoGuild = PseudoGuildLookup.getPseudoGuild(guildId);
         if (null != pseudoGuild) {
-          let guildRecord = pseudoGuild.getGuildRecord();
+          const identity = pseudoGuild.identity;
+          let guildRecord = identity.getGuildRecord();
         } else {
           const database = applyArgumentsResult.database;
           guildRecord = database.get(guildId);

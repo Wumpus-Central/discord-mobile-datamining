@@ -1,9 +1,9 @@
-// === Module 14808: openAppChannelReportModal ===
+// === Module 14818: openAppChannelReportModal ===
 
-// Module 14808 (openAppChannelReportModal)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7732 */;
+// Module 14818 (openAppChannelReportModal)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 
 const require = fn;
 let closure_5 = async function _getApplication(arg0) {
@@ -17,7 +17,7 @@ let closure_5 = async function _getApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -87,7 +87,7 @@ let closure_6 = async function _openAppChannelReportModal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

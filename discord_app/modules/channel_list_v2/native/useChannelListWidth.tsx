@@ -1,11 +1,11 @@
-// === Module 18406: useChannelListWidth ===
+// === Module 18422: useChannelListWidth ===
 
-// Module 18406 (useChannelListWidth)
+// Module 18422 (useChannelListWidth)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import useChatLayoutDefault from "useChatLayout" /* 5481 */;
-import useToken from "useToken" /* 5817 */;
-import useDrawerWidth from "useDrawerWidth" /* 11983 */;
+import useChatLayoutDefault from "useChatLayout" /* 5484 */;
+import useToken from "useToken" /* 5822 */;
+import useDrawerWidth from "useDrawerWidth" /* 11989 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/useChannelListWidth.tsx");

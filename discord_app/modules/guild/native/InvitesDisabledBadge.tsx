@@ -1,19 +1,19 @@
-// === Module 18771: InvitesDisabledBadge ===
+// === Module 18787: InvitesDisabledBadge ===
 
-// Module 18771 (InvitesDisabledBadge)
+// Module 18787 (InvitesDisabledBadge)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import _modDef13877 from "module_13877" /* 13877 */;
+import native from "native" /* 1189 */;
+import _modDef13884 from "module_13884" /* 13884 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { pause: { alignContent: "center", justifyContent: "center", width: 10, height: 10 }, pauseBackground: null, pauseRing: null };
-let size = { borderRadius: 20, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, padding: fn(1188).BADGE_PADDING, height: 16, width: 16, alignContent: "center", justifyContent: "center" };
+let size = { borderRadius: 20, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, padding: fn(1189).BADGE_PADDING, height: 16, width: 16, alignContent: "center", justifyContent: "center" };
 obj.pauseBackground = size;
-const size1 = { borderRadius: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, position: "absolute", bottom: -fn(1188).BADGE_PADDING, right: -fn(1188).BADGE_PADDING, padding: fn(1188).BADGE_PADDING, height: 22, width: 22, alignContent: "center", justifyContent: "center" };
+const size1 = { borderRadius: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, position: "absolute", bottom: -fn(1189).BADGE_PADDING, right: -fn(1189).BADGE_PADDING, padding: fn(1189).BADGE_PADDING, height: 22, width: 22, alignContent: "center", justifyContent: "center" };
 obj.pauseRing = size1;
 let closure_5 = createStyles.createStyles(obj);
 size = fn(2);
@@ -24,7 +24,7 @@ export default noop.memo(function InvitesDisabledBadge(style) {
   const obj = { style: null, children: null };
   items = [tmp.pauseRing, style.style];
   obj.style = items;
-  const obj2 = { style: tmp.pauseBackground, children: jsx(native.ThemedIcon, { style: tmp.pause, themedColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, source: _modDef13877 }) };
-  obj.children = <View style={tmp.pauseBackground}>{jsx(native.ThemedIcon, { style: tmp.pause, themedColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, source: _modDef13877 })}</View>;
+  const obj2 = { style: tmp.pauseBackground, children: jsx(native.ThemedIcon, { style: tmp.pause, themedColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, source: _modDef13884 }) };
+  obj.children = <View style={tmp.pauseBackground}>{jsx(native.ThemedIcon, { style: tmp.pause, themedColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, source: _modDef13884 })}</View>;
   return <View style={null}>{null}</View>;
 });

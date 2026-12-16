@@ -1,37 +1,37 @@
-// === Module 5176: FavoritesPseudoGuild ===
+// === Module 21269: FavoritesPseudoGuild ===
 
-// Module 5176 (FavoritesPseudoGuild)
-import FavoriteStore from "FavoriteStore" /* 5177 */;
+// Module 21269 (FavoritesPseudoGuild)
+import util from "util" /* 1114 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18755 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 
-let closure_1 = fn(5182).createFavoritesGuildChannelRecord;
-const FavoritesConstants = fn(5178);
-({ FAVORITES_GUILD_RECORD: c2, FAVORITES_RAW_GUILD_ID } = FavoritesConstants);
+require = fn;
+let closure_3 = fn(18756).createFavoritesGuildChannelRecord;
+const FavoritesConstants = fn(5518);
+({ FAVORITES_GUILD_RECORD: closure_4, FAVORITES_RAW_GUILD_ID } = FavoritesConstants);
 const SearchTypes = fn(1071).SearchTypes;
-let obj = {
+let obj = { identity: null, channels: null };
+let obj2 = {
   id: fn(1072).FAVORITES,
   aliases: null,
-  stores: null,
   getGuildRecord() {
-    return React2;
+    return React4;
   },
+  getDisplayName() {
+    const intl = util.intl;
+    return intl.string(util.t.wMWyci);
+  }
+};
+let items = [FAVORITES_RAW_GUILD_ID];
+obj2.aliases = items;
+obj.identity = obj2;
+const obj3 = {
+  stores: null,
   containsChannel(channel) {
     return FavoriteStore.isChannelOrParentFavorited(channel);
   },
-  getSearchContext: function getFavoritesSearchContext(isPrivate) {
-    if (null == isPrivate) {
-      return null;
-    } else if (isPrivate.isPrivate()) {
-      const obj2 = { type: SearchTypes.CHANNEL, channelId: isPrivate.id };
-      return obj2;
-    } else {
-      const guildId = isPrivate.getGuildId();
-      let tmp2 = null;
-      if (null != guildId) {
-        const obj = { type: SearchTypes.GUILD_CHANNEL, guildId, channelId: isPrivate.id };
-        tmp2 = obj;
-      }
-      return tmp2;
-    }
+  getChannelList: function getFavoritesChannelList() {
+    return FavoritesGuildChannelList.computeFavoritesState();
   },
   getChannelRecords: function getFavoriteChannelRecords(fn) {
     items = [];
@@ -41,7 +41,7 @@ let obj = {
       if (null == tmp5) {
         continue;
       } else {
-        let arr = items.push(closure_1(favoriteChannels, favoriteChannels[key10009], tmp5));
+        let arr = items.push(closure_3(favoriteChannels, favoriteChannels[key10009], tmp5));
         continue;
       }
       continue;
@@ -61,12 +61,27 @@ let obj = {
       continue;
     }
     return items;
+  },
+  getSearchContext: function getFavoritesSearchContext(isPrivate) {
+    if (null == isPrivate) {
+      return null;
+    } else if (isPrivate.isPrivate()) {
+      const obj2 = { type: SearchTypes.CHANNEL, channelId: isPrivate.id };
+      return obj2;
+    } else {
+      const guildId = isPrivate.getGuildId();
+      let tmp2 = null;
+      if (null != guildId) {
+        const obj = { type: SearchTypes.GUILD_CHANNEL, guildId, channelId: isPrivate.id };
+        tmp2 = obj;
+      }
+      return tmp2;
+    }
   }
 };
-let items = [FAVORITES_RAW_GUILD_ID];
-obj.aliases = items;
 const items1 = [FavoriteStore];
-obj.stores = items1;
+obj3.stores = items1;
+obj.channels = obj3;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/favorites/FavoritesPseudoGuild.tsx");
 

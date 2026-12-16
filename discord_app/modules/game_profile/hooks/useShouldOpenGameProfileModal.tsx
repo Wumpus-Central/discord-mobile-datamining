@@ -1,13 +1,13 @@
-// === Module 9476: useShouldOpenGameProfileModal ===
+// === Module 9482: useShouldOpenGameProfileModal ===
 
-// Module 9476 (useShouldOpenGameProfileModal)
+// Module 9482 (useShouldOpenGameProfileModal)
 import _modDef38 from "module_38" /* 38 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import utils from "utils" /* 6901 */;
-import GameFlags from "GameFlags" /* 9477 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import FlagUtilsAll from "FlagUtils" /* 1408 */;
+import utils from "utils" /* 6907 */;
+import GameFlags from "GameFlags" /* 9483 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2146 */;
+import GameStore from "GameStore" /* 2147 */;
 
 const require = globalThis.__r;
 
@@ -71,13 +71,13 @@ export default function useShouldOpenGameProfileModal(applicationId) {
         }
         tmp19Result = utils;
       }
-      track = track(1258).track;
+      track = track(1259).track;
       GAME_PROFILE_ENTRY_POINT_AVAILABLE = AnalyticEvents.GAME_PROFILE_ENTRY_POINT_AVAILABLE;
       obj = { game_profile_available: flag, application_id: gameRecord.id, rejection_reason: tmp11, source };
       track(GAME_PROFILE_ENTRY_POINT_AVAILABLE, obj);
       flag = true;
       ref.current = true;
-      const trackResult = track(1258);
+      const trackResult = track(1259);
     }
   }, items);
   return { shouldOpenGameProfile, gameId: gameId2.gameId };

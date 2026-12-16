@@ -1,6 +1,6 @@
-// === Module 7861: stopSyncingUserActivity ===
+// === Module 7867: stopSyncingUserActivity ===
 
-// Module 7861 (stopSyncingUserActivity)
+// Module 7867 (stopSyncingUserActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

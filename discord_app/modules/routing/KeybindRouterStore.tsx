@@ -1,10 +1,10 @@
-// === Module 14673: KeybindRouterStore ===
+// === Module 14683: KeybindRouterStore ===
 
-// Module 14673 (KeybindRouterStore)
-import matchPathCompat from "matchPathCompat" /* 5344 */;
-import RouteUtils from "RouteUtils" /* 5357 */;
+// Module 14683 (KeybindRouterStore)
+import matchPathCompat from "matchPathCompat" /* 5347 */;
+import RouteUtils from "RouteUtils" /* 5360 */;
 import Constants from "Constants" /* 1071 */;
-import identity from "module_1260" /* 1260 */;
+import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 function getMatchData(pathname) {
@@ -60,13 +60,13 @@ const withEqualityFn = identity.createWithEqualityFn((arg0) => {
     updatePath(path) {
       ({ guildId: closure_1, channelId: closure_2 } = getMatchData(path));
       const tmp = getMatchData(path);
-      path(1265).batchUpdates(() => path({ path, guildId, channelId }));
+      path(1266).batchUpdates(() => path({ path, guildId, channelId }));
     },
     resetPath(pathname) {
       const basePath = pathname;
       ({ guildId: closure_1, channelId: closure_2 } = getMatchData(pathname));
       const tmp = getMatchData(pathname);
-      basePath(1265).batchUpdates(() => basePath({ path: null, guildId, channelId, basePath }));
+      basePath(1266).batchUpdates(() => basePath({ path: null, guildId, channelId, basePath }));
     }
   };
 });

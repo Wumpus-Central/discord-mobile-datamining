@@ -1,19 +1,19 @@
-// === Module 10110: StickersSpotIllustration ===
+// === Module 10116: StickersSpotIllustration ===
 
-// Module 10110 (StickersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef10111 from "module_10111" /* 10111 */;
-import _modDef10112 from "module_10112" /* 10112 */;
-import _modDef10113 from "module_10113" /* 10113 */;
+// Module 10116 (StickersSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef10117 from "module_10117" /* 10117 */;
+import _modDef10118 from "module_10118" /* 10118 */;
+import _modDef10119 from "module_10119" /* 10119 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10111 }, 3: null };
-let obj2 = { uri: _modDef10111 };
-obj[2] = { uri: _modDef10112 };
-const obj3 = { uri: _modDef10112 };
-obj[3] = { uri: _modDef10113 };
+let obj = { 1: null, 2: { uri: _modDef10117 }, 3: null };
+let obj2 = { uri: _modDef10117 };
+obj[2] = { uri: _modDef10118 };
+const obj3 = { uri: _modDef10118 };
+obj[3] = { uri: _modDef10119 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StickersSpotIllustration.native.tsx");
 

@@ -1,7 +1,7 @@
-// === Module 13462: DiceRollUtils ===
+// === Module 13471: DiceRollUtils ===
 
-// Module 13462 (DiceRollUtils)
-import util from "util" /* 1113 */;
+// Module 13471 (DiceRollUtils)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dice_roll/DiceRollUtils.tsx");

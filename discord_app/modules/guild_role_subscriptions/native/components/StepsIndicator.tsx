@@ -1,14 +1,14 @@
-// === Module 21117: components/StepsIndicator ===
+// === Module 21145: components/StepsIndicator ===
 
-// Module 21117 (components/StepsIndicator)
+// Module 21145 (components/StepsIndicator)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import timing_timing from "timing/timing" /* 5852 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import timing_timing from "timing/timing" /* 5857 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function StepNode(isCurrent) {
@@ -21,13 +21,13 @@ function StepNode(isCurrent) {
   if (isCurrent) {
     num = 1;
   }
-  const sharedValue = _mod1659.useSharedValue(num);
+  const sharedValue = _mod1660.useSharedValue(num);
   c1 = sharedValue;
   let num2 = 180;
   if (useReducedMotion) {
     num2 = 0;
   }
-  items = [closure_8, _mod1659.interpolate, sharedValue, timing_timing.withTiming, num2, _mod1659.Easing];
+  items = [closure_8, _mod1660.interpolate, sharedValue, timing_timing.withTiming, num2, _mod1660.Easing];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -56,7 +56,7 @@ function StepNode(isCurrent) {
   StepsIndicatorTsx1.__workletHash = 3353878627962;
   StepsIndicatorTsx1.__initData = tmp5;
   const items2 = [sharedValue, isCurrent];
-  const animatedStyle = _mod1659.useAnimatedStyle(StepsIndicatorTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(StepsIndicatorTsx1);
   const effect = noop.useEffect(() => {
     let num = 0;
     if (c0) {
@@ -76,14 +76,14 @@ function StepNode(isCurrent) {
       isCurrent = jsx(Text_Text.Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: label });
     }
     obj2.children = isCurrent;
-    return jsx(_modDef1659.View, { style: null, children: null });
+    return jsx(_modDef1660.View, { style: null, children: null });
   }
   filledNode = tmp.filledNode;
-  const tmp2Result = _mod1659;
+  const tmp2Result = _mod1660;
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", justifyContent: "center" }, node: { width: 20, height: 20, borderRadius: 10, marginHorizontal: -2 }, filledNode: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, alignItems: "center", justifyContent: "center" }, emptyNode: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, alignItems: "center", justifyContent: "center" };
 obj2.emptyNode = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };

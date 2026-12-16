@@ -1,9 +1,9 @@
-// === Module 6891: HubIcon ===
+// === Module 6897: HubIcon ===
 
-// Module 6891 (HubIcon)
+// Module 6897 (HubIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod6830 from "module_6830" /* 6830 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod6836 from "module_6836" /* 6836 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HubIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6830, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6836, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

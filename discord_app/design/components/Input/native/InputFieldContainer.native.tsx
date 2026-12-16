@@ -1,15 +1,15 @@
-// === Module 7054: InputFieldContainer ===
+// === Module 7060: InputFieldContainer ===
 
-// Module 7054 (InputFieldContainer)
+// Module 7060 (InputFieldContainer)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5817 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import InputTypes from "InputTypes" /* 7055 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import useToken from "useToken" /* 5822 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import InputTypes from "InputTypes" /* 7061 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function useInputStyles(size) {
@@ -57,7 +57,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = { mass: 0.5, damping: 15, stiffness: 200, overshootClamping: true };
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_9 = createStyles.createStyles(() => {
   let str = arg0;
   if (arg0 === undefined) {
@@ -144,19 +144,15 @@ let closure_9 = createStyles.createStyles(() => {
   obj9.leadingDividerText = { flexGrow: 0 };
   return obj9;
 });
-createStyles = fn(5307);
+createStyles = fn(5310);
 let closure_10 = createStyles.createStyleProperties({ error: nativeDefault.colors.INPUT_BORDER_ERROR_DEFAULT, default: "transparent", focused: nativeDefault.colors.INPUT_BORDER_ACTIVE });
-let closure_11 = { code: "(function InputFieldContainerNativeTsx1(){let[status,ringColors,isFocused,withSpring,RING_SPRING_CONFIG]=this.__closure;let borderWidth=0;let borderColor='transparent';if(status!=='default'){borderWidth=2;borderColor=ringColors.error;}else if(isFocused){borderWidth=1;borderColor=ringColors.focused;}return{borderWidth:withSpring(borderWidth,RING_SPRING_CONFIG),borderColor:withSpring(borderColor,RING_SPRING_CONFIG),left:-borderWidth,right:-borderWidth,top:-borderWidth,bottom:-borderWidth};})" };
+let closure_11 = { code: "(function InputFieldContainerNativeTsx1(){let[status,workletRingColorsError,isFocused,workletRingColorsFocused,withSpring,RING_SPRING_CONFIG]=this.__closure;let borderWidth=0;let borderColor='transparent';if(status!=='default'){borderWidth=2;borderColor=workletRingColorsError;}else if(isFocused){borderWidth=1;borderColor=workletRingColorsFocused;}return{borderWidth:withSpring(borderWidth,RING_SPRING_CONFIG),borderColor:withSpring(borderColor,RING_SPRING_CONFIG),left:-borderWidth,right:-borderWidth,top:-borderWidth,bottom:-borderWidth};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Input/native/InputFieldContainer.native.tsx");
 
 export { useInputStyles };
 export function InputFieldContainer(isFocused) {
   isFocused = isFocused.isFocused;
-  let tmp2 = undefined !== isFocused;
-  if (tmp2) {
-    tmp2 = isFocused;
-  }
   const status = isFocused.status;
   let str = "default";
   if (undefined !== status) {
@@ -178,52 +174,53 @@ export function InputFieldContainer(isFocused) {
   obj.grow = grow;
   obj.hasLeadingIcon = null != leadingIcon;
   const tmp4Result = useInputStyles(obj);
+  ({ error, focused } = closure_10());
   const tmp = closure_10();
-  items = [closure_11, str, tmp, tmp2, spring_spring.withSpring, closure_7];
+  const tmp2 = undefined !== isFocused && isFocused;
+  items = [closure_11, str, error, tmp2, focused, spring_spring.withSpring, closure_7];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp8, tmp9, tmp10, tmp11, tmp12, tmp13] = items;
+  c5 = undefined;
+  [tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items;
   class InputFieldContainerNativeTsx1 {
     constructor() {
       if ("default" !== closure_0) {
-        tmp3 = closure_1;
-        str = closure_1.error;
+        str = closure_1;
         num = 2;
       } else {
         tmp = closure_2;
         str = "transparent";
         num = 0;
         if (closure_2) {
-          tmp2 = closure_1;
-          str = closure_1.focused;
+          str = closure_3;
           num = 1;
         }
       }
-      rect = { borderWidth: closure_3(num, closure_4), borderColor: closure_3(str, closure_4), left: null, right: null, top: null, bottom: null };
-      tmp4 = -num;
-      rect.left = tmp4;
-      rect.right = tmp4;
-      rect.top = tmp4;
-      rect.bottom = tmp4;
+      rect = { borderWidth: closure_4(num, closure_5), borderColor: closure_4(str, closure_5), left: null, right: null, top: null, bottom: null };
+      tmp2 = -num;
+      rect.left = tmp2;
+      rect.right = tmp2;
+      rect.top = tmp2;
+      rect.bottom = tmp2;
       return rect;
     }
   }
-  const items1 = [tmp9, tmp10, tmp11, tmp12, tmp13];
+  const items1 = [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14];
   InputFieldContainerNativeTsx1.__closure = items1;
-  InputFieldContainerNativeTsx1.__workletHash = 14166610550327;
+  InputFieldContainerNativeTsx1.__workletHash = 6491195463346;
   InputFieldContainerNativeTsx1.__initData = tmp8;
   const obj3 = { style: null, children: null };
   const items2 = [, , , ];
   ({ container: arr3[0], background: arr3[1], radius: arr3[2], minHeight: arr3[3] } = tmp4Result);
   obj3.style = items2;
-  const animatedStyle = _mod1659.useAnimatedStyle(InputFieldContainerNativeTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(InputFieldContainerNativeTsx1);
   const obj4 = { style: null };
-  const items3 = [React3.absoluteFill, tmp4Result.radius, animatedStyle];
+  const items3 = [absoluteFill.absoluteFill, tmp4Result.radius, animatedStyle];
   obj4.style = items3;
-  const items4 = [hasOwnProperty(_modDef1659.View, obj4), children];
+  const items4 = [hasOwnProperty(_modDef1660.View, obj4), children];
   obj3.children = items4;
   return timestampProducer(React4, obj3);
 }

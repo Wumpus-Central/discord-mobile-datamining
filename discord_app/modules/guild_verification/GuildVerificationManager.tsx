@@ -1,12 +1,12 @@
-// === Module 20530: GuildVerificationManager ===
+// === Module 20550: GuildVerificationManager ===
 
-// Module 20530 (GuildVerificationManager)
+// Module 20550 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 8068 */;
-import HubUtilsDefault from "HubUtils" /* 15229 */;
-import GuildVerificationUtils from "GuildVerificationUtils" /* 15230 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 8074 */;
+import HubUtilsDefault from "HubUtils" /* 15242 */;
+import GuildVerificationUtils from "GuildVerificationUtils" /* 15243 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 function handleInviteData(invite) {

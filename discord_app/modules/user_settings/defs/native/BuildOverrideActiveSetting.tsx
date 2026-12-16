@@ -1,19 +1,19 @@
-// === Module 18055: BuildOverrideActiveSetting ===
+// === Module 18071: BuildOverrideActiveSetting ===
 
-// Module 18055 (BuildOverrideActiveSetting)
+// Module 18071 (BuildOverrideActiveSetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import _modDef2390 from "module_2390" /* 2390 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import IconButton from "IconButton" /* 8172 */;
-import SettingsIcon from "SettingsIcon" /* 10821 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12414 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16990 */;
-import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17859 */;
-import DevToolsContent from "DevToolsContent" /* 18049 */;
+import util from "util" /* 1114 */;
+import _modDef2398 from "module_2398" /* 2398 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import IconButton from "IconButton" /* 8178 */;
+import SettingsIcon from "SettingsIcon" /* 10827 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12473 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 17005 */;
+import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17875 */;
+import DevToolsContent from "DevToolsContent" /* 18065 */;
 import noop from "module_19" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11910 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11916 */;
 
 require = fn;
 function handleBuildOverrideActivePress() {
@@ -21,14 +21,14 @@ function handleBuildOverrideActivePress() {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const obj2 = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2390.jBvMiO);
+    return intl.string(_modDef2398.jBvMiO);
   },
   parent: null,
-  IconComponent: fn(14006).RefreshIcon,
+  IconComponent: fn(14013).RefreshIcon,
   useDescription: function useBuildOverrideActiveDescription() {
     items = [BuildOverrideStore];
     const stateFromStores = initialize.useStateFromStores(items, () => {
@@ -45,7 +45,7 @@ const obj2 = {
       const obj3 = { label: null, value: null };
       const intl = util.intl;
       const _HermesInternal = HermesInternal;
-      obj3.label = "" + intl.string(_modDef2390.d11XdP) + " ";
+      obj3.label = "" + intl.string(_modDef2398.d11XdP) + " ";
       obj3.value = stateFromStores.id;
       const items1 = [React4(DevToolsContent.DevToolsContentSubLabel, obj3), ];
       const obj4 = { text: null, variant: "secondary", onPress: null, grow: true, shrink: true };
@@ -86,10 +86,10 @@ let result = size.fileFinishedImporting("modules/user_settings/defs/native/Build
 export default SettingBuilders.createStatic({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2390.jBvMiO);
+    return intl.string(_modDef2398.jBvMiO);
   },
   parent: null,
-  IconComponent: fn(14006).RefreshIcon,
+  IconComponent: fn(14013).RefreshIcon,
   useDescription: function useBuildOverrideActiveDescription() {
     items = [BuildOverrideStore];
     const stateFromStores = initialize.useStateFromStores(items, () => {
@@ -106,7 +106,7 @@ export default SettingBuilders.createStatic({
       const obj3 = { label: null, value: null };
       const intl = util.intl;
       const _HermesInternal = HermesInternal;
-      obj3.label = "" + intl.string(_modDef2390.d11XdP) + " ";
+      obj3.label = "" + intl.string(_modDef2398.d11XdP) + " ";
       obj3.value = stateFromStores.id;
       const items1 = [React4(DevToolsContent.DevToolsContentSubLabel, obj3), ];
       const obj4 = { text: null, variant: "secondary", onPress: null, grow: true, shrink: true };

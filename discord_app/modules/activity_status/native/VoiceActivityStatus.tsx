@@ -1,15 +1,15 @@
-// === Module 10720: VoiceActivityStatus ===
+// === Module 10726: VoiceActivityStatus ===
 
-// Module 10720 (VoiceActivityStatus)
-import util from "util" /* 1113 */;
-import ActivityStatusTextDefault from "ActivityStatusText" /* 10711 */;
-import UserProfileVoiceActivityIconDefault from "UserProfileVoiceActivityIcon" /* 10721 */;
+// Module 10726 (VoiceActivityStatus)
+import util from "util" /* 1114 */;
+import ActivityStatusTextDefault from "ActivityStatusText" /* 10717 */;
+import UserProfileVoiceActivityIconDefault from "UserProfileVoiceActivityIcon" /* 10727 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_6 = createStyles.createStyles({ icon: { flexShrink: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activity_status/native/VoiceActivityStatus.tsx");

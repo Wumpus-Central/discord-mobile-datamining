@@ -1,8 +1,8 @@
-// === Module 12070: ConversationNavigatorUtils ===
+// === Module 12129: ConversationNavigatorUtils ===
 
-// Module 12070 (ConversationNavigatorUtils)
-import RootNavigationRef from "RootNavigationRef" /* 5479 */;
-import transitionToChannel from "transitionToChannel" /* 5866 */;
+// Module 12129 (ConversationNavigatorUtils)
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import transitionToChannel from "transitionToChannel" /* 5871 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigatorUtils.tsx");

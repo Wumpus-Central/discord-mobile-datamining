@@ -1,16 +1,16 @@
-// === Module 11631: Coachmark ===
+// === Module 11637: Coachmark ===
 
-// Module 11631 (Coachmark)
+// Module 11637 (Coachmark)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5367 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5819 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import Graphic from "Graphic" /* 10880 */;
-import _mod10881 from "module_10881" /* 10881 */;
+import native from "native" /* 5370 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import Graphic from "Graphic" /* 10886 */;
+import _mod10887 from "module_10887" /* 10887 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import module_1659 from "module_1659" /* 1659 */;
+import module_1660 from "module_1660" /* 1660 */;
 
 require = fn;
 class Coachmark {
@@ -76,7 +76,7 @@ class Coachmark {
       if (null != graphic) {
         if (null == graphic.aspectRatio) {
           if (obj3.isAnimatedAsset(graphic)) {
-            const animatedAssetAspectRatio = _mod10881.getAnimatedAssetAspectRatio(graphic.animation);
+            const animatedAssetAspectRatio = _mod10887.getAnimatedAssetAspectRatio(graphic.animation);
             const _Object = Object;
             const keys = Object.keys(closure_15);
             let str = keys.reduce((acc, item) => {
@@ -293,8 +293,8 @@ get_ActivityIndicator = fn(17);
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-let closure_13 = module_1659.createAnimatedComponent(Pressable);
-const createStyles = fn(5307);
+let closure_13 = module_1660.createAnimatedComponent(Pressable);
+const createStyles = fn(5310);
 let obj = { container: { position: "absolute", alignItems: "center" }, shadow: null, body: null, textGap: null, textOnlyPadding: null, bodyBgColor: null, gradient: null, bodyContainer: null, center: null, buttonSpacing: null, text: null, cursorContainer: null, cursorHead: null, cursorSpine: null, image: null, bottomMargin: null, closeButton: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_BUTTON_OVERLAY);
 obj.shadow = {};

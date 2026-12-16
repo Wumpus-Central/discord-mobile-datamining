@@ -1,16 +1,16 @@
-// === Module 15664: GatewaySocketDispatcher ===
+// === Module 15677: GatewaySocketDispatcher ===
 
-// Module 15664 (GatewaySocketDispatcher)
+// Module 15677 (GatewaySocketDispatcher)
 import LoggerDefault from "Logger" /* 3 */;
-import TimeUtils from "TimeUtils" /* 5519 */;
-import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15668 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15669 */;
-import ConnectionStateDefault from "ConnectionState" /* 15670 */;
-import ActionBatcherDefault from "ActionBatcher" /* 15671 */;
+import TimeUtils from "TimeUtils" /* 5524 */;
+import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15681 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15682 */;
+import ConnectionStateDefault from "ConnectionState" /* 15683 */;
+import ActionBatcherDefault from "ActionBatcher" /* 15684 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-let closure_4 = fn(15665).DISPATCHER_IDEAL_TIME_LIMIT_MS;
+let closure_4 = fn(15678).DISPATCHER_IDEAL_TIME_LIMIT_MS;
 let closure_5 = new LoggerDefault("GatewaySocket");
 const set = new Set(["INITIAL_GUILD", "READY"]);
 const set1 = new Set(["READY", "INITIAL_GUILD", "VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
@@ -124,7 +124,18 @@ prototype["receiveDispatch"] = function receiveDispatch(data, type, compressionA
     const _Error = Error;
     throw Error("getDispatchHandler needs to be passed in first!");
   } else {
-    const obj = { data, type, compressionAnalytics, status: closure_10.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: TimeUtils.now() };
+    const obj = { data, type, compressionAnalytics, status: closure_10.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: TimeUtils.now(), previousInstallation: null };
+    if ("READY" === type) {
+      const apex_experiments = data.apex_experiments;
+      let installation;
+      if (apex_experiments != null) {
+        installation = apex_experiments.installation;
+      }
+      if (null != installation) {
+        const identifyInstallationToken = self.socket.identifyInstallationToken;
+      }
+    }
+    obj.previousInstallation = identifyInstallationToken;
     const queue = self.queue;
     queue.push(obj);
     if (!self.maybePreload(obj)) {
@@ -283,7 +294,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
       }
       if (closure_5.length > 0) {
         let telemetry = self.scheduler.telemetry;
-        telemetry.measure(tmp21(15668).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
+        telemetry.measure(tmp21(15681).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
         const queue = self.queue;
         const unshift = queue.unshift;
         items = [];
@@ -305,7 +316,7 @@ prototype["dispatchMultiple"] = function dispatchMultiple(items, arg1) {
 };
 prototype["dispatchOne"] = function dispatchOne(arg0) {
   const self = this;
-  ({ data, type, compressionAnalytics, preloadedData, receivedAt } = arg0);
+  ({ data, type, compressionAnalytics, preloadedData, receivedAt, previousInstallation } = arg0);
   const nowResult = performance.now();
   if (this.socket.connectionState !== ConnectionStateDefault.RESUMING) {
     ActionBatcherDefault.flush(type, data);
@@ -313,10 +324,10 @@ prototype["dispatchOne"] = function dispatchOne(arg0) {
       const readyPayloadByteSizeAnalytics = GatewaySocketAnalytics.getReadyPayloadByteSizeAnalytics(data);
       const dispatchHandler = self.getDispatchHandler(type);
       if (dispatchHandler != null) {
-        dispatchHandler.dispatch(data, type, preloadedData, receivedAt);
+        dispatchHandler.dispatch(data, type, preloadedData, receivedAt, previousInstallation);
       }
-      const tmp16Result = GatewaySocketAnalytics;
-      const result = tmp16Result.logReadyPayloadReceived(self.socket, data, nowResult, compressionAnalytics, readyPayloadByteSizeAnalytics);
+      const tmp17Result = GatewaySocketAnalytics;
+      const result = tmp17Result.logReadyPayloadReceived(self.socket, data, nowResult, compressionAnalytics, readyPayloadByteSizeAnalytics);
     } else if ("RESUMED" === type) {
       const dispatchHandler1 = self.getDispatchHandler(type);
       if (dispatchHandler1 != null) {
@@ -326,10 +337,15 @@ prototype["dispatchOne"] = function dispatchOne(arg0) {
       const socket = self.socket;
       const result1 = socket.handleResumeDispatched();
       self.resumeAnalytics = GatewaySocketAnalytics.createResumeAnalytics();
-    } else {
+    } else if ("STATE_UPDATE" === type) {
       const dispatchHandler2 = self.getDispatchHandler(type);
       if (dispatchHandler2 != null) {
-        dispatchHandler2.dispatch(data, type, preloadedData, receivedAt);
+        dispatchHandler2.dispatch(data, type, preloadedData, receivedAt, previousInstallation);
+      }
+    } else {
+      const dispatchHandler3 = self.getDispatchHandler(type);
+      if (dispatchHandler3 != null) {
+        dispatchHandler3.dispatch(data, type, preloadedData, receivedAt);
       }
     }
     if (self.socket.connectionState === ConnectionStateDefault.RESUMING) {

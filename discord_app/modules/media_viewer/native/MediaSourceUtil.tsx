@@ -1,33 +1,33 @@
-// === Module 8990: MediaSourceUtil ===
+// === Module 8996: MediaSourceUtil ===
 
-// Module 8990 (MediaSourceUtil)
+// Module 8996 (MediaSourceUtil)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import util from "util" /* 1113 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1445 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1496 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1499 */;
-import Server from "Server" /* 2123 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5734 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5918 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5997 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6236 */;
-import MediaTypes from "MediaTypes" /* 6244 */;
-import EmbedUtils from "EmbedUtils" /* 6617 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8662 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8736 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8741 */;
-import transformMessageComponents from "transformMessageComponents" /* 8751 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8767 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8986 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8991 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8992 */;
-import MediaModalPortal from "MediaModalPortal" /* 8993 */;
+import util from "util" /* 1114 */;
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1446 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1497 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1500 */;
+import Server from "Server" /* 2124 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5923 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6002 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6242 */;
+import MediaTypes from "MediaTypes" /* 6250 */;
+import EmbedUtils from "EmbedUtils" /* 6623 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8668 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8742 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8747 */;
+import transformMessageComponents from "transformMessageComponents" /* 8757 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8773 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8992 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8997 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8998 */;
+import MediaModalPortal from "MediaModalPortal" /* 8999 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = globalThis.__r;
 
@@ -462,13 +462,13 @@ const VideoSourceType = { PORTAL: 0, [0]: "PORTAL", TIKTOK_IFRAME: 1, [1]: "TIKT
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/MediaSourceUtil.tsx");
 
-export function flattenSource(result3, arg1) {
-  if (!Array.isArray(result3)) {
-    return result3;
+export function flattenSource(found2, arg1) {
+  if (!Array.isArray(found2)) {
+    return found2;
   } else if (arg1) {
-    let first = result3[result3.length - 1];
+    let first = found2[found2.length - 1];
   } else {
-    first = result3[0];
+    first = found2[0];
   }
 }
 export { isValidImageAttachment };
@@ -633,7 +633,7 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
     return null;
   } else {
     const type = value.type;
-    if (tmp(2123).ComponentType.MEDIA_GALLERY === type) {
+    if (tmp(2124).ComponentType.MEDIA_GALLERY === type) {
       let num2 = 0;
       if (null != componentMediaIndex) {
         num2 = 0;
@@ -654,9 +654,9 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
         }
         return tmp;
       });
-      const obj2 = { initialIndex: dependencyMap, sources: mapped.filter(tmp(1257).isNotNullish) };
+      const obj2 = { initialIndex: dependencyMap, sources: mapped.filter(tmp(1258).isNotNullish) };
       return obj2;
-    } else if (tmp(2123).ComponentType.THUMBNAIL === type) {
+    } else if (tmp(2124).ComponentType.THUMBNAIL === type) {
       const tmp7 = toMediaSourceFromUnfurledMedia(message2, guild_id, value.media, value.description, value.spoiler);
       let tmp8 = null;
       if (null != tmp7) {

@@ -1,13 +1,13 @@
-// === Module 1247: telemetry_ring/TelemetryRingLifecycle ===
+// === Module 1248: telemetry_ring/TelemetryRingLifecycle ===
 
-// Module 1247 (telemetry_ring/TelemetryRingLifecycle)
+// Module 1248 (telemetry_ring/TelemetryRingLifecycle)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2128 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import UserStore from "UserStore" /* 1389 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import LifecycleManager from "LifecycleManager" /* 2127 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2129 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import UserStore from "UserStore" /* 1390 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
+import LifecycleManager from "LifecycleManager" /* 2128 */;
 
 const AppStates = fn(1071).AppStates;
 class TelemetryRingLifecycleImpl extends tmp2 {
@@ -20,9 +20,9 @@ class TelemetryRingLifecycleImpl extends tmp2 {
       const result = applyArgumentsResult._updateZoomedInExport();
     };
     applyArgumentsResult._handleLogout = function _handleLogout() {
-      applyArgumentsResult(2132).clear();
-      const obj = applyArgumentsResult(2132);
-      applyArgumentsResult(2128).reset();
+      applyArgumentsResult(2133).clear();
+      const obj = applyArgumentsResult(2133);
+      applyArgumentsResult(2129).reset();
     };
     return applyArgumentsResult;
   }
@@ -55,9 +55,9 @@ prototype["_initialize"] = function _initialize() {
       ApexExperimentStore.removeChangeListener(self._handleEligibilityChange);
     };
     const obj = self(572);
-    self(2128).initialize();
+    self(2129).initialize();
     const result = self._updateZoomedInExport();
-    const obj2 = self(2128);
+    const obj2 = self(2129);
   }
 };
 prototype["_terminate"] = function _terminate() {

@@ -1,9 +1,9 @@
-// === Module 7534: GuildOnboardingPromptsConstants ===
+// === Module 7540: GuildOnboardingPromptsConstants ===
 
-// Module 7534 (GuildOnboardingPromptsConstants)
-import util from "util" /* 1113 */;
-import _modDef1346 from "module_1346" /* 1346 */;
-import StringUtils from "StringUtils" /* 2159 */;
+// Module 7540 (GuildOnboardingPromptsConstants)
+import util from "util" /* 1114 */;
+import _modDef1347 from "module_1347" /* 1347 */;
+import StringUtils from "StringUtils" /* 2160 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
@@ -103,7 +103,7 @@ export function isDefaultPrompt(options) {
     const id = obj.id;
     const id2 = options.id;
     const tmp7 = _objectWithoutProperties(obj, closure_3);
-    return _modDef1346(tmp7, _objectWithoutProperties(options, closure_4));
+    return _modDef1347(tmp7, _objectWithoutProperties(options, closure_4));
   }
 }
 export function getDefaultPrompt() {

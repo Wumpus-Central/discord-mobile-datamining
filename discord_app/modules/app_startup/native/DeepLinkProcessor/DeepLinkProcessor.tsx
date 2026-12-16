@@ -1,7 +1,7 @@
-// === Module 21245: DeepLinkProcessor ===
+// === Module 21275: DeepLinkProcessor ===
 
-// Module 21245 (DeepLinkProcessor)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 21275 (DeepLinkProcessor)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/native/DeepLinkProcessor/DeepLinkProcessor.tsx");

@@ -1,11 +1,11 @@
-// === Module 11732: openChannelPicker ===
+// === Module 11738: openChannelPicker ===
 
-// Module 11732 (openChannelPicker)
-import util from "util" /* 1113 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import GuildStore from "GuildStore" /* 5167 */;
+// Module 11738 (openChannelPicker)
+import util from "util" /* 1114 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 require = fn;
 const size = fn(2);
@@ -37,5 +37,5 @@ export default function openChannelPicker(onClose) {
   obj2.channels = found.map((channel) => channel.channel);
   obj2.selectedChannel = selectedChannel;
   const merged1 = Object.assign(merged);
-  obj.openLazy(asyncRequireImpl(10924, dependencyMap.paths), "ChannelPicker", obj2);
+  obj.openLazy(asyncRequireImpl(10930, dependencyMap.paths), "ChannelPicker", obj2);
 };

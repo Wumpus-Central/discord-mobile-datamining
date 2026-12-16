@@ -1,13 +1,13 @@
-// === Module 8101: CallStore ===
+// === Module 8107: CallStore ===
 
-// Module 8101 (CallStore)
+// Module 8107 (CallStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 
 require = fn;
 function callConnect() {

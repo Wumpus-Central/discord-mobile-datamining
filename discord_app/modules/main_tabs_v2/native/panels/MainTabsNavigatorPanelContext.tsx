@@ -1,16 +1,16 @@
-// === Module 11791: MainTabsNavigatorPanelContext ===
+// === Module 11797: MainTabsNavigatorPanelContext ===
 
-// Module 11791 (MainTabsNavigatorPanelContext)
+// Module 11797 (MainTabsNavigatorPanelContext)
 import noop from "module_19" /* 19 */;
 
 const obj = { gesture: null, disallowGesture: null, edgeSwipeOnly: null, translateX: null, isInMainTabs: false, isNavigatorPanelsBesideChannelList: false };
-const Gesture = fn(7088).Gesture;
+const Gesture = fn(7094).Gesture;
 obj.gesture = Gesture.Pan();
-let ReanimatedHelperTypes = fn(7508);
+let ReanimatedHelperTypes = fn(7514);
 obj.disallowGesture = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7508);
+ReanimatedHelperTypes = fn(7514);
 obj.edgeSwipeOnly = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7508);
+ReanimatedHelperTypes = fn(7514);
 obj.translateX = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext(obj);
 const context1 = noop.createContext(undefined);

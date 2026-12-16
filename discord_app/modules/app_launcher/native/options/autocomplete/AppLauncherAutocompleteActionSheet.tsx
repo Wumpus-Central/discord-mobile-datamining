@@ -1,20 +1,20 @@
-// === Module 13252: AppLauncherAutocompleteActionSheet ===
+// === Module 13309: AppLauncherAutocompleteActionSheet ===
 
-// Module 13252 (AppLauncherAutocompleteActionSheet)
+// Module 13309 (AppLauncherAutocompleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import _mod6079 from "module_6079" /* 6079 */;
-import TableRow from "TableRow" /* 6921 */;
-import executeCommandDefault from "executeCommand" /* 11336 */;
-import _modDef13249 from "module_13249" /* 13249 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import _mod6084 from "module_6084" /* 6084 */;
+import TableRow from "TableRow" /* 6927 */;
+import executeCommandDefault from "executeCommand" /* 11342 */;
+import _modDef13306 from "module_13306" /* 13306 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8373 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8379 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
@@ -36,7 +36,7 @@ function Item(arg0) {
   _modDef38(tmp4, "Invalid autocomplete result type");
   closure_3 = closure_12();
   noop = noop.useMemo(() => 100 * Math.random() + 50, []);
-  const match = _mod6079.match(item);
+  const match = _mod6084.match(item);
   let obj = { type: AutoCompleteResultTypes.CHOICE };
   let obj2 = { type: AutoCompleteResultTypes.LABEL };
   const withResult = match.with({ type: AutoCompleteResultTypes.CHOICE }, (children) => {
@@ -126,7 +126,7 @@ function Item(arg0) {
   }).exhaustive();
 }
 function AutocompleteFailedEmptyState() {
-  const obj = { style: closure_12().emptyState, lightSource: _modDef13249, darkSource: _modDef13249, title: null };
+  const obj = { style: closure_12().emptyState, lightSource: _modDef13306, darkSource: _modDef13306, title: null };
   const intl = util.intl;
   obj.title = intl.string(util.t.rTAbPn);
   return React6(native.EmptyState, obj);
@@ -135,8 +135,8 @@ const View = fn(17).View;
 fn(1071).AutoCompleteResultTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const executeCommand = apply.debounce(executeCommandDefault, fn(6794).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, { leading: true, trailing: true });
-const createStyles = fn(5307);
+const executeCommand = apply.debounce(executeCommandDefault, fn(6800).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, { leading: true, trailing: true });
+const createStyles = fn(5310);
 let obj = { commandChoiceLoadingContainer: { flex: 1, justifyContent: "center" }, commandChoiceLoadingItem: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, height: 16, borderRadius: nativeDefault.radii.lg, alignSelf: "flex-start" }, emptyState: { backgroundColor: "transparent" } };
 let closure_12 = createStyles.createStyles(obj);
 const size = fn(2);

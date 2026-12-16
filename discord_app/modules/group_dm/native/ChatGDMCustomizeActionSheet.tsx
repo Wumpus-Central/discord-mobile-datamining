@@ -1,9 +1,9 @@
-// === Module 10760: ChatGDMCustomizeActionSheet ===
+// === Module 10766: ChatGDMCustomizeActionSheet ===
 
-// Module 10760 (ChatGDMCustomizeActionSheet)
-import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10761 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10764 */;
-import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10776 */;
+// Module 10766 (ChatGDMCustomizeActionSheet)
+import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10767 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10770 */;
+import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10782 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -18,8 +18,8 @@ export default function ChatGDMCustomizeActionSheet(channelId) {
   ({ onGoBack: c1, ref: c2 } = useNavigatorConfirmChangesOnBackDefault());
   const obj = { screenKey: "kick", title: null, render: null };
   const tmp = useNavigatorConfirmChangesOnBackDefault();
-  const intl = channelId(1113).intl;
-  obj.title = intl.string(channelId(1113).t["1r5E+m"]);
+  const intl = channelId(1114).intl;
+  obj.title = intl.string(channelId(1114).t["1r5E+m"]);
   obj.render = function render() {
     return jsx(ChatGDMCustomizeDefault, { ref, onFinish, channelId });
   };

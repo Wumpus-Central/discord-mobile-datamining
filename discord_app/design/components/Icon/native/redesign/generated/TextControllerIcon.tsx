@@ -1,9 +1,9 @@
-// === Module 6868: TextControllerIcon ===
+// === Module 6874: TextControllerIcon ===
 
-// Module 6868 (TextControllerIcon)
+// Module 6874 (TextControllerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod6852 from "module_6852" /* 6852 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod6858 from "module_6858" /* 6858 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TextControllerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6852, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6858, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

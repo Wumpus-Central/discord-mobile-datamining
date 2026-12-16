@@ -1,29 +1,22 @@
-// === Module 19096: NotificationNudgeBottomSheet ===
+// === Module 19112: NotificationNudgeBottomSheet ===
 
-// Module 19096 (NotificationNudgeBottomSheet)
+// Module 19112 (NotificationNudgeBottomSheet)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13498 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13507 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const NotificationPermissionConstants = fn(13497);
+const NotificationPermissionConstants = fn(13506);
 ({ EventActionType: hasOwnProperty, NotificationNudgeAnalyticsAction: closure_6 } = NotificationPermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
-let obj2 = { container: { marginHorizontal: nativeDefault.space.PX_24, alignItems: "center" }, illustration: null, title: null, body: null, buttonsContainer: null };
-const obj3 = { marginHorizontal: nativeDefault.space.PX_24, alignItems: "center" };
-obj2.illustration = { marginVertical: nativeDefault.space.PX_24 };
-obj2.title = { textAlign: "center" };
-const obj4 = { marginVertical: nativeDefault.space.PX_24 };
-obj2.body = { textAlign: "center", marginTop: nativeDefault.space.PX_8 };
-const obj5 = { textAlign: "center", marginTop: nativeDefault.space.PX_8 };
-obj2.buttonsContainer = { marginTop: nativeDefault.space.PX_8, width: "100%" };
+const createStyles = fn(5310);
+let obj2 = { illustration: { marginTop: nativeDefault.space.PX_24 }, buttons: { paddingTop: 0 } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/nuf/native/components/notification/NotificationNudgeBottomSheet.tsx");
@@ -59,25 +52,19 @@ export default function NotificationNudgeBottomSheet(actionLocation) {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
     callback();
   }, items3);
-  let obj = { children: null };
-  let obj2 = { style: tmp.container, children: null };
-  const items4 = [closure_9(callback, { style: tmp.illustration, children: closure_9(actionLocation(markAsDismissed[12]).BellSpotIllustration, { scale: 0.8 }) }), closure_9(actionLocation(markAsDismissed[13]).Text, { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: title }), closure_9(actionLocation(markAsDismissed[13]).Text, { style: tmp.body, variant: "body-sm/medium", color: "text-default", children: body }), ];
-  const obj6 = { style: tmp.buttonsContainer, children: null };
-  const obj7 = { children: null };
-  const obj8 = { text: null, onPress: null };
-  const intl = actionLocation(markAsDismissed[16]).intl;
-  obj8.text = intl.string(actionLocation(markAsDismissed[16]).t["+7MDbQ"]);
-  obj8.onPress = callback1;
-  const items5 = [closure_9(actionLocation(markAsDismissed[15]).Button, obj8), ];
-  const obj9 = { text: null, onPress: null, variant: "secondary" };
-  const intl2 = actionLocation(markAsDismissed[16]).intl;
-  obj9.text = intl2.string(actionLocation(markAsDismissed[16]).t.L5eIZ2);
-  obj9.onPress = callback2;
-  items5[1] = closure_9(actionLocation(markAsDismissed[15]).Button, obj9);
-  obj7.children = items5;
-  obj6.children = closure_10(actionLocation(markAsDismissed[14]).ButtonGroup, obj7);
-  items4[3] = closure_9(callback, obj6);
-  obj2.children = items4;
-  obj.children = closure_10(callback, obj2);
-  return closure_9(actionLocation(markAsDismissed[11]).BottomSheet, obj);
+  let obj = { illustration: closure_9(callback, { style: tmp.illustration, accessible: false, importantForAccessibility: "no-hide-descendants", children: closure_9(actionLocation(markAsDismissed[12]).BellSpotIllustration, { scale: 0.8, accessible: false }) }), title, description: body, actions: null };
+  const obj3 = { style: tmp.buttons, children: null };
+  const obj4 = { text: null, onPress: null };
+  const intl = actionLocation(markAsDismissed[15]).intl;
+  obj4.text = intl.string(actionLocation(markAsDismissed[15]).t["+7MDbQ"]);
+  obj4.onPress = callback1;
+  const items4 = [closure_9(actionLocation(markAsDismissed[14]).Button, obj4), ];
+  const obj5 = { text: null, onPress: null, variant: "secondary" };
+  const intl2 = actionLocation(markAsDismissed[15]).intl;
+  obj5.text = intl2.string(actionLocation(markAsDismissed[15]).t.L5eIZ2);
+  obj5.onPress = callback2;
+  items4[1] = closure_9(actionLocation(markAsDismissed[14]).Button, obj5);
+  obj3.children = items4;
+  obj.actions = closure_10(actionLocation(markAsDismissed[13]).ButtonGroup, obj3);
+  return closure_9(actionLocation(markAsDismissed[11]).PromoSheet, obj);
 };

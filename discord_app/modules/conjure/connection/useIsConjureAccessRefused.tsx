@@ -1,0 +1,24 @@
+// === Module 19205: useIsConjureAccessRefused ===
+
+// Module 19205 (useIsConjureAccessRefused)
+import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
+
+const require = globalThis.__r;
+
+const require = fn;
+const size = fn(2);
+const result = size.fileFinishedImporting("modules/conjure/connection/useIsConjureAccessRefused.tsx");
+
+export default function useIsConjureAccessRefused(arg0) {
+  _require = arg0;
+  items = [ConjureConnectionStore, AuthenticationStore];
+  const items1 = [arg0];
+  return require("initialize").useStateFromStores(items, () => {
+    let isAccessRefusedResult = null != closure_0;
+    if (isAccessRefusedResult) {
+      isAccessRefusedResult = ConjureConnectionStore.isAccessRefused(tmp, AuthenticationStore.getId());
+    }
+    return isAccessRefusedResult;
+  }, items1);
+};

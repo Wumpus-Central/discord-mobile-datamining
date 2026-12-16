@@ -1,13 +1,13 @@
-// === Module 15294: GuildSubscriptions ===
+// === Module 15307: GuildSubscriptions ===
 
-// Module 15294 (GuildSubscriptions)
+// Module 15307 (GuildSubscriptions)
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5149 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12237 */;
-import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15295 */;
-import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15296 */;
+import Timers from "Timers" /* 5157 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12296 */;
+import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15308 */;
+import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15309 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;
@@ -170,7 +170,7 @@ prototype["subscribeUser"] = function subscribeUser(guildId, userId) {
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -190,7 +190,7 @@ prototype["unsubscribeUser"] = function unsubscribeUser(guildId, userId) {
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -214,7 +214,7 @@ prototype["subscribeChannel"] = function subscribeChannel(guildId, arg1, arg2) {
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guildId);
   }
   let subscription = tmp;
   if (subscription) {
@@ -236,7 +236,7 @@ prototype["subscribeToMemberUpdates"] = function subscribeToMemberUpdates(guildI
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -259,7 +259,7 @@ prototype["unsubscribeFromMemberUpdates"] = function unsubscribeFromMemberUpdate
     tmp = "undefined" !== guildId;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guildId);
   }
   if (tmp) {
     const self = this;
@@ -280,7 +280,7 @@ prototype["subscribeThreadMemberList"] = function subscribeThreadMemberList(guil
     tmp = "undefined" !== guildId1;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId1);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guildId1);
   }
   let subscription = tmp;
   if (subscription) {
@@ -302,7 +302,7 @@ prototype["unsubscribeThreadMemberList"] = function unsubscribeThreadMemberList(
     tmp = "undefined" !== guild_id;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guild_id);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guild_id);
   }
   let unsubscribeResult = tmp;
   if (unsubscribeResult) {
@@ -329,7 +329,7 @@ prototype["_subscribeToFeature"] = function _subscribeToFeature(guildId1, _activ
     tmp = "undefined" !== guildId1;
   }
   if (tmp) {
-    tmp = !PseudoGuildRegistry.isPseudoGuildViewId(guildId1);
+    tmp = !PseudoGuildLookup.isPseudoGuildViewId(guildId1);
   }
   if (tmp) {
     if (!_activities.has(guildId1)) {

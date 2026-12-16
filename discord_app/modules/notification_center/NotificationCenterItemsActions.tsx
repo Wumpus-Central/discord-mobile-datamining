@@ -1,14 +1,14 @@
-// === Module 18984: NotificationCenterItemsActions ===
+// === Module 19000: NotificationCenterItemsActions ===
 
-// Module 18984 (NotificationCenterItemsActions)
+// Module 19000 (NotificationCenterItemsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5978 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9168 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9174 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9166 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9172 */;
 
 require = fn;
 let closure_6 = async function _fetchNotificationCenterItems(arg0) {
@@ -22,7 +22,7 @@ let closure_6 = async function _fetchNotificationCenterItems(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -228,7 +228,7 @@ let closure_10 = async function _deleteNotificationCenterItem(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -287,7 +287,7 @@ let closure_10 = async function _deleteNotificationCenterItem(arg0) {
         } else {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp19) {
         closure_3 = tmp19;

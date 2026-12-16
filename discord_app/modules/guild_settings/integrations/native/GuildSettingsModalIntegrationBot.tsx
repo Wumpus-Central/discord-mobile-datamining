@@ -1,22 +1,22 @@
-// === Module 20869: GuildSettingsModalIntegrationBot ===
+// === Module 20889: GuildSettingsModalIntegrationBot ===
 
-// Module 20869 (GuildSettingsModalIntegrationBot)
+// Module 20889 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Card from "Card" /* 6923 */;
-import RobotIcon from "RobotIcon" /* 12213 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20781 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 20783 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20852 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20870 */;
+import util from "util" /* 1114 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Card from "Card" /* 6929 */;
+import RobotIcon from "RobotIcon" /* 12272 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20801 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 20803 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20872 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20890 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function BotDetails(arg0) {
   ({ guild, application } = arg0);
   const tmp = closure_6();
-  importDefault = application(1506).useNavigation();
+  importDefault = application(1507).useNavigation();
   const tmp5 = useIntegrationBotDefault(guild, application);
   if (null == tmp5) {
     return null;
@@ -26,56 +26,56 @@ function BotDetails(arg0) {
     const obj2 = { spacing: tmp4(575).space.PX_16, children: null };
     const obj3 = { direction: "horizontal", align: "center", spacing: tmp4(575).space.PX_8, children: null };
     const obj4 = { source: null, style: null };
-    const tmp4Result = tmp4(6022);
+    const tmp4Result = tmp4(6027);
     const obj5 = { id: application.id, guildMember: member, bot: null, icon: null, size: 24 };
     ({ bot: obj12.bot, icon: obj12.icon } = application);
-    obj4.source = tmp4(1416).getApplicationIconSource(obj5);
+    obj4.source = tmp4(1417).getApplicationIconSource(obj5);
     obj4.style = tmp.avatar;
     items = [closure_4(tmp4Result, obj4), , ];
     const obj6 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, style: tmp.botName, children: null };
-    const intl4 = application(1113).intl;
+    const intl4 = application(1114).intl;
     const obj7 = { user: bot.toString() };
-    obj6.children = intl4.formatToPlainString(application(1113).t.GyhzGw, obj7);
-    items[1] = closure_4(application(5826).Text, obj6);
+    obj6.children = intl4.formatToPlainString(application(1114).t.GyhzGw, obj7);
+    items[1] = closure_4(application(5831).Text, obj6);
     const obj8 = { verified: null };
-    const tmp4Result3 = tmp4(1416);
+    const tmp4Result3 = tmp4(1417);
     obj8.verified = bot.isVerifiedBot();
-    items[2] = closure_4(tmp4(9372), obj8);
+    items[2] = closure_4(tmp4(9378), obj8);
     obj3.children = items;
-    const items1 = [closure_5(application(5825).Stack, obj3), , ];
+    const items1 = [closure_5(application(5830).Stack, obj3), , ];
     let tmp7Result = null;
     if (roleIds.length > 0) {
       const obj9 = { spacing: tmp4(575).space.PX_8, children: null };
       const obj10 = { variant: "heading-xs/semibold", color: "text-strong", children: null };
-      const intl = application(1113).intl;
+      const intl = application(1114).intl;
       const obj11 = { numRoles: roleIds.length };
-      obj10.children = intl.formatToPlainString(application(1113).t.PCs0oo, obj11);
-      const items2 = [closure_4(application(5826).Text, obj10), ];
+      obj10.children = intl.formatToPlainString(application(1114).t.PCs0oo, obj11);
+      const items2 = [closure_4(application(5831).Text, obj10), ];
       const obj13 = { guildId: guild.id, guildMemberRoleIds: roleIds };
-      items2[1] = closure_4(application(7761).RolesList, obj13);
+      items2[1] = closure_4(application(7767).RolesList, obj13);
       obj9.children = items2;
-      tmp7Result = closure_5(application(5825).Stack, obj9);
+      tmp7Result = closure_5(application(5830).Stack, obj9);
     }
     items1[1] = tmp7Result;
     const obj14 = { label: null, subLabel: null, arrow: true, start: true, end: true, onPress: null };
-    const intl2 = application(1113).intl;
-    obj14.label = intl2.string(application(1113).t.xrmhRX);
-    const intl3 = application(1113).intl;
+    const intl2 = application(1114).intl;
+    obj14.label = intl2.string(application(1114).t.xrmhRX);
+    const intl3 = application(1114).intl;
     const obj15 = { count: grantedPermissions.length };
-    obj14.subLabel = intl3.formatToPlainString(application(1113).t.WABWEC, obj15);
+    obj14.subLabel = intl3.formatToPlainString(application(1114).t.WABWEC, obj15);
     obj14.onPress = function onPress() {
       return closure_1.push(GuildSettingsSections.INTEGRATION_BOT_PERMISSIONS, { applicationId: application.id });
     };
-    items1[2] = closure_4(application(6921).TableRow, obj14);
+    items1[2] = closure_4(application(6927).TableRow, obj14);
     obj2.children = items1;
-    return closure_5(application(5825).Stack, obj2);
+    return closure_5(application(5830).Stack, obj2);
   }
-  const obj = application(1506);
+  const obj = application(1507);
 }
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { avatar: null, botName: null };
 let size = { width: 24, height: 24, borderRadius: nativeDefault.radii.round };
 obj2.avatar = size;

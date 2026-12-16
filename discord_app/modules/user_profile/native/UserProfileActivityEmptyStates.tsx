@@ -1,14 +1,14 @@
-// === Module 16010: UserProfileActivityEmptyStates ===
+// === Module 16024: UserProfileActivityEmptyStates ===
 
-// Module 16010 (UserProfileActivityEmptyStates)
+// Module 16024 (UserProfileActivityEmptyStates)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
-import openUserSettings from "openUserSettings" /* 8340 */;
+import util from "util" /* 1114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -94,7 +94,7 @@ let items = [
     return intl.string(util.t.YolGh4);
   }
 ];
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { container: { alignItems: "center", paddingVertical: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16 }, text: null, centeredText: null, buttons: null };
 let obj3 = { alignItems: "center", paddingVertical: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16 };
 obj.text = { gap: nativeDefault.space.PX_8, alignItems: "center" };
@@ -108,12 +108,12 @@ const memoResult = noop.memo(function UserProfileActivityEmptyOtherUser(user) {
   let name;
   ({ guildId, channelId } = user);
   const tmp = closure_10();
-  name = name(5921).getName(guildId, channelId, user);
-  const intl = user(1113).intl;
-  let obj = name(5921);
+  name = name(5926).getName(guildId, channelId, user);
+  const intl = user(1114).intl;
+  let obj = name(5926);
   items = [user.id];
   let obj2 = {
-    heading: intl.formatToPlainString(user(1113).t.sjSitP, { name }),
+    heading: intl.formatToPlainString(user(1114).t.sjSitP, { name }),
     bodyText: _slicedToArray(noop.useState(() => {
       let sampleResult = apply.sample(items);
       if (sampleResult == null) {
@@ -130,10 +130,10 @@ const memoResult = noop.memo(function UserProfileActivityEmptyOtherUser(user) {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
   }, items);
   const obj4 = { size: "sm", variant: "secondary", text: null, onPress: null };
-  const intl2 = user(1113).intl;
-  obj4.text = intl2.string(user(1113).t["g33r/P"]);
+  const intl2 = user(1114).intl;
+  obj4.text = intl2.string(user(1114).t["g33r/P"]);
   obj4.onPress = callback;
-  obj3.children = closure_7(user(5840).Button, obj4);
+  obj3.children = closure_7(user(5845).Button, obj4);
   obj2.children = closure_7(View, obj3);
   return closure_7(EmptyState, obj2);
 });

@@ -1,13 +1,13 @@
-// === Module 20084: EclairAnnouncementUtils ===
+// === Module 20104: EclairAnnouncementUtils ===
 
-// Module 20084 (EclairAnnouncementUtils)
-import util from "util" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef3017 from "module_3017" /* 3017 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5338 */;
-import FileSizeUtils from "FileSizeUtils" /* 5985 */;
-import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20085 */;
+// Module 20104 (EclairAnnouncementUtils)
+import util from "util" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import _modDef3025 from "module_3025" /* 3025 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
+import FileSizeUtils from "FileSizeUtils" /* 5990 */;
+import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20105 */;
 import size from "module_2" /* 2 */;
 
 const MAX_ECLAIR_SIZE = PremiumConstants.MAX_ECLAIR_SIZE;
@@ -20,20 +20,20 @@ export function getEclairAnnouncementCopy(SUBSCRIBER) {
   const formatSizeResult = FileSizeUtils.formatSize(MAX_ECLAIR_SIZE / 1024, { useKibibytes: true, useSpace: false });
   if (SUBSCRIBER === EclairAnnouncementVariant.EclairAnnouncementVariant.SUBSCRIBER) {
     const obj2 = { title: null, body: null };
-    const intl3 = util.intl;
+    const intl = util.intl;
     const obj3 = { maxSize: formatSizeResult };
-    obj2.title = intl3.formatToPlainString(_modDef3017.BZm6pe, obj3);
-    const intl4 = util.intl;
+    obj2.title = intl.formatToPlainString(_modDef3025.BZm6pe, obj3);
+    const intl2 = util.intl;
     const obj4 = { maxSize: formatSizeResult };
-    obj2.body = intl4.formatToPlainString(_modDef3017.IEqWmf, obj4);
+    obj2.body = intl2.formatToPlainString(_modDef3025.IEqWmf, obj4);
     let obj5 = obj2;
   } else {
     obj5 = { title: null, body: null };
-    const intl = util.intl;
-    obj5.title = intl.string(_modDef3017.p7a7oc);
-    const intl2 = util.intl;
+    const intl3 = util.intl;
+    obj5.title = intl3.string(_modDef3025.p7a7oc);
+    const intl4 = util.intl;
     const obj6 = { maxSize: formatSizeResult };
-    obj5.body = intl2.formatToPlainString(_modDef3017.Z8GK4c, obj6);
+    obj5.body = intl4.formatToPlainString(_modDef3025.Z8GK4c, obj6);
   }
   return obj5;
 }

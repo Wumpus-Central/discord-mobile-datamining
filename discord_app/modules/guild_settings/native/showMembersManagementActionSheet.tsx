@@ -1,9 +1,9 @@
-// === Module 19154: showMembersManagementActionSheet ===
+// === Module 19170: showMembersManagementActionSheet ===
 
-// Module 19154 (showMembersManagementActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 19170 (showMembersManagementActionSheet)
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const size = fn(2);
@@ -13,48 +13,48 @@ export default function showMembersManagementActionSheet(guild) {
   guild = guild.guild;
   ({ canPrune, selectedRoleId: importDefault, onFilterRoleId: dependencyMap } = guild);
   const obj = { label: null, onPress: null };
-  const intl = guild(1113).intl;
-  obj.label = intl.string(guild(1113).t.pEasFX);
+  const intl = guild(1114).intl;
+  obj.label = intl.string(guild(1114).t.pEasFX);
   obj.onPress = function onPress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19155, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19171, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
   };
   items = [obj];
   if (canPrune == null) {
-    canPrune = tmp(7833).canPruneGuildMembers(guild, UserStore.getCurrentUser());
-    const tmpResult = tmp(7833);
+    canPrune = tmp(7839).canPruneGuildMembers(guild, UserStore.getCurrentUser());
+    const tmpResult = tmp(7839);
   }
   if (canPrune) {
     const obj2 = { label: null, onPress: null, isDestructive: true };
-    const intl2 = tmp(1113).intl;
-    obj2.label = intl2.string(tmp(1113).t["2mIlKQ"]);
+    const intl2 = tmp(1114).intl;
+    obj2.label = intl2.string(tmp(1114).t["2mIlKQ"]);
     obj2.onPress = function onPress() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19156, dependencyMap.paths), "MembersPrune", { guild });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19172, dependencyMap.paths), "MembersPrune", { guild });
     };
     items.push(obj2);
   }
-  const result = guild(7770).showSimpleActionSheet({ key: "GuildSettingsMembersMore", options: items, hasIcons: false });
-  const tmpResult2 = guild(7770);
+  const result = guild(7776).showSimpleActionSheet({ key: "GuildSettingsMembersMore", options: items, hasIcons: false });
+  const tmpResult2 = guild(7776);
 };
 export function getMembersManagementActions(guild) {
   guild = guild.guild;
   ({ canPrune, selectedRoleId: importDefault, onFilterRoleId: dependencyMap } = guild);
   const obj = { label: null, action: null };
-  const intl = guild(1113).intl;
-  obj.label = intl.string(guild(1113).t.pEasFX);
+  const intl = guild(1114).intl;
+  obj.label = intl.string(guild(1114).t.pEasFX);
   obj.action = function action() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19155, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19171, dependencyMap.paths), "MembersFilter", { guild, selectedRoleId, onFilterRoleId });
   };
   items = [obj];
   if (canPrune == null) {
-    canPrune = tmp(7833).canPruneGuildMembers(guild, UserStore.getCurrentUser());
-    const tmpResult = tmp(7833);
+    canPrune = tmp(7839).canPruneGuildMembers(guild, UserStore.getCurrentUser());
+    const tmpResult = tmp(7839);
   }
   if (canPrune) {
     const obj2 = { label: null, action: null, variant: "destructive" };
-    const intl2 = tmp(1113).intl;
-    obj2.label = intl2.string(tmp(1113).t["2mIlKQ"]);
+    const intl2 = tmp(1114).intl;
+    obj2.label = intl2.string(tmp(1114).t["2mIlKQ"]);
     obj2.action = function action() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19156, dependencyMap.paths), "MembersPrune", { guild });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19172, dependencyMap.paths), "MembersPrune", { guild });
     };
     items.push(obj2);
   }

@@ -1,15 +1,15 @@
-// === Module 13441: SearchTabsFetchManager ===
+// === Module 12073: SearchTabsFetchManager ===
 
-// Module 13441 (SearchTabsFetchManager)
-import SearchFetcher from "SearchFetcher" /* 13443 */;
+// Module 12073 (SearchTabsFetchManager)
+import SearchFetcher from "SearchFetcher" /* 12075 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
 let closure_2 = ["include_nsfw", "channel_id", "search_session_id", "search_query_id"];
-const SearchConstants = fn(9182);
+const SearchConstants = fn(9188);
 ({ SEARCH_FILTERS_BY_TAB: closure_4, SEARCH_QUERY_BY_SEARCH_FILTER: hasOwnProperty, SEARCH_QUERY_DEFAULT_FILTERS: closure_6 } = SearchConstants);
 const SearchTypes = fn(1071).SearchTypes;
-const AbstractSearchFetchManager = fn(13442).AbstractSearchFetchManager;
+const AbstractSearchFetchManager = fn(12074).AbstractSearchFetchManager;
 class SearchTabsFetchManager extends AbstractSearchFetchManager {
 }
 const prototype = SearchTabsFetchManager.prototype;

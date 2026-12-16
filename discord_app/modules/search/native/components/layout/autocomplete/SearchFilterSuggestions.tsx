@@ -1,11 +1,11 @@
-// === Module 19696: SearchFilterSuggestions ===
+// === Module 19713: SearchFilterSuggestions ===
 
-// Module 19696 (SearchFilterSuggestions)
+// Module 19713 (SearchFilterSuggestions)
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5367 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13400 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19697 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import native from "native" /* 5370 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12028 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19714 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -44,9 +44,9 @@ function AnimatedEnterExitContainer(state) {
   state = state.state;
   _require = state;
   ({ children, cleanUp } = state);
-  const sharedValue = require("module_1659").useSharedValue(0);
-  const obj = require("module_1659");
-  items = [closure_12, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, closure_11, state, require("native").TransitionStates, require("module_1712").scheduleOnRN, cleanUp];
+  const sharedValue = require("module_1660").useSharedValue(0);
+  const obj = require("module_1660");
+  items = [closure_12, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, closure_11, state, require("native").TransitionStates.YEETED, require("module_1713").scheduleOnRN, cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -80,7 +80,7 @@ function AnimatedEnterExitContainer(state) {
           if (state) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -96,7 +96,7 @@ function AnimatedEnterExitContainer(state) {
       items1[2] = tmp7;
       items1[3] = tmp8;
       SearchFilterSuggestionsTsx1.__closure = items1;
-      SearchFilterSuggestionsTsx1.__workletHash = 9856383139449;
+      SearchFilterSuggestionsTsx1.__workletHash = 16086481943739;
       SearchFilterSuggestionsTsx1.__initData = tmp4;
       obj1.opacity = tmp(value, tmp3, "respect-motion-settings", SearchFilterSuggestionsTsx1);
       num = -15;
@@ -112,10 +112,10 @@ function AnimatedEnterExitContainer(state) {
   }
   let items1 = [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11];
   SearchFilterSuggestionsTsx2.__closure = items1;
-  SearchFilterSuggestionsTsx2.__workletHash = 16725655687152;
+  SearchFilterSuggestionsTsx2.__workletHash = 3224614330269;
   SearchFilterSuggestionsTsx2.__initData = tmp3;
   let items2 = [sharedValue, state];
-  const style = require("module_1659").useAnimatedStyle(SearchFilterSuggestionsTsx2);
+  const style = require("module_1660").useAnimatedStyle(SearchFilterSuggestionsTsx2);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -123,18 +123,18 @@ function AnimatedEnterExitContainer(state) {
     }
     const result = _undefined.set(num);
   }, items2);
-  return jsx(_modDef1659.View, { style, children });
+  return jsx(_modDef1660.View, { style, children });
 }
 const View = fn(17).View;
-const SearchFilterAddLocations = fn(9181).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9187).SearchFilterAddLocations;
 let jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { card: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.card = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderRadius: nativeDefault.radii.lg, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 1 };
 let closure_8 = createStyles.createStyles(obj);
-let closure_11 = { code: "(function SearchFilterSuggestionsTsx1(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})" };
-let closure_12 = { code: "(function SearchFilterSuggestionsTsx2(){let[withSpring,opacity,springStandard,_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchFilterSuggestionsTsx1Factory([_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const SearchFilterSuggestionsTsx1=function(finished){if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};SearchFilterSuggestionsTsx1.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];SearchFilterSuggestionsTsx1.__workletHash=9856383139449;SearchFilterSuggestionsTsx1.__initData=_worklet_9856383139449_init_data;return SearchFilterSuggestionsTsx1;}([_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(opacity.get()===1?0:-15,springStandard)}]};})" };
+let closure_11 = { code: "(function SearchFilterSuggestionsTsx1(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})" };
+let closure_12 = { code: "(function SearchFilterSuggestionsTsx2(){let[withSpring,opacity,springStandard,_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchFilterSuggestionsTsx1Factory([_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const SearchFilterSuggestionsTsx1=function(finished){if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};SearchFilterSuggestionsTsx1.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];SearchFilterSuggestionsTsx1.__workletHash=16086481943739;SearchFilterSuggestionsTsx1.__initData=_worklet_16086481943739_init_data;return SearchFilterSuggestionsTsx1;}([_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(opacity.get()===1?0:-15,springStandard)}]};})" };
 let closure_14 = [];
 let closure_15 = { code: "(function SearchFilterSuggestionsTsx3(){let[dismissed]=this.__closure;return dismissed.get();})" };
 let closure_16 = { code: "(function SearchFilterSuggestionsTsx4(isDismissed){let[scheduleOnRN,setSuggestions,EMPTY_SEARCH_FILTER_ROWS]=this.__closure;if(isDismissed){scheduleOnRN(setSuggestions,EMPTY_SEARCH_FILTER_ROWS);}})" };
@@ -205,7 +205,7 @@ export default noop.memo(function SearchFilterSuggestions(searchContext) {
   SearchFilterSuggestionsTsx3.__closure = items2;
   SearchFilterSuggestionsTsx3.__workletHash = 6265244900562;
   SearchFilterSuggestionsTsx3.__initData = tmp10;
-  const items3 = [closure_16, require("module_1712").scheduleOnRN, tmp6[1], closure_14];
+  const items3 = [closure_16, require("module_1713").scheduleOnRN, tmp6[1], closure_14];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -225,7 +225,7 @@ export default noop.memo(function SearchFilterSuggestions(searchContext) {
   SearchFilterSuggestionsTsx4.__closure = items4;
   SearchFilterSuggestionsTsx4.__workletHash = 4953846866307;
   SearchFilterSuggestionsTsx4.__initData = tmp12;
-  const animatedReaction = require("module_1659").useAnimatedReaction(SearchFilterSuggestionsTsx3, SearchFilterSuggestionsTsx4);
+  const animatedReaction = require("module_1660").useAnimatedReaction(SearchFilterSuggestionsTsx3, SearchFilterSuggestionsTsx4);
   const items5 = [first, suggestionsMounted];
   const effect1 = obj3.useEffect(() => {
     const result = suggestionsMounted.set(first.length > 0);

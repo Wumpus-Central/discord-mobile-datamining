@@ -1,8 +1,8 @@
-// === Module 13940: hideLaunchPad ===
+// === Module 13947: hideLaunchPad ===
 
-// Module 13940 (hideLaunchPad)
+// Module 13947 (hideLaunchPad)
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;

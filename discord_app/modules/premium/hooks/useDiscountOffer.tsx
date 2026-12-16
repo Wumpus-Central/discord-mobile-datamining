@@ -1,15 +1,15 @@
-// === Module 8698: useDiscountOffer ===
+// === Module 8704: useDiscountOffer ===
 
-// Module 8698 (useDiscountOffer)
+// Module 8704 (useDiscountOffer)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6121 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserOfferStore from "UserOfferStore" /* 6127 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const CHURN_DISCOUNT_IDS = fn(1391).CHURN_DISCOUNT_IDS;
+const CHURN_DISCOUNT_IDS = fn(1392).CHURN_DISCOUNT_IDS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/hooks/useDiscountOffer.tsx");
 
@@ -113,7 +113,7 @@ export default function useDiscountOffer(arg0, arg1) {
                           num = time - Date.now();
                         }
                         if (closure_1_0 != null) {
-                          closure_1_0.start(num, /* F142531 */ function() { ... });
+                          closure_1_0.start(num, /* F142647 */ function() { ... });
                         }
                       }
                     });

@@ -1,13 +1,13 @@
-// === Module 6072: StripeUtils ===
+// === Module 6077: StripeUtils ===
 
-// Module 6072 (StripeUtils)
+// Module 6077 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import StripePaymentSettings from "StripePaymentSettings" /* 6073 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import StripePaymentSettings from "StripePaymentSettings" /* 6078 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
 
 require = fn;
 function resolveStripePublishableKey(payment_gateway_merchant_account_id) {
@@ -54,7 +54,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   if (null != value) {
     return value;
   } else {
-    closure_1 = require("module_6074").loadStripe(tmp);
+    closure_1 = require("module_6079").loadStripe(tmp);
     const tmp6 = (async () => {
       if (c5 === 2) {
         c5 = 3;
@@ -66,7 +66,7 @@ function getStripe(payment_gateway_merchant_account_id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -190,6 +190,7 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
           closure_129_8 = undefined;
           closure_129_9 = undefined;
           let error3;
+          let last_payment_error;
           c4 = 1;
           c5 = 2;
           c6 = 1;
@@ -290,14 +291,26 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
                   if (closure_130_12.REQUIRES_ACTION !== status) {
                     if (closure_130_12.SUCCEEDED !== status) {
                       if (closure_130_12.PROCESSING !== status) {
-                        const CANCELED = closure_130_12.CANCELED;
-                        const obj16 = { error: null };
-                        const _HermesInternal = HermesInternal;
-                        obj16.error = "Invalid Payment Intent status: " + paymentIntent.status;
-                        c4 = 0;
-                        c6 = 3;
-                        const obj17 = { value: obj16, done: true };
-                        return obj17;
+                        if (closure_130_12.CANCELED === status) {
+                          last_payment_error = paymentIntent.last_payment_error;
+                          if (null != last_payment_error) {
+                            let combined = last_payment_error;
+                          } else {
+                            const _HermesInternal2 = HermesInternal;
+                            combined = "Invalid Payment Intent status: " + paymentIntent.status;
+                          }
+                          { error: null }[0] = combined;
+                          c4 = 0;
+                          c6 = 3;
+                        } else {
+                          const obj16 = { error: null };
+                          const _HermesInternal = HermesInternal;
+                          obj16.error = "Invalid Payment Intent status: " + paymentIntent.status;
+                          c4 = 0;
+                          c6 = 3;
+                          const obj17 = { value: obj16, done: true };
+                          return obj17;
+                        }
                       }
                     }
                     c4 = 0;
@@ -369,12 +382,12 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
           return obj26;
         }
       }
-    } catch (tmp82) {
-      error = tmp82;
+    } catch (tmp85) {
+      error = tmp85;
       if (tmp4 === c4) {
         c6 = tmp2;
-        throw tmp82;
-      } else if (tmp === tmp84) {
+        throw tmp85;
+      } else if (tmp === tmp87) {
         c5 = tmp;
       } else {
         c5 = tmp5;

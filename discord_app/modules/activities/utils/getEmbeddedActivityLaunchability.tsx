@@ -1,13 +1,13 @@
-// === Module 13037: getEmbeddedActivityLaunchability ===
+// === Module 13096: getEmbeddedActivityLaunchability ===
 
-// Module 13037 (getEmbeddedActivityLaunchability)
-import util from "util" /* 1113 */;
-import AgeGateUtils from "AgeGateUtils" /* 5968 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10032 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+// Module 13096 (getEmbeddedActivityLaunchability)
+import util from "util" /* 1114 */;
+import AgeGateUtils from "AgeGateUtils" /* 5973 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10038 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 
 const require = globalThis.__r;
 
@@ -61,7 +61,7 @@ function getEmbeddedActivityLaunchability(arg0) {
     return obj.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_CHANNEL;
   }
 }
-let closure_6 = fn(2150).SUPPORTED_ACTIVITIES_CHANNEL_TYPES;
+let closure_6 = fn(2151).SUPPORTED_ACTIVITIES_CHANNEL_TYPES;
 const Permissions = fn(1071).Permissions;
 const EmbeddedActivityLaunchability = { CAN_LAUNCH: 0, [0]: "CAN_LAUNCH", NO_USE_EMBEDDED_ACTIVITIES_PERMISSION: 1, [1]: "NO_USE_EMBEDDED_ACTIVITIES_PERMISSION", NO_CHANNEL_CONNECT_PERMISSION: 2, [2]: "NO_CHANNEL_CONNECT_PERMISSION", NO_CHANNEL: 3, [3]: "NO_CHANNEL", NO_GUILD: 4, [4]: "NO_GUILD", IS_AFK_CHANNEL: 5, [5]: "IS_AFK_CHANNEL", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS: 6, [6]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_CHANNEL: 7, [7]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_CHANNEL", CHANNEL_CONTENT_GATED: 8, [8]: "CHANNEL_CONTENT_GATED" };
 const size = fn(2);

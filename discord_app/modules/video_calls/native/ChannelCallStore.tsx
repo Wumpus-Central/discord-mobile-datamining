@@ -1,29 +1,29 @@
-// === Module 9996: ChannelCallStore ===
+// === Module 10002: ChannelCallStore ===
 
-// Module 9996 (ChannelCallStore)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5869 */;
-import DeviceOrientation from "DeviceOrientation" /* 9053 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9998 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9999 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10001 */;
+// Module 10002 (ChannelCallStore)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2152 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
+import DeviceOrientation from "DeviceOrientation" /* 9059 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10004 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 10005 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10007 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import apply from "apply" /* 12 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(9997);
+const ChannelCallConstants = fn(10003);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5510).ParticipantTypes;
-const timeout = new fn(5149).Timeout();
+const ParticipantTypes = fn(5513).ParticipantTypes;
+const timeout = new fn(5157).Timeout();
 let obj = { focus: true, pipFocus: false, isGestureEnabled: true, voiceChatDrawerState: VoiceChatDrawerState.CLOSED, voiceCallOverlayLayoutStates: null };
 let obj2 = {};
-let size = { x: "t", y: "Symbol", width: "y", height: "JSON", screenOrientation: fn(9053).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: true, isInitialized: null, isVisible: null };
+let size = { x: "t", y: "String", width: "unicodeVersion", height: "fork", screenOrientation: fn(9059).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:171798692>", isInitialized: "<string:1069589463>", isVisible: "shouldFetchPreview" };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "y", height: "JSON", screenOrientation: fn(9053).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: true, isInitialized: null, isVisible: null };
+const size1 = { x: "t", y: "String", width: "unicodeVersion", height: "fork", screenOrientation: fn(9059).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:171798692>", isInitialized: "<string:1069589463>", isVisible: "shouldFetchPreview" };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;
 let closure_8 = Object.freeze(obj);
@@ -39,7 +39,7 @@ export function setFocus(focus) {
 }
 export function toggleFocus() {
   const focus = obj3.getState().focus;
-  focus(1265).batchUpdates(() => obj3.setState({ focus: !focus, pipFocus: false }));
+  focus(1266).batchUpdates(() => obj3.setState({ focus: !focus, pipFocus: false }));
 }
 export function resetFocusTimer() {
   timeout.stop();
@@ -71,7 +71,7 @@ export function setVoiceChatDrawerState(embeddedActivityLocationChannelId, CLOSE
 }
 export const togglePipFocus = apply.throttle(() => {
   const pipFocus = obj3.getState().pipFocus;
-  pipFocus(1265).batchUpdates(() => obj3.setState({ pipFocus: !pipFocus }));
+  pipFocus(1266).batchUpdates(() => obj3.setState({ pipFocus: !pipFocus }));
 }, 300);
 export function useIsVoiceChatFocused() {
   const voiceChatDrawerState = obj3().voiceChatDrawerState;

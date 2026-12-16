@@ -1,32 +1,32 @@
-// === Module 6793: MarkupRules ===
+// === Module 6799: MarkupRules ===
 
-// Module 6793 (MarkupRules)
-import util from "util" /* 1113 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5217 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5253 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 6796 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6798 */;
-import StaticRouteRendering from "StaticRouteRendering" /* 6799 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6800 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6801 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6804 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6806 */;
-import TimestampUtils from "TimestampUtils" /* 6814 */;
-import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6815 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 6816 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6817 */;
-import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6818 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6914 */;
+// Module 6799 (MarkupRules)
+import util from "util" /* 1114 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5220 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6802 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6804 */;
+import StaticRouteRendering from "StaticRouteRendering" /* 6805 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6806 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6807 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6810 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6812 */;
+import TimestampUtils from "TimestampUtils" /* 6820 */;
+import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6821 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 6822 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6823 */;
+import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6824 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6920 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
-import t_mod from "module_2074" /* 2074 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6792 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
+import t_mod from "module_2075" /* 2075 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6798 */;
 import "apply";
 import apply_mod from "apply" /* 12 */;
 
@@ -40,7 +40,7 @@ function parseLink(arg0) {
     const obj2 = { type: "text", content: arg0[1] };
     let obj3 = obj2;
   } else {
-    obj3 = { type: "link", content: null, target: null, title: "code" };
+    obj3 = { type: "link", content: null, target: null, title: "unicodeVersion" };
     const obj4 = { type: "text", content: punycodeLinkResult.displayTarget };
     items = [obj4];
     obj3.content = items;
@@ -218,8 +218,8 @@ function hydrateStaticRouteLink(id, itemId, guildId) {
 }
 const Constants = fn(1071);
 ({ ID_REGEX: closure_9, MARKDOWN_SPOILER_REGEXP: closure_10, MARKDOWN_STATIC_ROUTE_NAME_REGEXP: closure_11 } = Constants);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6794).SUB_COMMAND_KEY_SEPARATOR;
-const GAME_MENTION_RAW_RE = fn(6795).GAME_MENTION_RAW_RE;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6800).SUB_COMMAND_KEY_SEPARATOR;
+const GAME_MENTION_RAW_RE = fn(6801).GAME_MENTION_RAW_RE;
 const re14 = /^( *>>> +([\s\S]*))|^( *>(?!>>) +[^\n]*(\n *>(?!>>) +[^\n]*)*\n?)/;
 const re15 = /^$|\n *$/;
 const re16 = /^ *>>> ?/;

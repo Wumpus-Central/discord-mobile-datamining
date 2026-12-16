@@ -1,7 +1,7 @@
-// === Module 8392: VoiceCallReportSession ===
+// === Module 8398: VoiceCallReportSession ===
 
-// Module 8392 (VoiceCallReportSession)
-import SelectedChannelStore_mod from "SelectedChannelStore" /* 5211 */;
+// Module 8398 (VoiceCallReportSession)
+import SelectedChannelStore_mod from "SelectedChannelStore" /* 5214 */;
 
 let SelectedChannelStore = SelectedChannelStore_mod;
 SelectedChannelStore.addChangeListener(function updateSession() {

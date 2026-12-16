@@ -1,10 +1,10 @@
-// === Module 7880: ConjureTurnedOffBotPermissionsStore ===
+// === Module 7886: ConjureTurnedOffBotPermissionsStore ===
 
-// Module 7880 (ConjureTurnedOffBotPermissionsStore)
+// Module 7886 (ConjureTurnedOffBotPermissionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7881 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;

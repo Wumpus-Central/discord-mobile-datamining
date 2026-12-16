@@ -1,15 +1,15 @@
-// === Module 18716: useInterestGameSearch ===
+// === Module 18731: useInterestGameSearch ===
 
-// Module 18716 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6898 */;
+// Module 18731 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6904 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6897 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6903 */;
 
 require = fn;
 let closure_6 = [];
-const DEFAULT = fn(9110).GameSearchFilterGroup.DEFAULT;
+const DEFAULT = fn(9116).GameSearchFilterGroup.DEFAULT;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestGameSearch.tsx");
 
@@ -52,7 +52,7 @@ export default function useInterestGameSearch(arr3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -78,7 +78,7 @@ export default function useInterestGameSearch(arr3) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   const results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;

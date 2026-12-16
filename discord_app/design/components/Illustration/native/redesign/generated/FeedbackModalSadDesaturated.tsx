@@ -1,9 +1,9 @@
-// === Module 12140: FeedbackModalSadDesaturated ===
+// === Module 12199: FeedbackModalSadDesaturated ===
 
-// Module 12140 (FeedbackModalSadDesaturated)
-import shared from "shared" /* 5314 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import _mod9315 from "module_9315" /* 9315 */;
+// Module 12199 (FeedbackModalSadDesaturated)
+import shared from "shared" /* 5317 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import _mod9321 from "module_9321" /* 9321 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,55 +14,55 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/FeedbackModalSadDesaturated.tsx");
 
 export function getFeedbackModalSadDesaturatedSource(theme) {
-  return _mod9315.getIllustrationSource(theme, {
+  return _mod9321.getIllustrationSource(theme, {
     dark() {
-      return require("module_12141");
+      return require("module_12200");
     },
     darker() {
-      return require("module_12142");
+      return require("module_12201");
     },
     light() {
-      return require("module_12143");
+      return require("module_12202");
     }
   });
 }
 export function useFeedbackModalSadDesaturatedSource() {
   const obj = shared;
-  return _mod9315.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_12141");
+      return require("module_12200");
     },
     darker() {
-      return require("module_12142");
+      return require("module_12201");
     },
     light() {
-      return require("module_12143");
+      return require("module_12202");
     }
   });
 }
 export function FeedbackModalSadDesaturated(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9315.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_12141");
+      return require("module_12200");
     },
     darker() {
-      return require("module_12142");
+      return require("module_12201");
     },
     light() {
-      return require("module_12143");
+      return require("module_12202");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_12141");
+      return require("module_12200");
     },
     darker() {
-      return require("module_12142");
+      return require("module_12201");
     },
     light() {
-      return require("module_12143");
+      return require("module_12202");
     }
   };
   const merged = Object.assign(arg0);

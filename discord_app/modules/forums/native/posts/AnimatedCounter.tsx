@@ -1,15 +1,15 @@
-// === Module 11675: AnimatedCounter ===
+// === Module 11681: AnimatedCounter ===
 
-// Module 11675 (AnimatedCounter)
+// Module 11681 (AnimatedCounter)
 import _modDef38 from "module_38" /* 38 */;
-import native from "native" /* 5367 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import springPresets from "springPresets" /* 5843 */;
-import AnimatedCounterUtils from "AnimatedCounterUtils" /* 11676 */;
+import native from "native" /* 5370 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import springPresets from "springPresets" /* 5848 */;
+import AnimatedCounterUtils from "AnimatedCounterUtils" /* 11682 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = tmp2(1659);
+const _modDef1660 = tmp2(1660);
 require = fn;
 function AnimatedCount(state) {
   state = state.state;
@@ -33,7 +33,7 @@ function AnimatedCount(state) {
       NEUTRAL = c10.NEUTRAL;
     }
   }
-  const sharedValue = require("module_1659").useSharedValue(NEUTRAL);
+  const sharedValue = require("module_1660").useSharedValue(NEUTRAL);
   items = [height];
   const memo = obj.useMemo(() => items.map((item) => {
     if (null == _undefined) {
@@ -43,8 +43,8 @@ function AnimatedCount(state) {
     } else if (constants.BELOW !== item) {
     }
   }), items);
-  let obj2 = require("module_1659");
-  let items1 = [closure_14, require("spring/spring").withSpring, require("module_1659").interpolate, sharedValue, items, memo, springConfig, closure_13, state, require("native").TransitionStates, require("module_1712").scheduleOnRN, cleanUp];
+  let obj2 = require("module_1660");
+  let items1 = [closure_14, require("spring/spring").withSpring, require("module_1660").interpolate, sharedValue, items, memo, springConfig, closure_13, state, require("native").TransitionStates.YEETED, require("module_1713").scheduleOnRN, cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -81,7 +81,7 @@ function AnimatedCount(state) {
           if (state) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -97,7 +97,7 @@ function AnimatedCount(state) {
       items1[2] = tmp7;
       items1[3] = tmp8;
       AnimatedCounterTsx1.__closure = items1;
-      AnimatedCounterTsx1.__workletHash = 10398437053283;
+      AnimatedCounterTsx1.__workletHash = 12586883269537;
       AnimatedCounterTsx1.__initData = tmp4;
       obj1.translateY = tmp(tmp2, tmp3, "respect-motion-settings", AnimatedCounterTsx1);
       items2 = [];
@@ -108,10 +108,10 @@ function AnimatedCount(state) {
   }
   let items2 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23];
   AnimatedCounterTsx2.__closure = items2;
-  AnimatedCounterTsx2.__workletHash = 10296245481336;
+  AnimatedCounterTsx2.__workletHash = 2831351396385;
   AnimatedCounterTsx2.__initData = tmp12;
   const items3 = [sharedValue, context, state];
-  const animatedStyle = require("module_1659").useAnimatedStyle(AnimatedCounterTsx2);
+  const animatedStyle = require("module_1660").useAnimatedStyle(AnimatedCounterTsx2);
   const effect = obj.useEffect(() => {
     if (c0 === native.TransitionStates.YEETED) {
       ({ current, previous } = c2);
@@ -130,9 +130,9 @@ function AnimatedCount(state) {
   const obj3 = { style: null, children: null };
   const items4 = [absoluteFill.absoluteFill, animatedStyle, { height }];
   obj3.style = items4;
-  const tmp5Result = require("module_1659");
+  const tmp5Result = require("module_1660");
   obj3.children = c7(require("Text/Text").Text, { variant: textVariant, color: textColor, style: textStyle, children: formatter(count) });
-  return c7(_modDef1659.View, obj3);
+  return c7(_modDef1660.View, obj3);
 }
 function getItemKey(arg0) {
   return "" + arg0;
@@ -205,14 +205,14 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_9 = createStyles.createStyles({ container: { flex: 0, flexGrow: 0, flexShrink: 0, justifyContent: "flex-start", alignItems: "flex-start", overflow: "hidden" }, hidden: { opacity: 0 } });
 let obj = { ABOVE: -1, [-1]: "ABOVE", NEUTRAL: 0, [0]: "NEUTRAL", BELOW: 1, [1]: "BELOW" };
 let items = [, , ];
 ({ ABOVE: arr[0], NEUTRAL: arr[1], BELOW: arr[2] } = obj);
 const redux = noop.createContext(undefined);
-let closure_13 = { code: "(function AnimatedCounterTsx1(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})" };
-let closure_14 = { code: "(function AnimatedCounterTsx2(){let[withSpring,interpolate,animationState,ANIMATION_INPUT,animationOutput,springConfig,_worklet_10398437053283_init_data,state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;return{transform:[{translateY:withSpring(interpolate(animationState.get(),ANIMATION_INPUT,animationOutput),springConfig,'respect-motion-settings',function AnimatedCounterTsx1Factory([_worklet_10398437053283_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const AnimatedCounterTsx1=function(finished){if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};AnimatedCounterTsx1.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];AnimatedCounterTsx1.__workletHash=10398437053283;AnimatedCounterTsx1.__initData=_worklet_10398437053283_init_data;return AnimatedCounterTsx1;}([_worklet_10398437053283_init_data,state,TransitionStates,scheduleOnRN,cleanUp]))}]};})" };
+let closure_13 = { code: "(function AnimatedCounterTsx1(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})" };
+let closure_14 = { code: "(function AnimatedCounterTsx2(){let[withSpring,interpolate,animationState,ANIMATION_INPUT,animationOutput,springConfig,_worklet_12586883269537_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;return{transform:[{translateY:withSpring(interpolate(animationState.get(),ANIMATION_INPUT,animationOutput),springConfig,'respect-motion-settings',function AnimatedCounterTsx1Factory([_worklet_12586883269537_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const AnimatedCounterTsx1=function(finished){if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};AnimatedCounterTsx1.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];AnimatedCounterTsx1.__workletHash=12586883269537;AnimatedCounterTsx1.__initData=_worklet_12586883269537_init_data;return AnimatedCounterTsx1;}([_worklet_12586883269537_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]))}]};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/forums/native/posts/AnimatedCounter.tsx");
 

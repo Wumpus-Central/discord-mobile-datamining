@@ -1,28 +1,28 @@
-// === Module 20236: useControllerPIPState ===
+// === Module 20256: useControllerPIPState ===
 
-// Module 20236 (useControllerPIPState)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5229 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12369 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18969 */;
-import useSelfHasVideoDefault from "useSelfHasVideo" /* 20238 */;
-import calculatePIPStateDefault from "calculatePIPState" /* 20239 */;
+// Module 20256 (useControllerPIPState)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12428 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18985 */;
+import useSelfHasVideoDefault from "useSelfHasVideo" /* 20258 */;
+import calculatePIPStateDefault from "calculatePIPState" /* 20259 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
-import FramesStore from "FramesStore" /* 5497 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15808 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
+import FramesStore from "FramesStore" /* 5500 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15821 */;
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20240);
+const useExternalPipSelectedTileDefault = tmp6(20260);
 require = fn;
-const VoicePanelModes = fn(11761).VoicePanelModes;
-const ActivityPanelModes = fn(5500).ActivityPanelModes;
-const asLaunched = fn(5498).asLaunched;
+const VoicePanelModes = fn(11767).VoicePanelModes;
+const ActivityPanelModes = fn(5503).ActivityPanelModes;
+const asLaunched = fn(5501).asLaunched;
 let closure_12 = { code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})" };
-let closure_13 = { code: "(function useControllerPIPStateTsx2(current){let[clampPIPScale,pipState,scale]=this.__closure;const newScale=clampPIPScale({scale:current.scale,width:pipState.width,containerHeight:pipState.containerHeight,showSecondaryPIP:pipState.showSecondaryPIP,windowDimensions:current.windowDimensions,safeArea:current.safeArea,pipAvoidanceSpecs:current.pipAvoidanceSpecs});if(current.scale!==newScale){scale.set(newScale);}})" };
-let size = fn(2);
+let closure_13 = { code: "(function useControllerPIPStateTsx2(current){let[clampPIPScale,workletPipStateWidth,workletPipStateContainerHeight,workletPipStateShowSecondaryPIP,scale]=this.__closure;const newScale=clampPIPScale({scale:current.scale,width:workletPipStateWidth,containerHeight:workletPipStateContainerHeight,showSecondaryPIP:workletPipStateShowSecondaryPIP,windowDimensions:current.windowDimensions,safeArea:current.safeArea,pipAvoidanceSpecs:current.pipAvoidanceSpecs});if(current.scale!==newScale){scale.set(newScale);}})" };
+const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/pip/useControllerPIPState.tsx");
 
 export function useControllerPIPState(channelId) {
@@ -35,10 +35,9 @@ export function useControllerPIPState(channelId) {
   const mode = channelId.mode;
   _slicedToArray = undefined;
   ({ windowDimensions, pipAvoidanceSpecs, safeArea } = channelId);
-  let obj = require("module_1659");
+  let obj = require("module_1660");
   const sharedValue = obj.useSharedValue(require("VoicePanelPIPScaleCache").getVoicePanelPIPScaleCached());
-  const size = { id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "yes", showSecondaryPIP: null, scale: sharedValue };
-  const ref = noop.useRef(size);
+  const ref = noop.useRef({ id: "fileFinishedImporting", mode: "AnalyticEvents", width: false, height: null, containerHeight: "sku", showSecondaryPIP: null, scale: sharedValue });
   const obj2 = require("VoicePanelPIPScaleCache");
   items = [PIPSpeakerStore];
   closure_129_0 = channelId;
@@ -46,7 +45,7 @@ export function useControllerPIPState(channelId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () => PIPSpeakerStore.getSpeakerId(c0));
   const tmp7 = useIsConnectedToVoiceChannelDefault(channelId);
   closure_129_2 = tmp7;
-  const obj5 = require("initialize");
+  const obj4 = require("initialize");
   const items1 = [EmbeddedActivitiesStore, FramesStore, ChannelStore];
   const items2 = [channelId, tmp7, mode];
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => {
@@ -93,12 +92,12 @@ export function useControllerPIPState(channelId) {
     }
   }, items2);
   const tmp9 = useSelfHasVideoDefault(channelId);
-  const obj6 = require("initialize");
-  [tmp11, c3] = noop.useState(() => _undefined2.getTargetDimensions(c1));
-  let tmp10 = _slicedToArray(noop.useState(() => _undefined2.getTargetDimensions(c1)), 2);
+  const obj5 = require("initialize");
+  [tmp11, c3] = noop.useState(() => containerHeight.getTargetDimensions(c1));
+  let tmp10 = _slicedToArray(noop.useState(() => containerHeight.getTargetDimensions(c1)), 2);
   const pIPMode = require("VoicePanelPIPUtils").getPIPMode({ channelId, connected, manuallyFocusedId: focusedId, mode, selfHasVideo: tmp9 });
-  const obj4 = { connected, mode, focusedId, participantTargetDimensions: tmp11, selfHasVideo: tmp9, showSecondaryPIP: stateFromStores1 };
-  const obj7 = require("VoicePanelPIPUtils");
+  const obj6 = require("VoicePanelPIPUtils");
+  const obj7 = { connected, mode, focusedId, participantTargetDimensions: tmp11, selfHasVideo: tmp9, showSecondaryPIP: stateFromStores1 };
   ({ participant, dimensions } = calculatePIPStateDefault(channelId, layoutManager, focusedId, stateFromStores, { connected, mode, focusedId, participantTargetDimensions: tmp11, selfHasVideo: tmp9, showSecondaryPIP: stateFromStores1 }));
   let obj8 = {};
   const merged = Object.assign(ref.current);
@@ -115,7 +114,7 @@ export function useControllerPIPState(channelId) {
   let tmp13 = calculatePIPStateDefault(channelId, layoutManager, focusedId, stateFromStores, { connected, mode, focusedId, participantTargetDimensions: tmp11, selfHasVideo: tmp9, showSecondaryPIP: stateFromStores1 });
   let result = require("cheapWorkletShallowEqual").cheapWorkletShallowEqual(obj8, ref.current);
   dependencyMap = !result;
-  const effect = noop.useEffect(() => {
+  const effect = obj3.useEffect(() => {
     if (c2) {
       c1.current = current;
     }
@@ -123,46 +122,48 @@ export function useControllerPIPState(channelId) {
   if (result) {
     obj8 = ref.current;
   }
+  ({ containerHeight, showSecondaryPIP, width } = obj8);
   const tmpResult = require("cheapWorkletShallowEqual");
   const items3 = [closure_12, sharedValue, pipAvoidanceSpecs, windowDimensions, safeArea];
   _require = undefined;
-  _slicedToArray = undefined;
   [tmp19, tmp20, tmp21, tmp22, tmp23] = items3;
   function useControllerPIPStateTsx1() {
-    return { scale: current.get(), pipAvoidanceSpecs: _undefined.get(), windowDimensions: _undefined2.get(), safeArea: _undefined3.get() };
+    return { scale: current.get(), pipAvoidanceSpecs: width.get(), windowDimensions: containerHeight.get(), safeArea: showSecondaryPIP.get() };
   }
   const items4 = [tmp20, tmp21, tmp22, tmp23];
   useControllerPIPStateTsx1.__closure = items4;
   useControllerPIPStateTsx1.__workletHash = 9801015138445;
   useControllerPIPStateTsx1.__initData = tmp19;
-  const items5 = [closure_13, require("VoicePanelPIPUtils").clampPIPScale, obj8, sharedValue];
+  const items5 = [closure_13, require("VoicePanelPIPUtils").clampPIPScale, width, containerHeight, showSecondaryPIP, sharedValue];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp24, tmp25, tmp26, tmp27] = items5;
+  _slicedToArray = undefined;
+  noop = undefined;
+  [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29] = items5;
   function useControllerPIPStateTsx2(scale) {
-    const tmp = current({ scale: scale.scale, width: _undefined.width, containerHeight: _undefined.containerHeight, showSecondaryPIP: _undefined.showSecondaryPIP, windowDimensions: scale.windowDimensions, safeArea: scale.safeArea, pipAvoidanceSpecs: scale.pipAvoidanceSpecs });
+    const tmp = current({ scale: scale.scale, width, containerHeight, showSecondaryPIP, windowDimensions: scale.windowDimensions, safeArea: scale.safeArea, pipAvoidanceSpecs: scale.pipAvoidanceSpecs });
     if (scale.scale !== tmp) {
-      const result = _undefined2.set(tmp);
+      const result = _undefined.set(tmp);
     }
-    const obj = { scale: scale.scale, width: _undefined.width, containerHeight: _undefined.containerHeight, showSecondaryPIP: _undefined.showSecondaryPIP, windowDimensions: scale.windowDimensions, safeArea: scale.safeArea, pipAvoidanceSpecs: scale.pipAvoidanceSpecs };
+    const obj = { scale: scale.scale, width, containerHeight, showSecondaryPIP, windowDimensions: scale.windowDimensions, safeArea: scale.safeArea, pipAvoidanceSpecs: scale.pipAvoidanceSpecs };
   }
-  const items6 = [tmp25, tmp26, tmp27];
+  const items6 = [tmp25, tmp26, tmp27, tmp28, tmp29];
   useControllerPIPStateTsx2.__closure = items6;
-  useControllerPIPStateTsx2.__workletHash = 16873305114518;
+  useControllerPIPStateTsx2.__workletHash = 10990805193654;
   useControllerPIPStateTsx2.__initData = tmp24;
-  const animatedReaction = require("module_1659").useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
+  const animatedReaction = require("module_1660").useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
   const items7 = [focusedId, layoutManager, tmp11];
-  const effect1 = noop.useEffect(() => {
-    _undefined3((safeAreaState) => {
+  const effect1 = obj3.useEffect(() => {
+    showSecondaryPIP((safeAreaState) => {
       targetDimensions = targetDimensions.getTargetDimensions(closure_1_1);
       if (obj.cheapWorkletShallowEqual(safeAreaState, targetDimensions)) {
         targetDimensions = safeAreaState;
       }
       return targetDimensions;
     });
-    return _undefined2.subscribeFromItem(function updateParticipantDimensions() {
-      _undefined3((safeAreaState) => {
+    return containerHeight.subscribeFromItem(function updateParticipantDimensions() {
+      showSecondaryPIP((safeAreaState) => {
         targetDimensions = targetDimensions.getTargetDimensions(closure_1_1);
         if (obj.cheapWorkletShallowEqual(safeAreaState, targetDimensions)) {
           targetDimensions = safeAreaState;

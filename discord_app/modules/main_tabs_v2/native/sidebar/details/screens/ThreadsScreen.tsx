@@ -1,18 +1,18 @@
-// === Module 19798: ThreadsScreen ===
+// === Module 19815: ThreadsScreen ===
 
-// Module 19798 (ThreadsScreen)
+// Module 19815 (ThreadsScreen)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7417 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11591 */;
-import ThreadListDefault from "ThreadList" /* 19799 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11597 */;
+import ThreadListDefault from "ThreadList" /* 19816 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 require = fn;
 function ThreadsScreen(channel) {
   channel = channel.channel;
   const tmp = closure_9();
-  const canStartThread = channel(7839).useCanStartThread(channel);
+  const canStartThread = channel(7845).useCanStartThread(channel);
   items = [channel];
   const callback = noop.useCallback(() => {
     const result = navigateToThreadCreation.navigateToThreadCreation(channel, "Thread Browser Empty State");
@@ -30,7 +30,7 @@ function ThreadsScreen(channel) {
   }, []);
   const obj3 = { channel, onCreateThreadPress: null, onThreadPress: null, contentContainerStyle: null };
   let tmp10;
-  let obj = channel(7839);
+  let obj = channel(7845);
   if (canStartThread) {
     tmp10 = callback;
   }
@@ -42,9 +42,9 @@ function ThreadsScreen(channel) {
 }
 const View = fn(17).View;
 const SearchTypes = fn(1071).SearchTypes;
-let closure_7 = fn(1112).OpenThreadAnalyticsLocations;
+let closure_7 = fn(1113).OpenThreadAnalyticsLocations;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { container: { flex: 1 }, screen: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_9 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
@@ -69,8 +69,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/screens/ThreadsScreen.tsx");
 
 export default noop.memo(function ConnectedThreadsScreen() {
-  channelId = channelId(1507).useRoute().params.channelId;
-  const obj = channelId(1507);
+  channelId = channelId(1508).useRoute().params.channelId;
+  const obj = channelId(1508);
   items = [ChannelStore];
   const stateFromStores = channelId(563).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let tmp3 = null;

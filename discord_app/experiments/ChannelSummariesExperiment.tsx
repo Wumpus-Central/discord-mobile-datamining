@@ -1,10 +1,10 @@
-// === Module 11778: ChannelSummariesExperiment ===
+// === Module 11784: ChannelSummariesExperiment ===
 
-// Module 11778 (ChannelSummariesExperiment)
-import ChannelConstants from "ChannelConstants" /* 5161 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import GuildStore from "GuildStore" /* 5167 */;
+// Module 11784 (ChannelSummariesExperiment)
+import ChannelConstants from "ChannelConstants" /* 5168 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ function canSeeChannelSummaries(channel) {
           if (tmp15) {
             let isPseudoGuildViewIdResult = id === React4;
             if (!isPseudoGuildViewIdResult) {
-              isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
+              isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id);
             }
             tmp15 = isPseudoGuildViewIdResult;
           }
@@ -103,7 +103,7 @@ export function canGuildUseConversationSummaries(guild, arg1) {
     if (tmp2) {
       let isPseudoGuildViewIdResult = id === React4;
       if (!isPseudoGuildViewIdResult) {
-        isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
+        isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id);
       }
       tmp2 = isPseudoGuildViewIdResult;
     }
@@ -151,7 +151,7 @@ export function useGuildEligibleForSummaries(arg0) {
       if (tmp5) {
         let isPseudoGuildViewIdResult = id === React4;
         if (!isPseudoGuildViewIdResult) {
-          isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
+          isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id);
         }
         tmp5 = isPseudoGuildViewIdResult;
       }

@@ -1,19 +1,19 @@
-// === Module 17033: FamilyCenterBannerButton ===
+// === Module 17048: FamilyCenterBannerButton ===
 
-// Module 17033 (FamilyCenterBannerButton)
+// Module 17048 (FamilyCenterBannerButton)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6653 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 17035 */;
-import QrCodeIcon from "QrCodeIcon" /* 17039 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6659 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 17050 */;
+import QrCodeIcon from "QrCodeIcon" /* 17054 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
+import UserStore from "UserStore" /* 1390 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
 
 const require = globalThis.__r;
 
@@ -64,7 +64,7 @@ function FamilyCenterTeenQRCodeButtonInner() {
       const obj2 = { action: React6.ShowQRCodeModal };
       AnalyticsUtilsDefault.track(AnalyticEvents.FAMILY_CENTER_ACTION, obj2);
       const obj4 = { linkCode: stateFromStores1, expiresAt: stateFromStores2, onRefresh: getLinkCode2 };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17036, dependencyMap.paths), metroImportDefault, obj4);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17051, dependencyMap.paths), metroImportDefault, obj4);
     }
   }, items4);
   const obj8 = { direction: "horizontal", spacing: getLinkCode2(stateFromStores[9]).space.PX_8, style: tmp.container, children: null };
@@ -98,16 +98,16 @@ class FamilyCenterBannerButton {
   }
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8414);
+const FamilyCenterConstants = fn(8420);
 ({ CONNECT_GUARDIAN_BOTTOM_SHEET_KEY: metroImportDefault, FAMILY_CENTER_LINK_REQUEST_REGEX: closure_8, FamilyCenterAction: closure_9 } = FamilyCenterConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const NativePermissionTypes = fn(6646).NativePermissionTypes;
+const NativePermissionTypes = fn(6652).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let obj2 = { container: { marginTop: nativeDefault.space.PX_16 } };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5307);
+createStyles = fn(5310);
 const value = createStyles.createStyles({ button: { height: 50, width: "100%", marginTop: 16 }, art: { width: 18, height: 18, marginRight: 6 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterBannerButton.tsx");
@@ -150,8 +150,8 @@ export function FamilyCenterParentQRCodeButton() {
     return null;
   } else {
     let obj2 = { text: null, onPress: null };
-    const intl = tmp(1113).intl;
-    obj2.text = intl.string(_modDef2881.z4a9HP);
+    const intl = tmp(1114).intl;
+    obj2.text = intl.string(_modDef2889.z4a9HP);
     obj2.onPress = function onPress() {
       AnalyticsUtilsDefault.track(AnalyticEvents.FAMILY_CENTER_ACTION, { action: React6.ScanQRCodeButton });
       let obj2 = { action: React6.ScanQRCodeButton };
@@ -168,6 +168,6 @@ export function FamilyCenterParentQRCodeButton() {
     };
     return closure_12(FamilyCenterBannerButton, obj2);
   }
-  obj = handleQrCodeScanSucess(8412);
+  obj = handleQrCodeScanSucess(8418);
   tmp = handleQrCodeScanSucess;
 }

@@ -1,7 +1,7 @@
-// === Module 18614: getChannelSubtitleData ===
+// === Module 18629: getChannelSubtitleData ===
 
-// Module 18614 (getChannelSubtitleData)
-import util from "util" /* 1113 */;
+// Module 18629 (getChannelSubtitleData)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/native/getChannelSubtitleData.tsx");

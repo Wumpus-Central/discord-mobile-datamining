@@ -1,20 +1,20 @@
-// === Module 17417: QuestDockContentExpanded ===
+// === Module 17433: QuestDockContentExpanded ===
 
-// Module 17417 (QuestDockContentExpanded)
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11792 */;
-import QuestDockUtils from "QuestDockUtils" /* 17314 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17316 */;
+// Module 17433 (QuestDockContentExpanded)
+import _mod1660 from "module_1660" /* 1660 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11798 */;
+import QuestDockUtils from "QuestDockUtils" /* 17328 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17330 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
-const QuestDockMode = fn(6170).QuestDockMode;
-let closure_5 = fn(17315).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+const QuestDockMode = fn(6176).QuestDockMode;
+let closure_5 = fn(17329).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj = { wrapper: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -77,9 +77,9 @@ export default noop.memo(function QuestDockContentExpanded(arg0) {
   QuestDockContentExpandedTsx1.__closure = items1;
   QuestDockContentExpandedTsx1.__workletHash = 5435658496809;
   QuestDockContentExpandedTsx1.__initData = tmp6;
-  const animatedStyle = _mod1659.useAnimatedStyle(QuestDockContentExpandedTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(QuestDockContentExpandedTsx1);
   const obj2 = { pointerEvents: "box-none", style: null, children };
   const items2 = [tmp.wrapper, animatedStyle];
   obj2.style = items2;
-  return jsx(_modDef1659.View, { pointerEvents: "box-none", style: null, children });
+  return jsx(_modDef1660.View, { pointerEvents: "box-none", style: null, children });
 });

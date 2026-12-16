@@ -1,6 +1,6 @@
-// === Module 21012: useEnableMFAHook ===
+// === Module 21040: useEnableMFAHook ===
 
-// Module 21012 (useEnableMFAHook)
+// Module 21040 (useEnableMFAHook)
 import size from "module_2" /* 2 */;
 
 function passthrough(arg0) {

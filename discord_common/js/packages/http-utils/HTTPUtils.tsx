@@ -1,13 +1,13 @@
-// === Module 1287: HTTPUtils ===
+// === Module 1288: HTTPUtils ===
 
-// Module 1287 (HTTPUtils)
+// Module 1288 (HTTPUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
-import _createForOfIteratorHelperDefault from "_createForOfIteratorHelper" /* 1288 */;
-import V8APIError from "V8APIError" /* 1340 */;
-import convertSkemaError from "convertSkemaError" /* 1341 */;
-import stringifyErrors from "stringifyErrors" /* 1342 */;
-import discord_common_V6OrEarlierAPIError from "discord_common/V6OrEarlierAPIError" /* 1343 */;
+import _createForOfIteratorHelperDefault from "_createForOfIteratorHelper" /* 1289 */;
+import V8APIError from "V8APIError" /* 1341 */;
+import convertSkemaError from "convertSkemaError" /* 1342 */;
+import stringifyErrors from "stringifyErrors" /* 1343 */;
+import discord_common_V6OrEarlierAPIError from "discord_common/V6OrEarlierAPIError" /* 1344 */;
 import size from "module_2" /* 2 */;
 
 function sendRequest(method, signal, arg2, fn, fn2, cause) {
@@ -238,11 +238,11 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
                 if (body2 != null) {
                   code = body2.code;
                 }
-                if (code === method(1340).INVALID_FORM_BODY_ERROR_CODE) {
+                if (code === method(1341).INVALID_FORM_BODY_ERROR_CODE) {
                   const errors = response.body.errors;
                   if (null != errors) {
-                    response.body = tmp17(1341).convertSkemaError(errors);
-                    const tmp17Result = tmp17(1341);
+                    response.body = tmp17(1342).convertSkemaError(errors);
+                    const tmp17Result = tmp17(1342);
                   }
                 }
                 tmp17 = method;

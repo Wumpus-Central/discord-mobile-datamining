@@ -1,9 +1,9 @@
-// === Module 18109: DesignSystemTagGroupSetting ===
+// === Module 18125: DesignSystemTagGroupSetting ===
 
-// Module 18109 (DesignSystemTagGroupSetting)
+// Module 18125 (DesignSystemTagGroupSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8555 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

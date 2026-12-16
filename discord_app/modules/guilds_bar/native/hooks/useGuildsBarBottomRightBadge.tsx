@@ -1,16 +1,16 @@
-// === Module 18765: useGuildsBarBottomRightBadge ===
+// === Module 18781: useGuildsBarBottomRightBadge ===
 
-// Module 18765 (useGuildsBarBottomRightBadge)
-import native from "native" /* 1188 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18766 */;
-import GuildsBarGuildJoinRequestBadgeDefault from "GuildsBarGuildJoinRequestBadge" /* 18767 */;
-import InvitesDisabledBadgeDefault from "InvitesDisabledBadge" /* 18771 */;
+// Module 18781 (useGuildsBarBottomRightBadge)
+import native from "native" /* 1189 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18782 */;
+import GuildsBarGuildJoinRequestBadgeDefault from "GuildsBarGuildJoinRequestBadge" /* 18783 */;
+import InvitesDisabledBadgeDefault from "InvitesDisabledBadge" /* 18787 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_6 = createStyles.createStyles({ bottomRightBadge: { position: "absolute", right: 9, backgroundColor: "transparent", borderColor: "transparent" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guilds_bar/native/hooks/useGuildsBarBottomRightBadge.tsx");
@@ -101,7 +101,7 @@ export default function useGuildsBarBottomRightBadge(mentionCount) {
       obj8.cutouts = items2;
       return obj8;
     } else {
-      return { badge: null, cutout: "isArray", cutouts: "backgroundColor" };
+      return { badge: null, cutout: "t", cutouts: "unicodeVersion" };
     }
   }, items1);
 };

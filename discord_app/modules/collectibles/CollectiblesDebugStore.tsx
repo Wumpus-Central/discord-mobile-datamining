@@ -1,6 +1,6 @@
-// === Module 8433: CollectiblesDebugStore ===
+// === Module 8439: CollectiblesDebugStore ===
 
-// Module 8433 (CollectiblesDebugStore)
+// Module 8439 (CollectiblesDebugStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

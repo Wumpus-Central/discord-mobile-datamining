@@ -1,13 +1,13 @@
-// === Module 17066: TeenSubscriptionPurchasesRow ===
+// === Module 17081: TeenSubscriptionPurchasesRow ===
 
-// Module 17066 (TeenSubscriptionPurchasesRow)
+// Module 17081 (TeenSubscriptionPurchasesRow)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TableSwitchRow from "TableSwitchRow" /* 7776 */;
+import util from "util" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TableSwitchRow from "TableSwitchRow" /* 7782 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -21,10 +21,10 @@ export default function TeenSubscriptionPurchasesRow() {
   if (null != stateFromStores) {
     const obj2 = { label: null, subLabel: null, value: null, disabled: true, onValueChange: null };
     const intl = util.intl;
-    obj2.label = intl.string(_modDef2881.bUeYRf);
+    obj2.label = intl.string(_modDef2889.bUeYRf);
     const obj3 = { variant: "body-xs/medium", color: "text-muted", children: null };
     const intl2 = util.intl;
-    obj3.children = intl2.string(_modDef2881["v4z/im"]);
+    obj3.children = intl2.string(_modDef2889["v4z/im"]);
     obj2.subLabel = jsx(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", children: null });
     obj2.value = stateFromStores;
     obj2.onValueChange = function onValueChange() {

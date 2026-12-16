@@ -1,20 +1,20 @@
-// === Module 17028: FamilyCenterActivityBanner ===
+// === Module 17043: FamilyCenterActivityBanner ===
 
-// Module 17028 (FamilyCenterActivityBanner)
+// Module 17043 (FamilyCenterActivityBanner)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import assetHelpers from "assetHelpers" /* 7021 */;
-import useUserLinks from "useUserLinks" /* 8412 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12684 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12685 */;
-import _modDef17029 from "module_17029" /* 17029 */;
-import _modDef17030 from "module_17030" /* 17030 */;
-import _modDef17031 from "module_17031" /* 17031 */;
-import _modDef17032 from "module_17032" /* 17032 */;
-import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 17033 */;
+import util from "util" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import assetHelpers from "assetHelpers" /* 7027 */;
+import useUserLinks from "useUserLinks" /* 8418 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12743 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12744 */;
+import _modDef17044 from "module_17044" /* 17044 */;
+import _modDef17045 from "module_17045" /* 17045 */;
+import _modDef17046 from "module_17046" /* 17046 */;
+import _modDef17047 from "module_17047" /* 17047 */;
+import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 17048 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -38,23 +38,23 @@ function FamilyCenterActivityBannerButton() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef17029 }, 3: null };
-let obj2 = { uri: _modDef17029 };
-obj[2] = { uri: _modDef17029 };
-let obj3 = { uri: _modDef17029 };
-obj[3] = { uri: _modDef17030 };
+let obj = { 1: null, 2: { uri: _modDef17044 }, 3: null };
+let obj2 = { uri: _modDef17044 };
+obj[2] = { uri: _modDef17044 };
+let obj3 = { uri: _modDef17044 };
+obj[3] = { uri: _modDef17045 };
 let obj5 = { 1: null, 2: null, 3: null };
-let obj4 = { uri: _modDef17030 };
-obj5[1] = { uri: _modDef17031 };
-const obj6 = { uri: _modDef17031 };
-obj5[2] = { uri: _modDef17031 };
-const obj7 = { uri: _modDef17031 };
-obj5[3] = { uri: _modDef17032 };
-let createStyles = fn(5307);
+let obj4 = { uri: _modDef17045 };
+obj5[1] = { uri: _modDef17046 };
+const obj6 = { uri: _modDef17046 };
+obj5[2] = { uri: _modDef17046 };
+const obj7 = { uri: _modDef17046 };
+obj5[3] = { uri: _modDef17047 };
+let createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
-createStyles = fn(5307);
+createStyles = fn(5310);
 const obj11 = { container: null, art: null, header: null, description: null };
-const obj8 = { uri: _modDef17032 };
+const obj8 = { uri: _modDef17047 };
 obj11.container = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
 const obj12 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
 obj11.art = { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 };
@@ -73,14 +73,14 @@ export default function FamilyCenterActivityBanner() {
   const intl = util.intl;
   const obj2 = useAgeSpecificText;
   const intl2 = util.intl;
-  const ageSpecificText = obj2.useAgeSpecificText(intl.string(_modDef2881["T7GyW+"]), intl2.string(_modDef2881.goKE2b));
-  const stringResult = intl.string(_modDef2881["T7GyW+"]);
+  const ageSpecificText = obj2.useAgeSpecificText(intl.string(_modDef2889["T7GyW+"]), intl2.string(_modDef2889.goKE2b));
+  const stringResult = intl.string(_modDef2889["T7GyW+"]);
   const intl3 = util.intl;
   const obj3 = useAgeSpecificText;
   const intl4 = util.intl;
   const obj4 = { style: tmp3.container, children: null };
-  const ageSpecificText1 = obj3.useAgeSpecificText(intl3.format(_modDef2881.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" }), intl4.format(_modDef2881.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const formatResult = intl3.format(_modDef2881.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
+  const ageSpecificText1 = obj3.useAgeSpecificText(intl3.format(_modDef2889.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" }), intl4.format(_modDef2889.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
+  const formatResult = intl3.format(_modDef2889.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
   obj5 = assetHelpers;
   const size = { source: obj5.getAssetSource(tmp2 ? obj : obj5), style: tmp3.art, width: null, height: null };
   let num = 243;

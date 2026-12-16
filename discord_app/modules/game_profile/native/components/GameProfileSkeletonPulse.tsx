@@ -1,19 +1,19 @@
-// === Module 9584: GameProfileSkeletonPulse ===
+// === Module 9590: GameProfileSkeletonPulse ===
 
-// Module 9584 (GameProfileSkeletonPulse)
+// Module 9590 (GameProfileSkeletonPulse)
 import initialize from "initialize" /* 504 */;
-import _mod1659 from "module_1659" /* 1659 */;
+import _mod1660 from "module_1660" /* 1660 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 require = fn;
 let c4 = 1300;
-const Easing = fn(1659).Easing;
-const module_1659 = fn(1659);
-let closure_5 = module_1659.makeMutable(0);
+const Easing = fn(1660).Easing;
+const module_1660 = fn(1660);
+let closure_5 = module_1660.makeMutable(0);
 let c6 = 0;
 let c7 = false;
-let items = [{ code: "(function getPulseOpacity_GameProfileSkeletonPulseTsx1(phase,phaseOffset){let[MIN_OPACITY,MAX_OPACITY,DEFAULT_TIMING_EASING]=this.__closure;const shiftedPhase=(phase+phaseOffset)%1;const cyclePhase=shiftedPhase<0?shiftedPhase+1:shiftedPhase;const pulseProgress=cyclePhase<0.5?cyclePhase*2:(1-cyclePhase)*2;return MIN_OPACITY+(MAX_OPACITY-MIN_OPACITY)*DEFAULT_TIMING_EASING(pulseProgress);})" }, 0.05, 0.1, Easing.inOut(fn(1659).Easing.quad)];
+let items = [{ code: "(function getPulseOpacity_GameProfileSkeletonPulseTsx1(phase,phaseOffset){let[MIN_OPACITY,MAX_OPACITY,DEFAULT_TIMING_EASING]=this.__closure;const shiftedPhase=(phase+phaseOffset)%1;const cyclePhase=shiftedPhase<0?shiftedPhase+1:shiftedPhase;const pulseProgress=cyclePhase<0.5?cyclePhase*2:(1-cyclePhase)*2;return MIN_OPACITY+(MAX_OPACITY-MIN_OPACITY)*DEFAULT_TIMING_EASING(pulseProgress);})" }, 0.05, 0.1, Easing.inOut(fn(1660).Easing.quad)];
 let closure_129_0;
 let closure_129_1;
 let closure_129_2;
@@ -128,5 +128,5 @@ export function useSkeletonPulseStyle(animationDelayMs) {
   GameProfileSkeletonPulseTsx2.__closure = items3;
   GameProfileSkeletonPulseTsx2.__workletHash = 9470986050093;
   GameProfileSkeletonPulseTsx2.__initData = tmp4;
-  return _mod1659.useAnimatedStyle(GameProfileSkeletonPulseTsx2);
+  return _mod1660.useAnimatedStyle(GameProfileSkeletonPulseTsx2);
 }

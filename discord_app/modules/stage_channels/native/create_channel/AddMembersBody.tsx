@@ -1,20 +1,20 @@
-// === Module 9319: AddMembersBody ===
+// === Module 9325: AddMembersBody ===
 
-// Module 9319 (AddMembersBody)
+// Module 9325 (AddMembersBody)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import RegexUtilsDefault from "RegexUtils" /* 5872 */;
-import GuildUtilsDefault from "GuildUtils" /* 6698 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9276 */;
+import util from "util" /* 1114 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import RegexUtilsDefault from "RegexUtils" /* 5877 */;
+import GuildUtilsDefault from "GuildUtils" /* 6704 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function _toPropertyKey(obj) {
@@ -50,12 +50,12 @@ function _toPropertyKey(obj) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8, SectionList: closure_9 } = get_ActivityIndicator);
-const ChannelPermissionsConstants = fn(8078);
+const ChannelPermissionsConstants = fn(8084);
 ({ RowType: map1, MEMBER_REQUEST_COUNT: closure_14 } = ChannelPermissionsConstants);
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_16, Fragment: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { inputContainer: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12 }, inputDescContainer: null, inputDescText: null, tagRoleColor: null, tagAvatar: null, emptyState: null, emptyStateText: null, sectionRowWrapper: null, adminWarning: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12 };
 obj2.inputDescContainer = { flexDirection: "row", paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12 };
@@ -127,13 +127,13 @@ export default function AddMembersBody(pendingAdditions) {
   const membersRows = ChannelPermissionsUtilsAll.getMembersRows(stateFromStoresArray, channel, guild, permission, { filter: filterByQuery });
   const items3 = [];
   let obj7 = { title: null, data: null };
-  let intl = guild(1113).intl;
-  obj7.title = intl.string(guild(1113).t["LPJmL/"]);
+  let intl = guild(1114).intl;
+  obj7.title = intl.string(guild(1114).t["LPJmL/"]);
   obj7.data = items2;
   items3.push(obj7);
   const obj8 = { title: null, data: null };
-  let intl2 = guild(1113).intl;
-  obj8.title = intl2.string(guild(1113).t["9Oq93m"]);
+  let intl2 = guild(1114).intl;
+  obj8.title = intl2.string(guild(1114).t["9Oq93m"]);
   obj8.data = membersRows;
   items3.push(obj8);
   const values = Object.values(pendingAdditions);
@@ -155,12 +155,12 @@ export default function AddMembersBody(pendingAdditions) {
     }
   }, items4);
   if (inActionSheet) {
-    let BottomSheetScrollView = guild(7060).BottomSheetScrollView;
+    let BottomSheetScrollView = guild(7066).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = c8;
   }
   if (inActionSheet) {
-    let BottomSheetSectionList = guild(7060).BottomSheetSectionList;
+    let BottomSheetSectionList = guild(7066).BottomSheetSectionList;
   } else {
     BottomSheetSectionList = closure_9;
   }
@@ -168,8 +168,8 @@ export default function AddMembersBody(pendingAdditions) {
   const obj10 = { placeholder: null, tags: null, onChangeText: null, onRemove: null, autoFocus: true };
   let obj6 = { filter: filterByQuery };
   const tmp10Result4 = ChannelPermissionsUtilsAll;
-  const intl3 = guild(1113).intl;
-  obj10.placeholder = intl3.string(guild(1113).t.TVZdKh);
+  const intl3 = guild(1114).intl;
+  obj10.placeholder = intl3.string(guild(1114).t.TVZdKh);
   obj10.tags = mapped;
   obj10.onChangeText = function handleQueryChange(str) {
     str = str.trim();
@@ -189,22 +189,22 @@ export default function AddMembersBody(pendingAdditions) {
       return first(dependencyMap, items.map(_toPropertyKey));
     });
   };
-  obj9.children = closure_16(pendingAdditions(9309), obj10);
+  obj9.children = closure_16(pendingAdditions(9315), obj10);
   const items5 = [closure_16(closure_7, obj9), , , ];
   let tmp27Result = null;
   if (null != inputDesc) {
     const obj11 = { style: tmp3.inputDescContainer, children: null };
     const obj12 = { style: tmp3.inputDescText, variant: "body-xs/medium", color: "text-default", children: inputDesc };
-    obj11.children = closure_16(guild(5826).Text, obj12);
+    obj11.children = closure_16(guild(5831).Text, obj12);
     tmp27Result = closure_16(tmp28, obj11);
   }
   items5[1] = tmp27Result;
   if (canEveryoneRoleResult) {
     const obj13 = { style: tmp3.adminWarning, children: null };
     const obj14 = { type: "warning", message: null, role: "status" };
-    const intl4 = guild(1113).intl;
-    obj14.message = intl4.string(guild(1113).t["5f3HIC"]);
-    obj13.children = closure_16(guild(8169).InlineNotice, obj14);
+    const intl4 = guild(1114).intl;
+    obj14.message = intl4.string(guild(1114).t["5f3HIC"]);
+    obj13.children = closure_16(guild(8175).InlineNotice, obj14);
     canEveryoneRoleResult = closure_16(tmp28, obj13);
   }
   items5[2] = canEveryoneRoleResult;
@@ -212,12 +212,12 @@ export default function AddMembersBody(pendingAdditions) {
     if (0 === items2.length) {
       if (0 === membersRows.length) {
         const obj15 = { children: null };
-        const obj16 = { Illustration: guild(9314).NoResultsAlt, style: null, bodyStyle: null, body: null };
+        const obj16 = { Illustration: guild(9320).NoResultsAlt, style: null, bodyStyle: null, body: null };
         ({ emptyState: obj21.style, emptyStateText: obj21.bodyStyle } = tmp3);
-        const intl5 = guild(1113).intl;
+        const intl5 = guild(1114).intl;
         const obj17 = { query: str };
-        obj16.body = intl5.format(guild(1113).t.ErpIY3, obj17);
-        obj15.children = closure_16(guild(1188).EmptyState, obj16);
+        obj16.body = intl5.format(guild(1114).t.ErpIY3, obj17);
+        obj15.children = closure_16(guild(1189).EmptyState, obj16);
         let tmp27Result2 = closure_16(BottomSheetScrollView, obj15);
       }
       const obj18 = { children: null };
@@ -227,8 +227,8 @@ export default function AddMembersBody(pendingAdditions) {
     }
   }
   const obj19 = { contentContainerStyle: null, renderItem: null, renderSectionHeader: null, sections: null, keyboardShouldPersistTaps: "always" };
-  const tmp4Result = pendingAdditions(9309);
-  obj19.contentContainerStyle = { paddingHorizontal: pendingAdditions(575).space.PX_16, paddingBottom: pendingAdditions(575).space.PX_16 + pendingAdditions(7417)(obj).insets.bottom };
+  const tmp4Result = pendingAdditions(9315);
+  obj19.contentContainerStyle = { paddingHorizontal: pendingAdditions(575).space.PX_16, paddingBottom: pendingAdditions(575).space.PX_16 + pendingAdditions(7423)(obj).insets.bottom };
   obj19.renderItem = function renderItem(item) {
     item = item.item;
     ({ index, section } = item);
@@ -308,5 +308,5 @@ export default function AddMembersBody(pendingAdditions) {
   };
   obj19.sections = items3;
   tmp27Result2 = closure_16(BottomSheetSectionList, obj19);
-  const obj20 = { paddingHorizontal: pendingAdditions(575).space.PX_16, paddingBottom: pendingAdditions(575).space.PX_16 + pendingAdditions(7417)(obj).insets.bottom };
+  const obj20 = { paddingHorizontal: pendingAdditions(575).space.PX_16, paddingBottom: pendingAdditions(575).space.PX_16 + pendingAdditions(7423)(obj).insets.bottom };
 };

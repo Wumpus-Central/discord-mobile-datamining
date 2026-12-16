@@ -1,19 +1,19 @@
-// === Module 20893: MemberRolesAbstractUI ===
+// === Module 20913: MemberRolesAbstractUI ===
 
-// Module 20893 (MemberRolesAbstractUI)
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef20894 from "module_20894" /* 20894 */;
-import _modDef20895 from "module_20895" /* 20895 */;
-import _modDef20896 from "module_20896" /* 20896 */;
+// Module 20913 (MemberRolesAbstractUI)
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef20914 from "module_20914" /* 20914 */;
+import _modDef20915 from "module_20915" /* 20915 */;
+import _modDef20916 from "module_20916" /* 20916 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20894 }, 3: null };
-let obj2 = { uri: _modDef20894 };
-obj[2] = { uri: _modDef20895 };
-const obj3 = { uri: _modDef20895 };
-obj[3] = { uri: _modDef20896 };
+let obj = { 1: null, 2: { uri: _modDef20914 }, 3: null };
+let obj2 = { uri: _modDef20914 };
+obj[2] = { uri: _modDef20915 };
+const obj3 = { uri: _modDef20915 };
+obj[3] = { uri: _modDef20916 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MemberRolesAbstractUI.native.tsx");
 

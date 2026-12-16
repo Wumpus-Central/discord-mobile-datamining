@@ -1,7 +1,7 @@
-// === Module 16828: UserSettingSearchStore ===
+// === Module 16843: UserSettingSearchStore ===
 
-// Module 16828 (UserSettingSearchStore)
-import ZustandStore from "ZustandStore" /* 5895 */;
+// Module 16843 (UserSettingSearchStore)
+import ZustandStore from "ZustandStore" /* 5900 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ query: "", isActive: false, isFocused: false, selected: null }));

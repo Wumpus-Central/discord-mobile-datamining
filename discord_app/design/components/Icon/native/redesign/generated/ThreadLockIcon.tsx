@@ -1,9 +1,9 @@
-// === Module 6861: ThreadLockIcon ===
+// === Module 6867: ThreadLockIcon ===
 
-// Module 6861 (ThreadLockIcon)
+// Module 6867 (ThreadLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod6820 from "module_6820" /* 6820 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod6826 from "module_6826" /* 6826 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThreadLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6820, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6826, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

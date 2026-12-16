@@ -1,12 +1,12 @@
-// === Module 6617: EmbedUtils ===
+// === Module 6623: EmbedUtils ===
 
-// Module 6617 (EmbedUtils)
+// Module 6623 (EmbedUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6236 */;
-import EmbedConstants from "EmbedConstants" /* 6618 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6242 */;
+import EmbedConstants from "EmbedConstants" /* 6624 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -65,8 +65,8 @@ export function sanitizeEmbed(channel_id, id, footer) {
   if (null != footer.timestamp) {
     const _Date = Date;
     const date = new Date(footer.timestamp);
-    obj.timestamp = _modDef2175(date);
-    const tmpResult = _modDef2175;
+    obj.timestamp = _modDef2176(date);
+    const tmpResult = _modDef2176;
   }
   if (null != footer.color) {
     obj.color = footer.color;

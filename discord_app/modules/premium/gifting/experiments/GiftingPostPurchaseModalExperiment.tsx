@@ -1,7 +1,7 @@
-// === Module 14065: GiftingPostPurchaseModalExperiment ===
+// === Module 14072: GiftingPostPurchaseModalExperiment ===
 
-// Module 14065 (GiftingPostPurchaseModalExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 14072 (GiftingPostPurchaseModalExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-gifting-post-purchase-modal", kind: "user", defaultConfig: { enabled: false }, variations: null };

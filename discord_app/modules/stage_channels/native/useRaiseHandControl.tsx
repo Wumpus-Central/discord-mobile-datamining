@@ -1,13 +1,13 @@
-// === Module 14522: useRaiseHandControl ===
+// === Module 14532: useRaiseHandControl ===
 
-// Module 14522 (useRaiseHandControl)
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5962 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6147 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
-import useLocalStorageState from "useLocalStorageState" /* 14524 */;
-import useCanRaiseHand from "useCanRaiseHand" /* 14525 */;
-import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 14526 */;
+// Module 14532 (useRaiseHandControl)
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6153 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
+import useLocalStorageState from "useLocalStorageState" /* 14534 */;
+import useCanRaiseHand from "useCanRaiseHand" /* 14535 */;
+import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 14536 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,8 +19,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/stage_channels/native/useRaiseHandControl.tsx");
 
 export default function useRaiseHandControl(id) {
-  [tmp2, require] = shouldAgeVerifyToSpeakForCurrentUser(first(14523)(id), 2);
-  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(14523)(id), 2);
+  [tmp2, require] = shouldAgeVerifyToSpeakForCurrentUser(first(14533)(id), 2);
+  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(14533)(id), 2);
   const tmp3 = shouldAgeVerifyToSpeakForCurrentUser(useLocalStorageState.useLocalStorageState("age-verification-stage-popover-dismissed", false), 2);
   first = tmp3[0];
   dependencyMap = tmp5;

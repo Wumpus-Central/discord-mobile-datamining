@@ -1,6 +1,6 @@
-// === Module 16175: KrispNCModels ===
+// === Module 16189: KrispNCModels ===
 
-// Module 16175 (KrispNCModels)
+// Module 16189 (KrispNCModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/KrispNCModels.tsx");

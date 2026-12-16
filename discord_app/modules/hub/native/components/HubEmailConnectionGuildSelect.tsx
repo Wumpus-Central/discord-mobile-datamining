@@ -1,15 +1,15 @@
-// === Module 13895: HubEmailConnectionGuildSelect ===
+// === Module 13902: HubEmailConnectionGuildSelect ===
 
-// Module 13895 (HubEmailConnectionGuildSelect)
+// Module 13902 (HubEmailConnectionGuildSelect)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5179 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import GuildIconDefault from "GuildIcon" /* 6772 */;
-import Form from "Form" /* 8319 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import GuildIconDefault from "GuildIcon" /* 6778 */;
+import Form from "Form" /* 8325 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -70,10 +70,10 @@ function HubEmailConnectionGuildSelectFooter(onFooterButtonPressed) {
   return React5(View, obj);
 }
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(13871).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13878).HubEmailConnectionSteps;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { rowContainer: { marginHorizontal: 16, borderRadius: nativeDefault.radii.sm, padding: 12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL }, guildIcon: null, separator: null, header: null, title: null, footerSafeAreaContainer: null, footerContainer: null, error: null };
 let obj3 = { marginHorizontal: 16, borderRadius: nativeDefault.radii.sm, padding: 12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.guildIcon = { borderRadius: nativeDefault.radii.sm };
@@ -147,7 +147,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -168,7 +168,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                   c3 = 2;
                   c4 = 3;
                   v3 = 1;
-                  const obj5 = { value: email(13887).sendVerificationEmail(email, true, id), done: false };
+                  const obj5 = { value: email(13894).sendVerificationEmail(email, true, id), done: false };
                   return obj5;
                 }
               } else if (1 === tmp8) {
@@ -179,7 +179,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                 if (2 === tmp8) {
                   c3 = 1;
                   closure_128_0 = closure_2;
-                  const aPIError = new id(5979).APIError(closure_128_0);
+                  const aPIError = new id(5984).APIError(closure_128_0);
                   v3(aPIError);
                   c3 = 0;
                   constants(false);

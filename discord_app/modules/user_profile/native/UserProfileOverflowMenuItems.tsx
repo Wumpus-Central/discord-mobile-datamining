@@ -1,22 +1,21 @@
-// === Module 15871: UserProfileOverflowMenuItems ===
+// === Module 15885: UserProfileOverflowMenuItems ===
 
-// Module 15871 (UserProfileOverflowMenuItems)
-import util from "util" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import ClipboardUtils from "ClipboardUtils" /* 7765 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7771 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8081 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8086 */;
-import ReportModals from "ReportModals" /* 8389 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13733 */;
-import BotReportChooser from "BotReportChooser" /* 15872 */;
+// Module 15885 (UserProfileOverflowMenuItems)
+import util from "util" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7777 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import ReportModals from "ReportModals" /* 8395 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13740 */;
+import BotReportChooser from "BotReportChooser" /* 15886 */;
 import Constants from "Constants" /* 1071 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11834 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11840 */;
 import size from "module_2" /* 2 */;
 
 ({ AnalyticEvents: c3, AVATAR_MAX_SIZE: closure_4, NOOP: hasOwnProperty } = Constants);
@@ -44,7 +43,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.label = string(t.ytCpKs);
       obj.action = function action() {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp = asyncRequireImpl(11838, dependencyMap.paths);
+        const tmp = asyncRequireImpl(11844, dependencyMap.paths);
         obj.openLazy(tmp, metroImportDefault, {
           userId: user.id,
           channelId,
@@ -64,16 +63,20 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
 export function getBlockMenuItem(arg0, isBlocked) {
   ({ user: require, channelId: importDefault, location: dependencyMap, analyticsLocations: closure_3, trackUserProfileAction: closure_4, showUserProfile: closure_5 } = arg0);
   if (isBlocked.isBlocked) {
-    let obj2 = { label: null, action: null };
+    const obj2 = { label: null, action: null };
     const intl2 = util.intl;
     obj2.label = intl2.string(util.t.XyHpKH);
     obj2.action = function action() {
       closure_1_4({ action: "UNBLOCK", analyticsLocations });
-      RelationshipActionCreatorsDefault.unblockUser(user.id, { location: _location }, channelId);
+      RelationshipActionCreatorsDefault.unblockUser(user.id, { location: _location }, channelId, {
+        onSuccess() {
+          return channelId(_location[8]).showUnblockSuccessToast(id.id, closure_1_1);
+        },
+        onError() {
+          return channelId(_location[8]).showFailedToast();
+        }
+      });
       onSuccess();
-      const obj = { action: "UNBLOCK", analyticsLocations };
-      const obj3 = { location: _location };
-      const result = SafetyToastsActionCreatorsDefault.showUnblockSuccessToast(user.id, channelId);
     };
     let obj = obj2;
   } else {
@@ -82,7 +85,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
     obj.label = intl.string(util.t.l4Emac);
     obj.action = function action() {
       const obj = ActionSheetActionCreatorsDefault;
-      const tmp = asyncRequireImpl(11835, dependencyMap.paths);
+      const tmp = asyncRequireImpl(11841, dependencyMap.paths);
       obj.openLazy(tmp, timestampProducer, {
         userId: user.id,
         channelId,
@@ -104,15 +107,15 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
   ({ channelId: importDefault, analyticsLocations: dependencyMap, trackUserProfileAction: closure_3 } = user);
   ({ guildId: closure_4, reportEntrypoint: closure_5 } = isInIarUserReportingExperiment);
   if (isInIarUserReportingExperiment.isInIarUserReportingExperiment) {
-    const intl2 = tmp(1113).intl;
-    tmp(1113).t;
+    const intl2 = tmp(1114).intl;
+    tmp(1114).t;
     const t = { label: null, variant: "destructive", action: null };
     t.label = intl2.string(user.bot ? t.jhJzez : t.A1MM3D);
     t.action = function action() {
       constants({ action: "REPORT", analyticsLocations });
       if (user.bot) {
         const obj4 = ActionSheetActionCreatorsDefault;
-        const tmp18 = asyncRequireImpl(15872, dependencyMap.paths);
+        const tmp18 = asyncRequireImpl(15886, dependencyMap.paths);
         const obj5 = { user, entrypoint, contextualGuildId, contextualChannelId };
         obj4.openLazy(tmp18, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj5, "replaceAll");
       } else {
@@ -126,8 +129,8 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
     let tmp3 = null;
     if (tmpResult.isAndroid()) {
       let obj = { label: null, variant: "destructive", action: null };
-      const intl = tmp(1113).intl;
-      obj.label = intl.string(tmp(1113).t.TbHyMG);
+      const intl = tmp(1114).intl;
+      obj.label = intl.string(tmp(1114).t.TbHyMG);
       obj.action = function action() {
         closure_1_3({ action: "REPORT", analyticsLocations });
         UserProfileAlertUtils.alertUserReported();

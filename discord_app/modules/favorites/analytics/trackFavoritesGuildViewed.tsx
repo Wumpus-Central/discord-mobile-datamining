@@ -1,15 +1,15 @@
-// === Module 19837: trackFavoritesGuildViewed ===
+// === Module 19854: trackFavoritesGuildViewed ===
 
-// Module 19837 (trackFavoritesGuildViewed)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2114 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10886 */;
-import UserStore from "UserStore" /* 1389 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
+// Module 19854 (trackFavoritesGuildViewed)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2115 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10892 */;
+import UserStore from "UserStore" /* 1390 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const PremiumTypes = fn(1391).PremiumTypes;
+const PremiumTypes = fn(1392).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/favorites/analytics/trackFavoritesGuildViewed.tsx");
 

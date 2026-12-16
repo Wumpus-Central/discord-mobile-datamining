@@ -1,21 +1,21 @@
-// === Module 8345: ThreadActionCreators ===
+// === Module 8351: ThreadActionCreators ===
 
-// Module 8345 (ThreadActionCreators)
+// Module 8351 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8371 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8372 */;
+import util from "util" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8378 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8346 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8370 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8352 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8376 */;
 
 const require = globalThis.__r;
 
@@ -44,11 +44,11 @@ function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
   obj.dispatch({ type: "THREAD_MEMBER_LOCAL_UPDATE", id: id.id, guildId: id.getGuildId(), userId: AuthenticationStore.getId(), isJoining });
 }
-let closure_4 = fn(5158).createChannelRecordFromServer;
-const PAGE_SIZE = fn(8346).PAGE_SIZE;
+let closure_4 = fn(5165).createChannelRecordFromServer;
+const PAGE_SIZE = fn(8352).PAGE_SIZE;
 const Constants = fn(1071);
 ({ Endpoints: closure_12, AbortCodes: map1, AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-const ChannelFlags = fn(5161).ChannelFlags;
+const ChannelFlags = fn(5168).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadActionCreators.tsx");
 
@@ -91,7 +91,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -149,7 +149,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -207,7 +207,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -362,7 +362,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -409,7 +409,7 @@ export default {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp9) {
           c0 = tmp;
           throw tmp9;
@@ -452,7 +452,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -524,7 +524,7 @@ export default {
                 dispatchThreadMemberLocalUpdate(closure_129_0, false);
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -566,7 +566,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -696,7 +696,7 @@ export default {
       if (flag) {
         obj7.archived = false;
       }
-      const HTTP = tmp3(1287).HTTP;
+      const HTTP = tmp3(1288).HTTP;
       const request = { url: closure_1_12.CHANNEL(tmp3.id), body: obj7, rejectWithError: true };
       await HTTP.patch(request);
       if (1 === tmp7) {
@@ -728,7 +728,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -780,7 +780,7 @@ export default {
               return obj14;
             } else {
               dependencyMap = 1;
-              const HTTP2 = tmp3(1287).HTTP;
+              const HTTP2 = tmp3(1288).HTTP;
               const request = { url: closure_1_12.CHANNEL(closure_128_0.id), body: null, rejectWithError: true };
               const obj15 = { flags: closure_128_0.flags & ~constants.PINNED };
               request.body = obj15;
@@ -817,7 +817,7 @@ export default {
                 return obj21;
               } else {
                 dependencyMap = 2;
-                const HTTP = tmp3(1287).HTTP;
+                const HTTP = tmp3(1288).HTTP;
                 const request1 = { url: closure_1_12.CHANNEL(closure_128_1.id), body: null, rejectWithError: true };
                 const obj22 = { flags: closure_128_1.flags | constants.PINNED };
                 request1.body = obj22;
@@ -875,7 +875,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

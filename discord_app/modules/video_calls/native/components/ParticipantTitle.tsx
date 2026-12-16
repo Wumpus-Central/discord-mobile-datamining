@@ -1,14 +1,14 @@
-// === Module 14656: ParticipantTitle ===
+// === Module 14666: ParticipantTitle ===
 
-// Module 14656 (ParticipantTitle)
+// Module 14666 (ParticipantTitle)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import getParticipantTitleDefault from "getParticipantTitle" /* 14638 */;
+import native from "native" /* 1189 */;
+import getParticipantTitleDefault from "getParticipantTitle" /* 14648 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { usernameText: { fontSize: 14, color: nativeDefault.colors.WHITE } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);

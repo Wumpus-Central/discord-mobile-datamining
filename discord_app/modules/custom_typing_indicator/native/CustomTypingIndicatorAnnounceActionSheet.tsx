@@ -1,25 +1,25 @@
-// === Module 13064: CustomTypingIndicatorAnnounceActionSheet ===
+// === Module 13124: CustomTypingIndicatorAnnounceActionSheet ===
 
-// Module 13064 (CustomTypingIndicatorAnnounceActionSheet)
+// Module 13124 (CustomTypingIndicatorAnnounceActionSheet)
 import nativeDefault from "native" /* 575 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5135 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import openUserSettings from "openUserSettings" /* 8340 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = { launch: null, new_presets: null };
-let items = [fn(1402).TypingSuggestion.UNSPECIFIED, fn(1402).TypingSuggestion.YAPPING, fn(1402).TypingSuggestion.OVERSHARING];
+let items = [fn(1403).TypingSuggestion.UNSPECIFIED, fn(1403).TypingSuggestion.YAPPING, fn(1403).TypingSuggestion.OVERSHARING];
 obj.launch = items;
-let items1 = [fn(1402).TypingSuggestion.CHIRPING, fn(1402).TypingSuggestion.KEYSMASHING, fn(1402).TypingSuggestion.PURRING];
+let items1 = [fn(1403).TypingSuggestion.CHIRPING, fn(1403).TypingSuggestion.KEYSMASHING, fn(1403).TypingSuggestion.PURRING];
 obj.new_presets = items1;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_11 = createStyles.createStyles(() => {
   obj = { content: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 }, examples: null, newBadge: null, title: null, body: null, actions: null, row: null, outerRow: null, innerRow: null, outerStack: null, innerStack: null };
   const obj2 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 };
@@ -83,15 +83,15 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
     let tmp12 = obj2;
   } else if ("new_presets" === variant) {
     const obj3 = { badge: null, title: null, body: null };
-    const intl6 = markAsDismissed(tmp4[7]).intl;
-    obj3.badge = intl6.string(markAsDismissed(tmp4[7]).t.oW0eUd);
-    const intl7 = markAsDismissed(tmp4[7]).intl;
-    obj3.title = intl7.string(tmp3(tmp4[8]).LGMA0i);
-    const intl8 = markAsDismissed(tmp4[7]).intl;
-    const obj4 = { preset: null };
     const intl9 = markAsDismissed(tmp4[7]).intl;
-    obj4.preset = intl9.string(markAsDismissed(tmp4[9]).getCustomTypingIndicatorSuggestionMessage(markAsDismissed(tmp4[6]).TypingSuggestion.KEYSMASHING));
-    obj3.body = intl8.formatToPlainString(tmp3(tmp4[8]).ByhEOe, obj4);
+    obj3.badge = intl9.string(markAsDismissed(tmp4[7]).t.oW0eUd);
+    const intl10 = markAsDismissed(tmp4[7]).intl;
+    obj3.title = intl10.string(tmp3(tmp4[8]).LGMA0i);
+    const intl11 = markAsDismissed(tmp4[7]).intl;
+    const obj4 = { preset: null };
+    const intl12 = markAsDismissed(tmp4[7]).intl;
+    obj4.preset = intl12.string(markAsDismissed(tmp4[9]).getCustomTypingIndicatorSuggestionMessage(markAsDismissed(tmp4[6]).TypingSuggestion.KEYSMASHING));
+    obj3.body = intl11.formatToPlainString(tmp3(tmp4[8]).ByhEOe, obj4);
     tmp12 = obj3;
     const obj22 = markAsDismissed(tmp4[9]);
   }
@@ -134,7 +134,7 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
   const items5 = [, ];
   ({ row: arr6[0], outerRow: arr6[1] } = tmp2);
   obj10.style = items5;
-  const obj11 = { name: "Cap", suggestion: tmp8, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, emojiSource: null, style: null };
+  const obj11 = { name: null, suggestion: null, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, emojiSource: null, style: null };
   const obj8 = {
     onPress() {
       const current = ref.current;
@@ -145,6 +145,9 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
     }
   };
   const tmp7 = analyticsLocations2(callback[variant], 3);
+  const intl4 = markAsDismissed(tmp4[7]).intl;
+  obj11.name = intl4.string(flag(ref[8])["7EHbnt"]);
+  obj11.suggestion = tmp8;
   const items6 = [flag(ref[21]), flag(ref[22]), flag(ref[21])];
   obj11.emojiSource = items6;
   obj11.style = tmp2.outerStack;
@@ -154,8 +157,12 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
   const items8 = [, ];
   ({ row: arr9[0], innerRow: arr9[1] } = tmp2);
   obj12.style = items8;
-  const obj13 = { name: "Rose", suggestion: tmp9, emojiSize: 28, spacing: 10, textVariant: "body-lg/medium", textColor: "text-default", lineClamp: 1, style: tmp2.innerStack, emojiSource: null };
+  const obj13 = { name: null, suggestion: null, emojiSize: 28, spacing: 10, textVariant: "body-lg/medium", textColor: "text-default", lineClamp: 1, style: null, emojiSource: null };
   const tmp3Result = flag(ref[20]);
+  const intl5 = markAsDismissed(tmp4[7]).intl;
+  obj13.name = intl5.string(flag(ref[8]).gGCBb3);
+  obj13.suggestion = tmp9;
+  obj13.style = tmp2.innerStack;
   const items9 = [flag(ref[23]), flag(ref[24]), flag(ref[23])];
   obj13.emojiSource = items9;
   obj12.children = closure_8(flag(ref[20]), obj13);
@@ -164,8 +171,12 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
   const items10 = [, ];
   ({ row: arr11[0], outerRow: arr11[1] } = tmp2);
   obj14.style = items10;
-  const obj15 = { name: "Loky", suggestion: tmp10, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, style: tmp2.outerStack, emojiSource: null };
+  const obj15 = { name: null, suggestion: null, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, style: null, emojiSource: null };
   const tmp3Result3 = flag(ref[20]);
+  const intl6 = markAsDismissed(tmp4[7]).intl;
+  obj15.name = intl6.string(flag(ref[8]).auWFzf);
+  obj15.suggestion = tmp10;
+  obj15.style = tmp2.outerStack;
   const items11 = [flag(ref[25]), flag(ref[26]), flag(ref[27])];
   obj15.emojiSource = items11;
   obj14.children = closure_8(flag(ref[20]), obj15);
@@ -178,13 +189,13 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
   items4[4] = closure_8(markAsDismissed(ref[29]).Text, { variant: "body-md/normal", style: tmp2.body, color: "text-muted", children: tmp12.body });
   const obj19 = { style: tmp2.actions, children: null };
   const obj20 = { text: null, variant: "primary", size: "lg", onPress: null };
-  const intl4 = markAsDismissed(tmp4[7]).intl;
-  obj20.text = intl4.string(flag(ref[8]).TswY68);
+  const intl7 = markAsDismissed(tmp4[7]).intl;
+  obj20.text = intl7.string(flag(ref[8]).TswY68);
   obj20.onPress = callback1;
   const items12 = [closure_8(markAsDismissed(ref[30]).Button, obj20), ];
   const obj21 = { text: null, variant: "secondary", size: "lg", onPress: null };
-  const intl5 = markAsDismissed(tmp4[7]).intl;
-  obj21.text = intl5.string(markAsDismissed(ref[7]).t.TulDPl);
+  const intl8 = markAsDismissed(tmp4[7]).intl;
+  obj21.text = intl8.string(markAsDismissed(ref[7]).t.TulDPl);
   obj21.onPress = callback2;
   items12[1] = closure_8(markAsDismissed(ref[30]).Button, obj21);
   obj19.children = items12;

@@ -1,7 +1,7 @@
-// === Module 9765: MobileBottomSheetDismissibleContent ===
+// === Module 9771: MobileBottomSheetDismissibleContent ===
 
-// Module 9765 (MobileBottomSheetDismissibleContent)
-import dismissible_content from "dismissible_content" /* 5138 */;
+// Module 9771 (MobileBottomSheetDismissibleContent)
+import dismissible_content from "dismissible_content" /* 5146 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/promotions/MobileBottomSheetDismissibleContent.tsx");

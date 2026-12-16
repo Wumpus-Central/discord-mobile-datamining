@@ -1,25 +1,25 @@
-// === Module 18782: HomeDrawerGuildRow ===
+// === Module 18798: HomeDrawerGuildRow ===
 
-// Module 18782 (HomeDrawerGuildRow)
-import Text_Text from "Text/Text" /* 5826 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10983 */;
-import BellZIcon from "BellZIcon" /* 11701 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18787 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18788 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18789 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18791 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18792 */;
+// Module 18798 (HomeDrawerGuildRow)
+import Text_Text from "Text/Text" /* 5831 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10989 */;
+import BellZIcon from "BellZIcon" /* 11707 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18803 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18804 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18805 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18807 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18808 */;
 import noop from "module_19" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9163 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
-import UserStore from "UserStore" /* 1389 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function GuildRowWrapper(guild) {
@@ -144,7 +144,7 @@ function GuildRowWrapper(guild) {
     const tmp = unreadChannel.getMutableGuildStates()[guild.id];
     guild = tmp;
     if (null == tmp) {
-      return { mentionChannel: "fileBytes", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
+      return { mentionChannel: "exports", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
     } else {
       const keys = disableSubtitle(onActiveHookChange[25]).keys(tmp.mentionCounts);
       const found = keys.filter((item) => {
@@ -294,14 +294,14 @@ function GuildRowWrapper(guild) {
   return typingChannelName(guild(onActiveHookChange[34]).HomeDrawerSharedItem, obj12);
 }
 const View = fn(17).View;
-const isThread = fn(5158).isThread;
+const isThread = fn(5165).isThread;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_15, NOOP: closure_16 } = Constants);
-const UnreadSetting = fn(6165).UnreadSetting;
+const UnreadSetting = fn(6171).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const HomeDrawerActiveHook = { STREAMING: "streaming", VOICE: "voice", MENTION: "mention", TYPING: "typing", UNREAD: "unread", NONE: "none" };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_21 = createStyles.createStyles({ guildName: { flexDirection: "row", alignItems: "center", gap: 4 }, guildNameText: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerGuildRow.tsx");
@@ -311,7 +311,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16083).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16097).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

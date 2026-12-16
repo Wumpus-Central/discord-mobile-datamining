@@ -1,29 +1,29 @@
-// === Module 9437: SecureFramesUserVerificationBottomSheet ===
+// === Module 9443: SecureFramesUserVerificationBottomSheet ===
 
-// Module 9437 (SecureFramesUserVerificationBottomSheet)
+// Module 9443 (SecureFramesUserVerificationBottomSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import UserActionCreators from "UserActionCreators" /* 7927 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8893 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9420 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9423 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9439 */;
+import util from "util" /* 1114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import UserActionCreators from "UserActionCreators" /* 7933 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8899 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9426 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9429 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9445 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import UserStore from "UserStore" /* 1389 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SecureFramesConstants = fn(9421);
+const SecureFramesConstants = fn(9427);
 ({ AnalyticsSecureFramesUserVerification: closure_9, SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_10, USER_VERIFIED_TOAST_KEY: closure_11 } = SecureFramesConstants);
 const AnalyticsLocations = fn(1071).AnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { iconContainer: null, icon: null, content: null, subtitle: null, buttons: null, helpMessage: null };
 let size = { height: 80, width: 80, borderRadius: 40, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, marginBottom: 16 };
 obj2.iconContainer = size;

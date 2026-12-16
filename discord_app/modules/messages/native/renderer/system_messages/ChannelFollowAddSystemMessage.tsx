@@ -1,10 +1,10 @@
-// === Module 8599: ChannelFollowAddSystemMessage ===
+// === Module 8605: ChannelFollowAddSystemMessage ===
 
-// Module 8599 (ChannelFollowAddSystemMessage)
-import util from "util" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
+// Module 8605 (ChannelFollowAddSystemMessage)
+import util from "util" /* 1114 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChannelFollowAddSystemMessage.tsx");

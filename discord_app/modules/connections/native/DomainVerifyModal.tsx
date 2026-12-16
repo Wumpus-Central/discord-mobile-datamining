@@ -1,15 +1,15 @@
-// === Module 8042: DomainVerifyModal ===
+// === Module 8048: DomainVerifyModal ===
 
-// Module 8042 (DomainVerifyModal)
+// Module 8048 (DomainVerifyModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7689 */;
-import DomainVerifyUtils from "DomainVerifyUtils" /* 8043 */;
+import util from "util" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
+import DomainVerifyUtils from "DomainVerifyUtils" /* 8049 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -312,7 +312,7 @@ const Constants = fn(1071);
 ({ Endpoints: closure_6, PlatformTypes: metroImportDefault } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { padding: 16 }, description: { textAlign: "center" }, input: { paddingHorizontal: 0, paddingVertical: 0, marginVertical: 16 }, dns: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs, padding: 8, marginTop: 16 }, error: { marginTop: 16 }, code: { fontFamily: "monospace", marginBottom: 4 }, button: { marginTop: 16 } };
 let closure_10 = createStyles.createStyles(obj2);
 const constants2 = { DOMAIN: "DOMAIN", PROOF_DNS: "PROOF_DNS", PROOF_HTTP: "PROOF_HTTP" };
@@ -328,34 +328,34 @@ export default function DomainVerifyModal(arg0) {
     }
     const obj = {};
     const obj2 = { headerTitle: null, headerLeft: null, render: null };
-    const intl = onClose(1113).intl;
-    obj2.headerTitle = intl.string(onClose(1113).t["7lo8+e"]);
-    obj2.headerLeft = onClose(6949).getHeaderBackButton(onClose);
+    const intl = onClose(1114).intl;
+    obj2.headerTitle = intl.string(onClose(1114).t["7lo8+e"]);
+    obj2.headerLeft = onClose(6955).getHeaderBackButton(onClose);
     obj2.render = function render() {
       return React5(DomainScreen, { onClose });
     };
     obj[constants2.DOMAIN] = obj2;
     const obj4 = { headerTitle: null, headerLeft: null, render: null };
-    const intl2 = onClose(1113).intl;
-    obj4.headerTitle = intl2.string(onClose(1113).t["7lo8+e"]);
-    const obj3 = onClose(6949);
-    obj4.headerLeft = onClose(6949).getHeaderBackButton(onClose);
+    const intl2 = onClose(1114).intl;
+    obj4.headerTitle = intl2.string(onClose(1114).t["7lo8+e"]);
+    const obj3 = onClose(6955);
+    obj4.headerLeft = onClose(6955).getHeaderBackButton(onClose);
     obj4.render = function render(domain) {
       return React5(DNSProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
     obj[constants2.PROOF_DNS] = obj4;
     const obj6 = { headerTitle: null, headerLeft: null, render: null };
-    const intl3 = onClose(1113).intl;
-    obj6.headerTitle = intl3.string(onClose(1113).t["7lo8+e"]);
-    const obj5 = onClose(6949);
-    obj6.headerLeft = onClose(6949).getHeaderBackButton(onClose);
+    const intl3 = onClose(1114).intl;
+    obj6.headerTitle = intl3.string(onClose(1114).t["7lo8+e"]);
+    const obj5 = onClose(6955);
+    obj6.headerLeft = onClose(6955).getHeaderBackButton(onClose);
     obj6.render = function render(domain) {
       return React5(HTTPProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
     obj[constants2.PROOF_HTTP] = obj6;
     const obj8 = { screens: obj, initialRouteName: constants2.DOMAIN, headerBackTitle: null };
-    const intl4 = onClose(1113).intl;
-    obj8.headerBackTitle = intl4.string(onClose(1113).t["13/7kX"]);
-    return closure_8(onClose(7433).Navigator, obj8);
+    const intl4 = onClose(1114).intl;
+    obj8.headerBackTitle = intl4.string(onClose(1114).t["13/7kX"]);
+    return closure_8(onClose(7439).Navigator, obj8);
   }
 };

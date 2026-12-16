@@ -1,9 +1,9 @@
-// === Module 17318: YouBarConstants ===
+// === Module 17332: YouBarConstants ===
 
-// Module 17318 (YouBarConstants)
+// Module 17332 (YouBarConstants)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
+import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = _mod17.PixelRatio;

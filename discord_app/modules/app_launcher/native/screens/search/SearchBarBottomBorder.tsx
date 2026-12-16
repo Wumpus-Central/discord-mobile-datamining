@@ -1,17 +1,17 @@
-// === Module 13166: SearchBarBottomBorder ===
+// === Module 13226: SearchBarBottomBorder ===
 
-// Module 13166 (SearchBarBottomBorder)
+// Module 13226 (SearchBarBottomBorder)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import springPresets from "springPresets" /* 5843 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import springPresets from "springPresets" /* 5848 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { border: { borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 let closure_6 = { code: "(function SearchBarBottomBorderTsx1(){let[withSpring,scrollPosition,triggerScrollHeight,springStandard]=this.__closure;return{opacity:withSpring(scrollPosition.get()>triggerScrollHeight?1:0,springStandard)};})" };
@@ -24,7 +24,7 @@ export function usePinnedSearchBarBottomBorder(arg0) {
     triggerScrollHeight = 1;
   }
   const tmp = closure_5();
-  const sharedValue = _mod1659.useSharedValue(0);
+  const sharedValue = _mod1660.useSharedValue(0);
   items = [key, sharedValue];
   const effect = noop.useEffect(() => {
     const result = _undefined.set(0);
@@ -55,10 +55,10 @@ export function usePinnedSearchBarBottomBorder(arg0) {
   SearchBarBottomBorderTsx1.__workletHash = 6638827003107;
   SearchBarBottomBorderTsx1.__initData = tmp6;
   const obj3 = { scrollHandler: callback, bottomBorderComponent: null };
-  const animatedStyle = _mod1659.useAnimatedStyle(SearchBarBottomBorderTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(SearchBarBottomBorderTsx1);
   const obj4 = { style: null };
   const items4 = [tmp.border, animatedStyle];
   obj4.style = items4;
-  obj3.bottomBorderComponent = jsx(_modDef1659.View, { style: null }, key);
+  obj3.bottomBorderComponent = jsx(_modDef1660.View, { style: null }, key);
   return obj3;
 }

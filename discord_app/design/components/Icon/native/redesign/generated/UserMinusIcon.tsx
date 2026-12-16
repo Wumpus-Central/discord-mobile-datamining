@@ -1,9 +1,9 @@
-// === Module 6029: UserMinusIcon ===
+// === Module 6034: UserMinusIcon ===
 
-// Module 6029 (UserMinusIcon)
+// Module 6034 (UserMinusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod6030 from "module_6030" /* 6030 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod6035 from "module_6035" /* 6035 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserMinusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6030, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6035, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

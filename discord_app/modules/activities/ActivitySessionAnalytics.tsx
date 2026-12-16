@@ -1,29 +1,29 @@
-// === Module 16497: ActivitySessionAnalytics ===
+// === Module 16510: ActivitySessionAnalytics ===
 
-// Module 16497 (ActivitySessionAnalytics)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import v1 from "v1" /* 1271 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5719 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
-import MetricEvents from "MetricEvents" /* 6067 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7972 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9980 */;
-import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9989 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10047 */;
-import getPlatformDefault from "getPlatform" /* 12343 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12359 */;
-import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 12362 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14349 */;
+// Module 16510 (ActivitySessionAnalytics)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import v1 from "v1" /* 1272 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5724 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
+import MetricEvents from "MetricEvents" /* 6072 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9986 */;
+import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9995 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10053 */;
+import getPlatformDefault from "getPlatform" /* 12402 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12418 */;
+import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 12421 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14359 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
-import QuestStore from "QuestStore" /* 9773 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16498 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import QuestStore from "QuestStore" /* 9779 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import UserStore from "UserStore" /* 1390 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16511 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 
 require = fn;
 function resolveFrameLaunchContext(applicationId, arg1) {
@@ -106,7 +106,7 @@ let closure_18 = async function _trackFrameSessionStartFailed(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

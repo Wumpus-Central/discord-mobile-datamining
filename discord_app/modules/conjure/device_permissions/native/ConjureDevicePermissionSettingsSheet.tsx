@@ -1,9 +1,9 @@
-// === Module 14806: ConjureDevicePermissionSettingsSheet ===
+// === Module 14816: ConjureDevicePermissionSettingsSheet ===
 
-// Module 14806 (ConjureDevicePermissionSettingsSheet)
+// Module 14816 (ConjureDevicePermissionSettingsSheet)
 import nativeDefault from "native" /* 575 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import useConjureDevicePermissionSettingsDefault from "useConjureDevicePermissionSettings" /* 14807 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import useConjureDevicePermissionSettingsDefault from "useConjureDevicePermissionSettings" /* 14817 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { content: { paddingBottom: nativeDefault.space.PX_16 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -25,9 +25,9 @@ export default function ConjureDevicePermissionSettingsSheet(arg0) {
   let obj = { startExpanded: true, header: null, children: null };
   const obj2 = { title: null, subtitle: null };
   let intl = require("util").intl;
-  obj2.title = intl.string(_modDef4443["7a+RNP"]);
+  obj2.title = intl.string(_modDef4451["7a+RNP"]);
   const intl2 = require("util").intl;
-  obj2.subtitle = intl2.formatToPlainString(_modDef4443.IJY15p, { app: appName });
+  obj2.subtitle = intl2.formatToPlainString(_modDef4451.IJY15p, { app: appName });
   obj.header = jsx(require("BottomSheetTitleHeader").BottomSheetTitleHeader, { title: null, subtitle: null });
   const obj3 = { style: tmp.content, children: null };
   const tmp2 = useConjureDevicePermissionSettingsDefault(applicationId);
@@ -36,18 +36,18 @@ export default function ConjureDevicePermissionSettingsSheet(arg0) {
     children: settings.map((permission) => {
       permission = permission.permission;
       const decision = permission.decision;
-      const obj = { label: _undefined(10913).getConjureDevicePermissionLabel(permission), subLabel: null, value: null, onValueChange: null };
+      const obj = { label: _undefined(10919).getConjureDevicePermissionLabel(permission), subLabel: null, value: null, onValueChange: null };
       let stringResult;
       if (null == decision) {
-        const intl = _undefined(1113).intl;
-        stringResult = intl.string(_modDef4443["wyav+H"]);
+        const intl = _undefined(1114).intl;
+        stringResult = intl.string(_modDef4451["wyav+H"]);
       }
       obj.subLabel = stringResult;
       obj.value = "granted" === decision;
       obj.onValueChange = function onValueChange(arg0) {
         return permission(permission, arg0);
       };
-      return jsx(_undefined(7776).TableSwitchRow, { label: _undefined(10913).getConjureDevicePermissionLabel(permission), subLabel: null, value: null, onValueChange: null }, permission);
+      return jsx(_undefined(7782).TableSwitchRow, { label: _undefined(10919).getConjureDevicePermissionLabel(permission), subLabel: null, value: null, onValueChange: null }, permission);
     })
   });
   obj.children = <View style={tmp.content}>{null}</View>;

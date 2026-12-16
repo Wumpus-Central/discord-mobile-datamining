@@ -1,8 +1,8 @@
-// === Module 9781: getQuestLogger ===
+// === Module 9787: getQuestLogger ===
 
-// Module 9781 (getQuestLogger)
+// Module 9787 (getQuestLogger)
 import LoggerDefault from "Logger" /* 3 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
 
 const NOOP = fn(1082).NOOP;
 const size = fn(2);

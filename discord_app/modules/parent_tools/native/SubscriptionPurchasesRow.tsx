@@ -1,12 +1,12 @@
-// === Module 17068: SubscriptionPurchasesRow ===
+// === Module 17083: SubscriptionPurchasesRow ===
 
-// Module 17068 (SubscriptionPurchasesRow)
-import util from "util" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import AlertModal from "AlertModal" /* 5752 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16965 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16969 */;
+// Module 17083 (SubscriptionPurchasesRow)
+import util from "util" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import AlertModal from "AlertModal" /* 5757 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16980 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16984 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,24 +16,24 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/Subscript
 
 export default function SubscriptionPurchasesRow(teenId) {
   teenId = teenId.teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16965).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16980).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  importDefault = teenId(17048).useSelectedTeenUser();
+  importDefault = teenId(17063).useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {
     let obj2 = { label: null, subLabel: null, value: null, onValueChange: null };
-    let intl = tmp(1113).intl;
-    obj2.label = intl.string(_modDef2881.bUeYRf);
+    let intl = tmp(1114).intl;
+    obj2.label = intl.string(_modDef2889.bUeYRf);
     const obj3 = { variant: "body-xs/medium", color: "text-muted", children: null };
-    let intl2 = tmp(1113).intl;
-    obj3.children = intl2.string(_modDef2881["v4z/im"]);
-    obj2.subLabel = jsx(tmp(5826).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
+    let intl2 = tmp(1114).intl;
+    obj3.children = intl2.string(_modDef2889["v4z/im"]);
+    obj2.subLabel = jsx(tmp(5831).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
     obj2.value = controlledSetting;
     obj2.onValueChange = function handleChange(arg0) {
       if (arg0) {
         const obj = { key: "FamilyCenterAllowSubscriptions", title: null, content: null, confirmText: null, cancelText: null, variant: "primary", onConfirm: null };
         const intl = util.intl;
-        obj.title = intl.string(_modDef2881.fBqerK);
+        obj.title = intl.string(_modDef2889.fBqerK);
         const intl2 = util.intl;
         const tmpResult = AlertModal;
         let str = UserUtilsDefault.getName(closure_1);
@@ -41,14 +41,14 @@ export default function SubscriptionPurchasesRow(teenId) {
           str = "";
         }
         const obj2 = { teenName: str };
-        obj.content = intl2.format(_modDef2881.jnSZTM, obj2);
+        obj.content = intl2.format(_modDef2889.jnSZTM, obj2);
         const intl3 = util.intl;
-        obj.confirmText = intl3.string(_modDef2881.SjzvrV);
+        obj.confirmText = intl3.string(_modDef2889.SjzvrV);
         const intl4 = util.intl;
-        obj.cancelText = intl4.string(_modDef2881["DEz1/V"]);
+        obj.cancelText = intl4.string(_modDef2889["DEz1/V"]);
         obj.onConfirm = function onConfirm() {
-          const ParentalControlledSubscriptionPurchasesAllowed = teenId(16965).ParentalControlledSubscriptionPurchasesAllowed;
-          teenId(16969).showToastIfSaveFails(ParentalControlledSubscriptionPurchasesAllowed.updateControlledSetting(closure_1_0, true));
+          const ParentalControlledSubscriptionPurchasesAllowed = teenId(16980).ParentalControlledSubscriptionPurchasesAllowed;
+          teenId(16984).showToastIfSaveFails(ParentalControlledSubscriptionPurchasesAllowed.updateControlledSetting(closure_1_0, true));
         };
         tmpResult.showConfirmModal(obj);
       } else {
@@ -57,7 +57,7 @@ export default function SubscriptionPurchasesRow(teenId) {
         const tmpResult2 = FamilyCenterSaveErrorUtils;
       }
     };
-    tmp4 = jsx(tmp(7776).TableSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null });
+    tmp4 = jsx(tmp(7782).TableSwitchRow, { label: null, subLabel: null, value: null, onValueChange: null });
   }
   return tmp4;
 };

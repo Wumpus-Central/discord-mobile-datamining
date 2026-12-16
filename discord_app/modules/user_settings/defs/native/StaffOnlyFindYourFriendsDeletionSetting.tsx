@@ -1,7 +1,7 @@
-// === Module 16989: StaffOnlyFindYourFriendsDeletionSetting ===
+// === Module 17004: StaffOnlyFindYourFriendsDeletionSetting ===
 
-// Module 16989 (StaffOnlyFindYourFriendsDeletionSetting)
-import _mod5223 from "module_5223" /* 5223 */;
+// Module 17004 (StaffOnlyFindYourFriendsDeletionSetting)
+import _mod5226 from "module_5226" /* 5226 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let closure_8 = async function _onFindYourFriendsDeletionPress() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -94,16 +94,16 @@ let closure_8 = async function _onFindYourFriendsDeletionPress() {
 };
 const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
-const identity = fn(1260);
+const identity = fn(1261);
 let closure_6 = identity.createWithEqualityFn(() => ({ isLoading: false }));
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "STAFF ONLY - Find your friends deletion";
   },
-  parent: fn(8555).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8561).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6((isLoading) => isLoading.isLoading, _mod5223.shallow);
+    return closure_6((isLoading) => isLoading.isLoading, _mod5226.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     const self = this;
@@ -115,10 +115,10 @@ const pressable = SettingBuilders.createPressable({
     }
     return applyArgumentsResult;
   },
-  usePredicate: fn(16990).useStaffOrDeveloperSettingPredicate,
+  usePredicate: fn(17005).useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6((isLoading) => isLoading.isLoading, _mod5223.shallow)) {
+    if (closure_6((isLoading) => isLoading.isLoading, _mod5226.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

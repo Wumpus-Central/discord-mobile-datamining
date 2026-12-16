@@ -1,8 +1,8 @@
-// === Module 8163: AgeVerificationRateLimitExperiment ===
+// === Module 8169: AgeVerificationRateLimitExperiment ===
 
-// Module 8163 (AgeVerificationRateLimitExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 8111 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8169 (AgeVerificationRateLimitExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 8117 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-12-age-verification-rate-limit-ux", defaultConfig: { enabled: false }, variations: null };

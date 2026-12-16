@@ -1,7 +1,7 @@
-// === Module 15367: MonotonicClock ===
+// === Module 15380: MonotonicClock ===
 
-// Module 15367 (MonotonicClock)
-import clock from "clock" /* 1370 */;
+// Module 15380 (MonotonicClock)
+import clock from "clock" /* 1371 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/monotonic_clock/MonotonicClock.native.tsx");

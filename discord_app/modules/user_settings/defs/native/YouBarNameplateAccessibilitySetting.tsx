@@ -1,19 +1,19 @@
-// === Module 17674: YouBarNameplateAccessibilitySetting ===
+// === Module 17690: YouBarNameplateAccessibilitySetting ===
 
-// Module 17674 (YouBarNameplateAccessibilitySetting)
+// Module 17690 (YouBarNameplateAccessibilitySetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16454 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import util from "util" /* 1114 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16467 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 require = fn;
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.EEms8K);
   },
-  parent: fn(8555).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8561).MobileUserSettings.ACCESSIBILITY,
   useValue() {
     items = [AccessibilityStore];
     return initialize.useStateFromStores(items, () => AccessibilityStore.animateYouBarNameplate);

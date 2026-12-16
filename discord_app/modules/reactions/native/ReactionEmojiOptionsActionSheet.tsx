@@ -1,27 +1,27 @@
-// === Module 11637: ReactionEmojiOptionsActionSheet ===
+// === Module 11643: ReactionEmojiOptionsActionSheet ===
 
-// Module 11637 (ReactionEmojiOptionsActionSheet)
+// Module 11643 (ReactionEmojiOptionsActionSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import ClipboardUtils from "ClipboardUtils" /* 7765 */;
-import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8526 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9960 */;
-import StarIcon from "StarIcon" /* 9962 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11239 */;
+import util from "util" /* 1114 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8532 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9966 */;
+import StarIcon from "StarIcon" /* 9968 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11245 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 
 require = fn;
 const View = fn(17).View;
-const EmojiSourceDataTypes = fn(6773).EmojiSourceDataTypes;
+const EmojiSourceDataTypes = fn(6779).EmojiSourceDataTypes;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { header: { alignItems: "center", paddingTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_16 }, reactionPill: null, emoji: null, emojiText: null, reactionText: null, packDescription: null };
 let obj3 = { alignItems: "center", paddingTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_16 };
 obj2.reactionPill = { flexDirection: "row", alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.xl, borderWidth: 4, borderColor: nativeDefault.colors.BORDER_STRONG, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_8 };

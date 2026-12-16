@@ -1,13 +1,13 @@
-// === Module 8022: PlayStationLinkPreConnect ===
+// === Module 8028: PlayStationLinkPreConnect ===
 
-// Module 8022 (PlayStationLinkPreConnect)
-import _modDef8023 from "module_8023" /* 8023 */;
+// Module 8028 (PlayStationLinkPreConnect)
+import _modDef8029 from "module_8029" /* 8029 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_4 = fn(8019).PlayStationLinkModalScenes;
+let closure_4 = fn(8025).PlayStationLinkModalScenes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_6 = createStyles.createStyles({ image: { width: 231, height: 160 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkPreConnect.tsx");
@@ -16,7 +16,7 @@ export function PlayStationLinkPreConnect(arg0) {
   let navigation;
   ({ platformType, autoStart } = arg0);
   const tmp = closure_6();
-  navigation = navigation(1506).useNavigation();
+  navigation = navigation(1507).useNavigation();
   items = [navigation];
   const items1 = [navigation];
   const callback = noop.useCallback((arg0) => {
@@ -25,12 +25,12 @@ export function PlayStationLinkPreConnect(arg0) {
   const callback1 = noop.useCallback(() => {
     navigation.push(constants.ERROR, {});
   }, items1);
-  const memo = noop.useMemo(() => ({ uri: _modDef8023 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef8029 }), []);
   const obj2 = { platformType, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null };
-  const intl = navigation(1113).intl;
-  obj2.title = intl.string(navigation(1113).t["6n+UPR"]);
-  const intl2 = navigation(1113).intl;
-  obj2.body = intl2.string(navigation(1113).t.JaaqIf);
+  const intl = navigation(1114).intl;
+  obj2.title = intl.string(navigation(1114).t["6n+UPR"]);
+  const intl2 = navigation(1114).intl;
+  obj2.body = intl2.string(navigation(1114).t.JaaqIf);
   obj2.autoStart = autoStart;
-  return jsx(navigation(7998).TwoWayLinkPreConnect, { platformType, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null });
+  return jsx(navigation(8004).TwoWayLinkPreConnect, { platformType, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null });
 }

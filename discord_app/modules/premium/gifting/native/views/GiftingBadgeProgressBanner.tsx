@@ -1,14 +1,14 @@
-// === Module 10585: GiftingBadgeProgressBanner ===
+// === Module 10591: GiftingBadgeProgressBanner ===
 
-// Module 10585 (GiftingBadgeProgressBanner)
+// Module 10591 (GiftingBadgeProgressBanner)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef2977 from "module_2977" /* 2977 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5833 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10577 */;
+import util from "util" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import _modDef2985 from "module_2985" /* 2985 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5838 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10583 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: null, iconContainer: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj2.container = { flexDirection: "row", alignItems: "center", padding: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_MUTED };
@@ -52,7 +52,7 @@ export default function GiftingBadgeProgressBanner(arg0) {
   const items2 = [React4(View, obj3), ];
   const obj5 = { variant: "body-md/semibold", children: null };
   const intl = util.intl;
-  obj5.children = intl.formatToPlainString(_modDef2977["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName });
+  obj5.children = intl.formatToPlainString(_modDef2985["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName });
   items2[1] = React4(Text_Text.Text, obj5);
   obj2.children = items2;
   return hasOwnProperty(View, obj2);

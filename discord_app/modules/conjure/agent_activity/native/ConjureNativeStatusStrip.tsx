@@ -1,18 +1,18 @@
-// === Module 19587: ConjureNativeStatusStrip ===
+// === Module 19604: ConjureNativeStatusStrip ===
 
-// Module 19587 (ConjureNativeStatusStrip)
+// Module 19604 (ConjureNativeStatusStrip)
 import nativeDefault from "native" /* 575 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10923 */;
-import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19377 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19379 */;
-import ConjureUsageSheet from "ConjureUsageSheet" /* 19588 */;
-import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19589 */;
-import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19590 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
+import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19394 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19396 */;
+import ConjureUsageSheet from "ConjureUsageSheet" /* 19605 */;
+import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19606 */;
+import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19607 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const ConjureUsageSheetDefault = ConjureUsageSheet;
 
@@ -135,10 +135,10 @@ function ThinkingIndicator(line) {
   return closure_9(ref2, obj3);
 }
 const View = fn(17).View;
-const AI_LOADER_CYCLE_MS = fn(15566).AI_LOADER_CYCLE_MS;
+const AI_LOADER_CYCLE_MS = fn(15579).AI_LOADER_CYCLE_MS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { row: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_4, minHeight: nativeDefault.space.PX_4 + nativeDefault.space.PX_24 }, activity: null, live: null, indicator: null, label: null, chip: null, queuedChip: null, queuedPreview: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_4, minHeight: nativeDefault.space.PX_4 + nativeDefault.space.PX_24 };
 obj2.activity = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: nativeDefault.space.PX_16 };
@@ -215,14 +215,14 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj3.publishPending = tmp9;
   obj3.publishing = stateFromStores;
   obj3.publishAdds = stateFromStores1;
-  const thinkingLabelResult = projectId(19379).thinkingLabel(obj3);
-  const tmp2Result = projectId(19379);
+  const thinkingLabelResult = projectId(19396).thinkingLabel(obj3);
+  const tmp2Result = projectId(19396);
   const tmp12 = useConjureRetryCountdownDefault(retry);
-  const thinkingLabelTextResult = projectId(19379).thinkingLabelText(thinkingLabelResult, retry, tmp12);
+  const thinkingLabelTextResult = projectId(19396).thinkingLabelText(thinkingLabelResult, retry, tmp12);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19379).runesUsedLabels(projectUsage);
-    const tmp2Result5 = tmp2(19379);
+    runesUsedLabelsResult = tmp2(19396).runesUsedLabels(projectUsage);
+    const tmp2Result5 = tmp2(19396);
   }
   let tmp15 = null != activity;
   if (tmp15) {
@@ -265,7 +265,7 @@ export default function ConjureNativeStatusStrip(projectId) {
           str3 = "text-feedback-critical";
         }
         const obj8 = { variant: "body-xs/medium", color: str3, children: connLabel };
-        tmp20Result4 = closure_8(tmp2(5826).Text, obj8);
+        tmp20Result4 = closure_8(tmp2(5831).Text, obj8);
       }
       items6[1] = tmp20Result4;
       let tmp18Result = null;
@@ -276,44 +276,44 @@ export default function ConjureNativeStatusStrip(projectId) {
         obj9.style = items7;
         obj9.onPress = tmp17;
         const obj10 = { variant: "body-xs/medium", color: "text-muted", children: null };
-        const intl2 = tmp2(1113).intl;
+        const intl2 = tmp2(1114).intl;
         const obj11 = { count: queuedCount };
-        obj10.children = intl2.formatToPlainString(_modDef4443.REnNUn, obj11);
-        const items8 = [closure_8(tmp2(5826).Text, obj10), ];
+        obj10.children = intl2.formatToPlainString(_modDef4451.REnNUn, obj11);
+        const items8 = [closure_8(tmp2(5831).Text, obj10), ];
         let tmp20Result5 = null;
         if (null != queuedPreview) {
           tmp20Result5 = null;
           if ("" !== queuedPreview) {
             const obj12 = { variant: "body-xs/normal", color: "text-default", lineClamp: 1, style: tmp.queuedPreview, children: queuedPreview };
-            tmp20Result5 = closure_8(tmp2(5826).Text, obj12);
+            tmp20Result5 = closure_8(tmp2(5831).Text, obj12);
           }
         }
         items8[1] = tmp20Result5;
         obj9.children = items8;
-        tmp18Result = closure_9(tmp2(6930).PressableOpacity, obj9);
+        tmp18Result = closure_9(tmp2(6936).PressableOpacity, obj9);
       }
       items6[2] = tmp18Result;
       let tmp18Result2 = null;
       if (null != runesUsedLabelsResult) {
         const obj13 = { accessibilityRole: "button", accessibilityLabel: runesUsedLabelsResult.aria, hitSlop: 8, style: tmp.chip, onPress: callback, children: null };
         const obj14 = { variant: "body-xs/medium", color: "text-muted", children: runesUsedLabelsResult.text };
-        const items9 = [closure_8(tmp2(5826).Text, obj14), ];
+        const items9 = [closure_8(tmp2(5831).Text, obj14), ];
         const obj15 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        items9[1] = closure_8(tmp2(6039).CircleInformationIcon, obj15);
+        items9[1] = closure_8(tmp2(6044).CircleInformationIcon, obj15);
         obj13.children = items9;
-        tmp18Result2 = closure_9(tmp2(6930).PressableOpacity, obj13);
+        tmp18Result2 = closure_9(tmp2(6936).PressableOpacity, obj13);
       }
       items6[3] = tmp18Result2;
       obj4.children = items6;
       return closure_9(View, obj4);
     }
   }
-  const tmp22 = thinkingLabelResult === projectId(19379).RECALLING_LINES[0];
+  const tmp22 = thinkingLabelResult === projectId(19396).RECALLING_LINES[0];
   let tmp23 = thinking;
   if (!thinking) {
     tmp23 = tmp22;
   }
-  const tmp24 = thinkingLabelResult === _modDef4443.rOmyii;
+  const tmp24 = thinkingLabelResult === _modDef4451.rOmyii;
   if (!tmp23) {
     tmp23 = tmp24;
   }
@@ -331,24 +331,24 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj16.accessibilityState = tmp25;
   if (tmp24) {
     if (null != retry) {
-      let retrySpokenLineResult = tmp2(19379).retrySpokenLine(retry);
-      const tmp2Result6 = tmp2(19379);
+      let retrySpokenLineResult = tmp2(19396).retrySpokenLine(retry);
+      const tmp2Result6 = tmp2(19396);
     }
     obj16.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
     if (thinking) {
-      const intl = tmp2(1113).intl;
-      stringResult = intl.string(_modDef4443["0Kemnh"]);
+      const intl = tmp2(1114).intl;
+      stringResult = intl.string(_modDef4451["0Kemnh"]);
     }
     obj16.accessibilityHint = stringResult;
     obj16.disabled = !thinking;
     obj16.onPress = onToggleThinking;
     const obj18 = { line: thinkingLabelTextResult, rotating: tmp22, immediate: flag, retrying: tmp24 };
     obj16.children = closure_8(ThinkingIndicator, obj18);
-    tmp20Result6 = closure_8(tmp2(6930).PressableOpacity, obj16);
+    tmp20Result6 = closure_8(tmp2(6936).PressableOpacity, obj16);
   }
   if (thinking) {
     retrySpokenLineResult = thinkingLabelTextResult;
   }
-  const tmp2Result4 = projectId(19379);
+  const tmp2Result4 = projectId(19396);
 };

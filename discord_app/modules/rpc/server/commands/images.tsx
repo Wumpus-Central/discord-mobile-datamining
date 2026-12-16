@@ -1,11 +1,11 @@
-// === Module 16512: images ===
+// === Module 16525: images ===
 
-// Module 16512 (images)
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ImageUtils from "ImageUtils" /* 1497 */;
-import RPCErrorDefault from "RPCError" /* 7855 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14434 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 16525 (images)
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import ImageUtils from "ImageUtils" /* 1498 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14444 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/rpc/server/commands/images.ts
 
 export default {
   [Constants.RPCCommands.GET_IMAGE]: {
-    scope: fn(5984).RPC_LOCAL_SCOPE,
+    scope: fn(5989).RPC_LOCAL_SCOPE,
     validation(string) {
       const obj = createRpcJoiSchemaObjectDefault(string);
       const obj2 = { type: null, id: null, format: null, size: null };

@@ -1,9 +1,9 @@
-// === Module 16105: BitRateStore ===
+// === Module 16119: BitRateStore ===
 
-// Module 16105 (BitRateStore)
+// Module 16119 (BitRateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5515 */;
+import Constants from "Constants" /* 5520 */;
 import size from "module_2" /* 2 */;
 
 let bitrate = Constants.DEFAULT_VOICE_BITRATE;

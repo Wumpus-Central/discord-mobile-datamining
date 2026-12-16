@@ -1,19 +1,19 @@
-// === Module 16802: UserProfileNameplateEditButton ===
+// === Module 16817: UserProfileNameplateEditButton ===
 
-// Module 16802 (UserProfileNameplateEditButton)
+// Module 16817 (UserProfileNameplateEditButton)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const COLLECTIBLES_PREVIEW_SIZE = fn(7783).COLLECTIBLES_PREVIEW_SIZE;
+const COLLECTIBLES_PREVIEW_SIZE = fn(7789).COLLECTIBLES_PREVIEW_SIZE;
 const NOOP = fn(1082).NOOP;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { previewContainer: null, noneIcon: null };
 let size = { height: COLLECTIBLES_PREVIEW_SIZE, width: COLLECTIBLES_PREVIEW_SIZE, borderRadius: nativeDefault.radii.xs, overflow: "hidden" };
 obj2.previewContainer = size;
@@ -53,13 +53,13 @@ export default function UserProfileNameplateEditButton(user) {
   }
   obj3.guildValue = nameplate2;
   obj3.guildId = guildId;
-  const profilePreviewValue = user(8792).getProfilePreviewValue(obj3);
-  const obj2 = user(8792);
+  const profilePreviewValue = user(8798).getProfilePreviewValue(obj3);
+  const obj2 = user(8798);
   let skuId;
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
-  const fetchNameplate = user(16803).useFetchNameplate(skuId);
+  const fetchNameplate = user(16818).useFetchNameplate(skuId);
   ({ nameplateProduct, nameplateData, nameplateRecord, isFetching } = fetchNameplate);
   if (null != guildId) {
     let nameplate3;
@@ -82,34 +82,34 @@ export default function UserProfileNameplateEditButton(user) {
   const items1 = [user, nameplate, guildId];
   if (isFetching) {
     const obj4 = { label: null, buttonText: null, onPress: null, leading: null, loading: true, disabled: true, hideArrow: true };
-    const intl4 = tmp3(1113).intl;
-    obj4.label = intl4.string(tmp3(1113).t.x5CoXR);
-    const intl5 = tmp3(1113).intl;
-    obj4.buttonText = intl5.string(tmp3(1113).t.MKDeyL);
+    const intl4 = tmp3(1114).intl;
+    obj4.label = intl4.string(tmp3(1114).t.x5CoXR);
+    const intl5 = tmp3(1114).intl;
+    obj4.buttonText = intl5.string(tmp3(1114).t.MKDeyL);
     obj4.onPress = NOOP;
     obj4.leading = <closure_4 animating size="large" />;
-    return jsx(tmp3(16717).UserProfileEditFormButton, { label: null, buttonText: null, onPress: null, leading: null, loading: true, disabled: true, hideArrow: true });
+    return jsx(tmp3(16732).UserProfileEditFormButton, { label: null, buttonText: null, onPress: null, leading: null, loading: true, disabled: true, hideArrow: true });
   } else {
     let name;
     if (nameplateProduct != null) {
       name = nameplateProduct.name;
     }
     if (name == null) {
-      const intl = tmp3(1113).intl;
-      name = intl.string(tmp3(1113).t.PoWNfe);
+      const intl = tmp3(1114).intl;
+      name = intl.string(tmp3(1114).t.PoWNfe);
     }
     let formatToPlainStringResult = name;
     if (tmp2) {
       formatToPlainStringResult = name;
       if (null == nameplate) {
-        const intl2 = tmp3(1113).intl;
+        const intl2 = tmp3(1114).intl;
         const obj5 = { label: name };
-        formatToPlainStringResult = intl2.formatToPlainString(tmp3(1113).t.ep5D4i, obj5);
+        formatToPlainStringResult = intl2.formatToPlainString(tmp3(1114).t.ep5D4i, obj5);
       }
     }
     const obj6 = { label: null, buttonText: null, accessibilityValue: null, onPress: null, leading: null };
-    const intl3 = tmp3(1113).intl;
-    obj6.label = intl3.string(tmp3(1113).t.x5CoXR);
+    const intl3 = tmp3(1114).intl;
+    obj6.label = intl3.string(tmp3(1114).t.x5CoXR);
     obj6.buttonText = formatToPlainStringResult;
     const obj7 = { text: formatToPlainStringResult };
     obj6.accessibilityValue = obj7;
@@ -119,15 +119,15 @@ export default function UserProfileNameplateEditButton(user) {
         if (null != nameplateProduct) {
           const obj8 = { style: tmp.previewContainer, children: null };
           const obj9 = { nameplate: nameplateData, fullOpacity: true, isSquarePreview: true };
-          obj8.children = jsx(guildId(8917), { nameplate: nameplateData, fullOpacity: true, isSquarePreview: true });
+          obj8.children = jsx(guildId(8923), { nameplate: nameplateData, fullOpacity: true, isSquarePreview: true });
           let tmp15Result = <closure_5 style={tmp.previewContainer}>{null}</closure_5>;
         }
         obj6.leading = tmp15Result;
-        return jsx(tmp3(16717).UserProfileEditFormButton, obj6);
+        return jsx(tmp3(16732).UserProfileEditFormButton, obj6);
       }
     }
-    const obj10 = { source: guildId(14971), style: tmp.noneIcon };
-    tmp15Result = jsx(tmp3(1188).Icon, { source: guildId(14971), style: tmp.noneIcon });
+    const obj10 = { source: guildId(14982), style: tmp.noneIcon };
+    tmp15Result = jsx(tmp3(1189).Icon, { source: guildId(14982), style: tmp.noneIcon });
   }
-  const tmp3Result = user(16803);
+  const tmp3Result = user(16818);
 };

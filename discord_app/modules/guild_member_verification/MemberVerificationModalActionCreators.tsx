@@ -1,7 +1,7 @@
-// === Module 6749: MemberVerificationModalActionCreators ===
+// === Module 6755: MemberVerificationModalActionCreators ===
 
-// Module 6749 (MemberVerificationModalActionCreators)
-import guild_member_verification_MemberVerificationModalActionCreators from "guild_member_verification/MemberVerificationModalActionCreators" /* 6750 */;
+// Module 6755 (MemberVerificationModalActionCreators)
+import guild_member_verification_MemberVerificationModalActionCreators from "guild_member_verification/MemberVerificationModalActionCreators" /* 6756 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member_verification/MemberVerificationModalActionCreators.tsx");

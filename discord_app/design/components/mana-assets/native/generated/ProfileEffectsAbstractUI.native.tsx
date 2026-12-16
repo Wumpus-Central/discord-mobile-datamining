@@ -1,19 +1,19 @@
-// === Module 10162: ProfileEffectsAbstractUI ===
+// === Module 10168: ProfileEffectsAbstractUI ===
 
-// Module 10162 (ProfileEffectsAbstractUI)
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef10163 from "module_10163" /* 10163 */;
-import _modDef10164 from "module_10164" /* 10164 */;
-import _modDef10165 from "module_10165" /* 10165 */;
+// Module 10168 (ProfileEffectsAbstractUI)
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef10169 from "module_10169" /* 10169 */;
+import _modDef10170 from "module_10170" /* 10170 */;
+import _modDef10171 from "module_10171" /* 10171 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10163 }, 3: null };
-let obj2 = { uri: _modDef10163 };
-obj[2] = { uri: _modDef10164 };
-const obj3 = { uri: _modDef10164 };
-obj[3] = { uri: _modDef10165 };
+let obj = { 1: null, 2: { uri: _modDef10169 }, 3: null };
+let obj2 = { uri: _modDef10169 };
+obj[2] = { uri: _modDef10170 };
+const obj3 = { uri: _modDef10170 };
+obj[3] = { uri: _modDef10171 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ProfileEffectsAbstractUI.native.tsx");
 

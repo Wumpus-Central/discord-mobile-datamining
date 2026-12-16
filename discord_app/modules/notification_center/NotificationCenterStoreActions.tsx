@@ -1,6 +1,6 @@
-// === Module 18986: NotificationCenterStoreActions ===
+// === Module 19002: NotificationCenterStoreActions ===
 
-// Module 18986 (NotificationCenterStoreActions)
+// Module 19002 (NotificationCenterStoreActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

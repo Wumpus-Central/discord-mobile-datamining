@@ -1,6 +1,6 @@
-// === Module 8088: ClaimAccountModalActionCreators ===
+// === Module 8094: ClaimAccountModalActionCreators ===
 
-// Module 8088 (ClaimAccountModalActionCreators)
+// Module 8094 (ClaimAccountModalActionCreators)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/claim_account/ClaimAccountModalActionCreators.native.tsx");

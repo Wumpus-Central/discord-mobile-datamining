@@ -1,11 +1,11 @@
-// === Module 9345: GuildScheduledEventManager ===
+// === Module 9351: GuildScheduledEventManager ===
 
-// Module 9345 (GuildScheduledEventManager)
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9229 */;
+// Module 9351 (GuildScheduledEventManager)
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9235 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5936 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 let require = fn;
 function getGuildEventsForCurrentUser() {
@@ -29,7 +29,7 @@ let closure_12 = async function _getGuildEventsForCurrentUser(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -193,7 +193,7 @@ prototype["fetchGuildEventUserCounts"] = function fetchGuildEventUserCounts(arg0
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -228,7 +228,7 @@ prototype["fetchGuildEventUserCounts"] = function fetchGuildEventUserCounts(arg0
                             let obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "IconComponent", done: "IconComponent" };
                           }
                         } else {
                           try {
@@ -255,7 +255,7 @@ prototype["fetchGuildEventUserCounts"] = function fetchGuildEventUserCounts(arg0
                                         const obj3 = { value, done: true };
                                         return obj3;
                                       } else {
-                                        return { value: "JSON", done: "JSON" };
+                                        return { value: "IconComponent", done: "IconComponent" };
                                       }
                                     } else {
                                       while (true) {
@@ -312,7 +312,7 @@ prototype["fetchGuildEventUserCounts"] = function fetchGuildEventUserCounts(arg0
                                               continue;
                                             }
                                             c7 = 3;
-                                            return { value: "JSON", done: "JSON" };
+                                            return { value: "IconComponent", done: "IconComponent" };
                                           }
                                         } else {
                                           c5 = 0;
@@ -358,7 +358,7 @@ prototype["fetchGuildEventUserCounts"] = function fetchGuildEventUserCounts(arg0
                               return obj;
                             } else {
                               c0 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "IconComponent", done: "IconComponent" };
                             }
                           } catch (tmp8) {
                             c0 = tmp;
@@ -435,7 +435,7 @@ prototype["handleConnectionOpen"] = function handleConnectionOpen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -466,7 +466,7 @@ prototype["handleConnectionOpen"] = function handleConnectionOpen() {
               _self = guildScheduledEventsForGuild[Symbol.iterator]();
             }
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === tmp4) {
           guildScheduledEventsForGuild = 0;
@@ -554,7 +554,7 @@ prototype["handleChannelSelect"] = function handleChannelSelect(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -576,7 +576,7 @@ prototype["handleChannelSelect"] = function handleChannelSelect(guildId) {
               guildId = guildScheduledEventsForGuild[Symbol.iterator]();
             }
             c9 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === tmp4) {
           c6 = 0;

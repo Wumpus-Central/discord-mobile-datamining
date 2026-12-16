@@ -1,9 +1,9 @@
-// === Module 12305: TTIFirstContentfulPaint ===
+// === Module 12364: TTIFirstContentfulPaint ===
 
-// Module 12305 (TTIFirstContentfulPaint)
+// Module 12364 (TTIFirstContentfulPaint)
 import TTITrackerDefault from "TTITracker" /* 9 */;
-import RootNavigationRef from "RootNavigationRef" /* 5479 */;
-import PostTTIScheduler from "PostTTIScheduler" /* 9900 */;
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import PostTTIScheduler from "PostTTIScheduler" /* 9906 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,5 +26,5 @@ export function TTIFirstContentfulPaint(checkFocusedScreen) {
     firstContentfulPaint.record(nativeEvent.nativeEvent.timestamp);
     PostTTIScheduler.notifyAboutTTI();
   }, items);
-  return jsx(checkFocusedScreen(12306).TTIMeasurementView, { onMeasurement });
+  return jsx(checkFocusedScreen(12365).TTIMeasurementView, { onMeasurement });
 }

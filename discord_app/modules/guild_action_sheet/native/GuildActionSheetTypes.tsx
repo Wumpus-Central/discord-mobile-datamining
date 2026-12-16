@@ -1,6 +1,6 @@
-// === Module 15543: GuildActionSheetTypes ===
+// === Module 15556: GuildActionSheetTypes ===
 
-// Module 15543 (GuildActionSheetTypes)
+// Module 15556 (GuildActionSheetTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_action_sheet/native/GuildActionSheetTypes.tsx");

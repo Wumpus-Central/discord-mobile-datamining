@@ -1,7 +1,7 @@
-// === Module 17437: MobileQuestBarStandardCtaExperiment ===
+// === Module 17453: MobileQuestBarStandardCtaExperiment ===
 
-// Module 17437 (MobileQuestBarStandardCtaExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 17453 (MobileQuestBarStandardCtaExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-mobile-quest-bar-standard-cta", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

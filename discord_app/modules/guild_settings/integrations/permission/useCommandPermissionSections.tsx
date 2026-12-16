@@ -1,21 +1,21 @@
-// === Module 20857: useCommandPermissionSections ===
+// === Module 20877: useCommandPermissionSections ===
 
-// Module 20857 (useCommandPermissionSections)
+// Module 20877 (useCommandPermissionSections)
 import applyDefault from "apply" /* 12 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8380 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8382 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20850 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 20858 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20870 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 20878 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20847 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20867 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
-let closure_11 = fn(6794).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_11 = fn(6800).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx");
 

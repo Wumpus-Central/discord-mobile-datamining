@@ -1,15 +1,15 @@
-// === Module 16662: useUploadAvatar ===
+// === Module 16675: useUploadAvatar ===
 
-// Module 16662 (useUploadAvatar)
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10066 */;
+// Module 16675 (useUploadAvatar)
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10072 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = fn;
 fn(19).useCallback;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_6, UPLOAD_MEDIUM_SIZE: metroImportDefault, Base64GIFPrefix: closure_8, AnalyticsSections: closure_9, UpsellTypes: closure_10 } = Constants);
-const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1392).PremiumUpsellTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/hooks/native/useUploadAvatar.tsx");
 
@@ -41,7 +41,7 @@ export default function useUploadAvatar(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -61,12 +61,12 @@ export default function useUploadAvatar(guildId) {
             let originalMd5;
             closure_128_3 = undefined;
             closure_128_4 = undefined;
-            tmp22(5735).hideActionSheet();
-            const obj13 = tmp22(5735);
+            tmp22(5740).hideActionSheet();
+            const obj13 = tmp22(5740);
             const obj6 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj8 = { value: tmp22(6645).openImagePicker(obj6), done: false };
+            const obj8 = { value: tmp22(6651).openImagePicker(obj6), done: false };
             return obj8;
           }
         } else if (arg0 === 1) {
@@ -85,8 +85,8 @@ export default function useUploadAvatar(guildId) {
           } else {
             let canUseAnimatedAvatarResult = closure_129_1;
             if (!closure_129_1) {
-              canUseAnimatedAvatarResult = tmp22(2180).canUseAnimatedAvatar(closure_129_3);
-              const obj = tmp22(2180);
+              canUseAnimatedAvatarResult = tmp22(2181).canUseAnimatedAvatar(closure_129_3);
+              const obj = tmp22(2181);
             }
             closure_128_3 = canUseAnimatedAvatarResult;
             if ((function isGIF(str) {
@@ -100,21 +100,21 @@ export default function useUploadAvatar(guildId) {
           }
           const obj10 = { imageUri: base64, description: null, originalMd5: null };
           tmp22 = tmp2;
-          const obj2 = tmp2(16650);
-          obj10.description = tmp2(8795).generateAvatarDescription();
+          const obj2 = tmp2(16663);
+          obj10.description = tmp2(8801).generateAvatarDescription();
           obj10.originalMd5 = originalMd5;
           closure_128_4 = obj2.createPendingImage(obj10);
           if (closure_129_1) {
-            tmp2(8793).setTryItOutAvatar(closure_128_4);
-            const tmp28Result = tmp2(8793);
+            tmp2(8799).setTryItOutAvatar(closure_128_4);
+            const tmp28Result = tmp2(8799);
           } else {
             const obj11 = { guildId: closure_129_0, avatar: closure_128_4 };
-            tmp2(8790).setPendingChanges(obj11);
-            const tmp28Result2 = tmp2(8790);
-            const result = tmp2(8792).announcePendingAvatarChange("set");
-            const obj7 = tmp2(8792);
+            tmp2(8796).setPendingChanges(obj11);
+            const tmp28Result2 = tmp2(8796);
+            const result = tmp2(8798).announcePendingAvatarChange("set");
+            const obj7 = tmp2(8798);
           }
-          const obj4 = tmp2(8795);
+          const obj4 = tmp2(8801);
         }
       } catch (tmp38) {
         c3 = tmp;

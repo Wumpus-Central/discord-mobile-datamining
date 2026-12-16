@@ -1,16 +1,16 @@
-// === Module 19290: useConjureProjects ===
+// === Module 19328: useConjureProjects ===
 
-// Module 19290 (useConjureProjects)
+// Module 19328 (useConjureProjects)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import ConjureChatStore from "ConjureChatStore" /* 7871 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 
 const require = globalThis.__r;
 
@@ -33,22 +33,22 @@ let result = size.fileFinishedImporting("modules/conjure/projects/useConjureProj
 export function useConjureProjects(ConjureClarificationProjectPicker) {
   let nextExpiry = ConjureClarificationProjectPicker;
   const tmp = _slicedToArray(noop.useState(0), 2);
-  items = [ConjureProjectStore, ConjureChatStore, GuildStore, GuildChannelStore, UserProfileStore, ApplicationStore, nextExpiry(1453).ApexExperimentStore];
+  items = [ConjureProjectStore, ConjureChatStore, GuildStore, GuildChannelStore, UserProfileStore, ApplicationStore, nextExpiry(1454).ApexExperimentStore];
   const items1 = [ConjureClarificationProjectPicker, tmp[0]];
   const stateFromStores = nextExpiry(504).useStateFromStores(items, () => (function collectEntries(nextExpiry) {
     const _location = nextExpiry;
     function add(item10063, owned) {
       if (!set.has(item10063.id)) {
-        const result = nextExpiry(5489).conjureProjectGuildId(item10063);
+        const result = nextExpiry(5492).conjureProjectGuildId(item10063);
         if (null == result) {
           set.add(item10063.id);
           let num = closure_2_10.getFinishedAt(item10063.id);
           const isThinkingResult = closure_2_10.isThinking(item10063.id);
           const obj4 = { thinking: isThinkingResult, finishedAt: num, now };
-          const conjureActivityResult = nextExpiry(5489).conjureActivity(obj4);
+          const conjureActivityResult = nextExpiry(5492).conjureActivity(obj4);
           if ("done" === conjureActivityResult) {
             if (null != num) {
-              const sum = num + nextExpiry(5489).CONJURE_DONE_WINDOW_MS;
+              const sum = num + nextExpiry(5492).CONJURE_DONE_WINDOW_MS;
               bound = sum;
               if (null != bound) {
                 const _Math = Math;
@@ -92,18 +92,18 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
           }
           obj5.sortTime = num;
           items.push(obj5);
-          const tmpResult = nextExpiry(5489);
+          const tmpResult = nextExpiry(5492);
         } else {
           value = map.get(result);
           if (null == value) {
             const obj6 = { guildId: result, location: _location };
-            const result1 = nextExpiry(5691).isConjureGuildEnabled(obj6);
+            const result1 = nextExpiry(5696).isConjureGuildEnabled(obj6);
             const result2 = map.set(result, result1);
             value = result1;
-            const tmpResult2 = nextExpiry(5691);
+            const tmpResult2 = nextExpiry(5696);
           }
         }
-        const obj2 = nextExpiry(5489);
+        const obj2 = nextExpiry(5492);
       }
     }
     function isEnabled(id) {
@@ -112,7 +112,7 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
         return value;
       } else {
         const obj3 = { guildId: id, location: _location };
-        const result = nextExpiry(5691).isConjureGuildEnabled(obj3);
+        const result = nextExpiry(5696).isConjureGuildEnabled(obj3);
         const result1 = map.set(id, result);
         return result;
       }
@@ -144,7 +144,7 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
       }
       continue;
     }
-    let obj2 = { entries: _location(5489).sortConjureProjects(items), nextExpiry: bound };
+    let obj2 = { entries: _location(5492).sortConjureProjects(items), nextExpiry: bound };
     return obj2;
   })(nextExpiry), items1, conjureEntriesEqual);
   nextExpiry = stateFromStores.nextExpiry;

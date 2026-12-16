@@ -1,17 +1,17 @@
-// === Module 13526: useVoicePanelDockLevelProps ===
+// === Module 13535: useVoicePanelDockLevelProps ===
 
-// Module 13526 (useVoicePanelDockLevelProps)
+// Module 13535 (useVoicePanelDockLevelProps)
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SpeakingStore from "SpeakingStore" /* 6145 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SpeakingStore from "SpeakingStore" /* 6151 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const DEFAULT_VAD_THRESHOLD = fn(2137).DEFAULT_VAD_THRESHOLD;
-let closure_9 = fn(13527).VoicePanelDockHiddenContext;
+const DEFAULT_VAD_THRESHOLD = fn(2138).DEFAULT_VAD_THRESHOLD;
+let closure_9 = fn(13536).VoicePanelDockHiddenContext;
 const InputModes = fn(1071).InputModes;
 let closure_11 = { tween: true, riseDurationMs: 90, fallDurationMs: 180, tweenFrameRate: 20 };
 const size = fn(2);
@@ -19,12 +19,12 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useVo
 
 export function useVoicePanelDockGlowLevelProps() {
   const context = noop.useContext(closure_9);
-  const shouldAnimateSpeakerLevels = num2(11788).useShouldAnimateSpeakerLevels("VoicePanelDock");
-  const obj2 = num2(11788);
+  const shouldAnimateSpeakerLevels = num2(11794).useShouldAnimateSpeakerLevels("VoicePanelDock");
+  const obj2 = num2(11794);
   items = [SelectedChannelStore, ChannelStore];
   const stateFromStores = num2(504).useStateFromStores(items, () => channel.getChannel(voiceChannelId.getVoiceChannelId()));
   const obj3 = num2(504);
-  const obj4 = num2(13528);
+  const obj4 = num2(13537);
   const items1 = [MediaEngineStore, SpeakingStore];
   const stateFromStoresObject = num2(504).useStateFromStoresObject(items1, () => {
     const mode = MediaEngineStore.getMode();
@@ -42,7 +42,7 @@ export function useVoicePanelDockGlowLevelProps() {
     let num = 0;
   } else if (!shouldAnimateSpeakerLevels) {
     num2 = 0;
-    if (!obj4.createMuteHandler(floorDb(13529)(stateFromStores)).mute) {
+    if (!obj4.createMuteHandler(floorDb(13538)(stateFromStores)).mute) {
       num2 = 0;
       if (tmp8) {
         num2 = 1;

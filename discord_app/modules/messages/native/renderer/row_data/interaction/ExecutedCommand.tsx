@@ -1,23 +1,23 @@
-// === Module 14988: ExecutedCommand ===
+// === Module 14999: ExecutedCommand ===
 
-// Module 14988 (ExecutedCommand)
+// Module 14999 (ExecutedCommand)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1113 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import InteractionTypes from "InteractionTypes" /* 6241 */;
-import useMessageAuthor from "useMessageAuthor" /* 6610 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8380 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8542 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8544 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12127 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12341 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12369 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import UserStore from "UserStore" /* 1389 */;
+import util from "util" /* 1114 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import InteractionTypes from "InteractionTypes" /* 6247 */;
+import useMessageAuthor from "useMessageAuthor" /* 6616 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8548 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8550 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12186 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12400 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12428 */;
+import UserRecord from "UserRecord" /* 1409 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const processColor = _mod17.processColor;

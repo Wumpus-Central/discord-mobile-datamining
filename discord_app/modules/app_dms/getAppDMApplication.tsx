@@ -1,9 +1,9 @@
-// === Module 13275: getAppDMApplication ===
+// === Module 13332: getAppDMApplication ===
 
-// Module 13275 (getAppDMApplication)
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 13332 (getAppDMApplication)
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_dms/getAppDMApplication.tsx");

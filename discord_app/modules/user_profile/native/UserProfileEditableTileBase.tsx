@@ -1,17 +1,17 @@
-// === Module 16694: UserProfileEditableTileBase ===
+// === Module 16707: UserProfileEditableTileBase ===
 
-// Module 16694 (UserProfileEditableTileBase)
+// Module 16707 (UserProfileEditableTileBase)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import Pressables from "Pressables" /* 6930 */;
+import util from "util" /* 1114 */;
+import Pressables from "Pressables" /* 6936 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5307);
-const obj2 = { default: { height: 100 }, bar: { height: 48 }, tile: { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, tileDisabled: { opacity: 0.5 }, borderOverlay: null };
+const createStyles = fn(5310);
+const obj2 = { default: { height: 100 }, bar: { height: 48 }, growingBar: { minHeight: 48 }, tile: { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, tileDisabled: { opacity: 0.5 }, borderOverlay: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.sm };
 obj2.borderOverlay = rect;
 let closure_5 = createStyles.createStyles(obj2);

@@ -1,6 +1,6 @@
-// === Module 14181: NativeAppIconModule ===
+// === Module 14188: NativeAppIconModule ===
 
-// Module 14181 (NativeAppIconModule)
+// Module 14188 (NativeAppIconModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

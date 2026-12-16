@@ -1,6 +1,6 @@
-// === Module 7961: Constants ===
+// === Module 7967: Constants ===
 
-// Module 7961 (Constants)
+// Module 7967 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/local_push_notification/native/Constants.tsx");

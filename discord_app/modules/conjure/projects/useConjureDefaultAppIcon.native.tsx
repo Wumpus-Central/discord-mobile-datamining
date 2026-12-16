@@ -1,7 +1,7 @@
-// === Module 10961: useConjureDefaultAppIcon ===
+// === Module 10967: useConjureDefaultAppIcon ===
 
-// Module 10961 (useConjureDefaultAppIcon)
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 10962 */;
+// Module 10967 (useConjureDefaultAppIcon)
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 10968 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

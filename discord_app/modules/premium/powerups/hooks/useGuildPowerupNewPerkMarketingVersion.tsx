@@ -1,16 +1,16 @@
-// === Module 13605: useGuildPowerupNewPerkMarketingVersion ===
+// === Module 13614: useGuildPowerupNewPerkMarketingVersion ===
 
-// Module 13605 (useGuildPowerupNewPerkMarketingVersion)
-import Powerups from "Powerups" /* 8514 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9325 */;
+// Module 13614 (useGuildPowerupNewPerkMarketingVersion)
+import Powerups from "Powerups" /* 8520 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9331 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8595);
+const GuildPowerupsConstants = fn(8601);
 ({ GuildPowerupNewPerkMarketingVersion: hasOwnProperty, NEW_PERK_MARKETING_VERSION_TO_POWERUP_SKU_ID_SET: closure_6 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, Permissions: closure_8 } = Constants);

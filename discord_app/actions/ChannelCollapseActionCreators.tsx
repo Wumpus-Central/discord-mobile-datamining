@@ -1,9 +1,9 @@
-// === Module 10988: ChannelCollapseActionCreators ===
+// === Module 10994: ChannelCollapseActionCreators ===
 
-// Module 10988 (ChannelCollapseActionCreators)
+// Module 10994 (ChannelCollapseActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7682 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7688 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/ChannelCollapseActionCreators.tsx");

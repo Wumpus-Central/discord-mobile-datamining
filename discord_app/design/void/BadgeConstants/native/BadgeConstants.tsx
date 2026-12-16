@@ -1,6 +1,6 @@
-// === Module 1190: BadgeConstants ===
+// === Module 1191: BadgeConstants ===
 
-// Module 1190 (BadgeConstants)
+// Module 1191 (BadgeConstants)
 import nativeDefault from "native" /* 575 */;
 
 const PX_16 = nativeDefault.space.PX_16;

@@ -1,11 +1,11 @@
-// === Module 20827: GuildSettingsModalSoundboardSoundInfoActionSheet ===
+// === Module 20847: GuildSettingsModalSoundboardSoundInfoActionSheet ===
 
-// Module 20827 (GuildSettingsModalSoundboardSoundInfoActionSheet)
-import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20817 */;
+// Module 20847 (GuildSettingsModalSoundboardSoundInfoActionSheet)
+import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20837 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5511 */;
+import SoundboardStore from "SoundboardStore" /* 5514 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
@@ -31,7 +31,7 @@ export default noop.memo(function GuildSettingsModalSoundboardSoundInfoActionShe
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

@@ -1,29 +1,29 @@
-// === Module 10873: FavoritesActionCreators ===
+// === Module 10879: FavoritesActionCreators ===
 
-// Module 10873 (FavoritesActionCreators)
+// Module 10879 (FavoritesActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import router_utils from "router_utils" /* 1099 */;
-import util from "util" /* 1113 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import wrappers from "wrappers" /* 1228 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5135 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import FavoritesUtils from "FavoritesUtils" /* 5514 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import FavoritesHooks from "FavoritesHooks" /* 10874 */;
-import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 10876 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10886 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10890 */;
+import router_utils from "router_utils" /* 1100 */;
+import util from "util" /* 1114 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import wrappers from "wrappers" /* 1229 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import FavoritesUtils from "FavoritesUtils" /* 5519 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import FavoritesHooks from "FavoritesHooks" /* 10880 */;
+import openFavoritesGuildLimitUpsellDefault from "openFavoritesGuildLimitUpsell" /* 10882 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10892 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10896 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 
 const require = globalThis.__r;
 
@@ -263,7 +263,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -296,7 +296,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
           closure_132_5 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -326,7 +326,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                               const nextResult = iter.next();
                               while (iter !== undefined) {
                                 let tmp7 = nextResult;
-                                let tmp11 = closure_2_29(favoriteChannels.favoriteChannels, closure_0(1197).FavoriteChannelType.REFERENCE_ORIGINAL);
+                                let tmp11 = closure_2_29(favoriteChannels.favoriteChannels, closure_0(1198).FavoriteChannelType.REFERENCE_ORIGINAL);
                                 if (null != tmp11) {
                                   if (!closure_1_3) {
                                     let tmp56 = closure_2_30(tmp11);
@@ -346,7 +346,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                                         tmp16 = closure_2_33(favoriteChannels.favoriteChannels, closure_1_1.categoryName);
                                       }
                                       tmp4 = tmp16;
-                                      let tmp8Result = closure_2_29(favoriteChannels.favoriteChannels, closure_0(1197).FavoriteChannelType.REFERENCE_ORIGINAL);
+                                      let tmp8Result = closure_2_29(favoriteChannels.favoriteChannels, closure_0(1198).FavoriteChannelType.REFERENCE_ORIGINAL);
                                       if (null != tmp8Result) {
                                         if (!closure_1_3) {
                                           let tmp26 = closure_2_30(tmp22);
@@ -358,11 +358,11 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                                   }
                                   channel = channel.getChannel(tmp7);
                                   let tmp31 = channel;
-                                  let FavoriteChannel = closure_0(1197).FavoriteChannel;
-                                  let obj = { nickname: "", type: closure_0(1197).FavoriteChannelType.REFERENCE_ORIGINAL, channelType: null, position: null, parentId: null };
+                                  let FavoriteChannel = closure_0(1198).FavoriteChannel;
+                                  let obj = { nickname: "", type: closure_0(1198).FavoriteChannelType.REFERENCE_ORIGINAL, channelType: null, position: null, parentId: null };
                                   let obj6;
                                   if (null != channel) {
-                                    let UInt32Value = closure_0(1228).UInt32Value;
+                                    let UInt32Value = closure_0(1229).UInt32Value;
                                     let obj2 = { value: null };
                                     obj2.value = tmp31.type;
                                     obj6 = UInt32Value.create(obj2);
@@ -374,7 +374,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                                   let tmp43 = closure_2_26(favoriteChannels.favoriteChannels);
                                   let tmp46 = closure_2_27(favoriteChannels.favoriteChannels, tmp7);
                                   flag = true;
-                                  let obj3 = closure_0(10886);
+                                  let obj3 = closure_0(10892);
                                   let type;
                                   if (tmp31 != null) {
                                     type = tmp31.type;
@@ -392,9 +392,9 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                                   flag = !closure_1_3;
                                 }
                                 if (flag) {
-                                  let BoolValue = closure_0(1228).BoolValue;
+                                  let BoolValue = closure_0(1229).BoolValue;
                                   favoriteChannels.guildVisible = BoolValue.create({ value: true });
-                                  let obj4 = closure_0(10886);
+                                  let obj4 = closure_0(10892);
                                   let str = "auto";
                                   let result1 = obj4.trackFavoritesGuildVisibilitySettingToggled("auto", true);
                                 }
@@ -437,10 +437,10 @@ let closure_37 = async function _addFavoriteChannels() {
     parentId = null;
   }
   await closure_131_35(closure_130_0, { parentId }, closure_130_2);
-  await "JSON";
+  await "IconComponent";
   closure_2 = tmp2;
   ({ channelIds: closure_130_0, parentId: closure_130_1, source: closure_130_2 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 function removeFavoriteChannel(id, arg1) {
   _require = id;
@@ -532,7 +532,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -550,7 +550,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
           let _Set = Set;
           const obj4 = {
             update(favoriteChannels) {
-                      const favoritesCleanupCandidates = favoriteChannels(10888).getFavoritesCleanupCandidates(favoriteChannels);
+                      const favoritesCleanupCandidates = favoriteChannels(10894).getFavoritesCleanupCandidates(favoriteChannels);
                       const found = favoritesCleanupCandidates.filter((id) => {
                         let hasItem = set.has(id.id);
                         if (hasItem) {
@@ -568,12 +568,12 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
                           favoriteChannels = arg0.favoriteChannels;
                           let id = item10015.id;
                           delete tmp2[tmp];
-                          let obj2 = favoriteChannels(10886);
+                          let obj2 = favoriteChannels(10892);
                           let result = obj2.trackFavoritesGuildRemoveFromFavorites(item10015.type, closure_1_28(arg0.favoriteChannels));
                           continue;
                         }
                       }
-                      const obj = favoriteChannels(10888);
+                      const obj = favoriteChannels(10894);
                     }
           };
           c3 = 1;
@@ -590,7 +590,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
         return obj;
       } else {
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp13) {
       c2 = tmp;
@@ -612,7 +612,7 @@ let closure_44 = async function _pruneInactiveFavoriteThreads() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -708,7 +708,7 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -738,10 +738,10 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
                             const obj2 = { limit: tmp5, canUpsell: false };
                             let tmp6 = obj2;
                           } else {
-                            const favoritesLimits = closure_0(10874).getFavoritesLimits();
+                            const favoritesLimits = closure_0(10880).getFavoritesLimits();
                             ({ favoriteLimit, canUpsellFavoriteLimit } = favoritesLimits);
                             tmp6 = null;
-                            if (closure_0(1197).FavoriteChannelType.CATEGORY !== closure_0(1197).FavoriteChannelType.CATEGORY) {
+                            if (closure_0(1198).FavoriteChannelType.CATEGORY !== closure_0(1198).FavoriteChannelType.CATEGORY) {
                               tmp6 = null;
                               if (tmp4Result.filter(favoriteChannels, (type) => type.type !== closure_1_0(dependencyMap[15]).FavoriteChannelType.CATEGORY).length >= favoriteLimit) {
                                 const obj3 = { limit: favoriteLimit, canUpsell: canUpsellFavoriteLimit };
@@ -749,21 +749,21 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
                               }
                               tmp4Result = closure_1(12);
                             }
-                            const tmpResult = closure_0(10874);
+                            const tmpResult = closure_0(10880);
                           }
                           if (null != tmp6) {
                             const limit = tmp6.limit;
                             if (tmp6.canUpsell) {
-                              closure_1(10876)(limit);
+                              closure_1(10882)(limit);
                             } else {
                               const obj4 = { title: null, body: null };
-                              const intl = closure_0(1113).intl;
-                              obj4.title = intl.string(closure_0(1113).t["+XYXtZ"]);
-                              const intl2 = closure_0(1113).intl;
+                              const intl = closure_0(1114).intl;
+                              obj4.title = intl.string(closure_0(1114).t["+XYXtZ"]);
+                              const intl2 = closure_0(1114).intl;
                               const obj5 = { count: limit };
-                              obj4.body = intl2.formatToPlainString(closure_0(1113).t.JaIyFi, obj5);
-                              closure_1(5733).show(obj4);
-                              const tmp4Result2 = closure_1(5733);
+                              obj4.body = intl2.formatToPlainString(closure_0(1114).t.JaIyFi, obj5);
+                              closure_1(5738).show(obj4);
+                              const tmp4Result2 = closure_1(5738);
                             }
                             return false;
                           } else {
@@ -806,10 +806,10 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
 };
 let closure_46 = async function _addFavoriteChannelsToCategory() {
   await closure_130_35(closure_129_0, { categoryName: closure_129_1 }, closure_129_2);
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({ channelIds: closure_129_0, categoryName: closure_129_1, source: closure_129_2 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
   if (c2 === 2) {
@@ -822,7 +822,7 @@ let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -890,16 +890,16 @@ let closure_47 = async function _autoAddJoinedThreadToFavorites(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp16) {
       c2 = tmp;
       throw tmp16;
     }
   }
 };
-const resetFatigueCooldown = fn(5146).resetFatigueCooldown;
-const THREAD_CHANNEL_TYPES = fn(5158).THREAD_CHANNEL_TYPES;
-const FavoritesConstants = fn(5178);
+const resetFatigueCooldown = fn(5154).resetFatigueCooldown;
+const THREAD_CHANNEL_TYPES = fn(5165).THREAD_CHANNEL_TYPES;
+const FavoritesConstants = fn(5518);
 ({ FAVORITES_AUTO_ADD_THREADS_NEVER: map1, FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: closure_14, FAVORITES_AUTO_ADD_THREADS_PER_GUILD: closure_15, FAVORITES_AUTO_ADDED_THREADS_CATEGORY_NAME: closure_16, FAVORITES_PRUNE_SCOPE_ALL: closure_17, FAVORITES_PRUNE_SCOPE_AUTO_ADDED: closure_18, FAVORITES_UNCATEGORIZED_PARENT_ID: closure_19, MAX_FAVORITE_CHANNELS: closure_20 } = FavoritesConstants);
 const Constants = fn(1071);
 ({ NOOP: closure_21, Routes: closure_22 } = Constants);
@@ -1062,10 +1062,10 @@ export function setFavoritesAutoAddJoinedThreads(autoAdd) {
               const intl2 = util.intl;
               const obj2 = { count: tmp14.limit };
               obj.body = intl2.formatToPlainString(util.t.JaIyFi, obj2);
-              tmp10(5733).show(obj);
-              const tmp10Result2 = tmp10(5733);
+              tmp10(5738).show(obj);
+              const tmp10Result2 = tmp10(5738);
             }
-            str = tmp10(10876)(CATEGORY);
+            str = tmp10(10882)(CATEGORY);
             obj5 = applyDefault;
           }
         }
@@ -1295,12 +1295,12 @@ export function setFavoritesGuildVisibilityFromSettings(value) {
   PreloadedUserSettingsActionCreators.updateAsync("favorites", update, batched ? UserSettingsDelay.FREQUENT_USER_ACTION : UserSettingsDelay.INFREQUENT_USER_ACTION, onSaveFailed);
   let isFavoritesGuildIdResult = !value;
   if (!value) {
-    isFavoritesGuildIdResult = tmp(5514).isFavoritesGuildId(SelectedGuildStore.getGuildId());
-    const tmpResult = tmp(5514);
+    isFavoritesGuildIdResult = tmp(5519).isFavoritesGuildId(SelectedGuildStore.getGuildId());
+    const tmpResult = tmp(5519);
   }
   if (isFavoritesGuildIdResult) {
-    tmp(1099).transitionTo(closure_22.ME);
-    const tmpResult2 = tmp(1099);
+    tmp(1100).transitionTo(closure_22.ME);
+    const tmpResult2 = tmp(1100);
   }
   const tmp3 = batched ? UserSettingsDelay.FREQUENT_USER_ACTION : UserSettingsDelay.INFREQUENT_USER_ACTION;
 }

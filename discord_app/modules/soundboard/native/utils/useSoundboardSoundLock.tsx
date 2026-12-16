@@ -1,19 +1,19 @@
-// === Module 18954: useSoundboardSoundLock ===
+// === Module 18970: useSoundboardSoundLock ===
 
-// Module 18954 (useSoundboardSoundLock)
-import util from "util" /* 1113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10102 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10105 */;
-import BoostGemIcon from "BoostGemIcon" /* 10215 */;
+// Module 18970 (useSoundboardSoundLock)
+import util from "util" /* 1114 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10108 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10111 */;
+import BoostGemIcon from "BoostGemIcon" /* 10221 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6809).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6815).DEFAULT_SOUND_GUILD_ID;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/native/utils/useSoundboardSoundLock.tsx");
 
@@ -40,11 +40,11 @@ export function useSoundboardSoundLock(sound, channel) {
     const obj4 = { isLocked: tmp4, lockedAccessibilityHint: undefined, onLockedPress: tmp8 };
     return obj4;
   } else if (tmp6) {
-    const intl2 = tmp(1113).intl;
-    BARTXV = tmp(1113).t.BARTXV;
+    const intl2 = tmp(1114).intl;
+    BARTXV = tmp(1114).t.BARTXV;
     let stringResult = intl2.string(BARTXV);
   } else if (!sound.available) {
-    let intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.MDOXJR);
+    let intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.MDOXJR);
   }
 }

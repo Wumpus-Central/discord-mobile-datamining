@@ -1,14 +1,14 @@
-// === Module 15987: UserProfileWidgetsEmptyState ===
+// === Module 16001: UserProfileWidgetsEmptyState ===
 
-// Module 15987 (UserProfileWidgetsEmptyState)
+// Module 16001 (UserProfileWidgetsEmptyState)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8975 */;
-import useAddableWidgetsDefault from "useAddableWidgets" /* 15977 */;
-import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 15988 */;
-import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 15992 */;
-import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 15995 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8981 */;
+import useAddableWidgetsDefault from "useAddableWidgets" /* 15991 */;
+import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 16002 */;
+import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 16006 */;
+import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 16009 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -18,15 +18,15 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_8 = fn(8860).TrackUserProfileEditActions;
-const PROFILE_SIDE_PADDING = fn(7783).PROFILE_SIDE_PADDING;
+let closure_8 = fn(8866).TrackUserProfileEditActions;
+const PROFILE_SIDE_PADDING = fn(7789).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_14 = [1.3, 1.6, 2.3, 3.3];
 const UserProfileWidgetsEmptyState = "UserProfileWidgetsEmptyState";
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24, alignItems: "center" }, textContainer: null, centeredText: null, scroller: null, scrollerContent: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24, alignItems: "center" };
 obj2.textContainer = { alignSelf: "stretch", gap: nativeDefault.space.PX_8 };
@@ -65,7 +65,7 @@ export default function UserProfileWidgetsEmptyState() {
   const callback = obj2.useCallback((nativeEvent) => {
     _slicedToArray(nativeEvent.nativeEvent.layout.width);
   }, []);
-  id = tmp4(15997)();
+  id = tmp4(16011)();
   const tmp7 = _slicedToArray(noop.useState(0), 2);
   const canConjureCustomWidget = require("ConjureCustomWidget").useCanConjureCustomWidget(UserProfileWidgetsEmptyState);
   const tmp2Result = require("ConjureCustomWidget");
@@ -73,11 +73,11 @@ export default function UserProfileWidgetsEmptyState() {
   const obj3 = { style: tmp.container, onLayout: callback, children: null };
   const obj4 = { style: tmp.textContainer, children: null };
   const obj5 = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centeredText, children: null };
-  const intl = tmp2(1113).intl;
+  const intl = tmp2(1114).intl;
   obj5.children = intl.string(require("util").t["oqalC+"]);
   const items2 = [closure_10(require("Text/Text").Heading, obj5), ];
   const obj6 = { variant: "body-sm/normal", color: "text-default", style: tmp.centeredText, children: null };
-  const intl2 = tmp2(1113).intl;
+  const intl2 = tmp2(1114).intl;
   obj6.children = intl2.string(require("util").t.O9SQ1c);
   items2[1] = closure_10(require("Text/Text").Text, obj6);
   obj4.children = items2;
@@ -87,8 +87,8 @@ export default function UserProfileWidgetsEmptyState() {
     const obj7 = { horizontal: true, nestedScrollEnabled: true, style: null, contentContainerStyle: null, showsHorizontalScrollIndicator: false, decelerationRate: "fast", snapToInterval: null, accessibilityRole: "list", accessibilityLabel: null, children: null };
     ({ scroller: obj9.style, scrollerContent: obj9.contentContainerStyle } = tmp);
     obj7.snapToInterval = result + PX_12;
-    const intl3 = tmp2(1113).intl;
-    obj7.accessibilityLabel = intl3.string(tmp2(1113).t["+EIBSA"]);
+    const intl3 = tmp2(1114).intl;
+    obj7.accessibilityLabel = intl3.string(tmp2(1114).t["+EIBSA"]);
     const items4 = [
       memo.map((widget) => {
           closure_0 = widget;
@@ -106,7 +106,7 @@ export default function UserProfileWidgetsEmptyState() {
     ];
     if (isConjureMobileEnabled) {
       const obj8 = { width: result, padding: PX_16 };
-      isConjureMobileEnabled = closure_10(tmp4(15999), obj8);
+      isConjureMobileEnabled = closure_10(tmp4(16013), obj8);
     }
     items4[1] = isConjureMobileEnabled;
     obj7.children = items4;
@@ -114,12 +114,12 @@ export default function UserProfileWidgetsEmptyState() {
   }
   items3[1] = tmp16Result;
   const obj10 = { variant: "secondary", text: null, onPress: null };
-  const intl4 = tmp2(1113).intl;
+  const intl4 = tmp2(1114).intl;
   obj10.text = intl4.string(require("util").t["/NKLK5"]);
   obj10.onPress = function onPress() {
     const result = UserProfileAnalyticsUtils.trackUserProfileEditAction({ userId, action: constants.PRESS_ADD_WIDGET });
     const obj2 = { userId, action: constants.PRESS_ADD_WIDGET };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16001, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16015, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
   };
   items3[2] = closure_10(require("components/Button/Button").Button, obj10);
   obj3.children = items3;

@@ -1,7 +1,7 @@
-// === Module 6187: dedupeEmojisByNameOrId ===
+// === Module 6193: dedupeEmojisByNameOrId ===
 
-// Module 6187 (dedupeEmojisByNameOrId)
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5253 */;
+// Module 6193 (dedupeEmojisByNameOrId)
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/emojis/utils/dedupeEmojisByNameOrId.tsx");

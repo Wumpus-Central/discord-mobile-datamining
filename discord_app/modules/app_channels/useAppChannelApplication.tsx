@@ -1,8 +1,8 @@
-// === Module 7802: useAppChannelApplication ===
+// === Module 7808: useAppChannelApplication ===
 
-// Module 7802 (useAppChannelApplication)
+// Module 7808 (useAppChannelApplication)
 import Constants from "Constants" /* 1071 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7732 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7738 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

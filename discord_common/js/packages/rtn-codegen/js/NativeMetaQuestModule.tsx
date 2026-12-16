@@ -1,6 +1,6 @@
-// === Module 1358: NativeMetaQuestModule ===
+// === Module 1359: NativeMetaQuestModule ===
 
-// Module 1358 (NativeMetaQuestModule)
+// Module 1359 (NativeMetaQuestModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

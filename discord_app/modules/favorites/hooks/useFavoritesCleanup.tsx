@@ -1,10 +1,10 @@
-// === Module 18526: useFavoritesCleanup ===
+// === Module 18541: useFavoritesCleanup ===
 
-// Module 18526 (useFavoritesCleanup)
+// Module 18541 (useFavoritesCleanup)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 
 const require = globalThis.__r;
 
@@ -25,7 +25,7 @@ export default function useFavoritesCleanup(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -45,11 +45,11 @@ export default function useFavoritesCleanup(arg0) {
                 metroImportDefault(true);
                 React5(false);
                 c3 = 2;
-                const result = tmp4(10873).setFavoritesAutoAddJoinedThreads(autoAdd);
-                const obj2 = tmp4(10873);
+                const result = tmp4(10879).setFavoritesAutoAddJoinedThreads(autoAdd);
+                const obj2 = tmp4(10879);
                 dependencyMap = 3;
                 c4 = 1;
-                const obj6 = { value: tmp4(10873).setFavoritesPruneInactiveThreads(first1, first2, first3), done: false };
+                const obj6 = { value: tmp4(10879).setFavoritesPruneInactiveThreads(first1, first2, first3), done: false };
                 return obj6;
               }
             }

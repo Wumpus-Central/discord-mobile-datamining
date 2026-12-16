@@ -1,21 +1,21 @@
-// === Module 1504: KeyboardUIStore ===
+// === Module 1505: KeyboardUIStore ===
 
-// Module 1504 (KeyboardUIStore)
+// Module 1505 (KeyboardUIStore)
 import Storage5 from "Storage" /* 510 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
-import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import ChatInputFocused from "ChatInputFocused" /* 1633 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1634 */;
-import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1646 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1648 */;
-import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2023 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1631 */;
+import KeyboardTypes from "KeyboardTypes" /* 1633 */;
+import ChatInputFocused from "ChatInputFocused" /* 1634 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1635 */;
+import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1647 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1649 */;
+import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2024 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import module_560 from "module_560" /* 560 */;
-import SafeAreaStore from "SafeAreaStore" /* 1635 */;
+import SafeAreaStore from "SafeAreaStore" /* 1636 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -229,7 +229,7 @@ KeyboardEvents.addListener(str, (height) => {
   const result = KeyboardStateDebuggingDefault.reactNativeKeyboardDidShow(height, "KeyboardUIStore");
   const obj2 = { keyboardHeight: height, keyboardDuration: height.duration, systemKeyboardOpen: height > 0 };
   importDefault = undefined;
-  obj2(1265).batchUpdates(() => obj.setState((arg0) => {
+  obj2(1266).batchUpdates(() => obj.setState((arg0) => {
     let tmp = DEFAULT_APP_ENTRY_KEY;
     if (null != DEFAULT_APP_ENTRY_KEY) {
       items = [tmp];
@@ -239,8 +239,8 @@ KeyboardEvents.addListener(str, (height) => {
     }
     tmp = APP_ENTRY_KEYS[Symbol.iterator]();
   }));
-  const obj3 = obj2(1265);
-  obj2(2024).onKeyboardChanged(true);
+  const obj3 = obj2(1266);
+  obj2(2025).onKeyboardChanged(true);
   const item = set1.forEach((fn) => fn(false));
 });
 const KeyboardEvents2 = KeyboardChatScrollView.KeyboardEvents;

@@ -1,14 +1,14 @@
-// === Module 1266: discord_common/AnalyticsUtils ===
+// === Module 1267: discord_common/AnalyticsUtils ===
 
-// Module 1266 (discord_common/AnalyticsUtils)
+// Module 1267 (discord_common/AnalyticsUtils)
 import _modDef38 from "module_38" /* 38 */;
-import AnalyticsTrackingStore from "AnalyticsTrackingStore" /* 1267 */;
-import StandardAnalyticsConstants from "StandardAnalyticsConstants" /* 1344 */;
-import AnalyticsTrackingActionCreators from "AnalyticsTrackingActionCreators" /* 1345 */;
-import _modDef1346 from "module_1346" /* 1346 */;
-import encodeProperties from "encodeProperties" /* 1349 */;
-import AnalyticsSchema from "AnalyticsSchema" /* 1350 */;
-import getSuperProperties from "getSuperProperties" /* 1351 */;
+import AnalyticsTrackingStore from "AnalyticsTrackingStore" /* 1268 */;
+import StandardAnalyticsConstants from "StandardAnalyticsConstants" /* 1345 */;
+import AnalyticsTrackingActionCreators from "AnalyticsTrackingActionCreators" /* 1346 */;
+import _modDef1347 from "module_1347" /* 1347 */;
+import encodeProperties from "encodeProperties" /* 1350 */;
+import AnalyticsSchema from "AnalyticsSchema" /* 1351 */;
+import getSuperProperties from "getSuperProperties" /* 1352 */;
 import size from "module_2" /* 2 */;
 
 const dependencyMap = {};
@@ -85,7 +85,7 @@ export (arg0) => {
             }
           }
           if (obj3.deduplicate) {
-            if (_modDef1346(closure_5[joined], obj2)) {
+            if (_modDef1347(closure_5[joined], obj2)) {
               return Promise.resolve();
             } else {
               closure_5[joined] = obj2;

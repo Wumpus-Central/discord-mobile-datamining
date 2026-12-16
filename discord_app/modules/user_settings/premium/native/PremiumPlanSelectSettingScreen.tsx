@@ -1,8 +1,8 @@
-// === Module 17146: PremiumPlanSelectSettingScreen ===
+// === Module 17161: PremiumPlanSelectSettingScreen ===
 
-// Module 17146 (PremiumPlanSelectSettingScreen)
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7428 */;
-import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14293 */;
+// Module 17161 (PremiumPlanSelectSettingScreen)
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7434 */;
+import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14303 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

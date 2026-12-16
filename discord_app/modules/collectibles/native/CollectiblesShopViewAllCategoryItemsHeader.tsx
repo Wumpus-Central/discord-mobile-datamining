@@ -1,20 +1,20 @@
-// === Module 18197: CollectiblesShopViewAllCategoryItemsHeader ===
+// === Module 18223: CollectiblesShopViewAllCategoryItemsHeader ===
 
-// Module 18197 (CollectiblesShopViewAllCategoryItemsHeader)
-import util from "util" /* 1113 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import HeaderShared from "HeaderShared" /* 9160 */;
-import _modDef9171 from "module_9171" /* 9171 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14192 */;
+// Module 18223 (CollectiblesShopViewAllCategoryItemsHeader)
+import util from "util" /* 1114 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import HeaderShared from "HeaderShared" /* 9166 */;
+import _modDef9177 from "module_9177" /* 9177 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14199 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
-let closure_6 = createStyles.createStyles({ headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: 12, paddingLeft: 8 }, backButton: { flex: 1 }, logo: { flex: 2, height: 36 }, dummyRightButton: { flex: 1 } });
+const createStyles = fn(5310);
+let closure_6 = createStyles.createStyles({ headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: 12, paddingLeft: 8 }, backButton: { flex: 1 }, logo: { flex: 2 }, logoImage: { height: 36 }, dummyRightButton: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopViewAllCategoryItemsHeader.tsx");
 
@@ -29,7 +29,7 @@ export default function CollectiblesShopViewAllCategoryItemsHeader(arg0) {
   obj4.paddingTop = youBarSettingsCustomHeaderPaddingTop;
   obj3.style = obj4;
   const obj5 = { style: tmp.backButton, children: null };
-  const obj6 = { source: _modDef9171, color: buttonColor, accessibilityLabel: null, onPress: null };
+  const obj6 = { source: _modDef9177, color: buttonColor, accessibilityLabel: null, onPress: null };
   const intl = util.intl;
   obj6.accessibilityLabel = intl.string(util.t["13/7kX"]);
   obj6.onPress = function onPress() {
@@ -37,10 +37,11 @@ export default function CollectiblesShopViewAllCategoryItemsHeader(arg0) {
   };
   obj5.children = React4(HeaderShared.HeaderIconButton, obj6);
   items = [React4(View, obj5), , ];
-  const obj7 = { resizeMode: "contain", style: tmp.logo, source: { uri: logoUrl }, accessibilityLabel: null, accessibilityRole: "header" };
+  const obj7 = { style: tmp.logo, accessible: true, accessibilityRole: "header", accessibilityLabel: null, children: null };
   const intl2 = util.intl;
   obj7.accessibilityLabel = intl2.formatToPlainString(util.t.FNtLb3, { category: categoryName });
-  items[1] = React4(FastImageDefault, obj7);
+  obj7.children = React4(FastImageDefault, { resizeMode: "contain", style: tmp.logoImage, source: { uri: logoUrl }, accessibilityElementsHidden: true, importantForAccessibility: "no" });
+  items[1] = React4(View, obj7);
   items[2] = React4(View, { style: tmp.dummyRightButton });
   obj3.children = items;
   return hasOwnProperty(View, obj3);

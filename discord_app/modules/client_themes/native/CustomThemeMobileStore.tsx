@@ -1,15 +1,15 @@
-// === Module 1240: CustomThemeMobileStore ===
+// === Module 1241: CustomThemeMobileStore ===
 
-// Module 1240 (CustomThemeMobileStore)
+// Module 1241 (CustomThemeMobileStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5365 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5368 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 require = fn;
 function reset() {
@@ -96,7 +96,7 @@ prototype["getState"] = function getState() {
     const obj2 = { theme, customTheme: prop };
     let obj = obj2;
   } else {
-    obj = { theme: "t", customTheme: "formatToPlainString" };
+    obj = { theme: "AnalyticEvents", customTheme: "String" };
   }
   return obj;
 };

@@ -1,9 +1,9 @@
-// === Module 5628: GoLiveQualityManager ===
+// === Module 5633: GoLiveQualityManager ===
 
-// Module 5628 (GoLiveQualityManager)
+// Module 5633 (GoLiveQualityManager)
 import LoggerDefault from "Logger" /* 3 */;
-import Timers from "Timers" /* 5149 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5539 */;
+import Timers from "Timers" /* 5157 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5544 */;
 
 require = fn;
 const GoLiveQualityManagerEvent = { RequestedSSRCsUpdate: "requested-ssrcs-update", RequestedStreamsUpdate: "requested-streams-update" };

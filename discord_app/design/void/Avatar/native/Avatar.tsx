@@ -1,12 +1,12 @@
-// === Module 16216: Avatar ===
+// === Module 16230: Avatar ===
 
-// Module 16216 (Avatar)
+// Module 16230 (Avatar)
 import nativeDefault from "native" /* 575 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8783 */;
-import ClipView from "ClipView" /* 8912 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15631 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 16205 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16206 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8789 */;
+import ClipView from "ClipView" /* 8918 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15644 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 16219 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16220 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,11 +48,11 @@ function getStatusSize(NORMAL) {
 }
 const View = fn(17).View;
 const StatusTypes = fn(1071).StatusTypes;
-const StatusConstants = fn(1189);
+const StatusConstants = fn(1190);
 ({ STATUS_PADDING: closure_6, StatusSizes: metroImportDefault } = StatusConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_10 = createStyles.createStyles((NORMAL) => {
   const obj = { status: { position: "absolute", right: -3, bottom: -3 }, speaking: null, soundboard: null, stageSpeaking: null, voiceStatus: null, decoration: null, container: null };
   const rect = { position: "absolute", right: -2, bottom: -2, backgroundColor: "transparent", borderWidth: 4, borderColor: nativeDefault.colors.STATUS_SPEAKING };
@@ -311,5 +311,5 @@ export default noop.memo(function Avatar(isMobileOnline) {
     tmp10(cutout, obj14);
   }
 });
-export const AvatarSizes = fn(15631).AvatarSizes;
+export const AvatarSizes = fn(15644).AvatarSizes;
 export { getStatusSize };

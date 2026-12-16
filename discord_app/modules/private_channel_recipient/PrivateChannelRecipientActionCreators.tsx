@@ -1,8 +1,8 @@
-// === Module 13048: PrivateChannelRecipientActionCreators ===
+// === Module 13107: PrivateChannelRecipientActionCreators ===
 
-// Module 13048 (PrivateChannelRecipientActionCreators)
+// Module 13107 (PrivateChannelRecipientActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

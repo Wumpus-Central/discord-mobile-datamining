@@ -1,14 +1,14 @@
-// === Module 15089: UserProfileWidgetGameDetailsReorderActionSheet ===
+// === Module 15100: UserProfileWidgetGameDetailsReorderActionSheet ===
 
-// Module 15089 (UserProfileWidgetGameDetailsReorderActionSheet)
-import util from "util" /* 1113 */;
-import WidgetUtils from "WidgetUtils" /* 15077 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15083 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15090 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15091 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15103 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15106 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15109 */;
+// Module 15100 (UserProfileWidgetGameDetailsReorderActionSheet)
+import util from "util" /* 1114 */;
+import WidgetUtils from "WidgetUtils" /* 15088 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15094 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15101 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15102 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15114 */;
+import ReorderUtils from "ReorderUtils" /* 15117 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -48,7 +48,7 @@ function CustomDragAndDropGameDetailsReorderActionSheet(widgetType) {
   }, items1);
   const callback1 = memo.useCallback((index, clampResult) => {
     const obj = WidgetUtils;
-    return obj.setGameOrderInWidget(widgetType, useReorderAutoScroll.moveItem(gameIds, index, clampResult));
+    return obj.setGameOrderInWidget(widgetType, ReorderUtils.moveItem(gameIds, index, clampResult));
   }, items2);
   let obj2 = { dismissAccessibilityLabel: null, returnFocusRef: null, scrollRef: null, children: null };
   let obj = widgetType(games[10]);

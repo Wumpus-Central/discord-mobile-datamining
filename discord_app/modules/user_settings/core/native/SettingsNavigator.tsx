@@ -1,17 +1,17 @@
-// === Module 20013: SettingsNavigator ===
+// === Module 20033: SettingsNavigator ===
 
-// Module 20013 (SettingsNavigator)
+// Module 20033 (SettingsNavigator)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7429 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16830 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 20014 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16845 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 20034 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16828 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16843 */;
 
 require = fn;
 function SettingHeaderBadge(badge) {
@@ -44,9 +44,9 @@ const Constants = fn(1071);
 ({ AnalyticsPages: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const NativeStackNavigator = fn(10765);
+const NativeStackNavigator = fn(10771);
 let closure_11 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { statusBarSpacer: { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, headerContainer: null, headerContainerRow: null, headerTitleWithBadge: null };
 let obj4 = { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj.headerContainer = { width: "100%", paddingHorizontal: nativeDefault.space.PX_8, marginTop: nativeDefault.space.PX_8 };

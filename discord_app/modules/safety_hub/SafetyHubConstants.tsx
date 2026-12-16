@@ -1,8 +1,8 @@
-// === Module 8112: SafetyHubConstants ===
+// === Module 8118: SafetyHubConstants ===
 
-// Module 8112 (SafetyHubConstants)
+// Module 8118 (SafetyHubConstants)
 import Constants from "Constants" /* 1071 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsSections = Constants.AnalyticsSections;

@@ -1,9 +1,9 @@
-// === Module 18206: CollectiblesShopSearchResults ===
+// === Module 18209: CollectiblesShopSearchResults ===
 
-// Module 18206 (CollectiblesShopSearchResults)
+// Module 18209 (CollectiblesShopSearchResults)
 import nativeDefault from "native" /* 575 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9647 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18207 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18210 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import "apply";
@@ -23,8 +23,8 @@ const View = fn(17).View;
 const jsx = fn(21).jsx;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-const data = apply.chunk(apply.range(fn(18202).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
-const createStyles = fn(5307);
+const data = apply.chunk(apply.range(fn(18205).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
+const createStyles = fn(5310);
 let closure_10 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { flex: 1 }, gridContent: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: PX_24, paddingBottom }, row: { flexDirection: "row", gap: PX_12, marginBottom: PX_12 }, skeletonTile: null };
   const obj2 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: PX_24, paddingBottom };

@@ -1,7 +1,7 @@
-// === Module 6799: StaticRouteRendering ===
+// === Module 6805: StaticRouteRendering ===
 
-// Module 6799 (StaticRouteRendering)
-import util from "util" /* 1113 */;
+// Module 6805 (StaticRouteRendering)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/StaticRouteRendering.tsx");

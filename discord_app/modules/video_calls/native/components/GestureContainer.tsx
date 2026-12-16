@@ -1,29 +1,29 @@
-// === Module 14615: GestureContainer ===
+// === Module 14625: GestureContainer ===
 
-// Module 14615 (GestureContainer)
+// Module 14625 (GestureContainer)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import native from "native" /* 1189 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const View = fn(17).View;
-const useChannelCallStore = fn(9996).useChannelCallStore;
-const Constants = fn(10003);
+const useChannelCallStore = fn(10002).useChannelCallStore;
+const Constants = fn(10009);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { background: { flex: 1, backgroundColor: nativeDefault.colors.BLACK } };
 let closure_8 = createStyles.createStyles(obj2);
 let closure_9 = { code: "(function GestureContainerTsx1({translationY:translationY}){let[THRESHOLD_TRANSLATE,position]=this.__closure;const boundedGestureY=Math.max(Math.min(translationY,THRESHOLD_TRANSLATE),0)/THRESHOLD_TRANSLATE;const easeOutCubic=1-Math.pow(1-boundedGestureY,3);position.set(easeOutCubic);})" };
-let closure_10 = { code: "(function GestureContainerTsx2({velocityY:velocityY}){let[position,THRESHOLD_VELOCITY,scheduleOnRN,ModalActionCreators,withTiming,DECELERATED_EASING]=this.__closure;if(position.get()===1||velocityY>THRESHOLD_VELOCITY){scheduleOnRN(ModalActionCreators.pop);}else{position.set(withTiming(0,{duration:300,easing:DECELERATED_EASING}));}})" };
+let closure_10 = { code: "(function GestureContainerTsx2({velocityY:velocityY}){let[position,THRESHOLD_VELOCITY,scheduleOnRN,workletModalActionCreatorsPop,withTiming,DECELERATED_EASING]=this.__closure;if(position.get()===1||velocityY>THRESHOLD_VELOCITY){scheduleOnRN(workletModalActionCreatorsPop);}else{position.set(withTiming(0,{duration:300,easing:DECELERATED_EASING}));}})" };
 let closure_11 = { code: "(function GestureContainerTsx3(){let[interpolate,position,height]=this.__closure;return{flex:1,transform:[{translateY:interpolate(position.get(),[0,1],[0,height*0.06])},{scale:interpolate(position.get(),[0,1],[1,0.9])}]};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/video_calls/native/components/GestureContainer.tsx");
@@ -31,7 +31,7 @@ let result = size.fileFinishedImporting("modules/video_calls/native/components/G
 export default function GestureContainer(children) {
   const tmp = closure_8();
   const tmp2 = useChannelCallStore((isGestureEnabled) => isGestureEnabled.isGestureEnabled);
-  const sharedValue = _mod1659.useSharedValue(0);
+  const sharedValue = _mod1660.useSharedValue(0);
   const Gesture = LegacyBaseButton.Gesture;
   const PanResult = Gesture.Pan();
   items = [closure_9, 200, sharedValue];
@@ -49,7 +49,7 @@ export default function GestureContainer(children) {
   GestureContainerTsx1.__workletHash = 12996346617978;
   GestureContainerTsx1.__initData = tmp7;
   const enabledResult = Gesture.Pan().enabled(tmp2);
-  const items2 = [closure_10, sharedValue, 500, _mod1712.scheduleOnRN, ModalActionCreatorsDefault, timing_timing.withTiming, native.DECELERATED_EASING];
+  const items2 = [closure_10, sharedValue, 500, _mod1713.scheduleOnRN, ModalActionCreatorsDefault.pop, timing_timing.withTiming, native.DECELERATED_EASING];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -72,13 +72,13 @@ export default function GestureContainer(children) {
         }
         return;
       }
-      tmp5 = closure_2(closure_3.pop);
+      tmp5 = closure_2(closure_3);
       return;
     }
   }
   const items3 = [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16];
   GestureContainerTsx2.__closure = items3;
-  GestureContainerTsx2.__workletHash = 10025464345015;
+  GestureContainerTsx2.__workletHash = 4443877093494;
   GestureContainerTsx2.__initData = tmp10;
   const onUpdateResult = Gesture.Pan().enabled(tmp2).onUpdate(GestureContainerTsx1);
   const items4 = [-easing, easing];
@@ -86,7 +86,7 @@ export default function GestureContainer(children) {
   const items5 = [-timestampProducer, timestampProducer];
   const activeOffsetYResult = Gesture.Pan().enabled(tmp2).onUpdate(GestureContainerTsx1).onEnd(GestureContainerTsx2).activeOffsetY(items4);
   const failOffsetXResult = Gesture.Pan().enabled(tmp2).onUpdate(GestureContainerTsx1).onEnd(GestureContainerTsx2).activeOffsetY(items4).failOffsetX(items5);
-  const items6 = [closure_11, _mod1659.interpolate, sharedValue, useWindowDimensionsDefault().height];
+  const items6 = [closure_11, _mod1660.interpolate, sharedValue, useWindowDimensionsDefault().height];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -111,8 +111,8 @@ export default function GestureContainer(children) {
   GestureContainerTsx3.__workletHash = 9579755515869;
   GestureContainerTsx3.__initData = tmp18;
   let obj2 = { style: tmp.background, children: null };
-  const animatedStyle = _mod1659.useAnimatedStyle(GestureContainerTsx3);
-  const tmp5Result = _mod1659;
-  obj2.children = jsx(LegacyBaseButton.GestureDetector, { gesture: failOffsetXResult, children: jsx(_modDef1659.View, { style: animatedStyle, children: children.children }) });
+  const animatedStyle = _mod1660.useAnimatedStyle(GestureContainerTsx3);
+  const tmp5Result = _mod1660;
+  obj2.children = jsx(LegacyBaseButton.GestureDetector, { gesture: failOffsetXResult, children: jsx(_modDef1660.View, { style: animatedStyle, children: children.children }) });
   return <View style={tmp.background}>{null}</View>;
 };

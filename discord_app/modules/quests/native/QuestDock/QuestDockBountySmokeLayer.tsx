@@ -1,21 +1,21 @@
-// === Module 17442: QuestDockBountySmokeLayer ===
+// === Module 17458: QuestDockBountySmokeLayer ===
 
-// Module 17442 (QuestDockBountySmokeLayer)
-import FastImageDefault from "FastImage" /* 6022 */;
-import QuestDockUtils from "QuestDockUtils" /* 17314 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17412 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17424 */;
-import _modDef17443 from "module_17443" /* 17443 */;
-import _modDef17444 from "module_17444" /* 17444 */;
-import _modDef17445 from "module_17445" /* 17445 */;
+// Module 17458 (QuestDockBountySmokeLayer)
+import FastImageDefault from "FastImage" /* 6027 */;
+import QuestDockUtils from "QuestDockUtils" /* 17328 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17428 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17440 */;
+import _modDef17459 from "module_17459" /* 17459 */;
+import _modDef17460 from "module_17460" /* 17460 */;
+import _modDef17461 from "module_17461" /* 17461 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 require = fn;
 function QuestDockBountySmokePlaceholder() {
   const obj = { source: null, style: null, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-  const obj2 = { uri: _modDef17444 };
+  const obj2 = { uri: _modDef17460 };
   obj.source = obj2;
   obj.style = StyleSheet.absoluteFillObject;
   return metroImportDefault(FastImageDefault, obj);
@@ -50,7 +50,7 @@ function QuestDockBountySmokeLayerIOS(paused) {
   let tmp18Result = !stateFromStores;
   if (!stateFromStores) {
     const obj3 = { style: tmp7 ? video.video : video.hiddenVideo, source: null, resizeMode: "cover", paused: null, muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants", onReadyForDisplay: null, onError: null };
-    const obj4 = { uri: _modDef17445 };
+    const obj4 = { uri: _modDef17461 };
     obj3.source = obj4;
     if (!flag) {
       flag = !tmp5;
@@ -58,7 +58,7 @@ function QuestDockBountySmokeLayerIOS(paused) {
     obj3.paused = flag;
     obj3.onReadyForDisplay = callback;
     obj3.onError = tmp14;
-    tmp18Result = closure_7(tmp(9023).VideoComponent, obj3);
+    tmp18Result = closure_7(tmp(9029).VideoComponent, obj3);
   }
   const children = [tmp18Result, ];
   let tmp20 = !tmp7;
@@ -115,7 +115,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   if (!stateFromStores) {
     tmp4Result = null;
     if (tmp11) {
-      tmp4Result = tmp4(17446);
+      tmp4Result = tmp4(17462);
     }
   }
   const tmp6Result = tmp6(noop.useState(tmp4Result), 2);
@@ -154,17 +154,17 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
     obj3.paused = flag;
     obj3.onLoad = callback;
     obj3.onError = tmp24;
-    tmp28Result = closure_7(tmp(9023).VideoComponent, obj3);
+    tmp28Result = closure_7(tmp(9029).VideoComponent, obj3);
   }
   const children = [tmp28Result, ];
   let tmp30 = !tmp8;
   if (!tmp8) {
     const obj5 = { source: null, style: null, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-    const obj6 = { uri: tmp4(17443) };
+    const obj6 = { uri: tmp4(17459) };
     obj5.source = obj6;
     obj5.style = StyleSheet.absoluteFillObject;
-    tmp30 = closure_7(tmp4(6022), obj5);
-    const tmp4Result2 = tmp4(6022);
+    tmp30 = closure_7(tmp4(6027), obj5);
+    const tmp4Result2 = tmp4(6027);
   }
   children[1] = tmp30;
   return closure_9(closure_8, { children });
@@ -208,9 +208,9 @@ export const QUEST_DOCK_BOUNTY_SMOKE_ART_ASPECT_RATIO = 3.75;
 export { QuestDockBountySmokeSurface };
 export function getQuestDockBountySmokeCollapsedPlaceholderUrl() {
   if (obj.isAndroid()) {
-    let tmp2Result = _modDef17443;
+    let tmp2Result = _modDef17459;
   } else {
-    tmp2Result = _modDef17444;
+    tmp2Result = _modDef17460;
   }
   return tmp2Result;
 }

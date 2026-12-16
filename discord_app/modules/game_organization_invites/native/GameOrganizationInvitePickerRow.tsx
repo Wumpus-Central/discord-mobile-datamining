@@ -1,24 +1,24 @@
-// === Module 12280: GameOrganizationInvitePickerRow ===
+// === Module 12339: GameOrganizationInvitePickerRow ===
 
-// Module 12280 (GameOrganizationInvitePickerRow)
+// Module 12339 (GameOrganizationInvitePickerRow)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef2685 from "module_2685" /* 2685 */;
-import useToken from "useToken" /* 5817 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import GroupIcon from "GroupIcon" /* 6878 */;
-import TableRow from "TableRow" /* 6921 */;
-import InviteButtonDefault from "InviteButton" /* 10864 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12281 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12282 */;
+import util from "util" /* 1114 */;
+import _modDef2693 from "module_2693" /* 2693 */;
+import useToken from "useToken" /* 5822 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import GroupIcon from "GroupIcon" /* 6884 */;
+import TableRow from "TableRow" /* 6927 */;
+import InviteButtonDefault from "InviteButton" /* 10870 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12340 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12341 */;
 import noop from "module_19" /* 19 */;
 
 const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSendStateKey;
 
 require = fn;
-let closure_4 = fn(10862).useInstantInviteSendStates;
-const InviteSendStates = fn(5937).InviteSendStates;
+let closure_4 = fn(10868).useInstantInviteSendStates;
+const InviteSendStates = fn(5942).InviteSendStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -59,7 +59,7 @@ export default noop.memo(function GameOrganizationInvitePickerRow(organization) 
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: null };
       const intl = util.intl;
       const obj7 = { count: memberCount, max: maxMembers };
-      obj6.children = intl.formatToPlainString(_modDef2685.VuENGl, obj7);
+      obj6.children = intl.formatToPlainString(_modDef2693.VuENGl, obj7);
       items1[1] = timestampProducer(Text_Text.Text, obj6);
       obj4.children = items1;
       tmp10 = metroImportDefault(Stack_Stack.Stack, obj4);

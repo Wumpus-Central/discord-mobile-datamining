@@ -1,13 +1,13 @@
-// === Module 15012: FriendInvite ===
+// === Module 15023: FriendInvite ===
 
-// Module 15012 (FriendInvite)
+// Module 15023 (FriendInvite)
 import _mod17 from "module_17" /* 17 */;
-import util from "util" /* 1113 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import Constants from "Constants" /* 5937 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8515 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
+import util from "util" /* 1114 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import Constants from "Constants" /* 5942 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8521 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -56,14 +56,14 @@ export function createFriendInvite(inviter, arg1, id, theme) {
   }
   if (id1 === id) {
     ({ acceptLabelDisabledColor, acceptLabelDisabledBackgroundColor } = colors);
-    const intl3 = tmp5(1113).intl;
-    let stringResult = intl3.string(tmp5(1113).t.ib7Ng1);
+    const intl3 = tmp5(1114).intl;
+    let stringResult = intl3.string(tmp5(1114).t.ib7Ng1);
     let flag = false;
   } else {
     ({ acceptLabelGreenColor, acceptLabelGreenBackgroundColor } = colors);
-    const intl2 = tmp5(1113).intl;
+    const intl2 = tmp5(1114).intl;
     const string2 = intl2.string;
-    const t2 = tmp5(1113).t;
+    const t2 = tmp5(1114).t;
     if (isFriendResult) {
       stringResult = string2(t2.xhxnPn);
       flag = true;

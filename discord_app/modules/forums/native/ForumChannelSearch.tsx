@@ -1,16 +1,16 @@
-// === Module 14812: ForumChannelSearch ===
+// === Module 14822: ForumChannelSearch ===
 
-// Module 14812 (ForumChannelSearch)
-import Tracking from "Tracking" /* 8347 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9194 */;
+// Module 14822 (ForumChannelSearch)
+import Tracking from "Tracking" /* 8353 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9200 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import ForumSearchStore from "ForumSearchStore" /* 8351 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import ForumSearchStore from "ForumSearchStore" /* 8357 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({ inputContainer: { flexGrow: 1, marginLeft: 8 }, cancelButtonContainer: { paddingLeft: 8 } });
 const memoResult = noop.memo(function SearchButton(channelId) {
   channelId = channelId.channelId;
@@ -52,8 +52,8 @@ export const ForumChannelSearchInput = noop.memo(function SearchInput(channelId)
   channelId = channelId.channelId;
   ({ guildId: importDefault, placeholder } = channelId);
   const tmp = closure_8();
-  const canSearchForumPostsByChannelId = channelId(11895).useCanSearchForumPostsByChannelId(channelId);
-  let obj = channelId(11895);
+  const canSearchForumPostsByChannelId = channelId(11901).useCanSearchForumPostsByChannelId(channelId);
+  let obj = channelId(11901);
   items = [ForumSearchStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => {
@@ -102,8 +102,8 @@ export const ForumChannelSearchInput = noop.memo(function SearchInput(channelId)
         obj3.children = <tmp10 {...obj4} />;
         tmp8Result = <View {...obj3} />;
       } else {
-        const intl = tmp2(1113).intl;
-        const t = tmp2(1113).t;
+        const intl = tmp2(1114).intl;
+        const t = tmp2(1114).t;
         intl.string(tmp6 ? t["5h0QOP"] : t.Iy2gnS);
       }
     }

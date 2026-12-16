@@ -1,19 +1,19 @@
-// === Module 18983: useNotificationCenterItemsLoader ===
+// === Module 18999: useNotificationCenterItemsLoader ===
 
-// Module 18983 (useNotificationCenterItemsLoader)
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7676 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18984 */;
+// Module 18999 (useNotificationCenterItemsLoader)
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7682 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19000 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9164 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9166 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18982 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9170 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9172 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18998 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ReadStateTypes = fn(6165).ReadStateTypes;
+const ReadStateTypes = fn(6171).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notification_center/useNotificationCenterItemsLoader.tsx");
 
@@ -126,7 +126,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

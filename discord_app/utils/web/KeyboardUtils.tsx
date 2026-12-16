@@ -1,10 +1,10 @@
-// === Module 16167: utils/KeyboardUtils ===
+// === Module 16181: utils/KeyboardUtils ===
 
-// Module 16167 (utils/KeyboardUtils)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import keyCodeDefault from "keyCode" /* 16168 */;
-import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16169 */;
+// Module 16181 (utils/KeyboardUtils)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import PlatformUtils2 from "PlatformUtils" /* 1382 */;
+import keyCodeDefault from "keyCode" /* 16182 */;
+import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16183 */;
 import _slicedToArray from "module_32" /* 32 */;
 import apply_mod from "apply" /* 12 */;
 
@@ -190,12 +190,12 @@ function toPrettyKey(str) {
   }
   return str;
 }
-const KeyboardConstants = fn(9859);
+const KeyboardConstants = fn(9865);
 ({ KeyboardDeviceTypes: hasOwnProperty, LinuxKeyToCode } = KeyboardConstants);
 const MacosKeyToCode = KeyboardConstants.MacosKeyToCode;
 const WindowsKeyToCode = KeyboardConstants.WindowsKeyToCode;
 const KeyboardEnvs = KeyboardConstants.KeyboardEnvs;
-let PlatformUtils = fn(1381);
+let PlatformUtils = fn(1382);
 let obj5 = LinuxKeyToCode;
 if (!PlatformUtils.isLinux()) {
   let tmp3 = MacosKeyToCode;
@@ -205,10 +205,10 @@ if (!PlatformUtils.isLinux()) {
       obj2 = {};
     }
     tmp3 = obj2;
-    obj4 = fn(1381);
+    obj4 = fn(1382);
   }
   obj5 = tmp3;
-  obj3 = fn(1381);
+  obj3 = fn(1382);
 }
 let apply = apply_mod;
 const invertResult = apply.invert(LinuxKeyToCode);
@@ -225,7 +225,7 @@ if (obj5 == null) {
   obj5 = {};
 }
 const invertResult2 = apply.invert(obj5);
-PlatformUtils = fn(1381);
+PlatformUtils = fn(1382);
 if (!PlatformUtils.isMac()) {
   invertResult2[223] = "`";
 }
@@ -484,7 +484,7 @@ export function toCombo(shortcut) {
     }
     const str2 = shortcut.replace(/numpad plus/i, "");
     const str4 = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus");
-    const parts = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus").replace(/mod/i, KEYBOARD_KEY(16170).modKey).split("+");
+    const parts = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus").replace(/mod/i, KEYBOARD_KEY(16184).modKey).split("+");
     const mapped = parts.map((item) => item.trim().replace("plus", "+"));
     return mapped.reduce((arr, item) => {
       const tmp3 = keyToCode((function toUglyKey(item) {
@@ -513,12 +513,12 @@ export function toCombo(shortcut) {
       if (tmpResult.isMac()) {
         MACOS = KeyboardEnvs.MACOS;
       } else {
-        MACOS = tmp(1381).isWindows() ? KeyboardEnvs.WINDOWS : KeyboardEnvs.BROWSER;
-        const tmpResult2 = tmp(1381);
+        MACOS = tmp(1382).isWindows() ? KeyboardEnvs.WINDOWS : KeyboardEnvs.BROWSER;
+        const tmpResult2 = tmp(1382);
       }
-      tmpResult = tmp(1381);
+      tmpResult = tmp(1382);
     }
-    obj = KEYBOARD_KEY(1381);
+    obj = KEYBOARD_KEY(1382);
   }
 }
 export function normalizeModifierDeviceTypes(arr) {

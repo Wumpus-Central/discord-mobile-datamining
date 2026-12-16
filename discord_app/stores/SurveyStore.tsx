@@ -1,18 +1,18 @@
-// === Module 8093: SurveyStore ===
+// === Module 8099: SurveyStore ===
 
-// Module 8093 (SurveyStore)
+// Module 8099 (SurveyStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import surveyFetch from "surveyFetch" /* 8094 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5686 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import UserStore from "UserStore" /* 1389 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import surveyFetch from "surveyFetch" /* 8100 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function fetchSurveyIfNeeded() {
@@ -176,8 +176,8 @@ function setSurvey(survey) {
   value = Storage.get(closure_1_11);
   let tmp9 = null == value;
   if (!tmp9) {
-    tmp9 = _modDef2175().diff(value, "day") < 7;
-    obj = _modDef2175();
+    tmp9 = _modDef2176().diff(value, "day") < 7;
+    obj = _modDef2176();
   }
   let tmp11 = null;
   if (tmp4) {

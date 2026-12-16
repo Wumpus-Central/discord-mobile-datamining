@@ -1,7 +1,7 @@
-// === Module 8378: FriendsSidebarExperiment ===
+// === Module 8384: FriendsSidebarExperiment ===
 
-// Module 8378 (FriendsSidebarExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8384 (FriendsSidebarExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-09-friends-sidebar", kind: "user", defaultConfig: { sidebarEnabled: false, appBarToggleEnabled: false }, variations: { 0: { sidebarEnabled: false, appBarToggleEnabled: false }, 1: { sidebarEnabled: true, appBarToggleEnabled: false }, 2: { sidebarEnabled: true, appBarToggleEnabled: true } } });

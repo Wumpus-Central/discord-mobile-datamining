@@ -1,11 +1,11 @@
-// === Module 11974: useApexExperiments ===
+// === Module 11980: useApexExperiments ===
 
-// Module 11974 (useApexExperiments)
-import apex_ApexTypes from "apex/ApexTypes" /* 1456 */;
-import ExperimentManager from "ExperimentManager" /* 5728 */;
-import experiment from "experiment" /* 5932 */;
+// Module 11980 (useApexExperiments)
+import apex_ApexTypes from "apex/ApexTypes" /* 1457 */;
+import ExperimentManager from "ExperimentManager" /* 5733 */;
+import experiment from "experiment" /* 5937 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 
 require = fn;
 function makeClientVariant(id) {

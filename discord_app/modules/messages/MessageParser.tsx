@@ -1,32 +1,32 @@
-// === Module 8719: MessageParser ===
+// === Module 8725: MessageParser ===
 
-// Module 8719 (MessageParser)
+// Module 8725 (MessageParser)
 import applyDefault from "apply" /* 12 */;
-import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5253 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5257 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import MarkupRulesDefault from "MarkupRules" /* 6793 */;
-import MarkupTextRule2 from "MarkupTextRule" /* 6800 */;
-import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8720 */;
-import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8721 */;
-import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8722 */;
-import IsolateString from "IsolateString" /* 8723 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6228 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import StreamerModeStore from "StreamerModeStore" /* 5363 */;
-import UserStore from "UserStore" /* 1389 */;
-import t_mod from "module_2074" /* 2074 */;
+import util from "util" /* 1114 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import MarkupRulesDefault from "MarkupRules" /* 6799 */;
+import MarkupTextRule2 from "MarkupTextRule" /* 6806 */;
+import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8726 */;
+import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8727 */;
+import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8728 */;
+import IsolateString from "IsolateString" /* 8729 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6234 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import UserStore from "UserStore" /* 1390 */;
+import t_mod from "module_2075" /* 2075 */;
 
 const MarkupTextRuleDefault = MarkupTextRule2;
 
@@ -44,7 +44,7 @@ function rebuild(arr, arg1, arg2, arg3) {
           fn(type.emoji, false);
         }
         if ("emoticon" === type.type) {
-          const result = obj(5253).translateSurrogatesToInlineEmoji(type.content);
+          const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
           let match = regex.exec(result);
           if (null !== match) {
             while (true) {
@@ -65,11 +65,11 @@ function rebuild(arr, arg1, arg2, arg3) {
                   }
                 }
               }
-              let obj2 = obj(5253);
+              let obj2 = obj(5256);
               byId = obj2.getByName(match[2]);
             }
           }
-          obj = obj(5253);
+          obj = obj(5256);
         }
       }
     })(isNotification, content, dependencyMap);
@@ -174,8 +174,8 @@ function createParserState(getGuildId, arr) {
   const mapped3 = applyDefault(GuildChannelStore.getTextChannelNameDisambiguations(guildId)).map((id) => ({ id: id.id, text: id.name }));
   if (null != guildId) {
     const tmp9Result3 = tmp9(12);
-    const found1 = tmp9(12)(guildId(6168).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
-    const tmp9Result1Result = tmp9(12)(guildId(6168).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
+    const found1 = tmp9(12)(guildId(6174).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
+    const tmp9Result1Result = tmp9(12)(guildId(6174).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
     const flatMapResult = found1.flatMap((item) => GuildChannelStore.getChannels(guildId)[item].map((channel) => {
       channel = channel.channel;
       if (!channel.isCategory()) {
@@ -197,7 +197,7 @@ function createParserState(getGuildId, arr) {
         tmp3 = null;
       }
       return tmp3;
-    })).filter(guildId(1257).isNotNullish).value();
+    })).filter(guildId(1258).isNotNullish).value();
     const iter = found1.flatMap((item) => GuildChannelStore.getChannels(guildId)[item].map((channel) => {
       channel = channel.channel;
       if (!channel.isCategory()) {
@@ -208,7 +208,7 @@ function createParserState(getGuildId, arr) {
         tmp3 = null;
       }
       return tmp3;
-    })).filter(guildId(1257).isNotNullish);
+    })).filter(guildId(1258).isNotNullish);
   } else {
     items = [];
   }
@@ -265,21 +265,21 @@ function unparseWithMeta(content1, id, isNotification) {
   if (isNotification) {
     translateSurrogatesToInlineEmoji = NOOP;
   } else {
-    translateSurrogatesToInlineEmoji = translateSurrogatesToInlineEmoji(5253).translateSurrogatesToInlineEmoji;
+    translateSurrogatesToInlineEmoji = translateSurrogatesToInlineEmoji(5256).translateSurrogatesToInlineEmoji;
   }
   const obj = { inline: true, guild, channelId: id, isNotification };
-  const obj4 = translateSurrogatesToInlineEmoji(2074);
+  const obj4 = translateSurrogatesToInlineEmoji(2075);
   dependencyMap = undefined;
   content = "";
   items = [];
-  const item = translateSurrogatesToInlineEmoji(2074).parserFor(omitResult)(content1, { inline: true, guild, channelId: id, isNotification }).forEach((content) => {
+  const item = translateSurrogatesToInlineEmoji(2075).parserFor(omitResult)(content1, { inline: true, guild, channelId: id, isNotification }).forEach((content) => {
     (function handleEmoji(emojiContext, type, fn) {
       if (null != fn) {
         if ("customEmoticon" === type.type) {
           fn(type.emoji, false);
         }
         if ("emoticon" === type.type) {
-          const result = obj(5253).translateSurrogatesToInlineEmoji(type.content);
+          const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
           let match = regex.exec(result);
           if (null !== match) {
             while (true) {
@@ -300,11 +300,11 @@ function unparseWithMeta(content1, id, isNotification) {
                   }
                 }
               }
-              let obj2 = obj(5253);
+              let obj2 = obj(5256);
               byId = obj2.getByName(match[2]);
             }
           }
-          obj = obj(5253);
+          obj = obj(5256);
         }
       }
     })(isNotification, content, dependencyMap);
@@ -352,11 +352,11 @@ function unparseWithMeta(content1, id, isNotification) {
   });
   return { content, emoji: items };
 }
-let closure_7 = fn(5238).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5241).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ Permissions: closure_15, MARKDOWN_SPOILER_REGEXP, MARKDOWN_STATIC_ROUTE_NAME_REGEXP } = Constants);
-const GAME_MENTION_SENTINEL = fn(6795).GAME_MENTION_SENTINEL;
-const EmojiIntention = fn(1392).EmojiIntention;
+const GAME_MENTION_SENTINEL = fn(6801).GAME_MENTION_SENTINEL;
+const EmojiIntention = fn(1393).EmojiIntention;
 let tmp3 = /^<@!?(\d+)>/;
 const tmp4 = /^<@&(\d+)>/;
 const tmp5 = /^<#(\d+)>/;
@@ -963,7 +963,7 @@ obj12.parse = function parse(arg0, arg1, guild) {
 obj8.emoji = obj12;
 const obj13 = { match: null, parse: null };
 let t = t_mod;
-obj13.match = t.anyScopeRegex(fn(6806).soundmojiRawFormatRegex);
+obj13.match = t.anyScopeRegex(fn(6812).soundmojiRawFormatRegex);
 obj13.parse = function parse(arg0) {
   [, tmp, tmp2] = arg0;
   return { content: "<sound:" + tmp + ":" + tmp2 + ">" };
@@ -1040,7 +1040,7 @@ export default {
     obj = { content, tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
     arr = closure_21(obj.content, tmp);
     closure_129_0 = tmp;
-    closure_129_1 = obj(5253).translateInlineEmojiToSurrogates;
+    closure_129_1 = obj(5256).translateInlineEmojiToSurrogates;
     closure_129_2 = (emoji, arg1) => {
       obj = EmojiUtilsDefault;
       if (obj.isEmojiPremiumLocked(obj2)) {
@@ -1060,7 +1060,7 @@ export default {
             fn(type.emoji, false);
           }
           if ("emoticon" === type.type) {
-            const result = obj(5253).translateSurrogatesToInlineEmoji(type.content);
+            const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
             let match = regex.exec(result);
             if (null !== match) {
               while (true) {
@@ -1081,11 +1081,11 @@ export default {
                     }
                   }
                 }
-                let obj2 = obj(5253);
+                let obj2 = obj(5256);
                 byId = obj2.getByName(match[2]);
               }
             }
-            obj = obj(5253);
+            obj = obj(5256);
           }
         }
       })(isNotification, content, dependencyMap);
@@ -1155,7 +1155,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
           fn(type.emoji, false);
         }
         if ("emoticon" === type.type) {
-          const result = obj(5253).translateSurrogatesToInlineEmoji(type.content);
+          const result = obj(5256).translateSurrogatesToInlineEmoji(type.content);
           let match = regex.exec(result);
           if (null !== match) {
             while (true) {
@@ -1176,11 +1176,11 @@ export function parseAndRebuild(arg0, arg1, arg2) {
                   }
                 }
               }
-              let obj2 = obj(5253);
+              let obj2 = obj(5256);
               byId = obj2.getByName(match[2]);
             }
           }
-          obj = obj(5253);
+          obj = obj(5256);
         }
       }
     })(isNotification, content, dependencyMap);

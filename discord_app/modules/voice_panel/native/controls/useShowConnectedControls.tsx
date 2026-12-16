@@ -1,11 +1,11 @@
-// === Module 20371: useShowConnectedControls ===
+// === Module 20391: useShowConnectedControls ===
 
-// Module 20371 (useShowConnectedControls)
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8992 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18969 */;
+// Module 20391 (useShowConnectedControls)
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8998 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18985 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = fn;
 const size = fn(2);

@@ -1,34 +1,34 @@
-// === Module 11557: ImageCarousel ===
+// === Module 11563: ImageCarousel ===
 
-// Module 11557 (ImageCarousel)
+// Module 11563 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import useWindowDimensions from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import Upload from "Upload" /* 6633 */;
-import UploadPlatform from "UploadPlatform" /* 6634 */;
-import Pressables from "Pressables" /* 6930 */;
-import EyeIcon from "EyeIcon" /* 7050 */;
-import _modDef7385 from "module_7385" /* 7385 */;
-import PlayIcon from "PlayIcon" /* 8032 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10059 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10847 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11107 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11559 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11564 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11565 */;
-import _modDef11603 from "module_11603" /* 11603 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import useWindowDimensions from "useWindowDimensions" /* 1501 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import Upload from "Upload" /* 6639 */;
+import UploadPlatform from "UploadPlatform" /* 6640 */;
+import Pressables from "Pressables" /* 6936 */;
+import EyeIcon from "EyeIcon" /* 7056 */;
+import _modDef7391 from "module_7391" /* 7391 */;
+import PlayIcon from "PlayIcon" /* 8038 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10853 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11113 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11565 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11570 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11571 */;
+import _modDef11609 from "module_11609" /* 11609 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8355 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
-  const sharedValue = _mod1659.useSharedValue(0);
+  const sharedValue = _mod1660.useSharedValue(0);
   items = [sharedValue, itemKey];
   const effect = noop.useEffect(() => {
     const result = _undefined.set(1);
@@ -55,7 +55,7 @@ function useTileEntranceAnimatedStyle(itemKey) {
   ImageCarouselTsx1.__closure = items2;
   ImageCarouselTsx1.__workletHash = 15302288183822;
   ImageCarouselTsx1.__initData = tmp3;
-  return _mod1659.useAnimatedStyle(ImageCarouselTsx1);
+  return _mod1660.useAnimatedStyle(ImageCarouselTsx1);
 }
 function Tile(onEdit) {
   onEdit = onEdit.onEdit;
@@ -387,14 +387,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8348).DraftType;
-const ImageCarouselConstants = fn(11558);
+const DraftType = fn(8354).DraftType;
+const ImageCarouselConstants = fn(11564);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { container: { width: "100%" }, pressableContainer: { marginHorizontal: 4 }, tileContainer: { position: "relative", minWidth: 60, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden", borderRadius: nativeDefault.radii.md - 1 }, decorationsContainer: null, highlightedTileContainer: null, closeButton: null, scrollview: null, closeContainer: null, closeButtonIcon: null, altTagText: null, iconContainer: null, spoilerOverlay: null, footerRightContainer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

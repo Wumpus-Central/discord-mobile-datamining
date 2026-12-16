@@ -1,10 +1,10 @@
-// === Module 15522: GameOrganizationActionCreators ===
+// === Module 15535: GameOrganizationActionCreators ===
 
-// Module 15522 (GameOrganizationActionCreators)
+// Module 15535 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
 
 require = fn;
 let closure_6 = async function _fetchGameOrganization() {
@@ -22,7 +22,7 @@ let closure_6 = async function _fetchGameOrganization() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ let closure_7 = async function _fetchLinkableGameOrganizations(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -187,7 +187,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -211,7 +211,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
           let body;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -285,7 +285,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -306,7 +306,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
           ({ gameOrganizationId: closure_129_0, applicationId: closure_129_1 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -343,7 +343,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
       } else {
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp21) {
       closure_3 = tmp21;
@@ -357,8 +357,8 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationApplicationConfigStore = fn(11662);
-const GameOrganizationGameStore = fn(11912);
+const GameOrganizationApplicationConfigStore = fn(11668);
+const GameOrganizationGameStore = fn(11918);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationActionCreators.tsx");
 

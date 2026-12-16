@@ -1,10 +1,10 @@
-// === Module 8160: useAgeVerificationMethodsV2 ===
+// === Module 8166: useAgeVerificationMethodsV2 ===
 
-// Module 8160 (useAgeVerificationMethodsV2)
+// Module 8166 (useAgeVerificationMethodsV2)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 5960 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5965 */;
 
 const require = fn;
 const size = fn(2);
@@ -44,7 +44,7 @@ export function useAgeVerificationMethodsV2() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -117,7 +117,7 @@ export function useAgeVerificationMethodsV2() {
             tmp62(false);
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp62) {
         if (tmp5 === v0) {

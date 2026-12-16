@@ -1,11 +1,11 @@
-// === Module 5172: DualReadUtils ===
+// === Module 5179: DualReadUtils ===
 
-// Module 5172 (DualReadUtils)
+// Module 5179 (DualReadUtils)
 import LastFewActionsAll from "LastFewActions" /* 509 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SetUtils from "SetUtils" /* 5170 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import SetUtils from "SetUtils" /* 5177 */;
 import size from "module_2" /* 2 */;
 
 function deepEqualImpl(getTime, getTime2, map, arg3) {

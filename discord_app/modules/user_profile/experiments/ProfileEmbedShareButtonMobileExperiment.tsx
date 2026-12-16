@@ -1,7 +1,7 @@
-// === Module 15856: ProfileEmbedShareButtonMobileExperiment ===
+// === Module 15870: ProfileEmbedShareButtonMobileExperiment ===
 
-// Module 15856 (ProfileEmbedShareButtonMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15870 (ProfileEmbedShareButtonMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-profile-embed-share-button-mobile", kind: "user", defaultConfig: { enabled: false }, variations: null };

@@ -1,8 +1,8 @@
-// === Module 8436: CollectiblesCategoriesRecord ===
+// === Module 8442: CollectiblesCategoriesRecord ===
 
-// Module 8436 (CollectiblesCategoriesRecord)
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8437 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8420 */;
+// Module 8442 (CollectiblesCategoriesRecord)
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8443 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8426 */;
 
 const prototype = function CollectiblesCategoriesRecord(categories) {
   const obj = Object.create(new.target.prototype);

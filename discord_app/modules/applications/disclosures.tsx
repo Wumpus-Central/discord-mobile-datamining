@@ -1,9 +1,9 @@
-// === Module 7968: disclosures ===
+// === Module 7974: disclosures ===
 
-// Module 7968 (disclosures)
-import util from "util" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import applications from "applications" /* 7969 */;
+// Module 7974 (disclosures)
+import util from "util" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import applications from "applications" /* 7975 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -30,7 +30,7 @@ let closure_5 = async function _ackDisclosures(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let closure_5 = async function _ackDisclosures(arg0) {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         c2 = tmp;
@@ -77,7 +77,7 @@ const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/applications/disclosures.tsx");
 
-export const ApplicationDisclosure = fn(7969).ApplicationDisclosureType;
+export const ApplicationDisclosure = fn(7975).ApplicationDisclosureType;
 export function getDisclosures() {
   const self = this;
   const apply = closure_4.apply;

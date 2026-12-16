@@ -1,7 +1,7 @@
-// === Module 11804: Constants ===
+// === Module 11810: Constants ===
 
-// Module 11804 (Constants)
-import util from "util" /* 1113 */;
+// Module 11810 (Constants)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/Constants.tsx");

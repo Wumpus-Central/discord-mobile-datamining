@@ -1,9 +1,9 @@
-// === Module 6611: useDisplayNameStyles ===
+// === Module 6617: useDisplayNameStyles ===
 
-// Module 6611 (useDisplayNameStyles)
+// Module 6617 (useDisplayNameStyles)
 import _mod19 from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

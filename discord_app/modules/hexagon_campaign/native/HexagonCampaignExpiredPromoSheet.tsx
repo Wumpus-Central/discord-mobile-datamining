@@ -1,8 +1,8 @@
-// === Module 20101: HexagonCampaignExpiredPromoSheet ===
+// === Module 20121: HexagonCampaignExpiredPromoSheet ===
 
-// Module 20101 (HexagonCampaignExpiredPromoSheet)
-import _modDef4827 from "module_4827" /* 4827 */;
-import Text_Text from "Text/Text" /* 5826 */;
+// Module 20121 (HexagonCampaignExpiredPromoSheet)
+import _modDef4835 from "module_4835" /* 4835 */;
+import Text_Text from "Text/Text" /* 5831 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignExpiredPromoSheet.tsx");
@@ -37,7 +37,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -133,7 +133,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -185,16 +185,16 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items2);
   noop = noop.useCallback(() => {
-    const obj = closure_0(16674);
-    const result = obj.trackHexagonCampaignContentClicked({ content: closure_0(6173).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9823).QuestContentCTA.LEARN_MORE });
-    const obj2 = { content: closure_0(6173).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9823).QuestContentCTA.LEARN_MORE };
-    const result1 = closure_0(16788).openHexagonCampaignLearnMore();
+    const obj = closure_0(16687);
+    const result = obj.trackHexagonCampaignContentClicked({ content: closure_0(6179).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9829).QuestContentCTA.LEARN_MORE });
+    const obj2 = { content: closure_0(6179).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9829).QuestContentCTA.LEARN_MORE };
+    const result1 = closure_0(16803).openHexagonCampaignLearnMore();
   }, []);
   let obj3 = { illustration: jsx(require("BundleAbstractUI").BundleAbstractUI, { accessible: false }), title: null, description: null, onDismiss: null, actions: null };
   let intl = require("util").intl;
-  obj3.title = intl.string(_modDef4827.bZTNDw);
+  obj3.title = intl.string(_modDef4835.bZTNDw);
   const intl2 = require("util").intl;
-  obj3.description = intl2.format(_modDef4827.uL0TOA, {
+  obj3.description = intl2.format(_modDef4835.uL0TOA, {
     learnMoreHook(children, key) {
       return jsx(Text_Text.Text, { variant: "heading-md/medium", color: "text-link", accessibilityRole: "link", onPress, children }, key);
     }

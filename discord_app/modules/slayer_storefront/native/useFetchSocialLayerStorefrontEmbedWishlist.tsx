@@ -1,19 +1,19 @@
-// === Module 11991: useFetchSocialLayerStorefrontEmbedWishlist ===
+// === Module 11997: useFetchSocialLayerStorefrontEmbedWishlist ===
 
-// Module 11991 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8873 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8874 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8876 */;
+// Module 11997 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8879 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8880 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import WishlistStore from "WishlistStore" /* 8867 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import WishlistStore from "WishlistStore" /* 8873 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "nl-SR", updatedAt: "nl", storedUpdatedAt: "embed", fetching: null, error: null };
+let closure_8 = { user: "Array", profile: "format", wishlistId: "data", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 

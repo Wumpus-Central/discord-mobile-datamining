@@ -1,9 +1,9 @@
-// === Module 11574: DeviceMedia ===
+// === Module 11580: DeviceMedia ===
 
-// Module 11574 (DeviceMedia)
+// Module 11580 (DeviceMedia)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11575 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11581 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -92,9 +92,9 @@ export default {
                     lastAssetIndex(page[2]).track(constants.MEDIA_PICKER_INFINITE_SCROLL_PAGED, { page, has_reached_end: tmp12 });
                   }
           };
-          lastAssetIndex(11575)(obj2);
+          lastAssetIndex(11581)(obj2);
         }
-        obj = assets(1381);
+        obj = assets(1382);
       }
     }
   },
@@ -151,7 +151,7 @@ export default {
           obj2.num_assets = length;
           AnalyticsUtilsDefault.track(constants.MEDIA_PICKER_ASSETS_DEBUG, obj2);
         }
-        batchSize(1265).batchUpdates(() => {
+        batchSize(1266).batchUpdates(() => {
           const obj = { assets, page: 0, lastAssetIndex: batchSize, endCursor: null, hasReachedEnd: null };
           let end_cursor;
           if (assets != null) {
@@ -174,7 +174,7 @@ export default {
           obj.hasReachedEnd = !num;
           state.setState(obj);
         });
-        const obj3 = batchSize(1265);
+        const obj3 = batchSize(1266);
       }
     });
   },

@@ -1,18 +1,18 @@
-// === Module 18622: VoiceChannel ===
+// === Module 18637: VoiceChannel ===
 
-// Module 18622 (VoiceChannel)
+// Module 18637 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9333 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10753 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13119 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10759 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13179 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9867 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
 
 require = fn;
 let closure_17 = async function _handleVoiceChannelPress(arg0) {
@@ -33,13 +33,13 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
     }
     await require("asyncRequireImpl")(paths[15], paths.paths);
     value.openGuildVoiceModal(closure_129_0, "Channel List");
-    await "JSON";
+    await "IconComponent";
     return value.openMemberVerificationModal(closure_129_1);
   })();
 };
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5513).NO_VOICE_STATES;
-const RedesignChannelListConstants = fn(5863);
+const NO_VOICE_STATES = fn(5516).NO_VOICE_STATES;
+const RedesignChannelListConstants = fn(5868);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: closure_12, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Permissions: closure_14 } = Constants);

@@ -1,8 +1,8 @@
-// === Module 10028: useBottomVoiceControlsSheetWidth ===
+// === Module 10034: useBottomVoiceControlsSheetWidth ===
 
-// Module 10028 (useBottomVoiceControlsSheetWidth)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9997 */;
+// Module 10034 (useBottomVoiceControlsSheetWidth)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10003 */;
 import size from "module_2" /* 2 */;
 
 ({ BOX_MODE_ACTIONSHEET_WIDTH: c2, BOX_MODE_THRESHOLD_WIDTH: c3 } = ChannelCallConstants);

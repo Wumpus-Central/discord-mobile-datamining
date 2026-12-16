@@ -1,10 +1,10 @@
-// === Module 19312: ConjureArchivePicker ===
+// === Module 19322: ConjureArchivePicker ===
 
-// Module 19312 (ConjureArchivePicker)
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import FilePickerUtils from "FilePickerUtils" /* 11095 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19206 */;
+// Module 19322 (ConjureArchivePicker)
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import FilePickerUtils from "FilePickerUtils" /* 11101 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19222 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -60,7 +60,7 @@ export function describeConjureArchiveRejection(bytes) {
     const obj2 = { size: null };
     const tmpResult = ConjureAttachmentTypes;
     obj2.size = tmpResult.formatConjureAttachmentLimit(ConjureAttachmentTypes.conjureAttachmentLimit(bytes.contentType));
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4443.ThxcOX, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4451.ThxcOX, obj2);
     const tmpResult2 = ConjureAttachmentTypes;
   }
   return formatToPlainStringResult;

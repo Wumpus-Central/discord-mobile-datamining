@@ -1,22 +1,22 @@
-// === Module 18867: YouBarNotificationsButton ===
+// === Module 18883: YouBarNotificationsButton ===
 
-// Module 18867 (YouBarNotificationsButton)
+// Module 18883 (YouBarNotificationsButton)
 import nativeDefault from "native" /* 575 */;
-import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16684 */;
+import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16697 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11683 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11689 */;
 
-const _modDef1659 = tmp2(1659);
+const _modDef1660 = tmp2(1660);
 const require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17318);
+const YouBarConstants = fn(17332);
 ({ YOU_BAR_SPRING_CONFIG: closure_6, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, iconContainer: { display: "flex", flexDirection: "row", alignItems: "center" }, overdueReminderDot: { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION } };
 let closure_10 = createStyles.createStyles(obj);
-let closure_11 = { code: "(function YouBarNotificationsButtonTsx1(){let[withSpring,badgeCount,YOU_BAR_SPRING_CONFIG,tokens]=this.__closure;return{transform:[{scaleX:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)}],marginLeft:withSpring(badgeCount>0?tokens.space.PX_4:0,YOU_BAR_SPRING_CONFIG),opacity:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)};})" };
+let closure_11 = { code: "(function YouBarNotificationsButtonTsx1(){let[withSpring,badgeCount,YOU_BAR_SPRING_CONFIG,workletTokensSpacePx4]=this.__closure;return{transform:[{scaleX:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)}],marginLeft:withSpring(badgeCount>0?workletTokensSpacePx4:0,YOU_BAR_SPRING_CONFIG),opacity:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)};})" };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/YouBarNotificationsButton.tsx");
@@ -26,7 +26,7 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   let onLongPress;
   const tmp = closure_10();
   value = useNotificationsTabBadgeDefault().value;
-  items = [closure_11, onLongPress(5837).withSpring, value, closure_6, nativeDefault];
+  items = [closure_11, onLongPress(5842).withSpring, value, closure_6, nativeDefault.space.PX_4];
   onLongPress = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -48,8 +48,7 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
       obj.transform = items;
       num2 = 0;
       if (tmp2 > 0) {
-        tmp4 = closure_3;
-        num2 = closure_3.space.PX_4;
+        num2 = closure_3;
       }
       obj.marginLeft = tmp(num2, tmp3);
       num3 = 0;
@@ -62,10 +61,10 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   }
   const items1 = [tmp6, tmp7, tmp8, tmp9];
   YouBarNotificationsButtonTsx1.__closure = items1;
-  YouBarNotificationsButtonTsx1.__workletHash = 35233906729;
+  YouBarNotificationsButtonTsx1.__workletHash = 6482947619822;
   YouBarNotificationsButtonTsx1.__initData = tmp5;
-  const animatedStyle = onLongPress(1659).useAnimatedStyle(YouBarNotificationsButtonTsx1);
-  let obj = onLongPress(1659);
+  const animatedStyle = onLongPress(1660).useAnimatedStyle(YouBarNotificationsButtonTsx1);
+  let obj = onLongPress(1660);
   const items2 = [SavedMessagesStore];
   const stateFromStores = onLongPress(504).useStateFromStores(items2, () => overdueMessageReminderCount.getOverdueMessageReminderCount());
   onLongPress = noop.useCallback(() => {
@@ -93,14 +92,14 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   }
   obj2.color = str;
   const tmp4Result = onLongPress(504);
-  let intl = tmp4(1113).intl;
-  const formatToPlainStringResult = intl.formatToPlainString(onLongPress(1113).t.kedGua, { count: value });
+  let intl = tmp4(1114).intl;
+  const formatToPlainStringResult = intl.formatToPlainString(onLongPress(1114).t.kedGua, { count: value });
   let combined = formatToPlainStringResult;
   if (stateFromStores > 0 && 0 === value) {
-    const intl2 = tmp4(1113).intl;
+    const intl2 = tmp4(1114).intl;
     const obj3 = { count: stateFromStores };
     const _HermesInternal = HermesInternal;
-    combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(1113).t.yBmFPA, obj3);
+    combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(1114).t.yBmFPA, obj3);
   }
   const obj4 = { accessibilityLabel: combined, accessibilityActions: memo, onAccessibilityAction: callback1, variant: null, size: "sm", icon: null, onPress: null, onLongPress: null, hitSlop: null };
   let str4 = "secondary-overlay";
@@ -114,10 +113,10 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   const obj5 = { children: null };
   obj4.variant = str4;
   const obj6 = { style: tmp.iconContainer, children: null };
-  const tmp16Result = closure_8(onLongPress(9340).BellIcon, obj2);
-  const items4 = [closure_8(onLongPress(18864).YouBarButtonIcon, { icon: closure_8(onLongPress(9340).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot }), ];
-  const obj7 = { icon: closure_8(onLongPress(9340).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
-  items4[1] = closure_8(_modDef1659.View, { style: animatedStyle, children: closure_8(onLongPress(1188).Badge, { value }) });
+  const tmp16Result = closure_8(onLongPress(9346).BellIcon, obj2);
+  const items4 = [closure_8(onLongPress(18880).YouBarButtonIcon, { icon: closure_8(onLongPress(9346).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot }), ];
+  const obj7 = { icon: closure_8(onLongPress(9346).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
+  items4[1] = closure_8(_modDef1660.View, { style: animatedStyle, children: closure_8(onLongPress(1189).Badge, { value }) });
   obj6.children = items4;
   obj4.icon = closure_9(View, obj6);
   obj4.onPress = function onPress() {
@@ -128,6 +127,6 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   };
   obj4.onLongPress = onLongPress;
   obj4.hitSlop = hitSlop;
-  obj5.children = closure_8(onLongPress(8172).IconButton, obj4);
-  return closure_8(onLongPress(18864).YouBarButtonContainer, obj5);
+  obj5.children = closure_8(onLongPress(8178).IconButton, obj4);
+  return closure_8(onLongPress(18880).YouBarButtonContainer, obj5);
 });

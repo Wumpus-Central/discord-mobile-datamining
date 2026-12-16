@@ -1,15 +1,15 @@
-// === Module 20367: VoicePanelRaiseHandButton ===
+// === Module 20387: VoicePanelRaiseHandButton ===
 
-// Module 20367 (VoicePanelRaiseHandButton)
-import util from "util" /* 1113 */;
-import HandRequestSpeakIcon2 from "HandRequestSpeakIcon" /* 11722 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
-import useRaiseHandControlDefault from "useRaiseHandControl" /* 14522 */;
-import HandRequestDenyIcon from "HandRequestDenyIcon" /* 14528 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20348 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20349 */;
+// Module 20387 (VoicePanelRaiseHandButton)
+import util from "util" /* 1114 */;
+import HandRequestSpeakIcon2 from "HandRequestSpeakIcon" /* 11728 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
+import useRaiseHandControlDefault from "useRaiseHandControl" /* 14532 */;
+import HandRequestDenyIcon from "HandRequestDenyIcon" /* 14538 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20368 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20369 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 require = fn;
 function RaiseHandButtonInner(arg0) {

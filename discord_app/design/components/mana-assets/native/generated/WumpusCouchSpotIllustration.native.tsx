@@ -1,19 +1,19 @@
-// === Module 17337: WumpusCouchSpotIllustration ===
+// === Module 17351: WumpusCouchSpotIllustration ===
 
-// Module 17337 (WumpusCouchSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef17338 from "module_17338" /* 17338 */;
-import _modDef17339 from "module_17339" /* 17339 */;
-import _modDef17340 from "module_17340" /* 17340 */;
+// Module 17351 (WumpusCouchSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef17352 from "module_17352" /* 17352 */;
+import _modDef17353 from "module_17353" /* 17353 */;
+import _modDef17354 from "module_17354" /* 17354 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17338 }, 3: null };
-let obj2 = { uri: _modDef17338 };
-obj[2] = { uri: _modDef17339 };
-const obj3 = { uri: _modDef17339 };
-obj[3] = { uri: _modDef17340 };
+let obj = { 1: null, 2: { uri: _modDef17352 }, 3: null };
+let obj2 = { uri: _modDef17352 };
+obj[2] = { uri: _modDef17353 };
+const obj3 = { uri: _modDef17353 };
+obj[3] = { uri: _modDef17354 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WumpusCouchSpotIllustration.native.tsx");
 

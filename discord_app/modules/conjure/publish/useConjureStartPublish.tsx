@@ -1,13 +1,13 @@
-// === Module 19318: useConjureStartPublish ===
+// === Module 19336: useConjureStartPublish ===
 
-// Module 19318 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 10940 */;
+// Module 19336 (useConjureStartPublish)
+import useConjurePublishAction from "useConjurePublishAction" /* 10946 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19319 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19337 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
 
@@ -59,7 +59,7 @@ let closure_11 = async function _startConjurePublish() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -112,8 +112,8 @@ let closure_11 = async function _startConjurePublish() {
           if (null != project) {
             let approvalPendingResult = true === busy.busy;
             if (!approvalPendingResult) {
-              approvalPendingResult = projectId(10940).approvalPending(projectId);
-              const obj2 = projectId(10940);
+              approvalPendingResult = projectId(10946).approvalPending(projectId);
+              const obj2 = projectId(10946);
             }
             if (!approvalPendingResult) {
               approvalPendingResult = closure_1_7.isProjectPublishing(projectId);
@@ -124,9 +124,9 @@ let closure_11 = async function _startConjurePublish() {
               if (null != project.guild_id) {
                 guild = guild.getGuild(project.guild_id);
               }
-              const result = projectId(7916).conjureAllowableBotPermissions(project, guild, project.getIntegrationStatus(projectId));
-              const obj3 = projectId(7916);
-              let tmp13 = null != projectId(19321).conjurePublishReviewReason(project, publishStatus, result);
+              const result = projectId(7922).conjureAllowableBotPermissions(project, guild, project.getIntegrationStatus(projectId));
+              const obj3 = projectId(7922);
+              let tmp13 = null != projectId(19339).conjurePublishReviewReason(project, publishStatus, result);
               if (!tmp13) {
                 let safetyHold;
                 if (publishStatus != null) {
@@ -138,18 +138,18 @@ let closure_11 = async function _startConjurePublish() {
                   if (publishStatus != null) {
                     views = publishStatus.views;
                   }
-                  let result1 = projectId(19322).conjureViewPlacementNeeded(views);
+                  let result1 = projectId(19340).conjureViewPlacementNeeded(views);
                   if (!result1) {
                     let views1;
                     if (publishStatus != null) {
                       views1 = publishStatus.views;
                     }
                     const obj4 = { personal: "user" === project.install_scope };
-                    result1 = projectId(19320).conjurePendingViewPlacementDiffers(views1, pending.getPending(projectId), obj4);
-                    const tmp8Result4 = projectId(19320);
+                    result1 = projectId(19338).conjurePendingViewPlacementDiffers(views1, pending.getPending(projectId), obj4);
+                    const tmp8Result4 = projectId(19338);
                   }
                   tmp15 = result1;
-                  const tmp8Result3 = projectId(19322);
+                  const tmp8Result3 = projectId(19340);
                 }
                 tmp13 = tmp15;
               }

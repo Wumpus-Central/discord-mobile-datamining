@@ -1,12 +1,12 @@
-// === Module 6656: NativePermissionBaseUtils ===
+// === Module 6662: NativePermissionBaseUtils ===
 
-// Module 6656 (NativePermissionBaseUtils)
-import util from "util" /* 1113 */;
+// Module 6662 (NativePermissionBaseUtils)
+import util from "util" /* 1114 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import NativePermissionStore from "NativePermissionStore" /* 6657 */;
+import NativePermissionStore from "NativePermissionStore" /* 6663 */;
 
 require = fn;
-const NativePermissionConstants = fn(6646);
+const NativePermissionConstants = fn(6652);
 ({ NativePermissionTypes: hasOwnProperty, NativePermissionStates: closure_6, NativePermissionStatus: metroImportDefault } = NativePermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let NativePermissionBaseUtils;
@@ -32,7 +32,7 @@ prototype["requestAuthorization"] = function requestAuthorization(arg0, arg1, ar
       const error = new Error("requestAuthorization: Was provided with not a function for " + type + ".");
       throw error;
     }
-    tmp5(1258).track(constants2.PERMISSIONS_REQUESTED, { type });
+    tmp5(1259).track(constants2.PERMISSIONS_REQUESTED, { type });
     yield tmp45();
     closure_128_0 = value;
     let tmp10 = closure_128_0 === constants.AUTHORIZED;
@@ -46,7 +46,7 @@ prototype["requestAuthorization"] = function requestAuthorization(arg0, arg1, ar
       DENIED = constants.DENIED;
     }
     closure_128_2 = DENIED;
-    tmp5(6658).setPermission(closure_129_0, closure_128_2);
+    tmp5(6664).setPermission(closure_129_0, closure_128_2);
     let showAuthorizationError = !closure_128_1;
     if (!closure_128_1) {
       showAuthorizationError = closure_129_2.showAuthorizationError;

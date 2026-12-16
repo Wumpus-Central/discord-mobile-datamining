@@ -1,6 +1,6 @@
-// === Module 16689: EditableTileGroup ===
+// === Module 16702: EditableTileGroup ===
 
-// Module 16689 (EditableTileGroup)
+// Module 16702 (EditableTileGroup)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 }, labelRow: null, tiles: null, tile: null };
 let obj3 = { gap: nativeDefault.space.PX_8 };
 obj2.labelRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
@@ -33,9 +33,9 @@ export function EditableTileGroup(children) {
   items = [closure_5(require("Text/Text").Text, { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-strong", children: children.heading }), ];
   if (flag) {
     const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_STRONG, accessibilityLabel: null };
-    const intl = tmp5(1113).intl;
-    obj3.accessibilityLabel = intl.string(tmp5(1113).t["5AFxuK"]);
-    flag = closure_5(tmp5(8834).NitroWheelIcon, obj3);
+    const intl = tmp5(1114).intl;
+    obj3.accessibilityLabel = intl.string(tmp5(1114).t["5AFxuK"]);
+    flag = closure_5(tmp5(8840).NitroWheelIcon, obj3);
   }
   items[1] = flag;
   obj2.children = items;

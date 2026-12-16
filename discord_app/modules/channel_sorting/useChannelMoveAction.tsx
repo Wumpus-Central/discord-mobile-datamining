@@ -1,16 +1,16 @@
-// === Module 13967: useChannelMoveAction ===
+// === Module 13974: useChannelMoveAction ===
 
-// Module 13967 (useChannelMoveAction)
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13969 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13971 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7677 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
-import UserStore from "UserStore" /* 1389 */;
-import getChannelListRecord from "getChannelListRecord" /* 13968 */;
+// Module 13974 (useChannelMoveAction)
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13976 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 13978 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7683 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import UserStore from "UserStore" /* 1390 */;
+import getChannelListRecord from "getChannelListRecord" /* 13975 */;
 
 const require = globalThis.__r;
 
@@ -127,8 +127,8 @@ export default function useChannelMoveAction(getGuildId) {
         isCategoryResult = categoryKey === NULL_STRING_CHANNEL_ID;
       }
       const obj4 = { label: null, guildId: null, channel: null, isFavorites: null, destinations: null, placements: null, getDestinationMove: null, getPlacementMove: null };
-      const intl = tmp(1113).intl;
-      obj4.label = intl.string(tmp(1113).t.A95Fzm);
+      const intl = tmp(1114).intl;
+      obj4.label = intl.string(tmp(1114).t.A95Fzm);
       obj4.guildId = guildId;
       obj4.channel = listChannel;
       obj4.isFavorites = isFavoritesGuildIdResult;
@@ -153,12 +153,12 @@ export default function useChannelMoveAction(getGuildId) {
         };
         return obj4;
       } else {
-        const intl2 = tmp(1113).intl;
-        const t = tmp(1113).t;
+        const intl2 = tmp(1114).intl;
+        const t = tmp(1114).t;
         const obj5 = { firstLabel: intl2.string(isCategoryResult ? t.IMqgs9 : t.Q9TKt6), lastLabel: null, isFirst: null, isLast: null };
-        const intl3 = tmp(1113).intl;
+        const intl3 = tmp(1114).intl;
         let id = intl3.string;
-        const t2 = tmp(1113).t;
+        const t2 = tmp(1114).t;
         obj5.lastLabel = id(isCategoryResult ? t2["8fQe3x"] : t2["/Pkxmw"]);
         id = id1.first.channel.id;
         obj5.isFirst = id === listChannel.id;

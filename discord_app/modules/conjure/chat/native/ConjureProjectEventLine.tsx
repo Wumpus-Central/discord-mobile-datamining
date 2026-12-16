@@ -1,14 +1,14 @@
-// === Module 19455: ConjureProjectEventLine ===
+// === Module 19472: ConjureProjectEventLine ===
 
-// Module 19455 (ConjureProjectEventLine)
+// Module 19472 (ConjureProjectEventLine)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19425 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19444 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19448 */;
-import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19456 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19442 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19461 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19465 */;
+import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19473 */;
 import noop from "module_19" /* 19 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7937 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7943 */;
 
 require = fn;
 function renderMention(arg0, arg1, arg2) {
@@ -25,7 +25,7 @@ function renderMention(arg0, arg1, arg2) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { bulletRow: { flexDirection: "row", gap: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_4 }, bulletText: { flex: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -41,39 +41,39 @@ export default function ConjureProjectEventLine(projectId) {
   [][0] = projectId;
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    let tmp16Result2 = closure_5(tmp(19458), obj2);
+    let tmp16Result2 = closure_5(tmp(19475), obj2);
   } else {
     if ("remixed" === event.type) {
       const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
-      items = [closure_5(tmp5(5826).Text, obj3), ];
+      items = [closure_5(tmp5(5831).Text, obj3), ];
       let tmp12 = true === event.copy;
       if (!tmp12) {
         tmp12 = tmp7;
       }
       const obj4 = { spacing: 8, children: null };
       const obj5 = { spacing: 4, children: null };
-      const remixedEventBullets = tmp5(19456).getRemixedEventBullets(tmp12);
+      const remixedEventBullets = tmp5(19473).getRemixedEventBullets(tmp12);
       obj5.children = remixedEventBullets.map((children, index) => {
         const obj = { style: closure_1.bulletRow, children: null };
         items = [hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-muted", children: "\u2022" }), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-default", style: closure_1.bulletText, children })];
         obj.children = items;
         return timestampProducer(View, obj, index);
       });
-      items[1] = closure_5(tmp5(5825).Stack, obj5);
+      items[1] = closure_5(tmp5(5830).Stack, obj5);
       obj4.children = items;
-      let tmp16Result = closure_6(tmp5(5825).Stack, obj4);
+      let tmp16Result = closure_6(tmp5(5830).Stack, obj4);
       let tmp10 = closure_5;
-      const tmp5Result = tmp5(19456);
+      const tmp5Result = tmp5(19473);
     } else {
       let obj = { variant: "body-md/normal", color: "text-default", children: tmp3 };
-      tmp16Result = closure_5(tmp5(5826).Text, obj);
+      tmp16Result = closure_5(tmp5(5831).Text, obj);
       tmp10 = closure_5;
     }
     const items1 = [tmp16Result, ];
     let tmp10Result = null;
     if (null != tmp4) {
       const obj6 = { projectId, kind: "settings", request: tmp4.request, askId, onInputFocusChange: projectId.onInputFocusChange };
-      tmp10Result = tmp10(tmp(19460), obj6);
+      tmp10Result = tmp10(tmp(19477), obj6);
     }
     const obj7 = { children: null };
     items1[1] = tmp10Result;

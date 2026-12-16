@@ -1,9 +1,9 @@
-// === Module 5498: FramesConstants ===
+// === Module 5501: FramesConstants ===
 
-// Module 5498 (FramesConstants)
+// Module 5501 (FramesConstants)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

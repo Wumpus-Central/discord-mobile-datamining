@@ -1,7 +1,7 @@
-// === Module 11761: VoicePanelConstants ===
+// === Module 11767: VoicePanelConstants ===
 
-// Module 11761 (VoicePanelConstants)
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+// Module 11767 (VoicePanelConstants)
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = { DISMISSED: "dismissed", PIP: "pip", PANEL: "panel" };

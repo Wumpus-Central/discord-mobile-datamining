@@ -1,15 +1,15 @@
-// === Module 11075: Sticker ===
+// === Module 11081: Sticker ===
 
-// Module 11075 (Sticker)
-import util from "util" /* 1113 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import StickersTypes from "StickersTypes" /* 6225 */;
-import StickersUtils from "StickersUtils" /* 6619 */;
-import _modDef7698 from "module_7698" /* 7698 */;
-import _modDef7699 from "module_7699" /* 7699 */;
-import NativeLottieView from "NativeLottieView" /* 8577 */;
+// Module 11081 (Sticker)
+import util from "util" /* 1114 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import StickersTypes from "StickersTypes" /* 6231 */;
+import StickersUtils from "StickersUtils" /* 6625 */;
+import _modDef7704 from "module_7704" /* 7704 */;
+import _modDef7705 from "module_7705" /* 7705 */;
+import NativeLottieView from "NativeLottieView" /* 8583 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 
 const NativeLottieViewDefault = NativeLottieView;
 
@@ -68,9 +68,9 @@ export default function Sticker(opaque) {
     const size2 = { height: size, width: size, opacity: num };
     obj4.style = size2;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      let tmp11Result = _modDef7698;
+      let tmp11Result = _modDef7704;
     } else {
-      tmp11Result = _modDef7699;
+      tmp11Result = _modDef7705;
     }
     obj4.placeholder = tmp11Result;
     const obj5 = { uri: str };

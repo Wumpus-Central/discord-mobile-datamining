@@ -1,10 +1,10 @@
-// === Module 15942: useNote ===
+// === Module 15956: useNote ===
 
-// Module 15942 (useNote)
+// Module 15956 (useNote)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import NoteStore from "NoteStore" /* 15803 */;
+import NoteStore from "NoteStore" /* 15816 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ let closure_7 = async function _fetchNote() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

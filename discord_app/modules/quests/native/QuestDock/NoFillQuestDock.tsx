@@ -1,6 +1,6 @@
-// === Module 17457: NoFillQuestDock ===
+// === Module 17473: NoFillQuestDock ===
 
-// Module 17457 (NoFillQuestDock)
+// Module 17473 (NoFillQuestDock)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -8,8 +8,8 @@ const require = globalThis.__r;
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
-let closure_4 = createStyles.createStyles({ placeholder: { position: "absolute", left: 0, right: 0, height: fn(17315).QUEST_DOCK_COLLAPSED_HEIGHT, opacity: 0 } });
+const createStyles = fn(5310);
+let closure_4 = createStyles.createStyles({ placeholder: { position: "absolute", left: 0, right: 0, height: fn(17329).QUEST_DOCK_COLLAPSED_HEIGHT, opacity: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/NoFillQuestDock.tsx");
 
@@ -20,12 +20,12 @@ export default function NoFillQuestDock(noFillDecision) {
   _require = tmp;
   youBarTotalHeight = require("useYouBarTotalHeight").useYouBarTotalHeight();
   if (null == noFillDecision.adContentId) {
-    const obj2 = { ref: "JSON", accessibilityElementsHidden: "no-hide-descendants", importantForAccessibility: "none", pointerEvents: null, style: "APPLE_PAY_PAYMENT_TOKEN_REQUIRED" };
+    const obj2 = { ref: "IconComponent", accessibilityElementsHidden: "no-hide-descendants", importantForAccessibility: "none", pointerEvents: null, style: "a" };
     items = [tmp.placeholder, ];
     const obj3 = { bottom: youBarTotalHeight - 1 };
     items[1] = obj3;
     obj2.style = items;
-    let tmp7 = <View ref="JSON" accessibilityElementsHidden="no-hide-descendants" importantForAccessibility="none" pointerEvents={null} style="APPLE_PAY_PAYMENT_TOKEN_REQUIRED" />;
+    let tmp7 = <View ref="IconComponent" accessibilityElementsHidden="no-hide-descendants" importantForAccessibility="none" pointerEvents={null} style="a" />;
   } else {
     const obj4 = {
       adContentId: noFillDecision.adContentId,

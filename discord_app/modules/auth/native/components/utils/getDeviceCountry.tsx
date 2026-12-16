@@ -1,7 +1,7 @@
-// === Module 18336: getDeviceCountry ===
+// === Module 18352: getDeviceCountry ===
 
-// Module 18336 (getDeviceCountry)
-import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1114 */;
+// Module 18352 (getDeviceCountry)
+import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/getDeviceCountry.tsx");

@@ -1,23 +1,23 @@
-// === Module 13823: CreateGuildIcons ===
+// === Module 13830: CreateGuildIcons ===
 
-// Module 13823 (CreateGuildIcons)
-import _modDef13387 from "module_13387" /* 13387 */;
-import _modDef13388 from "module_13388" /* 13388 */;
-import _modDef13389 from "module_13389" /* 13389 */;
-import _modDef13390 from "module_13390" /* 13390 */;
-import _modDef13391 from "module_13391" /* 13391 */;
-import _modDef13392 from "module_13392" /* 13392 */;
-import _modDef13393 from "module_13393" /* 13393 */;
-import PencilIllocon from "PencilIllocon" /* 13824 */;
-import ControllerIllocon from "ControllerIllocon" /* 13827 */;
-import HeartIllocon from "HeartIllocon" /* 13831 */;
-import AppleIllocon from "AppleIllocon" /* 13835 */;
-import BookIllocon from "BookIllocon" /* 13839 */;
-import PaintIllocon from "PaintIllocon" /* 13843 */;
-import LeafIllocon from "LeafIllocon" /* 13847 */;
+// Module 13830 (CreateGuildIcons)
+import _modDef13443 from "module_13443" /* 13443 */;
+import _modDef13444 from "module_13444" /* 13444 */;
+import _modDef13445 from "module_13445" /* 13445 */;
+import _modDef13446 from "module_13446" /* 13446 */;
+import _modDef13447 from "module_13447" /* 13447 */;
+import _modDef13448 from "module_13448" /* 13448 */;
+import _modDef13449 from "module_13449" /* 13449 */;
+import PencilIllocon from "PencilIllocon" /* 13831 */;
+import ControllerIllocon from "ControllerIllocon" /* 13834 */;
+import HeartIllocon from "HeartIllocon" /* 13838 */;
+import AppleIllocon from "AppleIllocon" /* 13842 */;
+import BookIllocon from "BookIllocon" /* 13846 */;
+import PaintIllocon from "PaintIllocon" /* 13850 */;
+import LeafIllocon from "LeafIllocon" /* 13854 */;
 import size from "module_2" /* 2 */;
 
-const obj = { CREATE: _modDef13387, GAMING: _modDef13391, FRIENDS: _modDef13389, STUDY: _modDef13390, CLUBS: _modDef13392, CREATORS: _modDef13393, LOCAL_COMMUNITY: _modDef13388, SCHOOL_CLUB: _modDef13392 };
+const obj = { CREATE: _modDef13443, GAMING: _modDef13447, FRIENDS: _modDef13445, STUDY: _modDef13446, CLUBS: _modDef13448, CREATORS: _modDef13449, LOCAL_COMMUNITY: _modDef13444, SCHOOL_CLUB: _modDef13448 };
 const result = size.fileFinishedImporting("modules/create_guild/native/CreateGuildIcons.tsx");
 
 export const GUILD_TEMPLATE_ICONS = obj;

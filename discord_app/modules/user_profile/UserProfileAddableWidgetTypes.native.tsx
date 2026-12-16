@@ -1,7 +1,7 @@
-// === Module 15979: UserProfileAddableWidgetTypes ===
+// === Module 15993: UserProfileAddableWidgetTypes ===
 
-// Module 15979 (UserProfileAddableWidgetTypes)
-import WidgetType from "WidgetType" /* 7918 */;
+// Module 15993 (UserProfileAddableWidgetTypes)
+import WidgetType from "WidgetType" /* 7924 */;
 import size from "module_2" /* 2 */;
 
 const items = [WidgetType.WidgetType.APPLICATION, WidgetType.WidgetType.FAVORITE_GAMES, WidgetType.WidgetType.PLAYED_GAMES, WidgetType.WidgetType.CURRENT_GAMES, WidgetType.WidgetType.WANT_TO_PLAY_GAMES];

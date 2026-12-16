@@ -1,8 +1,8 @@
-// === Module 7725: LayerScope ===
+// === Module 7731: LayerScope ===
 
-// Module 7725 (LayerScope)
-import useInitialValueDefault from "useInitialValue" /* 6783 */;
-import LayerContext from "LayerContext" /* 7726 */;
+// Module 7731 (LayerScope)
+import useInitialValueDefault from "useInitialValue" /* 6789 */;
+import LayerContext from "LayerContext" /* 7732 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ require = fn;
 function Layer(zIndex) {
   zIndex = zIndex.zIndex;
   _slicedToArray = undefined;
-  const context = noop.useContext(zIndex(7726).LayerContext);
+  const context = noop.useContext(zIndex(7732).LayerContext);
   dependencyMap = _slicedToArray(noop.useState({}), 2)[1];
   _slicedToArray = noop.useRef(null);
   items = [context];

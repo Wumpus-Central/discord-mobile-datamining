@@ -1,7 +1,7 @@
-// === Module 16472: AndroidCallWifiLockExperiment ===
+// === Module 16485: AndroidCallWifiLockExperiment ===
 
-// Module 16472 (AndroidCallWifiLockExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16485 (AndroidCallWifiLockExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-android-call-wifi-lock", defaultConfig: { acquireWifiLock: false }, variations: null };

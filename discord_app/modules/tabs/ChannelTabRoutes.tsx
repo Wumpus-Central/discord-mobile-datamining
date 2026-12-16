@@ -1,17 +1,17 @@
-// === Module 13958: ChannelTabRoutes ===
+// === Module 13965: ChannelTabRoutes ===
 
-// Module 13958 (ChannelTabRoutes)
+// Module 13965 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
-import _mod1100 from "module_1100" /* 1100 */;
-import util from "util" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import _modDef2913 from "module_2913" /* 2913 */;
-import _modDef3501 from "module_3501" /* 3501 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import matchPathCompat from "matchPathCompat" /* 5344 */;
-import RouteUtils from "RouteUtils" /* 5357 */;
+import _mod1101 from "module_1101" /* 1101 */;
+import util from "util" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import _modDef2921 from "module_2921" /* 2921 */;
+import _modDef3509 from "module_3509" /* 3509 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import matchPathCompat from "matchPathCompat" /* 5347 */;
+import RouteUtils from "RouteUtils" /* 5360 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5161 */;
+import ChannelConstants from "ChannelConstants" /* 5168 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {
@@ -28,7 +28,7 @@ function getRouteTabForLocation(location) {
     if (!pathname.startsWith("" + tmp.APP + "/")) {
       const _HermesInternal = HermesInternal;
       const combined = "" + pathname + search + str;
-      const pathname2 = _mod1100.parsePath(combined).pathname;
+      const pathname2 = _mod1101.parsePath(combined).pathname;
       let str2 = "";
       if (undefined !== pathname2) {
         str2 = pathname2;
@@ -137,11 +137,11 @@ let obj3 = {
   },
   family_center() {
     const intl = util.intl;
-    return intl.string(_modDef2881.RZqaJn);
+    return intl.string(_modDef2889.RZqaJn);
   },
   my_projects() {
     const intl = util.intl;
-    return intl.string(_modDef4443.uk6jhJ);
+    return intl.string(_modDef4451.uk6jhJ);
   },
   notifications() {
     const intl = util.intl;
@@ -150,11 +150,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4443.uk6jhJ);
+  return intl.string(_modDef4451.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4443.uk6jhJ);
+  return intl.string(_modDef4451.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = util.intl;
@@ -190,11 +190,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef2913.yv3DJJ);
+  return intl.string(_modDef2921.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef3501.vCzwM7);
+  return intl.string(_modDef3509.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = util.intl;
@@ -207,7 +207,7 @@ obj3[StaticChannelRoute.GUILD_SPACE] = () => {
 const result = size.fileFinishedImporting("modules/tabs/ChannelTabRoutes.tsx");
 
 export function getChannelTabPage(routePath) {
-  const pathname = _mod1100.parsePath(routePath).pathname;
+  const pathname = _mod1101.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
     str = pathname;
@@ -243,7 +243,7 @@ export function getChannelTabPage(routePath) {
   return { page, guildId: null };
 }
 export function getChannelTabPageName(routePath) {
-  const pathname = _mod1100.parsePath(routePath).pathname;
+  const pathname = _mod1101.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
     str = pathname;
@@ -301,7 +301,7 @@ export function getFriendsTabLocation() {
 }
 export { getRouteTabForLocation };
 export function getTabLocationForPath(path) {
-  const parsePathResult = _mod1100.parsePath(path);
+  const parsePathResult = _mod1101.parsePath(path);
   const pathname = parsePathResult.pathname;
   const tmp4 = getRouteTabForLocation({ pathname, search: parsePathResult.search, hash: parsePathResult.hash });
   if (null != tmp4) {

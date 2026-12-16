@@ -1,17 +1,17 @@
-// === Module 9295: PinotDiscoverableRow ===
+// === Module 9301: PinotDiscoverableRow ===
 
-// Module 9295 (PinotDiscoverableRow)
-import util from "util" /* 1113 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef3729 from "module_3729" /* 3729 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import PinotDiscoverable from "PinotDiscoverable" /* 9280 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9296 */;
-import PinotEligibility from "PinotEligibility" /* 9300 */;
-import useIsPinotNewChannelPrivate from "useIsPinotNewChannelPrivate" /* 9303 */;
+// Module 9301 (PinotDiscoverableRow)
+import util from "util" /* 1114 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import _modDef3737 from "module_3737" /* 3737 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import PinotDiscoverable from "PinotDiscoverable" /* 9286 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9302 */;
+import PinotEligibility from "PinotEligibility" /* 9306 */;
+import useIsPinotNewChannelPrivate from "useIsPinotNewChannelPrivate" /* 9309 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function PinotDiscoverableTableRow(arg0) {
   const obj = { description, hasIcons: true, children: null };
   const obj2 = { icon: jsx(GlobeEarthIcon.GlobeEarthIcon, {}), label: null, trailing: null, arrow: null, disabled: null, accessible: null, accessibilityState: null, onPress: null };
   const intl = util.intl;
-  obj2.label = intl.string(_modDef3729.uneDIi);
+  obj2.label = intl.string(_modDef3737.uneDIi);
   const obj3 = { text: null };
   const intl2 = util.intl;
   obj3.text = intl2.string(PinotDiscoverable.PINOT_DISCOVERABLE_OPTION_LABELS[value]);
@@ -40,27 +40,27 @@ function PinotDiscoverableSelectRow(value) {
   const obj = { value, description: null, arrow: null, disabled: null, onPress: null };
   const intl = util.intl;
   const obj2 = { learnMoreURL: HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.SERVER_WEB_PAGES_ADMIN) };
-  obj.description = intl.format(_modDef3729["o3+MNm"], obj2);
+  obj.description = intl.format(_modDef3737["o3+MNm"], obj2);
   obj.arrow = !readOnly;
   obj.disabled = readOnly;
   obj.onPress = function handlePress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9298, dependencyMap.paths), "PinotDiscoverableSheet", { options, value, onChange });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9304, dependencyMap.paths), "PinotDiscoverableSheet", { options, value, onChange });
   };
   return <PinotDiscoverableTableRow value={value} description={null} arrow={null} disabled={null} onPress={null} />;
 }
 function PinotDiscoverableRow(onChange) {
   onChange = onChange.onChange;
   ({ guildId, isPrivate, flags } = onChange);
-  const pinotDiscoverableRowState = onChange(9299).usePinotDiscoverableRowState(guildId, flags, isPrivate);
+  const pinotDiscoverableRowState = onChange(9305).usePinotDiscoverableRowState(guildId, flags, isPrivate);
   const kind = pinotDiscoverableRowState.kind;
   if ("hidden" === kind) {
     return null;
   } else if ("private" === kind) {
-    const obj3 = { value: tmp(9280).PinotDiscoverableOption.NONE, description: null, accessible: true, accessibilityState: null };
-    const intl = tmp(1113).intl;
-    obj3.description = intl.string(pinotDiscoverableRowState(3729)["MrI+fw"]);
+    const obj3 = { value: tmp(9286).PinotDiscoverableOption.NONE, description: null, accessible: true, accessibilityState: null };
+    const intl = tmp(1114).intl;
+    obj3.description = intl.string(pinotDiscoverableRowState(3737)["MrI+fw"]);
     obj3.accessibilityState = { disabled: true };
-    return <PinotDiscoverableTableRow value={tmp(9280).PinotDiscoverableOption.NONE} description={null} accessible accessibilityState={null} />;
+    return <PinotDiscoverableTableRow value={tmp(9286).PinotDiscoverableOption.NONE} description={null} accessible accessibilityState={null} />;
   } else if ("select" === kind) {
     const obj5 = { value: null, options: null, readOnly: null, onChange: null };
     ({ value: obj2.value, options: obj2.options, readOnly: obj2.readOnly } = pinotDiscoverableRowState);
@@ -69,7 +69,7 @@ function PinotDiscoverableRow(onChange) {
     };
     return <PinotDiscoverableSelectRow value={null} options={null} readOnly={null} onChange={null} />;
   }
-  const obj = onChange(9299);
+  const obj = onChange(9305);
 }
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;

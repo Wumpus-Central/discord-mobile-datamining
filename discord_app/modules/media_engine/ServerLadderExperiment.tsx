@@ -1,7 +1,7 @@
-// === Module 5662: ServerLadderExperiment ===
+// === Module 5667: ServerLadderExperiment ===
 
-// Module 5662 (ServerLadderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 5667 (ServerLadderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-server-ladder", kind: "user", defaultConfig: { bitrate: 9000000, enabled: false }, variations: null };

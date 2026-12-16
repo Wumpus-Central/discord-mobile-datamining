@@ -1,17 +1,17 @@
-// === Module 21028: CreatorBenefitsSection ===
+// === Module 21056: CreatorBenefitsSection ===
 
-// Module 21028 (CreatorBenefitsSection)
+// Module 21056 (CreatorBenefitsSection)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import shared from "shared" /* 5314 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useThemeDefault from "useTheme" /* 6114 */;
-import AvatarRoseExample from "AvatarRoseExample" /* 21029 */;
-import AvatarLokyExample from "AvatarLokyExample" /* 21033 */;
-import AvatarGraggleExample from "AvatarGraggleExample" /* 21037 */;
-import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 21041 */;
-import StarKeySpotIllustration from "StarKeySpotIllustration" /* 21045 */;
-import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 21049 */;
+import util from "util" /* 1114 */;
+import shared from "shared" /* 5317 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useThemeDefault from "useTheme" /* 6120 */;
+import AvatarRoseExample from "AvatarRoseExample" /* 21057 */;
+import AvatarLokyExample from "AvatarLokyExample" /* 21061 */;
+import AvatarGraggleExample from "AvatarGraggleExample" /* 21065 */;
+import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 21069 */;
+import StarKeySpotIllustration from "StarKeySpotIllustration" /* 21073 */;
+import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 21077 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -101,10 +101,10 @@ function BenefitAvatar(Avatar) {
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
-let closure_4 = fn(17459).CREATOR_REVENUE_SHARE_PERCENTAGE;
+let closure_4 = fn(17475).CREATOR_REVENUE_SHARE_PERCENTAGE;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { horizontalContainer: { flex: 1, flexDirection: "row" }, benefitAvatarContainer: { padding: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, benefitCard: null, benefitAvatar: null, benefitAvatars: null, benefitCardTitle: null, earningMetricsShadowContainer: null, earningMetricsShadowContainerDarkMode: null, earningMetrics: null, earningMetricsDarkMode: null, earningMetricsLightMode: null, greenTextDarkMode: null, greenTextLightMode: null, starKeyIllo: null, revenueShare: null, revenueShareContainer: null, revenueShareIllo: null, revenueShareDescription: null };
 let obj3 = { padding: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj2.benefitCard = { marginVertical: 6, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm };

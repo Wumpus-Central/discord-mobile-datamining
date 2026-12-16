@@ -1,18 +1,18 @@
-// === Module 20935: ReviewStep ===
+// === Module 20955: ReviewStep ===
 
-// Module 20935 (ReviewStep)
-import util from "util" /* 1113 */;
-import _modDef2687 from "module_2687" /* 2687 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import ModalScreen from "ModalScreen" /* 8114 */;
-import ModalContent from "ModalContent" /* 8116 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12428 */;
-import ModalFooter from "ModalFooter" /* 12436 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20929 */;
+// Module 20955 (ReviewStep)
+import util from "util" /* 1114 */;
+import _modDef2695 from "module_2695" /* 2695 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ModalScreen from "ModalScreen" /* 8120 */;
+import ModalContent from "ModalContent" /* 8122 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
+import ModalFooter from "ModalFooter" /* 12495 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20949 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const onPress = fn(20927).closeLinkGameOrganizationModal;
+const onPress = fn(20947).closeLinkGameOrganizationModal;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);
@@ -25,13 +25,13 @@ export function ReviewStep(game) {
   const obj3 = { title: null };
   const tmp = useGameOrganizationApplicationConfigDefault;
   const intl = util.intl;
-  obj3.title = intl.string(_modDef2687["5Y95WX"]);
+  obj3.title = intl.string(_modDef2695["5Y95WX"]);
   obj2.children = React4(LinkGameOrganizationStepHeaderDefault, obj3);
   items = [React4(ModalContent.ModalContent, obj2), ];
   const obj4 = { children: null };
   const obj5 = { text: null, size: "lg", onPress: null };
   const intl2 = util.intl;
-  obj5.text = intl2.formatToPlainString(_modDef2687.PzMRNg, { displayNoun: tmp(game.getOfficialApplicationId()).displayNoun });
+  obj5.text = intl2.formatToPlainString(_modDef2695.PzMRNg, { displayNoun: tmp(game.getOfficialApplicationId()).displayNoun });
   obj5.onPress = onPress;
   obj4.children = React4(components_Button_Button.Button, obj5);
   items[1] = React4(ModalFooter.ModalFooter, obj4);

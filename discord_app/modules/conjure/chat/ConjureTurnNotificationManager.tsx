@@ -1,21 +1,21 @@
-// === Module 20475: ConjureTurnNotificationManager ===
+// === Module 20495: ConjureTurnNotificationManager ===
 
-// Module 20475 (ConjureTurnNotificationManager)
-import UserSettings from "UserSettings" /* 5130 */;
-import ConjureUtils from "ConjureUtils" /* 7801 */;
-import conjureProjectMute from "conjureProjectMute" /* 7885 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7960 */;
-import SoundUtils from "SoundUtils" /* 11021 */;
-import conjureMentions from "conjureMentions" /* 19362 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10996 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7877 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+// Module 20495 (ConjureTurnNotificationManager)
+import UserSettings from "UserSettings" /* 5138 */;
+import ConjureUtils from "ConjureUtils" /* 7807 */;
+import conjureProjectMute from "conjureProjectMute" /* 7891 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7966 */;
+import SoundUtils from "SoundUtils" /* 11027 */;
+import conjureMentions from "conjureMentions" /* 19379 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11002 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7883 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 function handleConjureTurnSettled(projectId) {
@@ -99,7 +99,7 @@ function notifyTurn(projectId, guildId, title, body, nonce) {
 }
 const Constants = fn(1071);
 ({ Routes: closure_11, StatusTypes: closure_12 } = Constants);
-const StaticChannelRoute = fn(5161).StaticChannelRoute;
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
 const prototype = function ConjureTurnNotificationManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { CONJURE_TURN_SETTLED: handleConjureTurnSettled, CONJURE_TURN_NOTIFICATION: handleConjureTurnNotification, LOGOUT: handleLogout };

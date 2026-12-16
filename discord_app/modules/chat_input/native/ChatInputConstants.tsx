@@ -1,7 +1,7 @@
-// === Module 13058: ChatInputConstants ===
+// === Module 13117: ChatInputConstants ===
 
-// Module 13058 (ChatInputConstants)
-import native from "native" /* 1188 */;
+// Module 13117 (ChatInputConstants)
+import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;
 
 const obj = { easing: native.STANDARD_EASING, duration: 250 };

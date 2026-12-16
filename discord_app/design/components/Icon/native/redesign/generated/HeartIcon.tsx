@@ -1,9 +1,9 @@
-// === Module 8856: HeartIcon ===
+// === Module 8862: HeartIcon ===
 
-// Module 8856 (HeartIcon)
+// Module 8862 (HeartIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod8857 from "module_8857" /* 8857 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod8863 from "module_8863" /* 8863 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HeartIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8857, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8863, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

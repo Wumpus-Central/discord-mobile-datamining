@@ -1,21 +1,21 @@
-// === Module 13116: useActivityShelfItem ===
+// === Module 13176: useActivityShelfItem ===
 
-// Module 13116 (useActivityShelfItem)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Server from "Server" /* 2123 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5229 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7737 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7972 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9988 */;
-import getPlatformDefault from "getPlatform" /* 12343 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13117 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13118 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13119 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13120 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13121 */;
+// Module 13176 (useActivityShelfItem)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import Server from "Server" /* 2124 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9994 */;
+import getPlatformDefault from "getPlatform" /* 12402 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13177 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13178 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13179 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13180 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13181 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 
 require = fn;
 function useActivityAction(applicationId) {
@@ -97,7 +97,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ function useOnActivityItemSelected(arg0) {
               }
             }
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp22) {
           dependencyMap = tmp;
@@ -167,7 +167,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ function useOnActivityItemSelected(arg0) {
             return obj;
           }
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp24) {
           dependencyMap = tmp;
           throw tmp24;
@@ -252,7 +252,7 @@ function useOnActivityItemSelected(arg0) {
     }) : undefined;
   }
 }
-const STAFF_RELEASE_PHASES = fn(2150).STAFF_RELEASE_PHASES;
+const STAFF_RELEASE_PHASES = fn(2151).STAFF_RELEASE_PHASES;
 const ApplicationFlags = fn(1071).ApplicationFlags;
 const ActivityAction = { START: 0, [0]: "START", JOIN: 1, [1]: "JOIN", LEAVE: 2, [2]: "LEAVE" };
 const size = fn(2);

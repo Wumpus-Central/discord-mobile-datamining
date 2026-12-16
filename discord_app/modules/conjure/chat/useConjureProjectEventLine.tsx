@@ -1,12 +1,12 @@
-// === Module 19456: useConjureProjectEventLine ===
+// === Module 19473: useConjureProjectEventLine ===
 
-// Module 19456 (useConjureProjectEventLine)
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11998 */;
+// Module 19473 (useConjureProjectEventLine)
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12004 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
@@ -183,18 +183,18 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
 export function getRemixedEventBullets(arg0) {
   const intl = util.intl;
   const format = intl.format;
-  const tmp4 = _modDef4443;
+  const tmp4 = _modDef4451;
   if (arg0) {
     items = [format(tmp4.YNr0YO, {}), , ];
     const intl3 = util.intl;
-    items[1] = intl3.format(_modDef4443["9BOi1s"], {});
+    items[1] = intl3.format(_modDef4451["9BOi1s"], {});
     const intl4 = util.intl;
-    items[2] = intl4.format(_modDef4443.BjYCsY, {});
+    items[2] = intl4.format(_modDef4451.BjYCsY, {});
     let items1 = items;
   } else {
     items1 = [format(tmp4.s8PIYh, {}), ];
     const intl2 = util.intl;
-    items1[1] = intl2.format(_modDef4443.TQN0MY, {});
+    items1[1] = intl2.format(_modDef4451.TQN0MY, {});
   }
   return items1;
 }

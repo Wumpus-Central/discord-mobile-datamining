@@ -1,8 +1,8 @@
-// === Module 19846: getFriendStatusCounts ===
+// === Module 19863: getFriendStatusCounts ===
 
-// Module 19846 (getFriendStatusCounts)
-import PresenceStore from "PresenceStore" /* 5687 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
+// Module 19863 (getFriendStatusCounts)
+import PresenceStore from "PresenceStore" /* 5692 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
 
 const StatusTypes = fn(1071).StatusTypes;
 const size = fn(2);

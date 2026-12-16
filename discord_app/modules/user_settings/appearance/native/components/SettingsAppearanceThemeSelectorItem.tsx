@@ -1,23 +1,23 @@
-// === Module 17532: SettingsAppearanceThemeSelectorItem ===
+// === Module 17548: SettingsAppearanceThemeSelectorItem ===
 
-// Module 17532 (SettingsAppearanceThemeSelectorItem)
+// Module 17548 (SettingsAppearanceThemeSelectorItem)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import utils_ColorDefault from "utils/Color" /* 5305 */;
-import themes from "themes" /* 5329 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5368 */;
-import useToken from "useToken" /* 5817 */;
-import Pressables from "Pressables" /* 6930 */;
-import ThemedGradient from "ThemedGradient" /* 10692 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16084 */;
-import _modDef17533 from "module_17533" /* 17533 */;
-import SynchronizeIconNativeDefault from "SynchronizeIconNative" /* 17534 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
+import utils_ColorDefault from "utils/Color" /* 5308 */;
+import themes from "themes" /* 5332 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5371 */;
+import useToken from "useToken" /* 5822 */;
+import Pressables from "Pressables" /* 6936 */;
+import ThemedGradient from "ThemedGradient" /* 10698 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16098 */;
+import _modDef17549 from "module_17549" /* 17549 */;
+import SynchronizeIconNativeDefault from "SynchronizeIconNative" /* 17550 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17531 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17547 */;
 
 const ThemedGradientDefault = ThemedGradient;
 
@@ -41,7 +41,7 @@ function GradientThemeBackground(arg0) {
   obj4.mixColorOverride = isThemeDarkResult ? closure_10 : closure_11;
   const items1 = [timestampProducer(ThemedGradientDefault, obj4), ];
   if (isThemeLocked) {
-    const obj6 = { source: _modDef17533, style: tmp4.lock };
+    const obj6 = { source: _modDef17549, style: tmp4.lock };
     isThemeLocked = timestampProducer(native.Icon, obj6);
   }
   items1[1] = isThemeLocked;
@@ -93,7 +93,7 @@ function CustomThemeBackground(arg0) {
   obj4.customTheme = item;
   const items1 = [timestampProducer(ThemedGradient.CustomThemedGradient, obj4), ];
   if (isThemeLocked) {
-    const obj6 = { source: _modDef17533, style: tmp4.lock };
+    const obj6 = { source: _modDef17549, style: tmp4.lock };
     isThemeLocked = timestampProducer(native.Icon, obj6);
   }
   items1[1] = isThemeLocked;
@@ -104,14 +104,14 @@ const View = fn(17).View;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let obj2 = { rippleColor: { color: nativeDefault.unsafe_rawColors.TRANSPARENT }, themeSelectorItemContainer: { width: SettingsAppearanceConstants.THEME_ITEM_WIDTH, height: SettingsAppearanceConstants.THEME_ITEM_HEIGHT }, themeSelectorItem: null, newRedCircle: null };
 let obj3 = { color: nativeDefault.unsafe_rawColors.TRANSPARENT };
 obj2.themeSelectorItem = { borderRadius: nativeDefault.radii.sm, padding: SettingsAppearanceConstants.THEME_ITEM_PADDING };
 let size = { backgroundColor: nativeDefault.unsafe_rawColors.RED_430, width: 12, height: 12, borderRadius: nativeDefault.radii.sm, position: "absolute", top: 0, right: 0 };
 obj2.newRedCircle = size;
 let closure_8 = createStyles.createStyles(obj2);
-createStyles = fn(5307);
+createStyles = fn(5310);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { themeSelectorGradientBackground: { justifyContent: "center", width: "100%", height: "100%" }, lock: null };
   const internal = nativeDefault.internal;

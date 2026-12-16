@@ -1,6 +1,6 @@
-// === Module 5871: ConversationConstants ===
+// === Module 5876: ConversationConstants ===
 
-// Module 5871 (ConversationConstants)
+// Module 5876 (ConversationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conversations/ConversationConstants.tsx");

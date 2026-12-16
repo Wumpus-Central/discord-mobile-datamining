@@ -1,14 +1,14 @@
-// === Module 11049: Timestamp ===
+// === Module 11055: Timestamp ===
 
-// Module 11049 (Timestamp)
+// Module 11055 (Timestamp)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11050 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11056 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { timestamp: { color: nativeDefault.colors.TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -34,14 +34,14 @@ export default function Timestamp(node) {
     obj2.style = timestamp2;
     obj2.onPress = fn;
     obj2.children = tmp3;
-    let tmp4Result = jsx(node(5826).Text, { variant, color: "none", style: null, onPress: null, children: null });
+    let tmp4Result = jsx(node(5831).Text, { variant, color: "none", style: null, onPress: null, children: null });
   } else {
     let timestamp = tmp.timestamp;
     if (timestamp == null) {
       timestamp = style;
     }
     const obj = { style: timestamp, onPress: fn, children: tmp3 };
-    tmp4Result = jsx(node(1188).LegacyText, { style: timestamp, onPress: fn, children: tmp3 });
+    tmp4Result = jsx(node(1189).LegacyText, { style: timestamp, onPress: fn, children: tmp3 });
   }
   return tmp4Result;
 };

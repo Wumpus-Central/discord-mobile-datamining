@@ -1,18 +1,18 @@
-// === Module 20634: MobileGiftIntentCardManager ===
+// === Module 20654: MobileGiftIntentCardManager ===
 
-// Module 20634 (MobileGiftIntentCardManager)
+// Module 20654 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Timers from "Timers" /* 5149 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10684 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MessageStore from "MessageStore" /* 6232 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8715 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20635 */;
+import Timers from "Timers" /* 5157 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10690 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8721 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20655 */;
 
 require = fn;
-const PremiumConstants = fn(1391);
+const PremiumConstants = fn(1392);
 ({ GiftIntentSecondaryAction: metroImportDefault, GiftIntentType: closure_8 } = PremiumConstants);
 class MobileGiftIntentCardManager extends tmp3 {
 }
@@ -30,10 +30,10 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
       if (id === SelectedChannelStore.getChannelId()) {
         if (MessageStore.isReady(id)) {
           if (self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)) {
-            const result = tmp(10572).logMessageGiftIntentShown(found);
+            const result = tmp(10578).logMessageGiftIntentShown(found);
             const userAffinity = self.getUserAffinity(found);
-            const tmpResult = tmp(10572);
-            const obj = { name: tmp(1266).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1266).ImpressionTypes.VIEW, properties: null };
+            const tmpResult = tmp(10578);
+            const obj = { name: tmp(1267).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1267).ImpressionTypes.VIEW, properties: null };
             const obj2 = { gift_intent_type: constants2.FRIEND_ANNIVERSARY, dm_affinity: null, channel_id: null };
             let dmProbability;
             if (userAffinity != null) {
@@ -42,8 +42,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             obj2.dm_affinity = dmProbability;
             obj2.channel_id = id;
             obj.properties = obj2;
-            tmp(5833).trackImpression(obj);
-            const tmpResult2 = tmp(5833);
+            tmp(5838).trackImpression(obj);
+            const tmpResult2 = tmp(5838);
           }
         } else {
           MessageStore.whenReady(id, () => {

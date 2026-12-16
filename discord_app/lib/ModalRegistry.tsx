@@ -1,6 +1,6 @@
-// === Module 20042: ModalRegistry ===
+// === Module 20062: ModalRegistry ===
 
-// Module 20042 (ModalRegistry)
+// Module 20062 (ModalRegistry)
 import size from "module_2" /* 2 */;
 
 class ModalRegistry {

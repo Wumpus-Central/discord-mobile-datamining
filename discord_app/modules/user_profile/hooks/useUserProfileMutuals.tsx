@@ -1,12 +1,12 @@
-// === Module 11968: useUserProfileMutuals ===
+// === Module 11974: useUserProfileMutuals ===
 
-// Module 11968 (useUserProfileMutuals)
+// Module 11974 (useUserProfileMutuals)
 import apply from "apply" /* 12 */;
-import usePrevValueDefault from "usePrevValue" /* 9363 */;
+import usePrevValueDefault from "usePrevValue" /* 9369 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
-import SortedGuildStore from "SortedGuildStore" /* 6161 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 
 const require = globalThis.__r;
 

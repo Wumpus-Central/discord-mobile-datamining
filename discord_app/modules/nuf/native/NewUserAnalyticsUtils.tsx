@@ -1,8 +1,8 @@
-// === Module 13794: NewUserAnalyticsUtils ===
+// === Module 13801: NewUserAnalyticsUtils ===
 
-// Module 13794 (NewUserAnalyticsUtils)
+// Module 13801 (NewUserAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

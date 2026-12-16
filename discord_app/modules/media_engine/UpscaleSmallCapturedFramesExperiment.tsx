@@ -1,7 +1,7 @@
-// === Module 16113: UpscaleSmallCapturedFramesExperiment ===
+// === Module 16127: UpscaleSmallCapturedFramesExperiment ===
 
-// Module 16113 (UpscaleSmallCapturedFramesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16127 (UpscaleSmallCapturedFramesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-upscale-small-captured-frames", kind: "user", defaultConfig: { minCaptureWidth: 0, minCaptureHeight: 0 }, variations: null };

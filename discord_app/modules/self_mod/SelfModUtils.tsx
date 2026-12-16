@@ -1,7 +1,7 @@
-// === Module 8743: SelfModUtils ===
+// === Module 8749: SelfModUtils ===
 
-// Module 8743 (SelfModUtils)
-import UserStore from "UserStore" /* 1389 */;
+// Module 8749 (SelfModUtils)
+import UserStore from "UserStore" /* 1390 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/SelfModUtils.tsx");

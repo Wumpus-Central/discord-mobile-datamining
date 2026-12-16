@@ -1,26 +1,26 @@
-// === Module 10041: EmbeddedActivitiesActionCreators ===
+// === Module 10047: EmbeddedActivitiesActionCreators ===
 
-// Module 10041 (EmbeddedActivitiesActionCreators)
+// Module 10047 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5139 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5229 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5869 */;
-import createProxyTicket from "createProxyTicket" /* 7909 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10006 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5147 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
+import createProxyTicket from "createProxyTicket" /* 7915 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10012 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12096 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12155 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 
 require = fn;
 let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0) {
@@ -34,7 +34,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -80,7 +80,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
           closure_141_26 = undefined;
           c17 = 1;
           c18 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -302,9 +302,9 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 }
                 let tmp2 = type === constants.GUILD_VOICE;
                 application = application.getApplication(arg0);
-                const result = closure_1_0(2157).supportsEmbeddedSurface(application, closure_1_0(5499).EmbeddedSurfaceType.MAIN);
-                const obj = closure_1_0(2157);
-                const result1 = closure_1_0(12369).isActivityInTextSupportedForChannel(type);
+                const result = closure_1_0(2158).supportsEmbeddedSurface(application, closure_1_0(5502).EmbeddedSurfaceType.MAIN);
+                const obj = closure_1_0(2158);
+                const result1 = closure_1_0(12428).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -436,7 +436,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -473,7 +473,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
           let currentUser;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -597,33 +597,33 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                         obj2.error_status = error_status;
                         obj2.error_reason_code = error_reason_code;
                         obj2.source = source;
-                        nonce(1258).track(constants.ACTIVITY_INTERACTION_CALLBACK_ERROR, obj2);
+                        nonce(1259).track(constants.ACTIVITY_INTERACTION_CALLBACK_ERROR, obj2);
                         if (null != error_code) {
                           if (null != error_message) {
                             if (null != error_status) {
                               const obj3 = { status: error_status, body: null };
                               const obj4 = { message: error_message, code: error_code };
                               obj3.body = obj4;
-                              const tmp21 = new nonce(5980)(obj3);
+                              const tmp21 = new nonce(5985)(obj3);
                               closure_1_1(tmp21);
                             }
                           }
                         }
                         if (null != error_reason_code) {
-                          if (error_reason_code in nonce(6240).ReasonCodes) {
-                            const tmp14 = new nonce(6240)(error_reason_code);
+                          if (error_reason_code in nonce(6246).ReasonCodes) {
+                            const tmp14 = new nonce(6246)(error_reason_code);
                             closure_1_1(tmp14);
                           }
                         }
-                        const obj = nonce(1258);
-                        const tmp3Result = nonce(6240);
-                        closure_1_1(new nonce(6240)(nonce(6240).ReasonCodes.UNKNOWN));
-                        const tmp3Result1 = new nonce(6240)(nonce(6240).ReasonCodes.UNKNOWN);
+                        const obj = nonce(1259);
+                        const tmp3Result = nonce(6246);
+                        closure_1_1(new nonce(6246)(nonce(6246).ReasonCodes.UNKNOWN));
+                        const tmp3Result1 = new nonce(6246)(nonce(6246).ReasonCodes.UNKNOWN);
                       }
                     };
                   }
                 };
-                nonce(11336)(obj);
+                nonce(11342)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -723,7 +723,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -758,7 +758,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
           closure_130_15 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -1022,7 +1022,7 @@ let closure_30 = async function _uploadImageAttachment(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1100,10 +1100,10 @@ let closure_31 = async function _sendEmbeddedActivityInvite() {
     closure_130_1(closure_130_2[57]).sendInvite(closure_129_1, closure_129_5.code, closure_129_3, closure_129_4);
     closure_130_1(closure_130_2[57]);
   }
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({ activityChannelId: closure_129_0, invitedChannelId: closure_129_1, applicationId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 let closure_32 = async function _sendEmbeddedActivityInviteUser() {
   await closure_130_1(closure_130_2[55]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 }, closure_129_3);
@@ -1122,10 +1122,10 @@ let closure_32 = async function _sendEmbeddedActivityInviteUser() {
   }
   { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 };
   closure_130_1(closure_130_2[57]).sendInvite(closure_129_7, closure_129_6.code, closure_129_3, closure_129_4, content);
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({ channelId: closure_129_0, applicationId: closure_129_1, userId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4, prefixedContent: closure_129_5 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 let closure_33 = async function _validateTestMode(arg0) {
   if (c1 === 2) {
@@ -1138,7 +1138,7 @@ let closure_33 = async function _validateTestMode(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1204,7 +1204,7 @@ let closure_34 = async function _refreshProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1320,12 +1320,12 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(10042).getOrFetchApplicationCommandIndexForTarget;
-let closure_16 = fn(2150).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
+let closure_5 = fn(10048).getOrFetchApplicationCommandIndexForTarget;
+let closure_16 = fn(2151).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);
-const INSTALL_LESS_APP_IDS = fn(1366).INSTALL_LESS_APP_IDS;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const INSTALL_LESS_APP_IDS = fn(1367).INSTALL_LESS_APP_IDS;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 let closure_25 = { NO_PRIMARY_APP_COMMAND: 1, [1]: "NO_PRIMARY_APP_COMMAND", UNAUTHORIZED: 2, [2]: "UNAUTHORIZED", NO_CHANNEL: 3, [3]: "NO_CHANNEL", FAILED_ACTIVITY_LAUNCH_CHECKS: 4, [4]: "FAILED_ACTIVITY_LAUNCH_CHECKS" };
 let closure_27 = { OTHER: 0, [0]: "OTHER", NO_APPLICATION_ID: 1, [1]: "NO_APPLICATION_ID", UNKNOWN_USER_OR_APPLICATION: 2, [2]: "UNKNOWN_USER_OR_APPLICATION", INVALID_CHANNEL: 3, [3]: "INVALID_CHANNEL", LAUNCHABILITY_CHECK_FAILED_OTHER: 4, [4]: "LAUNCHABILITY_CHECK_FAILED_OTHER", NO_USE_EMBEDDED_ACTIVITIES_PERMISSION: 5, [5]: "NO_USE_EMBEDDED_ACTIVITIES_PERMISSION", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS: 6, [6]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS", FAILED_ACTIVITY_LAUNCH_CHECKS: 7, [7]: "FAILED_ACTIVITY_LAUNCH_CHECKS", NOT_CONNECTED_TO_VOICE_CHANNEL: 8, [8]: "NOT_CONNECTED_TO_VOICE_CHANNEL", AIT_NOT_ENABLED_FOR_USER: 9, [9]: "AIT_NOT_ENABLED_FOR_USER", CHANNEL_CONTENT_GATED: 10, [10]: "CHANNEL_CONTENT_GATED" };
 const size = fn(2);

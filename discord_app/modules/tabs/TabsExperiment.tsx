@@ -1,8 +1,8 @@
-// === Module 13959: TabsExperiment ===
+// === Module 13966: TabsExperiment ===
 
-// Module 13959 (TabsExperiment)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 13966 (TabsExperiment)
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-12-desktop-channel-tabs", kind: "user", defaultConfig: { enabled: false, newTabExperience: "popout" }, variations: { 0: { enabled: false, newTabExperience: "popout" }, 1: { enabled: true, newTabExperience: "popout" }, 2: { enabled: true, newTabExperience: "friends" } } });

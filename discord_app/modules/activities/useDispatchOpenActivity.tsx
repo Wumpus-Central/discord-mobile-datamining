@@ -1,6 +1,6 @@
-// === Module 14460: useDispatchOpenActivity ===
+// === Module 14470: useDispatchOpenActivity ===
 
-// Module 14460 (useDispatchOpenActivity)
+// Module 14470 (useDispatchOpenActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import noop from "module_19" /* 19 */;
 

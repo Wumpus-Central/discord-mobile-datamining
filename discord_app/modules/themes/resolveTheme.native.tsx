@@ -1,16 +1,16 @@
-// === Module 1239: resolveTheme ===
+// === Module 1240: resolveTheme ===
 
-// Module 1239 (resolveTheme)
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9844 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+// Module 1240 (resolveTheme)
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9850 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 require = fn;
-const ThemeConstants = fn(1196);
+const ThemeConstants = fn(1197);
 ({ PROTO_THEME_MAP_MOBILE_REFRESH: closure_6, SystemTheme: metroImportDefault, SystemThemeState: closure_8 } = ThemeConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/themes/resolveTheme.native.tsx");

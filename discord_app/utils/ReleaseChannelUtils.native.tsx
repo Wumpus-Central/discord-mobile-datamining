@@ -1,10 +1,10 @@
-// === Module 6063: ReleaseChannelUtils ===
+// === Module 6068: ReleaseChannelUtils ===
 
-// Module 6063 (ReleaseChannelUtils)
-import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
+// Module 6068 (ReleaseChannelUtils)
+import ClientInfoUtils from "ClientInfoUtils" /* 1381 */;
 
 const ReleaseChannel = ClientInfoUtils.getConstants().ReleaseChannel;
-let PlatformUtils = fn(1381);
+let PlatformUtils = fn(1382);
 PlatformUtils = PlatformUtils.isAndroid();
 if (PlatformUtils) {
   PlatformUtils = -1 === ReleaseChannel.indexOf("canary");

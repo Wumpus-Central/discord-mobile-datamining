@@ -1,12 +1,12 @@
-// === Module 16028: useConnectionFilteredAppIdentities ===
+// === Module 16042: useConnectionFilteredAppIdentities ===
 
-// Module 16028 (useConnectionFilteredAppIdentities)
+// Module 16042 (useConnectionFilteredAppIdentities)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_3 = fn(2155).APPLICATION_IDENTITY_CONNECTIONS_ALLOWED_APPLICATIONS;
+let closure_3 = fn(2156).APPLICATION_IDENTITY_CONNECTIONS_ALLOWED_APPLICATIONS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_application_identity/hooks/useConnectionFilteredAppIdentities.tsx");
 

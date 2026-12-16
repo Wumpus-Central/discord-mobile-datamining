@@ -1,6 +1,6 @@
-// === Module 14694: ? ===
+// === Module 14704: ? ===
 
-// Module 14694
+// Module 14704
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/static_idle_orb.png.js");

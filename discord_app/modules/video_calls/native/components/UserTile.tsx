@@ -1,42 +1,42 @@
-// === Module 14379: UserTile ===
+// === Module 14389: UserTile ===
 
-// Module 14379 (UserTile)
+// Module 14389 (UserTile)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import _modDef12589 from "module_12589" /* 12589 */;
-import _modDef14405 from "module_14405" /* 14405 */;
-import _modDef14406 from "module_14406" /* 14406 */;
-import _modDef14407 from "module_14407" /* 14407 */;
-import _modDef14408 from "module_14408" /* 14408 */;
-import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14409 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import _modDef12648 from "module_12648" /* 12648 */;
+import _modDef14415 from "module_14415" /* 14415 */;
+import _modDef14416 from "module_14416" /* 14416 */;
+import _modDef14417 from "module_14417" /* 14417 */;
+import _modDef14418 from "module_14418" /* 14418 */;
+import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14419 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5511 */;
-import VoiceChannelEffectsStore from "VoiceChannelEffectsStore" /* 14380 */;
+import SoundboardStore from "SoundboardStore" /* 5514 */;
+import VoiceChannelEffectsStore from "VoiceChannelEffectsStore" /* 14390 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(14380).clearVoiceChannelEffectForUser;
+let closure_8 = fn(14390).clearVoiceChannelEffectForUser;
 const VideoToggleState = fn(1071).VideoToggleState;
-const ParticipantTypes = fn(5510).ParticipantTypes;
-const MediaEngineContextTypes = fn(5515).MediaEngineContextTypes;
+const ParticipantTypes = fn(5513).ParticipantTypes;
+const MediaEngineContextTypes = fn(5520).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { container: { flex: 1, width: "100%", alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BLACK }, imageBackground: { flex: 1, justifyContent: "center", alignItems: "center", alignSelf: "stretch" }, autoDisabledVideoWrapper: { width: "100%", flexDirection: "row", justifyContent: "center" }, autoDisabledVideo: null, autoDisabledVideoTextWrapper: null, statusWrapper: null, labelText: null };
 let obj4 = { backgroundColor: null, alignItems: "center", height: 24 };
-let ColorUtils = fn(5304);
+let ColorUtils = fn(5307);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj.autoDisabledVideo = obj4;
 let obj3 = { flex: 1, width: "100%", alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BLACK };
 obj.autoDisabledVideoTextWrapper = { borderRadius: nativeDefault.radii.sm, flexDirection: "row", justifyContent: "space-evenly", paddingHorizontal: 8, paddingVertical: 4, alignItems: "center" };
 let size = { position: "absolute", bottom: 8, right: 8, backgroundColor: null, borderRadius: null, width: 24, height: 24, justifyContent: "center", alignItems: "center" };
-ColorUtils = fn(5304);
+ColorUtils = fn(5307);
 size.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 size.borderRadius = nativeDefault.radii.md;
 obj.statusWrapper = size;
@@ -106,7 +106,7 @@ let closure_19 = noop.memo(function VideoContent(guildId) {
       items = [, ];
       ({ autoDisabledVideo: arr[0], autoDisabledVideoTextWrapper: arr[1] } = closure_1);
       obj2.style = items;
-      const obj3 = { source: _modDef12589, size: native.Icon.Sizes.SMALL, disableColor: true };
+      const obj3 = { source: _modDef12648, size: native.Icon.Sizes.SMALL, disableColor: true };
       const items1 = [colors(native.Icon, obj3), ];
       const obj4 = { variant: "body-sm/normal", color: "text-default", style: closure_1.labelText, children: null };
       const intl = util.intl;
@@ -136,11 +136,11 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
   }, items1), 3);
   let tmp5 = tmp4[1];
   if (tmp4[0]) {
-    let tmp6 = _modDef14405;
+    let tmp6 = _modDef14415;
   } else if (deafened) {
-    tmp6 = _modDef14406;
+    tmp6 = _modDef14416;
   } else if (muted) {
-    tmp6 = _modDef14407;
+    tmp6 = _modDef14417;
   }
   if (tmp5) {
     tmp5 = !tmp4[2];
@@ -151,8 +151,8 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       const obj2 = { style: null, children: null };
       const items2 = [tmp.statusWrapper, style];
       obj2.style = items2;
-      const obj3 = { source: _modDef14408, size: tmp2(1188).Icon.Sizes.SMALL, disableColor: true };
-      obj2.children = closure_15(tmp2(1188).Icon, obj3);
+      const obj3 = { source: _modDef14418, size: tmp2(1189).Icon.Sizes.SMALL, disableColor: true };
+      obj2.children = closure_15(tmp2(1189).Icon, obj3);
       tmp14 = closure_15(View, obj2);
     }
     const items3 = [tmp14, ];
@@ -166,8 +166,8 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       const obj5 = { style: null, children: null };
       items4[2] = obj4;
       obj5.style = items4;
-      const obj6 = { source: tmp6, size: tmp2(1188).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, disableColor: tmp6 === _modDef14405 };
-      obj5.children = closure_15(tmp2(1188).Icon, obj6);
+      const obj6 = { source: tmp6, size: tmp2(1189).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, disableColor: tmp6 === _modDef14415 };
+      obj5.children = closure_15(tmp2(1189).Icon, obj6);
       tmp19Result = closure_15(View, obj5);
     }
     const obj7 = { children: null };

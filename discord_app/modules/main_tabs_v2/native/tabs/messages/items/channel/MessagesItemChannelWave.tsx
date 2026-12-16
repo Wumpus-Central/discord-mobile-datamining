@@ -1,9 +1,9 @@
-// === Module 18426: MessagesItemChannelWave ===
+// === Module 18442: MessagesItemChannelWave ===
 
-// Module 18426 (MessagesItemChannelWave)
-import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
+// Module 18442 (MessagesItemChannelWave)
+import util from "util" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

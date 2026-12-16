@@ -1,14 +1,14 @@
-// === Module 10019: useShouldForcePipOrientation ===
+// === Module 10025: useShouldForcePipOrientation ===
 
-// Module 10019 (useShouldForcePipOrientation)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10006 */;
-import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10020 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+// Module 10025 (useShouldForcePipOrientation)
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10012 */;
+import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10026 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const CallConstants = fn(5510);
+const CallConstants = fn(5513);
 ({ isStreamParticipant: closure_6, ParticipantTypes: metroImportDefault } = CallConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/components/useShouldForcePipOrientation.tsx");
@@ -77,17 +77,17 @@ export function useShouldForcePipOrientation(channel) {
   if (null != focusedEmbeddedActivityParticipant) {
     if (closure_6(focusedEmbeddedActivityParticipant)) {
       if (null == stateFromStores) {
-        return tmp2(9053).OrientationType.LANDSCAPE;
+        return tmp2(9059).OrientationType.LANDSCAPE;
       }
     }
   }
-  if (activityLockOrientation === channel(2151).EmbeddedActivityOrientationLockState.LANDSCAPE) {
-    OrientationType = tmp2(9053).OrientationType;
+  if (activityLockOrientation === channel(2152).EmbeddedActivityOrientationLockState.LANDSCAPE) {
+    OrientationType = tmp2(9059).OrientationType;
     let LANDSCAPE = OrientationType.LANDSCAPE;
   } else {
     LANDSCAPE = null;
-    if (activityLockOrientation === tmp2(2151).EmbeddedActivityOrientationLockState.PORTRAIT) {
-      LANDSCAPE = tmp2(9053).OrientationType.PORTRAIT;
+    if (activityLockOrientation === tmp2(2152).EmbeddedActivityOrientationLockState.PORTRAIT) {
+      LANDSCAPE = tmp2(9059).OrientationType.PORTRAIT;
     }
   }
   const obj3 = channel(504);

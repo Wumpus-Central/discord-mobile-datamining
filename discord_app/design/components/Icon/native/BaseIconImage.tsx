@@ -1,13 +1,13 @@
-// === Module 6021: BaseIconImage ===
+// === Module 6026: BaseIconImage ===
 
-// Module 6021 (BaseIconImage)
-import useToken from "useToken" /* 5817 */;
-import FastImageDefault from "FastImage" /* 6022 */;
+// Module 6026 (BaseIconImage)
+import useToken from "useToken" /* 5822 */;
+import FastImageDefault from "FastImage" /* 6027 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let closure_4 = { xxs: { width: 12, height: 12 }, xs: { width: 16, height: 16 }, sm: { width: 18, height: 18 }, md: { width: 24, height: 24 }, lg: { width: 32, height: 32 }, custom: { width: "t", height: "formatToPlainString" }, refresh_sm: { width: 18, height: 18 } };
+let closure_4 = { xxs: { width: 12, height: 12 }, xs: { width: 16, height: 16 }, sm: { width: 18, height: 18 }, md: { width: 24, height: 24 }, lg: { width: 32, height: 32 }, custom: { width: "AnalyticEvents", height: "String" }, refresh_sm: { width: 18, height: 18 } };
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Icon/native/BaseIconImage.tsx");
 

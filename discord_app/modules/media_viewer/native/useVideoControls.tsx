@@ -1,20 +1,20 @@
-// === Module 8987: useVideoControls ===
+// === Module 8993: useVideoControls ===
 
-// Module 8987 (useVideoControls)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8985 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8988 */;
+// Module 8993 (useVideoControls)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8991 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8994 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
-let obj4 = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
-const createStyles = fn(5307);
+let obj4 = module_560.create(() => ({ controls: "format", paused: true }));
+const createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/useVideoControls.tsx");
@@ -72,7 +72,7 @@ export default function useVideoControls(index, portal, controls) {
 export const useVideoStateStore = obj4;
 export function initVideoStateStore() {
   ReactBatchUpdates.batchUpdates(() => {
-    state.setState({ controls: "formatToPlainString", paused: true });
+    state.setState({ controls: "format", paused: true });
   });
 }
 export function setMuted(isMuted) {

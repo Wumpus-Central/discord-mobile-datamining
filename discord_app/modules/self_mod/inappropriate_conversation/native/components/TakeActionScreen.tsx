@@ -1,24 +1,24 @@
-// === Module 18012: TakeActionScreen ===
+// === Module 18028: TakeActionScreen ===
 
-// Module 18012 (TakeActionScreen)
+// Module 18028 (TakeActionScreen)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 6014 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8086 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11817 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 let useState = fn(19).useState;
 const View = fn(17).View;
-const Constants = fn(11804);
+const Constants = fn(11810);
 ({ MODAL_LOCATION_CONTEXT_MOBILE: closure_10, NOFILTR_URL: closure_11, THROUGHLINE_URL: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 }, helplineGroup: null, textCenter: null };
 let obj3 = { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 };
 obj2.helplineGroup = { display: "flex", alignSelf: "stretch", gap: nativeDefault.space.PX_4 };
@@ -80,7 +80,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -98,12 +98,12 @@ export default function TakeActionButtons(senderId) {
             c1 = 1;
             dependencyMap = 1;
             const obj5 = {
-              value: tmp4(8389).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
+              value: tmp4(8395).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
                         dependencyMap(true);
-                        const result = c1(8081).showReportSuccessToast(closure_1_0, closure_1_1);
+                        const result = c1(8087).showReportSuccessToast(closure_1_0, closure_1_1);
                       }, () => {
-                        const intl = closure_1_0(1113).intl;
-                        closure_1_0(6016).presentFailedToast(intl.string(closure_1_0(1113).t["0YV04/"]));
+                        const intl = closure_1_0(1114).intl;
+                        closure_1_0(6021).presentFailedToast(intl.string(closure_1_0(1114).t["0YV04/"]));
                       }),
               done: false
             };
@@ -116,7 +116,7 @@ export default function TakeActionButtons(senderId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_5(false);
-          closure_128_3(tmp4(11817).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
+          closure_128_3(tmp4(11823).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         dependencyMap = 3;
         const obj = { value, done: true };

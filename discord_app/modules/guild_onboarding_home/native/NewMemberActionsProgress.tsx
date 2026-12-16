@@ -1,12 +1,12 @@
-// === Module 18593: NewMemberActionsProgress ===
+// === Module 18608: NewMemberActionsProgress ===
 
-// Module 18593 (NewMemberActionsProgress)
+// Module 18608 (NewMemberActionsProgress)
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7829 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8365 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8371 */;
 
 const require = fn;
 function ProgressBar(percent) {
@@ -22,11 +22,11 @@ function ProgressBar(percent) {
   return refs(View, obj);
 }
 const View = fn(17).View;
-const StaticChannelRoute = fn(5161).StaticChannelRoute;
-const GuildMemberFlags = fn(5226).GuildMemberFlags;
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
+const GuildMemberFlags = fn(5229).GuildMemberFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { padding: 16 }, horizontal: { flexDirection: "row", alignItems: "center" }, spaceBetween: { justifyContent: "space-between" }, spaceBelow: { marginBottom: 8 }, progressBackground: { borderRadius: nativeDefault.radii.round, height: 8, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL }, progressForeground: null };
 let obj3 = { borderRadius: nativeDefault.radii.round, height: 8, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.progressForeground = { backgroundColor: nativeDefault.colors.STATUS_POSITIVE_BACKGROUND, borderRadius: nativeDefault.radii.round, height: 8 };

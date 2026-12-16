@@ -1,28 +1,28 @@
-// === Module 16084: MobileThemesUtils ===
+// === Module 16098: MobileThemesUtils ===
 
-// Module 16084 (MobileThemesUtils)
+// Module 16098 (MobileThemesUtils)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import _modDef3245 from "module_3245" /* 3245 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5335 */;
-import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5336 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10693 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
-import SavedCustomThemeStore from "SavedCustomThemeStore" /* 16085 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
+import util from "util" /* 1114 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
+import _modDef3253 from "module_3253" /* 3253 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5338 */;
+import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5339 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10699 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+import SavedCustomThemeStore from "SavedCustomThemeStore" /* 16099 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 
 const require = globalThis.__r;
 
 require = fn;
 function getCustomThemesName() {
   const intl = util.intl;
-  return intl.string(_modDef3245.yl1iMm);
+  return intl.string(_modDef3253.yl1iMm);
 }
-const ClientThemesConstants = fn(1242);
+const ClientThemesConstants = fn(1243);
 ({ BACKGROUND_GRADIENT_PRESETS_MOBILE: metroImportDefault, HEXAGON_GRADIENT_PRESET: closure_8, REFRESH_STANDARD_BACKGROUND_THEMES: closure_9 } = ClientThemesConstants);
-const HexagonCampaignConstants = fn(5332);
+const HexagonCampaignConstants = fn(5335);
 ({ HexagonCampaignPerk: closure_10, HexagonCampaignPerkAvailability: closure_11 } = HexagonCampaignConstants);
 const MobileThemesUtils = "MobileThemesUtils";
 const size = fn(2);
@@ -150,7 +150,7 @@ export function useAllMobileThemes(mode) {
   const customThemeDisplaySettings = require("useCustomThemeDisplaySettings").useCustomThemeDisplaySettings(tmp4);
   let stateFromStores1 = null;
   if (undefined !== customThemeDisplaySettings) {
-    const obj2 = { type: tmp(1243).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT, getName: getCustomThemesName, theme: null, customThemeSettings: null };
+    const obj2 = { type: tmp(1244).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT, getName: getCustomThemesName, theme: null, customThemeSettings: null };
     ({ baseTheme: obj3.theme, customTheme: obj3.customThemeSettings } = customThemeDisplaySettings);
     stateFromStores1 = obj2;
   }
@@ -194,10 +194,10 @@ export function useAllMobileThemes(mode) {
         HermesBuiltin.arraySpread(closure_7, 1);
         tmp17 = items4;
       }
-      tmpResult10 = tmp(5336);
+      tmpResult10 = tmp(5339);
     }
     tmp17 = closure_7;
-    tmpResult9 = tmp(5335);
+    tmpResult9 = tmp(5338);
   }
   if (null != stateFromStores1) {
     const items5 = [];

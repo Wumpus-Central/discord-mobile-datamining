@@ -1,11 +1,11 @@
-// === Module 18175: FeaturedBlock ===
+// === Module 18191: FeaturedBlock ===
 
-// Module 18175 (FeaturedBlock)
+// Module 18191 (FeaturedBlock)
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7731 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8820 */;
-import FeaturedCategorySubblockDefault from "FeaturedCategorySubblock" /* 18176 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7737 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8826 */;
+import FeaturedCategorySubblockDefault from "FeaturedCategorySubblock" /* 18192 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -23,7 +23,7 @@ function Subblocks(style) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_5 = createStyles.createStyles({ container: { display: "flex", width: "100%", flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16 }, featuredSubblock: { flex: 1, flexBasis: 400, maxWidth: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/FeaturedBlock.tsx");

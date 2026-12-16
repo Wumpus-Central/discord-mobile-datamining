@@ -1,20 +1,20 @@
-// === Module 19710: useOnPressSearchItem ===
+// === Module 19727: useOnPressSearchItem ===
 
-// Module 19710 (useOnPressSearchItem)
-import util from "util" /* 1113 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import LinkingDefault from "Linking" /* 6014 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8046 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13400 */;
-import TrackingDefault from "Tracking" /* 13422 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13430 */;
+// Module 19727 (useOnPressSearchItem)
+import util from "util" /* 1114 */;
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12028 */;
+import TrackingDefault from "Tracking" /* 12050 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12059 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8509 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import SearchQueryStore from "SearchQueryStore" /* 13415 */;
+import ConversationStore from "ConversationStore" /* 8515 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SearchQueryStore from "SearchQueryStore" /* 12043 */;
 
 const require = globalThis.__r;
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -54,7 +54,7 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -85,7 +85,7 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
       } else {
         value.openGuildVoiceModal(closure_129_0, "Channel List");
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp12) {
       c3 = tmp;
@@ -93,13 +93,13 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
     }
   }
 };
-const SearchConstants = fn(9182);
+const SearchConstants = fn(9188);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(19711).SearchNavigatorScreens;
-const SearchFilterAddLocations = fn(9181).SearchFilterAddLocations;
+const SearchNavigatorScreens = fn(19728).SearchNavigatorScreens;
+const SearchFilterAddLocations = fn(9187).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
-const StaticChannelRoute = fn(5161).StaticChannelRoute;
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useOnPressSearchItem.tsx");
 
@@ -206,7 +206,7 @@ export function useOnPressConversationCitation(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -267,7 +267,7 @@ export function useOnPressConversationCitation(searchContext) {
               }
             });
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
       } catch (tmp12) {
@@ -387,7 +387,7 @@ export function useOnPressMediaItem(searchContext) {
 }
 export function useOnPressGroupDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  const navigation = searchContext(1506).useNavigation();
+  const navigation = searchContext(1507).useNavigation();
   items = [navigation, searchContext];
   return noop.useCallback((channelId) => {
     closure_0 = searchContext;
@@ -410,7 +410,7 @@ export function useOnPressGroupDMItem(searchContext) {
 }
 export function useOnPressDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  const navigation = searchContext(1506).useNavigation();
+  const navigation = searchContext(1507).useNavigation();
   items = [navigation, searchContext];
   return noop.useCallback((userId, arg1) => {
     closure_0 = searchContext;
@@ -487,7 +487,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
       }
       tmp22Result = searchContext(tmp23[31]);
     }
-    await "JSON";
+    await "IconComponent";
     if (arg0 !== 2) {
       const result = value.openMemberVerificationModal(closure_129_1, () => closure_2_19(closure_1_0));
       c3 = 3;
@@ -536,11 +536,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(13400).delayUntilNavigationComplete(() => {
+      const result = searchContext(12028).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(13400);
+      let obj2 = searchContext(12028);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

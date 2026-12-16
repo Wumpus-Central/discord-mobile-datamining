@@ -1,9 +1,9 @@
-// === Module 6162: ExpandedGuildFolderStore ===
+// === Module 6168: ExpandedGuildFolderStore ===
 
-// Module 6162 (ExpandedGuildFolderStore)
+// Module 6168 (ExpandedGuildFolderStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 let set = new Set();
 const PersistedStore = initializeDefault.PersistedStore;

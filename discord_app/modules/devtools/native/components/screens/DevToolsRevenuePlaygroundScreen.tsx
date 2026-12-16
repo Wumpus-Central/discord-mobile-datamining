@@ -1,30 +1,30 @@
-// === Module 17971: DevToolsRevenuePlaygroundScreen ===
+// === Module 17987: DevToolsRevenuePlaygroundScreen ===
 
-// Module 17971 (DevToolsRevenuePlaygroundScreen)
+// Module 17987 (DevToolsRevenuePlaygroundScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6088 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowArrow from "TableRowArrow" /* 6934 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7771 */;
-import TableSwitchRow from "TableSwitchRow" /* 7776 */;
-import IAPUtils from "IAPUtils" /* 10333 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11094 */;
+import native from "native" /* 1189 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6093 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowArrow from "TableRowArrow" /* 6940 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7777 */;
+import TableSwitchRow from "TableSwitchRow" /* 7782 */;
+import IAPUtils from "IAPUtils" /* 10339 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11100 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8715 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import UserStore from "UserStore" /* 1389 */;
-import DevSettingsStore from "DevSettingsStore" /* 5829 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8721 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserStore from "UserStore" /* 1390 */;
+import DevSettingsStore from "DevSettingsStore" /* 5834 */;
 
 require = fn;
 function describeServerError(status) {
@@ -198,7 +198,7 @@ function FriendAnniversary() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -291,7 +291,7 @@ function FriendAnniversary() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -653,7 +653,7 @@ function FriendAnniversary() {
   return closure_18(closure_19, obj16);
 }
 function TrialOfferSheetExample() {
-  premiumTrialOffer = premiumTrialOffer(6118).usePremiumTrialOffer();
+  premiumTrialOffer = premiumTrialOffer(6124).usePremiumTrialOffer();
   let obj2 = {
     label: "Trial Offer Nitro Basic",
     subLabel: "No trial offer in store",
@@ -667,13 +667,13 @@ function TrialOfferSheetExample() {
 
             }
         };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17972, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17988, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };
-  items = [closure_17(premiumTrialOffer(6921).TableRow, obj2), ];
+  items = [closure_17(premiumTrialOffer(6927).TableRow, obj2), ];
   const obj3 = { title: "Trial Offers", hasIcons: false, children: null };
-  items[1] = closure_17(premiumTrialOffer(6921).TableRow, {
+  items[1] = closure_17(premiumTrialOffer(6927).TableRow, {
     label: "Trial Offer Nitro",
     subLabel: "No trial offer in store",
     disabled: null == premiumTrialOffer,
@@ -686,12 +686,12 @@ function TrialOfferSheetExample() {
 
             }
         };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17972, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17988, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   });
   obj3.children = items;
-  return closure_18(premiumTrialOffer(7012).TableRowGroup, obj3);
+  return closure_18(premiumTrialOffer(7018).TableRowGroup, obj3);
 }
 function PremiumToggles() {
   items = [DevSettingsStore];
@@ -704,7 +704,7 @@ function PremiumToggles() {
     hasIcons: false,
     children: stateFromStores.map((item) => {
       [tmp, tmp2, ] = item;
-      return closure_17(closure_0(7776).TableSwitchRow, {
+      return closure_17(closure_0(7782).TableSwitchRow, {
         label: tmp3,
         subLabel: tmp,
         value: tmp2,
@@ -827,15 +827,15 @@ function GuildTagBadges() {
   return closure_1_17(TableRowGroup.TableRowGroup, obj);
 }
 const ScrollView = fn(17).ScrollView;
-const DevSettingsCategory = fn(5829).DevSettingsCategory;
-const PremiumConstants = fn(1391);
+const DevSettingsCategory = fn(5834).DevSettingsCategory;
+const PremiumConstants = fn(1392);
 ({ GiftIntentType: closure_15, PremiumTypes: closure_16 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18, Fragment: closure_19 } = jsxProd);
 let items = [{ label: "None", value: null }, { label: "1", value: 1 }, { label: "2", value: 2 }, { label: "3", value: 3 }, { label: "4", value: 4 }, { label: "5", value: 5 }, { label: "10", value: 10 }, { label: "25", value: 25 }];
 let c21 = "/users/@me/gift-intents/dismissals";
 const FRIEND_ANNIVERSARY = "FRIEND_ANNIVERSARY";
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, scrollContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.scrollContainer = { padding: nativeDefault.space.PX_16 };

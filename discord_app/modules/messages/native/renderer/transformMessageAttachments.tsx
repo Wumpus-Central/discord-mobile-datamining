@@ -1,21 +1,21 @@
-// === Module 14979: transformMessageAttachments ===
+// === Module 14990: transformMessageAttachments ===
 
-// Module 14979 (transformMessageAttachments)
+// Module 14990 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5918 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5920 */;
-import noConflictDefault from "noConflict" /* 6642 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8486 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8745 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8746 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8766 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8768 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8991 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11656 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12232 */;
+import util from "util" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5923 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5925 */;
+import noConflictDefault from "noConflict" /* 6648 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8492 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8751 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8752 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8772 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8774 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8997 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11662 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12291 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

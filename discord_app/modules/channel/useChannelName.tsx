@@ -1,13 +1,13 @@
-// === Module 5922: useChannelName ===
+// === Module 5927: useChannelName ===
 
-// Module 5922 (useChannelName)
-import util from "util" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
+// Module 5927 (useChannelName)
+import util from "util" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5724 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ExperimentStore from "ExperimentStore" /* 5729 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
@@ -75,9 +75,9 @@ function computeChannelName(channel, UserStore, RelationshipStore) {
         if (mapped2.length > 0) {
           let joined = mapped2.join(", ");
         } else {
-          const intl2 = tmp25(1113).intl;
+          const intl2 = tmp25(1114).intl;
           const obj = { name: UserUtilsDefault.getName(UserStore.getCurrentUser()) };
-          joined = intl2.formatToPlainString(tmp25(1113).t["9Uk8PF"], obj);
+          joined = intl2.formatToPlainString(tmp25(1114).t["9Uk8PF"], obj);
         }
       }
     } else {
@@ -184,9 +184,9 @@ export function computeDefaultGroupDmNameFromUserIds(arr, getUser, arg2) {
   if (mapped1.length > 0) {
     let joined = mapped1.join(", ");
   } else {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const obj = { name: UserUtilsDefault.getName(getUser.getCurrentUser()) };
-    joined = intl.formatToPlainString(tmp(1113).t["9Uk8PF"], obj);
+    joined = intl.formatToPlainString(tmp(1114).t["9Uk8PF"], obj);
   }
   return joined;
 }
@@ -205,9 +205,9 @@ export function computeDefaultGroupDmName(recipients, getUser, arg2) {
   if (mapped1.length > 0) {
     let joined = mapped1.join(", ");
   } else {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const obj = { name: UserUtilsDefault.getName(getUser.getCurrentUser()) };
-    joined = intl.formatToPlainString(tmp(1113).t["9Uk8PF"], obj);
+    joined = intl.formatToPlainString(tmp(1114).t["9Uk8PF"], obj);
   }
   return joined;
 }

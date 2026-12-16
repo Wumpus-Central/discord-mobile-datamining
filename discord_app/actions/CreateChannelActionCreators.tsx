@@ -1,14 +1,14 @@
-// === Module 9275: CreateChannelActionCreators ===
+// === Module 9281: CreateChannelActionCreators ===
 
-// Module 9275 (CreateChannelActionCreators)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TypeUtils from "TypeUtils" /* 5166 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5978 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7680 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7685 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8102 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
+// Module 9281 (CreateChannelActionCreators)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import TypeUtils from "TypeUtils" /* 5173 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8108 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -78,9 +78,9 @@ export default {
     }
     let obj = permissionOverwrites(572);
     const request = { url: closure_6.GUILD_CHANNELS(guildId), body: obj2, oldFormErrors: true, trackedActionData: null, rejectWithError: null };
-    const tmpResult = permissionOverwrites(5978);
+    const tmpResult = permissionOverwrites(5983);
     request.trackedActionData = {
-      event: guildId(1266).NetworkActionNames.CHANNEL_CREATE,
+      event: guildId(1267).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {
         const obj2 = { is_private: permissionOverwrites.length > 0, channel_id: null, channel_type: null };
         let id;
@@ -103,7 +103,7 @@ export default {
       }
     };
     let obj3 = {
-      event: guildId(1266).NetworkActionNames.CHANNEL_CREATE,
+      event: guildId(1267).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {
         const obj2 = { is_private: permissionOverwrites.length > 0, channel_id: null, channel_type: null };
         let id;
@@ -125,8 +125,8 @@ export default {
         return TypeUtils.exact(obj2);
       }
     };
-    request.rejectWithError = guildId(1287).rejectWithMigratedError();
-    const obj6 = guildId(1287);
+    request.rejectWithError = guildId(1288).rejectWithMigratedError();
+    const obj6 = guildId(1288);
     return tmpResult.post(request).then((body) => {
       if (UserGuildSettingsStore.isOptInEnabled(guildId)) {
         const obj2 = { guildId, channelId: body.body.id, settings: null, label: null };

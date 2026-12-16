@@ -1,11 +1,11 @@
-// === Module 1242: ClientThemesConstants ===
+// === Module 1243: ClientThemesConstants ===
 
-// Module 1242 (ClientThemesConstants)
+// Module 1243 (ClientThemesConstants)
 import Constants from "Constants" /* 1082 */;
-import util from "util" /* 1113 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import _modDef4827 from "module_4827" /* 4827 */;
+import util from "util" /* 1114 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
+import _modDef4835 from "module_4835" /* 4835 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -364,7 +364,7 @@ const obj24 = {
   angle: 135,
   getName() {
     const intl = util.intl;
-    return intl.string(_modDef4827["+xs8ZP"]);
+    return intl.string(_modDef4835["+xs8ZP"]);
   },
   midpointPercentage: 35,
   unsupported_overlayOpacityMultiplier: 0.8

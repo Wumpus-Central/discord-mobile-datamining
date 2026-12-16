@@ -1,15 +1,15 @@
-// === Module 17421: QuestDockEnrolledHeader ===
+// === Module 17437: QuestDockEnrolledHeader ===
 
-// Module 17421 (QuestDockEnrolledHeader)
+// Module 17437 (QuestDockEnrolledHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5864 */;
-import QuestTypes from "QuestTypes" /* 6173 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9806 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14687 */;
-import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17349 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17359 */;
-import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17389 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5869 */;
+import QuestTypes from "QuestTypes" /* 6179 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9812 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14697 */;
+import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17362 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17372 */;
+import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17403 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,8 +20,8 @@ const jsxProd = fn(21);
 const PX_8 = nativeDefault.space.PX_8;
 let c7 = "heading-sm/semibold";
 let c8 = "body-sm/medium";
-let closure_9 = fn(17315).QUEST_DOCK_COLLAPSED_HEIGHT - 2 * PX_8;
-const createStyles = fn(5307);
+let closure_9 = fn(17329).QUEST_DOCK_COLLAPSED_HEIGHT - 2 * PX_8;
+const createStyles = fn(5310);
 let closure_10 = createStyles.createStyles({ wrapper: { alignItems: "center", display: "flex", flexDirection: "row", flexGrow: 1, flexShrink: 1, gap: 8, justifyContent: "center", padding: PX_8 }, progressIndicatorWrapper: { flexGrow: 0, flexShrink: 0 }, copy: { flexGrow: 1, flexShrink: 1, minWidth: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockEnrolledHeader.tsx");

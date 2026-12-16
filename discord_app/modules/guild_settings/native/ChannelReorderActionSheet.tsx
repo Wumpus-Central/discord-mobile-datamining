@@ -1,24 +1,24 @@
-// === Module 18533: ChannelReorderActionSheet ===
+// === Module 18548: ChannelReorderActionSheet ===
 
-// Module 18533 (ChannelReorderActionSheet)
+// Module 18548 (ChannelReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef5053 from "module_5053" /* 5053 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5809 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5819 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useMountEffect from "useMountEffect" /* 5835 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import ActionSheet from "ActionSheet" /* 7773 */;
+import util from "util" /* 1114 */;
+import _modDef5061 from "module_5061" /* 5061 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useMountEffect from "useMountEffect" /* 5840 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import ActionSheet from "ActionSheet" /* 7779 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5736 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { heading: { textAlign: "center", paddingVertical: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -44,7 +44,7 @@ export default function ChannelReorderActionSheet(arg0) {
   });
   let obj2 = { dismissAccessibilityLabel: null, children: null };
   const intl = util.intl;
-  obj2.dismissAccessibilityLabel = intl.formatToPlainString(_modDef5053.E7pYdc, { name });
+  obj2.dismissAccessibilityLabel = intl.formatToPlainString(_modDef5061.E7pYdc, { name });
   let obj3 = { variant: "heading-lg/semibold", style: tmp.heading, children: null };
   if (title == null) {
     title = name;

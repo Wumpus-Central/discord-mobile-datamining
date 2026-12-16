@@ -1,9 +1,9 @@
-// === Module 10880: Graphic ===
+// === Module 10886: Graphic ===
 
-// Module 10880 (Graphic)
-import native from "native" /* 5367 */;
-import GraphicTypes from "GraphicTypes" /* 5465 */;
-import FastImageDefault from "FastImage" /* 6022 */;
+// Module 10886 (Graphic)
+import native from "native" /* 5370 */;
+import GraphicTypes from "GraphicTypes" /* 5468 */;
+import FastImageDefault from "FastImage" /* 6027 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,7 +35,7 @@ function AnimatedAssetGraphic(fit) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const ASPECT_RATIO_MAP = { "21/9": 2.3333333333333335, "16/9": 1.7777777777777777, "6/4": 1.5, "2/1": 2, "1/1": 1 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles({ container: { width: "100%", justifyContent: "center", alignItems: "center", overflow: "hidden" }, image: { width: "100%", height: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Graphic/native/Graphic.native.tsx");
@@ -46,10 +46,10 @@ export function Graphic(aspectRatio) {
   let merged = Object.assign(aspectRatio, Object.assign({ aspectRatio: 0, style: 0 }));
   [][0] = merged;
   if (null == str) {
-    const obj = merged(5367);
+    const obj = merged(5370);
     if (obj.isAnimatedAsset(merged)) {
-      let animatedAssetAspectRatio = merged(10881).getAnimatedAssetAspectRatio(merged.animation);
-      const tmp4Result = merged(10881);
+      let animatedAssetAspectRatio = merged(10887).getAnimatedAssetAspectRatio(merged.animation);
+      const tmp4Result = merged(10887);
     }
     let obj2 = { style: null, children: null };
     items = [tmp2.container, , ];

@@ -1,16 +1,16 @@
-// === Module 13346: GuildOnboardingHomeActionCreators ===
+// === Module 13403: GuildOnboardingHomeActionCreators ===
 
-// Module 13346 (GuildOnboardingHomeActionCreators)
+// Module 13403 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import transitionToChannel from "transitionToChannel" /* 5866 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import transitionToChannel from "transitionToChannel" /* 5871 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5213 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7829 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8365 */;
+import ImpersonateStore from "ImpersonateStore" /* 5216 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8371 */;
 
 require = fn;
 let closure_10 = async function _fetchGuildHomeSettings() {
@@ -24,7 +24,7 @@ let closure_10 = async function _fetchGuildHomeSettings() {
     const HTTP = HTTPUtils.HTTP;
     await HTTP.get({ url: closure_2_9.GUILD_HOME_SETTINGS(guildId), oldFormErrors: true, rejectWithError: true });
     closure_130_1(closure_130_2[6]).dispatch({ type: "GUILD_HOME_SETTINGS_FETCH_FAIL", guildId: closure_129_0 });
-    await "JSON";
+    await "IconComponent";
     closure_129_1 = value;
     closure_129_2 = closure_130_0(closure_130_2[8]).settingsFromServer(closure_129_1.body);
     closure_130_0(closure_130_2[8]);
@@ -47,7 +47,7 @@ let closure_11 = async function _fetchNewMemberActions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

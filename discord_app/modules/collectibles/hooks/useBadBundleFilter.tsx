@@ -1,11 +1,11 @@
-// === Module 17253: useBadBundleFilter ===
+// === Module 17268: useBadBundleFilter ===
 
-// Module 17253 (useBadBundleFilter)
+// Module 17268 (useBadBundleFilter)
 import _mod19 from "module_19" /* 19 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import UserStore from "UserStore" /* 1389 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8435 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import UserStore from "UserStore" /* 1390 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;
 import size from "module_2" /* 2 */;
 
 _mod19.useCallback;
@@ -23,17 +23,17 @@ export function useBadBundleFilter() {
       found = arr;
       if (0 !== arr.length) {
         found = arr.filter((product) => {
-          const obj = canUseShopDiscountsResult(8941);
+          const obj = canUseShopDiscountsResult(8947);
           if (obj2.isBundleProduct(product)) {
             if (!tmpResult.isFreeCollectiblesProduct(product)) {
               if (!obj.getProductPurchaseState(CollectiblesPurchaseStore, product).isPurchased) {
                 if (tmpResult5.isOrbsExclusiveProduct(product)) {
                   const obj3 = { product, hasShopDiscount };
-                  return null != canUseShopDiscountsResult(8430).getProductOrbPrice(obj3);
+                  return null != canUseShopDiscountsResult(8436).getProductOrbPrice(obj3);
                 } else {
-                  const defaultPriceSetAssignmentPurchaseType = canUseShopDiscountsResult(8431).getDefaultPriceSetAssignmentPurchaseType(hasShopDiscount);
-                  const tmpResult7 = canUseShopDiscountsResult(8431);
-                  let result = canUseShopDiscountsResult(8431).extractPriceByPurchaseTypes(product, defaultPriceSetAssignmentPurchaseType);
+                  const defaultPriceSetAssignmentPurchaseType = canUseShopDiscountsResult(8437).getDefaultPriceSetAssignmentPurchaseType(hasShopDiscount);
+                  const tmpResult7 = canUseShopDiscountsResult(8437);
+                  let result = canUseShopDiscountsResult(8437).extractPriceByPurchaseTypes(product, defaultPriceSetAssignmentPurchaseType);
                   if (null != result) {
                     if (0 !== result.amount) {
                       let num2 = 0;
@@ -56,10 +56,10 @@ export function useBadBundleFilter() {
                   }
                   return true;
                 }
-                tmpResult5 = canUseShopDiscountsResult(8430);
+                tmpResult5 = canUseShopDiscountsResult(8436);
               }
             }
-            tmpResult = canUseShopDiscountsResult(8431);
+            tmpResult = canUseShopDiscountsResult(8437);
           }
           return true;
         });

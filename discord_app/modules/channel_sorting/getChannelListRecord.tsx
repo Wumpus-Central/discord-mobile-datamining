@@ -1,12 +1,12 @@
-// === Module 13968: getChannelListRecord ===
+// === Module 13975: getChannelListRecord ===
 
-// Module 13968 (getChannelListRecord)
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5238 */;
+// Module 13975 (getChannelListRecord)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5241 */;
 
 require = fn;
-let GuildChannelStore = fn(5238);
+let GuildChannelStore = fn(5241);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const ChannelTypes = fn(1071).ChannelTypes;
@@ -34,7 +34,7 @@ export default function getChannelListRecord(guildId, id) {
       } else {
         return ChannelStore.getChannel(id);
       }
-      obj = PseudoGuildRegistry;
+      obj = PseudoGuildLookup;
     }
   }
   return null;

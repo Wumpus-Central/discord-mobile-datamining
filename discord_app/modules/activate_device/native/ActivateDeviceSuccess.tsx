@@ -1,20 +1,20 @@
-// === Module 15435: ActivateDeviceSuccess ===
+// === Module 15448: ActivateDeviceSuccess ===
 
-// Module 15435 (ActivateDeviceSuccess)
-import util from "util" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import scopes2 from "scopes" /* 5941 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15434 */;
+// Module 15448 (ActivateDeviceSuccess)
+import util from "util" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import scopes2 from "scopes" /* 5946 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15447 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles({ image: { width: 300, height: 200, alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activate_device/native/ActivateDeviceSuccess.tsx");

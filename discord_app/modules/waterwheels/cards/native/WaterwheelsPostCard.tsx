@@ -1,25 +1,25 @@
-// === Module 18680: WaterwheelsPostCard ===
+// === Module 18695: WaterwheelsPostCard ===
 
-// Module 18680 (WaterwheelsPostCard)
+// Module 18695 (WaterwheelsPostCard)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import themes from "themes" /* 5329 */;
-import native from "native" /* 5367 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import LinkIcon from "LinkIcon" /* 6031 */;
-import PlatformsDefault from "Platforms" /* 7542 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9071 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18681 */;
+import util from "util" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import themes from "themes" /* 5332 */;
+import native from "native" /* 5370 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import LinkIcon from "LinkIcon" /* 6036 */;
+import PlatformsDefault from "Platforms" /* 7548 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9077 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18696 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { content: { gap: nativeDefault.space.PX_12 }, standardContent: null, header: null, copy: null, icon: null, sectionIcon: null, connectionCard: null, connectionArt: null, connectionArtImage: null, connectionProviderArt: null, connectionCopy: null, connectionText: null, fallback: null, media: null, postAction: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.standardContent = { gap: nativeDefault.space.PX_8 };

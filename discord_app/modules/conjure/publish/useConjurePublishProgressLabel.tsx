@@ -1,15 +1,15 @@
-// === Module 10951: useConjurePublishProgressLabel ===
+// === Module 10957: useConjurePublishProgressLabel ===
 
-// Module 10951 (useConjurePublishProgressLabel)
-import _modDef4443 from "module_4443" /* 4443 */;
+// Module 10957 (useConjurePublishProgressLabel)
+import _modDef4451 from "module_4451" /* 4451 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let obj = { preparing: _modDef4443.GQeas1, approval: _modDef4443["TkHHD+"], approved_by_grant: _modDef4443["9+kNt8"], setup: _modDef4443["F+AxgM"], build: _modDef4443.oQeMIy, deploy: _modDef4443.LqZvZ2, discord: _modDef4443.LFcGAT, activating: _modDef4443.ff1Fq1 };
+let obj = { preparing: _modDef4451.GQeas1, approval: _modDef4451["TkHHD+"], approved_by_grant: _modDef4451["9+kNt8"], setup: _modDef4451["F+AxgM"], build: _modDef4451.oQeMIy, deploy: _modDef4451.LqZvZ2, discord: _modDef4451.LFcGAT, activating: _modDef4451.ff1Fq1 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishProgressLabel.tsx");
 
@@ -38,13 +38,13 @@ export default function useConjurePublishProgressLabel(arg0) {
   }, items1);
   let formatToPlainStringResult = null;
   if (null != stateFromStores) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const obj2 = { action: null, detail: null };
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     obj2.action = intl2.string(obj[stateFromStores.stage]);
-    obj2.detail = tmp(10952).formatElapsed(tmp4[0] - stateFromStores.stageStartedAt);
-    formatToPlainStringResult = intl.formatToPlainString(stateFromStores(4443)["ndkR+x"], obj2);
-    const tmpResult = tmp(10952);
+    obj2.detail = tmp(10958).formatElapsed(tmp4[0] - stateFromStores.stageStartedAt);
+    formatToPlainStringResult = intl.formatToPlainString(stateFromStores(4451)["ndkR+x"], obj2);
+    const tmpResult = tmp(10958);
   }
   return formatToPlainStringResult;
 };

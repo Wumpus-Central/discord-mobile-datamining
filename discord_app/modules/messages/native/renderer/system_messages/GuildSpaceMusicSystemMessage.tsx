@@ -1,22 +1,22 @@
-// === Module 8732: GuildSpaceMusicSystemMessage ===
+// === Module 8738: GuildSpaceMusicSystemMessage ===
 
-// Module 8732 (GuildSpaceMusicSystemMessage)
+// Module 8738 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8531 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8532 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
-import _modDef8733 from "module_8733" /* 8733 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6149 */;
-import UserStore from "UserStore" /* 1389 */;
+import util from "util" /* 1114 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8537 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8538 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
+import _modDef8739 from "module_8739" /* 8739 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6155 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_6 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_MUTED });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildSpaceMusicSystemMessage.tsx");
@@ -65,7 +65,7 @@ export function createGuildSpaceMusicSystemMessage(message) {
             const obj5 = { content: null, iconUrl: null, iconTintColor: null };
             obj2.usernameOnClick = obj6;
             obj5.content = intl.formatToParts(mobileMusicSystemMessage.message, obj2);
-            obj5.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8733);
+            obj5.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8739);
             obj5.iconTintColor = tmp15.iconTintColor;
             const merged1 = Object.assign(createCommonMessageDefault(message));
             return obj5;

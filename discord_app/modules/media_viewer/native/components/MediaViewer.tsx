@@ -1,25 +1,25 @@
-// === Module 14887: MediaViewer ===
+// === Module 14897: MediaViewer ===
 
-// Module 14887 (MediaViewer)
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5820 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7731 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import useVideoControls from "useVideoControls" /* 8987 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9018 */;
-import DeviceOrientation from "DeviceOrientation" /* 9053 */;
-import StatusBarDefault from "StatusBar" /* 10011 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10013 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14872 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14888 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 14890 */;
-import MediaViewerPagerDefault from "MediaViewerPager" /* 14891 */;
+// Module 14897 (MediaViewer)
+import _mod1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5825 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7737 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import useVideoControls from "useVideoControls" /* 8993 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9024 */;
+import DeviceOrientation from "DeviceOrientation" /* 9059 */;
+import StatusBarDefault from "StatusBar" /* 10017 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10019 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14882 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14898 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 14900 */;
+import MediaViewerPagerDefault from "MediaViewerPager" /* 14901 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
 require = fn;
@@ -39,7 +39,7 @@ function MediaViewer(arg0) {
   ({ width, height } = mediaViewerDimensions);
   ({ index, getSource } = syncer);
   const tmp10 = useMediaViewerClosePositionDefault({ index, onClose, getSource, windowHeight: height, windowWidth: width });
-  const sharedValue = _mod1659.useSharedValue(0);
+  const sharedValue = _mod1660.useSharedValue(0);
   const isMediaViewerEntranceJankFixEnabled = MediaViewerEntranceJankExperiment.useIsMediaViewerEntranceJankFixEnabled();
   const orientationListener = DeviceOrientation.useOrientationListener(handleOrientationChange);
   const mediaViewerPanGestureConfig = useMediaViewerPanGesture.useMediaViewerPanGestureConfig(tmp10, swipeVelocityThreshold, onClose);
@@ -53,7 +53,7 @@ function MediaViewer(arg0) {
     }
     return true;
   }, items1));
-  const items2 = [closure_12, isMediaViewerEntranceJankFixEnabled, closure_10, sharedValue, _mod1659.interpolate, translatePos, tmp10];
+  const items2 = [closure_12, isMediaViewerEntranceJankFixEnabled, closure_10, sharedValue, _mod1660.interpolate, translatePos, tmp10];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -84,10 +84,10 @@ function MediaViewer(arg0) {
   MediaViewerTsx1.__workletHash = 9666528360997;
   MediaViewerTsx1.__initData = tmp18;
   const obj8 = {};
-  const animatedStyle = _mod1659.useAnimatedStyle(MediaViewerTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(MediaViewerTsx1);
   let merged = Object.assign(StyleSheet.absoluteFillObject);
   obj8.backgroundColor = "transparent";
-  const items4 = [closure_14, isClosing, overlayEnabled, isInteracting, timing_timing.withTiming, _mod1659.Easing, closure_13, _mod1712.scheduleOnRN, tmp7];
+  const items4 = [closure_14, isClosing, overlayEnabled, isInteracting, timing_timing.withTiming, _mod1660.Easing.linear, closure_13, _mod1713.scheduleOnRN, tmp7];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -111,7 +111,7 @@ function MediaViewer(arg0) {
             tmp3 = closure_3;
             obj = { easing: null, duration: 150 };
             tmp4 = closure_4;
-            obj.easing = closure_4.linear;
+            obj.easing = closure_4;
             num = 1;
             tmp5 = closure_3(1, obj);
           }
@@ -119,7 +119,7 @@ function MediaViewer(arg0) {
         }
         obj4 = { easing: null, duration: 75 };
         tmp6 = closure_4;
-        obj4.easing = closure_4.linear;
+        obj4.easing = closure_4;
         tmp7 = closure_5;
         items = [, , ];
         items[0] = closure_5;
@@ -127,8 +127,6 @@ function MediaViewer(arg0) {
         items[1] = closure_6;
         tmp9 = closure_7;
         items[2] = closure_7;
-        closure_0 = undefined;
-        closure_1 = undefined;
         tmp10 = items;
         [tmp11, tmp12, tmp13] = items;
         class MediaViewerTsx2 {
@@ -155,11 +153,11 @@ function MediaViewer(arg0) {
   }
   const items5 = [tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36];
   MediaViewerTsx3.__closure = items5;
-  MediaViewerTsx3.__workletHash = 1090128570772;
+  MediaViewerTsx3.__workletHash = 16746584985685;
   MediaViewerTsx3.__initData = tmp28;
-  const animatedStyle1 = _mod1659.useAnimatedStyle(MediaViewerTsx3);
-  const tmp8Result = _mod1659;
-  const items6 = [closure_15, overlayEnabled, isInteracting, _mod1712.scheduleOnRN, tmp7];
+  const animatedStyle1 = _mod1660.useAnimatedStyle(MediaViewerTsx3);
+  const tmp8Result = _mod1660;
+  const items6 = [closure_15, overlayEnabled, isInteracting, _mod1713.scheduleOnRN, tmp7];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -185,8 +183,8 @@ function MediaViewer(arg0) {
   MediaViewerTsx4.__closure = items7;
   MediaViewerTsx4.__workletHash = 12989709664247;
   MediaViewerTsx4.__initData = tmp38;
-  const derivedValue = _mod1659.useDerivedValue(MediaViewerTsx4);
-  const tmp8Result3 = _mod1659;
+  const derivedValue = _mod1660.useDerivedValue(MediaViewerTsx4);
+  const tmp8Result3 = _mod1660;
   const items8 = [closure_16, isMediaViewerEntranceJankFixEnabled, closure_10, translatePos];
   c0 = undefined;
   c1 = undefined;
@@ -213,16 +211,16 @@ function MediaViewer(arg0) {
   MediaViewerTsx5.__workletHash = 9860653287522;
   MediaViewerTsx5.__initData = tmp44;
   const obj9 = { style: StyleSheet.absoluteFill, onAccessibilityEscape: dismiss, children: null };
-  const animatedStyle2 = _mod1659.useAnimatedStyle(MediaViewerTsx5);
+  const animatedStyle2 = _mod1660.useAnimatedStyle(MediaViewerTsx5);
   const items10 = [metroImportDefault(StatusBarDefault, { barStyle: "light-content", hidden: !tmp6 }), , , , ];
   const obj11 = { style: null };
   const items11 = [closure_10.backdrop, animatedStyle];
   obj11.style = items11;
-  items10[1] = metroImportDefault(_modDef1659.View, obj11);
+  items10[1] = metroImportDefault(_modDef1660.View, obj11);
   const obj12 = { style: null, children: metroImportDefault(MediaViewerPagerDefault, { entranceAnimationDriver: sharedValue, onLongPress, originLayout, panGestureConfig: mediaViewerPanGestureConfig, renderMedia, syncer }) };
   const items12 = [closure_10.pan, animatedStyle2];
   obj12.style = items12;
-  items10[2] = metroImportDefault(_modDef1659.View, obj12);
+  items10[2] = metroImportDefault(_modDef1660.View, obj12);
   const obj13 = { style: null, pointerEvents: null, children: null };
   const items13 = [_slicedToArray(noop.useState(obj8), 1)[0], animatedStyle1];
   obj13.style = items13;
@@ -232,7 +230,7 @@ function MediaViewer(arg0) {
   }
   obj13.pointerEvents = str;
   obj13.children = renderOverlay(dismiss, overlayEnabled, sharedValue);
-  items10[3] = metroImportDefault(_modDef1659.View, obj13);
+  items10[3] = metroImportDefault(_modDef1660.View, obj13);
   items10[4] = metroImportDefault(HomeIndicatorDefault, {});
   obj9.children = items10;
   const children = React5(hasOwnProperty, obj9);
@@ -242,7 +240,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const PlatformUtils = fn(1381);
+const PlatformUtils = fn(1382);
 let closure_9 = PlatformUtils.isAndroid();
 let obj = { backdrop: null, pan: null };
 let obj3 = {};
@@ -257,7 +255,7 @@ obj.pan = obj4;
 const styles = StyleSheet.create(obj);
 let closure_12 = { code: "(function MediaViewerTsx1(){let[isEntranceJankFixEnabled,styles,entranceAnimationDriver,interpolate,translatePos,closePosition]=this.__closure;return{...(isEntranceJankFixEnabled?null:styles.backdrop),opacity:Math.min(entranceAnimationDriver.get(),interpolate(translatePos.get(),[-closePosition,0,closePosition],[0,1,0]))};})" };
 let closure_13 = { code: "(function MediaViewerTsx2(){let[scheduleOnRN,setShowHeader]=this.__closure;scheduleOnRN(setShowHeader,false);})" };
-let closure_14 = { code: "(function MediaViewerTsx3(){let[isClosing,overlayEnabled,isInteracting,withTiming,Easing,_worklet_15511291801203_init_data,scheduleOnRN,setShowHeader]=this.__closure;return{opacity:isClosing.get()?0:overlayEnabled.get()&&!isInteracting.get()?withTiming(1,{easing:Easing.linear,duration:150}):withTiming(0,{easing:Easing.linear,duration:75},'respect-motion-settings',function MediaViewerTsx2Factory([_worklet_15511291801203_init_data,scheduleOnRN,setShowHeader]){const MediaViewerTsx2=function(){scheduleOnRN(setShowHeader,false);};MediaViewerTsx2.__closure=[scheduleOnRN,setShowHeader];MediaViewerTsx2.__workletHash=15511291801203;MediaViewerTsx2.__initData=_worklet_15511291801203_init_data;return MediaViewerTsx2;}([_worklet_15511291801203_init_data,scheduleOnRN,setShowHeader]))};})" };
+let closure_14 = { code: "(function MediaViewerTsx3(){let[isClosing,overlayEnabled,isInteracting,withTiming,workletEasingLinear,_worklet_15511291801203_init_data,scheduleOnRN,setShowHeader]=this.__closure;return{opacity:isClosing.get()?0:overlayEnabled.get()&&!isInteracting.get()?withTiming(1,{easing:workletEasingLinear,duration:150}):withTiming(0,{easing:workletEasingLinear,duration:75},'respect-motion-settings',function MediaViewerTsx2Factory([_worklet_15511291801203_init_data,scheduleOnRN,setShowHeader]){const MediaViewerTsx2=function(){scheduleOnRN(setShowHeader,false);};MediaViewerTsx2.__closure=[scheduleOnRN,setShowHeader];MediaViewerTsx2.__workletHash=15511291801203;MediaViewerTsx2.__initData=_worklet_15511291801203_init_data;return MediaViewerTsx2;}([_worklet_15511291801203_init_data,scheduleOnRN,setShowHeader]))};})" };
 let closure_15 = { code: "(function MediaViewerTsx4(){let[overlayEnabled,isInteracting,scheduleOnRN,setShowHeader]=this.__closure;if(overlayEnabled.get()&&!isInteracting.get()){scheduleOnRN(setShowHeader,true);}})" };
 let closure_16 = { code: "(function MediaViewerTsx5(){let[isEntranceJankFixEnabled,styles,translatePos]=this.__closure;return{...(isEntranceJankFixEnabled?null:styles.pan),transform:[{translateY:translatePos.get()}]};})" };
 const size = fn(2);

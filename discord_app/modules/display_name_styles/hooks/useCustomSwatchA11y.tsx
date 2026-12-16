@@ -1,8 +1,8 @@
-// === Module 17612: useCustomSwatchA11y ===
+// === Module 17628: useCustomSwatchA11y ===
 
-// Module 17612 (useCustomSwatchA11y)
+// Module 17628 (useCustomSwatchA11y)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import util from "util" /* 1113 */;
+import util from "util" /* 1114 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

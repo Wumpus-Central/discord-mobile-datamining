@@ -1,7 +1,7 @@
-// === Module 14484: getStageSpeakInviteBlockedUsersText ===
+// === Module 14494: getStageSpeakInviteBlockedUsersText ===
 
-// Module 14484 (getStageSpeakInviteBlockedUsersText)
-import util from "util" /* 1113 */;
+// Module 14494 (getStageSpeakInviteBlockedUsersText)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/native/getStageSpeakInviteBlockedUsersText.tsx");

@@ -1,7 +1,7 @@
-// === Module 8456: GameServerHostingBannerBlockRecord ===
+// === Module 8462: GameServerHostingBannerBlockRecord ===
 
-// Module 8456 (GameServerHostingBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8449 */;
+// Module 8462 (GameServerHostingBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8455 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function GameServerHostingBannerBlockRecord(is_dismissible) {

@@ -1,18 +1,18 @@
-// === Module 18388: ChannelScreenAnimatedFrame ===
+// === Module 18404: ChannelScreenAnimatedFrame ===
 
-// Module 18388 (ChannelScreenAnimatedFrame)
+// Module 18404 (ChannelScreenAnimatedFrame)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9176 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { position: "absolute", zIndex: 1, top: 0, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, splitDivider: null };
 let obj4 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -31,7 +31,7 @@ export default function ChannelScreenAnimatedFrame(arg0) {
   ({ translateX, maxWidth, isChatLockedOpen } = arg0);
   const tmp = closure_6();
   const top = useSafeAreaInsetsDefault().top;
-  items = [closure_7, isChatLockedOpen, _mod1659.interpolate, translateX, maxWidth, _mod1659.Extrapolation];
+  items = [closure_7, isChatLockedOpen, _mod1660.interpolate, translateX, maxWidth, _mod1660.Extrapolation];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -59,8 +59,8 @@ export default function ChannelScreenAnimatedFrame(arg0) {
   ChannelScreenAnimatedFrameTsx1.__closure = items1;
   ChannelScreenAnimatedFrameTsx1.__workletHash = 9515959290845;
   ChannelScreenAnimatedFrameTsx1.__initData = tmp5;
-  const animatedStyle = _mod1659.useAnimatedStyle(ChannelScreenAnimatedFrameTsx1);
-  const items2 = [closure_8, isChatLockedOpen, _mod1659.interpolate, translateX, maxWidth, _mod1659.Extrapolation];
+  const animatedStyle = _mod1660.useAnimatedStyle(ChannelScreenAnimatedFrameTsx1);
+  const items2 = [closure_8, isChatLockedOpen, _mod1660.interpolate, translateX, maxWidth, _mod1660.Extrapolation];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -89,18 +89,18 @@ export default function ChannelScreenAnimatedFrame(arg0) {
   ChannelScreenAnimatedFrameTsx2.__closure = items3;
   ChannelScreenAnimatedFrameTsx2.__workletHash = 11289548854911;
   ChannelScreenAnimatedFrameTsx2.__initData = tmp12;
-  const animatedStyle1 = _mod1659.useAnimatedStyle(ChannelScreenAnimatedFrameTsx2);
-  const tmp4Result = _mod1659;
+  const animatedStyle1 = _mod1660.useAnimatedStyle(ChannelScreenAnimatedFrameTsx2);
+  const tmp4Result = _mod1660;
   const obj2 = { children: null };
   const gradientTop = ClientThemesOverrides.useGradientTop();
   const obj3 = { pointerEvents: "none", style: null };
   const items4 = [tmp.container, { height: top }, gradientTop, animatedStyle];
   obj3.style = items4;
-  const items5 = [React3(_modDef1659.View, obj3), ];
+  const items5 = [React3(_modDef1660.View, obj3), ];
   const obj4 = { pointerEvents: "none", style: null };
   const items6 = [tmp.splitDivider, { top }, animatedStyle1];
   obj4.style = items6;
-  items5[1] = React3(_modDef1659.View, obj4);
+  items5[1] = React3(_modDef1660.View, obj4);
   obj2.children = items5;
   return hasOwnProperty(constants, obj2);
 };

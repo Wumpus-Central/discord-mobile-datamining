@@ -1,16 +1,16 @@
-// === Module 16495: application ===
+// === Module 16508: application ===
 
-// Module 16495 (application)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import RPCErrorDefault from "RPCError" /* 7855 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7972 */;
-import TestModeUtils from "TestModeUtils" /* 10381 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14434 */;
-import RPCHelpers from "RPCHelpers" /* 14437 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16496 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16497 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+// Module 16508 (application)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
+import TestModeUtils from "TestModeUtils" /* 10387 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14444 */;
+import RPCHelpers from "RPCHelpers" /* 14447 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16509 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16510 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -69,13 +69,13 @@ export default {
     }
   },
   [RPCCommands.GET_APPLICATION_TICKET]: {
-    scope: fn(5984).RPC_LOCAL_SCOPE,
+    scope: fn(5989).RPC_LOCAL_SCOPE,
     handler(socket) {
       const id = socket.socket.application.id;
       if (null == id) {
         const obj = { errorCode: constants2.INVALID_COMMAND };
-        const tmp10 = new RPCErrorDefault(obj, "No application.");
-        throw tmp10;
+        const tmp7 = new RPCErrorDefault(obj, "No application.");
+        throw tmp7;
       } else {
         const HTTP = HTTPUtils.HTTP;
         const request = { url: hasOwnProperty.APPLICATION_TICKET(id), body: null, retries: 3, oldFormErrors: true, rejectWithError: false };

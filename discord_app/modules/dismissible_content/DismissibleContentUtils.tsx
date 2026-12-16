@@ -1,21 +1,21 @@
-// === Module 5139: DismissibleContentUtils ===
+// === Module 5147: DismissibleContentUtils ===
 
-// Module 5139 (DismissibleContentUtils)
+// Module 5147 (DismissibleContentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5135 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5142 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5145 */;
-import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5153 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5360 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10890 */;
-import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 16092 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5150 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5153 */;
+import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5160 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5363 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10896 */;
+import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 16106 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5141 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5149 */;
 
 const require = globalThis.__r;
 
@@ -71,7 +71,7 @@ let closure_21 = async function _markLatestVersionDismissibleContentAsDismissed(
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -99,7 +99,7 @@ let closure_21 = async function _markLatestVersionDismissibleContentAsDismissed(
         return obj;
       } else {
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp10) {
       c2 = tmp;
@@ -147,7 +147,7 @@ let closure_24 = async function _markVersionedDismissibleContentAsDismissed(arg0
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -181,7 +181,7 @@ let closure_24 = async function _markVersionedDismissibleContentAsDismissed(arg0
       } else {
         closure_132_20(closure_131_0, closure_131_1);
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp20) {
       c6 = tmp;
@@ -205,7 +205,7 @@ let closure_25 = async function _markSnowflakeBoundDismissibleContentAsDismissed
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -242,7 +242,7 @@ let closure_25 = async function _markSnowflakeBoundDismissibleContentAsDismissed
         } else {
           closure_132_20(closure_131_0, closure_131_1);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp23) {
         c6 = tmp;
@@ -262,7 +262,7 @@ let closure_26 = async function _markTimeRecurringDismissibleContentAsDismissed(
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -296,7 +296,7 @@ let closure_26 = async function _markTimeRecurringDismissibleContentAsDismissed(
       } else {
         closure_131_20(closure_130_0, closure_130_1);
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp19) {
       c5 = tmp;
@@ -439,13 +439,13 @@ function trackDismissibleContentDismissed(content, dismissAction) {
   obj4.track(AnalyticEvents.DISMISSIBLE_CONTENT_DISMISSED, obj3);
   const tmp16Result = DismissibleContentFatigueConfig;
 }
-const DCFEventTypes = fn(5140).DCFEventTypes;
-const DismissibleContentShownStateStore = fn(5146);
+const DCFEventTypes = fn(5148).DCFEventTypes;
+const DismissibleContentShownStateStore = fn(5154);
 ({ addCandidateContent: closure_8, removeCandidateContent: closure_9, isContentShown: closure_10, getCurrentlyShownCounts: closure_11 } = DismissibleContentShownStateStore);
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let c14 = 2592000000;
-let items = [fn(5138).DismissibleContent.ACCOUNT_LINK_INVITE_FRIENDS, fn(5138).DismissibleContent.AUTOCLIPPING_EARLY_ACCESS_FIRST_CALL_EDUCATION, fn(5138).DismissibleContent.AUTOCLIPPING_EARLY_ACCESS_RTC_NUDGE_ACKNOWLEDGMENT];
+let items = [fn(5146).DismissibleContent.ACCOUNT_LINK_INVITE_FRIENDS, fn(5146).DismissibleContent.AUTOCLIPPING_EARLY_ACCESS_FIRST_CALL_EDUCATION, fn(5146).DismissibleContent.AUTOCLIPPING_EARLY_ACCESS_RTC_NUDGE_ACKNOWLEDGMENT];
 const set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentUtils.tsx");

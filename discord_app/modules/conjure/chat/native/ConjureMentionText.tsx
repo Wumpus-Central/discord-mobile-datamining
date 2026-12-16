@@ -1,12 +1,12 @@
-// === Module 19452: ConjureMentionText ===
+// === Module 19469: ConjureMentionText ===
 
-// Module 19452 (ConjureMentionText)
-import UserUtils from "UserUtils" /* 5362 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 19230 */;
-import conjureMentions from "conjureMentions" /* 19362 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19448 */;
+// Module 19469 (ConjureMentionText)
+import UserUtils from "UserUtils" /* 5365 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 19246 */;
+import conjureMentions from "conjureMentions" /* 19379 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19465 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function ConjureUserMention(userId) {

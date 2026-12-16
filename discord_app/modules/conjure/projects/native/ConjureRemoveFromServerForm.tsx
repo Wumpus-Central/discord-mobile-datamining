@@ -1,8 +1,8 @@
-// === Module 12614: ConjureRemoveFromServerForm ===
+// === Module 12673: ConjureRemoveFromServerForm ===
 
-// Module 12614 (ConjureRemoveFromServerForm)
-import _modDef4443 from "module_4443" /* 4443 */;
-import useConjureRemoveFromServerDefault from "useConjureRemoveFromServer" /* 12615 */;
+// Module 12673 (ConjureRemoveFromServerForm)
+import _modDef4451 from "module_4451" /* 4451 */;
+import useConjureRemoveFromServerDefault from "useConjureRemoveFromServer" /* 12674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -63,7 +63,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
             const obj = tmp5(dependencyMap[4]);
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp18) {
         c3 = tmp;
@@ -73,17 +73,17 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
   };
   const tmp3 = useConjureRemoveFromServerDefault(onRemoved.target);
   ({ optionalItems, notes, pending, error, submit: c1 } = tmp3);
-  const children = [closure_4(onRemoved(5826).Text, { variant: "heading-sm/medium", color: "text-feedback-warning", children: tmp3.body }), , , , ];
+  const children = [closure_4(onRemoved(5831).Text, { variant: "heading-sm/medium", color: "text-feedback-warning", children: tmp3.body }), , , , ];
   let tmp6Result = null;
   if (optionalItems.length > 0) {
     let obj = { items: [], optionalItems };
-    tmp6Result = closure_4(tmp(12613), obj);
+    tmp6Result = closure_4(tmp(12672), obj);
   }
   children[1] = tmp6Result;
   children[2] = notes.map((children) => closure_1_4(onRemoved(dependencyMap[6]).Text, { variant: "body-sm/normal", color: "text-muted", children }, children));
   let obj2 = { variant: "destructive", text: null, onPress: null, loading: null, disabled: null };
-  const intl = tmp5(1113).intl;
-  obj2.text = intl.string(_modDef4443.GqcQyH);
+  const intl = tmp5(1114).intl;
+  obj2.text = intl.string(_modDef4451.GqcQyH);
   obj2.onPress = function remove() {
     const self = this;
     const apply = closure_2.apply;
@@ -96,12 +96,12 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
   };
   obj2.loading = pending;
   obj2.disabled = pending;
-  children[3] = closure_4(onRemoved(5840).Button, obj2);
+  children[3] = closure_4(onRemoved(5845).Button, obj2);
   let tmp6Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-md/semibold", color: "input-text-error-default", children: error };
-    tmp6Result2 = closure_4(tmp5(5826).Text, obj3);
+    tmp6Result2 = closure_4(tmp5(5831).Text, obj3);
   }
   children[4] = tmp6Result2;
-  return closure_5(onRemoved(5825).Stack, { spacing: 16, children });
+  return closure_5(onRemoved(5830).Stack, { spacing: 16, children });
 };

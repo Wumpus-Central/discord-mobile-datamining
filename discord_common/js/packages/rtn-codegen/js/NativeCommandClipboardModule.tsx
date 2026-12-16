@@ -1,6 +1,6 @@
-// === Module 12130: NativeCommandClipboardModule ===
+// === Module 12189: NativeCommandClipboardModule ===
 
-// Module 12130 (NativeCommandClipboardModule)
+// Module 12189 (NativeCommandClipboardModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

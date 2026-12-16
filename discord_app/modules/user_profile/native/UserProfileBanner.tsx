@@ -1,7 +1,7 @@
-// === Module 8961: UserProfileBanner ===
+// === Module 8967: UserProfileBanner ===
 
-// Module 8961 (UserProfileBanner)
-import BannerDefault from "Banner" /* 8969 */;
+// Module 8967 (UserProfileBanner)
+import BannerDefault from "Banner" /* 8975 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ const View = fn(17).View;
 const BANNER_HEIGHT = fn(1071).BANNER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_9 = createStyles.createStyles({ bannerContainer: { position: "relative" }, gifTag: { position: "absolute", left: 12, top: 12, right: "auto", bottom: "auto" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileBanner.tsx");

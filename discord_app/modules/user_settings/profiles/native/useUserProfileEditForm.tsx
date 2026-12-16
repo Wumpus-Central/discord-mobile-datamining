@@ -1,19 +1,19 @@
-// === Module 16672: useUserProfileEditForm ===
+// === Module 16685: useUserProfileEditForm ===
 
-// Module 16672 (useUserProfileEditForm)
+// Module 16685 (useUserProfileEditForm)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import WidgetStore from "WidgetStore" /* 15072 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import WidgetStore from "WidgetStore" /* 15083 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = fn;
 let closure_3 = ["bannerOriginalMd5"];
 const FormStates = fn(1071).FormStates;
-const HexagonCampaignPerk = fn(5332).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5335).HexagonCampaignPerk;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useUserProfileEditForm.tsx");
 
@@ -50,7 +50,7 @@ export default function useUserProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       c13 = 2;
@@ -69,7 +69,7 @@ export default function useUserProfileEditForm() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ export default function useUserProfileEditForm() {
               const obj5 = { avatarDecoration: pendingChanges.pendingAvatarDecoration };
               dependencyMap = 1;
               c3 = 1;
-              const obj6 = { value: tmp5(7420).saveProfileAndAccountChanges(obj5), done: false };
+              const obj6 = { value: tmp5(7426).saveProfileAndAccountChanges(obj5), done: false };
               return obj6;
             }
           }
@@ -105,8 +105,8 @@ export default function useUserProfileEditForm() {
             ok = closure_128_0.ok;
           }
           if (ok) {
-            const result = tmp5(7420).resetPendingAccountChanges();
-            const obj = tmp5(7420);
+            const result = tmp5(7426).resetPendingAccountChanges();
+            const obj = tmp5(7426);
           }
         }
         c3 = 3;

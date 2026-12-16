@@ -1,11 +1,11 @@
-// === Module 6920: TableCheckboxRow ===
+// === Module 6926: TableCheckboxRow ===
 
-// Module 6920 (TableCheckboxRow)
-import _mod1659 from "module_1659" /* 1659 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5368 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowBadge from "TableRowBadge" /* 6939 */;
-import FormCheckbox from "FormCheckbox" /* 6940 */;
+// Module 6926 (TableCheckboxRow)
+import _mod1660 from "module_1660" /* 1660 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5371 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowBadge from "TableRowBadge" /* 6945 */;
+import FormCheckbox from "FormCheckbox" /* 6946 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export function TableCheckboxRow(checked) {
   const onPress = checked.onPress;
   let accessibilityLabel = checked.accessibilityLabel;
   const merged = Object.assign(checked, Object.assign({ checked: 0, label: 0, subLabel: 0, badge: 0, disabled: 0, onPress: 0, accessibilityLabel: 0, accessibilityHint: 0 }));
-  const sharedValue = _mod1659.useSharedValue(0);
+  const sharedValue = _mod1660.useSharedValue(0);
   items = [sharedValue];
   const items1 = [onPress, sharedValue, checked];
   const callback = noop.useCallback(() => {

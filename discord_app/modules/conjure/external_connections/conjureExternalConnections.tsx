@@ -1,6 +1,6 @@
-// === Module 19298: conjureExternalConnections ===
+// === Module 19306: conjureExternalConnections ===
 
-// Module 19298 (conjureExternalConnections)
+// Module 19306 (conjureExternalConnections)
 import size from "module_2" /* 2 */;
 
 function externalConnectionOffer(nextResult) {

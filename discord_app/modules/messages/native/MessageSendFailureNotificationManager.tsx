@@ -1,15 +1,15 @@
-// === Module 21163: MessageSendFailureNotificationManager ===
+// === Module 21191: MessageSendFailureNotificationManager ===
 
-// Module 21163 (MessageSendFailureNotificationManager)
-import util from "util" /* 1113 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11013 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11015 */;
-import PushNotificationDefault from "PushNotification" /* 13493 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import UserStore from "UserStore" /* 1389 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+// Module 21191 (MessageSendFailureNotificationManager)
+import util from "util" /* 1114 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11019 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11021 */;
+import PushNotificationDefault from "PushNotification" /* 13502 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserStore from "UserStore" /* 1390 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 function handleMessageSendFailure(shouldNotify) {
@@ -76,7 +76,7 @@ function handleMessageCreate(message) {
 }
 const Constants = fn(1071);
 ({ InAppNotificationTypes: metroImportDefault, MessageStates: closure_8 } = Constants);
-const LocalNotificationTypes = fn(7961).LocalNotificationTypes;
+const LocalNotificationTypes = fn(7967).LocalNotificationTypes;
 const prototype = function MessageSendFailureNotificationManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { MESSAGE_CREATE: handleMessageCreate, MESSAGE_SEND_FAILED: handleMessageSendFailure };

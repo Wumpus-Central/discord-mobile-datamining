@@ -1,15 +1,15 @@
-// === Module 19792: SearchHistoricalIndexingHeader ===
+// === Module 19809: SearchHistoricalIndexingHeader ===
 
-// Module 19792 (SearchHistoricalIndexingHeader)
-import TrackingDefault from "Tracking" /* 13422 */;
+// Module 19809 (SearchHistoricalIndexingHeader)
+import TrackingDefault from "Tracking" /* 12050 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
 
 const require = fn;
-const SearchConstants = fn(9182);
+const SearchConstants = fn(9188);
 ({ SearchTabs: hasOwnProperty, SEARCH_LIST_HORIZONTAL_PADDING, SEARCH_ROW_TAP_STATE_PADDING } = SearchConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles({ header: { marginBottom: 16 }, headerMessages: { marginHorizontal: SEARCH_LIST_HORIZONTAL_PADDING, marginTop: SEARCH_ROW_TAP_STATE_PADDING } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/messages/SearchHistoricalIndexingHeader.tsx");

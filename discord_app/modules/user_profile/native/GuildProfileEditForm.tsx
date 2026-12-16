@@ -1,29 +1,29 @@
-// === Module 16814: GuildProfileEditForm ===
+// === Module 16829: GuildProfileEditForm ===
 
-// Module 16814 (GuildProfileEditForm)
+// Module 16829 (GuildProfileEditForm)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8790 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8792 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8981 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10066 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10200 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10323 */;
-import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15391 */;
-import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16656 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16722 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16757 */;
+import util from "util" /* 1114 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8796 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8798 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10072 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10206 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
+import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15404 */;
+import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16669 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16737 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16772 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 
 require = fn;
 function EditGuildProfileBanner(user) {
@@ -43,7 +43,7 @@ function EditGuildProfileBanner(user) {
     if (c4) {
       let obj = { user, analyticsLocations, guildId, showRemoveBanner: null, onBannerChange: null, onGifBannerSelect: null };
       const tmpResult = ActionSheetActionCreatorsDefault;
-      const tmp13 = asyncRequireImpl(16648, dependencyMap.paths);
+      const tmp13 = asyncRequireImpl(16661, dependencyMap.paths);
       banner = undefined;
       if (banner != null) {
         banner = banner.banner;
@@ -74,11 +74,11 @@ function EditGuildProfileBanner(user) {
       const tmpResult2 = PremiumUpsellUtilsDefault;
     }
   };
-  const intl = tmp5(1113).intl;
-  obj3.editButtonAccessibilityLabel = intl.string(user(1113).t["95hPAe"]);
+  const intl = tmp5(1114).intl;
+  obj3.editButtonAccessibilityLabel = intl.string(user(1114).t["95hPAe"]);
   obj3.editDisabled = disabled;
   obj2.children = closure_17(UserProfileEditBannerButtonDefault, obj3);
-  return closure_17(user(7731).AnalyticsLocationProvider, obj2);
+  return closure_17(user(7737).AnalyticsLocationProvider, obj2);
 }
 function GuildProfileTryItOutUpsellExperimentWrapper(onButtonPress) {
   onButtonPress = onButtonPress.onButtonPress;
@@ -117,7 +117,7 @@ get_ActivityIndicator = fn(17);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_11, AnalyticsSections } = Constants);
 ({ DISPLAY_NAME_MAX_LENGTH: map1, PRONOUNS_MAX_LENGTH: closure_14, UpsellTypes: closure_15, AnalyticsPages } = Constants);
-const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1392).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = [1];

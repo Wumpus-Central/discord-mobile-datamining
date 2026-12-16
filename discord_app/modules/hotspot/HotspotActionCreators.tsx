@@ -1,9 +1,9 @@
-// === Module 7791: HotspotActionCreators ===
+// === Module 7797: HotspotActionCreators ===
 
-// Module 7791 (HotspotActionCreators)
+// Module 7797 (HotspotActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

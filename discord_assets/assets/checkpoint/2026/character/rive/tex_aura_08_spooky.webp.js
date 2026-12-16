@@ -1,6 +1,6 @@
-// === Module 12775: ? ===
+// === Module 12834: ? ===
 
-// Module 12775
+// Module 12834
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_08_spooky.webp.js");

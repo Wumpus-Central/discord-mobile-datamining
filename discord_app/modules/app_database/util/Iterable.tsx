@@ -1,6 +1,6 @@
-// === Module 9837: Iterable ===
+// === Module 9843: Iterable ===
 
-// Module 9837 (Iterable)
+// Module 9843 (Iterable)
 import size from "module_2" /* 2 */;
 
 class Chained {

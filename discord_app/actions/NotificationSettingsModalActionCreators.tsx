@@ -1,20 +1,20 @@
-// === Module 7685: NotificationSettingsModalActionCreators ===
+// === Module 7691: NotificationSettingsModalActionCreators ===
 
-// Module 7685 (NotificationSettingsModalActionCreators)
+// Module 7691 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1113 */;
-import shared from "shared" /* 5314 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7680 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7682 */;
+import util from "util" /* 1114 */;
+import shared from "shared" /* 5317 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7688 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;
-fn(5252).NotificationSettingsUpdateType;
+fn(5255).NotificationSettingsUpdateType;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/NotificationSettingsModalActionCreators.tsx");
@@ -162,7 +162,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -178,14 +178,14 @@ export default {
             } else {
               closure_0 = tmp5;
               closure_128_0 = undefined;
-              const setFlagResult = closure_0(1407).setFlag(UserGuildSettingsStore.accountNotificationSettings.flags, closure_0, tmp2);
+              const setFlagResult = closure_0(1408).setFlag(UserGuildSettingsStore.accountNotificationSettings.flags, closure_0, tmp2);
               closure_128_0 = setFlagResult;
-              const HTTP = closure_0(1287).HTTP;
+              const HTTP = closure_0(1288).HTTP;
               const request = { url: constants.ACCOUNT_NOTIFICATION_SETTINGS, body: null, rejectWithError: null };
               const obj5 = { flags: setFlagResult };
               request.body = obj5;
-              const obj10 = closure_0(1407);
-              request.rejectWithError = closure_0(1287).rejectWithMigratedError();
+              const obj10 = closure_0(1408);
+              request.rejectWithError = closure_0(1288).rejectWithMigratedError();
               dependencyMap = 1;
               c3 = 1;
               const obj6 = { value: HTTP.patch(request), done: false };
@@ -217,7 +217,7 @@ export default {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp11) {
           c3 = tmp;

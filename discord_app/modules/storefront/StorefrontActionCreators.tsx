@@ -1,15 +1,15 @@
-// === Module 8808: StorefrontActionCreators ===
+// === Module 8814: StorefrontActionCreators ===
 
-// Module 8808 (StorefrontActionCreators)
+// Module 8814 (StorefrontActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BillingInfoStore from "BillingInfoStore" /* 2181 */;
-import SKUPricesStore from "SKUPricesStore" /* 7821 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8809 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8810 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8811 */;
+import BillingInfoStore from "BillingInfoStore" /* 2182 */;
+import SKUPricesStore from "SKUPricesStore" /* 7827 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8815 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8816 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8817 */;
 
 require = fn;
 function shouldFetchStorefrontPromotions(arg0) {
@@ -39,7 +39,7 @@ let closure_12 = async function _maybeFetchStorefrontPromotions(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -70,7 +70,7 @@ let closure_12 = async function _maybeFetchStorefrontPromotions(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp8) {
       c1 = tmp;
       throw tmp8;
@@ -98,7 +98,7 @@ let closure_14 = async function _fetchStorefrontPromotions(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -187,7 +187,7 @@ let closure_15 = async function _claimStorefrontPromotion() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -275,10 +275,10 @@ let closure_16 = async function _fetchStorefrontPricesForApplicationId(arg0) {
   c4 = 0;
   let iter = (async (arg0) => {
     await closure_130_18({ type: "application", applicationId: applicationId2 });
-    await "JSON";
+    await "IconComponent";
     closure_1 = tmp2;
     applicationId2 = applicationId.applicationId;
-    return "formatToPlainString";
+    return "format";
   })();
   iter.next();
   return iter;
@@ -289,10 +289,10 @@ let closure_17 = async function _fetchStorefrontPricesForSkuIds(arg0) {
   c4 = 0;
   let iter = (async (arg0) => {
     await closure_130_18({ type: "skus", skuIds: skuIds2 });
-    await "JSON";
+    await "IconComponent";
     closure_1 = tmp2;
     skuIds2 = skuIds.skuIds;
-    return "formatToPlainString";
+    return "format";
   })();
   iter.next();
   return iter;
@@ -318,7 +318,7 @@ let closure_19 = async function _fetchStorefrontPrices(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

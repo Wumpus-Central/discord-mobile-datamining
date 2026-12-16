@@ -1,7 +1,7 @@
-// === Module 17320: MobileQuestDockClosedStateExperiment ===
+// === Module 17334: MobileQuestDockClosedStateExperiment ===
 
-// Module 17320 (MobileQuestDockClosedStateExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 17334 (MobileQuestDockClosedStateExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-mobile-quest-bar-closed-state", kind: "user", defaultConfig: { autoCloseEnabled: true }, variations: { 0: { autoCloseEnabled: true }, 1: { autoCloseEnabled: false } } });

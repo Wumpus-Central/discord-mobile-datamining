@@ -1,9 +1,9 @@
-// === Module 14898: useUserProfileGradientColors ===
+// === Module 14908: useUserProfileGradientColors ===
 
-// Module 14898 (useUserProfileGradientColors)
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8865 */;
+// Module 14908 (useUserProfileGradientColors)
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8871 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 const require = globalThis.__r;
 

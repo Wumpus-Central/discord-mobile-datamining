@@ -1,17 +1,17 @@
-// === Module 14644: StageGridRow ===
+// === Module 14654: StageGridRow ===
 
-// Module 14644 (StageGridRow)
-import StageChannelParticipants from "StageChannelParticipants" /* 6148 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10037 */;
-import SpeakerTileDefault from "SpeakerTile" /* 14636 */;
-import StageTileTypes from "StageTileTypes" /* 14637 */;
-import MediaTileDefault from "MediaTile" /* 14645 */;
+// Module 14654 (StageGridRow)
+import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10043 */;
+import SpeakerTileDefault from "SpeakerTile" /* 14646 */;
+import StageTileTypes from "StageTileTypes" /* 14647 */;
+import MediaTileDefault from "MediaTile" /* 14655 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_5 = createStyles.createStyles({ container: { flexDirection: "row", alignItems: "center" }, containerLandscape: { justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/StageGridRow.tsx");

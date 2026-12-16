@@ -1,8 +1,8 @@
-// === Module 5437: CameraRive ===
+// === Module 5440: CameraRive ===
 
-// Module 5437 (CameraRive)
-import BaseRive from "BaseRive" /* 5375 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5428 */;
+// Module 5440 (CameraRive)
+import BaseRive from "BaseRive" /* 5378 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5431 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
-// === Module 13541: useIsMessageRequestRestrictedViewer ===
+// === Module 13550: useIsMessageRequestRestrictedViewer ===
 
-// Module 13541 (useIsMessageRequestRestrictedViewer)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5952 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8407 */;
+// Module 13550 (useIsMessageRequestRestrictedViewer)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8413 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useIsMessageRequestRestrictedViewer.tsx");

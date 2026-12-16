@@ -1,7 +1,7 @@
-// === Module 18598: useSubmittedGuildJoinRequestTotal ===
+// === Module 18613: useSubmittedGuildJoinRequestTotal ===
 
-// Module 18598 (useSubmittedGuildJoinRequestTotal)
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6129 */;
+// Module 18613 (useSubmittedGuildJoinRequestTotal)
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6135 */;
 
 const require = fn;
 const size = fn(2);

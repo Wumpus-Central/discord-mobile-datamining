@@ -1,20 +1,20 @@
-// === Module 12568: ForumPostPlaceholder ===
+// === Module 12627: ForumPostPlaceholder ===
 
-// Module 12568 (ForumPostPlaceholder)
+// Module 12627 (ForumPostPlaceholder)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import Card from "Card" /* 6923 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import Card from "Card" /* 6929 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { postPlaceholder: { height: 2 * nativeDefault.space.PX_64, marginBottom: nativeDefault.space.PX_12 } };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = { code: "(function ForumPostPlaceholderTsx1(){let[reducedMotion,ROW_OPACITY_END,withDelay,INITIAL_DELAY_MS,withRepeat,withSequence,withTiming,timingConfig]=this.__closure;if(reducedMotion){return{opacity:ROW_OPACITY_END};}return{opacity:withDelay(INITIAL_DELAY_MS,withRepeat(withSequence(withTiming(ROW_OPACITY_END,timingConfig),withTiming(1,timingConfig)),-1,true))};})" };
@@ -30,10 +30,10 @@ export default noop.memo(function ForumPostPlaceholder() {
     closure_8,
     stateFromStores,
     0.55,
-    _mod1659.withDelay,
+    _mod1660.withDelay,
     1000,
-    _mod1659.withRepeat,
-    _mod1659.withSequence,
+    _mod1660.withRepeat,
+    _mod1660.withSequence,
     timing_timing.withTiming,
     _slicedToArray(noop.useState(() => {
       const obj = { timingConfig: null };
@@ -82,7 +82,7 @@ export default noop.memo(function ForumPostPlaceholder() {
   ForumPostPlaceholderTsx1.__closure = items2;
   ForumPostPlaceholderTsx1.__workletHash = 3389663500091;
   ForumPostPlaceholderTsx1.__initData = tmp5;
-  const animatedStyle = _mod1659.useAnimatedStyle(ForumPostPlaceholderTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(ForumPostPlaceholderTsx1);
   const obj3 = { style: animatedStyle, pointerEvents: "none", children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }) };
-  return jsx(_modDef1659.View, { style: animatedStyle, pointerEvents: "none", children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }) });
+  return jsx(_modDef1660.View, { style: animatedStyle, pointerEvents: "none", children: jsx(Card.Card, { variant: "secondary", style: tmp.postPlaceholder }) });
 });

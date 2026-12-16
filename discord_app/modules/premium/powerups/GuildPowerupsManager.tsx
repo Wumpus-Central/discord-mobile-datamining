@@ -1,18 +1,18 @@
-// === Module 20528: GuildPowerupsManager ===
+// === Module 20548: GuildPowerupsManager ===
 
-// Module 20528 (GuildPowerupsManager)
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5717 */;
-import GameServerExperiment2 from "GameServerExperiment" /* 7836 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8587 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13592 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13613 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18550 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8594 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+// Module 20548 (GuildPowerupsManager)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5722 */;
+import GameServerExperiment2 from "GameServerExperiment" /* 7842 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8593 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13601 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13620 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18565 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 class GuildPowerupsManager extends tmp2 {
@@ -64,7 +64,7 @@ prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
         tmp7Result = useHasAllocateBoostPermission;
       }
     }
-    obj6 = PseudoGuildRegistry;
+    obj6 = PseudoGuildLookup;
   }
 };
 prototype["handleEntitlementUpdate"] = function handleEntitlementUpdate(guildId) {

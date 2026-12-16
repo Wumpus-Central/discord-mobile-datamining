@@ -1,18 +1,18 @@
-// === Module 18676: useWaterwheelsDiscoverFeed ===
+// === Module 18691: useWaterwheelsDiscoverFeed ===
 
-// Module 18676 (useWaterwheelsDiscoverFeed)
-import DiscoverRequestState from "DiscoverRequestState" /* 9065 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9068 */;
-import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18677 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18682 */;
-import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18683 */;
+// Module 18691 (useWaterwheelsDiscoverFeed)
+import DiscoverRequestState from "DiscoverRequestState" /* 9071 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
+import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18692 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18697 */;
+import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18698 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import ICYMIStore from "ICYMIStore" /* 9056 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import ICYMIStore from "ICYMIStore" /* 9062 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1389 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9069 */;
+import UserStore from "UserStore" /* 1390 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9075 */;
 
 const require = globalThis.__r;
 
@@ -33,7 +33,7 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
   items = [ICYMIStore, ApexExperimentStore, AuthenticationStore, UserStore];
   EMPTY_DISCOVER_SNAPSHOT = EMPTY_DISCOVER_SNAPSHOT(504).useStateFromStores(items, () => discoverSnapshot.getDiscoverSnapshot());
   if (!arg0) {
-    EMPTY_DISCOVER_SNAPSHOT = tmp(9065).EMPTY_DISCOVER_SNAPSHOT;
+    EMPTY_DISCOVER_SNAPSHOT = tmp(9071).EMPTY_DISCOVER_SNAPSHOT;
   }
   const tmp3 = useWaterwheelsCardEligibilityDefault();
   importDefault = tmp3;
@@ -88,8 +88,8 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
   }
   const obj3 = { snapshot: tmp12, entries: arr3, status: null, retry: null };
   if (tmp5) {
-    let str2 = tmp(18682).getWaterwheelsDiscoverFeedStatus(tmp12, arr3.length);
-    const tmpResult = tmp(18682);
+    let str2 = tmp(18697).getWaterwheelsDiscoverFeedStatus(tmp12, arr3.length);
+    const tmpResult = tmp(18697);
   } else {
     str2 = "loading";
     if (null != first) {
@@ -163,14 +163,14 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
           if (!InterestPickerSessionStore.isPickerOpen()) {
             function requestWhenReady() {
               const obj2 = { enabled, visible, snapshot: discoverSnapshot.getDiscoverSnapshot(), hasRequestInFlight: null, isPickerOpen: null };
-              const obj = enabled(18682);
-              obj2.hasRequestInFlight = visible(9068).hasDiscoverRequestInFlight();
+              const obj = enabled(18697);
+              obj2.hasRequestInFlight = visible(9074).hasDiscoverRequestInFlight();
               obj2.isPickerOpen = InterestPickerSessionStore.isPickerOpen();
               if (obj.shouldRequestWaterwheelsDiscover(obj2)) {
-                const dehydrated = visible(9068).fetchDehydrated();
-                const tmp2Result = visible(9068);
+                const dehydrated = visible(9074).fetchDehydrated();
+                const tmp2Result = visible(9074);
               }
-              const obj3 = visible(9068);
+              const obj3 = visible(9074);
             }
             const result = ICYMIActionCreatorsDefault.subscribeDiscoverRequests(requestWhenReady);
             let obj3 = { enabled: tmp, visible: tmp2, snapshot: ICYMIStore.getDiscoverSnapshot(), hasRequestInFlight: null, isPickerOpen: null };

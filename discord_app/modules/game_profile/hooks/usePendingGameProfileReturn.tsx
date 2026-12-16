@@ -1,12 +1,12 @@
-// === Module 13536: usePendingGameProfileReturn ===
+// === Module 13545: usePendingGameProfileReturn ===
 
-// Module 13536 (usePendingGameProfileReturn)
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9479 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9484 */;
+// Module 13545 (usePendingGameProfileReturn)
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9485 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2146 */;
-import GameProfileStore from "GameProfileStore" /* 9481 */;
+import GameStore from "GameStore" /* 2147 */;
+import GameProfileStore from "GameProfileStore" /* 9487 */;
 
 require = fn;
 const AVATAR_SIZE = fn(1071).AVATAR_SIZE;

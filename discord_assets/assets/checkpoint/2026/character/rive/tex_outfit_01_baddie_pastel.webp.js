@@ -1,6 +1,6 @@
-// === Module 12833: ? ===
+// === Module 12892: ? ===
 
-// Module 12833
+// Module 12892
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_01_baddie_pastel.webp.js");

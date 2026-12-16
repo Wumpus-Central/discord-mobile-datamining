@@ -1,10 +1,10 @@
-// === Module 14031: useMobileCollectiblesPurchaseSKU ===
+// === Module 14038: useMobileCollectiblesPurchaseSKU ===
 
-// Module 14031 (useMobileCollectiblesPurchaseSKU)
+// Module 14038 (useMobileCollectiblesPurchaseSKU)
 import initialize from "initialize" /* 504 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9623 */;
-import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10638 */;
-import UserStore from "UserStore" /* 1389 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9629 */;
+import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10644 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const size = fn(2);

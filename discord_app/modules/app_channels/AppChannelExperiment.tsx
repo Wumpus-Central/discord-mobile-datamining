@@ -1,7 +1,7 @@
-// === Module 9273: AppChannelExperiment ===
+// === Module 9279: AppChannelExperiment ===
 
-// Module 9273 (AppChannelExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9279 (AppChannelExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", name: "2026-07-app-channels", defaultConfig: { enabled: false }, variations: null };

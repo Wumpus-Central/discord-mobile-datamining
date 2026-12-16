@@ -1,10 +1,10 @@
-// === Module 6163: GuildAvailabilityStore ===
+// === Module 6169: GuildAvailabilityStore ===
 
-// Module 6163 (GuildAvailabilityStore)
+// Module 6169 (GuildAvailabilityStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 function handleConnectionOpen(unavailableGuilds) {
   new Set(unavailableGuilds.unavailableGuilds);

@@ -1,6 +1,6 @@
-// === Module 5133: StickersConstants ===
+// === Module 5141: StickersConstants ===
 
-// Module 5133 (StickersConstants)
+// Module 5141 (StickersConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stickers/StickersConstants.tsx");

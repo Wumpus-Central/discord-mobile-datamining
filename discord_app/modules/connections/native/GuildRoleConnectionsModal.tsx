@@ -1,7 +1,7 @@
-// === Module 12045: GuildRoleConnectionsModal ===
+// === Module 12105: GuildRoleConnectionsModal ===
 
-// Module 12045 (GuildRoleConnectionsModal)
-import util from "util" /* 1113 */;
+// Module 12105 (GuildRoleConnectionsModal)
+import util from "util" /* 1114 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,16 +24,16 @@ export default noop.memo(function GuildRoleConnectionsModal(guildId) {
       return null;
     };
     obj2.headerRight = function headerRight() {
-      const obj = { source: onClose(7986), onPress, accessibilityLabel: null };
-      const intl = guildId(1113).intl;
-      obj.accessibilityLabel = intl.string(guildId(1113).t.cpT0Cq);
-      return jsx(guildId(7985).HeaderActionButton, { source: onClose(7986), onPress, accessibilityLabel: null });
+      const obj = { source: onClose(7992), onPress, accessibilityLabel: null };
+      const intl = guildId(1114).intl;
+      obj.accessibilityLabel = intl.string(guildId(1114).t.cpT0Cq);
+      return jsx(guildId(7991).HeaderActionButton, { source: onClose(7992), onPress, accessibilityLabel: null });
     };
     obj2.render = function render() {
-      return jsx(onClose(12046), { guildId, onCloseModal });
+      return jsx(onClose(12106), { guildId, onCloseModal });
     };
     obj[GUILD_ROLE_CONNECTIONS_SCREEN] = obj2;
     return obj;
   }, items);
-  return jsx(guildId(7433).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
+  return jsx(guildId(7439).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
 });

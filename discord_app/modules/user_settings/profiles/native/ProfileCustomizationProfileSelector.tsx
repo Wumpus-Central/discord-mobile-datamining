@@ -1,18 +1,18 @@
-// === Module 16685: ProfileCustomizationProfileSelector ===
+// === Module 16698: ProfileCustomizationProfileSelector ===
 
-// Module 16685 (ProfileCustomizationProfileSelector)
+// Module 16698 (ProfileCustomizationProfileSelector)
 import nativeDefault from "native" /* 575 */;
-import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5751 */;
-import GuildIconDefault from "GuildIcon" /* 6772 */;
+import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5756 */;
+import GuildIconDefault from "GuildIcon" /* 6778 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-let closure_4 = fn(16686).PROFILE_SELECTOR_ACTION_SHEET_KEY;
+let closure_4 = fn(16699).PROFILE_SELECTOR_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -27,34 +27,34 @@ export default function ProfileCustomizationProfileSelector(guild) {
     name = guild.name;
   }
   if (name == null) {
-    const intl = tmp3(1113).intl;
-    name = intl.string(tmp3(1113).t["2p07FR"]);
+    const intl = tmp3(1114).intl;
+    name = intl.string(tmp3(1114).t["2p07FR"]);
   }
   const obj2 = { label: name, labelLineClamp: 1, icon: null, trailing: null, accessibilityLabel: null, accessibilityHint: null, onPress: null };
   if (null != guild) {
-    const obj3 = { guild, size: tmp3(6772).GuildIconSizes.XSMALL };
-    let tmpResult = jsx(GuildIconDefault, { guild, size: tmp3(6772).GuildIconSizes.XSMALL });
+    const obj3 = { guild, size: tmp3(6778).GuildIconSizes.XSMALL };
+    let tmpResult = jsx(GuildIconDefault, { guild, size: tmp3(6778).GuildIconSizes.XSMALL });
     let tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    tmpResult = jsx(tmp3(10640).ClydeIcon, { size: "md", color: nativeDefault.colors.ICON_DEFAULT });
+    tmpResult = jsx(tmp3(10646).ClydeIcon, { size: "md", color: nativeDefault.colors.ICON_DEFAULT });
     tmp8 = importDefault;
   }
   obj2.icon = tmpResult;
-  obj2.trailing = jsx(guild(13027).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
-  const intl2 = tmp3(1113).intl;
+  obj2.trailing = jsx(guild(13086).ChevronSmallDownIcon, { size: "sm", color: tmp8(575).colors.ICON_SUBTLE });
+  const intl2 = tmp3(1114).intl;
   let name1;
   if (guild != null) {
     name1 = guild.name;
   }
   if (name1 == null) {
-    const intl3 = tmp3(1113).intl;
-    name1 = intl3.string(tmp3(1113).t["2p07FR"]);
+    const intl3 = tmp3(1114).intl;
+    name1 = intl3.string(tmp3(1114).t["2p07FR"]);
   }
   const obj6 = { hasIcons: true, children: null };
-  obj2.accessibilityLabel = intl2.formatToPlainString(guild(1113).t.u9XiCz, { profileName: name1 });
-  const intl4 = tmp3(1113).intl;
-  obj2.accessibilityHint = intl4.string(guild(1113).t["5h07Mp"]);
+  obj2.accessibilityLabel = intl2.formatToPlainString(guild(1114).t.u9XiCz, { profileName: name1 });
+  const intl4 = tmp3(1114).intl;
+  obj2.accessibilityHint = intl4.string(guild(1114).t["5h07Mp"]);
   obj2.onPress = function handlePress() {
     markAccessibilityFocusDefault();
     closure_1_1(() => {
@@ -68,7 +68,7 @@ export default function ProfileCustomizationProfileSelector(guild) {
       require("ActionSheetActionCreators").openLazy(guild(paths[15])(paths[14], paths.paths), closure_2_4, { selectedGuildId: id, onSelectMainProfile, onSelectGuild });
     });
   };
-  obj6.children = jsx(guild(6921).TableRow, { label: name, labelLineClamp: 1, icon: null, trailing: null, accessibilityLabel: null, accessibilityHint: null, onPress: null });
-  obj.children = jsx(guild(7012).TableRowGroup, { hasIcons: true, children: null });
+  obj6.children = jsx(guild(6927).TableRow, { label: name, labelLineClamp: 1, icon: null, trailing: null, accessibilityLabel: null, accessibilityHint: null, onPress: null });
+  obj.children = jsx(guild(7018).TableRowGroup, { hasIcons: true, children: null });
   return <View style={closure_6().container}>{null}</View>;
 };

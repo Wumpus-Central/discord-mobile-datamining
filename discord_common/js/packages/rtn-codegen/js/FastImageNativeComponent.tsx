@@ -1,6 +1,6 @@
-// === Module 6023: FastImageNativeComponent ===
+// === Module 6028: FastImageNativeComponent ===
 
-// Module 6023 (FastImageNativeComponent)
+// Module 6028 (FastImageNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import _mod26 from "module_26" /* 26 */;
 import weakSet from "weakSet" /* 106 */;

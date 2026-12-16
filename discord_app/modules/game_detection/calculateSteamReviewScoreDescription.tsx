@@ -1,7 +1,7 @@
-// === Module 9535: calculateSteamReviewScoreDescription ===
+// === Module 9541: calculateSteamReviewScoreDescription ===
 
-// Module 9535 (calculateSteamReviewScoreDescription)
-import GameDetectionTypes from "GameDetectionTypes" /* 2168 */;
+// Module 9541 (calculateSteamReviewScoreDescription)
+import GameDetectionTypes from "GameDetectionTypes" /* 2169 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_detection/calculateSteamReviewScoreDescription.tsx");

@@ -1,19 +1,19 @@
-// === Module 19057: useSharedICYMILogic ===
+// === Module 19073: useSharedICYMILogic ===
 
-// Module 19057 (useSharedICYMILogic)
-import ICYMITypes from "ICYMITypes" /* 9061 */;
-import ICYMIUtils from "ICYMIUtils" /* 9067 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9068 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16449 */;
-import ICYMIStoreUtils from "ICYMIStoreUtils" /* 19055 */;
+// Module 19073 (useSharedICYMILogic)
+import ICYMITypes from "ICYMITypes" /* 9067 */;
+import ICYMIUtils from "ICYMIUtils" /* 9073 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16462 */;
+import ICYMIStoreUtils from "ICYMIStoreUtils" /* 19071 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9056 */;
+import ICYMIStore from "ICYMIStore" /* 9062 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SCROLL_EVENT_THROTTLE_MS = fn(19023).SCROLL_EVENT_THROTTLE_MS;
+const SCROLL_EVENT_THROTTLE_MS = fn(19039).SCROLL_EVENT_THROTTLE_MS;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/icymi/useSharedICYMILogic.tsx");
 
@@ -125,13 +125,13 @@ export function useSharedICYMILogic(notificationItem) {
       }
       const ICYMIAnalytics = ICYMIAnalytics2.ICYMIAnalytics;
       const result = ICYMIAnalytics.trackItemShortImpression(viewableItems, viewableFeedItemsArray.flatMap((item) => {
-        const dehydratedAnalyticsItemId = notificationItem(9079).getDehydratedAnalyticsItemId(item);
+        const dehydratedAnalyticsItemId = notificationItem(9085).getDehydratedAnalyticsItemId(item);
         if (null == dehydratedAnalyticsItemId) {
           items = [];
         } else {
-          const obj2 = { id: dehydratedAnalyticsItemId, type: notificationItem(9061).typeToString(item) };
+          const obj2 = { id: dehydratedAnalyticsItemId, type: notificationItem(9067).typeToString(item) };
           items = [obj2];
-          const tmpResult = notificationItem(9061);
+          const tmpResult = notificationItem(9067);
         }
         return items;
       }), stateFromStores);
@@ -144,25 +144,25 @@ export function useSharedICYMILogic(notificationItem) {
       const viewableFeedItemsArray = ICYMIStoreUtils.getViewableFeedItemsArray(viewableItems);
       const ICYMIAnalytics = ICYMIAnalytics2.ICYMIAnalytics;
       const result = ICYMIAnalytics.trackItemLongImpression(viewableItems, viewableFeedItemsArray.flatMap((item) => {
-        const dehydratedAnalyticsItemId = notificationItem(9079).getDehydratedAnalyticsItemId(item);
+        const dehydratedAnalyticsItemId = notificationItem(9085).getDehydratedAnalyticsItemId(item);
         if (null == dehydratedAnalyticsItemId) {
           items = [];
         } else {
-          const obj2 = { id: dehydratedAnalyticsItemId, type: notificationItem(9061).typeToString(item) };
+          const obj2 = { id: dehydratedAnalyticsItemId, type: notificationItem(9067).typeToString(item) };
           items = [obj2];
-          const tmpResult = notificationItem(9061);
+          const tmpResult = notificationItem(9067);
         }
         return items;
       }), stateFromStores);
       const found = viewableItems.filter((item) => {
-        const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19056).NON_ELIGIBLE_SCROLL_ITEMS;
+        const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19072).NON_ELIGIBLE_SCROLL_ITEMS;
         return !NON_ELIGIBLE_SCROLL_ITEMS.has(item.item.data.kind);
       });
       const result1 = ICYMIActionCreatorsDefault.triggerItemsLongImpression(found.map((item) => {
         ({ item, index } = item);
-        const obj = { itemId: notificationItem(9079).getListAnalyticsItemId(item), itemType: null, triggerType: "list", itemFeedIndex: null, itemScore: null, itemChannelType: null, isInitiallyVisible: false };
-        const obj2 = notificationItem(9079);
-        obj.itemType = notificationItem(9067).itemToType(item);
+        const obj = { itemId: notificationItem(9085).getListAnalyticsItemId(item), itemType: null, triggerType: "list", itemFeedIndex: null, itemScore: null, itemChannelType: null, isInitiallyVisible: false };
+        const obj2 = notificationItem(9085);
+        obj.itemType = notificationItem(9073).itemToType(item);
         if ("waterwheelsItem" === item.data.kind) {
           index = item.data.brokerPosition;
         }
@@ -184,14 +184,14 @@ export function useSharedICYMILogic(notificationItem) {
   const callback2 = allUnreadItemsHydrated.useCallback((viewableItems) => {
     viewableItems = viewableItems.viewableItems;
     const found = viewableItems.filter((item) => {
-      const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19056).NON_ELIGIBLE_SCROLL_ITEMS;
+      const NON_ELIGIBLE_SCROLL_ITEMS = notificationItem(19072).NON_ELIGIBLE_SCROLL_ITEMS;
       return !NON_ELIGIBLE_SCROLL_ITEMS.has(item.item.data.kind);
     });
     closure_1(unreadItems[11]).startItemsDwell(found.map((item) => {
       ({ item, index } = item);
-      const obj = { itemId: notificationItem(9079).getListAnalyticsItemId(item), itemType: null, triggerType: "list", itemFeedIndex: null, itemScore: null, itemChannelType: null, isInitiallyVisible: false };
-      const obj2 = notificationItem(9079);
-      obj.itemType = notificationItem(9067).itemToType(item);
+      const obj = { itemId: notificationItem(9085).getListAnalyticsItemId(item), itemType: null, triggerType: "list", itemFeedIndex: null, itemScore: null, itemChannelType: null, isInitiallyVisible: false };
+      const obj2 = notificationItem(9085);
+      obj.itemType = notificationItem(9073).itemToType(item);
       if ("waterwheelsItem" === item.data.kind) {
         index = item.data.brokerPosition;
       }

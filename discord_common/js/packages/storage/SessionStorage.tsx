@@ -1,6 +1,6 @@
-// === Module 1362: SessionStorage ===
+// === Module 1363: SessionStorage ===
 
-// Module 1362 (SessionStorage)
+// Module 1363 (SessionStorage)
 import storage_Storage from "storage/Storage" /* 511 */;
 import size from "module_2" /* 2 */;
 

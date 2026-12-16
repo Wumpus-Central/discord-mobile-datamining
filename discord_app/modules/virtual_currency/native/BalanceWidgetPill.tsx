@@ -1,22 +1,22 @@
-// === Module 10521: virtual_currency/BalanceWidgetPill ===
+// === Module 10527: virtual_currency/BalanceWidgetPill ===
 
-// Module 10521 (virtual_currency/BalanceWidgetPill)
+// Module 10527 (virtual_currency/BalanceWidgetPill)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 10522 */;
-import OrbLottieAnimation from "OrbLottieAnimation" /* 10523 */;
-import BalanceCounter from "BalanceCounter" /* 10529 */;
-import AnimationUtils from "AnimationUtils" /* 10530 */;
+import util from "util" /* 1114 */;
+import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 10528 */;
+import OrbLottieAnimation from "OrbLottieAnimation" /* 10529 */;
+import BalanceCounter from "BalanceCounter" /* 10535 */;
+import AnimationUtils from "AnimationUtils" /* 10536 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5307);
-let obj2 = { container: { minHeight: fn(5845).SMALL_BUTTON_HEIGHT, borderRadius: nativeDefault.radii.round, justifyContent: "center", alignItems: "center", flexDirection: "row", paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, gap: 4 }, orbsLottieContainer: { position: "relative", height: 18, width: 18, justifyContent: "center", alignItems: "center" }, balanceCounterContainer: { justifyContent: "center", alignItems: "flex-end" }, balanceText: null };
+const createStyles = fn(5310);
+let obj2 = { container: { minHeight: fn(5850).SMALL_BUTTON_HEIGHT, borderRadius: nativeDefault.radii.round, justifyContent: "center", alignItems: "center", flexDirection: "row", paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, gap: 4 }, orbsLottieContainer: { position: "relative", height: 18, width: 18, justifyContent: "center", alignItems: "center" }, balanceCounterContainer: { justifyContent: "center", alignItems: "flex-end" }, balanceText: null };
 let obj4 = { color: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_TEXT_DEFAULT, textAlign: "right", lineHeight: null };
-const PlatformUtils = fn(1381);
+const PlatformUtils = fn(1382);
 let num;
 if (PlatformUtils.isAndroid()) {
   num = 14;

@@ -1,26 +1,26 @@
-// === Module 20912: GuildSettingsRoleEditConnectionsControls ===
+// === Module 20932: GuildSettingsRoleEditConnectionsControls ===
 
-// Module 20912 (GuildSettingsRoleEditConnectionsControls)
+// Module 20932 (GuildSettingsRoleEditConnectionsControls)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import Pressables from "Pressables" /* 6930 */;
-import TableRadioGroup from "TableRadioGroup" /* 7010 */;
-import TableRadioRow from "TableRadioRow" /* 7013 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7755 */;
-import InlineNotice from "InlineNotice" /* 8169 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 13205 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20899 */;
-import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20913 */;
+import util from "util" /* 1114 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import Pressables from "Pressables" /* 6936 */;
+import TableRadioGroup from "TableRadioGroup" /* 7016 */;
+import TableRadioRow from "TableRadioRow" /* 7019 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7761 */;
+import InlineNotice from "InlineNotice" /* 8175 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12069 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20919 */;
+import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20933 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7695 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20885 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7701 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20905 */;
 
 require = fn;
 function HeaderSection(arg0) {
@@ -211,17 +211,17 @@ function AddConnectionButton(locked) {
     obj2.onCompleteIdentityApplication = function onCompleteIdentityApplication(arg0) {
       return closure_1_0(closure_2_9, arg0);
     };
-    obj.openLazy(asyncRequireImpl(20915, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequireImpl(20935, dependencyMap.paths), combined, obj2);
   };
   return closure_10(components_Button_Button.Button, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const Constants = fn(7756);
+const Constants = fn(7762);
 ({ GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_8, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_13 = createStyles.createStyles({ formContent: { paddingTop: 16, paddingBottom: 0 }, headerTitleContainer: { display: "flex", flexDirection: "row", justifyContent: "space-between" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/roles/native/GuildSettingsRoleEditConnectionsControls.tsx");
@@ -356,7 +356,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
   const obj9 = {
     handleConnectionTapped(connectionType, applicationId) {
       items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "track", value: false };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "assign", value: null };
       items.push(obj);
       if (AND === ConnectionsUtils.ConnectionConfigurationRuleOperator.AND) {
         if (0 === items.length) {

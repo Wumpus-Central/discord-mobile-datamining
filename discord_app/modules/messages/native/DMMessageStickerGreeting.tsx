@@ -1,26 +1,26 @@
-// === Module 13334: DMMessageStickerGreeting ===
+// === Module 13391: DMMessageStickerGreeting ===
 
-// Module 13334 (DMMessageStickerGreeting)
+// Module 13391 (DMMessageStickerGreeting)
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import StickersActionCreators from "StickersActionCreators" /* 11296 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import StickersActionCreators from "StickersActionCreators" /* 11302 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6223 */;
-import MessageStore from "MessageStore" /* 6232 */;
-import UserStore from "UserStore" /* 1389 */;
+import StickersStore from "StickersStore" /* 6229 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
-const _modDef1659 = tmp5(1659);
-const LinearGradientDefault = tmp5(5853);
-const StickerDefault = tmp5(11075);
+const _modDef1660 = tmp5(1660);
+const LinearGradientDefault = tmp5(5858);
+const StickerDefault = tmp5(11081);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_13 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOWER = arg0;
   if (arg0 == null) {
@@ -30,14 +30,14 @@ let closure_13 = createStyles.createStyles((arg0) => {
   return obj;
 });
 let c14 = "749054660769218631";
-const END = fn(5472).GradientPercentage.END;
-let closure_16 = { code: "(function DMMessageStickerGreetingTsx1(){let[styles,isRendered,hasInputText,hasMessages,HEIGHT_COMPACT,HEIGHT_FULL,withDelay,withTiming,STANDARD_EASING]=this.__closure;const gradientOverlayOffset=styles.gradient.height;const hasHeight=isRendered&&!hasInputText;const heightExpanded=(hasMessages?HEIGHT_COMPACT:HEIGHT_FULL)-1;const targetHeight=hasHeight?heightExpanded+gradientOverlayOffset:0;const targetMargin=hasHeight?-gradientOverlayOffset:0;function generateAnimationConfig(value){return withDelay(300,withTiming(value,{easing:STANDARD_EASING,duration:250}));}return{justifyContent:'flex-end',overflow:'hidden',marginTop:generateAnimationConfig(targetMargin),height:generateAnimationConfig(targetHeight)};})" };
+const END = fn(5475).GradientPercentage.END;
+let closure_16 = { code: "(function DMMessageStickerGreetingTsx1(){let[workletStylesGradientHeight,isRendered,hasInputText,hasMessages,HEIGHT_COMPACT,HEIGHT_FULL,withDelay,withTiming,STANDARD_EASING]=this.__closure;const gradientOverlayOffset=workletStylesGradientHeight;const hasHeight=isRendered&&!hasInputText;const heightExpanded=(hasMessages?HEIGHT_COMPACT:HEIGHT_FULL)-1;const targetHeight=hasHeight?heightExpanded+gradientOverlayOffset:0;const targetMargin=hasHeight?-gradientOverlayOffset:0;function generateAnimationConfig(value){return withDelay(300,withTiming(value,{easing:STANDARD_EASING,duration:250}));}return{justifyContent:'flex-end',overflow:'hidden',marginTop:generateAnimationConfig(targetMargin),height:generateAnimationConfig(targetHeight)};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/DMMessageStickerGreeting.tsx");
 
 export default function DMMessageStickerGreeting(channel) {
   channel = channel.channel;
-  let _require = channel;
+  _require = channel;
   importDefault = undefined;
   let Text = _require;
   let tmp = dependencyMap;
@@ -55,13 +55,13 @@ export default function DMMessageStickerGreeting(channel) {
   let obj3 = require("initialize");
   let name = UserUtilsDefault.useName(stateFromStores1);
   if (name == null) {
-    let intl = Text(1113).intl;
-    name = intl.string(Text(1113).t.y1Wu2f);
+    let intl = Text(1114).intl;
+    name = intl.string(Text(1114).t.y1Wu2f);
   }
-  const intl2 = Text(1113).intl;
-  const formatToPlainStringResult = intl2.formatToPlainString(Text(1113).t.m0zYbV, { username: name });
-  const showConvoStarterInDM = Text(13336).useShowConvoStarterInDM(channel);
-  const TextResult = Text(13336);
+  const intl2 = Text(1114).intl;
+  const formatToPlainStringResult = intl2.formatToPlainString(Text(1114).t.m0zYbV, { username: name });
+  const showConvoStarterInDM = Text(13393).useShowConvoStarterInDM(channel);
+  const TextResult = Text(13393);
   const items2 = [c7];
   const items3 = [showConvoStarterInDM];
   const stateFromStores2 = Text(504).useStateFromStores(items2, () => {
@@ -100,7 +100,7 @@ export default function DMMessageStickerGreeting(channel) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -120,8 +120,8 @@ export default function DMMessageStickerGreeting(channel) {
               if (closure_1_1 !== text) {
                 dependencyMap(text);
               }
-              closure_1(6017).open("HANDLE_WAVE_PRESS_TOAST", { text, variant: "critical" });
-              const obj = closure_1(6017);
+              closure_1(6022).open("HANDLE_WAVE_PRESS_TOAST", { text, variant: "critical" });
+              const obj = closure_1(6022);
               const obj2 = { text, variant: "critical" };
             }
             closure_128_0 = showErrorToast;
@@ -132,7 +132,7 @@ export default function DMMessageStickerGreeting(channel) {
                 v2(false);
                 showErrorToast(tmp26);
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 c3 = 1;
                 const obj4 = { channelId: _undefined.id, source: "In-channel greet" };
@@ -187,7 +187,7 @@ export default function DMMessageStickerGreeting(channel) {
     _undefined(true);
   }, items7);
   const TextResult1 = Text(504);
-  const items8 = [closure_16, toastContent, tmp16[0], channel.hasInputText, stateFromStores, 72, 180, Text(1659).withDelay, Text(5852).withTiming, Text(1188).STANDARD_EASING];
+  const items8 = [closure_16, toastContent.gradient.height, tmp16[0], channel.hasInputText, stateFromStores, 72, 180, Text(1660).withDelay, Text(5857).withTiming, Text(1189).STANDARD_EASING];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -200,7 +200,6 @@ export default function DMMessageStickerGreeting(channel) {
   [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28] = items8;
   class DMMessageStickerGreetingTsx1 {
     constructor() {
-      height = closure_0.gradient.height;
       tmp = closure_1;
       if (closure_1) {
         tmp2 = closure_2;
@@ -209,13 +208,14 @@ export default function DMMessageStickerGreeting(channel) {
       if (!tmp) {
         num2 = 0;
         if (tmp) {
-          num2 = -height;
+          tmp6 = closure_0;
+          num2 = -closure_0;
         }
         obj = { justifyContent: "flex-end", overflow: "hidden", marginTop: null, height: null };
-        tmp5 = closure_6;
-        tmp6 = closure_7;
+        tmp7 = closure_6;
+        tmp8 = closure_7;
         obj1 = { easing: null, duration: 250 };
-        tmp7 = closure_8;
+        tmp9 = closure_8;
         obj1.easing = closure_8;
         num3 = 300;
         obj.marginTop = closure_6(300, closure_7(num2, obj1));
@@ -226,27 +226,28 @@ export default function DMMessageStickerGreeting(channel) {
       } else {
         tmp3 = closure_3;
         num = 1;
-        sum = (closure_3 ? closure_4 : closure_5) - 1 + height;
+        tmp4 = closure_0;
+        sum = (closure_3 ? closure_4 : closure_5) - 1 + closure_0;
       }
       return;
     }
   }
   const items9 = [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28];
   DMMessageStickerGreetingTsx1.__closure = items9;
-  DMMessageStickerGreetingTsx1.__workletHash = 8414821769915;
+  DMMessageStickerGreetingTsx1.__workletHash = 3331896692514;
   DMMessageStickerGreetingTsx1.__initData = tmp19;
-  const animatedStyle = Text(1659).useAnimatedStyle(DMMessageStickerGreetingTsx1);
-  const TextResult2 = Text(1659);
-  let BACKGROUND_BASE_LOWER = Text(5472).useGradientValue(END);
-  const TextResult3 = Text(5472);
+  const animatedStyle = Text(1660).useAnimatedStyle(DMMessageStickerGreetingTsx1);
+  const TextResult2 = Text(1660);
+  let BACKGROUND_BASE_LOWER = Text(5475).useGradientValue(END);
+  const TextResult3 = Text(5475);
   if (BACKGROUND_BASE_LOWER == null) {
     BACKGROUND_BASE_LOWER = nativeDefault.colors.BACKGROUND_BASE_LOWER;
   }
-  const token = Text(5817).useToken(BACKGROUND_BASE_LOWER);
-  const TextResult4 = Text(5817);
-  const items10 = [Text(5304).hexWithOpacity(token, 0), token];
-  const TextResult5 = Text(5304);
-  const shouldAnimateSticker = Text(11295).useShouldAnimateSticker(false);
+  const token = Text(5822).useToken(BACKGROUND_BASE_LOWER);
+  const TextResult4 = Text(5822);
+  const items10 = [Text(5307).hexWithOpacity(token, 0), token];
+  const TextResult5 = Text(5307);
+  const shouldAnimateSticker = Text(11301).useShouldAnimateSticker(false);
   if (!showConvoStarterInDM) {
     return null;
   } else {
@@ -263,7 +264,7 @@ export default function DMMessageStickerGreeting(channel) {
         tmp33Result = closure_10(tmp5, obj9);
       }
       callback = [tmp33Result, ];
-      Text = Text(5826).Text;
+      Text = Text(5831).Text;
       const obj10 = { style: null, variant: "body-md/semibold", children: null };
       toastContent = toastContent.toastContent;
       obj10.style = toastContent;
@@ -271,7 +272,7 @@ export default function DMMessageStickerGreeting(channel) {
       tmp = closure_10(Text, obj10);
       callback[1] = tmp;
       obj8.children = callback;
-      let tmp32Result = closure_11(Text(6930).PressableOpacity, obj8);
+      let tmp32Result = closure_11(Text(6936).PressableOpacity, obj8);
     } else {
       let tmp33Result2 = null;
       if (null != stateFromStores2) {
@@ -283,7 +284,7 @@ export default function DMMessageStickerGreeting(channel) {
       const obj13 = { children: null };
       const items12 = [tmp33Result2, ];
       const obj14 = { text: formatToPlainStringResult, onPress: callback, shrink: true };
-      items12[1] = closure_10(Text(5840).Button, obj14);
+      items12[1] = closure_10(Text(5845).Button, obj14);
       obj13.children = items12;
       tmp32Result = closure_11(closure_12, obj13);
     }
@@ -291,7 +292,7 @@ export default function DMMessageStickerGreeting(channel) {
     obj7 = closure_10(tmp34, obj7);
     items11[1] = obj7;
     obj5.children = items11;
-    closure_11(_modDef1659.View, obj5);
+    closure_11(_modDef1660.View, obj5);
   }
-  const TextResult6 = Text(11295);
+  const TextResult6 = Text(11301);
 };

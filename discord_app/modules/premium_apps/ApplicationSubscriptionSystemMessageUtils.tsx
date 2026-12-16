@@ -1,7 +1,7 @@
-// === Module 8573: ApplicationSubscriptionSystemMessageUtils ===
+// === Module 8579: ApplicationSubscriptionSystemMessageUtils ===
 
-// Module 8573 (ApplicationSubscriptionSystemMessageUtils)
-import util from "util" /* 1113 */;
+// Module 8579 (ApplicationSubscriptionSystemMessageUtils)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium_apps/ApplicationSubscriptionSystemMessageUtils.tsx");

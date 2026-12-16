@@ -1,10 +1,10 @@
-// === Module 14466: ChannelCallModalManager ===
+// === Module 14476: ChannelCallModalManager ===
 
-// Module 14466 (ChannelCallModalManager)
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9200 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
-import LifecycleManager from "LifecycleManager" /* 2127 */;
+// Module 14476 (ChannelCallModalManager)
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
+import UserStore from "UserStore" /* 1390 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import LifecycleManager from "LifecycleManager" /* 2128 */;
 
 require = fn;
 class ChannelCallModalManager extends tmp2 {

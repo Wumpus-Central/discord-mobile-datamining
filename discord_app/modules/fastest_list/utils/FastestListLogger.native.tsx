@@ -1,8 +1,8 @@
-// === Module 7494: FastestListLogger ===
+// === Module 7500: FastestListLogger ===
 
-// Module 7494 (FastestListLogger)
+// Module 7500 (FastestListLogger)
 import LoggerDefault from "Logger" /* 3 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 
 const logger = new LoggerDefault("FastestList");
 const size = fn(2);

@@ -1,9 +1,9 @@
-// === Module 14026: useCollectiblesExternalGatewayFacet ===
+// === Module 14033: useCollectiblesExternalGatewayFacet ===
 
-// Module 14026 (useCollectiblesExternalGatewayFacet)
+// Module 14033 (useCollectiblesExternalGatewayFacet)
 import _mod19 from "module_19" /* 19 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9623 */;
-import UserStore from "UserStore" /* 1389 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9629 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

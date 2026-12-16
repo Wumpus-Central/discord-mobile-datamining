@@ -1,13 +1,13 @@
-// === Module 12934: useCheckpointCharacterPreloadedTextureNames ===
+// === Module 12993: useCheckpointCharacterPreloadedTextureNames ===
 
-// Module 12934 (useCheckpointCharacterPreloadedTextureNames)
+// Module 12993 (useCheckpointCharacterPreloadedTextureNames)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const set = new Set();
 const obj = {};
-const items = [fn(12935).WIREFRAME_TEXTURE];
-obj[fn(6607).CheckpointCharacterStage.FINALIZE] = new Set(items);
+const items = [fn(12994).WIREFRAME_TEXTURE];
+obj[fn(6613).CheckpointCharacterStage.FINALIZE] = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/character/useCheckpointCharacterPreloadedTextureNames.tsx");
 

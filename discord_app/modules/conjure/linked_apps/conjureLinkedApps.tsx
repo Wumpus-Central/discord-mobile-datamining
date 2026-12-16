@@ -1,7 +1,7 @@
-// === Module 19248: conjureLinkedApps ===
+// === Module 19264: conjureLinkedApps ===
 
-// Module 19248 (conjureLinkedApps)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15275 */;
+// Module 19264 (conjureLinkedApps)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -87,7 +87,7 @@ let closure_7 = async function _linkConjureApp() {
     const error = new Error("Linking apps failed: " + closure_131_5.status);
     throw error;
   }
-  await "JSON";
+  await "IconComponent";
   closure_3 = tmp2;
   closure_131_0 = closure_0;
   closure_131_1 = closure_1;
@@ -96,7 +96,7 @@ let closure_7 = async function _linkConjureApp() {
     obj4 = {};
   }
   ({ build: closure_131_2, purpose: closure_131_3, flow: closure_131_4 } = obj4);
-  return "formatToPlainString";
+  return "format";
 };
 let closure_8 = async function _unlinkConjureApp(arg0) {
   closure_0 = arg0;
@@ -113,7 +113,7 @@ let closure_8 = async function _unlinkConjureApp(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -148,7 +148,7 @@ let closure_8 = async function _unlinkConjureApp(arg0) {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;

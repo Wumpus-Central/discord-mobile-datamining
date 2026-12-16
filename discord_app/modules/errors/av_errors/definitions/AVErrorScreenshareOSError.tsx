@@ -1,10 +1,10 @@
-// === Module 21190: AVErrorScreenshareOSError ===
+// === Module 21218: AVErrorScreenshareOSError ===
 
-// Module 21190 (AVErrorScreenshareOSError)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AVError from "AVError" /* 5712 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
-import AVErrorContext from "AVErrorContext" /* 21179 */;
+// Module 21218 (AVErrorScreenshareOSError)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import AVError from "AVError" /* 5717 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
+import AVErrorContext from "AVErrorContext" /* 21207 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = BigInt(-3821);

@@ -1,12 +1,12 @@
-// === Module 5859: CustomMarkup ===
+// === Module 5864: CustomMarkup ===
 
-// Module 5859 (CustomMarkup)
-import _modDef2074 from "module_2074" /* 2074 */;
-import MarkupTypes from "MarkupTypes" /* 5860 */;
-import MarkupReactRules from "MarkupReactRules" /* 5861 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6788 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6792 */;
-import MarkupRulesDefault from "MarkupRules" /* 6793 */;
+// Module 5864 (CustomMarkup)
+import _modDef2075 from "module_2075" /* 2075 */;
+import MarkupTypes from "MarkupTypes" /* 5865 */;
+import MarkupReactRules from "MarkupReactRules" /* 5866 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6798 */;
+import MarkupRulesDefault from "MarkupRules" /* 6799 */;
 import size from "module_2" /* 2 */;
 
 const MarkupReactRulesDefault = MarkupReactRules;
@@ -20,19 +20,19 @@ function createRules(arg0) {
   items = [MarkupUtilsDefault.defaultRules, tmp, ];
   const obj2 = {};
   const obj3 = {};
-  const merged = Object.assign(_modDef2074.defaultRules.link);
+  const merged = Object.assign(_modDef2075.defaultRules.link);
   obj3.react = tmp[MarkupTypes.AST_KEY.LINK].react;
   obj2[MarkupTypes.AST_KEY.LINK] = obj3;
   const obj4 = {};
-  const merged1 = Object.assign(_modDef2074.defaultRules.url);
+  const merged1 = Object.assign(_modDef2075.defaultRules.url);
   obj4.react = tmp[MarkupTypes.AST_KEY.URL].react;
   obj2[MarkupTypes.AST_KEY.URL] = obj4;
   const obj5 = {};
-  const merged2 = Object.assign(_modDef2074.defaultRules.autolink);
+  const merged2 = Object.assign(_modDef2075.defaultRules.autolink);
   obj5.react = tmp[MarkupTypes.AST_KEY.AUTOLINK].react;
   obj2[MarkupTypes.AST_KEY.AUTOLINK] = obj5;
   const obj6 = {};
-  const merged3 = Object.assign(_modDef2074.defaultRules.blockQuote);
+  const merged3 = Object.assign(_modDef2075.defaultRules.blockQuote);
   obj6.react = tmp[MarkupTypes.AST_KEY.BLOCK_QUOTE].react;
   obj2[MarkupTypes.AST_KEY.BLOCK_QUOTE] = obj6;
   items[2] = obj2;

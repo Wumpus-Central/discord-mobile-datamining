@@ -1,8 +1,8 @@
-// === Module 5719: ThermalUtils ===
+// === Module 5724: ThermalUtils ===
 
-// Module 5719 (ThermalUtils)
+// Module 5724 (ThermalUtils)
 import _mod17 from "module_17" /* 17 */;
-import NativeDeviceThermalStateModuleDefault from "NativeDeviceThermalStateModule" /* 5720 */;
+import NativeDeviceThermalStateModuleDefault from "NativeDeviceThermalStateModule" /* 5725 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 20145: ChannelSubtitle ===
+// === Module 20165: ChannelSubtitle ===
 
-// Module 20145 (ChannelSubtitle)
-import Text_Text from "Text/Text" /* 5826 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11043 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19733 */;
+// Module 20165 (ChannelSubtitle)
+import Text_Text from "Text/Text" /* 5831 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11049 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19750 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -55,7 +55,7 @@ function ChannelSubtitle(muted) {
   }
   return tmp8;
 }
-const SUBTITLE_OPACITY_NORMAL = fn(5863).SUBTITLE_OPACITY_NORMAL;
+const SUBTITLE_OPACITY_NORMAL = fn(5868).SUBTITLE_OPACITY_NORMAL;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/launchpad/native/shared/ChannelSubtitle.tsx");

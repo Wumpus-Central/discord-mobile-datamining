@@ -1,7 +1,7 @@
-// === Module 13321: MobileMarkdownPreviewExperiment ===
+// === Module 13378: MobileMarkdownPreviewExperiment ===
 
-// Module 13321 (MobileMarkdownPreviewExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 13378 (MobileMarkdownPreviewExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-12-mobile-markdown-preview", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

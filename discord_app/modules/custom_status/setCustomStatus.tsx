@@ -1,12 +1,12 @@
-// === Module 14905: setCustomStatus ===
+// === Module 14915: setCustomStatus ===
 
-// Module 14905 (setCustomStatus)
+// Module 14915 (setCustomStatus)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import Constants2 from "Constants" /* 14902 */;
-import getClearAfterDurationDefault from "getClearAfterDuration" /* 14906 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import Constants2 from "Constants" /* 14912 */;
+import getClearAfterDurationDefault from "getClearAfterDuration" /* 14916 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants2.ClearAfterValues;
@@ -33,10 +33,10 @@ export default function setCustomStatus(arg0) {
     str2 = "0";
     if (clearAfter !== ClearAfterValues.DONT_CLEAR) {
       const _String = String;
-      const obj2 = _modDef2175();
-      const addResult = _modDef2175().add(getClearAfterDurationDefault(clearAfter), "ms");
-      str2 = String(_modDef2175().add(getClearAfterDurationDefault(clearAfter), "ms").toDate().getTime());
-      const toDateResult = _modDef2175().add(getClearAfterDurationDefault(clearAfter), "ms").toDate();
+      const obj2 = _modDef2176();
+      const addResult = _modDef2176().add(getClearAfterDurationDefault(clearAfter), "ms");
+      str2 = String(_modDef2176().add(getClearAfterDurationDefault(clearAfter), "ms").toDate().getTime());
+      const toDateResult = _modDef2176().add(getClearAfterDurationDefault(clearAfter), "ms").toDate();
     }
   }
   obj.expiresAtMs = str2;
@@ -54,9 +54,9 @@ export default function setCustomStatus(arg0) {
   }
   obj.emojiName = str5;
   if (createdAtMs == null) {
-    const obj5 = _modDef2175();
-    createdAtMs = _modDef2175().toDate().getTime();
-    const toDateResult1 = _modDef2175().toDate();
+    const obj5 = _modDef2176();
+    createdAtMs = _modDef2176().toDate().getTime();
+    const toDateResult1 = _modDef2176().toDate();
   }
   obj.createdAtMs = String(createdAtMs);
   const updateSettingResult = CustomStatusSetting2.updateSetting(obj);

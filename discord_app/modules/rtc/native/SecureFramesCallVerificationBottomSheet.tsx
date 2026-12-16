@@ -1,11 +1,11 @@
-// === Module 18903: SecureFramesCallVerificationBottomSheet ===
+// === Module 18919: SecureFramesCallVerificationBottomSheet ===
 
-// Module 18903 (SecureFramesCallVerificationBottomSheet)
-import showShareActionSheet from "showShareActionSheet" /* 9084 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9423 */;
-import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9435 */;
+// Module 18919 (SecureFramesCallVerificationBottomSheet)
+import showShareActionSheet from "showShareActionSheet" /* 9090 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9429 */;
+import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9441 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 
 require = fn;
 const AnalyticsSections = fn(1071).AnalyticsSections;
@@ -32,14 +32,14 @@ export default function SecureFramesCallVerificationBottomSheet(channelId) {
   }, items1);
   let obj2 = { title: null, subtitle: null, footer: null, epochAuthenticator: null, onShareClick: null };
   let obj = channelId(504);
-  const intl = channelId(1113).intl;
-  obj2.title = intl.string(channelId(1113).t.cTQI5t);
-  const intl2 = channelId(1113).intl;
-  obj2.subtitle = intl2.string(channelId(1113).t["MPp7+C"]);
-  const intl3 = channelId(1113).intl;
+  const intl = channelId(1114).intl;
+  obj2.title = intl.string(channelId(1114).t.cTQI5t);
+  const intl2 = channelId(1114).intl;
+  obj2.subtitle = intl2.string(channelId(1114).t["MPp7+C"]);
+  const intl3 = channelId(1114).intl;
   const obj3 = { helpArticle: null };
-  obj3.helpArticle = channelId(9420).getSecureFramesHelpdeskArticle();
-  obj2.footer = intl3.format(channelId(1113).t.wKxADe, obj3);
+  obj3.helpArticle = channelId(9426).getSecureFramesHelpdeskArticle();
+  obj2.footer = intl3.format(channelId(1114).t.wKxADe, obj3);
   obj2.epochAuthenticator = stateFromStores;
   obj2.onShareClick = callback;
   return <tmp3 title={null} subtitle={null} footer={null} epochAuthenticator={null} onShareClick={null} />;

@@ -1,18 +1,18 @@
-// === Module 18815: GuildsBarItemUnavailableGuilds ===
+// === Module 18831: GuildsBarItemUnavailableGuilds ===
 
-// Module 18815 (GuildsBarItemUnavailableGuilds)
+// Module 18831 (GuildsBarItemUnavailableGuilds)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import _modDef18804 from "module_18804" /* 18804 */;
+import util from "util" /* 1114 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import _modDef18820 from "module_18820" /* 18820 */;
 import noop from "module_19" /* 19 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
 
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj = { unavailableGuilds: { marginTop: nativeDefault.modules.mobile.GUILD_BAR_ITEM_PADDING, justifyContent: "center", alignItems: "center" }, unavailableGuildsIcon: null };
 let size = { width: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE, height: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE };
 obj.unavailableGuildsIcon = size;
@@ -28,9 +28,9 @@ export default noop.memo(function GuildsBarItemUnavailableGuilds() {
   let tmp5 = null;
   if (stateFromStores > 0) {
     let obj2 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, style: null, children: null };
-    let intl = tmp2(1113).intl;
+    let intl = tmp2(1114).intl;
     const obj3 = { count: stateFromStores };
-    obj2.accessibilityLabel = intl.formatToPlainString(tmp2(1113).t["MEpX+2"], obj3);
+    obj2.accessibilityLabel = intl.formatToPlainString(tmp2(1114).t["MEpX+2"], obj3);
     obj2.onPress = function onPress() {
       const obj2 = { title: null, body: null };
       const intl = util.intl;
@@ -40,8 +40,8 @@ export default noop.memo(function GuildsBarItemUnavailableGuilds() {
       AlertActionCreatorsDefault.show(obj2);
     };
     obj2.style = tmp.unavailableGuilds;
-    const obj4 = { style: tmp.unavailableGuildsIcon, source: _modDef18804 };
-    obj2.children = jsx(FastImageDefault, { style: tmp.unavailableGuildsIcon, source: _modDef18804 });
+    const obj4 = { style: tmp.unavailableGuildsIcon, source: _modDef18820 };
+    obj2.children = jsx(FastImageDefault, { style: tmp.unavailableGuildsIcon, source: _modDef18820 });
     tmp5 = <Pressable accessibilityRole="button" accessibilityLabel={null} onPress={null} style={null}>{null}</Pressable>;
   }
   return tmp5;

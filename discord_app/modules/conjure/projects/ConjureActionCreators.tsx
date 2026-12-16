@@ -1,24 +1,24 @@
-// === Module 7878: ConjureActionCreators ===
+// === Module 7884: ConjureActionCreators ===
 
-// Module 7878 (ConjureActionCreators)
+// Module 7884 (ConjureActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7887 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7888 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7890 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7894 */;
-import createProxyTicket from "createProxyTicket" /* 7909 */;
-import conjureAppInServer from "conjureAppInServer" /* 7916 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7896 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import createProxyTicket from "createProxyTicket" /* 7915 */;
+import conjureAppInServer from "conjureAppInServer" /* 7922 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7879 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7883 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7889 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 
 require = fn;
 function listMyProjects() {
@@ -42,7 +42,7 @@ let closure_20 = async function _listMyProjects() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -131,7 +131,7 @@ let closure_21 = async function _listGuildProjects(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -218,7 +218,7 @@ let closure_23 = async function _forgetMissingProjects() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     while (true) {
@@ -267,7 +267,7 @@ let closure_23 = async function _forgetMissingProjects() {
             }
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else if (1 === tmp5) {
         c5 = 0;
@@ -296,7 +296,7 @@ let closure_23 = async function _forgetMissingProjects() {
           c5 = 0;
           _require.return();
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         if (3 === tmp5) {
@@ -333,7 +333,7 @@ let closure_23 = async function _forgetMissingProjects() {
           c5 = 0;
           _require.return();
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       }
       c5 = 0;
@@ -424,7 +424,7 @@ let closure_36 = async function _fetchMissingProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -516,7 +516,7 @@ let closure_37 = async function _fetchMissingConjureProjectNow() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -593,7 +593,7 @@ let closure_39 = async function _drainMissingProjects() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     while (true) {
@@ -681,7 +681,7 @@ let closure_41 = async function _requestProjectLimit(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -740,7 +740,7 @@ let closure_41 = async function _requestProjectLimit(arg0) {
           const obj2 = closure_130_1(closure_130_3[12]);
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp29) {
       if (tmp4 === c3) {
@@ -778,7 +778,7 @@ let closure_44 = async function _getProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -866,7 +866,7 @@ function applyProjectRead(projectId, project, applied, arg3) {
     ({ bot_permissions_changed: obj3.bot_permissions_changed, integration_installed: obj3.integration_installed, preview_ready: obj3.preview_ready, has_activity: obj3.has_activity, owner_authorization_revoked: obj3.owner_authorization_revoked } = project);
     obj5.test_app_authorization_missing = true === project.test_app_authorization_missing;
     ({ preview_app_channels: obj3.preview_app_channels, approvable_bot_permissions: obj3.approvable_bot_permissions, pending_bot_permissions: obj3.pending_bot_permissions, approved_bot_permissions: obj3.approved_bot_permissions, removed_bot_permissions: obj3.removed_bot_permissions, cover_image: obj3.cover_image, preview_cover_image: obj3.preview_cover_image } = project);
-    const obj8 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj5, staleBotPermissions: "code" };
+    const obj8 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj5, staleBotPermissions: "unicodeVersion" };
     DispatcherDefault.dispatch(obj8);
   }
   tmp2 = null == value || applied < value.applied;
@@ -929,7 +929,7 @@ let closure_52 = async function _postProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1037,7 +1037,7 @@ let closure_55 = async function _fetchConjureApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1074,7 +1074,7 @@ let closure_55 = async function _fetchConjureApplication(arg0) {
           obj = closure_130_1(closure_130_3[12]);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp18) {
       c4 = tmp;
@@ -1103,7 +1103,7 @@ let closure_57 = async function _refreshPreviewWidgetBranding(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1148,7 +1148,7 @@ let closure_57 = async function _refreshPreviewWidgetBranding(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp16) {
       c2 = tmp;
       throw tmp16;
@@ -1166,7 +1166,7 @@ let closure_58 = async function _refreshPreviewApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1202,7 +1202,7 @@ let closure_58 = async function _refreshPreviewApplication(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;
@@ -1314,7 +1314,7 @@ let closure_61 = async function _setConjureProjectServer(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1352,7 +1352,7 @@ let closure_61 = async function _setConjureProjectServer(arg0) {
         }
         closure_131_70(closure_130_0);
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp26) {
       c5 = tmp;
@@ -1371,7 +1371,7 @@ let closure_62 = async function _fetchApplicationChannels(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1447,7 +1447,7 @@ let closure_64 = async function _deleteProject() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1527,7 +1527,7 @@ let closure_65 = async function _makeConjureProjectPersonal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1603,7 +1603,7 @@ let closure_65 = async function _makeConjureProjectPersonal(arg0) {
           closure_132_1(closure_132_3[28])(closure_131_1);
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp33) {
       c6 = tmp;
@@ -1622,7 +1622,7 @@ let closure_66 = async function _grantConjureDiscordAccess(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1657,7 +1657,7 @@ let closure_66 = async function _grantConjureDiscordAccess(arg0) {
       } else {
         importAll(closure_1, value.body);
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp8) {
       c4 = tmp;
@@ -1676,7 +1676,7 @@ let closure_67 = async function _installConjureProjectForCollaborator(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1711,7 +1711,7 @@ let closure_67 = async function _installConjureProjectForCollaborator(arg0) {
       } else {
         importAll(closure_1, value.body);
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp8) {
       c4 = tmp;
@@ -1785,10 +1785,10 @@ function refreshConjureInstallState(id) {
 }
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-const ConjureTurnedOffBotPermissionsStore = fn(7880);
+const ConjureTurnedOffBotPermissionsStore = fn(7886);
 ({ clearConjureTurnedOffBotPermissions: closure_12, recordConjureBotPermissionsChange: map1 } = ConjureTurnedOffBotPermissionsStore);
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6165).ReadStateTypes;
+const ReadStateTypes = fn(6171).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_27 = new BackoffDefault(30000, 300000);
 const set = new Set();
@@ -2039,8 +2039,8 @@ export function applyRemixPreview(id, remix_preview) {
   }
   const obj2 = { type: "APPLICATION_FETCH_SUCCESS", application: remix_preview.application, isHydrated: true };
   const obj4 = { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false };
-  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj4, staleBotPermissions: "code" });
-  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj4, staleBotPermissions: "code" };
+  DispatcherDefault.dispatch({ type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj4, staleBotPermissions: "unicodeVersion" });
+  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj4, staleBotPermissions: "unicodeVersion" };
   const tmpResult = DispatcherDefault;
   const obj6 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: null, previewAppChannels: null };
   let str = null;

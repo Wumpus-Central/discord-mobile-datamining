@@ -1,8 +1,8 @@
-// === Module 10953: pickPrimaryRemixDestination ===
+// === Module 10959: pickPrimaryRemixDestination ===
 
-// Module 10953 (pickPrimaryRemixDestination)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
-import conjureAppInServer from "conjureAppInServer" /* 7916 */;
+// Module 10959 (pickPrimaryRemixDestination)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+import conjureAppInServer from "conjureAppInServer" /* 7922 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/destinations/pickPrimaryRemixDestination.tsx");

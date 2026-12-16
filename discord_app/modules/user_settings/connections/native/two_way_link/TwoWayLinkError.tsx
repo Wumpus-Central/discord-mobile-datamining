@@ -1,21 +1,21 @@
-// === Module 8014: TwoWayLinkError ===
+// === Module 8020: TwoWayLinkError ===
 
-// Module 8014 (TwoWayLinkError)
-import util from "util" /* 1113 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7689 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7994 */;
-import _modDef8015 from "module_8015" /* 8015 */;
+// Module 8020 (TwoWayLinkError)
+import util from "util" /* 1114 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8000 */;
+import _modDef8021 from "module_8021" /* 8021 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_6 = createStyles.createStyles({ image: { width: 254, height: 127, marginBottom: 32 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/TwoWayLinkError.tsx");
@@ -27,7 +27,7 @@ export function TwoWayLinkError(arg0) {
   const obj2 = { style: twoWayLinkStyles.container, children: null };
   const obj3 = { style: twoWayLinkStyles.content, children: null };
   const obj4 = { source: null, style: null };
-  obj4.source = _modDef8015;
+  obj4.source = _modDef8021;
   obj4.style = tmp.image;
   items = [React4(FastImageDefault, obj4), React4(Text_Text.Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: title }), React4(Text_Text.Text, { variant: "body-md/normal", color: "text-default", style: twoWayLinkStyles.body, children: body })];
   obj3.children = items;

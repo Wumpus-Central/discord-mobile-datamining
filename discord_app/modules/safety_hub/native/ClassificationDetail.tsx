@@ -1,23 +1,23 @@
-// === Module 12646: ClassificationDetail ===
+// === Module 12705: ClassificationDetail ===
 
-// Module 12646 (ClassificationDetail)
+// Module 12705 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef3761 from "module_3761" /* 3761 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import LinkingDefault from "Linking" /* 6014 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
-import MetricEvents from "MetricEvents" /* 6067 */;
-import TableRow from "TableRow" /* 6921 */;
-import SafetyHubModels from "SafetyHubModels" /* 8113 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12647 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12651 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12652 */;
+import util from "util" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef3769 from "module_3769" /* 3769 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
+import MetricEvents from "MetricEvents" /* 6072 */;
+import TableRow from "TableRow" /* 6927 */;
+import SafetyHubModels from "SafetyHubModels" /* 8119 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12706 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12710 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12711 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import SafetyHubStore from "SafetyHubStore" /* 8138 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import SafetyHubStore from "SafetyHubStore" /* 8144 */;
 
 require = fn;
 function ClassificationHeader(classificationTypeText) {
@@ -42,8 +42,8 @@ function ClassificationHeader(classificationTypeText) {
       let X1ngSd = require;
       let obj = dependencyMap;
       if (member_type === SafetyHubModels.MemberType.OWNER) {
-        const intl3 = X1ngSd(1113).intl;
-        X1ngSd = X1ngSd(1113).t.X1ngSd;
+        const intl3 = X1ngSd(1114).intl;
+        X1ngSd = X1ngSd(1114).t.X1ngSd;
         obj = {};
         const merged = Object.assign(obj2);
         tmp3 = guildMetadata == tmp3;
@@ -54,7 +54,7 @@ function ClassificationHeader(classificationTypeText) {
         obj.guildName = obj2;
         let formatResult = intl3.format(X1ngSd, obj);
       } else {
-        const intl2 = X1ngSd(1113).intl;
+        const intl2 = X1ngSd(1114).intl;
         const obj4 = {};
         const merged1 = Object.assign(obj2);
         let name;
@@ -62,14 +62,14 @@ function ClassificationHeader(classificationTypeText) {
           name = guildMetadata.name;
         }
         obj4.guildName = name;
-        formatResult = intl2.format(X1ngSd(1113).t.rmpEPD, obj4);
+        formatResult = intl2.format(X1ngSd(1114).t.rmpEPD, obj4);
       }
     } else {
       const intl = util.intl;
       return intl.format(util.t["39jfOz"], obj2);
     }
   }, items);
-  obj.children = closure_13(classificationTypeText(5826).Text, { variant: "body-lg/normal", style: tmp.headerText, color: "mobile-text-heading-primary", children: memo });
+  obj.children = closure_13(classificationTypeText(5831).Text, { variant: "body-lg/normal", style: tmp.headerText, color: "mobile-text-heading-primary", children: memo });
   return closure_13(closure_4, obj);
 }
 function SectionHeader(arg0) {
@@ -109,17 +109,17 @@ function ClassificationActionsTaken(arg0) {
   if (0 !== found.length) {
     const obj2 = { style: tmp4.sectionContainer, children: null };
     const obj3 = { plain: redesigned, children: null };
-    const intl = redesigned(1113).intl;
-    obj3.children = intl.string(redesigned(1113).t["O2nYk+"]);
+    const intl = redesigned(1114).intl;
+    obj3.children = intl.string(redesigned(1114).t["O2nYk+"]);
     const items1 = [closure_13(SectionHeader, obj3), ];
     const obj4 = { style: tmp4.actionsTaken, children: null };
     const items2 = [found.map((action) => state(ClassificationActionsTakenRows, { action, large: redesigned }, action.id)), ];
     let tmp8Result = null;
     if (null != classificationExpiration) {
       const obj5 = { large: redesigned, children: null };
-      const intl2 = redesigned(1113).intl;
+      const intl2 = redesigned(1114).intl;
       const obj6 = { expirationDate: classificationExpiration.toLocaleDateString(stateFromStores, { dateStyle: "medium" }) };
-      obj5.children = intl2.format(redesigned(1113).t.TByIjT, obj6);
+      obj5.children = intl2.format(redesigned(1114).t.TByIjT, obj6);
       tmp8Result = closure_13(BulletRow, obj5, "expiration");
     }
     items2[1] = tmp8Result;
@@ -142,7 +142,7 @@ function ManualReviewDecidedUnderageActionsTaken() {
   const obj3 = { style: tmp.actionsTaken, children: null };
   const obj4 = { large: true, children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef3761.rn3Gto);
+  obj4.children = intl2.string(_modDef3769.rn3Gto);
   obj3.children = state(BulletRow, obj4);
   items[1] = state(React4, obj3);
   obj.children = items;
@@ -165,7 +165,7 @@ function ManualReviewDecidedUnderageGuidance() {
   const obj3 = { style: tmp.actionsTaken, children: null };
   const obj4 = { large: true, children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef3761["yV/t/V"]);
+  obj4.children = intl2.string(_modDef3769["yV/t/V"]);
   obj3.children = state(BulletRow, obj4);
   items[1] = state(React4, obj3);
   obj.children = items;
@@ -200,13 +200,13 @@ function ClassificationPolicyCard(classificationDescription) {
   };
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: null };
   const tmp2 = TouchableHitBoxDefault;
-  obj3.children = closure_13(policyExplainerLink(10966).ShieldIcon, { size: "sm", color: nativeDefault.colors.TEXT_LINK });
+  obj3.children = closure_13(policyExplainerLink(10972).ShieldIcon, { size: "sm", color: nativeDefault.colors.TEXT_LINK });
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: null };
   const obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: null };
-  const intl = policyExplainerLink(1113).intl;
-  obj6.children = intl.format(policyExplainerLink(1113).t.zxUdpj, { classificationDescription: classificationDescription.classificationTypeText });
-  obj5.children = closure_13(policyExplainerLink(5826).Text, obj6);
+  const intl = policyExplainerLink(1114).intl;
+  obj6.children = intl.format(policyExplainerLink(1114).t.zxUdpj, { classificationDescription: classificationDescription.classificationTypeText });
+  obj5.children = closure_13(policyExplainerLink(5831).Text, obj6);
   items[1] = closure_13(closure_4, obj5);
   obj2.children = items;
   obj.children = closure_14(tmp2, obj2);
@@ -280,7 +280,7 @@ function ManualReviewDecidedUnderageFooter(arg0) {
   ({ tosLink, communityGuidelinesLink } = arg0);
   const obj = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl = util.intl;
-  obj.children = intl.format(_modDef3761.vPOpia, { tosLink, communityGuidelinesLink });
+  obj.children = intl.format(_modDef3769.vPOpia, { tosLink, communityGuidelinesLink });
   return state(Text_Text.Text, obj);
 }
 function ManualReviewDecidedUnderageView() {
@@ -300,12 +300,12 @@ function ClassificationDetailFooter(onClose) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(8112);
+const SafetyHubConstants = fn(8118);
 ({ SafetyHubAnalyticsActionSource: closure_9, SafetyHubAnalyticsActions: closure_10, SafetyHubLinks: closure_11 } = SafetyHubConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { root: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, container: null, header: null, headerText: null, sectionContainer: null, actionsTaken: null, classificationDetailContainer: null, letUsKnowContainer: null, appealWindowExpiredContainer: null, appealWindowExpiredText: null, confirmMinimumAgeSection: null, guidelinesFooter: null, classificationPolicyCard: null, classificationPolicyCardIcon: null, classificationPolicyCardContent: null, classificationActionDescription: null, bulletText: null, redirectButtonWrapper: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.container = { display: "flex", flexDirection: "column", height: "100%", paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32 };

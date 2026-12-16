@@ -1,26 +1,26 @@
-// === Module 11960: MessagesHooks ===
+// === Module 11966: MessagesHooks ===
 
-// Module 11960 (MessagesHooks)
+// Module 11966 (MessagesHooks)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5935 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7732 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11610 */;
-import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11961 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11962 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5940 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11616 */;
+import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11967 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11968 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11911 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11917 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const findNodeHandle = fn(17).findNodeHandle;
-let closure_7 = fn(10015).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(10021).updateShouldShowJumpToPresentButton;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessagesHooks.tsx");
 

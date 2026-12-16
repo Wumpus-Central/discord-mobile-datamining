@@ -1,29 +1,29 @@
-// === Module 7693: GuildOnboardingPromptOptionButton ===
+// === Module 7699: GuildOnboardingPromptOptionButton ===
 
-// Module 7693 (GuildOnboardingPromptOptionButton)
+// Module 7699 (GuildOnboardingPromptOptionButton)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7694 */;
+import util from "util" /* 1114 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7700 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
 
 const require = globalThis.__r;
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const View = fn(17).View;
-const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let obj = { duration: 200, easing: null };
-let Easing = fn(1659).Easing;
-obj.easing = Easing.out(fn(1659).Easing.ease);
-const createStyles = fn(5307);
+let Easing = fn(1660).Easing;
+obj.easing = Easing.out(fn(1660).Easing.ease);
+const createStyles = fn(5310);
 let obj3 = { container: { borderRadius: nativeDefault.radii.md, borderWidth: 2, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: 8 }, optionButton: { paddingVertical: 12, paddingHorizontal: 16, display: "flex", flexDirection: "row", alignItems: "center" }, optionTextEmoji: { fontSize: 24, lineHeight: 24, marginRight: 12, paddingTop: 5 }, optionImageEmoji: { height: 24, width: 24, marginRight: 12 }, optionText: { flexShrink: 1 }, checkIcon: null, newBadgeWrapper: null, newBadge: null, roleCount: null };
 let size = { position: "absolute", top: -6, right: -6, width: 20, height: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center" };
 obj3.checkIcon = size;
@@ -79,7 +79,7 @@ export default function PromptOptionButton(option) {
   let items1 = [c6];
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => _undefined7.useReducedMotion);
   let obj2 = require("initialize");
-  let items2 = [closure_13, selected, require("timing/timing").withTiming, require("module_1659").Easing, stateFromStores1, require("module_1659").withSequence, require("spring/spring").withSpring];
+  let items2 = [closure_13, selected, require("timing/timing").withTiming, require("module_1660").Easing, stateFromStores1, require("module_1660").withSequence, require("spring/spring").withSpring];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -120,7 +120,7 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx1.__closure = items3;
   GuildOnboardingPromptOptionButtonTsx1.__workletHash = 7034596428204;
   GuildOnboardingPromptOptionButtonTsx1.__initData = tmp6;
-  const animatedStyle = require("module_1659").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx1);
+  const animatedStyle = require("module_1660").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx1);
   const tmp15 = useGuildRoleMemberCountsDefault(option.guildId);
   noop = tmp15;
   let num = 0;
@@ -173,9 +173,9 @@ export default function PromptOptionButton(option) {
       ref.current = false;
     }
   }, items6);
-  let obj3 = require("module_1659");
+  let obj3 = require("module_1660");
   let obj4 = noop;
-  const items7 = [closure_14, first, require("module_1659").withDelay, require("timing/timing").withTiming, require("module_1659").Easing, stateFromStores1];
+  const items7 = [closure_14, first, require("module_1660").withDelay, require("timing/timing").withTiming, require("module_1660").Easing, stateFromStores1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -223,9 +223,9 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx2.__closure = items8;
   GuildOnboardingPromptOptionButtonTsx2.__workletHash = 13064995616524;
   GuildOnboardingPromptOptionButtonTsx2.__initData = tmp25;
-  const animatedStyle1 = require("module_1659").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx2);
-  const tmp2Result = require("module_1659");
-  sharedValue = require("module_1659").useSharedValue(1);
+  const animatedStyle1 = require("module_1660").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx2);
+  const tmp2Result = require("module_1660");
+  sharedValue = require("module_1660").useSharedValue(1);
   let isUnseen = canBeNew;
   if (canBeNew) {
     isUnseen = option.isUnseen;
@@ -293,7 +293,7 @@ export default function PromptOptionButton(option) {
       title = _undefined.title;
     }
   }, items9);
-  const tmp2Result11 = require("module_1659");
+  const tmp2Result11 = require("module_1660");
   const token = require("useToken").useToken(tmp14(575).colors.BORDER_SUBTLE);
   const tmp2Result12 = require("useToken");
   const token1 = require("useToken").useToken(tmp14(575).colors.BACKGROUND_BRAND);
@@ -321,8 +321,8 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx3.__closure = items11;
   GuildOnboardingPromptOptionButtonTsx3.__workletHash = 16230189294602;
   GuildOnboardingPromptOptionButtonTsx3.__initData = tmp43;
-  const derivedValue = require("module_1659").useDerivedValue(GuildOnboardingPromptOptionButtonTsx3);
-  const tmp2Result16 = require("module_1659");
+  const derivedValue = require("module_1660").useDerivedValue(GuildOnboardingPromptOptionButtonTsx3);
+  const tmp2Result16 = require("module_1660");
   const tmp42 = closure_11;
   const items12 = [closure_16, require("timing/timing").withTiming, isUnseen, tmp42];
   _require = undefined;
@@ -343,9 +343,9 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx4.__closure = items13;
   GuildOnboardingPromptOptionButtonTsx4.__workletHash = 4904550127725;
   GuildOnboardingPromptOptionButtonTsx4.__initData = tmp48;
-  const derivedValue1 = require("module_1659").useDerivedValue(GuildOnboardingPromptOptionButtonTsx4);
-  const tmp2Result17 = require("module_1659");
-  const items14 = [closure_17, require("module_1659").interpolateColor, derivedValue1, token, token1, derivedValue, token2, token3];
+  const derivedValue1 = require("module_1660").useDerivedValue(GuildOnboardingPromptOptionButtonTsx4);
+  const tmp2Result17 = require("module_1660");
+  const items14 = [closure_17, require("module_1660").interpolateColor, derivedValue1, token, token1, derivedValue, token2, token3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -375,8 +375,8 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx5.__closure = items15;
   GuildOnboardingPromptOptionButtonTsx5.__workletHash = 8397718874501;
   GuildOnboardingPromptOptionButtonTsx5.__initData = tmp53;
-  const animatedStyle2 = require("module_1659").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx5);
-  const tmp2Result18 = require("module_1659");
+  const animatedStyle2 = require("module_1660").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx5);
+  const tmp2Result18 = require("module_1660");
   const items16 = [closure_18, stateFromStores1, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -401,8 +401,8 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx6.__closure = items17;
   GuildOnboardingPromptOptionButtonTsx6.__workletHash = 14710088829666;
   GuildOnboardingPromptOptionButtonTsx6.__initData = tmp62;
-  const animatedStyle3 = require("module_1659").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx6);
-  const tmp2Result19 = require("module_1659");
+  const animatedStyle3 = require("module_1660").useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx6);
+  const tmp2Result19 = require("module_1660");
   const checkboxA11yNative = require("useA11yRolesNative").useCheckboxA11yNative({ checked: selected });
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
   let obj5 = { style: null, children: null };
@@ -418,17 +418,17 @@ export default function PromptOptionButton(option) {
       }
     },
     onPressIn() {
-      obj = _mod1659;
+      obj = _mod1660;
       const withTimingResult = timing_timing.withTiming(1, { duration: 0 });
       const obj4 = { duration: 200, easing: null };
-      const Easing = _mod1659.Easing;
-      obj4.easing = Easing.out(_mod1659.Easing.ease);
+      const Easing = _mod1660.Easing;
+      obj4.easing = Easing.out(_mod1660.Easing.ease);
       const result = sharedValue.set(obj.withSequence(withTimingResult, timing_timing.withTiming(1.02, obj4)));
     },
     onPressOut() {
       const obj2 = { duration: 100, easing: null };
-      const Easing = _mod1659.Easing;
-      obj2.easing = Easing.out(_mod1659.Easing.ease);
+      const Easing = _mod1660.Easing;
+      obj2.easing = Easing.out(_mod1660.Easing.ease);
       const result = sharedValue.set(timing_timing.withTiming(1, obj2));
     },
     accessibilityRole,
@@ -463,8 +463,8 @@ export default function PromptOptionButton(option) {
       const obj9 = { id: null, animated: null, size: null };
       ({ id: obj21.id, animated: obj21.animated } = stateFromStores);
       obj9.size = size;
-      emojiURL = tmp14(1416).getEmojiURL(obj9);
-      const tmp14Result2 = tmp14(1416);
+      emojiURL = tmp14(1417).getEmojiURL(obj9);
+      const tmp14Result2 = tmp14(1417);
     }
     obj8.src = emojiURL;
     let str;
@@ -478,9 +478,9 @@ export default function PromptOptionButton(option) {
       str = "";
     }
     obj8.name = str;
-    obj7.children = ref(tmp14(7697), obj8);
+    obj7.children = ref(tmp14(7703), obj8);
     tmp71Result = tmp71(c5, obj7);
-    const tmp14Result = tmp14(7697);
+    const tmp14Result = tmp14(7703);
   }
   const items19 = [tmp71Result, ];
   const obj10 = { style: tmp.optionText, children: null };
@@ -488,7 +488,7 @@ export default function PromptOptionButton(option) {
   let tmp77Result = null != option.description && option.description.length > 0;
   if (tmp77Result) {
     const obj12 = { variant: "body-xs/medium", color: "text-default", children: option.description };
-    tmp77Result = tmp77(tmp2(5826).Text, obj12);
+    tmp77Result = tmp77(tmp2(5831).Text, obj12);
   }
   items20[1] = tmp77Result;
   obj10.children = items20;
@@ -501,11 +501,11 @@ export default function PromptOptionButton(option) {
     const items22 = [tmp.roleCount, animatedStyle1];
     obj13.style = items22;
     const obj14 = { variant: "body-xs/semibold", color: "text-overlay-light", children: null };
-    let intl = tmp2(1113).intl;
+    let intl = tmp2(1114).intl;
     const obj15 = { memberCount: num };
-    obj14.children = intl.format(tmp2(1113).t.EgKsZA, obj15);
-    obj13.children = tmp77(tmp2(5826).Text, obj14);
-    tmp77Result2 = tmp77(tmp14(1659).View, obj13);
+    obj14.children = intl.format(tmp2(1114).t.EgKsZA, obj15);
+    obj13.children = tmp77(tmp2(5831).Text, obj14);
+    tmp77Result2 = tmp77(tmp14(1660).View, obj13);
   }
   items21[1] = tmp77Result2;
   const obj16 = { style: null, children: null };
@@ -514,7 +514,7 @@ export default function PromptOptionButton(option) {
   const obj11 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: option.title };
   const tmp2Result20 = require("useA11yRolesNative");
   obj16.children = ref(require("CheckmarkSmallIcon").CheckmarkSmallIcon, { size: "xs", color: nativeDefault.colors.WHITE });
-  items21[2] = ref(_modDef1659.View, obj16);
+  items21[2] = ref(_modDef1660.View, obj16);
   if (canBeNew) {
     canBeNew = !selected;
   }
@@ -522,13 +522,13 @@ export default function PromptOptionButton(option) {
     canBeNew = option.isUnseen;
   }
   if (canBeNew) {
-    const obj18 = { color: tmp2(1188).BadgeColors.BRAND, text: null, style: null, textStyle: null };
-    let intl2 = tmp2(1113).intl;
-    obj18.text = intl2.string(tmp2(1113).t.y2b7CA);
+    const obj18 = { color: tmp2(1189).BadgeColors.BRAND, text: null, style: null, textStyle: null };
+    let intl2 = tmp2(1114).intl;
+    obj18.text = intl2.string(tmp2(1114).t.y2b7CA);
     ({ newBadgeWrapper: obj30.style, newBadge: obj30.textStyle } = tmp);
-    canBeNew = tmp77(tmp2(1188).TextBadge, obj18);
+    canBeNew = tmp77(tmp2(1189).TextBadge, obj18);
   }
   items21[3] = canBeNew;
   obj5.children = items21;
-  return sharedValue(_modDef1659.View, obj5);
+  return sharedValue(_modDef1660.View, obj5);
 };

@@ -1,7 +1,7 @@
-// === Module 20632: ParentalConsentWarningFetchExperiment ===
+// === Module 20652: ParentalConsentWarningFetchExperiment ===
 
-// Module 20632 (ParentalConsentWarningFetchExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20652 (ParentalConsentWarningFetchExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-07-parental-consent-warning-fetch", defaultConfig: { enabled: false }, variations: null };

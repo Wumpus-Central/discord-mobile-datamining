@@ -1,8 +1,8 @@
-// === Module 7043: useInputClearButton ===
+// === Module 7049: useInputClearButton ===
 
-// Module 7043 (useInputClearButton)
-import util from "util" /* 1113 */;
-import CircleXIcon from "CircleXIcon" /* 7044 */;
+// Module 7049 (useInputClearButton)
+import util from "util" /* 1114 */;
+import CircleXIcon from "CircleXIcon" /* 7050 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

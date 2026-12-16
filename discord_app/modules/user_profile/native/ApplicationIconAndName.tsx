@@ -1,11 +1,11 @@
-// === Module 13742: ApplicationIconAndName ===
+// === Module 13749: ApplicationIconAndName ===
 
-// Module 13742 (ApplicationIconAndName)
+// Module 13749 (ApplicationIconAndName)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5826 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5831 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);

@@ -1,22 +1,22 @@
-// === Module 11272: GIFPickerActionCreators ===
+// === Module 11278: GIFPickerActionCreators ===
 
-// Module 11272 (GIFPickerActionCreators)
+// Module 11278 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1113 */;
-import frecency_user_settings from "frecency_user_settings" /* 1234 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import v1 from "v1" /* 1271 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9152 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11181 */;
-import GifProvider from "GifProvider" /* 11273 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11274 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11275 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11271 */;
+import util from "util" /* 1114 */;
+import frecency_user_settings from "frecency_user_settings" /* 1235 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import v1 from "v1" /* 1272 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11187 */;
+import GifProvider from "GifProvider" /* 11279 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11280 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11281 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11277 */;
 import apply from "apply" /* 12 */;
 
 const require = globalThis.__r;
@@ -85,7 +85,7 @@ function doSearchRequest(q, arg1, limit, location) {
   const merged1 = Object.assign(obj7);
   obj4.gif_provider = require("GifProvider").GIF_PROVIDER;
   obj3.trackWithMetadata(constants.SEARCH_STARTED, obj4);
-  const HTTP = tmp2(1287).HTTP;
+  const HTTP = tmp2(1288).HTTP;
   const request = { url: constants2.GIFS_SEARCH, query: null, oldFormErrors: true, rejectWithError: true };
   const obj5 = require("ExpressionPickerSession");
   request.query = { q, media_format: GIFPickerViewStore.getSelectedFormat(), locale: LocaleStore.locale, limit };

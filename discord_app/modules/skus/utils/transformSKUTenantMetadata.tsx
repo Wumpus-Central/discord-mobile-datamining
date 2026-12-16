@@ -1,7 +1,7 @@
-// === Module 2178: transformSKUTenantMetadata ===
+// === Module 2179: transformSKUTenantMetadata ===
 
-// Module 2178 (transformSKUTenantMetadata)
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+// Module 2179 (transformSKUTenantMetadata)
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
 import size from "module_2" /* 2 */;
 
 function transformProfileEffectKeyFrameFromServer(src) {

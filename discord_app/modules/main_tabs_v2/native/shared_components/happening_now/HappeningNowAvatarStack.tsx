@@ -1,26 +1,26 @@
-// === Module 18471: HappeningNowAvatarStack ===
+// === Module 18487: HappeningNowAvatarStack ===
 
-// Module 18471 (HappeningNowAvatarStack)
+// Module 18487 (HappeningNowAvatarStack)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import ClipView from "ClipView" /* 8912 */;
+import native from "native" /* 1189 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import ClipView from "ClipView" /* 8918 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
 
 const require = globalThis.__r;
 const ClipViewDefault = ClipView;
 
 require = fn;
 const View = fn(17).View;
-const CHANNEL_SPRING_CONFIG = fn(15632).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15645).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { damping: 17, stiffness: 320, mass: 0.5 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_11 = createStyles.createStyles((arg0, marginLeft) => {
   const obj = { avatarStack: { flexDirection: "row" }, stageAvatarStack: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: 24, paddingLeft: 4, paddingRight: 4, paddingVertical: 4 }, avatarBubbles: { display: "flex", flexDirection: "row" }, avatars: { display: "flex", flexDirection: "row" }, shiftedAvatar: { marginLeft: -marginLeft }, userCounter: null, ellipsisWrapper: null, ellipsisBorder: null };
   const obj2 = { flexDirection: "row", justifyContent: "space-between", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: 24, paddingLeft: 4, paddingRight: 4, paddingVertical: 4 };
@@ -33,7 +33,7 @@ let closure_11 = createStyles.createStyles((arg0, marginLeft) => {
 });
 let closure_12 = { code: "(function HappeningNowAvatarStackTsx1(){let[interpolate,typingValue,ELLIPSIS_WIDTH]=this.__closure;return{opacity:interpolate(typingValue.get(),[0,1],[0,1]),width:interpolate(typingValue.get(),[0,1],[0,ELLIPSIS_WIDTH])};})" };
 let closure_13 = { code: "(function HappeningNowAvatarStackTsx2(finished){let[scheduleOnRN,setRenderComponents,isTyping]=this.__closure;if(!finished)return;scheduleOnRN(setRenderComponents,isTyping);})" };
-let closure_14 = { code: "(function HappeningNowAvatarStackTsx3(){let[isStage,extraUsers,avatars,AVATAR_SIZE_MAP,avatarSize,avatarOverlap,withSpring,SPRING_CONFIG]=this.__closure;const hasExtraBubble=!isStage&&extraUsers>0;const numBubbles=avatars.length+(hasExtraBubble?1:0);const width=numBubbles>0?numBubbles*AVATAR_SIZE_MAP[avatarSize]-(numBubbles-1)*avatarOverlap:0;return{width:withSpring(width,SPRING_CONFIG),marginRight:numBubbles===0?0:4};})" };
+let closure_14 = { code: "(function HappeningNowAvatarStackTsx3(){let[isStage,extraUsers,workletAvatarsLength,AVATAR_SIZE_MAP,avatarSize,avatarOverlap,withSpring,SPRING_CONFIG]=this.__closure;const hasExtraBubble=!isStage&&extraUsers>0;const numBubbles=workletAvatarsLength+(hasExtraBubble?1:0);const width=numBubbles>0?numBubbles*AVATAR_SIZE_MAP[avatarSize]-(numBubbles-1)*avatarOverlap:0;return{width:withSpring(width,SPRING_CONFIG),marginRight:numBubbles===0?0:4};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowAvatarStack.tsx");
 
@@ -78,12 +78,12 @@ export function HappeningNowAvatarStack(userLimit) {
   if (isTyping) {
     num4 = 1;
   }
-  sharedValue = require("module_1659").useSharedValue(num4);
-  let obj2 = require("module_1659");
+  sharedValue = require("module_1660").useSharedValue(num4);
+  let obj2 = require("module_1660");
   items = [c6];
-  const stateFromStores = require("useStateFromStores").useStateFromStores(items, () => _undefined3.locale);
+  const stateFromStores = require("useStateFromStores").useStateFromStores(items, () => _undefined2.locale);
   const tmp6Result = require("useStateFromStores");
-  let items1 = [closure_12, require("module_1659").interpolate, sharedValue, 28];
+  let items1 = [closure_12, require("module_1660").interpolate, sharedValue, 28];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -102,13 +102,13 @@ export function HappeningNowAvatarStack(userLimit) {
   HappeningNowAvatarStackTsx1.__workletHash = 15788813600806;
   HappeningNowAvatarStackTsx1.__initData = tmp10;
   const items3 = [isTyping, sharedValue];
-  const animatedStyle = require("module_1659").useAnimatedStyle(HappeningNowAvatarStackTsx1);
+  const animatedStyle = require("module_1660").useAnimatedStyle(HappeningNowAvatarStackTsx1);
   const effect = obj.useEffect(() => {
     let num = 0;
     if (c1) {
       num = 1;
     }
-    items = [closure_13, _mod1712.scheduleOnRN, c7, c1];
+    items = [closure_13, _mod1713.scheduleOnRN, c7, c1];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -141,7 +141,7 @@ export function HappeningNowAvatarStack(userLimit) {
     const tmp6 = React5(native.Avatar, { user, guildId, size });
     let shiftedAvatar;
     if (0 !== index) {
-      shiftedAvatar = _undefined3.shiftedAvatar;
+      shiftedAvatar = _undefined2.shiftedAvatar;
     }
     const obj2 = { style: shiftedAvatar, children: null };
     if (index !== diff) {
@@ -160,8 +160,8 @@ export function HappeningNowAvatarStack(userLimit) {
     obj2.children = tmp2Result;
     return React5(View, obj2, user.id);
   });
-  const tmp6Result5 = require("module_1659");
-  const items4 = [closure_14, isStage, diff, mapped, require("native").AVATAR_SIZE_MAP, XSMALL_20, num3, require("spring/spring").withSpring, c10];
+  const tmp6Result5 = require("module_1660");
+  const items4 = [closure_14, isStage, diff, mapped.length, require("native").AVATAR_SIZE_MAP, XSMALL_20, num3, require("spring/spring").withSpring, c10];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -170,23 +170,24 @@ export function HappeningNowAvatarStack(userLimit) {
   c5 = undefined;
   c6 = undefined;
   c7 = undefined;
-  [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26] = items4;
+  [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items4;
   class HappeningNowAvatarStackTsx3 {
     constructor() {
       num = 0;
+      tmp = closure_2;
       if (!closure_0) {
-        tmp = closure_1;
+        tmp2 = closure_1;
         num = 0;
         if (closure_1 > 0) {
           num = 1;
         }
       }
-      sum = closure_2.length + num;
+      sum = tmp + num;
       num2 = 0;
       if (sum > 0) {
-        tmp3 = closure_3;
-        tmp4 = closure_4;
-        tmp5 = closure_5;
+        tmp4 = closure_3;
+        tmp5 = closure_4;
+        tmp6 = closure_5;
         num3 = 1;
         num2 = sum * closure_3[closure_4] - (sum - 1) * closure_5;
       }
@@ -199,11 +200,11 @@ export function HappeningNowAvatarStack(userLimit) {
       return obj;
     }
   }
-  const items5 = [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26];
+  const items5 = [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25];
   HappeningNowAvatarStackTsx3.__closure = items5;
-  HappeningNowAvatarStackTsx3.__workletHash = 14791568232776;
-  HappeningNowAvatarStackTsx3.__initData = tmp18;
-  const animatedStyle1 = require("module_1659").useAnimatedStyle(HappeningNowAvatarStackTsx3);
+  HappeningNowAvatarStackTsx3.__workletHash = 8494036567706;
+  HappeningNowAvatarStackTsx3.__initData = tmp17;
+  const animatedStyle1 = require("module_1660").useAnimatedStyle(HappeningNowAvatarStackTsx3);
   let obj3 = { style: null, children: null };
   if (isStage) {
     const items6 = [tmp3.stageAvatarStack, style];
@@ -212,12 +213,12 @@ export function HappeningNowAvatarStack(userLimit) {
     const items7 = [tmp3.avatars, animatedStyle1];
     obj4.style = items7;
     obj4.children = mapped;
-    const items8 = [sharedValue(_modDef1659.View, obj4), ];
-    const obj5 = { color: "text-default", variant: "body-xs/semibold", children: tmp6(2031).humanizeValue(userCount, stateFromStores) };
-    items8[1] = sharedValue(tmp6(5826).Text, obj5);
+    const items8 = [sharedValue(_modDef1660.View, obj4), ];
+    const obj5 = { color: "text-default", variant: "body-xs/semibold", children: tmp6(2032).humanizeValue(userCount, stateFromStores) };
+    items8[1] = sharedValue(tmp6(5831).Text, obj5);
     obj3.children = items8;
-    let tmp33 = obj3;
-    const tmp6Result7 = tmp6(2031);
+    let tmp32 = obj3;
+    const tmp6Result7 = tmp6(2032);
   } else {
     const items9 = [tmp3.avatarStack, style];
     obj3.style = items9;
@@ -225,35 +226,35 @@ export function HappeningNowAvatarStack(userLimit) {
     const items10 = [tmp3.avatarBubbles, animatedStyle1];
     obj6.style = items10;
     const obj7 = { style: tmp3.avatars, children: mapped };
-    const items11 = [sharedValue(tmp29, obj7), ];
-    let tmp31Result = null;
+    const items11 = [sharedValue(tmp28, obj7), ];
+    let tmp30Result = null;
     if (diff > 0) {
       const obj8 = { style: tmp3.userCounter, children: null };
       const obj9 = { color: "text-default", variant: "footnote/semibold", allowFontScaling: false, children: null };
-      const items12 = ["+", tmp6(2031).humanizeValue(diff, stateFromStores)];
+      const items12 = ["+", tmp6(2032).humanizeValue(diff, stateFromStores)];
       obj9.children = items12;
-      obj8.children = tmp28(tmp6(5826).Text, obj9);
-      tmp31Result = tmp31(tmp29, obj8);
-      const tmp6Result8 = tmp6(2031);
+      obj8.children = tmp27(tmp6(5831).Text, obj9);
+      tmp30Result = tmp30(tmp28, obj8);
+      const tmp6Result8 = tmp6(2032);
     }
-    items11[1] = tmp31Result;
+    items11[1] = tmp30Result;
     obj6.children = items11;
-    const items13 = [tmp28(_modDef1659.View, obj6), ];
-    if (!tmp31Result2) {
-      tmp31Result2 = isTyping;
+    const items13 = [tmp27(_modDef1660.View, obj6), ];
+    if (!tmp30Result2) {
+      tmp30Result2 = isTyping;
     }
-    if (tmp31Result2) {
+    if (tmp30Result2) {
       const obj10 = { style: null, children: null };
       const items14 = [tmp3.ellipsisWrapper, animatedStyle];
       obj10.style = items14;
       const obj11 = { style: tmp3.ellipsisBorder };
-      obj10.children = tmp31(tmp6(18472).TypingIndicator, obj11);
-      tmp31Result2 = tmp31(tmp30(1659).View, obj10);
+      obj10.children = tmp30(tmp6(18488).TypingIndicator, obj11);
+      tmp30Result2 = tmp30(tmp29(1660).View, obj10);
     }
-    items13[1] = tmp31Result2;
+    items13[1] = tmp30Result2;
     obj3.children = items13;
-    tmp33 = obj3;
-    tmp30 = importDefault;
+    tmp32 = obj3;
+    tmp29 = importDefault;
   }
-  return substr(c5, tmp33);
+  return substr(c5, tmp32);
 }

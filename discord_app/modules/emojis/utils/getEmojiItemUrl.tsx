@@ -1,7 +1,7 @@
-// === Module 11209: getEmojiItemUrl ===
+// === Module 11215: getEmojiItemUrl ===
 
-// Module 11209 (getEmojiItemUrl)
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+// Module 11215 (getEmojiItemUrl)
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/utils/getEmojiItemUrl.tsx");

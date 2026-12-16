@@ -1,6 +1,6 @@
-// === Module 15798: SharedSpacesWarningStore ===
+// === Module 15811: SharedSpacesWarningStore ===
 
-// Module 15798 (SharedSpacesWarningStore)
+// Module 15811 (SharedSpacesWarningStore)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const require = globalThis.__r;
@@ -9,11 +9,11 @@ let closure_2 = 3 * DurationsDefault.Millis.DAY;
 let closure_3 = 2 * DurationsDefault.Millis.DAY;
 const HOUR = DurationsDefault.Millis.HOUR;
 const module_560 = fn(560);
-fn(5896);
+fn(5901);
 const obj3 = { name: "shared-spaces-warning-storage", storage: null };
-const module_5896 = fn(5896);
-obj3.storage = module_5896.createJSONStorage(() => require("LocalStorageWrapper"));
-const obj7 = module_560.create(module_5896.persist(() => ({ channelDismissTimestamps: {}, userDismissTimestamps: {}, globalDismissTimestamp: null, queuedWarning: false }), obj3));
+const module_5901 = fn(5901);
+obj3.storage = module_5901.createJSONStorage(() => require("LocalStorageWrapper"));
+const obj7 = module_560.create(module_5901.persist(() => ({ channelDismissTimestamps: {}, userDismissTimestamps: {}, globalDismissTimestamp: null, queuedWarning: false }), obj3));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/shared_space_warnings/SharedSpacesWarningStore.tsx");
 

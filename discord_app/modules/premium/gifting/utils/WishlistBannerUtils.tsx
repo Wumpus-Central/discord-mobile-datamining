@@ -1,10 +1,10 @@
-// === Module 10625: WishlistBannerUtils ===
+// === Module 10631: WishlistBannerUtils ===
 
-// Module 10625 (WishlistBannerUtils)
+// Module 10631 (WishlistBannerUtils)
 import _mod19 from "module_19" /* 19 */;
-import util from "util" /* 1113 */;
-import _modDef5051 from "module_5051" /* 5051 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6747 */;
+import util from "util" /* 1114 */;
+import _modDef5059 from "module_5059" /* 5059 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6753 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;
@@ -23,7 +23,7 @@ let intl2 = util.intl;
 obj4.title = intl2.string(util.t.pWG4ze);
 obj4.getSubtitle = function getSubtitle(username) {
   const intl = util.intl;
-  return intl.formatToPlainString(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dIDKgi, _modDef5051.uzcwjM), { username });
+  return intl.formatToPlainString(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.dIDKgi, _modDef5059.uzcwjM), { username });
 };
 obj2.MIXED = obj4;
 let obj5 = { title: null, getSubtitle: null, showIcons: false };

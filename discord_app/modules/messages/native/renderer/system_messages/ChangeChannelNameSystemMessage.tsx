@@ -1,13 +1,13 @@
-// === Module 8564: ChangeChannelNameSystemMessage ===
+// === Module 8570: ChangeChannelNameSystemMessage ===
 
-// Module 8564 (ChangeChannelNameSystemMessage)
-import util from "util" /* 1113 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8534 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8548 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+// Module 8570 (ChangeChannelNameSystemMessage)
+import util from "util" /* 1114 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8540 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8554 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 require = fn;
 const size = fn(2);

@@ -1,7 +1,7 @@
-// === Module 6066: MonitoringAgentUtils ===
+// === Module 6071: MonitoringAgentUtils ===
 
-// Module 6066 (MonitoringAgentUtils)
-import DesignIds from "DesignIds" /* 1360 */;
+// Module 6071 (MonitoringAgentUtils)
+import DesignIds from "DesignIds" /* 1361 */;
 import size from "module_2" /* 2 */;
 
 const obj = { design_id: DesignIds.DesignIds.DESIGN_TABS_IA };

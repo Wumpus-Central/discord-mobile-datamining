@@ -1,14 +1,14 @@
-// === Module 20829: GuildSettingsServerTagUpsellCard ===
+// === Module 20849: GuildSettingsServerTagUpsellCard ===
 
-// Module 20829 (GuildSettingsServerTagUpsellCard)
+// Module 20849 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import Powerups from "Powerups" /* 8514 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13592 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13622 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13625 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import Powerups from "Powerups" /* 8520 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13601 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13629 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13632 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8594 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -21,7 +21,7 @@ const end = { x: 1, y: 0.5 };
 const colors = ["rgba(88, 101, 242, 0.3)", "rgba(22, 26, 138, 0.3)"];
 const colors2 = ["rgba(151, 151, 159, 0.04)", "rgba(151, 151, 159, 0.04)"];
 let c13 = "#29292D";
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { card: { borderRadius: nativeDefault.radii.xl, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: "#29292D", overflow: "hidden", paddingHorizontal: nativeDefault.space.PX_24, paddingTop: nativeDefault.space.PX_20, paddingBottom: nativeDefault.space.PX_24 }, imageContainer: { height: 104, justifyContent: "center" }, textBlock: { alignItems: "center" }, centerText: { textAlign: "center" }, body: { maxWidth: 320 }, backgroundLayer: StyleSheet.absoluteFillObject, powerupImage: { width: "92%" } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -64,27 +64,27 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   const items5 = [closure_7(closure_4, obj8), , ];
   const obj10 = { spacing: nativeDefault.space.PX_8, style: tmp.textBlock, children: null };
   const obj11 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp.centerText, children: null };
-  const intl = tmp2(1113).intl;
-  obj11.children = intl.string(guildId(1113).t["2QmKZ2"]);
-  const items6 = [closure_7(guildId(5826).Text, obj11), ];
+  const intl = tmp2(1114).intl;
+  obj11.children = intl.string(guildId(1114).t["2QmKZ2"]);
+  const items6 = [closure_7(guildId(5831).Text, obj11), ];
   const obj12 = { variant: "body-sm/medium", color: "text-subtle", style: null, children: null };
   const items7 = [, ];
   ({ centerText: arr8[0], body: arr8[1] } = tmp);
   obj12.style = items7;
-  const intl2 = tmp2(1113).intl;
-  obj12.children = intl2.string(guildId(1113).t.Tg0fDm);
-  items6[1] = closure_7(guildId(5826).Text, obj12);
+  const intl2 = tmp2(1114).intl;
+  obj12.children = intl2.string(guildId(1114).t.Tg0fDm);
+  items6[1] = closure_7(guildId(5831).Text, obj12);
   obj10.children = items6;
-  items5[1] = closure_8(guildId(5825).Stack, obj10);
+  items5[1] = closure_8(guildId(5830).Stack, obj10);
   const obj13 = { variant: "primary", size: "lg", text: null, icon: null, iconPosition: "start", onPress: null };
-  const intl3 = tmp2(1113).intl;
-  obj13.text = intl3.string(guildId(1113).t.kMRDWs);
-  obj13.icon = closure_7(guildId(18603).BoostTier2Icon, { color: "white" });
+  const intl3 = tmp2(1114).intl;
+  obj13.text = intl3.string(guildId(1114).t.kMRDWs);
+  obj13.icon = closure_7(guildId(18618).BoostTier2Icon, { color: "white" });
   obj13.onPress = guildId.onUnlockPress;
-  items5[2] = closure_7(guildId(5840).Button, obj13);
+  items5[2] = closure_7(guildId(5845).Button, obj13);
   obj7.children = items5;
-  items4[3] = closure_8(guildId(5825).Stack, obj7);
+  items4[3] = closure_8(guildId(5830).Stack, obj7);
   obj3.children = items4;
   obj2.children = closure_8(closure_4, obj3);
-  return closure_7(guildId(5367).ThemeContextProvider, obj2);
+  return closure_7(guildId(5370).ThemeContextProvider, obj2);
 };

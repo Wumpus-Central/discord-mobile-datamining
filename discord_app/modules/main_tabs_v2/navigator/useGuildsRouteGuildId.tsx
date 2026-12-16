@@ -1,7 +1,7 @@
-// === Module 18405: useGuildsRouteGuildId ===
+// === Module 18421: useGuildsRouteGuildId ===
 
-// Module 18405 (useGuildsRouteGuildId)
-import Link from "Link" /* 1507 */;
+// Module 18421 (useGuildsRouteGuildId)
+import Link from "Link" /* 1508 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/navigator/useGuildsRouteGuildId.tsx");

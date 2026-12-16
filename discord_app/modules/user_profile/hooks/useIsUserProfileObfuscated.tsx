@@ -1,7 +1,7 @@
-// === Module 11966: useIsUserProfileObfuscated ===
+// === Module 11972: useIsUserProfileObfuscated ===
 
-// Module 11966 (useIsUserProfileObfuscated)
-import UserProfileStore from "UserProfileStore" /* 7917 */;
+// Module 11972 (useIsUserProfileObfuscated)
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 
 const require = globalThis.__r;
 

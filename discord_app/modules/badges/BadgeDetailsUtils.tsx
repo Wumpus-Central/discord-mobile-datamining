@@ -1,12 +1,12 @@
-// === Module 14098: BadgeDetailsUtils ===
+// === Module 14105: BadgeDetailsUtils ===
 
-// Module 14098 (BadgeDetailsUtils)
-import util from "util" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import BadgeId from "BadgeId" /* 8861 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8977 */;
-import BadgeUtils from "BadgeUtils" /* 14090 */;
+// Module 14105 (BadgeDetailsUtils)
+import util from "util" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import BadgeId from "BadgeId" /* 8867 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8983 */;
+import BadgeUtils from "BadgeUtils" /* 14097 */;
 import size from "module_2" /* 2 */;
 
 const getObtainedAtFromBadge = BadgeDirectoryStore.getObtainedAtFromBadge;
@@ -74,7 +74,7 @@ export function getBadgeTitle(badge, displayTier) {
     name2 = badge.name;
   }
   if (tmp3) {
-    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: "DE" };
+    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: -1 };
     let combined = name2;
     if (null != name) {
       const _HermesInternal = HermesInternal;
@@ -193,18 +193,22 @@ export function getBadgeCtaVariant(isViewerOnUpgradeableNitro) {
   }
   return str;
 }
-export function shouldShowLegacyUnavailableNotice(arg0) {
-  ({ badge, isViewingOtherUser, viewerOwnsBadge } = arg0);
-  if (isViewingOtherUser) {
-    isViewingOtherUser = !badge.is_earnable;
+export function shouldShowLegacyUnavailableNotice(viewerOwnsBadge) {
+  ({ badge, isViewingOtherUser } = viewerOwnsBadge);
+  let tmp3 = badge.badge_id !== BadgeId.BadgeId.STAFF;
+  if (tmp3) {
+    tmp3 = badge.badge_id !== BadgeId.BadgeId.ORB_VOID;
   }
-  if (isViewingOtherUser) {
-    isViewingOtherUser = !viewerOwnsBadge;
+  if (tmp3) {
+    if (isViewingOtherUser) {
+      isViewingOtherUser = !badge.is_earnable;
+    }
+    if (isViewingOtherUser) {
+      isViewingOtherUser = !viewerOwnsBadge.viewerOwnsBadge;
+    }
+    tmp3 = isViewingOtherUser;
   }
-  if (isViewingOtherUser) {
-    isViewingOtherUser = badge.badge_id !== BadgeId.BadgeId.STAFF;
-  }
-  return isViewingOtherUser;
+  return tmp3;
 }
 export function getBadgeProgressDisplay(badge, viewerBadge) {
   let tmp = viewerBadge;

@@ -1,8 +1,8 @@
-// === Module 13170: useTrackAppLauncherItemImpressionOnFirstView ===
+// === Module 13230: useTrackAppLauncherItemImpressionOnFirstView ===
 
-// Module 13170 (useTrackAppLauncherItemImpressionOnFirstView)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpression from "useTrackImpression" /* 5833 */;
+// Module 13230 (useTrackAppLauncherItemImpressionOnFirstView)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import useTrackImpression from "useTrackImpression" /* 5838 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -10,11 +10,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/hooks/useTrackAppLauncherItemImpressionOnFirstView.tsx");
 
 export function useTrackAppLauncherItemImpressionOnFirstView() {
-  entrypoint = entrypoint(12311).useAppLauncherContext().entrypoint;
-  let obj = entrypoint(12311);
+  entrypoint = entrypoint(12370).useAppLauncherContext().entrypoint;
+  let obj = entrypoint(12370);
   dependencyMap = noop.useRef(new Set());
   set = new Set();
-  const focusEffect = entrypoint(1507).useFocusEffect(noop.useCallback(() => {
+  const focusEffect = entrypoint(1508).useFocusEffect(noop.useCallback(() => {
     const current = ref.current;
     current.clear();
   }, []));

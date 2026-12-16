@@ -1,12 +1,12 @@
-// === Module 5837: spring/spring ===
+// === Module 5842: spring/spring ===
 
-// Module 5837 (spring/spring)
-import _mod1659 from "module_1659" /* 1659 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5838 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5839 */;
+// Module 5842 (spring/spring)
+import _mod1660 from "module_1660" /* 1660 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5843 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5844 */;
 import size from "module_2" /* 2 */;
 
-const items = [{ code: "(function withSpring_springTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE,ReduceMotion,REAwithSpring]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:ReduceMotion.Never}:config;return REAwithSpring(toValue,configForRea,callback);})" }, reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue, ReanimatedConstants.CONFIG_NEVER_ANIMATE, _mod1659.ReduceMotion, _mod1659.withSpring];
+const items = [{ code: "(function withSpring_springTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE,REDUCE_MOTION_NEVER,REAwithSpring]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:REDUCE_MOTION_NEVER}:config;return REAwithSpring(toValue,configForRea,callback);})" }, reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue, ReanimatedConstants.CONFIG_NEVER_ANIMATE, _mod1660.ReduceMotion.Never, _mod1660.withSpring];
 let c0;
 let c1;
 let c2;
@@ -26,18 +26,18 @@ function withSpring(_undefined2, Reanimated3DefaultSpringConfig, arg2) {
       }
       const obj2 = {};
       const merged = Object.assign(obj);
-      obj2.reduceMotion = _undefined.Never;
+      obj2.reduceMotion = reduceMotion;
       tmp5 = obj2;
     }
     let tmp3 = tmp5;
   } else {
     tmp3 = c1;
   }
-  return _undefined2(_undefined2, tmp3, BalanceCounterTsx1);
+  return _undefined(_undefined2, tmp3, BalanceCounterTsx1);
 }
 const items1 = [tmp3, tmp4, tmp5, tmp6];
 withSpring.__closure = items1;
-withSpring.__workletHash = 7534957405213;
+withSpring.__workletHash = 16491982985593;
 withSpring.__initData = tmp2;
 const result = size.fileFinishedImporting("design/animation/reanimated/spring/spring.tsx");
 

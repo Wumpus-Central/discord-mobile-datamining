@@ -1,33 +1,33 @@
-// === Module 9121: MessageManager ===
+// === Module 9127: MessageManager ===
 
-// Module 9121 (MessageManager)
+// Module 9127 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import router_utils from "router_utils" /* 1099 */;
-import util from "util" /* 1113 */;
-import matchPathCompat from "matchPathCompat" /* 5344 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6127 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6621 */;
-import Client from "Client" /* 6623 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8050 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8377 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9122 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9152 */;
-import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9153 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9154 */;
+import router_utils from "router_utils" /* 1100 */;
+import util from "util" /* 1114 */;
+import matchPathCompat from "matchPathCompat" /* 5347 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6627 */;
+import Client from "Client" /* 6629 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8056 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8383 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9128 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9159 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9160 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8375 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8381 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 function fetchMessages(arg0) {
@@ -473,10 +473,10 @@ function handleAppWillBecomeActive() {
     const newLocalMessages = MessageActionCreatorsDefault.fetchNewLocalMessages(channelId, gesture);
   }
 }
-const isTextChannel = fn(5158).isTextChannel;
+const isTextChannel = fn(5165).isTextChannel;
 const Constants = fn(1071);
 ({ MAX_MESSAGES_PER_CHANNEL: closure_14, MAX_MESSAGES_FOR_JUMP: closure_15, CURRENT_APP_CONTEXT: closure_16, ChannelTypes: closure_17, AbortCodes: closure_18, Routes: closure_19, ChannelTypesSets: closure_20 } = Constants);
-const isStaticChannelRoute = fn(5161).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5168).isStaticChannelRoute;
 let closure_22 = 10 * DurationsDefault.Millis.SECOND;
 const logger = new LoggerDefault("MessageManager");
 let closure_26 = 90 * DurationsDefault.Millis.DAY;

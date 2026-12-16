@@ -1,19 +1,19 @@
-// === Module 8084: ChangelogStore ===
+// === Module 8090: ChangelogStore ===
 
-// Module 8084 (ChangelogStore)
+// Module 8090 (ChangelogStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 require = fn;
 function handleUserSettingsProtoStoreChange() {
   const LastReceivedChangelogId = UserSettings.LastReceivedChangelogId;
   const setting = LastReceivedChangelogId.getSetting();
 }
-const ChangelogConstants = fn(5210);
+const ChangelogConstants = fn(5213);
 ({ AssetType: closure_4, ChangelogLoadState: hasOwnProperty } = ChangelogConstants);
 const dependencyMap = {};
 const loadedChangelogs = {};

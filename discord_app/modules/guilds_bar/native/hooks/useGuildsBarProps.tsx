@@ -1,21 +1,21 @@
-// === Module 18760: useGuildsBarProps ===
+// === Module 18776: useGuildsBarProps ===
 
-// Module 18760 (useGuildsBarProps)
-import useWindowDimensions from "useWindowDimensions" /* 1500 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18814 */;
+// Module 18776 (useGuildsBarProps)
+import useWindowDimensions from "useWindowDimensions" /* 1501 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18830 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
-import LurkingStore from "LurkingStore" /* 5240 */;
-import MessageRequestStore from "MessageRequestStore" /* 5493 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5494 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15813 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15821 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import SortedGuildStore from "SortedGuildStore" /* 6161 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18753 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import LurkingStore from "LurkingStore" /* 5243 */;
+import MessageRequestStore from "MessageRequestStore" /* 5496 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5497 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15826 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15834 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18769 */;
 
 const require = globalThis.__r;
 
@@ -75,8 +75,8 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   }
   return tmp;
 }
-const GuildsNodeType = fn(6161).GuildsNodeType;
-const GuildsBarConstants = fn(18750);
+const GuildsNodeType = fn(6167).GuildsNodeType;
+const GuildsBarConstants = fn(18766);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
@@ -470,13 +470,13 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18815), {}, item);
+              return pendingFolderNode(closure_1_1(18831), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18816), {}, item);
+              return pendingFolderNode(closure_1_1(18832), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18817), {}, item);
+              return pendingFolderNode(closure_1_1(18833), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18818), {}, item);
+              return pendingFolderNode(closure_1_1(18834), {}, item);
             }
           })
         };
@@ -501,7 +501,7 @@ export default function useGuildsBarProps(arg0) {
       };
       obj.renderAccessory = function renderAccessory(memo1) {
         const obj = { children: null };
-        items = [pendingFolderNode(closure_1_1(18820), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18821), { fastList: memo1 })];
+        items = [pendingFolderNode(closure_1_1(18836), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18837), { fastList: memo1 })];
         obj.children = items;
         return isScreenReaderEnabled(stateFromStores3, obj);
       };

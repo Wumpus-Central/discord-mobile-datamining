@@ -1,13 +1,13 @@
-// === Module 12252: PremiumPerkGates ===
+// === Module 12311: PremiumPerkGates ===
 
-// Module 12252 (PremiumPerkGates)
-import PerksStateUtils from "PerksStateUtils" /* 1395 */;
-import user2 from "user" /* 1402 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import FileSizeUtils from "FileSizeUtils" /* 5985 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6636 */;
-import ProductCatalog from "ProductCatalog" /* 12253 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+// Module 12311 (PremiumPerkGates)
+import PerksStateUtils from "PerksStateUtils" /* 1396 */;
+import user2 from "user" /* 1403 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
+import FileSizeUtils from "FileSizeUtils" /* 5990 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6642 */;
+import ProductCatalog from "ProductCatalog" /* 12312 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 ({ MAX_ECLAIR_SIZE: c2, PremiumTypes: c3, PremiumUserLimits: closure_4 } = PremiumConstants);
@@ -85,8 +85,8 @@ export function canRedeemPremiumPerks(currentUser) {
 export function canUsePremiumProfileCustomization(currentUser) {
   return ProductCatalog.canUserUse(user2.Perk.PROFILE_PREMIUM_FEATURES, currentUser);
 }
-export function canUseCustomTypingIndicator(stateFromStores) {
-  return ProductCatalog.canUserUse(user2.Perk.CUSTOM_TYPING_INDICATOR, stateFromStores);
+export function canUseCustomTypingIndicator(currentUser) {
+  return ProductCatalog.canUserUse(user2.Perk.CUSTOM_TYPING_INDICATOR, currentUser);
 }
 export function canUsePremiumAppIcons(currentUser) {
   return ProductCatalog.canUserUse(user2.Perk.APP_ICONS, currentUser);

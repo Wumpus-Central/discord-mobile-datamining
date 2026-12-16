@@ -1,10 +1,10 @@
-// === Module 5218: GuildRoleUtils ===
+// === Module 5221: GuildRoleUtils ===
 
-// Module 5218 (GuildRoleUtils)
+// Module 5221 (GuildRoleUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5216 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5217 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5219 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5220 */;
 import size from "module_2" /* 2 */;
 
 function compareGuildRoles(guildId, id) {

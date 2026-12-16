@@ -1,10 +1,10 @@
-// === Module 10520: BalanceWidgetPill ===
+// === Module 10526: BalanceWidgetPill ===
 
-// Module 10520 (BalanceWidgetPill)
-import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10521 */;
-import BalanceCounter from "BalanceCounter" /* 10529 */;
-import BalanceWidgetPillButton from "BalanceWidgetPillButton" /* 10531 */;
-import BalanceWidgetActionSheetDefault from "BalanceWidgetActionSheet" /* 10532 */;
+// Module 10526 (BalanceWidgetPill)
+import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10527 */;
+import BalanceCounter from "BalanceCounter" /* 10535 */;
+import BalanceWidgetPillButton from "BalanceWidgetPillButton" /* 10537 */;
+import BalanceWidgetActionSheetDefault from "BalanceWidgetActionSheet" /* 10538 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/native/index.tsx");

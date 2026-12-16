@@ -1,11 +1,11 @@
-// === Module 8642: MobileCodeHighlighter ===
+// === Module 8648: MobileCodeHighlighter ===
 
-// Module 8642 (MobileCodeHighlighter)
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import SyntaxHighlighter from "SyntaxHighlighter" /* 8643 */;
-import syntaxHighlighter from "syntaxHighlighter" /* 8644 */;
-import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8645 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8647 */;
+// Module 8648 (MobileCodeHighlighter)
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import SyntaxHighlighter from "SyntaxHighlighter" /* 8649 */;
+import syntaxHighlighter from "syntaxHighlighter" /* 8650 */;
+import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8651 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8653 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ let closure_15 = async function _readGrammarPack() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -204,7 +204,7 @@ let closure_16 = async function _runGrammarLoad() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -325,7 +325,7 @@ let closure_20 = async function _highlightMobileCodeAsync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -383,7 +383,7 @@ let closure_20 = async function _highlightMobileCodeAsync(arg0) {
 };
 const useSyncExternalStore = fn(19).useSyncExternalStore;
 const AppState = fn(17).AppState;
-const CLASS_NAMES = fn(8643).CLASS_NAMES;
+const CLASS_NAMES = fn(8649).CLASS_NAMES;
 const mapped = CLASS_NAMES.map((item) => SyntaxHighlighter.CLASS_COLORS[item]);
 let closure_7 = [];
 const re8 = /^\s*$/;
@@ -522,7 +522,7 @@ export function highlightMobileCodeAsync() {
 export function highlightMessageCodeBlocks(content) {
   if (obj.hasCodeHighlighter()) {
     c1 = false;
-    enabled(6915).walkAst(content, (type) => {
+    enabled(6921).walkAst(content, (type) => {
       if ("codeBlock" === type.type) {
         if (typeof type.content === "string") {
           if (typeof type.lang === "string") {
@@ -618,5 +618,5 @@ export function highlightMessageCodeBlocks(content) {
   } else {
     return false;
   }
-  obj = enabled(8644);
+  obj = enabled(8650);
 }

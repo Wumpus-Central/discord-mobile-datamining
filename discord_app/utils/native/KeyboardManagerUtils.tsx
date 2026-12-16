@@ -1,7 +1,7 @@
-// === Module 2024: KeyboardManagerUtils ===
+// === Module 2025: KeyboardManagerUtils ===
 
-// Module 2024 (KeyboardManagerUtils)
-import NativeKeyboardModuleDefault from "NativeKeyboardModule" /* 2025 */;
+// Module 2025 (KeyboardManagerUtils)
+import NativeKeyboardModuleDefault from "NativeKeyboardModule" /* 2026 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("utils/native/KeyboardManagerUtils.tsx");

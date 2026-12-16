@@ -1,8 +1,8 @@
-// === Module 12088: MarkupReactLinkUtils ===
+// === Module 12147: MarkupReactLinkUtils ===
 
-// Module 12088 (MarkupReactLinkUtils)
-import markup_MarkupParser from "markup/MarkupParser" /* 6915 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8046 */;
+// Module 12147 (MarkupReactLinkUtils)
+import markup_MarkupParser from "markup/MarkupParser" /* 6921 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/MarkupReactLinkUtils.tsx");

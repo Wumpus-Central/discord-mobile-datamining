@@ -1,9 +1,9 @@
-// === Module 13659: getGuildPowerupsBoostInfoText ===
+// === Module 13666: getGuildPowerupsBoostInfoText ===
 
-// Module 13659 (getGuildPowerupsBoostInfoText)
-import util from "util" /* 1113 */;
-import _modDef2913 from "module_2913" /* 2913 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8595 */;
+// Module 13666 (getGuildPowerupsBoostInfoText)
+import util from "util" /* 1114 */;
+import _modDef2921 from "module_2921" /* 2921 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
 import size from "module_2" /* 2 */;
 
 const BoostInfoType = GuildPowerupsConstants.BoostInfoType;
@@ -13,13 +13,13 @@ export function getGuildPowerupsBoostInfoText(count, type) {
   if (BoostInfoType.AVAILABLE === type) {
     const intl3 = util.intl;
     const obj2 = { boostCount: count };
-    return intl3.formatToPlainString(_modDef2913.BdRXZA, obj2);
+    return intl3.formatToPlainString(_modDef2921.BdRXZA, obj2);
   } else if (BoostInfoType.SPENT === type) {
     const intl2 = util.intl;
     const obj = { boostCount: count };
-    return intl2.formatToPlainString(_modDef2913.xvgIVG, obj);
+    return intl2.formatToPlainString(_modDef2921.xvgIVG, obj);
   } else if (BoostInfoType.TOTAL === type) {
     const intl = util.intl;
-    return intl.string(_modDef2913["/F7Z2y"]);
+    return intl.string(_modDef2921["/F7Z2y"]);
   }
 }

@@ -1,13 +1,13 @@
-// === Module 13379: useAvailableAndAddedGuilds ===
+// === Module 13435: useAvailableAndAddedGuilds ===
 
-// Module 13379 (useAvailableAndAddedGuilds)
+// Module 13435 (useAvailableAndAddedGuilds)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import SortedGuildStore from "SortedGuildStore" /* 6161 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13373 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13429 */;
 
 const require = globalThis.__r;
 
@@ -56,7 +56,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -87,7 +87,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
           } else {
             closure_128_2(false);
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp15) {
           v3 = tmp;

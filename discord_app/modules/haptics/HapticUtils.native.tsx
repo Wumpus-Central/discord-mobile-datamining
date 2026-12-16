@@ -1,10 +1,10 @@
-// === Module 5737: HapticUtils ===
+// === Module 5742: HapticUtils ===
 
-// Module 5737 (HapticUtils)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5264 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5738 */;
-import Patterns from "Patterns" /* 5739 */;
+// Module 5742 (HapticUtils)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import DeviceUtils from "DeviceUtils" /* 5267 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
+import Patterns from "Patterns" /* 5744 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/haptics/HapticUtils.native.tsx");

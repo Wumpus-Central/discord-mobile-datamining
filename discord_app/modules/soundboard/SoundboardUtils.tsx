@@ -1,26 +1,26 @@
-// === Module 14557: SoundboardUtils ===
+// === Module 14567: SoundboardUtils ===
 
-// Module 14557 (SoundboardUtils)
+// Module 14567 (SoundboardUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import UserUtils from "UserUtils" /* 5362 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
-import SoundboardTypes from "SoundboardTypes" /* 6811 */;
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6812 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11933 */;
-import useMuteStates from "useMuteStates" /* 13529 */;
-import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14558 */;
-import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14562 */;
-import getSoundboardSectionKindDefault from "getSoundboardSectionKind" /* 14565 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import UserUtils from "UserUtils" /* 5365 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import SoundboardTypes from "SoundboardTypes" /* 6817 */;
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6818 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11939 */;
+import useMuteStates from "useMuteStates" /* 13538 */;
+import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14568 */;
+import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14572 */;
+import getSoundboardSectionKindDefault from "getSoundboardSectionKind" /* 14575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
-import SoundboardStore from "SoundboardStore" /* 5511 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
+import SoundboardStore from "SoundboardStore" /* 5514 */;
 
 const require = globalThis.__r;
 
@@ -125,7 +125,7 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -193,9 +193,9 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
               tmp26 = null;
               if (closure_130_16(closure_129_1)) {
                 (function playCustomJoinSound(sound, id) {
-                  closure_1_0(11933).playSoundLocally(id, sound);
-                  const obj = closure_1_0(11933);
-                  const result = closure_1_0(14558).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                  closure_1_0(11939).playSoundLocally(id, sound);
+                  const obj = closure_1_0(11939);
+                  const result = closure_1_0(14568).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                 })(closure_129_4, closure_129_1.id);
               }
             }
@@ -206,19 +206,19 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
         }
       }
       c4 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp36) {
       c4 = tmp;
       throw tmp36;
     }
   }
 };
-let closure_5 = fn(5158).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
-const SoundboardConstants = fn(6809);
+let closure_5 = fn(5165).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
+const SoundboardConstants = fn(6815);
 ({ CUSTOM_CALL_SOUND_GLOBAL_GUILD_ID: closure_9, DEFAULT_SOUND_GUILD_ID: closure_10 } = SoundboardConstants);
 const Constants = fn(1071);
 ({ Permissions: closure_11, AnalyticEvents: closure_12 } = Constants);
-const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
+const ExpressionPickerViewType = fn(1230).ExpressionPickerViewType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/SoundboardUtils.tsx");
 
@@ -344,9 +344,9 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
       tmp6 = require;
     }
     if (null != joinSound.joinSound) {
-      let ADDED = tmp6(6811).AnalyticsChangeType.UPDATED;
+      let ADDED = tmp6(6817).AnalyticsChangeType.UPDATED;
     } else {
-      ADDED = tmp6(6811).AnalyticsChangeType.ADDED;
+      ADDED = tmp6(6817).AnalyticsChangeType.ADDED;
     }
     joinSound.joinSound = { soundId: guildId.soundId, guildId: guildId.guildId === refs ? React6 : guildId.guildId };
     const obj2 = { location_stack, guild_id: null, change_type: null, sound_type: null, sound_source: null };
@@ -357,7 +357,7 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
     }
     obj2.guild_id = num;
     obj2.change_type = ADDED;
-    obj2.sound_type = tmp6(6811).AnalyticsSoundType.ENTRY;
+    obj2.sound_type = tmp6(6817).AnalyticsSoundType.ENTRY;
     obj2.sound_source = CUSTOM;
     AnalyticsUtilsDefault.track(constants2.USER_CUSTOM_CALL_SOUND_SETTING_UPDATED, obj2);
   }, require("UserSettingsProtoActionCreators").UserSettingsDelay.INFREQUENT_USER_ACTION);

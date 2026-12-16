@@ -1,20 +1,20 @@
-// === Module 5238: GuildChannelStore ===
+// === Module 5241: GuildChannelStore ===
 
-// Module 5238 (GuildChannelStore)
+// Module 5241 (GuildChannelStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import GatedChannelStore from "GatedChannelStore" /* 5212 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import GatedChannelStore from "GatedChannelStore" /* 5215 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function comparator(comparator, comparator2) {
@@ -39,14 +39,15 @@ function rebuildGuildChannels(guildId) {
   closure_21[guildId] = obj;
   dependencyMap[guildId] = [];
   const id = obj.id;
-  const pseudoGuild = obj(5175).getPseudoGuild(id);
+  const pseudoGuild = obj(5182).getPseudoGuild(id);
   if (null != pseudoGuild) {
     let tmp8 = (function getChannelsForPseudoGuild(pseudoGuild) {
       obj = {};
-      const channelRecords = pseudoGuild.getChannelRecords((arg0) => channel.getChannel(arg0));
-      for (const item10009 of channelRecords) {
-        let obj2 = { channel: item10009, comparator: item10009.position };
-        obj[item10009.id] = obj2;
+      const channels = pseudoGuild.channels;
+      const channelRecords = channels.getChannelRecords((arg0) => channel.getChannel(arg0));
+      for (const item10010 of channelRecords) {
+        let obj2 = { channel: item10010, comparator: item10010.position };
+        obj[item10010.id] = obj2;
         continue;
       }
       return obj;
@@ -65,7 +66,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  let obj2 = obj(5175);
+  let obj2 = obj(5182);
   const item = id(12).forEach(tmp8, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -180,14 +181,14 @@ function hasElevatedPermissions(user, context) {
   return obj.hasAny(PermissionUtilsAll.computePermissions({ user, context, checkElevated: false }), closure_1_17);
 }
 function handlePseudoGuildsUpdate() {
-  const pseudoGuilds = PseudoGuildRegistry.getPseudoGuilds();
+  const pseudoGuilds = PseudoGuildLookup.getPseudoGuilds();
   while (tmp2 !== undefined) {
-    let tmp5 = rebuildGuildChannels(tmp3.id);
+    let tmp5 = rebuildGuildChannels(tmp3.identity.id);
     continue;
   }
   tmp2 = pseudoGuilds[Symbol.iterator]();
 }
-const ChannelRecord = fn(5158);
+const ChannelRecord = fn(5165);
 ({ isGuildSelectableChannelType: hasOwnProperty, GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_6, isGuildVocalChannelType: metroImportDefault, createChannelRecord } = ChannelRecord);
 const Constants = fn(1071);
 const ChannelTypes = Constants.ChannelTypes;
@@ -213,7 +214,7 @@ class GuildChannelStore extends Store {
 const prototype = GuildChannelStore.prototype;
 prototype["initialize"] = function initialize() {
   this.waitFor(AuthenticationStore, ChannelStore, GatedChannelStore, GuildMemberStore, GuildStore, PermissionStore, UserStore);
-  this.syncWith(PseudoGuildRegistry.getPseudoGuildStores(), handlePseudoGuildsUpdate);
+  this.syncWith(PseudoGuildLookup.getPseudoGuildStores(), handlePseudoGuildsUpdate);
 };
 prototype["getAllGuilds"] = function getAllGuilds() {
   return closure_21;
@@ -276,8 +277,8 @@ prototype["getSFWDefaultChannel"] = function getSFWDefaultChannel(id) {
 prototype["getSelectableChannelIds"] = function getSelectableChannelIds(guildId) {
   return this.getChannels(guildId)[SELECTABLE].map((channel) => channel.channel.id);
 };
-prototype["getSelectableChannels"] = function getSelectableChannels(arg0) {
-  return this.getChannels(arg0)[SELECTABLE];
+prototype["getSelectableChannels"] = function getSelectableChannels(id) {
+  return this.getChannels(id)[SELECTABLE];
 };
 prototype["getVocalChannelIds"] = function getVocalChannelIds(set) {
   return this.getChannels(set)[VOCAL].map((channel) => channel.channel.id);

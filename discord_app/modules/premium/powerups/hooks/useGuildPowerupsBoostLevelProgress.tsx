@@ -1,8 +1,8 @@
-// === Module 8598: useGuildPowerupsBoostLevelProgress ===
+// === Module 8604: useGuildPowerupsBoostLevelProgress ===
 
-// Module 8598 (useGuildPowerupsBoostLevelProgress)
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8590 */;
-import GuildStore from "GuildStore" /* 5167 */;
+// Module 8604 (useGuildPowerupsBoostLevelProgress)
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8596 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 const require = globalThis.__r;
 const useGuildPowerupsBoostCountDefault = useGuildPowerupsBoostCount;

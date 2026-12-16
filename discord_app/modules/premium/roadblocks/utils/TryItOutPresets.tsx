@@ -1,19 +1,19 @@
-// === Module 16735: TryItOutPresets ===
+// === Module 16750: TryItOutPresets ===
 
-// Module 16735 (TryItOutPresets)
-import util from "util" /* 1113 */;
-import DisplayNameFont from "DisplayNameFont" /* 1399 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import _mod16738 from "module_16738" /* 16738 */;
-import _mod16739 from "module_16739" /* 16739 */;
-import _mod16742 from "module_16742" /* 16742 */;
-import _mod16743 from "module_16743" /* 16743 */;
-import _mod16746 from "module_16746" /* 16746 */;
-import _mod16747 from "module_16747" /* 16747 */;
-import _mod16750 from "module_16750" /* 16750 */;
-import _mod16751 from "module_16751" /* 16751 */;
+// Module 16750 (TryItOutPresets)
+import util from "util" /* 1114 */;
+import DisplayNameFont from "DisplayNameFont" /* 1400 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1401 */;
+import _mod16753 from "module_16753" /* 16753 */;
 import _mod16754 from "module_16754" /* 16754 */;
-import _mod16755 from "module_16755" /* 16755 */;
+import _mod16757 from "module_16757" /* 16757 */;
+import _mod16758 from "module_16758" /* 16758 */;
+import _mod16761 from "module_16761" /* 16761 */;
+import _mod16762 from "module_16762" /* 16762 */;
+import _mod16765 from "module_16765" /* 16765 */;
+import _mod16766 from "module_16766" /* 16766 */;
+import _mod16769 from "module_16769" /* 16769 */;
+import _mod16770 from "module_16770" /* 16770 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,16 +31,16 @@ const obj3 = {
     return intl.string(util.t["TFc+iF"]);
   },
   getHeaderSrc() {
-    return require("module_16736").default;
+    return require("module_16751").default;
   },
   getPreviewThumbnailSrc() {
-    return require("module_16737").default;
+    return require("module_16752").default;
   },
   getBannerSrc(arg0) {
     if (arg0) {
-      let _default = _mod16738.default;
+      let _default = _mod16753.default;
     } else {
-      _default = _mod16739.default;
+      _default = _mod16754.default;
     }
     return _default;
   },
@@ -58,16 +58,16 @@ obj5.getName = function getName() {
   return intl.string(util.t["4g+5bq"]);
 };
 obj5.getHeaderSrc = function getHeaderSrc() {
-  return require("module_16740").default;
+  return require("module_16755").default;
 };
 obj5.getPreviewThumbnailSrc = function getPreviewThumbnailSrc() {
-  return require("module_16741").default;
+  return require("module_16756").default;
 };
 obj5.getBannerSrc = function getBannerSrc(arg0) {
   if (arg0) {
-    let _default = _mod16742.default;
+    let _default = _mod16757.default;
   } else {
-    _default = _mod16743.default;
+    _default = _mod16758.default;
   }
   return _default;
 };
@@ -84,16 +84,16 @@ obj7.getName = function getName() {
   return intl.string(util.t.ycg1xj);
 };
 obj7.getHeaderSrc = function getHeaderSrc() {
-  return require("module_16744").default;
+  return require("module_16759").default;
 };
 obj7.getPreviewThumbnailSrc = function getPreviewThumbnailSrc() {
-  return require("module_16745").default;
+  return require("module_16760").default;
 };
 obj7.getBannerSrc = function getBannerSrc(arg0) {
   if (arg0) {
-    let _default = _mod16746.default;
+    let _default = _mod16761.default;
   } else {
-    _default = _mod16747.default;
+    _default = _mod16762.default;
   }
   return _default;
 };
@@ -110,16 +110,16 @@ obj9.getName = function getName() {
   return intl.string(util.t["9WLHvr"]);
 };
 obj9.getHeaderSrc = function getHeaderSrc() {
-  return require("module_16748").default;
+  return require("module_16763").default;
 };
 obj9.getPreviewThumbnailSrc = function getPreviewThumbnailSrc() {
-  return require("module_16749").default;
+  return require("module_16764").default;
 };
 obj9.getBannerSrc = function getBannerSrc(arg0) {
   if (arg0) {
-    let _default = _mod16750.default;
+    let _default = _mod16765.default;
   } else {
-    _default = _mod16751.default;
+    _default = _mod16766.default;
   }
   return _default;
 };
@@ -136,16 +136,16 @@ obj11.getName = function getName() {
   return intl.string(util.t.UdNuqi);
 };
 obj11.getHeaderSrc = function getHeaderSrc() {
-  return require("module_16752").default;
+  return require("module_16767").default;
 };
 obj11.getPreviewThumbnailSrc = function getPreviewThumbnailSrc() {
-  return require("module_16753").default;
+  return require("module_16768").default;
 };
 obj11.getBannerSrc = function getBannerSrc(arg0) {
   if (arg0) {
-    let _default = _mod16754.default;
+    let _default = _mod16769.default;
   } else {
-    _default = _mod16755.default;
+    _default = _mod16770.default;
   }
   return _default;
 };

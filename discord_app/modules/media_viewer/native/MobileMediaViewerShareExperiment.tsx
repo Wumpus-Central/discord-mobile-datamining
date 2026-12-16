@@ -1,7 +1,7 @@
-// === Module 9088: MobileMediaViewerShareExperiment ===
+// === Module 9094: MobileMediaViewerShareExperiment ===
 
-// Module 9088 (MobileMediaViewerShareExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9094 (MobileMediaViewerShareExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-mobile-media-viewer-share", kind: "user", defaultConfig: { enabled: false }, variations: null };

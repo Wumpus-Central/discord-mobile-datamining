@@ -1,10 +1,10 @@
-// === Module 7913: releaseConjurePreviewFrame ===
+// === Module 7919: releaseConjurePreviewFrame ===
 
-// Module 7913 (releaseConjurePreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7894 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7914 */;
-import leaveFrame from "leaveFrame" /* 7915 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+// Module 7919 (releaseConjurePreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7920 */;
+import leaveFrame from "leaveFrame" /* 7921 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
 require = fn;
 const size = fn(2);

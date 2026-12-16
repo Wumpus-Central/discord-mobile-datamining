@@ -1,11 +1,11 @@
-// === Module 8705: VoiceSessionSystemMessage ===
+// === Module 8711: VoiceSessionSystemMessage ===
 
-// Module 8705 (VoiceSessionSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8562 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+// Module 8711 (VoiceSessionSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8568 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = globalThis.__r;
 
@@ -25,13 +25,13 @@ export function createVoiceSessionSystemMessage(message) {
     return obj;
   });
   if (null == tmp3) {
-    const intl = tmp4(1113).intl;
+    const intl = tmp4(1114).intl;
     const obj3 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: null };
     const obj4 = { message, author: messageAuthorWithProcessedColor, roleStyle };
     obj3.usernameOnClick = formatUsernameOnClickDefault(obj4);
-    let formatToPartsResult = intl.formatToParts(tmp4(1113).t.HzBfIN, obj3);
+    let formatToPartsResult = intl.formatToParts(tmp4(1114).t.HzBfIN, obj3);
   } else {
-    const intl2 = tmp4(1113).intl;
+    const intl2 = tmp4(1114).intl;
     const obj5 = { userCount: mapped.length + 1, username: messageAuthorWithProcessedColor.nick, usernameOnClick: null, username2: null, username2OnClick: null, username3: null, username3OnClick: null, otherCount: null, duration: null };
     const obj6 = { message, author: messageAuthorWithProcessedColor, roleStyle };
     obj5.usernameOnClick = formatUsernameOnClickDefault(obj6);
@@ -60,7 +60,7 @@ export function createVoiceSessionSystemMessage(message) {
     obj5.username3OnClick = tmp10;
     obj5.otherCount = mapped.length - 1;
     obj5.duration = tmp3;
-    formatToPartsResult = intl2.formatToParts(tmp4(1113).t.atbXuX, obj5);
+    formatToPartsResult = intl2.formatToParts(tmp4(1114).t.atbXuX, obj5);
   }
   const merged = Object.assign(createCommonMessageDefault(message));
   return { content: formatToPartsResult };

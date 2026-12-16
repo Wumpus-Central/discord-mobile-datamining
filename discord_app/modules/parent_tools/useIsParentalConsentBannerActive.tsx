@@ -1,8 +1,8 @@
-// === Module 17013: useIsParentalConsentBannerActive ===
+// === Module 17028: useIsParentalConsentBannerActive ===
 
-// Module 17013 (useIsParentalConsentBannerActive)
-import useParentalConsentWarning from "useParentalConsentWarning" /* 17014 */;
-import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 17016 */;
+// Module 17028 (useIsParentalConsentBannerActive)
+import useParentalConsentWarning from "useParentalConsentWarning" /* 17029 */;
+import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 17031 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/useIsParentalConsentBannerActive.tsx");

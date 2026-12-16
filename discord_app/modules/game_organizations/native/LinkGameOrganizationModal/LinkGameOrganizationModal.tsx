@@ -1,15 +1,15 @@
-// === Module 20926: LinkGameOrganizationModal ===
+// === Module 20946: LinkGameOrganizationModal ===
 
-// Module 20926 (LinkGameOrganizationModal)
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 20928 */;
+// Module 20946 (LinkGameOrganizationModal)
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 20948 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function NoLinkableGameOrganizationsModal(game) {
   game = game.game;
   items = [game];
-  const navigatorScreens = game(7433).useNavigatorScreens(() => {
+  const navigatorScreens = game(7439).useNavigatorScreens(() => {
     const obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closure_4),
@@ -23,7 +23,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj[LinkGameOrganizationScenes.NO_ORGANIZATIONS] = obj2;
     return obj;
   }, items);
-  return jsx(game(12233).Modal, { screens: navigatorScreens, initialRouteName: LinkGameOrganizationScenes.NO_ORGANIZATIONS });
+  return jsx(game(12292).Modal, { screens: navigatorScreens, initialRouteName: LinkGameOrganizationScenes.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   game = game.game;
@@ -58,7 +58,7 @@ function LinkGameOrganizationStepModal(game) {
   obj2.headerBackTitle = intl.string(game(error[11]).t["13/7kX"]);
   return jsx(game(error[10]).StepModal, { screens: navigatorScreens, initialRouteName: LinkGameOrganizationScenes.SELECT_ORGANIZATION, steps: items, headerBackTitle: null });
 }
-const LinkGameOrganizationModalConstants = fn(20927);
+const LinkGameOrganizationModalConstants = fn(20947);
 const LinkGameOrganizationScenes = LinkGameOrganizationModalConstants.LinkGameOrganizationScenes;
 let closure_4 = LinkGameOrganizationModalConstants.closeLinkGameOrganizationModal;
 const jsx = fn(21).jsx;

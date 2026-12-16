@@ -1,10 +1,10 @@
-// === Module 8162: AgeVerificationRateLimit ===
+// === Module 8168: AgeVerificationRateLimit ===
 
-// Module 8162 (AgeVerificationRateLimit)
+// Module 8168 (AgeVerificationRateLimit)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef3665 from "module_3665" /* 3665 */;
+import util from "util" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import _modDef3673 from "module_3673" /* 3673 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -86,7 +86,7 @@ export function getRateLimitRetryAfterSeconds(arg0) {
 }
 export function getRateLimitToastMessage() {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef3665.XtOb8Q, {});
+  return intl.formatToPlainString(_modDef3673.XtOb8Q, {});
 }
 export { isAgeVerificationRateLimited };
 export function setAgeVerificationRateLimited(rateLimitRetryAfterSeconds) {
@@ -199,11 +199,11 @@ export function setAgeVerificationRateLimited(rateLimitRetryAfterSeconds) {
                       clearTimeout(timeout);
                       timeout = null;
                     }
-                    let item = closure_1_7.forEach(/* F95287 */ function() { ... });
+                    let item = closure_1_7.forEach(/* F95360 */ function() { ... });
                     flag = true;
                   }
                   if (flag) {
-                    let item1 = closure_1_6.forEach(/* F95286 */ function() { ... });
+                    let item1 = closure_1_6.forEach(/* F95359 */ function() { ... });
                   } else if (0 !== closure_1_4) {
                     if (null != timeout) {
                       let _clearTimeout2 = clearTimeout;
@@ -212,7 +212,7 @@ export function setAgeVerificationRateLimited(rateLimitRetryAfterSeconds) {
                     let _setTimeout = setTimeout;
                     let _Math = Math;
                     let _Date2 = Date;
-                    timeout = setTimeout(/* F95288 */ function() { ... }, Math.max(0, closure_1_4 - Date.now()));
+                    timeout = setTimeout(/* F95361 */ function() { ... }, Math.max(0, closure_1_4 - Date.now()));
                   }
                 }, Math.max(0, closure_1_4 - Date.now()));
               }

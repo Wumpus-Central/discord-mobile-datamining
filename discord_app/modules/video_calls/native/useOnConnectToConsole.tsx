@@ -1,11 +1,11 @@
-// === Module 14756: useOnConnectToConsole ===
+// === Module 14766: useOnConnectToConsole ===
 
-// Module 14756 (useOnConnectToConsole)
-import dismissible_content from "dismissible_content" /* 5138 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5338 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7982 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8017 */;
-import beginConsoleTransfer from "beginConsoleTransfer" /* 14588 */;
+// Module 14766 (useOnConnectToConsole)
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7988 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8023 */;
+import beginConsoleTransfer from "beginConsoleTransfer" /* 14598 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

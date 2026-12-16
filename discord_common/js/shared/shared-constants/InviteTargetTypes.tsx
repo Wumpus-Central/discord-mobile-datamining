@@ -1,6 +1,6 @@
-// === Module 5938: InviteTargetTypes ===
+// === Module 5943: InviteTargetTypes ===
 
-// Module 5938 (InviteTargetTypes)
+// Module 5943 (InviteTargetTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { HIDDEN: new Set([3, 4, 5]), USER_CREATABLE: null, STORE_PAGE: null };

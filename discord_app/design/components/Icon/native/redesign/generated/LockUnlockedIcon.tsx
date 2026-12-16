@@ -1,9 +1,9 @@
-// === Module 11132: LockUnlockedIcon ===
+// === Module 11138: LockUnlockedIcon ===
 
-// Module 11132 (LockUnlockedIcon)
+// Module 11138 (LockUnlockedIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod11133 from "module_11133" /* 11133 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod11139 from "module_11139" /* 11139 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LockUnlockedIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11133, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11139, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

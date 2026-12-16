@@ -1,17 +1,17 @@
-// === Module 10056: ThreadCreationHooks ===
+// === Module 10062: ThreadCreationHooks ===
 
-// Module 10056 (ThreadCreationHooks)
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ThreadHooks from "ThreadHooks" /* 7839 */;
-import MessageParserDefault from "MessageParser" /* 8719 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9283 */;
+// Module 10062 (ThreadCreationHooks)
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ThreadHooks from "ThreadHooks" /* 7845 */;
+import MessageParserDefault from "MessageParser" /* 8725 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9192 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9198 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MessageStore from "MessageStore" /* 6232 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MessageStore from "MessageStore" /* 6238 */;
 
 require = fn;
 function getIsPrivate(threadSettingsDraft, privateThreadMode) {
@@ -414,13 +414,13 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
     return value;
   })();
 };
-const DraftType = fn(8348).DraftType;
-const SlowmodeType = fn(10057).SlowmodeType;
-const ThreadConstants = fn(1112);
+const DraftType = fn(8354).DraftType;
+const SlowmodeType = fn(10063).SlowmodeType;
+const ThreadConstants = fn(1113);
 ({ FORUM_POST_CREATION_AUTOMOD_ERRORS: closure_12, FORUM_POST_CREATION_UPLOAD_ERRORS: map1 } = ThreadConstants);
 const Constants = fn(1071);
 ({ AbortCodes: closure_14, AnalyticEvents: closure_15, ChannelTypes: closure_16, Endpoints: closure_17, LoggingInviteTypes: closure_18, MAX_MESSAGES_PER_CHANNEL: closure_19, MessageFlags: closure_20 } = Constants);
-const MessageSendLocation = fn(5312).MessageSendLocation;
+const MessageSendLocation = fn(5315).MessageSendLocation;
 const PrivateThreadMode = { Disabled: 1, [1]: "Disabled", Enabled: 2, [2]: "Enabled", PrivateOnly: 3, [3]: "PrivateOnly" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadCreationHooks.tsx");
@@ -461,7 +461,7 @@ export function useCreateThreadCommon(parentChannel) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -561,24 +561,24 @@ export function useCreateThreadCommon(parentChannel) {
                 }
                 if (null != items1) {
                   if (items1.length > 0) {
-                    const obj4 = closure_1_1(6127);
+                    const obj4 = closure_1_1(6133);
                     id = id.id;
                     const obj3 = { location: constants.THREAD_CREATION };
-                    let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8719).parse(id, arg1), obj3);
-                    const obj5 = closure_1_1(8719);
+                    let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8725).parse(id, arg1), obj3);
+                    const obj5 = closure_1_1(8725);
                   }
                   return sendStickersResult;
                 }
-                obj = closure_1_1(6127);
-                sendStickersResult = obj.sendMessage(id.id, closure_1_1(8719).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
-                const obj2 = closure_1_1(8719);
+                obj = closure_1_1(6133);
+                sendStickersResult = obj.sendMessage(id.id, closure_1_1(8725).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
+                const obj2 = closure_1_1(8725);
                 const obj6 = { location: constants.THREAD_CREATION };
               })(closure_132_7, closure_132_0, closure_132_1, closure_132_2, c7);
               const obj9 = parentMessageId(threadSettings[19]);
             }
             parentMessageId(threadSettings[20]).clearAll(closure_0.id, DraftType.FirstThreadMessage);
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp42) {
           c7 = tmp;
@@ -635,7 +635,7 @@ export function useCreateForumPostCommon(parentChannel) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

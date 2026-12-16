@@ -1,12 +1,12 @@
-// === Module 5249: RelationshipStore ===
+// === Module 5252: RelationshipStore ===
 
-// Module 5249 (RelationshipStore)
+// Module 5252 (RelationshipStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5228 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5231 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5250 */;
-import UserStore from "UserStore" /* 1389 */;
+import MessageRecord from "MessageRecord" /* 5253 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function markAllUserIdListsStale() {
@@ -109,7 +109,7 @@ function matchesClearFilters(arg0, arr) {
   return tmp;
 }
 const RelationshipTypes = fn(1071).RelationshipTypes;
-const ClearFriendRequestFilters = fn(8087).ClearFriendRequestFilters;
+const ClearFriendRequestFilters = fn(8093).ClearFriendRequestFilters;
 const map = new Map();
 let set = new Set();
 const set1 = new Set();
@@ -118,7 +118,7 @@ let closure_16 = 0;
 const dependencyMap = {};
 let closure_18 = 0;
 let size = 0;
-let closure_21 = { friends: "t", blocked: "Symbol", ignored: "y", blockedOrIgnored: "JSON" };
+let closure_21 = { friends: "t", blocked: "String", ignored: "unicodeVersion", blockedOrIgnored: "fork" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = initializeDefault.Store;

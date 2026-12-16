@@ -1,6 +1,6 @@
-// === Module 1354: getOSVersionProperties ===
+// === Module 1355: getOSVersionProperties ===
 
-// Module 1354 (getOSVersionProperties)
+// Module 1355 (getOSVersionProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/getOSVersionProperties.tsx");

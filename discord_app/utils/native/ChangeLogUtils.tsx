@@ -1,13 +1,13 @@
-// === Module 8652: utils/ChangeLogUtils ===
+// === Module 8658: utils/ChangeLogUtils ===
 
-// Module 8652 (utils/ChangeLogUtils)
+// Module 8658 (utils/ChangeLogUtils)
 import nativeDefault from "native" /* 575 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5321 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6914 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8654 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5324 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6920 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8660 */;
 import noop from "module_19" /* 19 */;
-import CustomMarkup from "CustomMarkup" /* 5859 */;
+import CustomMarkup from "CustomMarkup" /* 5864 */;
 
 require = fn;
 function ChangeLogLink(arg0) {
@@ -79,9 +79,9 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5826).Text;
+    Paragraph = output(5831).Text;
   }
-  const result = output(8653).splitParagraphAtImages(node.content);
+  const result = output(8659).splitParagraphAtImages(node.content);
   if (true !== state.changelogImagesDisabled) {
     if (tmp5Result.hasImageSegment(result)) {
       let obj2 = {
@@ -119,7 +119,7 @@ function ChangeLogParagraph(state) {
     }
     return tmp7;
   }
-  let obj = output(8653);
+  let obj = output(8659);
   tmp7 = <Paragraph key={state.key} variant="body-sm/normal" style={tmp.text}>{output(node.content, state)}</Paragraph>;
   let obj3 = { variant: "body-sm/normal", style: tmp.text, children: output(node.content, state) };
 }
@@ -151,7 +151,7 @@ function ChangeLogBlockQuote(state) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_6 = createStyles.createStyles((arg0) => {
   const link = { color: nativeDefault.colors.TEXT_LINK, textDecorationLine: null };
   let str = "none";
@@ -161,9 +161,9 @@ let closure_6 = createStyles.createStyles((arg0) => {
   link.textDecorationLine = str;
   return { link };
 });
-createStyles = fn(5307);
-let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6167).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
-const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6167).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
+createStyles = fn(5310);
+let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6173).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
+const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6173).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
 obj3.text = { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED };
 let closure_7 = createStyles.createStyles(obj3);
 const rules = CustomMarkup.createRules({});

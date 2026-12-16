@@ -1,7 +1,7 @@
-// === Module 1352: getSystemLocale ===
+// === Module 1353: getSystemLocale ===
 
-// Module 1352 (getSystemLocale)
-import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1114 */;
+// Module 1353 (getSystemLocale)
+import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/i18n/getSystemLocale.tsx");

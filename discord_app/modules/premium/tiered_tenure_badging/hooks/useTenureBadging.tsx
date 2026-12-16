@@ -1,14 +1,14 @@
-// === Module 14123: useTenureBadging ===
+// === Module 14130: useTenureBadging ===
 
-// Module 14123 (useTenureBadging)
+// Module 14130 (useTenureBadging)
 import _mod19 from "module_19" /* 19 */;
 import initialize from "initialize" /* 504 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7923 */;
-import useTieredTenureBadgeForUser from "useTieredTenureBadgeForUser" /* 14124 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import UserStore from "UserStore" /* 1389 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7929 */;
+import useTieredTenureBadgeForUser from "useTieredTenureBadgeForUser" /* 14131 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import UserStore from "UserStore" /* 1390 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

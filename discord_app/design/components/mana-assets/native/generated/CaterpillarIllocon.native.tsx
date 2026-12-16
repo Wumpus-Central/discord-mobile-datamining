@@ -1,20 +1,20 @@
-// === Module 19492: CaterpillarIllocon ===
+// === Module 19509: CaterpillarIllocon ===
 
-// Module 19492 (CaterpillarIllocon)
-import FastImageDefault from "FastImage" /* 6022 */;
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef19493 from "module_19493" /* 19493 */;
-import _modDef19494 from "module_19494" /* 19494 */;
-import _modDef19495 from "module_19495" /* 19495 */;
+// Module 19509 (CaterpillarIllocon)
+import FastImageDefault from "FastImage" /* 6027 */;
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef19510 from "module_19510" /* 19510 */;
+import _modDef19511 from "module_19511" /* 19511 */;
+import _modDef19512 from "module_19512" /* 19512 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19493 }, 3: null };
-const obj2 = { uri: _modDef19493 };
-obj[2] = { uri: _modDef19494 };
-const obj3 = { uri: _modDef19494 };
-obj[3] = { uri: _modDef19495 };
+let obj = { 1: null, 2: { uri: _modDef19510 }, 3: null };
+const obj2 = { uri: _modDef19510 };
+obj[2] = { uri: _modDef19511 };
+const obj3 = { uri: _modDef19511 };
+obj[3] = { uri: _modDef19512 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CaterpillarIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function CaterpillarIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(7021).getAssetSource(obj);
+  obj.source = num(7027).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

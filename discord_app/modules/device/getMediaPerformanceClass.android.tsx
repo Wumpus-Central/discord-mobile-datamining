@@ -1,7 +1,7 @@
-// === Module 5641: getMediaPerformanceClass ===
+// === Module 5646: getMediaPerformanceClass ===
 
-// Module 5641 (getMediaPerformanceClass)
-import DeviceUtils from "DeviceUtils" /* 5264 */;
+// Module 5646 (getMediaPerformanceClass)
+import DeviceUtils from "DeviceUtils" /* 5267 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/getMediaPerformanceClass.android.tsx");

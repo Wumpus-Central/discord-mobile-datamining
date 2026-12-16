@@ -1,8 +1,8 @@
-// === Module 10322: UploadLimitBetaBadge ===
+// === Module 10328: UploadLimitBetaBadge ===
 
-// Module 10322 (UploadLimitBetaBadge)
+// Module 10328 (UploadLimitBetaBadge)
 import nativeDefault from "native" /* 575 */;
-import Badge from "Badge" /* 6937 */;
+import Badge from "Badge" /* 6943 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ class UploadLimitBetaBadge {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { withBadge: { flexDirection: "row", alignItems: "center", flexWrap: "wrap", flexShrink: 1, gap: nativeDefault.space.PX_10 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

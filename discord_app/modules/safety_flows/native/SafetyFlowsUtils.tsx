@@ -1,15 +1,15 @@
-// === Module 21214: SafetyFlowsUtils ===
+// === Module 21242: SafetyFlowsUtils ===
 
-// Module 21214 (SafetyFlowsUtils)
-import util from "util" /* 1113 */;
-import _modDef3309 from "module_3309" /* 3309 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import constants from "constants" /* 20682 */;
-import types from "types" /* 21209 */;
+// Module 21242 (SafetyFlowsUtils)
+import util from "util" /* 1114 */;
+import _modDef3317 from "module_3317" /* 3317 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import constants from "constants" /* 20702 */;
+import types from "types" /* 21237 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
@@ -39,7 +39,7 @@ function navigateToScreenForTask(arr, task_type) {
     ModalActionCreatorsDefault.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
     const obj3 = { text: null, variant: "success" };
     const intl = util.intl;
-    obj3.text = intl.string(_modDef3309["/fHz9S"]);
+    obj3.text = intl.string(_modDef3317["/fHz9S"]);
     ToastActionCreatorsDefault.open("SAFETY_FLOWS_VERIFY_EMAIL_SUCCESS", obj3);
   } else {
     task_type = task_type.task_type;
@@ -115,7 +115,7 @@ export function useOnTaskComplete() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ export function useOnTaskComplete() {
             closure_129_0 = value;
             navigateToScreenForTask(data, closure_129_0);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp15) {
           c4 = tmp;

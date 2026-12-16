@@ -1,8 +1,8 @@
-// === Module 8472: ErrorHandlingUtils ===
+// === Module 8478: ErrorHandlingUtils ===
 
-// Module 8472 (ErrorHandlingUtils)
+// Module 8478 (ErrorHandlingUtils)
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import size from "module_2" /* 2 */;
 
 const items = [, , ];

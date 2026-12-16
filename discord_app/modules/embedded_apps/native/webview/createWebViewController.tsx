@@ -1,19 +1,19 @@
-// === Module 14422: createWebViewController ===
+// === Module 14432: createWebViewController ===
 
-// Module 14422 (createWebViewController)
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import bridgeProtocol from "bridgeProtocol" /* 14427 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14428 */;
+// Module 14432 (createWebViewController)
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import bridgeProtocol from "bridgeProtocol" /* 14437 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14438 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const EmbeddedAppConstants = fn(14423);
+const EmbeddedAppConstants = fn(14433);
 ({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: closure_4, EMBEDDED_APP_PAGE_LOADED_MESSAGE: hasOwnProperty } = EmbeddedAppConstants);
 const ComponentActions = fn(1071).ComponentActions;
-const Constants = fn(5984);
+const Constants = fn(5989);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, TransportTypes: closure_8 } = Constants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/embedded_apps/native/webview/createWebViewController.tsx");
@@ -33,13 +33,13 @@ export default function createWebViewController(id, contextSource) {
   }
   closure_7 = async function _postMessageToWebView(arg0) {
     closure_3 = tmp3;
-    await webViewProxy.injectJavaScript(closure_1(14424)(closure_0, closure_1));
+    await webViewProxy.injectJavaScript(closure_1(14434)(closure_0, closure_1));
     if (1 === tmp7) {
       c5 = 0;
       closure_130_0 = closure_4;
-      closure_1(1244).captureException(closure_130_0);
+      closure_1(1245).captureException(closure_130_0);
       c7 = 3;
-      closure_1(1244);
+      closure_1(1245);
     } else if (arg0 === 1) {
       c7 = 3;
       throw value;

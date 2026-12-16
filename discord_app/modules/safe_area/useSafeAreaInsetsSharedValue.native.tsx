@@ -1,23 +1,23 @@
-// === Module 11792: useSafeAreaInsetsSharedValue ===
+// === Module 11798: useSafeAreaInsetsSharedValue ===
 
-// Module 11792 (useSafeAreaInsetsSharedValue)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
-import AppEntryKey from "AppEntryKey" /* 1647 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11765 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11793 */;
-import module_1659_mod from "module_1659" /* 1659 */;
-import useSafeAreaInsets_mod from "useSafeAreaInsets" /* 1634 */;
+// Module 11798 (useSafeAreaInsetsSharedValue)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
+import AppEntryKey from "AppEntryKey" /* 1648 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11771 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11799 */;
+import module_1660_mod from "module_1660" /* 1660 */;
+import useSafeAreaInsets_mod from "useSafeAreaInsets" /* 1635 */;
 import size from "module_2" /* 2 */;
 
 let obj = { main: null, share: null };
-let module_1659 = module_1659_mod;
+let module_1660 = module_1660_mod;
 let useSafeAreaInsets = useSafeAreaInsets_mod;
 const merged = Object.assign(useSafeAreaInsets.getSafeAreaInsets("main"));
-obj.main = module_1659.makeMutable({});
-let module_1659 = module_1659_mod;
+obj.main = module_1660.makeMutable({});
+let module_1660 = module_1660_mod;
 let useSafeAreaInsets = useSafeAreaInsets_mod;
 const merged1 = Object.assign(useSafeAreaInsets.getSafeAreaInsets("share"));
-obj.share = module_1659.makeMutable({});
+obj.share = module_1660.makeMutable({});
 function _loop(iter) {
   closure_0 = iter;
   subscribeToSafeAreaInsetsDefault((arg0) => {

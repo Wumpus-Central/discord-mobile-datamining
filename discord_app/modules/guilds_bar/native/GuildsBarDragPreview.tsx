@@ -1,12 +1,12 @@
-// === Module 18827: GuildsBarDragPreview ===
+// === Module 18843: GuildsBarDragPreview ===
 
-// Module 18827 (GuildsBarDragPreview)
+// Module 18843 (GuildsBarDragPreview)
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import _mod5223 from "module_5223" /* 5223 */;
-import native from "native" /* 5367 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import _mod5226 from "module_5226" /* 5226 */;
+import native from "native" /* 5370 */;
 import noop from "module_19" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18753 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18769 */;
 
 require = fn;
 function PreviewItem(overState) {
@@ -39,8 +39,8 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx1.__closure = items1;
   GuildsBarDragPreviewTsx1.__workletHash = 1882650321947;
   GuildsBarDragPreviewTsx1.__initData = tmp5;
-  const derivedValue = require("module_1659").useDerivedValue(GuildsBarDragPreviewTsx1);
-  const obj2 = require("module_1659");
+  const derivedValue = require("module_1660").useDerivedValue(GuildsBarDragPreviewTsx1);
+  const obj2 = require("module_1660");
   const items2 = [closure_12, scrollPosition, windowSize, listInsets, dragRegion, draggedHeight];
   _require = undefined;
   importDefault = undefined;
@@ -72,9 +72,9 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx2.__closure = items3;
   GuildsBarDragPreviewTsx2.__workletHash = 14975465511473;
   GuildsBarDragPreviewTsx2.__initData = tmp10;
-  const derivedValue1 = require("module_1659").useDerivedValue(GuildsBarDragPreviewTsx2);
-  const tmp2Result = require("module_1659");
-  const items4 = [closure_14, dropPosition, scrollPosition, gestureState, draggedHeight, derivedValue, derivedValue1, windowSize, require("spring/spring").withSpring, c10, closure_13, require("module_1712").scheduleOnRN, dropComplete];
+  const derivedValue1 = require("module_1660").useDerivedValue(GuildsBarDragPreviewTsx2);
+  const tmp2Result = require("module_1660");
+  const items4 = [closure_14, dropPosition, scrollPosition, gestureState, draggedHeight, derivedValue, derivedValue1, windowSize, require("spring/spring").withSpring, c10, closure_13, require("module_1713").scheduleOnRN, dropComplete];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -163,11 +163,11 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx4.__workletHash = 1941615705344;
   GuildsBarDragPreviewTsx4.__initData = tmp17;
   const items6 = [overState, overNode];
-  const animatedStyle = require("module_1659").useAnimatedStyle(GuildsBarDragPreviewTsx4);
+  const animatedStyle = require("module_1660").useAnimatedStyle(GuildsBarDragPreviewTsx4);
   const memo = noop.useMemo(() => {
     if ("convert-after" === c1) {
       if (null != c0) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "backgroundColor", expanded: -1068433406, children: 60768879 };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "format", name: "t", color: "unicodeVersion", expanded: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002208012063318406, children: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010152375822492019 };
         items = [tmp2];
         element.children = items;
         return element;
@@ -190,7 +190,7 @@ function PreviewItem(overState) {
   obj4.items = items8;
   obj4.getItemKey = getItemPreviewKey;
   obj3.children = jsx(require("native").TransitionGroup, obj4);
-  return jsx(_modDef1659.View, obj3);
+  return jsx(_modDef1660.View, obj3);
 }
 function getItemPreviewKey(id) {
   return "" + id.id;
@@ -211,14 +211,14 @@ function AnimatedItemPreview(cleanUp) {
   if (transitionState === require("native").TransitionStates.ENTERED) {
     num = 0;
   }
-  const sharedValue = require("module_1659").useSharedValue(num);
+  const sharedValue = require("module_1660").useSharedValue(num);
   importDefault = sharedValue;
   if (isHomeDrawerEnabled) {
     isHomeDrawerEnabled = !tmp9;
   }
-  let obj3 = require("module_1659");
+  let obj3 = require("module_1660");
   const tmp8 = GuildsNodeType;
-  items = [closure_19, node.type === GuildsNodeType.FOLDER, sharedValue, require("spring/spring").withSpring, closure_10, closure_18, transitionState, require("native").TransitionStates, require("module_1712").scheduleOnRN, cleanUp.cleanUp];
+  items = [closure_19, node.type === GuildsNodeType.FOLDER, sharedValue, require("spring/spring").withSpring, closure_10, closure_18, transitionState, require("native").TransitionStates.YEETED, require("module_1713").scheduleOnRN, cleanUp.cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -295,7 +295,7 @@ function AnimatedItemPreview(cleanUp) {
             if (cleanUp) {
               tmp2 = closure_0;
               tmp3 = closure_1;
-              tmp = closure_0 === closure_1.YEETED;
+              tmp = closure_0 === closure_1;
             }
             if (tmp) {
               tmp = closure_2;
@@ -315,8 +315,8 @@ function AnimatedItemPreview(cleanUp) {
         items2[3] = tmp16;
         items2[4] = tmp17;
         GuildsBarDragPreviewTsx5.__closure = items2;
-        num5 = 9896827730539;
-        GuildsBarDragPreviewTsx5.__workletHash = 9896827730539;
+        num5 = 5509430252553;
+        GuildsBarDragPreviewTsx5.__workletHash = 5509430252553;
         GuildsBarDragPreviewTsx5.__initData = tmp12;
         tmp18 = num2;
         tmp19 = tmp5;
@@ -337,9 +337,9 @@ function AnimatedItemPreview(cleanUp) {
   }
   let items1 = [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19];
   GuildsBarDragPreviewTsx6.__closure = items1;
-  GuildsBarDragPreviewTsx6.__workletHash = 9452285169812;
+  GuildsBarDragPreviewTsx6.__workletHash = 4236966999142;
   GuildsBarDragPreviewTsx6.__initData = tmp10;
-  const animatedStyle = require("module_1659").useAnimatedStyle(GuildsBarDragPreviewTsx6);
+  const animatedStyle = require("module_1660").useAnimatedStyle(GuildsBarDragPreviewTsx6);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -359,26 +359,26 @@ function AnimatedItemPreview(cleanUp) {
     let obj5 = { id: null, expanded: null, color: null, name: null, childNodes: null, isDragPreview: true, hideExpandedChildren: null };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(18761), obj5);
+    let tmp22Result = tmp22(tmp4(18777), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
     if (isHomeDrawerEnabled) {
-      tmp25 = transitionState === tmp2(5367).TransitionStates.YEETED;
+      tmp25 = transitionState === tmp2(5370).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(18781), obj6);
-    const tmp4Result = tmp4(18781);
+    tmp22Result = tmp22(tmp4(18797), obj6);
+    const tmp4Result = tmp4(18797);
   }
   obj4.children = tmp22Result;
-  return jsx(_modDef1659.View, obj4);
+  return jsx(_modDef1660.View, obj4);
 }
-let GuildsNodeType = fn(6161).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(18750).GUILD_ITEM_INSET_LEFT;
+let GuildsNodeType = fn(6167).GuildsNodeType;
+const GUILD_ITEM_INSET_LEFT = fn(18766).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({ dragPreview: { position: "absolute", left: 0 }, animatedPreviewStyle: { position: "absolute" }, dragPreviewHome: { right: 0 } });
-createStyles = fn(5307);
+createStyles = fn(5310);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { animatedPreviewStyleHome: null };
   const rect = { left: 0, right: 0, transformOrigin: null };
@@ -392,8 +392,8 @@ let closure_11 = { code: "(function GuildsBarDragPreviewTsx1(){let[scrollPositio
 let closure_12 = { code: "(function GuildsBarDragPreviewTsx2(){let[scrollPosition,windowSize,listInsets,dragRegion,draggedHeight]=this.__closure;return Math.min(scrollPosition.get()+(windowSize-listInsets.get().end)>dragRegion.get().max?dragRegion.get().max-draggedHeight-scrollPosition.get():windowSize-listInsets.get().end-draggedHeight,windowSize-listInsets.get().end-draggedHeight);})" };
 let closure_13 = { code: "(function GuildsBarDragPreviewTsx3(finished){let[dropPosition,scheduleOnRN,dropComplete]=this.__closure;if(finished&&dropPosition!=null){scheduleOnRN(dropComplete);}})" };
 let closure_14 = { code: "(function GuildsBarDragPreviewTsx4(){let[dropPosition,scrollPosition,gestureState,draggedHeight,minY,maxY,windowSize,withSpring,DRAG_SPRING_PHYSICS,_worklet_1491691266645_init_data,scheduleOnRN,dropComplete]=this.__closure;let translateY=function(){if(dropPosition!=null){return dropPosition-scrollPosition.get();}return gestureState.get().absoluteY-draggedHeight/2;}();if(gestureState.get().mode!=null&&dropPosition==null){translateY=Math.min(Math.max(translateY,minY.get()),maxY.get());}else{translateY=Math.max(-draggedHeight,Math.min(translateY,windowSize));}return{top:withSpring(translateY,DRAG_SPRING_PHYSICS,'animate-always',function GuildsBarDragPreviewTsx3Factory([_worklet_1491691266645_init_data,dropPosition,scheduleOnRN,dropComplete]){const GuildsBarDragPreviewTsx3=function(finished){if(finished&&dropPosition!=null){scheduleOnRN(dropComplete);}};GuildsBarDragPreviewTsx3.__closure=[dropPosition,scheduleOnRN,dropComplete];GuildsBarDragPreviewTsx3.__workletHash=1491691266645;GuildsBarDragPreviewTsx3.__initData=_worklet_1491691266645_init_data;return GuildsBarDragPreviewTsx3;}([_worklet_1491691266645_init_data,dropPosition,scheduleOnRN,dropComplete]))};})" };
-let closure_18 = { code: "(function GuildsBarDragPreviewTsx5(finished){let[transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp]=this.__closure;if(finished&&transitionState===TransitionStates.YEETED&&isFolder){scheduleOnRN(cleanUp);}})" };
-let closure_19 = { code: "(function GuildsBarDragPreviewTsx6(){let[isFolder,visible,withSpring,DRAG_SPRING_PHYSICS,_worklet_9896827730539_init_data,transitionState,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;const targetScale=function(){if(isFolder){return visible.get()===1?1:0.3;}return visible.get()===1?1:0.33;}();const{translateX:translateX,translateY:translateY}=function(){if(isFolder){return{translateX:0,translateY:0};}if(visible.get()===1){return{translateX:0,translateY:0};}return{translateX:10,translateY:-10};}();return{zIndex:isFolder?0:1,transform:[{translateY:withSpring(translateY,DRAG_SPRING_PHYSICS,'animate-always')},{translateX:withSpring(translateX,DRAG_SPRING_PHYSICS,'animate-always')},{scale:withSpring(targetScale,DRAG_SPRING_PHYSICS,'animate-always',function GuildsBarDragPreviewTsx5Factory([_worklet_9896827730539_init_data,transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp]){const GuildsBarDragPreviewTsx5=function(finished){if(finished&&transitionState===TransitionStates.YEETED&&isFolder){scheduleOnRN(cleanUp);}};GuildsBarDragPreviewTsx5.__closure=[transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp];GuildsBarDragPreviewTsx5.__workletHash=9896827730539;GuildsBarDragPreviewTsx5.__initData=_worklet_9896827730539_init_data;return GuildsBarDragPreviewTsx5;}([_worklet_9896827730539_init_data,transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp]))}],opacity:withSpring(isFolder?visible.get():1,DRAG_SPRING_PHYSICS,'animate-always')};})" };
+let closure_18 = { code: "(function GuildsBarDragPreviewTsx5(finished){let[transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp]=this.__closure;if(finished&&transitionState===workletTransitionStatesYeeted&&isFolder){scheduleOnRN(cleanUp);}})" };
+let closure_19 = { code: "(function GuildsBarDragPreviewTsx6(){let[isFolder,visible,withSpring,DRAG_SPRING_PHYSICS,_worklet_5509430252553_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;const targetScale=function(){if(isFolder){return visible.get()===1?1:0.3;}return visible.get()===1?1:0.33;}();const{translateX:translateX,translateY:translateY}=function(){if(isFolder){return{translateX:0,translateY:0};}if(visible.get()===1){return{translateX:0,translateY:0};}return{translateX:10,translateY:-10};}();return{zIndex:isFolder?0:1,transform:[{translateY:withSpring(translateY,DRAG_SPRING_PHYSICS,'animate-always')},{translateX:withSpring(translateX,DRAG_SPRING_PHYSICS,'animate-always')},{scale:withSpring(targetScale,DRAG_SPRING_PHYSICS,'animate-always',function GuildsBarDragPreviewTsx5Factory([_worklet_5509430252553_init_data,transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp]){const GuildsBarDragPreviewTsx5=function(finished){if(finished&&transitionState===workletTransitionStatesYeeted&&isFolder){scheduleOnRN(cleanUp);}};GuildsBarDragPreviewTsx5.__closure=[transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp];GuildsBarDragPreviewTsx5.__workletHash=5509430252553;GuildsBarDragPreviewTsx5.__initData=_worklet_5509430252553_init_data;return GuildsBarDragPreviewTsx5;}([_worklet_5509430252553_init_data,transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp]))}],opacity:withSpring(isFolder?visible.get():1,DRAG_SPRING_PHYSICS,'animate-always')};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarDragPreview.tsx");
 
@@ -422,7 +422,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       if (null != dragSpecs) {
         if (null != overSpecs) {
           state = overSpecs.state;
-          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/images/platforms", dragRegion: 255, windowSize: 255, dropComplete: null, listInsets: "6aac6dfb7a93b44151193b49a9d5adfb" };
+          const obj = { draggedNode: null, draggedHeight: null, overState: null, overNode: null, dropPosition: "Button", gestureState: true, scrollPosition: "/assets/images/platforms", dragRegion: 24, windowSize: 24, dropComplete: null, listInsets: "eee65ba7b1514e4ac5eb13df20b9cde9" };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;
           let node;
@@ -441,7 +441,7 @@ export default noop.memo(function GuildsBarDragPreview() {
       }
       return null;
     }
-  }, _mod5223.shallow);
+  }, _mod5226.shallow);
   let tmp2 = null;
   if (null != tmp) {
     let obj = {};

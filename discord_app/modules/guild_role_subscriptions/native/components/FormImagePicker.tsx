@@ -1,11 +1,11 @@
-// === Module 21079: FormImagePicker ===
+// === Module 21107: FormImagePicker ===
 
-// Module 21079 (FormImagePicker)
+// Module 21107 (FormImagePicker)
 import nativeDefault from "native" /* 575 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6645 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12647 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6651 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12706 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -35,7 +35,7 @@ let closure_11 = async function _pickImage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -72,7 +72,7 @@ let closure_11 = async function _pickImage() {
             closure_130_0(obj);
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp17) {
         c4 = tmp;
@@ -184,7 +184,7 @@ class ImagePickerIcon {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { imageSelectionRow: { flexDirection: "row", justifyContent: "space-between" }, buttonColumn: { flex: 1, flexDirection: "column", marginEnd: nativeDefault.space.PX_16 }, imageDescription: null, image: null, imageCentered: null, imageCircle: null, imageSquircle: null, imageContainerEmpty: null, editImageIcon: null, standaloneIcon: null, disabled: null };
 let obj3 = { flex: 1, flexDirection: "column", marginEnd: nativeDefault.space.PX_16 };
 obj2.imageDescription = { flexWrap: "wrap", marginBottom: nativeDefault.space.PX_16 };
@@ -211,19 +211,19 @@ export default function FormImagePicker(children) {
   const merged = Object.assign(children, Object.assign({ description: 0, imageUploadSize: 0, image: 0, setImage: 0, disabled: 0 }));
   const tmp2 = closure_8();
   if (null == image) {
-    const intl2 = imageUploadSize(1113).intl;
-    let stringResult = intl2.string(imageUploadSize(1113).t.bGPfSp);
+    const intl2 = imageUploadSize(1114).intl;
+    let stringResult = intl2.string(imageUploadSize(1114).t.bGPfSp);
     let tmp6 = imageUploadSize;
   } else {
-    const intl = imageUploadSize(1113).intl;
-    stringResult = intl.string(imageUploadSize(1113).t["0KOido"]);
+    const intl = imageUploadSize(1114).intl;
+    stringResult = intl.string(imageUploadSize(1114).t["0KOido"]);
     tmp6 = imageUploadSize;
   }
   const obj = { style: tmp2.imageSelectionRow, children: null };
   const obj2 = { style: tmp2.buttonColumn, children: null };
   items = [
-    closure_6(tmp6(5826).Text, { style: tmp2.imageDescription, variant: "body-sm/medium", color: "text-default", children: children.description }),
-    closure_6(tmp6(5840).Button, {
+    closure_6(tmp6(5831).Text, { style: tmp2.imageDescription, variant: "body-sm/medium", color: "text-default", children: children.description }),
+    closure_6(tmp6(5845).Button, {
       text: stringResult,
       variant: "secondary",
       onPress: function handleSelectImage() {

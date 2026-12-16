@@ -1,8 +1,8 @@
-// === Module 7850: NativeRPCServer ===
+// === Module 7856: NativeRPCServer ===
 
-// Module 7850 (NativeRPCServer)
-import root from "root" /* 7851 */;
-import RPCServerDefault from "RPCServer" /* 7852 */;
+// Module 7856 (NativeRPCServer)
+import root from "root" /* 7857 */;
+import RPCServerDefault from "RPCServer" /* 7858 */;
 
 require = fn;
 const size = fn(2);

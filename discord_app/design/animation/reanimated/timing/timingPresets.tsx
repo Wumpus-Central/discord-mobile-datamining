@@ -1,6 +1,6 @@
-// === Module 6760: timingPresets ===
+// === Module 6766: timingPresets ===
 
-// Module 6760 (timingPresets)
+// Module 6766 (timingPresets)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/animation/reanimated/timing/timingPresets.tsx");

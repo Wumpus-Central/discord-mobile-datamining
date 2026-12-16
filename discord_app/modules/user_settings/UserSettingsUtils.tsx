@@ -1,12 +1,12 @@
-// === Module 1235: user_settings/UserSettingsUtils ===
+// === Module 1236: user_settings/UserSettingsUtils ===
 
-// Module 1235 (user_settings/UserSettingsUtils)
+// Module 1236 (user_settings/UserSettingsUtils)
 import applyDefault from "apply" /* 12 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import _mod1198 from "module_1198" /* 1198 */;
-import user_settings_shared from "user_settings_shared" /* 1226 */;
-import frecency_user_settings from "frecency_user_settings" /* 1234 */;
-import ProtoUtils from "ProtoUtils" /* 1236 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import _mod1199 from "module_1199" /* 1199 */;
+import user_settings_shared from "user_settings_shared" /* 1227 */;
+import frecency_user_settings from "frecency_user_settings" /* 1235 */;
+import ProtoUtils from "ProtoUtils" /* 1237 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -25,7 +25,7 @@ function b64ToProto(arg0, arg1) {
   }
 }
 const ZERO_STRING_GUILD_ID = fn(1071).ZERO_STRING_GUILD_ID;
-let obj = { [PRELOADED_USER_SETTINGS]: fn(1197).PreloadedUserSettings, [FRECENCY_AND_FAVORITES_SETTINGS]: fn(1234).FrecencyUserSettings };
+let obj = { [PRELOADED_USER_SETTINGS]: fn(1198).PreloadedUserSettings, [FRECENCY_AND_FAVORITES_SETTINGS]: fn(1235).FrecencyUserSettings };
 ({ PRELOADED_USER_SETTINGS, FRECENCY_AND_FAVORITES_SETTINGS } = fn(1081).UserSettingsTypes);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/UserSettingsUtils.tsx");
@@ -65,7 +65,7 @@ export function mergeTopLevelFields(ProtoClass, proto, proto2) {
   while (iter !== undefined) {
     let obj2 = nextResult;
     if ("message" === nextResult.kind) {
-      if (obj2.repeat === _mod1198.RepeatType.NO) {
+      if (obj2.repeat === _mod1199.RepeatType.NO) {
         let localName = obj2.localName;
         let tmp8 = proto2[localName];
         if (null != tmp8) {

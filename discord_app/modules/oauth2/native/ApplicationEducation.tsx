@@ -1,16 +1,16 @@
-// === Module 15251: ApplicationEducation ===
+// === Module 15264: ApplicationEducation ===
 
-// Module 15251 (ApplicationEducation)
+// Module 15264 (ApplicationEducation)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5942 */;
-import FriendsIcon from "FriendsIcon" /* 6020 */;
-import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7971 */;
-import GameControllerIcon from "GameControllerIcon" /* 7990 */;
-import SettingsIcon from "SettingsIcon" /* 10821 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15252 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15254 */;
+import util from "util" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5947 */;
+import FriendsIcon from "FriendsIcon" /* 6025 */;
+import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7977 */;
+import GameControllerIcon from "GameControllerIcon" /* 7996 */;
+import SettingsIcon from "SettingsIcon" /* 10827 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15265 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15267 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ const View = fn(17).View;
 const MAX_FRIENDS = fn(1071).MAX_FRIENDS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { applicationEducation: { flexDirection: "column", gap: 16 }, entry: { flexDirection: "row", alignItems: "center", gap: 12 }, entryText: { flex: 1 }, entryIcon: null };
 let size = { width: 20, height: 20, tintColor: nativeDefault.colors.TEXT_MUTED };
 obj2.entryIcon = size;

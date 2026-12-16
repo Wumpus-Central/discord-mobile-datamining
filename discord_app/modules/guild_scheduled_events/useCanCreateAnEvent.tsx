@@ -1,16 +1,16 @@
-// === Module 9353: useCanCreateAnEvent ===
+// === Module 9359: useCanCreateAnEvent ===
 
-// Module 9353 (useCanCreateAnEvent)
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9222 */;
+// Module 9359 (useCanCreateAnEvent)
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9228 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5238).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5241).GUILD_VOCAL_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useCanCreateAnEvent.tsx");

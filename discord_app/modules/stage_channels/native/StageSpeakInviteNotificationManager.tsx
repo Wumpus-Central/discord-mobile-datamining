@@ -1,23 +1,23 @@
-// === Module 20663: StageSpeakInviteNotificationManager ===
+// === Module 20683: StageSpeakInviteNotificationManager ===
 
-// Module 20663 (StageSpeakInviteNotificationManager)
-import util from "util" /* 1113 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5915 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11000 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11013 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11015 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11721 */;
-import PushNotificationDefault from "PushNotification" /* 13493 */;
-import VoicePanelStore from "VoicePanelStore" /* 8071 */;
+// Module 20683 (StageSpeakInviteNotificationManager)
+import util from "util" /* 1114 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11006 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11019 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11021 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11727 */;
+import PushNotificationDefault from "PushNotification" /* 13502 */;
+import VoicePanelStore from "VoicePanelStore" /* 8077 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import UserStore from "UserStore" /* 1389 */;
-import StageInstanceStore from "StageInstanceStore" /* 5159 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserStore from "UserStore" /* 1390 */;
+import StageInstanceStore from "StageInstanceStore" /* 5166 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;

@@ -1,23 +1,23 @@
-// === Module 13281: useCreatePollFormData ===
+// === Module 13338: useCreatePollFormData ===
 
-// Module 13281 (useCreatePollFormData)
-import util from "util" /* 1113 */;
-import PollsUtils from "PollsUtils" /* 8524 */;
-import PollsActionCreatorsDefault from "PollsActionCreators" /* 12184 */;
-import useRequestDefault from "useRequest" /* 13282 */;
-import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 13283 */;
-import PollAttachmentUtils from "PollAttachmentUtils" /* 13284 */;
-import PollTypes from "PollTypes" /* 13285 */;
+// Module 13338 (useCreatePollFormData)
+import util from "util" /* 1114 */;
+import PollsUtils from "PollsUtils" /* 8530 */;
+import PollsActionCreatorsDefault from "PollsActionCreators" /* 12243 */;
+import useRequestDefault from "useRequest" /* 13339 */;
+import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 13340 */;
+import PollAttachmentUtils from "PollAttachmentUtils" /* 13341 */;
+import PollTypes from "PollTypes" /* 13342 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function createPollCreationImageForMedia(mediaURL, status) {
-  const obj = { mediaAttachmentState: { status, mediaURL }, emoji: "isArray", stickerId: "backgroundColor" };
+  const obj = { mediaAttachmentState: { status, mediaURL }, emoji: "t", stickerId: "unicodeVersion" };
   return obj;
 }
-const PollsConstants = fn(8528);
+const PollsConstants = fn(8534);
 ({ MAX_NUMBER_OF_ANSWERS_PER_POLL: metroImportDefault, MIN_NUMBER_OF_ANSWERS_PER_POLL: closure_8, PollDurations: closure_9 } = PollsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/polls/useCreatePollFormData.tsx");
@@ -153,7 +153,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -214,17 +214,17 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
   const callback5 = obj.useCallback((arg0, arg1, arg2) => {
     const objectURL = URL.createObjectURL(arg2);
     callback3(arg0, arg1);
-    const obj = { mediaAttachmentState: { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL }, emoji: "isArray", stickerId: "backgroundColor" };
+    const obj = { mediaAttachmentState: { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL }, emoji: "t", stickerId: "unicodeVersion" };
     callback2(obj, arg1);
     const obj2 = { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL };
     const result = PollUploadAttachmentActionCreatorsAll.handlePollMediaAttachmentAdd(arg0, first[arg1].localCreationAnswerId, arg2);
-    const obj4 = { mediaAttachmentState: null, emoji: "isArray", stickerId: "backgroundColor" };
+    const obj4 = { mediaAttachmentState: null, emoji: "t", stickerId: "unicodeVersion" };
     obj4.mediaAttachmentState = { status: PollTypes.PollMediaUploadAttachmentStatus.READY_TO_UPLOAD, mediaURL: objectURL };
     callback2(obj4, arg1);
   }, items2);
   const callback6 = obj.useCallback((emoji, arg1) => {
     callback3(id, arg1);
-    callback2({ emoji, stickerId: "isArray", mediaAttachmentState: "backgroundColor" }, arg1);
+    callback2({ emoji, stickerId: "t", mediaAttachmentState: "unicodeVersion" }, arg1);
   }, items3);
   const items4 = [answers.length < first1];
   const callback7 = obj.useCallback((arg0) => {
@@ -276,7 +276,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
       let intl = util.intl;
       obj.question = intl.string(util.t.gPX3oI);
     }
-    if (first.filter((item) => c0(8524).isAnswerFilled(item)).length < React5) {
+    if (first.filter((item) => c0(8530).isAnswerFilled(item)).length < React5) {
       c0 = false;
       let _HermesInternal = HermesInternal;
       let combined = "answer-" + first[0].localCreationAnswerId;
@@ -284,13 +284,13 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
       obj[combined] = intl2.string(util.t.fYvzEX);
     }
     const item = first.forEach((localCreationAnswerId) => {
-      obj = closure_0(8524);
+      obj = closure_0(8530);
       if (obj.isIncompleteAnswer(localCreationAnswerId)) {
         c0 = false;
         const _HermesInternal = HermesInternal;
         const combined = "answer-" + localCreationAnswerId.localCreationAnswerId;
-        const intl = closure_0(1113).intl;
-        obj[combined] = intl.string(closure_0(1113).t["8Qqkc+"]);
+        const intl = closure_0(1114).intl;
+        obj[combined] = intl.string(closure_0(1114).t["8Qqkc+"]);
       }
     });
     closure_1_12(obj);
@@ -309,7 +309,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -338,7 +338,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
           return obj;
         } else {
           channel = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         channel = tmp;

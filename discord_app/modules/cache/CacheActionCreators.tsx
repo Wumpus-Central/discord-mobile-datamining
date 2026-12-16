@@ -1,9 +1,9 @@
-// === Module 17849: CacheActionCreators ===
+// === Module 17865: CacheActionCreators ===
 
-// Module 17849 (CacheActionCreators)
+// Module 17865 (CacheActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CacheStore from "CacheStore" /* 9831 */;
+import CacheStore from "CacheStore" /* 9837 */;
 
 let closure_5 = async function _writeCaches() {
   if (1 === tmp5) {
@@ -39,16 +39,16 @@ let closure_5 = async function _writeCaches() {
     c4 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   let flag = closure_0;
   if (closure_0 === undefined) {
     flag = false;
   }
   closure_129_0 = flag;
-  return "formatToPlainString";
+  return "format";
 };
-const ChannelLoader = fn(5155).ChannelLoader;
+const ChannelLoader = fn(5162).ChannelLoader;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/cache/CacheActionCreators.tsx");
 

@@ -1,11 +1,11 @@
-// === Module 12575: MenuActionItemComponent ===
+// === Module 12634: MenuActionItemComponent ===
 
-// Module 12575 (MenuActionItemComponent)
-import Server from "Server" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6245 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8046 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12157 */;
+// Module 12634 (MenuActionItemComponent)
+import Server from "Server" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6251 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12216 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

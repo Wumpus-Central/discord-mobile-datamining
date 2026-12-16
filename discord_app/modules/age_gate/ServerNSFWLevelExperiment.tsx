@@ -1,7 +1,7 @@
-// === Module 5174: ServerNSFWLevelExperiment ===
+// === Module 5181: ServerNSFWLevelExperiment ===
 
-// Module 5174 (ServerNSFWLevelExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 5181 (ServerNSFWLevelExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2025-09-server-nsfw-level", kind: "user", defaultConfig: { enabled: false }, variations: null };

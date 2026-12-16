@@ -1,21 +1,57 @@
-// === Module 13415: SearchQueryStore ===
+// === Module 12043: SearchQueryStore ===
 
-// Module 13415 (SearchQueryStore)
+// Module 12043 (SearchQueryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SearchUtils from "SearchUtils" /* 13408 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13416 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import util from "util" /* 1114 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import SearchUtils from "SearchUtils" /* 12036 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12044 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
-const SearchConstants = fn(9182);
+function getInitialTags(searchContext) {
+  const type = searchContext.type;
+  if (constants3.THREAD !== type) {
+    if (constants3.GUILD_CHANNEL !== type) {
+      return [];
+    }
+  }
+  const channel = ChannelStore.getChannel(searchContext.channelId);
+  let isObfuscatedResult;
+  if (channel != null) {
+    isObfuscatedResult = channel.isObfuscated();
+  }
+  if (isObfuscatedResult) {
+    return [];
+  } else {
+    let channelName;
+    if (null != channel) {
+      channelName = useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
+    }
+    if (null == channelName) {
+      items = [];
+    } else {
+      const obj = { type: constants.COMPLETE, searchTokenType: constants2.FILTER_IN, text: null, channelId: null, location: null };
+      const intl = util.intl;
+      const stringResult = intl.string(util.t.WNpFHa);
+      const _HermesInternal = HermesInternal;
+      obj.text = "" + stringResult + ": " + SearchUtils.quoteChannelName(channelName);
+      obj.channelId = searchContext.channelId;
+      obj.location = SearchFilterAddLocations.CLIENT_AUTO_ADD;
+      items = [obj];
+    }
+    return items;
+  }
+}
+const SearchConstants = fn(9188);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_6, SearchQueryTagTypes: metroImportDefault } = SearchConstants);
-const SearchFilterAddLocations = fn(9181).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9187).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ SearchTokenTypes: closure_9, SearchTypes: closure_10 } = Constants);
-const prototype = function SearchQueryStateManager(type) {
+const prototype = function SearchQueryStateManager(searchContext) {
   const obj = Object.create(new.target.prototype);
   obj.isExplicitSearchSubmitted = false;
   obj.getQueryString = function getQueryString() {
@@ -145,56 +181,21 @@ const prototype = function SearchQueryStateManager(type) {
     obj.draftTextInputValue = null;
     obj.isExplicitSearchSubmitted = false;
     const tagsManager = obj.tagsManager;
-    const result = tagsManager.set(obj.initialTagsSnapshot);
+    const result = tagsManager.set(getInitialTags(obj.searchContext));
   };
   obj.textInputValue = searchResultsQuery;
   obj.textInputChangedFromInput = false;
   obj.searchResultsQuery = searchResultsQuery;
-  type = type.type;
-  if (constants3.THREAD !== type) {
-    if (constants3.GUILD_CHANNEL !== type) {
-      items = [];
-    }
-    obj.initialTagsSnapshot = items;
-    const tmp12 = new SearchQueryTagManagerDefault();
-    obj.tagsManager = tmp12;
-    let tagsManager = obj.tagsManager;
-    let result = tagsManager.set(obj.initialTagsSnapshot);
-    obj.draftTextInputValue = null;
-    return obj;
-  }
-  const channel = ChannelStore.getChannel(type.channelId);
-  let isObfuscatedResult;
-  if (channel != null) {
-    isObfuscatedResult = channel.isObfuscated();
-  }
-  if (isObfuscatedResult) {
-    items = [];
-  } else {
-    let channelName;
-    if (null != channel) {
-      channelName = obj(5922).computeChannelName(channel, UserStore, RelationshipStore);
-      const obj2 = obj(5922);
-    }
-    if (null == channelName) {
-      let items1 = [];
-    } else {
-      const obj3 = { type: constants.COMPLETE, searchTokenType: constants2.FILTER_IN, text: null, channelId: null, location: null };
-      const intl = obj(1113).intl;
-      const stringResult = intl.string(obj(1113).t.WNpFHa);
-      let _HermesInternal = HermesInternal;
-      obj3.text = "" + stringResult + ": " + obj(13408).quoteChannelName(channelName);
-      obj3.channelId = type.channelId;
-      obj3.location = SearchFilterAddLocations.CLIENT_AUTO_ADD;
-      items1 = [obj3];
-      const obj4 = obj(13408);
-    }
-    items = items1;
-  }
+  obj.searchContext = searchContext;
+  obj.tagsManager = new SearchQueryTagManagerDefault();
+  let tagsManager = obj.tagsManager;
+  let result = tagsManager.set(getInitialTags(searchContext));
+  obj.draftTextInputValue = null;
+  return obj;
 }.prototype;
 const map = new Map();
-const FunctionUtils = fn(2167);
-let closure_13 = FunctionUtils.cachedFunction((arg0) => new prototype(arg0));
+const FunctionUtils = fn(2168);
+let closure_14 = FunctionUtils.cachedFunction((arg0) => new prototype(arg0));
 const Store = initializeDefault.Store;
 class NativeSearchQueryStore extends Store {
 }
@@ -205,7 +206,7 @@ prototype2["initialize"] = function initialize() {
 prototype2["getManager"] = function getManager(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value;
 };
@@ -216,98 +217,98 @@ prototype2["getQueryString"] = function getQueryString(searchContext) {
   }
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getQueryString(flag);
 };
 prototype2["isQueryStringEmpty"] = function isQueryStringEmpty(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.isQueryStringEmpty();
 };
 prototype2["getTextInputValue"] = function getTextInputValue(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getTextInputValue();
 };
 prototype2["isInitialSearchQuery"] = function isInitialSearchQuery(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.isInitialSearchQuery();
 };
 prototype2["getSearchResultsQuery"] = function getSearchResultsQuery(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getSearchResultsQuery();
 };
 prototype2["isTextInputValueEmpty"] = function isTextInputValueEmpty(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.isTextInputValueEmpty();
 };
 prototype2["getTextValueChangedFromInput"] = function getTextValueChangedFromInput(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getTextValueChangedFromInput();
 };
 prototype2["hasUserAddedTags"] = function hasUserAddedTags(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.hasUserAddedTags();
 };
 prototype2["getTags"] = function getTags(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getTags();
 };
 prototype2["getPrefixTag"] = function getPrefixTag(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getPrefixTag();
 };
 prototype2["isAutocompleteVisible"] = function isAutocompleteVisible(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.isAutocompleteVisible();
 };
 prototype2["getChannelIds"] = function getChannelIds(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getChannelIds();
 };
 prototype2["getUserIds"] = function getUserIds(searchContext, arg1) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.getUserIds(arg1);
 };
 prototype2["isTagsEmpty"] = function isTagsEmpty(searchContext) {
   value = map.get(SearchUtils.getSearchContextId(searchContext));
   if (value == null) {
-    value = closure_13(searchContext);
+    value = closure_14(searchContext);
   }
   return value.isTagsEmpty();
 };

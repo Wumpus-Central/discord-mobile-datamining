@@ -1,19 +1,19 @@
-// === Module 19017: MailboxSpotIllustration ===
+// === Module 19033: MailboxSpotIllustration ===
 
-// Module 19017 (MailboxSpotIllustration)
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef19018 from "module_19018" /* 19018 */;
-import _modDef19019 from "module_19019" /* 19019 */;
-import _modDef19020 from "module_19020" /* 19020 */;
+// Module 19033 (MailboxSpotIllustration)
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef19034 from "module_19034" /* 19034 */;
+import _modDef19035 from "module_19035" /* 19035 */;
+import _modDef19036 from "module_19036" /* 19036 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19018 }, 3: null };
-let obj2 = { uri: _modDef19018 };
-obj[2] = { uri: _modDef19019 };
-const obj3 = { uri: _modDef19019 };
-obj[3] = { uri: _modDef19020 };
+let obj = { 1: null, 2: { uri: _modDef19034 }, 3: null };
+let obj2 = { uri: _modDef19034 };
+obj[2] = { uri: _modDef19035 };
+const obj3 = { uri: _modDef19035 };
+obj[3] = { uri: _modDef19036 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MailboxSpotIllustration.native.tsx");
 

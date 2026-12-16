@@ -1,7 +1,7 @@
-// === Module 20490: protocol ===
+// === Module 20510: protocol ===
 
-// Module 20490 (protocol)
-import Safe2 from "Safe" /* 20491 */;
+// Module 20510 (protocol)
+import Safe2 from "Safe" /* 20511 */;
 import size from "module_2" /* 2 */;
 
 const discordEmbeddedAppShim = "discordEmbeddedAppShim";

@@ -1,21 +1,21 @@
-// === Module 13199: AppDetailContent ===
+// === Module 13259: AppDetailContent ===
 
-// Module 13199 (AppDetailContent)
+// Module 13259 (AppDetailContent)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TableRow from "TableRow" /* 6921 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8380 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8382 */;
-import AppLauncherContext from "AppLauncherContext" /* 12311 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12341 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13110 */;
-import usePlaceholderSize from "usePlaceholderSize" /* 13113 */;
-import CommandRowButtonDefault from "CommandRowButton" /* 13174 */;
-import BillIcon from "BillIcon" /* 13210 */;
-import ShopIcon from "ShopIcon" /* 13212 */;
+import util from "util" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TableRow from "TableRow" /* 6927 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
+import AppLauncherContext from "AppLauncherContext" /* 12370 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12400 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13170 */;
+import usePlaceholderSize from "usePlaceholderSize" /* 13173 */;
+import CommandRowButtonDefault from "CommandRowButton" /* 13234 */;
+import BillIcon from "BillIcon" /* 13267 */;
+import ShopIcon from "ShopIcon" /* 13269 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -93,7 +93,7 @@ class CommandRow {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -135,7 +135,7 @@ class CommandRow {
                 closure_129_0();
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp13) {
             c3 = tmp;
@@ -198,18 +198,18 @@ class CommandRow {
   }
 }
 const View = fn(17).View;
-const ApplicationCommandIndexStore = fn(10042);
+const ApplicationCommandIndexStore = fn(10048);
 ({ useContextIndexState: metroImportDefault, useUserIndexState: closure_8 } = ApplicationCommandIndexStore);
-const AppLauncherNativeConstants = fn(1505);
+const AppLauncherNativeConstants = fn(1506);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const useAppLauncherNavigation = AppLauncherNativeConstants.useAppLauncherNavigation;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_12 = fn(6794).DISCOVERY_COMMANDS_QUERY_LIMIT;
+let closure_12 = fn(6800).DISCOVERY_COMMANDS_QUERY_LIMIT;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5307);
-let obj2 = { headerSpacer: { height: fn(13200).EXPANDED_HEADER_HEIGHT - fn(13200).SHEET_HANDLE_CONTAINER_HEIGHT }, list: { paddingHorizontal: DEFAULT_CONTENT_PADDING }, commandsHeaderContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }, commandsHeaderTextContainer: { alignItems: "center", flexDirection: "row", gap: 8 }, viewContainerStyle: null, mainContainerStyle: null, monetizationDisclosureTextStyle: null, monetizationDisclosureContainerStyle: null, monetizationDisclosureStyle: null, loadingTextPlaceholder: null, loadingTextPlaceholderSmall: null, noCommandsTextContainer: null };
-let obj3 = { height: fn(13200).EXPANDED_HEADER_HEIGHT - fn(13200).SHEET_HANDLE_CONTAINER_HEIGHT };
+const createStyles = fn(5310);
+let obj2 = { headerSpacer: { height: fn(13260).EXPANDED_HEADER_HEIGHT - fn(13260).SHEET_HANDLE_CONTAINER_HEIGHT }, list: { paddingHorizontal: DEFAULT_CONTENT_PADDING }, commandsHeaderContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }, commandsHeaderTextContainer: { alignItems: "center", flexDirection: "row", gap: 8 }, viewContainerStyle: null, mainContainerStyle: null, monetizationDisclosureTextStyle: null, monetizationDisclosureContainerStyle: null, monetizationDisclosureStyle: null, loadingTextPlaceholder: null, loadingTextPlaceholderSmall: null, noCommandsTextContainer: null };
+let obj3 = { height: fn(13260).EXPANDED_HEADER_HEIGHT - fn(13260).SHEET_HANDLE_CONTAINER_HEIGHT };
 obj2.viewContainerStyle = { borderRadius: nativeDefault.radii.lg };
 let obj4 = { borderRadius: nativeDefault.radii.lg };
 obj2.mainContainerStyle = { backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, paddingHorizontal: 12, paddingVertical: 16 };

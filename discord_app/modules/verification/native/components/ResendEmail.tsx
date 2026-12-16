@@ -1,29 +1,29 @@
-// === Module 7022: ResendEmail ===
+// === Module 7028: ResendEmail ===
 
-// Module 7022 (ResendEmail)
-import util from "util" /* 1113 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5974 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6946 */;
+// Module 7028 (ResendEmail)
+import util from "util" /* 1114 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6952 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5148 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const View = fn(17).View;
 const VerificationModalScenes = fn(1071).VerificationModalScenes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_11 = createStyles.createStyles({ container: { flex: 1, padding: 16, justifyContent: "center", alignItems: "center" }, title: { marginTop: 16, textAlign: "center" }, body: { marginTop: 8, lineHeight: 18, textAlign: "center" }, resend: { marginTop: 16, width: "100%" }, change: { marginTop: 8, width: "100%" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/verification/native/components/ResendEmail.tsx");
 
 export default function ResendEmail() {
   let tmp = closure_11();
-  navigation = navigation(1506).useNavigation();
-  let obj = navigation(1506);
+  navigation = navigation(1507).useNavigation();
+  let obj = navigation(1507);
   items = [UserStore];
   const stateFromStores = navigation(504).useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
@@ -35,9 +35,9 @@ export default function ResendEmail() {
   const items1 = [UserRequiredActionStore];
   const stateFromStores1 = navigation(504).useStateFromStores(items1, () => action.getAction());
   let obj3 = navigation(504);
-  const result = verified(7023).isEmailReverification(stateFromStores1);
+  const result = verified(7029).isEmailReverification(stateFromStores1);
   let tmp16Result = !result;
-  const obj4 = verified(7023);
+  const obj4 = verified(7029);
   [tmp10, dependencyMap] = noop.useState(false);
   _slicedToArray = noop.useRef(verified);
   const items2 = [verified];
@@ -58,25 +58,25 @@ export default function ResendEmail() {
   const callback = noop.useCallback(() => {
     navigation.push(VerificationModalScenes.ENTER_EMAIL);
   }, items3);
-  const items4 = [closure_9(navigation(7024).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
+  const items4 = [closure_9(navigation(7030).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
-  let intl = navigation(1113).intl;
-  obj6.children = intl.string(navigation(1113).t.fUtddV);
-  items4[1] = closure_9(navigation(5826).Text, obj6);
+  let intl = navigation(1114).intl;
+  obj6.children = intl.string(navigation(1114).t.fUtddV);
+  items4[1] = closure_9(navigation(5831).Text, obj6);
   const obj7 = { style: tmp.body, variant: "body-sm/medium", color: "text-default", children: null };
-  const intl2 = navigation(1113).intl;
+  const intl2 = navigation(1114).intl;
   if (tmp10) {
     const obj8 = { email: stateFromStores.email };
-    let formatResult = intl2.format(tmp2(1113).t.JqLgQL, obj8);
+    let formatResult = intl2.format(tmp2(1114).t.JqLgQL, obj8);
   } else {
-    formatResult = intl2.string(tmp2(1113).t.tSXg8O);
+    formatResult = intl2.string(tmp2(1114).t.tSXg8O);
   }
   obj7.children = formatResult;
-  items4[2] = closure_9(navigation(5826).Text, obj7);
+  items4[2] = closure_9(navigation(5831).Text, obj7);
   const obj9 = { style: tmp.resend, children: null };
   const obj10 = { text: null, variant: "primary", onPress: null, grow: true };
-  const intl3 = tmp2(1113).intl;
-  obj10.text = intl3.string(navigation(1113).t.WnX4J2);
+  const intl3 = tmp2(1114).intl;
+  obj10.text = intl3.string(navigation(1114).t.WnX4J2);
   obj10.onPress = function handleResendEmail() {
     dependencyMap(true);
     AuthenticationActionCreatorsDefault.verifyResend();
@@ -85,15 +85,15 @@ export default function ResendEmail() {
     obj3.text = intl.string(util.t["84yeoz"]);
     ToastActionCreatorsDefault.open("USER_SETTINGS_ACCOUNT_CHANGE_EMAIL_CONFIRM_CODE_SENT", obj3);
   };
-  obj9.children = closure_9(navigation(5840).Button, obj10);
+  obj9.children = closure_9(navigation(5845).Button, obj10);
   items4[3] = closure_9(View, obj9);
   if (!result) {
     const obj11 = { style: tmp.change, children: null };
     const obj12 = { text: null, variant: "secondary", onPress: null, grow: true };
-    const intl4 = tmp2(1113).intl;
-    obj12.text = intl4.string(tmp2(1113).t.Vm8akB);
+    const intl4 = tmp2(1114).intl;
+    obj12.text = intl4.string(tmp2(1114).t.Vm8akB);
     obj12.onPress = callback;
-    obj11.children = closure_9(tmp2(5840).Button, obj12);
+    obj11.children = closure_9(tmp2(5845).Button, obj12);
     tmp16Result = closure_9(View, obj11);
   }
   items4[4] = tmp16Result;

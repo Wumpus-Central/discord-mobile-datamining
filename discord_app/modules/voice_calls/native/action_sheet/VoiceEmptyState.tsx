@@ -1,21 +1,21 @@
-// === Module 14773: VoiceEmptyState ===
+// === Module 14783: VoiceEmptyState ===
 
-// Module 14773 (VoiceEmptyState)
+// Module 14783 (VoiceEmptyState)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _modDef14774 from "module_14774" /* 14774 */;
-import JoinVoiceChannelButtonDefault from "JoinVoiceChannelButton" /* 14775 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import _modDef14784 from "module_14784" /* 14784 */;
+import JoinVoiceChannelButtonDefault from "JoinVoiceChannelButton" /* 14785 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 5910 */;
+import TextStyles_mod from "TextStyles" /* 5915 */;
 
 require = fn;
 const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { container: { justifyContent: "center" }, button: { paddingHorizontal: 12, paddingTop: 16 }, emptyTitle: null, emptyBody: null };
 const obj3 = {};
 let TextStyles = TextStyles_mod;
@@ -43,8 +43,8 @@ export default function VoiceEmptyState(channel) {
   obj4.title = intl.string(util.t["/HABZo"]);
   const intl2 = util.intl;
   obj4.body = intl2.string(util.t["5Jy2FY"]);
-  obj4.lightSource = _modDef14774;
-  obj4.darkSource = _modDef14774;
+  obj4.lightSource = _modDef14784;
+  obj4.darkSource = _modDef14784;
   ({ emptyTitle: obj3.titleStyle, emptyBody: obj3.bodyStyle } = tmp);
   obj4.imageStyle = { marginBottom: 16, marginTop: 20 };
   const items1 = [React4(native.ThemedEmptyState, obj4), React4(JoinVoiceChannelButtonDefault, { channel: channel.channel, style: tmp.button })];

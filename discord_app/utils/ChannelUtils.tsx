@@ -1,22 +1,22 @@
-// === Module 5913: ChannelUtils ===
+// === Module 5918: ChannelUtils ===
 
-// Module 5913 (ChannelUtils)
+// Module 5918 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import util from "util" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import Server from "Server" /* 2123 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import ChannelListUtils from "ChannelListUtils" /* 5914 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5915 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5950 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
+import util from "util" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import Server from "Server" /* 2124 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import ChannelListUtils from "ChannelListUtils" /* 5919 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5955 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

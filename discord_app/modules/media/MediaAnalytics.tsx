@@ -1,8 +1,8 @@
-// === Module 12641: MediaAnalytics ===
+// === Module 12700: MediaAnalytics ===
 
-// Module 12641 (MediaAnalytics)
+// Module 12700 (MediaAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

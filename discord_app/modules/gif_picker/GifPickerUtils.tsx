@@ -1,6 +1,6 @@
-// === Module 11276: GifPickerUtils ===
+// === Module 11282: GifPickerUtils ===
 
-// Module 11276 (GifPickerUtils)
+// Module 11282 (GifPickerUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gif_picker/GifPickerUtils.tsx");

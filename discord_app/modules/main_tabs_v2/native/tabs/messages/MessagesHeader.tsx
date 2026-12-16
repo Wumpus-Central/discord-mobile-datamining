@@ -1,15 +1,15 @@
-// === Module 18414: MessagesHeader ===
+// === Module 18430: MessagesHeader ===
 
-// Module 18414 (MessagesHeader)
+// Module 18430 (MessagesHeader)
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import ButtonConstants from "ButtonConstants" /* 5845 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5864 */;
-import _modDef6026 from "module_6026" /* 6026 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6950 */;
-import _modDef7487 from "module_7487" /* 7487 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13268 */;
-import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18415 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import ButtonConstants from "ButtonConstants" /* 5850 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5869 */;
+import _modDef6031 from "module_6031" /* 6031 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6956 */;
+import _modDef7493 from "module_7493" /* 7493 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13325 */;
+import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18431 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -22,12 +22,12 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const PX_8 = nativeDefault.space.PX_8;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { headerPanel: { position: "relative", padding: PX_16, paddingBottom: nativeDefault.modules.mobile.MESSAGES_HEADER_PADDING_BOTTOM }, headerPanelTitle: null, headerPanelButtons: null, headerBorder: null };
 let obj3 = { position: "relative", padding: PX_16, paddingBottom: nativeDefault.modules.mobile.MESSAGES_HEADER_PADDING_BOTTOM };
 obj.headerPanelTitle = { paddingBottom: PX_8, flexDirection: "row", gap: nativeDefault.space.PX_8, justifyContent: "space-between" };
 let obj4 = { paddingBottom: PX_8, flexDirection: "row", gap: nativeDefault.space.PX_8, justifyContent: "space-between" };
-obj.headerPanelButtons = { height: fn(5845).SMALL_BUTTON_HEIGHT, gap: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_GAP, flexDirection: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_LAYOUT, alignItems: "center" };
+obj.headerPanelButtons = { height: fn(5850).SMALL_BUTTON_HEIGHT, gap: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_GAP, flexDirection: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_LAYOUT, alignItems: "center" };
 let obj6 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj6.backgroundColor = nativeDefault.colors.BORDER_SUBTLE;
@@ -36,7 +36,7 @@ obj6.height = 1;
 obj.headerBorder = obj6;
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = { code: "(function MessagesHeaderTsx1(){let[withSpring,scrollPosition,Reanimated3DefaultSpringConfig]=this.__closure;return{opacity:withSpring(scrollPosition.get()>0?1:0,Reanimated3DefaultSpringConfig)};})" };
-let obj5 = { height: fn(5845).SMALL_BUTTON_HEIGHT, gap: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_GAP, flexDirection: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_LAYOUT, alignItems: "center" };
+let obj5 = { height: fn(5850).SMALL_BUTTON_HEIGHT, gap: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_GAP, flexDirection: nativeDefault.modules.mobile.MESSAGES_HEADER_BUTTON_LAYOUT, alignItems: "center" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/MessagesHeader.tsx");
 
@@ -69,8 +69,8 @@ export default noop.memo(function MessagesHeader(height) {
   MessagesHeaderTsx1.__closure = items2;
   MessagesHeaderTsx1.__workletHash = 7032090280260;
   MessagesHeaderTsx1.__initData = tmp5;
-  const animatedStyle = require("module_1659").useAnimatedStyle(MessagesHeaderTsx1);
-  let obj2 = require("module_1659");
+  const animatedStyle = require("module_1660").useAnimatedStyle(MessagesHeaderTsx1);
+  let obj2 = require("module_1660");
   const isHomeDrawerEnabled = require("useHomeDrawerGesture").useIsHomeDrawerEnabled();
   const callback = noop.useCallback(() => {
     const rootNavigationRef = height(_undefined2[13]).getRootNavigationRef();
@@ -108,15 +108,15 @@ export default noop.memo(function MessagesHeader(height) {
   let obj3 = { variant: "primary", icon: null, size: "sm", accessibilityLabel: null, onPress: null };
   const tmp16 = HeaderDebugOverlayDefault("bespoke");
   obj3.icon = closure_6(require("PlusLargeIcon").PlusLargeIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-  const intl = tmp3(1113).intl;
+  const intl = tmp3(1114).intl;
   obj3.accessibilityLabel = intl.string(require("util").t.jD1qzM);
   obj3.onPress = callback3;
   const obj5 = { style: memo, children: null };
   const obj6 = { style: tmp.headerPanelTitle, children: null };
   const obj4 = { size: "sm", color: nativeDefault.colors.WHITE };
-  const intl2 = tmp3(1113).intl;
+  const intl2 = tmp3(1114).intl;
   const string = intl2.string;
-  const t = tmp3(1113).t;
+  const t = tmp3(1114).t;
   if (isHomeDrawerEnabled) {
     let stringResult = string(t.YUU0RF);
   } else {
@@ -125,12 +125,12 @@ export default noop.memo(function MessagesHeader(height) {
   obj6.children = closure_6(require("Text/Text").Text, { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: stringResult });
   const items3 = [closure_6(closure_4, obj6), , , ];
   const obj7 = { style: tmp.headerPanelButtons, children: null };
-  const obj8 = { onPress: callback2, variant: "secondary", size: "sm", icon: _modDef7487, accessibilityLabel: null };
-  const intl3 = tmp3(1113).intl;
+  const obj8 = { onPress: callback2, variant: "secondary", size: "sm", icon: _modDef7493, accessibilityLabel: null };
+  const intl3 = tmp3(1114).intl;
   obj8.accessibilityLabel = intl3.string(require("util").t["5h0QOP"]);
   const items4 = [closure_6(require("IconButton").IconButton, obj8), closure_6(MessageRequestsButtonDefault, { noMargin: true, onPress: callback, alternateVariant: true }), , ];
-  const obj9 = { variant: "secondary", grow: true, shrink: true, size: "sm", icon: _modDef6026, onPress: callback1, maxFontSizeMultiplier: 1, text: null };
-  const intl4 = tmp3(1113).intl;
+  const obj9 = { variant: "secondary", grow: true, shrink: true, size: "sm", icon: _modDef6031, onPress: callback1, maxFontSizeMultiplier: 1, text: null };
+  const intl4 = tmp3(1114).intl;
   obj9.text = intl4.string(require("util").t.zIJnA6);
   items4[2] = closure_6(require("components/Button/Button").Button, obj9);
   items4[3] = closure_6(require("IconButton").IconButton, obj3);
@@ -139,7 +139,7 @@ export default noop.memo(function MessagesHeader(height) {
   const obj10 = { style: null };
   const items5 = [tmp.headerBorder, animatedStyle];
   obj10.style = items5;
-  items3[2] = closure_6(_modDef1659.View, obj10);
+  items3[2] = closure_6(_modDef1660.View, obj10);
   items3[3] = tmp16;
   obj5.children = items3;
   return closure_7(closure_4, obj5);

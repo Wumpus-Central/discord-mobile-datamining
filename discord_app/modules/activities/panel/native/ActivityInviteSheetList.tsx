@@ -1,16 +1,16 @@
-// === Module 20202: ActivityInviteSheetList ===
+// === Module 20222: ActivityInviteSheetList ===
 
-// Module 20202 (ActivityInviteSheetList)
+// Module 20222 (ActivityInviteSheetList)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import RootNavigationRef from "RootNavigationRef" /* 5479 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import Pressables from "Pressables" /* 6930 */;
-import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20203 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import Pressables from "Pressables" /* 6936 */;
+import ActivityInviteSheetRowDefault from "ActivityInviteSheetRow" /* 20223 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 5910 */;
+import TextStyles_mod from "TextStyles" /* 5915 */;
 
 require = fn;
 function keyExtractor(item) {
@@ -57,7 +57,7 @@ function FriendsEmptyComponent() {
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { emptyTitle: null, emptyBody: null, goToFriendsLink: null };
 let obj3 = {};
 let TextStyles = TextStyles_mod;

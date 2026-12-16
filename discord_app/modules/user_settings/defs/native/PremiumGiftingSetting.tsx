@@ -1,24 +1,24 @@
-// === Module 17148: PremiumGiftingSetting ===
+// === Module 17163: PremiumGiftingSetting ===
 
-// Module 17148 (PremiumGiftingSetting)
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
-import PromotionsHooks from "PromotionsHooks" /* 9704 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10329 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10358 */;
+// Module 17163 (PremiumGiftingSetting)
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2194 */;
+import PromotionsHooks from "PromotionsHooks" /* 9710 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10335 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10364 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["jcSP+g"]);
   },
   parent: null,
-  IconComponent: fn(12688).GiftIcon,
+  IconComponent: fn(12747).GiftIcon,
   usePredicate() {
     return BillingPlatformUtils.isPremiumGiftingSupported();
   },

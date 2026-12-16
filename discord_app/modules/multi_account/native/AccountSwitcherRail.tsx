@@ -1,24 +1,24 @@
-// === Module 19833: AccountSwitcherRail ===
+// === Module 19850: AccountSwitcherRail ===
 
-// Module 19833 (AccountSwitcherRail)
+// Module 19850 (AccountSwitcherRail)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import SettingsIcon from "SettingsIcon" /* 10821 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13504 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18847 */;
+import util from "util" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import SettingsIcon from "SettingsIcon" /* 10827 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13513 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18863 */;
 import noop from "module_19" /* 19 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import StreamerModeStore from "StreamerModeStore" /* 5363 */;
-import UserStore from "UserStore" /* 1389 */;
-import MultiAccountStore from "MultiAccountStore" /* 13500 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15449 */;
+import UserRecord from "UserRecord" /* 1409 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import UserStore from "UserStore" /* 1390 */;
+import MultiAccountStore from "MultiAccountStore" /* 13509 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15462 */;
 
-const CircleInformationIcon = CheckmarkSmallIcon(6039);
-const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7700);
+const CircleInformationIcon = CheckmarkSmallIcon(6044);
+const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7706);
 require = fn;
 function RailButton(arg0) {
   closure_0 = closure_22();
@@ -40,9 +40,9 @@ function AccountButton(user) {
   const selected = user.selected;
   ({ disabled, onSelect: importAll } = user);
   dependencyMap = closure_22();
-  const radioA11yNative = user(5368).useRadioA11yNative({ selected, disabled });
+  const radioA11yNative = user(5371).useRadioA11yNative({ selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
-  let obj = user(5368);
+  let obj = user(5371);
   closure_4 = tmp5;
   let obj2 = { accessibilityRole, accessibilityState, accessibilityLabel: null, accessibilityHint: null, disabled: null, onPress: null, children: null };
   const tmp4 = new UserRecord(user);
@@ -50,13 +50,13 @@ function AccountButton(user) {
   if (user.hidePersonalInformation) {
     str = "never";
   }
-  obj2.accessibilityLabel = selected(5362).getUserTag(tmp4, { mode: "username", identifiable: str });
+  obj2.accessibilityLabel = selected(5365).getUserTag(tmp4, { mode: "username", identifiable: str });
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
-    const intl2 = tmp(1113).intl;
-    let stringResult = intl2.string(tmp(1113).t.tYX2ps);
+    const intl2 = tmp(1114).intl;
+    let stringResult = intl2.string(tmp(1114).t.tYX2ps);
   } else if (!selected) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.wY4y0R);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.wY4y0R);
   }
   obj2.accessibilityHint = stringResult;
   obj2.disabled = disabled;
@@ -231,22 +231,22 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13500).MultiAccountTokenStatus;
-let Constants = fn(13501);
+const MultiAccountTokenStatus = fn(13509).MultiAccountTokenStatus;
+let Constants = fn(13510);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, Fragment: closure_18, jsxs: closure_19 } = jsxProd);
 const diff = 41 - 2 * nativeDefault.space.PX_4;
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_21 = createStyles.createStyles((width, bottom) => {
   const obj = { gutter: null };
   const rect = { position: "absolute", right: nativeDefault.space.PX_6, bottom, width, alignItems: "center" };
   obj.gutter = rect;
   return obj;
 });
-createStyles = fn(5307);
+createStyles = fn(5310);
 let obj = { accounts: { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_8 }, button: null, pressed: null, avatar: null, circle: null, neutralCircle: null, accountRing: null, activeRing: null, indicator: null, invalidIndicator: null, manageIcon: null };
 let size = { width: 44, height: 44, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round };
 obj.button = size;

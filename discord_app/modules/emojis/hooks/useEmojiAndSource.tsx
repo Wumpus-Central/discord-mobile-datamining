@@ -1,15 +1,15 @@
-// === Module 11240: useEmojiAndSource ===
+// === Module 11246: useEmojiAndSource ===
 
-// Module 11240 (useEmojiAndSource)
-import EmojiTypes from "EmojiTypes" /* 5256 */;
+// Module 11246 (useEmojiAndSource)
+import EmojiTypes from "EmojiTypes" /* 5259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
 
 require = fn;
-const ExpressionSourceRecord = fn(6773);
+const ExpressionSourceRecord = fn(6779);
 ({ ExpressionSourceGuildRecord: metroImportDefault, EmojiSourceDataTypes: closure_8, getEmojiSourceData: closure_9 } = ExpressionSourceRecord);
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
@@ -103,7 +103,7 @@ export function useEmojiAndSource(emojiId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -157,7 +157,7 @@ export function useEmojiAndSource(emojiId) {
             current();
           }
           v3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp34) {
           v3 = tmp;
           throw tmp34;

@@ -1,18 +1,18 @@
-// === Module 8793: UserProfileActionCreators ===
+// === Module 8799: UserProfileActionCreators ===
 
-// Module 8793 (UserProfileActionCreators)
+// Module 8799 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import util from "util" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5314 */;
-import InlineUploaderDefault from "InlineUploader" /* 6678 */;
-import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7421 */;
-import MessageParserDefault from "MessageParser" /* 8719 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8794 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import util from "util" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import shared from "shared" /* 5317 */;
+import InlineUploaderDefault from "InlineUploader" /* 6684 */;
+import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7427 */;
+import MessageParserDefault from "MessageParser" /* 8725 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8800 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 let closure_11 = async function _saveProfileChanges(arg0) {
@@ -26,7 +26,7 @@ let closure_11 = async function _saveProfileChanges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -85,7 +85,7 @@ let closure_11 = async function _saveProfileChanges(arg0) {
             c9 = 1;
           } else {
             c9 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
       } else if (1 === tmp7) {
@@ -138,7 +138,7 @@ let closure_11 = async function _saveProfileChanges(arg0) {
 };
 const Constants = fn(1071);
 ({ ComponentActions: hasOwnProperty, AnalyticEvents: closure_6, Endpoints: metroImportDefault, ME: closure_8 } = Constants);
-const PremiumConstants = fn(1391);
+const PremiumConstants = fn(1392);
 ({ AnalyticsPremiumFeatureTiers: closure_9, AnalyticsPremiumFeatureNames: closure_10 } = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileActionCreators.tsx");

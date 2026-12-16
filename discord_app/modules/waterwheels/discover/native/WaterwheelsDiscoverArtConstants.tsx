@@ -1,6 +1,6 @@
-// === Module 18693: WaterwheelsDiscoverArtConstants ===
+// === Module 18708: WaterwheelsDiscoverArtConstants ===
 
-// Module 18693 (WaterwheelsDiscoverArtConstants)
+// Module 18708 (WaterwheelsDiscoverArtConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverArtConstants.tsx");

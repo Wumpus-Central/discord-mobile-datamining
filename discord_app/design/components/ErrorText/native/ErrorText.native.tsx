@@ -1,7 +1,7 @@
-// === Module 7037: ErrorText ===
+// === Module 7043: ErrorText ===
 
-// Module 7037 (ErrorText)
-import shared from "shared" /* 5314 */;
+// Module 7043 (ErrorText)
+import shared from "shared" /* 5317 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("design/components/ErrorText/native/Er
 export function ErrorText(children) {
   children = children.children;
   let nodeText;
-  nodeText = nodeText(5467).getNodeText(children);
+  nodeText = nodeText(5470).getNodeText(children);
   items = [nodeText];
   const effect = noop.useEffect(() => {
     let tmp2 = null != nodeText;
@@ -26,7 +26,7 @@ export function ErrorText(children) {
     }
   }, items);
   const obj2 = { direction: "horizontal", spacing: 4, align: "flex-start", style: children.style, children: null };
-  const items1 = [closure_3(nodeText(7038).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), closure_3(nodeText(5826).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })];
+  const items1 = [closure_3(nodeText(7044).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), closure_3(nodeText(5831).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })];
   obj2.children = items1;
-  return closure_4(nodeText(5825).Stack, obj2);
+  return closure_4(nodeText(5830).Stack, obj2);
 }

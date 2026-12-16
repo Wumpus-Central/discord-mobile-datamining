@@ -1,13 +1,13 @@
-// === Module 20380: useHideSelfVideo ===
+// === Module 20400: useHideSelfVideo ===
 
-// Module 20380 (useHideSelfVideo)
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5666 */;
+// Module 20400 (useHideSelfVideo)
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5671 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 
 const require = fn;
 const VideoToggleState = fn(1071).VideoToggleState;
-const Constants = fn(5515);
+const Constants = fn(5520);
 ({ MediaEngineContextTypes: closure_6, Features: metroImportDefault } = Constants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/calls/useHideSelfVideo.tsx");

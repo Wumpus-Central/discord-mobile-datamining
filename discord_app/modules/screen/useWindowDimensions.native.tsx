@@ -1,8 +1,8 @@
-// === Module 1500: useWindowDimensions ===
+// === Module 1501: useWindowDimensions ===
 
-// Module 1500 (useWindowDimensions)
+// Module 1501 (useWindowDimensions)
 import noop from "module_19" /* 19 */;
-import DimensionsStore from "DimensionsStore" /* 1501 */;
+import DimensionsStore from "DimensionsStore" /* 1502 */;
 
 const require = fn;
 let closure_4 = { ignoreKeyboard: false };

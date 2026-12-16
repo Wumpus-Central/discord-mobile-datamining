@@ -1,8 +1,8 @@
-// === Module 15297: isAccessibleNonStaticChannelPath ===
+// === Module 15310: isAccessibleNonStaticChannelPath ===
 
-// Module 15297 (isAccessibleNonStaticChannelPath)
-import LinkUtils from "LinkUtils" /* 5870 */;
-import GatedChannelStore from "GatedChannelStore" /* 5212 */;
+// Module 15310 (isAccessibleNonStaticChannelPath)
+import LinkUtils from "LinkUtils" /* 5875 */;
+import GatedChannelStore from "GatedChannelStore" /* 5215 */;
 
 require = fn;
 const size = fn(2);

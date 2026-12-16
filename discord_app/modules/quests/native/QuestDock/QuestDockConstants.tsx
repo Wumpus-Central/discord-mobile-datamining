@@ -1,6 +1,6 @@
-// === Module 17315: QuestDockConstants ===
+// === Module 17329: QuestDockConstants ===
 
-// Module 17315 (QuestDockConstants)
+// Module 17329 (QuestDockConstants)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

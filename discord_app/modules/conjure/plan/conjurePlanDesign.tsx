@@ -1,21 +1,21 @@
-// === Module 19525: conjurePlanDesign ===
+// === Module 19542: conjurePlanDesign ===
 
-// Module 19525 (conjurePlanDesign)
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import conjurePlanTags from "conjurePlanTags" /* 19526 */;
+// Module 19542 (conjurePlanDesign)
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import conjurePlanTags from "conjurePlanTags" /* 19543 */;
 
 require = fn;
 const CONJURE_PLAN_DESIGN_ALTS = {};
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.APP_CHANNEL] = _modDef4443["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.VOICE_CHANNEL] = _modDef4443["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.ACTIVITY] = _modDef4443["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.OVERLAY] = _modDef4443["rPpf5/"];
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.PROFILE_WIDGET] = null;
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.AUTOMOD] = null;
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.BOT] = null;
-CONJURE_PLAN_DESIGN_ALTS[fn(5487).ConjureSupportedSurface.APPLICATION_COMMANDS] = null;
-const items = [fn(5487).ConjureSupportedSurface.ACTIVITY, fn(5487).ConjureSupportedSurface.APP_CHANNEL, fn(5487).ConjureSupportedSurface.VOICE_CHANNEL, fn(5487).ConjureSupportedSurface.OVERLAY];
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.APP_CHANNEL] = _modDef4451["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.VOICE_CHANNEL] = _modDef4451["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.ACTIVITY] = _modDef4451["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.OVERLAY] = _modDef4451["rPpf5/"];
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.PROFILE_WIDGET] = null;
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.AUTOMOD] = null;
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.BOT] = null;
+CONJURE_PLAN_DESIGN_ALTS[fn(5490).ConjureSupportedSurface.APPLICATION_COMMANDS] = null;
+const items = [fn(5490).ConjureSupportedSurface.ACTIVITY, fn(5490).ConjureSupportedSurface.APP_CHANNEL, fn(5490).ConjureSupportedSurface.VOICE_CHANNEL, fn(5490).ConjureSupportedSurface.OVERLAY];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanDesign.tsx");
 
@@ -35,7 +35,7 @@ export function conjurePlanDesignAlt(proposal) {
     found = null;
   }
   if (null == found) {
-    let prop = _modDef4443["3/aHX6"];
+    let prop = _modDef4451["3/aHX6"];
   } else {
     prop = obj[found];
   }
@@ -49,7 +49,7 @@ export function conjurePlanReferenceImages(proposal) {
   return reference_images.map((id, index) => {
     const obj = { id: id.id, alt: null };
     const intl = util.intl;
-    obj.alt = intl.formatToPlainString(_modDef4443.xFgQ8L, { number: index + 1 });
+    obj.alt = intl.formatToPlainString(_modDef4451.xFgQ8L, { number: index + 1 });
     return obj;
   });
 }

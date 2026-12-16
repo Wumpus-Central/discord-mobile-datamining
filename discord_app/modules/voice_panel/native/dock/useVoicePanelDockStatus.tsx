@@ -1,24 +1,24 @@
-// === Module 20247: useVoicePanelDockStatus ===
+// === Module 20267: useVoicePanelDockStatus ===
 
-// Module 20247 (useVoicePanelDockStatus)
+// Module 20267 (useVoicePanelDockStatus)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
-import SoundboardStore from "SoundboardStore" /* 5511 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import SoundboardStore from "SoundboardStore" /* 5514 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import SpeakingStore from "SpeakingStore" /* 6145 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import SpeakingStore from "SpeakingStore" /* 6151 */;
+import UserStore from "UserStore" /* 1390 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(18910);
+const VoicePanelDockStatusStore = fn(18926);
 ({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16, showSelfJoinMoment: closure_17 } = VoicePanelDockStatusStore);
-const ParticipantTypes = fn(5510).ParticipantTypes;
-let result = fn(6809).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
+const ParticipantTypes = fn(5513).ParticipantTypes;
+let result = fn(6815).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
 let closure_19 = result + 3 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");

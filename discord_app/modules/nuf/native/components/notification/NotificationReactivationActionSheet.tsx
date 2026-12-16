@@ -1,41 +1,33 @@
-// === Module 20618: NotificationReactivationActionSheet ===
+// === Module 20638: NotificationReactivationActionSheet ===
 
-// Module 20618 (NotificationReactivationActionSheet)
+// Module 20638 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13498 */;
-import _modDef20619 from "module_20619" /* 20619 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13507 */;
+import _modDef20639 from "module_20639" /* 20639 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const View = fn(17).View;
-const EventActionType = fn(13497).EventActionType;
+const EventActionType = fn(13506).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
-({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
-let obj2 = { container: { marginHorizontal: nativeDefault.space.PX_24, alignItems: "center" }, image: null, title: null, subtitle: null, buttons: null };
-let obj3 = { marginHorizontal: nativeDefault.space.PX_24, alignItems: "center" };
-obj2.image = { marginVertical: nativeDefault.space.PX_24, height: 120 };
-obj2.title = { textAlign: "center" };
-let obj4 = { marginVertical: nativeDefault.space.PX_24, height: 120 };
-obj2.subtitle = { textAlign: "center", marginTop: nativeDefault.space.PX_8 };
-let obj5 = { textAlign: "center", marginTop: nativeDefault.space.PX_8 };
-obj2.buttons = { marginTop: nativeDefault.space.PX_8 };
-let closure_9 = createStyles.createStyles(obj2);
+({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+const createStyles = fn(5310);
+let obj2 = { image: { marginTop: nativeDefault.space.PX_24, height: 120 }, buttons: { paddingTop: 0 } };
+let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/nuf/native/components/notification/NotificationReactivationActionSheet.tsx");
 
 export default function NotificationReactivationActionSheet(location) {
   const _location = location.location;
-  const tmp = closure_9();
+  const tmp = closure_8();
   items = [_location];
   const items1 = [_location];
   const callback = noop.useCallback(() => {
     const pushNotificationPermission = NotificationPermissionUtil.requestPushNotificationPermission(EventActionType.ALLOW_TO_REQUEST, _location, () => {
-      closure_1_1(closure_1_2[9]).hideActionSheet();
+      closure_1_1(closure_1_2[8]).hideActionSheet();
     });
   }, items);
   const callback1 = noop.useCallback(() => {
@@ -43,32 +35,25 @@ export default function NotificationReactivationActionSheet(location) {
     const obj2 = { action_type: EventActionType.SKIP_STEP, action_location: _location, permission_granted: "t" };
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items1);
-  let obj = { children: null };
-  let obj2 = { style: tmp.container, children: null };
-  const obj3 = { style: tmp.image, source: _modDef20619, resizeMode: "contain" };
-  const items2 = [closure_7(FastImageDefault, obj3), , , ];
-  const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
-  const intl = _location(1113).intl;
-  obj4.children = intl.string(_location(1113).t.a4bgO0);
-  items2[1] = closure_7(_location(5826).Text, obj4);
-  const obj5 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: null };
-  const intl2 = _location(1113).intl;
-  obj5.children = intl2.string(_location(1113).t["rW5gw/"]);
-  items2[2] = closure_7(_location(5826).Text, obj5);
-  const obj6 = { style: tmp.buttons, children: null };
-  const obj7 = { text: null, onPress: null };
-  const intl3 = _location(1113).intl;
-  obj7.text = intl3.string(_location(1113).t.a4bgO0);
-  obj7.onPress = callback;
-  const items3 = [closure_7(_location(5840).Button, obj7), ];
-  const obj8 = { text: null, onPress: null, variant: "secondary" };
-  const intl4 = _location(1113).intl;
-  obj8.text = intl4.string(_location(1113).t["/L3kom"]);
-  obj8.onPress = callback1;
-  items3[1] = closure_7(_location(5840).Button, obj8);
-  obj6.children = items3;
-  items2[3] = closure_8(_location(6156).ButtonGroup, obj6);
-  obj2.children = items2;
-  obj.children = closure_8(View, obj2);
-  return closure_7(_location(7717).BottomSheet, obj);
+  let obj = { illustration: null, title: null, description: null, actions: null };
+  let obj2 = { style: tmp.image, source: _modDef20639, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
+  obj.illustration = closure_6(FastImageDefault, obj2);
+  const intl = _location(1114).intl;
+  obj.title = intl.string(_location(1114).t.a4bgO0);
+  const intl2 = _location(1114).intl;
+  obj.description = intl2.string(_location(1114).t["rW5gw/"]);
+  const obj3 = { style: tmp.buttons, children: null };
+  const obj4 = { text: null, onPress: null };
+  const intl3 = _location(1114).intl;
+  obj4.text = intl3.string(_location(1114).t.a4bgO0);
+  obj4.onPress = callback;
+  const items2 = [closure_6(_location(5845).Button, obj4), ];
+  const obj5 = { text: null, onPress: null, variant: "secondary" };
+  const intl4 = _location(1114).intl;
+  obj5.text = intl4.string(_location(1114).t["/L3kom"]);
+  obj5.onPress = callback1;
+  items2[1] = closure_6(_location(5845).Button, obj5);
+  obj3.children = items2;
+  obj.actions = closure_7(_location(6162).ButtonGroup, obj3);
+  return closure_6(_location(10885).PromoSheet, obj);
 };

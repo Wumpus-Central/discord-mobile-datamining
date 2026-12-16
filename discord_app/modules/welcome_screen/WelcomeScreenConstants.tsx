@@ -1,6 +1,6 @@
-// === Module 13775: WelcomeScreenConstants ===
+// === Module 13782: WelcomeScreenConstants ===
 
-// Module 13775 (WelcomeScreenConstants)
+// Module 13782 (WelcomeScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/welcome_screen/WelcomeScreenConstants.tsx");

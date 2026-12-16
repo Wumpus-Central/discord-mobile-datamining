@@ -1,7 +1,7 @@
-// === Module 1482: NetworkUtils ===
+// === Module 1483: NetworkUtils ===
 
-// Module 1482 (NetworkUtils)
-import utils_NetworkUtils from "utils/NetworkUtils" /* 1483 */;
+// Module 1483 (NetworkUtils)
+import utils_NetworkUtils from "utils/NetworkUtils" /* 1484 */;
 import size from "module_2" /* 2 */;
 
 function whenOnline() {

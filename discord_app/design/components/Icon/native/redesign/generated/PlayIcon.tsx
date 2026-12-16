@@ -1,9 +1,9 @@
-// === Module 8032: PlayIcon ===
+// === Module 8038: PlayIcon ===
 
-// Module 8032 (PlayIcon)
+// Module 8038 (PlayIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod8033 from "module_8033" /* 8033 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod8039 from "module_8039" /* 8039 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PlayIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8033, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8039, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

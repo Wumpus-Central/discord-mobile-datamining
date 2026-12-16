@@ -1,8 +1,8 @@
-// === Module 15650: DatagramConnectionRecovery ===
+// === Module 15663: DatagramConnectionRecovery ===
 
-// Module 15650 (DatagramConnectionRecovery)
-import DatagramEvent from "DatagramEvent" /* 15648 */;
-import DatagramRecoveryDefault from "DatagramRecovery" /* 15651 */;
+// Module 15663 (DatagramConnectionRecovery)
+import DatagramEvent from "DatagramEvent" /* 15661 */;
+import DatagramRecoveryDefault from "DatagramRecovery" /* 15664 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webtransport_datagrams/DatagramConnectionRecovery.tsx");
@@ -61,9 +61,9 @@ class DatagramConnectionRecovery {
               connection2.off(DatagramEvent.DatagramEvent.Disconnect, disconnect);
             };
             let connection2 = acquireResult.connection;
-            connection2.on(acquireResult(15648).DatagramEvent.Connect, connect);
+            connection2.on(acquireResult(15661).DatagramEvent.Connect, connect);
             const connection3 = acquireResult.connection;
-            connection3.on(acquireResult(15648).DatagramEvent.Disconnect, disconnect);
+            connection3.on(acquireResult(15661).DatagramEvent.Disconnect, disconnect);
             items = [];
             HermesBuiltin.arraySpread(acquireResult.subscribers, 0);
             for (const item10010 of items) {

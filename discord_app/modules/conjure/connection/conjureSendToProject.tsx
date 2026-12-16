@@ -1,7 +1,7 @@
-// === Module 10931: conjureSendToProject ===
+// === Module 10937: conjureSendToProject ===
 
-// Module 10931 (conjureSendToProject)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7888 */;
+// Module 10937 (conjureSendToProject)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -16,7 +16,7 @@ let closure_3 = async function _sendConjureMessageToProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -136,7 +136,7 @@ let closure_3 = async function _sendConjureMessageToProject(arg0) {
         clearTimeout(closure_131_2);
         closure_131_6.close();
         c8 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp31) {
       url = tmp31;
@@ -160,7 +160,7 @@ let closure_4 = async function _publishConjureProjectOnSocket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

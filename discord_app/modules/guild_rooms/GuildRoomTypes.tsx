@@ -1,6 +1,6 @@
-// === Module 12101: GuildRoomTypes ===
+// === Module 12160: GuildRoomTypes ===
 
-// Module 12101 (GuildRoomTypes)
+// Module 12160 (GuildRoomTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_rooms/GuildRoomTypes.tsx");

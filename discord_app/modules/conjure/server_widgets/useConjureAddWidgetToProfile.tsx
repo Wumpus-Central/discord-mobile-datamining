@@ -1,13 +1,13 @@
-// === Module 15981: useConjureAddWidgetToProfile ===
+// === Module 15995: useConjureAddWidgetToProfile ===
 
-// Module 15981 (useConjureAddWidgetToProfile)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5426 */;
-import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 15982 */;
+// Module 15995 (useConjureAddWidgetToProfile)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
+import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 15996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function useConjureWidgetAdd(arg0) {
@@ -23,7 +23,7 @@ function useConjureWidgetAdd(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -161,7 +161,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
               if ("guild" !== tmp2.install_scope) {
                 c2 = 2;
                 c3 = 1;
-                const obj4 = { value: tmp2(15982).addOwnConjureWidgetToProfile(application_id, showToast.showToast), done: false };
+                const obj4 = { value: tmp2(15996).addOwnConjureWidgetToProfile(application_id, showToast.showToast), done: false };
                 return obj4;
               } else {
                 const promise = new Promise((arg0) => c2.turnOnServerWidget(closure_1_0, closure_1, id.id, arg0));
@@ -171,7 +171,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                 return obj6;
               }
             }
-            obj9 = tmp2(15982);
+            obj9 = tmp2(15996);
           }
         } else {
           if (1 === tmp5) {
@@ -188,9 +188,9 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
             throw value;
           } else if (arg0 !== 2) {
             if (value) {
-              const result = tmp2(10927).setConjureCopyWidgetOffered(closure_128_0, false);
+              const result = tmp2(10933).setConjureCopyWidgetOffered(closure_128_0, false);
               closure_129_1();
-              const obj = tmp2(10927);
+              const obj = tmp2(10933);
             }
           }
           c3 = 3;

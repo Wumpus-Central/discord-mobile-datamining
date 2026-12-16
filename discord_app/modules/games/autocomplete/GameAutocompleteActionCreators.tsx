@@ -1,11 +1,11 @@
-// === Module 9108: GameAutocompleteActionCreators ===
+// === Module 9114: GameAutocompleteActionCreators ===
 
-// Module 9108 (GameAutocompleteActionCreators)
+// Module 9114 (GameAutocompleteActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6898 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6904 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6897 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6903 */;
 
 require = fn;
 let closure_6 = async function _fetchGameAutocomplete(arg0, arg1) {
@@ -25,7 +25,7 @@ let closure_6 = async function _fetchGameAutocomplete(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

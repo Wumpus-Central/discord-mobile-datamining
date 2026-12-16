@@ -1,6 +1,6 @@
-// === Module 14695: ? ===
+// === Module 14705: ? ===
 
-// Module 14695
+// Module 14705
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/quest_reward_mobile_idle_dark.png.js");

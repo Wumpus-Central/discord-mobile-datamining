@@ -1,7 +1,7 @@
-// === Module 5136: UserSettingsProtoUtils ===
+// === Module 5144: UserSettingsProtoUtils ===
 
-// Module 5136 (UserSettingsProtoUtils)
-import ProtoUtils from "ProtoUtils" /* 1236 */;
+// Module 5144 (UserSettingsProtoUtils)
+import ProtoUtils from "ProtoUtils" /* 1237 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/UserSettingsProtoUtils.tsx");

@@ -1,7 +1,7 @@
-// === Module 5337: HexagonCampaignExperiment ===
+// === Module 5340: HexagonCampaignExperiment ===
 
-// Module 5337 (HexagonCampaignExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 5340 (HexagonCampaignExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-09-hexagon-campaign-client", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true }, 2: { enabled: true } } });

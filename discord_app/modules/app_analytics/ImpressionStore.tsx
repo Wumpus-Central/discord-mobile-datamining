@@ -1,8 +1,8 @@
-// === Module 1259: ImpressionStore ===
+// === Module 1260: ImpressionStore ===
 
-// Module 1259 (ImpressionStore)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import identity from "module_1260" /* 1260 */;
+// Module 1260 (ImpressionStore)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import identity from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

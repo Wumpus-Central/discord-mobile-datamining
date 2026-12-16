@@ -1,8 +1,8 @@
-// === Module 2033: i18n ===
+// === Module 2034: i18n ===
 
-// Module 2033 (i18n)
-import i18n_i18n from "i18n/i18n" /* 2034 */;
-import parse from "parse" /* 2072 */;
+// Module 2034 (i18n)
+import i18n_i18n from "i18n/i18n" /* 2035 */;
+import parse from "parse" /* 2073 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/i18n/index.tsx");

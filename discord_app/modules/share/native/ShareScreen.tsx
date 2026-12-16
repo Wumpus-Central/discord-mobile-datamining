@@ -1,20 +1,20 @@
-// === Module 15448: ShareScreen ===
+// === Module 15461: ShareScreen ===
 
-// Module 15448 (ShareScreen)
+// Module 15461 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6930 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15454 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15455 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import Pressables from "Pressables" /* 6936 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15467 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15468 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13500 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15449 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
+import MultiAccountStore from "MultiAccountStore" /* 13509 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15462 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function getAttachmentsRestriction(type) {
@@ -32,15 +32,15 @@ function getAttachmentsRestriction(type) {
   }
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5158);
+const ChannelRecord = fn(5165);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9097).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9098).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9104).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -146,7 +146,7 @@ export default function ShareScreen(appEntryKey) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -234,7 +234,7 @@ export default function ShareScreen(appEntryKey) {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: "JSON" };
+                                  return { value: "IconComponent", done: "IconComponent" };
                                 }
                               } else {
                                 try {
@@ -256,7 +256,7 @@ export default function ShareScreen(appEntryKey) {
                                       let channel2;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "formatToPlainString", done: true };
+                                      return { value: "format", done: true };
                                     }
                                   } else if (1 === tmp7) {
                                     if (arg0 === 1) {
@@ -387,7 +387,7 @@ export default function ShareScreen(appEntryKey) {
             closure_129_9(false);
             closure_129_10.current = false;
             React = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (arg0 === 1) {
           React = 3;

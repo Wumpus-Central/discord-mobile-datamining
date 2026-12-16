@@ -1,9 +1,9 @@
-// === Module 17966: OverridePremiumTypeActions ===
+// === Module 17982: OverridePremiumTypeActions ===
 
-// Module 17966 (OverridePremiumTypeActions)
+// Module 17982 (OverridePremiumTypeActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import createMessage from "createMessage" /* 11346 */;
-import UserStore from "UserStore" /* 1389 */;
+import createMessage from "createMessage" /* 11352 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const size = fn(2);

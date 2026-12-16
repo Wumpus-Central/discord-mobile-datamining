@@ -1,23 +1,23 @@
-// === Module 15342: PremiumGuildPreview ===
+// === Module 15355: PremiumGuildPreview ===
 
-// Module 15342 (PremiumGuildPreview)
+// Module 15355 (PremiumGuildPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import shared from "shared" /* 5314 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import GuildIcon from "GuildIcon" /* 6772 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8584 */;
-import _modDef15343 from "module_15343" /* 15343 */;
-import _modDef15344 from "module_15344" /* 15344 */;
-import _modDef15345 from "module_15345" /* 15345 */;
-import _modDef15346 from "module_15346" /* 15346 */;
-import _modDef15347 from "module_15347" /* 15347 */;
-import _modDef15348 from "module_15348" /* 15348 */;
-import _modDef15349 from "module_15349" /* 15349 */;
-import _modDef15350 from "module_15350" /* 15350 */;
+import native from "native" /* 1189 */;
+import shared from "shared" /* 5317 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import GuildIcon from "GuildIcon" /* 6778 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8590 */;
+import _modDef15356 from "module_15356" /* 15356 */;
+import _modDef15357 from "module_15357" /* 15357 */;
+import _modDef15358 from "module_15358" /* 15358 */;
+import _modDef15359 from "module_15359" /* 15359 */;
+import _modDef15360 from "module_15360" /* 15360 */;
+import _modDef15361 from "module_15361" /* 15361 */;
+import _modDef15362 from "module_15362" /* 15362 */;
+import _modDef15363 from "module_15363" /* 15363 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -28,32 +28,32 @@ function PremiumGuildTierPill(arg0) {
   const obj = { style: tmp.tierPill, children: null };
   const obj2 = { style: tmp.tierPillImage, source: null };
   if (BoostedGuildTiers.NONE === tier) {
-    let tmp5Result8 = _modDef15344;
-    const tmp5Result = _modDef15343;
+    let tmp5Result8 = _modDef15357;
+    const tmp5Result = _modDef15356;
     if (obj5.isThemeDark(theme)) {
       tmp5Result8 = tmp5Result;
     }
     let tmp9 = tmp5Result8;
     obj5 = shared;
   } else if (BoostedGuildTiers.TIER_1 === tier) {
-    let tmp5Result10 = _modDef15346;
-    const tmp5Result9 = _modDef15345;
+    let tmp5Result10 = _modDef15359;
+    const tmp5Result9 = _modDef15358;
     if (obj4.isThemeDark(theme)) {
       tmp5Result10 = tmp5Result9;
     }
     tmp9 = tmp5Result10;
     obj4 = shared;
   } else if (BoostedGuildTiers.TIER_2 === tier) {
-    let tmp5Result12 = _modDef15348;
-    const tmp5Result11 = _modDef15347;
+    let tmp5Result12 = _modDef15361;
+    const tmp5Result11 = _modDef15360;
     if (obj3.isThemeDark(theme)) {
       tmp5Result12 = tmp5Result11;
     }
     tmp9 = tmp5Result12;
     obj3 = shared;
   } else if (BoostedGuildTiers.TIER_3 === tier) {
-    let tmp5Result14 = _modDef15350;
-    const tmp5Result13 = _modDef15349;
+    let tmp5Result14 = _modDef15363;
+    const tmp5Result13 = _modDef15362;
     if (obj8.isThemeDark(theme)) {
       tmp5Result14 = tmp5Result13;
     }
@@ -72,15 +72,15 @@ const View = fn(17).View;
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { guild: { padding: 16, borderRadius: nativeDefault.radii.xs, flexDirection: "row", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, guildInfo: { marginLeft: 16 }, guildName: null, tierPill: null, tierPillImage: null, tierPillText: null };
 let obj3 = { padding: 16, borderRadius: nativeDefault.radii.xs, flexDirection: "row", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-obj2.guildName = { fontSize: 16, lineHeight: 20, color: fn(6167).DARK_WHITE_500_LIGHT_BLACK_500 };
-let obj4 = { fontSize: 16, lineHeight: 20, color: fn(6167).DARK_WHITE_500_LIGHT_BLACK_500 };
+obj2.guildName = { fontSize: 16, lineHeight: 20, color: fn(6173).DARK_WHITE_500_LIGHT_BLACK_500 };
+let obj4 = { fontSize: 16, lineHeight: 20, color: fn(6173).DARK_WHITE_500_LIGHT_BLACK_500 };
 obj2.tierPill = { marginTop: 8, padding: 4, paddingRight: 8, alignSelf: "flex-start", flexDirection: "row", borderRadius: 11, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.tierPillImage = { width: 16, height: 16 };
 let obj5 = { marginTop: 8, padding: 4, paddingRight: 8, alignSelf: "flex-start", flexDirection: "row", borderRadius: 11, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
-obj2.tierPillText = { fontSize: 12, lineHeight: 16, marginLeft: 4, color: fn(6167).DARK_WHITE_500_LIGHT_PRIMARY_660 };
+obj2.tierPillText = { fontSize: 12, lineHeight: 16, marginLeft: 4, color: fn(6173).DARK_WHITE_500_LIGHT_PRIMARY_660 };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_boosting/native/premium_guild_subscribe_modal/PremiumGuildPreview.tsx");

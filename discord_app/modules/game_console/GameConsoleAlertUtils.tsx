@@ -1,7 +1,7 @@
-// === Module 14593: GameConsoleAlertUtils ===
+// === Module 14603: GameConsoleAlertUtils ===
 
-// Module 14593 (GameConsoleAlertUtils)
-import game_console_GameConsoleAlertUtils from "game_console/GameConsoleAlertUtils" /* 14594 */;
+// Module 14603 (GameConsoleAlertUtils)
+import game_console_GameConsoleAlertUtils from "game_console/GameConsoleAlertUtils" /* 14604 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_console/GameConsoleAlertUtils.tsx");

@@ -1,13 +1,13 @@
-// === Module 17023: FamilyCenterLockedParent ===
+// === Module 17038: FamilyCenterLockedParent ===
 
-// Module 17023 (FamilyCenterLockedParent)
+// Module 17038 (FamilyCenterLockedParent)
 import nativeDefault from "native" /* 575 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import _modDef3697 from "module_3697" /* 3697 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5962 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 17018 */;
-import useSelectedTabDefault from "useSelectedTab" /* 17019 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import _modDef3705 from "module_3705" /* 3705 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17033 */;
+import useSelectedTabDefault from "useSelectedTab" /* 17034 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,10 +16,10 @@ function handleConfirmAge() {
   const result = obj.showAgeVerificationGetStartedModal({ entryPoint: AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION });
 }
 const View = fn(17).View;
-const FamilyCenterSubPages = fn(8414).FamilyCenterSubPages;
+const FamilyCenterSubPages = fn(8420).FamilyCenterSubPages;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { alignItems: "center", gap: nativeDefault.space.PX_16, marginTop: nativeDefault.space.PX_16, padding: nativeDefault.space.PX_24, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_FEEDBACK_WARNING, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING }, text: { textAlign: "center" }, actions: { alignSelf: "stretch", paddingVertical: 0 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -33,7 +33,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const parentAgeLockoutCopy = handleTabChange(17024).getParentAgeLockoutCopy("teen" === tmp4);
+  const parentAgeLockoutCopy = handleTabChange(17039).getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
   items = [handleTabChange];
@@ -41,24 +41,24 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   const callback = noop.useCallback(() => {
     handleTabChange(FamilyCenterSubPages.REQUESTS);
   }, items);
-  const obj = handleTabChange(17024);
-  const items1 = [closure_6(handleTabChange(8170).WarningIcon, { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }), closure_6(handleTabChange(5826).Heading, { variant: "heading-xl/semibold", color: "text-strong", style: tmp.text, children: title }), closure_6(handleTabChange(5826).Text, { variant: "body-md/normal", color: "text-default", style: tmp.text, children: description }), ];
+  const obj = handleTabChange(17039);
+  const items1 = [closure_6(handleTabChange(8176).WarningIcon, { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }), closure_6(handleTabChange(5831).Heading, { variant: "heading-xl/semibold", color: "text-strong", style: tmp.text, children: title }), closure_6(handleTabChange(5831).Text, { variant: "body-md/normal", color: "text-default", style: tmp.text, children: description }), ];
   const obj6 = { style: tmp.actions, children: null };
   const obj7 = { variant: "primary", size: "md", grow: true, text: null, onPress: null };
-  const intl = handleTabChange(1113).intl;
-  obj7.text = intl.string(_modDef3697["cI+bc/"]);
+  const intl = handleTabChange(1114).intl;
+  obj7.text = intl.string(_modDef3705["cI+bc/"]);
   obj7.onPress = handleConfirmAge;
-  const items2 = [closure_6(handleTabChange(5840).Button, obj7), ];
+  const items2 = [closure_6(handleTabChange(5845).Button, obj7), ];
   if (flag) {
     const obj8 = { variant: "secondary", size: "md", grow: true, text: null, onPress: null };
-    const intl2 = tmp5(1113).intl;
-    obj8.text = intl2.string(_modDef2881["c5L+sl"]);
+    const intl2 = tmp5(1114).intl;
+    obj8.text = intl2.string(_modDef2889["c5L+sl"]);
     obj8.onPress = callback;
-    flag = closure_6(tmp5(5840).Button, obj8);
+    flag = closure_6(tmp5(5845).Button, obj8);
   }
   items2[1] = flag;
   obj6.children = items2;
-  items1[3] = closure_7(handleTabChange(6156).ButtonGroup, obj6);
+  items1[3] = closure_7(handleTabChange(6162).ButtonGroup, obj6);
   obj2.children = items1;
   return closure_7(View, obj2);
 };

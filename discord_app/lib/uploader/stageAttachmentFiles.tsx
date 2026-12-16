@@ -1,6 +1,6 @@
-// === Module 11155: stageAttachmentFiles ===
+// === Module 11161: stageAttachmentFiles ===
 
-// Module 11155 (stageAttachmentFiles)
+// Module 11161 (stageAttachmentFiles)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -45,7 +45,7 @@ let closure_4 = async function _stageAttachmentFiles() {
     });
   }));
   await Promise.all(closure_131_3);
-  await "JSON";
+  await "IconComponent";
   constants = tmp2;
   closure_131_0 = closure_0;
   let flag = dependencyMap;
@@ -54,7 +54,7 @@ let closure_4 = async function _stageAttachmentFiles() {
   }
   closure_131_1 = flag;
   closure_131_2 = closure_2;
-  return "formatToPlainString";
+  return "format";
 };
 const AbortCodes = fn(1071).AbortCodes;
 const size = fn(2);

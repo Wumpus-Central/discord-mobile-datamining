@@ -1,16 +1,16 @@
-// === Module 18808: CheckpointGuildsBarEntrypoint ===
+// === Module 18824: CheckpointGuildsBarEntrypoint ===
 
-// Module 18808 (CheckpointGuildsBarEntrypoint)
+// Module 18824 (CheckpointGuildsBarEntrypoint)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef3661 from "module_3661" /* 3661 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18762 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18774 */;
-import _modDef18809 from "module_18809" /* 18809 */;
+import util from "util" /* 1114 */;
+import _modDef3669 from "module_3669" /* 3669 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18778 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18790 */;
+import _modDef18825 from "module_18825" /* 18825 */;
 import noop from "module_19" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18753 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18769 */;
 
 const require = globalThis.__r;
 
@@ -19,15 +19,15 @@ function ExpandedChildren() {
   const obj = { title: null, subtitle: null };
   const obj2 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef3661["8hclXY"]);
+  obj2.children = intl.string(_modDef3669["8hclXY"]);
   obj.title = refs(Text_Text.Text, obj2);
   return refs(HomeDrawerShared.HomeDrawerSharedItem, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6237).CHECKPOINT_PRIMARY;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
-const GUILD_ITEM_INSET_LEFT = fn(18750).GUILD_ITEM_INSET_LEFT;
+const CHECKPOINT_PRIMARY = fn(6243).CHECKPOINT_PRIMARY;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
+const GUILD_ITEM_INSET_LEFT = fn(18766).GUILD_ITEM_INSET_LEFT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const colors = ["#000000", "rgba(0, 0, 0, 0.5)", "#000000"];
@@ -35,7 +35,7 @@ const start = { x: 1, y: 1 };
 const end = { x: 0, y: 0 };
 let closure_15 = { code: "(function CheckpointGuildsBarEntrypointTsx1(){let[scrollPosition]=this.__closure;return scrollPosition.get();})" };
 let closure_16 = { code: "(function CheckpointGuildsBarEntrypointTsx2(current){let[dismissed,initialScrollPosition,DISMISS_SCROLL_DISTANCE,scheduleOnRN,onScroll]=this.__closure;if(dismissed.get())return;const initial=initialScrollPosition.get();if(initial==null){initialScrollPosition.set(current);return;}if(Math.abs(current-initial)>=DISMISS_SCROLL_DISTANCE){dismissed.set(true);scheduleOnRN(onScroll);}})" };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_17 = createStyles.createStyles((width) => {
   const obj = { container: { position: "relative" }, itemShape: { backgroundColor: CHECKPOINT_PRIMARY }, coachmarkAnchor: null };
   const size = { position: "absolute", top: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, left: GUILD_ITEM_INSET_LEFT, width, height: width };
@@ -75,10 +75,10 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
   const callback1 = noop.useCallback(() => _undefined(ContentDismissActionType.USER_DISMISS), items2);
   const obj2 = require("GuildsBarAnimatedItemWrapper");
   const tmp10 = GuildsBarDnDStore((scrollPosition) => scrollPosition.scrollPosition);
-  const sharedValue = require("module_1659").useSharedValue(null);
-  const obj4 = require("module_1659");
-  const sharedValue1 = require("module_1659").useSharedValue(false);
-  const obj5 = require("module_1659");
+  const sharedValue = require("module_1660").useSharedValue(null);
+  const obj4 = require("module_1660");
+  const sharedValue1 = require("module_1660").useSharedValue(false);
+  const obj5 = require("module_1660");
   const items3 = [closure_15, tmp10];
   _require = undefined;
   [tmp13, tmp14] = items3;
@@ -91,7 +91,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
   CheckpointGuildsBarEntrypointTsx1.__closure = items4;
   CheckpointGuildsBarEntrypointTsx1.__workletHash = 1024720770114;
   CheckpointGuildsBarEntrypointTsx1.__initData = tmp13;
-  const items5 = [closure_16, sharedValue1, sharedValue, 8, require("module_1712").scheduleOnRN, callback1];
+  const items5 = [closure_16, sharedValue1, sharedValue, 8, require("module_1713").scheduleOnRN, callback1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -128,23 +128,23 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
   CheckpointGuildsBarEntrypointTsx2.__closure = items6;
   CheckpointGuildsBarEntrypointTsx2.__workletHash = 1045220900980;
   CheckpointGuildsBarEntrypointTsx2.__initData = tmp15;
-  const animatedReaction = require("module_1659").useAnimatedReaction(CheckpointGuildsBarEntrypointTsx1, CheckpointGuildsBarEntrypointTsx2);
-  const obj6 = require("module_1659");
+  const animatedReaction = require("module_1660").useAnimatedReaction(CheckpointGuildsBarEntrypointTsx1, CheckpointGuildsBarEntrypointTsx2);
+  const obj6 = require("module_1660");
   isModalOpen = require("NavigationRouteUtils").useIsModalOpen();
   const items7 = [markAsDismissed, callback, isModalOpen];
   const memo2 = obj3.useMemo(() => {
     const obj = { title: null, description: null, visible: null, position: "bottom", offsetY: 24, graphic: null, onDismiss: null, buttonLabel: null, buttonVariant: "primary", onButtonPress: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef3661.tgYaeZ);
+    obj.title = intl.string(_modDef3669.tgYaeZ);
     const intl2 = util.intl;
-    obj.description = intl2.string(_modDef3661.BFc4lY);
+    obj.description = intl2.string(_modDef3669.BFc4lY);
     obj.visible = !isModalOpen;
-    obj.graphic = { type: "image", src: _modDef18809, aspectRatio: "16/9" };
+    obj.graphic = { type: "image", src: _modDef18825, aspectRatio: "16/9" };
     obj.onDismiss = function onDismiss() {
       return _undefined(constants.USER_DISMISS);
     };
     const intl3 = util.intl;
-    obj.buttonLabel = intl3.string(_modDef3661.UjtEWE);
+    obj.buttonLabel = intl3.string(_modDef3669.UjtEWE);
     obj.onButtonPress = _undefined4;
     return obj;
   }, items7);
@@ -156,10 +156,10 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
   const callback2 = obj3.useCallback(() => {
     coachmark(false);
   }, items8);
-  const obj8 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: null, expandedChildren: "Nitro Server Boost Monthly", children: null };
+  const obj8 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: "people_with_bunny_ears_light_skin_tone_medium_dark_skin_tone", expandedChildren: null, children: null };
   const tmpResult2 = require("useCoachmark");
-  let intl = tmp(1113).intl;
-  obj8.label = intl.string(_modDef3661["8hclXY"]);
+  let intl = tmp(1114).intl;
+  obj8.label = intl.string(_modDef3669["8hclXY"]);
   obj8.expandedChildren = closure_10(ExpandedChildren, {});
   const items9 = [closure_10(LinearGradientDefault, { colors, start, end, style: isModalOpen.absoluteFill, pointerEvents: "none" }), ];
   const obj9 = { colors, start, end, style: isModalOpen.absoluteFill, pointerEvents: "none" };

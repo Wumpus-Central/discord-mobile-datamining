@@ -1,7 +1,7 @@
-// === Module 13223: getItemSubtitleForMaxPlayers ===
+// === Module 13280: getItemSubtitleForMaxPlayers ===
 
-// Module 13223 (getItemSubtitleForMaxPlayers)
-import util from "util" /* 1113 */;
+// Module 13280 (getItemSubtitleForMaxPlayers)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getItemSubtitleForMaxPlayers.tsx");

@@ -1,33 +1,33 @@
-// === Module 21162: QuestMobileEmbedVisibilityManager ===
+// === Module 21190: QuestMobileEmbedVisibilityManager ===
 
-// Module 21162 (QuestMobileEmbedVisibilityManager)
+// Module 21190 (QuestMobileEmbedVisibilityManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import privDefault from "priv" /* 1457 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5478 */;
-import RootNavigationRef from "RootNavigationRef" /* 5479 */;
-import useAlertStore2 from "useAlertStore" /* 5748 */;
-import QuestTypes from "QuestTypes" /* 6173 */;
-import AdCreativeType from "AdCreativeType" /* 6177 */;
-import getQuestLogger from "getQuestLogger" /* 9781 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14692 */;
+import privDefault from "priv" /* 1458 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import useAlertStore2 from "useAlertStore" /* 5753 */;
+import QuestTypes from "QuestTypes" /* 6179 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import getQuestLogger from "getQuestLogger" /* 9787 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14702 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ActionSheetStore from "ActionSheetStore" /* 5736 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
-import VoicePanelStore from "VoicePanelStore" /* 8071 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import AlertStore from "AlertStore" /* 12017 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import QuestStore from "QuestStore" /* 9773 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import VoicePanelStore from "VoicePanelStore" /* 8077 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import AlertStore from "AlertStore" /* 12023 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
+import QuestStore from "QuestStore" /* 9779 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
-const ChannelDetailsStore = fn(9180);
+const ChannelDetailsStore = fn(9186);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: closure_8 } = ChannelDetailsStore);
-const isTextChannel = fn(5158).isTextChannel;
-let closure_16 = fn(14691).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+const isTextChannel = fn(5165).isTextChannel;
+let closure_16 = fn(14701).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const MessageStates = fn(1071).MessageStates;
 function log() {
   if (questLogger == null) {
@@ -82,7 +82,7 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       set = new Set();
       codedLinks = codedLinks.codedLinks;
       const item = codedLinks.forEach((type, questContentPosition) => {
-        if (type.type === applyArgumentsResult(5927).CodedLinkType.QUESTS_EMBED) {
+        if (type.type === applyArgumentsResult(5932).CodedLinkType.QUESTS_EMBED) {
           const code = type.code;
           if (!set.has(code)) {
             const obj3 = { questId: code, questContentPosition, messageId: null, channelId: null };
@@ -206,8 +206,8 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       return { channelId: tmp[0], messageId: tmp[1], questId: tmp[2] };
     };
     applyArgumentsResult.isOnChannelNavigationRoute = function isOnChannelNavigationRoute() {
-      let isChannelFocusedResult = applyArgumentsResult(11004).isChannelFocused();
-      applyArgumentsResult(5478);
+      let isChannelFocusedResult = applyArgumentsResult(11010).isChannelFocused();
+      applyArgumentsResult(5481);
       if (isChannelFocusedResult) {
         isChannelFocusedResult = "channel" === tmp3;
       }

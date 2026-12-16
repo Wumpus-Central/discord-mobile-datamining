@@ -1,15 +1,15 @@
-// === Module 19596: ConjureCopyBar ===
+// === Module 19613: ConjureCopyBar ===
 
-// Module 19596 (ConjureCopyBar)
+// Module 19613 (ConjureCopyBar)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import XSmallIcon from "XSmallIcon" /* 7005 */;
-import InlineNotice from "InlineNotice" /* 8169 */;
-import IconButton from "IconButton" /* 8172 */;
-import RefreshIcon from "RefreshIcon" /* 14006 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19213 */;
+import util from "util" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import XSmallIcon from "XSmallIcon" /* 7011 */;
+import InlineNotice from "InlineNotice" /* 8175 */;
+import IconButton from "IconButton" /* 8178 */;
+import RefreshIcon from "RefreshIcon" /* 14013 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19229 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { bar: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_12 }, barWithActions: null, icon: null, label: null, actions: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.barWithActions = { paddingVertical: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_4 };

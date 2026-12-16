@@ -1,6 +1,6 @@
-// === Module 6572: ? ===
+// === Module 6578: ? ===
 
-// Module 6572
+// Module 6578
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/cat_backpack.png.js");

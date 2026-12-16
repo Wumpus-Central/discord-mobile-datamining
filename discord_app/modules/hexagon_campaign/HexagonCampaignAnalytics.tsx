@@ -1,11 +1,11 @@
-// === Module 16674: HexagonCampaignAnalytics ===
+// === Module 16687: HexagonCampaignAnalytics ===
 
-// Module 16674 (HexagonCampaignAnalytics)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AdCreativeType from "AdCreativeType" /* 6177 */;
-import AnalyticsActions from "AnalyticsActions" /* 9812 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9829 */;
+// Module 16687 (HexagonCampaignAnalytics)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9835 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,7 +23,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
     obj5.properties = value;
     obj5.sourceQuestContent = closure_132_2;
     trackAdContentEvent(obj5);
-    await "JSON";
+    await "IconComponent";
     closure_4 = tmp2;
     content = content.content;
     closure_132_0 = content;
@@ -32,12 +32,12 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
       sourceQuestContent = content;
     }
     closure_132_2 = sourceQuestContent;
-    return "formatToPlainString";
+    return "format";
   })();
   iter.next();
   return iter;
 };
-const HexagonCampaignConstants = fn(5332);
+const HexagonCampaignConstants = fn(5335);
 ({ HEXAGON_CAMPAIGN_AD_CONTENT_ID: hasOwnProperty, HEXAGON_CAMPAIGN_PERK_ANALYTICS_ACTION: closure_6 } = HexagonCampaignConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

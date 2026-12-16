@@ -1,15 +1,15 @@
-// === Module 17134: ScanQrCodeSetting ===
+// === Module 17149: ScanQrCodeSetting ===
 
-// Module 17134 (ScanQrCodeSetting)
-import util from "util" /* 1113 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6653 */;
+// Module 17149 (ScanQrCodeSetting)
+import util from "util" /* 1114 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6659 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const NativePermissionTypes = fn(6646).NativePermissionTypes;
+const NativePermissionTypes = fn(6652).NativePermissionTypes;
 const apply = fn(12);
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const debounceResult = apply.debounce(asyncGeneratorStep(async () => {
   if (c3 === 2) {
     c3 = 3;
@@ -21,7 +21,7 @@ const debounceResult = apply.debounce(asyncGeneratorStep(async () => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -84,7 +84,7 @@ const pressable = SettingBuilders.createPressable({
     return intl.string(util.t.RC0kJz);
   },
   parent: null,
-  IconComponent: fn(17039).QrCodeIcon,
+  IconComponent: fn(17054).QrCodeIcon,
   onPress: apply.debounce(asyncGeneratorStep(async () => {
     if (c3 === 2) {
       c3 = 3;
@@ -96,7 +96,7 @@ const pressable = SettingBuilders.createPressable({
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

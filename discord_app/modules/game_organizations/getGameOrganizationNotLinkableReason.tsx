@@ -1,16 +1,16 @@
-// === Module 20932: getGameOrganizationNotLinkableReason ===
+// === Module 20952: getGameOrganizationNotLinkableReason ===
 
-// Module 20932 (getGameOrganizationNotLinkableReason)
-import _modDef2687 from "module_2687" /* 2687 */;
+// Module 20952 (getGameOrganizationNotLinkableReason)
+import _modDef2695 from "module_2695" /* 2695 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationNotLinkableReason.tsx");
 
 export default function getGameOrganizationNotLinkableReason(guildId) {
   if (null != guildId.guildId) {
-    return _modDef2687.fxZSL6;
+    return _modDef2695.fxZSL6;
   } else if (guildId.userIsBlockedFromLink) {
-    return _modDef2687["0kSKEH"];
+    return _modDef2695["0kSKEH"];
   } else {
     const _Set = Set;
     const roles = guildId.roles;
@@ -22,7 +22,7 @@ export default function getGameOrganizationNotLinkableReason(guildId) {
       }
       return canLink;
     })) {
-      kIqT8Y = _modDef2687.kIqT8Y;
+      kIqT8Y = _modDef2695.kIqT8Y;
     }
     return kIqT8Y;
   }

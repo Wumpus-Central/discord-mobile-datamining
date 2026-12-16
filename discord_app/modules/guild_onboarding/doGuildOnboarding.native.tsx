@@ -1,22 +1,22 @@
-// === Module 7529: doGuildOnboarding ===
+// === Module 7535: doGuildOnboarding ===
 
-// Module 7529 (doGuildOnboarding)
-import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2028 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2029 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import _mod7531 from "module_7531" /* 7531 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7538 */;
+// Module 7535 (doGuildOnboarding)
+import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2029 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2030 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import _mod7537 from "module_7537" /* 7537 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7544 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5491 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5494 */;
 
 require = fn;
 function getBaseAnimationData() {
-  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7531)));
+  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7537)));
 }
 let closure_14 = async function _doGuildOnboarding(arg0) {
   let guildId = arg0;
@@ -95,10 +95,10 @@ let closure_14 = async function _doGuildOnboarding(arg0) {
       c6 = 3;
       return { value, done: true };
     }
-    await "JSON";
+    await "IconComponent";
     closure_3 = tmp2;
     guildId2 = guildId.guildId;
-    return "formatToPlainString";
+    return "format";
   })();
   iter.next();
   return iter;
@@ -114,7 +114,7 @@ let closure_15 = async function _fetchLandingAsset(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -226,7 +226,7 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: dependencyMap[guildId],
       isFirstOpen: true
     };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7687, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7693, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -240,7 +240,7 @@ function openAndWaitForOnboarding(guildId) {
         const obj = closure_0(dependencyMap[21]);
       }
     });
-    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7687, dependencyMap.paths), {
+    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7693, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -252,7 +252,7 @@ function openAndWaitForOnboarding(guildId) {
   });
 }
 const Image = fn(17).Image;
-let closure_8 = fn(7530).GUILD_ONBOARDING_MODAL_KEY;
+let closure_8 = fn(7536).GUILD_ONBOARDING_MODAL_KEY;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_9, Routes: closure_10 } = Constants);
 let closure_12 = {};

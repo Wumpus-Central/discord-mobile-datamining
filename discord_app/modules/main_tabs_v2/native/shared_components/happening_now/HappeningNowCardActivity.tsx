@@ -1,20 +1,20 @@
-// === Module 18462: HappeningNowCardActivity ===
+// === Module 18478: HappeningNowCardActivity ===
 
-// Module 18462 (HappeningNowCardActivity)
+// Module 18478 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ColorUtils from "ColorUtils" /* 5304 */;
-import ActivityTypes from "ActivityTypes" /* 5688 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14651 */;
-import useLiveStageData from "useLiveStageData" /* 18460 */;
-import _modDef18463 from "module_18463" /* 18463 */;
-import _modDef18464 from "module_18464" /* 18464 */;
-import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18471 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ColorUtils from "ColorUtils" /* 5307 */;
+import ActivityTypes from "ActivityTypes" /* 5693 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14661 */;
+import useLiveStageData from "useLiveStageData" /* 18476 */;
+import _modDef18479 from "module_18479" /* 18479 */;
+import _modDef18480 from "module_18480" /* 18480 */;
+import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18487 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5159 */;
-import UserStore from "UserStore" /* 1389 */;
+import StageInstanceStore from "StageInstanceStore" /* 5166 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function IconOrPreview(arg0) {
@@ -127,42 +127,42 @@ function IconOrPreview(arg0) {
       let obj3 = { style: memo, children: null };
       const obj8 = { stream, children: null, style: null, ctaText: null, disabled: true };
       ({ cardImageStreamLive: obj13.style, stageStreamLiveText: obj13.textStyle } = tmp);
-      obj8.children = closure_10(tmp28(1188).LiveTag, { style: null, textStyle: null, allowFontScaling: false });
+      obj8.children = closure_10(tmp28(1189).LiveTag, { style: null, textStyle: null, allowFontScaling: false });
       obj8.style = tmp.cardImageStreamPreview;
-      const intl5 = tmp28(1113).intl;
-      obj8.ctaText = intl5.string(tmp28(1113).t["7Xq/nV"]);
-      obj3.children = closure_10(tmp2(14648), obj8);
+      const intl5 = tmp28(1114).intl;
+      obj8.ctaText = intl5.string(tmp28(1114).t["7Xq/nV"]);
+      obj3.children = closure_10(tmp2(14658), obj8);
       return closure_10(closure_4, obj3);
     } else {
-      if (tmp2(10718)(activity)) {
-        const intl4 = tmp28(1113).intl;
-        let stringResult = intl4.string(tmp28(1113).t.rmnkz4);
+      if (tmp2(10724)(activity)) {
+        const intl4 = tmp28(1114).intl;
+        let stringResult = intl4.string(tmp28(1114).t.rmnkz4);
       } else {
         let type;
         if (activity != null) {
           type = activity.type;
         }
-        if (type === tmp28(5688).ActivityTypes.LISTENING) {
-          const intl3 = tmp28(1113).intl;
-          stringResult = intl3.string(tmp28(1113).t.kUEnxN);
-        } else if (tmp2(15819)(activity)) {
-          const intl2 = tmp28(1113).intl;
-          stringResult = intl2.string(tmp28(1113).t.T0uYK9);
+        if (type === tmp28(5693).ActivityTypes.LISTENING) {
+          const intl3 = tmp28(1114).intl;
+          stringResult = intl3.string(tmp28(1114).t.kUEnxN);
+        } else if (tmp2(15832)(activity)) {
+          const intl2 = tmp28(1114).intl;
+          stringResult = intl2.string(tmp28(1114).t.T0uYK9);
         } else {
           let type1;
           if (activity != null) {
             type1 = activity.type;
           }
-          if (type1 !== tmp28(5688).ActivityTypes.CUSTOM_STATUS) {
-            const intl = tmp28(1113).intl;
-            stringResult = intl.string(tmp28(1113).t["2TbM/G"]);
+          if (type1 !== tmp28(5693).ActivityTypes.CUSTOM_STATUS) {
+            const intl = tmp28(1114).intl;
+            stringResult = intl.string(tmp28(1114).t["2TbM/G"]);
           }
         }
       }
       const obj10 = { style: memo, accessibilityLabel: stringResult, children: null };
       const obj11 = { style: tmp35, children: null };
       const obj12 = { style: tmp.cardImageAsset, source: memoizedImageSourceResult };
-      obj11.children = closure_10(tmp2(6022), obj12);
+      obj11.children = closure_10(tmp2(6027), obj12);
       obj10.children = closure_10(closure_4, obj11);
       return closure_10(closure_4, obj10);
     }
@@ -177,7 +177,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18473);
+      tmp2Result4 = tmp2(18489);
     }
   }
 }
@@ -199,14 +199,14 @@ function StageStreamAvatars(stage) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, View: closure_4 } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17557);
+const HappeningNowConstants = fn(17573);
 ({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: metroImportDefault, STATUS_CUTOUT_SMALL: closure_8, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18463, _modDef18464];
-const createStyles = fn(5307);
+let items = [_modDef18479, _modDef18480];
+const createStyles = fn(5310);
 let obj = { content: { flexShrink: 1, gap: 2 }, avatarStackContainer: { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 }, cardAvatar: { marginBottom: 2 }, cardImage: { height: HAPPENING_NOW_CONTENT_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, marginRight: 12, position: "relative" }, cardImageStream: { height: HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, position: "relative" }, cardImageAsset: null, cardImageAssetContainer: null, cardImageAssetBackground: null, cardImageStreamPreview: null, cardImageStreamLive: null, stageStreamLiveText: null, stagePreviewWrapper: null };
 let obj3 = { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 };
 obj.cardImageAsset = { flex: 1, width: "100%", borderRadius: nativeDefault.radii.sm - 1 };
@@ -302,11 +302,11 @@ export default noop.memo(function ActivityCard(userId) {
     obj2.destination_channel_id = channelId;
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     if (null != stream) {
-      asyncRequireImpl(12374, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
-      const promise2 = asyncRequireImpl(12374, dependencyMap.paths);
+      asyncRequireImpl(12433, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
+      const promise2 = asyncRequireImpl(12433, dependencyMap.paths);
     } else {
-      asyncRequireImpl(5877, dependencyMap.paths).then((result) => result.default({ userId, localUser, sourceAnalyticsLocations }));
-      const promise = asyncRequireImpl(5877, dependencyMap.paths);
+      asyncRequireImpl(5882, dependencyMap.paths).then((result) => result.default({ userId, localUser, sourceAnalyticsLocations }));
+      const promise = asyncRequireImpl(5882, dependencyMap.paths);
     }
   }, items2);
   if (null == stateFromStores) {

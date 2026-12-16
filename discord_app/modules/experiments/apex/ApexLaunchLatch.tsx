@@ -1,10 +1,10 @@
-// === Module 1388: ApexLaunchLatch ===
+// === Module 1389: ApexLaunchLatch ===
 
-// Module 1388 (ApexLaunchLatch)
+// Module 1389 (ApexLaunchLatch)
 import Storage2 from "Storage" /* 510 */;
-import MurmurHashV3Default from "MurmurHashV3" /* 1253 */;
-import ApexLaunchLatchFlags from "ApexLaunchLatchFlags" /* 1254 */;
-import ApexUnitUtils from "ApexUnitUtils" /* 1255 */;
+import MurmurHashV3Default from "MurmurHashV3" /* 1254 */;
+import ApexLaunchLatchFlags from "ApexLaunchLatchFlags" /* 1255 */;
+import ApexUnitUtils from "ApexUnitUtils" /* 1256 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -753,7 +753,7 @@ prototype3["trackExposureSuppression"] = function trackExposureSuppression(exper
   }
 };
 
-export const SHADOW_LATCH_FLAGS = fn(1254).SHADOW_LATCH_FLAGS;
+export const SHADOW_LATCH_FLAGS = fn(1255).SHADOW_LATCH_FLAGS;
 export { StorageLaunchLatchBackend };
 export { ApexLaunchLatch };
 export { ApexLaunchLatchController };

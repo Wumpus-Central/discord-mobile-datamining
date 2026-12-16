@@ -1,9 +1,9 @@
-// === Module 16637: SafeAreaProvider ===
+// === Module 16650: SafeAreaProvider ===
 
-// Module 16637 (SafeAreaProvider)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import SafeAreaConstants from "SafeAreaConstants" /* 1636 */;
-import _mod1637 from "module_1637" /* 1637 */;
+// Module 16650 (SafeAreaProvider)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
+import SafeAreaConstants from "SafeAreaConstants" /* 1637 */;
+import _mod1638 from "module_1638" /* 1638 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,9 +14,9 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/safe_area/SafeAreaProvider.native.tsx");
 
 export function SafeAreaReporter() {
-  safeAreaInsets = safeAreaInsets(1637).useSafeAreaInsets();
-  let obj = safeAreaInsets(1637);
-  const appEntryKey = safeAreaInsets(1503).useAppEntryKey();
+  safeAreaInsets = safeAreaInsets(1638).useSafeAreaInsets();
+  let obj = safeAreaInsets(1638);
+  const appEntryKey = safeAreaInsets(1504).useAppEntryKey();
   items = [safeAreaInsets, appEntryKey];
   const layoutEffect = noop.useLayoutEffect(() => {
     closure_0 = safeAreaInsets;
@@ -66,7 +66,7 @@ export function SafeAreaReporter() {
   }, items);
   dependencyMap = noop.useRef(false);
   const items1 = [safeAreaInsets, appEntryKey];
-  let obj2 = safeAreaInsets(1503);
+  let obj2 = safeAreaInsets(1504);
   return <View style={style} onLayout={noop.useCallback(() => {
     if (!ref.current) {
       tmp.current = true;
@@ -119,5 +119,5 @@ export function SafeAreaReporter() {
 }
 export function SafeAreaProvider(arg0) {
   ({ children, style } = arg0);
-  return jsx(_mod1637.SafeAreaProvider, { initialMetrics: SafeAreaConstants.INITIAL_SAFE_AREA_METRICS, children, style });
+  return jsx(_mod1638.SafeAreaProvider, { initialMetrics: SafeAreaConstants.INITIAL_SAFE_AREA_METRICS, children, style });
 }

@@ -1,7 +1,7 @@
-// === Module 20112: RecurringReferralReminderExperiment ===
+// === Module 20132: RecurringReferralReminderExperiment ===
 
-// Module 20112 (RecurringReferralReminderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20132 (RecurringReferralReminderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-recurring-referral-reminder", kind: "user", defaultConfig: { enabled: false, bottomSheetEnabled: false, notificationEnabled: false }, variations: null };

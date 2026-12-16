@@ -1,7 +1,7 @@
-// === Module 15847: useConjureBotApplication ===
+// === Module 15861: useConjureBotApplication ===
 
-// Module 15847 (useConjureBotApplication)
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+// Module 15861 (useConjureBotApplication)
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 
 const require = globalThis.__r;
 

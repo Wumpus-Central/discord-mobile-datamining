@@ -1,9 +1,9 @@
-// === Module 1481: networkAwareRetry ===
+// === Module 1482: networkAwareRetry ===
 
-// Module 1481 (networkAwareRetry)
+// Module 1482 (networkAwareRetry)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import retryAsyncDefault from "retryAsync" /* 1492 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1483 */;
+import retryAsyncDefault from "retryAsync" /* 1493 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ let closure_5 = async function _waitUntilOnline(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -186,7 +186,7 @@ export default function networkAwareRetry(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -250,7 +250,7 @@ export default function networkAwareRetry(arg0) {
             }
           }
           v3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp23) {
         v3 = tmp;

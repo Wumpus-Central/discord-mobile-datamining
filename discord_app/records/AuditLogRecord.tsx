@@ -1,10 +1,10 @@
-// === Module 20755: AuditLogRecord ===
+// === Module 20775: AuditLogRecord ===
 
-// Module 20755 (AuditLogRecord)
+// Module 20775 (AuditLogRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import Record from "Record" /* 1409 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import Record from "Record" /* 1410 */;
 
 function getTargetType(action) {
   if (action === constants2.ALL) {
@@ -274,7 +274,7 @@ const prototype = function AuditLogRecord(timestampEnd) {
   tmp5.actionType = getActionType(tmp5.action);
   ({ targetId: tmp5.targetId, timestampStart } = timestampEnd);
   if (timestampStart == null) {
-    const tmp8 = _modDef2175;
+    const tmp8 = _modDef2176;
     timestampStart = tmp8(SnowflakeUtilsDefault.extractTimestamp(tmp5.id));
   }
   tmp5.timestampStart = timestampStart;

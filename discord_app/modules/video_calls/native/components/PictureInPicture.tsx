@@ -1,28 +1,28 @@
-// === Module 10018: PictureInPicture ===
+// === Module 10024: PictureInPicture ===
 
-// Module 10018 (PictureInPicture)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7417 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10019 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 10022 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 10023 */;
-import useDraggablePip from "useDraggablePip" /* 10024 */;
+// Module 10024 (PictureInPicture)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10025 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 10028 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 10029 */;
+import useDraggablePip from "useDraggablePip" /* 10030 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const toggleFocus = fn(9996).toggleFocus;
+const toggleFocus = fn(10002).toggleFocus;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { pipOuterContainer: null, pipInnerContainer: null, elevationShadow: null };
 const obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -32,8 +32,8 @@ let obj4 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj4.alignItems = "baseline";
 obj.pipInnerContainer = obj4;
-const native = fn(1188);
-obj.elevationShadow = native.generateBoxShadowStyle(fn(1188).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
+const native = fn(1189);
+obj.elevationShadow = native.generateBoxShadowStyle(fn(1189).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
 let closure_9 = createStyles.createStyles(obj);
 let items = [{ code: "(function getSpringAnimationConfig_PictureInPictureTsx1(velocity){return{mass:0.2,damping:7.5,stiffness:100,overshootClamping:true,velocity:velocity};})" }];
 [tmp5] = items;
@@ -42,7 +42,7 @@ function getSpringAnimationConfig(velocity) {
 }
 getSpringAnimationConfig.__workletHash = 9813770049776;
 getSpringAnimationConfig.__initData = tmp5;
-let closure_11 = { code: "(function PictureInPictureTsx2(){let[insets,withSpring,getSpringAnimationConfig]=this.__closure;return{marginTop:insets.top,marginBottom:withSpring(insets.bottom,getSpringAnimationConfig())};})" };
+let closure_11 = { code: "(function PictureInPictureTsx2(){let[workletInsetsTop,withSpring,workletInsetsBottom,getSpringAnimationConfig]=this.__closure;return{marginTop:workletInsetsTop,marginBottom:withSpring(workletInsetsBottom,getSpringAnimationConfig())};})" };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/components/PictureInPicture.tsx");
 
@@ -59,32 +59,34 @@ export default noop.memo(function PictureInPicture(preferredPosition) {
   const obj2 = { channelId: channel.id, forcedOrientation: shouldForcePipOrientation };
   const tmp7 = useWindowDimensionsDefault();
   [size2, c0] = noop.useState({ x: 0, y: 0, width, height, pageX: 0, pageY: 0 });
+  ({ bottom, top } = useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: true }).insets);
   const tmp8 = _slicedToArray(noop.useState({ x: 0, y: 0, width, height, pageX: 0, pageY: 0 }), 2);
-  items = [closure_11, useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: true }).insets, spring_spring.withSpring, getSpringAnimationConfig];
+  items = [closure_11, top, spring_spring.withSpring, bottom, getSpringAnimationConfig];
   c0 = undefined;
   let ref;
   c2 = undefined;
-  [tmp9, tmp10, tmp11, tmp12] = items;
+  c3 = undefined;
+  [tmp9, tmp10, tmp11, tmp12, tmp13] = items;
   class PictureInPictureTsx2 {
     constructor() {
-      obj = { marginTop: closure_0.top, marginBottom: closure_1(closure_0.bottom, closure_2()) };
+      obj = { marginTop: closure_0, marginBottom: closure_1(closure_2, closure_3()) };
       return obj;
     }
   }
-  const items1 = [tmp10, tmp11, tmp12];
+  const items1 = [tmp10, tmp11, tmp12, tmp13];
   PictureInPictureTsx2.__closure = items1;
-  PictureInPictureTsx2.__workletHash = 16667877031596;
+  PictureInPictureTsx2.__workletHash = 6562460207250;
   PictureInPictureTsx2.__initData = tmp9;
-  const animatedStyle = _mod1659.useAnimatedStyle(PictureInPictureTsx2);
+  const animatedStyle = _mod1660.useAnimatedStyle(PictureInPictureTsx2);
   const isViewingActivity = useIsViewingActivity.useIsViewingActivity({ channelId: channel.id });
   const obj5 = { channelId: channel.id };
   const tmp3Result = useIsViewingActivity;
   const size1 = { width: size.width, height: size.height, containerWidth: size2.width, containerHeight: size2.height, snapToCorners: !isViewingActivity, onPress: null };
-  let tmp15;
+  let tmp16;
   if (isViewingActivity) {
-    tmp15 = toggleFocus;
+    tmp16 = toggleFocus;
   }
-  size1.onPress = tmp15;
+  size1.onPress = tmp16;
   const draggablePip = useDraggablePip.useDraggablePip(size1);
   ({ gesture, draggableGridItemStyles } = draggablePip);
   ref = noop.useRef(null);
@@ -100,7 +102,7 @@ export default noop.memo(function PictureInPicture(preferredPosition) {
         const current = ref.current;
         current.measure((x, y, width, height, pageX, pageY) => {
           const size = { x, y, width, height, pageX, pageY };
-          _undefined(size);
+          marginTop(size);
         });
       }
     },
@@ -115,17 +117,17 @@ export default noop.memo(function PictureInPicture(preferredPosition) {
   }
   tmp3Result4 = PlatformUtils;
   items3[1] = elevationShadow;
-  obj8.children = jsx(_modDef1659.View, { style: items3, children: <hasOwnProperty>{children}</hasOwnProperty> });
+  obj8.children = jsx(_modDef1660.View, { style: items3, children: <hasOwnProperty>{children}</hasOwnProperty> });
   obj7.children = jsx(LegacyBaseButton.GestureDetector, { gesture, children: null });
   obj6.children = <hasOwnProperty ref={ref} style={tmp2.pipInnerContainer} pointerEvents="box-none" onLayout={function onLayout() {
     if (null != ref.current) {
       const current = ref.current;
       current.measure((x, y, width, height, pageX, pageY) => {
         const size = { x, y, width, height, pageX, pageY };
-        _undefined(size);
+        marginTop(size);
       });
     }
   }}>{null}</hasOwnProperty>;
-  return jsx(_modDef1659.View, { style: null, pointerEvents: "box-none", children: null });
+  return jsx(_modDef1660.View, { style: null, pointerEvents: "box-none", children: null });
 });
 export const DEFAULT_PIP_POSITION = PictureInPicturePositions.TOP_LEFT;

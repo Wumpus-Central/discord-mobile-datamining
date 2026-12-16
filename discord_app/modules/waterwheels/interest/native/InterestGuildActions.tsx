@@ -1,11 +1,11 @@
-// === Module 18691: InterestGuildActions ===
+// === Module 18706: InterestGuildActions ===
 
-// Module 18691 (InterestGuildActions)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5342 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
+// Module 18706 (InterestGuildActions)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5340 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5157 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5343 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5164 */;
 
 require = fn;
 let closure_8 = async function _joinInterestGuild(arg0) {
@@ -19,7 +19,7 @@ let closure_8 = async function _joinInterestGuild(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

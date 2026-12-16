@@ -1,22 +1,22 @@
-// === Module 12197: AppInteractionInfoActionSheet ===
+// === Module 12256: AppInteractionInfoActionSheet ===
 
-// Module 12197 (AppInteractionInfoActionSheet)
+// Module 12256 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import Pressables from "Pressables" /* 6930 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6953 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7716 */;
-import UserActionCreators from "UserActionCreators" /* 7927 */;
+import util from "util" /* 1114 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import Pressables from "Pressables" /* 6936 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6959 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
+import UserActionCreators from "UserActionCreators" /* 7933 */;
 import noop from "module_19" /* 19 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserRecord from "UserRecord" /* 1409 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { body: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -49,13 +49,13 @@ export default function AppInteractionInfoActionSheet(message) {
     return metroImportDefault(BottomSheetTitleHeader.BottomSheetTitleHeader, obj);
   }, items);
   if (interactionMetadata != null) {
-    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 7962).ApplicationIntegrationType.USER_INSTALL];
+    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 7968).ApplicationIntegrationType.USER_INSTALL];
   }
   dependencyMap = tmp3;
   const interactionMetadata2 = message.interactionMetadata;
   let tmp6;
   if (interactionMetadata2 != null) {
-    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 7962).ApplicationIntegrationType.GUILD_INSTALL];
+    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 7968).ApplicationIntegrationType.GUILD_INSTALL];
   }
   noop = tmp6;
   const interactionMetadata3 = message.interactionMetadata;
@@ -97,28 +97,28 @@ export default function AppInteractionInfoActionSheet(message) {
   }
   if (null != stateFromStores1) {
     const obj5 = { icon: null, label: null, subLabel: null };
-    const obj6 = { guild: stateFromStores1, size: tmp10(6772).GuildIconSizes.SMALL_32 };
-    obj5.icon = closure_7(onBack(6772), obj6);
+    const obj6 = { guild: stateFromStores1, size: tmp10(6778).GuildIconSizes.SMALL_32 };
+    obj5.icon = closure_7(onBack(6778), obj6);
     obj5.label = stateFromStores1.name;
-    let intl2 = tmp10(1113).intl;
+    let intl2 = tmp10(1114).intl;
     const obj7 = { application: message.author.username };
-    obj5.subLabel = intl2.formatToPlainString(tmp10(1113).t.ShLXXB, obj7);
-    let tmp25 = closure_7(tmp10(6921).TableRow, obj5);
-    const tmp28 = onBack(6772);
+    obj5.subLabel = intl2.formatToPlainString(tmp10(1114).t.ShLXXB, obj7);
+    let tmp25 = closure_7(tmp10(6927).TableRow, obj5);
+    const tmp28 = onBack(6778);
   } else {
     tmp25 = null;
     if (null != stateFromStores) {
       const obj8 = { icon: null, label: null, subLabel: null, onPress: null, arrow: true };
-      const obj9 = { user: stateFromStores, size: tmp10(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId };
-      obj8.icon = closure_7(tmp10(1188).Avatar, obj9);
+      const obj9 = { user: stateFromStores, size: tmp10(1189).AvatarSizes.REFRESH_MEDIUM_32, guildId };
+      obj8.icon = closure_7(tmp10(1189).Avatar, obj9);
       obj8.label = stateFromStores.username;
-      let intl = tmp10(1113).intl;
+      let intl = tmp10(1114).intl;
       const obj10 = { application: message.author.username };
-      obj8.subLabel = intl.formatToPlainString(tmp10(1113).t.ShLXXB, obj10);
+      obj8.subLabel = intl.formatToPlainString(tmp10(1114).t.ShLXXB, obj10);
       obj8.onPress = function onPress() {
         return showUserProfileActionSheetDefault({ userId: stateFromStores.id, channelId: message.channel_id });
       };
-      tmp25 = closure_7(tmp10(6921).TableRow, obj8);
+      tmp25 = closure_7(tmp10(6927).TableRow, obj8);
     }
   }
   const obj11 = { header: memo, bodyStyles: tmp.body, children: null };
@@ -126,17 +126,17 @@ export default function AppInteractionInfoActionSheet(message) {
   let tmp29Result = null;
   if (null != tmp16) {
     const obj12 = { icon: null, label: null, subLabel: null, onPress: null, arrow: true };
-    const obj13 = { user: tmp16, size: tmp10(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId };
-    obj12.icon = closure_7(tmp10(1188).Avatar, obj13);
+    const obj13 = { user: tmp16, size: tmp10(1189).AvatarSizes.REFRESH_MEDIUM_32, guildId };
+    obj12.icon = closure_7(tmp10(1189).Avatar, obj13);
     obj12.label = tmp16.username;
-    const intl3 = tmp10(1113).intl;
-    obj12.subLabel = intl3.string(tmp10(1113).t["04gxNg"]);
+    const intl3 = tmp10(1114).intl;
+    obj12.subLabel = intl3.string(tmp10(1114).t["04gxNg"]);
     obj12.onPress = function onPress() {
       return showUserProfileActionSheetDefault({ userId: id.id, channelId: message.channel_id });
     };
-    tmp29Result = closure_7(tmp10(6921).TableRow, obj12);
+    tmp29Result = closure_7(tmp10(6927).TableRow, obj12);
   }
   items5[1] = tmp29Result;
-  obj11.children = closure_8(message(7012).TableRowGroup, { hasIcons: true, children: items5 });
-  return closure_7(message(7717).BottomSheet, obj11);
+  obj11.children = closure_8(message(7018).TableRowGroup, { hasIcons: true, children: items5 });
+  return closure_7(message(7723).BottomSheet, obj11);
 };

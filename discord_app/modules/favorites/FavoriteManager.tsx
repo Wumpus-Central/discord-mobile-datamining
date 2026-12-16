@@ -1,12 +1,12 @@
-// === Module 20675: FavoriteManager ===
+// === Module 20695: FavoriteManager ===
 
-// Module 20675 (FavoriteManager)
-import FavoritesUtils from "FavoritesUtils" /* 5514 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10873 */;
+// Module 20695 (FavoriteManager)
+import FavoritesUtils from "FavoritesUtils" /* 5519 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10879 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 function handleChannelDelete(channel) {
@@ -127,7 +127,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -147,7 +147,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
             channel2 = channel.channel;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else {
           if (1 === tmp7) {
@@ -197,7 +197,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
   iter.next();
   return iter;
 };
-const FavoritesGuildSuggestionsStore = fn(18585);
+const FavoritesGuildSuggestionsStore = fn(18600);
 ({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {

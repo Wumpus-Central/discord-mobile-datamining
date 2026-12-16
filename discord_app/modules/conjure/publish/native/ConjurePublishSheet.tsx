@@ -1,18 +1,18 @@
-// === Module 19326: ConjurePublishSheet ===
+// === Module 19343: ConjurePublishSheet ===
 
-// Module 19326 (ConjurePublishSheet)
+// Module 19343 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import GuildIcon from "GuildIcon" /* 6772 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10940 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19325 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import GuildIcon from "GuildIcon" /* 6778 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10946 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19342 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -50,7 +50,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -172,7 +172,7 @@ function PublishSheetBody(project) {
             v1(entryPoint[18])(closure_128_0.id);
           }
           entryPoint = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp14) {
         entryPoint = tmp;
@@ -191,7 +191,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -228,7 +228,7 @@ function PublishSheetBody(project) {
             const obj = tmp2(entryPoint[13]);
           }
           entryPoint = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp18) {
         entryPoint = tmp;
@@ -369,7 +369,7 @@ function PublishDestination(destination) {
     let name = destination.guild.name;
   } else {
     const intl = util.intl;
-    name = intl.string(_modDef4443["11Xr/r"]);
+    name = intl.string(_modDef4451["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: null };
   if ("server" === destination.type) {
@@ -386,9 +386,9 @@ function PublishDestination(destination) {
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: null };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: null };
-  const intl2 = tmp8(1113).intl;
-  obj5.children = intl2.string(_modDef4443.XHjO6t);
-  const items1 = [tmp10(tmp8(5826).Text, obj5), tmp10(tmp8(5826).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  const intl2 = tmp8(1114).intl;
+  obj5.children = intl2.string(_modDef4451.XHjO6t);
+  const items1 = [tmp10(tmp8(5831).Text, obj5), tmp10(tmp8(5831).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   obj4.children = items1;
   items[1] = React6(View, obj4);
   obj.children = items;
@@ -397,7 +397,7 @@ function PublishDestination(destination) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = { content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerError: null, footerBody: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 };
@@ -408,7 +408,7 @@ let closure_10 = createStyles.createStyles((arg0) => {
   obj.footerBody = { flexDirection: "row", alignItems: "center", justifyContent: "flex-end", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12 };
   return obj;
 });
-createStyles = fn(5307);
+createStyles = fn(5310);
 let obj3 = { destination: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, destinationText: null };
 let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj3.destinationText = { flexShrink: 1, gap: nativeDefault.space.PX_4 / 2 };

@@ -1,8 +1,8 @@
-// === Module 17121: AuthSessionsActionCreators ===
+// === Module 17136: AuthSessionsActionCreators ===
 
-// Module 17121 (AuthSessionsActionCreators)
+// Module 17136 (AuthSessionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -33,7 +33,7 @@ let closure_6 = async function _logOutSessions(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_6 = async function _logOutSessions(arg0) {
             items = length;
             if (num2 === length.length) {
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             items = [length];

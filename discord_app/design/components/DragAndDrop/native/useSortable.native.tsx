@@ -1,8 +1,8 @@
-// === Module 15104: useSortable ===
+// === Module 15115: useSortable ===
 
-// Module 15104 (useSortable)
-import util from "util" /* 1113 */;
-import _modDef2265 from "module_2265" /* 2265 */;
+// Module 15115 (useSortable)
+import util from "util" /* 1114 */;
+import _modDef2266 from "module_2266" /* 2266 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -43,15 +43,15 @@ export function useSortable(id, accessibilityLabel) {
   const getAccessibilityLabel = noop.useCallback(() => _undefined5.current, []);
   let obj2 = require("SortableListContext");
   const tmp = _require;
-  const animatedRef = require("module_1659").useAnimatedRef();
-  let obj4 = require("module_1659");
-  const sharedValue = require("module_1659").useSharedValue(false);
-  const obj5 = require("module_1659");
-  const sharedValue1 = require("module_1659").useSharedValue(id);
-  const obj6 = require("module_1659");
-  const sharedValue2 = require("module_1659").useSharedValue(c6);
+  const animatedRef = require("module_1660").useAnimatedRef();
+  let obj4 = require("module_1660");
+  const sharedValue = require("module_1660").useSharedValue(false);
+  const obj5 = require("module_1660");
+  const sharedValue1 = require("module_1660").useSharedValue(id);
+  const obj6 = require("module_1660");
+  const sharedValue2 = require("module_1660").useSharedValue(c6);
   ref = noop.useRef(c6);
-  const obj7 = require("module_1659");
+  const obj7 = require("module_1660");
   items = [c7, sharedValue, disabled, dragDisabled, dragSource, id, dropTarget, sharedValue2, gap, require("spring/spring").withSpring, c5];
   _require = undefined;
   c4 = undefined;
@@ -153,7 +153,7 @@ export function useSortable(id, accessibilityLabel) {
   useSortableNativeTsx1.__closure = items1;
   useSortableNativeTsx1.__workletHash = 11794252154947;
   useSortableNativeTsx1.__initData = tmp10;
-  const animatedStyle = require("module_1659").useAnimatedStyle(useSortableNativeTsx1);
+  const animatedStyle = require("module_1660").useAnimatedStyle(useSortableNativeTsx1);
   const items2 = [sharedValue2, sharedValue];
   const callback1 = obj3.useCallback((arg0) => {
     const current = ref.current;
@@ -245,7 +245,7 @@ export function useSortable(id, accessibilityLabel) {
     const size = { width: layout.width, height: layout.height };
     callback3(size);
   }, items6);
-  const items7 = [c8, gestureState, isScrolling, sharedValue1, id, tmp(5837).withSpring, c4];
+  const items7 = [c8, gestureState, isScrolling, sharedValue1, id, tmp(5842).withSpring, c4];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -306,14 +306,14 @@ export function useSortable(id, accessibilityLabel) {
       if (!c7) {
         let obj = { accessibilityHint: null, accessibilityActions: null, onAccessibilityAction: null };
         const intl = util.intl;
-        obj.accessibilityHint = intl.string(_modDef2265.IdLbJn);
+        obj.accessibilityHint = intl.string(_modDef2266.IdLbJn);
         const obj2 = { name: "move-up", label: null };
         const intl2 = util.intl;
-        obj2.label = intl2.string(_modDef2265.mRmvIb);
+        obj2.label = intl2.string(_modDef2266.mRmvIb);
         items = [obj2, ];
         const obj3 = { name: "move-down", label: null };
         const intl3 = util.intl;
-        obj3.label = intl3.string(_modDef2265.xjVHBb);
+        obj3.label = intl3.string(_modDef2266.xjVHBb);
         items[1] = obj3;
         obj.accessibilityActions = items;
         obj.onAccessibilityAction = function onAccessibilityAction(nativeEvent) {
@@ -327,7 +327,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = { accessibilityHint: "t", accessibilityActions: "code", onAccessibilityAction: "position" };
+    obj = { accessibilityHint: "right", accessibilityActions: "unicodeVersion", onAccessibilityAction: "guild_id" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

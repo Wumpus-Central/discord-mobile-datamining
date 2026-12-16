@@ -1,23 +1,24 @@
-// === Module 14943: ProductDetailsActionSheetPurchaseSection ===
+// === Module 14953: ProductDetailsActionSheetPurchaseSection ===
 
-// Module 14943 (ProductDetailsActionSheetPurchaseSection)
+// Module 14953 (ProductDetailsActionSheetPurchaseSection)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5734 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6063 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
-import OrbsIcon from "OrbsIcon" /* 8838 */;
-import openGiftModal from "openGiftModal" /* 14024 */;
+import util from "util" /* 1114 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6068 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import OrbsIcon from "OrbsIcon" /* 8844 */;
+import openGiftModal from "openGiftModal" /* 14031 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8435 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;
 
 require = fn;
 function GiftButton(onTrackPress) {
@@ -26,14 +27,21 @@ function GiftButton(onTrackPress) {
     variant = "primary";
   }
   onTrackPress = onTrackPress.onTrackPress;
-  let obj = { size: "lg", variant, icon: null, onPress: null, accessibilityLabel: null };
+  const tmp = closure_18();
+  const shopGiftIconTrinketAnimationUrl = require("useShopGiftIconTrinketAnimationUrl").useShopGiftIconTrinketAnimationUrl();
+  let obj = require("useShopGiftIconTrinketAnimationUrl");
+  items = [AccessibilityStore];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
+  let obj3 = { size: "lg", variant, icon: null, onPress: null, accessibilityLabel: null };
   if ("primary" === variant) {
     let TEXT_STRONG = require("native").colors.WHITE;
+    let tmp8 = importDefault;
   } else {
     TEXT_STRONG = require("native").colors.TEXT_STRONG;
+    tmp8 = importDefault;
   }
-  obj.icon = closure_13(require("GiftIcon").GiftIcon, { size: "md", color: TEXT_STRONG });
-  obj.onPress = function onPress() {
+  obj3.icon = closure_14(require("GiftIcon").GiftIcon, { size: "md", color: TEXT_STRONG });
+  obj3.onPress = function onPress() {
     if (onTrackPress != null) {
       tmp(constants.SEND_AS_GIFT);
     }
@@ -42,8 +50,22 @@ function GiftButton(onTrackPress) {
     const obj3 = { skuId: skuId.skuId, analyticsLocations };
   };
   const intl = require("util").intl;
-  obj.accessibilityLabel = intl.string(require("util").t.PEjaCx);
-  return closure_13(require("IconButton").IconButton, obj);
+  obj3.accessibilityLabel = intl.string(require("util").t.PEjaCx);
+  const tmp6Result = closure_14(require("IconButton").IconButton, obj3);
+  let tmp11 = tmp6Result;
+  if (null != shopGiftIconTrinketAnimationUrl) {
+    const obj4 = { children: null };
+    const items1 = [tmp6Result, ];
+    const obj5 = { source: null, style: null, resizeMode: "contain", enableAnimation: null, pointerEvents: "none", accessible: false };
+    const obj6 = { uri: shopGiftIconTrinketAnimationUrl };
+    obj5.source = obj6;
+    obj5.style = tmp.trinketAnimation;
+    obj5.enableAnimation = !stateFromStores;
+    items1[1] = closure_14(tmp8(tmp3[19]), obj5);
+    obj4.children = items1;
+    tmp11 = closure_15(View, obj4);
+  }
+  return tmp11;
 }
 function VCButton(balance) {
   balance = balance.balance;
@@ -62,13 +84,13 @@ function VCButton(balance) {
   let navigation;
   let analyticsLocations;
   closure_8 = undefined;
-  const tmp = closure_17();
+  const tmp = closure_18();
   noop = tmp;
-  const virtualCurrencyData = balance(9626).useVirtualCurrencyData(product, flag);
+  const virtualCurrencyData = balance(9632).useVirtualCurrencyData(product, flag);
   ({ price, canAfford } = virtualCurrencyData);
-  let obj = balance(9626);
-  let isPartiallyOwnedBundle = balance(9644).useProductDisableState(product.skuId).isDisabled;
-  let obj2 = balance(9644);
+  let obj = balance(9632);
+  let isPartiallyOwnedBundle = balance(9650).useProductDisableState(product.skuId).isDisabled;
+  let obj2 = balance(9650);
   if (!isPartiallyOwnedBundle) {
     isPartiallyOwnedBundle = !canAfford;
   }
@@ -80,38 +102,38 @@ function VCButton(balance) {
   } else {
     str = "primary";
   }
-  obj3 = balance(8941);
-  color = balance(5846).useButtonTextColorStyles(str);
-  const tmp2Result = balance(5846);
-  navigation = balance(1506).useNavigation();
+  obj3 = balance(8947);
+  color = balance(5851).useButtonTextColorStyles(str);
+  const tmp2Result = balance(5851);
+  navigation = balance(1507).useNavigation();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
   closure_8 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14944, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14955, dependencyMap.paths), {
       skuId: product.skuId,
       analyticsLocations,
       onCheckoutSuccess(arg0) {
-        const collectiblesPurchases = balance(8418).fetchCollectiblesPurchases();
-        const obj = balance(8418);
-        product(5873).popWithKey(ORB_CHECKOUT_MODAL);
-        if (product.skuId === analyticsLocations.ORB_PROFILE_BADGE) {
+        const collectiblesPurchases = balance(8424).fetchCollectiblesPurchases();
+        const obj = balance(8424);
+        product(5878).popWithKey(ORB_CHECKOUT_MODAL);
+        if (product.skuId === constants.ORB_PROFILE_BADGE) {
           const obj3 = {
             modalKey,
             onPressViewBadge() {
-                return navigation.navigate(constants2.YOU, { showOrbsBadgeCoachmark: true });
+                return navigation.navigate(constants3.YOU, { showOrbsBadgeCoachmark: true });
               },
             orbBalancePriorToPurchase
           };
-          product(5873).pushLazy(balance(2125)(14951, dependencyMap.paths), obj3, modalKey);
-          const tmp4Result = product(5873);
+          product(5878).pushLazy(balance(2126)(14962, dependencyMap.paths), obj3, modalKey);
+          const tmp4Result = product(5878);
         } else {
           const ALL = balance(1074).FractionalPremiumSKUsSets.ALL;
           if (ALL.has(product.skuId)) {
             const obj4 = { skuId: product.skuId, consumed: null, onPressExplorePerks: null, onPressViewCredits: null };
             const first = arg0.entitlements[0];
             let flag;
-            const tmp4Result3 = product(5735);
+            const tmp4Result3 = product(5740);
             if (first != null) {
               flag = first.consumed;
             }
@@ -120,36 +142,36 @@ function VCButton(balance) {
             }
             obj4.consumed = flag;
             obj4.onPressExplorePerks = function onPressExplorePerks() {
-              navigation.navigate(constants.PREMIUM);
-              product(5735).hideActionSheet();
+              navigation.navigate(constants2.PREMIUM);
+              product(5740).hideActionSheet();
             };
             obj4.onPressViewCredits = function onPressViewCredits() {
-              navigation.navigate(constants.PREMIUM_MANAGE_PLAN);
-              product(5735).hideActionSheet();
+              navigation.navigate(constants2.PREMIUM_MANAGE_PLAN);
+              product(5740).hideActionSheet();
             };
-            tmp4Result3.openLazy(balance(2125)(14952, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
-            const tmp10 = balance(2125)(14952, dependencyMap.paths);
+            tmp4Result3.openLazy(balance(2126)(14963, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
+            const tmp10 = balance(2126)(14963, dependencyMap.paths);
           } else {
             const obj5 = { product, useCategoryImage: true, showOrbBalancePill: true, orbBalancePriorToPurchase, stageCollectibleChangeForEditProfile };
-            product(10501).open(obj5);
-            const tmp4Result4 = product(10501);
+            product(10507).open(obj5);
+            const tmp4Result4 = product(10507);
           }
         }
-        const obj2 = product(5873);
+        const obj2 = product(5878);
       }
     }, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;
   } else {
-    const intl2 = tmp2(1113).intl;
+    const intl2 = tmp2(1114).intl;
     let obj4 = {
       orbPrice: price.amount,
       orbIconHook() {
-          return state(OrbsIcon.OrbsIcon, { size: "sm", color: color.color }, "orbs-icon");
+          return gesture(OrbsIcon.OrbsIcon, { size: "sm", color: color.color }, "orbs-icon");
         }
     };
-    const formatResult = intl2.format(tmp2(1113).t.JC15qj, obj4);
+    const formatResult = intl2.format(tmp2(1114).t.JC15qj, obj4);
     const _Array = Array;
     let arr3 = formatResult;
     if (!Array.isArray(formatResult)) {
@@ -157,16 +179,16 @@ function VCButton(balance) {
       arr3 = items1;
     }
     let obj5 = { style: tmp.orbsButtonLabel, accessibilityLabel: null, children: null };
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const obj6 = { orbPrice: price.amount };
-    obj5.accessibilityLabel = intl.formatToPlainString(tmp2(1113).t.yi41qQ, obj6);
+    obj5.accessibilityLabel = intl.formatToPlainString(tmp2(1114).t.yi41qQ, obj6);
     obj5.children = arr3.map((children, index) => {
       if (typeof children === "string") {
         const obj = { style: null, variant: "body-md/semibold", color: "none", children: null };
         items = [orbsButtonText.orbsButtonText, closure_5];
         obj.style = items;
         obj.children = children;
-        let tmp7 = state(Text_Text.Text, obj, index);
+        let tmp7 = gesture(Text_Text.Text, obj, index);
       } else {
         tmp7 = children;
       }
@@ -175,7 +197,7 @@ function VCButton(balance) {
     const obj7 = { style: tmp.buttonContainer, children: null };
     const obj8 = {
       loading: false,
-      textElement: closure_13(color, obj5),
+      textElement: closure_14(color, obj5),
       onPress() {
           if (dependencyMap != null) {
             tmp(constants.BUY_WITH_ORBS);
@@ -187,10 +209,10 @@ function VCButton(balance) {
       variant: str,
       grow: true
     };
-    obj7.children = closure_13(tmp2(5841).BaseTextButton, obj8);
-    return closure_13(color, obj7);
+    obj7.children = closure_14(tmp2(5846).BaseTextButton, obj8);
+    return closure_14(color, obj7);
   }
-  const tmp2Result2 = balance(1506);
+  const tmp2Result2 = balance(1507);
 }
 function PurchaseDisclaimer(arg0) {
   ({ product, buyButtonLabel } = arg0);
@@ -200,28 +222,29 @@ function PurchaseDisclaimer(arg0) {
     const obj = { buyButtonLabel, paidServiceTermURL: constants2.PAID_TERMS };
     children = intl.format(util.t.iIglwJ, obj);
   }
-  return state(Text_Text.Text, { variant: "footnote/normal", color: "text-muted", children });
+  return gesture(Text_Text.Text, { variant: "footnote/normal", color: "text-muted", children });
 }
 const View = fn(17).View;
 const CollectiblesShopConstants = fn(1073);
-({ EXTERNAL_PRODUCT_SKU_IDS: metroImportDefault, ShopCtaEnum: closure_8 } = CollectiblesShopConstants);
+({ EXTERNAL_PRODUCT_SKU_IDS: closure_8, ShopCtaEnum: closure_9 } = CollectiblesShopConstants);
 const Constants = fn(1071);
-({ MarketingURLs: closure_9, UserSettingsSections: closure_10 } = Constants);
-const RootNavigatorScreen = fn(10511).RootNavigatorScreen;
-const PremiumTypes = fn(1391).PremiumTypes;
+({ MarketingURLs: closure_10, UserSettingsSections: closure_11 } = Constants);
+const RootNavigatorScreen = fn(10517).RootNavigatorScreen;
+const PremiumTypes = fn(1392).PremiumTypes;
 const jsxProd = fn(21);
-({ jsx: map1, jsxs: closure_14 } = jsxProd);
+({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const ORB_BADGE_COLLECTED_MODAL = "ORB_BADGE_COLLECTED_MODAL";
 const ORB_CHECKOUT_MODAL = "ORB_CHECKOUT_MODAL";
-const createStyles = fn(5307);
-let obj2 = { container: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 }, purchaseSection: null, buttonContainer: null, orbsButtonLabel: null, orbsButtonText: null };
+const createStyles = fn(5310);
+let obj2 = { container: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 }, purchaseSection: null, buttonContainer: null, orbsButtonLabel: null, orbsButtonText: null, trinketAnimation: null };
 let obj3 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 };
 obj2.purchaseSection = { gap: nativeDefault.space.PX_12 };
 let obj4 = { gap: nativeDefault.space.PX_12 };
 obj2.buttonContainer = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
 obj2.orbsButtonLabel = { flexDirection: "row", alignItems: "center" };
 obj2.orbsButtonText = { flexShrink: 1 };
-let closure_17 = createStyles.createStyles(obj2);
+obj2.trinketAnimation = { position: "absolute", top: -8, left: -8, width: 64, height: 64 };
+let closure_18 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/native/ProductDetailsActionSheetPurchaseSection.tsx");
 
@@ -233,13 +256,13 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   c5 = undefined;
   c6 = undefined;
   let handleClaim;
-  const tmp = closure_17();
+  const tmp = closure_18();
   const currentUser = require("useCurrentUser").useCurrentUser();
   let obj = require("useCurrentUser");
   const productPurchaseState = require("useProductPurchaseState").useProductPurchaseState(product);
   ({ isPartiallyOwnedBundle, isPurchased } = productPurchaseState);
   let obj2 = require("useProductPurchaseState");
-  items = [c6];
+  items = [handleClaim];
   const items1 = [product];
   let obj3 = require("initialize");
   const isPremiumSubscriber = require("useIsPremiumSubscriber").useIsPremiumSubscriber(PremiumTypes.TIER_2);
@@ -252,8 +275,8 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   const obj7 = require("CollectiblesUtils");
   const result2 = require("CollectiblesProductUtils").isOrbsExclusiveProduct(product);
   const obj8 = require("CollectiblesProductUtils");
-  const balance = require("module_9627").useFetchVirtualCurrencyBalance().balance;
-  const obj9 = require("module_9627");
+  const balance = require("module_9633").useFetchVirtualCurrencyBalance().balance;
+  const obj9 = require("module_9633");
   const nativePaymentsConnected = require("NativePaymentHooks").useNativeIAPPayments().nativePaymentsConnected;
   const obj10 = require("NativePaymentHooks");
   closure_4 = require("ShopStandalonePdpMobileExperiment").useIsShopStandalonePdpMobileEnabled("product_details_action_sheet");
@@ -281,13 +304,13 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   const obj15 = { style: items2, children: null };
   items2[1] = { paddingBottom: PX_16 };
   if (isPurchased) {
-    let tmp33Result = product.type !== tmp2(onTrackPress[33]).CollectiblesItemType.EXTERNAL_SKU;
+    let tmp33Result = product.type !== tmp2(onTrackPress[37]).CollectiblesItemType.EXTERNAL_SKU;
     if (tmp33Result) {
       const obj16 = { style: tmp.buttonContainer, children: null };
       if (canUseNow) {
         const obj17 = { loading: isApplying, text: null, onPress: null, size: "lg", grow: true };
-        const intl9 = tmp2(onTrackPress[15]).intl;
-        obj17.text = intl9.string(tmp2(onTrackPress[15]).t.MAS7uK);
+        const intl9 = tmp2(onTrackPress[18]).intl;
+        obj17.text = intl9.string(tmp2(onTrackPress[18]).t.MAS7uK);
         obj17.onPress = function onPress() {
           if (onTrackPress != null) {
             tmp(constants.USE_NOW);
@@ -297,8 +320,8 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
         let obj18 = obj17;
       } else {
         obj18 = { text: null, onPress: null, size: "lg", grow: true };
-        const intl8 = tmp2(onTrackPress[15]).intl;
-        obj18.text = intl8.string(tmp2(onTrackPress[15]).t["2p2aYz"]);
+        const intl8 = tmp2(onTrackPress[18]).intl;
+        obj18.text = intl8.string(tmp2(onTrackPress[18]).t["2p2aYz"]);
         obj18.onPress = function onPress() {
           if (onTrackPress != null) {
             tmp(constants.EDIT_PROFILE);
@@ -306,14 +329,14 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
           _undefined2();
         };
       }
-      const items3 = [closure_13(tmp2(onTrackPress[49]).Button, obj18), ];
+      const items3 = [closure_14(tmp2(onTrackPress[52]).Button, obj18), ];
       if (canGiftProduct) {
         const obj19 = { product, analyticsLocations, onTrackPress };
-        canGiftProduct = closure_13(GiftButton, obj19);
+        canGiftProduct = closure_14(GiftButton, obj19);
       }
       items3[1] = canGiftProduct;
       obj16.children = items3;
-      tmp33Result = closure_14(tmp17, obj16);
+      tmp33Result = closure_15(tmp17, obj16);
     }
     let tmp22Result1 = tmp33Result;
   } else {
@@ -321,7 +344,7 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
       if (!isPremiumSubscriber) {
         if (!result1) {
           const obj20 = { onTrackPress };
-          tmp22Result1 = closure_13(tmp2(onTrackPress[50]).UnlockWithNitroButton, obj20);
+          tmp22Result1 = closure_14(tmp2(onTrackPress[53]).UnlockWithNitroButton, obj20);
         }
       }
     }
@@ -331,7 +354,7 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
         let tmp16Result5 = canAfford;
         if (canAfford) {
           const obj22 = { product, hasShopDiscount: canUseShopDiscountsResult, balance, onTrackPress, stageCollectibleChangeForEditProfile };
-          tmp16Result5 = closure_13(VCButton, obj22);
+          tmp16Result5 = closure_14(VCButton, obj22);
         }
         const items4 = [tmp16Result5, , , ];
         let tmp22Result = !result2;
@@ -375,7 +398,7 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
             str2 = "secondary";
           }
           obj24.variant = str2;
-          const items5 = [closure_13(tmp2(onTrackPress[49]).Button, obj24), ];
+          const items5 = [closure_14(tmp2(onTrackPress[52]).Button, obj24), ];
           let tmp16Result6 = canGiftProduct;
           if (canGiftProduct) {
             const obj25 = { product, analyticsLocations, variant: null, onTrackPress: null };
@@ -384,50 +407,50 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
             }
             obj25.variant = str;
             obj25.onTrackPress = onTrackPress;
-            tmp16Result6 = closure_13(GiftButton, obj25);
+            tmp16Result6 = closure_14(GiftButton, obj25);
           }
           items5[1] = tmp16Result6;
           obj23.children = items5;
-          tmp22Result = closure_14(tmp17, obj23);
+          tmp22Result = closure_15(tmp17, obj23);
         }
         items4[1] = tmp22Result;
         let tmp16Result7 = !canAfford;
         if (!canAfford) {
           const obj26 = { product, hasShopDiscount: canUseShopDiscountsResult, balance, shouldPrioritizeFiat: isFiatExclusiveTargetedOfferPromotion, onTrackPress, stageCollectibleChangeForEditProfile };
-          tmp16Result7 = closure_13(VCButton, obj26);
+          tmp16Result7 = closure_14(VCButton, obj26);
         }
         items4[2] = tmp16Result7;
         let tmp16Result8 = !result2;
         if (!result2) {
           const obj27 = { product, buyButtonLabel: discountPromotionPurchaseCtaText };
-          tmp16Result8 = closure_13(PurchaseDisclaimer, obj27);
+          tmp16Result8 = closure_14(PurchaseDisclaimer, obj27);
         }
         items4[3] = tmp16Result8;
         obj21.children = items4;
-        tmp22Result1 = closure_14(tmp17, obj21);
-      } else if (product.type === tmp2(onTrackPress[33]).CollectiblesItemType.BUNDLE) {
-        const intl6 = tmp2(onTrackPress[15]).intl;
-        let stringResult = intl6.string(tmp2(onTrackPress[15]).t.V1AWw0);
-      } else if (product.type === tmp2(onTrackPress[33]).CollectiblesItemType.PROFILE_EFFECT) {
-        const intl5 = tmp2(onTrackPress[15]).intl;
-        stringResult = intl5.string(tmp2(onTrackPress[15]).t.kAeDcK);
-      } else if (product.type === tmp2(onTrackPress[33]).CollectiblesItemType.NAMEPLATE) {
-        const intl4 = tmp2(onTrackPress[15]).intl;
-        stringResult = intl4.string(tmp2(onTrackPress[15]).t.H3vhqU);
-      } else if (product.type === tmp2(onTrackPress[33]).CollectiblesItemType.AVATAR_DECORATION) {
-        const intl3 = tmp2(onTrackPress[15]).intl;
-        stringResult = intl3.string(tmp2(onTrackPress[15]).t.AQ0Veg);
-      } else if (product.type === tmp2(onTrackPress[33]).CollectiblesItemType.PROFILE_FRAME) {
-        let intl2 = tmp2(onTrackPress[15]).intl;
-        stringResult = intl2.string(tmp2(onTrackPress[15]).t.BlSW1e);
+        tmp22Result1 = closure_15(tmp17, obj21);
+      } else if (product.type === tmp2(onTrackPress[37]).CollectiblesItemType.BUNDLE) {
+        const intl6 = tmp2(onTrackPress[18]).intl;
+        let stringResult = intl6.string(tmp2(onTrackPress[18]).t.V1AWw0);
+      } else if (product.type === tmp2(onTrackPress[37]).CollectiblesItemType.PROFILE_EFFECT) {
+        const intl5 = tmp2(onTrackPress[18]).intl;
+        stringResult = intl5.string(tmp2(onTrackPress[18]).t.kAeDcK);
+      } else if (product.type === tmp2(onTrackPress[37]).CollectiblesItemType.NAMEPLATE) {
+        const intl4 = tmp2(onTrackPress[18]).intl;
+        stringResult = intl4.string(tmp2(onTrackPress[18]).t.H3vhqU);
+      } else if (product.type === tmp2(onTrackPress[37]).CollectiblesItemType.AVATAR_DECORATION) {
+        const intl3 = tmp2(onTrackPress[18]).intl;
+        stringResult = intl3.string(tmp2(onTrackPress[18]).t.AQ0Veg);
+      } else if (product.type === tmp2(onTrackPress[37]).CollectiblesItemType.PROFILE_FRAME) {
+        let intl2 = tmp2(onTrackPress[18]).intl;
+        stringResult = intl2.string(tmp2(onTrackPress[18]).t.BlSW1e);
       } else {
-        let intl = tmp2(onTrackPress[15]).intl;
-        stringResult = intl.string(tmp2(onTrackPress[15]).t.AQ0Veg);
+        let intl = tmp2(onTrackPress[18]).intl;
+        stringResult = intl.string(tmp2(onTrackPress[18]).t.AQ0Veg);
       }
     }
     const obj28 = { text: null, loading: null, onPress: null, size: "lg", grow: true };
-    const intl7 = tmp2(onTrackPress[15]).intl;
-    obj28.text = intl7.string(tmp2(onTrackPress[15]).t.zp6caO);
+    const intl7 = tmp2(onTrackPress[18]).intl;
+    obj28.text = intl7.string(tmp2(onTrackPress[18]).t.zp6caO);
     obj28.loading = nativePaymentsConnected(obj3.useStateFromStoresArray(items, () => {
       items = [CollectiblesPurchaseStore.isClaiming === product.skuId];
       return items;
@@ -438,8 +461,8 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
       }
       handleClaim();
     };
-    tmp22Result1 = closure_13(tmp2(onTrackPress[49]).Button, obj28);
+    tmp22Result1 = closure_14(tmp2(onTrackPress[52]).Button, obj28);
   }
   obj15.children = tmp22Result1;
-  return closure_13(c5, obj15);
+  return closure_14(c5, obj15);
 };

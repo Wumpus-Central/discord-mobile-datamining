@@ -1,9 +1,9 @@
-// === Module 12293: sendGameOrganizationInvite ===
+// === Module 12352: sendGameOrganizationInvite ===
 
-// Module 12293 (sendGameOrganizationInvite)
-import util from "util" /* 1113 */;
-import shared from "shared" /* 5314 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12294 */;
+// Module 12352 (sendGameOrganizationInvite)
+import util from "util" /* 1114 */;
+import shared from "shared" /* 5317 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12353 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -27,7 +27,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -118,8 +118,8 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
     }
   })();
 };
-const setSendState = fn(10862).setSendState;
-const InviteSendStates = fn(5937).InviteSendStates;
+const setSendState = fn(10868).setSendState;
+const InviteSendStates = fn(5942).InviteSendStates;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_organization_invites/sendGameOrganizationInvite.tsx");

@@ -1,17 +1,17 @@
-// === Module 19799: ThreadList ===
+// === Module 19816: ThreadList ===
 
-// Module 19799 (ThreadList)
-import util from "util" /* 1113 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5367 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TableRow from "TableRow" /* 6921 */;
-import _mod7691 from "module_7691" /* 7691 */;
-import RowButton from "RowButton" /* 8321 */;
-import ThreadPlusIcon from "ThreadPlusIcon" /* 13303 */;
-import ThreadListTableRowDefault from "ThreadListTableRow" /* 19800 */;
-import ThreadListEmptyDefault from "ThreadListEmpty" /* 19802 */;
-import ThreadListLoadingIndicatorDefault from "ThreadListLoadingIndicator" /* 19803 */;
+// Module 19816 (ThreadList)
+import util from "util" /* 1114 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import native from "native" /* 5370 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TableRow from "TableRow" /* 6927 */;
+import _mod7697 from "module_7697" /* 7697 */;
+import RowButton from "RowButton" /* 8327 */;
+import ThreadPlusIcon from "ThreadPlusIcon" /* 13360 */;
+import ThreadListTableRowDefault from "ThreadListTableRow" /* 19817 */;
+import ThreadListEmptyDefault from "ThreadListEmpty" /* 19819 */;
+import ThreadListLoadingIndicatorDefault from "ThreadListLoadingIndicator" /* 19820 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,9 +48,9 @@ function EnterExitCrossFadeContainer(state) {
   if (state === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("module_1659").useSharedValue(num);
-  let obj = require("module_1659");
-  items = [closure_13, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, closure_12, state, require("native").TransitionStates, require("module_1712").scheduleOnRN, cleanUp];
+  const sharedValue = require("module_1660").useSharedValue(num);
+  let obj = require("module_1660");
+  items = [closure_13, require("spring/spring").withSpring, sharedValue, require("springPresets").springStandard, closure_12, state, require("native").TransitionStates.YEETED, require("module_1713").scheduleOnRN, cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -83,7 +83,7 @@ function EnterExitCrossFadeContainer(state) {
           if (state) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -99,7 +99,7 @@ function EnterExitCrossFadeContainer(state) {
       items1[2] = tmp7;
       items1[3] = tmp8;
       ThreadListTsx1.__closure = items1;
-      ThreadListTsx1.__workletHash = 18145764964;
+      ThreadListTsx1.__workletHash = 14130713642470;
       ThreadListTsx1.__initData = tmp4;
       obj.opacity = tmp(value, tmp3, "respect-motion-settings", ThreadListTsx1);
       return obj;
@@ -107,10 +107,10 @@ function EnterExitCrossFadeContainer(state) {
   }
   let items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
   ThreadListTsx2.__closure = items1;
-  ThreadListTsx2.__workletHash = 5121386856921;
+  ThreadListTsx2.__workletHash = 7097799447741;
   ThreadListTsx2.__initData = tmp4;
   const items2 = [sharedValue, state];
-  const animatedStyle = require("module_1659").useAnimatedStyle(ThreadListTsx2);
+  const animatedStyle = require("module_1660").useAnimatedStyle(ThreadListTsx2);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -121,7 +121,7 @@ function EnterExitCrossFadeContainer(state) {
   const obj2 = { style: null, children: <c5 style={contentContainerStyle}>{children}</c5> };
   const items3 = [absoluteFill.absoluteFill, animatedStyle];
   obj2.style = items3;
-  return jsx(_modDef1659.View, { style: null, children: <c5 style={contentContainerStyle}>{children}</c5> });
+  return jsx(_modDef1660.View, { style: null, children: <c5 style={contentContainerStyle}>{children}</c5> });
 }
 function getThreadListStateKey(arg0) {
   return arg0;
@@ -129,11 +129,11 @@ function getThreadListStateKey(arg0) {
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 let jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles({ container: { flex: 1, flexGrow: 1 }, center: { justifyContent: "center", alignItems: "center" }, header: { marginTop: 24, marginBottom: 10 }, footer: { marginVertical: 16, justifyContent: "center", alignItems: "center" }, section: { marginTop: 16, marginBottom: 8 } });
 const set = new Set();
-let closure_12 = { code: "(function ThreadListTsx1(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})" };
-let closure_13 = { code: "(function ThreadListTsx2(){let[withSpring,opacity,springStandard,_worklet_18145764964_init_data,state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function ThreadListTsx1Factory([_worklet_18145764964_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const ThreadListTsx1=function(finished){if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};ThreadListTsx1.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];ThreadListTsx1.__workletHash=18145764964;ThreadListTsx1.__initData=_worklet_18145764964_init_data;return ThreadListTsx1;}([_worklet_18145764964_init_data,state,TransitionStates,scheduleOnRN,cleanUp]))};})" };
+let closure_12 = { code: "(function ThreadListTsx1(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})" };
+let closure_13 = { code: "(function ThreadListTsx2(){let[withSpring,opacity,springStandard,_worklet_14130713642470_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function ThreadListTsx1Factory([_worklet_14130713642470_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const ThreadListTsx1=function(finished){if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};ThreadListTsx1.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];ThreadListTsx1.__workletHash=14130713642470;ThreadListTsx1.__initData=_worklet_14130713642470_init_data;return ThreadListTsx1;}([_worklet_14130713642470_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]))};})" };
 let closure_15 = { LIST: "list", EMPTY: "empty", LOADING: "loading" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/native/components/redesign/ThreadList.tsx");
@@ -262,7 +262,7 @@ export default function ThreadList(onCreateThreadPress) {
       }
       obj5.ListFooterComponentStyle = footer;
       obj5.contentContainerStyle = contentContainerStyle;
-      obj.children = jsx(_mod7691.AnimatedFlashList, { data: memo, ListHeaderComponent: memo2, ListHeaderComponentStyle: closure_3.header, renderItem, keyExtractor, onEndReached, onEndReachedThreshold: 0.4, accessibilityLabel: null, ListFooterComponent: null, ListFooterComponentStyle: null, contentContainerStyle: null });
+      obj.children = jsx(_mod7697.AnimatedFlashList, { data: memo, ListHeaderComponent: memo2, ListHeaderComponentStyle: closure_3.header, renderItem, keyExtractor, onEndReached, onEndReachedThreshold: 0.4, accessibilityLabel: null, ListFooterComponent: null, ListFooterComponentStyle: null, contentContainerStyle: null });
       return <EnterExitCrossFadeContainer key={key} contentContainerStyle={closure_3.container} state={state} cleanUp={cleanUp}>{null}</EnterExitCrossFadeContainer>;
     }
   }, items4);

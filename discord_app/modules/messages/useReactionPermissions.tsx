@@ -1,11 +1,11 @@
-// === Module 11673: useReactionPermissions ===
+// === Module 11679: useReactionPermissions ===
 
-// Module 11673 (useReactionPermissions)
+// Module 11679 (useReactionPermissions)
 import _slicedToArray from "module_32" /* 32 */;
-import LurkingStore from "LurkingStore" /* 5240 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6140 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import LurkingStore from "LurkingStore" /* 5243 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6146 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const require = globalThis.__r;
 

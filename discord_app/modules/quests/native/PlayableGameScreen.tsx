@@ -1,20 +1,20 @@
-// === Module 20020: PlayableGameScreen ===
+// === Module 20040: PlayableGameScreen ===
 
-// Module 20020 (PlayableGameScreen)
+// Module 20040 (PlayableGameScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import Link from "Link" /* 1507 */;
-import native from "native" /* 5367 */;
-import useAlertStore from "useAlertStore" /* 5748 */;
-import AlertModal from "AlertModal" /* 5752 */;
-import leaveFrame from "leaveFrame" /* 7915 */;
-import PlayableGameHeader from "PlayableGameHeader" /* 20021 */;
-import PlayableFrameBanner from "PlayableFrameBanner" /* 20023 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20024 */;
+import util from "util" /* 1114 */;
+import Link from "Link" /* 1508 */;
+import native from "native" /* 5370 */;
+import useAlertStore from "useAlertStore" /* 5753 */;
+import AlertModal from "AlertModal" /* 5757 */;
+import leaveFrame from "leaveFrame" /* 7921 */;
+import PlayableGameHeader from "PlayableGameHeader" /* 20041 */;
+import PlayableFrameBanner from "PlayableFrameBanner" /* 20043 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20044 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5497 */;
-import PlayableStore from "PlayableStore" /* 17310 */;
+import FramesStore from "FramesStore" /* 5500 */;
+import PlayableStore from "PlayableStore" /* 17324 */;
 
 require = fn;
 function PlayableGameScreenBody(navigation) {
@@ -224,12 +224,12 @@ function PlayableGameScreenBody(navigation) {
 }
 const View = fn(17).View;
 const ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5498);
+const FramesConstants = fn(5501);
 ({ FrameLayoutModes: closure_9, isLaunched: closure_10 } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let c13 = "playable-leave-game-confirm";
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_14 = createStyles.createStyles((paddingTop) => {
   const obj = { container: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, game: null, header: null };
   const obj2 = { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

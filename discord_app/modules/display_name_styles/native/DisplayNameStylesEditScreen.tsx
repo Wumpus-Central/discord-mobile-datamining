@@ -1,22 +1,22 @@
-// === Module 17596: DisplayNameStylesEditScreen ===
+// === Module 17612: DisplayNameStylesEditScreen ===
 
-// Module 17596 (DisplayNameStylesEditScreen)
+// Module 17612 (DisplayNameStylesEditScreen)
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import HapticUtils from "HapticUtils" /* 5737 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8790 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8793 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1398 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1401 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8796 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8799 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import UserStore from "UserStore" /* 1389 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function ApplyButton(onPress) {
@@ -26,7 +26,7 @@ function ApplyButton(onPress) {
   items = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj = require("initialize");
-  const items1 = [closure_18, visible];
+  const items1 = [closure_19, visible];
   _require = undefined;
   [tmp5, tmp6] = items1;
   class DisplayNameStylesEditScreenTsx1 {
@@ -42,9 +42,9 @@ function ApplyButton(onPress) {
   DisplayNameStylesEditScreenTsx1.__closure = items2;
   DisplayNameStylesEditScreenTsx1.__workletHash = 11149120055604;
   DisplayNameStylesEditScreenTsx1.__initData = tmp5;
-  const animatedProps = require("module_1659").useAnimatedProps(DisplayNameStylesEditScreenTsx1);
-  const obj2 = require("module_1659");
-  const items3 = [closure_19, visible, nativeDefault, stateFromStores, require("spring/spring").withSpring, closure_12];
+  const animatedProps = require("module_1660").useAnimatedProps(DisplayNameStylesEditScreenTsx1);
+  const obj2 = require("module_1660");
+  const items3 = [closure_20, visible, PX_16, stateFromStores, require("spring/spring").withSpring, closure_12];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -66,7 +66,7 @@ function ApplyButton(onPress) {
       if (tmp) {
         num3 = 1;
       }
-      rect = { position: "absolute", bottom: 0, left: 0, right: 0, marginHorizontal: closure_1.space.PX_16, flexDirection: "column", justifyContent: "flex-end", transform: null, opacity: null };
+      rect = { position: "absolute", bottom: 0, left: 0, right: 0, marginHorizontal: closure_1, flexDirection: "column", justifyContent: "flex-end", transform: null, opacity: null };
       tmp2 = closure_2;
       tmp3 = num2;
       if (!closure_2) {
@@ -96,10 +96,10 @@ function ApplyButton(onPress) {
   }
   const items4 = [tmp9, tmp10, tmp11, tmp12, tmp13];
   DisplayNameStylesEditScreenTsx2.__closure = items4;
-  DisplayNameStylesEditScreenTsx2.__workletHash = 4978276148126;
+  DisplayNameStylesEditScreenTsx2.__workletHash = 15936450377290;
   DisplayNameStylesEditScreenTsx2.__initData = tmp8;
   const items5 = [onPress];
-  const animatedStyle = require("module_1659").useAnimatedStyle(DisplayNameStylesEditScreenTsx2);
+  const animatedStyle = require("module_1660").useAnimatedStyle(DisplayNameStylesEditScreenTsx2);
   const callback = noop.useCallback(() => {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     _undefined();
@@ -107,23 +107,24 @@ function ApplyButton(onPress) {
   const obj3 = { style: animatedStyle, children: null };
   const obj4 = { style: { marginBottom: useSafeAreaInsetsDefault().bottom }, animatedProps, children: null };
   const obj5 = { variant: "primary", onPress: callback, size: "lg", text: null, loading: null };
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   obj5.text = intl.string(require("util").t["1Qm822"]);
   obj5.loading = onPress.loading;
   obj4.children = closure_13(require("components/Button/Button").Button, obj5);
-  obj3.children = closure_13(_modDef1659.View, obj4);
-  return closure_13(_modDef1659.View, obj3);
+  obj3.children = closure_13(_modDef1660.View, obj4);
+  return closure_13(_modDef1660.View, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const EFFECT_ORDER = fn(1398).EFFECT_ORDER;
+const EFFECT_ORDER = fn(1399).EFFECT_ORDER;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_12 = fn(1630).MEDIA_PICKER_SEND_BUTTON_SPRING;
+let closure_12 = fn(1631).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-let items = [fn(1400).DisplayNameEffect.GRADIENT, fn(1400).DisplayNameEffect.GUMMY, fn(1400).DisplayNameEffect.PRISM];
-let closure_16 = { overrideSettings: true };
-const createStyles = fn(5307);
+const PX_16 = nativeDefault.space.PX_16;
+let items = [fn(1401).DisplayNameEffect.GRADIENT, fn(1401).DisplayNameEffect.GUMMY, fn(1401).DisplayNameEffect.PRISM];
+let value = { overrideSettings: true };
+const createStyles = fn(5310);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, contentContainer: null, fieldButtonGroup: null, fieldButton: null, fieldButtonBorder: null, fieldButtonLabel: null, fieldButtonChevron: null, fieldButtonTrailing: null, buttonContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.contentContainer = { padding: nativeDefault.space.PX_16 };
@@ -141,14 +142,14 @@ let obj9 = { flexDirection: "row", gap: nativeDefault.space.PX_8, flexShrink: 0 
 obj2.fieldButtonTrailing = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 const obj10 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.buttonContainer = { marginVertical: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED, gap: nativeDefault.space.PX_16 };
-let closure_17 = createStyles.createStyles(obj2);
-let closure_18 = { code: "(function DisplayNameStylesEditScreenTsx1(){let[visible]=this.__closure;return{pointerEvents:visible?'box-none':'none'};})" };
-let closure_19 = { code: "(function DisplayNameStylesEditScreenTsx2(){let[visible,tokens,reducedMotion,withSpring,MEDIA_PICKER_SEND_BUTTON_SPRING]=this.__closure;const targetOpacity=visible?1:0;const targetTranslateY=visible?0:60;const targetScale=visible?1:0.9;return{position:'absolute',bottom:0,left:0,right:0,marginHorizontal:tokens.space.PX_16,flexDirection:'column',justifyContent:'flex-end',transform:[{translateY:reducedMotion?targetTranslateY:withSpring(targetTranslateY,MEDIA_PICKER_SEND_BUTTON_SPRING)},{scale:reducedMotion?targetScale:withSpring(targetScale,MEDIA_PICKER_SEND_BUTTON_SPRING)}],opacity:reducedMotion?targetOpacity:withSpring(targetOpacity,MEDIA_PICKER_SEND_BUTTON_SPRING)};})" };
+let closure_18 = createStyles.createStyles(obj2);
+let closure_19 = { code: "(function DisplayNameStylesEditScreenTsx1(){let[visible]=this.__closure;return{pointerEvents:visible?'box-none':'none'};})" };
+let closure_20 = { code: "(function DisplayNameStylesEditScreenTsx2(){let[visible,APPLY_BUTTON_MARGIN,reducedMotion,withSpring,MEDIA_PICKER_SEND_BUTTON_SPRING]=this.__closure;const targetOpacity=visible?1:0;const targetTranslateY=visible?0:60;const targetScale=visible?1:0.9;return{position:'absolute',bottom:0,left:0,right:0,marginHorizontal:APPLY_BUTTON_MARGIN,flexDirection:'column',justifyContent:'flex-end',transform:[{translateY:reducedMotion?targetTranslateY:withSpring(targetTranslateY,MEDIA_PICKER_SEND_BUTTON_SPRING)},{scale:reducedMotion?targetScale:withSpring(targetScale,MEDIA_PICKER_SEND_BUTTON_SPRING)}],opacity:reducedMotion?targetOpacity:withSpring(targetOpacity,MEDIA_PICKER_SEND_BUTTON_SPRING)};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/display_name_styles/native/DisplayNameStylesEditScreen.tsx");
 
 export default function DisplayNameStylesEditScreen() {
-  let tmp = closure_17();
+  let tmp = callback();
   const tmp2 = navigation;
   let tmp3 = isTryItOut;
   const route = navigation(isTryItOut[12]).useRoute();
@@ -204,7 +205,7 @@ export default function DisplayNameStylesEditScreen() {
     effectId = tmp12Result.effectId;
   }
   if (effectId == null) {
-    effectId = tmp2(tmp3[9]).DisplayNameEffect.SOLID;
+    effectId = tmp2(tmp3[10]).DisplayNameEffect.SOLID;
   }
   const tmp18Result = stateFromStores(displayNameStylesPendingName.useState(effectId), 2);
   const first1 = tmp18Result[0];
@@ -240,8 +241,8 @@ export default function DisplayNameStylesEditScreen() {
     return items;
   }))), 2);
   const first4 = tmp18Result4[0];
-  closure_17 = tmp18Result4[1];
-  const callback = obj10.useCallback((arg0, arg1) => {
+  value = tmp18Result4[1];
+  callback = obj10.useCallback((arg0, arg1) => {
     closure_0 = arg0;
     closure_1 = arg1;
     closure_17((arg0) => {
@@ -394,7 +395,7 @@ export default function DisplayNameStylesEditScreen() {
     if (showCampaignFontBadge) {
       dismissCampaignFontBadge();
     }
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17600, dependencyMap.paths), "DisplayNameStylesFontPickerSheet", { selectedFontId, onSelectFont, displayName: displayNameStylesPendingName, isTryItOut });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17616, dependencyMap.paths), "DisplayNameStylesFontPickerSheet", { selectedFontId, onSelectFont, displayName: displayNameStylesPendingName, isTryItOut });
     const obj2 = { selectedFontId, onSelectFont, displayName: displayNameStylesPendingName, isTryItOut };
   }, items6);
   if (stateFromStores != null) {
@@ -413,19 +414,19 @@ export default function DisplayNameStylesEditScreen() {
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }
-    obj.openLazy(asyncRequireImpl(17604, dependencyMap.paths), "DisplayNameStylesEffectPickerSheet", { userId: id, selectedEffectId: first1, onSelectEffect });
+    obj.openLazy(asyncRequireImpl(17620, dependencyMap.paths), "DisplayNameStylesEffectPickerSheet", { userId: id, selectedEffectId: first1, onSelectEffect });
     const obj2 = { userId: id, selectedEffectId: first1, onSelectEffect };
-    const tmp3 = asyncRequireImpl(17604, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(17620, dependencyMap.paths);
   }, items7);
   const callback7 = obj10.useCallback(() => {
     if (first1 === DisplayNameEffect.DisplayNameEffect.GUMMY) {
       const obj2 = {
         selectedColors: memo,
         onSelectColors(arg0) {
-            return callback(navigation(isTryItOut[9]).DisplayNameEffect.GUMMY, arg0);
+            return callback(navigation(isTryItOut[10]).DisplayNameEffect.GUMMY, arg0);
           }
       };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17605, dependencyMap.paths), "DisplayNameStylesGummyColorPickerSheet", obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17621, dependencyMap.paths), "DisplayNameStylesGummyColorPickerSheet", obj2);
     } else {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const tmp2Result = asyncRequireImpl;
@@ -437,10 +438,10 @@ export default function DisplayNameStylesEditScreen() {
                 return callback(first1, arg0);
               }
         };
-        openLazy(tmp2Result(17615, dependencyMap.paths), "DisplayNameStylesGradientPickerSheet", obj4);
+        openLazy(tmp2Result(17631, dependencyMap.paths), "DisplayNameStylesGradientPickerSheet", obj4);
       } else {
         const obj = { selectedColor: first3, selectedEffectId: first1, onSelectColor };
-        openLazy(tmp2Result(17617, dependencyMap.paths), "DisplayNameStylesColorPickerSheet", obj);
+        openLazy(tmp2Result(17633, dependencyMap.paths), "DisplayNameStylesColorPickerSheet", obj);
       }
     }
   }, items8);
@@ -449,7 +450,7 @@ export default function DisplayNameStylesEditScreen() {
   let tmp52Result5 = null;
   if (null != stateFromStores) {
     const obj7 = { theme: tmp16, children: null };
-    const obj8 = { value: first4, children: null };
+    const obj8 = { value, children: null };
     const obj9 = { style: tmp.container, children: null };
     const obj11 = {};
     let merged = Object.assign(tmp.contentContainer);
@@ -593,7 +594,7 @@ export default function DisplayNameStylesEditScreen() {
     obj12.children = items9;
     const items23 = [first3(selectedFontId, obj12), ];
     const obj35 = { onPress: handleApply, visible: memo1, loading: isApplying };
-    items23[1] = colors(visibleFontOrder, obj35);
+    items23[1] = colors(showFontsBadge, obj35);
     obj9.children = items23;
     obj8.children = first3(closure_5, obj9);
     obj7.children = colors(tmp2(tmp3[44]).DisplayNameStylesContext.Provider, obj8);

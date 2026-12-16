@@ -1,11 +1,11 @@
-// === Module 19332: ConjurePublishReviewDetails ===
+// === Module 19349: ConjurePublishReviewDetails ===
 
-// Module 19332 (ConjurePublishReviewDetails)
+// Module 19349 (ConjurePublishReviewDetails)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import AppsLockIcon2 from "AppsLockIcon" /* 6894 */;
-import Badge from "Badge" /* 6937 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19335 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import AppsLockIcon2 from "AppsLockIcon" /* 6900 */;
+import Badge from "Badge" /* 6943 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19352 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,15 +51,15 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { screen_capture: fn(9661).ScreenIcon, connect_user_to_voice: fn(6890).VoiceNormalIcon };
-let obj2 = { app_channel: fn(6895).AppsIcon };
-obj2[fn(5487).ConjureSupportedSurface.BOT] = fn(12213).RobotIcon;
-obj2[fn(5487).ConjureSupportedSurface.ACTIVITY] = fn(18897).ActivitiesIcon;
-obj2[fn(5487).ConjureSupportedSurface.VOICE_CHANNEL] = fn(6890).VoiceNormalIcon;
-obj2[fn(5487).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19333).BadgeIcon;
-obj2[fn(5487).ConjureSupportedSurface.AUTOMOD] = fn(10966).ShieldIcon;
-obj2[fn(5487).ConjureSupportedSurface.OVERLAY] = fn(13989).WindowTopIcon;
-const createStyles = fn(5307);
+let obj = { screen_capture: fn(9667).ScreenIcon, connect_user_to_voice: fn(6896).VoiceNormalIcon };
+let obj2 = { app_channel: fn(6901).AppsIcon };
+obj2[fn(5490).ConjureSupportedSurface.BOT] = fn(12272).RobotIcon;
+obj2[fn(5490).ConjureSupportedSurface.ACTIVITY] = fn(18913).ActivitiesIcon;
+obj2[fn(5490).ConjureSupportedSurface.VOICE_CHANNEL] = fn(6896).VoiceNormalIcon;
+obj2[fn(5490).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19350).BadgeIcon;
+obj2[fn(5490).ConjureSupportedSurface.AUTOMOD] = fn(10972).ShieldIcon;
+obj2[fn(5490).ConjureSupportedSurface.OVERLAY] = fn(13996).WindowTopIcon;
+const createStyles = fn(5310);
 let obj4 = { section: { gap: nativeDefault.space.PX_4 }, row: null, rowLabel: null, rowTrailing: null, readOnlyIcon: null, readOnlyText: null };
 let obj5 = { gap: nativeDefault.space.PX_4 };
 obj4.row = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: nativeDefault.space.PX_32 };

@@ -1,21 +1,21 @@
-// === Module 6121: UserOfferStore ===
+// === Module 6127: UserOfferStore ===
 
-// Module 6121 (UserOfferStore)
+// Module 6127 (UserOfferStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15388 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15389 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15390 */;
-import DiscountRecord from "DiscountRecord" /* 6122 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6123 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8700 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6125 */;
-import UserStore from "UserStore" /* 1389 */;
-import EntitlementStore from "EntitlementStore" /* 8467 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import PremiumUtils from "PremiumUtils" /* 2181 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15401 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15402 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15403 */;
+import DiscountRecord from "DiscountRecord" /* 6128 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6129 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8706 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6131 */;
+import UserStore from "UserStore" /* 1390 */;
+import EntitlementStore from "EntitlementStore" /* 8473 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 
 require = fn;
 function emitChanges() {
@@ -74,7 +74,7 @@ function handleSubscriptionStoreUpdate() {
 function handleReferralTrialStoreUpdate() {
   return false;
 }
-const PremiumConstants = fn(1391);
+const PremiumConstants = fn(1392);
 ({ ANNUAL_DISCOUNT_IDS: closure_10, CHURN_DISCOUNT_IDS: closure_11, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = fn(1082).OfferTriggerTypes;
 let closure_17 = performance.now();

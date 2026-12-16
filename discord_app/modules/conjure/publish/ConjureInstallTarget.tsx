@@ -1,7 +1,7 @@
-// === Module 10941: ConjureInstallTarget ===
+// === Module 10947: ConjureInstallTarget ===
 
-// Module 10941 (ConjureInstallTarget)
-import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+// Module 10947 (ConjureInstallTarget)
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let closure_3 = async function _claimConjureInstallGuild(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -55,7 +55,7 @@ let closure_3 = async function _claimConjureInstallGuild(arg0) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp9) {
         c2 = tmp;
         throw tmp9;
@@ -78,7 +78,7 @@ let closure_4 = async function _repairConjureGuildHints(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ let closure_4 = async function _repairConjureGuildHints(arg0) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp8) {
         c2 = tmp;
         throw tmp8;

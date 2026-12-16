@@ -1,12 +1,12 @@
-// === Module 12747: useIsChangingCustomizationRoute ===
+// === Module 12806: useIsChangingCustomizationRoute ===
 
-// Module 12747 (useIsChangingCustomizationRoute)
+// Module 12806 (useIsChangingCustomizationRoute)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 const require = fn;
-let closure_5 = fn(12722).CHECKPOINT_CHARACTER_STAGE_FADE;
+let closure_5 = fn(12781).CHECKPOINT_CHARACTER_STAGE_FADE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/hooks/useIsChangingCustomizationRoute.tsx");
 
@@ -18,9 +18,9 @@ export default function useIsChangingCustomizationRoute(stepName) {
   [first1] = noop.useState(false);
   dependencyMap = tmp8;
   if (stepName !== first) {
-    const result = tmp(6607).isCheckpointCustomizationRoute(first);
-    const tmpResult = tmp(6607);
-    const result1 = tmp(6607).isCheckpointCustomizationRoute(stepName);
+    const result = tmp(6613).isCheckpointCustomizationRoute(first);
+    const tmpResult = tmp(6613);
+    const result1 = tmp(6613).isCheckpointCustomizationRoute(stepName);
     tmp4[1](stepName);
     let tmp12 = !stateFromStores;
     if (!stateFromStores) {
@@ -30,7 +30,7 @@ export default function useIsChangingCustomizationRoute(stepName) {
       tmp12 = result1;
     }
     tmp8(tmp12);
-    const tmpResult2 = tmp(6607);
+    const tmpResult2 = tmp(6613);
   }
   const items1 = [first1, stepName];
   const effect = noop.useEffect(() => {

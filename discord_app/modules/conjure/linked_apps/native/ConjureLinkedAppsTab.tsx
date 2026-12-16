@@ -1,17 +1,17 @@
-// === Module 19274: ConjureLinkedAppsTab ===
+// === Module 19290: ConjureLinkedAppsTab ===
 
-// Module 19274 (ConjureLinkedAppsTab)
+// Module 19290 (ConjureLinkedAppsTab)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import AlertModal from "AlertModal" /* 5752 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import AppsIcon from "AppsIcon" /* 6895 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import TableSwitchRow from "TableSwitchRow" /* 7776 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19275 */;
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import AlertModal from "AlertModal" /* 5757 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import AppsIcon from "AppsIcon" /* 6901 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import TableSwitchRow from "TableSwitchRow" /* 7782 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19291 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ function ConnectionSection(purpose) {
   const obj5 = { style: tmp.app, children: null };
   if (null != otherProject) {
     const obj6 = { project: otherProject, size: "header" };
-    let tmp15 = closure_5(otherName(10957), obj6);
+    let tmp15 = closure_5(otherName(10963), obj6);
     let tmp14 = closure_5;
   } else {
     tmp14 = closure_5;
@@ -80,7 +80,7 @@ function ConnectionSection(purpose) {
     if (true === prop) {
       const obj13 = { label: null, onPress: null };
       let intl2 = util.intl;
-      obj13.label = intl2.string(otherName(4443).oLIrTG);
+      obj13.label = intl2.string(otherName(4451).oLIrTG);
       obj13.onPress = function onPress() {
         return dependencyMap(_undefined.fixLiveBuild);
       };
@@ -92,7 +92,7 @@ function ConnectionSection(purpose) {
       const obj14 = { label: null, arrow: true, onPress: null };
       let intl3 = util.intl;
       const obj15 = { target: sides.target };
-      obj14.label = intl3.formatToPlainString(otherName(4443).DfBXSF, obj15);
+      obj14.label = intl3.formatToPlainString(otherName(4451).DfBXSF, obj15);
       obj14.onPress = onOpenTargetSettings;
       tmp14Result9 = tmp14(TableRow.TableRow, obj14);
     }
@@ -100,15 +100,15 @@ function ConnectionSection(purpose) {
     items2[2] = tmp14Result9;
     const obj17 = { label: null, variant: "danger", onPress: null };
     const intl4 = util.intl;
-    obj17.label = intl4.string(otherName(4443).bN1S9T);
+    obj17.label = intl4.string(otherName(4451).bN1S9T);
     obj17.onPress = function confirmRemove() {
       const obj2 = { key: "ConjureRemoveLinkedApp-" + closure_1_0, title: null, content: null, confirmText: null, variant: "destructive", onConfirm: null };
       const intl = util.intl;
-      obj2.title = intl.formatToPlainString(_modDef4443.zSfIvv, { name: otherName });
+      obj2.title = intl.formatToPlainString(_modDef4451.zSfIvv, { name: otherName });
       const intl2 = util.intl;
-      obj2.content = intl2.formatToPlainString(_modDef4443["7TX+mR"], { name: otherName });
+      obj2.content = intl2.formatToPlainString(_modDef4451["7TX+mR"], { name: otherName });
       const intl3 = util.intl;
-      obj2.confirmText = intl3.string(_modDef4443.vDZEGQ);
+      obj2.confirmText = intl3.string(_modDef4451.vDZEGQ);
       obj2.onConfirm = onConfirm;
       AlertModal.showConfirmModal(obj2);
     };
@@ -140,7 +140,7 @@ function ConnectionSection(purpose) {
       const obj21 = { label: null, arrow: true, onPress: null };
       let intl = util.intl;
       const obj22 = { target: sides.target };
-      obj21.label = intl.formatToPlainString(otherName(4443).DfBXSF, obj22);
+      obj21.label = intl.formatToPlainString(otherName(4451).DfBXSF, obj22);
       obj21.onPress = onOpenTargetSettings;
       obj20.children = tmp14(TableRow.TableRow, obj21);
       tmp14Result12 = tmp14(TableRowGroup.TableRowGroup, obj20);
@@ -154,10 +154,10 @@ function ConnectionSection(purpose) {
   return closure_6(Stack_Stack.Stack, obj4);
 }
 const View = fn(17).View;
-const canPublishProject = fn(5486).canPublishProject;
+const canPublishProject = fn(5489).canPublishProject;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { app: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, appName: { flexShrink: 1 }, iconPlaceholder: null };
 let size = { alignItems: "center", justifyContent: "center", width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
 obj2.iconPlaceholder = size;
@@ -184,31 +184,31 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   if (tmp) {
     obj.spacing = space.PX_16;
     const obj2 = { variant: "body-sm/normal", color: "text-subtle", children: null };
-    const intl5 = tmp3(1113).intl;
-    obj2.children = intl5.string(_modDef4443.HLPZMu);
-    items = [c5(tmp3(5826).Text, obj2), , ];
+    const intl5 = tmp3(1114).intl;
+    obj2.children = intl5.string(_modDef4451.HLPZMu);
+    items = [c5(tmp3(5831).Text, obj2), , ];
     const obj3 = { hasIcons: false, children: null };
     const obj4 = { label: null, subLabel: null };
-    const intl6 = tmp3(1113).intl;
-    obj4.label = intl6.string(_modDef4443.fRTWn2);
-    const intl7 = tmp3(1113).intl;
-    obj4.subLabel = intl7.string(_modDef4443.p7G7PQ);
-    const items1 = [c5(tmp3(6921).TableRow, obj4), ];
+    const intl6 = tmp3(1114).intl;
+    obj4.label = intl6.string(_modDef4451.fRTWn2);
+    const intl7 = tmp3(1114).intl;
+    obj4.subLabel = intl7.string(_modDef4451.p7G7PQ);
+    const items1 = [c5(tmp3(6927).TableRow, obj4), ];
     const obj5 = { label: null, subLabel: null };
-    const intl8 = tmp3(1113).intl;
-    obj5.label = intl8.string(_modDef4443["5/XYee"]);
-    const intl9 = tmp3(1113).intl;
-    obj5.subLabel = intl9.string(_modDef4443.rdQhKP);
-    items1[1] = c5(tmp3(6921).TableRow, obj5);
+    const intl8 = tmp3(1114).intl;
+    obj5.label = intl8.string(_modDef4451["5/XYee"]);
+    const intl9 = tmp3(1114).intl;
+    obj5.subLabel = intl9.string(_modDef4451.rdQhKP);
+    items1[1] = c5(tmp3(6927).TableRow, obj5);
     obj3.children = items1;
-    items[1] = tmp2(tmp3(7012).TableRowGroup, obj3);
+    items[1] = tmp2(tmp3(7018).TableRowGroup, obj3);
     let tmp18Result = null;
     if (null != onConnectApp) {
       const obj6 = { variant: "primary", size: "sm", text: null, onPress: null };
-      const intl10 = tmp3(1113).intl;
-      obj6.text = intl10.string(_modDef4443["6ZzPbr"]);
+      const intl10 = tmp3(1114).intl;
+      obj6.text = intl10.string(_modDef4451["6ZzPbr"]);
       obj6.onPress = onConnectApp;
-      tmp18Result = tmp18(tmp3(5840).Button, obj6);
+      tmp18Result = tmp18(tmp3(5845).Button, obj6);
     }
     items[2] = tmp18Result;
     obj.children = items;
@@ -220,10 +220,10 @@ export default function ConjureLinkedAppsTab(linkedApps) {
     if (callers.length > 0) {
       const obj7 = { spacing: nativeDefault.space.PX_16, children: null };
       const obj8 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: null };
-      const intl = tmp3(1113).intl;
-      obj8.children = intl.string(_modDef4443.uLPdNT);
+      const intl = tmp3(1114).intl;
+      obj8.children = intl.string(_modDef4451.uLPdNT);
       const items2 = [
-        c5(tmp3(5826).Text, obj8),
+        c5(tmp3(5831).Text, obj8),
         callers.map((project_id) => {
               const obj = { id: "caller-" + project_id.project_id, otherName: _undefined2[project_id.project_id], otherProject: null, sides: null, build: null, purpose: null, editable: true, onBuildChange: null, onRemove: null };
               let tmp3 = _undefined[project_id.project_id];
@@ -243,17 +243,17 @@ export default function ConjureLinkedAppsTab(linkedApps) {
             })
       ];
       obj7.children = items2;
-      tmp2Result = tmp2(tmp3(5825).Stack, obj7);
+      tmp2Result = tmp2(tmp3(5830).Stack, obj7);
     }
     const items3 = [tmp2Result, , , ];
     let tmp2Result2 = null;
     if (targets.length > 0) {
       const obj9 = { spacing: nativeDefault.space.PX_16, children: null };
       const obj10 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: null };
-      const intl2 = tmp3(1113).intl;
-      obj10.children = intl2.string(_modDef4443.L3Bf1s);
+      const intl2 = tmp3(1114).intl;
+      obj10.children = intl2.string(_modDef4451.L3Bf1s);
       const items4 = [
-        c5(tmp3(5826).Text, obj10),
+        c5(tmp3(5831).Text, obj10),
         targets.map((project_id) => {
               let tmp = _undefined[project_id.project_id];
               if (tmp == null) {
@@ -305,16 +305,16 @@ export default function ConjureLinkedAppsTab(linkedApps) {
             })
       ];
       obj9.children = items4;
-      tmp2Result2 = tmp2(tmp3(5825).Stack, obj9);
+      tmp2Result2 = tmp2(tmp3(5830).Stack, obj9);
     }
     items3[1] = tmp2Result2;
     let tmp11 = null;
     if (null != onConnectApp) {
       const obj11 = { variant: "secondary", size: "sm", text: null, onPress: null };
-      const intl3 = tmp3(1113).intl;
-      obj11.text = intl3.string(_modDef4443.v3ACTL);
+      const intl3 = tmp3(1114).intl;
+      obj11.text = intl3.string(_modDef4451.v3ACTL);
       obj11.onPress = onConnectApp;
-      tmp11 = c5(tmp3(5840).Button, obj11);
+      tmp11 = c5(tmp3(5845).Button, obj11);
     }
     items3[2] = tmp11;
     if (!failed) {
@@ -339,10 +339,10 @@ export default function ConjureLinkedAppsTab(linkedApps) {
       str3 = "assertive";
     }
     obj12.accessibilityLiveRegion = str3;
-    const intl4 = tmp3(1113).intl;
-    const tmp5Result = _modDef4443;
+    const intl4 = tmp3(1114).intl;
+    const tmp5Result = _modDef4451;
     obj12.children = intl4.string(failed ? tmp5Result.dIEOrl : tmp5Result["/d6saK"]);
-    c5(tmp3(5826).Text, obj12);
+    c5(tmp3(5831).Text, obj12);
   }
-  return c6(linkedApps(5825).Stack, tmp17);
+  return c6(linkedApps(5830).Stack, tmp17);
 };

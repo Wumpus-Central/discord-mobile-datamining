@@ -1,9 +1,9 @@
-// === Module 18153: useCollectiblesShopDeepLinkProps ===
+// === Module 18169: useCollectiblesShopDeepLinkProps ===
 
-// Module 18153 (useCollectiblesShopDeepLinkProps)
+// Module 18169 (useCollectiblesShopDeepLinkProps)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
-import CollectiblesShopStore from "CollectiblesShopStore" /* 8462 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
+import CollectiblesShopStore from "CollectiblesShopStore" /* 8468 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

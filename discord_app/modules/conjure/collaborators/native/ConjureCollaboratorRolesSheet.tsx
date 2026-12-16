@@ -1,8 +1,8 @@
-// === Module 19201: ConjureCollaboratorRolesSheet ===
+// === Module 19217: ConjureCollaboratorRolesSheet ===
 
-// Module 19201 (ConjureCollaboratorRolesSheet)
+// Module 19217 (ConjureCollaboratorRolesSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -127,7 +127,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 ConjureCollaboratorRolesSheet = "ConjureCollaboratorRolesSheet";
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { roleListEmpty: { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

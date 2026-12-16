@@ -1,14 +1,14 @@
-// === Module 10876: openFavoritesGuildLimitUpsell ===
+// === Module 10882: openFavoritesGuildLimitUpsell ===
 
-// Module 10876 (openFavoritesGuildLimitUpsell)
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+// Module 10882 (openFavoritesGuildLimitUpsell)
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildUpsellSheet = "FavoritesGuildUpsellSheet";
 const result = size.fileFinishedImporting("modules/favorites/utils/openFavoritesGuildLimitUpsell.native.tsx");
 
 export default function openFavoritesGuildLimitUpsell(limit) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10877, dependencyMap.paths), FavoritesGuildUpsellSheet, { limit });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10883, dependencyMap.paths), FavoritesGuildUpsellSheet, { limit });
 };
 export const FAVORITES_UPSELL_SHEET_KEY = "FavoritesGuildUpsellSheet";

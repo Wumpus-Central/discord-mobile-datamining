@@ -1,83 +1,71 @@
-// === Module 16635: AnimatedKeyboardProviderController ===
+// === Module 16648: AnimatedKeyboardProviderController ===
 
-// Module 16635 (AnimatedKeyboardProviderController)
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1648 */;
-import _mod1659 from "module_1659" /* 1659 */;
+// Module 16648 (AnimatedKeyboardProviderController)
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1649 */;
+import _mod1660 from "module_1660" /* 1660 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c2, jsxs: c3 } = jsxProd);
-let module_1659 = fn(1659);
-const mutable = module_1659.makeMutable(0);
-module_1659 = fn(1659);
-const mutable1 = module_1659.makeMutable(fn(1659).KeyboardState.UNKNOWN);
-let closure_6 = { code: "(function AnimatedKeyboardProviderControllerTsx1(e){let[animatedKeyboardState,KeyboardState]=this.__closure;animatedKeyboardState.set(e.height===0?KeyboardState.CLOSED:KeyboardState.OPEN);})" };
+let module_1660 = fn(1660);
+const mutable = module_1660.makeMutable(0);
+module_1660 = fn(1660);
+const mutable1 = module_1660.makeMutable(fn(1660).KeyboardState.UNKNOWN);
+let closure_6 = { code: "(function AnimatedKeyboardProviderControllerTsx1(e){let[animatedKeyboardState,workletKeyboardStateClosed,workletKeyboardStateOpen]=this.__closure;animatedKeyboardState.set(e.height===0?workletKeyboardStateClosed:workletKeyboardStateOpen);})" };
 let closure_7 = { code: "(function AnimatedKeyboardProviderControllerTsx2(e){let[animatedKeyboardHeight]=this.__closure;animatedKeyboardHeight.set(e.height);})" };
-let closure_8 = { code: "(function AnimatedKeyboardProviderControllerTsx3(e){let[animatedKeyboardState,KeyboardState,animatedKeyboardHeight]=this.__closure;animatedKeyboardState.set(e.height===0?KeyboardState.CLOSED:KeyboardState.OPEN);animatedKeyboardHeight.set(e.height);})" };
+let closure_8 = { code: "(function AnimatedKeyboardProviderControllerTsx3(e){let[animatedKeyboardState,workletKeyboardStateClosed,workletKeyboardStateOpen,animatedKeyboardHeight]=this.__closure;animatedKeyboardState.set(e.height===0?workletKeyboardStateClosed:workletKeyboardStateOpen);animatedKeyboardHeight.set(e.height);})" };
 let closure_9 = noop.memo(function ComponentInner() {
-  items = [closure_6, mutable1, _mod1659.KeyboardState];
+  const CLOSED = _mod1660.KeyboardState.CLOSED;
+  const OPEN = _mod1660.KeyboardState.OPEN;
+  items = [closure_6, mutable1, CLOSED, OPEN];
   c0 = undefined;
   c1 = undefined;
-  [tmp4, tmp5, tmp6] = items;
+  c2 = undefined;
+  [tmp, tmp2, tmp3, tmp4] = items;
   const obj2 = { onStart: null, onMove: null, onEnd: null };
   class AnimatedKeyboardProviderControllerTsx1 {
     constructor(arg0) {
-      tmp = closure_0;
-      if (0 === arg0.height) {
-        tmp3 = closure_1;
-        OPEN = closure_1.CLOSED;
-      } else {
-        tmp2 = closure_1;
-        OPEN = closure_1.OPEN;
-      }
-      result = closure_0.set(OPEN);
+      result = closure_0.set(0 === arg0.height ? closure_1 : closure_2);
       return;
     }
   }
-  const items1 = [tmp5, tmp6];
+  const items1 = [tmp2, tmp3, tmp4];
   AnimatedKeyboardProviderControllerTsx1.__closure = items1;
-  AnimatedKeyboardProviderControllerTsx1.__workletHash = 53414504345;
-  AnimatedKeyboardProviderControllerTsx1.__initData = tmp4;
+  AnimatedKeyboardProviderControllerTsx1.__workletHash = 939466115881;
+  AnimatedKeyboardProviderControllerTsx1.__initData = tmp;
   obj2.onStart = AnimatedKeyboardProviderControllerTsx1;
   const items2 = [closure_7, mutable];
   c0 = undefined;
-  [tmp8, tmp9] = items2;
+  [tmp5, tmp6] = items2;
   class AnimatedKeyboardProviderControllerTsx2 {
     constructor(arg0) {
       result = closure_0.set(arg0.height);
       return;
     }
   }
-  const items3 = [tmp9];
+  const items3 = [tmp6];
   AnimatedKeyboardProviderControllerTsx2.__closure = items3;
   AnimatedKeyboardProviderControllerTsx2.__workletHash = 2792046606466;
-  AnimatedKeyboardProviderControllerTsx2.__initData = tmp8;
+  AnimatedKeyboardProviderControllerTsx2.__initData = tmp5;
   obj2.onMove = AnimatedKeyboardProviderControllerTsx2;
-  const items4 = [closure_8, mutable1, _mod1659.KeyboardState, mutable];
+  const items4 = [closure_8, mutable1, CLOSED, OPEN, mutable];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp10, tmp11, tmp12, tmp13] = items4;
+  c3 = undefined;
+  [tmp7, tmp8, tmp9, tmp10, tmp11] = items4;
   class AnimatedKeyboardProviderControllerTsx3 {
     constructor(arg0) {
-      tmp = closure_0;
-      if (0 === arg0.height) {
-        tmp3 = closure_1;
-        OPEN = closure_1.CLOSED;
-      } else {
-        tmp2 = closure_1;
-        OPEN = closure_1.OPEN;
-      }
-      result = closure_0.set(OPEN);
-      result1 = closure_2.set(arg0.height);
+      result = closure_0.set(0 === arg0.height ? closure_1 : closure_2);
+      result1 = closure_3.set(arg0.height);
       return;
     }
   }
-  const items5 = [tmp11, tmp12, tmp13];
+  const items5 = [tmp8, tmp9, tmp10, tmp11];
   AnimatedKeyboardProviderControllerTsx3.__closure = items5;
-  AnimatedKeyboardProviderControllerTsx3.__workletHash = 4434952784341;
-  AnimatedKeyboardProviderControllerTsx3.__initData = tmp10;
+  AnimatedKeyboardProviderControllerTsx3.__workletHash = 5423785301477;
+  AnimatedKeyboardProviderControllerTsx3.__initData = tmp7;
   obj2.onEnd = AnimatedKeyboardProviderControllerTsx3;
   KeyboardChatScrollView.useKeyboardHandler(obj2, []);
   return null;

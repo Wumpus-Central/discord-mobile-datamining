@@ -1,27 +1,27 @@
-// === Module 19927: ChannelSettingsInstantInvites ===
+// === Module 19944: ChannelSettingsInstantInvites ===
 
-// Module 19927 (ChannelSettingsInstantInvites)
+// Module 19944 (ChannelSettingsInstantInvites)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import InstantInvite from "InstantInvite" /* 10782 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import InstantInvite from "InstantInvite" /* 10788 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8344 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8350 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
-const FastestListDefault = tmp2(7490);
-const _modDef10868 = tmp2(10868);
-const _modDef10869 = tmp2(10869);
-const InstantInviteSelfMeasurerDefault = tmp2(19928);
+const FastestListDefault = tmp2(7496);
+const _modDef10874 = tmp2(10874);
+const _modDef10875 = tmp2(10875);
+const InstantInviteSelfMeasurerDefault = tmp2(19945);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 }, gap: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 };
 obj2.gap = { height: nativeDefault.space.PX_16 };
@@ -105,12 +105,12 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }, items7);
   if (!loading) {
     if (0 === memo1.length) {
-      const obj5 = { lightSource: _modDef10868, darkSource: _modDef10869, title: null, body: null };
-      const intl = tmpResult(1113).intl;
-      obj5.title = intl.string(tmpResult(1113).t["+nLJkZ"]);
-      const intl2 = tmpResult(1113).intl;
-      obj5.body = intl2.string(tmpResult(1113).t.F53CAc);
-      return closure_9(tmpResult(1188).EmptyState, obj5);
+      const obj5 = { lightSource: _modDef10874, darkSource: _modDef10875, title: null, body: null };
+      const intl = tmpResult(1114).intl;
+      obj5.title = intl.string(tmpResult(1114).t["+nLJkZ"]);
+      const intl2 = tmpResult(1114).intl;
+      obj5.body = intl2.string(tmpResult(1114).t.F53CAc);
+      return closure_9(tmpResult(1189).EmptyState, obj5);
     }
   }
   if (!loading) {
@@ -123,7 +123,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }
   const obj8 = { style: tmp.content, children: null };
   tmp = closure_9;
-  const items8 = [closure_9(tmpResult(7473).SceneLoadingIndicator, {}), ];
+  const items8 = [closure_9(tmpResult(7479).SceneLoadingIndicator, {}), ];
   tmpResult = null;
   if (memo1.length > 0) {
     tmp2 = InstantInviteSelfMeasurerDefault;

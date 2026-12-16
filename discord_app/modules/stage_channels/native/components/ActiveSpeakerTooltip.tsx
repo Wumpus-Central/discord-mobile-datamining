@@ -1,19 +1,19 @@
-// === Module 14662: ActiveSpeakerTooltip ===
+// === Module 14672: ActiveSpeakerTooltip ===
 
-// Module 14662 (ActiveSpeakerTooltip)
+// Module 14672 (ActiveSpeakerTooltip)
 import nativeDefault from "native" /* 575 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12048 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12108 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 
 const require = fn;
 const View = fn(17).View;
-const StageChannelListStore = fn(14635);
+const StageChannelListStore = fn(14645);
 ({ useActiveSpeakerPillScrollHandler: closure_6, useActiveSpeakerPillState: metroImportDefault } = StageChannelListStore);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj = { container: { width: "100%", flexDirection: "column", alignItems: "center", justifyContent: "center" }, participantItemContainer: { padding: 10, flexDirection: "row", alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round }, participantAvatarContainer: { alignItems: "center", justifyContent: "center" }, participantAvatarText: null, participantNameplateContainer: null, participantNameplateSpeakingText: null };
 let obj3 = { padding: 10, flexDirection: "row", alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round };
 obj.participantAvatarText = { fontSize: 12, fontFamily: fn(1071).Fonts.PRIMARY_SEMIBOLD, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, lineHeight: 18 };
@@ -34,7 +34,7 @@ export default noop.memo(function ActiveSpeakerTooltip(channel) {
     const speakingParticipants = ChannelRTCStore.getSpeakingParticipants(channel.id);
     items = [speakingParticipants.map((user) => user.user), ChannelRTCStore.getParticipantsVersion(channel.id)];
     return items;
-  }, items1, channel(6155).isVersionEqual), 1)[0];
+  }, items1, channel(6161).isVersionEqual), 1)[0];
   let tmp5 = null;
   if (0 !== first.length) {
     tmp5 = null;
@@ -47,14 +47,14 @@ export default noop.memo(function ActiveSpeakerTooltip(channel) {
       const items2 = [closure_8(View, obj4), ];
       const obj6 = { style: tmp.participantNameplateContainer, children: null };
       const obj7 = { style: tmp.participantNameplateSpeakingText, variant: "body-xs/medium", color: "text-default", children: null };
-      const intl = tmp2(1113).intl;
+      const intl = tmp2(1114).intl;
       const obj8 = { count: first.length };
-      obj7.children = intl.format(tmp2(1113).t["+dia6l"], obj8);
-      obj6.children = closure_8(tmp2(5826).Text, obj7);
+      obj7.children = intl.format(tmp2(1114).t["+dia6l"], obj8);
+      obj6.children = closure_8(tmp2(5831).Text, obj7);
       items2[1] = closure_8(View, obj6);
       obj3.children = items2;
       obj2.children = closure_9(View, obj3);
-      tmp5 = closure_8(tmp2(6930).PressableOpacity, obj2);
+      tmp5 = closure_8(tmp2(6936).PressableOpacity, obj2);
     }
   }
   return tmp5;

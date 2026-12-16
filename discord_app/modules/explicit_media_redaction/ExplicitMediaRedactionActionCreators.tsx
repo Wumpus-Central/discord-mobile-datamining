@@ -1,8 +1,8 @@
-// === Module 12181: ExplicitMediaRedactionActionCreators ===
+// === Module 12240: ExplicitMediaRedactionActionCreators ===
 
-// Module 12181 (ExplicitMediaRedactionActionCreators)
+// Module 12240 (ExplicitMediaRedactionActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

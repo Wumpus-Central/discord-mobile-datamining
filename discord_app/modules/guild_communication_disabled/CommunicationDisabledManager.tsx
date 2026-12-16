@@ -1,11 +1,11 @@
-// === Module 13563: CommunicationDisabledManager ===
+// === Module 13572: CommunicationDisabledManager ===
 
-// Module 13563 (CommunicationDisabledManager)
+// Module 13572 (CommunicationDisabledManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5227 */;
-import GuildMemberStore_mod from "GuildMemberStore" /* 5220 */;
-import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5230 */;
+import GuildMemberStore_mod from "GuildMemberStore" /* 5223 */;
+import UserStore from "UserStore" /* 1390 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 function clearGuildMemberTimeout(guildId, arg1) {

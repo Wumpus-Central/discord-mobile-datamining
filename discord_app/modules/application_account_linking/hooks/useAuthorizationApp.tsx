@@ -1,14 +1,14 @@
-// === Module 7736: useAuthorizationApp ===
+// === Module 7742: useAuthorizationApp ===
 
-// Module 7736 (useAuthorizationApp)
+// Module 7742 (useAuthorizationApp)
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ApplicationTypes = fn(1366).ApplicationTypes;
+const ApplicationTypes = fn(1367).ApplicationTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_account_linking/hooks/useAuthorizationApp.tsx");
 

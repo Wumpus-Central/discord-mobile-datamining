@@ -1,7 +1,7 @@
-// === Module 12007: MobileVoiceMessagePlaybackSpeedExperiment ===
+// === Module 12013: MobileVoiceMessagePlaybackSpeedExperiment ===
 
-// Module 12007 (MobileVoiceMessagePlaybackSpeedExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 12013 (MobileVoiceMessagePlaybackSpeedExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-mobile-voice-message-playback-speed", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,24 +1,24 @@
-// === Module 8746: RowGeneratorUtils ===
+// === Module 8752: RowGeneratorUtils ===
 
-// Module 8746 (RowGeneratorUtils)
+// Module 8752 (RowGeneratorUtils)
 import nativeDefault from "native" /* 575 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1499 */;
-import ColorUtils from "ColorUtils" /* 5304 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6234 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7837 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1500 */;
+import ColorUtils from "ColorUtils" /* 5307 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7843 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 require = fn;
-const MessageConstants = fn(5312);
+const MessageConstants = fn(5315);
 ({ DEFAULT_GUILD_OFFICIAL_COLOR: closure_6, GUILD_OFFICIAL_HIGHLIGHT_ALPHA_COLOR: metroImportDefault } = MessageConstants);
-const SwipeActionsType = fn(8486).SwipeActionsType;
+const SwipeActionsType = fn(8492).SwipeActionsType;
 const Constants = fn(1071);
 ({ MessageFlags: closure_9, MessageTypes: closure_10 } = Constants);
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 const result = createStyles.experimental_createToken(() => ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BRAND_500, 0.1));
-createStyles = fn(5307);
+createStyles = fn(5310);
 const nativeStyleProperties = createStyles.createNativeStyleProperties({ ephemeralBackgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE, ephemeralGutterColor: nativeDefault.colors.BACKGROUND_BRAND, giftIntentEphemeralBackgroundColor: result, mentionedBackgroundColor: nativeDefault.colors.MESSAGE_MENTIONED_BACKGROUND_DEFAULT, mentionedGutterColor: nativeDefault.unsafe_rawColors.YELLOW_300, automodBlockedBackgroundColor: nativeDefault.colors.MESSAGE_AUTOMOD_BACKGROUND_DEFAULT, automodBlockedGutterColor: nativeDefault.unsafe_rawColors.RED_345, editingColor: nativeDefault.colors.MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT });
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/messages/native/renderer/RowGeneratorUtils.tsx");

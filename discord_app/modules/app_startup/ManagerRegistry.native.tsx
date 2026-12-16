@@ -1,8 +1,9 @@
-// === Module 20429: ManagerRegistry ===
+// === Module 20449: ManagerRegistry ===
 
-// Module 20429 (ManagerRegistry)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21240 */;
+// Module 20449 (ManagerRegistry)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21268 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21270 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -1148,6 +1149,8 @@ obj.AccountLinkingCampaignManager = {
   },
   neverLoadBeforeConnectionOpen: true
 };
+let PseudoGuildRegistry = PseudoGuildRegistry_mod;
+PseudoGuildRegistry = PseudoGuildRegistry.initPseudoGuildLookup();
 ManagerRegistryShared.initialize(obj);
 const result = size.fileFinishedImporting("modules/app_startup/ManagerRegistry.native.tsx");
 

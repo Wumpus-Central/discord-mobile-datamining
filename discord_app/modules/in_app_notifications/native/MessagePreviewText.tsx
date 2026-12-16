@@ -1,23 +1,23 @@
-// === Module 11031: MessagePreviewText ===
+// === Module 11037: MessagePreviewText ===
 
-// Module 11031 (MessagePreviewText)
+// Module 11037 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import useMessageAuthor from "useMessageAuthor" /* 6610 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6692 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9183 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11013 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11032 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11033 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11052 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 11057 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11058 */;
+import util from "util" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import useMessageAuthor from "useMessageAuthor" /* 6616 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6698 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11019 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11038 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11039 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11058 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 11063 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11064 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 require = fn;
 function NativeMessagePreviewContent(arg0) {
@@ -133,16 +133,16 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(11014);
+const InAppNotificationConstants = fn(11020);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5307);
-const PlatformUtils = fn(1361);
+let createStyles = fn(5310);
+const PlatformUtils = fn(1362);
 let obj3 = { italic: { fontStyle: "italic", fontFamily: PlatformUtils.isIOS() ? Fonts.PRIMARY_NORMAL_ITALIC : Fonts.PRIMARY_MEDIUM_ITALIC } };
 const refs = createStyles.createStyles(obj3);
-createStyles = fn(5307);
+createStyles = fn(5310);
 let obj6 = { embedContainer: null, embedAccentBar: null, embedTextContainer: null, embedMediaContainer: null, embedMedia: null };
 let obj4 = { fontStyle: "italic", fontFamily: PlatformUtils.isIOS() ? Fonts.PRIMARY_NORMAL_ITALIC : Fonts.PRIMARY_MEDIUM_ITALIC };
 obj6.embedContainer = { borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_8, paddingRight: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, flexDirection: "row", overflow: "hidden" };
@@ -150,7 +150,7 @@ let obj7 = { borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.spa
 obj6.embedAccentBar = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 let obj8 = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 obj6.embedTextContainer = { flex: 1, gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_8 };
-let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "JSON" };
+let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "exports" };
 obj6.embedMediaContainer = size;
 obj6.embedMedia = { width: "100%", height: "100%" };
 let closure_11 = createStyles.createStyles(obj6);

@@ -1,6 +1,6 @@
-// === Module 13817: NUFConstants ===
+// === Module 13824: NUFConstants ===
 
-// Module 13817 (NUFConstants)
+// Module 13824 (NUFConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/NUFConstants.tsx");

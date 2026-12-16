@@ -1,8 +1,8 @@
-// === Module 15052: PostPreviewEmbeds ===
+// === Module 15063: PostPreviewEmbeds ===
 
-// Module 15052 (PostPreviewEmbeds)
+// Module 15063 (PostPreviewEmbeds)
 import Constants from "Constants" /* 1071 */;
-import createMediaPostPreviewEmbedContentDefault from "createMediaPostPreviewEmbedContent" /* 15053 */;
+import createMediaPostPreviewEmbedContentDefault from "createMediaPostPreviewEmbedContent" /* 15064 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedTypes = Constants.MessageEmbedTypes;

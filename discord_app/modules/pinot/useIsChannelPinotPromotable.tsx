@@ -1,12 +1,12 @@
-// === Module 11872: useIsChannelPinotPromotable ===
+// === Module 11878: useIsChannelPinotPromotable ===
 
-// Module 11872 (useIsChannelPinotPromotable)
+// Module 11878 (useIsChannelPinotPromotable)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import PinotEligibility from "PinotEligibility" /* 9300 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import PinotEligibility from "PinotEligibility" /* 9306 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

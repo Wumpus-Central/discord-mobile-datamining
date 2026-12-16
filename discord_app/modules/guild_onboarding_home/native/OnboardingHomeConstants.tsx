@@ -1,6 +1,6 @@
-// === Module 19138: OnboardingHomeConstants ===
+// === Module 19154: OnboardingHomeConstants ===
 
-// Module 19138 (OnboardingHomeConstants)
+// Module 19154 (OnboardingHomeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/OnboardingHomeConstants.tsx");

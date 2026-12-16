@@ -1,9 +1,9 @@
-// === Module 14860: useOverlayLayoutDriver ===
+// === Module 14870: useOverlayLayoutDriver ===
 
-// Module 14860 (useOverlayLayoutDriver)
-import native from "native" /* 1188 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5852 */;
+// Module 14870 (useOverlayLayoutDriver)
+import native from "native" /* 1189 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import timing_timing from "timing/timing" /* 5857 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,9 +13,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/useOverlayLayoutDriver.tsx");
 
 export function useOverlayLayoutDriver() {
-  sharedValue = sharedValue(1659).useSharedValue(0);
-  let obj = sharedValue(1659);
-  const mediaViewerDimensions = sharedValue(9018).useMediaViewerDimensions();
+  sharedValue = sharedValue(1660).useSharedValue(0);
+  let obj = sharedValue(1660);
+  const mediaViewerDimensions = sharedValue(9024).useMediaViewerDimensions();
   items = [sharedValue, , ];
   ({ height: arr[1], width: arr[2] } = mediaViewerDimensions);
   const effect = noop.useEffect(() => {
@@ -25,7 +25,7 @@ export function useOverlayLayoutDriver() {
   return sharedValue;
 }
 export function useHeaderLayoutAnimation(animationDriver) {
-  items = [closure_3, _mod1659.interpolate, animationDriver];
+  items = [closure_3, _mod1660.interpolate, animationDriver];
   c0 = undefined;
   c1 = undefined;
   [tmp, tmp2, tmp3] = items;
@@ -40,10 +40,10 @@ export function useHeaderLayoutAnimation(animationDriver) {
   useOverlayLayoutDriverTsx1.__closure = items1;
   useOverlayLayoutDriverTsx1.__workletHash = 9211883579773;
   useOverlayLayoutDriverTsx1.__initData = tmp;
-  return _mod1659.useAnimatedStyle(useOverlayLayoutDriverTsx1);
+  return _mod1660.useAnimatedStyle(useOverlayLayoutDriverTsx1);
 }
 export function useFooterLayoutAnimation(overlayLayoutDriver) {
-  items = [closure_4, _mod1659.interpolate, overlayLayoutDriver];
+  items = [closure_4, _mod1660.interpolate, overlayLayoutDriver];
   c0 = undefined;
   c1 = undefined;
   [tmp, tmp2, tmp3] = items;
@@ -58,5 +58,5 @@ export function useFooterLayoutAnimation(overlayLayoutDriver) {
   useOverlayLayoutDriverTsx2.__closure = items1;
   useOverlayLayoutDriverTsx2.__workletHash = 11051399715838;
   useOverlayLayoutDriverTsx2.__initData = tmp;
-  return _mod1659.useAnimatedStyle(useOverlayLayoutDriverTsx2);
+  return _mod1660.useAnimatedStyle(useOverlayLayoutDriverTsx2);
 }

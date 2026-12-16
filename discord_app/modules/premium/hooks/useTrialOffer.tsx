@@ -1,10 +1,10 @@
-// === Module 6120: useTrialOffer ===
+// === Module 6126: useTrialOffer ===
 
-// Module 6120 (useTrialOffer)
+// Module 6126 (useTrialOffer)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6121 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserOfferStore from "UserOfferStore" /* 6127 */;
 
 const require = globalThis.__r;
 
@@ -93,7 +93,7 @@ export function useTrialOffer(React3) {
                             num = time - Date.now();
                           }
                           if (closure_1_0 != null) {
-                            closure_1_0.start(num, /* F141779 */ function() { ... });
+                            closure_1_0.start(num, /* F141895 */ function() { ... });
                           }
                         }
                       });

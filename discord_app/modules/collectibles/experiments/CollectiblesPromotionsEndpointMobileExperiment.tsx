@@ -1,7 +1,7 @@
-// === Module 8806: CollectiblesPromotionsEndpointMobileExperiment ===
+// === Module 8812: CollectiblesPromotionsEndpointMobileExperiment ===
 
-// Module 8806 (CollectiblesPromotionsEndpointMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8812 (CollectiblesPromotionsEndpointMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-10-collectibles-promotion-endpoint-reference-mobile", kind: "user", defaultConfig: { useEndpoint: false }, variations: { 0: { useEndpoint: false }, 1: { useEndpoint: true } } });

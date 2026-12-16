@@ -1,7 +1,7 @@
-// === Module 6053: useVirtualCurrencyMobileEnabled ===
+// === Module 6058: useVirtualCurrencyMobileEnabled ===
 
-// Module 6053 (useVirtualCurrencyMobileEnabled)
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+// Module 6058 (useVirtualCurrencyMobileEnabled)
+import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/hooks/native/useVirtualCurrencyMobileEnabled.tsx");

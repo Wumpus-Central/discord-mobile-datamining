@@ -1,6 +1,6 @@
-// === Module 16464: NotifSettings ===
+// === Module 16477: NotifSettings ===
 
-// Module 16464 (NotifSettings)
+// Module 16477 (NotifSettings)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/NotifSettings.tsx");

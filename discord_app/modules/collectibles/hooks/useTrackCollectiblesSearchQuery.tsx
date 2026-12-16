@@ -1,9 +1,9 @@
-// === Module 18205: useTrackCollectiblesSearchQuery ===
+// === Module 18208: useTrackCollectiblesSearchQuery ===
 
-// Module 18205 (useTrackCollectiblesSearchQuery)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useFilterState2 from "useFilterState" /* 18203 */;
-import usePageState3 from "usePageState" /* 18204 */;
+// Module 18208 (useTrackCollectiblesSearchQuery)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import useFilterState2 from "useFilterState" /* 18206 */;
+import usePageState3 from "usePageState" /* 18207 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -61,7 +61,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useTrackCollectiblesSearchQuery.tsx");
 
 export default function useTrackCollectiblesSearchQuery() {
-  const collectiblesAnalyticsContext = sessionId(8820).useCollectiblesAnalyticsContext();
+  const collectiblesAnalyticsContext = sessionId(8826).useCollectiblesAnalyticsContext();
   sessionId = undefined;
   if (collectiblesAnalyticsContext != null) {
     sessionId = collectiblesAnalyticsContext.sessionId;

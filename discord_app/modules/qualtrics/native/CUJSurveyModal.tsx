@@ -1,12 +1,12 @@
-// === Module 18880: CUJSurveyModal ===
+// === Module 18896: CUJSurveyModal ===
 
-// Module 18880 (CUJSurveyModal)
-import util from "util" /* 1113 */;
-import _modDef2356 from "module_2356" /* 2356 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
+// Module 18896 (CUJSurveyModal)
+import util from "util" /* 1114 */;
+import _modDef2364 from "module_2364" /* 2364 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import noop from "module_19" /* 19 */;
-import SurveyStore from "SurveyStore" /* 8093 */;
+import SurveyStore from "SurveyStore" /* 8099 */;
 
 require = fn;
 function CUJSurveyScreen(saveRatingOnCloseRef) {
@@ -88,7 +88,7 @@ function CUJSurveyScreen(saveRatingOnCloseRef) {
     obj8.endpointLabels = obj16;
     obj8.getScoreLabel = function getScoreLabel(number) {
       const intl = util.intl;
-      return intl.formatToPlainString(_modDef2356.F7VzXA, { number, label: choices[number - 1].label });
+      return intl.formatToPlainString(_modDef2364.F7VzXA, { number, label: choices[number - 1].label });
     };
     obj8.scoreRows = items;
     tmp8Result = jsx(tmp9(tmp3[11]), {
@@ -108,7 +108,7 @@ function CUJSurveyScreen(saveRatingOnCloseRef) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 let items = [[1, 2, 3, 4, 5]];
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({ action: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/qualtrics/native/CUJSurveyModal.tsx");

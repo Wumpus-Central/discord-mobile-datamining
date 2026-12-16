@@ -1,10 +1,10 @@
-// === Module 13017: TraitOptionDetails ===
+// === Module 13076: TraitOptionDetails ===
 
-// Module 13017 (TraitOptionDetails)
+// Module 13076 (TraitOptionDetails)
 import nativeDefault from "native" /* 575 */;
-import _modDef3661 from "module_3661" /* 3661 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import RarityBadgeDefault from "RarityBadge" /* 13018 */;
+import _modDef3669 from "module_3669" /* 3669 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import RarityBadgeDefault from "RarityBadge" /* 13077 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ function OptionDescription(option) {
   const tmp = closure_7();
   _require = tmp;
   if (option.status === require("CheckpointCharacterAssets").CheckpointTraitOptionStatus.NITRO_LOCKED) {
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     let obj = {
       subscribeHook(children, arg1) {
           return React4(Text_Text.Text, {
@@ -22,26 +22,26 @@ function OptionDescription(option) {
             style: subscribeLink.subscribeLink,
             onPress() {
               const obj = { analyticsLocations: null };
-              items = [closure_1_1(7758).CHECKPOINT, closure_1_1(7758).CHECKPOINT_TRAIT];
+              items = [closure_1_1(7764).CHECKPOINT, closure_1_1(7764).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
-              return closure_1_1(10323)(obj);
+              return closure_1_1(10329)(obj);
             },
             accessibilityRole: "link",
             children
           }, arg1);
         }
     };
-    let formatResult = intl.format(_modDef3661.E6AfCb, obj);
+    let formatResult = intl.format(_modDef3669.E6AfCb, obj);
   } else {
-    formatResult = tmp2(6605).getPlaintextAssetDescription(option);
-    const tmp2Result = tmp2(6605);
+    formatResult = tmp2(6611).getPlaintextAssetDescription(option);
+    const tmp2Result = tmp2(6611);
   }
   return closure_4(require("Text/Text").Text, { variant: "body-md/medium", color: "text-subtle", style: tmp.description, accessibilityElementsHidden: null == formatResult, children: formatResult });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { titleRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, title: { textTransform: "capitalize" }, description: null, subscribeLink: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };

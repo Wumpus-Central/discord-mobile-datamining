@@ -1,22 +1,22 @@
-// === Module 8859: WishlistNUXAddedItemActionSheet ===
+// === Module 8865: WishlistNUXAddedItemActionSheet ===
 
-// Module 8859 (WishlistNUXAddedItemActionSheet)
+// Module 8865 (WishlistNUXAddedItemActionSheet)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import SKUPreview from "SKUPreview" /* 8862 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import SKUPreview from "SKUPreview" /* 8868 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const View = fn(17).View;
-const UserProfileSections = fn(8860).UserProfileSections;
+const UserProfileSections = fn(8866).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { alignItems: "center", padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 }, textContainer: null, subtitle: null };
 let obj3 = { alignItems: "center", padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };
 obj2.textContainer = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };

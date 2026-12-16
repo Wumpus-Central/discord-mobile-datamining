@@ -1,14 +1,14 @@
-// === Module 20254: useStableParticipant ===
+// === Module 20274: useStableParticipant ===
 
-// Module 20254 (useStableParticipant)
+// Module 20274 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import NicknameUtils from "NicknameUtils" /* 5921 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10010 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11766 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+import NicknameUtils from "NicknameUtils" /* 5926 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10016 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11772 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import UserStore from "UserStore" /* 1389 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ function areStableParticipantsEqual(arg0, arg1) {
   }
   return tmp;
 }
-const ParticipantTypes = fn(5510).ParticipantTypes;
+const ParticipantTypes = fn(5513).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/useStableParticipant.tsx");
 
@@ -40,7 +40,7 @@ export default function useStableParticipant(id, channelId, guildId) {
       if (null == participant) {
         const user = UserStore.getUser(id);
         if (null != user) {
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "body-xs/medium", isSelf: "text-muted" };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "formatToPlainString", ringing: null, hasVideo: "retry_remix", isSelf: "interrupt" };
           id = AuthenticationStore.getId();
           obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);
           obj3.userAvatarDecoration = useAvatarDecoration.getAvatarDecoration(user, closure_2);

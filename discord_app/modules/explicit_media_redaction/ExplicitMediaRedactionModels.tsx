@@ -1,6 +1,6 @@
-// === Module 8741: ExplicitMediaRedactionModels ===
+// === Module 8747: ExplicitMediaRedactionModels ===
 
-// Module 8741 (ExplicitMediaRedactionModels)
+// Module 8747 (ExplicitMediaRedactionModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaRedactionModels.tsx");

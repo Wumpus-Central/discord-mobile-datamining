@@ -1,24 +1,24 @@
-// === Module 17479: UserSettingsGuildRoleSubscriptionsCancel ===
+// === Module 17495: UserSettingsGuildRoleSubscriptionsCancel ===
 
-// Module 17479 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17495 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import GuildIconDefault from "GuildIcon" /* 6772 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17466 */;
-import FormSeparatorDefault from "FormSeparator" /* 17471 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17476 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17480 */;
-import _modDef17488 from "module_17488" /* 17488 */;
-import FastAssetImageDefault from "FastAssetImage" /* 17489 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17490 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import GuildIconDefault from "GuildIcon" /* 6778 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17482 */;
+import FormSeparatorDefault from "FormSeparator" /* 17487 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17492 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17496 */;
+import _modDef17504 from "module_17504" /* 17504 */;
+import FastAssetImageDefault from "FastAssetImage" /* 17505 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17506 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 
 require = fn;
 function WhatYouLose(subscription) {
@@ -28,11 +28,11 @@ function WhatYouLose(subscription) {
   const obj2 = GuildRoleSubscriptionListingEditStateUtilsAll;
   const obj3 = GuildRoleSubscriptionListingEditStateUtilsAll;
   const obj4 = GuildRoleSubscriptionListingEditStateUtilsAll;
-  const obj5 = _modDef2175(subscription.subscription.currentPeriodEnd);
+  const obj5 = _modDef2176(subscription.subscription.currentPeriodEnd);
   const intl = util.intl;
-  const formatResult = _modDef2175(subscription.subscription.currentPeriodEnd).format(c12);
+  const formatResult = _modDef2176(subscription.subscription.currentPeriodEnd).format(c12);
   const intl2 = util.intl;
-  const formatResult1 = intl.format(util.t.EtAXzC, { subscriptionEndDate: _modDef2175(subscription.subscription.currentPeriodEnd).format(c12) });
+  const formatResult1 = intl.format(util.t.EtAXzC, { subscriptionEndDate: _modDef2176(subscription.subscription.currentPeriodEnd).format(c12) });
   const obj7 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.header, children: null };
   const obj6 = { numEmojis: _slicedToArray(obj.useTierEmojiIds(listingId, guild.id), 1)[0].size, numChannels: _slicedToArray(obj2.useChannelBenefits(listingId), 1)[0].length, numIntangibles: _slicedToArray(obj3.useIntangibleBenefits(listingId), 1)[0].length };
@@ -56,7 +56,7 @@ function WhatYouLose(subscription) {
   const obj13 = { source: null, style: null };
   const formatToPlainStringResult = intl2.formatToPlainString(util.t.OVlNGT, { numEmojis: _slicedToArray(obj.useTierEmojiIds(listingId, guild.id), 1)[0].size, numChannels: _slicedToArray(obj2.useChannelBenefits(listingId), 1)[0].length, numIntangibles: _slicedToArray(obj3.useIntangibleBenefits(listingId), 1)[0].length });
   const obj10 = { variant: "body-sm/medium", color: "interactive-text-default", children: guild.name };
-  obj13.source = _modDef17488;
+  obj13.source = _modDef17504;
   obj13.style = tmp.cactus;
   items2[6] = refs(FastImageDefault, obj13);
   obj7.children = items2;
@@ -72,9 +72,9 @@ function CancelSubscriptionButtonFooter(guild) {
   const tmp = closure_13();
   [tmp3, c3] = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
-  const analyticsLocations = subscription(7731)(subscription(7758).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
-  const tmp5 = subscription(7731);
-  const cancelSubscription1 = subscription(10203).useCancelSubscription(subscription.id, subscription.isACOM);
+  const analyticsLocations = subscription(7737)(subscription(7764).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
+  const tmp5 = subscription(7737);
+  const cancelSubscription1 = subscription(10209).useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;
   items = [guild.name, , , , , , , ];
@@ -95,7 +95,7 @@ function CancelSubscriptionButtonFooter(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -112,15 +112,15 @@ function CancelSubscriptionButtonFooter(guild) {
             guild = tmp7;
             closure_128_0 = undefined;
             const obj6 = { title: null, body: null, confirmText: null, confirmColor: null };
-            const intl2 = guild(1113).intl;
+            const intl2 = guild(1114).intl;
             const obj9 = { guildName: guild.name };
-            obj6.title = intl2.formatToPlainString(guild(1113).t.sBs7sh, obj9);
-            const obj15 = tmp3(5734);
+            obj6.title = intl2.formatToPlainString(guild(1114).t.sBs7sh, obj9);
+            const obj15 = tmp3(5739);
             const _HermesInternal = HermesInternal;
-            obj6.body = "You can resubscribe any time before " + tmp3(2175)(subscription.currentPeriodEnd).format(closure_1_12) + ".";
-            const intl3 = guild(1113).intl;
-            obj6.confirmText = intl3.string(guild(1113).t["3KZjFH"]);
-            obj6.confirmColor = guild(1188).ButtonColors.RED;
+            obj6.body = "You can resubscribe any time before " + tmp3(2176)(subscription.currentPeriodEnd).format(closure_1_12) + ".";
+            const intl3 = guild(1114).intl;
+            obj6.confirmText = intl3.string(guild(1114).t["3KZjFH"]);
+            obj6.confirmColor = guild(1189).ButtonColors.RED;
             c4 = 1;
             c5 = 1;
             const obj10 = { value: obj15.confirm(obj6), done: false };
@@ -147,7 +147,7 @@ function CancelSubscriptionButtonFooter(guild) {
               } else if (closure_129_1.isPurchasedViaDesktop) {
                 c4 = 4;
                 c5 = 1;
-                const obj13 = { value: tmp63(6057).cancelSubscription(closure_129_1.id, closure_129_4), done: false };
+                const obj13 = { value: tmp63(6062).cancelSubscription(closure_129_1.id, closure_129_4), done: false };
                 return obj13;
               } else {
                 const _Error = Error;
@@ -160,17 +160,17 @@ function CancelSubscriptionButtonFooter(guild) {
               dependencyMap = 0;
               closure_128_1 = tmp63;
               closure_129_3(false);
-              guild(6016).presentFailedToast(closure_128_1.message);
-              let tmp38 = closure_128_1 instanceof tmp3(5981);
+              guild(6021).presentFailedToast(closure_128_1.message);
+              let tmp38 = closure_128_1 instanceof tmp3(5986);
               if (tmp38) {
-                tmp38 = closure_128_1.code === guild(5981).ErrorCodes.ALREADY_CANCELED;
+                tmp38 = closure_128_1.code === guild(5986).ErrorCodes.ALREADY_CANCELED;
               }
               if (tmp38) {
                 if (closure_129_2 != null) {
                   closure_129_2();
                 }
               }
-              const obj7 = guild(6016);
+              const obj7 = guild(6021);
             } else {
               if (3 === tmp7) {
                 if (arg0 === 1) {
@@ -191,7 +191,7 @@ function CancelSubscriptionButtonFooter(guild) {
                 } else {
                   c4 = 5;
                   c5 = 1;
-                  const obj16 = { value: tmp63(6057).fetchSubscriptions(), done: false };
+                  const obj16 = { value: tmp63(6062).fetchSubscriptions(), done: false };
                   return obj16;
                 }
               } else if (arg0 === 1) {
@@ -211,9 +211,9 @@ function CancelSubscriptionButtonFooter(guild) {
                   closure_129_2();
                 }
               } else {
-                const intl = guild(1113).intl;
-                guild(6016).presentFailedToast(intl.string(guild(1113).t.R0RpRX));
-                const obj5 = guild(6016);
+                const intl = guild(1114).intl;
+                guild(6021).presentFailedToast(intl.string(guild(1114).t.R0RpRX));
+                const obj5 = guild(6021);
               }
               dependencyMap = 0;
             }
@@ -240,10 +240,10 @@ function CancelSubscriptionButtonFooter(guild) {
     }
   }
   let obj3 = { variant: "destructive", loading: tmp3, text: null, onPress: null };
-  let intl = tmp10(1113).intl;
-  obj3.text = intl.string(guild(1113).t.cM1H0K);
+  let intl = tmp10(1114).intl;
+  obj3.text = intl.string(guild(1114).t.cM1H0K);
   obj3.onPress = callback;
-  obj2.children = closure_10(guild(5840).Button, obj3);
+  obj2.children = closure_10(guild(5845).Button, obj3);
   return closure_10(closure_7, obj2);
 }
 function Content(subscription) {
@@ -295,10 +295,10 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "M/DD/YY";
-let createStyles = fn(5307);
-let obj2 = { container: { flex: 1 }, body: { marginVertical: 24, marginHorizontal: 16 }, heroImage: { width: "100%", height: "_desired", aspectRatio: "<string:2353406737>" }, footer: { borderTopColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, borderTopWidth: 1, padding: 16 } };
+let createStyles = fn(5310);
+let obj2 = { container: { flex: 1 }, body: { marginVertical: 24, marginHorizontal: 16 }, heroImage: { width: "100%", height: "set", aspectRatio: "<string:2353406737>" }, footer: { borderTopColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, borderTopWidth: 1, padding: 16 } };
 let closure_13 = createStyles.createStyles(obj2);
-createStyles = fn(5307);
+createStyles = fn(5310);
 let obj5 = { container: null, header: null, cactus: null };
 let obj3 = { borderTopColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, borderTopWidth: 1, padding: 16 };
 obj5.container = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md, paddingVertical: 12, paddingHorizontal: 16 };

@@ -1,18 +1,18 @@
-// === Module 2165: DetectableGameStore ===
+// === Module 2166: DetectableGameStore ===
 
-// Module 2165 (DetectableGameStore)
+// Module 2166 (DetectableGameStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ApplicationConstants from "ApplicationConstants" /* 1366 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import CachedEntriesMapDefault from "CachedEntriesMap" /* 2166 */;
-import GameDetectionTypes from "GameDetectionTypes" /* 2168 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ApplicationConstants from "ApplicationConstants" /* 1367 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import CachedEntriesMapDefault from "CachedEntriesMap" /* 2167 */;
+import GameDetectionTypes from "GameDetectionTypes" /* 2169 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

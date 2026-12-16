@@ -1,15 +1,15 @@
-// === Module 15290: ExternalStreamingStore ===
+// === Module 15303: ExternalStreamingStore ===
 
-// Module 15290 (ExternalStreamingStore)
+// Module 15303 (ExternalStreamingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef1346 from "module_1346" /* 1346 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7754 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import _modDef1347 from "module_1347" /* 1347 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7760 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7540 */;
-import StreamerModeStore from "StreamerModeStore" /* 5363 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
 
 require = fn;
 function makeTwitchRequest(arg0, query, arg2) {
@@ -98,7 +98,7 @@ prototype["_checkTwitch"] = function _checkTwitch(type) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -291,7 +291,7 @@ prototype["_checkYouTube"] = function _checkYouTube(type) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -499,7 +499,7 @@ prototype2["getStream"] = function getStream() {
 ExternalStreamingStore.displayName = "ExternalStreamingStore";
 const externalStreamingStore = new ExternalStreamingStore(DispatcherDefault, {
   STREAMING_UPDATE: function streamUpdate(stream) {
-    if (_modDef1346(stream.stream, stream)) {
+    if (_modDef1347(stream.stream, stream)) {
       return false;
     } else {
       stream = stream.stream;

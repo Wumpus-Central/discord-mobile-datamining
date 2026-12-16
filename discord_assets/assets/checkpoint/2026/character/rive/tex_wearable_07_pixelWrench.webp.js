@@ -1,6 +1,6 @@
-// === Module 12921: ? ===
+// === Module 12980: ? ===
 
-// Module 12921
+// Module 12980
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_07_pixelWrench.webp.js");

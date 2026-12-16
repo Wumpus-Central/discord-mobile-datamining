@@ -1,6 +1,6 @@
-// === Module 12377: openFrameInAppChannel ===
+// === Module 12436: openFrameInAppChannel ===
 
-// Module 12377 (openFrameInAppChannel)
+// Module 12436 (openFrameInAppChannel)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -33,10 +33,10 @@ let closure_4 = async function _openFrameInAppChannel(arg0) {
   }
   closure_129_4 = tmp6;
   closure_130_1(closure_130_2[1])({ applicationId: closure_129_0, channel: closure_129_4, analyticsContext: closure_129_2, launch: closure_129_3 });
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({ applicationId: closure_129_0, channelId: closure_129_1, analyticsContext: closure_129_2, launch: closure_129_3 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/openFrameInAppChannel.tsx");

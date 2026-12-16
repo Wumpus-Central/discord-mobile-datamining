@@ -1,13 +1,13 @@
-// === Module 8699: UserOfferActionCreators ===
+// === Module 8705: UserOfferActionCreators ===
 
-// Module 8699 (UserOfferActionCreators)
+// Module 8705 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8700 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6125 */;
-import UserOfferStore from "UserOfferStore" /* 6121 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8706 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6131 */;
+import UserOfferStore from "UserOfferStore" /* 6127 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -63,7 +63,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "fileFinishedImporting" };
+            obj7 = { offerId: "fileBytes" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;
@@ -78,7 +78,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_136_12 = undefined;
           c12 = 1;
           c13 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -219,7 +219,7 @@ let closure_13 = async function _fetchExistingChurnDiscountOffer() {
   const HTTP = require("HTTPUtils").HTTP;
   await HTTP.get({ url: constants.CHURN_USER_OFFER, rejectWithError: true });
   closure_130_1(closure_130_2[7]).dispatch({ type: "BILLING_USER_OFFER_FETCH_FAIL" });
-  await "JSON";
+  await "IconComponent";
   const offer = value.body.offer;
   c0 = offer;
   if (offer == null) {
@@ -261,7 +261,7 @@ let closure_14 = async function _fetchChurnDiscountOffer() {
   }
   return value;
 };
-const HighIntentNudgeType = fn(1391).HighIntentNudgeType;
+const HighIntentNudgeType = fn(1392).HighIntentNudgeType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, Endpoints: closure_9, PaymentGateways: closure_10 } = Constants);
 const size = fn(2);
@@ -367,13 +367,13 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
       if (postResultResult.isIOS()) {
         GOOGLE = constants2.APPLE_ADVANCED_COMMERCE;
       }
-      postResultResult = postResult(1381);
+      postResultResult = postResult(1382);
     }
     const obj5 = { payment_gateway: GOOGLE, trigger_type: _JSON, trigger_location_stack, trigger_metadata: null, trigger_uptime_app: null };
     _JSON = JSON;
     obj5.trigger_metadata = JSON.stringify(tmp5);
     obj5.trigger_uptime_app = UserOfferStore.getUptimeForTrigger();
-    const HTTP = postResult(1287).HTTP;
+    const HTTP = postResult(1288).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     postResult = HTTP.post(request);
     then = postResult.then;

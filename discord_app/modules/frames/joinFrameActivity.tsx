@@ -1,12 +1,12 @@
-// === Module 12371: joinFrameActivity ===
+// === Module 12430: joinFrameActivity ===
 
-// Module 12371 (joinFrameActivity)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12328 */;
+// Module 12430 (joinFrameActivity)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12387 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 
 require = fn;
 let closure_12 = async function _joinFrameActivity(arg0) {
@@ -20,7 +20,7 @@ let closure_12 = async function _joinFrameActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -67,7 +67,7 @@ let closure_12 = async function _joinFrameActivity(arg0) {
             };
             c9 = 1;
             c10 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         break;
         case 1:
@@ -422,7 +422,7 @@ let closure_13 = async function _getVoiceChannelAppChannelId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -497,7 +497,7 @@ let closure_13 = async function _getVoiceChannelAppChannelId(arg0) {
 };
 let closure_14 = async function _getActivityChannelId() {
   await UserActivityActionCreators.getMetadata(closure_0, closure_1);
-  await "JSON";
+  await "IconComponent";
   closure_130_0 = value;
   if (closure_130_0 != null) {
     const channel_id = closure_130_0.channel_id;
@@ -507,10 +507,10 @@ let closure_14 = async function _getActivityChannelId() {
   }
   return channel_id1;
 };
-const makeFrameId = fn(5498).makeFrameId;
+const makeFrameId = fn(5501).makeFrameId;
 const Constants = fn(1071);
 ({ AbortCodes: closure_8, ChannelTypes: closure_9, RPCEvents: closure_10 } = Constants);
-const ActivityIntent = fn(12351).ActivityIntent;
+const ActivityIntent = fn(12410).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/joinFrameActivity.tsx");
 

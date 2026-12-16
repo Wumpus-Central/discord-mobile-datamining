@@ -1,22 +1,22 @@
-// === Module 14352: PopoutMenu ===
+// === Module 14362: PopoutMenu ===
 
-// Module 14352 (PopoutMenu)
+// Module 14362 (PopoutMenu)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import Patterns from "Patterns" /* 5739 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
-import FormRowDefault from "FormRow" /* 7704 */;
-import Form from "Form" /* 8319 */;
+import native from "native" /* 1189 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import Patterns from "Patterns" /* 5744 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import FormRowDefault from "FormRow" /* 7710 */;
+import Form from "Form" /* 8325 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const _modDef1659 = tmp2(1659);
+const _modDef1660 = tmp2(1660);
 require = fn;
 function PopoutMenuRow(onClose) {
   ({ icon, onClick } = onClose);
@@ -42,7 +42,7 @@ function PopoutMenuRow(onClose) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { position: "absolute", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.sm }, popoutMenuRow: { flex: 1 }, popoutMenuRowLabel: { width: "100%" } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_11 = { code: "(function PopoutMenuTsx1(finished){let[scheduleOnRN,handleClose]=this.__closure;if(finished){scheduleOnRN(handleClose);}})" };
@@ -146,7 +146,7 @@ export default function PopoutMenu(onClose) {
     }
   }, items4);
   let tmp = closure_9();
-  const items5 = [first2, require("timing/timing").withTiming, tmp4[0] > 0 && !first, require("native").STANDARD_EASING, 250, ref2, require("module_1712").scheduleOnRN, callback, 8];
+  const items5 = [first2, require("timing/timing").withTiming, tmp4[0] > 0 && !first, require("native").STANDARD_EASING, 250, ref2, require("module_1713").scheduleOnRN, callback, 8];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -206,7 +206,7 @@ export default function PopoutMenu(onClose) {
   PopoutMenuTsx2.__closure = items6;
   PopoutMenuTsx2.__workletHash = 5794060579369;
   PopoutMenuTsx2.__initData = tmp22;
-  const animatedStyle = require("module_1659").useAnimatedStyle(PopoutMenuTsx2);
+  const animatedStyle = require("module_1660").useAnimatedStyle(PopoutMenuTsx2);
   onClose = obj.useCallback(() => _undefined3(true), []);
   const items7 = [onOpen];
   callback1 = obj.useCallback(() => {
@@ -221,7 +221,7 @@ export default function PopoutMenu(onClose) {
     const obj3 = { gesture: tmp33, children: null };
     const obj4 = { ref: ref1, children: trigger };
     obj3.children = c6(c5, obj4);
-    const items8 = [c6(tmp21(7088).GestureDetector, obj3), ];
+    const items8 = [c6(tmp21(7094).GestureDetector, obj3), ];
     let tmp35Result = null;
     if (first1) {
       const obj5 = { ref: ref2, style: null, onLayout: null, children: null };
@@ -241,7 +241,7 @@ export default function PopoutMenu(onClose) {
       const items10 = [tmp37Result, , ];
       let tmp37Result2 = null;
       if (null != title) {
-        tmp37Result2 = tmp37(tmp21(8319).FormDivider, {});
+        tmp37Result2 = tmp37(tmp21(8325).FormDivider, {});
       }
       items10[1] = tmp37Result2;
       items10[2] = rows.map((item, index) => {
@@ -251,7 +251,7 @@ export default function PopoutMenu(onClose) {
         return timestampProducer(PopoutMenuRow, obj, index);
       });
       obj5.children = items10;
-      tmp35Result = tmp35(_modDef1659.View, obj5);
+      tmp35Result = tmp35(_modDef1660.View, obj5);
     }
     const obj7 = { children: null };
     items8[1] = tmp35Result;

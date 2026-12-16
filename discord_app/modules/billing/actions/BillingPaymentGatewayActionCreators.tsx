@@ -1,13 +1,13 @@
-// === Module 6069: BillingPaymentGatewayActionCreators ===
+// === Module 6074: BillingPaymentGatewayActionCreators ===
 
-// Module 6069 (BillingPaymentGatewayActionCreators)
+// Module 6074 (BillingPaymentGatewayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1113 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6058 */;
-import _mod6070 from "module_6070" /* 6070 */;
-import StripeUtilsAll from "StripeUtils" /* 6072 */;
+import util from "util" /* 1114 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6063 */;
+import _mod6075 from "module_6075" /* 6075 */;
+import StripeUtilsAll from "StripeUtils" /* 6077 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -43,7 +43,7 @@ let closure_13 = async function _createCardToken(arg0, arg1) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let closure_13 = async function _createCardToken(arg0, arg1) {
             let error;
             if (null != closure_0) {
               if (null != element) {
-                element = element.getElement(_mod6070.CardNumberElement);
+                element = element.getElement(_mod6075.CardNumberElement);
                 if (null == element) {
                   throw BillingSharedActionCreators.failBillingConfirmation("payment_method_confirmation", "Unable to load card elements from Stripe");
                 } else {
@@ -227,7 +227,7 @@ let closure_19 = async function _submitElementsForPaymentElement(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -253,7 +253,7 @@ let closure_19 = async function _submitElementsForPaymentElement(arg0) {
           closure_130_2 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -317,7 +317,7 @@ let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -346,7 +346,7 @@ let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
           let error;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -421,7 +421,7 @@ let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -444,7 +444,7 @@ let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
           closure_129_3 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -497,7 +497,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -528,31 +528,31 @@ let closure_26 = async function _confirmPaymentElementSource() {
               dependencyMap = undefined;
               closure_4 = undefined;
               closure_1 = iter2;
-              let tmp96 = iter2 === undefined;
-              dependencyMap = tmp96;
-              if (!tmp96) {
+              let tmp110 = iter2 === undefined;
+              dependencyMap = tmp110;
+              if (!tmp110) {
                 closure_4 = iter2.next();
               }
               closure_134_0 = closure_4;
               closure_4 = undefined;
-              let iter = tmp163;
-              if (!tmp96) {
+              let iter = tmp177;
+              if (!tmp110) {
                 closure_1 = iter3;
-                dependencyMap = tmp95;
-                tmp96 = tmp95;
+                dependencyMap = tmp109;
+                tmp110 = tmp109;
                 iter = iter3;
                 if (iter3 !== undefined) {
                   closure_4 = iter3.next();
-                  tmp96 = tmp95;
+                  tmp110 = tmp109;
                   iter = iter3;
                 }
               }
               closure_134_1 = closure_4;
               c9 = 0;
               closure_4 = undefined;
-              if (!tmp96) {
+              if (!tmp110) {
                 closure_1 = iter;
-                dependencyMap = tmp100;
+                dependencyMap = tmp114;
                 if (iter !== undefined) {
                   closure_4 = iter.next();
                 }
@@ -561,17 +561,17 @@ let closure_26 = async function _confirmPaymentElementSource() {
               ({ billingAddress: closure_134_2, paymentSourceType: closure_134_3, lastConfirmedSetupIntentRef: closure_134_4, createSetupIntent: closure_134_5 } = closure_4);
               c9 = 0;
               closure_4 = undefined;
-              let tmp102 = dependencyMap;
+              let tmp116 = dependencyMap;
               if (!dependencyMap) {
-                dependencyMap = tmp105;
-                tmp102 = tmp105;
+                dependencyMap = tmp119;
+                tmp116 = tmp119;
                 if (closure_1 !== undefined) {
                   closure_4 = closure_1.next();
-                  tmp102 = tmp105;
+                  tmp116 = tmp119;
                 }
               }
               closure_134_6 = closure_4;
-              if (!tmp102) {
+              if (!tmp116) {
                 closure_1.return();
               }
               closure_134_7 = undefined;
@@ -586,7 +586,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
               let billing_details;
               c10 = 3;
               c11 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           break;
           case 1:
@@ -642,7 +642,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                 if (closure_135_25.has(closure_134_3)) {
                   current = closure_134_4.current;
                   if (null != current) {
-                    const obj8 = { setupIntent: current, error: "t" };
+                    const obj8 = { setupIntent: current, error: "isArray" };
                     closure_134_10 = obj8;
                     error = closure_134_10.error;
                     if (!(function shouldRecreateSetupIntentForPaymentElement(code) {
@@ -667,9 +667,9 @@ let closure_26 = async function _confirmPaymentElementSource() {
                         if (dependencyMap === undefined) {
                           selectedElementType = null;
                         }
-                        const intl = closure_0(1113).intl;
-                        const defaultErrorMessage = intl.string(closure_0(1113).t.khEaRI);
-                        return closure_0(6058).failBillingConfirmation("payment_method_confirmation", message, { captureException: true, defaultErrorMessage, selectedElementType, tags: { flow: "payment_elements" } });
+                        const intl = closure_0(1114).intl;
+                        const defaultErrorMessage = intl.string(closure_0(1114).t.khEaRI);
+                        return closure_0(6063).failBillingConfirmation("payment_method_confirmation", message, { captureException: true, defaultErrorMessage, selectedElementType, tags: { flow: "payment_elements" } });
                       }).setupIntent;
                       closure_134_4.current = setupIntent;
                       payment_method = setupIntent.payment_method;
@@ -697,6 +697,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                       const obj12 = { value: closure_135_21(closure_134_0, closure_134_1, closure_134_3), done: false };
                       return obj12;
                     } else {
+                      closure_135_17(closure_134_1, closure_134_3);
                       const obj13 = { redirect: "if_required", elements: closure_134_1 };
                       c10 = 8;
                       c11 = 1;
@@ -705,6 +706,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                     }
                   }
                 } else {
+                  closure_135_17(closure_134_1, closure_134_3);
                   c10 = 6;
                   c11 = 1;
                   const obj15 = { value: closure_135_21(closure_134_0, closure_134_1, closure_134_3), done: false };
@@ -797,6 +799,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
               const obj26 = { value, done: true };
               return obj26;
             } else {
+              closure_135_17(closure_134_1, closure_134_3);
               const obj = { redirect: "if_required", clientSecret: client_secret, elements: closure_134_1 };
               c10 = 11;
               c11 = 1;
@@ -816,12 +819,12 @@ let closure_26 = async function _confirmPaymentElementSource() {
               closure_134_10 = value;
             }
         }
-      } catch (tmp129) {
-        closure_8 = tmp129;
+      } catch (tmp143) {
+        closure_8 = tmp143;
         if (tmp5 === c9) {
           c11 = tmp3;
-          throw tmp129;
-        } else if (tmp2 === tmp131) {
+          throw tmp143;
+        } else if (tmp2 === tmp145) {
           c10 = tmp2;
         } else {
           c10 = tmp;
@@ -843,7 +846,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -873,7 +876,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -1032,7 +1035,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1065,7 +1068,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
           let adyen_redirect_url;
           c12 = 1;
           c13 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1204,7 +1207,7 @@ let closure_32 = async function _createStripePaymentSourceToken(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

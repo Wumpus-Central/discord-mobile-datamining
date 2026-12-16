@@ -1,7 +1,7 @@
-// === Module 7762: useRoleGradient ===
+// === Module 7768: useRoleGradient ===
 
-// Module 7762 (useRoleGradient)
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6798 */;
+// Module 7768 (useRoleGradient)
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6804 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useRoleGradient.tsx");

@@ -1,14 +1,14 @@
-// === Module 20375: VoicePanelControlsDrawer ===
+// === Module 20395: VoicePanelControlsDrawer ===
 
-// Module 20375 (VoicePanelControlsDrawer)
+// Module 20395 (VoicePanelControlsDrawer)
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import Suspender from "Suspender" /* 5777 */;
-import useRefValueDefault from "useRefValue" /* 6774 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
-import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13340 */;
-import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20376 */;
-import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20388 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import Suspender from "Suspender" /* 5782 */;
+import useRefValueDefault from "useRefValue" /* 6780 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
+import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13397 */;
+import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20396 */;
+import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20408 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,11 +21,11 @@ function renderChat(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11761);
+const VoicePanelConstants = fn(11767);
 ({ MODE_CHANGE_PHYSICS: metroImportDefault, VoicePanelModes: closure_8 } = VoicePanelConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { drawer: { flex: 1, zIndex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_11 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function LazyContentFreezer(shown) {
@@ -67,7 +67,7 @@ const memoResult = noop.memo(function LazyContentFreezer(shown) {
 });
 let closure_14 = { code: "(function VoicePanelControlsDrawerTsx1(){let[getControlsDrawerOpenWidth,windowDimensions,safeArea,withSpring,wrapperSpecs,TRANSITIONAL_HEIGHT,MODE_CHANGE_PHYSICS]=this.__closure;return{width:getControlsDrawerOpenWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right),opacity:withSpring(wrapperSpecs.get().height>=TRANSITIONAL_HEIGHT?1:0,MODE_CHANGE_PHYSICS)};})" };
 let closure_15 = { code: "(function VoicePanelControlsDrawerTsx2(){let[wrapperSpecs,mode]=this.__closure;return[wrapperSpecs.get().drawerMode,mode.get()];})" };
-let closure_16 = { code: "(function VoicePanelControlsDrawerTsx3(props,previous){let[cheapWorkletArrayShallowEqual,VoicePanelModes,scheduleOnRN,setFreeze]=this.__closure;if(cheapWorkletArrayShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const[isDrawer,mode]=props;if(previous!=null&&isDrawer===previous[0]&&mode===previous[1]){return;}if(mode!==VoicePanelModes.PANEL||!isDrawer){scheduleOnRN(setFreeze,true);}else{scheduleOnRN(setFreeze,false);}})" };
+let closure_16 = { code: "(function VoicePanelControlsDrawerTsx3(props,previous){let[cheapWorkletArrayShallowEqual,workletVoicePanelModesPanel,scheduleOnRN,setFreeze]=this.__closure;if(cheapWorkletArrayShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const[isDrawer,mode]=props;if(previous!=null&&isDrawer===previous[0]&&mode===previous[1]){return;}if(mode!==workletVoicePanelModesPanel||!isDrawer){scheduleOnRN(setFreeze,true);}else{scheduleOnRN(setFreeze,false);}})" };
 let obj3 = { flex: 1, zIndex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/VoicePanelControlsDrawer.tsx");
@@ -112,8 +112,8 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx1.__closure = items1;
   VoicePanelControlsDrawerTsx1.__workletHash = 12678028952961;
   VoicePanelControlsDrawerTsx1.__initData = tmp11;
-  const animatedStyle = require("module_1659").useAnimatedStyle(VoicePanelControlsDrawerTsx1);
-  const obj2 = require("module_1659");
+  const animatedStyle = require("module_1660").useAnimatedStyle(VoicePanelControlsDrawerTsx1);
+  const obj2 = require("module_1660");
   const items2 = [closure_15, wrapperSpecs, mode];
   _require = undefined;
   importDefault = undefined;
@@ -130,7 +130,7 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx2.__closure = items3;
   VoicePanelControlsDrawerTsx2.__workletHash = 7594507638980;
   VoicePanelControlsDrawerTsx2.__initData = tmp20;
-  const items4 = [closure_16, require("cheapWorkletShallowEqual").cheapWorkletArrayShallowEqual, closure_8, require("module_1712").scheduleOnRN, tmp7];
+  const items4 = [closure_16, require("cheapWorkletShallowEqual").cheapWorkletArrayShallowEqual, constants.PANEL, require("module_1713").scheduleOnRN, tmp7];
   closure_129_0 = undefined;
   closure_129_1 = undefined;
   closure_129_2 = undefined;
@@ -147,19 +147,14 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
         [tmp5, tmp6] = tmp4;
         tmp7 = null != arg1 && tmp5 === arg1[0] && tmp6 === arg1[1];
         if (!tmp7) {
-          tmp8 = closure_1;
-          if (tmp6 === closure_1.PANEL) {
-            if (tmp5) {
-              tmp12 = closure_2;
-              tmp13 = closure_3;
-              flag2 = false;
-              tmp14 = closure_2(closure_3, false);
-            }
+          tmp10 = closure_1;
+          tmp11 = tmp6 !== closure_1;
+          tmp8 = closure_2;
+          tmp9 = closure_3;
+          if (!tmp11) {
+            tmp11 = !tmp5;
           }
-          tmp9 = closure_2;
-          tmp10 = closure_3;
-          flag = true;
-          tmp11 = closure_2(closure_3, true);
+          tmp8Result = tmp8(tmp9, tmp11);
         }
       }
       return;
@@ -167,9 +162,9 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   }
   const items5 = [tmp24, tmp25, tmp26, tmp27];
   VoicePanelControlsDrawerTsx3.__closure = items5;
-  VoicePanelControlsDrawerTsx3.__workletHash = 8293489565998;
+  VoicePanelControlsDrawerTsx3.__workletHash = 11815398056982;
   VoicePanelControlsDrawerTsx3.__initData = tmp23;
-  const animatedReaction = require("module_1659").useAnimatedReaction(VoicePanelControlsDrawerTsx2, VoicePanelControlsDrawerTsx3);
+  const animatedReaction = require("module_1660").useAnimatedReaction(VoicePanelControlsDrawerTsx2, VoicePanelControlsDrawerTsx3);
   const items6 = [openTab];
   const items7 = [gestureSpecs];
   const callback = obj.useCallback((isVisible) => React6(VoicePanelVoiceControlsDefault, { isVisible, openTab }), items6);
@@ -177,11 +172,11 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   const obj3 = { style: null, children: null };
   const items8 = [tmp4.drawer, animatedStyle];
   obj3.style = items8;
-  const tmp10Result = require("module_1659");
+  const tmp10Result = require("module_1660");
   let tmp32 = null;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj4 = { channelId, tab, wrapperSpecs, mode };
-    tmp32 = closure_9(tmp(20372), obj4);
+    tmp32 = closure_9(tmp(20392), obj4);
   }
   const items9 = [tmp32, , , ];
   let tmp36 = !tmp6;
@@ -200,6 +195,6 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   }
   items9[3] = closure_9(closure_12, { shown: tmp38, renderContent: callback1 });
   obj3.children = items9;
-  return closure_10(_modDef1659.View, obj3);
+  return closure_10(_modDef1660.View, obj3);
 });
 export const LazyContentFreezer = memoResult;

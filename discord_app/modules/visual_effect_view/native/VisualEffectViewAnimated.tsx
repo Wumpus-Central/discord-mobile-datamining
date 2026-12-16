@@ -1,10 +1,10 @@
-// === Module 5811: VisualEffectViewAnimated ===
+// === Module 5816: VisualEffectViewAnimated ===
 
-// Module 5811 (VisualEffectViewAnimated)
-import VisualEffectViewDefault from "VisualEffectView" /* 5812 */;
-import module_1659 from "module_1659" /* 1659 */;
+// Module 5816 (VisualEffectViewAnimated)
+import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
+import module_1660 from "module_1660" /* 1660 */;
 
-const VisualEffectView = module_1659.createAnimatedComponent(VisualEffectViewDefault);
+const VisualEffectView = module_1660.createAnimatedComponent(VisualEffectViewDefault);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/visual_effect_view/native/VisualEffectViewAnimated.tsx");
 

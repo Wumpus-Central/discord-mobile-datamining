@@ -1,20 +1,20 @@
-// === Module 15005: InviteEmbed ===
+// === Module 15016: InviteEmbed ===
 
-// Module 15005 (InviteEmbed)
-import InviteTypeUtils from "InviteTypeUtils" /* 5935 */;
-import invite_GuildInvite from "invite/GuildInvite" /* 15006 */;
-import GroupDMInvite from "GroupDMInvite" /* 15010 */;
-import FriendInvite from "FriendInvite" /* 15012 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15013 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15016 */;
-import GuildProfileInvite from "GuildProfileInvite" /* 15018 */;
-import InviteStore from "InviteStore" /* 5924 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 15016 (InviteEmbed)
+import InviteTypeUtils from "InviteTypeUtils" /* 5940 */;
+import invite_GuildInvite from "invite/GuildInvite" /* 15017 */;
+import GroupDMInvite from "GroupDMInvite" /* 15021 */;
+import FriendInvite from "FriendInvite" /* 15023 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15024 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15027 */;
+import GuildProfileInvite from "GuildProfileInvite" /* 15029 */;
+import InviteStore from "InviteStore" /* 5929 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ InviteStates: closure_4, AbortCodes: hasOwnProperty } = Constants);
-const InviteTypes = fn(5937).InviteTypes;
+const InviteTypes = fn(5942).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/InviteEmbed.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 5500: ActivityPanelConstants ===
+// === Module 5503: ActivityPanelConstants ===
 
-// Module 5500 (ActivityPanelConstants)
+// Module 5503 (ActivityPanelConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/panel/ActivityPanelConstants.tsx");

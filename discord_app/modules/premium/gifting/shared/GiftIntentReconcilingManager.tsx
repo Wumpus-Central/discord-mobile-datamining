@@ -1,16 +1,16 @@
-// === Module 20635: GiftIntentReconcilingManager ===
+// === Module 20655: GiftIntentReconcilingManager ===
 
-// Module 20635 (GiftIntentReconcilingManager)
+// Module 20655 (GiftIntentReconcilingManager)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6127 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10572 */;
-import EphemeralMessageStore from "EphemeralMessageStore" /* 6233 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8715 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10578 */;
+import EphemeralMessageStore from "EphemeralMessageStore" /* 6239 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8721 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;

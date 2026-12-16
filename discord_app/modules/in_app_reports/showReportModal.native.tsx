@@ -1,7 +1,7 @@
-// === Module 8391: showReportModal ===
+// === Module 8397: showReportModal ===
 
-// Module 8391 (showReportModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+// Module 8397 (showReportModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -23,7 +23,7 @@ let closure_6 = async function _showReportModal(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -55,7 +55,7 @@ let closure_6 = async function _showReportModal(arg0, arg1, arg2) {
             closure_131_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else {
           if (1 === tmp7) {

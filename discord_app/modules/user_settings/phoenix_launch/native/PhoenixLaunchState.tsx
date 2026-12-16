@@ -1,9 +1,9 @@
-// === Module 18033: PhoenixLaunchState ===
+// === Module 18049: PhoenixLaunchState ===
 
-// Module 18033 (PhoenixLaunchState)
+// Module 18049 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 18034 */;
-import LaunchClient2 from "LaunchClient" /* 18035 */;
+import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 18050 */;
+import LaunchClient2 from "LaunchClient" /* 18051 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -166,7 +166,7 @@ let closure_18 = async function _storePhoenixRollout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -195,7 +195,7 @@ let closure_18 = async function _storePhoenixRollout(arg0) {
           closure_133_5 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -306,7 +306,7 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -363,7 +363,7 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
   }
 };
 let closure_5 = new LoggerDefault("PhoenixLaunchState");
-const identity = fn(1260);
+const identity = fn(1261);
 let closure_6 = identity.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false, isRolloutForced: false }));
 let c7 = null;
 const dependencyMap = { launch: 0, rollout: 0 };

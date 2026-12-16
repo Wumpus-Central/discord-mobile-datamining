@@ -1,6 +1,6 @@
-// === Module 6479: ? ===
+// === Module 6485: ? ===
 
-// Module 6479
+// Module 6485
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/magical_sapphire.png.js");

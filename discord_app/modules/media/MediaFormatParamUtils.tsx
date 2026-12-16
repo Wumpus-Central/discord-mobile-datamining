@@ -1,7 +1,7 @@
-// === Module 5920: MediaFormatParamUtils ===
+// === Module 5925: MediaFormatParamUtils ===
 
-// Module 5920 (MediaFormatParamUtils)
-import URLUtilsDefault from "URLUtils" /* 1382 */;
+// Module 5925 (MediaFormatParamUtils)
+import URLUtilsDefault from "URLUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/media/MediaFormatParamUtils.tsx");

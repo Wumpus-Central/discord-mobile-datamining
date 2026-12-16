@@ -1,11 +1,11 @@
-// === Module 21100: FormChannelPicker ===
+// === Module 21128: FormChannelPicker ===
 
-// Module 21100 (FormChannelPicker)
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import useChannelNameDefault from "useChannelName" /* 5922 */;
+// Module 21128 (FormChannelPicker)
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import useChannelNameDefault from "useChannelName" /* 5927 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -21,17 +21,17 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    let TextIcon = tmp(17498).getChannelIconComponentOrDefault(stateFromStores);
-    const tmpResult = tmp(17498);
+    let TextIcon = tmp(17514).getChannelIconComponentOrDefault(stateFromStores);
+    const tmpResult = tmp(17514);
   } else {
-    TextIcon = tmp(6869).TextIcon;
+    TextIcon = tmp(6875).TextIcon;
   }
-  let obj2 = { icon: jsx(channelId(6921).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null };
+  let obj2 = { icon: jsx(channelId(6927).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null };
   if (tmp5Result == null) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
-    const intl = tmp(1113).intl;
-    obj3.children = intl.string(tmp(1113).t.r2ptsz);
-    tmp5Result = jsx(tmp(5826).Text, { variant: "body-md/medium", color: "text-muted", children: null });
+    const intl = tmp(1114).intl;
+    obj3.children = intl.string(tmp(1114).t.r2ptsz);
+    tmp5Result = jsx(tmp(5831).Text, { variant: "body-md/medium", color: "text-muted", children: null });
   }
   obj2.label = tmp5Result;
   obj2.onPress = function handleSelectChannel() {
@@ -43,7 +43,7 @@ export default function FormChannelPicker(channelId) {
     }
     obj2.selectedChannelId = id;
     obj2.onChannelSelected = onChannelSelected;
-    obj.openLazy(asyncRequireImpl(21101, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(21129, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
   };
-  return jsx(channelId(6921).TableRow, { icon: jsx(channelId(6921).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null });
+  return jsx(channelId(6927).TableRow, { icon: jsx(channelId(6927).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null });
 };

@@ -1,9 +1,9 @@
-// === Module 21068: GuildSettingsRoleSubscriptionsGroupEdit ===
+// === Module 21096: GuildSettingsRoleSubscriptionsGroupEdit ===
 
-// Module 21068 (GuildSettingsRoleSubscriptionsGroupEdit)
-import util from "util" /* 1113 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21081 */;
+// Module 21096 (GuildSettingsRoleSubscriptionsGroupEdit)
+import util from "util" /* 1114 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -88,7 +88,7 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -198,7 +198,7 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
   return error(first1, obj6);
 }
 const ScrollView = fn(17).ScrollView;
-const ApplicationTypes = fn(1366).ApplicationTypes;
+const ApplicationTypes = fn(1367).ApplicationTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const size = fn(2);

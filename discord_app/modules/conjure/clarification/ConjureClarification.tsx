@@ -1,13 +1,13 @@
-// === Module 19389: ConjureClarification ===
+// === Module 19406: ConjureClarification ===
 
-// Module 19389 (ConjureClarification)
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import conjureChatTurns from "conjureChatTurns" /* 7872 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 19406 (ConjureClarification)
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import conjureChatTurns from "conjureChatTurns" /* 7878 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
@@ -49,15 +49,15 @@ const ChannelTypes = fn(1071).ChannelTypes;
 let closure_7 = { [ChannelTypes.GUILD_TEXT]: "text", [ChannelTypes.GUILD_VOICE]: "voice", [ChannelTypes.GUILD_ANNOUNCEMENT]: "announcement", [ChannelTypes.GUILD_STAGE_VOICE]: "stage", [ChannelTypes.GUILD_FORUM]: "forum", [ChannelTypes.GUILD_MEDIA]: "media" };
 let closure_8 = { channel: "#", role: "@", user: "@", project: "", server: "" };
 let obj = { channel: null, role: null, user: null, project: null, server: null };
-let items = [_modDef4443["9+dfPT"], _modDef4443.pGSJqE];
+let items = [_modDef4451["9+dfPT"], _modDef4451.pGSJqE];
 obj.channel = items;
-let items1 = [_modDef4443["2VkCoD"], _modDef4443.c8YlX8];
+let items1 = [_modDef4451["2VkCoD"], _modDef4451.c8YlX8];
 obj.role = items1;
-let items2 = [_modDef4443.GZIAxl, _modDef4443["4bptbQ"]];
+let items2 = [_modDef4451.GZIAxl, _modDef4451["4bptbQ"]];
 obj.user = items2;
-const items3 = [_modDef4443.twlOb6, _modDef4443.twlOb6];
+const items3 = [_modDef4451.twlOb6, _modDef4451.twlOb6];
 obj.project = items3;
-const items4 = [_modDef4443.ZWXDeI, _modDef4443.ZWXDeI];
+const items4 = [_modDef4451.ZWXDeI, _modDef4451.ZWXDeI];
 obj.server = items4;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/clarification/ConjureClarification.tsx");
@@ -130,7 +130,7 @@ export function clarificationDraftPlaceholder(options) {
   if (tmp2) {
     tmp2 = null == options.input;
   }
-  const tmp4 = _modDef4443;
+  const tmp4 = _modDef4451;
   return intl.string(tmp2 ? tmp4.yLN1x6 : tmp4["tOC+tn"]);
 }
 export function isClarificationComplete(questions, arg1) {
@@ -332,7 +332,7 @@ export function uploadNoteAnswer(upload, multi, str) {
               if (tmp != str.attachment) {
                 const obj2 = { kind: "image", attachment: str.attachment, text: null };
                 const intl = util.intl;
-                obj2.text = intl.string(_modDef4443.wTsP5l);
+                obj2.text = intl.string(_modDef4451.wTsP5l);
                 tmp2 = obj2;
               } else {
                 const options = upload.options;

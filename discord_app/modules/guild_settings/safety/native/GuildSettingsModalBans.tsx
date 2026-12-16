@@ -1,17 +1,17 @@
-// === Module 20945: GuildSettingsModalBans ===
+// === Module 20973: GuildSettingsModalBans ===
 
-// Module 20945 (GuildSettingsModalBans)
+// Module 20973 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6696 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7770 */;
+import util from "util" /* 1114 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7776 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9323 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { containerInner: { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 }, searchField: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 };
 obj2.searchField = { paddingVertical: nativeDefault.space.PX_16 };

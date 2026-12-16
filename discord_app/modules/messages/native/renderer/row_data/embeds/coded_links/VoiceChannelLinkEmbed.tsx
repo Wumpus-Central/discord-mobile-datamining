@@ -1,24 +1,24 @@
-// === Module 15023: VoiceChannelLinkEmbed ===
+// === Module 15034: VoiceChannelLinkEmbed ===
 
-// Module 15023 (VoiceChannelLinkEmbed)
-import util from "util" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6819 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8515 */;
+// Module 15034 (VoiceChannelLinkEmbed)
+import util from "util" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8521 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const Image = fn(17).Image;
-const getGuildAcronym = fn(5173).getGuildAcronym;
+const getGuildAcronym = fn(5180).getGuildAcronym;
 const Permissions = fn(1071).Permissions;
-const InviteTypes = fn(5937).InviteTypes;
+const InviteTypes = fn(5942).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/VoiceChannelLinkEmbed.tsx");
 

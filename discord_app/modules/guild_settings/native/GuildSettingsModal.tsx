@@ -1,16 +1,16 @@
-// === Module 20692: GuildSettingsModal ===
+// === Module 20712: GuildSettingsModal ===
 
-// Module 20692 (GuildSettingsModal)
-import util from "util" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef2687 from "module_2687" /* 2687 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18530 */;
+// Module 20712 (GuildSettingsModal)
+import util from "util" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import _modDef2695 from "module_2695" /* 2695 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18545 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9323 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 
 const require = globalThis.__r;
 
@@ -305,7 +305,7 @@ export default function GuildSettingsModal() {
       obj3[constants.VANITY_URL] = obj32;
       const obj33 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_LINKED_GAME_ORGANIZATION, title: null, render: null };
       const intl29 = util.intl;
-      obj33.title = intl29.string(_modDef2687["81y3Y1"]);
+      obj33.title = intl29.string(_modDef2695["81y3Y1"]);
       obj33.render = function render() {
         obj = {};
         const merged = Object.assign(obj);

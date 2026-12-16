@@ -1,19 +1,19 @@
-// === Module 21076: GuildRoleSubscriptionGroupDetailsModal ===
+// === Module 21104: GuildRoleSubscriptionGroupDetailsModal ===
 
-// Module 21076 (GuildRoleSubscriptionGroupDetailsModal)
+// Module 21104 (GuildRoleSubscriptionGroupDetailsModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import TextArea from "TextArea" /* 7519 */;
-import FormSeparatorDefault from "FormSeparator" /* 17471 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21073 */;
-import FormStylesDefault from "FormStyles" /* 21078 */;
-import FormImagePicker from "FormImagePicker" /* 21079 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21080 */;
+import util from "util" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import TextArea from "TextArea" /* 7525 */;
+import FormSeparatorDefault from "FormSeparator" /* 17487 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21101 */;
+import FormStylesDefault from "FormStyles" /* 21106 */;
+import FormImagePicker from "FormImagePicker" /* 21107 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21108 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21077 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21105 */;
 
 require = fn;
 class Content {
@@ -55,12 +55,12 @@ class Content {
   }
 }
 const View = fn(17).View;
-const GuildRoleSubscriptionsConstants = fn(17459);
+const GuildRoleSubscriptionsConstants = fn(17475);
 ({ GuildRoleSubscriptionsTierScenes: closure_6, MAX_SUBSCRIPTION_TIER_DESCRIPTION_LENGTH: metroImportDefault } = GuildRoleSubscriptionsConstants);
 const UPLOAD_BANNER_SIZE = fn(1071).UPLOAD_BANNER_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { coverPhoto: { height: 114, width: "100%" }, coverDescription: { marginTop: nativeDefault.space.PX_16 } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);

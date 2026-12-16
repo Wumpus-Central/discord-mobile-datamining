@@ -1,10 +1,10 @@
-// === Module 20847: IntegrationPermissionStore ===
+// === Module 20867: IntegrationPermissionStore ===
 
-// Module 20847 (IntegrationPermissionStore)
+// Module 20867 (IntegrationPermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8380 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8381 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8387 */;
 
 require = fn;
 function handleClear() {

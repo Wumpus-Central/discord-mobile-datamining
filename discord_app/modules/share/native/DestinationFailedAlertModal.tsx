@@ -1,20 +1,20 @@
-// === Module 14855: DestinationFailedAlertModal ===
+// === Module 14865: DestinationFailedAlertModal ===
 
-// Module 14855 (DestinationFailedAlertModal)
+// Module 14865 (DestinationFailedAlertModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import AlertModal from "AlertModal" /* 5752 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useChannelNameDefault from "useChannelName" /* 5922 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10129 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import AlertModal from "AlertModal" /* 5757 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useChannelNameDefault from "useChannelName" /* 5927 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10135 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function FailedGroupDMRow(channel) {
@@ -41,7 +41,7 @@ function FailedUserRow(user) {
   let tmp9Result = null;
   if (null != user) {
     const obj3 = { style: tmp.row, children: null };
-    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: false, isVROnline: null, size: true, avatarDecoration: "above", autoStatusCutout: null };
+    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: null, isVROnline: null, size: "family_wwgg", avatarDecoration: "family_mmb", autoStatusCutout: "family_mmg" };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {
       tmp13 = status;
@@ -49,15 +49,15 @@ function FailedUserRow(user) {
     obj4.status = tmp13;
     obj4.isMobileOnline = tmp6;
     obj4.isVROnline = tmp7;
-    obj4.size = tmp2(1188).AvatarSizes.XSMALL;
+    obj4.size = tmp2(1189).AvatarSizes.XSMALL;
     obj4.avatarDecoration = user.avatarDecoration;
-    const items2 = [closure_10(tmp2(1188).Avatar, obj4), ];
+    const items2 = [closure_10(tmp2(1189).Avatar, obj4), ];
     const obj5 = { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: null };
     if (stateFromStores == null) {
       stateFromStores = UserUtilsDefault.getName(user);
     }
     obj5.children = stateFromStores;
-    items2[1] = closure_10(tmp2(5826).Text, obj5);
+    items2[1] = closure_10(tmp2(5831).Text, obj5);
     obj3.children = items2;
     tmp9Result = closure_11(View, obj3);
   }
@@ -77,7 +77,7 @@ function FailedChannelRow(channel) {
   const obj2 = { style: tmp.row, children: null };
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
-  const items1 = [closure_10(channel(14015).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(14015).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5826).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
+  const items1 = [closure_10(channel(14022).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(14022).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5831).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
   obj2.children = items1;
   return closure_11(View, obj2);
 }
@@ -121,7 +121,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1082).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_STRONG, borderRadius: nativeDefault.radii.lg, paddingVertical: nativeDefault.space.PX_8 }, row: null, label: null };
 let obj3 = { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_STRONG, borderRadius: nativeDefault.radii.lg, paddingVertical: nativeDefault.space.PX_8 };
 obj2.row = { display: "flex", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, height: 40, marginHorizontal: nativeDefault.space.PX_16 };

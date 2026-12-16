@@ -1,15 +1,15 @@
-// === Module 11285: GIFPickerNoResults ===
+// === Module 11291: GIFPickerNoResults ===
 
-// Module 11285 (GIFPickerNoResults)
+// Module 11291 (GIFPickerNoResults)
 import nativeDefault from "native" /* 575 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11184 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11190 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const ScrollView = fn(17).ScrollView;
 fn(1071).GIFPickerResultTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj = { emptyStateContainer: { padding: 0, flex: 1 }, emptyStateBody: { color: nativeDefault.colors.TEXT_SUBTLE }, emptyStateImage: null };
 let obj3 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj.emptyStateImage = { marginBottom: nativeDefault.space.PX_8, marginTop: 0 };
@@ -26,13 +26,13 @@ export default noop.memo(function GIFPickerNoResults(inActionSheet) {
   const safeAreaBottomKeyboardAware = useExpressionPickerInsetsDefault({ hasCategories: false }).safeAreaBottomKeyboardAware;
   items = [safeAreaBottomKeyboardAware];
   const memo = noop.useMemo(() => ({ paddingBottom: safeAreaBottomKeyboardAware, flex: 1 }), items);
-  const searchEmptySource = safeAreaBottomKeyboardAware(11216).useSearchEmptySource();
+  const searchEmptySource = safeAreaBottomKeyboardAware(11222).useSearchEmptySource();
   if (categoryType === GIFPickerResultTypes.FAVORITES) {
-    const intl2 = tmp4(1113).intl;
-    let stringResult = intl2.string(tmp4(1113).t.ZH4o6l);
+    const intl2 = tmp4(1114).intl;
+    let stringResult = intl2.string(tmp4(1114).t.ZH4o6l);
   } else {
-    const intl = tmp4(1113).intl;
-    stringResult = intl.string(tmp4(1113).t["5dX4UM"]);
+    const intl = tmp4(1114).intl;
+    stringResult = intl.string(tmp4(1114).t["5dX4UM"]);
   }
   importDefault = stringResult;
   const items1 = [stringResult, favoritesQuery];
@@ -43,10 +43,10 @@ export default noop.memo(function GIFPickerNoResults(inActionSheet) {
     }, 1000);
     return () => clearTimeout(closure_0);
   }, items1);
-  const obj2 = safeAreaBottomKeyboardAware(11216);
-  const modalDismissGuardRefreshControl = safeAreaBottomKeyboardAware(11220).useModalDismissGuardRefreshControl();
+  const obj2 = safeAreaBottomKeyboardAware(11222);
+  const modalDismissGuardRefreshControl = safeAreaBottomKeyboardAware(11226).useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp4(7060).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp4(7066).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }
@@ -56,6 +56,6 @@ export default noop.memo(function GIFPickerNoResults(inActionSheet) {
     tmp10 = modalDismissGuardRefreshControl;
   }
   obj3.refreshControl = tmp10;
-  obj3.children = jsx(safeAreaBottomKeyboardAware(1188).RefreshEmptyState, { source: searchEmptySource, body: stringResult, bodyStyle: tmp.emptyStateBody, containerStyle: tmp.emptyStateContainer, imageStyle: tmp.emptyStateImage });
+  obj3.children = jsx(safeAreaBottomKeyboardAware(1189).RefreshEmptyState, { source: searchEmptySource, body: stringResult, bodyStyle: tmp.emptyStateBody, containerStyle: tmp.emptyStateContainer, imageStyle: tmp.emptyStateImage });
   return <BottomSheetScrollView contentContainerStyle={memo} keyboardShouldPersistTaps="always" refreshControl={null}>{null}</BottomSheetScrollView>;
 });

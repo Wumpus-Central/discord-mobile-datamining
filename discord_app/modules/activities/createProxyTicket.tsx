@@ -1,8 +1,8 @@
-// === Module 7909: createProxyTicket ===
+// === Module 7915: createProxyTicket ===
 
-// Module 7909 (createProxyTicket)
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5501 */;
+// Module 7915 (createProxyTicket)
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5504 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -32,7 +32,7 @@ let closure_10 = async function _takeProxyTicket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -152,7 +152,7 @@ let closure_11 = async function _prefetchProxyTicket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -260,9 +260,9 @@ let closure_14 = async function _mintProxyTicket(arg0) {
       const tmp = closure_1_15(arg0);
       if (null != tmp) {
         const _fetch = fetch;
-        const obj = closure_1_0(5426);
-        obj.ignoreErrors(fetch(closure_1_0(7901).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
-        const obj2 = closure_1_0(7901);
+        const obj = closure_1_0(5429);
+        obj.ignoreErrors(fetch(closure_1_0(7907).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
+        const obj2 = closure_1_0(7907);
       }
     })(closure_0);
     const obj4 = { use_stateless_ticket: true };
@@ -280,13 +280,13 @@ let closure_14 = async function _mintProxyTicket(arg0) {
       url: Endpoints.APPLICATION_PROXY_TICKET(closure_0),
       body: obj4,
       headers: (function getTraceGrantHeaders() {
-        const launchTraceGrant = closure_1_0(7903).getLaunchTraceGrant();
+        const launchTraceGrant = closure_1_0(7909).getLaunchTraceGrant();
         if (null != launchTraceGrant) {
           const obj2 = {};
           obj2[closure_1_6] = launchTraceGrant;
           return obj2;
         }
-        const obj = closure_1_0(7903);
+        const obj = closure_1_0(7909);
       })(),
       rejectWithError: true
     };
@@ -309,7 +309,7 @@ function getPrewarmURL(arg0) {
   }
 }
 const Endpoints = fn(1071).Endpoints;
-const TRACE_GRANT_HEADER = fn(7902).TRACE_GRANT_HEADER;
+const TRACE_GRANT_HEADER = fn(7908).TRACE_GRANT_HEADER;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/createProxyTicket.tsx");

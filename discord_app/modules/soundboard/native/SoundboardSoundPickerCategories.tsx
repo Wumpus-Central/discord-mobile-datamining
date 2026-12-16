@@ -1,23 +1,23 @@
-// === Module 18960: SoundboardSoundPickerCategories ===
+// === Module 18976: SoundboardSoundPickerCategories ===
 
-// Module 18960 (SoundboardSoundPickerCategories)
+// Module 18976 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import ClockIcon from "ClockIcon" /* 6044 */;
-import GuildIconDefault from "GuildIcon" /* 6772 */;
-import SoundboardTypes from "SoundboardTypes" /* 6811 */;
-import LockIcon from "LockIcon" /* 6884 */;
-import Pressables from "Pressables" /* 6930 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
-import IndicatorDot from "IndicatorDot" /* 8895 */;
-import ClipViewDefault from "ClipView" /* 8912 */;
-import TrophyIcon from "TrophyIcon" /* 9522 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10166 */;
-import _modDef11301 from "module_11301" /* 11301 */;
-import _modDef18958 from "module_18958" /* 18958 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import ClockIcon from "ClockIcon" /* 6049 */;
+import GuildIconDefault from "GuildIcon" /* 6778 */;
+import SoundboardTypes from "SoundboardTypes" /* 6817 */;
+import LockIcon from "LockIcon" /* 6890 */;
+import Pressables from "Pressables" /* 6936 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import IndicatorDot from "IndicatorDot" /* 8901 */;
+import ClipViewDefault from "ClipView" /* 8918 */;
+import TrophyIcon from "TrophyIcon" /* 9528 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10172 */;
+import _modDef11307 from "module_11307" /* 11307 */;
+import _modDef18974 from "module_18974" /* 18974 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function SoundCategoryItem(hasNewSound) {
@@ -50,7 +50,7 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
     stringResult = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11301;
+    tmp5 = _modDef11307;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
@@ -63,13 +63,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     stringResult = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef18958;
+    tmp5 = _modDef18974;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     stringResult = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef18958;
+    tmp5 = _modDef18974;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
@@ -150,9 +150,9 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const diff = NODE_SIZE - 5 - 4 - (NODE_SIZE - CATEGORY_ICON_SIZE) / 2 - 6;
-const point = { shape: fn(8912).CutoutShape.Circle, x: diff, y: diff, size: 12 };
+const point = { shape: fn(8918).CutoutShape.Circle, x: diff, y: diff, size: 12 };
 let items = [point];
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { container: { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, list: { flex: 1, height: EXPRESSION_FOOTER_HEIGHT }, item: { margin: NODE_MARGIN, height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2, alignItems: "center", justifyContent: "center" }, fadedItem: { opacity: 0.5 }, activeItem: null, guildItem: null, keyboardItem: null, lockContainer: null, newSoundsDot: null, lock: null };
 let obj2 = { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.activeItem = { opacity: 1, backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };

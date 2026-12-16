@@ -1,7 +1,7 @@
-// === Module 20903: RoleIconUploadUtils ===
+// === Module 20923: RoleIconUploadUtils ===
 
-// Module 20903 (RoleIconUploadUtils)
-import AvatarUtils from "AvatarUtils" /* 1416 */;
+// Module 20923 (RoleIconUploadUtils)
+import AvatarUtils from "AvatarUtils" /* 1417 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -23,7 +23,7 @@ let closure_5 = async function _fetchCustomEmojiAsPngDataUri() {
   })();
 };
 const Base64PNGPrefix = fn(1071).Base64PNGPrefix;
-const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/roles/RoleIconUploadUtils.tsx");
 

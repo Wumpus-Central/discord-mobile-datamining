@@ -1,15 +1,15 @@
-// === Module 7697: Emoji ===
+// === Module 7703: Emoji ===
 
-// Module 7697 (Emoji)
-import native from "native" /* 1188 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5257 */;
-import shared from "shared" /* 5314 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import _modDef7698 from "module_7698" /* 7698 */;
-import _modDef7699 from "module_7699" /* 7699 */;
+// Module 7703 (Emoji)
+import native from "native" /* 1189 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
+import shared from "shared" /* 5317 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import _modDef7704 from "module_7704" /* 7704 */;
+import _modDef7705 from "module_7705" /* 7705 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
 const View = fn(17).View;
@@ -33,9 +33,9 @@ export default function Emoji(arg0) {
       if ("" !== uRL) {
         const obj4 = { resizeMode: "contain", style: fastImageStyle, placeholder: null, source: null, onError: null };
         if (tmpResult.isThemeDark(ThemeStore.theme)) {
-          let tmp9Result = _modDef7698;
+          let tmp9Result = _modDef7704;
         } else {
-          tmp9Result = _modDef7699;
+          tmp9Result = _modDef7705;
         }
         obj4.placeholder = tmp9Result;
         const obj5 = { uri: uRL };

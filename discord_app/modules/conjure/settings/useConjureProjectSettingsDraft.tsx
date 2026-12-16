@@ -1,12 +1,12 @@
-// === Module 19192: useConjureProjectSettingsDraft ===
+// === Module 19208: useConjureProjectSettingsDraft ===
 
-// Module 19192 (useConjureProjectSettingsDraft)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
-import useConjureSharingMode from "useConjureSharingMode" /* 13994 */;
+// Module 19208 (useConjureProjectSettingsDraft)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+import useConjureSharingMode from "useConjureSharingMode" /* 14001 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 
 const require = globalThis.__r;
 
@@ -344,7 +344,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -482,7 +482,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -594,7 +594,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -658,7 +658,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                     obj4.collaborator_role_ids = items.sort();
                   }
                   if (tmp25) {
-                    tmp25 = tmp19 & closure_1_31 & closure_2_0(5487).ConjureProjectFlags.GUILD_COLLABORATION;
+                    tmp25 = tmp19 & closure_1_31 & closure_2_0(5490).ConjureProjectFlags.GUILD_COLLABORATION;
                   }
                   if (closure_0 != null) {
                     guild_id = tmp13.guild_id;
@@ -676,7 +676,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                   if (tmp37) {
                     obj4.guild_id = guild_id;
                   }
-                  yield closure_2_0(7878).updateProjectSettings(closure_0, obj4);
+                  yield closure_2_0(7884).updateProjectSettings(closure_0, obj4);
                   const obj = { savedFlags: closure_130_0, savedShareLinks: null };
                   if (closure_1_36) {
                     const tmp11 = share_links_enabled;

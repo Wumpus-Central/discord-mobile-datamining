@@ -1,6 +1,6 @@
-// === Module 5631: RTCConnectionEvent ===
+// === Module 5636: RTCConnectionEvent ===
 
-// Module 5631 (RTCConnectionEvent)
+// Module 5636 (RTCConnectionEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/RTCConnectionEvent.tsx");

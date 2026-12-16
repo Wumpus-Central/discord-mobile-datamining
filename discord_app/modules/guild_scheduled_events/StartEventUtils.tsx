@@ -1,9 +1,9 @@
-// === Module 14764: StartEventUtils ===
+// === Module 14774: StartEventUtils ===
 
-// Module 14764 (StartEventUtils)
+// Module 14774 (StartEventUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 const require = fn;
 function createStageChannelForEvent() {
@@ -27,7 +27,7 @@ let closure_11 = async function _createStageChannelForEvent(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -55,7 +55,7 @@ let closure_11 = async function _createStageChannelForEvent(arg0) {
           closure_131_4 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -133,7 +133,7 @@ let closure_13 = async function _preStartEventActions(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -230,7 +230,7 @@ let closure_14 = async function _setEventAsActive(arg0) {
     c5 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "IconComponent";
   closure_2 = tmp2;
   closure_130_0 = closure_0;
   let flag = closure_1;
@@ -238,10 +238,10 @@ let closure_14 = async function _setEventAsActive(arg0) {
     flag = false;
   }
   closure_130_1 = flag;
-  return "formatToPlainString";
+  return "format";
 };
-let closure_4 = fn(5158).createChannelRecordFromServer;
-const GuildScheduledEventsConstants = fn(5160);
+let closure_4 = fn(5165).createChannelRecordFromServer;
+const GuildScheduledEventsConstants = fn(5167);
 ({ GuildScheduledEventEntityTypes: metroImportDefault, GuildScheduledEventPrivacyLevel: closure_8 } = GuildScheduledEventsConstants);
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);

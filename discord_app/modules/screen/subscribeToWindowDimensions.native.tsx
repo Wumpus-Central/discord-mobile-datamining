@@ -1,7 +1,7 @@
-// === Module 13093: subscribeToWindowDimensions ===
+// === Module 13153: subscribeToWindowDimensions ===
 
-// Module 13093 (subscribeToWindowDimensions)
-import DimensionsStore from "DimensionsStore" /* 1501 */;
+// Module 13153 (subscribeToWindowDimensions)
+import DimensionsStore from "DimensionsStore" /* 1502 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/screen/subscribeToWindowDimensions.native.tsx");

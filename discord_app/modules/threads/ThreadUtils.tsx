@@ -1,18 +1,18 @@
-// === Module 8383: ThreadUtils ===
+// === Module 8389: ThreadUtils ===
 
-// Module 8383 (ThreadUtils)
+// Module 8389 (ThreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import util from "util" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7680 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8361 */;
-import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8384 */;
+import util from "util" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8367 */;
+import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8390 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ function getAccessibilityLabelFormatter() {
   return time;
 }
 let closure_3 = ["can_send_message", "parent_channel_type"];
-const ThreadMemberFlags = fn(1112).ThreadMemberFlags;
+const ThreadMemberFlags = fn(1113).ThreadMemberFlags;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, UserNotificationSettings: closure_10 } = Constants);
 const size = fn(2);
@@ -127,8 +127,8 @@ export function useLastMessageTimestamp(thread) {
   }
   let valueOfResult = null;
   if (null != createTimestamp) {
-    valueOfResult = _modDef2175(createTimestamp).valueOf();
-    const obj3 = _modDef2175(createTimestamp);
+    valueOfResult = _modDef2176(createTimestamp).valueOf();
+    const obj3 = _modDef2176(createTimestamp);
   }
   if (extractTimestampResult == null) {
     extractTimestampResult = valueOfResult;

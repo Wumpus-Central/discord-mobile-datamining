@@ -1,13 +1,13 @@
-// === Module 8679: ChannelLinkedToLobbySystemMessage ===
+// === Module 8685: ChannelLinkedToLobbySystemMessage ===
 
-// Module 8679 (ChannelLinkedToLobbySystemMessage)
-import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8534 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+// Module 8685 (ChannelLinkedToLobbySystemMessage)
+import util from "util" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8540 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;

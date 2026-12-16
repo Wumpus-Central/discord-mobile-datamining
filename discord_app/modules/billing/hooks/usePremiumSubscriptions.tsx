@@ -1,9 +1,9 @@
-// === Module 14248: usePremiumSubscriptions ===
+// === Module 14255: usePremiumSubscriptions ===
 
-// Module 14248 (usePremiumSubscriptions)
+// Module 14255 (usePremiumSubscriptions)
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 
 const require = fn;
 const SubscriptionTypes = fn(1082).SubscriptionTypes;

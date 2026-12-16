@@ -1,6 +1,6 @@
-// === Module 13854: ? ===
+// === Module 13861: ? ===
 
-// Module 13854
+// Module 13861
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ChairIllocon-2x.png.js");

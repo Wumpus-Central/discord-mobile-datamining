@@ -1,16 +1,16 @@
-// === Module 7916: conjureAppInServer ===
+// === Module 7922: conjureAppInServer ===
 
-// Module 7916 (conjureAppInServer)
+// Module 7922 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7801 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7881 */;
+import ConjureUtils from "ConjureUtils" /* 7807 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -62,7 +62,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -213,7 +213,7 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5238).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5241).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
@@ -301,17 +301,17 @@ export function findConjureAppChannels(id, application_id) {
   const mapped = GuildChannelStore.getChannels(id)[closure_7].map((channel) => channel.channel);
   return mapped.filter((item) => ConjureUtils.conjureChannelAppId(item) === application_id);
 }
-export function readConjureAppServerPresence(install_scope) {
-  if ("guild" === install_scope.install_scope) {
-    if (null != install_scope.guild_id) {
-      if (null == GuildStore.getGuild(install_scope.guild_id)) {
+export function readConjureAppServerPresence(project) {
+  if ("guild" === project.install_scope) {
+    if (null != project.guild_id) {
+      if (null == GuildStore.getGuild(project.guild_id)) {
         return null;
       } else {
-        const guild_id = install_scope.guild_id;
+        const guild_id = project.guild_id;
         application_id = guild_id;
         let tmp6 = null;
         if (null != guild_id) {
-          const application = ApplicationStore.getApplication(install_scope.application_id);
+          const application = ApplicationStore.getApplication(project.application_id);
           let id;
           if (application != null) {
             const bot = application.bot;
@@ -320,7 +320,7 @@ export function readConjureAppServerPresence(install_scope) {
             }
           }
           if (id == null) {
-            id = install_scope.application_id;
+            id = project.application_id;
           }
           const mutualGuilds = UserProfileStore.getMutualGuilds(id);
           let someResult = null;
@@ -331,11 +331,11 @@ export function readConjureAppServerPresence(install_scope) {
         }
         let str2 = "in_server";
         if (true !== tmp6) {
-          application_id = install_scope.application_id;
-          const mapped = GuildChannelStore.getChannels(install_scope.guild_id)[closure_7].map((channel) => channel.channel);
+          application_id = project.application_id;
+          const mapped = GuildChannelStore.getChannels(project.guild_id)[closure_7].map((channel) => channel.channel);
           str2 = "in_server";
           if (mapped.filter((item) => ConjureUtils.conjureChannelAppId(item) === application_id).length <= 0) {
-            const supported_surfaces = install_scope.supported_surfaces;
+            const supported_surfaces = project.supported_surfaces;
             let num;
             if (supported_surfaces != null) {
               num = supported_surfaces.length;
@@ -345,16 +345,16 @@ export function readConjureAppServerPresence(install_scope) {
             }
             let tmp7 = null;
             if (num > 0) {
-              if (obj2.projectUsesAppChannels(install_scope)) {
+              if (obj2.projectUsesAppChannels(project)) {
                 tmp7 = "not_in_server";
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5487);
+              obj2 = application_id(5490);
             }
             str2 = tmp7;
           }
-          const arr2 = GuildChannelStore.getChannels(install_scope.guild_id)[closure_7];
+          const arr2 = GuildChannelStore.getChannels(project.guild_id)[closure_7];
         }
         return str2;
       }

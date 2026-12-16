@@ -1,8 +1,8 @@
-// === Module 11152: shouldCheckUploadSizeOnlyAfterCompression ===
+// === Module 11158: shouldCheckUploadSizeOnlyAfterCompression ===
 
-// Module 11152 (shouldCheckUploadSizeOnlyAfterCompression)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 11158 (shouldCheckUploadSizeOnlyAfterCompression)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const size = fn(2);

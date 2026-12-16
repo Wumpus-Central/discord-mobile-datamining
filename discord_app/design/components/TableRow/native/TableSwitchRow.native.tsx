@@ -1,10 +1,10 @@
-// === Module 7776: TableSwitchRow ===
+// === Module 7782: TableSwitchRow ===
 
-// Module 7776 (TableSwitchRow)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowBadge from "TableRowBadge" /* 6939 */;
-import FormSwitch from "FormSwitch" /* 7777 */;
+// Module 7782 (TableSwitchRow)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowBadge from "TableRowBadge" /* 6945 */;
+import FormSwitch from "FormSwitch" /* 7783 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles(() => ({ labelWithTrailing: { flexDirection: "row", alignItems: "center", gap: 8 } }));
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableSwitchRow.native.tsx");
@@ -47,7 +47,7 @@ export function TableSwitchRow(value) {
         str = "text-feedback-critical";
       }
       const obj5 = { variant: "body-md/semibold", color: str, includeFontPadding: true, children: label };
-      tmp8Result = hasOwnProperty(tmp3(5826).Text, obj5);
+      tmp8Result = hasOwnProperty(tmp3(5831).Text, obj5);
     }
     const items1 = [tmp8Result, trailing];
     obj4.children = items1;

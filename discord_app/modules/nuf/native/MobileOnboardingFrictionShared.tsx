@@ -1,6 +1,6 @@
-// === Module 18378: MobileOnboardingFrictionShared ===
+// === Module 18394: MobileOnboardingFrictionShared ===
 
-// Module 18378 (MobileOnboardingFrictionShared)
+// Module 18394 (MobileOnboardingFrictionShared)
 import size from "module_2" /* 2 */;
 
 const obj = { EXPLAINER: "explainer", OS_ONLY: "os_only", NONE: "none" };

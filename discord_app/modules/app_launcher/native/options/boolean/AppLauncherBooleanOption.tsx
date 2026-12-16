@@ -1,16 +1,16 @@
-// === Module 13258: AppLauncherBooleanOption ===
+// === Module 13315: AppLauncherBooleanOption ===
 
-// Module 13258 (AppLauncherBooleanOption)
+// Module 13315 (AppLauncherBooleanOption)
 import nativeDefault from "native" /* 575 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5368 */;
-import FormCheckbox from "FormCheckbox" /* 6940 */;
-import Form from "Form" /* 8319 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5371 */;
+import FormCheckbox from "FormCheckbox" /* 6946 */;
+import Form from "Form" /* 8325 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { container: { flexDirection: "row", width: "100%", backgroundColor: nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.lg, alignItems: "center" }, checkboxWrapper: { flexShrink: 0 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

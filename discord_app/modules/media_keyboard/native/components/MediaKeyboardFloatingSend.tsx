@@ -1,14 +1,14 @@
-// === Module 19358: MediaKeyboardFloatingSend ===
+// === Module 19375: MediaKeyboardFloatingSend ===
 
-// Module 19358 (MediaKeyboardFloatingSend)
+// Module 19375 (MediaKeyboardFloatingSend)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8355 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
 
 const require = globalThis.__r;
 
@@ -16,7 +16,7 @@ const require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { sendContainer: null, gradient: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -30,7 +30,7 @@ obj.gradient = obj4;
 let closure_8 = createStyles.createStyles(obj);
 let closure_9 = { code: "(function MediaKeyboardFloatingSendTsx1(){let[animatedIndex,INDEX_HEADER_CHANGE_THRESHOLD,hasUploads]=this.__closure;const isSheetOpen=animatedIndex.get()>INDEX_HEADER_CHANGE_THRESHOLD;return isSheetOpen&&hasUploads;})" };
 let closure_10 = { code: "(function MediaKeyboardFloatingSendTsx2(visible){let[isSendVisibleSharedValue]=this.__closure;isSendVisibleSharedValue.set(visible);})" };
-let closure_11 = { code: "(function MediaKeyboardFloatingSendTsx3(){let[insetFab,tokens,withSpring,sendVisibleSharedValue,Reanimated3DefaultSpringConfig]=this.__closure;return{height:insetFab+tokens.space.PX_64+tokens.space.PX_32,opacity:withSpring(sendVisibleSharedValue.get()?1:0,Reanimated3DefaultSpringConfig)};})" };
+let closure_11 = { code: "(function MediaKeyboardFloatingSendTsx3(){let[insetFab,workletTokensSpacePx64,workletTokensSpacePx32,withSpring,sendVisibleSharedValue,Reanimated3DefaultSpringConfig]=this.__closure;return{height:insetFab+workletTokensSpacePx64+workletTokensSpacePx32,opacity:withSpring(sendVisibleSharedValue.get()?1:0,Reanimated3DefaultSpringConfig)};})" };
 let closure_12 = { code: "(function MediaKeyboardFloatingSendTsx4(){let[sendVisibleSharedValue]=this.__closure;return{pointerEvents:sendVisibleSharedValue.get()?'box-none':'none'};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_keyboard/native/components/MediaKeyboardFloatingSend.tsx");
@@ -49,12 +49,12 @@ export default noop.memo(function MediaKeyboardFloatingSendInner(arg0) {
   closure_129_0 = channelId;
   closure_129_1 = draftType;
   const tmp5 = _slicedToArray(noop.useState(null), 2);
-  items = [UploadAttachmentStore];
+  items = [c5];
   const items1 = [channelId, draftType];
   const stateFromStores = require("initialize").useStateFromStores(items, () => UploadAttachmentStore.getUploadCount(c0, c1) > 0, items1);
   let obj2 = require("initialize");
-  const sharedValue = require("module_1659").useSharedValue(false);
-  const obj3 = require("module_1659");
+  const sharedValue = require("module_1660").useSharedValue(false);
+  const obj3 = require("module_1660");
   const items2 = [closure_9, animatedIndex, 0.7, stateFromStores];
   _require = undefined;
   importDefault = undefined;
@@ -83,36 +83,38 @@ export default noop.memo(function MediaKeyboardFloatingSendInner(arg0) {
   MediaKeyboardFloatingSendTsx2.__closure = items5;
   MediaKeyboardFloatingSendTsx2.__workletHash = 6688752148537;
   MediaKeyboardFloatingSendTsx2.__initData = tmp13;
-  const animatedReaction = require("module_1659").useAnimatedReaction(MediaKeyboardFloatingSendTsx1, MediaKeyboardFloatingSendTsx2);
-  const obj4 = require("module_1659");
-  const items6 = [closure_11, bottom, nativeDefault, require("spring/spring").withSpring, sharedValue, require("springPresets").Reanimated3DefaultSpringConfig];
+  const animatedReaction = require("module_1660").useAnimatedReaction(MediaKeyboardFloatingSendTsx1, MediaKeyboardFloatingSendTsx2);
+  ({ PX_32, PX_64 } = nativeDefault.space);
+  const obj4 = require("module_1660");
+  const items6 = [closure_11, bottom, PX_64, PX_32, require("spring/spring").withSpring, sharedValue, require("springPresets").Reanimated3DefaultSpringConfig];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   _slicedToArray = undefined;
   noop = undefined;
-  [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items6;
+  c5 = undefined;
+  [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22] = items6;
   class MediaKeyboardFloatingSendTsx3 {
     constructor() {
-      obj = { height: closure_0 + closure_1.space.PX_64 + closure_1.space.PX_32, opacity: null };
-      tmp = closure_2;
+      obj = { height: closure_0 + closure_1 + closure_2, opacity: null };
+      tmp = closure_3;
       num = 0;
-      if (closure_3.get()) {
+      if (closure_4.get()) {
         num = 1;
       }
-      obj.opacity = tmp(num, closure_4);
+      obj.opacity = tmp(num, closure_5);
       return obj;
     }
   }
-  const items7 = [tmp17, tmp18, tmp19, tmp20, tmp21];
+  const items7 = [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22];
   MediaKeyboardFloatingSendTsx3.__closure = items7;
-  MediaKeyboardFloatingSendTsx3.__workletHash = 13845638317384;
+  MediaKeyboardFloatingSendTsx3.__workletHash = 7636872322703;
   MediaKeyboardFloatingSendTsx3.__initData = tmp16;
-  const animatedStyle = require("module_1659").useAnimatedStyle(MediaKeyboardFloatingSendTsx3);
-  const tmp6Result = require("module_1659");
+  const animatedStyle = require("module_1660").useAnimatedStyle(MediaKeyboardFloatingSendTsx3);
+  const tmp6Result = require("module_1660");
   const items8 = [closure_12, sharedValue];
   _require = undefined;
-  [tmp23, tmp24] = items8;
+  [tmp24, tmp25] = items8;
   class MediaKeyboardFloatingSendTsx4 {
     constructor() {
       pointerEvents = "none";
@@ -122,12 +124,12 @@ export default noop.memo(function MediaKeyboardFloatingSendInner(arg0) {
       return { pointerEvents };
     }
   }
-  const items9 = [tmp24];
+  const items9 = [tmp25];
   MediaKeyboardFloatingSendTsx4.__closure = items9;
   MediaKeyboardFloatingSendTsx4.__workletHash = 6914604421188;
-  MediaKeyboardFloatingSendTsx4.__initData = tmp23;
+  MediaKeyboardFloatingSendTsx4.__initData = tmp24;
   const items10 = [tmp.gradient.color];
-  const animatedProps = require("module_1659").useAnimatedProps(MediaKeyboardFloatingSendTsx4);
+  const animatedProps = require("module_1660").useAnimatedProps(MediaKeyboardFloatingSendTsx4);
   const memo = obj.useMemo(() => {
     const obj = { start: { x: 0, y: 0 }, end: { x: 0, y: 1 }, colors: null };
     const obj2 = _modDef671(_undefined.gradient.color);
@@ -142,17 +144,17 @@ export default noop.memo(function MediaKeyboardFloatingSendInner(arg0) {
   const items11 = [animatedStyle, tmp.sendContainer];
   obj5.style = items11;
   const obj6 = { style: tmp.gradient };
-  const tmp6Result2 = require("module_1659");
+  const tmp6Result2 = require("module_1660");
   const merged = Object.assign(memo);
   obj6.pointerEvents = "none";
   const items12 = [closure_6(LinearGradientDefault, obj6), ];
   const obj7 = { accessibilityLabel: null, icon: null, onPress: null, positionBottom: null };
-  const intl = tmp6(1113).intl;
+  const intl = tmp6(1114).intl;
   obj7.accessibilityLabel = intl.string(require("util").t.TXNS7S);
   obj7.icon = closure_6(require("SendMessageIcon").SendMessageIcon, {});
   obj7.onPress = onSend;
   obj7.positionBottom = bottom;
   items12[1] = closure_6(require("FloatingActionButton").FloatingActionButton, obj7);
   obj5.children = items12;
-  return closure_7(_modDef1659.View, obj5);
+  return closure_7(_modDef1660.View, obj5);
 });

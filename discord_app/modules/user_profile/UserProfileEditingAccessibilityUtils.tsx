@@ -1,11 +1,11 @@
-// === Module 16695: UserProfileEditingAccessibilityUtils ===
+// === Module 16708: UserProfileEditingAccessibilityUtils ===
 
-// Module 16695 (UserProfileEditingAccessibilityUtils)
-import util from "util" /* 1113 */;
-import _modDef3437 from "module_3437" /* 3437 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7424 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10544 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16696 */;
+// Module 16708 (UserProfileEditingAccessibilityUtils)
+import util from "util" /* 1114 */;
+import _modDef3445 from "module_3445" /* 3445 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7430 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10550 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16709 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");
@@ -19,7 +19,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     const intl4 = util.intl;
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3437.OpWJ3f;
+      OpWJ3f = _modDef3445.OpWJ3f;
     }
     colors = displayNameStyles.colors;
     const stringResult = intl3.string(getDisplayNameStylesFontNameDefault(displayNameStyles.fontId));

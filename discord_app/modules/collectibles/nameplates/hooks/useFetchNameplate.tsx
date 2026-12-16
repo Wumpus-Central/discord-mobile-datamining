@@ -1,9 +1,9 @@
-// === Module 16803: useFetchNameplate ===
+// === Module 16818: useFetchNameplate ===
 
-// Module 16803 (useFetchNameplate)
-import utils from "utils" /* 2115 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11931 */;
+// Module 16818 (useFetchNameplate)
+import utils from "utils" /* 2116 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11937 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/hooks/useFetchNameplate.tsx");

@@ -1,13 +1,13 @@
-// === Module 6019: ? ===
+// === Module 6024: ? ===
 
-// Module 6019
-import module_5318 from "module_5318" /* 5318 */;
+// Module 6024
+import module_5321 from "module_5321" /* 5321 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let c2 = 1;
-const useToastStore = module_5318.create(() => {
+const useToastStore = module_5321.create(() => {
   const obj = { currentToastMap: new Map(), queuedToastsMap: null };
   const map = new Map();
   obj.queuedToastsMap = new Map();
@@ -70,7 +70,7 @@ export function popToast(arg0) {
   if (arg0 === undefined) {
     str = "app";
   }
-  str(1265).batchUpdates(() => {
+  str(1266).batchUpdates(() => {
     obj.setState((queuedToastsMap) => {
       queuedToastsMap = queuedToastsMap.queuedToastsMap;
       items = queuedToastsMap.get(str);

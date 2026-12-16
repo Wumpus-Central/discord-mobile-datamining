@@ -1,17 +1,17 @@
-// === Module 5251: ReactionUtils ===
+// === Module 5254: ReactionUtils ===
 
-// Module 5251 (ReactionUtils)
-import util from "util" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5253 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8527 */;
+// Module 5254 (ReactionUtils)
+import util from "util" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticsSections: closure_4, AnalyticEvents: hasOwnProperty } = Constants);
-const constants3 = fn(5252).NotificationSettingsUpdateType;
+const constants3 = fn(5255).NotificationSettingsUpdateType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/ReactionUtils.tsx");
 
@@ -41,7 +41,7 @@ export function getAccessibleEmojiDisplayName(me, count, emoji, arg3) {
       PirBBE = t.PirBBE;
       tmp5 = require;
     }
-    const intl = tmp5(1113).intl;
+    const intl = tmp5(1114).intl;
     const obj = { reactions: count, emojiName: null };
     if (null == emoji.id) {
       let str2 = UnicodeEmojisDefault.convertSurrogateToName(emoji.name);

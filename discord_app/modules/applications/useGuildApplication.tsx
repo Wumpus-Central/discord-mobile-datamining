@@ -1,10 +1,10 @@
-// === Module 21002: useGuildApplication ===
+// === Module 21030: useGuildApplication ===
 
-// Module 21002 (useGuildApplication)
+// Module 21030 (useGuildApplication)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 
 const require = globalThis.__r;
 
@@ -34,7 +34,7 @@ export default function useGuildApplication(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

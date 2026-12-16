@@ -1,24 +1,24 @@
-// === Module 12403: AcceptGuildTemplate ===
+// === Module 12462: AcceptGuildTemplate ===
 
-// Module 12403 (AcceptGuildTemplate)
+// Module 12462 (AcceptGuildTemplate)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5216 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6766 */;
-import FormDividerDefault from "FormDivider" /* 8325 */;
-import _modDef9252 from "module_9252" /* 9252 */;
-import RolePillDefault from "RolePill" /* 10866 */;
-import InvalidLink from "InvalidLink" /* 12404 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12406 */;
-import _modDef12411 from "module_12411" /* 12411 */;
-import _modDef12412 from "module_12412" /* 12412 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5219 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6772 */;
+import FormDividerDefault from "FormDivider" /* 8331 */;
+import _modDef9258 from "module_9258" /* 9258 */;
+import RolePillDefault from "RolePill" /* 10872 */;
+import InvalidLink from "InvalidLink" /* 12463 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12465 */;
+import _modDef12470 from "module_12470" /* 12470 */;
+import _modDef12471 from "module_12471" /* 12471 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 5910 */;
+import TextStyles_mod from "TextStyles" /* 5915 */;
 
 require = fn;
 function GuildTemplateResolving() {
@@ -38,12 +38,12 @@ function GuildTemplateResolved(guildTemplate) {
   items = [tmp.wrapper, { marginBottom: useSafeAreaInsetsDefault().bottom }];
   obj.contentContainerStyle = items;
   const obj2 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
-  const intl = guildTemplate(1113).intl;
-  obj2.children = intl.string(guildTemplate(1113).t.QzUORX);
-  const items1 = [closure_11(guildTemplate(5826).Text, obj2), closure_11(guildTemplate(5826).Text, { style: tmp.description, variant: "body-lg/medium", color: "text-default", children: guildTemplate.name }), closure_11(GuildIconUploaderDefault, { iconBackgroundColor: tmp.wrapper.backgroundColor, style: tmp.iconUploader, onPress: chooseIcon, icon }), , , , , , , , , ];
+  const intl = guildTemplate(1114).intl;
+  obj2.children = intl.string(guildTemplate(1114).t.QzUORX);
+  const items1 = [closure_11(guildTemplate(5831).Text, obj2), closure_11(guildTemplate(5831).Text, { style: tmp.description, variant: "body-lg/medium", color: "text-default", children: guildTemplate.name }), closure_11(GuildIconUploaderDefault, { iconBackgroundColor: tmp.wrapper.backgroundColor, style: tmp.iconUploader, onPress: chooseIcon, icon }), , , , , , , , , ];
   const obj5 = { label: null, errorMessage: null, value: null, onChange: null, autoFocus: true, autoCorrect: false, returnKeyType: "done", clearable: true };
-  const intl2 = guildTemplate(1113).intl;
-  obj5.label = intl2.string(guildTemplate(1113).t.dBih7e);
+  const intl2 = guildTemplate(1114).intl;
+  obj5.label = intl2.string(guildTemplate(1114).t.dBih7e);
   let name1;
   if (errors != null) {
     name1 = errors.name;
@@ -51,51 +51,51 @@ function GuildTemplateResolved(guildTemplate) {
   obj5.errorMessage = name1;
   obj5.value = name;
   obj5.onChange = setName;
-  items1[3] = closure_11(guildTemplate(7034).TextInput, obj5);
+  items1[3] = closure_11(guildTemplate(7040).TextInput, obj5);
   const obj6 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
-  const intl3 = tmp10(1113).intl;
-  obj6.children = intl3.format(guildTemplate(1113).t["2bprXx"], { guidelinesURL: constants.GUIDELINES });
-  items1[4] = closure_11(guildTemplate(5826).Text, obj6);
+  const intl3 = tmp10(1114).intl;
+  obj6.children = intl3.format(guildTemplate(1114).t["2bprXx"], { guidelinesURL: constants.GUIDELINES });
+  items1[4] = closure_11(guildTemplate(5831).Text, obj6);
   const obj8 = { style: tmp.createButtonWrapper, children: null };
   const obj9 = { size: "md", text: null, onPress: null, loading: null, disabled: null, grow: true };
-  const intl4 = tmp10(1113).intl;
-  obj9.text = intl4.string(guildTemplate(1113).t["O0p/lS"]);
+  const intl4 = tmp10(1114).intl;
+  obj9.text = intl4.string(guildTemplate(1114).t["O0p/lS"]);
   obj9.onPress = createServer;
   obj9.loading = guildTemplate.state === GuildTemplateStates.ACCEPTING;
   obj9.disabled = guildTemplate.state === GuildTemplateStates.ACCEPTING;
-  obj8.children = closure_11(guildTemplate(5840).Button, obj9);
+  obj8.children = closure_11(guildTemplate(5845).Button, obj9);
   items1[5] = closure_11(closure_4, obj8);
   items1[6] = closure_11(FormDividerDefault, { style: tmp.divider, outer: true });
   const obj11 = { style: tmp.sectionHeader, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: null };
-  const intl5 = tmp10(1113).intl;
-  obj11.children = intl5.string(guildTemplate(1113).t.OGiMXJ);
-  items1[7] = closure_11(guildTemplate(5826).Text, obj11);
+  const intl5 = tmp10(1114).intl;
+  obj11.children = intl5.string(guildTemplate(1114).t.OGiMXJ);
+  items1[7] = closure_11(guildTemplate(5831).Text, obj11);
   const obj12 = { variant: "body-xs/medium", color: "text-default", children: null };
-  const intl6 = tmp10(1113).intl;
-  obj12.children = intl6.string(guildTemplate(1113).t.Ztwyoz);
-  items1[8] = closure_11(guildTemplate(5826).Text, obj12);
+  const intl6 = tmp10(1114).intl;
+  obj12.children = intl6.string(guildTemplate(1114).t.Ztwyoz);
+  items1[8] = closure_11(guildTemplate(5831).Text, obj12);
   items1[9] = closure_11(Channels, { channels: guildTemplate.serializedSourceGuild.channels });
   const obj14 = { style: tmp.sectionTip, variant: "body-xs/medium", color: "interactive-text-default", children: null };
   const obj15 = { style: tmp.protip, children: null };
-  const intl7 = tmp10(1113).intl;
-  const items2 = [intl7.string(guildTemplate(1113).t["8tvIiN"]), ": "];
+  const intl7 = tmp10(1114).intl;
+  const items2 = [intl7.string(guildTemplate(1114).t["8tvIiN"]), ": "];
   obj15.children = items2;
-  const items3 = [closure_12(guildTemplate(1188).LegacyText, obj15), ];
-  const intl8 = tmp10(1113).intl;
-  items3[1] = intl8.string(guildTemplate(1113).t.de7DpI);
+  const items3 = [closure_12(guildTemplate(1189).LegacyText, obj15), ];
+  const intl8 = tmp10(1114).intl;
+  items3[1] = intl8.string(guildTemplate(1114).t.de7DpI);
   obj14.children = items3;
-  items1[10] = closure_12(guildTemplate(5826).Text, obj14);
+  items1[10] = closure_12(guildTemplate(5831).Text, obj14);
   let tmp7Result = null;
   if (found.length > 0) {
     const obj16 = { children: null };
     const obj17 = { style: tmp.sectionHeader, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: null };
-    const intl9 = tmp10(1113).intl;
-    obj17.children = intl9.string(tmp10(1113).t.mQ0H1p);
-    const items4 = [closure_11(tmp10(5826).Text, obj17), , ];
+    const intl9 = tmp10(1114).intl;
+    obj17.children = intl9.string(tmp10(1114).t.mQ0H1p);
+    const items4 = [closure_11(tmp10(5831).Text, obj17), , ];
     const obj18 = { variant: "body-xs/medium", color: "text-default", children: null };
-    const intl10 = tmp10(1113).intl;
-    obj18.children = intl10.string(tmp10(1113).t.jOPEYC);
-    items4[1] = closure_11(tmp10(5826).Text, obj18);
+    const intl10 = tmp10(1114).intl;
+    obj18.children = intl10.string(tmp10(1114).t.jOPEYC);
+    items4[1] = closure_11(tmp10(5831).Text, obj18);
     const obj19 = { roles: found };
     items4[2] = closure_11(Roles, obj19);
     obj16.children = items4;
@@ -141,11 +141,11 @@ function Channels(channels) {
       items[1] = channelCategoryIcon;
       const type = children.type;
       if (isGuildVocalChannelType(type)) {
-        let tmp10Result = _modDef9252;
+        let tmp10Result = _modDef9258;
       } else if (type === constants2.GUILD_CATEGORY) {
-        tmp10Result = _modDef12411;
+        tmp10Result = _modDef12470;
       } else {
-        tmp10Result = _modDef12412;
+        tmp10Result = _modDef12471;
       }
       obj2.source = tmp10Result;
       const items1 = [closure_2_11(native.Icon, obj2), ];
@@ -188,14 +188,14 @@ function Roles(roles) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const isGuildVocalChannelType = fn(5158).isGuildVocalChannelType;
-const isEveryoneRole = fn(5215).isEveryoneRole;
+const isGuildVocalChannelType = fn(5165).isGuildVocalChannelType;
+const isEveryoneRole = fn(5218).isEveryoneRole;
 const Constants = fn(1071);
 ({ MarketingURLs: closure_8, Fonts, ChannelTypes: closure_9 } = Constants);
-const GuildTemplateStates = fn(6131).GuildTemplateStates;
+const GuildTemplateStates = fn(6137).GuildTemplateStates;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, padding: 16 }, header: null, description: null, iconUploader: null, hint: null, createButtonWrapper: null, resolvingContainer: null, divider: null, sectionHeader: null, rolesChannelsWrapper: null, channelsWrapper: null, rolesWrapper: null, channelRow: null, channelIcon: null, channelCategoryIcon: null, channelName: null, channelCategoryName: null, sectionTip: null, protip: null };
 let TextStyles = TextStyles_mod;
 let merged = Object.assign(TextStyles(Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24));

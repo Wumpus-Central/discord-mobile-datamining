@@ -1,10 +1,10 @@
-// === Module 1249: BaseApexExperimentStore ===
+// === Module 1250: BaseApexExperimentStore ===
 
-// Module 1249 (BaseApexExperimentStore)
+// Module 1250 (BaseApexExperimentStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
-import ApexTypes from "ApexTypes" /* 1251 */;
-import MurmurHashV3Default from "MurmurHashV3" /* 1253 */;
+import ApexTypes from "ApexTypes" /* 1252 */;
+import MurmurHashV3Default from "MurmurHashV3" /* 1254 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -53,9 +53,9 @@ if (typeof window !== "undefined") {
   tmp3 = tmp4;
 }
 if (!tmp3) {
-  fn(1250);
+  fn(1251);
 }
-let items = [fn(1251).UnitType.User, fn(1251).UnitType.Installation];
+let items = [fn(1252).UnitType.User, fn(1252).UnitType.Installation];
 let closure_10 = {};
 let clientOverrides = {};
 const dependencyMap2 = {};
@@ -689,8 +689,7 @@ prototype["handleFetchSuccess"] = function handleFetchSuccess(arg0, apexExperime
   closure_1 = id;
   const self = this;
   if (null != id) {
-    const fetchOwners = self.fetchOwners;
-    if (fetchOwners.get(arg0) !== id.id) {
+    if (!self.isCurrentFetch(arg0, id)) {
       return false;
     }
   }
@@ -737,15 +736,18 @@ prototype["handleFetchSuccess"] = function handleFetchSuccess(arg0, apexExperime
 prototype["handleFetchFailure"] = function handleFetchFailure(arg0, id) {
   const self = this;
   if (null != id) {
-    const fetchOwners = self.fetchOwners;
-    if (fetchOwners.get(arg0) !== id.id) {
+    if (!self.isCurrentFetch(arg0, id)) {
       return false;
     }
   }
-  const fetchOwners2 = self.fetchOwners;
-  fetchOwners2.delete(arg0);
+  const fetchOwners = self.fetchOwners;
+  fetchOwners.delete(arg0);
   set.delete(arg0);
   set1.add(arg0);
+};
+prototype["isCurrentFetch"] = function isCurrentFetch(arg0, id) {
+  const fetchOwners = this.fetchOwners;
+  return fetchOwners.get(arg0) === id.id;
 };
 prototype["isFetching"] = function isFetching(arg0) {
   return set.has(arg0);

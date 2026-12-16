@@ -1,6 +1,6 @@
-// === Module 9816: SessionUtils ===
+// === Module 9822: SessionUtils ===
 
-// Module 9816 (SessionUtils)
+// Module 9822 (SessionUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 30 * DurationsDefault.Millis.MINUTE;

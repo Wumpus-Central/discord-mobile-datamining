@@ -1,9 +1,9 @@
-// === Module 10727: CrownIcon ===
+// === Module 10733: CrownIcon ===
 
-// Module 10727 (CrownIcon)
+// Module 10733 (CrownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod10728 from "module_10728" /* 10728 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod10734 from "module_10734" /* 10734 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CrownIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10728, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10734, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

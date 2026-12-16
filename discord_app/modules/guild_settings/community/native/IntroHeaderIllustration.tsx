@@ -1,13 +1,13 @@
-// === Module 20955: IntroHeaderIllustration ===
+// === Module 20983: IntroHeaderIllustration ===
 
-// Module 20955 (IntroHeaderIllustration)
+// Module 20983 (IntroHeaderIllustration)
 import noop from "module_19" /* 19 */;
-import "module_20956";
-import "module_20957";
-import "module_20958";
-import "module_20959";
-import "module_20960";
-import metadata from "module_20961" /* 20961 */;
+import "module_20984";
+import "module_20985";
+import "module_20986";
+import "module_20987";
+import "module_20988";
+import metadata from "module_20989" /* 20989 */;
 
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
@@ -15,29 +15,29 @@ let obj = { dark: null, darker: null, light: null };
 obj.dark = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7021).getAssetSource(obj2);
+  return metadata(7027).getAssetSource(obj2);
 };
 obj.darker = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7021).getAssetSource(obj2);
+  return metadata(7027).getAssetSource(obj2);
 };
 obj.light = () => {
   const obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
   obj2[3] = { uri: metadata };
-  return metadata(7021).getAssetSource(obj2);
+  return metadata(7027).getAssetSource(obj2);
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/community/native/IntroHeaderIllustration.tsx");
 
 export function IntroHeaderIllustration(arg0) {
-  obj = metadata(5367);
+  obj = metadata(5370);
   const theme = obj.useThemeContext().theme;
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp3 = theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX;
-  const tmp5 = metadata(6022);
-  obj2.source = metadata(9315).getIllustrationSource(theme, obj);
+  const tmp5 = metadata(6027);
+  obj2.source = metadata(9321).getIllustrationSource(theme, obj);
   obj2.width = 375;
   let num = 212;
   if (tmp3) {

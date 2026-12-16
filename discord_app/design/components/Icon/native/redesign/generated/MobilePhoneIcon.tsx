@@ -1,9 +1,9 @@
-// === Module 7405: MobilePhoneIcon ===
+// === Module 7411: MobilePhoneIcon ===
 
-// Module 7405 (MobilePhoneIcon)
+// Module 7411 (MobilePhoneIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod7406 from "module_7406" /* 7406 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod7412 from "module_7412" /* 7412 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MobilePhoneIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7406, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7412, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,9 +1,9 @@
-// === Module 14548: useIsVideoBackgroundSupported ===
+// === Module 14558: useIsVideoBackgroundSupported ===
 
-// Module 14548 (useIsVideoBackgroundSupported)
+// Module 14558 (useIsVideoBackgroundSupported)
 import initialize from "initialize" /* 504 */;
-import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5702 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5707 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 
 require = fn;
 const size = fn(2);

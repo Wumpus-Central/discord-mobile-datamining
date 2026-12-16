@@ -1,10 +1,10 @@
-// === Module 10718: isListeningOnSpotify ===
+// === Module 10724: isListeningOnSpotify ===
 
-// Module 10718 (isListeningOnSpotify)
+// Module 10724 (isListeningOnSpotify)
 import Constants from "Constants" /* 1071 */;
-import ActivityTypes from "ActivityTypes" /* 5688 */;
-import PlatformsDefault from "Platforms" /* 7542 */;
-import SpotifyConstants from "SpotifyConstants" /* 7843 */;
+import ActivityTypes from "ActivityTypes" /* 5693 */;
+import PlatformsDefault from "Platforms" /* 7548 */;
+import SpotifyConstants from "SpotifyConstants" /* 7849 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

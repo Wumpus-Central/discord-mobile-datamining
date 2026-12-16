@@ -1,8 +1,8 @@
-// === Module 5201: MessageDao ===
+// === Module 5204: MessageDao ===
 
-// Module 5201 (MessageDao)
-import Table from "Table" /* 5191 */;
-import TableId from "TableId" /* 5193 */;
+// Module 5204 (MessageDao)
+import Table from "Table" /* 5194 */;
+import TableId from "TableId" /* 5196 */;
 import size from "module_2" /* 2 */;
 
 let MessageDao;

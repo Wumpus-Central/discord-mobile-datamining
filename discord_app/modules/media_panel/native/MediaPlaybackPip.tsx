@@ -1,22 +1,22 @@
-// === Module 20393: MediaPlaybackPip ===
+// === Module 20413: MediaPlaybackPip ===
 
-// Module 20393 (MediaPlaybackPip)
+// Module 20413 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6127 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7798 */;
-import PlayIcon2 from "PlayIcon" /* 8032 */;
-import PauseIcon from "PauseIcon" /* 9000 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16598 */;
-import CircularProgress from "CircularProgress" /* 20394 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7804 */;
+import PlayIcon2 from "PlayIcon" /* 8038 */;
+import PauseIcon from "PauseIcon" /* 9006 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16611 */;
+import CircularProgress from "CircularProgress" /* 20414 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MessageStore from "MessageStore" /* 6232 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function SyncedCircularProgress(prefill) {
@@ -52,8 +52,8 @@ function MediaInfo(message) {
   noop = undefined;
   ({ isVoiceMessage, isControlVisible } = message);
   const tmp = closure_18();
-  const token = message(5817).useToken(first(575).colors.BACKGROUND_SURFACE_HIGH);
-  let obj = message(5817);
+  const token = message(5822).useToken(first(575).colors.BACKGROUND_SURFACE_HIGH);
+  let obj = message(5822);
   items = [ChannelStore, UserStore, RelationshipStore];
   const items1 = [message];
   const stateFromStores = message(504).useStateFromStores(items, () => {
@@ -90,7 +90,7 @@ function MediaInfo(message) {
           if (contentMessage.attachments.length > 0) {
             str2 = "";
             if (null != activeMediaPlayerSource.attachmentIndex) {
-              str2 = tmp4(8991)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
+              str2 = tmp4(8997)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
             }
           }
         }
@@ -103,7 +103,7 @@ function MediaInfo(message) {
                 },
           children: str2
         };
-        const tmp14 = closure_15(tmp2(5826).Text, obj3);
+        const tmp14 = closure_15(tmp2(5831).Text, obj3);
         const obj4 = {
           accessibilityElementsHidden: isControlVisible,
           style: tmp.infoContent,
@@ -117,12 +117,12 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: null };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          const items3 = [closure_15(tmp2(20397).Marquee, obj7), ];
+          const items3 = [closure_15(tmp2(20417).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: null, style: null };
           const items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           obj8.colors = items4;
           obj8.style = tmp.infoContainerGradient;
-          items3[1] = closure_15(tmp4(5853), obj8);
+          items3[1] = closure_15(tmp4(5858), obj8);
           obj6.children = items3;
           tmp16Result = closure_16(closure_7, obj6);
         }
@@ -130,7 +130,7 @@ function MediaInfo(message) {
         let tmp13Result = null != stateFromStores;
         if (tmp13Result) {
           const obj9 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: stateFromStores };
-          tmp13Result = closure_15(tmp2(5826).Text, obj9);
+          tmp13Result = closure_15(tmp2(5831).Text, obj9);
         }
         items5[1] = tmp13Result;
         obj5.children = items5;
@@ -183,18 +183,18 @@ function PiPControls(message) {
   MediaPlaybackPipTsx1.__closure = items2;
   MediaPlaybackPipTsx1.__workletHash = 16892004000938;
   MediaPlaybackPipTsx1.__initData = tmp5;
-  const animatedStyle = require("module_1659").useAnimatedStyle(MediaPlaybackPipTsx1);
-  const intl = tmp3(1113).intl;
+  const animatedStyle = require("module_1660").useAnimatedStyle(MediaPlaybackPipTsx1);
+  const intl = tmp3(1114).intl;
   const string = intl.string;
-  const t = tmp3(1113).t;
+  const t = tmp3(1114).t;
   if (isVoiceMessage) {
     let stringResult = string(t.KTonHP);
   } else {
     stringResult = string(t["13/7kX"]);
   }
-  const intl2 = tmp3(1113).intl;
+  const intl2 = tmp3(1114).intl;
   const string2 = intl2.string;
-  const t2 = tmp3(1113).t;
+  const t2 = tmp3(1114).t;
   if (isVoiceMessage) {
     let string2Result = string2(t2["6rhrVG"]);
   } else {
@@ -215,16 +215,16 @@ function PiPControls(message) {
   obj4.style = items6;
   items4[2] = closure_15(closure_6, obj4);
   obj2.children = items4;
-  return closure_16(_modDef1659.View, obj2);
+  return closure_16(_modDef1660.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ Easing: hasOwnProperty, StyleSheet, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, MessageFlags: map1, Routes: closure_14 } = Constants);
-const SquarePIPReferenceDimensions = fn(20174).SquarePIPReferenceDimensions;
+const SquarePIPReferenceDimensions = fn(20194).SquarePIPReferenceDimensions;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { justifyContent: "center", alignItems: "center", height: SquarePIPReferenceDimensions.height, width: SquarePIPReferenceDimensions.width }, pipControls: null, pipButton: null, dismissButton: null, backButton: null, infoContainer: null, infoContainerGradient: null, infoContent: null, actionContainer: null, playPauseButton: null, progressBar: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

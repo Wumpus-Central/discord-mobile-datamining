@@ -1,6 +1,6 @@
-// === Module 12880: ? ===
+// === Module 12939: ? ===
 
-// Module 12880
+// Module 12939
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_10_traveler_umber.webp.js");

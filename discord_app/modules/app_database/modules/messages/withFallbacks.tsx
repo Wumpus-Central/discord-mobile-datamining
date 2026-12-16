@@ -1,12 +1,12 @@
-// === Module 9841: withFallbacks ===
+// === Module 9847: withFallbacks ===
 
-// Module 9841 (withFallbacks)
-import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9835 */;
-import isReadableChannel from "isReadableChannel" /* 9839 */;
-import isLimitedChannel from "isLimitedChannel" /* 9840 */;
+// Module 9847 (withFallbacks)
+import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9841 */;
+import isReadableChannel from "isReadableChannel" /* 9845 */;
+import isLimitedChannel from "isLimitedChannel" /* 9846 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import SortedGuildStore from "SortedGuildStore" /* 6161 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
 
 require = fn;
 function isSaveableChannel(item10025) {

@@ -1,10 +1,10 @@
-// === Module 17487: GuildRoleSubscriptionTierTemplatesStore ===
+// === Module 17503: GuildRoleSubscriptionTierTemplatesStore ===
 
-// Module 17487 (GuildRoleSubscriptionTierTemplatesStore)
+// Module 17503 (GuildRoleSubscriptionTierTemplatesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 const createChannelRecord = ChannelRecord.createChannelRecord;

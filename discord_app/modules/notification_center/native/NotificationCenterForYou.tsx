@@ -1,28 +1,28 @@
-// === Module 18981: NotificationCenterForYou ===
+// === Module 18997: NotificationCenterForYou ===
 
-// Module 18981 (NotificationCenterForYou)
+// Module 18997 (NotificationCenterForYou)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import parseURLDefault from "parseURL" /* 6050 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9167 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9168 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18984 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18986 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import parseURLDefault from "parseURL" /* 6055 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9173 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9174 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19000 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19002 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9163 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import UserStore from "UserStore" /* 1389 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9166 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18982 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import UserStore from "UserStore" /* 1390 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9172 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18998 */;
 
 require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const MainTabsConstants = fn(10511);
+const MainTabsConstants = fn(10517);
 ({ RootNavigatorScreen, YouBarNavigatorScreens } = MainTabsConstants);
-const ReadStateTypes = fn(6165).ReadStateTypes;
+const ReadStateTypes = fn(6171).ReadStateTypes;
 const jsx = fn(21).jsx;
 let items = [, , , , ];
 ({ YOU: arr[0], SETTINGS: arr[1] } = RootNavigatorScreen);

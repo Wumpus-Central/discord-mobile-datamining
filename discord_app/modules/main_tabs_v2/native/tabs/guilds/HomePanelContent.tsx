@@ -1,19 +1,19 @@
-// === Module 18749: HomePanelContent ===
+// === Module 18765: HomePanelContent ===
 
-// Module 18749 (HomePanelContent)
+// Module 18765 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5819 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10692 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13152 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18409 */;
-import GuildsBarDefault from "GuildsBar" /* 18751 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13212 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18425 */;
+import GuildsBarDefault from "GuildsBar" /* 18767 */;
 import noop from "module_19" /* 19 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18403 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18419 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function ContentMaskGradient(offsetX) {
@@ -39,12 +39,12 @@ function ContentMaskGradient(offsetX) {
   HomePanelContentTsx1.__closure = items1;
   HomePanelContentTsx1.__workletHash = 2135715759940;
   HomePanelContentTsx1.__initData = tmp3;
-  const animatedStyle = _mod1659.useAnimatedStyle(HomePanelContentTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(HomePanelContentTsx1);
   const obj3 = { pointerEvents: "none", style: null, children: null };
   const items2 = [absoluteFill.absoluteFill, animatedStyle];
   obj3.style = items2;
   obj3.children = React6(ThemedGradientDefault, { absolute: true, tall: true, wide: true, mix: true, componentStyles: { height: useWindowDimensionsDefault({ ignoreKeyboard: true }).height } });
-  return React6(_modDef1659.View, obj3);
+  return React6(_modDef1660.View, obj3);
 }
 function HomeDrawerPanelContent() {
   const tmp2 = closure_11();
@@ -64,7 +64,7 @@ function HomeDrawerPanelContent() {
   const obj6 = require("useToken");
   const token1 = require("useToken").useToken(nativeDefault.colors.PANEL_BG);
   const obj7 = require("useToken");
-  items = [closure_14, isClientThemeOrCustomThemeActive, tmp9, require("module_1659").interpolateColor, panelTranslateX, token, token1];
+  items = [closure_14, isClientThemeOrCustomThemeActive, tmp9, require("module_1660").interpolateColor, panelTranslateX, token, token1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -99,7 +99,7 @@ function HomeDrawerPanelContent() {
   HomePanelContentTsx2.__closure = items1;
   HomePanelContentTsx2.__workletHash = 7998740320749;
   HomePanelContentTsx2.__initData = tmp14;
-  const animatedStyle = require("module_1659").useAnimatedStyle(HomePanelContentTsx2);
+  const animatedStyle = require("module_1660").useAnimatedStyle(HomePanelContentTsx2);
   obj3.useRef(false);
   let items2 = [drawerOpen];
   const effect = obj3.useEffect(() => {
@@ -114,8 +114,8 @@ function HomeDrawerPanelContent() {
     }
     obj = utils_PlatformUtils;
   }, items2);
-  const obj8 = require("module_1659");
-  const items3 = [closure_15, require("module_1659").interpolate, panelTranslateX, require("useHomeDrawerGesture").INITIAL_OPEN_WIDTH, require("module_1659").Extrapolation, isClientThemeOrCustomThemeActive, require("module_1659").interpolateColor, tmp9, token, token1];
+  const obj8 = require("module_1660");
+  const items3 = [closure_15, require("module_1660").interpolate, panelTranslateX, require("useHomeDrawerGesture").INITIAL_OPEN_WIDTH, require("module_1660").Extrapolation.CLAMP, isClientThemeOrCustomThemeActive, require("module_1660").interpolateColor, tmp9, token, token1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -131,7 +131,7 @@ function HomeDrawerPanelContent() {
       obj = closure_1;
       items = [0];
       items[1] = closure_2;
-      tmp = closure_0(closure_1.get(), items, [1, 0], closure_3.CLAMP);
+      tmp = closure_0(closure_1.get(), items, [1, 0], closure_3);
       if (closure_4) {
         obj1 = { backgroundColor: "transparent", opacity: null };
         obj1.opacity = tmp;
@@ -155,9 +155,9 @@ function HomeDrawerPanelContent() {
   }
   const items4 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32];
   HomePanelContentTsx3.__closure = items4;
-  HomePanelContentTsx3.__workletHash = 9398673657751;
+  HomePanelContentTsx3.__workletHash = 5653736509706;
   HomePanelContentTsx3.__initData = tmp23;
-  const animatedStyle1 = require("module_1659").useAnimatedStyle(HomePanelContentTsx3);
+  const animatedStyle1 = require("module_1660").useAnimatedStyle(HomePanelContentTsx3);
   const obj9 = { style: null, children: null };
   const items5 = [tmp2.container, animatedStyle];
   obj9.style = items5;
@@ -174,30 +174,30 @@ function HomeDrawerPanelContent() {
     tmp34Result = closure_9(ContentMaskGradient, obj12);
   }
   obj11.children = tmp34Result;
-  items7[1] = closure_9(_modDef1659.View, obj11);
+  items7[1] = closure_9(_modDef1660.View, obj11);
   let tmp34Result2 = null;
   if (doesLandOnHomeDrawer) {
-    tmp34Result2 = closure_9(tmp11(18828), {});
+    tmp34Result2 = closure_9(tmp11(18844), {});
   }
   items7[2] = tmp34Result2;
   obj10.children = items7;
-  obj9.children = closure_10(_modDef1659.View, obj10);
-  return closure_9(_modDef1659.View, obj9);
+  obj9.children = closure_10(_modDef1660.View, obj10);
+  return closure_9(_modDef1660.View, obj9);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const DM_WIDTH = fn(1071).DM_WIDTH;
-const GUILD_LIST_WIDTH = fn(18750).GUILD_LIST_WIDTH;
+const GUILD_LIST_WIDTH = fn(18766).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_11 = createStyles.createStyles((width) => {
   const obj = { container: { flex: 1 }, guildsListContainerGestured: { flex: 1 }, guildLisetContainerDefault: { flex: 1, width }, contentMask: { position: "absolute", top: 0, bottom: 0, right: 0, overflow: "hidden" } };
   return obj;
 });
 let closure_12 = { code: "(function HomePanelContentTsx1(){let[roundToNearestPixel,offsetX,guildsBarPullX]=this.__closure;return{transform:[{translateX:roundToNearestPixel(-offsetX-guildsBarPullX.get())}]};})" };
 let closure_14 = { code: "(function HomePanelContentTsx2(){let[isGradientTheme,maxX,interpolateColor,panelTranslateX,baseLowest,panelBg]=this.__closure;if(isGradientTheme||maxX<=0){return{backgroundColor:'transparent'};}return{backgroundColor:interpolateColor(panelTranslateX.get(),[0,maxX],[baseLowest,panelBg])};})" };
-let closure_15 = { code: "(function HomePanelContentTsx3(){let[interpolate,panelTranslateX,INITIAL_OPEN_WIDTH,Extrapolation,isGradientTheme,interpolateColor,maxX,baseLowest,panelBg]=this.__closure;const opacity=interpolate(panelTranslateX.get(),[0,INITIAL_OPEN_WIDTH],[1,0],Extrapolation.CLAMP);if(isGradientTheme){return{backgroundColor:'transparent',opacity:opacity};}return{backgroundColor:interpolateColor(panelTranslateX.get(),[0,maxX],[baseLowest,panelBg]),opacity:opacity};})" };
+let closure_15 = { code: "(function HomePanelContentTsx3(){let[interpolate,panelTranslateX,INITIAL_OPEN_WIDTH,workletExtrapolationClamp,isGradientTheme,interpolateColor,maxX,baseLowest,panelBg]=this.__closure;const opacity=interpolate(panelTranslateX.get(),[0,INITIAL_OPEN_WIDTH],[1,0],workletExtrapolationClamp);if(isGradientTheme){return{backgroundColor:'transparent',opacity:opacity};}return{backgroundColor:interpolateColor(panelTranslateX.get(),[0,maxX],[baseLowest,panelBg]),opacity:opacity};})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds/HomePanelContent.tsx");
 

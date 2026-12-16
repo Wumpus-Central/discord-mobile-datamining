@@ -1,8 +1,8 @@
-// === Module 19993: MessageRequestEmpty ===
+// === Module 20013: MessageRequestEmpty ===
 
-// Module 19993 (MessageRequestEmpty)
-import native from "native" /* 1188 */;
-import PendingIllustration from "PendingIllustration" /* 19994 */;
+// Module 20013 (MessageRequestEmpty)
+import native from "native" /* 1189 */;
+import PendingIllustration from "PendingIllustration" /* 20014 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

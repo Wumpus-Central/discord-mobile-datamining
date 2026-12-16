@@ -1,13 +1,13 @@
-// === Module 8792: ProfileCustomizationUtils ===
+// === Module 8798: ProfileCustomizationUtils ===
 
-// Module 8792 (ProfileCustomizationUtils)
+// Module 8798 (ProfileCustomizationUtils)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import shared from "shared" /* 5314 */;
+import util from "util" /* 1114 */;
+import shared from "shared" /* 5317 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 
 const require = globalThis.__r;
 
@@ -71,11 +71,11 @@ export function useGuildMemberAndUserPendingNameplate(user, guildId) {
   obj3.pendingErrors = pendingErrors;
   return obj3;
 }
-export function useGuildMemberOrUserPendingDisplayNameStyles(stateFromStores, guildId) {
-  _require = stateFromStores;
+export function useGuildMemberOrUserPendingDisplayNameStyles(user, guildId) {
+  _require = user;
   dependencyMap = guildId;
   items = [GuildMemberStore];
-  stateFromStores = require("initialize").useStateFromStores(items, () => {
+  const stateFromStores = require("initialize").useStateFromStores(items, () => {
     let member = null;
     if (undefined !== closure_1) {
       member = null;
@@ -90,8 +90,8 @@ export function useGuildMemberOrUserPendingDisplayNameStyles(stateFromStores, gu
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items1, () => ({ pendingDisplayNameStyles: UserProfileSettingsStore.getPendingChanges(closure_1).pendingDisplayNameStyles, tryItOutDisplayNameStyles: UserProfileSettingsStore.getTryItOutChanges().tryItOutDisplayNameStyles, pendingErrors: UserProfileSettingsStore.getErrors(closure_1).displayNameStyles }));
   let displayNameStyles;
   ({ pendingDisplayNameStyles, tryItOutDisplayNameStyles, pendingErrors } = stateFromStoresObject);
-  if (stateFromStores != null) {
-    displayNameStyles = stateFromStores.displayNameStyles;
+  if (user != null) {
+    displayNameStyles = user.displayNameStyles;
   }
   const obj3 = { userDisplayNameStyles: displayNameStyles, guildDisplayNameStyles: null, pendingDisplayNameStyles: null, tryItOutDisplayNameStyles: null, pendingErrors: null };
   let displayNameStyles1;

@@ -1,13 +1,13 @@
-// === Module 20570: MultiAccountManagerNative ===
+// === Module 20590: MultiAccountManagerNative ===
 
-// Module 20570 (MultiAccountManagerNative)
+// Module 20590 (MultiAccountManagerNative)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import Constants2 from "Constants" /* 13501 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import Constants2 from "Constants" /* 13510 */;
 import Constants from "Constants" /* 1071 */;
-import MultiAccountManager from "MultiAccountManager" /* 20572 */;
+import MultiAccountManager from "MultiAccountManager" /* 20592 */;
 import size from "module_2" /* 2 */;
 
 const SWITCH_ACCOUNTS_MODAL_KEY = Constants2.SWITCH_ACCOUNTS_MODAL_KEY;
@@ -21,7 +21,7 @@ let obj = Object.create(function MultiAccountModalManagerImpl() {
   obj.cancelled = false;
   obj.push = function push() {
     obj = ModalActionCreatorsDefault;
-    obj.pushLazy(obj(2125)(20571, dependencyMap.paths), {}, c7);
+    obj.pushLazy(obj(2126)(20591, dependencyMap.paths), {}, c7);
     if (obj.cancelled) {
       ModalActionCreatorsDefault.popWithKey(c7);
       const tmpResult = ModalActionCreatorsDefault;
@@ -29,14 +29,14 @@ let obj = Object.create(function MultiAccountModalManagerImpl() {
   };
   obj.enqueue = function enqueue() {
     obj.cancelled = false;
-    obj = obj(5479);
+    obj = obj(5482);
     const rootNavigationRef = obj.getRootNavigationRef();
     if (null != rootNavigationRef) {
       if (rootNavigationRef.isReady()) {
         arr.push();
       }
     }
-    const ComponentDispatch = obj(1108).ComponentDispatch;
+    const ComponentDispatch = obj(1109).ComponentDispatch;
     ComponentDispatch.subscribeOnce(constants.NAVIGATOR_READY, () => {
       if (!cancelled.cancelled) {
         cancelled.push();
@@ -54,7 +54,7 @@ let obj = Object.create(function MultiAccountModalManagerImpl() {
 obj.cancelled = false;
 obj.push = function push() {
   obj = ModalActionCreatorsDefault;
-  obj.pushLazy(obj(2125)(20571, dependencyMap.paths), {}, c7);
+  obj.pushLazy(obj(2126)(20591, dependencyMap.paths), {}, c7);
   if (obj.cancelled) {
     ModalActionCreatorsDefault.popWithKey(c7);
     const tmpResult = ModalActionCreatorsDefault;
@@ -62,14 +62,14 @@ obj.push = function push() {
 };
 obj.enqueue = function enqueue() {
   obj.cancelled = false;
-  obj = obj(5479);
+  obj = obj(5482);
   const rootNavigationRef = obj.getRootNavigationRef();
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
       arr.push();
     }
   }
-  const ComponentDispatch = obj(1108).ComponentDispatch;
+  const ComponentDispatch = obj(1109).ComponentDispatch;
   ComponentDispatch.subscribeOnce(constants.NAVIGATOR_READY, () => {
     if (!cancelled.cancelled) {
       cancelled.push();
@@ -105,31 +105,31 @@ prototype["onSwitchSuccess"] = function onSwitchSuccess(currentUser, navigateHom
   if (navigateHome) {
     const self = this;
     if (!this.transitionToLastChannel(currentUser.id)) {
-      user(9082).transitionToGuild(closure_5);
-      obj = user(9082);
+      user(9088).transitionToGuild(closure_5);
+      obj = user(9088);
     }
-    const MobileHomeDrawerExperiment = user(16083).MobileHomeDrawerExperiment;
+    const MobileHomeDrawerExperiment = user(16097).MobileHomeDrawerExperiment;
     if (MobileHomeDrawerExperiment.getConfig({ location: "multi-account" }).enableHome) {
-      tmp5(5478).setHomeDrawerState(false);
-      const tmp5Result = tmp5(5478);
+      tmp5(5481).setHomeDrawerState(false);
+      const tmp5Result = tmp5(5481);
     }
     tmp5 = user;
   }
   const timerId = setTimeout(() => {
     obj = ToastActionCreatorsDefault;
     const obj2 = { text: null, icon: null };
-    const intl = obj(1113).intl;
-    obj2.text = intl.formatToPlainString(obj(1113).t.wx7O3L, { username: user.username });
-    obj2.icon = obj(20573).ArrowsLeftRightIcon;
+    const intl = obj(1114).intl;
+    obj2.text = intl.formatToPlainString(obj(1114).t.wx7O3L, { username: user.username });
+    obj2.icon = obj(20593).ArrowsLeftRightIcon;
     obj.open("SWITCH_ACCOUNTS_TOAST_LOGIN_SUCCESS", obj2);
   }, 100);
 };
 prototype["onSwitchError"] = function onSwitchError() {
   obj = ToastActionCreatorsDefault;
   const obj2 = { text: null, icon: null };
-  const intl = obj(1113).intl;
-  obj2.text = intl.string(obj(1113).t.pqvKWA);
-  obj2.icon = obj(20573).ArrowsLeftRightIcon;
+  const intl = obj(1114).intl;
+  obj2.text = intl.string(obj(1114).t.pqvKWA);
+  obj2.icon = obj(20593).ArrowsLeftRightIcon;
   obj.open("SWITCH_ACCOUNTS_TOAST_LOGIN_ERROR", obj2);
 };
 prototype["onSwitchComplete"] = function onSwitchComplete() {

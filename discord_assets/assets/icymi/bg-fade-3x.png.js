@@ -1,6 +1,6 @@
-// === Module 19043: ? ===
+// === Module 19059: ? ===
 
-// Module 19043
+// Module 19059
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/icymi/bg-fade-3x.png.js");

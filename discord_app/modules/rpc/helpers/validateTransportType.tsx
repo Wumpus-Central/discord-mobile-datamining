@@ -1,9 +1,9 @@
-// === Module 16532: validateTransportType ===
+// === Module 16545: validateTransportType ===
 
-// Module 16532 (validateTransportType)
+// Module 16545 (validateTransportType)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5984 */;
-import RPCErrorDefault from "RPCError" /* 7855 */;
+import Constants2 from "Constants" /* 5989 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
 import size from "module_2" /* 2 */;
 
 const TransportTypes = Constants2.TransportTypes;

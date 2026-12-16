@@ -1,7 +1,7 @@
-// === Module 5689: conjurePresenceActivity ===
+// === Module 5694: conjurePresenceActivity ===
 
-// Module 5689 (conjurePresenceActivity)
-import ActivityTypes from "ActivityTypes" /* 5688 */;
+// Module 5694 (conjurePresenceActivity)
+import ActivityTypes from "ActivityTypes" /* 5693 */;
 import size from "module_2" /* 2 */;
 
 const Conjuring = "Conjuring";

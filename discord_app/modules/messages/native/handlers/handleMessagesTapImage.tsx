@@ -1,11 +1,11 @@
-// === Module 12018: handleMessagesTapImage ===
+// === Module 12024: handleMessagesTapImage ===
 
-// Module 12018 (handleMessagesTapImage)
-import LinkingDefault from "Linking" /* 6014 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8990 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8508 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 12024 (handleMessagesTapImage)
+import LinkingDefault from "Linking" /* 6019 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8996 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;
@@ -13,15 +13,15 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesTapImage.tsx");
 
 export function handleMessagesTapImage(tapImageData) {
-  let flattenSourceResult;
+  let flattenSourceResult1;
   tapImageData = tapImageData.tapImageData;
   ({ index, type, portal, embedIndex, componentId, componentMediaIndex, embedId } = tapImageData);
   ({ message, messageChannel, showContextName } = tapImageData);
   importDefault = undefined;
   ({ allowWithinModal, selectedChannelId } = tapImageData);
   if (null != portal) {
-    embedId(8993).markPortalAlive(portal);
-    const obj = embedId(8993);
+    embedId(8999).markPortalAlive(portal);
+    const obj = embedId(8999);
   }
   if (true === allowWithinModal) {
     if ("attachment" !== type) {
@@ -57,10 +57,10 @@ export function handleMessagesTapImage(tapImageData) {
     let tmp12 = tmp7;
     if (type1 !== embedId(1094).MessageReferenceTypes.FORWARD) {
       const attachments = tmp7.attachments;
-      const found = attachments.filter((item) => !embedId(8990).isThumbnailAttachment(item));
+      const found = attachments.filter((item) => !embedId(8996).isThumbnailAttachment(item));
       if ("attachment" === type) {
         if (index < found.length) {
-          const tmp10Result = embedId(8990);
+          const tmp10Result = embedId(8996);
           if (null == tmp10Result.extractMediaFromAttachment(found[index], tmp7, index, messageChannel.guild_id)) {
             if (null != tmp15.url) {
               if ("" !== tmp15.url) {
@@ -74,48 +74,61 @@ export function handleMessagesTapImage(tapImageData) {
       if ("embed" === type) {
         if (null != embedIndex) {
           importDefault = embedIndex;
-          const tmp10Result9 = embedId(8990);
+          const tmp10Result9 = embedId(8996);
           const result = tmp10Result9.extractMediaSourcesFromEmbed(tmp7, tmp12, tmp12.embeds[index], index, messageChannel.guild_id);
           let found2 = result;
           let tmp25 = embedId;
           if (importDefault < result.length) {
-            embedId(8990).setMediaSourcePortal(result[importDefault], portal);
+            embedId(8996).setMediaSourcePortal(result[importDefault], portal);
             found2 = result;
             tmp25 = embedId;
-            const tmp10Result10 = embedId(8990);
+            const tmp10Result10 = embedId(8996);
           }
         }
         if (-1 !== importDefault) {
-          const obj3 = { disableDownload: tmp47, initialSources: found2, initialIndex: importDefault, originViewOrOriginLayout: tapImageData.layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: null, contextIcon: null };
+          const obj3 = { disableDownload: tmp47, initialSources: found2, initialIndex: tmp48, originViewOrOriginLayout: tapImageData.layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: null, contextIcon: null };
           let channelName;
           if (showContextName) {
-            const tmp25Result3 = tmp25(5922);
-            channelName = tmp25Result3.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
+            const tmp25Result = tmp25(5927);
+            channelName = tmp25Result.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
           }
           obj3.contextName = channelName;
           let channelIcon;
           if (showContextName) {
-            channelIcon = tmp25(6819).getChannelIcon(messageChannel);
-            const tmp25Result4 = tmp25(6819);
+            channelIcon = tmp25(6825).getChannelIcon(messageChannel);
+            const tmp25Result6 = tmp25(6825);
           }
           obj3.contextIcon = channelIcon;
-          tmp25(8984).openMediaModal(obj3);
-          const tmp25Result = tmp25(8984);
+          let flattenSourceResult = tmp25(8996).flattenSource(found2[importDefault]);
+          let noCarousel;
+          if (flattenSourceResult != null) {
+            noCarousel = flattenSourceResult.noCarousel;
+          }
+          if (true !== noCarousel) {
+            if (tmp25Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
+              const result1 = tmp25(12026).openChannelMediaModal(obj3, message, messageChannel);
+              const tmp25Result9 = tmp25(12026);
+            }
+            tmp25Result8 = tmp25(12025);
+          }
+          const tmp25Result7 = tmp25(8996);
+          tmp25(8990).openMediaModal(obj3);
+          const tmp25Result10 = tmp25(8990);
         }
       }
       if ("embedThumbnail" === type) {
-        let result1;
+        let result2;
         if (null != tmp12.embeds[index]) {
-          const tmp10Result11 = embedId(8990);
-          result1 = tmp10Result11.extractThumbnailMediaFromEmbed(tmp32, tmp7, tmp12, index, messageChannel.guild_id);
+          const tmp10Result11 = embedId(8996);
+          result2 = tmp10Result11.extractThumbnailMediaFromEmbed(tmp32, tmp7, tmp12, index, messageChannel.guild_id);
         }
-        if (null != result1) {
-          items = [result1];
+        if (null != result2) {
+          items = [result2];
           importDefault = 0;
-          embedId(8990).setMediaSourcePortal(result1, portal);
+          embedId(8996).setMediaSourcePortal(result2, portal);
           found2 = items;
           tmp25 = embedId;
-          const tmp10Result12 = embedId(8990);
+          const tmp10Result12 = embedId(8996);
         }
       } else if ("component" === type) {
         if (null == componentId) {
@@ -131,35 +144,35 @@ export function handleMessagesTapImage(tapImageData) {
             }
             if (null != components) {
               if (0 !== components.length) {
-                const tmp10Result13 = embedId(8990);
-                const result2 = tmp10Result13.extractMediaSourcesFromComponent(tmp7, components, messageChannel.guild_id, embedId(6245).asComponentId(componentId), componentMediaIndex);
-                if (null != result2) {
-                  ({ sources, initialIndex: closure_1 } = result2);
-                  embedId(8990).setMediaSourcePortal(sources[importDefault], portal);
+                const tmp10Result13 = embedId(8996);
+                const result3 = tmp10Result13.extractMediaSourcesFromComponent(tmp7, components, messageChannel.guild_id, embedId(6251).asComponentId(componentId), componentMediaIndex);
+                if (null != result3) {
+                  ({ sources, initialIndex: closure_1 } = result3);
+                  embedId(8996).setMediaSourcePortal(sources[importDefault], portal);
                   found2 = sources;
                   tmp25 = embedId;
-                  const tmp10Result15 = embedId(8990);
+                  const tmp10Result15 = embedId(8996);
                 }
-                const tmp10Result14 = embedId(6245);
+                const tmp10Result14 = embedId(6251);
               }
             }
           }
           components = tmp12.components;
         }
       } else {
-        const result3 = embedId(8990).extractMediaSourcesFromMessage(tmp7, tmp12, messageChannel.guild_id);
+        const result4 = embedId(8996).extractMediaSourcesFromMessage(tmp7, tmp12, messageChannel.guild_id);
         let num2 = 0;
-        found2 = result3;
+        found2 = result4;
         tmp25 = embedId;
-        if (0 < result3.length) {
+        if (0 < result4.length) {
           while (true) {
-            let obj4 = embedId(8990);
-            flattenSourceResult = obj4.flattenSource(result3[num2]);
-            if (null != flattenSourceResult) {
-              if (flattenSourceResult.accessoryType === type) {
-                let mediaIndex = flattenSourceResult.mediaViewIndex;
+            let obj4 = embedId(8996);
+            flattenSourceResult1 = obj4.flattenSource(result4[num2]);
+            if (null != flattenSourceResult1) {
+              if (flattenSourceResult1.accessoryType === type) {
+                let mediaIndex = flattenSourceResult1.mediaViewIndex;
                 if (mediaIndex == null) {
-                  mediaIndex = flattenSourceResult.mediaIndex;
+                  mediaIndex = flattenSourceResult1.mediaIndex;
                 }
                 if (mediaIndex === index) {
                   break;
@@ -167,20 +180,20 @@ export function handleMessagesTapImage(tapImageData) {
               }
             }
             num2 = num2 + 1;
-            found2 = result3;
+            found2 = result4;
             tmp25 = embedId;
           }
-          if (flattenSourceResult.noCarousel) {
-            const items1 = [result3[num2]];
+          if (flattenSourceResult1.noCarousel) {
+            const items1 = [result4[num2]];
             importDefault = 0;
-            embedId(8990).setMediaSourcePortal(items1[0], portal);
+            embedId(8996).setMediaSourcePortal(items1[0], portal);
             found2 = items1;
             tmp25 = embedId;
-            const tmp20Result = embedId(8990);
+            const tmp20Result = embedId(8996);
           } else {
             importDefault = num2;
-            embedId(8990).setMediaSourcePortal(result3[num2], portal);
-            found2 = result3.filter((item, index) => {
+            embedId(8996).setMediaSourcePortal(result4[num2], portal);
+            found2 = result4.filter((item, index) => {
               const flattenSourceResult = MediaSourceUtil.flattenSource(item);
               let tmp3 = !tmp2;
               if (!(null != flattenSourceResult && !flattenSourceResult.noCarousel)) {
@@ -192,10 +205,10 @@ export function handleMessagesTapImage(tapImageData) {
               return null != flattenSourceResult && !flattenSourceResult.noCarousel;
             });
             tmp25 = embedId;
-            const tmp20Result2 = embedId(8990);
+            const tmp20Result2 = embedId(8996);
           }
         }
-        const tmp10Result16 = embedId(8990);
+        const tmp10Result16 = embedId(8996);
       }
     } else {
       const first = tmp7.messageSnapshots[0];
@@ -206,6 +219,6 @@ export function handleMessagesTapImage(tapImageData) {
       tmp12 = message1;
     }
   } else {
-    embedId(12016);
+    embedId(12022);
   }
 }

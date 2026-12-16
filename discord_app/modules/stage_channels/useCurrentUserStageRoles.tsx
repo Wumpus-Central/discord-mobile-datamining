@@ -1,8 +1,8 @@
-// === Module 14472: useCurrentUserStageRoles ===
+// === Module 14482: useCurrentUserStageRoles ===
 
-// Module 14472 (useCurrentUserStageRoles)
+// Module 14482 (useCurrentUserStageRoles)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6146 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6152 */;
 
 const require = globalThis.__r;
 

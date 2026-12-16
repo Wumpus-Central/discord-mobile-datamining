@@ -1,6 +1,6 @@
-// === Module 8469: EntitlementSourceTypes ===
+// === Module 8475: EntitlementSourceTypes ===
 
-// Module 8469 (EntitlementSourceTypes)
+// Module 8475 (EntitlementSourceTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { INVOICE_ITEMS: new Set([5, 10]) };

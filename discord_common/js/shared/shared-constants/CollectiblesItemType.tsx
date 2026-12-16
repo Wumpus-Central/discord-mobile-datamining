@@ -1,6 +1,6 @@
-// === Module 2118: CollectiblesItemType ===
+// === Module 2119: CollectiblesItemType ===
 
-// Module 2118 (CollectiblesItemType)
+// Module 2119 (CollectiblesItemType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesItemType.tsx");

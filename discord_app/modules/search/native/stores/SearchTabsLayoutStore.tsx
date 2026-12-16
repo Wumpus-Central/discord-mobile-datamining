@@ -1,18 +1,18 @@
-// === Module 13431: SearchTabsLayoutStore ===
+// === Module 12060: SearchTabsLayoutStore ===
 
-// Module 13431 (SearchTabsLayoutStore)
+// Module 12060 (SearchTabsLayoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13403 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13404 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13405 */;
-import SearchUtils from "SearchUtils" /* 13408 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import SearchMessageStore from "SearchMessageStore" /* 8376 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13432 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 13433 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13434 */;
-import SearchQueryStore from "SearchQueryStore" /* 13415 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12031 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12032 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 12033 */;
+import SearchUtils from "SearchUtils" /* 12036 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SearchMessageStore from "SearchMessageStore" /* 8382 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12061 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 12062 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12063 */;
+import SearchQueryStore from "SearchQueryStore" /* 12043 */;
 
 require = fn;
 function handleSearchQuery(searchContext) {
@@ -140,11 +140,11 @@ function computeLayoutForState(value) {
           reduced[constants.MESSAGES] = null;
         }
         tmp15 = 0 === reduced[constants.MESSAGES] && found1.includes(constants.MESSAGES);
-        contextualProperties = SearchMessageStore.getContextualProperties(tmp6(13408).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery));
+        contextualProperties = SearchMessageStore.getContextualProperties(tmp6(12036).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery));
         flag2 = false;
         visibleTabCounts = reduced;
         visibleTabs = found1;
-        const tmp6Result4 = tmp6(13408);
+        const tmp6Result4 = tmp6(12036);
       } else {
         ({ visibleTabs, visibleTabCounts } = value);
         flag2 = tmp12;
@@ -200,7 +200,7 @@ function computeLayoutForAll() {
   return flag;
 }
 SmartSearchResultsStoreDefault;
-const SearchConstants = fn(9182);
+const SearchConstants = fn(9188);
 ({ SearchTabs: closure_10, SEARCH_TYPE_TO_SEARCH_INITIAL_TABS: closure_11, SEARCH_TYPE_TO_SEARCH_RESULT_TABS: closure_12 } = SearchConstants);
 let closure_13 = [];
 const map = new Map();

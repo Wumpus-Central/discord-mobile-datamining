@@ -1,6 +1,6 @@
-// === Module 15283: conjureUsageConnection ===
+// === Module 15296: conjureUsageConnection ===
 
-// Module 15283 (conjureUsageConnection)
+// Module 15296 (conjureUsageConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// === Module 20855: useCommandPermissionEntryDisplay ===
+// === Module 20875: useCommandPermissionEntryDisplay ===
 
-// Module 20855 (useCommandPermissionEntryDisplay)
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6819 */;
-import TextIcon from "TextIcon" /* 6869 */;
-import TableRow from "TableRow" /* 6921 */;
-import useRoleIconProps from "useRoleIconProps" /* 7763 */;
-import RoleIconDefault from "RoleIcon" /* 7781 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9306 */;
-import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20856 */;
+// Module 20875 (useCommandPermissionEntryDisplay)
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
+import TextIcon from "TextIcon" /* 6875 */;
+import TableRow from "TableRow" /* 6927 */;
+import useRoleIconProps from "useRoleIconProps" /* 7769 */;
+import RoleIconDefault from "RoleIcon" /* 7787 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
+import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20876 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

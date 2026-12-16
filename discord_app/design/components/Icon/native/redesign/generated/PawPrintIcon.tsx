@@ -1,9 +1,9 @@
-// === Module 17884: PawPrintIcon ===
+// === Module 17900: PawPrintIcon ===
 
-// Module 17884 (PawPrintIcon)
+// Module 17900 (PawPrintIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod17885 from "module_17885" /* 17885 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod17901 from "module_17901" /* 17901 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PawPrintIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17885, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17901, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

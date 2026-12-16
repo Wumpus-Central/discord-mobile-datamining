@@ -1,6 +1,6 @@
-// === Module 12892: ? ===
+// === Module 12951: ? ===
 
-// Module 12892
+// Module 12951
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_13_knight_glacier.webp.js");

@@ -1,12 +1,12 @@
-// === Module 20488: TopEmojisDataManager ===
+// === Module 20508: TopEmojisDataManager ===
 
-// Module 20488 (TopEmojisDataManager)
-import TopEmojisUtils from "TopEmojisUtils" /* 11178 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+// Module 20508 (TopEmojisDataManager)
+import TopEmojisUtils from "TopEmojisUtils" /* 11184 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
-const EmojiInteractionPoint = fn(1392).EmojiInteractionPoint;
+const EmojiInteractionPoint = fn(1393).EmojiInteractionPoint;
 class TopEmojisDataManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

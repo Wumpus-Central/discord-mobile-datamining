@@ -1,24 +1,24 @@
-// === Module 9201: VoiceActionSheet ===
+// === Module 9207: VoiceActionSheet ===
 
-// Module 9201 (VoiceActionSheet)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5478 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5812 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7731 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9202 */;
-import NUFVoiceChannelsTemplateDefault from "NUFVoiceChannelsTemplate" /* 9210 */;
-import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9213 */;
-import VoiceEmptyStateDefault from "VoiceEmptyState" /* 14773 */;
-import VoiceMemberListDefault from "VoiceMemberList" /* 14776 */;
+// Module 9207 (VoiceActionSheet)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9208 */;
+import NUFVoiceChannelsTemplateDefault from "NUFVoiceChannelsTemplate" /* 9216 */;
+import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9219 */;
+import VoiceEmptyStateDefault from "VoiceEmptyState" /* 14783 */;
+import VoiceMemberListDefault from "VoiceMemberList" /* 14786 */;
 import noop from "module_19" /* 19 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { container: { flex: 1 }, visualEffectView: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -49,7 +49,7 @@ export default function VoiceActionSheet(channel) {
     let obj3 = { children: null };
     const obj4 = { channel };
     obj3.children = closure_6(NUFVoiceChannelsTemplateDefault, obj4);
-    let children = closure_6(tmp5(7773).ActionSheet, obj3);
+    let children = closure_6(tmp5(7779).ActionSheet, obj3);
     let tmp8 = closure_6;
   } else if (stateFromStores) {
     const obj5 = { children: null };
@@ -58,7 +58,7 @@ export default function VoiceActionSheet(channel) {
     const obj7 = { channel };
     items2[1] = closure_6(VoiceEmptyStateDefault, obj7);
     obj5.children = items2;
-    children = closure_7(tmp5(7773).ActionSheet, obj5);
+    children = closure_7(tmp5(7779).ActionSheet, obj5);
     tmp8 = closure_6;
   } else {
     tmp8 = closure_6;
@@ -70,7 +70,7 @@ export default function VoiceActionSheet(channel) {
     items3[1] = closure_6(VoiceMemberListDefault, obj11);
     obj9.children = items3;
     obj8.children = closure_7(closure_4, obj9);
-    children = closure_6(tmp5(7773).ActionSheet, obj8);
+    children = closure_6(tmp5(7779).ActionSheet, obj8);
   }
-  return tmp8(channel(7731).AnalyticsLocationProvider, { value: tmp4(AnalyticsLocationDefault.VOICE_ACTION_SHEET).analyticsLocations, children });
+  return tmp8(channel(7737).AnalyticsLocationProvider, { value: tmp4(AnalyticsLocationDefault.VOICE_ACTION_SHEET).analyticsLocations, children });
 };

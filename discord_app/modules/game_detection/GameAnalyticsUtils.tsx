@@ -1,9 +1,9 @@
-// === Module 6004: GameAnalyticsUtils ===
+// === Module 6009: GameAnalyticsUtils ===
 
-// Module 6004 (GameAnalyticsUtils)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6005 */;
-import DetectableGameStore from "DetectableGameStore" /* 2165 */;
+// Module 6009 (GameAnalyticsUtils)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6010 */;
+import DetectableGameStore from "DetectableGameStore" /* 2166 */;
 
 require = fn;
 const size = fn(2);
@@ -21,7 +21,7 @@ export function removeExecutablePathPrefix(exePath) {
 }
 export function getRunningGameAnalytics(streamApplication) {
   if (null == streamApplication) {
-    return { gameName: "tag", gameId: "code", exe: "dispatch", distributor: "tag", sku: "code", gameMetadata: "memo", rawExePath: "globalThis" };
+    return { gameName: "displayName", gameId: "unicodeVersion", exe: "getCurrentUser", distributor: "getId", sku: "getCurrentUser", gameMetadata: "LengthDelimited", rawExePath: "format" };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;
     const id = streamApplication.id;

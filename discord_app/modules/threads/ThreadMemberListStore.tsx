@@ -1,19 +1,19 @@
-// === Module 7840: ThreadMemberListStore ===
+// === Module 7846: ThreadMemberListStore ===
 
-// Module 7840 (ThreadMemberListStore)
+// Module 7846 (ThreadMemberListStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7841 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7847 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 function handleUserUpdate(user) {

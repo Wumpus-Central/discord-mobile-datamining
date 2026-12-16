@@ -1,9 +1,9 @@
-// === Module 8981: BadgeDirectoryActionCreators ===
+// === Module 8987: BadgeDirectoryActionCreators ===
 
-// Module 8981 (BadgeDirectoryActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+// Module 8987 (BadgeDirectoryActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -141,7 +141,7 @@ let closure_15 = async function _fetchBadge(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -271,7 +271,7 @@ let closure_17 = async function _ackBadge(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -411,7 +411,7 @@ export function fetchBadgeDirectory(id, arg1) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -470,7 +470,7 @@ export function fetchBadgeDirectory(id, arg1) {
                   map.delete(closure_128_1);
                 }
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp43) {
               closure_2 = tmp43;

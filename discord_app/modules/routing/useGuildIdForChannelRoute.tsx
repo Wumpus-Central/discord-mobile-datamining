@@ -1,9 +1,9 @@
-// === Module 5867: useGuildIdForChannelRoute ===
+// === Module 5872: useGuildIdForChannelRoute ===
 
-// Module 5867 (useGuildIdForChannelRoute)
+// Module 5872 (useGuildIdForChannelRoute)
 import initialize from "initialize" /* 504 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 
 require = fn;
 const size = fn(2);
@@ -18,10 +18,11 @@ export default function useGuildIdForChannelRoute(getGuildId) {
   return stateFromStores;
 };
 export function getGuildIdForGenericRedirect(channel) {
-  const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(SelectedGuildStore.getGuildId());
+  const pseudoGuild = PseudoGuildLookup.getPseudoGuild(SelectedGuildStore.getGuildId());
   if (null != pseudoGuild) {
-    if (pseudoGuild.containsChannel(channel)) {
-      let id = pseudoGuild.id;
+    const channels = pseudoGuild.channels;
+    if (channels.containsChannel(channel)) {
+      let id = pseudoGuild.identity.id;
     }
     return id;
   }

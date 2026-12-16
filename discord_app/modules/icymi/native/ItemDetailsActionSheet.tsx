@@ -1,22 +1,22 @@
-// === Module 19030: ItemDetailsActionSheet ===
+// === Module 19046: ItemDetailsActionSheet ===
 
-// Module 19030 (ItemDetailsActionSheet)
+// Module 19046 (ItemDetailsActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import useChannelNameDefault from "useChannelName" /* 5922 */;
-import GuildIcon from "GuildIcon" /* 6772 */;
-import TableRow from "TableRow" /* 6921 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6951 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import ActionSheet from "ActionSheet" /* 7773 */;
-import ICYMIUtils from "ICYMIUtils" /* 9067 */;
-import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11672 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19031 */;
+import native from "native" /* 1189 */;
+import useChannelNameDefault from "useChannelName" /* 5927 */;
+import GuildIcon from "GuildIcon" /* 6778 */;
+import TableRow from "TableRow" /* 6927 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6957 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import ActionSheet from "ActionSheet" /* 7779 */;
+import ICYMIUtils from "ICYMIUtils" /* 9073 */;
+import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11678 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19047 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import ICYMIStore from "ICYMIStore" /* 9056 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ICYMIStore from "ICYMIStore" /* 9062 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

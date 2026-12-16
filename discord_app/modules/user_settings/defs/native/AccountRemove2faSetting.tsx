@@ -1,10 +1,10 @@
-// === Module 16908: AccountRemove2faSetting ===
+// === Module 16923: AccountRemove2faSetting ===
 
-// Module 16908 (AccountRemove2faSetting)
-import util from "util" /* 1113 */;
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import account_MFAUtils from "account/MFAUtils" /* 16909 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 16910 */;
+// Module 16923 (AccountRemove2faSetting)
+import util from "util" /* 1114 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
+import account_MFAUtils from "account/MFAUtils" /* 16924 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 16925 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -19,7 +19,7 @@ let closure_7 = async function _remove2FA() {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_7 = async function _remove2FA() {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -130,7 +130,7 @@ let closure_7 = async function _remove2FA() {
                 c3 = 0;
                 tmp3(tmp30[6]).batchUpdates(() => closure_1_6.setState({ isCheckingLastFactor: false }));
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp30) {
               tmp32 = c3;
@@ -172,13 +172,13 @@ const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let obj3 = module_560.create(() => ({ isCheckingLastFactor: false }));
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["D+aE7g"]);
   },
-  parent: fn(8555).MobileUserSettings.ACCOUNT,
+  parent: fn(8561).MobileUserSettings.ACCOUNT,
   onPress: function remove2FA() {
     const self = this;
     const apply = closure_7.apply;
@@ -200,8 +200,8 @@ const pressable = SettingBuilders.createPressable({
     }
     return tmp;
   },
-  useDescription: fn(16909).use2FARemoveDisableReason,
-  usePredicate: fn(16821).useIsTOTPEnabled
+  useDescription: fn(16924).use2FARemoveDisableReason,
+  usePredicate: fn(16836).useIsTOTPEnabled
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountRemove2faSetting.tsx");

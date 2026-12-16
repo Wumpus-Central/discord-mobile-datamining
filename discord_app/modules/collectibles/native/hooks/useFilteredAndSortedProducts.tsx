@@ -1,8 +1,8 @@
-// === Module 17252: useFilteredAndSortedProducts ===
+// === Module 17267: useFilteredAndSortedProducts ===
 
-// Module 17252 (useFilteredAndSortedProducts)
+// Module 17267 (useFilteredAndSortedProducts)
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = fn;
 let closure_5 = fn(1073).CollectiblesMobileShopScreen;

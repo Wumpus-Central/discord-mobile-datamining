@@ -1,10 +1,10 @@
-// === Module 19817: useAutoTrackSearchTabCountsViewedAnalytics ===
+// === Module 19834: useAutoTrackSearchTabCountsViewedAnalytics ===
 
-// Module 19817 (useAutoTrackSearchTabCountsViewedAnalytics)
-import TrackingDefault from "Tracking" /* 13422 */;
+// Module 19834 (useAutoTrackSearchTabCountsViewedAnalytics)
+import TrackingDefault from "Tracking" /* 12050 */;
 import noop from "module_19" /* 19 */;
 
-const SearchTabs = fn(9182).SearchTabs;
+const SearchTabs = fn(9188).SearchTabs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoTrackSearchTabCountsViewedAnalytics.tsx");
 

@@ -1,7 +1,7 @@
-// === Module 13975: EmbeddedAppShimExperiment ===
+// === Module 13982: EmbeddedAppShimExperiment ===
 
-// Module 13975 (EmbeddedAppShimExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 13982 (EmbeddedAppShimExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-embedded-app-shim-v2", kind: "user", defaultConfig: { enabled: false }, variations: null };

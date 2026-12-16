@@ -1,14 +1,14 @@
-// === Module 8027: PlayStationLinkError ===
+// === Module 8033: PlayStationLinkError ===
 
-// Module 8027 (PlayStationLinkError)
-import util from "util" /* 1113 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import useConnectRetry from "useConnectRetry" /* 8013 */;
-import TwoWayLinkError from "TwoWayLinkError" /* 8014 */;
+// Module 8033 (PlayStationLinkError)
+import util from "util" /* 1114 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import useConnectRetry from "useConnectRetry" /* 8019 */;
+import TwoWayLinkError from "TwoWayLinkError" /* 8020 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const constants = fn(8019).PlayStationLinkModalScenes;
+const constants = fn(8025).PlayStationLinkModalScenes;
 const AbortCodes = fn(1071).AbortCodes;
 const jsx = fn(21).jsx;
 const size = fn(2);

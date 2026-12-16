@@ -1,11 +1,11 @@
-// === Module 9894: UserSearchUtils ===
+// === Module 9900: UserSearchUtils ===
 
-// Module 9894 (UserSearchUtils)
-import StringUtils from "StringUtils" /* 2159 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9895 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
+// Module 9900 (UserSearchUtils)
+import StringUtils from "StringUtils" /* 2160 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9901 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
 
 require = fn;
 const RelationshipTypes = fn(1071).RelationshipTypes;
@@ -30,23 +30,23 @@ export function getNames(user) {
   const names = {};
   const nick = RelationshipStore.getNickname(user.id);
   if (null != nick) {
-    const obj3 = names(2159);
-    let str = names(2159).stripDiacritics(nick.toLocaleLowerCase());
-    names[nick] = names(2159).stripDiacritics(nick.toLocaleLowerCase()).trim().split(" ");
-    let str2 = names(2159).stripDiacritics(nick.toLocaleLowerCase()).trim();
+    const obj3 = names(2160);
+    let str = names(2160).stripDiacritics(nick.toLocaleLowerCase());
+    names[nick] = names(2160).stripDiacritics(nick.toLocaleLowerCase()).trim().split(" ");
+    let str2 = names(2160).stripDiacritics(nick.toLocaleLowerCase()).trim();
   }
   const globalName = UserUtilsDefault.getGlobalName(user);
   if (tmp4) {
-    const obj6 = names(2159);
-    const str4 = names(2159).stripDiacritics(globalName.toLocaleLowerCase());
-    names[globalName] = names(2159).stripDiacritics(globalName.toLocaleLowerCase()).trim().split(" ");
-    const str5 = names(2159).stripDiacritics(globalName.toLocaleLowerCase()).trim();
+    const obj6 = names(2160);
+    const str4 = names(2160).stripDiacritics(globalName.toLocaleLowerCase());
+    names[globalName] = names(2160).stripDiacritics(globalName.toLocaleLowerCase()).trim().split(" ");
+    const str5 = names(2160).stripDiacritics(globalName.toLocaleLowerCase()).trim();
   }
   const username = user.username;
   tmp4 = null != globalName && null == names[globalName];
-  const obj7 = names(2159);
-  const str7 = names(2159).stripDiacritics(username.toLocaleLowerCase());
-  names[user.username] = names(2159).stripDiacritics(username.toLocaleLowerCase()).trim().split(" ");
+  const obj7 = names(2160);
+  const str7 = names(2160).stripDiacritics(username.toLocaleLowerCase());
+  names[user.username] = names(2160).stripDiacritics(username.toLocaleLowerCase()).trim().split(" ");
   const nicknames = GuildMemberStore.getNicknames(user.id);
   const item = nicknames.forEach((toLocaleLowerCase) => {
     if (null == names[toLocaleLowerCase]) {

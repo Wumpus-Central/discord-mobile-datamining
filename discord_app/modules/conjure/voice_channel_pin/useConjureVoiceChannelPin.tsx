@@ -1,23 +1,23 @@
-// === Module 19459: useConjureVoiceChannelPin ===
+// === Module 19476: useConjureVoiceChannelPin ===
 
-// Module 19459 (useConjureVoiceChannelPin)
-import useChannelName from "useChannelName" /* 5922 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10919 */;
+// Module 19476 (useConjureVoiceChannelPin)
+import useChannelName from "useChannelName" /* 5927 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10925 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7944 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7950 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5238).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5241).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
 const size = fn(2);
@@ -109,7 +109,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

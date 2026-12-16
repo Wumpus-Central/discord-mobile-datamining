@@ -1,11 +1,11 @@
-// === Module 8337: useLegacyTextMigrationHighlight ===
+// === Module 8343: useLegacyTextMigrationHighlight ===
 
-// Module 8337 (useLegacyTextMigrationHighlight)
+// Module 8343 (useLegacyTextMigrationHighlight)
 import nativeDefault from "native" /* 575 */;
-import DevSettingsStore from "DevSettingsStore" /* 5829 */;
+import DevSettingsStore from "DevSettingsStore" /* 5834 */;
 
 const require = fn;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { highlight: { borderWidth: 1, borderColor: nativeDefault.colors.STATUS_DANGER } };
 let closure_3 = createStyles.createStyles(obj2);
 const size = fn(2);

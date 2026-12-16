@@ -1,8 +1,8 @@
-// === Module 15818: XboxApplicationRecord ===
+// === Module 15831: XboxApplicationRecord ===
 
-// Module 15818 (XboxApplicationRecord)
-import PlatformsDefault from "Platforms" /* 7542 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+// Module 15831 (XboxApplicationRecord)
+import PlatformsDefault from "Platforms" /* 7548 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
 
 let c2 = "xbox:";
 const size = fn(2);

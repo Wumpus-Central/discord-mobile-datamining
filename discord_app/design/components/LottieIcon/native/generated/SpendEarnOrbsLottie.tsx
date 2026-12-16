@@ -1,8 +1,8 @@
-// === Module 10527: SpendEarnOrbsLottie ===
+// === Module 10533: SpendEarnOrbsLottie ===
 
-// Module 10527 (SpendEarnOrbsLottie)
-import LottieIcon from "LottieIcon" /* 10525 */;
-import _mod10528 from "module_10528" /* 10528 */;
+// Module 10533 (SpendEarnOrbsLottie)
+import LottieIcon from "LottieIcon" /* 10531 */;
+import _mod10534 from "module_10534" /* 10534 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function SpendEarnOrbsLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod10528, ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod10534, ref: ref.ref, layers, markers: items });
 }

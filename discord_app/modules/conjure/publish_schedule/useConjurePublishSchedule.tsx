@@ -1,17 +1,17 @@
-// === Module 19272: useConjurePublishSchedule ===
+// === Module 19288: useConjurePublishSchedule ===
 
-// Module 19272 (useConjurePublishSchedule)
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
+// Module 19288 (useConjurePublishSchedule)
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7928 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ensureConnection = fn(7928).ensureConnection;
+const ensureConnection = fn(7934).ensureConnection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishSchedule.tsx");
 
@@ -60,7 +60,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
         }).catch(() => {
           if (ref.current.value === sum) {
             const intl = util.intl;
-            closure_2_8(intl.string(_modDef4443.n25haz));
+            closure_2_8(intl.string(_modDef4451.n25haz));
             closure_4(false);
           }
         });
@@ -96,7 +96,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -166,7 +166,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                   closure_129_7(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 closure_129_3(closure_128_1);
                 const intl = tmp6(tmp80[6]).intl;

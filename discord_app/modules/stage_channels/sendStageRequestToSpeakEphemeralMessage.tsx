@@ -1,6 +1,6 @@
-// === Module 20662: sendStageRequestToSpeakEphemeralMessage ===
+// === Module 20682: sendStageRequestToSpeakEphemeralMessage ===
 
-// Module 20662 (sendStageRequestToSpeakEphemeralMessage)
+// Module 20682 (sendStageRequestToSpeakEphemeralMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

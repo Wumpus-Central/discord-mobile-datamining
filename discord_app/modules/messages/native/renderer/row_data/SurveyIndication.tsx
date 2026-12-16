@@ -1,10 +1,10 @@
-// === Module 14985: SurveyIndication ===
+// === Module 14996: SurveyIndication ===
 
-// Module 14985 (SurveyIndication)
-import util from "util" /* 1113 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5977 */;
-import _modDef14986 from "module_14986" /* 14986 */;
-import _modDef14987 from "module_14987" /* 14987 */;
+// Module 14996 (SurveyIndication)
+import util from "util" /* 1114 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5982 */;
+import _modDef14997 from "module_14997" /* 14997 */;
+import _modDef14998 from "module_14998" /* 14998 */;
 import size from "module_2" /* 2 */;
 
 const NotificationTypes = PushNotificationConstants.NotificationTypes;
@@ -19,18 +19,18 @@ export function createSurveyIndication(message, forcedTheme, pushFeedbackType) {
     tmp2 = require;
     GwWhce = util.t["46+Iqc"];
   }
-  const intl = tmp2(1113).intl;
+  const intl = tmp2(1114).intl;
   const obj = { action: "bindUserSurvey", message, notificationType: null };
   if (TOP_MESSAGE_PUSH == null) {
     TOP_MESSAGE_PUSH = NotificationTypes.TOP_MESSAGE_PUSH;
   }
   const obj2 = { content: intl.formatToParts(GwWhce, { handleMessage: obj }), feedbackIconUrl: null };
   obj.notificationType = TOP_MESSAGE_PUSH;
-  const tmp2Result = tmp2(8517);
+  const tmp2Result = tmp2(8523);
   if (tmp2Result2.isThemeDark(forcedTheme)) {
-    let tmp7Result = _modDef14986;
+    let tmp7Result = _modDef14997;
   } else {
-    tmp7Result = _modDef14987;
+    tmp7Result = _modDef14998;
   }
   obj2.feedbackIconUrl = tmp2Result.getAssetUriForEmbed(tmp7Result);
   return obj2;

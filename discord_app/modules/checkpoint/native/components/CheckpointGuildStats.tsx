@@ -1,15 +1,15 @@
-// === Module 12983: CheckpointGuildStats ===
+// === Module 13042: CheckpointGuildStats ===
 
-// Module 12983 (CheckpointGuildStats)
+// Module 13042 (CheckpointGuildStats)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointConstants from "CheckpointConstants" /* 6237 */;
-import ChatIcon from "ChatIcon" /* 6860 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12736 */;
-import CheckpointTextDefault from "CheckpointText" /* 12946 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12976 */;
+import CheckpointConstants from "CheckpointConstants" /* 6243 */;
+import ChatIcon from "ChatIcon" /* 6866 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12795 */;
+import CheckpointTextDefault from "CheckpointText" /* 13005 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13035 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

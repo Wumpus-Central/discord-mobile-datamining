@@ -1,6 +1,6 @@
-// === Module 18942: SoundboardStyleConstants ===
+// === Module 18958: SoundboardStyleConstants ===
 
-// Module 18942 (SoundboardStyleConstants)
+// Module 18958 (SoundboardStyleConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardStyleConstants.tsx");

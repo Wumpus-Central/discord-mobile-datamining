@@ -1,10 +1,10 @@
-// === Module 14981: formatSharedClientThemeData ===
+// === Module 14992: formatSharedClientThemeData ===
 
-// Module 14981 (formatSharedClientThemeData)
+// Module 14992 (formatSharedClientThemeData)
 import _mod17 from "module_17" /* 17 */;
-import util from "util" /* 1113 */;
-import _modDef3245 from "module_3245" /* 3245 */;
-import _modDef8687 from "module_8687" /* 8687 */;
+import util from "util" /* 1114 */;
+import _modDef3253 from "module_3253" /* 3253 */;
+import _modDef8693 from "module_8693" /* 8693 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -21,14 +21,14 @@ export function formatSharedClientThemeData(message, ensureAvatarSourceResult, n
       str2 = ensureAvatarSourceResult.uri;
     }
     obj.createdByAvatarUrl = str2;
-    obj.nitroWheelIconUrl = Image.resolveAssetSource(_modDef8687).uri;
+    obj.nitroWheelIconUrl = Image.resolveAssetSource(_modDef8693).uri;
     const intl = util.intl;
     obj.previewLabel = intl.string(util.t.SKNnqq);
     const intl2 = util.intl;
-    obj.previewHeading = intl2.string(_modDef3245.yl1iMm);
+    obj.previewHeading = intl2.string(_modDef3253.yl1iMm);
     const intl3 = util.intl;
     const _HermesInternal = HermesInternal;
-    obj.createdByLabel = "" + intl3.format(_modDef3245.fQPSEf, { username: "__USERNAME__" });
+    obj.createdByLabel = "" + intl3.format(_modDef3253.fQPSEf, { username: "__USERNAME__" });
     return obj;
   }
 }

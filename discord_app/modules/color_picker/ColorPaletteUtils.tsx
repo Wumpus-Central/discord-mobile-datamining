@@ -1,6 +1,6 @@
-// === Module 1401: ColorPaletteUtils ===
+// === Module 1402: ColorPaletteUtils ===
 
-// Module 1401 (ColorPaletteUtils)
+// Module 1402 (ColorPaletteUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/color_picker/ColorPaletteUtils.tsx");

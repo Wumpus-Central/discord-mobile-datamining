@@ -1,11 +1,11 @@
-// === Module 2124: AppStateStore ===
+// === Module 2125: AppStateStore ===
 
-// Module 2124 (AppStateStore)
+// Module 2125 (AppStateStore)
 import _mod17 from "module_17" /* 17 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 const AppStates = Constants.AppStates;
@@ -22,7 +22,7 @@ prototype["getLastActiveTime"] = function getLastActiveTime() {
   return closure_2;
 };
 AppStateStore.displayName = "AppStateStore";
-asyncRequireImpl(1258, dependencyMap.paths).then((addExtraAnalyticsDecorator) => {
+asyncRequireImpl(1259, dependencyMap.paths).then((addExtraAnalyticsDecorator) => {
   const result = addExtraAnalyticsDecorator.addExtraAnalyticsDecorator((arg0) => {
     arg0.client_app_state = client_app_state;
   });

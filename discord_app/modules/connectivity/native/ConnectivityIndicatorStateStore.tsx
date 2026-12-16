@@ -1,15 +1,15 @@
-// === Module 15733: ConnectivityIndicatorStateStore ===
+// === Module 15746: ConnectivityIndicatorStateStore ===
 
-// Module 15733 (ConnectivityIndicatorStateStore)
+// Module 15746 (ConnectivityIndicatorStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import CacheStore from "CacheStore" /* 9831 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1483 */;
+import CacheStore from "CacheStore" /* 9837 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MessageStore from "MessageStore" /* 6232 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
 
 function updateState() {
   if (!c19) {
@@ -36,12 +36,12 @@ function updateState() {
           } else if (tmp9.CONNECTING === UNKNOWN) {
             const obj4 = { state: tmp13.WAITING_FOR_NETWORK, delayMs: null };
             if (CacheStore.hasCache()) {
-              let num2 = state(15734).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
+              let num2 = state(15747).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num2 == null) {
                 num2 = 10000;
               }
               let tmp25 = num2;
-              const obj17 = state(15734);
+              const obj17 = state(15747);
             } else {
               tmp25 = delayMs2;
             }
@@ -64,12 +64,12 @@ function updateState() {
           } else if (tmp9.CONNECTING === UNKNOWN) {
             const obj8 = { state: tmp13.WAITING_FOR_NETWORK, delayMs: null };
             if (CacheStore.hasCache()) {
-              let num = state(15734).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
+              let num = state(15747).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num == null) {
                 num = 10000;
               }
               let tmp20 = num;
-              const obj12 = state(15734);
+              const obj12 = state(15747);
             } else {
               tmp20 = delayMs2;
             }

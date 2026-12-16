@@ -1,13 +1,13 @@
-// === Module 11581: Caption ===
+// === Module 11587: Caption ===
 
-// Module 11581 (Caption)
+// Module 11587 (Caption)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1188 */;
-import createStyles from "createStyles" /* 5307 */;
-import ColorUtils from "ColorUtils" /* 5304 */;
+import native from "native" /* 1189 */;
+import createStyles from "createStyles" /* 5310 */;
+import ColorUtils from "ColorUtils" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

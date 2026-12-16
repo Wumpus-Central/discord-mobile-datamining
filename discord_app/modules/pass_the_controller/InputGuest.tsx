@@ -1,11 +1,11 @@
-// === Module 15657: InputGuest ===
+// === Module 15670: InputGuest ===
 
-// Module 15657 (InputGuest)
+// Module 15670 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import InputEvent from "InputEvent" /* 15652 */;
-import PtcAnalytics from "PtcAnalytics" /* 15654 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import InputEvent from "InputEvent" /* 15665 */;
+import PtcAnalytics from "PtcAnalytics" /* 15667 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -161,7 +161,7 @@ prototype["_captureMouse"] = function _captureMouse() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

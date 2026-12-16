@@ -1,13 +1,13 @@
-// === Module 5994: shouldShowAdminRestrictedServerGate ===
+// === Module 5999: shouldShowAdminRestrictedServerGate ===
 
-// Module 5994 (shouldShowAdminRestrictedServerGate)
+// Module 5999 (shouldShowAdminRestrictedServerGate)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5971 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5972 */;
-import AgeGroup from "AgeGroup" /* 5995 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5976 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5977 */;
+import AgeGroup from "AgeGroup" /* 6000 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const isGuildTextChannelType = ChannelRecord.isGuildTextChannelType;

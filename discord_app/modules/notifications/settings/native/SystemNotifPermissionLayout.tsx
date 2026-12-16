@@ -1,16 +1,16 @@
-// === Module 18289: SystemNotifPermissionLayout ===
+// === Module 18305: SystemNotifPermissionLayout ===
 
-// Module 18289 (SystemNotifPermissionLayout)
+// Module 18305 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef3341 from "module_3341" /* 3341 */;
-import openNotificationSettingsDefault from "openNotificationSettings" /* 13496 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13498 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef3349 from "module_3349" /* 3349 */;
+import openNotificationSettingsDefault from "openNotificationSettings" /* 13505 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13507 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13492 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18290 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13501 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18306 */;
 
 require = fn;
 function SystemNotifPermissionHeader() {
@@ -127,15 +127,15 @@ function SystemNotifPermissionHeader() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, NOOP: closure_9 } = Constants);
-let closure_10 = fn(6646).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13497);
+let closure_10 = fn(6652).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13506);
 ({ EventActionLocation: closure_11, EventActionType: closure_12, NotificationNudgeAnalyticsAction: map1, NotificationNudgeSurface: closure_14 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-let obj = { "111_realtime": _modDef3341.dF4FmA, "222_social": _modDef3341.tgF0IR, "333_server": _modDef3341.rwJXCw, "444_other": _modDef3341["8gfmjs"] };
-let obj2 = { "111_realtime": _modDef3341.CPpRtR, "222_social": _modDef3341.UbGSlJ, "333_server": _modDef3341.Jweb0a, "444_other": _modDef3341.XJ1gEw };
+let obj = { "111_realtime": _modDef3349.dF4FmA, "222_social": _modDef3349.tgF0IR, "333_server": _modDef3349.rwJXCw, "444_other": _modDef3349["8gfmjs"] };
+let obj2 = { "111_realtime": _modDef3349.CPpRtR, "222_social": _modDef3349.UbGSlJ, "333_server": _modDef3349.Jweb0a, "444_other": _modDef3349.XJ1gEw };
 const redux = noop.createContext(undefined);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj3 = { container: { paddingTop: nativeDefault.space.PX_16 }, card: null, iconCircle: null, centeredText: null, button: null };
 let obj5 = { paddingTop: nativeDefault.space.PX_16 };
 obj3.card = { padding: nativeDefault.space.PX_20 };
@@ -157,7 +157,7 @@ export default function SystemNotifPermissionLayout(node) {
   const effect = noop.useEffect(() => {
     closure_1 = async function _loadPermissionStatus() {
       closure_1 = tmp3;
-      await closure_2_1(6660).getNotificationAuthorizationStatus();
+      await closure_2_1(6666).getNotificationAuthorizationStatus();
       if (1 === tmp7) {
         c2 = 0;
         if (closure_129_0) {
@@ -171,15 +171,15 @@ export default function SystemNotifPermissionLayout(node) {
         closure_128_0 = value;
         if (closure_129_0) {
           if (null != closure_128_0) {
-            const result = node(13499).updateNotificationAuthorizationStatus(closure_128_0);
-            node(13499);
+            const result = node(13508).updateNotificationAuthorizationStatus(closure_128_0);
+            node(13508);
           }
           v2(true);
           c2 = 0;
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       }
       return value;

@@ -1,20 +1,20 @@
-// === Module 16699: EditableTileAvatarButton ===
+// === Module 16712: EditableTileAvatarButton ===
 
-// Module 16699 (EditableTileAvatarButton)
+// Module 16712 (EditableTileAvatarButton)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8795 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16664 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16694 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8801 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16677 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16707 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const XLARGE_72 = fn(1188).AvatarSizes.XLARGE_72;
+const XLARGE_72 = fn(1189).AvatarSizes.XLARGE_72;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileAvatarButton.tsx");
 

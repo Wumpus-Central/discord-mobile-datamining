@@ -1,13 +1,13 @@
-// === Module 8421: CollectiblesProductRecord ===
+// === Module 8427: CollectiblesProductRecord ===
 
-// Module 8421 (CollectiblesProductRecord)
-import getPricesFromServerDefault from "getPricesFromServer" /* 2176 */;
+// Module 8427 (CollectiblesProductRecord)
+import getPricesFromServerDefault from "getPricesFromServer" /* 2177 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8422 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8428 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8428 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8434 */;
 
 const require = fn;
-const CollectiblesItemRecord = fn(8423);
+const CollectiblesItemRecord = fn(8429);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } = CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const Constants = fn(1071);
@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "code", items: true, categorySkuId: true, categoryWillUnpublishAt: true, isCategoryReward: true, prices: true, previewAssets: true, googleSkuIds: "force", eligibleOffers: 858992897, variants: 858993459, bundledProducts: -162381782, isFirstParty: 1372664325 };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "unicodeVersion", items: 23466321, categorySkuId: 22182721, categoryWillUnpublishAt: 37835008, isCategoryReward: 1213268241, prices: 1090589079, previewAssets: 69351, googleSkuIds: -243117823, eligibleOffers: 1650, variants: 302080, bundledProducts: 1188905216, isFirstParty: 1359020033 };
               let str;
               if (first != null) {
                 str = first.optionValue;

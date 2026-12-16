@@ -1,8 +1,8 @@
-// === Module 5120: BraintreeUtils ===
+// === Module 5128: BraintreeUtils ===
 
-// Module 5120 (BraintreeUtils)
-import core_CodeSplittingUtils from "core/CodeSplittingUtils" /* 5122 */;
-import BraintreeStore from "BraintreeStore" /* 5121 */;
+// Module 5128 (BraintreeUtils)
+import core_CodeSplittingUtils from "core/CodeSplittingUtils" /* 5130 */;
+import BraintreeStore from "BraintreeStore" /* 5129 */;
 
 require = fn;
 const PaymentSettings = fn(1071).PaymentSettings;
@@ -14,13 +14,13 @@ export function getBraintreeSDK() {
     createPromise() {
       return client(paths[4])(paths[3], paths.paths);
     },
-    webpackId: 5125
+    webpackId: 5133
   };
   return core_CodeSplittingUtils.importWithRetry({
     createPromise() {
       return client(paths[4])(paths[3], paths.paths);
     },
-    webpackId: 5125
+    webpackId: 5133
   }).then((result) => result.default);
 }
 export function collectDeviceData() {
@@ -30,7 +30,7 @@ export function collectDeviceData() {
       createPromise() {
           return client(paths[4])(paths[3], paths.paths);
         },
-      webpackId: 5125
+      webpackId: 5133
     };
     let importWithRetryResult = core_CodeSplittingUtils.importWithRetry(obj2);
     let nextPromise1 = core_CodeSplittingUtils.importWithRetry(obj2).then((result) => result.default).then((client) => {
@@ -39,24 +39,24 @@ export function collectDeviceData() {
       let obj2 = client.create({ authorization: constants.BRAINTREE.KEY });
       return client.create({ authorization: constants.BRAINTREE.KEY }).then((result) => {
         client = result;
-        let obj = client(5122);
+        let obj = client(5130);
         let obj2 = {
           createPromise() {
             return client(paths[4])(paths[3], paths.paths);
           },
-          webpackId: 5125
+          webpackId: 5133
         };
-        const importWithRetryResult = client(5122).importWithRetry({
+        const importWithRetryResult = client(5130).importWithRetry({
           createPromise() {
             return client(paths[4])(paths[3], paths.paths);
           },
-          webpackId: 5125
+          webpackId: 5133
         });
-        return client(5122).importWithRetry({
+        return client(5130).importWithRetry({
           createPromise() {
             return client(paths[4])(paths[3], paths.paths);
           },
-          webpackId: 5125
+          webpackId: 5133
         }).then((result) => result.default).then((dataCollector) => {
           dataCollector = dataCollector.dataCollector;
           const obj = { client };
@@ -71,7 +71,7 @@ export function collectDeviceData() {
       createPromise() {
           return client(paths[4])(paths[3], paths.paths);
         },
-      webpackId: 5125
+      webpackId: 5133
     };
     const importWithRetryResult1 = core_CodeSplittingUtils.importWithRetry(obj4);
     nextPromise1 = core_CodeSplittingUtils.importWithRetry(obj4).then((result) => result.default).then((dataCollector) => {

@@ -1,6 +1,6 @@
-// === Module 11962: ChatUpdatesQueue ===
+// === Module 11968: ChatUpdatesQueue ===
 
-// Module 11962 (ChatUpdatesQueue)
+// Module 11968 (ChatUpdatesQueue)
 import get_ActivityIndicator from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

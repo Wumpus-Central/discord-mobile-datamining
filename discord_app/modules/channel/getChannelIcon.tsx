@@ -1,10 +1,10 @@
-// === Module 15011: getChannelIcon ===
+// === Module 15022: getChannelIcon ===
 
-// Module 15011 (getChannelIcon)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+// Module 15022 (getChannelIcon)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const ChannelTypes = fn(1071).ChannelTypes;

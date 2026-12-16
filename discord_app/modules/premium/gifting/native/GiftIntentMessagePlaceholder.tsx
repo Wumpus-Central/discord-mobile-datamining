@@ -1,7 +1,7 @@
-// === Module 12494: GiftIntentMessagePlaceholder ===
+// === Module 12553: GiftIntentMessagePlaceholder ===
 
-// Module 12494 (GiftIntentMessagePlaceholder)
-import util from "util" /* 1113 */;
+// Module 12553 (GiftIntentMessagePlaceholder)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/native/GiftIntentMessagePlaceholder.tsx");

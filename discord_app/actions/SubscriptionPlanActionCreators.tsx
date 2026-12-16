@@ -1,10 +1,10 @@
-// === Module 7810: SubscriptionPlanActionCreators ===
+// === Module 7816: SubscriptionPlanActionCreators ===
 
-// Module 7810 (SubscriptionPlanActionCreators)
+// Module 7816 (SubscriptionPlanActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6057 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BillingInfoStore from "BillingInfoStore" /* 2181 */;
+import BillingInfoStore from "BillingInfoStore" /* 2182 */;
 
 require = fn;
 function fetchSubscriptionPlansForSKU() {
@@ -32,7 +32,7 @@ let closure_9 = async function _fetchSubscriptionPlansForSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -141,7 +141,7 @@ let closure_9 = async function _fetchSubscriptionPlansForSKU() {
   })();
 };
 const Endpoints = fn(1071).Endpoints;
-const PremiumConstants = fn(1391);
+const PremiumConstants = fn(1392);
 ({ ACTIVE_PREMIUM_SKUS: closure_6, PremiumSubscriptionSKUs: metroImportDefault } = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/SubscriptionPlanActionCreators.tsx");

@@ -1,8 +1,8 @@
-// === Module 14325: copyGiftCode ===
+// === Module 14335: copyGiftCode ===
 
-// Module 14325 (copyGiftCode)
-import GiftCodeUtils from "GiftCodeUtils" /* 6054 */;
-import ClipboardUtils from "ClipboardUtils" /* 7765 */;
+// Module 14335 (copyGiftCode)
+import GiftCodeUtils from "GiftCodeUtils" /* 6059 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

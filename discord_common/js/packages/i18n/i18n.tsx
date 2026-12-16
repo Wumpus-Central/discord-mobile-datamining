@@ -1,13 +1,12 @@
-// === Module 2034: i18n/i18n ===
+// === Module 2035: i18n/i18n ===
 
-// Module 2034 (i18n/i18n)
-import getSystemLocale from "getSystemLocale" /* 1352 */;
-import _modDef2035 from "module_2035" /* 2035 */;
-import parse from "parse" /* 2072 */;
+// Module 2035 (i18n/i18n)
+import getSystemLocale from "getSystemLocale" /* 1353 */;
+import _modDef2036 from "module_2036" /* 2036 */;
+import parse from "parse" /* 2073 */;
 
 require = fn;
-global.IntlMessageFormat = _modDef2035;
-const module_2044 = fn(2044);
+global.IntlMessageFormat = _modDef2036;
 const module_2045 = fn(2045);
 const module_2046 = fn(2046);
 const module_2047 = fn(2047);
@@ -35,6 +34,7 @@ const module_2068 = fn(2068);
 const module_2069 = fn(2069);
 const module_2070 = fn(2070);
 const module_2071 = fn(2071);
+const module_2072 = fn(2072);
 delete tmp2[tmp];
 const React2 = "en-US";
 class Provider {
@@ -132,10 +132,10 @@ _instance_members_initializer_I18N_ = function() {
       return _createProxy(obj3);
     } else {
       try {
-        return self(2072).getMessage(tmp4, locale);
+        return self(2073).getMessage(tmp4, locale);
       } catch (err) {
         if (typeof tmp3[tmp2] === "string") {
-          return self(2072).getMessage(tmp7, tmp);
+          return self(2073).getMessage(tmp7, tmp);
         } else {
           return "";
         }
@@ -329,5 +329,5 @@ prototype["_fetchMessages"] = function _fetchMessages(c2) {
 const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/i18n/i18n.tsx");
 
-export const getSystemLocale = fn(1352).getSystemLocale;
+export const getSystemLocale = fn(1353).getSystemLocale;
 export { I18N };

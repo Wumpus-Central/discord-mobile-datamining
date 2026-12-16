@@ -1,9 +1,9 @@
-// === Module 10731: canUseGuildSpace ===
+// === Module 10737: canUseGuildSpace ===
 
-// Module 10731 (canUseGuildSpace)
-import GuildSpaceTypes from "GuildSpaceTypes" /* 10732 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+// Module 10737 (canUseGuildSpace)
+import GuildSpaceTypes from "GuildSpaceTypes" /* 10738 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const require = globalThis.__r;
 

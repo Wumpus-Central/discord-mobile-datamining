@@ -1,12 +1,12 @@
-// === Module 13311: ChatInputActionButtonGiftOrThread ===
+// === Module 13368: ChatInputActionButtonGiftOrThread ===
 
-// Module 13311 (ChatInputActionButtonGiftOrThread)
+// Module 13368 (ChatInputActionButtonGiftOrThread)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5367 */;
-import useToken from "useToken" /* 5817 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13305 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13312 */;
-import ChatInputActionButtonGiftDefault from "ChatInputActionButtonGift" /* 13314 */;
+import native from "native" /* 5370 */;
+import useToken from "useToken" /* 5822 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13362 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13369 */;
+import ChatInputActionButtonGiftDefault from "ChatInputActionButtonGift" /* 13371 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,10 +17,10 @@ function renderChatInputActionButtonGiftAndThread(key, styleButton, state, clean
   const obj = { cleanup, state, children: null };
   if (shouldShowThread) {
     const obj2 = { accessible, accessibilityLabel: null, disabled: null, IconComponent: null, onPress: null, style: null };
-    const intl = onPress(1113).intl;
-    obj2.accessibilityLabel = intl.string(onPress(1113).t["4WNcpu"]);
+    const intl = onPress(1114).intl;
+    obj2.accessibilityLabel = intl.string(onPress(1114).t["4WNcpu"]);
     obj2.disabled = !canStartThreads;
-    obj2.IconComponent = onPress(13303).ThreadPlusIcon;
+    obj2.IconComponent = onPress(13360).ThreadPlusIcon;
     obj2.onPress = function onPress(arg0) {
       return onPress(arg0, ChatInputActionType.THREAD);
     };
@@ -42,9 +42,9 @@ function getChatInputActionButtonGiftAndThreadKey(shouldShowThread) {
   return str;
 }
 const View = fn(17).View;
-const ChatInputActionType = fn(13058).ChatInputActionType;
+const ChatInputActionType = fn(13117).ChatInputActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles((height, arg1) => {
   const obj = { container: null };
   const size = { width: height + 2 * arg1, height };

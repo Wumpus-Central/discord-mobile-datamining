@@ -1,15 +1,15 @@
-// === Module 20201: ActivityInviteSheet ===
+// === Module 20221: ActivityInviteSheet ===
 
-// Module 20201 (ActivityInviteSheet)
+// Module 20221 (ActivityInviteSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5938 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10808 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10814 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5943 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10814 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10820 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10812 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10818 */;
 
 require = fn;
 function Loading() {
@@ -27,14 +27,14 @@ function Loading() {
   return gesture(state, obj2);
 }
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10862);
+const InstantInviteSendStateStore = fn(10868);
 ({ setSendState: closure_6, useInstantInviteSendStates: metroImportDefault } = InstantInviteSendStateStore);
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
-const InviteSendStates = fn(5937).InviteSendStates;
+const InviteSendStates = fn(5942).InviteSendStates;
 const NOOP_NULL = fn(1082).NOOP_NULL;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { placeholderHeader: null, placeholderLabel: null, emptyState: null, searchAndShareContainer: null };
 let size = { height: 16, width: "80%", margin: 16, marginBottom: 8, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.placeholderHeader = size;
@@ -52,9 +52,9 @@ export default function ActivityInviteSheet(activity) {
   dependencyMap = undefined;
   noop = undefined;
   const tmp = closure_15();
-  analyticsLocations = analyticsLocations(7731)(analyticsLocations(7758).ACTIVITY_INVITE_SHEET).analyticsLocations;
+  analyticsLocations = analyticsLocations(7737)(analyticsLocations(7764).ACTIVITY_INVITE_SHEET).analyticsLocations;
   const tmp2 = analyticsLocations;
-  const tmp4 = analyticsLocations(7731);
+  const tmp4 = analyticsLocations(7737);
   [tmp6, c2] = noop.useState(null);
   const tmp7 = closure_7((arg0) => arg0);
   _slicedToArray = tmp7;
@@ -150,31 +150,31 @@ export default function ActivityInviteSheet(activity) {
   }
   let obj3 = { showGradient: tmp18, scrollable: true, startExpanded: true, header: null, children: null };
   let obj4 = { title: null };
-  const intl = tmp11(1113).intl;
-  obj4.title = intl.string(activity(1113).t["OzOM/q"]);
-  obj3.header = closure_12(activity(7716).BottomSheetTitleHeader, obj4);
+  const intl = tmp11(1114).intl;
+  obj4.title = intl.string(activity(1114).t["OzOM/q"]);
+  obj3.header = closure_12(activity(7722).BottomSheetTitleHeader, obj4);
   if (null != tmp6) {
-    const obj5 = { style: tmp.emptyState, Illustration: tmp11(10815).AppCrash, title: tmp6 };
-    let tmp19Result = closure_12(tmp11(1188).EmptyState, obj5);
+    const obj5 = { style: tmp.emptyState, Illustration: tmp11(10821).AppCrash, title: tmp6 };
+    let tmp19Result = closure_12(tmp11(1189).EmptyState, obj5);
   } else if (tmp15) {
     tmp19Result = closure_12(Loading, {});
   } else {
     const obj6 = { children: null };
     const obj7 = { style: tmp.searchAndShareContainer, children: null };
-    const obj8 = { size: "md", round: true, onChange: tmp11(10814).searchInviteSuggestions, placeholder: null };
-    const intl2 = tmp11(1113).intl;
-    obj8.placeholder = intl2.string(tmp11(1113).t.iI1gMg);
-    obj7.children = closure_12(tmp11(7485).SearchBar, obj8);
+    const obj8 = { size: "md", round: true, onChange: tmp11(10820).searchInviteSuggestions, placeholder: null };
+    const intl2 = tmp11(1114).intl;
+    obj8.placeholder = intl2.string(tmp11(1114).t.iI1gMg);
+    obj7.children = closure_12(tmp11(7491).SearchBar, obj8);
     obj6.children = closure_12(View, obj7);
     const items4 = [closure_12(View, obj6), ];
     if (tmp16) {
       const obj9 = { style: tmp.emptyState, title: null };
-      const intl3 = tmp11(1113).intl;
-      obj9.title = intl3.string(tmp11(1113).t.ojoWgX);
-      let tmp17Result2 = closure_12(tmp11(1188).EmptyState, obj9);
+      const intl3 = tmp11(1114).intl;
+      obj9.title = intl3.string(tmp11(1114).t.ojoWgX);
+      let tmp17Result2 = closure_12(tmp11(1189).EmptyState, obj9);
     } else {
       const obj10 = { data: stateFromStores, error: tmp6, getSendState: callback, onInviteSent: callback2, onPressAvatar: callback1 };
-      tmp17Result2 = closure_12(tmp2(20202), obj10);
+      tmp17Result2 = closure_12(tmp2(20222), obj10);
     }
     const obj11 = { children: null };
     items4[1] = tmp17Result2;
@@ -182,6 +182,6 @@ export default function ActivityInviteSheet(activity) {
     tmp19Result = closure_14(closure_13, obj11);
   }
   obj3.children = tmp19Result;
-  obj2.children = closure_12(activity(7717).BottomSheet, obj3);
-  return closure_12(activity(7731).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_12(activity(7723).BottomSheet, obj3);
+  return closure_12(activity(7737).AnalyticsLocationProvider, obj2);
 };

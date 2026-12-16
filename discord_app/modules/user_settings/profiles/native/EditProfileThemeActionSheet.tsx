@@ -1,14 +1,14 @@
-// === Module 16795: EditProfileThemeActionSheet ===
+// === Module 16810: EditProfileThemeActionSheet ===
 
-// Module 16795 (EditProfileThemeActionSheet)
+// Module 16810 (EditProfileThemeActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { nitroWheel: null, titleWrapper: null, titleContainer: null };
 let size = { tintColor: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, marginLeft: 4, width: 20, height: 20 };
 obj2.nitroWheel = size;
@@ -23,23 +23,23 @@ export default function EditProfileThemeActionSheet(onResetTheme) {
   const tmp = closure_5();
   const obj = { children: null };
   const obj3 = { title: null, trailing: null, titleWrapperStyle: null, titleContainerStyle: null };
-  const intl = onResetTheme(1113).intl;
-  obj3.title = intl.string(onResetTheme(1113).t.DMeO2X);
-  obj3.trailing = closure_3(onResetTheme(1188).NitroWheel, { style: tmp.nitroWheel });
+  const intl = onResetTheme(1114).intl;
+  obj3.title = intl.string(onResetTheme(1114).t.DMeO2X);
+  obj3.trailing = closure_3(onResetTheme(1189).NitroWheel, { style: tmp.nitroWheel });
   ({ titleWrapper: obj2.titleWrapperStyle, titleContainer: obj2.titleContainerStyle } = tmp);
-  items = [closure_3(onResetTheme(7716).BottomSheetTitleHeader, obj3), ];
+  items = [closure_3(onResetTheme(7722).BottomSheetTitleHeader, obj3), ];
   const obj5 = { hasIcons: false, children: null };
   const obj9 = { label: null, subLabel: null, onPress: null };
-  const intl2 = onResetTheme(1113).intl;
-  obj9.label = intl2.string(onResetTheme(1113).t["L+GmoR"]);
-  const intl3 = onResetTheme(1113).intl;
-  obj9.subLabel = intl3.string(onResetTheme(1113).t.MA9iNr);
+  const intl2 = onResetTheme(1114).intl;
+  obj9.label = intl2.string(onResetTheme(1114).t["L+GmoR"]);
+  const intl3 = onResetTheme(1114).intl;
+  obj9.subLabel = intl3.string(onResetTheme(1114).t.MA9iNr);
   obj9.onPress = function handleResetThemePress() {
     onResetTheme();
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  obj5.children = closure_3(onResetTheme(6921).TableRow, obj9);
-  items[1] = closure_3(onResetTheme(7012).TableRowGroup, obj5);
+  obj5.children = closure_3(onResetTheme(6927).TableRow, obj9);
+  items[1] = closure_3(onResetTheme(7018).TableRowGroup, obj5);
   obj.children = items;
-  return closure_4(onResetTheme(7773).ActionSheet, obj);
+  return closure_4(onResetTheme(7779).ActionSheet, obj);
 };

@@ -1,60 +1,60 @@
-// === Module 13459: DoubleTapToReactActionSheet ===
+// === Module 13468: DoubleTapToReactActionSheet ===
 
-// Module 13459 (DoubleTapToReactActionSheet)
+// Module 13468 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5253 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8549 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8555 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
 
 const require = globalThis.__r;
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function EmojiConfetti(arg0) {
   ({ bottom, right, leading: c0 } = arg0);
   ({ emojiComponent, top, left } = arg0);
-  const sharedValue = require("module_1659").useSharedValue(0);
-  let obj = require("module_1659");
-  const sharedValue1 = require("module_1659").useSharedValue(0);
-  const obj2 = require("module_1659");
-  const sharedValue2 = require("module_1659").useSharedValue(0.2);
-  const obj3 = require("module_1659");
-  const sharedValue3 = require("module_1659").useSharedValue(0);
-  let obj4 = require("module_1659");
+  const sharedValue = require("module_1660").useSharedValue(0);
+  let obj = require("module_1660");
+  const sharedValue1 = require("module_1660").useSharedValue(0);
+  const obj2 = require("module_1660");
+  const sharedValue2 = require("module_1660").useSharedValue(0.2);
+  const obj3 = require("module_1660");
+  const sharedValue3 = require("module_1660").useSharedValue(0);
+  let obj4 = require("module_1660");
   const mountLayoutEffect = require("useMountEffect").useMountLayoutEffect(() => {
     let num = 0;
     if (!c0) {
       const _Math = Math;
       num = 50 + 150 * Math.random();
     }
-    const obj5 = _mod1659;
+    const obj5 = _mod1660;
     const withTimingResult = timing_timing.withTiming(0, { duration: num });
     const obj8 = { duration: 600, easing: null };
     const result = 10 * Math.random();
-    const Easing = _mod1659.Easing;
-    obj8.easing = Easing.out(_mod1659.Easing.ease);
+    const Easing = _mod1660.Easing;
+    obj8.easing = Easing.out(_mod1660.Easing.ease);
     const result1 = _undefined.set(obj5.withSequence(withTimingResult, timing_timing.withTiming(result + 35, obj8)));
-    const obj9 = _mod1659;
+    const obj9 = _mod1660;
     const withTimingResult1 = timing_timing.withTiming(0, { duration: num });
     const obj12 = { duration: 600, easing: null };
     const result2 = 40 * Math.random();
-    obj12.easing = _mod1659.Easing.ease;
+    obj12.easing = _mod1660.Easing.ease;
     const result3 = c2.set(obj9.withSequence(withTimingResult1, timing_timing.withTiming(result2 + 20, obj12)));
-    const obj13 = _mod1659;
+    const obj13 = _mod1660;
     const withTimingResult2 = timing_timing.withTiming(0, { duration: num });
     const withTimingResult3 = timing_timing.withTiming(0.3 * Math.random() + 0.5, { duration: 240 });
     const result4 = _undefined2.set(obj13.withSequence(withTimingResult2, withTimingResult3, timing_timing.withTiming(0.5, { duration: 360 })));
-    const obj17 = _mod1659;
+    const obj17 = _mod1660;
     const withTimingResult4 = timing_timing.withTiming(0, { duration: num });
     const withTimingResult5 = timing_timing.withTiming(1, { duration: 360 });
     const result5 = _undefined3.set(obj17.withSequence(withTimingResult4, withTimingResult5, timing_timing.withTiming(0, { duration: 240 })));
@@ -106,8 +106,8 @@ function EmojiConfetti(arg0) {
   DoubleTapToReactActionSheetTsx1.__closure = items1;
   DoubleTapToReactActionSheetTsx1.__workletHash = 7386139842022;
   DoubleTapToReactActionSheetTsx1.__initData = tmp7;
-  const style = require("module_1659").useAnimatedStyle(DoubleTapToReactActionSheetTsx1);
-  return closure_11(_modDef1659.View, { style, children });
+  const style = require("module_1660").useAnimatedStyle(DoubleTapToReactActionSheetTsx1);
+  return closure_11(_modDef1660.View, { style, children });
 }
 function EmojiBurstAnimation(emojiComponent) {
   emojiComponent = emojiComponent.emojiComponent;
@@ -118,18 +118,18 @@ function EmojiBurstAnimation(emojiComponent) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { emoji: { width: 48, height: 48, zIndex: 2 }, selectedCustomEmoji: { width: 48, height: 48 }, selectedTextEmoji: null, selectedEmojiText: null, content: null, emojiContainer: null, alignCenter: null, emojiSelectRow: null, header: null, emojiName: null, burstContainer: null };
-let PlatformUtils = fn(1381);
+let PlatformUtils = fn(1382);
 let num = 36;
 if (PlatformUtils.isIOS()) {
   num = 48;
 }
 let obj4 = { fontSize: num, lineHeight: null, textAlign: "center", color: null };
-PlatformUtils = fn(1381);
+PlatformUtils = fn(1382);
 let num2;
 if (PlatformUtils.isIOS()) {
   num2 = 56;
@@ -138,7 +138,7 @@ obj4.lineHeight = num2;
 obj4.color = nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT;
 obj2.selectedTextEmoji = obj4;
 let obj6 = { marginLeft: nativeDefault.space.PX_16, fontSize: 40, lineHeight: null };
-PlatformUtils = fn(1381);
+PlatformUtils = fn(1382);
 let num3;
 if (PlatformUtils.isIOS()) {
   num3 = 56;
@@ -188,9 +188,9 @@ export default function DoubleTapToReactActionSheet(emoji) {
   closure_6 = tmp8[1];
   ref = first1.useRef(null);
   let obj2 = require("initialize");
-  const sharedValue = require("module_1659").useSharedValue(0);
-  let obj3 = require("module_1659");
-  let items1 = [closure_17, require("module_1659").interpolate, sharedValue];
+  const sharedValue = require("module_1660").useSharedValue(0);
+  let obj3 = require("module_1660");
+  let items1 = [closure_17, require("module_1660").interpolate, sharedValue];
   _require = undefined;
   importDefault = undefined;
   [tmp11, tmp12, tmp13] = items1;
@@ -210,12 +210,12 @@ export default function DoubleTapToReactActionSheet(emoji) {
   DoubleTapToReactActionSheetTsx2.__closure = items2;
   DoubleTapToReactActionSheetTsx2.__workletHash = 4658248494487;
   DoubleTapToReactActionSheetTsx2.__initData = tmp11;
-  const animatedStyle = require("module_1659").useAnimatedStyle(DoubleTapToReactActionSheetTsx2);
-  let obj4 = require("module_1659");
-  sharedValue1 = require("module_1659").useSharedValue(1);
-  const tmp3Result = require("module_1659");
-  sharedValue2 = require("module_1659").useSharedValue(1);
-  const tmp3Result4 = require("module_1659");
+  const animatedStyle = require("module_1660").useAnimatedStyle(DoubleTapToReactActionSheetTsx2);
+  let obj4 = require("module_1660");
+  sharedValue1 = require("module_1660").useSharedValue(1);
+  const tmp3Result = require("module_1660");
+  sharedValue2 = require("module_1660").useSharedValue(1);
+  const tmp3Result4 = require("module_1660");
   const items3 = [closure_18, sharedValue1, sharedValue2];
   _require = undefined;
   importDefault = undefined;
@@ -236,7 +236,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
   DoubleTapToReactActionSheetTsx3.__workletHash = 2167494599504;
   DoubleTapToReactActionSheetTsx3.__initData = tmp17;
   const items5 = [sharedValue1, sharedValue2, stateFromStores, first1];
-  const animatedStyle1 = require("module_1659").useAnimatedStyle(DoubleTapToReactActionSheetTsx3);
+  const animatedStyle1 = require("module_1660").useAnimatedStyle(DoubleTapToReactActionSheetTsx3);
   const items6 = [selectedEmoji];
   const callback = obj.useCallback((arg0, current) => {
     closure_0 = arg0;
@@ -302,7 +302,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
   }, items7);
   let obj5 = { style: tmp.emoji, fastImageStyle: tmp.selectedCustomEmoji, textEmojiStyle: tmp.selectedTextEmoji, name: null, src: null };
   let str = "";
-  const tmp3Result5 = require("module_1659");
+  const tmp3Result5 = require("module_1660");
   if (null == selectedEmoji.id) {
     str = selectedEmoji.surrogates;
   }
@@ -321,7 +321,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -337,7 +337,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
           } else {
             let tmp22 = tmp2;
             if (memo) {
-              const DoubleTapReactionEmoji = tmp2(5130).DoubleTapReactionEmoji;
+              const DoubleTapReactionEmoji = tmp2(5138).DoubleTapReactionEmoji;
               const obj5 = { emojiId: first.id, emojiName: null, animated: null, disableDoubleTap: false };
               tmp22 = first;
               obj5.emojiName = first.name;
@@ -356,12 +356,12 @@ export default function DoubleTapToReactActionSheet(emoji) {
           const obj = { value, done: true };
           return obj;
         }
-        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7758).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
-        tmp22(1258).track(constants.DOUBLE_TAP_REACT_EMOJI_UPDATED, obj7);
+        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7764).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
+        tmp22(1259).track(constants.DOUBLE_TAP_REACT_EMOJI_UPDATED, obj7);
         const _setTimeout = setTimeout;
         const timerId = setTimeout(() => closure_0(emoji[24]).showDoubleTapEmojiUpdatedToast({ emoji }), 500);
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp24) {
         c3 = tmp;
         throw tmp24;
@@ -375,14 +375,14 @@ export default function DoubleTapToReactActionSheet(emoji) {
     if (c1) {
       const result = set(0);
     } else {
-      const obj = _mod1659;
+      const obj = _mod1660;
       const withTimingResult = timing_timing.withTiming(0, { duration: 0 });
       const obj4 = { duration: 100, easing: null };
-      const Easing = _mod1659.Easing;
-      obj4.easing = Easing.out(_mod1659.Easing.quad);
+      const Easing = _mod1660.Easing;
+      obj4.easing = Easing.out(_mod1660.Easing.quad);
       const withTimingResult1 = timing_timing.withTiming(1, obj4);
       const obj5 = timing_timing;
-      items = [closure_19, _mod1712.scheduleOnRN, c0];
+      items = [closure_19, _mod1713.scheduleOnRN, c0];
       c0 = undefined;
       c1 = undefined;
       [tmp11, tmp12, tmp13] = items;
@@ -439,7 +439,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
   }
   items12[1] = tmp24Result2;
   obj9.children = items12;
-  const items13 = [callback1(require("module_1659").View, obj9), memo(require("Text/Text").Text, { variant: "body-lg/semibold", style: tmp.selectedEmojiText, color: "interactive-text-default", children: "1" })];
+  const items13 = [callback1(require("module_1660").View, obj9), memo(require("Text/Text").Text, { variant: "body-lg/semibold", style: tmp.selectedEmojiText, color: "interactive-text-default", children: "1" })];
   obj8.children = items13;
   const items14 = [callback1(closure_6, obj8), , , , , ];
   const obj11 = { variant: "body-lg/semibold", style: tmp.selectedEmojiText, color: "interactive-text-default", children: "1" };

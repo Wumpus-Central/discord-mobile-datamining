@@ -1,7 +1,7 @@
-// === Module 8503: AutomodFeedback ===
+// === Module 8509: AutomodFeedback ===
 
-// Module 8503 (AutomodFeedback)
-import util from "util" /* 1113 */;
+// Module 8509 (AutomodFeedback)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const Feedback = { BUG: "BUG", ALLOWED: "ALLOWED", MENTION_RAID_REMOVE_RESTRICTION: "MENTION_RAID_REMOVE_RESTRICTION" };

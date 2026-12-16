@@ -1,8 +1,8 @@
-// === Module 15605: ToggleButton ===
+// === Module 15618: ToggleButton ===
 
-// Module 15605 (ToggleButton)
-import BaseTextButton from "BaseTextButton" /* 5841 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15606 */;
+// Module 15618 (ToggleButton)
+import BaseTextButton from "BaseTextButton" /* 5846 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15619 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let merged = Object.assign(function ToggleButton(pressed) {
   }
   obj2.variant = str;
   return jsx(BaseTextButton.BaseTextButton, {});
-}, { Icon: fn(5841).BaseTextButton.Icon });
+}, { Icon: fn(5846).BaseTextButton.Icon });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Button/native/ToggleButton.native.tsx");
 

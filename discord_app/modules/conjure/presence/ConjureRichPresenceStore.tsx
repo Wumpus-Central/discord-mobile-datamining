@@ -1,24 +1,24 @@
-// === Module 7870: ConjureRichPresenceStore ===
+// === Module 7876: ConjureRichPresenceStore ===
 
-// Module 7870 (ConjureRichPresenceStore)
+// Module 7876 (ConjureRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import conjureServerProject from "conjureServerProject" /* 5488 */;
-import ActivityTypes from "ActivityTypes" /* 5688 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5689 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5691 */;
-import conjureChatTurns from "conjureChatTurns" /* 7872 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import conjureServerProject from "conjureServerProject" /* 5491 */;
+import ActivityTypes from "ActivityTypes" /* 5693 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5694 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5696 */;
+import conjureChatTurns from "conjureChatTurns" /* 7878 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import ConjureChatStore from "ConjureChatStore" /* 7871 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7877 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import IdleStore from "IdleStore" /* 6143 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7883 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 
 require = fn;
 function updateActivity(withGracePeriod) {
@@ -303,7 +303,7 @@ function updateActivity(withGracePeriod) {
                       let merged = Object.assign(closure_1_16);
                       details = closure_1_16.details;
                       let prop = closure_1_0(closure_1_1[11]).CONJURE_PRESENCE_ACTIVITY_LINES;
-                      let found = prop.filter(/* F94643 */ function() { ... });
+                      let found = prop.filter(/* F94715 */ function() { ... });
                       let _Math = Math;
                       let _Math2 = Math;
                       obj.details = found[Math.floor(Math, Math.random(Math) * found.length)];
@@ -314,7 +314,7 @@ function updateActivity(withGracePeriod) {
                         timeout = null;
                       }
                       let _setTimeout = setTimeout;
-                      timeout = setTimeout(/* F94644 */ function() { ... }, closure_1_14);
+                      timeout = setTimeout(/* F94716 */ function() { ... }, closure_1_14);
                       closure_1_24.emitChange();
                     }
                   }, closure_1_14);
@@ -352,7 +352,7 @@ let closure_22 = async function _fetchOwnedProjects() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -467,7 +467,7 @@ let closure_23 = async function _resumeRunningProjects() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -534,7 +534,7 @@ let closure_23 = async function _resumeRunningProjects() {
   }
 };
 let closure_2 = ["party"];
-const StaticChannelRoute = fn(5161).StaticChannelRoute;
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
 let c14 = 300000;
 let c15 = null;
 let c16 = null;

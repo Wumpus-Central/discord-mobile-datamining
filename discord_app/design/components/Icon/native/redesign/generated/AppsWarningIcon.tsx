@@ -1,9 +1,9 @@
-// === Module 6892: AppsWarningIcon ===
+// === Module 6898: AppsWarningIcon ===
 
-// Module 6892 (AppsWarningIcon)
+// Module 6898 (AppsWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod6846 from "module_6846" /* 6846 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod6852 from "module_6852" /* 6852 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AppsWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6846, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6852, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

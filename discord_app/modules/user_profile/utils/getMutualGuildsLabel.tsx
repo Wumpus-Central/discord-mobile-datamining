@@ -1,7 +1,7 @@
-// === Module 11970: getMutualGuildsLabel ===
+// === Module 11976: getMutualGuildsLabel ===
 
-// Module 11970 (getMutualGuildsLabel)
-import util from "util" /* 1113 */;
+// Module 11976 (getMutualGuildsLabel)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/getMutualGuildsLabel.tsx");

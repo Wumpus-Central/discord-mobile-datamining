@@ -1,19 +1,19 @@
-// === Module 21029: AvatarRoseExample ===
+// === Module 21057: AvatarRoseExample ===
 
-// Module 21029 (AvatarRoseExample)
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef21030 from "module_21030" /* 21030 */;
-import _modDef21031 from "module_21031" /* 21031 */;
-import _modDef21032 from "module_21032" /* 21032 */;
+// Module 21057 (AvatarRoseExample)
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef21058 from "module_21058" /* 21058 */;
+import _modDef21059 from "module_21059" /* 21059 */;
+import _modDef21060 from "module_21060" /* 21060 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21030 }, 3: null };
-let obj2 = { uri: _modDef21030 };
-obj[2] = { uri: _modDef21031 };
-const obj3 = { uri: _modDef21031 };
-obj[3] = { uri: _modDef21032 };
+let obj = { 1: null, 2: { uri: _modDef21058 }, 3: null };
+let obj2 = { uri: _modDef21058 };
+obj[2] = { uri: _modDef21059 };
+const obj3 = { uri: _modDef21059 };
+obj[3] = { uri: _modDef21060 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarRoseExample.native.tsx");
 

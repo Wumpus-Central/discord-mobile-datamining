@@ -1,14 +1,14 @@
-// === Module 20293: ActivityShelfItemSummary ===
+// === Module 20313: ActivityShelfItemSummary ===
 
-// Module 20293 (ActivityShelfItemSummary)
+// Module 20313 (ActivityShelfItemSummary)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import ButtonPill from "ButtonPill" /* 5850 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5857 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12048 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20294 */;
+import native from "native" /* 1189 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ButtonPill from "ButtonPill" /* 5855 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5862 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12108 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20314 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,10 +25,10 @@ function ParticipantsSummary(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { ongoingActivityContainer: { position: "absolute", width: "100%", height: "100%", backgroundColor: "rgba(0,0,0,0.4)", alignItems: "center", justifyContent: "center" }, overlayActivityName: null, overlayActivityNameText: null, loadingTextColor: null, ellipsis: null };
 let obj3 = { paddingHorizontal: 12, paddingVertical: 4, borderRadius: nativeDefault.radii.round, backgroundColor: null, marginBottom: 8 };
-const ColorUtils = fn(5304);
+const ColorUtils = fn(5307);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.64);
 obj2.overlayActivityName = obj3;
 obj2.overlayActivityNameText = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
@@ -56,7 +56,7 @@ export default function ActivityShelfItemSummary(submitting) {
     tmp7Result = hasOwnProperty(ButtonEllipsis.Ellipsis, { variant: "active", size: "md" });
   }
   obj5.children = tmp7Result;
-  items[1] = hasOwnProperty(_modDef1659.View, obj5);
+  items[1] = hasOwnProperty(_modDef1660.View, obj5);
   obj3.children = items;
   const items2 = [timestampProducer(View, obj3), hasOwnProperty(ParticipantsSummary, { channelId, applicationId })];
   obj2.children = items2;

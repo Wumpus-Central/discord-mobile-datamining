@@ -1,15 +1,15 @@
-// === Module 20934: SelectChannelsStep ===
+// === Module 20954: SelectChannelsStep ===
 
-// Module 20934 (SelectChannelsStep)
-import _modDef2687 from "module_2687" /* 2687 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12428 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20929 */;
+// Module 20954 (SelectChannelsStep)
+import _modDef2695 from "module_2695" /* 2695 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20949 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const LinkGameOrganizationModalConstants = fn(20927);
+const LinkGameOrganizationModalConstants = fn(20947);
 ({ LinkGameOrganizationScenes: c3, closeLinkGameOrganizationModal: closure_4 } = LinkGameOrganizationModalConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
@@ -26,9 +26,9 @@ export function SelectChannelsStep(game) {
   const obj4 = { title: null, subtitle: null };
   const tmp = useGameOrganizationApplicationConfigDefault;
   const intl = require("util").intl;
-  obj4.title = intl.formatToPlainString(_modDef2687["z/blIz"], { displayNoun: tmp(game.getOfficialApplicationId()).displayNoun });
+  obj4.title = intl.formatToPlainString(_modDef2695["z/blIz"], { displayNoun: tmp(game.getOfficialApplicationId()).displayNoun });
   const intl2 = require("util").intl;
-  obj4.subtitle = intl2.string(_modDef2687.KHLp70);
+  obj4.subtitle = intl2.string(_modDef2695.KHLp70);
   obj3.children = closure_5(LinkGameOrganizationStepHeaderDefault, obj4);
   items = [closure_5(require("ModalContent").ModalContent, obj3), ];
   const obj5 = { children: null };

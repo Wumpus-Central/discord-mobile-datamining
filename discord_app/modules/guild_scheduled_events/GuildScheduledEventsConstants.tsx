@@ -1,6 +1,6 @@
-// === Module 5160: GuildScheduledEventsConstants ===
+// === Module 5167: GuildScheduledEventsConstants ===
 
-// Module 5160 (GuildScheduledEventsConstants)
+// Module 5167 (GuildScheduledEventsConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 7941: ConjureRemixStore ===
+// === Module 7947: ConjureRemixStore ===
 
-// Module 7941 (ConjureRemixStore)
+// Module 7947 (ConjureRemixStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

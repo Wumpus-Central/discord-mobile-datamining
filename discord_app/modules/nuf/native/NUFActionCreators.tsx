@@ -1,15 +1,15 @@
-// === Module 13816: NUFActionCreators ===
+// === Module 13823: NUFActionCreators ===
 
-// Module 13816 (NUFActionCreators)
+// Module 13823 (NUFActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13791 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13795 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13901 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13904 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13798 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13802 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13908 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13911 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7540 */;
-import UserStore from "UserStore" /* 1389 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp25) {
         c3 = tmp;
@@ -95,11 +95,11 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
     }
   })();
 };
-const ContactSyncModalStore = fn(13788);
+const ContactSyncModalStore = fn(13795);
 ({ setAllowEmail: closure_4, setAllowSync: hasOwnProperty, setName: closure_6, useContactSyncModalStore: metroImportDefault } = ContactSyncModalStore);
-let closure_10 = fn(13817).NUF_DISCOVERABILITY_MODAL_KEY;
+let closure_10 = fn(13824).NUF_DISCOVERABILITY_MODAL_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
-let closure_12 = fn(7416).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
+let closure_12 = fn(7422).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NUFActionCreators.tsx");
 

@@ -1,15 +1,15 @@
-// === Module 8311: ManualReviewDecidedTeenAlertModal ===
+// === Module 8317: ManualReviewDecidedTeenAlertModal ===
 
-// Module 8311 (ManualReviewDecidedTeenAlertModal)
-import util from "util" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef3761 from "module_3761" /* 3761 */;
-import AlertModal from "AlertModal" /* 5752 */;
-import Text_Text from "Text/Text" /* 5826 */;
+// Module 8317 (ManualReviewDecidedTeenAlertModal)
+import util from "util" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import _modDef3769 from "module_3769" /* 3769 */;
+import AlertModal from "AlertModal" /* 5757 */;
+import Text_Text from "Text/Text" /* 5831 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const FALLBACK_TEEN_AGE_RANGE = fn(5961).FALLBACK_TEEN_AGE_RANGE;
+const FALLBACK_TEEN_AGE_RANGE = fn(5966).FALLBACK_TEEN_AGE_RANGE;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/native/ManualReviewDecidedTeenAlertModal.tsx");
@@ -21,19 +21,19 @@ export default function ManualReviewDecidedTeenAlertModal(teenAgeRange) {
       variant: "body-md/normal",
       color: "text-link",
       onPress() {
-        const obj = closure_1_1(8106);
-        const intl = closure_1_0(1113).intl;
-        return obj.openUrl(closure_1_1(2195).getArticleURL(intl.string(closure_1_1(3761).agiNYw)));
+        const obj = closure_1_1(8112);
+        const intl = closure_1_0(1114).intl;
+        return obj.openUrl(closure_1_1(2196).getArticleURL(intl.string(closure_1_1(3769).agiNYw)));
       },
       children
     }, key);
   }
   let obj = { title: null, content: null, actions: null, trackingProps: null };
   let intl = util.intl;
-  obj.title = intl.string(_modDef3761.AA3xYb);
+  obj.title = intl.string(_modDef3769.AA3xYb);
   const intl2 = util.intl;
   const format = intl2.format;
-  const tmp4 = _modDef3761;
+  const tmp4 = _modDef3769;
   if (teenAgeRange.decidedPassed) {
     if (teenAgeRange == null) {
       teenAgeRange = FALLBACK_TEEN_AGE_RANGE;

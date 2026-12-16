@@ -1,8 +1,8 @@
-// === Module 11181: ExpressionPickerSession ===
+// === Module 11187: ExpressionPickerSession ===
 
-// Module 11181 (ExpressionPickerSession)
-import v1 from "v1" /* 1271 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
+// Module 11187 (ExpressionPickerSession)
+import v1 from "v1" /* 1272 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -37,7 +37,7 @@ function endExpressionPickerSession() {
     obj2.trackWithMetadata(constants.EXPRESSION_PICKER_CLOSED, obj4);
   }
 }
-const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
+const ExpressionPickerViewType = fn(1230).ExpressionPickerViewType;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections } = Constants);
 let obj2 = { section: AnalyticsSections.EMOJI_PICKER_POPOUT };

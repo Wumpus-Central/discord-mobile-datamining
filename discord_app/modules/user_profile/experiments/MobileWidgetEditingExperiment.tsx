@@ -1,7 +1,7 @@
-// === Module 15115: MobileWidgetEditingExperiment ===
+// === Module 15128: MobileWidgetEditingExperiment ===
 
-// Module 15115 (MobileWidgetEditingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15128 (MobileWidgetEditingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-mobile-widget-editing", kind: "user", defaultConfig: { enabled: false, manaDragAndDrop: false }, variations: null };

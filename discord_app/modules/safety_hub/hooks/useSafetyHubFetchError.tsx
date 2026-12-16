@@ -1,8 +1,8 @@
-// === Module 16877: useSafetyHubFetchError ===
+// === Module 16892: useSafetyHubFetchError ===
 
-// Module 16877 (useSafetyHubFetchError)
+// Module 16892 (useSafetyHubFetchError)
 import initialize from "initialize" /* 504 */;
-import SafetyHubStore from "SafetyHubStore" /* 8138 */;
+import SafetyHubStore from "SafetyHubStore" /* 8144 */;
 
 require = fn;
 const size = fn(2);

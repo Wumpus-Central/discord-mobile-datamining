@@ -1,7 +1,7 @@
-// === Module 16078: OverlaySupported ===
+// === Module 16092: OverlaySupported ===
 
-// Module 16078 (OverlaySupported)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 16092 (OverlaySupported)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let flag = PlatformUtils.isPlatformEmbedded;

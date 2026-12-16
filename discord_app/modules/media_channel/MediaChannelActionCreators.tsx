@@ -1,8 +1,8 @@
-// === Module 12642: MediaChannelActionCreators ===
+// === Module 12701: MediaChannelActionCreators ===
 
-// Module 12642 (MediaChannelActionCreators)
+// Module 12701 (MediaChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -48,7 +48,7 @@ let closure_6 = async function _unfurlEmbedUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -93,11 +93,11 @@ let closure_6 = async function _unfurlEmbedUrl() {
           const obj = { value: value.body, done: true };
           return obj;
         }
-      } catch (tmp23) {
-        closure_3 = tmp23;
+      } catch (tmp19) {
+        closure_3 = tmp19;
         if (tmp4 === c4) {
           c6 = tmp2;
-          throw tmp23;
+          throw tmp19;
         } else {
           c5 = tmp;
         }

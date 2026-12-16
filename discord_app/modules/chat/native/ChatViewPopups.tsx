@@ -1,9 +1,9 @@
-// === Module 13765: ChatViewPopups ===
+// === Module 13772: ChatViewPopups ===
 
-// Module 13765 (ChatViewPopups)
-import useIsHubRealNamePromptShowingDefault from "useIsHubRealNamePromptShowing" /* 13766 */;
-import WelcomeScreenUtils from "WelcomeScreenUtils" /* 13770 */;
-import GuildDirectoryNicknameUpsellModalActionCreatorsDefault from "GuildDirectoryNicknameUpsellModalActionCreators" /* 13777 */;
+// Module 13772 (ChatViewPopups)
+import useIsHubRealNamePromptShowingDefault from "useIsHubRealNamePromptShowing" /* 13773 */;
+import WelcomeScreenUtils from "WelcomeScreenUtils" /* 13777 */;
+import GuildDirectoryNicknameUpsellModalActionCreatorsDefault from "GuildDirectoryNicknameUpsellModalActionCreators" /* 13784 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,27 +1,27 @@
-// === Module 17040: FamilyCenterFeatureRow ===
+// === Module 17055: FamilyCenterFeatureRow ===
 
-// Module 17040 (FamilyCenterFeatureRow)
+// Module 17055 (FamilyCenterFeatureRow)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TableRow from "TableRow" /* 6921 */;
-import TableRowGroup from "TableRowGroup" /* 7012 */;
-import EyeIcon from "EyeIcon" /* 7050 */;
-import _modDef10828 from "module_10828" /* 10828 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12684 */;
-import _modDef13453 from "module_13453" /* 13453 */;
-import QrCodeIcon from "QrCodeIcon" /* 17039 */;
-import _modDef17041 from "module_17041" /* 17041 */;
-import ChatCheckIcon from "ChatCheckIcon" /* 17042 */;
+import util from "util" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TableRow from "TableRow" /* 6927 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import EyeIcon from "EyeIcon" /* 7056 */;
+import _modDef10834 from "module_10834" /* 10834 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12743 */;
+import _modDef13462 from "module_13462" /* 13462 */;
+import QrCodeIcon from "QrCodeIcon" /* 17054 */;
+import _modDef17056 from "module_17056" /* 17056 */;
+import ChatCheckIcon from "ChatCheckIcon" /* 17057 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { tableGroup: { marginTop: 20, marginBottom: nativeDefault.space.PX_24 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -32,41 +32,41 @@ export default function FamilyCenterFeatureRows() {
   const intl = util.intl;
   const obj = useAgeSpecificText;
   const intl2 = util.intl;
-  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2881.qITXhY), intl2.string(_modDef2881.bmhCnL));
-  const stringResult = intl.string(_modDef2881.qITXhY);
+  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2889.qITXhY), intl2.string(_modDef2889.bmhCnL));
+  const stringResult = intl.string(_modDef2889.qITXhY);
   const intl3 = util.intl;
   const obj2 = useAgeSpecificText;
   const intl4 = util.intl;
-  const ageSpecificText1 = obj2.useAgeSpecificText(intl3.string(_modDef2881.t7SkFy), intl4.string(_modDef2881["68zfxD"]));
-  const stringResult1 = intl3.string(_modDef2881.t7SkFy);
+  const ageSpecificText1 = obj2.useAgeSpecificText(intl3.string(_modDef2889.t7SkFy), intl4.string(_modDef2889["68zfxD"]));
+  const stringResult1 = intl3.string(_modDef2889.t7SkFy);
   const intl5 = util.intl;
   const obj3 = useAgeSpecificText;
   const intl6 = util.intl;
   const obj4 = { icon: null, IconComponent: null, header: null, description: null };
-  const ageSpecificText2 = obj3.useAgeSpecificText(intl5.string(_modDef2881["+pi4Yt"]), intl6.string(_modDef2881["1xPTwE"]));
-  obj4.icon = _modDef17041;
+  const ageSpecificText2 = obj3.useAgeSpecificText(intl5.string(_modDef2889["+pi4Yt"]), intl6.string(_modDef2889["1xPTwE"]));
+  obj4.icon = _modDef17056;
   obj4.IconComponent = ChatCheckIcon.ChatCheckIcon;
   const intl7 = util.intl;
-  obj4.header = intl7.string(_modDef2881["001l3m"]);
+  obj4.header = intl7.string(_modDef2889["001l3m"]);
   obj4.description = ageSpecificText;
   items = [obj4, , ];
-  const obj5 = { icon: _modDef13453, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
+  const obj5 = { icon: _modDef13462, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
   const intl8 = util.intl;
-  obj5.header = intl8.string(_modDef2881.yipAeP);
+  obj5.header = intl8.string(_modDef2889.yipAeP);
   obj5.description = ageSpecificText1;
   items[1] = obj5;
-  const obj6 = { icon: _modDef10828, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
+  const obj6 = { icon: _modDef10834, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
   const intl9 = util.intl;
-  obj6.header = intl9.string(_modDef2881.hhOuMe);
+  obj6.header = intl9.string(_modDef2889.hhOuMe);
   obj6.description = ageSpecificText2;
   items[2] = obj6;
   const obj7 = { style: tmp.tableGroup, children: null };
   const obj8 = { spacing: 8, children: null };
   const obj9 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-muted", children: null };
   const intl10 = util.intl;
-  obj9.children = intl10.string(_modDef2881["6JkHSg"]);
+  obj9.children = intl10.string(_modDef2889["6JkHSg"]);
   const items1 = [React4(Text_Text.Text, obj9), ];
-  const stringResult2 = intl5.string(_modDef2881["+pi4Yt"]);
+  const stringResult2 = intl5.string(_modDef2889["+pi4Yt"]);
   items1[1] = React4(TableRowGroup.TableRowGroup, {
     hasIcons: true,
     children: items.map((header) => {

@@ -1,10 +1,10 @@
-// === Module 13682: useGameServerFeaturedGameNames ===
+// === Module 13689: useGameServerFeaturedGameNames ===
 
-// Module 13682 (useGameServerFeaturedGameNames)
-import util from "util" /* 1113 */;
-import _modDef3501 from "module_3501" /* 3501 */;
-import useGame from "useGame" /* 9450 */;
-import GameServerConstants from "GameServerConstants" /* 8596 */;
+// Module 13689 (useGameServerFeaturedGameNames)
+import util from "util" /* 1114 */;
+import _modDef3509 from "module_3509" /* 3509 */;
+import useGame from "useGame" /* 9456 */;
+import GameServerConstants from "GameServerConstants" /* 8602 */;
 import size from "module_2" /* 2 */;
 
 ({ MINECRAFT_GAME_ID: c3, HYTALE_GAME_ID: closure_4 } = GameServerConstants);
@@ -19,7 +19,7 @@ export default function useGameServerFeaturedGameNames() {
   }
   if (name == null) {
     const intl = util.intl;
-    name = intl.string(_modDef3501["1Ar+xX"]);
+    name = intl.string(_modDef3509["1Ar+xX"]);
   }
   const obj3 = { gameName: name, gameName2: null };
   let name1;
@@ -28,7 +28,7 @@ export default function useGameServerFeaturedGameNames() {
   }
   if (name1 == null) {
     const intl2 = util.intl;
-    name1 = intl2.string(_modDef3501.GpNuPI);
+    name1 = intl2.string(_modDef3509.GpNuPI);
   }
   obj3.gameName2 = name1;
   return obj3;

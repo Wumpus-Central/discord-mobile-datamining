@@ -1,29 +1,29 @@
-// === Module 19327: useConjurePublishReview ===
+// === Module 19344: useConjurePublishReview ===
 
-// Module 19327 (useConjurePublishReview)
-import conjureBotPermissions from "conjureBotPermissions" /* 7881 */;
-import conjureAppInServer from "conjureAppInServer" /* 7916 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9276 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19195 */;
-import conjurePublishReview from "conjurePublishReview" /* 19321 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19328 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19329 */;
+// Module 19344 (useConjurePublishReview)
+import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
+import conjureAppInServer from "conjureAppInServer" /* 7922 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19211 */;
+import conjurePublishReview from "conjurePublishReview" /* 19339 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19345 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19346 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19319 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19337 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19330);
+const useConjureViewPlacementDefault = tmp(19347);
 require = fn;
-const isProjectOwner = fn(5486).isProjectOwner;
+const isProjectOwner = fn(5489).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);
@@ -133,7 +133,7 @@ export default function useConjurePublishReview(id, arg1) {
       skipInvalidName = false;
     }
     closure_129_1 = skipInvalidName;
-    return "formatToPlainString";
+    return "format";
   };
   const tmp3 = useConjureAppIdentityDraftDefault(id.id);
   dependencyMap = tmp3;
@@ -149,15 +149,15 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp10 = stateFromStores(saving.useState(false), 2);
   saving = tmp10[0];
   closure_6 = tmp10[1];
-  const obj2 = require("initialize");
+  let obj2 = require("initialize");
   [tmp13, tmp14] = stateFromStores(saving.useState(false), 2);
   const tmp15 = result1(id);
   closure_7 = tmp15;
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19198).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19198);
+    result = tmp4(19214).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19214);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -230,8 +230,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19322).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19322);
+    length = tmp4(19340).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19340);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;
@@ -245,7 +245,7 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp4Result14 = require("initialize");
   const items10 = [closure_7, tmp22];
   const items11 = [tmp30];
-  const stateFromStores4 = require("initialize").useStateFromStores(items10, () => {
+  const stateFromStoresObject = require("initialize").useStateFromStoresObject(items10, () => {
     let guild = null;
     if (null != closure_15) {
       guild = GuildStore.getGuild(tmp);
@@ -254,17 +254,20 @@ export default function useConjurePublishReview(id, arg1) {
     if (canResult) {
       canResult = PermissionStore.can(constants2.MANAGE_CHANNELS, guild);
     }
+    const obj = { canNameAppChannels: canResult, canCreatePrivate: null };
     if (canResult) {
-      const obj = ChannelPermissionsUtils;
-      canResult = obj.canCreatePrivateChannel(constants.GUILD_APP, PermissionStore.can(constants2.VIEW_CHANNEL, guild), PermissionStore.can(constants2.CONNECT, guild));
+      const obj2 = ChannelPermissionsUtils;
+      canResult = obj2.canCreatePrivateChannel(constants.GUILD_APP, PermissionStore.can(constants2.VIEW_CHANNEL, guild), PermissionStore.can(constants2.CONNECT, guild));
       const canResult1 = PermissionStore.can(constants2.VIEW_CHANNEL, guild);
     }
-    return canResult;
+    obj.canCreatePrivate = canResult;
+    return obj;
   }, items11);
+  ({ canCreatePrivate, canNameAppChannels } = stateFromStoresObject);
   const tmp4Result16 = require("initialize");
   const items12 = [closure_7];
   const items13 = [arg1];
-  const stateFromStores5 = require("initialize").useStateFromStores(items12, () => {
+  const stateFromStores4 = require("initialize").useStateFromStores(items12, () => {
     let guild = null;
     if (null != closure_1) {
       guild = GuildStore.getGuild(tmp);
@@ -273,10 +276,10 @@ export default function useConjurePublishReview(id, arg1) {
   }, items13);
   const tmp4Result17 = require("initialize");
   const items14 = [UserStore];
-  const stateFromStores6 = require("initialize").useStateFromStores(items14, () => result.getCurrentUser());
-  const obj4 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp27, appChannelsPrivate: null, placedChannelsPrivate: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
+  const stateFromStores5 = require("initialize").useStateFromStores(items14, () => result.getCurrentUser());
+  const obj4 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp27, appChannelsPrivate: null, placedChannelsPrivate: null, canNameAppChannels: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
   let tmp34 = null;
-  if (stateFromStores4) {
+  if (canCreatePrivate) {
     tmp34 = null;
     if (null == tmp27) {
       const obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: length > 1 };
@@ -285,7 +288,7 @@ export default function useConjurePublishReview(id, arg1) {
   }
   obj4.appChannelsPrivate = tmp34;
   let tmp35 = null;
-  if (stateFromStores4) {
+  if (canCreatePrivate) {
     tmp35 = null;
     if (null != tmp27) {
       tmp35 = null;
@@ -297,8 +300,9 @@ export default function useConjurePublishReview(id, arg1) {
     }
   }
   obj4.placedChannelsPrivate = tmp35;
+  obj4.canNameAppChannels = canNameAppChannels;
   if (tmp29) {
-    tmp29 = !stateFromStores4;
+    tmp29 = !canCreatePrivate;
   }
   obj4.appChannelsPrivateDenied = tmp29;
   obj4.devicePermissions = tmp6;
@@ -306,15 +310,15 @@ export default function useConjurePublishReview(id, arg1) {
   obj4.remix = tmp7;
   if ("user" === id.install_scope) {
     let tmp37 = null;
-    if (null != stateFromStores6) {
-      const obj7 = { type: "account", user: stateFromStores6 };
+    if (null != stateFromStores5) {
+      const obj7 = { type: "account", user: stateFromStores5 };
       tmp37 = obj7;
     }
     let tmp36 = tmp37;
   } else {
     tmp36 = null;
-    if (null != stateFromStores5) {
-      const obj8 = { type: "server", guild: stateFromStores5 };
+    if (null != stateFromStores4) {
+      const obj8 = { type: "server", guild: stateFromStores4 };
       tmp36 = obj8;
     }
   }

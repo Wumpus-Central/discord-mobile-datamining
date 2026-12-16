@@ -1,8 +1,8 @@
-// === Module 14238: SubscriptionGroupMemberRecord ===
+// === Module 14245: SubscriptionGroupMemberRecord ===
 
-// Module 14238 (SubscriptionGroupMemberRecord)
-import Record from "Record" /* 1409 */;
-import UserRecord from "UserRecord" /* 1408 */;
+// Module 14245 (SubscriptionGroupMemberRecord)
+import Record from "Record" /* 1410 */;
+import UserRecord from "UserRecord" /* 1409 */;
 
 const SubscriptionMemberTypes = { PRIMARY: 1, [1]: "PRIMARY", MEMBER: 2, [2]: "MEMBER" };
 let SubscriptionGroupMemberRecord;

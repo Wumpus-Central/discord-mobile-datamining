@@ -1,9 +1,9 @@
-// === Module 20537: SoundpackActions ===
+// === Module 20557: SoundpackActions ===
 
-// Module 20537 (SoundpackActions)
+// Module 20557 (SoundpackActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SoundpackStore from "SoundpackStore" /* 11022 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import SoundpackStore from "SoundpackStore" /* 11028 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

@@ -1,8 +1,8 @@
-// === Module 9985: closeVoicePanels ===
+// === Module 9991: closeVoicePanels ===
 
-// Module 9985 (closeVoicePanels)
+// Module 9991 (closeVoicePanels)
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;

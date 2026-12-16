@@ -1,12 +1,12 @@
-// === Module 18948: SoundboardNewSoundsBadgeMobileExperiment ===
+// === Module 18964: SoundboardNewSoundsBadgeMobileExperiment ===
 
-// Module 18948 (SoundboardNewSoundsBadgeMobileExperiment)
-import ChannelStore from "ChannelStore" /* 5155 */;
+// Module 18964 (SoundboardNewSoundsBadgeMobileExperiment)
+import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ApexExperiment = fn(1453);
+const ApexExperiment = fn(1454);
 const obj2 = { kind: "user", name: "2026-12-soundboard-new-sounds-badge-mobile", defaultConfig: { enabled: false }, variations: null };
 const obj3 = { 1: null };
 obj3[1] = { enabled: true };

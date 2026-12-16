@@ -1,18 +1,18 @@
-// === Module 10572: PremiumGiftingIntentActionCreators ===
+// === Module 10578: PremiumGiftingIntentActionCreators ===
 
-// Module 10572 (PremiumGiftingIntentActionCreators)
+// Module 10578 (PremiumGiftingIntentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MessageStore from "MessageStore" /* 6232 */;
+import MessageStore from "MessageStore" /* 6238 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GiftIntentType = fn(1391).GiftIntentType;
+const GiftIntentType = fn(1392).GiftIntentType;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);
@@ -35,8 +35,8 @@ export function fetchAndReconcileGiftIntentDismissals(serverDismissalTimestampMs
       DispatcherDefault.dispatch({ type: "GIFT_INTENT_DISMISSALS_FETCH_FAILURE" });
     }
   }, (arg0) => {
-    closure_1(1244).captureException(arg0, { tags: { feature: "gift_intent" } });
-    const obj = closure_1(1244);
+    closure_1(1245).captureException(arg0, { tags: { feature: "gift_intent" } });
+    const obj = closure_1(1245);
     closure_1(572).dispatch({ type: "GIFT_INTENT_DISMISSALS_FETCH_FAILURE" });
   });
 }

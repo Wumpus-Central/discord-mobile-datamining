@@ -1,12 +1,12 @@
-// === Module 15042: isActivityJoinableOnCurrentPlatform ===
+// === Module 15053: isActivityJoinableOnCurrentPlatform ===
 
-// Module 15042 (isActivityJoinableOnCurrentPlatform)
+// Module 15053 (isActivityJoinableOnCurrentPlatform)
 import Constants from "Constants" /* 1071 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import ActivityTypes from "ActivityTypes" /* 5688 */;
-import ActivityGamePlatforms2 from "ActivityGamePlatforms" /* 8002 */;
-import hasFlagDefault from "hasFlag" /* 9446 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
+import ActivityTypes from "ActivityTypes" /* 5693 */;
+import ActivityGamePlatforms2 from "ActivityGamePlatforms" /* 8008 */;
+import hasFlagDefault from "hasFlag" /* 9452 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

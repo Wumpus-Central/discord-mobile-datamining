@@ -1,17 +1,17 @@
-// === Module 10965: ConjureBotPermissionList ===
+// === Module 10971: ConjureBotPermissionList ===
 
-// Module 10965 (ConjureBotPermissionList)
+// Module 10971 (ConjureBotPermissionList)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import ShieldIcon from "ShieldIcon" /* 10966 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ShieldIcon from "ShieldIcon" /* 10972 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { list: { padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

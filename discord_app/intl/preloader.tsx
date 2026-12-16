@@ -1,7 +1,7 @@
-// === Module 2198: preloader ===
+// === Module 2199: preloader ===
 
-// Module 2198 (preloader)
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+// Module 2199 (preloader)
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -16,7 +16,7 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

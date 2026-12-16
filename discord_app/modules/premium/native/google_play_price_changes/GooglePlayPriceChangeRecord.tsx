@@ -1,7 +1,7 @@
-// === Module 2188: GooglePlayPriceChangeRecord ===
+// === Module 2189: GooglePlayPriceChangeRecord ===
 
-// Module 2188 (GooglePlayPriceChangeRecord)
-import Record from "Record" /* 1409 */;
+// Module 2189 (GooglePlayPriceChangeRecord)
+import Record from "Record" /* 1410 */;
 
 const GooglePlayPriceChangeMode = { PRICE_CHANGE_MODE_UNSPECIFIED: "PRICE_CHANGE_MODE_UNSPECIFIED", PRICE_DECREASE: "PRICE_DECREASE", PRICE_INCREASE: "PRICE_INCREASE", OPT_OUT_PRICE_INCREASE: "OPT_OUT_PRICE_INCREASE" };
 let GooglePlayPriceChangeRecord;

@@ -1,14 +1,14 @@
-// === Module 18499: FavoritesGuildCategorySettingsModal ===
+// === Module 18515: FavoritesGuildCategorySettingsModal ===
 
-// Module 18499 (FavoritesGuildCategorySettingsModal)
+// Module 18515 (FavoritesGuildCategorySettingsModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10873 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10879 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 
 require = fn;
 function FavoritesGuildCategorySettings(categoryId) {
@@ -118,10 +118,10 @@ function FavoritesGuildCategorySettings(categoryId) {
   return ref(c5, obj6);
 }
 const ScrollView = fn(17).ScrollView;
-let maxLength = fn(5178).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
+let maxLength = fn(5518).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { padding: nativeDefault.space.PX_16 };
@@ -132,12 +132,12 @@ let result = size.fileFinishedImporting("modules/favorites/native/modal/Favorite
 export default function FavoritesGuildCategorySettingsModal(categoryId) {
   categoryId = categoryId.categoryId;
   let onGoBack;
-  onGoBack = onGoBack(10762)().onGoBack;
+  onGoBack = onGoBack(10768)().onGoBack;
   const obj = { screenKey: "favoritesGuildCategorySettings", title: null, render: null };
-  const intl = categoryId(1113).intl;
-  obj.title = intl.string(categoryId(1113).t["/uELTj"]);
+  const intl = categoryId(1114).intl;
+  obj.title = intl.string(categoryId(1114).t["/uELTj"]);
   obj.render = function render() {
     return React5(FavoritesGuildCategorySettings, { categoryId, onGoBack });
   };
-  return closure_8(onGoBack(10764), obj);
+  return closure_8(onGoBack(10770), obj);
 };

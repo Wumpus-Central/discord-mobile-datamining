@@ -1,8 +1,8 @@
-// === Module 9478: useResolveGame ===
+// === Module 9484: useResolveGame ===
 
-// Module 9478 (useResolveGame)
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7737 */;
-import useGame from "useGame" /* 9450 */;
+// Module 9484 (useResolveGame)
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
+import useGame from "useGame" /* 9456 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

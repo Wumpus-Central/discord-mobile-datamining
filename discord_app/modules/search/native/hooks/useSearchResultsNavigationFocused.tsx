@@ -1,10 +1,10 @@
-// === Module 19704: useSearchResultsNavigationFocused ===
+// === Module 19721: useSearchResultsNavigationFocused ===
 
-// Module 19704 (useSearchResultsNavigationFocused)
-import Link from "Link" /* 1507 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5478 */;
-import useChatLayoutDefault from "useChatLayout" /* 5481 */;
-import SwipeForMemberListContext from "SwipeForMemberListContext" /* 13522 */;
+// Module 19721 (useSearchResultsNavigationFocused)
+import Link from "Link" /* 1508 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
+import useChatLayoutDefault from "useChatLayout" /* 5484 */;
+import SwipeForMemberListContext from "SwipeForMemberListContext" /* 13531 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

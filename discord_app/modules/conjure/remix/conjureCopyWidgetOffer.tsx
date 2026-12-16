@@ -1,8 +1,8 @@
-// === Module 10927: conjureCopyWidgetOffer ===
+// === Module 10933: conjureCopyWidgetOffer ===
 
-// Module 10927 (conjureCopyWidgetOffer)
+// Module 10933 (conjureCopyWidgetOffer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/remix/conjureCopyWidgetOffer.tsx");

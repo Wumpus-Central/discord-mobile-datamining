@@ -1,12 +1,12 @@
-// === Module 13099: useActivityShelfData ===
+// === Module 13159: useActivityShelfData ===
 
-// Module 13099 (useActivityShelfData)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+// Module 13159 (useActivityShelfData)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import TestModeStore from "TestModeStore" /* 5502 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import UserStore from "UserStore" /* 1390 */;
+import TestModeStore from "TestModeStore" /* 5505 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 
 const require = globalThis.__r;
 
@@ -78,8 +78,8 @@ export function useActivityShelfData(guildId) {
       if (supported_platforms == null) {
         supported_platforms = [];
       }
-      const tmp = stateFromStores(12343);
-      return supported_platforms.includes(tmp(guildId(1381).getOS()));
+      const tmp = stateFromStores(12402);
+      return supported_platforms.includes(tmp(guildId(1382).getOS()));
     });
     const found1 = found.filter((activity) => {
       const requires_age_gate = activity.activity.requires_age_gate;

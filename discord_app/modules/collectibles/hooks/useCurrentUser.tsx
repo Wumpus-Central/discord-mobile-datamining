@@ -1,9 +1,9 @@
-// === Module 8804: useCurrentUser ===
+// === Module 8810: useCurrentUser ===
 
-// Module 8804 (useCurrentUser)
+// Module 8810 (useCurrentUser)
 import _modDef38 from "module_38" /* 38 */;
 import initialize from "initialize" /* 504 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const size = fn(2);

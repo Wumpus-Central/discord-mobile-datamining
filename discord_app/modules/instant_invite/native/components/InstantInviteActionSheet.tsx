@@ -1,20 +1,20 @@
-// === Module 10807: InstantInviteActionSheet ===
+// === Module 10813: InstantInviteActionSheet ===
 
-// Module 10807 (InstantInviteActionSheet)
+// Module 10813 (InstantInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5925 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10799 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10808 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10809 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5930 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10814 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10815 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5159 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10800 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import StageInstanceStore from "StageInstanceStore" /* 5166 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10806 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 require = fn;
 function Loading() {
@@ -36,7 +36,7 @@ get_ActivityIndicator = fn(17);
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { placeholderHeader: null, placeholderLabel: null, errorEmptyState: null, searchAndShareContainer: null, inviteAgeText: null, shareApps: null };
 let size = { height: 16, width: "80%", margin: 16, marginBottom: 8, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.placeholderHeader = size;

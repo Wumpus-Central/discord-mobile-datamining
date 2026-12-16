@@ -1,9 +1,9 @@
-// === Module 11148: ForegroundServiceManager ===
+// === Module 11154: ForegroundServiceManager ===
 
-// Module 11148 (ForegroundServiceManager)
+// Module 11154 (ForegroundServiceManager)
 import _mod17 from "module_17" /* 17 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11149 */;
-import LifecycleManager from "LifecycleManager" /* 2127 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11155 */;
+import LifecycleManager from "LifecycleManager" /* 2128 */;
 import size from "module_2" /* 2 */;
 
 let obj = importDefault;
@@ -73,7 +73,7 @@ prototype["updateServiceHandler"] = function updateServiceHandler(arg0, usesGate
       const result = serviceNotifications.set(arg0, usesGateway);
       self.handleChange();
     }
-    tmp16 = obj(1346);
+    tmp16 = obj(1347);
   }
 };
 prototype["removeServiceHandler"] = function removeServiceHandler(arg0) {

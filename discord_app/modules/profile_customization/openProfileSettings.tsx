@@ -1,15 +1,15 @@
-// === Module 10517: openProfileSettings ===
+// === Module 10523: openProfileSettings ===
 
-// Module 10517 (openProfileSettings)
-import openUserSettings from "openUserSettings" /* 8340 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10519 */;
-import UserStore from "UserStore" /* 1389 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10518 */;
+// Module 10523 (openProfileSettings)
+import openUserSettings from "openUserSettings" /* 8346 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10525 */;
+import UserStore from "UserStore" /* 1390 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10524 */;
 
 require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const constants = fn(1081).ProfileCustomizationSubsection;
-const UserProfileSettingsStore = fn(8786);
+const UserProfileSettingsStore = fn(8792);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/profile_customization/openProfileSettings.tsx");
 

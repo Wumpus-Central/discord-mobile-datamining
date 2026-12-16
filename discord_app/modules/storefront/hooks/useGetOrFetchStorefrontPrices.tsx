@@ -1,7 +1,7 @@
-// === Module 8875: useGetOrFetchStorefrontPrices ===
+// === Module 8881: useGetOrFetchStorefrontPrices ===
 
-// Module 8875 (useGetOrFetchStorefrontPrices)
-import StorefrontActionCreators from "StorefrontActionCreators" /* 8808 */;
+// Module 8881 (useGetOrFetchStorefrontPrices)
+import StorefrontActionCreators from "StorefrontActionCreators" /* 8814 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

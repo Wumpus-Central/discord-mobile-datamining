@@ -1,6 +1,6 @@
-// === Module 5849: styleConstants ===
+// === Module 5854: styleConstants ===
 
-// Module 5849 (styleConstants)
+// Module 5854 (styleConstants)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

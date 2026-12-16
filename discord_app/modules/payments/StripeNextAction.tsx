@@ -1,6 +1,6 @@
-// === Module 9636: StripeNextAction ===
+// === Module 9642: StripeNextAction ===
 
-// Module 9636 (StripeNextAction)
+// Module 9642 (StripeNextAction)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -67,11 +67,11 @@ let closure_7 = async function _handleStripeNextAction(arg0) {
       throw new closure_131_5(error.message);
     }
   }
-  await "JSON";
+  await "IconComponent";
   closure_2 = tmp2;
   ({ client_secret: closure_130_0, instructions_url: closure_130_1 } = closure_0);
   closure_130_2 = closure_1;
-  return "formatToPlainString";
+  return "format";
 };
 let closure_8 = async function _reopenStripeNextAction(arg0, arg1) {
   let client_secret = arg0;

@@ -1,12 +1,12 @@
-// === Module 19181: ConjureChatHeader ===
+// === Module 19197: ConjureChatHeader ===
 
-// Module 19181 (ConjureChatHeader)
+// Module 19197 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9176 */;
-import XLargeIcon from "XLargeIcon" /* 10724 */;
-import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19182 */;
+import util from "util" /* 1114 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
+import XLargeIcon from "XLargeIcon" /* 10730 */;
+import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19198 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_9 = createStyles.createStyles((paddingTop) => {
   const obj = { header: { flexDirection: "row", alignItems: "center", flexShrink: 0, gap: nativeDefault.space.PX_8, minHeight: paddingTop + PX_48, paddingTop, paddingHorizontal: nativeDefault.space.PX_12 }, side: { flexDirection: "row" }, end: { justifyContent: "flex-end" }, buttons: null, title: null };
   const obj2 = { flexDirection: "row", alignItems: "center", flexShrink: 0, gap: nativeDefault.space.PX_8, minHeight: paddingTop + PX_48, paddingTop, paddingHorizontal: nativeDefault.space.PX_12 };

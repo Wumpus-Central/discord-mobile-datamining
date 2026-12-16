@@ -1,17 +1,17 @@
-// === Module 12449: GameOrganizationBenefitsCarousel ===
+// === Module 12508: GameOrganizationBenefitsCarousel ===
 
-// Module 12449 (GameOrganizationBenefitsCarousel)
+// Module 12508 (GameOrganizationBenefitsCarousel)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import util from "util" /* 1113 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import Card from "Card" /* 6923 */;
-import CarouselDefault from "Carousel" /* 10198 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12450 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12451 */;
+import util from "util" /* 1114 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import Card from "Card" /* 6929 */;
+import CarouselDefault from "Carousel" /* 10204 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12509 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12510 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -52,8 +52,8 @@ function BenefitsCarousel(cardWidth) {
   const tmp8 = _slicedToArray(noop.useState(false), 2);
   closure_5 = tmp8[1];
   const tmp6 = _slicedToArray(noop.useState(false), 2);
-  const token = cardWidth(5817).useToken(backgroundColor);
-  let obj = cardWidth(5817);
+  const token = cardWidth(5822).useToken(backgroundColor);
+  let obj = cardWidth(5822);
   const obj2 = _modDef671(token);
   const hexResult = _modDef671(token).alpha(0).hex();
   const alphaResult = _modDef671(token).alpha(0);
@@ -99,7 +99,7 @@ function BenefitsCarousel(cardWidth) {
     children: null
   };
   const tmp16 = _slicedToArray(noop.useState(0), 2);
-  const prop = cardWidth(12450).GAME_ORGANIZATION_BENEFITS;
+  const prop = cardWidth(12509).GAME_ORGANIZATION_BENEFITS;
   obj5.children = prop.map((key, index) => {
     const obj = { cardWidth, text: null, Illustration: null, isLast: null };
     const intl = util.intl;
@@ -139,13 +139,13 @@ function BenefitsCarousel(cardWidth) {
   obj4.children = items;
   const items5 = [c7(closure_5, obj4), ];
   let tmp20Result4 = null;
-  if (cardWidth(12450).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12509).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp20Result4 = null;
     if (tmp15 > 0) {
       tmp20Result4 = null;
       if (tmp17 > tmp15) {
-        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: tmp9(12450).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp5[0] };
-        tmp20Result4 = tmp20(tmp9(1188).CarouselPagination, obj8);
+        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: tmp9(12509).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp5[0] };
+        tmp20Result4 = tmp20(tmp9(1189).CarouselPagination, obj8);
       }
     }
   }
@@ -158,7 +158,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_10 = createStyles.createStyles((width) => {
   const obj = { container: { paddingBottom: nativeDefault.space.PX_24 }, carouselContainer: { marginHorizontal: -PX_16 }, edgeFade: null, leftFade: null, rightFade: null, carousel: null, carouselContent: null, card: null, cardSpacing: null, pagination: null };
   const rect = { position: "absolute", top: 0, bottom: 0, width: nativeDefault.space.PX_40 };

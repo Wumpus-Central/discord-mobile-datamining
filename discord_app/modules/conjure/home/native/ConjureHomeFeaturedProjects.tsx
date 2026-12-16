@@ -1,15 +1,15 @@
-// === Module 19636: ConjureHomeFeaturedProjects ===
+// === Module 19653: ConjureHomeFeaturedProjects ===
 
-// Module 19636 (ConjureHomeFeaturedProjects)
+// Module 19653 (ConjureHomeFeaturedProjects)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import Card from "Card" /* 6923 */;
-import LocalSvgDefault from "LocalSvg" /* 17162 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19604 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19608 */;
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import Card from "Card" /* 6929 */;
+import LocalSvgDefault from "LocalSvg" /* 17177 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19621 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19625 */;
 import noop from "module_19" /* 19 */;
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
@@ -18,7 +18,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { grid: { gap: nativeDefault.space.PX_12 }, row: null, cell: null, card: null, thumbnail: null, backdrop: null, content: null, icon: null, body: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj.row = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
@@ -77,7 +77,7 @@ let closure_8 = noop.memo(function FeaturedProject(inspiration) {
     const _HermesInternal = HermesInternal;
     obj10.accessibilityLabel = "" + inspiration.name + ", " + inspiration.shortPrompt;
     const intl = util.intl;
-    obj10.accessibilityHint = intl.string(_modDef4443["6CQjTy"]);
+    obj10.accessibilityHint = intl.string(_modDef4451["6CQjTy"]);
     obj10.children = tmp8;
   }
   return React4(Card.Card, obj10);

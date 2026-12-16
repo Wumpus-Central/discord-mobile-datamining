@@ -1,13 +1,13 @@
-// === Module 20566: resolveMessageInvite ===
+// === Module 20586: resolveMessageInvite ===
 
-// Module 20566 (resolveMessageInvite)
+// Module 20586 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5925 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15226 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5930 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15239 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InviteStore from "InviteStore" /* 5924 */;
+import InviteStore from "InviteStore" /* 5929 */;
 
 require = fn;
 function scheduleBudgetNotification() {
@@ -415,7 +415,7 @@ let closure_28 = async function _resolveMessageInvite(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -492,7 +492,7 @@ let closure_30 = async function _resolveWithReservation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -544,7 +544,7 @@ let closure_30 = async function _resolveWithReservation(arg0) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -807,7 +807,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -940,7 +940,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f123059 = () => {
+  const f123145 = () => {
     signal = signal.signal;
     if (signal != null) {
       const removed = signal.removeEventListener("abort", closure_3);
@@ -966,7 +966,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f123059();
+    f123145();
     set1.delete(retry);
     let tmp4 = 0 === set1.size;
     if (tmp4) {

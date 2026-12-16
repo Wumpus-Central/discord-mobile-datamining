@@ -1,23 +1,23 @@
-// === Module 9458: GuildProfileView ===
+// === Module 9464: GuildProfileView ===
 
-// Module 9458 (GuildProfileView)
+// Module 9464 (GuildProfileView)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5179 */;
-import themes from "themes" /* 5329 */;
-import native from "native" /* 5367 */;
-import useToken from "useToken" /* 5817 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import useThemeDefault from "useTheme" /* 6114 */;
-import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9459 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9460 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9461 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 9474 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14743 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
+import themes from "themes" /* 5332 */;
+import native from "native" /* 5370 */;
+import useToken from "useToken" /* 5822 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import useThemeDefault from "useTheme" /* 6120 */;
+import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9465 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9466 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9467 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9480 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14753 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 require = fn;
 function GuildProfileBackground(guildProfile) {
@@ -65,7 +65,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, colorBanner: { height: 140, width: "100%" }, imageBanner: { height: 140, width: "100%", resizeMode: "cover" }, body: { marginTop: 12, paddingHorizontal: 16, gap: 16 }, error: { display: "flex", flexDirection: "row", alignItems: "center", gap: 8 }, buttonContainer: { marginTop: 160 }, header: { paddingHorizontal: 16, marginTop: -32, display: "flex", flexDirection: "column", gap: 0 }, avatarBackground: null, restrictedAcronym: null };
 let size = { width: 86, height: 86, borderRadius: 28.666666666666668, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", justifyContent: "center", alignItems: "center", overflow: "hidden" };
 obj2.avatarBackground = size;
@@ -106,7 +106,7 @@ export default function GuildProfileView(disableNameNavigation) {
   }
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = closure_7(guildProfile(5826).Text, obj4);
+    tmp7Result = closure_7(guildProfile(5831).Text, obj4);
   }
   const items2 = [tmp7Result, closure_7(GuildProfileGamesDefault, { profile: guildProfile }), closure_7(GuildProfileTraitsDefault, { profile: guildProfile })];
   obj3.children = items2;
@@ -114,13 +114,13 @@ export default function GuildProfileView(disableNameNavigation) {
   obj.children = items1;
   return closure_8(View, obj);
 };
-export function getBackgroundForProfile(theme, token) {
-  items = [token, ];
+export function getBackgroundForProfile(theme, profilePrimaryColor) {
+  items = [profilePrimaryColor, ];
   const obj2 = native;
   if (isThemeDarkResult) {
-    let brightenColorResult = obj2.brightenColor(token, 0.8);
+    let brightenColorResult = obj2.brightenColor(profilePrimaryColor, 0.8);
   } else {
-    brightenColorResult = obj2.darkenColor(token, 0.8);
+    brightenColorResult = obj2.darkenColor(profilePrimaryColor, 0.8);
   }
   items[1] = brightenColorResult;
   return items;

@@ -1,9 +1,9 @@
-// === Module 7700: CheckmarkSmallIcon ===
+// === Module 7706: CheckmarkSmallIcon ===
 
-// Module 7700 (CheckmarkSmallIcon)
+// Module 7706 (CheckmarkSmallIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod7701 from "module_7701" /* 7701 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod7707 from "module_7707" /* 7707 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CheckmarkSmallIcon(ICON_OVERLAY_LIGHT) {
   }
   const merged = Object.assign(ICON_OVERLAY_LIGHT, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7701, color: INTERACTIVE_ICON_DEFAULT, style: ICON_OVERLAY_LIGHT.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7707, color: INTERACTIVE_ICON_DEFAULT, style: ICON_OVERLAY_LIGHT.style });
 }

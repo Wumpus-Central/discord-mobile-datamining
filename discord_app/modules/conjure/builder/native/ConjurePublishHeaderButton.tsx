@@ -1,9 +1,9 @@
-// === Module 19317: ConjurePublishHeaderButton ===
+// === Module 19335: ConjurePublishHeaderButton ===
 
-// Module 19317 (ConjurePublishHeaderButton)
-import ArrowLargeRightIcon from "ArrowLargeRightIcon" /* 18936 */;
-import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19182 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19318 */;
+// Module 19335 (ConjurePublishHeaderButton)
+import ArrowLargeRightIcon from "ArrowLargeRightIcon" /* 18952 */;
+import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19198 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19336 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

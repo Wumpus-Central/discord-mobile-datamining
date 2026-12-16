@@ -1,6 +1,6 @@
-// === Module 7536: LandingAssetUtils ===
+// === Module 7542: LandingAssetUtils ===
 
-// Module 7536 (LandingAssetUtils)
+// Module 7542 (LandingAssetUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding/LandingAssetUtils.tsx");

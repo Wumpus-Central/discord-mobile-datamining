@@ -1,6 +1,6 @@
-// === Module 19399: ConjureChatGrouping ===
+// === Module 19416: ConjureChatGrouping ===
 
-// Module 19399 (ConjureChatGrouping)
+// Module 19416 (ConjureChatGrouping)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureChatGrouping.tsx");

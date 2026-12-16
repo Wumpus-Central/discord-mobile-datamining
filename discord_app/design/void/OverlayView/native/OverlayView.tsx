@@ -1,21 +1,21 @@
-// === Module 5753: OverlayView ===
+// === Module 5758: OverlayView ===
 
-// Module 5753 (OverlayView)
-import _modDef5803 from "module_5803" /* 5803 */;
+// Module 5758 (OverlayView)
+import _modDef5808 from "module_5808" /* 5808 */;
 import noop from "module_19" /* 19 */;
 
 get_ActivityIndicator = fn(17);
 let View = get_ActivityIndicator.View;
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const jsx = fn(21).jsx;
-let PlatformUtils = fn(1381);
+let PlatformUtils = fn(1382);
 let FullWindowOverlay = View;
 if (PlatformUtils.isIOS()) {
-  FullWindowOverlay = fn(5754).FullWindowOverlay;
+  FullWindowOverlay = fn(5759).FullWindowOverlay;
 }
-PlatformUtils = fn(1381);
+PlatformUtils = fn(1382);
 if (PlatformUtils.isIOS()) {
-  View = _modDef5803;
+  View = _modDef5808;
 }
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/OverlayView/native/OverlayView.tsx");

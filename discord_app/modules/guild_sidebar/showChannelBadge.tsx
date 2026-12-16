@@ -1,6 +1,6 @@
-// === Module 18616: showChannelBadge ===
+// === Module 18631: showChannelBadge ===
 
-// Module 18616 (showChannelBadge)
+// Module 18631 (showChannelBadge)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/showChannelBadge.tsx");

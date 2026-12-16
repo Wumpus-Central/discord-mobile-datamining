@@ -1,16 +1,16 @@
-// === Module 8635: PollResultSystemMessage ===
+// === Module 8641: PollResultSystemMessage ===
 
-// Module 8635 (PollResultSystemMessage)
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import PollTextUtils from "PollTextUtils" /* 8636 */;
-import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8678 */;
+// Module 8641 (PollResultSystemMessage)
+import EmojiConstants from "EmojiConstants" /* 1393 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import PollTextUtils from "PollTextUtils" /* 8642 */;
+import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8684 */;
 import size from "module_2" /* 2 */;
 
-const AvatarUtilsDefault = getEmojiURL(1416);
-const UnicodeEmojisDefault = getEmojiURL(5253);
-const formatUsernameOnClickDefault = getEmojiURL(8543);
-const createCommonMessageDefault = getEmojiURL(8545);
+const AvatarUtilsDefault = getEmojiURL(1417);
+const UnicodeEmojisDefault = getEmojiURL(5256);
+const formatUsernameOnClickDefault = getEmojiURL(8549);
+const createCommonMessageDefault = getEmojiURL(8551);
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PollResultSystemMessage.tsx");
 
@@ -34,8 +34,8 @@ export function createPollResultSystemMessage(message) {
       const obj6 = { action: "bindJumpToMessage", targetChannelId: message.messageReference.channel_id, targetMessageId: message.messageReference.message_id, medium: true };
       fn.titleOnClick = obj6;
       if (0 === tmp.totalVotes) {
-        const intl3 = v9dPxsm(1113).intl;
-        v9dPxsm = v9dPxsm(1113).t["9dPxsm"];
+        const intl3 = v9dPxsm(1114).intl;
+        v9dPxsm = v9dPxsm(1114).t["9dPxsm"];
         obj = {};
         const merged1 = Object.assign(fn);
         let obj8 = { type: "emoji", content: "frowning", surrogate: "\u{1F626}" };
@@ -51,7 +51,7 @@ export function createPollResultSystemMessage(message) {
           items = [];
           let id = tmp.victorEmoji;
           if (null == id) {
-            const parsePollMarkupResult = v9dPxsm(8637).parsePollMarkup(tmp.victorAnswerText, false);
+            const parsePollMarkupResult = v9dPxsm(8643).parsePollMarkup(tmp.victorAnswerText, false);
             if (null != parsePollMarkupResult) {
               const push = items.push;
               const _Array = Array;
@@ -64,14 +64,14 @@ export function createPollResultSystemMessage(message) {
               HermesBuiltin.arraySpread(tmp13, 0);
               HermesBuiltin.apply(items2, items);
             }
-            const intl = v9dPxsm(1113).intl;
+            const intl = v9dPxsm(1114).intl;
             const obj7 = {};
             const merged2 = Object.assign(fn);
             obj8 = { type: "strong", content: items };
             obj7.answerHook = () => obj8;
             obj7.percentage = messageAuthorWithProcessedColor;
-            formatToPartsResult = intl.formatToParts(v9dPxsm(1113).t.zFwIxC, obj7);
-            const v9dPxsmResult = v9dPxsm(8637);
+            formatToPartsResult = intl.formatToParts(v9dPxsm(1114).t.zFwIxC, obj7);
+            const v9dPxsmResult = v9dPxsm(8643);
           } else {
             if (null != id.id) {
               const obj10 = { id: null, type: "customEmoji", alt: null, src: null, frozenSrc: null };
@@ -100,11 +100,11 @@ export function createPollResultSystemMessage(message) {
           }
         }
       }
-      const intl2 = v9dPxsm(1113).intl;
+      const intl2 = v9dPxsm(1114).intl;
       const obj15 = {};
       const merged3 = Object.assign(fn);
       obj15.percentage = messageAuthorWithProcessedColor;
-      formatToPartsResult = intl2.formatToParts(v9dPxsm(1113).t.dqftZ2, obj15);
+      formatToPartsResult = intl2.formatToParts(v9dPxsm(1114).t.dqftZ2, obj15);
     }
   }
   return tmp2;

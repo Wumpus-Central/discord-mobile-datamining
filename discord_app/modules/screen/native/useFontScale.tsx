@@ -1,9 +1,9 @@
-// === Module 5847: useFontScale ===
+// === Module 5852: useFontScale ===
 
-// Module 5847 (useFontScale)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
+// Module 5852 (useFontScale)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
 import noop from "module_19" /* 19 */;
-import DimensionsStore from "DimensionsStore" /* 1501 */;
+import DimensionsStore from "DimensionsStore" /* 1502 */;
 
 require = fn;
 const size = fn(2);

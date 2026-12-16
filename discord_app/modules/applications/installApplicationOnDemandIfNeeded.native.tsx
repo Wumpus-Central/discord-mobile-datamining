@@ -1,9 +1,9 @@
-// === Module 12569: installApplicationOnDemandIfNeeded ===
+// === Module 12628: installApplicationOnDemandIfNeeded ===
 
-// Module 12569 (installApplicationOnDemandIfNeeded)
+// Module 12628 (installApplicationOnDemandIfNeeded)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 
 const require = fn;
 let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
@@ -17,7 +17,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -44,7 +44,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -104,9 +104,9 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
         }
         const promise = new Promise((arg0) => {
           const clientId = arg0;
-          closure_1_0(5891).dismissKeyboard();
-          let obj = closure_1_0(5891);
-          closure_1_0(12485).openOAuth2Modal({
+          closure_1_0(5896).dismissKeyboard();
+          let obj = closure_1_0(5896);
+          closure_1_0(12544).openOAuth2Modal({
             clientId,
             integrationType,
             scopes,

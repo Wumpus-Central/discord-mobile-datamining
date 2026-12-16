@@ -1,20 +1,20 @@
-// === Module 8344: ChannelSettingsStore ===
+// === Module 8350: ChannelSettingsStore ===
 
-// Module 8344 (ChannelSettingsStore)
+// Module 8350 (ChannelSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ThreadConstants from "ThreadConstants" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5163 */;
-import ForumLayout from "ForumLayout" /* 5164 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5179 */;
-import ReactionUtils from "ReactionUtils" /* 5251 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5253 */;
-import InviteRecord from "InviteRecord" /* 8056 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ThreadConstants from "ThreadConstants" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import _modDef2176 from "module_2176" /* 2176 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5170 */;
+import ForumLayout from "ForumLayout" /* 5171 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
+import ReactionUtils from "ReactionUtils" /* 5254 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
+import InviteRecord from "InviteRecord" /* 8062 */;
+import UserRecord from "UserRecord" /* 1409 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import Constants from "Constants" /* 1071 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -99,7 +99,7 @@ function _createInvite(code) {
   }
   obj.guild = fromInviteGuildResult;
   ({ uses: obj.uses, max_uses: obj.maxUses, max_age: obj.maxAge } = code);
-  obj.createdAt = _modDef2175(code.created_at);
+  obj.createdAt = _modDef2176(code.created_at);
   ({ type: obj.type, roles: obj.roles } = code);
   return new InviteRecord(obj);
 }

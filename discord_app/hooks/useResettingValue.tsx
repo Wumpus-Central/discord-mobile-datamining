@@ -1,7 +1,7 @@
-// === Module 14319: useResettingValue ===
+// === Module 14329: useResettingValue ===
 
-// Module 14319 (useResettingValue)
-import useInitialValueDefault from "useInitialValue" /* 6783 */;
+// Module 14329 (useResettingValue)
+import useInitialValueDefault from "useInitialValue" /* 6789 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = fn;
@@ -16,7 +16,7 @@ export default function useResettingValue(arg0, arg1) {
   const tmp = _slicedToArray(closure_4(arg0), 2);
   dependencyMap = tmp[1];
   const tmp2 = useInitialValueDefault(() => {
-    const timeout = new closure_0(5149).Timeout();
+    const timeout = new closure_0(5157).Timeout();
     return timeout;
   });
   _slicedToArray = tmp2;

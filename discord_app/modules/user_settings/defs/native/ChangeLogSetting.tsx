@@ -1,11 +1,11 @@
-// === Module 17816: ChangeLogSetting ===
+// === Module 17832: ChangeLogSetting ===
 
-// Module 17816 (ChangeLogSetting)
+// Module 17832 (ChangeLogSetting)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1113 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6039 */;
-import ChangeLogModal from "ChangeLogModal" /* 17817 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+import util from "util" /* 1114 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
+import ChangeLogModal from "ChangeLogModal" /* 17833 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const route = SettingBuilders.createRoute({

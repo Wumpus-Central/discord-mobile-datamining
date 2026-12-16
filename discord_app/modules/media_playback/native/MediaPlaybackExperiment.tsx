@@ -1,8 +1,8 @@
-// === Module 9025: MediaPlaybackExperiment ===
+// === Module 9031: MediaPlaybackExperiment ===
 
-// Module 9025 (MediaPlaybackExperiment)
-import NativeMediaPlaybackModuleDefault from "NativeMediaPlaybackModule" /* 9026 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9031 (MediaPlaybackExperiment)
+import NativeMediaPlaybackModuleDefault from "NativeMediaPlaybackModule" /* 9032 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-10-mobile-media-playback", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

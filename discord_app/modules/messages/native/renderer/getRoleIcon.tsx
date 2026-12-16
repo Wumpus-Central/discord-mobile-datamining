@@ -1,8 +1,8 @@
-// === Module 8613: getRoleIcon ===
+// === Module 8619: getRoleIcon ===
 
-// Module 8613 (getRoleIcon)
-import util from "util" /* 1113 */;
-import useRoleIconProps from "useRoleIconProps" /* 7763 */;
+// Module 8619 (getRoleIcon)
+import util from "util" /* 1114 */;
+import useRoleIconProps from "useRoleIconProps" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/getRoleIcon.tsx");

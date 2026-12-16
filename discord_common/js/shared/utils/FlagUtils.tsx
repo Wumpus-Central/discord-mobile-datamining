@@ -1,6 +1,6 @@
-// === Module 1407: FlagUtils ===
+// === Module 1408: FlagUtils ===
 
-// Module 1407 (FlagUtils)
+// Module 1408 (FlagUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/FlagUtils.tsx");

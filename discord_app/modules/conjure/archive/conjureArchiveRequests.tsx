@@ -1,9 +1,9 @@
-// === Module 19313: conjureArchiveRequests ===
+// === Module 19323: conjureArchiveRequests ===
 
-// Module 19313 (conjureArchiveRequests)
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15275 */;
+// Module 19323 (conjureArchiveRequests)
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -38,7 +38,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ let closure_7 = async function _importProjectArchive(arg0) {
           return obj;
         } else {
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp18) {
         c6 = tmp;
@@ -148,13 +148,13 @@ export function describeImportFailure(importError) {
   }
   if (409 === status) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4443.I94Q7H);
+    let stringResult = intl3.string(_modDef4451.I94Q7H);
   } else if (400 === status) {
     const intl2 = util.intl;
-    stringResult = intl2.string(_modDef4443.ZXWxwN);
+    stringResult = intl2.string(_modDef4451.ZXWxwN);
   } else {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4443["Q+l4Hv"]);
+    stringResult = intl.string(_modDef4451["Q+l4Hv"]);
   }
   return stringResult;
 }

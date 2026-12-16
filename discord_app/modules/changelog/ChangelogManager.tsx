@@ -1,11 +1,11 @@
-// === Module 20459: ChangelogManager ===
+// === Module 20479: ChangelogManager ===
 
-// Module 20459 (ChangelogManager)
+// Module 20479 (ChangelogManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import ChangelogStore from "ChangelogStore" /* 8084 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import ChangelogStore from "ChangelogStore" /* 8090 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 let require = fn;
 const prototype = function ChangelogManager() {
@@ -27,7 +27,7 @@ const prototype = function ChangelogManager() {
         const obj6 = { value, done: true };
         return obj6;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -53,7 +53,7 @@ const prototype = function ChangelogManager() {
               c3 = 0;
               tmp3(tmp89[8]).dispatch({ type: "CHANGE_LOG_RESOLVED" });
               locale = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               c4 = 2;
               locale = 1;
@@ -105,12 +105,12 @@ const prototype = function ChangelogManager() {
               c3 = 0;
               tmp3(tmp89[8]).dispatch({ type: "CHANGE_LOG_RESOLVED" });
               locale = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else if (true !== body[closure_128_2].show_on_startup) {
               c3 = 0;
               tmp3(tmp89[8]).dispatch({ type: "CHANGE_LOG_RESOLVED" });
               locale = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               closure_128_3 = ChangelogStore.lastSeenChangelogId();
               closure_128_4 = ChangelogStore.lastSeenChangelogDate();
@@ -119,7 +119,7 @@ const prototype = function ChangelogManager() {
                   c3 = 0;
                   tmp3(tmp89[8]).dispatch({ type: "CHANGE_LOG_RESOLVED" });
                   locale = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
                 obj10 = tmp3(tmp89[9]);
               }
@@ -145,7 +145,7 @@ const prototype = function ChangelogManager() {
             c3 = 0;
             tmp3(tmp89[8]).dispatch({ type: "CHANGE_LOG_RESOLVED" });
             locale = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             if (null != closure_128_4) {
               if (null != ChangelogStore.lastSeenChangelogDate()) {
@@ -153,7 +153,7 @@ const prototype = function ChangelogManager() {
                   c3 = 0;
                   tmp3(tmp89[8]).dispatch({ type: "CHANGE_LOG_RESOLVED" });
                   locale = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   const _Date = Date;
                   const date = new Date(closure_128_5.date);
@@ -166,7 +166,7 @@ const prototype = function ChangelogManager() {
                   c3 = 0;
                   tmp3(tmp89[8]).dispatch({ type: "CHANGE_LOG_RESOLVED" });
                   locale = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               }
             }

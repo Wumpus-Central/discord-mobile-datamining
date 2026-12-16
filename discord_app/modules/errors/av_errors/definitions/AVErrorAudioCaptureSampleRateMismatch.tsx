@@ -1,12 +1,12 @@
-// === Module 21191: AVErrorAudioCaptureSampleRateMismatch ===
+// === Module 21219: AVErrorAudioCaptureSampleRateMismatch ===
 
-// Module 21191 (AVErrorAudioCaptureSampleRateMismatch)
+// Module 21219 (AVErrorAudioCaptureSampleRateMismatch)
 import DurationsDefault from "Durations" /* 1088 */;
-import AVError from "AVError" /* 5712 */;
-import AVErrorContext from "AVErrorContext" /* 21179 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5528 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import AVError from "AVError" /* 5717 */;
+import AVErrorContext from "AVErrorContext" /* 21207 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5533 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 
 require = fn;
 let closure_5 = 10 * DurationsDefault.Millis.SECOND;

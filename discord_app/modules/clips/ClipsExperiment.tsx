@@ -1,17 +1,17 @@
-// === Module 15641: ClipsExperiment ===
+// === Module 15654: ClipsExperiment ===
 
-// Module 15641 (ClipsExperiment)
+// Module 15654 (ClipsExperiment)
 import initialize from "initialize" /* 504 */;
-import PlatformUtilsAll from "PlatformUtils" /* 1381 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import DevSettingsStore from "DevSettingsStore" /* 5829 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9814 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import UserStore from "UserStore" /* 1389 */;
+import PlatformUtilsAll from "PlatformUtils" /* 1382 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import DevSettingsStore from "DevSettingsStore" /* 5834 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9820 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
-const PremiumTypes = fn(1391).PremiumTypes;
-const Features = fn(5515).Features;
+const PremiumTypes = fn(1392).PremiumTypes;
+const Features = fn(5520).Features;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/clips/ClipsExperiment.tsx");
 

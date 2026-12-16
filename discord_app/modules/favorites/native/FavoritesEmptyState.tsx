@@ -1,22 +1,22 @@
-// === Module 19832: FavoritesEmptyState ===
+// === Module 19849: FavoritesEmptyState ===
 
-// Module 19832 (FavoritesEmptyState)
+// Module 19849 (FavoritesEmptyState)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef4023 from "module_4023" /* 4023 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 10882 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13911 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13950 */;
+import util from "util" /* 1114 */;
+import _modDef4031 from "module_4031" /* 4031 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 10888 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13918 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13957 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_48 }, text: { textAlign: "center" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -32,17 +32,17 @@ export default function FavoritesEmptyState() {
   const obj2 = { spacing: nativeDefault.space.PX_8, align: "center", children: null };
   const obj3 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: null };
   const intl = util.intl;
-  obj3.children = intl.string(_modDef4023["wh+Rz1"]);
+  obj3.children = intl.string(_modDef4031["wh+Rz1"]);
   const items1 = [hasOwnProperty(Text_Text.Heading, obj3), ];
   const obj4 = { variant: "body-md/medium", color: "text-default", style: tmp.text, children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef4023["+SuGKb"]);
+  obj4.children = intl2.string(_modDef4031["+SuGKb"]);
   items1[1] = hasOwnProperty(Text_Text.Text, obj4);
   obj2.children = items1;
   items[1] = timestampProducer(Stack_Stack.Stack, obj2);
   const obj5 = { variant: "primary", text: null, icon: null, onPress: null };
   const intl3 = util.intl;
-  obj5.text = intl3.string(_modDef4023["6kk0gM"]);
+  obj5.text = intl3.string(_modDef4031["6kk0gM"]);
   obj5.icon = hasOwnProperty(PlusMediumIcon.PlusMediumIcon, {});
   obj5.onPress = callback;
   items[2] = hasOwnProperty(components_Button_Button.Button, obj5);

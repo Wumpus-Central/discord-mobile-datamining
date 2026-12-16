@@ -1,7 +1,7 @@
-// === Module 7832: guildHasOnboardingHome ===
+// === Module 7838: guildHasOnboardingHome ===
 
-// Module 7832 (guildHasOnboardingHome)
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+// Module 7838 (guildHasOnboardingHome)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -14,7 +14,7 @@ export default function guildHasOnboardingHome(id) {
     isPseudoGuildViewIdResult = id.id === React3;
   }
   if (!isPseudoGuildViewIdResult) {
-    isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id.id);
+    isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id.id);
   }
   if (!isPseudoGuildViewIdResult) {
     const features = id.features;

@@ -1,6 +1,6 @@
-// === Module 17464: useRestorePurchases ===
+// === Module 17480: useRestorePurchases ===
 
-// Module 17464 (useRestorePurchases)
+// Module 17480 (useRestorePurchases)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -30,7 +30,7 @@ export default function useRestorePurchases() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

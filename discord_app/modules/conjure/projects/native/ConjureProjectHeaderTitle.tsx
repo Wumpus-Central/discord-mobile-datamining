@@ -1,12 +1,12 @@
-// === Module 19316: ConjureProjectHeaderTitle ===
+// === Module 19334: ConjureProjectHeaderTitle ===
 
-// Module 19316 (ConjureProjectHeaderTitle)
+// Module 19334 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import Pressables from "Pressables" /* 6930 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10957 */;
+import util from "util" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import Pressables from "Pressables" /* 6936 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const hitSlop = { top: 12, bottom: 12, left: 12, right: 12 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { row: { maxWidth: "100%", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_8 }, titleText: { flexShrink: 1 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -29,7 +29,7 @@ export default function ConjureProjectHeaderTitle(project) {
   if (null != project) {
     const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: null, children: null };
     const intl = util.intl;
-    obj2.accessibilityLabel = intl.string(_modDef4443.FzfmQ8);
+    obj2.accessibilityLabel = intl.string(_modDef4451.FzfmQ8);
     const obj3 = { project, size: "title" };
     obj2.children = React4(ConjureProjectIconDefault, obj3);
     tmp4 = React4(Pressables.PressableOpacity, obj2);

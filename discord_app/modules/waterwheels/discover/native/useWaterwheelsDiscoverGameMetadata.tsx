@@ -1,10 +1,10 @@
-// === Module 18683: useWaterwheelsDiscoverGameMetadata ===
+// === Module 18698: useWaterwheelsDiscoverGameMetadata ===
 
-// Module 18683 (useWaterwheelsDiscoverGameMetadata)
+// Module 18698 (useWaterwheelsDiscoverGameMetadata)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2146 */;
+import GameStore from "GameStore" /* 2147 */;
 
 const require = fn;
 const size = fn(2);
@@ -47,7 +47,7 @@ export default function useWaterwheelsDiscoverGameMetadata(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ export default function useWaterwheelsDiscoverGameMetadata(arg0, arg1) {
               tmp38(c1);
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp38) {
           if (tmp5 === c3) {

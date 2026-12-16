@@ -1,12 +1,12 @@
-// === Module 7798: safeTransitionTo ===
+// === Module 7804: safeTransitionTo ===
 
-// Module 7798 (safeTransitionTo)
-import router_utils from "router_utils" /* 1099 */;
-import LinkUtils from "LinkUtils" /* 5870 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7799 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7800 */;
+// Module 7804 (safeTransitionTo)
+import router_utils from "router_utils" /* 1100 */;
+import LinkUtils from "LinkUtils" /* 5875 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7805 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7806 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 
 require = fn;
 let closure_6 = async function _safeTransitionTo(arg0) {
@@ -20,7 +20,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -141,7 +141,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "fileFinishedImporting" };
+        closure_2 = { guildId: "fileBytes" };
       }
       c5 = 2;
       c6 = 1;

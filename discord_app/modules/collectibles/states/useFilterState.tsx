@@ -1,6 +1,6 @@
-// === Module 18203: useFilterState ===
+// === Module 18206: useFilterState ===
 
-// Module 18203 (useFilterState)
+// Module 18206 (useFilterState)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,8 +32,8 @@ let set1 = new Set();
 obj4.themeFilters = new Set();
 obj4.sort = sort;
 const module_560 = fn(560);
-const module_5896 = fn(5896);
-const obj11 = module_560.create(module_5896.subscribeWithSelector((arg0, arg1) => {
+const module_5901 = fn(5901);
+const obj11 = module_560.create(module_5901.subscribeWithSelector((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
   let obj = {};
@@ -408,7 +408,7 @@ export function useFilterStateSubscription(arg0) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -538,7 +538,7 @@ export function useFilterStateSubscription(arg0) {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {

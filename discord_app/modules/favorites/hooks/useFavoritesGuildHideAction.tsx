@@ -1,13 +1,13 @@
-// === Module 18523: useFavoritesGuildHideAction ===
+// === Module 18538: useFavoritesGuildHideAction ===
 
-// Module 18523 (useFavoritesGuildHideAction)
-import router_utils from "router_utils" /* 1099 */;
-import util from "util" /* 1113 */;
-import _modDef4023 from "module_4023" /* 4023 */;
-import FavoritesUtils from "FavoritesUtils" /* 5514 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10873 */;
+// Module 18538 (useFavoritesGuildHideAction)
+import router_utils from "router_utils" /* 1100 */;
+import util from "util" /* 1114 */;
+import _modDef4031 from "module_4031" /* 4031 */;
+import FavoritesUtils from "FavoritesUtils" /* 5519 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10879 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 
 require = fn;
 const Routes = fn(1071).Routes;
@@ -25,9 +25,9 @@ export default function useFavoritesGuildHideAction() {
     obj2 = FavoritesUtils;
   }, []);
   const intl = util.intl;
-  obj.label = intl.string(_modDef4023["8FO0y9"]);
+  obj.label = intl.string(_modDef4031["8FO0y9"]);
   const intl2 = util.intl;
-  obj.subLabel = intl2.string(_modDef4023.FaHxWl);
+  obj.subLabel = intl2.string(_modDef4031.FaHxWl);
   obj.perform = callback;
   return obj;
 };

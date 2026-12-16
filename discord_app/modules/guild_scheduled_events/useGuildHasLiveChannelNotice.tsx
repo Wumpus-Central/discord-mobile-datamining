@@ -1,18 +1,18 @@
-// === Module 18567: useGuildHasLiveChannelNotice ===
+// === Module 18582: useGuildHasLiveChannelNotice ===
 
-// Module 18567 (useGuildHasLiveChannelNotice)
-import StageChannelParticipants from "StageChannelParticipants" /* 6148 */;
+// Module 18582 (useGuildHasLiveChannelNotice)
+import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
 import noop from "module_19" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6144 */;
-import StageInstanceStore from "StageInstanceStore" /* 5159 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
-import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18568 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6150 */;
+import StageInstanceStore from "StageInstanceStore" /* 5166 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
+import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18583 */;
 
 require = fn;
-let closure_11 = fn(5160).GuildScheduledEventEntityTypes;
+let closure_11 = fn(5167).GuildScheduledEventEntityTypes;
 const Permissions = fn(1082).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useGuildHasLiveChannelNotice.tsx");

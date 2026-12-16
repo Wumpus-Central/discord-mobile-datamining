@@ -1,10 +1,10 @@
-// === Module 7686: GuildMemberActionCreators ===
+// === Module 7692: GuildMemberActionCreators ===
 
-// Module 7686 (GuildMemberActionCreators)
+// Module 7692 (GuildMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6729 */;
-import ImpersonateStore from "ImpersonateStore" /* 5213 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6735 */;
+import ImpersonateStore from "ImpersonateStore" /* 5216 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;

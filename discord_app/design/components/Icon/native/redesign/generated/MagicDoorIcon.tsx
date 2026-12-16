@@ -1,9 +1,9 @@
-// === Module 17882: MagicDoorIcon ===
+// === Module 17898: MagicDoorIcon ===
 
-// Module 17882 (MagicDoorIcon)
+// Module 17898 (MagicDoorIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod17883 from "module_17883" /* 17883 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod17899 from "module_17899" /* 17899 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MagicDoorIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17883, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17899, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

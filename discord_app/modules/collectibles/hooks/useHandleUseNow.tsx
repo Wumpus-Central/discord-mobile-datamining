@@ -1,6 +1,6 @@
-// === Module 10512: hooks/useHandleUseNow ===
+// === Module 10518: hooks/useHandleUseNow ===
 
-// Module 10512 (hooks/useHandleUseNow)
+// Module 10518 (hooks/useHandleUseNow)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -79,7 +79,7 @@ export function useHandleUseNow(product) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -97,7 +97,7 @@ export function useHandleUseNow(product) {
             closure_130_0 = undefined;
             if (!memo) {
               c7 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               tmp4(true);
               const obj5 = {};

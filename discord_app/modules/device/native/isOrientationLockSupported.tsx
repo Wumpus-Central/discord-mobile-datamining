@@ -1,8 +1,8 @@
-// === Module 10001: isOrientationLockSupported ===
+// === Module 10007: isOrientationLockSupported ===
 
-// Module 10001 (isOrientationLockSupported)
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import DeviceUtils from "DeviceUtils" /* 5264 */;
+// Module 10007 (isOrientationLockSupported)
+import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
+import DeviceUtils from "DeviceUtils" /* 5267 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/device/native/isOrientationLockSupported.tsx");

@@ -1,12 +1,12 @@
-// === Module 10559: useIsEligibleForBogoOffer ===
+// === Module 10565: useIsEligibleForBogoOffer ===
 
-// Module 10559 (useIsEligibleForBogoOffer)
+// Module 10565 (useIsEligibleForBogoOffer)
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PromotionsStore from "PromotionsStore" /* 9705 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import PromotionsStore from "PromotionsStore" /* 9711 */;
 
 const require = fn;
-const PremiumTypes = fn(1391).PremiumTypes;
+const PremiumTypes = fn(1392).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/hooks/useIsEligibleForBogoOffer.android.tsx");
 
@@ -17,13 +17,13 @@ export function useIsEligibleForBogoOffer() {
   const items1 = [SubscriptionStore];
   const stateFromStores1 = forceUpdate(504).useStateFromStores(items1, () => premiumTypeSubscription.getPremiumTypeSubscription());
   const obj2 = forceUpdate(504);
-  const premiumTrialOffer = forceUpdate(6118).usePremiumTrialOffer();
-  const obj4 = forceUpdate(6118);
-  const premiumDiscountOffer = forceUpdate(10382).usePremiumDiscountOffer();
-  const obj5 = forceUpdate(10382);
-  const isPaymentsBlocked = forceUpdate(10329).useIsPaymentsBlocked();
-  const obj6 = forceUpdate(10329);
-  forceUpdate = forceUpdate(10560).useForceUpdate();
+  const premiumTrialOffer = forceUpdate(6124).usePremiumTrialOffer();
+  const obj4 = forceUpdate(6124);
+  const premiumDiscountOffer = forceUpdate(10388).usePremiumDiscountOffer();
+  const obj5 = forceUpdate(10388);
+  const isPaymentsBlocked = forceUpdate(10335).useIsPaymentsBlocked();
+  const obj6 = forceUpdate(10335);
+  forceUpdate = forceUpdate(10566).useForceUpdate();
   let valueOfResult = null;
   if (null != stateFromStores) {
     const endDate = stateFromStores.endDate;

@@ -1,10 +1,10 @@
-// === Module 13280: PollDurationActionSheet ===
+// === Module 13337: PollDurationActionSheet ===
 
-// Module 13280 (PollDurationActionSheet)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ActionSheet from "ActionSheet" /* 7773 */;
-import usePollDurationOptionsDefault from "usePollDurationOptions" /* 13279 */;
+// Module 13337 (PollDurationActionSheet)
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ActionSheet from "ActionSheet" /* 7779 */;
+import usePollDurationOptionsDefault from "usePollDurationOptions" /* 13336 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,8 +20,8 @@ function PollDurationRadioGroup(onChange) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items);
   const obj = { title: null, hasIcons: false, onChange: null, defaultValue: null, children: null };
-  const intl = onChange(1113).intl;
-  obj.title = intl.string(onChange(1113).t["0ZStp9"]);
+  const intl = onChange(1114).intl;
+  obj.title = intl.string(onChange(1114).t["0ZStp9"]);
   obj.onChange = callback;
   obj.defaultValue = onChange.selectedDuration;
   const entries = Object.entries(tmp);
@@ -29,7 +29,7 @@ function PollDurationRadioGroup(onChange) {
     [tmp, tmp2] = item;
     return jsx(onChange(dependencyMap[7]).TableRadioRow, { value: parseInt(tmp), label: tmp2 }, tmp);
   });
-  return jsx(onChange(7010).TableRadioGroup, { title: null, hasIcons: false, onChange: null, defaultValue: null, children: null });
+  return jsx(onChange(7016).TableRadioGroup, { title: null, hasIcons: false, onChange: null, defaultValue: null, children: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

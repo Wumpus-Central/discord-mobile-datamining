@@ -1,6 +1,6 @@
-// === Module 19622: createConjureProjectAndOpen ===
+// === Module 19639: createConjureProjectAndOpen ===
 
-// Module 19622 (createConjureProjectAndOpen)
+// Module 19639 (createConjureProjectAndOpen)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_3 = async function _createConjureProjectAndOpen(arg0) {
@@ -18,7 +18,7 @@ let closure_3 = async function _createConjureProjectAndOpen(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -41,7 +41,7 @@ let closure_3 = async function _createConjureProjectAndOpen(arg0) {
             closure_129_2 = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

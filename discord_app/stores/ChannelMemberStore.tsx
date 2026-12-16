@@ -1,23 +1,23 @@
-// === Module 7865: ChannelMemberStore ===
+// === Module 7871: ChannelMemberStore ===
 
-// Module 7865 (ChannelMemberStore)
+// Module 7871 (ChannelMemberStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import MurmurHashV3Default from "MurmurHashV3" /* 1253 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import ExperimentStore from "ExperimentStore" /* 5724 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
+import MurmurHashV3Default from "MurmurHashV3" /* 1254 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import ExperimentStore from "ExperimentStore" /* 5729 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5686 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import UserStore from "UserStore" /* 1390 */;
 
 let require = fn;
 function getMemberListId(arg0) {
@@ -138,14 +138,14 @@ prototype["setGroups"] = function setGroups(groups) {
     Object.defineProperty(obj2, "title", {
       get: () => {
         if (constants.ONLINE === id) {
-          const intl3 = id(1113).intl;
-          return intl3.string(id(1113).t.WbGtnH);
+          const intl3 = id(1114).intl;
+          return intl3.string(id(1114).t.WbGtnH);
         } else if (tmp2.OFFLINE === tmp) {
-          const intl2 = id(1113).intl;
-          return intl2.string(id(1113).t.Vv0abJ);
+          const intl2 = id(1114).intl;
+          return intl2.string(id(1114).t.Vv0abJ);
         } else {
-          const intl = id(1113).intl;
-          return intl.string(id(1113).t["UQMV/E"]);
+          const intl = id(1114).intl;
+          return intl.string(id(1114).t["UQMV/E"]);
         }
       },
       set: undefined
@@ -195,7 +195,7 @@ prototype["insert"] = function insert(arg0, arg1) {
           if (null != guild) {
             role = GuildRoleStore.getRole(guild.id, id);
           }
-          let obj2 = { type: obj.GROUP, key: id, id, title: null, count: null, index: "round" };
+          let obj2 = { type: obj.GROUP, key: id, id, title: null, count: null, index: "assign" };
           let str = "";
           if (null != role) {
             str = role.name;
@@ -211,14 +211,14 @@ prototype["insert"] = function insert(arg0, arg1) {
     Object.defineProperty(obj3, "title", {
       get: () => {
           if (constants.ONLINE === id) {
-            const intl3 = id(1113).intl;
-            return intl3.string(id(1113).t.WbGtnH);
+            const intl3 = id(1114).intl;
+            return intl3.string(id(1114).t.WbGtnH);
           } else if (tmp2.OFFLINE === tmp) {
-            const intl2 = id(1113).intl;
-            return intl2.string(id(1113).t.Vv0abJ);
+            const intl2 = id(1114).intl;
+            return intl2.string(id(1114).t.Vv0abJ);
           } else {
-            const intl = id(1113).intl;
-            return intl.string(id(1113).t["UQMV/E"]);
+            const intl = id(1114).intl;
+            return intl.string(id(1114).t["UQMV/E"]);
           }
         },
       set: undefined
@@ -290,7 +290,7 @@ prototype["update"] = function update(arg0, arg1) {
           if (null != guild) {
             role = GuildRoleStore.getRole(guild.id, id2);
           }
-          let obj2 = { type: obj.GROUP, key: id2, id: id2, title: null, count: null, index: "round" };
+          let obj2 = { type: obj.GROUP, key: id2, id: id2, title: null, count: null, index: "assign" };
           let str = "";
           if (null != role) {
             str = role.name;
@@ -306,14 +306,14 @@ prototype["update"] = function update(arg0, arg1) {
     Object.defineProperty(obj3, "title", {
       get: () => {
           if (constants.ONLINE === id) {
-            const intl3 = id(1113).intl;
-            return intl3.string(id(1113).t.WbGtnH);
+            const intl3 = id(1114).intl;
+            return intl3.string(id(1114).t.WbGtnH);
           } else if (tmp2.OFFLINE === tmp) {
-            const intl2 = id(1113).intl;
-            return intl2.string(id(1113).t.Vv0abJ);
+            const intl2 = id(1114).intl;
+            return intl2.string(id(1114).t.Vv0abJ);
           } else {
-            const intl = id(1113).intl;
-            return intl.string(id(1113).t["UQMV/E"]);
+            const intl = id(1114).intl;
+            return intl.string(id(1114).t["UQMV/E"]);
           }
         },
       set: undefined
@@ -461,14 +461,14 @@ prototype["rebuildGroup"] = function rebuildGroup(id) {
     Object.defineProperty(obj2, "title", {
       get: () => {
           if (constants.ONLINE === id) {
-            const intl3 = id(1113).intl;
-            return intl3.string(id(1113).t.WbGtnH);
+            const intl3 = id(1114).intl;
+            return intl3.string(id(1114).t.WbGtnH);
           } else if (tmp2.OFFLINE === tmp) {
-            const intl2 = id(1113).intl;
-            return intl2.string(id(1113).t.Vv0abJ);
+            const intl2 = id(1114).intl;
+            return intl2.string(id(1114).t.Vv0abJ);
           } else {
-            const intl = id(1113).intl;
-            return intl.string(id(1113).t["UQMV/E"]);
+            const intl = id(1114).intl;
+            return intl.string(id(1114).t["UQMV/E"]);
           }
         },
       set: undefined

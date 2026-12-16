@@ -1,14 +1,14 @@
-// === Module 9377: AudioManagerStore ===
+// === Module 9383: AudioManagerStore ===
 
-// Module 9377 (AudioManagerStore)
+// Module 9383 (AudioManagerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import NativeAudioManagerModule2 from "NativeAudioManagerModule" /* 9378 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import NativeAudioManagerModule2 from "NativeAudioManagerModule" /* 9384 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 
 const NativeAudioManagerModuleDefault = NativeAudioManagerModule2;
 
@@ -80,7 +80,7 @@ let closure_17 = async function _setActiveAudioDevice() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -147,13 +147,13 @@ let closure_17 = async function _setActiveAudioDevice() {
   })();
 };
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
-const MediaEngineContextTypes = fn(5515).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5520).MediaEngineContextTypes;
 const nativeEventEmitter = new fn(17).NativeEventEmitter(NativeAudioManagerModuleDefault);
 let closure_8 = new LoggerDefault("AudioManagerStore");
 let global = [];
-let NativeAudioManagerModule = fn(9378);
+let NativeAudioManagerModule = fn(9384);
 global = NativeAudioManagerModule.getInvalidAndroidDevice();
-NativeAudioManagerModule = fn(9378);
+NativeAudioManagerModule = fn(9384);
 let device = NativeAudioManagerModule.getInvalidAndroidDevice();
 let c12 = false;
 const Store = initializeDefault.Store;

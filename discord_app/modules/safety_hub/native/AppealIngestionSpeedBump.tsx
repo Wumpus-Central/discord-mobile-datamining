@@ -1,21 +1,21 @@
-// === Module 12654: AppealIngestionSpeedBump ===
+// === Module 12713: AppealIngestionSpeedBump ===
 
-// Module 12654 (AppealIngestionSpeedBump)
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12656 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12661 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12662 */;
+// Module 12713 (AppealIngestionSpeedBump)
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12715 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12720 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12721 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8138 */;
+import SafetyHubStore from "SafetyHubStore" /* 8144 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8112);
+const SafetyHubConstants = fn(8118);
 ({ SafetyHubAnalyticsActions: hasOwnProperty, SafetyHubLinks: closure_6 } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_9 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch", paddingHorizontal: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionSpeedBump.tsx");
@@ -46,9 +46,9 @@ export default function AppealIngestionSpeedBump(arg0) {
   if (flagged_content == null) {
     flagged_content = [];
   }
-  const intl = tmp2(1113).intl;
+  const intl = tmp2(1114).intl;
   const obj3 = require("useEmitAppealIngestionEvent");
-  const intl2 = tmp2(1113).intl;
+  const intl2 = tmp2(1114).intl;
   const stringResult = intl.string(require("util").t["C5q+pW"]);
   const items1 = [closure_7(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: intl2.string(require("util").t.URt7VI) }), ];
   const obj4 = { style: tmp.container, children: null };
@@ -61,8 +61,8 @@ export default function AppealIngestionSpeedBump(arg0) {
   let tmp9Result3 = isCoppa;
   if (isCoppa) {
     const obj7 = { text: null, url: null, onPress: null };
-    const intl3 = tmp2(1113).intl;
-    obj7.text = intl3.string(tmp2(1113).t["gJs+kf"]);
+    const intl3 = tmp2(1114).intl;
+    obj7.text = intl3.string(tmp2(1114).t["gJs+kf"]);
     obj7.url = constants.AGE_VERIFICATION_LINK;
     obj7.onPress = function onPress() {
       return closure_0(hasOwnProperty.ClickAgeVerificationLink);
@@ -73,8 +73,8 @@ export default function AppealIngestionSpeedBump(arg0) {
   items2[2] = tmp9Result3;
   if (isDeveloperClassification) {
     const obj8 = { text: null, url: null, onPress: null };
-    const intl4 = tmp2(1113).intl;
-    obj8.text = intl4.string(tmp2(1113).t.n9cZTH);
+    const intl4 = tmp2(1114).intl;
+    obj8.text = intl4.string(tmp2(1114).t.n9cZTH);
     obj8.url = constants.APP_APPEAL_LINK;
     obj8.onPress = function onPress() {
       return closure_0(hasOwnProperty.ClickAppAppealLink);
@@ -86,8 +86,8 @@ export default function AppealIngestionSpeedBump(arg0) {
   let tmp9Result4 = !isCoppa;
   if (!isCoppa) {
     const obj9 = { text: null, url: null, onPress: null };
-    const intl5 = tmp2(1113).intl;
-    obj9.text = intl5.string(tmp2(1113).t["Vtyn/7"]);
+    const intl5 = tmp2(1114).intl;
+    obj9.text = intl5.string(tmp2(1114).t["Vtyn/7"]);
     obj9.url = str;
     obj9.onPress = function onPress() {
       return closure_0(hasOwnProperty.ClickLearnMoreLink);
@@ -98,9 +98,9 @@ export default function AppealIngestionSpeedBump(arg0) {
   items2[4] = tmp9Result4;
   if (isDsaEligible) {
     const obj10 = { variant: "body-xs/normal", children: null };
-    const intl6 = tmp2(1113).intl;
-    obj10.children = intl6.format(tmp2(1113).t.WMUgCX, {});
-    isDsaEligible = closure_7(tmp2(5826).Text, obj10);
+    const intl6 = tmp2(1114).intl;
+    obj10.children = intl6.format(tmp2(1114).t.WMUgCX, {});
+    isDsaEligible = closure_7(tmp2(5831).Text, obj10);
   }
   const obj11 = { children: null };
   items2[5] = isDsaEligible;

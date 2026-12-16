@@ -1,9 +1,9 @@
-// === Module 8310: AppStoreUserInitiatedAgeSignal ===
+// === Module 8316: AppStoreUserInitiatedAgeSignal ===
 
-// Module 8310 (AppStoreUserInitiatedAgeSignal)
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8145 */;
-import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8294 */;
-import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8305 */;
+// Module 8316 (AppStoreUserInitiatedAgeSignal)
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8151 */;
+import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8300 */;
+import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8311 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -19,7 +19,7 @@ let closure_5 = async function _submitUserInitiatedAgeSignal() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

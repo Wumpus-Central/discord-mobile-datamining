@@ -1,37 +1,37 @@
-// === Module 10695: UserRow ===
+// === Module 10701: UserRow ===
 
-// Module 10695 (UserRow)
+// Module 10701 (UserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import utils_StringUtils from "utils/StringUtils" /* 2160 */;
-import UserUtils from "UserUtils" /* 5362 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import ChatIcon from "ChatIcon" /* 6860 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6944 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8086 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9186 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9896 */;
-import BoostGemIcon from "BoostGemIcon" /* 10215 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10697 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10698 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10702 */;
-import ActionButtonDefault from "ActionButton" /* 10723 */;
-import XLargeIcon from "XLargeIcon" /* 10724 */;
-import CrownIcon from "CrownIcon" /* 10727 */;
+import util from "util" /* 1114 */;
+import native from "native" /* 1189 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import utils_StringUtils from "utils/StringUtils" /* 2161 */;
+import UserUtils from "UserUtils" /* 5365 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ChatIcon from "ChatIcon" /* 6866 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6950 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9192 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9902 */;
+import BoostGemIcon from "BoostGemIcon" /* 10221 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10703 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10704 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10708 */;
+import ActionButtonDefault from "ActionButton" /* 10729 */;
+import XLargeIcon from "XLargeIcon" /* 10730 */;
+import CrownIcon from "CrownIcon" /* 10733 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9895 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9901 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
 
 const UserUtilsDefault = UserUtils;
 
@@ -62,7 +62,7 @@ let closure_25 = async function _handleCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -197,19 +197,19 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(9098).UserRowModes;
+const UserRowModes = fn(9104).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
-const PlatformUtils = fn(1361);
+const PlatformUtils = fn(1362);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "fileFinishedImporting" };
+  let obj = { lineHeight: "fileBytes" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_21 = createStyles.createStyles({ avatar: { flexShrink: 0, flexGrow: 0 }, actions: { flexDirection: "row" }, action: { marginLeft: 12, alignSelf: "center" }, buttonWrapper: { marginLeft: 8 }, labelContainer: { flexDirection: "row", alignItems: "center" }, roleDot: { marginRight: 4, paddingTop: 0 }, usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 }, usernameLabel: { display: "flex", flexShrink: 1 } });
-createStyles = fn(5307);
+createStyles = fn(5310);
 let obj3 = { activityText: { color: nativeDefault.colors.TEXT_SUBTLE }, gameContainer: null, gameIcon: null };
 let obj6 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj3.gameContainer = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
@@ -313,7 +313,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag3.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "t" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {
@@ -362,11 +362,11 @@ export default noop.memo(function UserRow(type) {
             location: status,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(6016).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(6016);
+                const result = type(6021).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(6021);
               } else {
-                const result1 = type(6016).presentFriendRequestAcceptedToast();
-                obj = type(6016);
+                const result1 = type(6021).presentFriendRequestAcceptedToast();
+                obj = type(6021);
               }
             }
           });
@@ -425,7 +425,7 @@ export default noop.memo(function UserRow(type) {
         const intl3 = util.intl;
         obj27.text = utils_StringUtils.truncateText(intl3.string(util.t.OYkgVk), 8);
         obj27.onPress = function onPress() {
-          const obj2 = { userId: closure_1_26.current.id, context: { location: status }, type: "JSON", fromFriendSuggestion: null };
+          const obj2 = { userId: closure_1_26.current.id, context: { location: status }, type: "IconComponent", fromFriendSuggestion: null };
           user(NONE[22]).addRelationship(obj2);
           obj = user(NONE[22]);
           const obj3 = { location: status };
@@ -501,11 +501,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
             if (null != closure_0) {
-              const result = type(6016).presentGameFriendRequestAcceptedToast();
-              const obj2 = type(6016);
+              const result = type(6021).presentGameFriendRequestAcceptedToast();
+              const obj2 = type(6021);
             } else {
-              const result1 = type(6016).presentFriendRequestAcceptedToast();
-              obj = type(6016);
+              const result1 = type(6021).presentFriendRequestAcceptedToast();
+              obj = type(6021);
             }
           }
       };
@@ -514,7 +514,7 @@ export default noop.memo(function UserRow(type) {
       if (constants.DECLINE !== actionName) {
         if (constants.CANCEL !== actionName) {
           if (constants.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: null, type: "JSON", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: null, type: "IconComponent", fromFriendSuggestion: null };
             const obj7 = { location: Friends_v2 };
             obj4.context = obj7;
             RelationshipActionCreatorsDefault.addRelationship(obj4);
@@ -537,8 +537,8 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag3.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5877, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
-      const promise = asyncRequireImpl(5877, dependencyMap.paths);
+      asyncRequireImpl(5882, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
+      const promise = asyncRequireImpl(5882, dependencyMap.paths);
     } else {
       tmp(user);
     }

@@ -1,9 +1,9 @@
-// === Module 12369: ActivitiesInTextUtils ===
+// === Module 12428: ActivitiesInTextUtils ===
 
-// Module 12369 (ActivitiesInTextUtils)
+// Module 12428 (ActivitiesInTextUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 
 const require = globalThis.__r;
 

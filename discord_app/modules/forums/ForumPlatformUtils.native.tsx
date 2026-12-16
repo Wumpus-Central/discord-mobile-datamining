@@ -1,7 +1,7 @@
-// === Module 8079: ForumPlatformUtils ===
+// === Module 8085: ForumPlatformUtils ===
 
-// Module 8079 (ForumPlatformUtils)
-import util from "util" /* 1113 */;
+// Module 8085 (ForumPlatformUtils)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/ForumPlatformUtils.native.tsx");

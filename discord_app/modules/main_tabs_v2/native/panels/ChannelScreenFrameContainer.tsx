@@ -1,13 +1,13 @@
-// === Module 19106: ChannelScreenFrameContainer ===
+// === Module 19122: ChannelScreenFrameContainer ===
 
-// Module 19106 (ChannelScreenFrameContainer)
+// Module 19122 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5817 */;
-import useAppFrameDefault from "useAppFrame" /* 12069 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import useToken from "useToken" /* 5822 */;
+import useAppFrameDefault from "useAppFrame" /* 12128 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function FramedContainer(translateX) {
@@ -40,7 +40,7 @@ function FramedContainer(translateX) {
   ChannelScreenFrameContainerTsx1.__closure = items1;
   ChannelScreenFrameContainerTsx1.__workletHash = 6281290789316;
   ChannelScreenFrameContainerTsx1.__initData = tmp8;
-  const animatedStyle = _mod1659.useAnimatedStyle(ChannelScreenFrameContainerTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(ChannelScreenFrameContainerTsx1);
   const items2 = [closure_10, translateX, nativeDefault, token];
   c0 = undefined;
   c1 = undefined;
@@ -61,7 +61,7 @@ function FramedContainer(translateX) {
   ChannelScreenFrameContainerTsx2.__closure = items3;
   ChannelScreenFrameContainerTsx2.__workletHash = 4924901768105;
   ChannelScreenFrameContainerTsx2.__initData = tmp13;
-  const animatedStyle1 = _mod1659.useAnimatedStyle(ChannelScreenFrameContainerTsx2);
+  const animatedStyle1 = _mod1660.useAnimatedStyle(ChannelScreenFrameContainerTsx2);
   const obj3 = {};
   const merged1 = Object.assign(merged);
   const items4 = [StyleSheet.absoluteFill, , ];
@@ -73,13 +73,13 @@ function FramedContainer(translateX) {
   items4[2] = animatedStyle;
   obj3.style = items4;
   obj3.children = children;
-  const children1 = [hasOwnProperty(_modDef1659.View, obj3), ];
+  const children1 = [hasOwnProperty(_modDef1660.View, obj3), ];
   let tmp20Result = null;
   if (tmp5) {
     const obj4 = { pointerEvents: "none", style: null };
     const items6 = [tmp2.border, animatedStyle1];
     obj4.style = items6;
-    tmp20Result = hasOwnProperty(_modDef1659.View, obj4);
+    tmp20Result = hasOwnProperty(_modDef1660.View, obj4);
   }
   children1[1] = tmp20Result;
   return metroImportDefault(timestampProducer, { children: children1 });
@@ -89,7 +89,7 @@ const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { clip: { overflow: "hidden" }, border: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

@@ -1,15 +1,15 @@
-// === Module 7683: CategoryCollapseStore ===
+// === Module 7689: CategoryCollapseStore ===
 
-// Module 7683 (CategoryCollapseStore)
+// Module 7689 (CategoryCollapseStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
 
 require = fn;
 function incrementVersion() {
@@ -224,7 +224,7 @@ const categoryCollapseStore = new CategoryCollapseStore(DispatcherDefault, {
       });
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];
     }
-    obj = PseudoGuildRegistry;
+    obj = PseudoGuildLookup;
   },
   CATEGORY_EXPAND_ALL: function handleCategoryExpandAll(guildId) {
     guildId = guildId.guildId;
@@ -236,7 +236,7 @@ const categoryCollapseStore = new CategoryCollapseStore(DispatcherDefault, {
       });
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];
     }
-    obj = PseudoGuildRegistry;
+    obj = PseudoGuildLookup;
   },
   CHANNEL_DELETE: function handleChannelDelete(arg0) {
     if (null != dependencyMap[arg0.channel.id]) {

@@ -1,10 +1,10 @@
-// === Module 7044: CircleXIcon ===
+// === Module 7050: CircleXIcon ===
 
-// Module 7044 (CircleXIcon)
+// Module 7050 (CircleXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 6021 */;
-import _mod7045 from "module_7045" /* 7045 */;
-import _mod7046 from "module_7046" /* 7046 */;
+import BaseIconImage from "BaseIconImage" /* 6026 */;
+import _mod7051 from "module_7051" /* 7051 */;
+import _mod7052 from "module_7052" /* 7052 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,8 +26,8 @@ export function CircleXIcon(color) {
   const merged = Object.assign(color, Object.assign({ style: 0, secondaryColor: 0, color: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod7045, color: secondaryColor, style }), ];
-  const obj3 = { source: _mod7046, color: INTERACTIVE_ICON_DEFAULT, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod7051, color: secondaryColor, style }), ];
+  const obj3 = { source: _mod7052, color: INTERACTIVE_ICON_DEFAULT, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

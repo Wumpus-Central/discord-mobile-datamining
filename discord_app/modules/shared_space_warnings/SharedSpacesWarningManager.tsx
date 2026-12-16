@@ -1,14 +1,14 @@
-// === Module 20656: SharedSpacesWarningManager ===
+// === Module 20676: SharedSpacesWarningManager ===
 
-// Module 20656 (SharedSpacesWarningManager)
+// Module 20676 (SharedSpacesWarningManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15799 */;
-import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20657 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15796 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15812 */;
+import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20677 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15809 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
 function handleChannelSelect(channelId) {
@@ -62,7 +62,7 @@ function handleAppStateChanged(state) {
     }
   }
 }
-const SharedSpacesWarningStore = fn(15798);
+const SharedSpacesWarningStore = fn(15811);
 ({ isBlockedWarningQueued: hasOwnProperty, dequeueBlockWarning: closure_6, gdmBlockedWarningInCooldown: metroImportDefault, voiceBlockedWarningInCooldownForUsers: closure_8 } = SharedSpacesWarningStore);
 const prototype = function SharedSpacesWarningManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

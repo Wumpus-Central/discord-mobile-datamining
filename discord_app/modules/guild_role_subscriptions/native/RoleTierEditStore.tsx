@@ -1,9 +1,9 @@
-// === Module 21077: RoleTierEditStore ===
+// === Module 21105: RoleTierEditStore ===
 
-// Module 21077 (RoleTierEditStore)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod5223 from "module_5223" /* 5223 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17466 */;
+// Module 21105 (RoleTierEditStore)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
+import _mod5226 from "module_5226" /* 5226 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17482 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -14,11 +14,11 @@ function usePriceTiers(guildId) {
     items = [, , ];
     ({ priceTiers: arr[0], priceTierState: arr[1], loadPriceTiers: arr[2] } = arg0);
     return items;
-  }, require("module_5223").shallow), 3);
+  }, require("module_5226").shallow), 3);
   const tiers = tmp[0];
   closure_2 = tmp3;
   dependencyMap = tmp[2];
-  tiers(5835)(() => {
+  tiers(5840)(() => {
     let tmp2 = null == first;
     if (tmp2) {
       tmp2 = closure_2 !== obj.LOADING;
@@ -44,31 +44,31 @@ function usePriceTiers(guildId) {
 }
 const LoadingState = { IDLE: 0, [0]: "IDLE", LOADING: 1, [1]: "LOADING", ERROR: 2, [2]: "ERROR" };
 let closure_7 = Object.freeze({ currentScene: null, groupCover: null, groupDescription: "", groupIsFullGate: false });
-const identity = fn(1260);
+const identity = fn(1261);
 const withEqualityFn = identity.createWithEqualityFn((arg0) => {
   closure_0 = arg0;
   const obj = {};
   const merged = Object.assign(closure_7);
   obj.setScene = function setScene(currentScene) {
-    currentScene(1265).batchUpdates(() => currentScene({ currentScene }));
+    currentScene(1266).batchUpdates(() => currentScene({ currentScene }));
   };
   closure_129_0 = arg0;
   closure_129_1 = "groupCover";
   obj.setGroupCover = function nestedUpdate(arg0) {
     closure_0 = arg0;
-    closure_0(1265).batchUpdates(() => closure_0({ [closure_2_1]: closure_0 }));
+    closure_0(1266).batchUpdates(() => closure_0({ [closure_2_1]: closure_0 }));
   };
   closure_130_0 = arg0;
   closure_130_1 = "groupDescription";
   obj.setGroupDescription = function nestedUpdate(arg0) {
     closure_0 = arg0;
-    closure_0(1265).batchUpdates(() => closure_0({ [closure_2_1]: closure_0 }));
+    closure_0(1266).batchUpdates(() => closure_0({ [closure_2_1]: closure_0 }));
   };
   closure_131_0 = arg0;
   closure_131_1 = "groupIsFullGate";
   obj.setGroupIsFullGate = function nestedUpdate(arg0) {
     closure_0 = arg0;
-    closure_0(1265).batchUpdates(() => closure_0({ [closure_2_1]: closure_0 }));
+    closure_0(1266).batchUpdates(() => closure_0({ [closure_2_1]: closure_0 }));
   };
   obj.priceTiers = null;
   obj.priceTierState = obj.IDLE;
@@ -76,21 +76,21 @@ const withEqualityFn = identity.createWithEqualityFn((arg0) => {
     closure_0 = arg0;
     return (async () => {
       closure_1 = tmp3;
-      priceTiers(1265).batchUpdates(() => priceTiers({ priceTierState: constants.LOADING }));
-      await closure_2_2(7809).getPriceTiers(priceTiers);
+      priceTiers(1266).batchUpdates(() => priceTiers({ priceTierState: constants.LOADING }));
+      await closure_2_2(7815).getPriceTiers(priceTiers);
       if (1 === tmp7) {
         c2 = 0;
-        priceTiers(1265).batchUpdates(() => priceTiers({ priceTierState: constants.ERROR }));
+        priceTiers(1266).batchUpdates(() => priceTiers({ priceTierState: constants.ERROR }));
         c4 = 3;
-        priceTiers(1265);
+        priceTiers(1266);
       } else if (arg0 === 1) {
         c4 = 3;
         throw value;
       } else if (arg0 !== 2) {
         closure_128_0 = value;
-        priceTiers(1265).batchUpdates(() => priceTiers({ priceTiers, priceTierState: constants.IDLE }));
+        priceTiers(1266).batchUpdates(() => priceTiers({ priceTiers, priceTierState: constants.IDLE }));
         c2 = 0;
-        priceTiers(1265);
+        priceTiers(1266);
       }
       return value;
     })();
@@ -138,19 +138,19 @@ export function useGroupCoverState() {
     items = [, ];
     ({ groupCover: arr[0], setGroupCover: arr[1] } = arg0);
     return items;
-  }, _mod5223.shallow);
+  }, _mod5226.shallow);
 }
 export function useGroupDescriptionState() {
   return withEqualityFn((arg0) => {
     items = [, ];
     ({ groupDescription: arr[0], setGroupDescription: arr[1] } = arg0);
     return items;
-  }, _mod5223.shallow);
+  }, _mod5226.shallow);
 }
 export function useGroupIsFullGateState() {
   return withEqualityFn((arg0) => {
     items = [, ];
     ({ groupIsFullGate: arr[0], setGroupIsFullGate: arr[1] } = arg0);
     return items;
-  }, _mod5223.shallow);
+  }, _mod5226.shallow);
 }

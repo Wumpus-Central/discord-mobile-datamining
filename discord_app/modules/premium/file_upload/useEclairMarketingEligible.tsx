@@ -1,10 +1,10 @@
-// === Module 20116: useEclairMarketingEligible ===
+// === Module 20136: useEclairMarketingEligible ===
 
-// Module 20116 (useEclairMarketingEligible)
+// Module 20136 (useEclairMarketingEligible)
 import initialize from "initialize" /* 504 */;
-import EclairExperiment2 from "EclairExperiment" /* 10068 */;
-import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20085 */;
-import UserStore from "UserStore" /* 1389 */;
+import EclairExperiment2 from "EclairExperiment" /* 10074 */;
+import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20105 */;
+import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const size = fn(2);

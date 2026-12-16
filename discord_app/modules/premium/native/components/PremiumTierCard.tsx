@@ -1,26 +1,26 @@
-// === Module 14338: PremiumTierCard ===
+// === Module 14348: PremiumTierCard ===
 
-// Module 14338 (PremiumTierCard)
+// Module 14348 (PremiumTierCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import Card from "Card" /* 6923 */;
-import _modDef8703 from "module_8703" /* 8703 */;
-import PremiumImages from "PremiumImages" /* 10227 */;
-import PremiumImage from "PremiumImage" /* 10228 */;
-import _modDef14339 from "module_14339" /* 14339 */;
-import _modDef14340 from "module_14340" /* 14340 */;
+import PremiumUtils from "PremiumUtils" /* 2181 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import Card from "Card" /* 6929 */;
+import _modDef8709 from "module_8709" /* 8709 */;
+import PremiumImages from "PremiumImages" /* 10233 */;
+import PremiumImage from "PremiumImage" /* 10234 */;
+import _modDef14349 from "module_14349" /* 14349 */;
+import _modDef14350 from "module_14350" /* 14350 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const PremiumTypes = fn(1391).PremiumTypes;
-const getPremiumGradientColor = fn(6107).getPremiumGradientColor;
+const PremiumTypes = fn(1392).PremiumTypes;
+const getPremiumGradientColor = fn(6113).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { header: { marginTop: 24, padding: 16 }, textLogoTier0: { width: 158, height: 32 }, textLogoTier1: { width: 185, height: 32 }, textLogoTier2: { width: 80, height: 32 }, wumpusLogo: { position: "absolute", top: 0, right: 24, zIndex: 1 }, wumpusLogoTier0: { width: 83, height: 100 }, wumpusLogoTier1: { width: 86, height: 100 }, wumpusLogoTier2: { width: 133, height: 100 }, body: { padding: 16, borderBottomRightRadius: nativeDefault.radii.xs, borderBottomLeftRadius: nativeDefault.radii.xs } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -44,11 +44,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14339;
+    let tmp5Result = _modDef14349;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14340;
+    tmp5Result = _modDef14350;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8703;
+    tmp5Result = _modDef8709;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);

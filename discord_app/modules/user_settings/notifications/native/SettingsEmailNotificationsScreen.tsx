@@ -1,18 +1,18 @@
-// === Module 17761: SettingsEmailNotificationsScreen ===
+// === Module 17777: SettingsEmailNotificationsScreen ===
 
-// Module 17761 (SettingsEmailNotificationsScreen)
+// Module 17777 (SettingsEmailNotificationsScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import _modDef3341 from "module_3341" /* 3341 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17763 */;
+import util from "util" /* 1114 */;
+import _modDef3349 from "module_3349" /* 3349 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17779 */;
 import noop from "module_19" /* 19 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15804 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15817 */;
 
 require = fn;
-const MobileUserSettings = fn(8555).MobileUserSettings;
+const MobileUserSettings = fn(8561).MobileUserSettings;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { notice: { padding: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj);
 let obj4 = { categories: null, unsubscribeFromAllMarketing: MobileUserSettings.EMAIL_UNSUBSCRIBE_FROM_ALL_MARKETING };
@@ -51,7 +51,7 @@ export default noop.memo(function SettingsEmailNotificationsScreen() {
     let stringResult;
     if (isDeclarativeSettingsUIAvailable) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef3341.dpeWco);
+      stringResult = intl.string(_modDef3349.dpeWco);
     }
     const obj2 = { label: stringResult, settings: tmp2.categories, subLabel: null };
     if (!enabled) {
@@ -67,7 +67,7 @@ export default noop.memo(function SettingsEmailNotificationsScreen() {
     } else {
       const intl2 = util.intl;
       if (isDeclarativeSettingsUIAvailable) {
-        tmp4 = _modDef3341;
+        tmp4 = _modDef3349;
         let WViBDk = tmp4.aPtRHt;
       } else {
         WViBDk = util.t.WViBDk;

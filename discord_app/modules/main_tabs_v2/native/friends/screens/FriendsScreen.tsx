@@ -1,19 +1,19 @@
-// === Module 19842: FriendsScreen ===
+// === Module 19859: FriendsScreen ===
 
-// Module 19842 (FriendsScreen)
+// Module 19859 (FriendsScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1113 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import SendMessageIcon from "SendMessageIcon" /* 6033 */;
-import TableRow from "TableRow" /* 6921 */;
-import NoResultsDefault from "NoResults" /* 13436 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17337 */;
-import _modDef19012 from "module_19012" /* 19012 */;
+import util from "util" /* 1114 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import SendMessageIcon from "SendMessageIcon" /* 6038 */;
+import TableRow from "TableRow" /* 6927 */;
+import NoResultsDefault from "NoResults" /* 12065 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17351 */;
+import _modDef19028 from "module_19028" /* 19028 */;
 import noop from "module_19" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9893 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_8, flex: 1 }, requestsButtonContainer: null, emptyContainer: null, buttonContainer: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_8, flex: 1 };
 obj2.requestsButtonContainer = { marginHorizontal: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
@@ -80,7 +80,7 @@ export default function FriendsScreen() {
     }
     items = [];
     if (tmp2) {
-      const obj = { icon: _modDef19012, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
+      const obj = { icon: _modDef19028, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
       const intl = util.intl;
       obj.label = intl.string(util.t.fyA115);
       const intl2 = util.intl;
@@ -123,20 +123,20 @@ export default function FriendsScreen() {
       let v1IEawz = require;
       let obj9 = dependencyMap;
       let obj7 = { start: true, end: true, icon: null, trailing: null, label: null, subLabel: null, onPress: null };
-      const obj8 = { source: _modDef19012 };
+      const obj8 = { source: _modDef19028 };
       obj7.icon = metroImportDefault(TableRow.TableRow.Icon, obj8);
       obj7.trailing = metroImportDefault(TableRow.TableRow.Arrow, {});
       const intl5 = util.intl;
       obj7.label = intl5.string(util.t.fyA115);
       if (incoming + outgoing > 0) {
-        const intl2 = v1IEawz(1113).intl;
-        v1IEawz = v1IEawz(1113).t["1IEawz"];
+        const intl2 = v1IEawz(1114).intl;
+        v1IEawz = v1IEawz(1114).t["1IEawz"];
         obj9 = { incoming, outgoing };
         let formatToPlainStringResult = intl2.formatToPlainString(v1IEawz, obj9);
       } else {
-        const intl = v1IEawz(1113).intl;
+        const intl = v1IEawz(1114).intl;
         const obj10 = { spam: tmp6 };
-        formatToPlainStringResult = intl.formatToPlainString(v1IEawz(1113).t.e6BtLq, obj10);
+        formatToPlainStringResult = intl.formatToPlainString(v1IEawz(1114).t.e6BtLq, obj10);
       }
       obj7.subLabel = formatToPlainStringResult;
       obj7.onPress = function onPress() {

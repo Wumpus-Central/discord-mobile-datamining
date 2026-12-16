@@ -1,6 +1,6 @@
-// === Module 16015: WishlistVisibility ===
+// === Module 16029: WishlistVisibility ===
 
-// Module 16015 (WishlistVisibility)
+// Module 16029 (WishlistVisibility)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/WishlistVisibility.tsx");

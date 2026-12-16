@@ -1,9 +1,9 @@
-// === Module 21151: isVoiceRecordingAllowedForUser ===
+// === Module 21179: isVoiceRecordingAllowedForUser ===
 
-// Module 21151 (isVoiceRecordingAllowedForUser)
-import isClipsEnabled from "isClipsEnabled" /* 15640 */;
+// Module 21179 (isVoiceRecordingAllowedForUser)
+import isClipsEnabled from "isClipsEnabled" /* 15653 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ClipsStore from "ClipsStore" /* 2144 */;
+import ClipsStore from "ClipsStore" /* 2145 */;
 
 require = fn;
 const size = fn(2);

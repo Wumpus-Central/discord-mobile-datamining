@@ -1,7 +1,7 @@
-// === Module 11969: getMutualFriendsLabel ===
+// === Module 11975: getMutualFriendsLabel ===
 
-// Module 11969 (getMutualFriendsLabel)
-import util from "util" /* 1113 */;
+// Module 11975 (getMutualFriendsLabel)
+import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/getMutualFriendsLabel.tsx");

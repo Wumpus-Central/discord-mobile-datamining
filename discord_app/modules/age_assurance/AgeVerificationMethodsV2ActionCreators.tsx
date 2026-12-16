@@ -1,8 +1,8 @@
-// === Module 8143: AgeVerificationMethodsV2ActionCreators ===
+// === Module 8149: AgeVerificationMethodsV2ActionCreators ===
 
-// Module 8143 (AgeVerificationMethodsV2ActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8111 */;
+// Module 8149 (AgeVerificationMethodsV2ActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8117 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -81,7 +81,7 @@ let closure_9 = async function _getAgeVerificationMethodsV() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

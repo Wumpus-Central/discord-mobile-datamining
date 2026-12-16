@@ -1,20 +1,20 @@
-// === Module 11080: BugReporterNotification ===
+// === Module 11086: BugReporterNotification ===
 
-// Module 11080 (BugReporterNotification)
+// Module 11086 (BugReporterNotification)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11013 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11015 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11019 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11021 */;
 import noop from "module_19" /* 19 */;
-import BugReportStore from "BugReportStore" /* 11081 */;
+import BugReportStore from "BugReportStore" /* 11087 */;
 
 require = fn;
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { preview: null, rightAccessoryContainer: null };
 let size = { height: 64, width: 32, borderRadius: nativeDefault.radii.sm };
 obj2.preview = size;
@@ -29,16 +29,16 @@ export function BugReporterNotification(notification) {
   let obj = { style: tmp.rightAccessoryContainer, children: null };
   const memo = noop.useMemo(() => {
     const obj = { type: "simple", text: null };
-    const intl = notification(1113).intl;
-    obj.text = intl.string(notification(1113).t["91bI1O"]);
+    const intl = notification(1114).intl;
+    obj.text = intl.string(notification(1114).t["91bI1O"]);
     return obj;
   }, []);
   obj.children = jsx(FastImageDefault, { source: { uri: notification.imageUri }, style: tmp.preview });
   const obj3 = { header: memo, children: null, rightAccessory: null, onPress: null, onSettingsPress: null, notification: null };
   let obj4 = { text: null };
-  let intl = notification(1113).intl;
-  obj4.text = intl.string(notification(1113).t["hCx3j/"]);
-  obj3.children = jsx(notification(11031).SystemMessageText, { text: null });
+  let intl = notification(1114).intl;
+  obj4.text = intl.string(notification(1114).t["hCx3j/"]);
+  obj3.children = jsx(notification(11037).SystemMessageText, { text: null });
   obj3.rightAccessory = <View style={tmp.rightAccessoryContainer}>{null}</View>;
   obj3.onPress = function onPress() {
     if (!BugReportStore.getField("isReportOpen")) {
@@ -49,13 +49,13 @@ export function BugReporterNotification(notification) {
       InAppNotificationActionCreatorsDefault.clearNotification();
       BugReportStore.setState({ isReportOpen: true });
       ({ imageUri: obj7.screenshotUri, image: obj7.screenshot } = notification);
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11082, dependencyMap.paths), { screenshotUri: null, screenshot: null });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11088, dependencyMap.paths), { screenshotUri: null, screenshot: null });
       const obj10 = { screenshotUri: null, screenshot: null };
     }
   };
   obj3.onSettingsPress = function onSettingsPress() {
-    notification(8340).openUserSettings({ screen: constants.OVERVIEW });
+    notification(8346).openUserSettings({ screen: constants.OVERVIEW });
   };
   obj3.notification = notification;
-  return jsx(notification(11069).NotificationPressable, { header: memo, children: null, rightAccessory: null, onPress: null, onSettingsPress: null, notification: null });
+  return jsx(notification(11075).NotificationPressable, { header: memo, children: null, rightAccessory: null, onPress: null, onSettingsPress: null, notification: null });
 }

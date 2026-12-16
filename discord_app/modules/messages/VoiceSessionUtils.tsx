@@ -1,13 +1,13 @@
-// === Module 8706: VoiceSessionUtils ===
+// === Module 8712: VoiceSessionUtils ===
 
-// Module 8706 (VoiceSessionUtils)
-import useMessageAuthor from "useMessageAuthor" /* 6610 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8562 */;
-import maybeSortByProbability from "maybeSortByProbability" /* 8709 */;
+// Module 8712 (VoiceSessionUtils)
+import useMessageAuthor from "useMessageAuthor" /* 6616 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8568 */;
+import maybeSortByProbability from "maybeSortByProbability" /* 8715 */;
 import noop from "module_19" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
 
@@ -101,11 +101,11 @@ export function getVoiceSessionMessageContent(channel_id) {
     return obj;
   });
   if (null == tmp2) {
-    const intl = tmp3(1113).intl;
+    const intl = tmp3(1114).intl;
     const obj2 = { username: messageAuthor.nick, usernameOnClick: tmp3(12).identity };
-    let formatToPlainStringResult = intl.formatToPlainString(tmp3(1113).t.HzBfIN, obj2);
+    let formatToPlainStringResult = intl.formatToPlainString(tmp3(1114).t.HzBfIN, obj2);
   } else {
-    const intl2 = tmp3(1113).intl;
+    const intl2 = tmp3(1114).intl;
     const obj3 = { userCount: mapped.length + 1, username: messageAuthor.nick, usernameOnClick: tmp3(12).identity, username2: null, username2OnClick: null, username3: null, username3OnClick: null, otherCount: null, duration: null };
     const first = mapped[0];
     let nick;
@@ -122,7 +122,7 @@ export function getVoiceSessionMessageContent(channel_id) {
     obj3.username3OnClick = tmp3(12).identity;
     obj3.otherCount = mapped.length - 1;
     obj3.duration = tmp2;
-    formatToPlainStringResult = intl2.formatToPlainString(tmp3(1113).t.atbXuX, obj3);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp3(1114).t.atbXuX, obj3);
   }
   return formatToPlainStringResult;
 }

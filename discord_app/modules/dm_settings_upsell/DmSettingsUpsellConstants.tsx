@@ -1,6 +1,6 @@
-// === Module 20485: DmSettingsUpsellConstants ===
+// === Module 20505: DmSettingsUpsellConstants ===
 
-// Module 20485 (DmSettingsUpsellConstants)
+// Module 20505 (DmSettingsUpsellConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dm_settings_upsell/DmSettingsUpsellConstants.tsx");

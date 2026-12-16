@@ -1,11 +1,11 @@
-// === Module 9688: GameProfileReportButton ===
+// === Module 9694: GameProfileReportButton ===
 
-// Module 9688 (GameProfileReportButton)
-import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9484 */;
-import GameDetectionReportModal from "GameDetectionReportModal" /* 9689 */;
+// Module 9694 (GameProfileReportButton)
+import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
+import GameDetectionReportModal from "GameDetectionReportModal" /* 9695 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,11 +22,11 @@ export default function GameProfileReportButton(applicationId) {
     trackAction(GameProfileAnalyticUtils.GameProfileTrackActionActions.Feedback);
     const obj2 = ModalActionCreatorsDefault;
     const obj3 = { applicationId };
-    obj2.pushLazy(asyncRequireImpl(9689, dependencyMap.paths), obj3, GameDetectionReportModal.MODAL_KEY);
+    obj2.pushLazy(asyncRequireImpl(9695, dependencyMap.paths), obj3, GameDetectionReportModal.MODAL_KEY);
   }, items);
   let obj = { variant: "secondary", size: "md", text: null, onPress: null };
-  const intl = applicationId(1113).intl;
-  obj.text = intl.string(applicationId(1113).t.qP2cXd);
+  const intl = applicationId(1114).intl;
+  obj.text = intl.string(applicationId(1114).t.qP2cXd);
   obj.onPress = callback;
-  return jsx(applicationId(5840).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+  return jsx(applicationId(5845).Button, { variant: "secondary", size: "md", text: null, onPress: null });
 };

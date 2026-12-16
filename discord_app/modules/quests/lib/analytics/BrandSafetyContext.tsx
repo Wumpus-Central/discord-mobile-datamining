@@ -1,13 +1,13 @@
-// === Module 9912: BrandSafetyContext ===
+// === Module 9918: BrandSafetyContext ===
 
-// Module 9912 (BrandSafetyContext)
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9810 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 9918 (BrandSafetyContext)
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9816 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -105,14 +105,14 @@ export function getBrandSafetyContext(surfaceId) {
             if (null !== tmp16) {
               obj3.selected_guild_banner_url = tmp16;
             }
-            if (obj3.guilds.length > tmp(6172).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.guilds.length > tmp(6178).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const guilds = obj3.guilds;
-              obj3.guilds = guilds.slice(0, tmp(6172).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.guilds = guilds.slice(0, tmp(6178).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
-            if (obj3.channels.length > tmp(6172).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.channels.length > tmp(6178).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const channels = obj3.channels;
-              obj3.channels = channels.slice(0, tmp(6172).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.channels = channels.slice(0, tmp(6178).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
             const obj9 = { brand_safety_context: null };

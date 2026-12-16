@@ -1,7 +1,7 @@
-// === Module 15694: StateManager ===
+// === Module 15707: StateManager ===
 
-// Module 15694 (StateManager)
-import _modDef1346 from "module_1346" /* 1346 */;
+// Module 15707 (StateManager)
+import _modDef1347 from "module_1347" /* 1347 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/StateManager.tsx");
@@ -47,14 +47,14 @@ prototype["update"] = function update() {
   const merged1 = Object.assign(obj);
   const nextState = this.getNextState({});
   if (flag) {
-    self.dirty = !_modDef1346(nextState, self.getInitialState());
+    self.dirty = !_modDef1347(nextState, self.getInitialState());
   } else {
     const _Object = Object;
     const keys = Object.keys(nextState);
     for (const item10021 of keys) {
       let dirty = self.dirty;
       if (!dirty) {
-        dirty = !_modDef1346(self.state[item10021], nextState[item10021]);
+        dirty = !_modDef1347(self.state[item10021], nextState[item10021]);
       }
       self.dirty = dirty;
       continue;

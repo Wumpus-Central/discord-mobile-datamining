@@ -1,0 +1,15 @@
+// === Module 20964: GameOrganizationRolePills ===
+
+// Module 20964 (GameOrganizationRolePills)
+import noop from "module_19" /* 19 */;
+
+const View = fn(17).View;
+const jsx = fn(21).jsx;
+const createStyles = fn(5310);
+let closure_2 = createStyles.createStyles({ roles: { flexDirection: "row", flexWrap: "wrap" } });
+const size = fn(2);
+const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationRolePills.tsx");
+
+export default function GameOrganizationRolePills(children) {
+  return <View style={closure_2().roles} accessibilityRole="list">{children.children}</View>;
+};

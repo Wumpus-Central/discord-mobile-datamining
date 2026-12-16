@@ -1,13 +1,13 @@
-// === Module 15753: OnlineFriendsStore ===
+// === Module 15766: OnlineFriendsStore ===
 
-// Module 15753 (OnlineFriendsStore)
+// Module 15766 (OnlineFriendsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
-import SetUtils from "SetUtils" /* 5170 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8378 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import SetUtils from "SetUtils" /* 5177 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8384 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
 
 require = fn;
 function isEnabled() {

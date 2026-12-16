@@ -1,6 +1,6 @@
-// === Module 20129: useLaunchPadPullTabMinimized ===
+// === Module 20149: useLaunchPadPullTabMinimized ===
 
-// Module 20129 (useLaunchPadPullTabMinimized)
+// Module 20149 (useLaunchPadPullTabMinimized)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ export default function useLaunchPadPullTabMinimized(arg0) {
   _require = undefined;
   const isVoicePanelFullscreen = require("VoicePanelUtils").useIsVoicePanelFullscreen();
   const obj = require("VoicePanelUtils");
-  const sharedValue = require("module_1659").useSharedValue(false);
+  const sharedValue = require("module_1660").useSharedValue(false);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
@@ -49,7 +49,7 @@ export default function useLaunchPadPullTabMinimized(arg0) {
       }
     };
   }, items);
-  const obj2 = require("module_1659");
+  const obj2 = require("module_1660");
   const items1 = [closure_4, launchPadPullTabState, isVoicePanelFullscreen, launchPadSharedState, sharedValue];
   _require = undefined;
   dependencyMap = undefined;
@@ -70,5 +70,5 @@ export default function useLaunchPadPullTabMinimized(arg0) {
   useLaunchPadPullTabMinimizedTsx1.__closure = items2;
   useLaunchPadPullTabMinimizedTsx1.__workletHash = 11967190027017;
   useLaunchPadPullTabMinimizedTsx1.__initData = tmp4;
-  return require("module_1659").useDerivedValue(useLaunchPadPullTabMinimizedTsx1);
+  return require("module_1660").useDerivedValue(useLaunchPadPullTabMinimizedTsx1);
 };

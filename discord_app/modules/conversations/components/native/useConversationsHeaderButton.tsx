@@ -1,17 +1,17 @@
-// === Module 14793: useConversationsHeaderButton ===
+// === Module 14803: useConversationsHeaderButton ===
 
-// Module 14793 (useConversationsHeaderButton)
-import util from "util" /* 1113 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12061 */;
-import PaperIcon from "PaperIcon" /* 14794 */;
+// Module 14803 (useConversationsHeaderButton)
+import util from "util" /* 1114 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12121 */;
+import PaperIcon from "PaperIcon" /* 14804 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12062 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12122 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ConversationConstants = fn(5871);
+const ConversationConstants = fn(5876);
 ({ CONVERSATION_HAS_MORE_EXPIRATION_MS: hasOwnProperty, MOBILE_FETCH_LIMIT: closure_6, MOBILE_PREVIEW_MESSAGE_COUNT: metroImportDefault } = ConversationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/components/native/useConversationsHeaderButton.tsx");
@@ -47,7 +47,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

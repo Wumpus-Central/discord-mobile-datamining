@@ -1,7 +1,7 @@
-// === Module 16166: hasPerformanceForKrispFullband ===
+// === Module 16180: hasPerformanceForKrispFullband ===
 
-// Module 16166 (hasPerformanceForKrispFullband)
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5641 */;
+// Module 16180 (hasPerformanceForKrispFullband)
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5646 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/hasPerformanceForKrispFullband.tsx");

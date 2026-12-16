@@ -1,7 +1,7 @@
-// === Module 2026: readAppEntryWindowMetrics ===
+// === Module 2027: readAppEntryWindowMetrics ===
 
-// Module 2026 (readAppEntryWindowMetrics)
-import NativeDeviceModuleDefault from "NativeDeviceModule" /* 1353 */;
+// Module 2027 (readAppEntryWindowMetrics)
+import NativeDeviceModuleDefault from "NativeDeviceModule" /* 1354 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/screen/native/readAppEntryWindowMetrics.android.tsx");

@@ -1,6 +1,6 @@
-// === Module 10454: ? ===
+// === Module 10460: ? ===
 
-// Module 10454
+// Module 10460
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/custom_sounds-3x.png.js");

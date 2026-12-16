@@ -1,19 +1,19 @@
-// === Module 12452: GuildRolesAbstractUI ===
+// === Module 12511: GuildRolesAbstractUI ===
 
-// Module 12452 (GuildRolesAbstractUI)
-import assetHelpers from "assetHelpers" /* 7021 */;
-import _modDef12453 from "module_12453" /* 12453 */;
-import _modDef12454 from "module_12454" /* 12454 */;
-import _modDef12455 from "module_12455" /* 12455 */;
+// Module 12511 (GuildRolesAbstractUI)
+import assetHelpers from "assetHelpers" /* 7027 */;
+import _modDef12512 from "module_12512" /* 12512 */;
+import _modDef12513 from "module_12513" /* 12513 */;
+import _modDef12514 from "module_12514" /* 12514 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12453 }, 3: null };
-let obj2 = { uri: _modDef12453 };
-obj[2] = { uri: _modDef12454 };
-const obj3 = { uri: _modDef12454 };
-obj[3] = { uri: _modDef12455 };
+let obj = { 1: null, 2: { uri: _modDef12512 }, 3: null };
+let obj2 = { uri: _modDef12512 };
+obj[2] = { uri: _modDef12513 };
+const obj3 = { uri: _modDef12513 };
+obj[3] = { uri: _modDef12514 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildRolesAbstractUI.native.tsx");
 

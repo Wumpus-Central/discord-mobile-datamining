@@ -1,6 +1,6 @@
-// === Module 17032: ? ===
+// === Module 17047: ? ===
 
-// Module 17032
+// Module 17047
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_teen-3x.png.js");
