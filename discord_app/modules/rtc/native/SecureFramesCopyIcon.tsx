@@ -1,6 +1,6 @@
-// === Module 9442: SecureFramesCopyIcon ===
+// === Module 9444: SecureFramesCopyIcon ===
 
-// Module 9442 (SecureFramesCopyIcon)
+// Module 9444 (SecureFramesCopyIcon)
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import noop from "module_19" /* 19 */;

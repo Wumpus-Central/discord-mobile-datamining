@@ -1,9 +1,9 @@
-// === Module 10503: navigateToSocialLayerStorefront ===
+// === Module 10505: navigateToSocialLayerStorefront ===
 
-// Module 10503 (navigateToSocialLayerStorefront)
+// Module 10505 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1100 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7821 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10504 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10506 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
@@ -56,7 +56,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
           let guild3;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

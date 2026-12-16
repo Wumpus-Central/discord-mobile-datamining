@@ -1,6 +1,6 @@
-// === Module 10379: ErrorUtils ===
+// === Module 10381: ErrorUtils ===
 
-// Module 10379 (ErrorUtils)
+// Module 10381 (ErrorUtils)
 import size from "module_2" /* 2 */;
 
 function getUnderlyingIOSExceptionRecursively(NSUnderlyingError) {

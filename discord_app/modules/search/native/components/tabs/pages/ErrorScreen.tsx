@@ -1,6 +1,6 @@
-// === Module 19793: pages/ErrorScreen ===
+// === Module 19798: pages/ErrorScreen ===
 
-// Module 19793 (pages/ErrorScreen)
+// Module 19798 (pages/ErrorScreen)
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;

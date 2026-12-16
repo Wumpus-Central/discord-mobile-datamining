@@ -1,12 +1,12 @@
-// === Module 12615: ForumPostMessageCount ===
+// === Module 12617: ForumPostMessageCount ===
 
-// Module 12615 (ForumPostMessageCount)
+// Module 12617 (ForumPostMessageCount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import ChatIcon from "ChatIcon" /* 6866 */;
-import ForumHooks from "ForumHooks" /* 9197 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11681 */;
+import ForumHooks from "ForumHooks" /* 9199 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11683 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12630: RadioGroupActionComponent ===
+// === Module 12632: RadioGroupActionComponent ===
 
-// Module 12630 (RadioGroupActionComponent)
+// Module 12632 (RadioGroupActionComponent)
 import _modDef1660 from "module_1660" /* 1660 */;
 import noop from "module_19" /* 19 */;
 

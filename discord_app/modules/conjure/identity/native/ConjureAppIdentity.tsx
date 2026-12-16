@@ -1,15 +1,15 @@
-// === Module 19221: ConjureAppIdentity ===
+// === Module 19291: ConjureAppIdentity ===
 
-// Module 19221 (ConjureAppIdentity)
+// Module 19291 (ConjureAppIdentity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import ImagePickerDefault from "ImagePicker" /* 6653 */;
 import Card from "Card" /* 6929 */;
-import UploadIcon from "UploadIcon" /* 10217 */;
-import MagicWandIcon from "MagicWandIcon" /* 10969 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 19223 */;
+import UploadIcon from "UploadIcon" /* 10219 */;
+import MagicWandIcon from "MagicWandIcon" /* 10971 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 19292 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

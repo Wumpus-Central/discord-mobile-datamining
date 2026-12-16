@@ -1,6 +1,6 @@
-// === Module 9884: NUFStore ===
+// === Module 9886: NUFStore ===
 
-// Module 9884 (NUFStore)
+// Module 9886 (NUFStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildStore from "GuildStore" /* 5174 */;

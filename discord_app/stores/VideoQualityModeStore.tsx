@@ -1,6 +1,6 @@
-// === Module 16120: VideoQualityModeStore ===
+// === Module 16122: VideoQualityModeStore ===
 
-// Module 16120 (VideoQualityModeStore)
+// Module 16122 (VideoQualityModeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

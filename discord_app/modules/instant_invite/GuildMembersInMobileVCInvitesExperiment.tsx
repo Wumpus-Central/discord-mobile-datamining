@@ -1,6 +1,6 @@
-// === Module 10819: GuildMembersInMobileVCInvitesExperiment ===
+// === Module 10821: GuildMembersInMobileVCInvitesExperiment ===
 
-// Module 10819 (GuildMembersInMobileVCInvitesExperiment)
+// Module 10821 (GuildMembersInMobileVCInvitesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

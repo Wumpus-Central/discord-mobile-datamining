@@ -1,6 +1,6 @@
-// === Module 10052: ApplicationCommandIndexActionCreators ===
+// === Module 10054: ApplicationCommandIndexActionCreators ===
 
-// Module 10052 (ApplicationCommandIndexActionCreators)
+// Module 10054 (ApplicationCommandIndexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

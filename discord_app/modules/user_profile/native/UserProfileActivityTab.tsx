@@ -1,9 +1,9 @@
-// === Module 16020: UserProfileActivityTab ===
+// === Module 16022: UserProfileActivityTab ===
 
-// Module 16020 (UserProfileActivityTab)
+// Module 16022 (UserProfileActivityTab)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 16025 */;
+import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 16027 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,13 +84,13 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 export default function UserProfileActivityTab(user) {
   user = user.user;
   ({ currentUser, guildId, cardStyle } = user);
-  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(16021)({ userId: user.id, currentUserId: currentUser.id, guildId }));
+  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(16023)({ userId: user.id, currentUserId: currentUser.id, guildId }));
   if (!hasCurrentActivity) {
     if (!hasRecentActivity) {
       if (tmp4) {
         let tmp10Result = closure_5(UserProfileActivityTabSkeleton, {});
       } else {
-        const tmp7 = user(16024);
+        const tmp7 = user(16026);
         if (isCurrentUser) {
           tmp10Result = closure_5(tmp7.UserProfileActivityEmptyCurrentUser, {});
         } else {
@@ -106,7 +106,7 @@ export default function UserProfileActivityTab(user) {
     const intl = user(1114).intl;
     obj3.heading = intl.string(user(1114).t.J6STd9);
     const obj4 = { user, currentUser, guildId, style: cardStyle };
-    obj3.children = closure_5(cardStyle(15896), obj4);
+    obj3.children = closure_5(cardStyle(15898), obj4);
     hasCurrentActivity = closure_5(Section, obj3);
   }
   items = [hasCurrentActivity, ];
@@ -125,5 +125,5 @@ export default function UserProfileActivityTab(user) {
   items[1] = hasRecentActivity;
   tmp10Result = closure_6(closure_7, { children: items });
   const obj = { userId: user.id, currentUserId: currentUser.id, guildId };
-  const tmp3 = cardStyle(16021)({ userId: user.id, currentUserId: currentUser.id, guildId });
+  const tmp3 = cardStyle(16023)({ userId: user.id, currentUserId: currentUser.id, guildId });
 };

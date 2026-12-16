@@ -1,6 +1,6 @@
-// === Module 18818: getGuildBarNeighbors ===
+// === Module 18823: getGuildBarNeighbors ===
 
-// Module 18818 (getGuildBarNeighbors)
+// Module 18823 (getGuildBarNeighbors)
 import GuildsTree from "GuildsTree" /* 6172 */;
 import SortedGuildStore from "SortedGuildStore" /* 6167 */;
 

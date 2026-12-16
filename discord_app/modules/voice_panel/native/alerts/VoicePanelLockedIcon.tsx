@@ -1,10 +1,10 @@
-// === Module 18948: VoicePanelLockedIcon ===
+// === Module 18953: VoicePanelLockedIcon ===
 
-// Module 18948 (VoicePanelLockedIcon)
+// Module 18953 (VoicePanelLockedIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import NativeViewDefault from "NativeView" /* 6781 */;
-import _modDef18949 from "module_18949" /* 18949 */;
+import _modDef18954 from "module_18954" /* 18954 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,6 +21,6 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/alerts/Voi
 export default function VoicePanelLockedIcon() {
   const tmp = closure_4();
   const obj = { style: tmp.container, children: null };
-  obj.children = jsx(native.Icon, { style: tmp.icon, source: _modDef18949, size: native.IconSizes.LARGE });
+  obj.children = jsx(native.Icon, { style: tmp.icon, source: _modDef18954, size: native.IconSizes.LARGE });
   return <tmp2 style={tmp.container}>{null}</tmp2>;
 };

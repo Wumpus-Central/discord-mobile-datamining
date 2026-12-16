@@ -1,10 +1,10 @@
-// === Module 20894: GuildSettingsModalIntegrationBotPermissions ===
+// === Module 20899: GuildSettingsModalIntegrationBotPermissions ===
 
-// Module 20894 (GuildSettingsModalIntegrationBotPermissions)
+// Module 20899 (GuildSettingsModalIntegrationBotPermissions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20886 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20890 */;
+import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20891 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20895 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   navigation = navigation(1507).useNavigation();
   let obj = navigation(1507);
   const tmp5 = name;
-  ({ guild, integration } = name(20864)(applicationId));
+  ({ guild, integration } = name(20869)(applicationId));
   let application;
   if (integration != null) {
     application = integration.application;

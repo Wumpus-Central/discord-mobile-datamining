@@ -1,7 +1,7 @@
-// === Module 19987: SearchNavigatorPreviewScreen ===
+// === Module 19992: SearchNavigatorPreviewScreen ===
 
-// Module 19987 (SearchNavigatorPreviewScreen)
-import TrackingDefault from "Tracking" /* 12050 */;
+// Module 19992 (SearchNavigatorPreviewScreen)
+import TrackingDefault from "Tracking" /* 12052 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

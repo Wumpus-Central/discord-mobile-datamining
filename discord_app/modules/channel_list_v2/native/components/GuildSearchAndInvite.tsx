@@ -1,18 +1,18 @@
-// === Module 13415: GuildSearchAndInvite ===
+// === Module 13417: GuildSearchAndInvite ===
 
-// Module 13415 (GuildSearchAndInvite)
+// Module 13417 (GuildSearchAndInvite)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useAlertStore from "useAlertStore" /* 5753 */;
 import useStableCallbackDefault from "useStableCallback" /* 7415 */;
 import IconButton from "IconButton" /* 8178 */;
-import _modDef9356 from "module_9356" /* 9356 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10808 */;
-import _modDef10975 from "module_10975" /* 10975 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12028 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13417 */;
-import useEventsButtonPropsDefault from "useEventsButtonProps" /* 13460 */;
+import _modDef9358 from "module_9358" /* 9358 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10810 */;
+import _modDef10977 from "module_10977" /* 10977 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12030 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13419 */;
+import useEventsButtonPropsDefault from "useEventsButtonProps" /* 13462 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildChannelStore from "GuildChannelStore" /* 5241 */;
@@ -69,7 +69,7 @@ function GuildSearchAndInvite(guildId) {
   const memo = onInvitePress.useMemo(() => {
     let tmp = null;
     if (canInvite) {
-      const obj = { variant: "secondary", size: "sm", icon: _modDef10975, onPress: onInvitePress, onPressDisabled: handleInviteDisabledPress, accessibilityLabel: null, disabled: null, maxFontSizeMultiplier: 2 };
+      const obj = { variant: "secondary", size: "sm", icon: _modDef10977, onPress: onInvitePress, onPressDisabled: handleInviteDisabledPress, accessibilityLabel: null, disabled: null, maxFontSizeMultiplier: 2 };
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.VINpSK);
       obj.disabled = invitesDisabled;
@@ -150,8 +150,8 @@ export default noop.memo(function ConnectedGuildSearchAndInviteInner(guild) {
     const channels = GuildChannelStore.getChannels(guild.id);
     const result = instant_invite_InstantInviteUtils.handleOpenInviteActionsheet(guild, channelId, channels, constants2.GUILD_HEADER);
   });
-  const shouldShowInvitesDisabledNotif = guild(13457).useShouldShowInvitesDisabledNotif(guild);
-  const obj2 = guild(13457);
+  const shouldShowInvitesDisabledNotif = guild(13459).useShouldShowInvitesDisabledNotif(guild);
+  const obj2 = guild(13459);
   const tmp5 = useEventsButtonPropsDefault(guild);
   const obj3 = { guildId: guild.id, canInvite: stateFromStores, invitesDisabled: shouldShowInvitesDisabledNotif, onInvitePress: tmp2, onEventsPress: tmp5.handlePress, onEventsLongPress: tmp5.handleLongPress, hasUnreadEvents: tmp5.hasUnread, useEventsButton: null, useButtonComponent: null };
   if (flag2) {

@@ -1,6 +1,6 @@
-// === Module 19891: YouScreen ===
+// === Module 19896: YouScreen ===
 
-// Module 19891 (YouScreen)
+// Module 19896 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -9,16 +9,16 @@ import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import Pressables from "Pressables" /* 6936 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9709 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10853 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15862 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16696 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9711 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10855 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15864 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16698 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 7923 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16843 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16846 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import UserStore from "UserStore" /* 1390 */;
 import module_1660_mod from "module_1660" /* 1660 */;
 
@@ -550,7 +550,7 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(18859);
+const YouConstants = fn(18864);
 ({ YOU_ACTION_SHEET_TOP_INSET: closure_12, YOU_AVATAR_SIZE: map1, YOU_SCREEN_ID: closure_14, YOU_SCROLL_EVENT_THROTTLE: closure_15 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;

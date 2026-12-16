@@ -1,6 +1,6 @@
-// === Module 19220: conjureManagedCopyStatusText ===
+// === Module 19290: conjureManagedCopyStatusText ===
 
-// Module 19220 (conjureManagedCopyStatusText)
+// Module 19290 (conjureManagedCopyStatusText)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import DateUtils from "DateUtils" /* 5135 */;
@@ -8,30 +8,30 @@ import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyStatusText.tsx");
 
-export function conjureCopySourceLine(sourceName, updatesPaused) {
+export function conjureCopySourceLine(sourceName, manualPublish) {
   sourceName = sourceName.sourceName;
   if (null == sourceName) {
     const intl2 = util.intl;
     const tmp8 = _modDef4451;
-    intl2.string(updatesPaused ? tmp8["5wuDGB"] : tmp8.rxvuqx);
+    intl2.string(manualPublish ? tmp8["5wuDGB"] : tmp8.rxvuqx);
   } else {
     const intl = util.intl;
     const tmp4 = _modDef4451;
     const obj = { name: sourceName };
-    return intl.formatToPlainString(updatesPaused ? tmp4.HHthpS : tmp4.qpGg7d, obj);
+    return intl.formatToPlainString(manualPublish ? tmp4.HHthpS : tmp4.qpGg7d, obj);
   }
 }
-export function conjureCopySyncLine(conjureCopyLastSync, updatesPaused) {
+export function conjureCopySyncLine(lastSync, updatesPaused) {
   if (updatesPaused) {
     const intl6 = util.intl;
     return intl6.string(_modDef4451["uV/luq"]);
   } else {
-    if (null != conjureCopyLastSync) {
-      if (null != conjureCopyLastSync.atMs) {
+    if (null != lastSync) {
+      if (null != lastSync.atMs) {
         const _Date = Date;
-        const date = new Date(conjureCopyLastSync.atMs);
+        const date = new Date(lastSync.atMs);
         const dateFormatResult = DateUtils.dateFormat(date, "LLL");
-        const status = conjureCopyLastSync.status;
+        const status = lastSync.status;
         if ("updated" === status) {
           const intl4 = util.intl;
           const obj2 = { time: dateFormatResult };

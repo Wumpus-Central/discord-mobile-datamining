@@ -1,6 +1,6 @@
-// === Module 15122: getSortableReorderIndices ===
+// === Module 15124: getSortableReorderIndices ===
 
-// Module 15122 (getSortableReorderIndices)
+// Module 15124 (getSortableReorderIndices)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/getSortableReorderIndices.tsx");

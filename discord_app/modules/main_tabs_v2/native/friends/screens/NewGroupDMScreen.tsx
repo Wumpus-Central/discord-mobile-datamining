@@ -1,19 +1,19 @@
-// === Module 19868: NewGroupDMScreen ===
+// === Module 19873: NewGroupDMScreen ===
 
-// Module 19868 (NewGroupDMScreen)
+// Module 19873 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12314 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19867 */;
+import HeaderShared from "HeaderShared" /* 9168 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12316 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19872 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15835 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15837 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import UserStore from "UserStore" /* 1390 */;
 
@@ -84,7 +84,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
           closure_131_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {
@@ -189,14 +189,14 @@ let closure_22 = async function _handleInviteUsers(arg0) {
                             } else {
                               call(tmp9, false, true);
                             }
-                            v3(12433)(closure_128_3);
+                            v3(12435)(closure_128_3);
                             dependencyMap = 3;
                             tmp9 = closure_128_3;
                           }
                           closure_128_3 = value;
                           v3 = 3;
                           dependencyMap = 1;
-                          const obj10 = { value: id(9206).monkeyPatchCall(), done: false };
+                          const obj10 = { value: id(9208).monkeyPatchCall(), done: false };
                           return obj10;
                         }
                       } catch (tmp26) {
@@ -278,7 +278,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
 };
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const UserRowModes = fn(9104).UserRowModes;
+const UserRowModes = fn(9106).UserRowModes;
 const Constants = fn(1071);
 ({ InstantInviteSources: map1, AnalyticEvents: closure_14, AnalyticsSections: closure_15, NEW_GROUP_DM_POPOUT_ID: closure_16 } = Constants);
 const jsxProd = fn(21);

@@ -1,9 +1,9 @@
-// === Module 19571: ConjureClarificationCard ===
+// === Module 19576: ConjureClarificationCard ===
 
-// Module 19571 (ConjureClarificationCard)
+// Module 19576 (ConjureClarificationCard)
 import nativeDefault from "native" /* 575 */;
-import ConjureClarification from "ConjureClarification" /* 19406 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19573 */;
+import ConjureClarification from "ConjureClarification" /* 19411 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19578 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

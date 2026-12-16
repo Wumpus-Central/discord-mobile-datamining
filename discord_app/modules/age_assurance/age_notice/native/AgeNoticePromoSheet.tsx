@@ -1,6 +1,6 @@
-// === Module 16874: AgeNoticePromoSheet ===
+// === Module 16877: AgeNoticePromoSheet ===
 
-// Module 16874 (AgeNoticePromoSheet)
+// Module 16877 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
 import _modDef3705 from "module_3705" /* 3705 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16873 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16876 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   const tmp = closure_10();
   const isVerifiedTeen = dismissOnce(5957).useIsVerifiedTeen();
   let obj = dismissOnce(5957);
-  dismissOnce = dismissOnce(16875).useDismissOnce(markAsDismissed.markAsDismissed);
+  dismissOnce = dismissOnce(16878).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -82,8 +82,8 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(16875);
-  obj5.source = tmp14(16876);
+  let obj2 = dismissOnce(16878);
+  obj5.source = tmp14(16879);
   obj5.style = tmp.illustration;
   obj4.illustration = closure_8(tmp14(6027), obj5);
   const intl2 = tmp2(1114).intl;
@@ -109,5 +109,5 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   items5[1] = closure_8(dismissOnce(5845).Button, obj10);
   obj8.children = items5;
   obj4.actions = closure_9(dismissOnce(6162).ButtonGroup, obj8);
-  return closure_8(dismissOnce(10885).PromoSheet, obj4);
+  return closure_8(dismissOnce(10887).PromoSheet, obj4);
 };

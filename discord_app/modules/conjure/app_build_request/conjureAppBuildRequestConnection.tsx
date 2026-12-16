@@ -1,6 +1,6 @@
-// === Module 15294: conjureAppBuildRequestConnection ===
+// === Module 15296: conjureAppBuildRequestConnection ===
 
-// Module 15294 (conjureAppBuildRequestConnection)
+// Module 15296 (conjureAppBuildRequestConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

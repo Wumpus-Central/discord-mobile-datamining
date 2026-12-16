@@ -1,15 +1,15 @@
-// === Module 16879: SettingsAgeGroupScreen ===
+// === Module 16882: SettingsAgeGroupScreen ===
 
-// Module 16879 (SettingsAgeGroupScreen)
+// Module 16882 (SettingsAgeGroupScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
 import _modDef3673 from "module_3673" /* 3673 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
-import SettingLayoutDefault from "SettingLayout" /* 16841 */;
-import AgeNoticeAgeGroupHeader2 from "AgeNoticeAgeGroupHeader" /* 16880 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
+import SettingLayoutDefault from "SettingLayout" /* 16844 */;
+import AgeNoticeAgeGroupHeader2 from "AgeNoticeAgeGroupHeader" /* 16883 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -42,7 +42,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/age_group/native/SettingsAgeGroupScreen.tsx");
 
 export default function SettingsAgeGroupScreen() {
-  isAgeNoticeSettingsEnabled = isAgeNoticeSettingsEnabled(16837).useIsAgeNoticeSettingsEnabled();
+  isAgeNoticeSettingsEnabled = isAgeNoticeSettingsEnabled(16840).useIsAgeNoticeSettingsEnabled();
   items = [isAgeNoticeSettingsEnabled];
   const node = noop.useMemo(() => {
     const obj2 = { sections: null, ListHeaderComponent: null };

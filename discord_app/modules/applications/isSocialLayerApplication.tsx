@@ -1,6 +1,6 @@
-// === Module 13715: isSocialLayerApplication ===
+// === Module 13717: isSocialLayerApplication ===
 
-// Module 13715 (isSocialLayerApplication)
+// Module 13717 (isSocialLayerApplication)
 import Constants from "Constants" /* 1071 */;
 import scopes2 from "scopes" /* 5946 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;

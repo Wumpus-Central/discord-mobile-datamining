@@ -1,6 +1,6 @@
-// === Module 14540: useIsVoiceChannelFull ===
+// === Module 14542: useIsVoiceChannelFull ===
 
-// Module 14540 (useIsVoiceChannelFull)
+// Module 14542 (useIsVoiceChannelFull)
 import ChannelUtils from "ChannelUtils" /* 5918 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

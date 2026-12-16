@@ -1,6 +1,6 @@
-// === Module 14776: StartStageChannelModal ===
+// === Module 14778: StartStageChannelModal ===
 
-// Module 14776 (StartStageChannelModal)
+// Module 14778 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -14,7 +14,7 @@ import Pressables from "Pressables" /* 6936 */;
 import _modDef7529 from "module_7529" /* 7529 */;
 import HotspotStore2 from "HotspotStore" /* 7794 */;
 import Form from "Form" /* 8325 */;
-import StageSparkleDefault from "StageSparkle" /* 9373 */;
+import StageSparkleDefault from "StageSparkle" /* 9375 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

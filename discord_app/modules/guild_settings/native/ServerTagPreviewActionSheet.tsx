@@ -1,15 +1,15 @@
-// === Module 15482: ServerTagPreviewActionSheet ===
+// === Module 15484: ServerTagPreviewActionSheet ===
 
-// Module 15482 (ServerTagPreviewActionSheet)
+// Module 15484 (ServerTagPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9300 */;
-import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15483 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9302 */;
+import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15485 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildProfileFetchStatus = fn(9298).GuildProfileFetchStatus;
+const GuildProfileFetchStatus = fn(9300).GuildProfileFetchStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5310);
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/native/ServerT
 export default function ServerTagPreviewActionSheet(guildId) {
   guildId = guildId.guildId;
   const tmp = closure_8();
-  const guildProfile1 = guildId(9299).useGuildProfile(guildId);
+  const guildProfile1 = guildId(9301).useGuildProfile(guildId);
   let guildProfile = guildProfile1.guildProfile;
   items = [guildId];
   const effect = noop.useEffect(() => {

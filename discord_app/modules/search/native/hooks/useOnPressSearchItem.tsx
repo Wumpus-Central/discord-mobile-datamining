@@ -1,20 +1,20 @@
-// === Module 19727: useOnPressSearchItem ===
+// === Module 19732: useOnPressSearchItem ===
 
-// Module 19727 (useOnPressSearchItem)
+// Module 19732 (useOnPressSearchItem)
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12028 */;
-import TrackingDefault from "Tracking" /* 12050 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12059 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12030 */;
+import TrackingDefault from "Tracking" /* 12052 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12061 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8515 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import SearchQueryStore from "SearchQueryStore" /* 12043 */;
+import SearchQueryStore from "SearchQueryStore" /* 12045 */;
 
 const require = globalThis.__r;
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -93,10 +93,10 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
     }
   }
 };
-const SearchConstants = fn(9188);
+const SearchConstants = fn(9190);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(19728).SearchNavigatorScreens;
-const SearchFilterAddLocations = fn(9187).SearchFilterAddLocations;
+const SearchNavigatorScreens = fn(19733).SearchNavigatorScreens;
+const SearchFilterAddLocations = fn(9189).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
 const StaticChannelRoute = fn(5168).StaticChannelRoute;
@@ -536,11 +536,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(12028).delayUntilNavigationComplete(() => {
+      const result = searchContext(12030).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(12028);
+      let obj2 = searchContext(12030);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

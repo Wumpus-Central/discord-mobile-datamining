@@ -1,6 +1,6 @@
-// === Module 11571: MediaKeyboardUtils ===
+// === Module 11573: MediaKeyboardUtils ===
 
-// Module 11571 (MediaKeyboardUtils)
+// Module 11573 (MediaKeyboardUtils)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -11,9 +11,9 @@ import UploadPlatform from "UploadPlatform" /* 6640 */;
 import uploader_UploadUtils from "uploader/UploadUtils" /* 6649 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6651 */;
 import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6659 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11572 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11597 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10067 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11574 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11599 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -90,7 +90,7 @@ let closure_23 = async function _handleAttachFile(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -404,8 +404,8 @@ function handleViewAllDialog(arg0) {
                         tmp2 = someResult;
                       }
                       if (!tmp2) {
-                        c1(10065).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                        const obj = c1(10065);
+                        c1(10067).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                        const obj = c1(10067);
                       }
                     });
                   }
@@ -760,13 +760,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F146877 */ function() { ... });
+                              someResult = assets.some(/* F146951 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10065).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10065);
+                            c1(10067).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10067);
                           }
                         });
                       }
@@ -1134,13 +1134,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F146877 */ function() { ... });
+                              someResult = assets.some(/* F146951 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10065).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10065);
+                            c1(10067).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10067);
                           }
                         });
                       }

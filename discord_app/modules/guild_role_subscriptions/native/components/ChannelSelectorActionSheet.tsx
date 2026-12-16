@@ -1,14 +1,14 @@
-// === Module 21129: ChannelSelectorActionSheet ===
+// === Module 21134: ChannelSelectorActionSheet ===
 
-// Module 21129 (ChannelSelectorActionSheet)
+// Module 21134 (ChannelSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import useChannelName from "useChannelName" /* 5927 */;
-import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9280 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9285 */;
+import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9282 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9287 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -25,7 +25,7 @@ function ChannelRow(channel) {
   ({ selected, guild, start, end } = channel);
   let str = onChannelSelected(5927)(channel);
   items = [onChannelSelected, channel];
-  const channelIconComponentOrDefault = channel(17514).getChannelIconComponentOrDefault(channel, guild);
+  const channelIconComponentOrDefault = channel(17517).getChannelIconComponentOrDefault(channel, guild);
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onChannelSelected(channel);
@@ -125,7 +125,7 @@ export default function ChannelSelectorActionSheet(guildId) {
   if (!hideCreateChannel) {
     const obj7 = { style: tmp.createChannelRow, children: null };
     const obj8 = { start: true, end: true, icon: null, label: null, onPress: null };
-    const obj9 = { IconComponent: tmp6(13918).PlusMediumIcon };
+    const obj9 = { IconComponent: tmp6(13920).PlusMediumIcon };
     obj8.icon = closure_13(tmp6(6927).TableRow.Icon, obj9);
     const intl3 = tmp6(1114).intl;
     obj8.label = intl3.string(tmp6(1114).t.d7AN7W);
@@ -142,7 +142,7 @@ export default function ChannelSelectorActionSheet(guildId) {
         }
         const obj = onChannelSelected(dependencyMap[30]);
       };
-      obj2.pushLazy(asyncRequireImpl(9277, dependencyMap.paths), obj3, CreateChannelModalActionCreatorsDefault.CREATE_CHANNEL_MODAL_KEY);
+      obj2.pushLazy(asyncRequireImpl(9279, dependencyMap.paths), obj3, CreateChannelModalActionCreatorsDefault.CREATE_CHANNEL_MODAL_KEY);
     };
     obj7.children = closure_13(tmp6(6927).TableRow, obj8);
     tmp9Result = closure_13(tmp10, obj7);

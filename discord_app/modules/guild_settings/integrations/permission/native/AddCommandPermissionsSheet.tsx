@@ -1,11 +1,11 @@
-// === Module 20880: AddCommandPermissionsSheet ===
+// === Module 20885: AddCommandPermissionsSheet ===
 
-// Module 20880 (AddCommandPermissionsSheet)
+// Module 20885 (AddCommandPermissionsSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 6926 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20875 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20880 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 
@@ -91,7 +91,7 @@ export default function AddCommandPermissionsSheet(guildId) {
   items = [c4];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
-  const tmp6 = stateFromStores(20881)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
+  const tmp6 = stateFromStores(20886)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
   ({ filteredResults, onSelect: c2, isSelected } = tmp6);
   ({ submit: c4, maximumPermissionsSelected } = tmp6);
   if (null == stateFromStores) {

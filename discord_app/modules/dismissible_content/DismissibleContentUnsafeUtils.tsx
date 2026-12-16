@@ -159,7 +159,7 @@ let closure_7 = async function _UNSAFE_markDismissibleContentAsDismissed(arg0) {
           closure_130_1 = obj6;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

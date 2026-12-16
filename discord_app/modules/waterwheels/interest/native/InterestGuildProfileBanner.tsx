@@ -1,12 +1,12 @@
-// === Module 18704: InterestGuildProfileBanner ===
+// === Module 18693: InterestGuildProfileBanner ===
 
-// Module 18704 (InterestGuildProfileBanner)
+// Module 18693 (InterestGuildProfileBanner)
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import VideoBackground from "VideoBackground" /* 8969 */;
-import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9465 */;
+import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9467 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 

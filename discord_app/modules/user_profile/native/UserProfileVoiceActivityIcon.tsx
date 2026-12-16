@@ -1,6 +1,6 @@
-// === Module 10727: UserProfileVoiceActivityIcon ===
+// === Module 10729: UserProfileVoiceActivityIcon ===
 
-// Module 10727 (UserProfileVoiceActivityIcon)
+// Module 10729 (UserProfileVoiceActivityIcon)
 import isRoleRequiredDefault from "isRoleRequired" /* 6857 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -58,5 +58,5 @@ export default function UserProfileVoiceActivityIcon(channel) {
     }
   }
   const merged5 = Object.assign(merged);
-  return jsx(channel(9192).PhoneCallIcon, {});
+  return jsx(channel(9194).PhoneCallIcon, {});
 };

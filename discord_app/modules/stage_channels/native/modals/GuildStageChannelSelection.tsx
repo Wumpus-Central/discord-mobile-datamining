@@ -1,6 +1,6 @@
-// === Module 14779: GuildStageChannelSelection ===
+// === Module 14781: GuildStageChannelSelection ===
 
-// Module 14779 (GuildStageChannelSelection)
+// Module 14781 (GuildStageChannelSelection)
 import util from "util" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2025 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
@@ -45,7 +45,7 @@ export default function GuildStageChannelSelection(channel) {
       id = channel.id;
     }
     obj3.selectedItem = id;
-    obj2.openLazy(asyncRequireImpl(9255, dependencyMap.paths), "SelectUpdatesChannel", obj3);
+    obj2.openLazy(asyncRequireImpl(9257, dependencyMap.paths), "SelectUpdatesChannel", obj3);
   }
   function renderChannelHook(children, key) {
     return jsx(channel(handleSelectChannel[12]).Text, { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children }, key);

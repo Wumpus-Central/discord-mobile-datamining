@@ -1,11 +1,11 @@
-// === Module 16972: SensitiveContentFilterSetting ===
+// === Module 16975: SensitiveContentFilterSetting ===
 
-// Module 16972 (SensitiveContentFilterSetting)
+// Module 16975 (SensitiveContentFilterSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6876 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

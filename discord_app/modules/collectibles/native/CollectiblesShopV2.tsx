@@ -1,18 +1,18 @@
-// === Module 18160: CollectiblesShopV2 ===
+// === Module 18163: CollectiblesShopV2 ===
 
-// Module 18160 (CollectiblesShopV2)
+// Module 18163 (CollectiblesShopV2)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2194 */;
 import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8477 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9629 */;
-import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9645 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9659 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10209 */;
-import takeWhileDefault from "takeWhile" /* 18167 */;
-import ShopCategory from "ShopCategory" /* 18171 */;
-import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18173 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9631 */;
+import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9647 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9661 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10211 */;
+import takeWhileDefault from "takeWhile" /* 18170 */;
+import ShopCategory from "ShopCategory" /* 18174 */;
+import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18176 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5834 */;
@@ -550,7 +550,7 @@ function CollectiblesShopInternal(analyticsSource) {
     }
   }, items22);
   const callback6 = obj5.useCallback((type) => type.type, []);
-  onNavigateAway(screen[43])({ currentScreen: screen });
+  onNavigateAway(screen[43])({ currentScreen: screen, sessionId });
   if (null == currentUserIfAvailable) {
     return null;
   } else {

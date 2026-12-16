@@ -1,15 +1,15 @@
-// === Module 18046: PhoenixSetting ===
+// === Module 18049: PhoenixSetting ===
 
-// Module 18046 (PhoenixSetting)
+// Module 18049 (PhoenixSetting)
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import _modDef4931 from "module_4931" /* 4931 */;
 import Badge from "Badge" /* 6943 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8840 */;
-import FireIcon from "FireIcon" /* 14749 */;
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 18048 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import FireIcon from "FireIcon" /* 14751 */;
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 18051 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

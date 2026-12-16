@@ -1,24 +1,24 @@
-// === Module 17452: QuestDockInsetHeaderBody ===
+// === Module 17455: QuestDockInsetHeaderBody ===
 
-// Module 17452 (QuestDockInsetHeaderBody)
+// Module 17455 (QuestDockInsetHeaderBody)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 14693 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14694 */;
-import QuestDockHooks from "QuestDockHooks" /* 17326 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17405 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17408 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17428 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17453 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 14695 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14696 */;
+import QuestDockHooks from "QuestDockHooks" /* 17329 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17408 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17411 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17431 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17456 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const QuestsExperimentLocations = fn(6176).QuestsExperimentLocations;
-const QuestDockConstants = fn(17329);
+const QuestDockConstants = fn(17332);
 const QUEST_DOCK_EXPANDED_PADDING_BOTTOM = QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_BOTTOM;
 ({ QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } = QuestDockConstants);
 const jsxProd = fn(21);

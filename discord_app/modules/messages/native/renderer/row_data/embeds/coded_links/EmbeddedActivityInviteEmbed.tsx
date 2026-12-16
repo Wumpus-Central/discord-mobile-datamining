@@ -1,6 +1,6 @@
-// === Module 15027: EmbeddedActivityInviteEmbed ===
+// === Module 15029: EmbeddedActivityInviteEmbed ===
 
-// Module 15027 (EmbeddedActivityInviteEmbed)
+// Module 15029 (EmbeddedActivityInviteEmbed)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import useChannelName from "useChannelName" /* 5927 */;
@@ -8,7 +8,7 @@ import InviteTargetTypes from "InviteTargetTypes" /* 5943 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7869 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8521 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15028 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15030 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7870 */;
@@ -22,7 +22,7 @@ import UserStore from "UserStore" /* 1390 */;
 require = fn;
 const Image = fn(17).Image;
 const FetchState = fn(7870).FetchState;
-const CodedLinkExtendedType = fn(13092).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13094).CodedLinkExtendedType;
 let closure_15 = ["embedded_cover"];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/EmbeddedActivityInviteEmbed.tsx");

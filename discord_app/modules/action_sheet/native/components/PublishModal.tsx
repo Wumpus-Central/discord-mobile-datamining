@@ -1,9 +1,9 @@
-// === Module 12229: PublishModal ===
+// === Module 12231: PublishModal ===
 
-// Module 12229 (PublishModal)
+// Module 12231 (PublishModal)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import useChannelFollowerStatsDefault from "useChannelFollowerStats" /* 12230 */;
+import useChannelFollowerStatsDefault from "useChannelFollowerStats" /* 12232 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

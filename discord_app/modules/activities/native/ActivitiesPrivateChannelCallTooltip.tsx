@@ -1,6 +1,6 @@
-// === Module 13945: ActivitiesPrivateChannelCallTooltip ===
+// === Module 13947: ActivitiesPrivateChannelCallTooltip ===
 
-// Module 13945 (ActivitiesPrivateChannelCallTooltip)
+// Module 13947 (ActivitiesPrivateChannelCallTooltip)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;

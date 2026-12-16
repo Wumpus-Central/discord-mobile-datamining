@@ -1,6 +1,6 @@
-// === Module 9365: SegmentedControlItem ===
+// === Module 9367: SegmentedControlItem ===
 
-// Module 9365 (SegmentedControlItem)
+// Module 9367 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;

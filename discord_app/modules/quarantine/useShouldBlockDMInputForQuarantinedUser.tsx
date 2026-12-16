@@ -1,6 +1,6 @@
-// === Module 13544: useShouldBlockDMInputForQuarantinedUser ===
+// === Module 13546: useShouldBlockDMInputForQuarantinedUser ===
 
-// Module 13544 (useShouldBlockDMInputForQuarantinedUser)
+// Module 13546 (useShouldBlockDMInputForQuarantinedUser)
 import MessageStore from "MessageStore" /* 6238 */;
 
 const require = globalThis.__r;

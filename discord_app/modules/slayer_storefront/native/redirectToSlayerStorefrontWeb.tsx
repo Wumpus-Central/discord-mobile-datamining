@@ -1,6 +1,6 @@
-// === Module 10637: redirectToSlayerStorefrontWeb ===
+// === Module 10639: redirectToSlayerStorefrontWeb ===
 
-// Module 10637 (redirectToSlayerStorefrontWeb)
+// Module 10639 (redirectToSlayerStorefrontWeb)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -39,7 +39,7 @@ let closure_6 = async function _redirectToSlayerStorefrontWeb(arg0) {
           closure_129_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

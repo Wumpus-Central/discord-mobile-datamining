@@ -1,6 +1,6 @@
-// === Module 12150: NsfwGateGuildAlert ===
+// === Module 12152: NsfwGateGuildAlert ===
 
-// Module 12150 (NsfwGateGuildAlert)
+// Module 12152 (NsfwGateGuildAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useAlertStore from "useAlertStore" /* 5753 */;
 import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7801 */;

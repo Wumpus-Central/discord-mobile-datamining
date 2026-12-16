@@ -1,9 +1,9 @@
-// === Module 17910: DoubleCheckmarkIcon ===
+// === Module 17913: DoubleCheckmarkIcon ===
 
-// Module 17910 (DoubleCheckmarkIcon)
+// Module 17913 (DoubleCheckmarkIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod17911 from "module_17911" /* 17911 */;
+import _mod17914 from "module_17914" /* 17914 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DoubleCheckmarkIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17911, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17914, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

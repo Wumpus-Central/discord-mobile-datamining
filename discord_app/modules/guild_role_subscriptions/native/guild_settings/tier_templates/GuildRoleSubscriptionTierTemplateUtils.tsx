@@ -1,6 +1,6 @@
-// === Module 21159: GuildRoleSubscriptionTierTemplateUtils ===
+// === Module 21164: GuildRoleSubscriptionTierTemplateUtils ===
 
-// Module 21159 (GuildRoleSubscriptionTierTemplateUtils)
+// Module 21164 (GuildRoleSubscriptionTierTemplateUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import TextLockIcon from "TextLockIcon" /* 6873 */;
 import ImageLockIcon from "ImageLockIcon" /* 6880 */;

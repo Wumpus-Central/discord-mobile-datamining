@@ -1,6 +1,6 @@
-// === Module 19420: useConjureCopyBarState ===
+// === Module 19425: useConjureCopyBarState ===
 
-// Module 19420 (useConjureCopyBarState)
+// Module 19425 (useConjureCopyBarState)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import noop from "module_19" /* 19 */;
@@ -13,25 +13,25 @@ let closure_5 = fn(7943).dismissConjureUpstreamUpdate;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/useConjureCopyBarState.tsx");
 
-export default function useConjureCopyBarState(arg0) {
-  _require = arg0;
-  items = [onDismiss];
-  const items1 = [arg0];
+export default function useConjureCopyBarState(projectId) {
+  _require = projectId;
+  items = [stateFromStores1];
+  const items1 = [projectId];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ConjureManagedCopyStore.getCopy(closure_0), items1);
   let obj = require("initialize");
-  const items2 = [onDismiss];
-  const items3 = [arg0];
-  stateFromStores1 = require("initialize").useStateFromStores(items2, () => ConjureManagedCopyStore.getLastSync(closure_0), items3);
-  let obj2 = require("initialize");
-  const items4 = [onDismiss];
-  const items5 = [arg0];
-  const stateFromStores2 = require("initialize").useStateFromStores(items4, () => ConjureManagedCopyStore.getUpstreamUpdate(closure_0), items5);
-  const items6 = [arg0];
-  onDismiss = stateFromStores2.useCallback(() => {
-    closure_5(closure_0);
-  }, items6);
-  const items7 = [stateFromStores, onDismiss, stateFromStores1, stateFromStores2];
-  return stateFromStores2.useMemo(() => {
+  const conjureCopyLastSync = require("useConjureManagedCopy").useConjureCopyLastSync(projectId);
+  lastSync = conjureCopyLastSync.lastSync;
+  const manualPublish = conjureCopyLastSync.manualPublish;
+  let obj2 = require("useConjureManagedCopy");
+  const items2 = [stateFromStores1];
+  const items3 = [projectId];
+  stateFromStores1 = require("initialize").useStateFromStores(items2, () => ConjureManagedCopyStore.getUpstreamUpdate(closure_0), items3);
+  const items4 = [projectId];
+  const onDismiss = manualPublish.useCallback(() => {
+    onDismiss(closure_0);
+  }, items4);
+  const items5 = [stateFromStores, onDismiss, lastSync, manualPublish, stateFromStores1];
+  return manualPublish.useMemo(() => {
     if (null != stateFromStores) {
       const sourceName = stateFromStores.sourceName;
       if (stateFromStores.updatesPaused) {
@@ -50,8 +50,8 @@ export default function useConjureCopyBarState(arg0) {
         return obj2;
       } else {
         let status;
-        if (stateFromStores1 != null) {
-          status = stateFromStores1.status;
+        if (lastSync != null) {
+          status = lastSync.status;
         }
         if ("held" === status) {
           const obj4 = { tone: "warning", title: null, subtitle: null, action: null, onDismiss: null };
@@ -64,10 +64,12 @@ export default function useConjureCopyBarState(arg0) {
           obj5.prompt = intl15.string(_modDef4451.setC1f);
           obj4.action = obj5;
           return obj4;
+        } else if (manualPublish) {
+          return null;
         } else {
           let status1;
-          if (stateFromStores1 != null) {
-            status1 = stateFromStores1.status;
+          if (lastSync != null) {
+            status1 = lastSync.status;
           }
           if ("failed" === status1) {
             const obj6 = { tone: "critical", title: null, subtitle: null, action: null, onDismiss: null };
@@ -82,17 +84,17 @@ export default function useConjureCopyBarState(arg0) {
             return obj6;
           } else {
             let lastUpdatedAtMs;
-            if (stateFromStores1 != null) {
-              lastUpdatedAtMs = stateFromStores1.lastUpdatedAtMs;
+            if (lastSync != null) {
+              lastUpdatedAtMs = lastSync.lastUpdatedAtMs;
             }
             if (lastUpdatedAtMs == null) {
               let status2;
-              if (stateFromStores1 != null) {
-                status2 = stateFromStores1.status;
+              if (lastSync != null) {
+                status2 = lastSync.status;
               }
               let atMs = null;
               if ("updated" === status2) {
-                atMs = stateFromStores1.atMs;
+                atMs = lastSync.atMs;
               }
               lastUpdatedAtMs = atMs;
             }
@@ -100,8 +102,8 @@ export default function useConjureCopyBarState(arg0) {
               const _Date2 = Date;
               const date = new Date(lastUpdatedAtMs);
               let status3;
-              if (stateFromStores1 != null) {
-                status3 = stateFromStores1.status;
+              if (lastSync != null) {
+                status3 = lastSync.status;
               }
               let str4 = "neutral";
               if ("updated" === status3) {
@@ -140,14 +142,14 @@ export default function useConjureCopyBarState(arg0) {
       }
     } else {
       let tmp22 = null;
-      if (null != stateFromStores2) {
+      if (null != stateFromStores1) {
         const obj = { tone: "info", title: null, subtitle: null, action: null, onDismiss: null };
         const intl = util.intl;
         obj.title = intl.string(_modDef4451.UEv41P);
         let toLocaleStringResult1 = null;
-        if (null != stateFromStores2.updatedAtMs) {
+        if (null != stateFromStores1.updatedAtMs) {
           const _Date = Date;
-          const date1 = new Date(stateFromStores2.updatedAtMs);
+          const date1 = new Date(stateFromStores1.updatedAtMs);
           toLocaleStringResult1 = date1.toLocaleString(util.intl.currentLocale, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
         }
         obj.subtitle = toLocaleStringResult1;
@@ -162,5 +164,5 @@ export default function useConjureCopyBarState(arg0) {
       }
       return tmp22;
     }
-  }, items7);
+  }, items5);
 };

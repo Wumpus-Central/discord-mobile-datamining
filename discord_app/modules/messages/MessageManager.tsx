@@ -1,6 +1,6 @@
-// === Module 9127: MessageManager ===
+// === Module 9129: MessageManager ===
 
-// Module 9127 (MessageManager)
+// Module 9129 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,10 +14,10 @@ import ChannelMessagesDefault from "ChannelMessages" /* 6627 */;
 import Client from "Client" /* 6629 */;
 import isChangelogChannelDefault from "isChangelogChannel" /* 8056 */;
 import SidebarActionTypes from "SidebarActionTypes" /* 8383 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9128 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
-import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9159 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9160 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9130 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9160 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9161 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9162 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;

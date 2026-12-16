@@ -1,6 +1,6 @@
-// === Module 19589: ConjureIdeaCards ===
+// === Module 19594: ConjureIdeaCards ===
 
-// Module 19589 (ConjureIdeaCards)
+// Module 19594 (ConjureIdeaCards)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
@@ -13,7 +13,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const createStyles = fn(5310);
-let obj2 = { ideaCards: { gap: fn(19457).BLOCK_GAP } };
+let obj2 = { ideaCards: { gap: fn(19462).BLOCK_GAP } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/plan/native/ConjureIdeaCards.tsx");

@@ -1,18 +1,18 @@
-// === Module 18667: useGuildActionRows ===
+// === Module 18671: useGuildActionRows ===
 
-// Module 18667 (useGuildActionRows)
+// Module 18671 (useGuildActionRows)
 import useIsNewMemberDefault from "useIsNewMember" /* 7837 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12083 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13458 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13620 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18622 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12085 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13460 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13622 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18626 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelListGuildActionRow = fn(9880).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9882).ChannelListGuildActionRow;
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/useGuildActionRows.tsx");

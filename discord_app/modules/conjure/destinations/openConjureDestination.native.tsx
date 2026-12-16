@@ -1,10 +1,10 @@
-// === Module 10908: openConjureDestination ===
+// === Module 10910: openConjureDestination ===
 
-// Module 10908 (openConjureDestination)
+// Module 10910 (openConjureDestination)
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 10909 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 10911 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -33,5 +33,5 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
   obj = openConjureDestinationShared;
 }
 export function openConjurePatchNotesEditor(editorProps) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10913, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10915, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
 }

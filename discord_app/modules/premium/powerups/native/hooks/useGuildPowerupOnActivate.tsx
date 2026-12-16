@@ -1,6 +1,6 @@
-// === Module 13646: useGuildPowerupOnActivate ===
+// === Module 13648: useGuildPowerupOnActivate ===
 
-// Module 13646 (useGuildPowerupOnActivate)
+// Module 13648 (useGuildPowerupOnActivate)
 import BoostingActionCreators from "BoostingActionCreators" /* 6163 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8590 */;
 import noop from "module_19" /* 19 */;
@@ -68,7 +68,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
               analyticsLocations,
               guildId: stateFromStores.id,
               onBack() {
-                        return PERK(5878).popWithKey(diff(10330).PREMIUM_KEY);
+                        return PERK(5878).popWithKey(diff(10332).PREMIUM_KEY);
                       },
               onPaymentSuccess() {
                         const availableGuildBoostSlots = GuildBoostingUtils.getAvailableGuildBoostSlots(GuildBoostSlotStore.boostSlots);
@@ -88,7 +88,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
                         }
                       },
               onPaymentDismiss() {
-                        return PERK(5878).popWithKey(diff(10330).PREMIUM_KEY);
+                        return PERK(5878).popWithKey(diff(10332).PREMIUM_KEY);
                       }
             };
             const result = tmp17(onToggle[13]).launchGuildBoostFlowOrAlert(obj3);

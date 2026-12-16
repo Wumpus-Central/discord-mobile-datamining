@@ -1,22 +1,22 @@
-// === Module 18386: AuthManager ===
+// === Module 18390: AuthManager ===
 
-// Module 18386 (AuthManager)
+// Module 18390 (AuthManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13508 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15395 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18393 */;
+import transitionToGuild from "transitionToGuild" /* 9090 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13510 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15397 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18397 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LifecycleManager from "LifecycleManager" /* 2128 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_4, Keyboard: hasOwnProperty } = get_ActivityIndicator);
-const PermissionStateType = fn(13501).PermissionStateType;
+const PermissionStateType = fn(13503).PermissionStateType;
 const ME = fn(1071).ME;
 let closure_8 = fn(6652).NotificationAuthorizationStatus;
-const NewUserTypes = fn(13824).NewUserTypes;
+const NewUserTypes = fn(13826).NewUserTypes;
 let closure_10 = { REGISTER: "register", LOGIN: "login" };
 let c11 = null;
 class AuthManager extends tmp3 {
@@ -79,8 +79,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18387).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18387);
+          const result = applyArgumentsResult(18391).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18391);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;
@@ -107,18 +107,18 @@ class AuthManager extends tmp3 {
     };
     applyArgumentsResult.handleRegisterComplete = function handleRegisterComplete() {
       if (!obj.hasDeferredInvite()) {
-        applyArgumentsResult(13911).setNewUser(constants.ORGANIC_REGISTERED);
-        const tmpResult = applyArgumentsResult(13911);
+        applyArgumentsResult(13913).setNewUser(constants.ORGANIC_REGISTERED);
+        const tmpResult = applyArgumentsResult(13913);
       }
-      obj = applyArgumentsResult(10805);
+      obj = applyArgumentsResult(10807);
       const result = MobileOnboardingFrictionExperimentDefault.trackMobileOnboardingFrictionExposure("AuthManager");
-      applyArgumentsResult(13823).startOnboarding();
-      const tmpResult2 = applyArgumentsResult(13823);
+      applyArgumentsResult(13825).startOnboarding();
+      const tmpResult2 = applyArgumentsResult(13825);
     };
     applyArgumentsResult.handleLoginWithConnection = function handleLoginWithConnection() {
       const result = applyArgumentsResult.handlePushNotificationOptIn(() => {
-        closure_1_0(9088).transitionToGuild(closure_1_7);
-        const obj = closure_1_0(9088);
+        closure_1_0(9090).transitionToGuild(closure_1_7);
+        const obj = closure_1_0(9090);
         closure_1_1(572).dispatch({ type: "DEFERRED_INVITE_SHOW" });
       });
     };

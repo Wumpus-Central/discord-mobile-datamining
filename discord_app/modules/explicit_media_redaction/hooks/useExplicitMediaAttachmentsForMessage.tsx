@@ -1,6 +1,6 @@
-// === Module 12237: useExplicitMediaAttachmentsForMessage ===
+// === Module 12239: useExplicitMediaAttachmentsForMessage ===
 
-// Module 12237 (useExplicitMediaAttachmentsForMessage)
+// Module 12239 (useExplicitMediaAttachmentsForMessage)
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8742 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8747 */;
 import MessageStore from "MessageStore" /* 6238 */;

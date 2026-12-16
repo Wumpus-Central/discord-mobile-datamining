@@ -1,9 +1,9 @@
-// === Module 18436: ChannelUnreadBadge ===
+// === Module 18440: ChannelUnreadBadge ===
 
-// Module 18436 (ChannelUnreadBadge)
+// Module 18440 (ChannelUnreadBadge)
 import useFontScale from "useFontScale" /* 5852 */;
-import shared_components_Badge from "shared_components/Badge" /* 9179 */;
-import ChannelListLayout from "ChannelListLayout" /* 11044 */;
+import shared_components_Badge from "shared_components/Badge" /* 9181 */;
+import ChannelListLayout from "ChannelListLayout" /* 11046 */;
 import noop from "module_19" /* 19 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;

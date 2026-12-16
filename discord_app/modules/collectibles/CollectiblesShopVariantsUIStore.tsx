@@ -1,6 +1,6 @@
-// === Module 9616: CollectiblesShopVariantsUIStore ===
+// === Module 9618: CollectiblesShopVariantsUIStore ===
 
-// Module 9616 (CollectiblesShopVariantsUIStore)
+// Module 9618 (CollectiblesShopVariantsUIStore)
 import _mod5226 from "module_5226" /* 5226 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
 import identity from "module_1261" /* 1261 */;

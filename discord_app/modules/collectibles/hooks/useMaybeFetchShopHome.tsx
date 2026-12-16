@@ -1,6 +1,6 @@
-// === Module 18162: useMaybeFetchShopHome ===
+// === Module 18165: useMaybeFetchShopHome ===
 
-// Module 18162 (useMaybeFetchShopHome)
+// Module 18165 (useMaybeFetchShopHome)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
 import _slicedToArray from "module_32" /* 32 */;

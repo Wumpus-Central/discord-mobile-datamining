@@ -1,12 +1,12 @@
-// === Module 15709: LocalVoiceStateManager ===
+// === Module 15711: LocalVoiceStateManager ===
 
-// Module 15709 (LocalVoiceStateManager)
+// Module 15711 (LocalVoiceStateManager)
 import FlagUtils from "FlagUtils" /* 1408 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import isClipsEnabled from "isClipsEnabled" /* 15653 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15710 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15712 */;
+import isClipsEnabled from "isClipsEnabled" /* 15655 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15712 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15714 */;
 import PassTheControllerStore from "PassTheControllerStore" /* 5886 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5710 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -14,7 +14,7 @@ import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 import RTCRegionStore from "RTCRegionStore" /* 5614 */;
-import StateManager from "StateManager" /* 15707 */;
+import StateManager from "StateManager" /* 15709 */;
 
 require = fn;
 const Constants = fn(1071);

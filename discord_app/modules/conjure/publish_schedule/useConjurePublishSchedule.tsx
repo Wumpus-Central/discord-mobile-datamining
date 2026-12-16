@@ -1,6 +1,6 @@
-// === Module 19288: useConjurePublishSchedule ===
+// === Module 19322: useConjurePublishSchedule ===
 
-// Module 19288 (useConjurePublishSchedule)
+// Module 19322 (useConjurePublishSchedule)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

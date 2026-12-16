@@ -1,6 +1,6 @@
-// === Module 11135: ForumPostRecentMessageStore ===
+// === Module 11137: ForumPostRecentMessageStore ===
 
-// Module 11135 (ForumPostRecentMessageStore)
+// Module 11137 (ForumPostRecentMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

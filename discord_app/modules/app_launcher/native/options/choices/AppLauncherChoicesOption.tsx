@@ -1,6 +1,6 @@
-// === Module 13302: AppLauncherChoicesOption ===
+// === Module 13304: AppLauncherChoicesOption ===
 
-// Module 13302 (AppLauncherChoicesOption)
+// Module 13304 (AppLauncherChoicesOption)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
@@ -62,7 +62,7 @@ export default function AppLauncherChoicesOption(option) {
       onSelect(choice);
     };
     obj3.onDismiss = onDismissChoicesSheet;
-    obj2.openLazy(asyncRequireImpl(13303, dependencyMap.paths), "AppLauncherChoicesActionSheet", obj3);
+    obj2.openLazy(asyncRequireImpl(13305, dependencyMap.paths), "AppLauncherChoicesActionSheet", obj3);
   }, items);
   const tmp = closure_6();
   const animationDelayedAutoFocus = option(onSelect[9]).useAnimationDelayedAutoFocus(autoFocus, callback);

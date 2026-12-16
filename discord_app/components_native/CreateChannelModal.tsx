@@ -1,6 +1,6 @@
-// === Module 9277: CreateChannelModal ===
+// === Module 9279: CreateChannelModal ===
 
-// Module 9277 (CreateChannelModal)
+// Module 9279 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -15,8 +15,8 @@ import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import FormRadio from "FormRadio" /* 7020 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;
 import Form from "Form" /* 8325 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9285 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9288 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9287 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9290 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

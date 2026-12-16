@@ -1,6 +1,6 @@
-// === Module 14115: badgeDetailsCtas ===
+// === Module 14117: badgeDetailsCtas ===
 
-// Module 14115 (badgeDetailsCtas)
+// Module 14117 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import util from "util" /* 1114 */;
@@ -12,9 +12,9 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import BadgeId from "BadgeId" /* 8867 */;
-import QuestsEligibility from "QuestsEligibility" /* 9804 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10555 */;
+import QuestsEligibility from "QuestsEligibility" /* 9806 */;
+import QuestUtils from "QuestUtils" /* 9811 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10557 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

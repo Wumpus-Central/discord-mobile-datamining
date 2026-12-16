@@ -1,6 +1,6 @@
-// === Module 9346: BellIcon ===
+// === Module 9348: BellIcon ===
 
-// Module 9346 (BellIcon)
+// Module 9348 (BellIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
 import _mod8526 from "module_8526" /* 8526 */;

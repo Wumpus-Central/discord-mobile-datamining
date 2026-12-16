@@ -1,11 +1,11 @@
-// === Module 20820: GuildSettingsModalStickers ===
+// === Module 20825: GuildSettingsModalStickers ===
 
-// Module 20820 (GuildSettingsModalStickers)
+// Module 20825 (GuildSettingsModalStickers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GuildBoostingUtils2 from "GuildBoostingUtils" /* 8590 */;
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20824 */;
-import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20831 */;
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20829 */;
+import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20836 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -31,21 +31,21 @@ let items = [obj, , , ];
 let obj2 = { tier: BoostedGuildTiers.TIER_1, title: null, IconComponent: null, numSlots: null };
 let intl2 = fn(1114).intl;
 obj2.title = intl2.string(fn(1114).t.nzXtaS);
-obj2.IconComponent = fn(20821).BoostGemOutlineIcon;
+obj2.IconComponent = fn(20826).BoostGemOutlineIcon;
 GuildBoostingUtils = fn(8590);
 obj2.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.TIER_1);
 items[1] = obj2;
 let obj4 = { tier: BoostedGuildTiers.TIER_2, title: null, IconComponent: null, numSlots: null };
 let intl3 = fn(1114).intl;
 obj4.title = intl3.string(fn(1114).t["h33/uW"]);
-obj4.IconComponent = fn(10221).BoostGemIcon;
+obj4.IconComponent = fn(10223).BoostGemIcon;
 GuildBoostingUtils = fn(8590);
 obj4.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.TIER_2);
 items[2] = obj4;
 let obj6 = { tier: BoostedGuildTiers.TIER_3, title: null, IconComponent: null, numSlots: null };
 const intl4 = fn(1114).intl;
 obj6.title = intl4.string(fn(1114).t.BfF6ED);
-obj6.IconComponent = fn(14286).BoostTier3Icon;
+obj6.IconComponent = fn(14288).BoostTier3Icon;
 GuildBoostingUtils = fn(8590);
 obj6.numSlots = GuildBoostingUtils.getIncrementalStickerCountForTier(BoostedGuildTiers.TIER_3);
 items[3] = obj6;

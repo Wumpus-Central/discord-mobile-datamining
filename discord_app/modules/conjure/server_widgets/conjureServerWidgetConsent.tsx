@@ -1,15 +1,15 @@
-// === Module 15996: conjureServerWidgetConsent ===
+// === Module 15998: conjureServerWidgetConsent ===
 
-// Module 15996 (conjureServerWidgetConsent)
+// Module 15998 (conjureServerWidgetConsent)
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15090 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15091 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15092 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15093 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserProfileStore from "UserProfileStore" /* 7923 */;
-import WidgetStore from "WidgetStore" /* 15083 */;
+import WidgetStore from "WidgetStore" /* 15085 */;
 import UserStore from "UserStore" /* 1390 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10911 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10913 */;
 
 const require = globalThis.__r;
 
@@ -310,7 +310,7 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
           closure_132_5 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {

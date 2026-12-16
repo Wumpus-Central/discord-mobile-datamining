@@ -1,6 +1,6 @@
-// === Module 10759: openChannelLongPressActionSheet ===
+// === Module 10761: openChannelLongPressActionSheet ===
 
-// Module 10759 (openChannelLongPressActionSheet)
+// Module 10761 (openChannelLongPressActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import size from "module_2" /* 2 */;
 
@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/channel/native/openChannelLon
 
 export function openChannelLongPressActionSheet(id) {
   const combined = "ChannelLongPress-" + id;
-  ActionSheetActionCreatorsDefault.openLazy(combined(2126)(10760, dependencyMap.paths), combined, {
+  ActionSheetActionCreatorsDefault.openLazy(combined(2126)(10762, dependencyMap.paths), combined, {
     channelId: id,
     onClose() {
       ActionSheetActionCreatorsDefault.hideActionSheet(combined);

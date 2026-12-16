@@ -1,11 +1,11 @@
-// === Module 9273: EditGuildEventChannelSelection ===
+// === Module 9275: EditGuildEventChannelSelection ===
 
-// Module 9273 (EditGuildEventChannelSelection)
+// Module 9275 (EditGuildEventChannelSelection)
 import util from "util" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2025 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import StageChannelUpsellDefault from "StageChannelUpsell" /* 9274 */;
+import StageChannelUpsellDefault from "StageChannelUpsell" /* 9276 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -30,11 +30,11 @@ export default function EditGuildEventChannelSelection(guild) {
   ({ recurrenceId: dependencyMap, onChangeChannel: View } = guild);
   const tmp = closure_13();
   closure_5 = tmp2;
-  closure_6 = guild(9271).useGetEventChannelsByType(guild.id, channelType);
-  let obj = guild(9271);
-  guild(9257).useChannelsUserCanStartStageIn(guild);
+  closure_6 = guild(9273).useGetEventChannelsByType(guild.id, channelType);
+  let obj = guild(9273);
+  guild(9259).useChannelsUserCanStartStageIn(guild);
   const tmp6 = channel(5927)(channel);
-  let obj2 = guild(9257);
+  let obj2 = guild(9259);
   items = [closure_5];
   closure_8 = guild(504).useStateFromStores(items, () => PermissionStore.can(constants2.MANAGE_CHANNELS, guild));
   let obj3 = guild(504);
@@ -45,13 +45,13 @@ export default function EditGuildEventChannelSelection(guild) {
     let channelIcon = tmp3(6825).getChannelIcon(channel);
     const tmp3Result = tmp3(6825);
   } else {
-    channelIcon = channel(9259);
+    channelIcon = channel(9261);
   }
   if (null != channel) {
     let LocationIcon = tmp3(6825).getChannelIconComponent(channel);
     const tmp3Result2 = tmp3(6825);
   } else {
-    LocationIcon = tmp3(9260).LocationIcon;
+    LocationIcon = tmp3(9262).LocationIcon;
   }
   let intl = tmp3(1114).intl;
   let string = intl.string;
@@ -83,8 +83,8 @@ export default function EditGuildEventChannelSelection(guild) {
           guildId: guild.id,
           onCreate(channel) {
                 const obj2 = { channel, guildEvent, recurrenceId };
-                const result = guild(9230).openCreateOrEditGuildEventModal(closure_1_0, obj2);
-                const obj = guild(9230);
+                const result = guild(9232).openCreateOrEditGuildEventModal(closure_1_0, obj2);
+                const obj = guild(9232);
               }
         };
         tmp4 = closure_2_11(StageChannelUpsellDefault, obj2);
@@ -120,8 +120,8 @@ export default function EditGuildEventChannelSelection(guild) {
       id = channel.id;
     }
     obj4.selectedItem = id;
-    obj3.openLazy(asyncRequireImpl(9255, dependencyMap.paths), "SelectUpdatesChannel", obj4);
-    const tmp9 = asyncRequireImpl(9255, dependencyMap.paths);
+    obj3.openLazy(asyncRequireImpl(9257, dependencyMap.paths), "SelectUpdatesChannel", obj4);
+    const tmp9 = asyncRequireImpl(9257, dependencyMap.paths);
   };
   if (null != LocationIcon) {
     let tmp11Result = closure_11(LocationIcon, {});
@@ -133,7 +133,7 @@ export default function EditGuildEventChannelSelection(guild) {
   obj7.label = closure_11(guild(5831).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 });
   let obj4 = guild(504);
   const obj6 = { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult };
-  obj7.trailing = closure_11(guild(1189).Icon, { source: channel(9256) });
+  obj7.trailing = closure_11(guild(1189).Icon, { source: channel(9258) });
   items4[1] = closure_11(guild(6927).TableRow, obj7);
   obj5.children = items4;
   return closure_12(View, obj5);

@@ -1,10 +1,10 @@
-// === Module 19601: ConjureThinkingOverlay ===
+// === Module 19606: ConjureThinkingOverlay ===
 
-// Module 19601 (ConjureThinkingOverlay)
+// Module 19606 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19282 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19602 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19229 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19607 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7877 */;
 
@@ -89,13 +89,13 @@ export default function ConjureThinkingOverlay(projectId) {
   if (tmp5) {
     tmp5 = "end" !== stateFromStores.phase;
   }
-  const text = projectId(19284).useConjureRevealedText(str, { streaming: tmp5 }).text;
+  const text = projectId(19247).useConjureRevealedText(str, { streaming: tmp5 }).text;
   const obj3 = { style: tmp.root, children: null };
   const obj4 = { style: tmp.opaque, children: null };
   const obj5 = { style: tmp.body, children: null };
   const obj6 = { style: tmp.header, children: null };
-  const obj2 = projectId(19284);
-  const items2 = [closure_7(projectId(11258).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
+  const obj2 = projectId(19247);
+  const items2 = [closure_7(projectId(11260).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
   const obj8 = { variant: "body-sm/semibold", color: "text-strong", children: null };
   const intl = tmp2(1114).intl;
   obj8.children = intl.string(_modDef4451.XXYIeI);

@@ -1,10 +1,10 @@
-// === Module 11027: SoundUtils ===
+// === Module 11029: SoundUtils ===
 
-// Module 11027 (SoundUtils)
+// Module 11029 (SoundUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import getSoundsForPackDefault from "getSoundsForPack" /* 11030 */;
-import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 11031 */;
-import SoundpackStore from "SoundpackStore" /* 11028 */;
+import getSoundsForPackDefault from "getSoundsForPack" /* 11032 */;
+import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 11033 */;
+import SoundpackStore from "SoundpackStore" /* 11030 */;
 import StreamerModeStore from "StreamerModeStore" /* 5366 */;
 
 require = fn;

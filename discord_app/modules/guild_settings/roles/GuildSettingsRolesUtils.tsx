@@ -1,6 +1,6 @@
-// === Module 20909: GuildSettingsRolesUtils ===
+// === Module 20914: GuildSettingsRolesUtils ===
 
-// Module 20909 (GuildSettingsRolesUtils)
+// Module 20914 (GuildSettingsRolesUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
@@ -14,7 +14,7 @@ import UserStore from "UserStore" /* 1390 */;
 const require = globalThis.__r;
 
 require = fn;
-const constants = fn(20900).GuildSettingsRoleEditSections;
+const constants = fn(20905).GuildSettingsRoleEditSections;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/roles/GuildSettingsRolesUtils.tsx");

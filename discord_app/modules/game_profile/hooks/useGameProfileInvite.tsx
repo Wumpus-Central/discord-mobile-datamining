@@ -1,6 +1,6 @@
-// === Module 9521: useGameProfileInvite ===
+// === Module 9523: useGameProfileInvite ===
 
-// Module 9521 (useGameProfileInvite)
+// Module 9523 (useGameProfileInvite)
 import DurationsDefault from "Durations" /* 1088 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8060 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

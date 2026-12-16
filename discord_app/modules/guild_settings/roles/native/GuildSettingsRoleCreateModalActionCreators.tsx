@@ -1,6 +1,6 @@
-// === Module 20902: GuildSettingsRoleCreateModalActionCreators ===
+// === Module 20907: GuildSettingsRoleCreateModalActionCreators ===
 
-// Module 20902 (GuildSettingsRoleCreateModalActionCreators)
+// Module 20907 (GuildSettingsRoleCreateModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import size from "module_2" /* 2 */;
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/roles/native/G
 
 export default {
   open() {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20903, dependencyMap.paths), undefined, GUILD_SETTINGS_ROLE_CREATE_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20908, dependencyMap.paths), undefined, GUILD_SETTINGS_ROLE_CREATE_MODAL_KEY);
   },
   close() {
     ModalActionCreatorsDefault.popWithKey(GUILD_SETTINGS_ROLE_CREATE_MODAL_KEY);

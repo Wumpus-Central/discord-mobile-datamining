@@ -1,6 +1,6 @@
-// === Module 12633: Checkbox ===
+// === Module 12635: Checkbox ===
 
-// Module 12633 (Checkbox)
+// Module 12635 (Checkbox)
 import util from "util" /* 1114 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5371 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;

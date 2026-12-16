@@ -1,10 +1,10 @@
-// === Module 19099: ICYMILoading ===
+// === Module 19104: ICYMILoading ===
 
-// Module 19099 (ICYMILoading)
+// Module 19104 (ICYMILoading)
 import nativeDefault from "native" /* 575 */;
 import _modDef1660 from "module_1660" /* 1660 */;
-import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 13761 */;
-import ICYMIShared from "ICYMIShared" /* 19079 */;
+import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 13763 */;
+import ICYMIShared from "ICYMIShared" /* 19084 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -68,7 +68,7 @@ function ICYMILoadingItem() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createICYMIStyles = fn(19040);
+const createICYMIStyles = fn(19045);
 let closure_8 = createICYMIStyles.createICYMIStyles((marginBottom) => {
   const obj = { backgroundColor: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, container: { padding: marginBottom.margin }, avatarRow: { flexDirection: "row", alignItems: "center", marginBottom: marginBottom.margin }, avatar: null, avatarTitle: null, title: null, subtitle: null, image: null, separator: null };
   const size = { width: 40, height: 40, borderRadius: nativeDefault.radii.md, marginRight: nativeDefault.space.PX_12 };

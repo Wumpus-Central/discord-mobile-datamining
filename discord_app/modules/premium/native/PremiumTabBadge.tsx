@@ -1,6 +1,6 @@
-// === Module 17151: PremiumTabBadge ===
+// === Module 17154: PremiumTabBadge ===
 
-// Module 17151 (PremiumTabBadge)
+// Module 17154 (PremiumTabBadge)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -20,11 +20,11 @@ import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6124 */;
 import ReferralProgramUtils from "ReferralProgramUtils" /* 8698 */;
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8699 */;
 import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8703 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9715 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10497 */;
-import _modDef17152 from "module_17152" /* 17152 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17153 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9717 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9799 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10499 */;
+import _modDef17155 from "module_17155" /* 17155 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17156 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2186 */;
@@ -55,7 +55,7 @@ function OfferBadge(componentId) {
   useTrackImpressionDefault(obj, { disableTrack: null == componentId });
   if (acked) {
     const obj3 = { style: tmp.acked, children: null };
-    const obj4 = { source: _modDef17152, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
+    const obj4 = { source: _modDef17155, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
     items = [React5(native.Icon, obj4), ];
     const obj5 = { variant: "body-xs/semibold", color: "interactive-text-default", style: null, children: null };
     const items1 = [, ];
@@ -218,7 +218,7 @@ export default function PremiumTabBadge() {
           const items4 = [, ];
           ({ premiumDiscountBadge: arr6[0], ackedBadge: arr6[1] } = tmp);
           obj10.style = items4;
-          const obj11 = { source: _modDef17152, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
+          const obj11 = { source: _modDef17155, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
           const items5 = [React5(native.Icon, obj11), ];
           const obj12 = { variant: "body-xs/semibold", color: "interactive-text-default", style: null, children: null };
           const items6 = [, ];

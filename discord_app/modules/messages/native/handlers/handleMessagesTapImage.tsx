@@ -1,6 +1,6 @@
-// === Module 12024: handleMessagesTapImage ===
+// === Module 12026: handleMessagesTapImage ===
 
-// Module 12024 (handleMessagesTapImage)
+// Module 12026 (handleMessagesTapImage)
 import LinkingDefault from "Linking" /* 6019 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8996 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
@@ -106,10 +106,10 @@ export function handleMessagesTapImage(tapImageData) {
           }
           if (true !== noCarousel) {
             if (tmp25Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-              const result1 = tmp25(12026).openChannelMediaModal(obj3, message, messageChannel);
-              const tmp25Result9 = tmp25(12026);
+              const result1 = tmp25(12028).openChannelMediaModal(obj3, message, messageChannel);
+              const tmp25Result9 = tmp25(12028);
             }
-            tmp25Result8 = tmp25(12025);
+            tmp25Result8 = tmp25(12027);
           }
           const tmp25Result7 = tmp25(8996);
           tmp25(8990).openMediaModal(obj3);
@@ -219,6 +219,6 @@ export function handleMessagesTapImage(tapImageData) {
       tmp12 = message1;
     }
   } else {
-    embedId(12022);
+    embedId(12024);
   }
 }

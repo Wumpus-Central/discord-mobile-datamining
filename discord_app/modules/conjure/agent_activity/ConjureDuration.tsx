@@ -1,6 +1,6 @@
-// === Module 10958: ConjureDuration ===
+// === Module 10960: ConjureDuration ===
 
-// Module 10958 (ConjureDuration)
+// Module 10960 (ConjureDuration)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import size from "module_2" /* 2 */;

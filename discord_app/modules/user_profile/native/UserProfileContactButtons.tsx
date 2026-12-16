@@ -1,14 +1,14 @@
-// === Module 16076: UserProfileContactButtons ===
+// === Module 16078: UserProfileContactButtons ===
 
-// Module 16076 (UserProfileContactButtons)
+// Module 16078 (UserProfileContactButtons)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12373 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13740 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14826 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12375 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13742 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14828 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -47,8 +47,8 @@ function FriendRequestButton(user) {
   dependencyMap = { location: newestAnalyticsLocation };
   let obj = user(8980);
   const tmp = trackUserProfileAction;
-  const gameFriendsForUser = user(15965).useGameFriendsForUser(user.id);
-  const tmp3Result = user(15965);
+  const gameFriendsForUser = user(15967).useGameFriendsForUser(user.id);
+  const tmp3Result = user(15967);
   items = [RelationshipStore];
   stateFromStores = user(504).useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
   const tmp3Result2 = user(504);
@@ -61,7 +61,7 @@ function FriendRequestButton(user) {
         return null;
       } else {
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          let UserPlusIcon = tmp3(16077).UserClockIcon;
+          let UserPlusIcon = tmp3(16079).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(6030).UserPlusIcon;
         }

@@ -1,12 +1,12 @@
-// === Module 17069: FamilyCenterActivitySection ===
+// === Module 17072: FamilyCenterActivitySection ===
 
-// Module 17069 (FamilyCenterActivitySection)
+// Module 17072 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8483 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8486 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12744 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17064 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12746 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17067 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -78,15 +78,15 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 export default function FamilyCenterActivitySection(displayType) {
   displayType = displayType.displayType;
   let loadMoreButton = closure_13();
-  const actionsForDisplayType = displayType(17064).useActionsForDisplayType(displayType);
-  const obj = displayType(17064);
-  const actionTotalsForDisplayType = displayType(17064).useActionTotalsForDisplayType(displayType);
+  const actionsForDisplayType = displayType(17067).useActionsForDisplayType(displayType);
+  const obj = displayType(17067);
+  const actionTotalsForDisplayType = displayType(17067).useActionTotalsForDisplayType(displayType);
   const callback = noop.useCallback(() => {
     const intl = displayType(1114).intl;
     displayType(6021).presentFailedToast(intl.string(loadMore(2889).Wu8BK2));
   }, []);
-  const obj2 = displayType(17064);
-  const familyCenterActions = displayType(12740).useFamilyCenterActions({ onError: callback });
+  const obj2 = displayType(17067);
+  const familyCenterActions = displayType(12742).useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const tmp7 = _slicedToArray(noop.useState(closure_7), 2);
   dependencyMap = tmp7[1];
@@ -102,7 +102,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const formatToPlainStringResult = intl.formatToPlainString(loadMore(2889)["7dMmJY"], obj4);
     const obj5 = { style: loadMoreButton.container, children: null };
     const obj6 = { displayType };
-    const items1 = [closure_9(FamilyCenterActivitySectionHeader, obj6), substr.map((action) => closure_1_9(loadMore(17070), { action }, action.event_id)), ];
+    const items1 = [closure_9(FamilyCenterActivitySectionHeader, obj6), substr.map((action) => closure_1_9(loadMore(17073), { action }, action.event_id)), ];
     if (substr.length >= actionTotalsForDisplayType) {
       items1[2] = null;
       obj5.children = items1;
@@ -126,5 +126,5 @@ export default function FamilyCenterActivitySection(displayType) {
       closure_9(closure_6, obj7);
     }
   }
-  const obj3 = displayType(12740);
+  const obj3 = displayType(12742);
 };

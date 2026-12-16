@@ -1,8 +1,8 @@
-// === Module 15093: suggestedGameIdStack ===
+// === Module 15095: suggestedGameIdStack ===
 
-// Module 15093 (suggestedGameIdStack)
+// Module 15095 (suggestedGameIdStack)
 import WidgetType from "WidgetType" /* 7924 */;
-import GuildProfileConstants from "GuildProfileConstants" /* 9462 */;
+import GuildProfileConstants from "GuildProfileConstants" /* 9464 */;
 import apply from "apply" /* 12 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

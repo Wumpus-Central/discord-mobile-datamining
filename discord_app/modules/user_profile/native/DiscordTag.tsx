@@ -1,9 +1,9 @@
-// === Module 9377: DiscordTag ===
+// === Module 9379: DiscordTag ===
 
-// Module 9377 (DiscordTag)
+// Module 9379 (DiscordTag)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import BotTagDefault from "BotTag" /* 9378 */;
+import BotTagDefault from "BotTag" /* 9380 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

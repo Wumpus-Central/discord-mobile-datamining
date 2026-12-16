@@ -1,6 +1,6 @@
-// === Module 20823: useLoadGuildStickerWithCreator ===
+// === Module 20828: useLoadGuildStickerWithCreator ===
 
-// Module 20823 (useLoadGuildStickerWithCreator)
+// Module 20828 (useLoadGuildStickerWithCreator)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

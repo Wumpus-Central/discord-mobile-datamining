@@ -1,21 +1,21 @@
-// === Module 11075: Notification ===
+// === Module 11077: Notification ===
 
-// Module 11075 (Notification)
+// Module 11077 (Notification)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import timing_timing from "timing/timing" /* 5857 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11019 */;
-import NotificationContentDefault from "NotificationContent" /* 11076 */;
-import NotificationProgressDefault from "NotificationProgress" /* 11078 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11021 */;
+import NotificationContentDefault from "NotificationContent" /* 11078 */;
+import NotificationProgressDefault from "NotificationProgress" /* 11080 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 const _modDef1660 = _mod1660;
 
 require = fn;
-const InAppNotificationConstants = fn(11020);
+const InAppNotificationConstants = fn(11022);
 ({ MIN_SWIPE_VELOCITY: closure_4, STARTED_SWIPE_THRESHOLD: hasOwnProperty, NOTIFICATION_MAX_WIDTH } = InAppNotificationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

@@ -1,15 +1,15 @@
-// === Module 20889: GuildSettingsModalIntegrationBot ===
+// === Module 20894: GuildSettingsModalIntegrationBot ===
 
-// Module 20889 (GuildSettingsModalIntegrationBot)
+// Module 20894 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Card from "Card" /* 6929 */;
-import RobotIcon from "RobotIcon" /* 12272 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20801 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 20803 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20872 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20890 */;
+import RobotIcon from "RobotIcon" /* 12274 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20806 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 20808 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20877 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20895 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -40,7 +40,7 @@ function BotDetails(arg0) {
     const obj8 = { verified: null };
     const tmp4Result3 = tmp4(1417);
     obj8.verified = bot.isVerifiedBot();
-    items[2] = closure_4(tmp4(9378), obj8);
+    items[2] = closure_4(tmp4(9380), obj8);
     obj3.children = items;
     const items1 = [closure_5(application(5830).Stack, obj3), , ];
     let tmp7Result = null;

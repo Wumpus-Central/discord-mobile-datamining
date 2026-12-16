@@ -1,6 +1,6 @@
-// === Module 18544: GuildSettingsModalChannelsStore ===
+// === Module 18548: GuildSettingsModalChannelsStore ===
 
-// Module 18544 (GuildSettingsModalChannelsStore)
+// Module 18548 (GuildSettingsModalChannelsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getFlattedChannelListDefault from "getFlattedChannelList" /* 7684 */;

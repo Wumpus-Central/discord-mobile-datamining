@@ -1,13 +1,13 @@
-// === Module 12675: conjureRemoveApp ===
+// === Module 12677: conjureRemoveApp ===
 
-// Module 12675 (conjureRemoveApp)
+// Module 12677 (conjureRemoveApp)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import conjureAppInServer from "conjureAppInServer" /* 7922 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import UserProfileStore from "UserProfileStore" /* 7923 */;

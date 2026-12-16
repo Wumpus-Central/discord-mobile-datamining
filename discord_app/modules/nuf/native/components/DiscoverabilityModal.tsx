@@ -1,14 +1,14 @@
-// === Module 13912: DiscoverabilityModal ===
+// === Module 13914: DiscoverabilityModal ===
 
-// Module 13912 (DiscoverabilityModal)
+// Module 13914 (DiscoverabilityModal)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import Navigator from "Navigator" /* 7439 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13802 */;
-import ContactSyncNameInputDefault from "ContactSyncNameInput" /* 13816 */;
-import NUFActionCreators from "NUFActionCreators" /* 13823 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13804 */;
+import ContactSyncNameInputDefault from "ContactSyncNameInput" /* 13818 */;
+import NUFActionCreators from "NUFActionCreators" /* 13825 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 
@@ -60,9 +60,9 @@ function DiscoverabilityNameScene() {
   }, items);
   let obj = { style: tmp.container, children: null };
   const callback = noop.useCallback((arg0) => {
-    const result = allowPhone(13823).startContactSyncForDiscoverability(arg0);
-    const obj = allowPhone(13823);
-    const result1 = allowPhone(13823).closeDiscoverabilityModal(false);
+    const result = allowPhone(13825).startContactSyncForDiscoverability(arg0);
+    const obj = allowPhone(13825);
+    const result1 = allowPhone(13825).closeDiscoverabilityModal(false);
   }, []);
   const obj2 = { onNext: callback, loading: false, initialName: null };
   const tmp2 = useContactSyncModalStore();
@@ -128,7 +128,7 @@ class DiscoverabilityModal {
   }
 }
 const View = fn(17).View;
-const useContactSyncModalStore = fn(13795).useContactSyncModalStore;
+const useContactSyncModalStore = fn(13797).useContactSyncModalStore;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingBottom: 44, paddingTop: fn(7013).NAV_BAR_HEIGHT + 32 } };

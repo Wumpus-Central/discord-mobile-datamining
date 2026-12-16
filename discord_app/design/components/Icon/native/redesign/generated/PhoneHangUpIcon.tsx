@@ -1,9 +1,9 @@
-// === Module 9194: PhoneHangUpIcon ===
+// === Module 9196: PhoneHangUpIcon ===
 
-// Module 9194 (PhoneHangUpIcon)
+// Module 9196 (PhoneHangUpIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod9195 from "module_9195" /* 9195 */;
+import _mod9197 from "module_9197" /* 9197 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PhoneHangUpIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9195, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9197, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

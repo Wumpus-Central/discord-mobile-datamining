@@ -1,8 +1,8 @@
-// === Module 10521: useOpenProfileSettings ===
+// === Module 10523: useOpenProfileSettings ===
 
-// Module 10521 (useOpenProfileSettings)
+// Module 10523 (useOpenProfileSettings)
 import _mod19 from "module_19" /* 19 */;
-import openProfileSettings from "openProfileSettings" /* 10523 */;
+import openProfileSettings from "openProfileSettings" /* 10525 */;
 import size from "module_2" /* 2 */;
 
 _mod19.useCallback;

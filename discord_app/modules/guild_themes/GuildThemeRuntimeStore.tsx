@@ -1,6 +1,6 @@
-// === Module 9883: GuildThemeRuntimeStore ===
+// === Module 9885: GuildThemeRuntimeStore ===
 
-// Module 9883 (GuildThemeRuntimeStore)
+// Module 9885 (GuildThemeRuntimeStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

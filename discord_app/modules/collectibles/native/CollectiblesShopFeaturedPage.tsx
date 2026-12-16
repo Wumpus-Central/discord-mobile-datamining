@@ -1,10 +1,10 @@
-// === Module 18173: CollectiblesShopFeaturedPage ===
+// === Module 18176: CollectiblesShopFeaturedPage ===
 
-// Module 18173 (CollectiblesShopFeaturedPage)
+// Module 18176 (CollectiblesShopFeaturedPage)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import generated_NoResults from "generated/NoResults" /* 11645 */;
-import ShopBlockItemDefault from "ShopBlockItem" /* 18174 */;
+import generated_NoResults from "generated/NoResults" /* 11647 */;
+import ShopBlockItemDefault from "ShopBlockItem" /* 18177 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

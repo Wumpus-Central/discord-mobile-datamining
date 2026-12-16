@@ -1,6 +1,6 @@
-// === Module 19294: ConjureBotPermissionsTab ===
+// === Module 19328: ConjureBotPermissionsTab ===
 
-// Module 19294 (ConjureBotPermissionsTab)
+// Module 19328 (ConjureBotPermissionsTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import noop from "module_19" /* 19 */;

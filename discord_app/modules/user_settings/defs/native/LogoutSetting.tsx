@@ -1,6 +1,6 @@
-// === Module 17846: LogoutSetting ===
+// === Module 17849: LogoutSetting ===
 
-// Module 17846 (LogoutSetting)
+// Module 17849 (LogoutSetting)
 import Storage2 from "Storage" /* 510 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
@@ -9,10 +9,10 @@ import AlertModal from "AlertModal" /* 5757 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7431 */;
-import PushNotificationDefault from "PushNotification" /* 13502 */;
-import DoorExitIcon from "DoorExitIcon" /* 13950 */;
+import PushNotificationDefault from "PushNotification" /* 13504 */;
+import DoorExitIcon from "DoorExitIcon" /* 13952 */;
 import jsxProd from "jsxProd" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 function handleLogout() {

@@ -1,10 +1,10 @@
-// === Module 19657: ConjurePerfTraceStatsHeader ===
+// === Module 19662: ConjurePerfTraceStatsHeader ===
 
-// Module 19657 (ConjurePerfTraceStatsHeader)
+// Module 19662 (ConjurePerfTraceStatsHeader)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7957 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19658 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19663 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

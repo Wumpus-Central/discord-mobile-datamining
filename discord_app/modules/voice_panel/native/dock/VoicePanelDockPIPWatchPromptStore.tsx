@@ -1,6 +1,6 @@
-// === Module 20342: VoicePanelDockPIPWatchPromptStore ===
+// === Module 20347: VoicePanelDockPIPWatchPromptStore ===
 
-// Module 20342 (VoicePanelDockPIPWatchPromptStore)
+// Module 20347 (VoicePanelDockPIPWatchPromptStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;

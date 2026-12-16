@@ -1,9 +1,9 @@
-// === Module 9637: useFetchVirtualCurrencyTotalRedeemed ===
+// === Module 9639: useFetchVirtualCurrencyTotalRedeemed ===
 
-// Module 9637 (useFetchVirtualCurrencyTotalRedeemed)
+// Module 9639 (useFetchVirtualCurrencyTotalRedeemed)
 import _mod19 from "module_19" /* 19 */;
-import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9636 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9635 */;
+import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9638 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9637 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

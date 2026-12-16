@@ -1,6 +1,6 @@
-// === Module 19213: ConjureRoleIds ===
+// === Module 19283: ConjureRoleIds ===
 
-// Module 19213 (ConjureRoleIds)
+// Module 19283 (ConjureRoleIds)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/ConjureRoleIds.tsx");

@@ -1,10 +1,10 @@
-// === Module 11204: ShinyButton ===
+// === Module 11206: ShinyButton ===
 
-// Module 11204 (ShinyButton)
+// Module 11206 (ShinyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import BaseTextButton from "BaseTextButton" /* 5846 */;
-import _modDef11205 from "module_11205" /* 11205 */;
+import _modDef11207 from "module_11207" /* 11207 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,14 +32,14 @@ export default function ShinyButton(style) {
   obj.pillStyle = items;
   let tmp3Result;
   if (!loading) {
-    const obj2 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef11205, style: null };
+    const obj2 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef11207, style: null };
     const items1 = [tmp2.sparkleIcon, ];
     if (disabled) {
       disabled = tmp2.disabled;
     }
     items1[1] = disabled;
     obj2.style = items1;
-    tmp3Result = jsx(native.Icon, { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef11205, style: null });
+    tmp3Result = jsx(native.Icon, { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef11207, style: null });
   }
   obj.icon = tmp3Result;
   const merged1 = Object.assign(merged);

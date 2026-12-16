@@ -1,6 +1,6 @@
-// === Module 15881: ShareUserProfileModal ===
+// === Module 15883: ShareUserProfileModal ===
 
-// Module 15881 (ShareUserProfileModal)
+// Module 15883 (ShareUserProfileModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
@@ -9,15 +9,15 @@ import ToastUtils from "ToastUtils" /* 6021 */;
 import LinkIcon from "LinkIcon" /* 6036 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;
-import getUserProfileLinkDefault from "getUserProfileLink" /* 15882 */;
+import getUserProfileLinkDefault from "getUserProfileLink" /* 15884 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9104).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9105).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9106).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5310);
@@ -46,7 +46,7 @@ export default function ShareUserProfileModal(userId) {
   const items2 = [memo];
   const callback = height.useCallback(first(function*() {
     dependencyMap(true);
-    yield tmp2(15883).resolveUserProfileShareDestinations(first);
+    yield tmp2(15885).resolveUserProfileShareDestinations(first);
     if (1 === tmp5) {
       if (arg0 === 1) {
         c3 = 3;
@@ -58,17 +58,17 @@ export default function ShareUserProfileModal(userId) {
         closure_128_0 = value;
         const mapped = closure_128_0.map((channelId) => channelId.channelId);
         closure_128_1 = mapped.filter(tmp2(1258).isNotNullish);
-        const result = tmp2(15880).closeShareUserProfileModal();
+        const result = tmp2(15882).closeShareUserProfileModal();
         if (1 === closure_128_1.length) {
           dependencyMap = 2;
           c3 = 1;
-          return { value: memo(9127).fetchMessages({ channelId: closure_128_1[0] }), done: false };
+          return { value: memo(9129).fetchMessages({ channelId: closure_128_1[0] }), done: false };
         } else {
-          memo(15883)(closure_128_0, closure_129_1);
+          memo(15885)(closure_128_0, closure_129_1);
           dependencyMap = 3;
           c3 = 1;
         }
-        tmp2(15880);
+        tmp2(15882);
       }
     } else if (2 === tmp5) {
       if (arg0 === 1) {
@@ -97,7 +97,7 @@ export default function ShareUserProfileModal(userId) {
           obj2.content = intl2.formatToPlainString(userId(1114).t.thm88D, { count: count.length });
           obj2.failedDestinations = count;
           obj2.onRetry = function onRetry() {
-            return closure_2_0(15880).openShareUserProfileModal({ userId, initialSelectedDestinations });
+            return closure_2_0(15882).openShareUserProfileModal({ userId, initialSelectedDestinations });
           };
           userId(5753).openAlert("share-user-profile-failed-alert-modal", closure_9(lazyResult, obj2));
         })(closure_129_0, failedDestinations);
@@ -105,7 +105,7 @@ export default function ShareUserProfileModal(userId) {
         const obj11 = { text: null, icon: null };
         let intl = tmp2(1114).intl;
         obj11.text = intl.string(tmp2(1114).t.kwmYkt);
-        obj11.icon = memo(9162);
+        obj11.icon = memo(9164);
         memo(6022).open("SHARE_USER_PROFILE_SUCCESS", obj11);
         memo(6022);
       }
@@ -147,10 +147,10 @@ export default function ShareUserProfileModal(userId) {
     obj.IconComponent = LinkIcon.LinkIcon;
     return React6(HeaderActionButton.HeaderActionButton, obj);
   };
-  obj2.onClose = userId(15880).closeShareUserProfileModal;
-  const items4 = [closure_9(memo(9165), obj2), ];
+  obj2.onClose = userId(15882).closeShareUserProfileModal;
+  const items4 = [closure_9(memo(9167), obj2), ];
   const obj4 = { style: tmp.container, children: null };
-  const items5 = [closure_9(memo(10698), { absolute: true }), closure_9(memo(13961), { disableGradient: true, disableStickySections: true, initialSelectedDestinations, insetEnd: 0, onSelectedDestinationChange: tmp5[1], rowMode: UserRowModes.TOGGLE, disableSelection: first.length >= MAX_DESTINATION_COUNT }), ];
+  const items5 = [closure_9(memo(10700), { absolute: true }), closure_9(memo(13963), { disableGradient: true, disableStickySections: true, initialSelectedDestinations, insetEnd: 0, onSelectedDestinationChange: tmp5[1], rowMode: UserRowModes.TOGGLE, disableSelection: first.length >= MAX_DESTINATION_COUNT }), ];
   const obj6 = { disabled: tmp4, floatingBackgroundColor: tmp.container.backgroundColor, isVisible: first.length > 0, loading: tmp4, onPress: null, text: null };
   let tmp17;
   if (!tmp4) {
@@ -166,7 +166,7 @@ export default function ShareUserProfileModal(userId) {
     stringResult = intl3.formatToPlainString(tmp15(1114).t.jWtYUm, obj7);
   }
   obj6.text = stringResult;
-  items5[2] = closure_9(userId(13971).ModalFloatingAction, obj6);
+  items5[2] = closure_9(userId(13973).ModalFloatingAction, obj6);
   obj4.children = items5;
   items4[1] = closure_10(View, obj4);
   obj.children = items4;

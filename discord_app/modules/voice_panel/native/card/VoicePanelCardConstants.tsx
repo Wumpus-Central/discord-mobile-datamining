@@ -1,6 +1,6 @@
-// === Module 11770: VoicePanelCardConstants ===
+// === Module 11772: VoicePanelCardConstants ===
 
-// Module 11770 (VoicePanelCardConstants)
+// Module 11772 (VoicePanelCardConstants)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

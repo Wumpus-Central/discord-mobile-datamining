@@ -1,12 +1,12 @@
-// === Module 10134: ForLaterCardHeader ===
+// === Module 10136: ForLaterCardHeader ===
 
-// Module 10134 (ForLaterCardHeader)
+// Module 10136 (ForLaterCardHeader)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useChannelNameDefault from "useChannelName" /* 5927 */;
 import GuildIconDefault from "GuildIcon" /* 6778 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7790 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10135 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

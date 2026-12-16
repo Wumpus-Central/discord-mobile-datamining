@@ -1,6 +1,6 @@
-// === Module 13077: RarityBadge ===
+// === Module 13079: RarityBadge ===
 
-// Module 13077 (RarityBadge)
+// Module 13079 (RarityBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;

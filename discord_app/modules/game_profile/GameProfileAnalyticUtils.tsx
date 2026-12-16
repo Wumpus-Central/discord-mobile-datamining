@@ -1,6 +1,6 @@
-// === Module 9490: GameProfileAnalyticUtils ===
+// === Module 9492: GameProfileAnalyticUtils ===
 
-// Module 9490 (GameProfileAnalyticUtils)
+// Module 9492 (GameProfileAnalyticUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 9063 */;

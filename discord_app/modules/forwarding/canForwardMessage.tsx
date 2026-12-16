@@ -1,6 +1,6 @@
-// === Module 12221: canForwardMessage ===
+// === Module 12223: canForwardMessage ===
 
-// Module 12221 (canForwardMessage)
+// Module 12223 (canForwardMessage)
 import FlagUtils from "FlagUtils" /* 1408 */;
 import GatedChannelStore from "GatedChannelStore" /* 5215 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

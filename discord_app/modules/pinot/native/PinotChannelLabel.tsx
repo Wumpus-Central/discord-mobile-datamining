@@ -1,11 +1,11 @@
-// === Module 11887: PinotChannelLabel ===
+// === Module 11889: PinotChannelLabel ===
 
-// Module 11887 (PinotChannelLabel)
+// Module 11889 (PinotChannelLabel)
 import util from "util" /* 1114 */;
 import _modDef3737 from "module_3737" /* 3737 */;
-import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 11888 */;
-import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 11889 */;
-import ChannelHeaderShared from "ChannelHeaderShared" /* 11894 */;
+import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 11890 */;
+import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 11891 */;
+import ChannelHeaderShared from "ChannelHeaderShared" /* 11896 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

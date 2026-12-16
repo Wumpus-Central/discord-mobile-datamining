@@ -1,6 +1,6 @@
-// === Module 9205: useHandleJoinThreadVoice ===
+// === Module 9207: useHandleJoinThreadVoice ===
 
-// Module 9205 (useHandleJoinThreadVoice)
+// Module 9207 (useHandleJoinThreadVoice)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 

@@ -1,8 +1,8 @@
-// === Module 20863: GuildSettingsModalIntegrationApplication ===
+// === Module 20868: GuildSettingsModalIntegrationApplication ===
 
-// Module 20863 (GuildSettingsModalIntegrationApplication)
+// Module 20868 (GuildSettingsModalIntegrationApplication)
 import nativeDefault from "native" /* 575 */;
-import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20893 */;
+import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20898 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 

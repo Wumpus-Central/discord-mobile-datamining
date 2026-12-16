@@ -1,6 +1,6 @@
-// === Module 10924: ConjurePublishBlockedSheet ===
+// === Module 10926: ConjurePublishBlockedSheet ===
 
-// Module 10924 (ConjurePublishBlockedSheet)
+// Module 10926 (ConjurePublishBlockedSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
 import noop from "module_19" /* 19 */;
@@ -13,7 +13,7 @@ function ConjurePublishBlockedSheet(onConfirm) {
   ({ reason, override } = onConfirm);
   const tmp = closure_7();
   const tmp2 = onConfirm;
-  const conjurePublishBlockedCopy = onConfirm(10922).getConjurePublishBlockedCopy(reason, override);
+  const conjurePublishBlockedCopy = onConfirm(10924).getConjurePublishBlockedCopy(reason, override);
   const obj2 = { header: closure_4(onConfirm(7722).BottomSheetTitleHeader, { title: conjurePublishBlockedCopy.title }), children: null };
   const obj4 = { style: tmp.content, children: null };
   items = [

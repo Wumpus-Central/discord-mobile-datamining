@@ -1,9 +1,9 @@
-// === Module 9992: _launchFrame ===
+// === Module 9994: _launchFrame ===
 
-// Module 9992 (_launchFrame)
+// Module 9994 (_launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import leaveFrame from "leaveFrame" /* 7921 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9993 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9995 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import FramesStore from "FramesStore" /* 5500 */;
@@ -66,7 +66,7 @@ let closure_13 = async function _launchFrame(arg0) {
             closure_130_16 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -314,7 +314,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
           closure_130_7 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

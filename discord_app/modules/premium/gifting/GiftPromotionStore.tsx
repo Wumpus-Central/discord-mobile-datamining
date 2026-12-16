@@ -1,6 +1,6 @@
-// === Module 10338: GiftPromotionStore ===
+// === Module 10340: GiftPromotionStore ===
 
-// Module 10338 (GiftPromotionStore)
+// Module 10340 (GiftPromotionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

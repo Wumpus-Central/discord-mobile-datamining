@@ -1,6 +1,6 @@
-// === Module 9083: ForumPostMediaUtils ===
+// === Module 9085: ForumPostMediaUtils ===
 
-// Module 9083 (ForumPostMediaUtils)
+// Module 9085 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

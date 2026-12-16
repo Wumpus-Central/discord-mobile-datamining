@@ -1,24 +1,24 @@
-// === Module 19722: SearchTabsLayout ===
+// === Module 19727: SearchTabsLayout ===
 
-// Module 19722 (SearchTabsLayout)
+// Module 19727 (SearchTabsLayout)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12028 */;
-import SearchUtils from "SearchUtils" /* 12036 */;
-import TrackingDefault from "Tracking" /* 12050 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12051 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12058 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12072 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12073 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 19724 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12030 */;
+import SearchUtils from "SearchUtils" /* 12038 */;
+import TrackingDefault from "Tracking" /* 12052 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12053 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12060 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12074 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12075 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19729 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8382 */;
-import SearchQueryStore from "SearchQueryStore" /* 12043 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12060 */;
+import SearchQueryStore from "SearchQueryStore" /* 12045 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12062 */;
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9188);
+const SearchConstants = fn(9190);
 ({ MESSAGE_SEARCH_RESULT_TABS_SET: closure_8, SEARCH_MESSAGE_TAB_SENTINEL: closure_9, SearchTabs: closure_10 } = SearchConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
@@ -272,12 +272,12 @@ export default function ConnectedSearchTabsLayout(width) {
   const items2 = [candidateTabs];
   const memo = noop.useMemo(() => new Set(candidateTabs), items2);
   const obj = searchContext(504);
-  const autoSearchGuildChannelTab = searchContext(19831).useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj3 = searchContext(19831);
-  const autoSearchMembersTab = searchContext(19832).useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj4 = searchContext(19832);
-  const autoSearchPeopleTab = searchContext(19833).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj5 = searchContext(19833);
-  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19834).useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
+  const autoSearchGuildChannelTab = searchContext(19836).useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
+  const obj3 = searchContext(19836);
+  const autoSearchMembersTab = searchContext(19837).useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
+  const obj4 = searchContext(19837);
+  const autoSearchPeopleTab = searchContext(19838).useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
+  const obj5 = searchContext(19838);
+  const autoTrackSearchTabCountsViewedAnalytics = searchContext(19839).useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
   return closure_12(closure_20, { searchContext, contextualProperties, visibleTabs, visibleTabCounts, width: width.width });
 };

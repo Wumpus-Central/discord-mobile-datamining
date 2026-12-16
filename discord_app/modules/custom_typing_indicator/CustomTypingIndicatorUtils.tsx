@@ -1,6 +1,6 @@
-// === Module 13120: CustomTypingIndicatorUtils ===
+// === Module 13122: CustomTypingIndicatorUtils ===
 
-// Module 13120 (CustomTypingIndicatorUtils)
+// Module 13122 (CustomTypingIndicatorUtils)
 import initialize from "initialize" /* 504 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;

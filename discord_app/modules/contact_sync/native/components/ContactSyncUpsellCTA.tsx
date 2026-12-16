@@ -1,14 +1,14 @@
-// === Module 15416: ContactSyncUpsellCTA ===
+// === Module 15418: ContactSyncUpsellCTA ===
 
-// Module 15416 (ContactSyncUpsellCTA)
+// Module 15418 (ContactSyncUpsellCTA)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13794 */;
-import _modDef15417 from "module_15417" /* 15417 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13796 */;
+import _modDef15419 from "module_15419" /* 15419 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const dismissUpsellCTA = fn(13797).dismissUpsellCTA;
+const dismissUpsellCTA = fn(13799).dismissUpsellCTA;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
@@ -49,7 +49,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7776).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15417,
+    iconSource: _modDef15419,
     title: null,
     subtitle: null
   };
@@ -87,7 +87,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7776).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15417,
+    iconSource: _modDef15419,
     title: null,
     subtitle: null
   });

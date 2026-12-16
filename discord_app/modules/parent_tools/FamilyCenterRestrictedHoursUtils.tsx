@@ -1,6 +1,6 @@
-// === Module 11004: FamilyCenterRestrictedHoursUtils ===
+// === Module 11006: FamilyCenterRestrictedHoursUtils ===
 
-// Module 11004 (FamilyCenterRestrictedHoursUtils)
+// Module 11006 (FamilyCenterRestrictedHoursUtils)
 import util from "util" /* 1114 */;
 import user from "user" /* 1403 */;
 import _modDef2889 from "module_2889" /* 2889 */;

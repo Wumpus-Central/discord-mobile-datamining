@@ -1,12 +1,12 @@
-// === Module 18659: ChannelsEmpty ===
+// === Module 18663: ChannelsEmpty ===
 
-// Module 18659 (ChannelsEmpty)
+// Module 18663 (ChannelsEmpty)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9285 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import _modDef18660 from "module_18660" /* 18660 */;
-import _modDef18661 from "module_18661" /* 18661 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9287 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
+import _modDef18664 from "module_18664" /* 18664 */;
+import _modDef18665 from "module_18665" /* 18665 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 
@@ -50,13 +50,13 @@ export default noop.memo(function ChannelsEmpty(guild) {
   const obj = guild(563);
   const obj3 = { style: null, children: null };
   const items4 = [tmp.wrapper, ];
-  const obj2 = guild(17335);
-  items4[1] = { paddingBottom: guild(17335).useYouBarTotalHeight(16) };
+  const obj2 = guild(17338);
+  items4[1] = { paddingBottom: guild(17338).useYouBarTotalHeight(16) };
   obj3.style = items4;
   if (canCustomizeGuild) {
     const obj5 = { style: tmp.personalizeButtonWrapper, children: null };
     const obj6 = { icon: null, label: null, onPress: null };
-    const obj7 = { source: _modDef18660, disableColor: true };
+    const obj7 = { source: _modDef18664, disableColor: true };
     obj6.icon = closure_7(tmp2(1189).Icon, obj7);
     const intl = tmp2(1114).intl;
     obj6.label = intl.string(tmp2(1114).t["Yhi9/N"]);
@@ -67,8 +67,8 @@ export default noop.memo(function ChannelsEmpty(guild) {
   const items5 = [canCustomizeGuild, ];
   const obj8 = { style: tmp.content, children: null };
   const obj9 = { source: null };
-  const obj4 = { paddingBottom: guild(17335).useYouBarTotalHeight(16) };
-  obj9.source = _modDef18661;
+  const obj4 = { paddingBottom: guild(17338).useYouBarTotalHeight(16) };
+  obj9.source = _modDef18665;
   const items6 = [closure_7(FastImageDefault, obj9), , , ];
   const obj10 = { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", style: null, children: null };
   const items7 = [, ];

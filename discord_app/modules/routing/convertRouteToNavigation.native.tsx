@@ -1,6 +1,6 @@
-// === Module 14684: convertRouteToNavigation ===
+// === Module 14686: convertRouteToNavigation ===
 
-// Module 14684 (convertRouteToNavigation)
+// Module 14686 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5168 */;
 import matchPathCompat from "matchPathCompat" /* 5347 */;
@@ -9,8 +9,8 @@ import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import useChatLayout from "useChatLayout" /* 5484 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5696 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9191 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10941 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9193 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10943 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -102,12 +102,20 @@ export function convertRouteToNavigation(pathname) {
                   NavigationRouteUtils.navigateToRootTab(obj10);
                   const tmpResult26 = NavigationRouteUtils;
                 }
-                if (tmp18) {
-                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "getCurrentUser" };
+                if (tmp19) {
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, conjureListFromChannels: null, replaceChannelAndFixRoot: "assign" };
+                  let tmp20 = channelId === StaticChannelRoute.CONJURE_PROJECT;
+                  if (tmp20) {
+                    tmp20 = null == tmp15;
+                  }
+                  if (tmp20) {
+                    tmp20 = tmp17;
+                  }
+                  obj11.conjureListFromChannels = tmp20;
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;
                 }
-                tmp18 = null != channelId && true !== navigationReplace;
+                tmp19 = null != channelId && true !== navigationReplace;
               } else {
                 const obj12 = { screen: "guilds", guildId, channelId, resetRoot: navigationReplace };
                 NavigationRouteUtils.navigateToRootTab(obj12);

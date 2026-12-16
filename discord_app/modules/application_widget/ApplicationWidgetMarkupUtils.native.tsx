@@ -1,9 +1,9 @@
-// === Module 15188: ApplicationWidgetMarkupUtils ===
+// === Module 15190: ApplicationWidgetMarkupUtils ===
 
-// Module 15188 (ApplicationWidgetMarkupUtils)
+// Module 15190 (ApplicationWidgetMarkupUtils)
 import MarkupReactRulesDefault from "MarkupReactRules" /* 5866 */;
 import MarkupRulesDefault from "MarkupRules" /* 6799 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15189 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15191 */;
 import combineMarkupRules from "combineMarkupRules" /* 6798 */;
 import apply from "apply" /* 12 */;
 import MarkupParser_mod from "markup/MarkupParser" /* 6921 */;

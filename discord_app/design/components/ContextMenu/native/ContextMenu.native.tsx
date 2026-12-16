@@ -1,6 +1,6 @@
-// === Module 10129: ContextMenu ===
+// === Module 10131: ContextMenu ===
 
-// Module 10129 (ContextMenu)
+// Module 10131 (ContextMenu)
 import util from "util" /* 1114 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
@@ -10,9 +10,9 @@ import HapticUtils from "HapticUtils" /* 5742 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10130 */;
-import ContextMenuState from "ContextMenuState" /* 10131 */;
-import UID from "UID" /* 10132 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
+import ContextMenuState from "ContextMenuState" /* 10133 */;
+import UID from "UID" /* 10134 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -125,7 +125,7 @@ export function ContextMenu(triggerOnLongPress) {
   let dividerIndexes = memo.dividerIndexes;
   c13 = dividerIndexes;
   let tmpResult = require("module_1660");
-  const scaledTextLineHeight = require("useScaledTextLineHeight").useScaledTextLineHeight(tmp(10130).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT);
+  const scaledTextLineHeight = require("useScaledTextLineHeight").useScaledTextLineHeight(tmp(10132).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT);
   c14 = scaledTextLineHeight;
   let items4 = [items3, scaledTextLineHeight];
   const memo1 = noop.useMemo(() => {
@@ -185,9 +185,9 @@ export function ContextMenu(triggerOnLongPress) {
   const tmpResult10 = require("useFontScale");
   const isContextMenuActive = require("ContextMenuState").useIsContextMenuActive(contextMenuState);
   const tmpResult11 = require("ContextMenuState");
-  let result = (tmp(10130).CONTEXT_MENU_ITEM_BASE_HEIGHT - 2 * tmp(10130).CONTEXT_MENU_ITEM_PADDING) * fontScale;
-  let result1 = 2 * tmp(10130).CONTEXT_MENU_ITEM_PADDING;
-  const sharedValue1 = require("module_1660").useSharedValue(Math.max(result + result1, tmp(10130).CONTEXT_MENU_ITEM_BASE_HEIGHT));
+  let result = (tmp(10132).CONTEXT_MENU_ITEM_BASE_HEIGHT - 2 * tmp(10132).CONTEXT_MENU_ITEM_PADDING) * fontScale;
+  let result1 = 2 * tmp(10132).CONTEXT_MENU_ITEM_PADDING;
+  const sharedValue1 = require("module_1660").useSharedValue(Math.max(result + result1, tmp(10132).CONTEXT_MENU_ITEM_BASE_HEIGHT));
   obj3.useRef(items3);
   let items5 = [isContextMenuActive, contextMenuState];
   const layoutEffect = obj3.useLayoutEffect(() => {

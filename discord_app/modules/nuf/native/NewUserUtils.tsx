@@ -1,6 +1,6 @@
-// === Module 20615: NewUserUtils ===
+// === Module 20620: NewUserUtils ===
 
-// Module 20615 (NewUserUtils)
+// Module 20620 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -8,15 +8,15 @@ import Link from "Link" /* 1508 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6666 */;
 import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9072 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13801 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13911 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18393 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18724 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18726 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20614 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13803 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13913 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18397 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18729 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18731 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20619 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18345 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18349 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
 import UserStore from "UserStore" /* 1390 */;
 import NewUserStore from "NewUserStore" /* 5884 */;
@@ -160,7 +160,7 @@ let closure_23 = async function _getNextOnboardingStep() {
           let transitionStep2;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -249,12 +249,12 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13824).NewUserTypes;
-const NotificationPermissionConstants = fn(13506);
+const NewUserTypes = fn(13826).NewUserTypes;
+const NotificationPermissionConstants = fn(13508);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13796).ContactPermissions;
+const ContactPermissions = fn(13798).ContactPermissions;
 let closure_14 = fn(6652).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
@@ -513,7 +513,7 @@ let items = [
   },
   {
     key: "accept-invite",
-    shouldShowStep: fn(10805).hasDeferredInvite,
+    shouldShowStep: fn(10807).hasDeferredInvite,
     transitionStep() {
       DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
     }

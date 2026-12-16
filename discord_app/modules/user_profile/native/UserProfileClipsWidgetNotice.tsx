@@ -1,8 +1,8 @@
-// === Module 16743: UserProfileClipsWidgetNotice ===
+// === Module 16746: UserProfileClipsWidgetNotice ===
 
-// Module 16743 (UserProfileClipsWidgetNotice)
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15084 */;
-import BoardWidgetUtils from "BoardWidgetUtils" /* 15208 */;
+// Module 16746 (UserProfileClipsWidgetNotice)
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15086 */;
+import BoardWidgetUtils from "BoardWidgetUtils" /* 15210 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

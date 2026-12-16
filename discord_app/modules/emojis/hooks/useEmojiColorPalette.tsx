@@ -1,6 +1,6 @@
-// === Module 11641: useEmojiColorPalette ===
+// === Module 11643: useEmojiColorPalette ===
 
-// Module 11641 (useEmojiColorPalette)
+// Module 11643 (useEmojiColorPalette)
 import initialize from "initialize" /* 504 */;
 import shared from "shared" /* 5317 */;
 import EmojiColorUtils from "EmojiColorUtils" /* 8544 */;

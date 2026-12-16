@@ -1,6 +1,6 @@
-// === Module 11172: ForumComposerHeader ===
+// === Module 11174: ForumComposerHeader ===
 
-// Module 11172 (ForumComposerHeader)
+// Module 11174 (ForumComposerHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;

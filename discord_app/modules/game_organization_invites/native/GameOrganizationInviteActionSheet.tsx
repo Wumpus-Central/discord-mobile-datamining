@@ -1,15 +1,15 @@
-// === Module 15537: GameOrganizationInviteActionSheet ===
+// === Module 15539: GameOrganizationInviteActionSheet ===
 
-// Module 15537 (GameOrganizationInviteActionSheet)
+// Module 15539 (GameOrganizationInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef2693 from "module_2693" /* 2693 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5838 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10814 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15536 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15538 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15539 */;
-import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15540 */;
-import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15541 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10816 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15538 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15540 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15541 */;
+import GameOrganizationInviteNoFriendsDefault from "GameOrganizationInviteNoFriends" /* 15542 */;
+import GameOrganizationInviteListDefault from "GameOrganizationInviteList" /* 15543 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 
@@ -25,7 +25,7 @@ function Loading() {
   return timestampProducer(View, { children });
 }
 const View = fn(17).View;
-const days = fn(11665).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11667).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5310);
@@ -72,7 +72,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15533).useLinkedGameOrganization(guildId).data;
+  const data = guildId(15535).useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1114).intl;

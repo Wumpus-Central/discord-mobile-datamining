@@ -1,6 +1,6 @@
-// === Module 13474: ChannelAutocompleteEmojiUpsell ===
+// === Module 13476: ChannelAutocompleteEmojiUpsell ===
 
-// Module 13474 (ChannelAutocompleteEmojiUpsell)
+// Module 13476 (ChannelAutocompleteEmojiUpsell)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import FastImageDefault from "FastImage" /* 6027 */;

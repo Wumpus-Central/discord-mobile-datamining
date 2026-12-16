@@ -1,10 +1,10 @@
-// === Module 19410: conjureSetupAsk ===
+// === Module 19415: conjureSetupAsk ===
 
-// Module 19410 (conjureSetupAsk)
+// Module 19415 (conjureSetupAsk)
 import conjureChatTurns from "conjureChatTurns" /* 7878 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19233 */;
-import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19409 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19411 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19301 */;
+import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19414 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19416 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7948 */;
@@ -24,20 +24,16 @@ function conjureSetupAskState(ask, settings) {
     }
     const found = secrets.filter((set) => set.set);
     const fields = request.fields;
-    let length = fields.filter((name) => !set.has(name.name)).length;
     let str3 = "saved";
     if ("received" !== status) {
       str3 = status;
     }
     const obj2 = { status: str3, presentation: "button", needed: null, form: null };
-    let num2 = 0;
+    let num = 0;
     if ("open" === status) {
-      if (length <= 0) {
-        length = request.fields.length;
-      }
-      num2 = length;
+      num = fields.filter((name) => !set.has(name.name)).length;
     }
-    obj2.needed = num2;
+    obj2.needed = num;
     const obj3 = { kind: "keys", request };
     obj2.form = obj3;
     return obj2;

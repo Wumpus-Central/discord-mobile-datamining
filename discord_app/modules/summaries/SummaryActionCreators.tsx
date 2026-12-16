@@ -1,6 +1,6 @@
-// === Module 11781: SummaryActionCreators ===
+// === Module 11783: SummaryActionCreators ===
 
-// Module 11781 (SummaryActionCreators)
+// Module 11783 (SummaryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -8,7 +8,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import SummaryStore from "SummaryStore" /* 11782 */;
+import SummaryStore from "SummaryStore" /* 11784 */;
 
 require = fn;
 function fetchSummary() {

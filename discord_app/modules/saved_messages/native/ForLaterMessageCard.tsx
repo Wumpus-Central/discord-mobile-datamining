@@ -1,9 +1,9 @@
-// === Module 11694: ForLaterMessageCard ===
+// === Module 11696: ForLaterMessageCard ===
 
-// Module 11694 (ForLaterMessageCard)
+// Module 11696 (ForLaterMessageCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef6048 from "module_6048" /* 6048 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11695 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11697 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -139,7 +139,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     } else {
                       c1 = 1;
                       c2 = 1;
-                      const obj5 = { value: v3(11699).savedMessageJumpToMessage(tmp4, c1), done: false };
+                      const obj5 = { value: v3(11701).savedMessageJumpToMessage(tmp4, c1), done: false };
                       return obj5;
                     }
                   } else if (arg0 === 1) {
@@ -160,9 +160,9 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     }
                     obj8.message_author_id = id;
                     if (null != tmp4.saveData.dueAt) {
-                      let BOOKMARK = v3(11685).SavedMessageSortTypes.REMINDER;
+                      let BOOKMARK = v3(11687).SavedMessageSortTypes.REMINDER;
                     } else {
-                      BOOKMARK = v3(11685).SavedMessageSortTypes.BOOKMARK;
+                      BOOKMARK = v3(11687).SavedMessageSortTypes.BOOKMARK;
                     }
                     obj8.type = BOOKMARK;
                     let diffResult;

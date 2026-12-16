@@ -1,13 +1,13 @@
-// === Module 20950: SelectOrganizationStep ===
+// === Module 20955: SelectOrganizationStep ===
 
-// Module 20950 (SelectOrganizationStep)
+// Module 20955 (SelectOrganizationStep)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_5 = fn(20947).LinkGameOrganizationScenes;
+let closure_5 = fn(20952).LinkGameOrganizationScenes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -19,12 +19,12 @@ export function SelectOrganizationStep(gameOrganizations) {
   let first;
   _require = require("useNavigation").useNavigation();
   let obj = require("useNavigation");
-  const displayNoun = first(12487)(game.getOfficialApplicationId()).displayNoun;
+  const displayNoun = first(12489)(game.getOfficialApplicationId()).displayNoun;
   const tmp5 = _slicedToArray(noop.useState(null), 2);
   first = tmp5[0];
   const obj2 = { spacing: first(575).space.PX_32, children: null };
   const obj3 = { title: null, subtitle: null };
-  const tmp4 = first(12487);
+  const tmp4 = first(12489);
   const intl = require("util").intl;
   obj3.title = intl.formatToPlainString(first(2695).GdDUCS, { displayNoun });
   let formatToPlainStringResult;
@@ -34,7 +34,7 @@ export function SelectOrganizationStep(gameOrganizations) {
     formatToPlainStringResult = intl2.formatToPlainString(tmp3(2695).mI9ID5, obj4);
   }
   obj3.subtitle = formatToPlainStringResult;
-  items = [closure_6(first(20949), obj3), ];
+  items = [closure_6(first(20954), obj3), ];
   if (null != error) {
     if (error instanceof tmp(5984).APIError) {
       let anyErrorMessage = error.getAnyErrorMessage();
@@ -58,7 +58,7 @@ export function SelectOrganizationStep(gameOrganizations) {
     obj6.displayNoun = displayNoun;
     const obj7 = { children: null };
     const obj8 = { children: null };
-    items[1] = closure_6(tmp3(20951), obj6);
+    items[1] = closure_6(tmp3(20956), obj6);
     obj2.children = items;
     obj8.children = closure_7(require("Stack/Stack").Stack, obj2);
     const items1 = [closure_6(require("ModalContent").ModalContent, obj8), ];
@@ -74,9 +74,9 @@ export function SelectOrganizationStep(gameOrganizations) {
       }
     };
     obj9.children = closure_6(tmp(5845).Button, obj10);
-    items1[1] = closure_6(tmp(12495).ModalFooter, obj9);
+    items1[1] = closure_6(tmp(12497).ModalFooter, obj9);
     obj7.children = items1;
     return closure_7(require("ModalScreen").ModalScreen, obj7);
   }
-  const tmp9 = first(20949);
+  const tmp9 = first(20954);
 }

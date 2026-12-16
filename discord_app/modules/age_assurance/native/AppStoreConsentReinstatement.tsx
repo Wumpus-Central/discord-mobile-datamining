@@ -1,6 +1,6 @@
-// === Module 20643: AppStoreConsentReinstatement ===
+// === Module 20648: AppStoreConsentReinstatement ===
 
-// Module 20643 (AppStoreConsentReinstatement)
+// Module 20648 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8299 */;
 import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8304 */;

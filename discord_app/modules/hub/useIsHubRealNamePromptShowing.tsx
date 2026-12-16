@@ -1,9 +1,9 @@
-// === Module 13773: useIsHubRealNamePromptShowing ===
+// === Module 13775: useIsHubRealNamePromptShowing ===
 
-// Module 13773 (useIsHubRealNamePromptShowing)
-import GuildPromptsActionCreatorsDefault from "GuildPromptsActionCreators" /* 13776 */;
+// Module 13775 (useIsHubRealNamePromptShowing)
+import GuildPromptsActionCreatorsDefault from "GuildPromptsActionCreators" /* 13778 */;
 import noop from "module_19" /* 19 */;
-import GuildPromptsStore from "GuildPromptsStore" /* 13774 */;
+import GuildPromptsStore from "GuildPromptsStore" /* 13776 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildPrompts = fn(13775).GuildPrompts;
+const GuildPrompts = fn(13777).GuildPrompts;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hub/useIsHubRealNamePromptShowing.tsx");
 

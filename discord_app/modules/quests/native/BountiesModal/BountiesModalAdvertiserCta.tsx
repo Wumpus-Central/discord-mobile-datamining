@@ -1,11 +1,11 @@
-// === Module 17236: BountiesModalAdvertiserCta ===
+// === Module 17239: BountiesModalAdvertiserCta ===
 
-// Module 17236 (BountiesModalAdvertiserCta)
+// Module 17239 (BountiesModalAdvertiserCta)
 import QuestContent from "QuestContent" /* 6181 */;
 import AdCreativeType from "AdCreativeType" /* 6183 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8837 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9957 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
@@ -79,8 +79,8 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17199).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
-  let obj = animatedStyle(17199);
+  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17202).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
+  let obj = animatedStyle(17202);
   items = [c4];
   let num = 0;
   const stateFromStores = animatedStyle(504).useStateFromStores(items, () => _undefined2.useReducedMotion);
@@ -121,7 +121,7 @@ export default function BountiesModalAdvertiserCta(visible) {
     return <BountiesModalAdvertiserCtaContent />;
   }, items3);
   const tmp2Result = animatedStyle(1660);
-  const tmp2Result2 = animatedStyle(17200);
+  const tmp2Result2 = animatedStyle(17203);
   const visibilityTransition = tmp2Result2.useVisibilityTransition({ visible, entranceTiming: animatedStyle(6766).timingStandard, exitTiming: animatedStyle(6766).timingFast });
   let shouldRender = visibilityTransition.shouldRender;
   if (isBountiesModalTransitionsRefactorEnabled) {

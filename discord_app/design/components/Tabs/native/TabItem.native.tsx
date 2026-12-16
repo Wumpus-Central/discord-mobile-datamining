@@ -1,6 +1,6 @@
-// === Module 13732: TabItem ===
+// === Module 13734: TabItem ===
 
-// Module 13732 (TabItem)
+// Module 13734 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;

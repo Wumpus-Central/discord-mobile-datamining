@@ -1,9 +1,9 @@
-// === Module 9221: UpcomingEventNoticesStore ===
+// === Module 9223: UpcomingEventNoticesStore ===
 
-// Module 9221 (UpcomingEventNoticesStore)
+// Module 9223 (UpcomingEventNoticesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9222 */;
+import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9224 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 

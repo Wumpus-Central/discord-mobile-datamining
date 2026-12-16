@@ -1,6 +1,6 @@
-// === Module 10468: ? ===
+// === Module 10470: ? ===
 
-// Module 10468
+// Module 10470
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/entrance_sounds-2x.png.js");

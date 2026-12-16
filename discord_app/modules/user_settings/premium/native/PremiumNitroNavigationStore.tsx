@@ -1,6 +1,6 @@
-// === Module 10438: PremiumNitroNavigationStore ===
+// === Module 10440: PremiumNitroNavigationStore ===
 
-// Module 10438 (PremiumNitroNavigationStore)
+// Module 10440 (PremiumNitroNavigationStore)
 import ZustandStore from "ZustandStore" /* 5900 */;
 import size from "module_2" /* 2 */;
 

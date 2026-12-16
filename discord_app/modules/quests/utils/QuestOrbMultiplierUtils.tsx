@@ -1,6 +1,6 @@
-// === Module 9936: QuestOrbMultiplierUtils ===
+// === Module 9938: QuestOrbMultiplierUtils ===
 
-// Module 9936 (QuestOrbMultiplierUtils)
+// Module 9938 (QuestOrbMultiplierUtils)
 import PerksStateUtils from "PerksStateUtils" /* 1396 */;
 import user from "user" /* 1403 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;

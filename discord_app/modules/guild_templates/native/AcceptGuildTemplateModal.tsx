@@ -1,8 +1,8 @@
-// === Module 12460: AcceptGuildTemplateModal ===
+// === Module 12462: AcceptGuildTemplateModal ===
 
-// Module 12460 (AcceptGuildTemplateModal)
+// Module 12462 (AcceptGuildTemplateModal)
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12472 */;
+import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12474 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -24,7 +24,7 @@ function ConnectedAcceptGuildTemplate(code) {
   [first1, _slicedToArray] = noop.useState(null);
   const tmp7 = _slicedToArray(noop.useState(null), 2);
   noop = tmp7[1];
-  stateFromStores(12461)(stateFromStores);
+  stateFromStores(12463)(stateFromStores);
   let obj3 = { top: true, style: tmp.container, children: null };
   let obj4 = {
     code,
@@ -99,7 +99,7 @@ function ConnectedAcceptGuildTemplate(code) {
       const acceptGuildTemplateResult = AcceptGuildTemplateActionCreatorsDefault.acceptGuildTemplate(tmp.code, first, first1);
     }
   };
-  obj3.children = jsx(stateFromStores(12462), {
+  obj3.children = jsx(stateFromStores(12464), {
     code,
     guildTemplate: stateFromStores,
     name,

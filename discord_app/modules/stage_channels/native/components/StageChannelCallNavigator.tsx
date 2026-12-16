@@ -1,17 +1,17 @@
-// === Module 14479: StageChannelCallNavigator ===
+// === Module 14481: StageChannelCallNavigator ===
 
-// Module 14479 (StageChannelCallNavigator)
+// Module 14481 (StageChannelCallNavigator)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import MessageManagerDefault from "MessageManager" /* 9127 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11772 */;
-import ModeratorOverlayState from "ModeratorOverlayState" /* 14480 */;
-import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14481 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14503 */;
-import JoinStageViewDefault from "JoinStageView" /* 14542 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14673 */;
+import MessageManagerDefault from "MessageManager" /* 9129 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11774 */;
+import ModeratorOverlayState from "ModeratorOverlayState" /* 14482 */;
+import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14483 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14505 */;
+import JoinStageViewDefault from "JoinStageView" /* 14544 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14675 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

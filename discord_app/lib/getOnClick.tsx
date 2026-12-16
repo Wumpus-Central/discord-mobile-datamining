@@ -14,12 +14,12 @@ import openURLDefault from "openURL" /* 6015 */;
 import QuestContent from "QuestContent" /* 6181 */;
 import safeTransitionToDefault from "safeTransitionTo" /* 7804 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8060 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10632 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12278 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12409 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13098 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15249 */;
+import QuestUtils from "QuestUtils" /* 9811 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10634 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12280 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12411 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13100 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15251 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
@@ -75,7 +75,7 @@ let closure_19 = async function _openInviteModal() {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "unicodeVersion", invite_instance_id };
+            const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "assign", invite_instance_id };
             c3 = 1;
             c2 = 1;
             const obj6 = { value: DispatcherDefault.dispatch(obj5), done: false };
@@ -311,7 +311,7 @@ export default function getOnClick(assetURL) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "AnalyticEvents", skuId: "String" };
+            result = { applicationId: "fileFinishedImporting", skuId: "AnalyticEvents" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -407,7 +407,7 @@ export default function getOnClick(assetURL) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15248, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15250, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(assetURL, analyticsLocations);
         });
         return true;
@@ -494,7 +494,7 @@ export default function getOnClick(assetURL) {
           return true;
         };
       }
-      tmp2Result = tmp2(9804);
+      tmp2Result = tmp2(9806);
     }
   }
   if (null != findCodedLinkResult) {

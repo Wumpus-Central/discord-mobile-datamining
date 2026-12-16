@@ -1,13 +1,13 @@
-// === Module 10157: ScheduledMessageEditContentModal ===
+// === Module 10159: ScheduledMessageEditContentModal ===
 
-// Module 10157 (ScheduledMessageEditContentModal)
+// Module 10159 (ScheduledMessageEditContentModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import Pressables from "Pressables" /* 6936 */;
 import MessageParserDefault from "MessageParser" /* 8725 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10121 */;
+import HeaderShared from "HeaderShared" /* 9168 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10123 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -74,7 +74,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
             const obj4 = { content: obj5.parse(stateFromStores, first).content, flags: scheduledMessage.createArgs.flags };
             v1 = 1;
             dependencyMap = 1;
-            const obj7 = { value: tmp4(10120).editScheduledMessage(scheduledMessage.scheduledMessageId, obj4), done: false };
+            const obj7 = { value: tmp4(10122).editScheduledMessage(scheduledMessage.scheduledMessageId, obj4), done: false };
             return obj7;
           }
         } else if (arg0 === 1) {

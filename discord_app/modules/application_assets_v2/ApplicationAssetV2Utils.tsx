@@ -1,6 +1,6 @@
-// === Module 15198: ApplicationAssetV2Utils ===
+// === Module 15200: ApplicationAssetV2Utils ===
 
-// Module 15198 (ApplicationAssetV2Utils)
+// Module 15200 (ApplicationAssetV2Utils)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import size from "module_2" /* 2 */;

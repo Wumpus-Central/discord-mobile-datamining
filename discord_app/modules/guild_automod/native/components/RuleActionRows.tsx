@@ -1,13 +1,13 @@
-// === Module 20766: RuleActionRows ===
+// === Module 20771: RuleActionRows ===
 
-// Module 20766 (RuleActionRows)
+// Module 20771 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import TableRow from "TableRow" /* 6927 */;
 import FormCheckbox from "FormCheckbox" /* 6946 */;
-import getActionInfo from "getActionInfo" /* 20746 */;
+import getActionInfo from "getActionInfo" /* 20751 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 
@@ -55,7 +55,7 @@ function RuleActionRow(onPress) {
   }
 }
 let closure_4 = fn(5241).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(12689).AutomodActionType;
+const AutomodActionType = fn(12691).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5310);
@@ -67,7 +67,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20740).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20745).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };

@@ -1,9 +1,8 @@
-// === Module 19335: ConjurePublishHeaderButton ===
+// === Module 19340: ConjurePublishHeaderButton ===
 
-// Module 19335 (ConjurePublishHeaderButton)
-import ArrowLargeRightIcon from "ArrowLargeRightIcon" /* 18952 */;
-import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19198 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19336 */;
+// Module 19340 (ConjurePublishHeaderButton)
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19341 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,31 +15,39 @@ export default function ConjurePublishHeaderButton(button) {
   ({ publish, hint } = button);
   ({ publishOptions, state, variant, text } = button);
   closure_0 = useConjureStartPublishDefault(button.projectId, publish, publishOptions);
-  let tmp4Result = null;
+  let tmp3Result = null;
   if (null != publish) {
     const obj = {
-      IconComponent: ArrowLargeRightIcon.ArrowLargeRightIcon,
-      primary: "primary" === variant,
+      size: "sm",
+      variant,
+      text,
+      shrink: true,
       onPress() {
           return closure_0("header");
         },
-      loading: "publishing" === state,
-      disabled: publish.disabled,
-      accessibilityLabel: text,
-      accessibilityHint: hint
+      loading: null,
+      disabled: null,
+      accessibilityHint: null
     };
-    tmp4Result = jsx(ConjureEditorIconButtonDefault, {
-      IconComponent: ArrowLargeRightIcon.ArrowLargeRightIcon,
-      primary: "primary" === variant,
+    let tmp5 = "publishing" === state;
+    if (tmp5) {
+      tmp5 = !publish.showsProgress;
+    }
+    obj.loading = tmp5;
+    obj.disabled = publish.disabled;
+    obj.accessibilityHint = hint;
+    tmp3Result = jsx(components_Button_Button.Button, {
+      size: "sm",
+      variant,
+      text,
+      shrink: true,
       onPress() {
           return closure_0("header");
         },
-      loading: "publishing" === state,
-      disabled: publish.disabled,
-      accessibilityLabel: text,
-      accessibilityHint: hint
+      loading: null,
+      disabled: null,
+      accessibilityHint: null
     });
-    const tmpResult = ConjureEditorIconButtonDefault;
   }
-  return tmp4Result;
+  return tmp3Result;
 };

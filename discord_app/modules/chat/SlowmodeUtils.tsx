@@ -1,6 +1,6 @@
-// === Module 9124: SlowmodeUtils ===
+// === Module 9126: SlowmodeUtils ===
 
-// Module 9124 (SlowmodeUtils)
+// Module 9126 (SlowmodeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2176 from "module_2176" /* 2176 */;

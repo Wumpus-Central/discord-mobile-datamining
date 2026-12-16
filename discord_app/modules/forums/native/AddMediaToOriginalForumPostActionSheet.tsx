@@ -1,6 +1,6 @@
-// === Module 12593: AddMediaToOriginalForumPostActionSheet ===
+// === Module 12595: AddMediaToOriginalForumPostActionSheet ===
 
-// Module 12593 (AddMediaToOriginalForumPostActionSheet)
+// Module 12595 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
@@ -55,7 +55,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_132_10 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {
@@ -80,7 +80,7 @@ let closure_16 = async function _upload2(arg0) {
               dependencyMap(false);
               closure_1(5740).hideActionSheet();
               const obj4 = { file: currentSize, maxSize: effectiveUploadLimit, baseMaxSize: maxFileSizeResult, guildId: id.id, analyticsLocations };
-              closure_1(10068)(obj4);
+              closure_1(10070)(obj4);
               const obj3 = closure_1(5740);
             }
             const obj2 = closure_0(6676);
@@ -91,8 +91,8 @@ let closure_16 = async function _upload2(arg0) {
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(10065).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(10065);
+            closure_1(10067).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(10067);
             closure_1(5740).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);

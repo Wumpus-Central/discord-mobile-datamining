@@ -1,6 +1,6 @@
-// === Module 14900: useMediaViewerPanGesture ===
+// === Module 14902: useMediaViewerPanGesture ===
 
-// Module 14900 (useMediaViewerPanGesture)
+// Module 14902 (useMediaViewerPanGesture)
 import _mod1713 from "module_1713" /* 1713 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;

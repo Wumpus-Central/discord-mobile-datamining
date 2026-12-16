@@ -1,10 +1,10 @@
-// === Module 9662: StorefrontCollectionActionCreators ===
+// === Module 9664: StorefrontCollectionActionCreators ===
 
-// Module 9662 (StorefrontCollectionActionCreators)
+// Module 9664 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StoreUtils from "StoreUtils" /* 6061 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9658 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9661 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9660 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9663 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8855 */;
@@ -81,7 +81,7 @@ let closure_9 = async function _fetchCollectionsWithProducts(arg0) {
           closure_130_5 = storefrontNativeStoreQuery;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -196,7 +196,7 @@ let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
           closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp7) {
@@ -390,7 +390,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
           closure_130_20 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp7) {
@@ -721,7 +721,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp7) {

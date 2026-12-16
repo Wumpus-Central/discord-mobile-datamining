@@ -1,6 +1,6 @@
-// === Module 15908: useTimestampTickedNow ===
+// === Module 15910: useTimestampTickedNow ===
 
-// Module 15908 (useTimestampTickedNow)
+// Module 15910 (useTimestampTickedNow)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

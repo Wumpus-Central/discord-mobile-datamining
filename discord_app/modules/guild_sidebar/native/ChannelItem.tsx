@@ -1,14 +1,14 @@
-// === Module 18519: ChannelItem ===
+// === Module 18523: ChannelItem ===
 
-// Module 18519 (ChannelItem)
+// Module 18523 (ChannelItem)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
 import BookCheckIcon2 from "BookCheckIcon" /* 6870 */;
-import BaseChannelItem from "BaseChannelItem" /* 13465 */;
-import _modDef18520 from "module_18520" /* 18520 */;
+import BaseChannelItem from "BaseChannelItem" /* 13467 */;
+import _modDef18524 from "module_18524" /* 18524 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
@@ -65,7 +65,7 @@ function ChannelIcon(arg0) {
       }
     }
     if (tmp2) {
-      let tmp12 = _modDef18520;
+      let tmp12 = _modDef18524;
       let BookCheckIcon = BookCheckIcon2.BookCheckIcon;
       let tmp9 = require;
     } else {
@@ -89,7 +89,7 @@ function ChannelIcon(arg0) {
       obj19 = {};
     }
     const merged = Object.assign(obj19);
-    return state(tmp9(13465).BaseChannelIcon, obj10);
+    return state(tmp9(13467).BaseChannelIcon, obj10);
   }
 }
 function DMChannelIcon(userId) {
@@ -104,7 +104,7 @@ function DMChannelIcon(userId) {
   const items3 = [userId];
   const stateFromStoresObject = userId(504).useStateFromStoresObject(items2, () => ({ status: PresenceStore.getStatus(userId), isMobileOnline: PresenceStore.isMobileOnline(userId), isVROnline: PresenceStore.isVROnline(userId) }), items3);
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
-  const obj3 = { user: stateFromStores, guildId: "Button", size: userId(1189).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: 4 };
+  const obj3 = { user: stateFromStores, guildId: "Button", size: userId(1189).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: "hash" };
   const items4 = [tmp.avatarStatus, ];
   if (avatarStatusSelected) {
     avatarStatusSelected = tmp.avatarStatusSelected;

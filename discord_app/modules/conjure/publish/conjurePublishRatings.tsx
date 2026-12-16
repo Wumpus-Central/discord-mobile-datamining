@@ -1,6 +1,6 @@
-// === Module 19610: conjurePublishRatings ===
+// === Module 19615: conjurePublishRatings ===
 
-// Module 19610 (conjurePublishRatings)
+// Module 19615 (conjurePublishRatings)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishRatings.tsx");

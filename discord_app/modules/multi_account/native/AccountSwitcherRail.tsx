@@ -1,21 +1,21 @@
-// === Module 19850: AccountSwitcherRail ===
+// === Module 19855: AccountSwitcherRail ===
 
-// Module 19850 (AccountSwitcherRail)
+// Module 19855 (AccountSwitcherRail)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import SettingsIcon from "SettingsIcon" /* 10827 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13513 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18863 */;
+import SettingsIcon from "SettingsIcon" /* 10829 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13515 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18868 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1409 */;
 import StreamerModeStore from "StreamerModeStore" /* 5366 */;
 import UserStore from "UserStore" /* 1390 */;
-import MultiAccountStore from "MultiAccountStore" /* 13509 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15462 */;
+import MultiAccountStore from "MultiAccountStore" /* 13511 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15464 */;
 
 const CircleInformationIcon = CheckmarkSmallIcon(6044);
 const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7706);
@@ -231,8 +231,8 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13509).MultiAccountTokenStatus;
-let Constants = fn(13510);
+const MultiAccountTokenStatus = fn(13511).MultiAccountTokenStatus;
+let Constants = fn(13512);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);

@@ -1,16 +1,16 @@
-// === Module 11349: ApplicationCommandQueryApi ===
+// === Module 11351: ApplicationCommandQueryApi ===
 
-// Module 11349 (ApplicationCommandQueryApi)
+// Module 11351 (ApplicationCommandQueryApi)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10056 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11350 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10056 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10058 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11352 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10050 */;
 
 const require = globalThis.__r;
 const CommandPermissionUtilsAll = CommandPermissionUtils;
@@ -175,7 +175,7 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(10048);
+let ApplicationCommandIndexStore = fn(10050);
 ({ useContextIndexState: closure_6, useDiscoveryState: metroImportDefault, useQueryState: closure_8, useUserIndexState: closure_9 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 const BuiltInSectionId = fn(6800).BuiltInSectionId;
@@ -188,7 +188,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "right", command: "unicodeVersion", section: "guild_id" };
+    return { application: "t", command: "unicodeVersion", section: "LengthDelimited" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -235,7 +235,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "right", command: "unicodeVersion", section: "guild_id" };
+    return { application: "t", command: "unicodeVersion", section: "LengthDelimited" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -540,7 +540,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "AnalyticEvents", application: "String" };
+    return { command: "fileFinishedImporting", application: "AnalyticEvents" };
   }, items);
 }
 export { useCommandsForApplication };

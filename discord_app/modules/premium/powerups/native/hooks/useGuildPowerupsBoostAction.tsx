@@ -1,8 +1,8 @@
-// === Module 18569: useGuildPowerupsBoostAction ===
+// === Module 18573: useGuildPowerupsBoostAction ===
 
-// Module 18569 (useGuildPowerupsBoostAction)
+// Module 18573 (useGuildPowerupsBoostAction)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
-import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13649 */;
+import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13651 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8591 */;
@@ -57,8 +57,8 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               tmp15 = dependencyMap;
               if (dependencyMap > 0) {
                 if (!handleMobileWebRedirectCheckout.hasFetched) {
-                  items = [tmp2(10337).init(), ];
-                  let obj2 = tmp2(10337);
+                  items = [tmp2(10339).init(), ];
+                  let obj2 = tmp2(10339);
                   items[1] = tmp3(8593).fetchGuildBoostSlots();
                   dependencyMap = 1;
                   c3 = 1;
@@ -107,8 +107,8 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
             }
             const obj = guildId(dependencyMap[9]);
           };
-          const result = tmp3(13650).launchGuildBoostFlowOrAlert(obj10);
-          const obj6 = tmp3(13650);
+          const result = tmp3(13652).launchGuildBoostFlowOrAlert(obj10);
+          const obj6 = tmp3(13652);
         }
         const obj5 = tmp3(8590);
       } catch (tmp50) {

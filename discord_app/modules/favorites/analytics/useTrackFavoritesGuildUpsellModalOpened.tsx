@@ -1,6 +1,6 @@
-// === Module 10884: useTrackFavoritesGuildUpsellModalOpened ===
+// === Module 10886: useTrackFavoritesGuildUpsellModalOpened ===
 
-// Module 10884 (useTrackFavoritesGuildUpsellModalOpened)
+// Module 10886 (useTrackFavoritesGuildUpsellModalOpened)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;

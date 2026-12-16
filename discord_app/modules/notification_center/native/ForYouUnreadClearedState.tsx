@@ -1,11 +1,11 @@
-// === Module 19030: ForYouUnreadClearedState ===
+// === Module 19035: ForYouUnreadClearedState ===
 
-// Module 19030 (ForYouUnreadClearedState)
+// Module 19035 (ForYouUnreadClearedState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import _modDef11588 from "module_11588" /* 11588 */;
+import _modDef11590 from "module_11590" /* 11590 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ const result = size.fileFinishedImporting("modules/notification_center/native/Fo
 export function ForYouUnreadClearedState() {
   const tmp = closure_6();
   const obj = { style: tmp.container, children: null };
-  items = [React4(View, { style: tmp.imageContainer }), React4(native.Icon, { source: _modDef11588, style: tmp.icon, color: tmp.icon.color }), ];
+  items = [React4(View, { style: tmp.imageContainer }), React4(native.Icon, { source: _modDef11590, style: tmp.icon, color: tmp.icon.color }), ];
   const obj4 = { children: null };
   const obj5 = { color: "mobile-text-heading-primary", variant: "body-md/semibold", style: tmp.headerText, children: null };
   const intl = util.intl;

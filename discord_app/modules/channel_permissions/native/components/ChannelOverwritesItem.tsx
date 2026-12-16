@@ -1,6 +1,6 @@
-// === Module 9311: ChannelOverwritesItem ===
+// === Module 9313: ChannelOverwritesItem ===
 
-// Module 9311 (ChannelOverwritesItem)
+// Module 9313 (ChannelOverwritesItem)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5371 */;
@@ -8,10 +8,10 @@ import AlertModal from "AlertModal" /* 5757 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import TableRow from "TableRow" /* 6927 */;
 import FormCheckbox from "FormCheckbox" /* 6946 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
-import _modDef9313 from "module_9313" /* 9313 */;
-import _modDef9314 from "module_9314" /* 9314 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9284 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9314 */;
+import _modDef9315 from "module_9315" /* 9315 */;
+import _modDef9316 from "module_9316" /* 9316 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 
@@ -94,7 +94,7 @@ function MemberItem(arg0) {
   const items1 = [metroImportDefault(Text_Text.Text, obj2), ];
   let tmp4Result = null;
   if (item.rowType === RowType.OWNER) {
-    const obj3 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9313, disableColor: true, style: tmp.ownerIcon };
+    const obj3 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9315, disableColor: true, style: tmp.ownerIcon };
     tmp4Result = metroImportDefault(native.Icon, obj3);
   }
   items1[1] = tmp4Result;
@@ -127,7 +127,7 @@ function EmptyRoleItem(item) {
   item = item.item;
   const obj = { icon: null, label: null };
   const tmp = closure_9();
-  obj.icon = metroImportDefault(native.Icon, { source: _modDef9314, color: item.colorString, size: native.IconSizes.MEDIUM, style: closure_9().roleIcon });
+  obj.icon = metroImportDefault(native.Icon, { source: _modDef9316, color: item.colorString, size: native.IconSizes.MEDIUM, style: closure_9().roleIcon });
   obj.label = item.name;
   return metroImportDefault(TableRow.TableRow, obj);
 }

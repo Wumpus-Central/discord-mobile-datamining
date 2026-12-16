@@ -1,8 +1,8 @@
-// === Module 10740: useActiveLeaderboardWinnerData ===
+// === Module 10742: useActiveLeaderboardWinnerData ===
 
-// Module 10740 (useActiveLeaderboardWinnerData)
+// Module 10742 (useActiveLeaderboardWinnerData)
 import DurationsDefault from "Durations" /* 1088 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10737 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10739 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import GuildStore from "GuildStore" /* 5174 */;
 

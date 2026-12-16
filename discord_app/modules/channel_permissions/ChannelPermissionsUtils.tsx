@@ -1,6 +1,6 @@
-// === Module 9282: ChannelPermissionsUtils ===
+// === Module 9284: ChannelPermissionsUtils ===
 
-// Module 9282 (ChannelPermissionsUtils)
+// Module 9284 (ChannelPermissionsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;
@@ -12,7 +12,7 @@ import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import ChannelUtils from "ChannelUtils" /* 5918 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8084 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9283 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9285 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5218 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import UserStore from "UserStore" /* 1390 */;

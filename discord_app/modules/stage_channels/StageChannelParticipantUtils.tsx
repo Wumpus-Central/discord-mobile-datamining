@@ -1,6 +1,6 @@
-// === Module 14526: StageChannelParticipantUtils ===
+// === Module 14528: StageChannelParticipantUtils ===
 
-// Module 14526 (StageChannelParticipantUtils)
+// Module 14528 (StageChannelParticipantUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import UserUtils from "UserUtils" /* 5365 */;

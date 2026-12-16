@@ -1,6 +1,6 @@
-// === Module 20855: getGuildTagBadgeLabel ===
+// === Module 20860: getGuildTagBadgeLabel ===
 
-// Module 20855 (getGuildTagBadgeLabel)
+// Module 20860 (getGuildTagBadgeLabel)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildTagConstants from "GuildTagConstants" /* 8519 */;

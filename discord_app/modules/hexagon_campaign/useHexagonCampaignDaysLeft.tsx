@@ -1,6 +1,6 @@
-// === Module 16808: useHexagonCampaignDaysLeft ===
+// === Module 16811: useHexagonCampaignDaysLeft ===
 
-// Module 16808 (useHexagonCampaignDaysLeft)
+// Module 16811 (useHexagonCampaignDaysLeft)
 import DurationsDefault from "Durations" /* 1088 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5338 */;
 import noop from "module_19" /* 19 */;

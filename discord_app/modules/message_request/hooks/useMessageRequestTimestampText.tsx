@@ -1,6 +1,6 @@
-// === Module 20004: useMessageRequestTimestampText ===
+// === Module 20009: useMessageRequestTimestampText ===
 
-// Module 20004 (useMessageRequestTimestampText)
+// Module 20009 (useMessageRequestTimestampText)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2176 from "module_2176" /* 2176 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;

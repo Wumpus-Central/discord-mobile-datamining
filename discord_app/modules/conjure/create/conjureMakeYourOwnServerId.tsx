@@ -1,6 +1,6 @@
-// === Module 12533: conjureMakeYourOwnServerId ===
+// === Module 12535: conjureMakeYourOwnServerId ===
 
-// Module 12533 (conjureMakeYourOwnServerId)
+// Module 12535 (conjureMakeYourOwnServerId)
 import ConjureUtils from "ConjureUtils" /* 7807 */;
 import GuildStore from "GuildStore" /* 5174 */;
 

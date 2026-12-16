@@ -1,6 +1,6 @@
-// === Module 12997: useCheckpointCharacterTextureSwaps ===
+// === Module 12999: useCheckpointCharacterTextureSwaps ===
 
-// Module 12997 (useCheckpointCharacterTextureSwaps)
+// Module 12999 (useCheckpointCharacterTextureSwaps)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -41,7 +41,7 @@ let closure_3 = async function _swapTextures(arg0) {
           closure_129_6 = undefined;
           c2 = 1;
           c3 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

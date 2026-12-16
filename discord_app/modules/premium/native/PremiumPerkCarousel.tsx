@@ -1,7 +1,7 @@
-// === Module 14186: PremiumPerkCarousel ===
+// === Module 14188: PremiumPerkCarousel ===
 
-// Module 14186 (PremiumPerkCarousel)
-import PremiumPerkCard from "PremiumPerkCard" /* 10440 */;
+// Module 14188 (PremiumPerkCarousel)
+import PremiumPerkCard from "PremiumPerkCard" /* 10442 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

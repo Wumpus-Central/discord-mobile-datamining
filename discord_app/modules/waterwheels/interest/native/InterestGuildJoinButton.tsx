@@ -1,6 +1,6 @@
-// === Module 18705: InterestGuildJoinButton ===
+// === Module 18694: InterestGuildJoinButton ===
 
-// Module 18705 (InterestGuildJoinButton)
+// Module 18694 (InterestGuildJoinButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef2697 from "module_2697" /* 2697 */;
 import useGetIsMountedDefault from "useGetIsMounted" /* 8970 */;

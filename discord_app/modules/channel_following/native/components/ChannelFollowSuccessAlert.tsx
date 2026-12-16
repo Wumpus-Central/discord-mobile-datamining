@@ -1,24 +1,24 @@
-// === Module 11740: ChannelFollowSuccessAlert ===
+// === Module 11742: ChannelFollowSuccessAlert ===
 
-// Module 11740 (ChannelFollowSuccessAlert)
+// Module 11742 (ChannelFollowSuccessAlert)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import common_AlertDefault from "common/Alert" /* 5863 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import useThemeDefault from "useTheme" /* 6120 */;
-import _modDef11742 from "module_11742" /* 11742 */;
 import _modDef11744 from "module_11744" /* 11744 */;
 import _modDef11746 from "module_11746" /* 11746 */;
 import _modDef11748 from "module_11748" /* 11748 */;
 import _modDef11750 from "module_11750" /* 11750 */;
 import _modDef11752 from "module_11752" /* 11752 */;
+import _modDef11754 from "module_11754" /* 11754 */;
 import noop from "module_19" /* 19 */;
-import metadata_mod from "module_11741" /* 11741 */;
 import metadata_mod from "module_11743" /* 11743 */;
 import metadata_mod from "module_11745" /* 11745 */;
 import metadata_mod from "module_11747" /* 11747 */;
 import metadata_mod from "module_11749" /* 11749 */;
 import metadata_mod from "module_11751" /* 11751 */;
+import metadata_mod from "module_11753" /* 11753 */;
 
 const require = globalThis.__r;
 
@@ -27,32 +27,32 @@ const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let metadata = metadata_mod;
 let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj[3] = { uri: _modDef11742 };
+obj[3] = { uri: _modDef11744 };
 let items = [obj, , ];
 let metadata = metadata_mod;
 let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj2 = { uri: _modDef11742 };
-obj3[3] = { uri: _modDef11744 };
+let obj2 = { uri: _modDef11744 };
+obj3[3] = { uri: _modDef11746 };
 items[1] = obj3;
 let metadata = metadata_mod;
 let obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj4 = { uri: _modDef11744 };
-obj5[3] = { uri: _modDef11746 };
+const obj4 = { uri: _modDef11746 };
+obj5[3] = { uri: _modDef11748 };
 items[2] = obj5;
 let metadata = metadata_mod;
 const obj7 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj6 = { uri: _modDef11746 };
-obj7[3] = { uri: _modDef11748 };
+const obj6 = { uri: _modDef11748 };
+obj7[3] = { uri: _modDef11750 };
 let items1 = [obj7, , ];
 let metadata = metadata_mod;
 const obj9 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj8 = { uri: _modDef11748 };
-obj9[3] = { uri: _modDef11750 };
+const obj8 = { uri: _modDef11750 };
+obj9[3] = { uri: _modDef11752 };
 items1[1] = obj9;
 let metadata = metadata_mod;
 const obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj10 = { uri: _modDef11750 };
-obj11[3] = { uri: _modDef11752 };
+const obj10 = { uri: _modDef11752 };
+obj11[3] = { uri: _modDef11754 };
 items1[2] = obj11;
 const items2 = [
   () => {

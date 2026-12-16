@@ -1,14 +1,14 @@
-// === Module 15986: UserProfileWidgetsBoardTab ===
+// === Module 15988: UserProfileWidgetsBoardTab ===
 
-// Module 15986 (UserProfileWidgetsBoardTab)
+// Module 15988 (UserProfileWidgetsBoardTab)
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8961 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15075 */;
-import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 15128 */;
-import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 15206 */;
-import ConjureServerWidgetUpsellDefault from "ConjureServerWidgetUpsell" /* 15987 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16001 */;
-import UserProfileWidgetsBoardEditNoticeDefault from "UserProfileWidgetsBoardEditNotice" /* 16018 */;
-import ConjureCustomWidgetAddOptionDefault from "ConjureCustomWidgetAddOption" /* 16019 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15077 */;
+import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 15130 */;
+import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 15208 */;
+import ConjureServerWidgetUpsellDefault from "ConjureServerWidgetUpsell" /* 15989 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16003 */;
+import UserProfileWidgetsBoardEditNoticeDefault from "UserProfileWidgetsBoardEditNotice" /* 16020 */;
+import ConjureCustomWidgetAddOptionDefault from "ConjureCustomWidgetAddOption" /* 16021 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

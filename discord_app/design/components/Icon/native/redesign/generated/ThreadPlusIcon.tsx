@@ -1,9 +1,9 @@
-// === Module 13360: ThreadPlusIcon ===
+// === Module 13362: ThreadPlusIcon ===
 
-// Module 13360 (ThreadPlusIcon)
+// Module 13362 (ThreadPlusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod13361 from "module_13361" /* 13361 */;
+import _mod13363 from "module_13363" /* 13363 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThreadPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13361, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13363, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

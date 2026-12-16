@@ -1,6 +1,6 @@
-// === Module 19115: ThemedHeaderBackgroundGradient ===
+// === Module 19120: ThemedHeaderBackgroundGradient ===
 
-// Module 19115 (ThemedHeaderBackgroundGradient)
+// Module 19120 (ThemedHeaderBackgroundGradient)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;

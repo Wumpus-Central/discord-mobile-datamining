@@ -1,6 +1,6 @@
-// === Module 12154: StreamActionCreators ===
+// === Module 12156: StreamActionCreators ===
 
-// Module 12154 (StreamActionCreators)
+// Module 12156 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -12,12 +12,12 @@ import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8091 */;
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12157 */;
-import transitionToStreamDefault from "transitionToStream" /* 12183 */;
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12159 */;
+import transitionToStreamDefault from "transitionToStream" /* 12185 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5509 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12155 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12156 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12157 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12158 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5710 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -369,7 +369,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(12183)(closure_1_1);
+          closure_1(12185)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

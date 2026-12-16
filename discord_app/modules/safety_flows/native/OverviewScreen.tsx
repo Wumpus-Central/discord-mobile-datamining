@@ -1,7 +1,7 @@
-// === Module 21240: OverviewScreen ===
+// === Module 21245: OverviewScreen ===
 
-// Module 21240 (OverviewScreen)
-import SafetyFlowsUtils from "SafetyFlowsUtils" /* 21242 */;
+// Module 21245 (OverviewScreen)
+import SafetyFlowsUtils from "SafetyFlowsUtils" /* 21247 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,8 +14,8 @@ const result = size.fileFinishedImporting("modules/safety_flows/native/OverviewS
 
 export default function OverviewScreen() {
   let tmp = closure_6();
-  task = task(21241).useSafetyFlowTask().task;
-  let obj = task(21241);
+  task = task(21246).useSafetyFlowTask().task;
+  let obj = task(21246);
   const navigation = task(1507).useNavigation();
   items = [task, navigation];
   const callback = noop.useCallback(() => {
@@ -47,8 +47,8 @@ export default function OverviewScreen() {
     const tasks = flow_context.tasks;
     if (tasks != null) {
       mapped = tasks.map((task_type, index) => {
-        const obj = { tip: task(21237).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
-        return closure_1_4(navigation(11834), obj, task_type.task_type);
+        const obj = { tip: task(21242).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
+        return closure_1_4(navigation(11836), obj, task_type.task_type);
       });
     }
   }
@@ -65,14 +65,14 @@ export default function OverviewScreen() {
   obj8.children = closure_5(task(5830).Stack, obj3);
   const items3 = [closure_4(task(8122).ModalContent, obj8), ];
   const obj10 = { children: null };
-  const items4 = [closure_4(navigation(21243), {}), ];
+  const items4 = [closure_4(navigation(21248), {}), ];
   const obj11 = { variant: "primary", text: null, onPress: null };
   const intl4 = tmp2(1114).intl;
   obj11.text = intl4.string(navigation(3317).Ks6opt);
   obj11.onPress = callback;
-  items4[1] = closure_4(task(13972).ModalActionButton, obj11);
+  items4[1] = closure_4(task(13974).ModalActionButton, obj11);
   obj10.children = items4;
-  items3[1] = closure_5(task(12495).ModalFooter, obj10);
+  items3[1] = closure_5(task(12497).ModalFooter, obj10);
   obj7.children = items3;
   return closure_5(task(8120).ModalScreen, obj7);
 };

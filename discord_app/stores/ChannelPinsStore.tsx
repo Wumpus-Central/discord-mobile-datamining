@@ -1,6 +1,6 @@
-// === Module 12234: ChannelPinsStore ===
+// === Module 12236: ChannelPinsStore ===
 
-// Module 12234 (ChannelPinsStore)
+// Module 12236 (ChannelPinsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

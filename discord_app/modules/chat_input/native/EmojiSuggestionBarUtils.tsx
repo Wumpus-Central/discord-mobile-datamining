@@ -1,12 +1,12 @@
-// === Module 13522: EmojiSuggestionBarUtils ===
+// === Module 13524: EmojiSuggestionBarUtils ===
 
-// Module 13522 (EmojiSuggestionBarUtils)
+// Module 13524 (EmojiSuggestionBarUtils)
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import native from "native" /* 5370 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import timing_timing from "timing/timing" /* 5857 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10072 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -175,7 +175,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   const stateFromStores = chatInputRef(504).useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   obj2 = chatInputRef(504);
   analyticsLocations = chatInputStateRef(7737)(chatInputStateRef(7764).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp5 = chatInputStateRef(13482)(tmp[1], 16);
+  const tmp5 = chatInputStateRef(13484)(tmp[1], 16);
   setData = tmp5.setData;
   setDataImmediate = tmp5.setDataImmediate;
   const items1 = [setData];
@@ -188,7 +188,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   obj3.enabled = focused;
   obj3.maxCount = MAX_SUGGESTIONS_LARGE;
   obj3.minUnlockedEmojis = minUnlockedEmojis;
-  const tmp7Result = chatInputStateRef(13523)(obj3);
+  const tmp7Result = chatInputStateRef(13525)(obj3);
   unlockedEmojis = tmp7Result.unlockedEmojis;
   queryEnd = tmp7Result.queryEnd;
   clear = tmp7Result.clear;
@@ -232,7 +232,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
       ref = queryEnd + combined.length;
     }
   }, items2);
-  const tmp7 = chatInputStateRef(13523);
+  const tmp7 = chatInputStateRef(13525);
   return {
     unlockedEmojis,
     lockedEmojis: tmp7Result.lockedEmojis,

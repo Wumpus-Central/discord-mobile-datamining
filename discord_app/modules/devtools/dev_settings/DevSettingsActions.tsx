@@ -1,6 +1,6 @@
-// === Module 17995: DevSettingsActions ===
+// === Module 17998: DevSettingsActions ===
 
-// Module 17995 (DevSettingsActions)
+// Module 17998 (DevSettingsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DevSettingsStore from "DevSettingsStore" /* 5834 */;
 

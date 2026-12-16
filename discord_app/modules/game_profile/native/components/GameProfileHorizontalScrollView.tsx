@@ -1,6 +1,6 @@
-// === Module 9536: GameProfileHorizontalScrollView ===
+// === Module 9538: GameProfileHorizontalScrollView ===
 
-// Module 9536 (GameProfileHorizontalScrollView)
+// Module 9538 (GameProfileHorizontalScrollView)
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
 import noop from "module_19" /* 19 */;
 

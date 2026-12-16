@@ -1,6 +1,6 @@
-// === Module 9829: AnalyticsTypes ===
+// === Module 9831: AnalyticsTypes ===
 
-// Module 9829 (AnalyticsTypes)
+// Module 9831 (AnalyticsTypes)
 import QuestTypes from "QuestTypes" /* 6179 */;
 import size from "module_2" /* 2 */;
 

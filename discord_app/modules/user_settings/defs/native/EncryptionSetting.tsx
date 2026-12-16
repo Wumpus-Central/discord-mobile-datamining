@@ -1,13 +1,13 @@
-// === Module 18225: EncryptionSetting ===
+// === Module 18229: EncryptionSetting ===
 
-// Module 18225 (EncryptionSetting)
+// Module 18229 (EncryptionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18226 */;
+import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18230 */;
 import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5534 */;
 
 require = fn;
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

@@ -1,6 +1,6 @@
-// === Module 16627: LocalMessageCacheManager ===
+// === Module 16629: LocalMessageCacheManager ===
 
-// Module 16627 (LocalMessageCacheManager)
+// Module 16629 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,8 +8,8 @@ import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2176 from "module_2176" /* 2176 */;
 import DateUtils from "DateUtils" /* 5135 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import createMessageDefault from "createMessage" /* 11352 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12384 */;
+import createMessageDefault from "createMessage" /* 11354 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12386 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5253 */;
@@ -261,10 +261,10 @@ let closure_26 = async function _rehydrateFailedMessages(arg0) {
     }
   }
 };
-const SendMessageOptionsStore = fn(11343);
+const SendMessageOptionsStore = fn(11345);
 const Constants = fn(1071);
 ({ MessageStates: closure_9, MessageTypes: closure_10 } = Constants);
-const MutexUtils = fn(16628);
+const MutexUtils = fn(16630);
 let closure_11 = MutexUtils.createLock();
 let closure_12 = new LoggerDefault("LocalMessageCacheManager");
 const LocalMessageCacheManagerMessageCacheKey = "LocalMessageCacheManagerMessageCacheKey";

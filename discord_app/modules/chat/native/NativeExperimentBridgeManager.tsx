@@ -1,14 +1,14 @@
-// === Module 21192: NativeExperimentBridgeManager ===
+// === Module 21197: NativeExperimentBridgeManager ===
 
-// Module 21192 (NativeExperimentBridgeManager)
+// Module 21197 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9914 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9915 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11731 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21193 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9916 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9917 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11733 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21198 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2197 */;

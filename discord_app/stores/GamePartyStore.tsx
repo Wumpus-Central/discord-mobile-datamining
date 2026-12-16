@@ -1,6 +1,6 @@
-// === Module 15049: GamePartyStore ===
+// === Module 15051: GamePartyStore ===
 
-// Module 15049 (GamePartyStore)
+// Module 15051 (GamePartyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

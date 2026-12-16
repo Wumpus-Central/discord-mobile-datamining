@@ -1,6 +1,6 @@
-// === Module 13416: InvitesDisabledAlertModal ===
+// === Module 13418: InvitesDisabledAlertModal ===
 
-// Module 13416 (InvitesDisabledAlertModal)
+// Module 13418 (InvitesDisabledAlertModal)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5757 */;
 import noop from "module_19" /* 19 */;

@@ -1,11 +1,11 @@
-// === Module 19392: ConjureEditorFooter ===
+// === Module 19396: ConjureEditorFooter ===
 
-// Module 19392 (ConjureEditorFooter)
+// Module 19396 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19198 */;
-import useConjureActivityLineDefault from "useConjureActivityLine" /* 19393 */;
+import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19397 */;
+import useConjureActivityLineDefault from "useConjureActivityLine" /* 19398 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import module_1660 from "module_1660" /* 1660 */;
@@ -21,15 +21,15 @@ let closure_10 = module_1660.createAnimatedComponent(Pressable);
 const createStyles = fn(5310);
 let obj = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 }, prompt: null, workingTint: null, promptPress: null, promptText: null, statusLine: null, dotSlot: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 };
-obj.prompt = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minHeight: fn(19198).CONJURE_EDITOR_BUTTON_SIZES.lg.size, paddingRight: nativeDefault.space.PX_6, borderWidth: fn(5850).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_BORDER_RADIUS, overflow: "hidden" };
+obj.prompt = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minHeight: fn(19397).CONJURE_EDITOR_BUTTON_SIZES.lg.size, paddingRight: nativeDefault.space.PX_6, borderWidth: fn(5850).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_BORDER_RADIUS, overflow: "hidden" };
 const rect = { position: "absolute", top: -fn(5850).BUTTON_BORDER_WIDTH, bottom: -fn(5850).BUTTON_BORDER_WIDTH, left: -fn(5850).BUTTON_BORDER_WIDTH, right: -fn(5850).BUTTON_BORDER_WIDTH, opacity: 0.16 };
 obj.workingTint = rect;
-let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minHeight: fn(19198).CONJURE_EDITOR_BUTTON_SIZES.lg.size, paddingRight: nativeDefault.space.PX_6, borderWidth: fn(5850).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_BORDER_RADIUS, overflow: "hidden" };
+let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minHeight: fn(19397).CONJURE_EDITOR_BUTTON_SIZES.lg.size, paddingRight: nativeDefault.space.PX_6, borderWidth: fn(5850).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_BORDER_RADIUS, overflow: "hidden" };
 obj.promptPress = { flex: 1, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingLeft: nativeDefault.space.PX_12 };
 obj.promptText = { flex: 1 };
 obj.statusLine = { flex: 1, overflow: "hidden" };
 let obj5 = { flex: 1, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingLeft: nativeDefault.space.PX_12 };
-obj.dotSlot = { width: fn(19198).CONJURE_EDITOR_BUTTON_SIZES.sm.size, alignItems: "center", justifyContent: "center" };
+obj.dotSlot = { width: fn(19397).CONJURE_EDITOR_BUTTON_SIZES.sm.size, alignItems: "center", justifyContent: "center" };
 let closure_11 = createStyles.createStyles(obj);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorFooter.tsx");
@@ -91,11 +91,11 @@ export default function ConjureEditorFooter(projectId) {
   }
   obj6.accessibilityLabel = tmp22;
   const tmp2Result = ConjureEditorIconButtonDefault;
-  const items5 = [closure_8(projectId(10969).MagicWandIcon, { size: "refresh_sm", color: nativeDefault.colors.ICON_MUTED }), , ];
+  const items5 = [closure_8(projectId(10971).MagicWandIcon, { size: "refresh_sm", color: nativeDefault.colors.ICON_MUTED }), , ];
   if (null != tmp4) {
     const obj8 = { style: tmp.statusLine, children: null };
     const obj9 = { text: tmp4, variant: "body-md/normal", color: "text-muted" };
-    obj8.children = closure_8(tmp6(15582).AIShimmer, obj9);
+    obj8.children = closure_8(tmp6(15584).AIShimmer, obj9);
     let tmp16Result4 = closure_8(closure_6, obj8);
   } else {
     const obj10 = { variant: "body-md/normal", color: "text-muted", lineClamp: 1, style: tmp.promptText, children: stringResult };
@@ -112,7 +112,7 @@ export default function ConjureEditorFooter(projectId) {
   items4[1] = closure_9(closure_10, obj6);
   let tmp16Result6 = null;
   if (null != tmp4) {
-    const obj12 = { IconComponent: tmp6(19397).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: null };
+    const obj12 = { IconComponent: tmp6(19402).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: null };
     const intl4 = tmp6(1114).intl;
     obj12.accessibilityLabel = intl4.string(_modDef4451.wiguT0);
     tmp16Result6 = closure_8(ConjureEditorIconButtonDefault, obj12);

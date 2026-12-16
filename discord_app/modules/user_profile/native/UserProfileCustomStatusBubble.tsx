@@ -1,6 +1,6 @@
-// === Module 14909: UserProfileCustomStatusBubble ===
+// === Module 14911: UserProfileCustomStatusBubble ===
 
-// Module 14909 (UserProfileCustomStatusBubble)
+// Module 14911 (UserProfileCustomStatusBubble)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils2 from "PlatformUtils" /* 1382 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
@@ -11,7 +11,7 @@ import FastImageDefault from "FastImage" /* 6027 */;
 import EmojiDefault from "Emoji" /* 7703 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import inlineStyles from "inlineStyles" /* 8181 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14910 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14912 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

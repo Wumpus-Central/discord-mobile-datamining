@@ -1,13 +1,13 @@
-// === Module 17752: ShowSpoilersSetting ===
+// === Module 17755: ShowSpoilersSetting ===
 
-// Module 17752 (ShowSpoilersSetting)
+// Module 17755 (ShowSpoilersSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const SpoilerRenderSetting = fn(1071).SpoilerRenderSetting;
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

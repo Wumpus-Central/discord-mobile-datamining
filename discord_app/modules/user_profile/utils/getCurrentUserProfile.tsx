@@ -1,6 +1,6 @@
-// === Module 10520: getCurrentUserProfile ===
+// === Module 10522: getCurrentUserProfile ===
 
-// Module 10520 (getCurrentUserProfile)
+// Module 10522 (getCurrentUserProfile)
 import UserStore from "UserStore" /* 1390 */;
 import UserProfileStore from "UserProfileStore" /* 7923 */;
 

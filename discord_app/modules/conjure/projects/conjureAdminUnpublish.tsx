@@ -1,6 +1,6 @@
-// === Module 19317: conjureAdminUnpublish ===
+// === Module 19260: conjureAdminUnpublish ===
 
-// Module 19317 (conjureAdminUnpublish)
+// Module 19260 (conjureAdminUnpublish)
 import conjureAppInServer from "conjureAppInServer" /* 7922 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

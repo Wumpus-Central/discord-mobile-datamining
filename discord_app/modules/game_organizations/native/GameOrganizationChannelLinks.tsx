@@ -1,6 +1,6 @@
-// === Module 20965: GameOrganizationChannelLinks ===
+// === Module 20970: GameOrganizationChannelLinks ===
 
-// Module 20965 (GameOrganizationChannelLinks)
+// Module 20970 (GameOrganizationChannelLinks)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2695 from "module_2695" /* 2695 */;

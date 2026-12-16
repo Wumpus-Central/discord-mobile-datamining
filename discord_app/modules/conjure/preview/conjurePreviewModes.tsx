@@ -1,6 +1,6 @@
-// === Module 10944: conjurePreviewModes ===
+// === Module 10946: conjurePreviewModes ===
 
-// Module 10944 (conjurePreviewModes)
+// Module 10946 (conjurePreviewModes)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7901 */;
 import size from "module_2" /* 2 */;
@@ -162,20 +162,4 @@ export function previewBotInstallBlocksMode(activeMode, arg1) {
     tmp = tmp7;
   }
   return tmp;
-}
-export function previewBotReleasedForLiveApp(activeMode, previewReady) {
-  let usesPreviewApp = "bot" === activeMode && previewReady.previewReady;
-  if (usesPreviewApp) {
-    usesPreviewApp = "user" !== previewReady.installScope;
-  }
-  if (usesPreviewApp) {
-    usesPreviewApp = previewReady.usesPreviewApp;
-  }
-  if (usesPreviewApp) {
-    usesPreviewApp = "live_current" === previewReady.publishState;
-  }
-  if (usesPreviewApp) {
-    usesPreviewApp = !previewReady.hasFrame;
-  }
-  return usesPreviewApp;
 }

@@ -1,6 +1,6 @@
-// === Module 14706: ? ===
+// === Module 14708: ? ===
 
-// Module 14706
+// Module 14708
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/quest_reward_mobile_entry_dark.png.js");

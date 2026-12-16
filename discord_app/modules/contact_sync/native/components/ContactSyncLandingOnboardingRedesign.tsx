@@ -1,11 +1,11 @@
-// === Module 13811: ContactSyncLandingOnboardingRedesign ===
+// === Module 13813: ContactSyncLandingOnboardingRedesign ===
 
-// Module 13811 (ContactSyncLandingOnboardingRedesign)
+// Module 13813 (ContactSyncLandingOnboardingRedesign)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13804 */;
-import _modDef13812 from "module_13812" /* 13812 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13813 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13806 */;
+import _modDef13814 from "module_13814" /* 13814 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13815 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -90,7 +90,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
       }
     }
   }), items);
-  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13812 };
+  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13814 };
   const items1 = [closure_7(FastImageDefault, obj3), , , , ];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = onNext(1114).intl;

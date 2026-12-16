@@ -1,8 +1,8 @@
-// === Module 14323: useGiftInventoryRecipients ===
+// === Module 14325: useGiftInventoryRecipients ===
 
-// Module 14323 (useGiftInventoryRecipients)
+// Module 14325 (useGiftInventoryRecipients)
 import UserActionCreators from "UserActionCreators" /* 7933 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14321 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14323 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;

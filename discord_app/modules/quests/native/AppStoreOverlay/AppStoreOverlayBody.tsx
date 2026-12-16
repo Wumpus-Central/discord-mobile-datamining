@@ -1,13 +1,13 @@
-// === Module 9962: AppStoreOverlayBody ===
+// === Module 9964: AppStoreOverlayBody ===
 
-// Module 9962 (AppStoreOverlayBody)
+// Module 9964 (AppStoreOverlayBody)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import AnalyticsActions from "AnalyticsActions" /* 9818 */;
-import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9963 */;
-import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9970 */;
-import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9975 */;
+import AnalyticsActions from "AnalyticsActions" /* 9820 */;
+import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9965 */;
+import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9972 */;
+import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9977 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

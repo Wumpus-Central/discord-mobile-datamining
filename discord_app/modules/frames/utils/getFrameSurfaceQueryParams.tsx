@@ -1,6 +1,6 @@
-// === Module 20184: getFrameSurfaceQueryParams ===
+// === Module 20189: getFrameSurfaceQueryParams ===
 
-// Module 20184 (getFrameSurfaceQueryParams)
+// Module 20189 (getFrameSurfaceQueryParams)
 import _modDef38 from "module_38" /* 38 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 12669: KickConfirm ===
+// === Module 12671: KickConfirm ===
 
-// Module 12669 (KickConfirm)
+// Module 12671 (KickConfirm)
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import _slicedToArray from "module_32" /* 32 */;

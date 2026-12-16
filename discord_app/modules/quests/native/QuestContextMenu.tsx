@@ -1,6 +1,6 @@
-// === Module 17391: QuestContextMenu ===
+// === Module 17394: QuestContextMenu ===
 
-// Module 17391 (QuestContextMenu)
+// Module 17394 (QuestContextMenu)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
@@ -11,19 +11,19 @@ import AdCreativeType from "AdCreativeType" /* 6183 */;
 import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6950 */;
 import _modDef7986 from "module_7986" /* 7986 */;
 import IconButton from "IconButton" /* 8178 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import QuestActionCreators from "QuestActionCreators" /* 9815 */;
-import captureAdUserAction from "captureAdUserAction" /* 9817 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12635 */;
-import _modDef17320 from "module_17320" /* 17320 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17348 */;
+import QuestUtils from "QuestUtils" /* 9811 */;
+import QuestActionCreators from "QuestActionCreators" /* 9817 */;
+import captureAdUserAction from "captureAdUserAction" /* 9819 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9940 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9957 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12637 */;
+import _modDef17323 from "module_17323" /* 17323 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17351 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9779 */;
+import QuestStore from "QuestStore" /* 9781 */;
 
 require = fn;
 function renderDefaultButton(ref) {
@@ -136,7 +136,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef17320;
+    obj2.iconSource = _modDef17323;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };

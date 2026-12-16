@@ -1,13 +1,13 @@
-// === Module 19359: ConjureNativeControlOverlay ===
+// === Module 19364: ConjureNativeControlOverlay ===
 
-// Module 19359 (ConjureNativeControlOverlay)
+// Module 19364 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import springPresets from "springPresets" /* 5848 */;
 import timing_timing from "timing/timing" /* 5857 */;
-import useConjureControlBar from "useConjureControlBar" /* 19360 */;
+import useConjureControlBar from "useConjureControlBar" /* 19365 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
@@ -195,10 +195,10 @@ export default function ConjureNativeControlOverlay(arg0) {
           return sharedValue.set(nativeEvent.nativeEvent.layout.height);
         };
         if (tmp8) {
-          let tmp46Result = closure_6(tmp2(15578).AILoader, { size: 12, color: "text-overlay-light" });
+          let tmp46Result = closure_6(tmp2(15580).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
           const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(18121).SparklesIcon, obj8);
+          tmp46Result = closure_6(tmp2(18124).SparklesIcon, obj8);
         }
         const items11 = [tmp46Result, , ];
         const obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: null, children: null };

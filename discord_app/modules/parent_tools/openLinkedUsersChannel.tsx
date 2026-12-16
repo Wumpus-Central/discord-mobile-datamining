@@ -1,6 +1,6 @@
-// === Module 10378: openLinkedUsersChannel ===
+// === Module 10380: openLinkedUsersChannel ===
 
-// Module 10378 (openLinkedUsersChannel)
+// Module 10380 (openLinkedUsersChannel)
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

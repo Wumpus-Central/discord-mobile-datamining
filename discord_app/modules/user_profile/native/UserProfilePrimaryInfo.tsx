@@ -1,6 +1,6 @@
-// === Module 14922: UserProfilePrimaryInfo ===
+// === Module 14924: UserProfilePrimaryInfo ===
 
-// Module 14922 (UserProfilePrimaryInfo)
+// Module 14924 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import Text_Text from "Text/Text" /* 5831 */;
@@ -12,15 +12,15 @@ import GuildTagUtils from "GuildTagUtils" /* 8797 */;
 import BadgeId from "BadgeId" /* 8867 */;
 import ClipView from "ClipView" /* 8918 */;
 import useBadges from "useBadges" /* 8966 */;
-import BotTagDefault from "BotTag" /* 9378 */;
-import GuildTagDefault from "GuildTag" /* 9459 */;
-import captureAdUserAction from "captureAdUserAction" /* 9817 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10547 */;
-import types from "types" /* 10548 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14092 */;
-import BadgeUtils from "BadgeUtils" /* 14097 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14116 */;
+import BotTagDefault from "BotTag" /* 9380 */;
+import GuildTagDefault from "GuildTag" /* 9461 */;
+import captureAdUserAction from "captureAdUserAction" /* 9819 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10549 */;
+import types from "types" /* 10550 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14094 */;
+import BadgeUtils from "BadgeUtils" /* 14099 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14118 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;

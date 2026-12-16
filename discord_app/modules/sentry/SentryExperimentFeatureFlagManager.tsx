@@ -1,6 +1,6 @@
-// === Module 21263: SentryExperimentFeatureFlagManager ===
+// === Module 21268: SentryExperimentFeatureFlagManager ===
 
-// Module 21263 (SentryExperimentFeatureFlagManager)
+// Module 21268 (SentryExperimentFeatureFlagManager)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ExperimentStore from "ExperimentStore" /* 5729 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;

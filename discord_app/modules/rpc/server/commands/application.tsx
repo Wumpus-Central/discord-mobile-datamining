@@ -1,15 +1,15 @@
-// === Module 16508: application ===
+// === Module 16510: application ===
 
-// Module 16508 (application)
+// Module 16510 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
-import TestModeUtils from "TestModeUtils" /* 10387 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14444 */;
-import RPCHelpers from "RPCHelpers" /* 14447 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16509 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16510 */;
+import TestModeUtils from "TestModeUtils" /* 10389 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14446 */;
+import RPCHelpers from "RPCHelpers" /* 14449 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16511 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16512 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 
 require = fn;
@@ -74,8 +74,8 @@ export default {
       const id = socket.socket.application.id;
       if (null == id) {
         const obj = { errorCode: constants2.INVALID_COMMAND };
-        const tmp7 = new RPCErrorDefault(obj, "No application.");
-        throw tmp7;
+        const tmp10 = new RPCErrorDefault(obj, "No application.");
+        throw tmp10;
       } else {
         const HTTP = HTTPUtils.HTTP;
         const request = { url: hasOwnProperty.APPLICATION_TICKET(id), body: null, retries: 3, oldFormErrors: true, rejectWithError: false };

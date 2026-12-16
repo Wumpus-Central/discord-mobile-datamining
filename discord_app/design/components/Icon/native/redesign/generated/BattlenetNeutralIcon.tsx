@@ -1,9 +1,9 @@
-// === Module 9504: BattlenetNeutralIcon ===
+// === Module 9506: BattlenetNeutralIcon ===
 
-// Module 9504 (BattlenetNeutralIcon)
+// Module 9506 (BattlenetNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod9505 from "module_9505" /* 9505 */;
+import _mod9507 from "module_9507" /* 9507 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BattlenetNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9505, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9507, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

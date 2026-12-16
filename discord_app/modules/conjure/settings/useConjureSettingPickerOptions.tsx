@@ -1,6 +1,6 @@
-// === Module 19232: useConjureSettingPickerOptions ===
+// === Module 19300: useConjureSettingPickerOptions ===
 
-// Module 19232 (useConjureSettingPickerOptions)
+// Module 19300 (useConjureSettingPickerOptions)
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import ConjureUtils from "ConjureUtils" /* 7807 */;

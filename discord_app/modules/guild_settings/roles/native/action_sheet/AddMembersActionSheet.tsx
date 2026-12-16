@@ -1,6 +1,6 @@
-// === Module 20910: action_sheet/AddMembersActionSheet ===
+// === Module 20915: action_sheet/AddMembersActionSheet ===
 
-// Module 20910 (action_sheet/AddMembersActionSheet)
+// Module 20915 (action_sheet/AddMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,9 +10,9 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import RegexUtilsDefault from "RegexUtils" /* 5877 */;
 import GuildUtilsDefault from "GuildUtils" /* 6704 */;
 import FormCheckbox from "FormCheckbox" /* 6946 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10800 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20909 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10802 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20914 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -214,7 +214,7 @@ class AddMembersBody {
   }
 }
 const View = fn(17).View;
-const MAX_BULK_ROLE_MEMBERS_ADD = fn(20904).MAX_BULK_ROLE_MEMBERS_ADD;
+const MAX_BULK_ROLE_MEMBERS_ADD = fn(20909).MAX_BULK_ROLE_MEMBERS_ADD;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5310);

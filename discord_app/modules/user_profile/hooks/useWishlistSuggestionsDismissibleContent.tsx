@@ -1,6 +1,6 @@
-// === Module 16062: useWishlistSuggestionsDismissibleContent ===
+// === Module 16064: useWishlistSuggestionsDismissibleContent ===
 
-// Module 16062 (useWishlistSuggestionsDismissibleContent)
+// Module 16064 (useWishlistSuggestionsDismissibleContent)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

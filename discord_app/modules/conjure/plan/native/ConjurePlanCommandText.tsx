@@ -1,6 +1,6 @@
-// === Module 19564: ConjurePlanCommandText ===
+// === Module 19569: ConjurePlanCommandText ===
 
-// Module 19564 (ConjurePlanCommandText)
+// Module 19569 (ConjurePlanCommandText)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import noop from "module_19" /* 19 */;
@@ -37,9 +37,9 @@ export { ConjurePlanCommandMention };
 export function ConjurePlanCommandText(text) {
   text = text.text;
   ({ commandNames, size } = text);
-  const conjurePlanCommandPattern = size(19548).useConjurePlanCommandPattern(commandNames);
-  const obj = size(19548);
-  const result = size(19548).splitConjurePlanCommandText(text, conjurePlanCommandPattern);
+  const conjurePlanCommandPattern = size(19553).useConjurePlanCommandPattern(commandNames);
+  const obj = size(19553);
+  const result = size(19553).splitConjurePlanCommandText(text, conjurePlanCommandPattern);
   if (null != result) {
     text = result.map((kind) => {
       if ("command" === kind.kind) {
@@ -119,7 +119,7 @@ export function ConjurePlanCommandMarkup(markup) {
                           size = closure_1;
                           const result = markup(size[6]).splitConjurePlanCommandText(mapped, size);
                           if (null != result) {
-                            mapped = result.map(/* F120227 */ function() { ... });
+                            mapped = result.map(/* F120274 */ function() { ... });
                           }
                           let cloneElementResult = mapped;
                           let obj = markup(size[6]);
@@ -129,7 +129,7 @@ export function ConjurePlanCommandMarkup(markup) {
                             cloneElementResult = mapped;
                             if (null != mapped.props.children) {
                               ({ Children, cloneElement } = conjurePlanCommandPattern);
-                              cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, /* F120228 */ function() { ... }));
+                              cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, /* F120275 */ function() { ... }));
                             }
                           }
                         }

@@ -1,6 +1,6 @@
-// === Module 15630: useManaTextMigrationHighlightRestartNotice ===
+// === Module 15632: useManaTextMigrationHighlightRestartNotice ===
 
-// Module 15630 (useManaTextMigrationHighlightRestartNotice)
+// Module 15632 (useManaTextMigrationHighlightRestartNotice)
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5834 */;

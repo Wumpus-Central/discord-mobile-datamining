@@ -1,6 +1,6 @@
-// === Module 20291: useChatBadge ===
+// === Module 20296: useChatBadge ===
 
-// Module 20291 (useChatBadge)
+// Module 20296 (useChatBadge)
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 
 const require = globalThis.__r;

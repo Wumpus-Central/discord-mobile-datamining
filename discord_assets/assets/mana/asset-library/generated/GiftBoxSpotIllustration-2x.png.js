@@ -1,6 +1,6 @@
-// === Module 14080: ? ===
+// === Module 14082: ? ===
 
-// Module 14080
+// Module 14082
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GiftBoxSpotIllustration-2x.png.js");

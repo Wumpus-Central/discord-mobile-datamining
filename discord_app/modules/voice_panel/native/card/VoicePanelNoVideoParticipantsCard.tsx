@@ -1,10 +1,10 @@
-// === Module 20303: VoicePanelNoVideoParticipantsCard ===
+// === Module 20308: VoicePanelNoVideoParticipantsCard ===
 
-// Module 20303 (VoicePanelNoVideoParticipantsCard)
+// Module 20308 (VoicePanelNoVideoParticipantsCard)
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
 import NativeViewDefault from "NativeView" /* 6781 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

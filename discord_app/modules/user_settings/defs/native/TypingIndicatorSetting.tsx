@@ -1,39 +1,39 @@
-// === Module 17636: TypingIndicatorSetting ===
+// === Module 17639: TypingIndicatorSetting ===
 
-// Module 17636 (TypingIndicatorSetting)
+// Module 17639 (TypingIndicatorSetting)
 import util from "util" /* 1114 */;
 import _modDef4453 from "module_4453" /* 4453 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
 import dismissible_content from "dismissible_content" /* 5146 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16877 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17637 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16880 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17640 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let DismissibleBadgeUtils = fn(16878);
+let DismissibleBadgeUtils = fn(16881);
 let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(fn(5146).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE, function useCanShowLaunchBadge() {
   return !CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
 });
-DismissibleBadgeUtils = fn(16878);
+DismissibleBadgeUtils = fn(16881);
 let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(fn(5146).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE, function useCanShowNewPresetsBadge() {
   return CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
 });
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(_modDef4453["pT+BVM"]);
   },
   parent: null,
-  IconComponent: fn(17638).ChatDotsIcon,
+  IconComponent: fn(17641).ChatDotsIcon,
   useTrailing() {
     const obj = CustomTypingIndicatorNewPresetsExperiment;
     const DismissibleContent = dismissible_content.DismissibleContent;
     return <tmp2 dismissibleContent={obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled ? DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE : DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE} newPremiumStyle />;
   },
   usePreNavigationAction() {
-    enabled = enabled(17637).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
+    enabled = enabled(17640).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     const tmp = closure_5();
     closure_1 = tmp;
     const tmp2 = closure_6();

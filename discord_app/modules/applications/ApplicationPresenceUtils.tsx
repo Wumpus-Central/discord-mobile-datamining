@@ -1,6 +1,6 @@
-// === Module 15853: ApplicationPresenceUtils ===
+// === Module 15855: ApplicationPresenceUtils ===
 
-// Module 15853 (ApplicationPresenceUtils)
+// Module 15855 (ApplicationPresenceUtils)
 import ChannelStore from "ChannelStore" /* 5162 */;
 
 const size = fn(2);

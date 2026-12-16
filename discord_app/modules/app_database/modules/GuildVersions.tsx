@@ -1,6 +1,6 @@
-// === Module 9894: GuildVersions ===
+// === Module 9896: GuildVersions ===
 
-// Module 9894 (GuildVersions)
+// Module 9896 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;

@@ -1,6 +1,6 @@
-// === Module 18876: YouBarAvatar ===
+// === Module 18881: YouBarAvatar ===
 
-// Module 18876 (YouBarAvatar)
+// Module 18881 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef1660 from "module_1660" /* 1660 */;
@@ -207,7 +207,7 @@ function YouBarAvatarLarge(transitionState) {
     obj6.style = size2;
     obj5.children = closure_22(c6, obj6);
     const items8 = [closure_22(tmp35(8918), obj5), , , ];
-    const obj7 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: null, statusSizeOverride: null, cutout: null, statusStyle: "addEventListener" };
+    const obj7 = { user: stateFromStores, guildId: "t", size, animate: true, needsOffscreenAlphaCompositing: null, status: null, statusSizeOverride: null, cutout: null, statusStyle: "sm" };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
     }
@@ -372,7 +372,7 @@ function YouBarAvatar(transitionState) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const YouBarConstants = fn(17332);
+const YouBarConstants = fn(17335);
 ({ YOU_BAR_AVATAR_LARGE_SIZE: closure_11, YOU_BAR_AVATAR_PLACEHOLDER_SIZE: closure_12, YOU_BAR_AVATAR_SIZE: map1, YOU_BAR_STATUS_INSET: closure_14, YOU_BAR_HEIGHT } = YouBarConstants);
 ({ YOU_BAR_LARGE_STATUS_SIZE: closure_16, YOU_BAR_PADDING } = YouBarConstants);
 ({ YOU_BAR_SPRING_CONFIG: closure_18, YOU_BAR_STATUS_OFFSET: closure_19, YOU_BAR_AVATAR_LARGE_PX } = YouBarConstants);

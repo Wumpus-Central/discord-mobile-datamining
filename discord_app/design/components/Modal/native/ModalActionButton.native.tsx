@@ -1,6 +1,6 @@
-// === Module 13972: ModalActionButton ===
+// === Module 13974: ModalActionButton ===
 
-// Module 13972 (ModalActionButton)
+// Module 13974 (ModalActionButton)
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import noop from "module_19" /* 19 */;
 

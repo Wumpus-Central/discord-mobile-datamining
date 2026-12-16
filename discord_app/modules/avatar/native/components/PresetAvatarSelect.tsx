@@ -1,20 +1,20 @@
-// === Module 20600: PresetAvatarSelect ===
+// === Module 20605: PresetAvatarSelect ===
 
-// Module 20600 (PresetAvatarSelect)
+// Module 20605 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1150 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import Pressables from "Pressables" /* 6936 */;
-import _modDef20601 from "module_20601" /* 20601 */;
-import _modDef20602 from "module_20602" /* 20602 */;
-import _modDef20603 from "module_20603" /* 20603 */;
-import _modDef20604 from "module_20604" /* 20604 */;
-import _modDef20605 from "module_20605" /* 20605 */;
 import _modDef20606 from "module_20606" /* 20606 */;
 import _modDef20607 from "module_20607" /* 20607 */;
 import _modDef20608 from "module_20608" /* 20608 */;
+import _modDef20609 from "module_20609" /* 20609 */;
+import _modDef20610 from "module_20610" /* 20610 */;
+import _modDef20611 from "module_20611" /* 20611 */;
+import _modDef20612 from "module_20612" /* 20612 */;
+import _modDef20613 from "module_20613" /* 20613 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -41,11 +41,11 @@ get_ActivityIndicator = fn(17);
 ({ Image: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [_modDef20601, _modDef20602, _modDef20603, _modDef20604, _modDef20605, _modDef20606, _modDef20607, _modDef20608];
+let items = [_modDef20606, _modDef20607, _modDef20608, _modDef20609, _modDef20610, _modDef20611, _modDef20612, _modDef20613];
 const dependencyMap = {};
 let items1 = [
   {
-    avatar: _modDef20601,
+    avatar: _modDef20606,
     label() {
       const intl = util.intl;
       return intl.string(util.t["u/VENK"]);
@@ -60,98 +60,98 @@ let items1 = [
 
 ];
 let obj = {
-  avatar: _modDef20601,
+  avatar: _modDef20606,
   label() {
     const intl = util.intl;
     return intl.string(util.t["u/VENK"]);
   }
 };
 items1[1] = {
-  avatar: _modDef20602,
+  avatar: _modDef20607,
   label() {
     const intl = util.intl;
     return intl.string(util.t["pBx+d8"]);
   }
 };
 let obj2 = {
-  avatar: _modDef20602,
+  avatar: _modDef20607,
   label() {
     const intl = util.intl;
     return intl.string(util.t["pBx+d8"]);
   }
 };
 items1[2] = {
-  avatar: _modDef20603,
+  avatar: _modDef20608,
   label() {
     const intl = util.intl;
     return intl.string(util.t.vbERmz);
   }
 };
 let obj3 = {
-  avatar: _modDef20603,
+  avatar: _modDef20608,
   label() {
     const intl = util.intl;
     return intl.string(util.t.vbERmz);
   }
 };
 items1[3] = {
-  avatar: _modDef20604,
+  avatar: _modDef20609,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Ecxz3Z);
   }
 };
 let obj4 = {
-  avatar: _modDef20604,
+  avatar: _modDef20609,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Ecxz3Z);
   }
 };
 items1[4] = {
-  avatar: _modDef20605,
+  avatar: _modDef20610,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Jb8PYM);
   }
 };
 const obj5 = {
-  avatar: _modDef20605,
+  avatar: _modDef20610,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Jb8PYM);
   }
 };
 items1[5] = {
-  avatar: _modDef20606,
+  avatar: _modDef20611,
   label() {
     const intl = util.intl;
     return intl.string(util.t["3h0yoI"]);
   }
 };
 const obj6 = {
-  avatar: _modDef20606,
+  avatar: _modDef20611,
   label() {
     const intl = util.intl;
     return intl.string(util.t["3h0yoI"]);
   }
 };
 items1[6] = {
-  avatar: _modDef20607,
+  avatar: _modDef20612,
   label() {
     const intl = util.intl;
     return intl.string(util.t.frIpZ5);
   }
 };
 const obj7 = {
-  avatar: _modDef20607,
+  avatar: _modDef20612,
   label() {
     const intl = util.intl;
     return intl.string(util.t.frIpZ5);
   }
 };
 items1[7] = {
-  avatar: _modDef20608,
+  avatar: _modDef20613,
   label() {
     const intl = util.intl;
     return intl.string(util.t.zpfUeg);
@@ -163,7 +163,7 @@ let size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xl };
 obj10.defaultAvatarButton = size;
 obj10.defaultAvatarContainer = { marginHorizontal: 8, width: 56, height: 56, padding: 2, borderWidth: 2, borderRadius: 28, borderColor: "transparent", display: "flex", alignItems: "center", justifyContent: "center" };
 const obj8 = {
-  avatar: _modDef20608,
+  avatar: _modDef20613,
   label() {
     const intl = util.intl;
     return intl.string(util.t.zpfUeg);

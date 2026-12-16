@@ -1,6 +1,6 @@
-// === Module 9327: StageChannelAgeVerificationNoticeForEvent ===
+// === Module 9329: StageChannelAgeVerificationNoticeForEvent ===
 
-// Module 9327 (StageChannelAgeVerificationNoticeForEvent)
+// Module 9329 (StageChannelAgeVerificationNoticeForEvent)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6153 */;

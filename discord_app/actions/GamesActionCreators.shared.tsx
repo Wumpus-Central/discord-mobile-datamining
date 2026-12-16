@@ -1,9 +1,9 @@
-// === Module 12414: _tryJoinAsFrame ===
+// === Module 12416: _tryJoinAsFrame ===
 
-// Module 12414 (_tryJoinAsFrame)
+// Module 12416 (_tryJoinAsFrame)
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12399 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12411 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12401 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12413 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
@@ -265,7 +265,7 @@ let closure_12 = async function _startFrame(arg0) {
           let frameParticipantId;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

@@ -1,9 +1,9 @@
-// === Module 10428: SubscriptionAccountHoldNotice ===
+// === Module 10430: SubscriptionAccountHoldNotice ===
 
-// Module 10428 (SubscriptionAccountHoldNotice)
+// Module 10430 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtils from "PremiumUtils" /* 2181 */;
-import _modDef10429 from "module_10429" /* 10429 */;
+import _modDef10431 from "module_10431" /* 10431 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
   if (subscription.status === SubscriptionStatusTypes.ACCOUNT_HOLD) {
     const obj = { style: tmp.container, children: null };
     const obj2 = { style: tmp.textContainer, children: null };
-    const obj3 = { size: subscription(1189).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10429 };
+    const obj3 = { size: subscription(1189).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10431 };
     items = [closure_6(subscription(1189).Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: null };
     const intl = subscription(1114).intl;

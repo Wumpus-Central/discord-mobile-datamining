@@ -1,14 +1,14 @@
-// === Module 9611: GameProfileShopCarousel ===
+// === Module 9613: GameProfileShopCarousel ===
 
-// Module 9611 (GameProfileShopCarousel)
+// Module 9613 (GameProfileShopCarousel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import GameProfileSection from "GameProfileSection" /* 9588 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9598 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9612 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
+import GameProfileSection from "GameProfileSection" /* 9590 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9600 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9614 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9655 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function GameProfileShopCarouselContent(trackAction) {
   trackAction = trackAction.trackAction;
   const tmp = closure_7();
   dependencyMap = tmp;
-  const gameProfileShopCollectionProducts = closeModal(9654).useGameProfileShopCollectionProducts(collectionId);
+  const gameProfileShopCollectionProducts = closeModal(9656).useGameProfileShopCollectionProducts(collectionId);
   const products = gameProfileShopCollectionProducts.products;
   items = [trackAction, closeModal];
   if (gameProfileShopCollectionProducts.isLoading) {
@@ -35,7 +35,7 @@ function GameProfileShopCarouselContent(trackAction) {
       obj3.onPressViewAll = tmp5;
       const obj5 = {
         horizontal: true,
-        renderScrollComponent: trackAction(9536),
+        renderScrollComponent: trackAction(9538),
         data: products,
         renderItem(item) {
               item = item.item;
@@ -62,12 +62,12 @@ function GameProfileShopCarouselContent(trackAction) {
         ListHeaderComponent: HorizontalSpacing,
         ListFooterComponent: HorizontalSpacing,
         decelerationRate: "fast",
-        snapToInterval: closeModal(9612).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9612).COLLECTIBLES_SHOP_CARD_GAP,
+        snapToInterval: closeModal(9614).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9614).COLLECTIBLES_SHOP_CARD_GAP,
         maintainVisibleContentPosition
       };
       obj3.children = jsx(closeModal(7697).FlashList, {
         horizontal: true,
-        renderScrollComponent: trackAction(9536),
+        renderScrollComponent: trackAction(9538),
         data: products,
         renderItem(item) {
               item = item.item;
@@ -94,11 +94,11 @@ function GameProfileShopCarouselContent(trackAction) {
         ListHeaderComponent: HorizontalSpacing,
         ListFooterComponent: HorizontalSpacing,
         decelerationRate: "fast",
-        snapToInterval: closeModal(9612).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9612).COLLECTIBLES_SHOP_CARD_GAP,
+        snapToInterval: closeModal(9614).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9614).COLLECTIBLES_SHOP_CARD_GAP,
         maintainVisibleContentPosition
       }, collectionId);
-      tmp6 = jsx(trackAction(9588), { style: null, headerStyle: null, title: null, onPressViewAll: null, children: null });
-      const tmp11 = trackAction(9588);
+      tmp6 = jsx(trackAction(9590), { style: null, headerStyle: null, title: null, onPressViewAll: null, children: null });
+      const tmp11 = trackAction(9590);
     }
   }
   return tmp6;
@@ -113,9 +113,9 @@ obj.header = { paddingHorizontal: nativeDefault.space.PX_8, marginHorizontal: na
 const obj4 = { paddingHorizontal: nativeDefault.space.PX_8, marginHorizontal: nativeDefault.space.PX_16 };
 obj.card = { borderRadius: nativeDefault.radii.lg };
 let obj5 = { borderRadius: nativeDefault.radii.lg };
-obj.skeletonCards = { paddingHorizontal: fn(9612).COLLECTIBLES_SHOP_CARD_GAP };
-const obj6 = { paddingHorizontal: fn(9612).COLLECTIBLES_SHOP_CARD_GAP };
-obj.horizontalSpacing = { width: fn(9612).COLLECTIBLES_SHOP_CARD_GAP };
+obj.skeletonCards = { paddingHorizontal: fn(9614).COLLECTIBLES_SHOP_CARD_GAP };
+const obj6 = { paddingHorizontal: fn(9614).COLLECTIBLES_SHOP_CARD_GAP };
+obj.horizontalSpacing = { width: fn(9614).COLLECTIBLES_SHOP_CARD_GAP };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = noop.memo(function GameProfileShopCarouselSkeleton() {
   const tmp = closure_7();

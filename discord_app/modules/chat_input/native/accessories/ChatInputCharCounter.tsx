@@ -1,10 +1,10 @@
-// === Module 13532: ChatInputCharCounter ===
+// === Module 13534: ChatInputCharCounter ===
 
-// Module 13532 (ChatInputCharCounter)
+// Module 13534 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10072 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;

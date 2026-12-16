@@ -1,6 +1,6 @@
-// === Module 10515: useMaybeFetchCollectiblesCategoriesShared ===
+// === Module 10517: useMaybeFetchCollectiblesCategoriesShared ===
 
-// Module 10515 (useMaybeFetchCollectiblesCategoriesShared)
+// Module 10517 (useMaybeFetchCollectiblesCategoriesShared)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
 import _slicedToArray from "module_32" /* 32 */;

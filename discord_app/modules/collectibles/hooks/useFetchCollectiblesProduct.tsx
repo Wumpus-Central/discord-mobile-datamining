@@ -1,6 +1,6 @@
-// === Module 11937: useFetchCollectiblesProduct ===
+// === Module 11939: useFetchCollectiblesProduct ===
 
-// Module 11937 (useFetchCollectiblesProduct)
+// Module 11939 (useFetchCollectiblesProduct)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import _slicedToArray from "module_32" /* 32 */;
 import SKUStore from "SKUStore" /* 6699 */;

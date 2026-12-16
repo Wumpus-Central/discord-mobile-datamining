@@ -1,6 +1,6 @@
-// === Module 17623: useColorPresetsWithA11yLabels ===
+// === Module 17626: useColorPresetsWithA11yLabels ===
 
-// Module 17623 (useColorPresetsWithA11yLabels)
+// Module 17626 (useColorPresetsWithA11yLabels)
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1398 */;
 import noop from "module_19" /* 19 */;
 

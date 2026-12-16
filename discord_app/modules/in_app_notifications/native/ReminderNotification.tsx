@@ -1,16 +1,16 @@
-// === Module 11683: ReminderNotification ===
+// === Module 11685: ReminderNotification ===
 
-// Module 11683 (ReminderNotification)
+// Module 11685 (ReminderNotification)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import ClockIcon from "ClockIcon" /* 6049 */;
-import MessagePreviewTextDefault from "MessagePreviewText" /* 11037 */;
-import MessageNotificationHeaderDefault from "MessageNotificationHeader" /* 11077 */;
-import MediaPreviewRightAccessory from "MediaPreviewRightAccessory" /* 11079 */;
-import showForLaterModal from "showForLaterModal" /* 11684 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11685 */;
+import MessagePreviewTextDefault from "MessagePreviewText" /* 11039 */;
+import MessageNotificationHeaderDefault from "MessageNotificationHeader" /* 11079 */;
+import MediaPreviewRightAccessory from "MediaPreviewRightAccessory" /* 11081 */;
+import showForLaterModal from "showForLaterModal" /* 11686 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11687 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
@@ -37,15 +37,15 @@ function NotificationBody(channel) {
   const items1 = [ChannelStore];
   const stateFromStores1 = channel(504).useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
   const obj2 = channel(504);
-  const hasPreviewableMedia = channel(11019).useHasPreviewableMedia(message);
+  const hasPreviewableMedia = channel(11021).useHasPreviewableMedia(message);
   const tmp6 = channel.type === channel(1092).ChannelTypes.DM;
   let num = 1;
   if (tmp6) {
     num = closure_8;
   }
-  obj3 = channel(11019);
+  obj3 = channel(11021);
   let tmp10 = null;
-  const messagePreviewTextVariant = channel(11019).getMessagePreviewTextVariant();
+  const messagePreviewTextVariant = channel(11021).getMessagePreviewTextVariant();
   if (!tmp6) {
     const obj4 = { channel, parentChannel: stateFromStores1, guild: stateFromStores, author: null };
     tmp10 = closure_10(MessageNotificationHeaderDefault, obj4);
@@ -53,8 +53,8 @@ function NotificationBody(channel) {
   const items2 = [tmp10, ];
   if (!hasPreviewableMedia) {
     if (null == message.poll) {
-      const obj5 = { channel, message, color: "text-default", layout: tmp(9189).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
-      let tmp14 = closure_10(tmp(11039).ChannelRowPreview, obj5);
+      const obj5 = { channel, message, color: "text-default", layout: tmp(9191).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
+      let tmp14 = closure_10(tmp(11041).ChannelRowPreview, obj5);
     }
     const obj6 = { children: null };
     items2[1] = tmp14;
@@ -63,10 +63,10 @@ function NotificationBody(channel) {
   }
   tmp14 = closure_10(MessagePreviewTextDefault, { message, lineClamp: num, showMessageAuthor: true, maxHeight });
   const obj7 = { message, lineClamp: num, showMessageAuthor: true, maxHeight };
-  const tmpResult = channel(11019);
+  const tmpResult = channel(11021);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(11020);
+const InAppNotificationConstants = fn(11022);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: metroImportDefault, NOTIFICATION_PREVIEW_LINE_CLAMP: closure_8, RIGHT_ACCESSORY_LEFT_MARGIN } = InAppNotificationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -103,7 +103,7 @@ export default noop.memo(function ReminderNotification(notification) {
   }, []);
   let obj = { user: notification.author, guildId: channel.guild_id };
   const tmp2 = closure_10(NotificationAvatar, { user: notification.author, guildId: channel.guild_id });
-  handleDismissNotification = notification(11065).useInAppNotificationContext().handleDismissNotification;
+  handleDismissNotification = notification(11067).useInAppNotificationContext().handleDismissNotification;
   items = [handleDismissNotification, notification];
   const callback = noop.useCallback(() => {
     handleDismissNotification("click");
@@ -112,6 +112,6 @@ export default noop.memo(function ReminderNotification(notification) {
     ({ savedMessage, author } = notification);
     AnalyticsUtilsDefault.track(AnalyticEvents.FOR_LATER_REMINDER_NOTIFICATION_CLICKED, { message_id: savedMessage.saveData.messageId, message_author_id: author.id, notification_type: "IN_APP" });
   }, items);
-  let obj2 = notification(11065);
-  return closure_10(notification(11075).NotificationPressable, { icon: tmp2, header: memo, onPress: callback, notification, rightAccessory: closure_10(closure_16, { message }), children: closure_10(NotificationBody, { channel, message }) });
+  let obj2 = notification(11067);
+  return closure_10(notification(11077).NotificationPressable, { icon: tmp2, header: memo, onPress: callback, notification, rightAccessory: closure_10(closure_16, { message }), children: closure_10(NotificationBody, { channel, message }) });
 });

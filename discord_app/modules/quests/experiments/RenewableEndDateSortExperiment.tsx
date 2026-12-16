@@ -1,6 +1,6 @@
-// === Module 9950: RenewableEndDateSortExperiment ===
+// === Module 9952: RenewableEndDateSortExperiment ===
 
-// Module 9950 (RenewableEndDateSortExperiment)
+// Module 9952 (RenewableEndDateSortExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

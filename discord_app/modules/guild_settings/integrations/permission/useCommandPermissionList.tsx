@@ -1,6 +1,6 @@
-// === Module 20874: useCommandPermissionList ===
+// === Module 20879: useCommandPermissionList ===
 
-// Module 20874 (useCommandPermissionList)
+// Module 20879 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;

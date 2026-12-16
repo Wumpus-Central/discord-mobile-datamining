@@ -1,10 +1,10 @@
-// === Module 11228: EmojiPickerListComponent ===
+// === Module 11230: EmojiPickerListComponent ===
 
-// Module 11228 (EmojiPickerListComponent)
+// Module 11230 (EmojiPickerListComponent)
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
 import PortalToNativeViewDefault from "PortalToNativeView" /* 7511 */;
-import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11218 */;
-import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11229 */;
+import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11220 */;
+import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11231 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 import module_1660 from "module_1660" /* 1660 */;
@@ -14,7 +14,7 @@ const EmojiPickerNativeComponentDefault = EmojiPickerNativeComponent2;
 
 require = fn;
 const EmojiCategoryTypes = fn(6191).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(11196).IMAGE_SIZE;
+const IMAGE_SIZE = fn(11198).IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1230).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);

@@ -1,10 +1,10 @@
-// === Module 13569: ChatInputGuardRequiredLobbyApplicationAuthorization ===
+// === Module 13571: ChatInputGuardRequiredLobbyApplicationAuthorization ===
 
-// Module 13569 (ChatInputGuardRequiredLobbyApplicationAuthorization)
+// Module 13571 (ChatInputGuardRequiredLobbyApplicationAuthorization)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13557 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13559 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

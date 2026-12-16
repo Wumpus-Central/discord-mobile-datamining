@@ -1,6 +1,6 @@
-// === Module 19693: AppChannel ===
+// === Module 19698: AppChannel ===
 
-// Module 19693 (AppChannel)
+// Module 19698 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
@@ -10,13 +10,13 @@ import transitionToChannel from "transitionToChannel" /* 5871 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7738 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7964 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9191 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10966 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11014 */;
-import useChannelContentGate from "useChannelContentGate" /* 11756 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19357 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19702 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19704 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9193 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10968 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11016 */;
+import useChannelContentGate from "useChannelContentGate" /* 11758 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19362 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19707 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19709 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -177,7 +177,7 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19694).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19699).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let createStyles = fn(5310);

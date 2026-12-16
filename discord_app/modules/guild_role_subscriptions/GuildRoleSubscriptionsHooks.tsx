@@ -1,10 +1,10 @@
-// === Module 17482: GuildRoleSubscriptionsHooks ===
+// === Module 17485: GuildRoleSubscriptionsHooks ===
 
-// Module 17482 (GuildRoleSubscriptionsHooks)
+// Module 17485 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7814 */;
-import useRequestDefault from "useRequest" /* 13339 */;
-import subscriptionUtils from "subscriptionUtils" /* 17484 */;
+import useRequestDefault from "useRequest" /* 13341 */;
+import subscriptionUtils from "subscriptionUtils" /* 17487 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -524,7 +524,7 @@ export function usePublishSubscriptionListing() {
             ({ guildId: closure_129_0, groupListingId: closure_129_1, listingId: closure_129_2 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {

@@ -1,6 +1,6 @@
-// === Module 13207: PortalKeyboardBottomSheet ===
+// === Module 13209: PortalKeyboardBottomSheet ===
 
-// Module 13207 (PortalKeyboardBottomSheet)
+// Module 13209 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import _modDef1660 from "module_1660" /* 1660 */;
@@ -9,13 +9,13 @@ import HapticUtils from "HapticUtils" /* 5742 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
 import useMountEffectDefault from "useMountEffect" /* 5840 */;
 import BottomSheetModal from "BottomSheetModal" /* 7066 */;
-import native from "native" /* 9245 */;
-import isChannelFocused from "isChannelFocused" /* 11010 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13208 */;
-import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13209 */;
+import native from "native" /* 9247 */;
+import isChannelFocused from "isChannelFocused" /* 11012 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13210 */;
+import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13211 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11035 */;
+import NativeMenuStore from "NativeMenuStore" /* 11037 */;
 
 const require = globalThis.__r;
 const BottomSheetModalDefault = BottomSheetModal;
@@ -49,7 +49,7 @@ const PlatformUtils = fn(1382);
 let closure_9 = PlatformUtils.isIOS();
 const createStyles = fn(5310);
 let obj3 = { container: { position: "absolute", top: 0, left: 0 }, background: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" }, headerContainer: null, headerContainerScreenReaderEnabled: null, roundingView: null };
-let size = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none, width: "100%", height: fn(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT, marginBottom: -fn(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT };
+let size = { borderTopLeftRadius: nativeDefault.radii.none, borderTopRightRadius: nativeDefault.radii.none, width: "100%", height: fn(9247).ACTION_SHEET_DRAG_HANDLE_HEIGHT, marginBottom: -fn(9247).ACTION_SHEET_DRAG_HANDLE_HEIGHT };
 obj3.headerContainer = size;
 let obj4 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" };
 obj3.headerContainerScreenReaderEnabled = { marginBottom: -nativeDefault.space.PX_8 };
@@ -376,7 +376,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   obj7.activeOffsetY = [-10, 10];
   let num = 0;
   if (rendersHandle) {
-    num = tmp6(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
+    num = tmp6(9247).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
   }
   obj7.handleHeight = num;
   let merged = Object.assign(tmp5);
@@ -406,7 +406,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp50Result = tmp50(tmp3(11181), obj9);
+    tmp50Result = tmp50(tmp3(11183), obj9);
   }
   items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});

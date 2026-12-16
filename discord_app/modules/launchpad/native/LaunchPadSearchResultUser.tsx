@@ -1,25 +1,25 @@
-// === Module 20170: LaunchPadSearchResultUser ===
+// === Module 20175: LaunchPadSearchResultUser ===
 
-// Module 20170 (LaunchPadSearchResultUser)
+// Module 20175 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import isStreamingDefault from "isStreaming" /* 8979 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18823 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19750 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19751 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19753 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20159 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20160 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20161 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18828 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19755 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19756 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19758 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20164 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20165 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20166 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
-import TypingStore from "TypingStore" /* 12614 */;
+import TypingStore from "TypingStore" /* 12616 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 
 require = fn;
@@ -82,8 +82,8 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    relativeTimestamp = tmp6(9174).getRelativeTimestamp(extractTimestampResult);
-    const tmp6Result = tmp6(9174);
+    relativeTimestamp = tmp6(9176).getRelativeTimestamp(extractTimestampResult);
+    const tmp6Result = tmp6(9176);
   }
   let str = "text-muted";
   if (unread) {
@@ -98,7 +98,7 @@ function UserResult(user) {
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
   const items5 = [closure_13(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "3fad789a338713fb970375c7873677eb", style: "sv-SE.messages.3fad789a338713fb970375c7873677eb.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "530ff612d9cc42a79daa0ad5dbc345b1", style: "pl.messages.530ff612d9cc42a79daa0ad5dbc345b1.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;
@@ -131,8 +131,8 @@ function UserResult(user) {
   let tmp14Result;
   if (null != lastMessage) {
     if (null != channel) {
-      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(9189).ChannelListLayoutTypes.COMPACT };
-      tmp14Result = closure_13(tmp6(11039).ChannelRowPreview, obj9);
+      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(9191).ChannelListLayoutTypes.COMPACT };
+      tmp14Result = closure_13(tmp6(11041).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -159,7 +159,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17595)(channel, { unread });
+  obj4.lastMessage = channel(17598)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;

@@ -1,23 +1,23 @@
-// === Module 20148: LaunchPadPullTab ===
+// === Module 20153: LaunchPadPullTab ===
 
-// Module 20148 (LaunchPadPullTab)
+// Module 20153 (LaunchPadPullTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef1660 from "module_1660" /* 1660 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13152 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19186 */;
-import showLaunchPadDefault from "showLaunchPad" /* 20057 */;
-import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20149 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13154 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19191 */;
+import showLaunchPadDefault from "showLaunchPad" /* 20062 */;
+import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20154 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const Pressable = fn(17).Pressable;
-const LaunchPadConstants = fn(11956);
+const LaunchPadConstants = fn(11958);
 ({ LAUNCH_PAD_MARGIN: closure_4, LAUNCH_PAD_PULL_TAB_BORDER_RADIUS } = LaunchPadConstants);
 const LAUNCH_PAD_PULL_TAB_HEIGHT = LaunchPadConstants.LAUNCH_PAD_PULL_TAB_HEIGHT;
 ({ LAUNCH_PAD_PULL_TAB_HIT_SLOP: metroImportDefault, LAUNCH_PAD_PULL_TAB_MINIMIZED_OFFSET: closure_8, LAUNCH_PAD_PULL_TAB_SCALE_FACTOR: closure_9, LAUNCH_PAD_PULL_TAB_SCALE_OFFSET: closure_10, LAUNCH_PAD_PULL_TAB_WIDTH, LAUNCH_PAD_SPRING_CONFIG: closure_11 } = LaunchPadConstants);
-const CHAT_INPUT_HEIGHT = fn(13117).CHAT_INPUT_HEIGHT;
+const CHAT_INPUT_HEIGHT = fn(13119).CHAT_INPUT_HEIGHT;
 let jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let obj = { pullTab: null, pullTabButton: null, pullTabOpened: null, pullTabClosed: null };

@@ -1,10 +1,10 @@
-// === Module 20205: ActivityPanelUtils ===
+// === Module 20210: ActivityPanelUtils ===
 
-// Module 20205 (ActivityPanelUtils)
+// Module 20210 (ActivityPanelUtils)
 import initialize from "initialize" /* 504 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11913 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11915 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;

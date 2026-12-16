@@ -1,6 +1,6 @@
-// === Module 11935: RevenueError ===
+// === Module 11937: RevenueError ===
 
-// Module 11935 (RevenueError)
+// Module 11937 (RevenueError)
 import size from "module_2" /* 2 */;
 
 const prototype = function RevenueError(errorHandlingBehavior) {

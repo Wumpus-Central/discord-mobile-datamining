@@ -1,6 +1,6 @@
-// === Module 11229: EmojiPickerNativeComponent ===
+// === Module 11231: EmojiPickerNativeComponent ===
 
-// Module 11229 (EmojiPickerNativeComponent)
+// Module 11231 (EmojiPickerNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;

@@ -1,13 +1,13 @@
-// === Module 9251: CollapsibleFloatingActionButton ===
+// === Module 9253: CollapsibleFloatingActionButton ===
 
-// Module 9251 (CollapsibleFloatingActionButton)
+// Module 9253 (CollapsibleFloatingActionButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import BaseTextButton from "BaseTextButton" /* 5846 */;
 import springPresets from "springPresets" /* 5848 */;
 import ButtonConstants2 from "ButtonConstants" /* 5850 */;
-import FloatingActionButton from "FloatingActionButton" /* 9252 */;
+import FloatingActionButton from "FloatingActionButton" /* 9254 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

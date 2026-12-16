@@ -1,13 +1,13 @@
-// === Module 19828: SmartSearchEmptyScreen ===
+// === Module 19833: SmartSearchEmptyScreen ===
 
-// Module 19828 (SmartSearchEmptyScreen)
+// Module 19833 (SmartSearchEmptyScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4675 from "module_4675" /* 4675 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 19787 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 19792 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

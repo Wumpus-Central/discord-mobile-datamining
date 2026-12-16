@@ -1,13 +1,13 @@
-// === Module 20270: useControlsHoverGesture ===
+// === Module 20275: useControlsHoverGesture ===
 
-// Module 20270 (useControlsHoverGesture)
+// Module 20275 (useControlsHoverGesture)
 import _mod1713 from "module_1713" /* 1713 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const VoicePanelModes = fn(11767).VoicePanelModes;
-const VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
+const VoicePanelModes = fn(11769).VoicePanelModes;
+const VoicePanelControlsModes = fn(11767).VoicePanelControlsModes;
 let closure_6 = { code: "(function useControlsHoverGestureTsx1(){let[connected,mode,workletVoicePanelModesPanel,controlsSpecs,workletVoicePanelControlsModesHidden,scheduleOnRN,showControls,lastIdleRefreshMillis,IDLE_REFRESH_DEBOUNCE_MILLIS,refreshIdleTimeout]=this.__closure;if(!connected.get())return;if(mode.get()!==workletVoicePanelModesPanel)return;const controlsHidden=controlsSpecs.get().mode===workletVoicePanelControlsModesHidden;if(controlsHidden){scheduleOnRN(showControls);return;}const currentTimeMillis=Date.now();if(currentTimeMillis-lastIdleRefreshMillis.get()<IDLE_REFRESH_DEBOUNCE_MILLIS)return;lastIdleRefreshMillis.set(currentTimeMillis);refreshIdleTimeout();})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useControlsHoverGesture.tsx");

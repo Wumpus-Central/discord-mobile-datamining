@@ -1,6 +1,6 @@
-// === Module 13023: showNitroLockedToast ===
+// === Module 13025: showNitroLockedToast ===
 
-// Module 13023 (showNitroLockedToast)
+// Module 13025 (showNitroLockedToast)
 import ToastUtils from "ToastUtils" /* 6021 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6611 */;
 import size from "module_2" /* 2 */;

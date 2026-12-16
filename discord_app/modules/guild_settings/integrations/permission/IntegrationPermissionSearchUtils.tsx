@@ -1,6 +1,6 @@
-// === Module 20883: IntegrationPermissionSearchUtils ===
+// === Module 20888: IntegrationPermissionSearchUtils ===
 
-// Module 20883 (IntegrationPermissionSearchUtils)
+// Module 20888 (IntegrationPermissionSearchUtils)
 import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
 import size from "module_2" /* 2 */;
 

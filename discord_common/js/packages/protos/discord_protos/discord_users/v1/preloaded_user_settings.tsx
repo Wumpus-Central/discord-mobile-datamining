@@ -6351,18 +6351,19 @@ let closure_56 = tmp40;
 const MessageType34 = fn(1199).MessageType;
 class AudioContextSetting$Type extends MessageType34 {
   constructor() {
-    items = [, , , ];
+    items = [, , , , ];
     items[0] = { no: 1, name: "muted", kind: "scalar", T: 8 };
     items[1] = { no: 2, name: "volume", kind: "scalar", T: 2 };
     items[2] = { no: 3, name: "modified_at", kind: "scalar", T: 6 };
     items[3] = { no: 4, name: "soundboard_muted", kind: "scalar", T: 8 };
+    items[4] = { no: 5, name: "soundboard_muted_until_ms", kind: "scalar", T: 6 };
     tmp1 = new tmp("discord_protos.discord_users.v1.AudioContextSetting", items, new.target);
     return tmp1;
   }
 }
 const prototype34 = AudioContextSetting$Type.prototype;
 prototype34["create"] = function create(partialSettings) {
-  const obj = { muted: false, volume: 0, modifiedAt: "0", soundboardMuted: false };
+  const obj = { muted: false, volume: 0, modifiedAt: "0", soundboardMuted: false, soundboardMutedUntilMs: "0" };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -6387,10 +6388,13 @@ prototype34["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
       } else if (2 === tmp5) {
         obj.volume = pos.float();
       } else if (3 === tmp5) {
-        let str4 = pos.fixed64();
-        obj.modifiedAt = str4.toString();
+        let str5 = pos.fixed64();
+        obj.modifiedAt = str5.toString();
       } else if (4 === tmp5) {
         obj.soundboardMuted = pos.bool();
+      } else if (5 === tmp5) {
+        let str4 = pos.fixed64();
+        obj.soundboardMutedUntilMs = str4.toString();
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -6435,6 +6439,10 @@ prototype34["internalBinaryWrite"] = function internalBinaryWrite(muted, tag, wr
     tag.tag(4, _mod1199.WireType.Varint).bool(muted.soundboardMuted);
     const tagResult3 = tag.tag(4, _mod1199.WireType.Varint);
   }
+  if ("0" !== muted.soundboardMutedUntilMs) {
+    tag.tag(5, _mod1199.WireType.Bit64).fixed64(muted.soundboardMutedUntilMs);
+    const tagResult4 = tag.tag(5, _mod1199.WireType.Bit64);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -6445,7 +6453,7 @@ prototype34["internalBinaryWrite"] = function internalBinaryWrite(muted, tag, wr
   }
   return tag;
 };
-const items27 = [{ no: 1, name: "muted", kind: "scalar", T: 8 }, { no: 2, name: "volume", kind: "scalar", T: 2 }, { no: 3, name: "modified_at", kind: "scalar", T: 6 }, { no: 4, name: "soundboard_muted", kind: "scalar", T: 8 }];
+const items27 = [{ no: 1, name: "muted", kind: "scalar", T: 8 }, { no: 2, name: "volume", kind: "scalar", T: 2 }, { no: 3, name: "modified_at", kind: "scalar", T: 6 }, { no: 4, name: "soundboard_muted", kind: "scalar", T: 8 }, { no: 5, name: "soundboard_muted_until_ms", kind: "scalar", T: 6 }];
 let tmp41 = new "binaryReadMap12"("discord_protos.discord_users.v1.AudioContextSetting", items27, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, fn, dependencyMap, InboxTab);
 let closure_57 = tmp41;
 const MessageType35 = fn(1199).MessageType;

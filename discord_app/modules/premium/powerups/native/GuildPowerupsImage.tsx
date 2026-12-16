@@ -1,6 +1,6 @@
-// === Module 13632: GuildPowerupsImage ===
+// === Module 13634: GuildPowerupsImage ===
 
-// Module 13632 (GuildPowerupsImage)
+// Module 13634 (GuildPowerupsImage)
 import initialize from "initialize" /* 504 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;

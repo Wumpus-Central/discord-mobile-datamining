@@ -1,8 +1,8 @@
-// === Module 9640: OrderSigningDeferral ===
+// === Module 9642: OrderSigningDeferral ===
 
-// Module 9640 (OrderSigningDeferral)
-import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9641 */;
-import StripeNextAction from "StripeNextAction" /* 9642 */;
+// Module 9642 (OrderSigningDeferral)
+import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9643 */;
+import StripeNextAction from "StripeNextAction" /* 9644 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 10911: ConjureServerWidgetStore ===
+// === Module 10913: ConjureServerWidgetStore ===
 
-// Module 10911 (ConjureServerWidgetStore)
+// Module 10913 (ConjureServerWidgetStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;

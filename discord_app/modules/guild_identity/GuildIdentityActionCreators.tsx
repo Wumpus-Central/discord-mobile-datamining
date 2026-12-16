@@ -1,6 +1,6 @@
-// === Module 10525: GuildIdentityActionCreators ===
+// === Module 10527: GuildIdentityActionCreators ===
 
-// Module 10525 (GuildIdentityActionCreators)
+// Module 10527 (GuildIdentityActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -48,7 +48,7 @@ let closure_5 = async function _saveGuildIdentityChanges(arg0) {
           let body;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {

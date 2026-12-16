@@ -1,12 +1,12 @@
-// === Module 13248: useAppLauncherFrecents ===
+// === Module 13250: useAppLauncherFrecents ===
 
-// Module 13248 (useAppLauncherFrecents)
+// Module 13250 (useAppLauncherFrecents)
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7745 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11349 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11351 */;
 import noop from "module_19" /* 19 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7679 */;
 import UserStore from "UserStore" /* 1390 */;
-import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13249 */;
+import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13251 */;
 
 const require = fn;
 function useFrecentApps(onlyActivityApps) {

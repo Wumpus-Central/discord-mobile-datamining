@@ -1,6 +1,6 @@
-// === Module 18261: DefaultDMSettingsExperiment ===
+// === Module 18265: DefaultDMSettingsExperiment ===
 
-// Module 18261 (DefaultDMSettingsExperiment)
+// Module 18265 (DefaultDMSettingsExperiment)
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 5969 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5970 */;

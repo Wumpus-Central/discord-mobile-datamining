@@ -1,6 +1,6 @@
-// === Module 9119: createAutocompleterResultForChannelId ===
+// === Module 9121: createAutocompleterResultForChannelId ===
 
-// Module 9119 (createAutocompleterResultForChannelId)
+// Module 9121 (createAutocompleterResultForChannelId)
 import useChannelName from "useChannelName" /* 5927 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;

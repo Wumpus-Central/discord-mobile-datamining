@@ -1,8 +1,9 @@
-// === Module 19339: conjurePublishReview ===
+// === Module 19344: conjurePublishReview ===
 
-// Module 19339 (conjurePublishReview)
+// Module 19344 (conjurePublishReview)
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -110,10 +111,29 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
         str = "adds_surfaces";
       }
       tmp = str2;
-      obj = set(10929);
+      obj = set(10931);
     }
   }
   return tmp;
+}
+export function conjurePlacesViewsAsFirstPublish(arg0, publishState, arg2) {
+  let isConjureLiveResult = "guild" === arg0;
+  if (isConjureLiveResult) {
+    isConjureLiveResult = null != publishState;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = ConjurePublishTypes.isConjureLive(publishState.publishState);
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = false === arg2;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = null != publishState.views;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = !publishState.views.placed;
+  }
+  return isConjureLiveResult;
 }
 export function conjurePublishIncludes(preview_supported_surfaces, stateFromStores, result2) {
   _require = result2;

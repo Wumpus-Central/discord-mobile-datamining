@@ -1,13 +1,13 @@
-// === Module 18737: InterestSearchShadow ===
+// === Module 18742: InterestSearchShadow ===
 
-// Module 18737 (InterestSearchShadow)
+// Module 18742 (InterestSearchShadow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import useToken from "useToken" /* 5822 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import InterestScrollHeader from "InterestScrollHeader" /* 18733 */;
+import InterestScrollHeader from "InterestScrollHeader" /* 18738 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1660 = _mod1660;

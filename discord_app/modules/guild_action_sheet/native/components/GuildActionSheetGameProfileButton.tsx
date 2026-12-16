@@ -1,17 +1,17 @@
-// === Module 15557: GuildActionSheetGameProfileButton ===
+// === Module 15559: GuildActionSheetGameProfileButton ===
 
-// Module 15557 (GuildActionSheetGameProfileButton)
+// Module 15559 (GuildActionSheetGameProfileButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import _modDef7997 from "module_7997" /* 7997 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9481 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15555 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15556 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9483 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15557 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15558 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function GameProfileButton(applicationId) {
   const guildId = applicationId.guildId;
-  let obj = { applicationId: applicationId.applicationId, source: guildId(9490).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
+  let obj = { applicationId: applicationId.applicationId, source: guildId(9492).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
   const tmp3Result = useOpenGameProfileModalDefault(obj, {
     onOpened(gameId) {
       const obj = GuildActionSheetAnalyticsUtils;

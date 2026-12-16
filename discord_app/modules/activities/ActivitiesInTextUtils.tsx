@@ -1,6 +1,6 @@
-// === Module 12428: ActivitiesInTextUtils ===
+// === Module 12430: ActivitiesInTextUtils ===
 
-// Module 12428 (ActivitiesInTextUtils)
+// Module 12430 (ActivitiesInTextUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

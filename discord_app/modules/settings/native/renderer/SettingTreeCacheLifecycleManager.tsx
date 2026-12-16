@@ -1,6 +1,6 @@
-// === Module 20675: SettingTreeCacheLifecycleManager ===
+// === Module 20680: SettingTreeCacheLifecycleManager ===
 
-// Module 20675 (SettingTreeCacheLifecycleManager)
+// Module 20680 (SettingTreeCacheLifecycleManager)
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 const prototype = function SettingTreeManagerLifecycleManager() {

@@ -1,6 +1,6 @@
-// === Module 10869: InviteQueue ===
+// === Module 10871: InviteQueue ===
 
-// Module 10869 (InviteQueue)
+// Module 10871 (InviteQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;

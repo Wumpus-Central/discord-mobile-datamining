@@ -1,10 +1,10 @@
-// === Module 10010: RevealProvider ===
+// === Module 10012: RevealProvider ===
 
-// Module 10010 (RevealProvider)
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10004 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10011 */;
-import StatusBarDefault from "StatusBar" /* 10017 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10019 */;
+// Module 10012 (RevealProvider)
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10006 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10013 */;
+import StatusBarDefault from "StatusBar" /* 10019 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10021 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 import GameConsoleStore from "GameConsoleStore" /* 5509 */;
@@ -45,7 +45,7 @@ function useRevealProviderValue(arg0, channel) {
   const items2 = [tmp, tmp10];
   return noop.useMemo(() => ({ reveal: stateFromStores1, prefersDeferringSystemGestures }), items2);
 }
-const ChannelCallStore = fn(10002);
+const ChannelCallStore = fn(10004);
 ({ useChannelCallStore: closure_6, focusTimeout: metroImportDefault, resetFocusTimer: closure_8, useIsVoiceChatFocused: closure_9 } = ChannelCallStore);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

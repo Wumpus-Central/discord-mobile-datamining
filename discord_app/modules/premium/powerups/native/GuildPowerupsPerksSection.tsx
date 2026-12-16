@@ -1,14 +1,14 @@
-// === Module 13681: GuildPowerupsPerksSection ===
+// === Module 13683: GuildPowerupsPerksSection ===
 
-// Module 13681 (GuildPowerupsPerksSection)
+// Module 13683 (GuildPowerupsPerksSection)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2921 from "module_2921" /* 2921 */;
-import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13664 */;
-import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13682 */;
-import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13684 */;
-import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13686 */;
+import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13666 */;
+import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13684 */;
+import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13686 */;
+import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13688 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

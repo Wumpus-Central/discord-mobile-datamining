@@ -1,9 +1,9 @@
-// === Module 12380: TopicsIcon ===
+// === Module 12382: TopicsIcon ===
 
-// Module 12380 (TopicsIcon)
+// Module 12382 (TopicsIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod12381 from "module_12381" /* 12381 */;
+import _mod12383 from "module_12383" /* 12383 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TopicsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12381, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12383, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,12 +1,12 @@
-// === Module 17627: DisplayNameStylesCustomColorButton ===
+// === Module 17630: DisplayNameStylesCustomColorButton ===
 
-// Module 17627 (DisplayNameStylesCustomColorButton)
+// Module 17630 (DisplayNameStylesCustomColorButton)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1114 */;
-import GummyStripesDefault from "GummyStripes" /* 16798 */;
-import useCustomSwatchA11yDefault from "useCustomSwatchA11y" /* 17628 */;
-import EyeDropperIcon from "EyeDropperIcon" /* 17629 */;
+import GummyStripesDefault from "GummyStripes" /* 16801 */;
+import useCustomSwatchA11yDefault from "useCustomSwatchA11y" /* 17631 */;
+import EyeDropperIcon from "EyeDropperIcon" /* 17632 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

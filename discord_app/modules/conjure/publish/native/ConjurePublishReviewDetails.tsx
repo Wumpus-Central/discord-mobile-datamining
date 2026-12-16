@@ -1,11 +1,11 @@
-// === Module 19349: ConjurePublishReviewDetails ===
+// === Module 19354: ConjurePublishReviewDetails ===
 
-// Module 19349 (ConjurePublishReviewDetails)
+// Module 19354 (ConjurePublishReviewDetails)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import AppsLockIcon2 from "AppsLockIcon" /* 6900 */;
 import Badge from "Badge" /* 6943 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19352 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19357 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,14 +51,14 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { screen_capture: fn(9667).ScreenIcon, connect_user_to_voice: fn(6896).VoiceNormalIcon };
+let obj = { screen_capture: fn(9669).ScreenIcon, connect_user_to_voice: fn(6896).VoiceNormalIcon };
 let obj2 = { app_channel: fn(6901).AppsIcon };
-obj2[fn(5490).ConjureSupportedSurface.BOT] = fn(12272).RobotIcon;
-obj2[fn(5490).ConjureSupportedSurface.ACTIVITY] = fn(18913).ActivitiesIcon;
+obj2[fn(5490).ConjureSupportedSurface.BOT] = fn(12274).RobotIcon;
+obj2[fn(5490).ConjureSupportedSurface.ACTIVITY] = fn(18918).ActivitiesIcon;
 obj2[fn(5490).ConjureSupportedSurface.VOICE_CHANNEL] = fn(6896).VoiceNormalIcon;
-obj2[fn(5490).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19350).BadgeIcon;
-obj2[fn(5490).ConjureSupportedSurface.AUTOMOD] = fn(10972).ShieldIcon;
-obj2[fn(5490).ConjureSupportedSurface.OVERLAY] = fn(13996).WindowTopIcon;
+obj2[fn(5490).ConjureSupportedSurface.PROFILE_WIDGET] = fn(19355).BadgeIcon;
+obj2[fn(5490).ConjureSupportedSurface.AUTOMOD] = fn(10974).ShieldIcon;
+obj2[fn(5490).ConjureSupportedSurface.OVERLAY] = fn(13998).WindowTopIcon;
 const createStyles = fn(5310);
 let obj4 = { section: { gap: nativeDefault.space.PX_4 }, row: null, rowLabel: null, rowTrailing: null, readOnlyIcon: null, readOnlyText: null };
 let obj5 = { gap: nativeDefault.space.PX_4 };

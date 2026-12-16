@@ -1,13 +1,13 @@
-// === Module 20646: ConnectGuardianShareModal ===
+// === Module 20651: ConnectGuardianShareModal ===
 
-// Module 20646 (ConnectGuardianShareModal)
+// Module 20651 (ConnectGuardianShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2889 from "module_2889" /* 2889 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import Modal from "Modal" /* 12292 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17052 */;
+import Modal from "Modal" /* 12294 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17055 */;
 import noop from "module_19" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
 
@@ -22,8 +22,8 @@ function ConnectGuardianShareScreen() {
     ModalActionCreatorsDefault.pop();
   }, []);
   let obj = getLinkCode(1114);
-  getLinkCode = getLinkCode(12740).useFamilyCenterActions({ onError: callback }).getLinkCode;
-  const obj2 = getLinkCode(12740);
+  getLinkCode = getLinkCode(12742).useFamilyCenterActions({ onError: callback }).getLinkCode;
+  const obj2 = getLinkCode(12742);
   items = [FamilyCenterStore];
   const stateFromStores = getLinkCode(563).useStateFromStores(items, () => FamilyCenterStore.getLinkCode());
   const obj3 = getLinkCode(563);
@@ -54,7 +54,7 @@ function ConnectGuardianShareScreen() {
   if (null != stateFromStores) {
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      let tmp11Result = closure_6(tmp2(17053).ConnectGuardianCard, obj11);
+      let tmp11Result = closure_6(tmp2(17056).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: null };
     const obj13 = { children: null };

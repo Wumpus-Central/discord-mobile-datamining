@@ -1,12 +1,12 @@
-// === Module 18199: ShelfBlock ===
+// === Module 18202: ShelfBlock ===
 
-// Module 18199 (ShelfBlock)
+// Module 18202 (ShelfBlock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8826 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9612 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9614 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 

@@ -1,6 +1,6 @@
-// === Module 18976: SoundboardSoundPickerCategories ===
+// === Module 18981: SoundboardSoundPickerCategories ===
 
-// Module 18976 (SoundboardSoundPickerCategories)
+// Module 18981 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,10 +12,10 @@ import Pressables from "Pressables" /* 6936 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
 import IndicatorDot from "IndicatorDot" /* 8901 */;
 import ClipViewDefault from "ClipView" /* 8918 */;
-import TrophyIcon from "TrophyIcon" /* 9528 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10172 */;
-import _modDef11307 from "module_11307" /* 11307 */;
-import _modDef18974 from "module_18974" /* 18974 */;
+import TrophyIcon from "TrophyIcon" /* 9530 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10174 */;
+import _modDef11309 from "module_11309" /* 11309 */;
+import _modDef18979 from "module_18979" /* 18979 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 
@@ -50,7 +50,7 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
     stringResult = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11307;
+    tmp5 = _modDef11309;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
@@ -63,13 +63,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     stringResult = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef18974;
+    tmp5 = _modDef18979;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     stringResult = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef18974;
+    tmp5 = _modDef18979;
     tmp6 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {

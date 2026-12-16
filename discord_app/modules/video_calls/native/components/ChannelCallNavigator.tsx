@@ -1,17 +1,17 @@
-// === Module 14477: ChannelCallNavigator ===
+// === Module 14479: ChannelCallNavigator ===
 
-// Module 14477 (ChannelCallNavigator)
+// Module 14479 (ChannelCallNavigator)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
-import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 10996 */;
-import VoiceChatModalContext from "VoiceChatModalContext" /* 10997 */;
-import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13946 */;
-import StageChannelCallNavigatorDefault from "StageChannelCallNavigator" /* 14479 */;
+import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 10998 */;
+import VoiceChatModalContext from "VoiceChatModalContext" /* 10999 */;
+import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13948 */;
+import StageChannelCallNavigatorDefault from "StageChannelCallNavigator" /* 14481 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14478 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14480 */;
 
 const _modDef1660 = _mod1660;
 
@@ -167,7 +167,7 @@ function MainCallScreen(channel) {
   channel = channel.channel;
   let isConnectedToVoiceChannel;
   const tmp = closure_14();
-  isConnectedToVoiceChannel = isConnectedToVoiceChannel(10006).useIsConnectedToVoiceChannel(channel);
+  isConnectedToVoiceChannel = isConnectedToVoiceChannel(10008).useIsConnectedToVoiceChannel(channel);
   const id = noop.useId();
   items = [isConnectedToVoiceChannel, id];
   const effect = noop.useEffect(() => {
@@ -178,7 +178,7 @@ function MainCallScreen(channel) {
       const safeAreaDisableLock = state.requestSafeAreaDisableLock({ key, lockEnabled: false });
     };
   }, items);
-  let obj = isConnectedToVoiceChannel(10006);
+  let obj = isConnectedToVoiceChannel(10008);
   const isChannelContentGated = isConnectedToVoiceChannel(5973).useIsChannelContentGated(channel);
   const effect1 = noop.useEffect(() => {
     function dismissOAuthModal() {
@@ -265,13 +265,13 @@ function MainCallScreen(channel) {
       }
     };
   }, []);
-  isConnectedToVoiceChannel(14540);
+  isConnectedToVoiceChannel(14542);
   if (isChannelContentGated) {
     let obj3 = { onReturnToSafety: id(5878).pop, guildId: null, channelId: null };
     ({ guild_id: obj6.guildId, id: obj6.channelId } = channel);
-    let tmp14Result2 = closure_12(id(11762), obj3);
+    let tmp14Result2 = closure_12(id(11764), obj3);
     let tmp11 = closure_12;
-    const tmp20 = id(11762);
+    const tmp20 = id(11764);
   } else {
     if (!tmp10) {
       if (!channel.isVocalThread()) {
@@ -284,7 +284,7 @@ function MainCallScreen(channel) {
     let tmp14Result = null;
     if (channel.isGuildStageVoice()) {
       let obj7 = { channel };
-      tmp14Result = closure_12(id(14479), obj7);
+      tmp14Result = closure_12(id(14481), obj7);
     }
     obj5.children = tmp14Result;
     tmp14Result2 = closure_12(closure_6, obj5);
@@ -292,16 +292,16 @@ function MainCallScreen(channel) {
   }
   let obj2 = isConnectedToVoiceChannel(5973);
   const tmp21 = id(5477)();
-  const tmp22 = id(14491);
+  const tmp22 = id(14493);
   const tmp2Result = isConnectedToVoiceChannel(1382);
   const tmp23 = isConnectedToVoiceChannel(1382).isAndroid() || !isConnectedToVoiceChannel;
   return tmp11(tmp22, { forceHide: isConnectedToVoiceChannel(1382).isAndroid() || !isConnectedToVoiceChannel, showWhenParticipantOnScreen: !isConnectedToVoiceChannel, children: tmp11(isConnectedToVoiceChannel(5370).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }) });
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const ChannelCallScreens = fn(10003).ChannelCallScreens;
+const ChannelCallScreens = fn(10005).ChannelCallScreens;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_11 = fn(12545).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_11 = fn(12547).OAUTH2_AUTHORIZE_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5310);

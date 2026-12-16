@@ -1,6 +1,6 @@
-// === Module 16648: AnimatedKeyboardProviderController ===
+// === Module 16650: AnimatedKeyboardProviderController ===
 
-// Module 16648 (AnimatedKeyboardProviderController)
+// Module 16650 (AnimatedKeyboardProviderController)
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1649 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import noop from "module_19" /* 19 */;

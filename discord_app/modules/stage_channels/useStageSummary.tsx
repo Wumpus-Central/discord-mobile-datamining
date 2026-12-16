@@ -1,6 +1,6 @@
-// === Module 14524: useStageSummary ===
+// === Module 14526: useStageSummary ===
 
-// Module 14524 (useStageSummary)
+// Module 14526 (useStageSummary)
 import util from "util" /* 1114 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6160 */;

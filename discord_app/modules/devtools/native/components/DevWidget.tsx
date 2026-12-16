@@ -1,6 +1,6 @@
-// === Module 18321: DevWidget ===
+// === Module 18325: DevWidget ===
 
-// Module 18321 (DevWidget)
+// Module 18325 (DevWidget)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
@@ -8,12 +8,12 @@ import spring_spring from "spring/spring" /* 5842 */;
 import springPresets from "springPresets" /* 5848 */;
 import Pressables from "Pressables" /* 6936 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11798 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13152 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17870 */;
-import VEVOODefault from "VEVOO" /* 18322 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11800 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13154 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17873 */;
+import VEVOODefault from "VEVOO" /* 18326 */;
 import noop from "module_19" /* 19 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9819 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9821 */;
 
 const require = globalThis.__r;
 const _modDef1660 = _mod1660;

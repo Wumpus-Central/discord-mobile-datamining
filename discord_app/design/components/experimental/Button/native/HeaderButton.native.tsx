@@ -1,6 +1,6 @@
-// === Module 9248: Button/HeaderButton ===
+// === Module 9250: Button/HeaderButton ===
 
-// Module 9248 (Button/HeaderButton)
+// Module 9250 (Button/HeaderButton)
 import BaseTextButton from "BaseTextButton" /* 5846 */;
 import noop from "module_19" /* 19 */;
 

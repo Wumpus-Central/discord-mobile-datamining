@@ -1,14 +1,14 @@
-// === Module 19206: ConjureSettingsSheet ===
+// === Module 19276: ConjureSettingsSheet ===
 
-// Module 19206 (ConjureSettingsSheet)
+// Module 19276 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10941 */;
-import openConjureProject from "openConjureProject" /* 12534 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19266 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19268 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10943 */;
+import openConjureProject from "openConjureProject" /* 12536 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19220 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19319 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -205,7 +205,7 @@ class ConjureSettingsSheet {
     callback1 = obj.useCallback(() => {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSettingsSheet);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequireImpl(19268, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, { projectId, initialTab: "database" });
+      obj2.openLazy(asyncRequireImpl(19220, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, { projectId, initialTab: "database" });
     }, items8);
     tmp29 = closure_4(obj.useState(null), 2);
     tmp30 = tmp29[1];
@@ -673,7 +673,7 @@ const result = size.fileFinishedImporting("modules/conjure/settings/native/Conju
 
 export default ConjureSettingsSheet;
 export const CONJURE_SETTINGS_SHEET_KEY = "ConjureSettingsSheet";
-export function openConjureProjectSettings(c1, guildId, callback5) {
-  const obj2 = { key: ConjureSettingsSheet, content: application_id(ConjureSettingsSheet, { projectId: importDefault, guildId, isPreview: true, onOpenChat: callback5 }) };
+export function openConjureProjectSettings(id, guildId, openChat) {
+  const obj2 = { key: ConjureSettingsSheet, content: application_id(ConjureSettingsSheet, { projectId: id, guildId, isPreview: true, onOpenChat: openChat }) };
   ActionSheetActionCreators.showActionSheet(obj2);
 }

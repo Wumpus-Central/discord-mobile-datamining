@@ -1,9 +1,9 @@
-// === Module 14787: VoiceMemberEmbeddedActivity ===
+// === Module 14789: VoiceMemberEmbeddedActivity ===
 
-// Module 14787 (VoiceMemberEmbeddedActivity)
+// Module 14789 (VoiceMemberEmbeddedActivity)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14425 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;

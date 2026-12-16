@@ -1,8 +1,8 @@
-// === Module 15660: DatagramConnection ===
+// === Module 15662: DatagramConnection ===
 
-// Module 15660 (DatagramConnection)
+// Module 15662 (DatagramConnection)
 import RTCConnectionEvent from "RTCConnectionEvent" /* 5636 */;
-import DatagramEvent from "DatagramEvent" /* 15661 */;
+import DatagramEvent from "DatagramEvent" /* 15663 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5544 */;
 
 require = fn;

@@ -1,13 +1,13 @@
-// === Module 14094: BadgeDirectoryView ===
+// === Module 14096: BadgeDirectoryView ===
 
-// Module 14094 (BadgeDirectoryView)
+// Module 14096 (BadgeDirectoryView)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
-import BadgeUtils from "BadgeUtils" /* 14097 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14100 */;
+import BadgeUtils from "BadgeUtils" /* 14099 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14102 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10524 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10526 */;
 import UserStore from "UserStore" /* 1390 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
 
@@ -172,9 +172,9 @@ export default function BadgeDirectoryView(arg0) {
   if (!(null != targetUserId && targetUserId !== stateFromStores)) {
     someResult = stateFromStoresArray.some((has_updates) => true === has_updates.has_updates);
   }
-  isBadgeUnreadStateEnabled = targetUsername(14055).useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
-  const tmp5Result7 = targetUsername(14055);
-  badgeIndicatorIds = targetUsername(14098).useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp31Result }).badgeIndicatorIds;
+  isBadgeUnreadStateEnabled = targetUsername(14057).useIsBadgeUnreadStateEnabled({ location: "BadgeDirectoryView", hasUnread: someResult });
+  const tmp5Result7 = targetUsername(14057);
+  badgeIndicatorIds = targetUsername(14100).useBadgeDirectoryBadgeIndicators({ badges: stateFromStoresArray, enabled: tmp31Result }).badgeIndicatorIds;
   const items11 = [stateFromStoresArray, isBadgeUnreadStateEnabled, null != targetUserId && targetUserId !== stateFromStores, badgeIndicatorIds];
   const memo1 = obj7.useMemo(() => {
     if (!closure_2) {
@@ -296,5 +296,5 @@ export default function BadgeDirectoryView(arg0) {
   }
   const intl = targetUsername(1114).intl;
   formatToPlainStringResult = intl.string(targetUsername(1114).t.UqnlQF);
-  const tmp5Result8 = targetUsername(14098);
+  const tmp5Result8 = targetUsername(14100);
 };

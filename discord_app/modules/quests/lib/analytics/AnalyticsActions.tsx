@@ -1,20 +1,20 @@
-// === Module 9818: AnalyticsActions ===
+// === Module 9820: AnalyticsActions ===
 
-// Module 9818 (AnalyticsActions)
+// Module 9820 (AnalyticsActions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6142 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
 import AdCreativeType from "AdCreativeType" /* 6183 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9821 */;
-import QuestDataUtils from "QuestDataUtils" /* 9823 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9824 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9823 */;
+import QuestDataUtils from "QuestDataUtils" /* 9825 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9826 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9828 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9819 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9821 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
-import QuestStore from "QuestStore" /* 9779 */;
+import QuestStore from "QuestStore" /* 9781 */;
 
 require = fn;
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
@@ -211,7 +211,7 @@ let closure_13 = async function _getCommonClickEventProperties(arg0) {
           closure_130_7 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

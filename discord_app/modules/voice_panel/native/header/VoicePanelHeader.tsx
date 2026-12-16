@@ -1,6 +1,6 @@
-// === Module 20271: VoicePanelHeader ===
+// === Module 20276: VoicePanelHeader ===
 
-// Module 20271 (VoicePanelHeader)
+// Module 20276 (VoicePanelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;
@@ -9,23 +9,23 @@ import spring_spring from "spring/spring" /* 5842 */;
 import springPresets from "springPresets" /* 5848 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import NativeViewDefault from "NativeView" /* 6781 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11773 */;
-import _modDef13087 from "module_13087" /* 13087 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 14511 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 14635 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18985 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20229 */;
-import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 20272 */;
-import useVoicePanelNavArrowPressedDefault from "useVoicePanelNavArrowPressed" /* 20273 */;
-import useStableParticipant from "useStableParticipant" /* 20274 */;
-import VoicePanelTitleButtonDefault from "VoicePanelTitleButton" /* 20277 */;
-import VoicePanelHeaderSpeakerDefault from "VoicePanelHeaderSpeaker" /* 20279 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11775 */;
+import _modDef13089 from "module_13089" /* 13089 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 14513 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 14637 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18990 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20234 */;
+import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 20277 */;
+import useVoicePanelNavArrowPressedDefault from "useVoicePanelNavArrowPressed" /* 20278 */;
+import useStableParticipant from "useStableParticipant" /* 20279 */;
+import VoicePanelTitleButtonDefault from "VoicePanelTitleButton" /* 20282 */;
+import VoicePanelHeaderSpeakerDefault from "VoicePanelHeaderSpeaker" /* 20284 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import ExperimentStore from "ExperimentStore" /* 5729 */;
-import StageMusicStore from "StageMusicStore" /* 14504 */;
+import StageMusicStore from "StageMusicStore" /* 14506 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
@@ -41,19 +41,19 @@ require = fn;
 function MusicMuteButton(channelId) {
   channelId = channelId.channelId;
   let stateFromStores;
-  const tmp3 = stateFromStores(14635)(channelId);
+  const tmp3 = stateFromStores(14637)(channelId);
   if (tmp3 != null) {
     const speaker = tmp3.speaker;
   }
   items = [StageMusicStore];
   stateFromStores = channelId(504).useStateFromStores(items, () => muted.isMuted());
   const obj = channelId(504);
-  const showStageMusicMuteButton = channelId(14506).useShowStageMusicMuteButton(channelId);
-  const obj2 = channelId(14506);
+  const showStageMusicMuteButton = channelId(14508).useShowStageMusicMuteButton(channelId);
+  const obj2 = channelId(14508);
   const items1 = [ChannelStore];
   const items2 = [channelId];
   const stateFromStores1 = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId), items2);
-  channelId(11727);
+  channelId(11729);
   let tmp10 = null;
   if (showStageMusicMuteButton) {
     if (!speaker) {
@@ -69,24 +69,24 @@ function MusicMuteButton(channelId) {
     }
     const obj4 = {
       accessibilityLabel: stringResult,
-      icon: tmp(stateFromStores ? 14510 : 8739),
+      icon: tmp(stateFromStores ? 14512 : 8739),
       onPress() {
           return StageMusicActionCreators.updateStageMusicMuted(!stateFromStores);
         }
     };
-    closure_24(tmp(20229), obj4);
-    const tmpResult = tmp(20229);
+    closure_24(tmp(20234), obj4);
+    const tmpResult = tmp(20234);
   }
   return tmp10;
 }
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
-const VoicePanelConstants = fn(11767);
+const VoicePanelConstants = fn(11769);
 const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
 ({ UI_SHOW_HIDE_PHYSICS: closure_16, VoicePanelModes: closure_17, DRAWER_SPRING_PHYSICS_GESTURE_ACTIVE: closure_18 } = VoicePanelConstants);
-const EDGE_GUTTER = fn(11770).EDGE_GUTTER;
-const VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
-const DOCK_PULL_SNAP_DISTANCE = fn(11791).DOCK_PULL_SNAP_DISTANCE;
+const EDGE_GUTTER = fn(11772).EDGE_GUTTER;
+const VoicePanelControlsModes = fn(11767).VoicePanelControlsModes;
+const DOCK_PULL_SNAP_DISTANCE = fn(11793).DOCK_PULL_SNAP_DISTANCE;
 const ParticipantTypes = fn(5513).ParticipantTypes;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
@@ -689,7 +689,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
     flag = false;
   }
   if (channelType !== require("ChannelTypes").ChannelTypes.GUILD_STAGE_VOICE) {
-    flag = obj4.useConfig({ location: "VoicePanelHeader" }).treatment === tmp5(20272).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
+    flag = obj4.useConfig({ location: "VoicePanelHeader" }).treatment === tmp5(20277).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
   }
   const tmp5Result21 = require("module_1660");
   let canInviteMembers = require("useCanInviteMembers").useCanInviteMembers(channelId);
@@ -835,8 +835,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
     tmp108Result = null;
     if (!isDockEnabled) {
       const obj10 = { baseColor: tmp2(575).colors.BLACK, minHeight: 0 };
-      tmp108Result = closure_24(tmp2(19115), obj10);
-      const tmp2Result7 = tmp2(19115);
+      tmp108Result = closure_24(tmp2(19120), obj10);
+      const tmp2Result7 = tmp2(19120);
     }
   }
   items28[1] = tmp108Result;
@@ -844,7 +844,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   let tmp108Result7 = null;
   if (tmp13 === ParticipantTypes.USER) {
     const obj12 = { isHeaderHidden: derivedValue2 };
-    tmp108Result7 = closure_24(tmp2(20275), obj12);
+    tmp108Result7 = closure_24(tmp2(20280), obj12);
   }
   const items29 = [tmp108Result7, ];
   const obj13 = { style: null, animatedProps, children: null };
@@ -854,7 +854,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   const tmp5Result28 = require("useIsSecureFramesVerified");
   const obj15 = { icon: null, accessibilityLabel: null, onPress: null, style: null };
   const tmp2Result8 = NativeViewDefault;
-  obj15.icon = _modDef13087;
+  obj15.icon = _modDef13089;
   obj15.accessibilityLabel = stringResult;
   obj15.onPress = tmp93;
   obj15.style = memo;
@@ -867,7 +867,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
     tmp108Result8 = null;
     if (flag2) {
       const obj17 = { size: "xs", color: tmp2(575).colors.TEXT_SUBTLE, style: tmp.shieldIconMargin };
-      tmp108Result8 = closure_24(tmp5(14764).ShieldLockIcon, obj17);
+      tmp108Result8 = closure_24(tmp5(14766).ShieldLockIcon, obj17);
     }
   }
   items32[1] = tmp108Result8;
@@ -887,24 +887,24 @@ export default noop.memo(function VoicePanelHeader(layout) {
   let tmp108Result10 = null;
   if (null != stateFromStores) {
     const obj20 = { channel: stateFromStores, inCall: tmp108Result12 };
-    tmp108Result10 = closure_24(tmp2(20287), obj20);
+    tmp108Result10 = closure_24(tmp2(20292), obj20);
   }
   items34[3] = tmp108Result10;
   if (canInviteMembers) {
-    const obj21 = { icon: tmp2(10975), accessibilityLabel: null, onPress: null };
+    const obj21 = { icon: tmp2(10977), accessibilityLabel: null, onPress: null };
     let intl3 = tmp5(1114).intl;
     const obj22 = { channelName: stateFromStores1 };
     obj21.accessibilityLabel = intl3.formatToPlainString(tmp5(1114).t["dHHb/2"], obj22);
     obj21.onPress = inviteMembersCallback;
-    canInviteMembers = closure_24(tmp2(20229), obj21);
-    const tmp2Result11 = tmp2(20229);
+    canInviteMembers = closure_24(tmp2(20234), obj21);
+    const tmp2Result11 = tmp2(20234);
   }
   items34[4] = canInviteMembers;
   let tmp108Result11 = null;
   if (null != stateFromStores2) {
-    const obj23 = { icon: tmp2(20289), onPress: callback1, accessibilityLabel: stateFromStores2 };
-    tmp108Result11 = closure_24(tmp2(20229), obj23);
-    const tmp2Result12 = tmp2(20229);
+    const obj23 = { icon: tmp2(20294), onPress: callback1, accessibilityLabel: stateFromStores2 };
+    tmp108Result11 = closure_24(tmp2(20234), obj23);
+    const tmp2Result12 = tmp2(20234);
   }
   items34[5] = tmp108Result11;
   if (tmp108Result12) {
@@ -912,7 +912,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   }
   if (tmp108Result12) {
     const obj24 = { channelId };
-    tmp108Result12 = closure_24(tmp2(20290), obj24);
+    tmp108Result12 = closure_24(tmp2(20295), obj24);
   }
   items34[6] = tmp108Result12;
   obj18.children = items34;

@@ -1,6 +1,6 @@
-// === Module 20447: useIsInRestrictedHours ===
+// === Module 20452: useIsInRestrictedHours ===
 
-// Module 20447 (useIsInRestrictedHours)
+// Module 20452 (useIsInRestrictedHours)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1390 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;

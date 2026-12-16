@@ -1,6 +1,6 @@
-// === Module 17505: FastAssetImage ===
+// === Module 17508: FastAssetImage ===
 
-// Module 17505 (FastAssetImage)
+// Module 17508 (FastAssetImage)
 import StoreUtils from "StoreUtils" /* 6061 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

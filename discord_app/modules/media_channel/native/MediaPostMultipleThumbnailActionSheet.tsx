@@ -1,6 +1,6 @@
-// === Module 11171: MediaPostMultipleThumbnailActionSheet ===
+// === Module 11173: MediaPostMultipleThumbnailActionSheet ===
 
-// Module 11171 (MediaPostMultipleThumbnailActionSheet)
+// Module 11173 (MediaPostMultipleThumbnailActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import noop from "module_19" /* 19 */;

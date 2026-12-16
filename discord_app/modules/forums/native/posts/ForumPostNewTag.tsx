@@ -1,6 +1,6 @@
-// === Module 12610: ForumPostNewTag ===
+// === Module 12612: ForumPostNewTag ===
 
-// Module 12610 (ForumPostNewTag)
+// Module 12612 (ForumPostNewTag)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;

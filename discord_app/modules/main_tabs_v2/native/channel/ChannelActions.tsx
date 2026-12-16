@@ -1,25 +1,25 @@
-// === Module 9185: ChannelActions ===
+// === Module 9187: ChannelActions ===
 
-// Module 9185 (ChannelActions)
+// Module 9187 (ChannelActions)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import ChatInputUtils from "ChatInputUtils" /* 5896 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6896 */;
-import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9191 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9192 */;
-import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9194 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9200 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10993 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11958 */;
-import useSearchContext from "useSearchContext" /* 12027 */;
-import TrackingDefault from "Tracking" /* 12050 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13417 */;
-import IconActionButtonDefault from "IconActionButton" /* 14810 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 14821 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14823 */;
+import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9193 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9194 */;
+import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9196 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9202 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9208 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10995 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11960 */;
+import useSearchContext from "useSearchContext" /* 12029 */;
+import TrackingDefault from "Tracking" /* 12052 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13419 */;
+import IconActionButtonDefault from "IconActionButton" /* 14812 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 14823 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14825 */;
 import noop from "module_19" /* 19 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6235 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -349,10 +349,10 @@ function WrappedChannelNavButtons(channelId) {
 const View = fn(17).View;
 const ChannelRecord = fn(5165);
 ({ THREADED_CHANNEL_TYPES: hasOwnProperty, isChannelChatInSidebar: closure_6 } = ChannelRecord);
-let closure_9 = fn(9186).setIsChannelDetailsSearchActive;
+let closure_9 = fn(9188).setIsChannelDetailsSearchActive;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, ChannelTypesSets: closure_11, ComponentActions: closure_12 } = Constants);
-let closure_13 = fn(9187).SearchEntrypointAnalyticsLocations;
+let closure_13 = fn(9189).SearchEntrypointAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createElement = fn(19).createElement;
@@ -393,7 +393,7 @@ export default function ChannelActions(channelId) {
   const obj3 = { style: containerStyle, children: null };
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    let tmp4Result = closure_14(tmp(14822).ForumChannelCloseSearchButton, obj4);
+    let tmp4Result = closure_14(tmp(14824).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

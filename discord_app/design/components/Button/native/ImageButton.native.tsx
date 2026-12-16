@@ -1,6 +1,6 @@
-// === Module 10864: ImageButton ===
+// === Module 10866: ImageButton ===
 
-// Module 10864 (ImageButton)
+// Module 10866 (ImageButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import Text_Text from "Text/Text" /* 5831 */;

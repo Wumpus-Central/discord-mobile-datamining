@@ -1,7 +1,7 @@
-// === Module 10512: useFetchCollectiblesProductCategory ===
+// === Module 10514: useFetchCollectiblesProductCategory ===
 
-// Module 10512 (useFetchCollectiblesProductCategory)
-import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10513 */;
+// Module 10514 (useFetchCollectiblesProductCategory)
+import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10515 */;
 import _slicedToArray from "module_32" /* 32 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 

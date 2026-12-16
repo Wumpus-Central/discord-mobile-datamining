@@ -1,6 +1,6 @@
-// === Module 9379: CheckmarkSmallBoldIcon ===
+// === Module 9381: CheckmarkSmallBoldIcon ===
 
-// Module 9379 (CheckmarkSmallBoldIcon)
+// Module 9381 (CheckmarkSmallBoldIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
 import _mod6947 from "module_6947" /* 6947 */;

@@ -1,11 +1,11 @@
-// === Module 13278: DetailsHeader ===
+// === Module 13280: DetailsHeader ===
 
-// Module 13278 (DetailsHeader)
+// Module 13280 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import timingPresets from "timingPresets" /* 6766 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13279 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13281 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

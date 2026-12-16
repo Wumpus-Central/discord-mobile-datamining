@@ -1,6 +1,6 @@
-// === Module 11896: GuildActionSheetMemberCount ===
+// === Module 11898: GuildActionSheetMemberCount ===
 
-// Module 11896 (GuildActionSheetMemberCount)
+// Module 11898 (GuildActionSheetMemberCount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;

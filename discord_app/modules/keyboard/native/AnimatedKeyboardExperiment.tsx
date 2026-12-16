@@ -1,6 +1,6 @@
-// === Module 11787: AnimatedKeyboardExperiment ===
+// === Module 11789: AnimatedKeyboardExperiment ===
 
-// Module 11787 (AnimatedKeyboardExperiment)
+// Module 11789 (AnimatedKeyboardExperiment)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

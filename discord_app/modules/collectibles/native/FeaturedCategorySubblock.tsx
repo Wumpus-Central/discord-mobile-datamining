@@ -1,11 +1,11 @@
-// === Module 18192: FeaturedCategorySubblock ===
+// === Module 18195: FeaturedCategorySubblock ===
 
-// Module 18192 (FeaturedCategorySubblock)
+// Module 18195 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 18187 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 18190 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 
@@ -29,8 +29,8 @@ export default function _default(subblock) {
   dependencyMap = subblock(8826).useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
   let obj2 = subblock(8826);
-  closure_3 = subblock(9645).useIsInImprovedMobileShopLoading();
-  const obj3 = subblock(9645);
+  closure_3 = subblock(9647).useIsInImprovedMobileShopLoading();
+  const obj3 = subblock(9647);
   items = [closure_3];
   const stateFromStores = subblock(504).useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let obj4 = subblock(504);
@@ -47,8 +47,8 @@ export default function _default(subblock) {
     const _Date = Date;
     date = new Date(unpublishedAt);
   }
-  let obj6 = { onChange: subblock(18183).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
-  let obj5 = subblock(18183);
+  let obj6 = { onChange: subblock(18186).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
+  let obj5 = subblock(18186);
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, activeOpacity: 0.8, androidRippleConfig: null, hitSlop: 8, onPress: null, style: null, children: null };
   const intl = tmp2(1114).intl;
   obj7.accessibilityLabel = intl.formatToPlainString(subblock(1114).t.FNtLb3, { category: subblock.name });

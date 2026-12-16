@@ -1,6 +1,6 @@
-// === Module 20775: AuditLogRecord ===
+// === Module 20780: AuditLogRecord ===
 
-// Module 20775 (AuditLogRecord)
+// Module 20780 (AuditLogRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _modDef2176 from "module_2176" /* 2176 */;

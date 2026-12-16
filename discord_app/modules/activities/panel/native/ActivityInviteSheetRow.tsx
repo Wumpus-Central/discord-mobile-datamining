@@ -1,6 +1,6 @@
-// === Module 20223: ActivityInviteSheetRow ===
+// === Module 20228: ActivityInviteSheetRow ===
 
-// Module 20223 (ActivityInviteSheetRow)
+// Module 20228 (ActivityInviteSheetRow)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

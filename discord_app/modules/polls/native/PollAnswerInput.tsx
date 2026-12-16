@@ -1,13 +1,13 @@
-// === Module 13347: PollAnswerInput ===
+// === Module 13349: PollAnswerInput ===
 
-// Module 13347 (PollAnswerInput)
+// Module 13349 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import PollsUtils from "PollsUtils" /* 8530 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11629 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10067 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11631 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -152,7 +152,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13349, dependencyMap.paths), closure_2_11, { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker });
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13351, dependencyMap.paths), closure_2_11, { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker });
       },
       iconSrc: index(channelId[21]),
       containerStyle: tmp.defaultImageContainer,
@@ -161,7 +161,7 @@ export default function PollAnswerInput(answer) {
     }),
 
   ];
-  const obj5 = { ref: inputRef, textAlignVertical: "center", showTopContainer: false, showBorder: false, placeholder: null, onChange: null, onSubmitEditing: null, onFocus: null, onBlur: null, submitBehavior: "submit", style: null, selectionColor: "unicodeVersion", textContentType: 11489539, accessibilityLabel: 2001862930, accessibilityHint: 1095668480, maxLength: 92452, returnKeyType: 822743889, required: 477218588, autoCorrect: 1073508807, "aria-invalid": -274927790 };
+  const obj5 = { ref: inputRef, textAlignVertical: "center", showTopContainer: false, showBorder: false, placeholder: null, onChange: null, onSubmitEditing: null, onFocus: null, onBlur: null, submitBehavior: "submit", style: null, selectionColor: "unicodeVersion", textContentType: null, accessibilityLabel: "TextInputProps", accessibilityHint: "next", maxLength: "NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER", returnKeyType: "waxing_gibbous_moon", required: "serializeTTITracker", autoCorrect: "ven", "aria-invalid": "\u017A" };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);
   obj5.onChange = function onChange(text) {

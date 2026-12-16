@@ -1,6 +1,6 @@
-// === Module 10905: conjureCopyDefaultName ===
+// === Module 10907: conjureCopyDefaultName ===
 
-// Module 10905 (conjureCopyDefaultName)
+// Module 10907 (conjureCopyDefaultName)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;

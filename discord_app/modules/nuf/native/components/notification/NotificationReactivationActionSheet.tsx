@@ -1,16 +1,16 @@
-// === Module 20638: NotificationReactivationActionSheet ===
+// === Module 20643: NotificationReactivationActionSheet ===
 
-// Module 20638 (NotificationReactivationActionSheet)
+// Module 20643 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13507 */;
-import _modDef20639 from "module_20639" /* 20639 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13509 */;
+import _modDef20644 from "module_20644" /* 20644 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const EventActionType = fn(13506).EventActionType;
+const EventActionType = fn(13508).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -36,7 +36,7 @@ export default function NotificationReactivationActionSheet(location) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items1);
   let obj = { illustration: null, title: null, description: null, actions: null };
-  let obj2 = { style: tmp.image, source: _modDef20639, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
+  let obj2 = { style: tmp.image, source: _modDef20644, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
   obj.illustration = closure_6(FastImageDefault, obj2);
   const intl = _location(1114).intl;
   obj.title = intl.string(_location(1114).t.a4bgO0);
@@ -55,5 +55,5 @@ export default function NotificationReactivationActionSheet(location) {
   items2[1] = closure_6(_location(5845).Button, obj5);
   obj3.children = items2;
   obj.actions = closure_7(_location(6162).ButtonGroup, obj3);
-  return closure_6(_location(10885).PromoSheet, obj);
+  return closure_6(_location(10887).PromoSheet, obj);
 };

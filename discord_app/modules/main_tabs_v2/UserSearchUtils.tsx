@@ -1,9 +1,9 @@
-// === Module 9900: UserSearchUtils ===
+// === Module 9902: UserSearchUtils ===
 
-// Module 9900 (UserSearchUtils)
+// Module 9902 (UserSearchUtils)
 import StringUtils from "StringUtils" /* 2160 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9901 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9903 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 

@@ -1,10 +1,10 @@
-// === Module 19146: GuildOnboardingHomePage ===
+// === Module 19151: GuildOnboardingHomePage ===
 
-// Module 19146 (GuildOnboardingHomePage)
+// Module 19151 (GuildOnboardingHomePage)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13403 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13405 */;
 import noop from "module_19" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5729 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
@@ -85,14 +85,14 @@ function GuildOnboardingHomePage(guildId) {
   } else {
     let obj3 = { guildId, scrollValue: sharedValue, children: null };
     const obj4 = { guildId, hideDescription: tmp5 };
-    const items3 = [closure_9(tmp4(19148), obj4), ];
+    const items3 = [closure_9(tmp4(19153), obj4), ];
     if (tmp5) {
       let obj5 = { children: null };
       const obj6 = { guildId };
-      const items4 = [closure_9(tmp4(19153), obj6), , ];
+      const items4 = [closure_9(tmp4(19158), obj6), , ];
       const obj7 = { guildId };
-      items4[1] = closure_9(tmp4(19157), obj7);
-      tmp4 = tmp4(19158);
+      items4[1] = closure_9(tmp4(19162), obj7);
+      tmp4 = tmp4(19163);
       const obj8 = { guildId };
       tmp = closure_9(tmp4, obj8);
       items4[2] = tmp;
@@ -100,12 +100,12 @@ function GuildOnboardingHomePage(guildId) {
       let tmp12Result = closure_11(closure_10, obj5);
     } else {
       const obj9 = { guildId };
-      tmp12Result = closure_9(tmp4(19161), obj9);
+      tmp12Result = closure_9(tmp4(19166), obj9);
     }
     items3[1] = tmp12Result;
     obj3.children = items3;
-    closure_11(tmp4(19147), obj3);
-    const tmp4Result = tmp4(19147);
+    closure_11(tmp4(19152), obj3);
+    const tmp4Result = tmp4(19152);
   }
   let obj2 = guildId(504);
 }

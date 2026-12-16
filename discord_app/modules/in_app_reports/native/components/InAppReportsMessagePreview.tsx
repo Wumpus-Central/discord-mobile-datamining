@@ -6,7 +6,7 @@ import util from "util" /* 1114 */;
 import ColorUtils from "ColorUtils" /* 5307 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
-import ChatItemDefault from "ChatItem" /* 10137 */;
+import ChatItemDefault from "ChatItem" /* 10139 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

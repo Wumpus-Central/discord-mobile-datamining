@@ -1,10 +1,10 @@
-// === Module 10232: PremiumFeaturesWumpus ===
+// === Module 10234: PremiumFeaturesWumpus ===
 
-// Module 10232 (PremiumFeaturesWumpus)
+// Module 10234 (PremiumFeaturesWumpus)
 import FastImageDefault from "FastImage" /* 6027 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
-import PremiumImages from "PremiumImages" /* 10233 */;
-import _modDef10326 from "module_10326" /* 10326 */;
+import PremiumImages from "PremiumImages" /* 10235 */;
+import _modDef10328 from "module_10328" /* 10328 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,14 +29,14 @@ export default function PremiumFeaturesWumpus(premiumType) {
   items = [premiumType, tmp2];
   const memo = noop.useMemo(() => {
     if (premiumType === PremiumTypes.TIER_0) {
-      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10322 : 10323) };
+      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10324 : 10325) };
     } else {
       if (closure_1) {
-        let tmp4 = 10324;
+        let tmp4 = 10326;
       } else {
-        tmp4 = 10325;
+        tmp4 = 10327;
       }
-      const obj = { wumpusImageSource: _modDef10326, cloudsImageSource: importDefault(tmp4) };
+      const obj = { wumpusImageSource: _modDef10328, cloudsImageSource: importDefault(tmp4) };
       return obj;
     }
   }, items);
@@ -49,7 +49,7 @@ export default function PremiumFeaturesWumpus(premiumType) {
   }
   let obj2 = { children: null };
   items2[1] = wumpusLeft;
-  items1[1] = closure_5(premiumType(10234).PremiumImage, { style: items2, resizeMode: "contain", image: wumpusImageSource });
+  items1[1] = closure_5(premiumType(10236).PremiumImage, { style: items2, resizeMode: "contain", image: wumpusImageSource });
   obj2.children = items1;
   return closure_7(closure_6, obj2);
 };

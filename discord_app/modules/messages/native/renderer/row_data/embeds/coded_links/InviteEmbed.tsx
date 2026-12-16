@@ -1,13 +1,13 @@
-// === Module 15016: InviteEmbed ===
+// === Module 15018: InviteEmbed ===
 
-// Module 15016 (InviteEmbed)
+// Module 15018 (InviteEmbed)
 import InviteTypeUtils from "InviteTypeUtils" /* 5940 */;
-import invite_GuildInvite from "invite/GuildInvite" /* 15017 */;
-import GroupDMInvite from "GroupDMInvite" /* 15021 */;
-import FriendInvite from "FriendInvite" /* 15023 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15024 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15027 */;
-import GuildProfileInvite from "GuildProfileInvite" /* 15029 */;
+import invite_GuildInvite from "invite/GuildInvite" /* 15019 */;
+import GroupDMInvite from "GroupDMInvite" /* 15023 */;
+import FriendInvite from "FriendInvite" /* 15025 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15026 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15029 */;
+import GuildProfileInvite from "GuildProfileInvite" /* 15031 */;
 import InviteStore from "InviteStore" /* 5929 */;
 import UserStore from "UserStore" /* 1390 */;
 

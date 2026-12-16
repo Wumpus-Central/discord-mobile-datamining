@@ -1,6 +1,6 @@
-// === Module 9531: GameProfileMediaSources ===
+// === Module 9533: GameProfileMediaSources ===
 
-// Module 9531 (GameProfileMediaSources)
+// Module 9533 (GameProfileMediaSources)
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2164 */;
 import StoreUtils from "StoreUtils" /* 6061 */;

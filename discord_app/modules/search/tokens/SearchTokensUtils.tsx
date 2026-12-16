@@ -1,6 +1,6 @@
-// === Module 12041: SearchTokensUtils ===
+// === Module 12043: SearchTokensUtils ===
 
-// Module 12041 (SearchTokensUtils)
+// Module 12043 (SearchTokensUtils)
 import RegexUtilsDefault from "RegexUtils" /* 5877 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// === Module 20338: VoicePanelDockPIPOverlay ===
+// === Module 20343: VoicePanelDockPIPOverlay ===
 
-// Module 20338 (VoicePanelDockPIPOverlay)
+// Module 20343 (VoicePanelDockPIPOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5681 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import NativeViewDefault from "NativeView" /* 6781 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8998 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14621 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14623 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -34,7 +34,7 @@ function StreamVolumeSlider(stacked) {
   items = [handleVolumeChange];
   const obj = { Icon: null };
   const callback = noop.useCallback((arg0) => handleVolumeChange(PerceptualVolumeUtils.perceptualToAmplitude(arg0)), items);
-  obj.Icon = handleVolumeChange(20339).VoiceLowIcon;
+  obj.Icon = handleVolumeChange(20344).VoiceLowIcon;
   const tmp9 = closure_9(VolumeIcon, obj);
   const tmp10 = closure_9(VolumeIcon, { Icon: handleVolumeChange(6896).VoiceNormalIcon });
   const obj3 = { style: stacked ? tmp.stackedSlider : tmp.slider, children: null };
@@ -49,7 +49,7 @@ function StreamVolumeSlider(stacked) {
   };
   const intl = tmp5(1114).intl;
   obj4.accessibilityLabel = intl.string(handleVolumeChange(1114).t.pEAl4b);
-  obj3.children = closure_9(handleVolumeChange(14563).Slider, obj4);
+  obj3.children = closure_9(handleVolumeChange(14565).Slider, obj4);
   const tmp8Result = closure_9(tmp11, obj3);
   if (stacked) {
     const obj5 = { children: null };
@@ -258,7 +258,7 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
       const items10 = [closure_9(tmp2(6781), obj9), ];
       const obj10 = { icon: null, onPress: null, accessibilityLabel: null };
       const tmp2Result8 = tmp2(6781);
-      obj10.icon = tmp2(tmp24 ? 7012 : 12455);
+      obj10.icon = tmp2(tmp24 ? 7012 : 12457);
       obj10.onPress = onStopWatching;
       const intl = tmp12(1114).intl;
       const string = intl.string;
@@ -269,13 +269,13 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
         stringResult = string(t.q3O3J8);
       }
       obj10.accessibilityLabel = stringResult;
-      items10[1] = closure_9(tmp2(20229), obj10);
+      items10[1] = closure_9(tmp2(20234), obj10);
       obj7.children = items10;
       const items11 = [closure_10(tmp2Result7, obj7), ];
       const items12 = [, , ];
       ({ row: arr13[0], bottomRow: arr13[1] } = tmp);
       let rowEnd = null;
-      const tmp2Result9 = tmp2(20229);
+      const tmp2Result9 = tmp2(20234);
       if (tmp24) {
         rowEnd = tmp.rowEnd;
       }
@@ -287,23 +287,23 @@ export default noop.memo(function VoicePanelDockPIPOverlay(ownerId) {
         const obj12 = { icon: tmp2(6835), onPress: onToggleVolume, accessibilityLabel: null };
         const intl2 = tmp12(1114).intl;
         obj12.accessibilityLabel = intl2.string(tmp12(1114).t.pEAl4b);
-        tmp29Result5 = closure_9(tmp2(20229), obj12);
-        const tmp2Result11 = tmp2(20229);
+        tmp29Result5 = closure_9(tmp2(20234), obj12);
+        const tmp2Result11 = tmp2(20234);
       }
       const obj13 = { children: null };
       const items13 = [tmp29Result5, ];
       const obj14 = { icon: null, onPress: null, accessibilityLabel: null };
       const tmp2Result10 = tmp2(6781);
-      obj14.icon = tmp2(17232);
+      obj14.icon = tmp2(17235);
       obj14.onPress = onOpenCall;
       const intl3 = tmp12(1114).intl;
       obj14.accessibilityLabel = intl3.string(tmp2(3573).MPtef8);
-      items13[1] = closure_9(tmp2(20229), obj14);
+      items13[1] = closure_9(tmp2(20234), obj14);
       obj11.children = items13;
       items11[1] = closure_10(tmp2Result10, obj11);
       obj13.children = items11;
       tmp44Result = closure_10(closure_11, obj13);
-      const tmp2Result12 = tmp2(20229);
+      const tmp2Result12 = tmp2(20234);
     }
     obj5.children = tmp44Result;
     let str2 = "controls";

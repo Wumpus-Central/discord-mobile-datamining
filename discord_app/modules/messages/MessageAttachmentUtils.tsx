@@ -1,12 +1,12 @@
-// === Module 12607: MessageAttachmentUtils ===
+// === Module 12609: MessageAttachmentUtils ===
 
-// Module 12607 (MessageAttachmentUtils)
+// Module 12609 (MessageAttachmentUtils)
 import util from "util" /* 1114 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8742 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8746 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8747 */;
 import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 9002 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9083 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9085 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 
 require = fn;

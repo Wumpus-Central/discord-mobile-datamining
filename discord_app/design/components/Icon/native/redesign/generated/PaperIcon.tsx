@@ -1,9 +1,9 @@
-// === Module 14804: PaperIcon ===
+// === Module 14806: PaperIcon ===
 
-// Module 14804 (PaperIcon)
+// Module 14806 (PaperIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod14805 from "module_14805" /* 14805 */;
+import _mod14807 from "module_14807" /* 14807 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PaperIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14805, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14807, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

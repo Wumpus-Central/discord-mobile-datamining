@@ -1,13 +1,13 @@
-// === Module 13414: NewBadge ===
+// === Module 13416: NewBadge ===
 
-// Module 13414 (NewBadge)
+// Module 13416 (NewBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import shared from "shared" /* 5317 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useThemeDefault from "useTheme" /* 6120 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9183 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9185 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

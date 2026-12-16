@@ -1,6 +1,6 @@
-// === Module 9897: NonGuildVersions ===
+// === Module 9899: NonGuildVersions ===
 
-// Module 9897 (NonGuildVersions)
+// Module 9899 (NonGuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -159,7 +159,7 @@ obj.actions = {
     return obj3.handleConnectionOpen(arg0, arg1);
   }
 };
-const isCacheEnabled = fn(9890);
+const isCacheEnabled = fn(9892);
 if (isCacheEnabled.isCacheEnabled()) {
   SelectedGuildStore.addChangeListener(applyDefault.throttle(() => {
     const databaseResult = DatabaseDaosDefault.database();

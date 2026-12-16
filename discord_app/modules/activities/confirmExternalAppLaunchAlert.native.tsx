@@ -1,20 +1,20 @@
-// === Module 12425: confirmExternalAppLaunchAlert ===
+// === Module 12427: confirmExternalAppLaunchAlert ===
 
-// Module 12425 (confirmExternalAppLaunchAlert)
+// Module 12427 (confirmExternalAppLaunchAlert)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import _modDef12426 from "module_12426" /* 12426 */;
+import _modDef12428 from "module_12428" /* 12428 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function ConfirmActivityGateContent(activityName) {
   const tmp = closure_7();
   const obj = { style: tmp.alertContainer, children: null };
-  const obj2 = { source: _modDef12426, style: tmp.announcementBirb };
+  const obj2 = { source: _modDef12428, style: tmp.announcementBirb };
   items = [hasOwnProperty(FastImageDefault, obj2), , , ];
   const obj3 = { style: tmp.alertEyebrowText, variant: "body-sm/medium", children: null };
   const intl = util.intl;

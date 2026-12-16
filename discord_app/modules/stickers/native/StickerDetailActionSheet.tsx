@@ -1,6 +1,6 @@
-// === Module 11320: StickerDetailActionSheet ===
+// === Module 11322: StickerDetailActionSheet ===
 
-// Module 11320 (StickerDetailActionSheet)
+// Module 11322 (StickerDetailActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,11 +12,11 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6709 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import StarOutlineIcon2 from "StarOutlineIcon" /* 9966 */;
-import StarIcon from "StarIcon" /* 9968 */;
-import StickersHooks from "StickersHooks" /* 11301 */;
-import StickersActionCreators from "StickersActionCreators" /* 11302 */;
-import openStickersPremiumUpsellAlertDefault from "openStickersPremiumUpsellAlert" /* 11323 */;
+import StarOutlineIcon2 from "StarOutlineIcon" /* 9968 */;
+import StarIcon from "StarIcon" /* 9970 */;
+import StickersHooks from "StickersHooks" /* 11303 */;
+import StickersActionCreators from "StickersActionCreators" /* 11304 */;
+import openStickersPremiumUpsellAlertDefault from "openStickersPremiumUpsellAlert" /* 11325 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -146,7 +146,7 @@ function UnavailableStickerDetail(arg0) {
     if (null != stickerAssetUrl) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { stickerUrl: tmp };
-      obj.openLazy(asyncRequireImpl(11321, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequireImpl(11323, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
     }
   }, items1);
   const items2 = [closure_21(require("Sticker"), { sticker: renderableSticker, size: 48 }), , ];
@@ -190,7 +190,7 @@ function UnavailableStickerDetail(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ActivityIndicator: metroImportDefault, Pressable: closure_8 } = get_ActivityIndicator);
-const StickerPickerConstants = fn(11179);
+const StickerPickerConstants = fn(11181);
 ({ PADDING_HORIZONTAL: closure_12, MIN_MARGIN: map1, STICKER_SIZE: closure_14 } = StickerPickerConstants);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_15, AnalyticsSections: closure_16, AnalyticEvents: closure_17, GuildFeatures: closure_18, UserSettingsSections: closure_19 } = Constants);
@@ -301,7 +301,7 @@ function GuildStickerDetail(sticker) {
     if (null != stickerAssetUrl) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { stickerUrl: tmp };
-      obj.openLazy(asyncRequireImpl(11321, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequireImpl(11323, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
     }
   }, items3);
   analyticsLocation = obj.useMemo(() => {

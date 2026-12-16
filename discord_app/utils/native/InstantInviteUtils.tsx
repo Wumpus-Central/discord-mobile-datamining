@@ -1,8 +1,8 @@
-// === Module 10808: utils/InstantInviteUtils ===
+// === Module 10810: utils/InstantInviteUtils ===
 
-// Module 10808 (utils/InstantInviteUtils)
+// Module 10810 (utils/InstantInviteUtils)
 import util from "util" /* 1114 */;
-import canViewInviteModal from "canViewInviteModal" /* 9343 */;
+import canViewInviteModal from "canViewInviteModal" /* 9345 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5241 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

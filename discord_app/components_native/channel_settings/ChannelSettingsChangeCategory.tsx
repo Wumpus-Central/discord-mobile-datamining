@@ -1,6 +1,6 @@
-// === Module 19979: ChannelSettingsChangeCategory ===
+// === Module 19984: ChannelSettingsChangeCategory ===
 
-// Module 19979 (ChannelSettingsChangeCategory)
+// Module 19984 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -286,7 +286,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const obj = channelId(504);
   const navigation = channelId(1507).useNavigation();
   const obj2 = channelId(1507);
-  const appChannelBotUserId = channelId(12331).useAppChannelBotUserId(channel);
+  const appChannelBotUserId = channelId(12333).useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });
 };

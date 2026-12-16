@@ -1,11 +1,11 @@
-// === Module 18538: useFavoritesGuildHideAction ===
+// === Module 18542: useFavoritesGuildHideAction ===
 
-// Module 18538 (useFavoritesGuildHideAction)
+// Module 18542 (useFavoritesGuildHideAction)
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
 import _modDef4031 from "module_4031" /* 4031 */;
 import FavoritesUtils from "FavoritesUtils" /* 5519 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10879 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10881 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 

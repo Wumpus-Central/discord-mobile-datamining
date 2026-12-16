@@ -1,13 +1,13 @@
-// === Module 9471: GuildBadgeV2 ===
+// === Module 9473: GuildBadgeV2 ===
 
-// Module 9471 (GuildBadgeV2)
+// Module 9473 (GuildBadgeV2)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import shared from "shared" /* 5317 */;
-import GuildTraits from "GuildTraits" /* 9469 */;
-import BadgeCategory from "BadgeCategory" /* 9470 */;
-import ExperimentalWebBadgeIcon from "ExperimentalWebBadgeIcon" /* 9472 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9475 */;
+import GuildTraits from "GuildTraits" /* 9471 */;
+import BadgeCategory from "BadgeCategory" /* 9472 */;
+import ExperimentalWebBadgeIcon from "ExperimentalWebBadgeIcon" /* 9474 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9477 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

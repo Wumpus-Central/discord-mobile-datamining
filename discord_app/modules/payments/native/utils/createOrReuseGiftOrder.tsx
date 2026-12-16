@@ -1,6 +1,6 @@
-// === Module 10573: createOrReuseGiftOrder ===
+// === Module 10575: createOrReuseGiftOrder ===
 
-// Module 10573 (createOrReuseGiftOrder)
+// Module 10575 (createOrReuseGiftOrder)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -14,7 +14,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/payments/native/utils/createOrReuseGiftOrder.tsx");
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
-  mobileStoreFront = mobileStoreFront(10209).useMobileStoreFront();
+  mobileStoreFront = mobileStoreFront(10211).useMobileStoreFront();
   closure_0 = asyncGeneratorStep(async (_location) => {
     if (c6 === 2) {
       c6 = 3;
@@ -53,7 +53,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp7) {
           if (_location === 1) {

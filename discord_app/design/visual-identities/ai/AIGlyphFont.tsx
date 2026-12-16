@@ -1,6 +1,6 @@
-// === Module 15581: AIGlyphFont ===
+// === Module 15583: AIGlyphFont ===
 
-// Module 15581 (AIGlyphFont)
+// Module 15583 (AIGlyphFont)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/visual-identities/ai/AIGlyphFont.tsx");

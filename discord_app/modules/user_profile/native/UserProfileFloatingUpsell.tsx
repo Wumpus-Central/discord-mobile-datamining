@@ -1,8 +1,8 @@
-// === Module 16772: UserProfileFloatingUpsell ===
+// === Module 16775: UserProfileFloatingUpsell ===
 
-// Module 16772 (UserProfileFloatingUpsell)
+// Module 16775 (UserProfileFloatingUpsell)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16773 */;
+import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16776 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

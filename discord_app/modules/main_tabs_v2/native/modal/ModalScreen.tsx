@@ -1,10 +1,10 @@
-// === Module 19998: modal/ModalScreen ===
+// === Module 20003: modal/ModalScreen ===
 
-// Module 19998 (modal/ModalScreen)
+// Module 20003 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5838 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
-import useAppFrameDefault from "useAppFrame" /* 12128 */;
+import useAppFrameDefault from "useAppFrame" /* 12130 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,8 +36,8 @@ export default function Modal(route) {
     isIpadOSResult = "modal" === params.presentation;
   }
   if (!isIpadOSResult) {
-    isIpadOSResult = modal(19999).shouldExcludeSafeAreaForModalKey(modal.key);
-    const obj2 = modal(19999);
+    isIpadOSResult = modal(20004).shouldExcludeSafeAreaForModalKey(modal.key);
+    const obj2 = modal(20004);
   }
   ({ insets, styles } = useAppFrameDefault({ enabled: !isIpadOSResult }));
   const tmp7 = closure_11(insets.left, insets.right);
@@ -79,7 +79,7 @@ export default function Modal(route) {
     }
     return currentResult;
   }, []);
-  const layoutEffect = noop.useLayoutEffect(() => modal(9836).trackAppUIViewed("ModalScreen"), []);
+  const layoutEffect = noop.useLayoutEffect(() => modal(9838).trackAppUIViewed("ModalScreen"), []);
   items = [absoluteFillObject.absoluteFillObject, , ];
   let containerWithPadding;
   if (!isIpadOSResult) {
@@ -117,7 +117,7 @@ export default function Modal(route) {
   const items4 = [closure_10(closure_6, obj7), ];
   const tmpResult = useTrackImpressionDefault;
   const tmp12Result = modal(1382);
-  items4[1] = modal(1382).isIOS() && closure_9(modal(19369).PortalKeyboardRenderer, { portal: false });
-  obj6.children = closure_10(modal(16650).SafeAreaProvider, { children: items4 });
+  items4[1] = modal(1382).isIOS() && closure_9(modal(19374).PortalKeyboardRenderer, { portal: false });
+  obj6.children = closure_10(modal(16652).SafeAreaProvider, { children: items4 });
   return closure_9(closure_6, obj6);
 };

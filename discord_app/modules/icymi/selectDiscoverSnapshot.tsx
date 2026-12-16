@@ -1,8 +1,8 @@
-// === Module 9084: selectDiscoverSnapshot ===
+// === Module 9086: selectDiscoverSnapshot ===
 
-// Module 9084 (selectDiscoverSnapshot)
+// Module 9086 (selectDiscoverSnapshot)
 import ICYMITypes from "ICYMITypes" /* 9067 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9076 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9077 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

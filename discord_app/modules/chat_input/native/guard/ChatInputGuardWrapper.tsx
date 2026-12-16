@@ -1,13 +1,13 @@
-// === Module 13543: ChatInputGuardWrapper ===
+// === Module 13545: ChatInputGuardWrapper ===
 
-// Module 13543 (ChatInputGuardWrapper)
+// Module 13545 (ChatInputGuardWrapper)
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5230 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5248 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import MemberVerificationUtils from "MemberVerificationUtils" /* 6790 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11597 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12104 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11599 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12106 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5243 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
@@ -18,7 +18,7 @@ import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const isThread = fn(5165).isThread;
-const TextAreaCta = fn(13117).TextAreaCta;
+const TextAreaCta = fn(13119).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ChannelTypes: closure_12, VerificationCriteria: map1 } = Constants);
 let closure_14 = fn(7484).PHONE_VERIFICATION_MODAL_KEY;

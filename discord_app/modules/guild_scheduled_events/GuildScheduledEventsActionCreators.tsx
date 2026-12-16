@@ -1,12 +1,12 @@
-// === Module 9235: GuildScheduledEventsActionCreators ===
+// === Module 9237: GuildScheduledEventsActionCreators ===
 
-// Module 9235 (GuildScheduledEventsActionCreators)
+// Module 9237 (GuildScheduledEventsActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9236 */;
-import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9239 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9238 */;
+import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9241 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;

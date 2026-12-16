@@ -1,6 +1,6 @@
-// === Module 9650: useProductDisableState ===
+// === Module 9652: useProductDisableState ===
 
-// Module 9650 (useProductDisableState)
+// Module 9652 (useProductDisableState)
 import initialize from "initialize" /* 504 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import util from "util" /* 1114 */;

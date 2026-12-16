@@ -1,8 +1,8 @@
-// === Module 11568: useSetMediaPostThumbnail ===
+// === Module 11570: useSetMediaPostThumbnail ===
 
-// Module 11568 (useSetMediaPostThumbnail)
+// Module 11570 (useSetMediaPostThumbnail)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10067 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
 

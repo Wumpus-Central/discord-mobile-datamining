@@ -1,12 +1,12 @@
-// === Module 19336: useConjureStartPublish ===
+// === Module 19341: useConjureStartPublish ===
 
-// Module 19336 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 10946 */;
+// Module 19341 (useConjureStartPublish)
+import useConjurePublishAction from "useConjurePublishAction" /* 10948 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19337 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19342 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
@@ -112,8 +112,8 @@ let closure_11 = async function _startConjurePublish() {
           if (null != project) {
             let approvalPendingResult = true === busy.busy;
             if (!approvalPendingResult) {
-              approvalPendingResult = projectId(10946).approvalPending(projectId);
-              const obj2 = projectId(10946);
+              approvalPendingResult = projectId(10948).approvalPending(projectId);
+              const obj2 = projectId(10948);
             }
             if (!approvalPendingResult) {
               approvalPendingResult = closure_1_7.isProjectPublishing(projectId);
@@ -126,7 +126,7 @@ let closure_11 = async function _startConjurePublish() {
               }
               const result = projectId(7922).conjureAllowableBotPermissions(project, guild, project.getIntegrationStatus(projectId));
               const obj3 = projectId(7922);
-              let tmp13 = null != projectId(19339).conjurePublishReviewReason(project, publishStatus, result);
+              let tmp13 = null != projectId(19344).conjurePublishReviewReason(project, publishStatus, result);
               if (!tmp13) {
                 let safetyHold;
                 if (publishStatus != null) {
@@ -138,18 +138,18 @@ let closure_11 = async function _startConjurePublish() {
                   if (publishStatus != null) {
                     views = publishStatus.views;
                   }
-                  let result1 = projectId(19340).conjureViewPlacementNeeded(views);
+                  let result1 = projectId(19345).conjureViewPlacementNeeded(views);
                   if (!result1) {
                     let views1;
                     if (publishStatus != null) {
                       views1 = publishStatus.views;
                     }
                     const obj4 = { personal: "user" === project.install_scope };
-                    result1 = projectId(19338).conjurePendingViewPlacementDiffers(views1, pending.getPending(projectId), obj4);
-                    const tmp8Result4 = projectId(19338);
+                    result1 = projectId(19343).conjurePendingViewPlacementDiffers(views1, pending.getPending(projectId), obj4);
+                    const tmp8Result4 = projectId(19343);
                   }
                   tmp15 = result1;
-                  const tmp8Result3 = projectId(19340);
+                  const tmp8Result3 = projectId(19345);
                 }
                 tmp13 = tmp15;
               }

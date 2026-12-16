@@ -1,9 +1,9 @@
-// === Module 10230: PremiumFeaturesLogo ===
+// === Module 10232: PremiumFeaturesLogo ===
 
-// Module 10230 (PremiumFeaturesLogo)
+// Module 10232 (PremiumFeaturesLogo)
 import PremiumUtils from "PremiumUtils" /* 2181 */;
 import _modDef6118 from "module_6118" /* 6118 */;
-import _modDef10231 from "module_10231" /* 10231 */;
+import _modDef10233 from "module_10233" /* 10233 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/user_settings/premium/native/
 export default function PremiumFeaturesLogo(premiumType) {
   premiumType = premiumType.premiumType;
   if (premiumType === PremiumTypes.TIER_0) {
-    let tmp3 = _modDef10231;
+    let tmp3 = _modDef10233;
     let tmp = importDefault;
   } else {
     tmp = importDefault;

@@ -1,15 +1,15 @@
-// === Module 16534: ActivityShareLinkModal ===
+// === Module 16536: ActivityShareLinkModal ===
 
-// Module 16534 (ActivityShareLinkModal)
+// Module 16536 (ActivityShareLinkModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import LinkIcon from "LinkIcon" /* 6036 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;
-import formatResults from "formatResults" /* 9105 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13262 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16533 */;
+import formatResults from "formatResults" /* 9107 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13264 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16535 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 
 require = fn;
 const View = fn(17).View;
-const UserRowModes = fn(9104).UserRowModes;
+const UserRowModes = fn(9106).UserRowModes;
 const MessageSendLocation = fn(5315).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -119,7 +119,7 @@ export default function ActivityShareLinkModal(applicationId) {
             if (null != first3) {
               dependencyMap = 1;
               c3 = 1;
-              let obj4 = { value: Promise.all(first1.map(tmp2(9105).getOrResolveChannelIdFromDestinationId)), done: false };
+              let obj4 = { value: Promise.all(first1.map(tmp2(9107).getOrResolveChannelIdFromDestinationId)), done: false };
               return obj4;
             } else {
               c3 = 3;
@@ -130,7 +130,7 @@ export default function ActivityShareLinkModal(applicationId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_0 = value.filter(tmp2(1258).isNotNullish);
-          closure_128_1 = tmp2(16535).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
+          closure_128_1 = tmp2(16537).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
           closure_129_7(true);
           const item = closure_128_0.forEach((() => {
             closure_0 = closure_1_3(function*(arg0) {
@@ -195,7 +195,7 @@ export default function ActivityShareLinkModal(applicationId) {
               return applyArgumentsResult;
             };
           })());
-          let obj5 = tmp2(16535);
+          let obj5 = tmp2(16537);
           let obj7 = { text: null };
           const intl = tmp2(1114).intl;
           const obj8 = { applicationName: closure_129_15.name };
@@ -203,8 +203,8 @@ export default function ActivityShareLinkModal(applicationId) {
           tmp3(6022).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
           closure_129_5(true, closure_129_8);
           let obj6 = tmp3(6022);
-          const result = tmp2(16533).closeActivityShareLinkModal();
-          const obj9 = tmp2(16533);
+          const result = tmp2(16535).closeActivityShareLinkModal();
+          const obj9 = tmp2(16535);
         }
         c3 = 3;
         let obj = { value, done: true };

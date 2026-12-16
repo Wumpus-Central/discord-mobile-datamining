@@ -1,6 +1,6 @@
-// === Module 11302: StickersActionCreators ===
+// === Module 11304: StickersActionCreators ===
 
-// Module 11302 (StickersActionCreators)
+// Module 11304 (StickersActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
@@ -65,7 +65,7 @@ let closure_13 = async function _fetchStickerPacks() {
           let sticker_packs;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp6) {

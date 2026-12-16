@@ -1,6 +1,6 @@
-// === Module 11597: navigateToThreadCreation ===
+// === Module 11599: navigateToThreadCreation ===
 
-// Module 11597 (navigateToThreadCreation)
+// Module 11599 (navigateToThreadCreation)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8351 */;

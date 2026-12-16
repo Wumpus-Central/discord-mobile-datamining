@@ -1,6 +1,6 @@
-// === Module 14674: PanGestureAnimations ===
+// === Module 14676: PanGestureAnimations ===
 
-// Module 14674 (PanGestureAnimations)
+// Module 14676 (PanGestureAnimations)
 import native from "native" /* 1189 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;

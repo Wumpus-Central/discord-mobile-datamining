@@ -1,11 +1,11 @@
-// === Module 18287: ActivityPrivacyShareMyActivitySetting ===
+// === Module 18291: ActivityPrivacyShareMyActivitySetting ===
 
-// Module 18287 (ActivityPrivacyShareMyActivitySetting)
+// Module 18291 (ActivityPrivacyShareMyActivitySetting)
 import util from "util" /* 1114 */;
 import _modDef3189 from "module_3189" /* 3189 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

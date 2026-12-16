@@ -1,6 +1,6 @@
-// === Module 9102: ForwardModal ===
+// === Module 9104: ForwardModal ===
 
-// Module 9102 (ForwardModal)
+// Module 9104 (ForwardModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
@@ -10,10 +10,10 @@ import ToastUtils from "ToastUtils" /* 6021 */;
 import LinkIcon from "LinkIcon" /* 6036 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9099 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9100 */;
-import formatResults from "formatResults" /* 9105 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9122 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9101 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9102 */;
+import formatResults from "formatResults" /* 9107 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9124 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -21,14 +21,14 @@ import ConversationStore from "ConversationStore" /* 8515 */;
 import ICYMIStore from "ICYMIStore" /* 9062 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import MessageStore from "MessageStore" /* 6238 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9089 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9091 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(9104).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9105).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(9106).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5310);
@@ -230,7 +230,7 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5753).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9126), {
+                    closure_1_0(5753).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9128), {
                       onConfirm() {
                         return closure_0(true);
                       },

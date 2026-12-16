@@ -1,6 +1,6 @@
-// === Module 9167: MainTabsV2Constants ===
+// === Module 9169: MainTabsV2Constants ===
 
-// Module 9167 (MainTabsV2Constants)
+// Module 9169 (MainTabsV2Constants)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

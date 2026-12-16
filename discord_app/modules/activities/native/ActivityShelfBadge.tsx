@@ -1,6 +1,6 @@
-// === Module 13215: ActivityShelfBadge ===
+// === Module 13217: ActivityShelfBadge ===
 
-// Module 13215 (ActivityShelfBadge)
+// Module 13217 (ActivityShelfBadge)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Server from "Server" /* 2124 */;

@@ -1,6 +1,6 @@
-// === Module 12173: ? ===
+// === Module 12175: ? ===
 
-// Module 12173
+// Module 12175
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/guild-room-note-pad.png.js");

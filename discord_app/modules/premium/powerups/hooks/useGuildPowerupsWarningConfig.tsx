@@ -1,10 +1,10 @@
-// === Module 13673: useGuildPowerupsWarningConfig ===
+// === Module 13675: useGuildPowerupsWarningConfig ===
 
-// Module 13673 (useGuildPowerupsWarningConfig)
+// Module 13675 (useGuildPowerupsWarningConfig)
 import util from "util" /* 1114 */;
 import _modDef2921 from "module_2921" /* 2921 */;
 import noop from "module_19" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13674 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13676 */;
 
 const require = globalThis.__r;
 

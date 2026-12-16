@@ -1,19 +1,19 @@
-// === Module 20083: DisplayNameStylesV2AbstractUI ===
+// === Module 20088: DisplayNameStylesV2AbstractUI ===
 
-// Module 20083 (DisplayNameStylesV2AbstractUI)
+// Module 20088 (DisplayNameStylesV2AbstractUI)
 import assetHelpers from "assetHelpers" /* 7027 */;
-import _modDef20084 from "module_20084" /* 20084 */;
-import _modDef20085 from "module_20085" /* 20085 */;
-import _modDef20086 from "module_20086" /* 20086 */;
+import _modDef20089 from "module_20089" /* 20089 */;
+import _modDef20090 from "module_20090" /* 20090 */;
+import _modDef20091 from "module_20091" /* 20091 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20084 }, 3: null };
-let obj2 = { uri: _modDef20084 };
-obj[2] = { uri: _modDef20085 };
-const obj3 = { uri: _modDef20085 };
-obj[3] = { uri: _modDef20086 };
+let obj = { 1: null, 2: { uri: _modDef20089 }, 3: null };
+let obj2 = { uri: _modDef20089 };
+obj[2] = { uri: _modDef20090 };
+const obj3 = { uri: _modDef20090 };
+obj[3] = { uri: _modDef20091 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameStylesV2AbstractUI.native.tsx");
 

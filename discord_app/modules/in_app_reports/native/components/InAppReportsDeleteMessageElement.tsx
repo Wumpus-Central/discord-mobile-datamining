@@ -1,6 +1,6 @@
-// === Module 15226: InAppReportsDeleteMessageElement ===
+// === Module 15228: InAppReportsDeleteMessageElement ===
 
-// Module 15226 (InAppReportsDeleteMessageElement)
+// Module 15228 (InAppReportsDeleteMessageElement)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -44,5 +44,5 @@ export default function DeleteMessageElement(message) {
   obj2.disabled = tmp[0];
   obj2.onPress = callback;
   obj2.icon = jsx(message(6047).TrashIcon, { color: "text-feedback-critical" });
-  return jsx(reportId(15221), { title: null, disabledTitle: null, description: null, disabled: null, variant: "danger", onPress: null, icon: null });
+  return jsx(reportId(15223), { title: null, disabledTitle: null, description: null, disabled: null, variant: "danger", onPress: null, icon: null });
 };

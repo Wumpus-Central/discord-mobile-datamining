@@ -1,6 +1,6 @@
-// === Module 16867: AccountPhoneSetting ===
+// === Module 16870: AccountPhoneSetting ===
 
-// Module 16867 (AccountPhoneSetting)
+// Module 16870 (AccountPhoneSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
@@ -10,7 +10,7 @@ import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 let closure_4 = fn(7484).PHONE_VERIFICATION_MODAL_KEY;
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

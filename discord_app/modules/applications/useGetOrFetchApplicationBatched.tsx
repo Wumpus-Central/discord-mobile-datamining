@@ -1,6 +1,6 @@
-// === Module 12097: useGetOrFetchApplicationBatched ===
+// === Module 12099: useGetOrFetchApplicationBatched ===
 
-// Module 12097 (useGetOrFetchApplicationBatched)
+// Module 12099 (useGetOrFetchApplicationBatched)
 import Timers from "Timers" /* 5157 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;

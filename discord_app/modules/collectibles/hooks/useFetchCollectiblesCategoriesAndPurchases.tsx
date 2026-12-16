@@ -1,8 +1,8 @@
-// === Module 10575: useFetchCollectiblesCategoriesAndPurchases ===
+// === Module 10577: useFetchCollectiblesCategoriesAndPurchases ===
 
-// Module 10575 (useFetchCollectiblesCategoriesAndPurchases)
+// Module 10577 (useFetchCollectiblesCategoriesAndPurchases)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
-import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10513 */;
+import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10515 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5729 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;

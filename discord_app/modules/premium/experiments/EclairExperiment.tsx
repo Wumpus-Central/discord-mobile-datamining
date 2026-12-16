@@ -1,6 +1,6 @@
-// === Module 10074: EclairExperiment ===
+// === Module 10076: EclairExperiment ===
 
-// Module 10074 (EclairExperiment)
+// Module 10076 (EclairExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

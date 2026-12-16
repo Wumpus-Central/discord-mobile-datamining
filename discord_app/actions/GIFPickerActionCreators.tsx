@@ -1,6 +1,6 @@
-// === Module 11278: GIFPickerActionCreators ===
+// === Module 11280: GIFPickerActionCreators ===
 
-// Module 11278 (GIFPickerActionCreators)
+// Module 11280 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
@@ -10,13 +10,13 @@ import HTTPUtils from "HTTPUtils" /* 1288 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11187 */;
-import GifProvider from "GifProvider" /* 11279 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11280 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11281 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9160 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11189 */;
+import GifProvider from "GifProvider" /* 11281 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11282 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11283 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11277 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11279 */;
 import apply from "apply" /* 12 */;
 
 const require = globalThis.__r;
@@ -303,7 +303,7 @@ export function trackSelectGIF(arg0) {
   const result1 = GIFPickerUtils.calculateAnalyticsMetadata(GIFPickerViewStore.getAnalyticsID(), type, { offset, limit, results, totalResults });
   const obj4 = {};
   const obj3 = AppAnalyticsUtilsDefault;
-  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
+  const merged = Object.assign(ExpressionPickerSession.getSearchResultSelectedPayload());
   const merged1 = Object.assign(result1);
   if (null == _location) {
     let obj6 = {};

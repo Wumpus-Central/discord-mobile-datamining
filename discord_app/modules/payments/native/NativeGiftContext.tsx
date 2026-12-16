@@ -1,6 +1,6 @@
-// === Module 10558: NativeGiftContext ===
+// === Module 10560: NativeGiftContext ===
 
-// Module 10558 (NativeGiftContext)
+// Module 10560 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
@@ -9,14 +9,14 @@ import BillingUtils from "BillingUtils" /* 5126 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import ContextUtilsDefault from "ContextUtils" /* 6105 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10369 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10578 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10371 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10580 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10559 */;
+import PromotionsStore from "PromotionsStore" /* 9713 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10561 */;
 import UserStore from "UserStore" /* 1390 */;
 
 const require = globalThis.__r;
@@ -274,7 +274,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "format", planSelection: "data", giftInfo: "app" };
+    let obj6 = { orderId: "Array", planId: "format", planSelection: "data", giftInfo: "nl-BQ" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);

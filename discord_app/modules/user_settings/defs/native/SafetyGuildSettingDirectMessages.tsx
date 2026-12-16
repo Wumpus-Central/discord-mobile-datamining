@@ -1,20 +1,20 @@
-// === Module 18257: SafetyGuildSettingDirectMessages ===
+// === Module 18261: SafetyGuildSettingDirectMessages ===
 
-// Module 18257 (SafetyGuildSettingDirectMessages)
+// Module 18261 (SafetyGuildSettingDirectMessages)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import common_AlertDefault from "common/Alert" /* 5863 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16979 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18252 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18258 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16982 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18256 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18262 */;
 import GuildStore from "GuildStore" /* 5174 */;
 
 require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18249);
+const UserSettingsSafetySelectedGuildStore = fn(18253);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(11961).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(11960);
+let closure_6 = fn(11963).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(11962);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const allowFriendsFromMutualGuildsOnly = useAllowFriendsFromMutualGuildsOnly.useAllowFriendsFromMutualGuildsOnly();

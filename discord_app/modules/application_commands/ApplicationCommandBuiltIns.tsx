@@ -1,12 +1,12 @@
-// === Module 10056: ApplicationCommandBuiltIns ===
+// === Module 10058: ApplicationCommandBuiltIns ===
 
-// Module 10056 (ApplicationCommandBuiltIns)
+// Module 10058 (ApplicationCommandBuiltIns)
 import UserSettings from "UserSettings" /* 5138 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
 import DiceRollActionCreators from "DiceRollActionCreators" /* 7805 */;
 import ThreadHooks from "ThreadHooks" /* 7845 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10060 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -27,7 +27,7 @@ function getOptionValue(arr, arg1) {
 const BuiltInSectionId = fn(6800).BuiltInSectionId;
 const Constants = fn(1071);
 ({ Permissions: metroImportDefault, MARKDOWN_SPOILER_WRAPPER: closure_8, ME: closure_9, DISPLAY_NAME_MAX_LENGTH, MAX_CHANNEL_NAME_LENGTH } = Constants);
-const DiceRollConstants = fn(10057);
+const DiceRollConstants = fn(10059);
 ({ ALLOWED_DICE_SIDES, MAX_DICE_COUNT } = DiceRollConstants);
 let closure_11 = fn(5225).getDisableCommunicationDurationOptions;
 const MessageSendLocation = fn(5315).MessageSendLocation;
@@ -50,7 +50,7 @@ Object.defineProperty(obj3, "name", {
   set: undefined
 });
 obj[BuiltInSectionId.FRECENCY] = obj3;
-let items = [...fn(10058).default];
+let items = [...fn(10060).default];
 let obj4 = { id: "-1", untranslatedName: "shrug", displayName: "shrug", type: fn(2124).ApplicationCommandType.CHAT, inputType: fn(8388).ApplicationCommandInputType.BUILT_IN_TEXT, applicationId: BuiltInSectionId.BUILT_IN };
 Object.defineProperty(obj4, "untranslatedDescription", {
   get: () => {
@@ -1398,7 +1398,7 @@ const found = items.filter((untranslatedName) => {
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandBuiltIns.tsx");
 
-export const PLATFORM_COMMANDS = fn(10058).default;
+export const PLATFORM_COMMANDS = fn(10060).default;
 export const BUILT_IN_SECTIONS = obj;
 export const BUILT_IN_COMMANDS = items;
 export const BUILT_IN_COMMANDS_ORIGINAL = found;

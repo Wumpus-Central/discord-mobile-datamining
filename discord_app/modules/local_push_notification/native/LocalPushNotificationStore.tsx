@@ -1,11 +1,11 @@
-// === Module 15789: LocalPushNotificationStore ===
+// === Module 15791: LocalPushNotificationStore ===
 
-// Module 15789 (LocalPushNotificationStore)
+// Module 15791 (LocalPushNotificationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import _modDef2176 from "module_2176" /* 2176 */;
-import PushNotificationDefault from "PushNotification" /* 13502 */;
+import PushNotificationDefault from "PushNotification" /* 13504 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6146 */;
 
@@ -41,11 +41,11 @@ const localPushNotificationStore = new LocalPushNotificationStore(DispatcherDefa
               set.add(userInfo);
             }
           }
-          const result = closure_1_1(13502).cancelLocalNotifications(userInfo);
-          const obj = closure_1_1(13502);
-          const result1 = closure_1_1(13502).cancelLocalNotifications(userInfo);
+          const result = closure_1_1(13504).cancelLocalNotifications(userInfo);
+          const obj = closure_1_1(13504);
+          const result1 = closure_1_1(13504).cancelLocalNotifications(userInfo);
           set.delete(userInfo);
-          const obj2 = closure_1_1(13502);
+          const obj2 = closure_1_1(13504);
         }
       });
     });

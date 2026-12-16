@@ -1,9 +1,9 @@
-// === Module 16881: handleOpenUnconfirmedAgeGroupSupportArticle ===
+// === Module 16884: handleOpenUnconfirmedAgeGroupSupportArticle ===
 
-// Module 16881 (handleOpenUnconfirmedAgeGroupSupportArticle)
+// Module 16884 (handleOpenUnconfirmedAgeGroupSupportArticle)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9996 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9998 */;
 
 const AgeNoticeConstants = fn(5976);
 ({ AGE_NOTICE_AGE_GROUP_SUPPORT_ARTICLE_IDS_BY_COUNTRY: c3, AGE_NOTICE_DEFAULT_ARTICLE_ID: closure_4 } = AgeNoticeConstants);

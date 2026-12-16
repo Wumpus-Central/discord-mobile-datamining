@@ -1,8 +1,8 @@
-// === Module 15106: useWidgetGamePress ===
+// === Module 15108: useWidgetGamePress ===
 
-// Module 15106 (useWidgetGamePress)
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9481 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
+// Module 15108 (useWidgetGamePress)
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9483 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/useWidgetGamePress.tsx");

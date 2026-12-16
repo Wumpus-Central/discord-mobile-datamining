@@ -1,6 +1,6 @@
-// === Module 11056: useFormattedTimestamp ===
+// === Module 11058: useFormattedTimestamp ===
 
-// Module 11056 (useFormattedTimestamp)
+// Module 11058 (useFormattedTimestamp)
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2176 from "module_2176" /* 2176 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 9870: GuildMemberSafetySearchUtils ===
+// === Module 9872: GuildMemberSafetySearchUtils ===
 
-// Module 9870 (GuildMemberSafetySearchUtils)
+// Module 9872 (GuildMemberSafetySearchUtils)
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
 import size from "module_2" /* 2 */;
 

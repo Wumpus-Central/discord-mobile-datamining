@@ -1,8 +1,8 @@
-// === Module 9805: useConjureEntryPointPlacement ===
+// === Module 9807: useConjureEntryPointPlacement ===
 
-// Module 9805 (useConjureEntryPointPlacement)
-import ConjureMobileExperimentDefault from "ConjureMobileExperiment" /* 9807 */;
-import ConjureYouBarPinStore from "ConjureYouBarPinStore" /* 9806 */;
+// Module 9807 (useConjureEntryPointPlacement)
+import ConjureMobileExperimentDefault from "ConjureMobileExperiment" /* 9809 */;
+import ConjureYouBarPinStore from "ConjureYouBarPinStore" /* 9808 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 17848: CopyClientInfoSetting ===
+// === Module 17851: CopyClientInfoSetting ===
 
-// Module 17848 (CopyClientInfoSetting)
+// Module 17851 (CopyClientInfoSetting)
 import util from "util" /* 1114 */;
 import DeviceUtils from "DeviceUtils" /* 5267 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
@@ -10,9 +10,9 @@ import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import ActionSheet from "ActionSheet" /* 7779 */;
 import ActionSheetRow from "ActionSheetRow" /* 7781 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9914 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12473 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11916 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9916 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12475 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11918 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1381 */;
 
 require = fn;
@@ -159,7 +159,7 @@ function ClientClientInfoActionSheet() {
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const Manifest = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

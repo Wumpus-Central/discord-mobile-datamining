@@ -1,6 +1,6 @@
-// === Module 10588: SlayerStorefrontTimeUtils ===
+// === Module 10590: SlayerStorefrontTimeUtils ===
 
-// Module 10588 (SlayerStorefrontTimeUtils)
+// Module 10590 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2176 from "module_2176" /* 2176 */;

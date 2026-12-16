@@ -1,6 +1,6 @@
-// === Module 16680: CollectiblesRecommendationActionCreators ===
+// === Module 16682: CollectiblesRecommendationActionCreators ===
 
-// Module 16680 (CollectiblesRecommendationActionCreators)
+// Module 16682 (CollectiblesRecommendationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

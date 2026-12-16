@@ -1,6 +1,6 @@
-// === Module 10552: PerLetterEffect ===
+// === Module 10554: PerLetterEffect ===
 
-// Module 10552 (PerLetterEffect)
+// Module 10554 (PerLetterEffect)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -21,10 +21,10 @@ export default function PerLetterEffect(name) {
   const items1 = [closure_7().container, containerStyle];
   obj.style = items1;
   const memo = noop.useMemo(() => {
-    regex = colors(10553)();
+    regex = colors(10555)();
     closure_1 = 0;
-    let obj = name(10554);
-    return name(10554).splitGraphemes(regex).map((children, index) => {
+    let obj = name(10556);
+    return name(10556).splitGraphemes(regex).map((children, index) => {
       regex.lastIndex = 0;
       const tmp = regex.test(children) || 0 === children.trim().length;
       let tmp2;

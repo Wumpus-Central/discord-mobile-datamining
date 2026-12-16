@@ -1,6 +1,6 @@
-// === Module 10589: PremiumGiftPromotionDetails ===
+// === Module 10591: PremiumGiftPromotionDetails ===
 
-// Module 10589 (PremiumGiftPromotionDetails)
+// Module 10591 (PremiumGiftPromotionDetails)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;

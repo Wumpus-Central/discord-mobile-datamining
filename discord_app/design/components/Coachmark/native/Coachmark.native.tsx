@@ -1,12 +1,12 @@
-// === Module 11637: Coachmark ===
+// === Module 11639: Coachmark ===
 
-// Module 11637 (Coachmark)
+// Module 11639 (Coachmark)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5370 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import Graphic from "Graphic" /* 10886 */;
-import _mod10887 from "module_10887" /* 10887 */;
+import Graphic from "Graphic" /* 10888 */;
+import _mod10889 from "module_10889" /* 10889 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -76,7 +76,7 @@ class Coachmark {
       if (null != graphic) {
         if (null == graphic.aspectRatio) {
           if (obj3.isAnimatedAsset(graphic)) {
-            const animatedAssetAspectRatio = _mod10887.getAnimatedAssetAspectRatio(graphic.animation);
+            const animatedAssetAspectRatio = _mod10889.getAnimatedAssetAspectRatio(graphic.animation);
             const _Object = Object;
             const keys = Object.keys(closure_15);
             let str = keys.reduce((acc, item) => {

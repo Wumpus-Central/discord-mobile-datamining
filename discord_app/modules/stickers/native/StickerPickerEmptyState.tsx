@@ -1,11 +1,11 @@
-// === Module 11329: StickerPickerEmptyState ===
+// === Module 11331: StickerPickerEmptyState ===
 
-// Module 11329 (StickerPickerEmptyState)
+// Module 11331 (StickerPickerEmptyState)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
-import StickerDefault from "Sticker" /* 11081 */;
-import StickersHooks from "StickersHooks" /* 11301 */;
+import StickerDefault from "Sticker" /* 11083 */;
+import StickersHooks from "StickersHooks" /* 11303 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import StickersStore from "StickersStore" /* 6229 */;
@@ -104,13 +104,13 @@ export default function _default() {
       return closure_1_11(sticker(6936).PressableOpacity, obj, id);
     })
   };
-  obj9.source = analyticsLocations(10205);
+  obj9.source = analyticsLocations(10207);
   obj9.style = tmp.nitroWheel;
   obj8.icon = closure_11(analyticsLocations(6027), obj9);
   const intl3 = require("util").intl;
   obj8.text = intl3.string(require("util").t.pj0XBN);
   obj8.onPress = function onPress() {
-    return analyticsLocations(11323)({ section: constants.EXPRESSION_PICKER });
+    return analyticsLocations(11325)({ section: constants.EXPRESSION_PICKER });
   };
   obj7.children = closure_11(require("components/Button/Button").Button, obj8);
   items2[3] = closure_11(View, obj7);

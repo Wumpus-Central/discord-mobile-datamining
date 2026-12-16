@@ -1,12 +1,12 @@
-// === Module 10501: MarketingPageBannerTile ===
+// === Module 10503: MarketingPageBannerTile ===
 
-// Module 10501 (MarketingPageBannerTile)
+// Module 10503 (MarketingPageBannerTile)
 import nativeDefault from "native" /* 575 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5838 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10156 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10158 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -62,17 +62,17 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj2.analyticsPage = analyticsPage;
   obj2.onPaymentSuccess = onPaymentSuccess;
   obj2.onPaymentDismiss = onPaymentDismiss;
-  const obj = helpArticleLinkProps(10502);
+  const obj = helpArticleLinkProps(10504);
   const obj3 = { type: null, name: null, properties: null };
-  const buttonActionHandler = helpArticleLinkProps(10502).getButtonActionHandler(obj2);
+  const buttonActionHandler = helpArticleLinkProps(10504).getButtonActionHandler(obj2);
   obj3.type = helpArticleLinkProps(1267).ImpressionTypes.VIEW;
   obj3.name = helpArticleLinkProps(1267).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14127).useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result = helpArticleLinkProps(14127);
-  helpArticleLinkProps = helpArticleLinkProps(14127).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14129).useFormatStringWithCommonPremiumParams(bannerFields.body);
+  const tmp4Result = helpArticleLinkProps(14129);
+  helpArticleLinkProps = helpArticleLinkProps(14129).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj4 = { style: null, children: null };
   items = [tmp.container, style];
   obj4.style = items;

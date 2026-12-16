@@ -1,6 +1,6 @@
-// === Module 14060: PremiumWishlistItemCard ===
+// === Module 14062: PremiumWishlistItemCard ===
 
-// Module 14060 (PremiumWishlistItemCard)
+// Module 14062 (PremiumWishlistItemCard)
 import SKUPreview from "SKUPreview" /* 8868 */;
 import WishlistItemCardBaseDefault from "WishlistItemCardBase" /* 8869 */;
 import noop from "module_19" /* 19 */;

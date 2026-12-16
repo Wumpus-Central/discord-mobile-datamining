@@ -1,6 +1,6 @@
-// === Module 15642: ModalDisclaimer ===
+// === Module 15644: ModalDisclaimer ===
 
-// Module 15642 (ModalDisclaimer)
+// Module 15644 (ModalDisclaimer)
 import Text_Text from "Text/Text" /* 5831 */;
 import noop from "module_19" /* 19 */;
 

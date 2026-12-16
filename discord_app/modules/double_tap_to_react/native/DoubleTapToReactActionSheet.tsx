@@ -1,6 +1,6 @@
-// === Module 13468: DoubleTapToReactActionSheet ===
+// === Module 13470: DoubleTapToReactActionSheet ===
 
-// Module 13468 (DoubleTapToReactActionSheet)
+// Module 13470 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import _mod1660 from "module_1660" /* 1660 */;

@@ -1,7 +1,7 @@
-// === Module 18602: handleFavoritesGuildAddSuggestedChannel ===
+// === Module 18606: handleFavoritesGuildAddSuggestedChannel ===
 
-// Module 18602 (handleFavoritesGuildAddSuggestedChannel)
-import formatResults from "formatResults" /* 9105 */;
+// Module 18606 (handleFavoritesGuildAddSuggestedChannel)
+import formatResults from "formatResults" /* 9107 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

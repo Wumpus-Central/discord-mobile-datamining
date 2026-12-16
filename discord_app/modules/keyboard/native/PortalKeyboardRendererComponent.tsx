@@ -1,6 +1,6 @@
-// === Module 19370: PortalKeyboardRendererComponent ===
+// === Module 19375: PortalKeyboardRendererComponent ===
 
-// Module 19370 (PortalKeyboardRendererComponent)
+// Module 19375 (PortalKeyboardRendererComponent)
 import useBackPressHandler from "useBackPressHandler" /* 5825 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8535 */;
 import noop from "module_19" /* 19 */;
@@ -53,14 +53,14 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
   if (null != memo) {
     if (undefined !== memo1) {
       if (tmp(1633).KeyboardTypes.APP_LAUNCHER === type) {
-        const obj2 = { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12371).AppLauncherEntrypoint.TEXT };
-        return jsx(chatInputRef(13154), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12371).AppLauncherEntrypoint.TEXT });
+        const obj2 = { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12373).AppLauncherEntrypoint.TEXT };
+        return jsx(chatInputRef(13156), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12373).AppLauncherEntrypoint.TEXT });
       } else if (tmp(1633).KeyboardTypes.MEDIA === type) {
         const obj3 = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19371), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19376), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1633).KeyboardTypes.EXPRESSION === type) {
         let obj = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19377), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19382), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

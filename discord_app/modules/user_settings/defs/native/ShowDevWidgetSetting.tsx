@@ -1,18 +1,18 @@
-// === Module 17868: ShowDevWidgetSetting ===
+// === Module 17871: ShowDevWidgetSetting ===
 
-// Module 17868 (ShowDevWidgetSetting)
+// Module 17871 (ShowDevWidgetSetting)
 import initialize from "initialize" /* 504 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 17869 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9819 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 17872 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9821 */;
 
 require = fn;
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     return "Show Dev Tools Widget";
   },
   parent: null,
-  IconComponent: fn(17870).StaffBadgeIcon,
+  IconComponent: fn(17873).StaffBadgeIcon,
   onValueChange: function handleShowDevWidgetSettingToggle(showDevWidget) {
     const result = DevToolsActionCreators.updateDevToolsSettings({ showDevWidget });
   },
@@ -20,7 +20,7 @@ const toggle = SettingBuilders.createToggle({
     items = [DevToolsSettingsStore];
     return initialize.useStateFromStores(items, () => showDevWidget.showDevWidget);
   },
-  usePredicate: fn(17005).useStaffOrDeveloperSettingPredicate
+  usePredicate: fn(17008).useStaffOrDeveloperSettingPredicate
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/ShowDevWidgetSetting.tsx");

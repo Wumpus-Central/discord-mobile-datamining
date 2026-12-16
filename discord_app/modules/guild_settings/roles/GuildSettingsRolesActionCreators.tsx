@@ -1,6 +1,6 @@
-// === Module 20919: GuildSettingsRolesActionCreators ===
+// === Module 20924: GuildSettingsRolesActionCreators ===
 
-// Module 20919 (GuildSettingsRolesActionCreators)
+// Module 20924 (GuildSettingsRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -148,7 +148,7 @@ let closure_7 = async function _saveRoleSettings(arg0) {
               closure_145_14 = undefined;
               c20 = 1;
               c21 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           break;
           case 1:

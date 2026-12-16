@@ -1,6 +1,6 @@
-// === Module 16024: UserProfileActivityEmptyStates ===
+// === Module 16026: UserProfileActivityEmptyStates ===
 
-// Module 16024 (UserProfileActivityEmptyStates)
+// Module 16026 (UserProfileActivityEmptyStates)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

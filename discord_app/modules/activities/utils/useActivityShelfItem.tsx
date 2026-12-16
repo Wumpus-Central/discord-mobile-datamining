@@ -1,19 +1,19 @@
-// === Module 13176: useActivityShelfItem ===
+// === Module 13178: useActivityShelfItem ===
 
-// Module 13176 (useActivityShelfItem)
+// Module 13178 (useActivityShelfItem)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import Server from "Server" /* 2124 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9994 */;
-import getPlatformDefault from "getPlatform" /* 12402 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13177 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13178 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13179 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13180 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13181 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9996 */;
+import getPlatformDefault from "getPlatform" /* 12404 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13179 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13180 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13181 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13182 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13183 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 

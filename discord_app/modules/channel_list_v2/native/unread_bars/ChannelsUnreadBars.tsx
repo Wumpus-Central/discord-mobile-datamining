@@ -1,18 +1,18 @@
-// === Module 18579: ChannelsUnreadBars ===
+// === Module 18583: ChannelsUnreadBars ===
 
-// Module 18579 (ChannelsUnreadBars)
+// Module 18583 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
 import useFontScale from "useFontScale" /* 5852 */;
 import FastList from "FastList" /* 7513 */;
-import ChannelListState from "ChannelListState" /* 9874 */;
+import ChannelListState from "ChannelListState" /* 9876 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 

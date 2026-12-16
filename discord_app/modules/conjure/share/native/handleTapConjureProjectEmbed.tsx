@@ -1,13 +1,13 @@
-// === Module 12531: handleTapConjureProjectEmbed ===
+// === Module 12533: handleTapConjureProjectEmbed ===
 
-// Module 12531 (handleTapConjureProjectEmbed)
+// Module 12533 (handleTapConjureProjectEmbed)
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9807 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12005 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12532 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9809 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12007 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12534 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11999 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12001 */;
 
 require = fn;
 let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
@@ -59,7 +59,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
                   }
                   c6 = 1;
                   c7 = 1;
-                  const obj6 = { value: asyncRequireImpl(12535, dependencyMap.paths), done: false };
+                  const obj6 = { value: asyncRequireImpl(12537, dependencyMap.paths), done: false };
                   return obj6;
                 } else {
                   openConjureMakeYourOwnDefault(tmp32);

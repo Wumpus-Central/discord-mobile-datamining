@@ -1,6 +1,6 @@
-// === Module 10121: ScheduledMessageUtils ===
+// === Module 10123: ScheduledMessageUtils ===
 
-// Module 10121 (ScheduledMessageUtils)
+// Module 10123 (ScheduledMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
@@ -10,7 +10,7 @@ import FlagUtils from "FlagUtils" /* 1408 */;
 import _modDef2176 from "module_2176" /* 2176 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
 import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8727 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10122 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10124 */;
 import _slicedToArray from "module_32" /* 32 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -22,7 +22,7 @@ require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, MessageFlags: metroImportDefault, Permissions: closure_8 } = Constants);
 const PremiumTypes = fn(1392).PremiumTypes;
-const ScheduledMessagesConstants = fn(10110);
+const ScheduledMessagesConstants = fn(10112);
 ({ MAX_SCHEDULE_TIME_AFTER_CREATION_SECONDS: closure_10, MAX_SCHEDULE_TIME_INTO_FUTURE_SECONDS: closure_11, MAX_SCHEDULED_MESSAGES_PER_USER: closure_12, MAX_SCHEDULED_MESSAGES_PER_USER_WITHOUT_NITRO: map1, MIN_SCHEDULE_TIME_INTO_FUTURE_SECONDS: closure_14 } = ScheduledMessagesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/scheduled_messages/ScheduledMessageUtils.tsx");

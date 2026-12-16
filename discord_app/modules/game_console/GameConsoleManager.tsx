@@ -1,15 +1,15 @@
-// === Module 20542: GameConsoleManager ===
+// === Module 20547: GameConsoleManager ===
 
-// Module 20542 (GameConsoleManager)
+// Module 20547 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Timers from "Timers" /* 5157 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5671 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14599 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14603 */;
-import _modDef20543 from "module_20543" /* 20543 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14601 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14605 */;
+import _modDef20548 from "module_20548" /* 20548 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
@@ -225,8 +225,8 @@ const prototype = function GameConsoleManager() {
   applyArgumentsResult.handleWaitForRemoteSession = function handleWaitForRemoteSession() {
     const awaitRemoteTimeout = applyArgumentsResult.awaitRemoteTimeout;
     awaitRemoteTimeout.start(60000, () => {
-      closure_1_0(14599).disconnectRemote();
-      const obj = closure_1_0(14599);
+      closure_1_0(14601).disconnectRemote();
+      const obj = closure_1_0(14601);
       const obj3 = { title: null, body: null };
       const intl = closure_1_0(1114).intl;
       obj3.title = intl.string(closure_1_0(1114).t.wGMxr3);
@@ -259,7 +259,7 @@ const prototype = function GameConsoleManager() {
             obj.name = intl2.string(util.t["UQMV/E"]);
             device = obj;
           }
-          const tmp8Result = _modDef20543(device, result, error);
+          const tmp8Result = _modDef20548(device, result, error);
           if (null != tmp8Result) {
             const obj2 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: null };
             ({ title: obj3.title, body: obj3.body, errorCodeMessage: obj3.errorCodeMessage } = tmp8Result);

@@ -1,16 +1,16 @@
-// === Module 20458: DateOfBirthGateModal ===
+// === Module 20463: DateOfBirthGateModal ===
 
-// Module 20458 (DateOfBirthGateModal)
+// Module 20463 (DateOfBirthGateModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20456 */;
-import ExistingUserAgeGateDefault from "ExistingUserAgeGate" /* 20459 */;
-import ExistingUserAgeGateConfirmDefault from "ExistingUserAgeGateConfirm" /* 20461 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20461 */;
+import ExistingUserAgeGateDefault from "ExistingUserAgeGate" /* 20464 */;
+import ExistingUserAgeGateConfirmDefault from "ExistingUserAgeGateConfirm" /* 20466 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const AgeGateSource = fn(1096).AgeGateSource;
-const AgeGate = fn(20455).ExistingUserAgeGateScreens;
+const AgeGate = fn(20460).ExistingUserAgeGateScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/DateOfBirthGateModal.tsx");
@@ -44,7 +44,7 @@ export default function DateOfBirthGateModal(source) {
         }
         let obj2 = { onSuccess: fn, onClose: null, source: null };
         obj = source(1382);
-        obj2.onClose = source(20456).onGateClose;
+        obj2.onClose = source(20461).onGateClose;
         obj2.source = tmp;
         return jsx(ExistingUserAgeGateDefault, { onSuccess: fn, onClose: null, source: null });
       }
@@ -90,7 +90,7 @@ export default function DateOfBirthGateModal(source) {
       impressionProperties: { existing_user: true },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(18375), {});
+        return closure_1_6(closure_1_1(18379), {});
       }
     };
     const obj6 = { headerTitle: ageGateNavigationCallbacks.renderHeaderTitle, headerLeft: null, render: null };
@@ -100,12 +100,12 @@ export default function DateOfBirthGateModal(source) {
       impressionProperties: { existing_user: true },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(18375), {});
+        return closure_1_6(closure_1_1(18379), {});
       }
     };
     obj6.headerLeft = NavigatorHeader.getHeaderBackButton(fn);
     obj6.render = function render() {
-      const obj = { onClose: source(20456).onGateClose };
+      const obj = { onClose: source(20461).onGateClose };
       return closure_1_6(closure_1_1(7799), obj);
     };
     obj2[NSFWGateGuild.NSFWGateGuild] = obj6;

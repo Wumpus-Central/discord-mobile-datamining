@@ -1,11 +1,11 @@
-// === Module 18515: FavoritesGuildCategorySettingsModal ===
+// === Module 18519: FavoritesGuildCategorySettingsModal ===
 
-// Module 18515 (FavoritesGuildCategorySettingsModal)
+// Module 18519 (FavoritesGuildCategorySettingsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10879 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10881 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5517 */;
@@ -132,12 +132,12 @@ let result = size.fileFinishedImporting("modules/favorites/native/modal/Favorite
 export default function FavoritesGuildCategorySettingsModal(categoryId) {
   categoryId = categoryId.categoryId;
   let onGoBack;
-  onGoBack = onGoBack(10768)().onGoBack;
+  onGoBack = onGoBack(10770)().onGoBack;
   const obj = { screenKey: "favoritesGuildCategorySettings", title: null, render: null };
   const intl = categoryId(1114).intl;
   obj.title = intl.string(categoryId(1114).t["/uELTj"]);
   obj.render = function render() {
     return React5(FavoritesGuildCategorySettings, { categoryId, onGoBack });
   };
-  return closure_8(onGoBack(10770), obj);
+  return closure_8(onGoBack(10772), obj);
 };

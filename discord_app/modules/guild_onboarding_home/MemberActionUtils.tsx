@@ -1,6 +1,6 @@
-// === Module 13406: MemberActionUtils ===
+// === Module 13408: MemberActionUtils ===
 
-// Module 13406 (MemberActionUtils)
+// Module 13408 (MemberActionUtils)
 import useIsNewMemberDefault from "useIsNewMember" /* 7837 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;

@@ -1,20 +1,20 @@
-// === Module 13834: ControllerIllocon ===
+// === Module 13836: ControllerIllocon ===
 
-// Module 13834 (ControllerIllocon)
+// Module 13836 (ControllerIllocon)
 import FastImageDefault from "FastImage" /* 6027 */;
 import assetHelpers from "assetHelpers" /* 7027 */;
-import _modDef13835 from "module_13835" /* 13835 */;
-import _modDef13836 from "module_13836" /* 13836 */;
 import _modDef13837 from "module_13837" /* 13837 */;
+import _modDef13838 from "module_13838" /* 13838 */;
+import _modDef13839 from "module_13839" /* 13839 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13835 }, 3: null };
-const obj2 = { uri: _modDef13835 };
-obj[2] = { uri: _modDef13836 };
-const obj3 = { uri: _modDef13836 };
-obj[3] = { uri: _modDef13837 };
+let obj = { 1: null, 2: { uri: _modDef13837 }, 3: null };
+const obj2 = { uri: _modDef13837 };
+obj[2] = { uri: _modDef13838 };
+const obj3 = { uri: _modDef13838 };
+obj[3] = { uri: _modDef13839 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerIllocon.native.tsx");
 

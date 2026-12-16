@@ -1,6 +1,6 @@
-// === Module 10926: ConjurePublishActionCreators ===
+// === Module 10928: ConjurePublishActionCreators ===
 
-// Module 10926 (ConjurePublishActionCreators)
+// Module 10928 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7916 */;
@@ -58,7 +58,7 @@ let closure_11 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -253,7 +253,7 @@ let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
             closure_130_7 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

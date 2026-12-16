@@ -1,9 +1,9 @@
-// === Module 10893: showFavoritesGuildAddedToast ===
+// === Module 10895: showFavoritesGuildAddedToast ===
 
-// Module 10893 (showFavoritesGuildAddedToast)
+// Module 10895 (showFavoritesGuildAddedToast)
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import StarIcon from "StarIcon" /* 9968 */;
+import StarIcon from "StarIcon" /* 9970 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/utils/showFavoritesGuildAddedToast.native.tsx");

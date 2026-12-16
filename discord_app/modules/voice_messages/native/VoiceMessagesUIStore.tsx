@@ -1,11 +1,11 @@
-// === Module 13115: VoiceMessagesUIStore ===
+// === Module 13117: VoiceMessagesUIStore ===
 
-// Module 13115 (VoiceMessagesUIStore)
+// Module 13117 (VoiceMessagesUIStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import springPresets from "springPresets" /* 5848 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13116 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13118 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 ({ VoiceMessageAnimationState: c2, WAVEFORM_WAVE_MAX_VALUE: c3 } = VoiceMessageConstants);
 let obj = module_560.create(() => {
-  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "format", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "formatToPlainString", showVoiceMessagesTooltip: true, savedVoiceMessageUploadData: "/assets/images/native/premium/upsell", isVoiceMessageButtonMounted: 120, isUsingHoldGesture: 80 };
+  obj = { voiceMessageAnimationState: null, recordingStatus: null, recordingId: null, currWaveHeight: "format", showRecordingOverlay: "t", startTimeMillis: 0, waveform: false, waveformVersion: "formatToPlainString", showVoiceMessagesTooltip: 3, savedVoiceMessageUploadData: "row", isVoiceMessageButtonMounted: "center", isUsingHoldGesture: "center" };
   items = [, ];
   ({ SENDING: arr[0], SENDING: arr[1] } = React2);
   obj.voiceMessageAnimationState = _mod1660.makeMutable(items);

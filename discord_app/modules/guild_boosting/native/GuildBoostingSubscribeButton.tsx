@@ -1,7 +1,7 @@
-// === Module 13700: GuildBoostingSubscribeButton ===
+// === Module 13702: GuildBoostingSubscribeButton ===
 
-// Module 13700 (GuildBoostingSubscribeButton)
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13650 */;
+// Module 13702 (GuildBoostingSubscribeButton)
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13652 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8591 */;

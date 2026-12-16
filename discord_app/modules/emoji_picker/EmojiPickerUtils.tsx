@@ -1,6 +1,6 @@
-// === Module 11192: EmojiPickerUtils ===
+// === Module 11194: EmojiPickerUtils ===
 
-// Module 11192 (EmojiPickerUtils)
+// Module 11194 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,8 +8,8 @@ import v1 from "v1" /* 1272 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11187 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11193 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11189 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11195 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 import GuildStore from "GuildStore" /* 5174 */;
@@ -387,7 +387,7 @@ export function trackEmojiSearchSelect(tmp2Result2) {
   }
   const obj4 = {};
   const obj2 = AppAnalyticsUtilsDefault;
-  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
+  const merged = Object.assign(ExpressionPickerSession.getSearchResultSelectedPayload());
   obj4.search_type = EMOJI;
   obj4.location = _location;
   ({ guildId: obj3.expression_guild_id, id: obj3.emoji_id } = emoji);

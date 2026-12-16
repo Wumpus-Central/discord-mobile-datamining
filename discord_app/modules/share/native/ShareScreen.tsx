@@ -1,17 +1,17 @@
-// === Module 15461: ShareScreen ===
+// === Module 15463: ShareScreen ===
 
-// Module 15461 (ShareScreen)
+// Module 15463 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 6936 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15467 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15468 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15469 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15470 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13509 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15462 */;
+import MultiAccountStore from "MultiAccountStore" /* 13511 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15464 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -36,8 +36,8 @@ const ChannelRecord = fn(5165);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9104).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9105).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9106).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const createStyles = fn(5310);
@@ -256,7 +256,7 @@ export default function ShareScreen(appEntryKey) {
                                       let channel2;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "format", done: true };
+                                      return { value: "format", done: 1 };
                                     }
                                   } else if (1 === tmp7) {
                                     if (arg0 === 1) {

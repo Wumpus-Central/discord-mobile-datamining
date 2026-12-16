@@ -1,16 +1,16 @@
-// === Module 17966: WebAuthnScreen ===
+// === Module 17969: WebAuthnScreen ===
 
-// Module 17966 (WebAuthnScreen)
+// Module 17969 (WebAuthnScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import NativeSecurityKeyManagerModuleDefault from "NativeSecurityKeyManagerModule" /* 5998 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7400 */;
-import MfaOptionScreenDefault from "MfaOptionScreen" /* 17967 */;
+import MfaOptionScreenDefault from "MfaOptionScreen" /* 17970 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const buttonDefault = tmp15(17970);
+const buttonDefault = tmp15(17973);
 require = fn;
 function AndroidAuthRadioGroup(setAuthenticator) {
   setAuthenticator = setAuthenticator.setAuthenticator;
@@ -86,7 +86,7 @@ export default function WebAuthnScreen(arg0) {
   obj3.headerText = intl.string(finish(1114).t.saHocI);
   const intl2 = finish(1114).intl;
   obj3.subtitle = intl2.string(finish(1114).t.YpMrqM);
-  obj3.headerImage = challenge(finish(16944).KeyImage, {});
+  obj3.headerImage = challenge(finish(16947).KeyImage, {});
   let shouldDisplayAndroidFidoSelector = NativeCeremoniesDefault.shouldDisplayAndroidFidoSelector;
   if (shouldDisplayAndroidFidoSelector) {
     obj4 = { authenticatorSelection, setAuthenticator: tmpResult[1], inProgress: null };

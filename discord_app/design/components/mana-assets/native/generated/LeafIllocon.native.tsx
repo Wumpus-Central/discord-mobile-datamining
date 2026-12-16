@@ -1,20 +1,20 @@
-// === Module 13854: LeafIllocon ===
+// === Module 13856: LeafIllocon ===
 
-// Module 13854 (LeafIllocon)
+// Module 13856 (LeafIllocon)
 import FastImageDefault from "FastImage" /* 6027 */;
 import assetHelpers from "assetHelpers" /* 7027 */;
-import _modDef13855 from "module_13855" /* 13855 */;
-import _modDef13856 from "module_13856" /* 13856 */;
 import _modDef13857 from "module_13857" /* 13857 */;
+import _modDef13858 from "module_13858" /* 13858 */;
+import _modDef13859 from "module_13859" /* 13859 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13855 }, 3: null };
-const obj2 = { uri: _modDef13855 };
-obj[2] = { uri: _modDef13856 };
-const obj3 = { uri: _modDef13856 };
-obj[3] = { uri: _modDef13857 };
+let obj = { 1: null, 2: { uri: _modDef13857 }, 3: null };
+const obj2 = { uri: _modDef13857 };
+obj[2] = { uri: _modDef13858 };
+const obj3 = { uri: _modDef13858 };
+obj[3] = { uri: _modDef13859 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LeafIllocon.native.tsx");
 

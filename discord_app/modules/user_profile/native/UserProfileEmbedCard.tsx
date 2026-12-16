@@ -1,6 +1,6 @@
-// === Module 11971: UserProfileEmbedCard ===
+// === Module 11973: UserProfileEmbedCard ===
 
-// Module 11971 (UserProfileEmbedCard)
+// Module 11973 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import UserSettings from "UserSettings" /* 5138 */;
@@ -11,11 +11,11 @@ import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 855
 import NativeChatCapabilities from "NativeChatCapabilities" /* 8755 */;
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8871 */;
 import useDisplayProfile from "useDisplayProfile" /* 8885 */;
-import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 11972 */;
-import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 11973 */;
-import useUserProfileMutuals from "useUserProfileMutuals" /* 11974 */;
-import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 11975 */;
-import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 11976 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 11974 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 11975 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 11976 */;
+import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 11977 */;
+import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 11978 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;

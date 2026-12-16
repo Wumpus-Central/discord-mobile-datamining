@@ -1,6 +1,6 @@
-// === Module 12570: useIsComponentTreeLoading ===
+// === Module 12572: useIsComponentTreeLoading ===
 
-// Module 12570 (useIsComponentTreeLoading)
+// Module 12572 (useIsComponentTreeLoading)
 import usePreviousDefault from "usePrevious" /* 5971 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6242 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6251 */;
@@ -28,7 +28,7 @@ export function useIsComponentTreeLoading(memo, callback) {
       const obj2 = { loading: true, component: tmp };
       let obj = obj2;
     } else {
-      obj = { loading: false, component: "isArray" };
+      obj = { loading: false, component: "t" };
     }
     return obj;
   }, items1);

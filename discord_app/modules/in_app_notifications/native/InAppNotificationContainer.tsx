@@ -1,24 +1,24 @@
-// === Module 11034: InAppNotificationContainer ===
+// === Module 11036: InAppNotificationContainer ===
 
-// Module 11034 (InAppNotificationContainer)
+// Module 11036 (InAppNotificationContainer)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import useMountEffectDefault from "useMountEffect" /* 5840 */;
 import timing_timing from "timing/timing" /* 5857 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11019 */;
-import MessageNotificationDefault from "MessageNotification" /* 11036 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11082 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11085 */;
-import BugReporterNotification from "BugReporterNotification" /* 11086 */;
-import AlertNotificationDefault from "AlertNotification" /* 11131 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 11132 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 11683 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11720 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11723 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11724 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11021 */;
+import MessageNotificationDefault from "MessageNotification" /* 11038 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11084 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11087 */;
+import BugReporterNotification from "BugReporterNotification" /* 11088 */;
+import AlertNotificationDefault from "AlertNotification" /* 11133 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 11134 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 11685 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11722 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11725 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11726 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11035 */;
+import NativeMenuStore from "NativeMenuStore" /* 11037 */;
 
 const require = globalThis.__r;
 
@@ -67,7 +67,7 @@ function NotificationWrapper(notification) {
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(11020);
+const InAppNotificationConstants = fn(11022);
 ({ DEFAULT_ANIMATION_TIMING: metroImportDefault, extrapolateConfig: closure_8, MIN_SWIPE_DISTANCE: closure_9, MIN_SWIPE_VELOCITY: closure_10, PAN_INPUT_RANGE: closure_11, NOTIFICATION_CONTAINER_MARGIN } = InAppNotificationConstants);
 const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
@@ -104,8 +104,8 @@ export default function InAppNotificationContainer(notification) {
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(11731).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(11731);
+    isIOSResult = tmp2(11733).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(11733);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);

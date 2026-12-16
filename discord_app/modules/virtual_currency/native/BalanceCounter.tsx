@@ -1,6 +1,6 @@
-// === Module 10535: BalanceCounter ===
+// === Module 10537: BalanceCounter ===
 
-// Module 10535 (BalanceCounter)
+// Module 10537 (BalanceCounter)
 import _modDef1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import spring_spring from "spring/spring" /* 5842 */;

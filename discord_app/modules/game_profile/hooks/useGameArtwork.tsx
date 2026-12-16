@@ -1,6 +1,6 @@
-// === Module 9526: useGameArtwork ===
+// === Module 9528: useGameArtwork ===
 
-// Module 9526 (useGameArtwork)
+// Module 9528 (useGameArtwork)
 import getGameMediaRefURL from "getGameMediaRefURL" /* 2159 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

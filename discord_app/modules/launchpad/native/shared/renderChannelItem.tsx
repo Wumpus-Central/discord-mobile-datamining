@@ -1,16 +1,16 @@
-// === Module 19749: renderChannelItem ===
+// === Module 19754: renderChannelItem ===
 
-// Module 19749 (renderChannelItem)
+// Module 19754 (renderChannelItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import GuildIconDefault from "GuildIcon" /* 6778 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9174 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10135 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19750 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19751 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19753 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9176 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9341 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19755 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19756 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19758 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -26,7 +26,7 @@ function LaunchpadChannelIcon(channel) {
   const obj3 = { style: tmp.guildBadgeIcon, children: null };
   const stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj3.children = closure_8(GuildIconDefault, { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize });
-  const items1 = [closure_8(View, obj3), closure_8(channel(13329).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  const items1 = [closure_8(View, obj3), closure_8(channel(13331).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   obj2.children = items1;
   return closure_10(closure_9, obj2);
 }

@@ -1,6 +1,6 @@
-// === Module 12079: MessageDataSnowflakeUtils ===
+// === Module 12081: MessageDataSnowflakeUtils ===
 
-// Module 12079 (MessageDataSnowflakeUtils)
+// Module 12081 (MessageDataSnowflakeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/snowflake/MessageDataSnowflakeUtils.tsx");

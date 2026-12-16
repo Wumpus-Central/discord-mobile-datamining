@@ -1,6 +1,6 @@
-// === Module 12424: ActivityAnnouncement ===
+// === Module 12426: ActivityAnnouncement ===
 
-// Module 12424 (ActivityAnnouncement)
+// Module 12426 (ActivityAnnouncement)
 import inlineStyles from "inlineStyles" /* 8181 */;
 import noop from "module_19" /* 19 */;
 

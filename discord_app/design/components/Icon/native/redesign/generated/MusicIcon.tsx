@@ -1,6 +1,6 @@
-// === Module 10720: MusicIcon ===
+// === Module 10722: MusicIcon ===
 
-// Module 10720 (MusicIcon)
+// Module 10722 (MusicIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
 import _mod8739 from "module_8739" /* 8739 */;

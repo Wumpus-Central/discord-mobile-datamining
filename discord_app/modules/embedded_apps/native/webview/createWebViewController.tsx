@@ -1,16 +1,16 @@
-// === Module 14432: createWebViewController ===
+// === Module 14434: createWebViewController ===
 
-// Module 14432 (createWebViewController)
+// Module 14434 (createWebViewController)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import bridgeProtocol from "bridgeProtocol" /* 14437 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14438 */;
+import bridgeProtocol from "bridgeProtocol" /* 14439 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const EmbeddedAppConstants = fn(14433);
+const EmbeddedAppConstants = fn(14435);
 ({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: closure_4, EMBEDDED_APP_PAGE_LOADED_MESSAGE: hasOwnProperty } = EmbeddedAppConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const Constants = fn(5989);
@@ -33,7 +33,7 @@ export default function createWebViewController(id, contextSource) {
   }
   closure_7 = async function _postMessageToWebView(arg0) {
     closure_3 = tmp3;
-    await webViewProxy.injectJavaScript(closure_1(14434)(closure_0, closure_1));
+    await webViewProxy.injectJavaScript(closure_1(14436)(closure_0, closure_1));
     if (1 === tmp7) {
       c5 = 0;
       closure_130_0 = closure_4;

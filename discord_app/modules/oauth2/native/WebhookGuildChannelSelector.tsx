@@ -1,6 +1,6 @@
-// === Module 15270: WebhookGuildChannelSelector ===
+// === Module 15272: WebhookGuildChannelSelector ===
 
-// Module 15270 (WebhookGuildChannelSelector)
+// Module 15272 (WebhookGuildChannelSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
@@ -60,8 +60,8 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
         selectedChannelId(onChannelChange[10]).hideActionSheet(WebhookGuildChannelSelector);
       };
       obj2.selectedItem = selectedChannelId;
-      obj.openLazy(asyncRequireImpl(9255, dependencyMap.paths), WebhookGuildChannelSelector, obj2);
-      const tmp7 = asyncRequireImpl(9255, dependencyMap.paths);
+      obj.openLazy(asyncRequireImpl(9257, dependencyMap.paths), WebhookGuildChannelSelector, obj2);
+      const tmp7 = asyncRequireImpl(9257, dependencyMap.paths);
     }
   }, items);
   const effect = noop.useEffect(() => {

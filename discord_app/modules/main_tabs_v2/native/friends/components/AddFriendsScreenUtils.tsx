@@ -1,8 +1,8 @@
-// === Module 18446: AddFriendsScreenUtils ===
+// === Module 18450: AddFriendsScreenUtils ===
 
-// Module 18446 (AddFriendsScreenUtils)
+// Module 18450 (AddFriendsScreenUtils)
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10703 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10705 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 
@@ -46,7 +46,7 @@ let closure_7 = async function _sendWave(arg0) {
           let dMFromUserId;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp8) {

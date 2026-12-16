@@ -1,6 +1,6 @@
-// === Module 10435: LinkButton ===
+// === Module 10437: LinkButton ===
 
-// Module 10435 (LinkButton)
+// Module 10437 (LinkButton)
 import Text_Text from "Text/Text" /* 5831 */;
 import Pressables from "Pressables" /* 6936 */;
 import noop from "module_19" /* 19 */;

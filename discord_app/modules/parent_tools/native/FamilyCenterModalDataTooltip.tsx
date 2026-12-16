@@ -1,14 +1,14 @@
-// === Module 17061: FamilyCenterModalDataTooltip ===
+// === Module 17064: FamilyCenterModalDataTooltip ===
 
-// Module 17061 (FamilyCenterModalDataTooltip)
+// Module 17064 (FamilyCenterModalDataTooltip)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2889 from "module_2889" /* 2889 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8483 */;
-import Modal from "Modal" /* 12292 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12744 */;
+import Modal from "Modal" /* 12294 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12746 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -64,7 +64,7 @@ function FamilyCenterModalDataTooltipScreen() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { [USER_INTERACTION]: fn(6866).ChatIcon, [USER_CALLED]: fn(12745).PhoneIcon, [USER_ADD]: fn(6025).FriendsIcon, [GUILD_ADD]: fn(15332).ServerGridIcon, [GUILD_INTERACTION]: fn(6868).ThreadIcon, [PURCHASES]: fn(8163).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(6049).ClockIcon, [GIFTS]: fn(12747).GiftIcon };
+let obj = { [USER_INTERACTION]: fn(6866).ChatIcon, [USER_CALLED]: fn(12747).PhoneIcon, [USER_ADD]: fn(6025).FriendsIcon, [GUILD_ADD]: fn(15334).ServerGridIcon, [GUILD_INTERACTION]: fn(6868).ThreadIcon, [PURCHASES]: fn(8163).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(6049).ClockIcon, [GIFTS]: fn(12749).GiftIcon };
 ({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8420).TeenActionDisplayType);
 let createStyles = fn(5310);
 let obj3 = { row: { display: "flex", flexDirection: "row", width: "100%", alignItems: "center", marginBottom: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm }, content: { flexShrink: 1 }, iconContainer: null, header: null, icon: null };

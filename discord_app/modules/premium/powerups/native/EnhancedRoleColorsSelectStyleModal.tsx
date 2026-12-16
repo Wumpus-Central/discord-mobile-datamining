@@ -1,6 +1,6 @@
-// === Module 20925: EnhancedRoleColorsSelectStyleModal ===
+// === Module 20930: EnhancedRoleColorsSelectStyleModal ===
 
-// Module 20925 (EnhancedRoleColorsSelectStyleModal)
+// Module 20930 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1114 */;
@@ -14,11 +14,11 @@ import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8548 */;
-import _modDef11719 from "module_11719" /* 11719 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20904 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20905 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20907 */;
-import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20926 */;
+import _modDef11721 from "module_11721" /* 11721 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20909 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20910 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20912 */;
+import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20931 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -117,7 +117,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
               const result = EnhancedRoleColorUtils.extractColorStringsFromServerColors(id.colors);
               message.message.roleColors = enhanced_role_colors_EnhancedRoleColorUtils.processColorStrings(result);
               message.message.shouldShowRoleOnName = true;
-              message.message.avatarURL = _modDef11719;
+              message.message.avatarURL = _modDef11721;
             }
           }),
 

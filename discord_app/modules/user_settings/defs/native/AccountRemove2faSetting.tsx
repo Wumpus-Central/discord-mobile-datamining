@@ -1,10 +1,10 @@
-// === Module 16923: AccountRemove2faSetting ===
+// === Module 16926: AccountRemove2faSetting ===
 
-// Module 16923 (AccountRemove2faSetting)
+// Module 16926 (AccountRemove2faSetting)
 import util from "util" /* 1114 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
-import account_MFAUtils from "account/MFAUtils" /* 16924 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 16925 */;
+import account_MFAUtils from "account/MFAUtils" /* 16927 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 16928 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -172,7 +172,7 @@ const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let obj3 = module_560.create(() => ({ isCheckingLastFactor: false }));
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
@@ -200,8 +200,8 @@ const pressable = SettingBuilders.createPressable({
     }
     return tmp;
   },
-  useDescription: fn(16924).use2FARemoveDisableReason,
-  usePredicate: fn(16836).useIsTOTPEnabled
+  useDescription: fn(16927).use2FARemoveDisableReason,
+  usePredicate: fn(16839).useIsTOTPEnabled
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AccountRemove2faSetting.tsx");

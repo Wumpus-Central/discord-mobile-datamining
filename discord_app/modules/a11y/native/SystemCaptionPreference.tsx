@@ -1,6 +1,6 @@
-// === Module 17394: SystemCaptionPreference ===
+// === Module 17397: SystemCaptionPreference ===
 
-// Module 17394 (SystemCaptionPreference)
+// Module 17397 (SystemCaptionPreference)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/a11y/native/SystemCaptionPreference.tsx");

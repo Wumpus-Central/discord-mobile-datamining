@@ -1,6 +1,6 @@
-// === Module 12405: isConjureApplication ===
+// === Module 12407: isConjureApplication ===
 
-// Module 12405 (isConjureApplication)
+// Module 12407 (isConjureApplication)
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 

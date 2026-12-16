@@ -1,12 +1,12 @@
-// === Module 9872: ChannelListStore ===
+// === Module 9874: ChannelListStore ===
 
-// Module 9872 (ChannelListStore)
+// Module 9874 (ChannelListStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
-import ChannelListStateDefault from "ChannelListState" /* 9874 */;
+import ChannelListStateDefault from "ChannelListState" /* 9876 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import GatedChannelStore from "GatedChannelStore" /* 5215 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
@@ -16,7 +16,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7689 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9875 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;

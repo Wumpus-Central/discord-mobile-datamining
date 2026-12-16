@@ -1,9 +1,9 @@
-// === Module 15230: LinkExternalMediumIcon ===
+// === Module 15232: LinkExternalMediumIcon ===
 
-// Module 15230 (LinkExternalMediumIcon)
+// Module 15232 (LinkExternalMediumIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod15231 from "module_15231" /* 15231 */;
+import _mod15233 from "module_15233" /* 15233 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LinkExternalMediumIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15231, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15233, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

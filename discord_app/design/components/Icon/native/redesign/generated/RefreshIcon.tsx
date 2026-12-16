@@ -1,9 +1,9 @@
-// === Module 14013: RefreshIcon ===
+// === Module 14015: RefreshIcon ===
 
-// Module 14013 (RefreshIcon)
+// Module 14015 (RefreshIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod14014 from "module_14014" /* 14014 */;
+import _mod14016 from "module_14016" /* 14016 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RefreshIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14014, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14016, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

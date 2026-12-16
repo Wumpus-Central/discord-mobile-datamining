@@ -1,6 +1,6 @@
-// === Module 12252: useVoteReactors ===
+// === Module 12254: useVoteReactors ===
 
-// Module 12252 (useVoteReactors)
+// Module 12254 (useVoteReactors)
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
 import MessageReactionsStore from "MessageReactionsStore" /* 8531 */;
 

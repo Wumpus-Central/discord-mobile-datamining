@@ -1,6 +1,6 @@
-// === Module 15471: AccountSwitcherListItem ===
+// === Module 15473: AccountSwitcherListItem ===
 
-// Module 15471 (AccountSwitcherListItem)
+// Module 15473 (AccountSwitcherListItem)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -52,7 +52,7 @@ class AccountStatusIcon {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13509).MultiAccountTokenStatus;
+const MultiAccountTokenStatus = fn(13511).MultiAccountTokenStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5310);

@@ -1,6 +1,6 @@
-// === Module 13411: VocalChannelJoinButton ===
+// === Module 13413: VocalChannelJoinButton ===
 
-// Module 13411 (VocalChannelJoinButton)
+// Module 13413 (VocalChannelJoinButton)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -57,12 +57,12 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     small = false;
   }
   let VJlc0S = dependencyMap;
-  const tmp = voiceStates(9183)();
+  const tmp = voiceStates(9185)();
   const tmp2 = voiceStates(6120)();
   let joinButtonText = closure_11(tmp, channel(5317).isThemeLight(tmp2));
   const obj = channel(5317);
-  const isConnectedToVoiceChannel = channel(10006).useIsConnectedToVoiceChannel(channel);
-  const obj2 = channel(10006);
+  const isConnectedToVoiceChannel = channel(10008).useIsConnectedToVoiceChannel(channel);
+  const obj2 = channel(10008);
   items = [PermissionStore];
   const stateFromStores = channel(563).useStateFromStores(items, () => !PermissionStore.can(constants.CONNECT, channel));
   const obj3 = channel(563);
@@ -87,9 +87,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13412).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13412);
-  let connectedUserLimitFormatted = channel(13412).useConnectedUserLimitFormatted({ channel, video: tmp12, userCount: sum });
+  const connectedUserLimit = channel(13414).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13414);
+  let connectedUserLimitFormatted = channel(13414).useConnectedUserLimitFormatted({ channel, video: tmp12, userCount: sum });
   let tmp15 = !stateFromStores;
   if (!stateFromStores) {
     tmp15 = !isConnectedToVoiceChannel;
@@ -158,5 +158,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13412);
+  const tmp3Result4 = channel(13414);
 });

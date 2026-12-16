@@ -1,6 +1,6 @@
-// === Module 19600: useConjureDiscordAccessCard ===
+// === Module 19605: useConjureDiscordAccessCard ===
 
-// Module 19600 (useConjureDiscordAccessCard)
+// Module 19605 (useConjureDiscordAccessCard)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import shared from "shared" /* 5317 */;

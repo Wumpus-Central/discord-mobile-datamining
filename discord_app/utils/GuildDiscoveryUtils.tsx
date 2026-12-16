@@ -1,6 +1,6 @@
-// === Module 9087: GuildDiscoveryUtils ===
+// === Module 9089: GuildDiscoveryUtils ===
 
-// Module 9087 (GuildDiscoveryUtils)
+// Module 9089 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _modDef1494 from "module_1494" /* 1494 */;

@@ -1,11 +1,11 @@
-// === Module 10801: guild_instant_invites/InstantInviteUtils ===
+// === Module 10803: guild_instant_invites/InstantInviteUtils ===
 
-// Module 10801 (guild_instant_invites/InstantInviteUtils)
+// Module 10803 (guild_instant_invites/InstantInviteUtils)
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
-import _modDef10802 from "module_10802" /* 10802 */;
-import getInviteURLDefault from "getInviteURL" /* 10804 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
+import _modDef10804 from "module_10804" /* 10804 */;
+import getInviteURLDefault from "getInviteURL" /* 10806 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -29,9 +29,9 @@ export function useInviteActions(invite) {
   const obj = { label: null, iconSource: null, action: null };
   let intl = invite(1114).intl;
   obj.label = intl.string(invite(1114).t.RDE0Sc);
-  obj.iconSource = onInviteRevoked(10793).share;
+  obj.iconSource = onInviteRevoked(10795).share;
   obj.action = function action() {
-    _modDef10802(() => {
+    _modDef10804(() => {
       let tmp4;
       if (!closure_1_3) {
         tmp4 = onInviteRevoked(dependencyMap[8])(closure_1_0.code);
@@ -63,7 +63,7 @@ export function useInviteActions(invite) {
   let obj2 = { label: null, iconSource: null, action: null };
   const intl2 = invite(1114).intl;
   obj2.label = intl2.string(invite(1114).t.OpuAlK);
-  obj2.iconSource = onInviteRevoked(10793).copy;
+  obj2.iconSource = onInviteRevoked(10795).copy;
   obj2.action = function action() {
     if (c3) {
       const tmpResult = instant_invite_InstantInviteUtils;
@@ -78,7 +78,7 @@ export function useInviteActions(invite) {
   let obj3 = { label: null, iconSource: null, variant: "destructive", action: null };
   const intl3 = invite(1114).intl;
   obj3.label = intl3.string(invite(1114).t.v6Yazx);
-  obj3.iconSource = onInviteRevoked(10793).revoke;
+  obj3.iconSource = onInviteRevoked(10795).revoke;
   dependencyMap = asyncGeneratorStep(async () => {
     await v2(tmp24[12]).revokeInvite(invite);
     if (1 === tmp7) {

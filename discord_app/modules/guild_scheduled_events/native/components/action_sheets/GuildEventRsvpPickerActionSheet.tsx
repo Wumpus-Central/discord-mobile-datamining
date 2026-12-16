@@ -1,10 +1,10 @@
-// === Module 14781: GuildEventRsvpPickerActionSheet ===
+// === Module 14783: GuildEventRsvpPickerActionSheet ===
 
-// Module 14781 (GuildEventRsvpPickerActionSheet)
+// Module 14783 (GuildEventRsvpPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9230 */;
-import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9240 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9232 */;
+import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9242 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -27,9 +27,9 @@ export default function GuildEventRsvpPickerActionSheet(event) {
   let defaultValue;
   closure_5 = undefined;
   const tmp = closure_9();
-  const tmp4 = _slicedToArray(defaultValue.useState(event(9240).ResponseOptions.SERIES), 2);
+  const tmp4 = _slicedToArray(defaultValue.useState(event(9242).ResponseOptions.SERIES), 2);
   defaultValue = tmp4[0];
-  const existingRsvp = event(9240).getExistingRsvp(event.id, null);
+  const existingRsvp = event(9242).getExistingRsvp(event.id, null);
   let response;
   if (existingRsvp != null) {
     response = existingRsvp.response;
@@ -46,8 +46,8 @@ export default function GuildEventRsvpPickerActionSheet(event) {
   let obj2 = { header: closure_7(event(7722).BottomSheetTitleHeader, { title: stringResult }), children: null };
   const obj3 = { bottom: true, style: tmp.container, children: null };
   const obj4 = { defaultValue, onChange: tmp4[1], hasIcons: false, children: null };
-  const obj = event(9240);
-  const responseOptions = event(9240).getResponseOptions();
+  const obj = event(9242);
+  const responseOptions = event(9242).getResponseOptions();
   obj4.children = responseOptions.map((value) => closure_1_7(event(dependencyMap[13]).TableRadioRow, { value: value.value, label: value.name }, value.value));
   items = [closure_7(event(7016).TableRadioGroup, obj4), ];
   const obj5 = { style: tmp.buttonWrapper, children: null };

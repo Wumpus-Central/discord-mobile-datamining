@@ -1,6 +1,6 @@
-// === Module 17072: FamilyCenterActivityPurchaseRowUtils ===
+// === Module 17075: FamilyCenterActivityPurchaseRowUtils ===
 
-// Module 17072 (FamilyCenterActivityPurchaseRowUtils)
+// Module 17075 (FamilyCenterActivityPurchaseRowUtils)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1417 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;

@@ -1,13 +1,13 @@
-// === Module 18359: RegisterUsernameInput ===
+// === Module 18363: RegisterUsernameInput ===
 
-// Module 18359 (RegisterUsernameInput)
+// Module 18363 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7044 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15641 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16859 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15643 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16862 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -67,7 +67,7 @@ function UsernameStatusMessage(arg0) {
   return tmp6;
 }
 let closure_3 = ["username"];
-const RegistrationUIStore = fn(18334);
+const RegistrationUIStore = fn(18338);
 ({ setRegistrationErrors: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
@@ -141,7 +141,7 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   let str2;
-  if (type === tmp14(16859).NameValidationState.ERROR) {
+  if (type === tmp14(16862).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: null };

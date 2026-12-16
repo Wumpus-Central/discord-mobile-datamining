@@ -1,19 +1,19 @@
-// === Module 20647: FamilyKeysSpotIllustration ===
+// === Module 20652: FamilyKeysSpotIllustration ===
 
-// Module 20647 (FamilyKeysSpotIllustration)
+// Module 20652 (FamilyKeysSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7027 */;
-import _modDef20648 from "module_20648" /* 20648 */;
-import _modDef20649 from "module_20649" /* 20649 */;
-import _modDef20650 from "module_20650" /* 20650 */;
+import _modDef20653 from "module_20653" /* 20653 */;
+import _modDef20654 from "module_20654" /* 20654 */;
+import _modDef20655 from "module_20655" /* 20655 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20648 }, 3: null };
-let obj2 = { uri: _modDef20648 };
-obj[2] = { uri: _modDef20649 };
-const obj3 = { uri: _modDef20649 };
-obj[3] = { uri: _modDef20650 };
+let obj = { 1: null, 2: { uri: _modDef20653 }, 3: null };
+let obj2 = { uri: _modDef20653 };
+obj[2] = { uri: _modDef20654 };
+const obj3 = { uri: _modDef20654 };
+obj[3] = { uri: _modDef20655 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FamilyKeysSpotIllustration.native.tsx");
 

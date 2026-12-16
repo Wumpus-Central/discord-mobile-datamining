@@ -1,6 +1,6 @@
-// === Module 9459: GuildTag ===
+// === Module 9461: GuildTag ===
 
-// Module 9459 (GuildTag)
+// Module 9461 (GuildTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;

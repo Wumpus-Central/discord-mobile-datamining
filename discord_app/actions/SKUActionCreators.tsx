@@ -1,13 +1,13 @@
-// === Module 10386: SKUActionCreators ===
+// === Module 10388: SKUActionCreators ===
 
-// Module 10386 (SKUActionCreators)
+// Module 10388 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import BillingUtils from "BillingUtils" /* 5126 */;
 import StoreUtils from "StoreUtils" /* 6061 */;
 import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6081 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
-import TestModeUtils from "TestModeUtils" /* 10387 */;
+import TestModeUtils from "TestModeUtils" /* 10389 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8815 */;
 import SKUStore from "SKUStore" /* 6699 */;
@@ -328,7 +328,7 @@ let closure_11 = async function _fetchTestSKUsForApplication(arg0) {
           let body;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -416,7 +416,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

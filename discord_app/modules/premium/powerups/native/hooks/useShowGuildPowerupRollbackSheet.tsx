@@ -1,7 +1,7 @@
-// === Module 13618: useShowGuildPowerupRollbackSheet ===
+// === Module 13620: useShowGuildPowerupRollbackSheet ===
 
-// Module 13618 (useShowGuildPowerupRollbackSheet)
-import openGuildPowerupRollbackSheetDefault from "openGuildPowerupRollbackSheet" /* 13621 */;
+// Module 13620 (useShowGuildPowerupRollbackSheet)
+import openGuildPowerupRollbackSheetDefault from "openGuildPowerupRollbackSheet" /* 13623 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
   let first;
   dependencyMap = undefined;
   _slicedToArray = undefined;
-  ({ shouldShow, modalConfig } = first(13619)(arg0, arg1));
+  ({ shouldShow, modalConfig } = first(13621)(arg0, arg1));
   if (shouldShow) {
     shouldShow = null != modalConfig;
   }
@@ -30,8 +30,8 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
   if (shouldShow) {
     items.push(modalConfig.dismissibleContent);
   }
-  const tmp2 = first(13619)(arg0, arg1);
-  const tmp5 = _slicedToArray(modalConfig(9797).useSelectedDismissibleContent(items), 2);
+  const tmp2 = first(13621)(arg0, arg1);
+  const tmp5 = _slicedToArray(modalConfig(9799).useSelectedDismissibleContent(items), 2);
   first = tmp5[0];
   dependencyMap = tmp7;
   _slicedToArray = noop.useRef(false);
@@ -54,7 +54,7 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
       if (null != modalConfig.primaryButtonText) {
         fn = () => {
           dependencyMap(constants.TAKE_ACTION);
-          first(5740).hideActionSheet(modalConfig(13621).GUILD_POWERUP_ROLLBACK_SHEET_KEY);
+          first(5740).hideActionSheet(modalConfig(13623).GUILD_POWERUP_ROLLBACK_SHEET_KEY);
         };
       }
       obj.onCtaPress = fn;

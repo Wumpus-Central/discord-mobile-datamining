@@ -1,6 +1,6 @@
-// === Module 19382: AnimatedPressableOpacity ===
+// === Module 19203: AnimatedPressableOpacity ===
 
-// Module 19382 (AnimatedPressableOpacity)
+// Module 19203 (AnimatedPressableOpacity)
 import timing_timing from "timing/timing" /* 5857 */;
 import timingPresets from "timingPresets" /* 6766 */;
 import noop from "module_19" /* 19 */;

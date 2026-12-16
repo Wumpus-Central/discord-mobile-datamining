@@ -1,13 +1,13 @@
-// === Module 9467: GuildProfileHeader ===
+// === Module 9469: GuildProfileHeader ===
 
-// Module 9467 (GuildProfileHeader)
+// Module 9469 (GuildProfileHeader)
 import nativeDefault from "native" /* 575 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
-import GuildTraits from "GuildTraits" /* 9469 */;
-import BadgeCategory from "BadgeCategory" /* 9470 */;
+import transitionToGuild from "transitionToGuild" /* 9090 */;
+import GuildTraits from "GuildTraits" /* 9471 */;
+import BadgeCategory from "BadgeCategory" /* 9472 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -15,7 +15,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 
 require = fn;
 const View = fn(17).View;
-const getBadgeTooltip = fn(9468).getBadgeTooltip;
+const getBadgeTooltip = fn(9470).getBadgeTooltip;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5310);

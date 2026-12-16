@@ -1,6 +1,6 @@
-// === Module 11189: useEmojiHotrail ===
+// === Module 11191: useEmojiHotrail ===
 
-// Module 11189 (useEmojiHotrail)
+// Module 11191 (useEmojiHotrail)
 import noop from "module_19" /* 19 */;
 
 const EMOJI_ROW_SIZE = fn(6191).EMOJI_ROW_SIZE;

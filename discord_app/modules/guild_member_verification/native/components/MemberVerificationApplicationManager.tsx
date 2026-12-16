@@ -1,6 +1,6 @@
-// === Module 20551: MemberVerificationApplicationManager ===
+// === Module 20556: MemberVerificationApplicationManager ===
 
-// Module 20551 (MemberVerificationApplicationManager)
+// Module 20556 (MemberVerificationApplicationManager)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6711 */;

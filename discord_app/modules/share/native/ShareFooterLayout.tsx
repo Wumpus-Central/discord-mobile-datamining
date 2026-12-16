@@ -1,6 +1,6 @@
-// === Module 14852: ShareFooterLayout ===
+// === Module 14854: ShareFooterLayout ===
 
-// Module 14852 (ShareFooterLayout)
+// Module 14854 (ShareFooterLayout)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import Text_Text from "Text/Text" /* 5831 */;

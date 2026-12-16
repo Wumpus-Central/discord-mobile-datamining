@@ -1,11 +1,11 @@
-// === Module 20045: PlayableCompletionGlow ===
+// === Module 20050: PlayableCompletionGlow ===
 
-// Module 20045 (PlayableCompletionGlow)
+// Module 20050 (PlayableCompletionGlow)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2030 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20042 */;
-import _modDef20046 from "module_20046" /* 20046 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20047 */;
+import _modDef20051 from "module_20051" /* 20051 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -35,7 +35,7 @@ function PlayableEdgeGlow(onFinished) {
   obj.renderToHardwareTextureAndroid = PlatformUtils.isAndroid();
   const obj4 = { source: null, style: null, resizeMode: "stretch", enableAnimation: true, fadeDuration: 0, accessible: false, importantForAccessibility: "no-hide-descendants", onLoad: null, onError: null };
   const obj5 = { uri: null };
-  obj5.uri = _modDef20046;
+  obj5.uri = _modDef20051;
   obj4.source = obj5;
   obj4.style = StyleSheet.absoluteFillObject;
   obj4.onLoad = callback;
@@ -80,7 +80,7 @@ export default function PlayableCompletionGlow(playable) {
   const items1 = [tmp8];
   const effect = noop.useEffect(() => {
     if (closure_1) {
-      const obj2 = { uri: _modDef20046 };
+      const obj2 = { uri: _modDef20051 };
       NativeImageManagerModuleDefault.preload(obj2);
     }
   }, items1);

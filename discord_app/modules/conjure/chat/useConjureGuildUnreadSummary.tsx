@@ -1,6 +1,6 @@
-// === Module 18615: useConjureGuildUnreadSummary ===
+// === Module 18619: useConjureGuildUnreadSummary ===
 
-// Module 18615 (useConjureGuildUnreadSummary)
+// Module 18619 (useConjureGuildUnreadSummary)
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;

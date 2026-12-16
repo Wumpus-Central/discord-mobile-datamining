@@ -1,16 +1,16 @@
-// === Module 17146: FriendRequestsEveryoneSetting ===
+// === Module 17149: FriendRequestsEveryoneSetting ===
 
-// Module 17146 (FriendRequestsEveryoneSetting)
+// Module 17149 (FriendRequestsEveryoneSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16979 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16982 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AllFriendSourceFlags: c3, FriendSourceFlags: closure_4 } = Constants);
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

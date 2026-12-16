@@ -1,11 +1,11 @@
-// === Module 17998: SimpleRequestOTPActionSheet ===
+// === Module 18001: SimpleRequestOTPActionSheet ===
 
-// Module 17998 (SimpleRequestOTPActionSheet)
+// Module 18001 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8437 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10369 */;
-import NativePaymentContext from "NativePaymentContext" /* 10650 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10371 */;
+import NativePaymentContext from "NativePaymentContext" /* 10652 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -117,14 +117,14 @@ function GiftPurchaseSKUView(selectedSkuId) {
   [first, dependencyMap] = noop.useState(false);
   const currentUser = memo1.getCurrentUser();
   _slicedToArray = noop.useRef({});
-  const giftStyle = selectedSkuId(10558).useNativeGiftContext().giftStyle;
+  const giftStyle = selectedSkuId(10560).useNativeGiftContext().giftStyle;
   let obj = noop;
-  let obj2 = selectedSkuId(10558);
+  let obj2 = selectedSkuId(10560);
   const tmp3 = _slicedToArray;
   items = [closure_8];
   const stateFromStores = selectedSkuId(504).useStateFromStores(items, () => SKUStore.get(selectedSkuId));
   let obj3 = selectedSkuId(504);
-  const fetchCollectiblesProduct = selectedSkuId(11937).useFetchCollectiblesProduct(selectedSkuId);
+  const fetchCollectiblesProduct = selectedSkuId(11939).useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   noop = product;
   let isFetching = fetchCollectiblesProduct.isFetching;
@@ -265,9 +265,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
     },
     giftParams: { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } }
   };
-  closure_8 = tmp(14038)(obj6);
+  closure_8 = tmp(14040)(obj6);
   const items5 = [product];
-  let obj4 = selectedSkuId(11937);
+  let obj4 = selectedSkuId(11939);
   const obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
   [tmp16, tmp17] = tmp3(obj.useMemo(() => {
     if (null == c5) {
@@ -326,7 +326,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   const obj12 = { variant: "body-md/medium", color: "text-overlay-light", children: null };
   const items8 = ["Select style: ", giftStyle];
   obj12.children = items8;
-  const items9 = [closure_11(selectedSkuId(5831).Text, obj12), closure_12(first(10657), {})];
+  const items9 = [closure_11(selectedSkuId(5831).Text, obj12), closure_12(first(10659), {})];
   obj11.children = items9;
   items7[2] = closure_11(selectedSkuId(6929).Card, obj11);
   obj8.children = items7;
@@ -353,7 +353,7 @@ function SimpleRequestOTPActionSheet(giftMessage) {
         };
         const obj3 = { selectedSkuId, giftRecipientId, giftMessage: giftMessage.giftMessage };
         obj2.children = closure_12(GiftPurchaseSKUView, obj3);
-        let tmp6Result = closure_12(tmp(10558).NativeGiftContextProvider, obj2);
+        let tmp6Result = closure_12(tmp(10560).NativeGiftContextProvider, obj2);
         let tmp8 = closure_12;
       }
       const obj4 = { children: tmp6Result };

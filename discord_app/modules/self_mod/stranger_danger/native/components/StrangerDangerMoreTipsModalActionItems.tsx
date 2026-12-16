@@ -1,20 +1,20 @@
-// === Module 11845: StrangerDangerMoreTipsModalActionItems ===
+// === Module 11847: StrangerDangerMoreTipsModalActionItems ===
 
-// Module 11845 (StrangerDangerMoreTipsModalActionItems)
+// Module 11847 (StrangerDangerMoreTipsModalActionItems)
 import util from "util" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import EyeSlashIcon2 from "EyeSlashIcon" /* 7054 */;
 import EyeIcon from "EyeIcon" /* 7056 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
-import DenyIcon from "DenyIcon" /* 11846 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11825 */;
+import DenyIcon from "DenyIcon" /* 11848 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
-const SafetyWarningTypes = fn(10761).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10763).SafetyWarningTypes;
 let jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/stranger_danger/native/components/StrangerDangerMoreTipsModalActionItems.tsx");

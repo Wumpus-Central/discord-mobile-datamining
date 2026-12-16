@@ -1,6 +1,6 @@
-// === Module 17744: UserSettingsText ===
+// === Module 17747: UserSettingsText ===
 
-// Module 17744 (UserSettingsText)
+// Module 17747 (UserSettingsText)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5138 */;

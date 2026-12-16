@@ -1,6 +1,6 @@
-// === Module 13451: CreateGuild ===
+// === Module 13453: CreateGuild ===
 
-// Module 13451 (CreateGuild)
+// Module 13453 (CreateGuild)
 import nativeDefault from "native" /* 575 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
 import noop from "module_19" /* 19 */;
@@ -59,7 +59,7 @@ export default function CreateGuild(arg0) {
   }
   obj4.children = customDescription;
   items1[1] = closure_7(isScreenReaderEnabled(5831).Text, obj4);
-  items1[2] = closure_7(ref(12465), { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon });
+  items1[2] = closure_7(ref(12467), { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon });
   const obj6 = { clearable: true, label: null, errorMessage: null, value: null, onChange: null, autoFocus: null, autoCorrect: false, returnKeyType: "done" };
   const intl3 = tmp4(1114).intl;
   obj6.label = intl3.string(isScreenReaderEnabled(1114).t.dBih7e);

@@ -14,10 +14,10 @@ import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 6006
 import VideoStreamStatsDefault from "VideoStreamStats" /* 6007 */;
 import combineFragmentVideoStatsDefault from "combineFragmentVideoStats" /* 6008 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6009 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15649 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15650 */;
-import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15655 */;
-import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15656 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15651 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15652 */;
+import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15657 */;
+import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15658 */;
 import ClipsStore from "ClipsStore" /* 2145 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5710 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
@@ -360,10 +360,10 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj2 = {};
-            const merged = Object.assign(self(15649)(desktopSource1));
+            const merged = Object.assign(self(15651)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj.track(constants.SOUNDSHARE_ATTACHED, obj2);
-            const tmp6 = self(15649);
+            const tmp6 = self(15651);
           }
         });
       }
@@ -394,14 +394,14 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj = {};
-            const merged = Object.assign(self(15649)(desktopSource1));
+            const merged = Object.assign(self(15651)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj3.track(constants.SOUNDSHARE_TRANSMITTING, obj);
             if (null != hookError.getHookError(constants2.SOUND)) {
               self(572).dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               const tmp13Result = self(572);
             }
-            const tmp16 = self(15649);
+            const tmp16 = self(15651);
           }
         });
       }

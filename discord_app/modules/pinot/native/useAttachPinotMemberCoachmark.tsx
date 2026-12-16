@@ -1,12 +1,12 @@
-// === Module 11889: useAttachPinotMemberCoachmark ===
+// === Module 11891: useAttachPinotMemberCoachmark ===
 
-// Module 11889 (useAttachPinotMemberCoachmark)
+// Module 11891 (useAttachPinotMemberCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3737 from "module_3737" /* 3737 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import ExperimentalWebIcon from "ExperimentalWebIcon" /* 11890 */;
-import PinotAnalytics from "PinotAnalytics" /* 11892 */;
+import ExperimentalWebIcon from "ExperimentalWebIcon" /* 11892 */;
+import PinotAnalytics from "PinotAnalytics" /* 11894 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

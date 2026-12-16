@@ -1,17 +1,17 @@
-// === Module 17463: QuestDockBountyHeader ===
+// === Module 17466: QuestDockBountyHeader ===
 
-// Module 17463 (QuestDockBountyHeader)
+// Module 17466 (QuestDockBountyHeader)
 import nativeDefault from "native" /* 575 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17348 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17351 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const QuestDockMode = fn(6176).QuestDockMode;
-const QuestDockConstants = fn(17329);
+const QuestDockConstants = fn(17332);
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: closure_6 } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

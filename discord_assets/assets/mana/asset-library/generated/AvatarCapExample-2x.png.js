@@ -1,6 +1,6 @@
-// === Module 18112: ? ===
+// === Module 18115: ? ===
 
-// Module 18112
+// Module 18115
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarCapExample-2x.png.js");

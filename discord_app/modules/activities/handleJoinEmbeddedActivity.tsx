@@ -1,6 +1,6 @@
-// === Module 12415: handleJoinEmbeddedActivity ===
+// === Module 12417: handleJoinEmbeddedActivity ===
 
-// Module 12415 (handleJoinEmbeddedActivity)
+// Module 12417 (handleJoinEmbeddedActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -59,7 +59,7 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
           closure_129_17 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

@@ -1,12 +1,12 @@
-// === Module 19243: useConjureDeepLinkAction ===
+// === Module 19236: useConjureDeepLinkAction ===
 
-// Module 19243 (useConjureDeepLinkAction)
+// Module 19236 (useConjureDeepLinkAction)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import conjureAppInServer from "conjureAppInServer" /* 7922 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10946 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 19244 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10948 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 19237 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;

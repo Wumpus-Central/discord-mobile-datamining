@@ -1,10 +1,10 @@
-// === Module 20484: ChannelResyncManager ===
+// === Module 20489: ChannelResyncManager ===
 
-// Module 20484 (ChannelResyncManager)
+// Module 20489 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9893 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9895 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

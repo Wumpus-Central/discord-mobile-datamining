@@ -10,8 +10,8 @@ import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /*
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5153 */;
 import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5160 */;
 import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5363 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10896 */;
-import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 16106 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10898 */;
+import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 16108 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -567,7 +567,7 @@ export function isTimeRecurringDismissibleContentDismissed(id, cooldownConfig) {
       }
     }
     if (undefined === tmp5) {
-      return { isDismissed: false, lastDismissedAtMs: "isArray" };
+      return { isDismissed: false, lastDismissedAtMs: "t" };
     } else {
       let flag = true;
       if (null != cooldownConfig) {

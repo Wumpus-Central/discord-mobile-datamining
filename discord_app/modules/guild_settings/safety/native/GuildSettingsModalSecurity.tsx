@@ -1,12 +1,12 @@
-// === Module 20897: GuildSettingsModalSecurity ===
+// === Module 20902: GuildSettingsModalSecurity ===
 
-// Module 20897 (GuildSettingsModalSecurity)
+// Module 20902 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
@@ -100,7 +100,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   const obj10 = { style: tmp.center, children: null };
   const obj11 = { source: null, style: null, resizeMode: "contain" };
   let obj2 = guildId(504);
-  obj11.source = stateFromStores(16922);
+  obj11.source = stateFromStores(16925);
   obj11.style = tmp.image;
   const items6 = [closure_12(stateFromStores(6027), obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: null };

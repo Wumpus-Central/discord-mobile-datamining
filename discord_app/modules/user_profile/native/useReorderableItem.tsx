@@ -1,14 +1,14 @@
-// === Module 15120: useReorderableItem ===
+// === Module 15122: useReorderableItem ===
 
-// Module 15120 (useReorderableItem)
+// Module 15122 (useReorderableItem)
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import timingPresets from "timingPresets" /* 6766 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import ReorderUtils from "ReorderUtils" /* 15117 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15121 */;
+import ReorderUtils from "ReorderUtils" /* 15119 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15123 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -437,7 +437,7 @@ export default function useReorderableItem(id) {
         let clampResult = _mod1660.clamp(index + num2, 0, value.length - 1);
         if (index >= 0) {
           if (index !== clampResult) {
-            const result = AccessibilityAnnouncer(15117);
+            const result = AccessibilityAnnouncer(15119);
             const moveItemResult = result.moveItem(value, index, clampResult);
             const result1 = _undefined4.set(moveItemResult);
             let tmp7 = onCommitOrder;

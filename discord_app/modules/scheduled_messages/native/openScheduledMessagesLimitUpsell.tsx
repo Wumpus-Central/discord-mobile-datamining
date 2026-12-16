@@ -1,8 +1,8 @@
-// === Module 10159: openScheduledMessagesLimitUpsell ===
+// === Module 10161: openScheduledMessagesLimitUpsell ===
 
-// Module 10159 (openScheduledMessagesLimitUpsell)
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10108 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10111 */;
+// Module 10161 (openScheduledMessagesLimitUpsell)
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10110 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/scheduled_messages/native/openScheduledMessagesLimitUpsell.tsx");

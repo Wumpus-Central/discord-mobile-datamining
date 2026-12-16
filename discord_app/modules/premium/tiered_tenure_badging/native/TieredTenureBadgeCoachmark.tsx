@@ -1,10 +1,10 @@
-// === Module 14927: TieredTenureBadgeCoachmark ===
+// === Module 14929: TieredTenureBadgeCoachmark ===
 
-// Module 14927 (TieredTenureBadgeCoachmark)
+// Module 14929 (TieredTenureBadgeCoachmark)
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5146 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14134 */;
+import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14136 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -58,7 +58,7 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     items1 = [];
   }
   let obj = tieredTenureBadgeData(7929);
-  const tmp5 = _slicedToArray(tieredTenureBadgeData(9797).useSelectedDismissibleContent(items1), 2);
+  const tmp5 = _slicedToArray(tieredTenureBadgeData(9799).useSelectedDismissibleContent(items1), 2);
   first = tmp5[0];
   dependencyMap = tmp7;
   const items2 = [tmp5[1], first, tieredTenureBadgeData];
@@ -83,7 +83,7 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     obj.buttonLabel = intl3.string(util.t.RzWDqY);
     return obj;
   }, items2);
-  const tmpResult3 = tieredTenureBadgeData(9797);
-  const coachmark = tieredTenureBadgeData(11635).useCoachmark(targetRef, memo);
+  const tmpResult3 = tieredTenureBadgeData(9799);
+  const coachmark = tieredTenureBadgeData(11637).useCoachmark(targetRef, memo);
   return null;
 };

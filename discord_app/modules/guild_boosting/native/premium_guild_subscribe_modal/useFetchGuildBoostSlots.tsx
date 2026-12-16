@@ -1,6 +1,6 @@
-// === Module 13701: useFetchGuildBoostSlots ===
+// === Module 13703: useFetchGuildBoostSlots ===
 
-// Module 13701 (useFetchGuildBoostSlots)
+// Module 13703 (useFetchGuildBoostSlots)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

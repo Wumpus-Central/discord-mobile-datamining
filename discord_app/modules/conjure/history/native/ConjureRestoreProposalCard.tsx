@@ -1,13 +1,13 @@
-// === Module 19590: ConjureRestoreProposalCard ===
+// === Module 19595: ConjureRestoreProposalCard ===
 
-// Module 19590 (ConjureRestoreProposalCard)
+// Module 19595 (ConjureRestoreProposalCard)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19229 */;
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 19269 */;
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 19217 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19297 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 9610: navigateToGameAnnouncement ===
+// === Module 9612: navigateToGameAnnouncement ===
 
-// Module 9610 (navigateToGameAnnouncement)
+// Module 9612 (navigateToGameAnnouncement)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5174 */;
 
@@ -43,7 +43,7 @@ let closure_8 = async function _navigateToGameAnnouncement(arg0) {
           let guild3;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

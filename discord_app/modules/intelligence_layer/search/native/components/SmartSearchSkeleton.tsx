@@ -1,14 +1,14 @@
-// === Module 19776: SmartSearchSkeleton ===
+// === Module 19781: SmartSearchSkeleton ===
 
-// Module 19776 (SmartSearchSkeleton)
+// Module 19781 (SmartSearchSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _modDef4675 from "module_4675" /* 4675 */;
-import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19764 */;
+import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19769 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const AILoaderConstants = fn(15579);
+const AILoaderConstants = fn(15581);
 ({ AI_LOADER_CYCLE_MS: hasOwnProperty, AI_LOADER_REDUCED_MOTION_CYCLE_MS: closure_6 } = AILoaderConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -60,7 +60,7 @@ export default noop.memo(function SmartSearchSkeleton(isCollapsed) {
   }, items);
   let obj = { style: tmp.block, children: null };
   let obj2 = { style: tmp.header, children: null };
-  const items1 = [closure_7(reducedMotion(15578).AILoader, { size: 12, color: "interactive-text-default" }), closure_7(reducedMotion(15582).AIShimmer, { text: memo, variant: "body-sm/semibold", color: "interactive-text-default", delay: memo1.shimmerDelayMs, initialDelay: memo1.shimmerInitialDelayMs, duration: memo1.shimmerDurationMs, style: tmp.label })];
+  const items1 = [closure_7(reducedMotion(15580).AILoader, { size: 12, color: "interactive-text-default" }), closure_7(reducedMotion(15584).AIShimmer, { text: memo, variant: "body-sm/semibold", color: "interactive-text-default", delay: memo1.shimmerDelayMs, initialDelay: memo1.shimmerInitialDelayMs, duration: memo1.shimmerDurationMs, style: tmp.label })];
   obj2.children = items1;
   const items2 = [closure_8(View, obj2), ];
   const obj4 = { style: tmp.skeletons, children: null };

@@ -1,6 +1,6 @@
-// === Module 10506: showMarketingMomentRewardScreen ===
+// === Module 10508: showMarketingMomentRewardScreen ===
 
-// Module 10506 (showMarketingMomentRewardScreen)
+// Module 10508 (showMarketingMomentRewardScreen)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;

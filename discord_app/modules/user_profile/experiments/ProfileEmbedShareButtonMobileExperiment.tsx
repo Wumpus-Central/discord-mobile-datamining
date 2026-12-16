@@ -1,6 +1,6 @@
-// === Module 15870: ProfileEmbedShareButtonMobileExperiment ===
+// === Module 15872: ProfileEmbedShareButtonMobileExperiment ===
 
-// Module 15870 (ProfileEmbedShareButtonMobileExperiment)
+// Module 15872 (ProfileEmbedShareButtonMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

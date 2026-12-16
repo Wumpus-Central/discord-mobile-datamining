@@ -1,27 +1,27 @@
-// === Module 20158: LaunchPadSearchResults ===
+// === Module 20163: LaunchPadSearchResults ===
 
-// Module 20158 (LaunchPadSearchResults)
+// Module 20163 (LaunchPadSearchResults)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import GuildIconDefault from "GuildIcon" /* 6778 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
-import sortByMatchScore from "sortByMatchScore" /* 9107 */;
-import RedesignCategory from "RedesignCategory" /* 18509 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19750 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19751 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19752 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19753 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20159 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20160 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20161 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 20162 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 20167 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20168 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20170 */;
+import transitionToGuild from "transitionToGuild" /* 9090 */;
+import sortByMatchScore from "sortByMatchScore" /* 9109 */;
+import RedesignCategory from "RedesignCategory" /* 18513 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19755 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19756 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19757 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19758 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20164 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20165 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 20166 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 20167 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 20172 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20173 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20175 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import GuildStore from "GuildStore" /* 5174 */;
 
 require = fn;

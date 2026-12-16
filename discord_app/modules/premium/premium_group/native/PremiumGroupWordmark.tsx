@@ -1,6 +1,6 @@
-// === Module 10229: PremiumGroupWordmark ===
+// === Module 10231: PremiumGroupWordmark ===
 
-// Module 10229 (PremiumGroupWordmark)
+// Module 10231 (PremiumGroupWordmark)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5822 */;
 import inlineStyles from "inlineStyles" /* 8181 */;

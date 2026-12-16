@@ -1,21 +1,21 @@
-// === Module 12506: GameOrganizationJoinOutcomeActionSheet ===
+// === Module 12508: GameOrganizationJoinOutcomeActionSheet ===
 
-// Module 12506 (GameOrganizationJoinOutcomeActionSheet)
+// Module 12508 (GameOrganizationJoinOutcomeActionSheet)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
-import PromoSheet from "PromoSheet" /* 10885 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12486 */;
-import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12488 */;
-import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12499 */;
+import PromoSheet from "PromoSheet" /* 10887 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12488 */;
+import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12490 */;
+import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12501 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function hideSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(React4);
 }
-const GameOrganizationInviteConstants = fn(11665);
+const GameOrganizationInviteConstants = fn(11667);
 ({ GameOrganizationInviteJoinImpressionSteps: c3, GAME_ORGANIZATION_JOIN_OUTCOME_ACTION_SHEET_KEY: closure_4 } = GameOrganizationInviteConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);

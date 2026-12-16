@@ -1,10 +1,10 @@
-// === Module 13452: GuildDirectoryRow ===
+// === Module 13454: GuildDirectoryRow ===
 
-// Module 13452 (GuildDirectoryRow)
+// Module 13454 (GuildDirectoryRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import GuildIconDefault from "GuildIcon" /* 6778 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13430 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13432 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

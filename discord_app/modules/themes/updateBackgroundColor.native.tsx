@@ -1,6 +1,6 @@
-// === Module 16200: updateBackgroundColor ===
+// === Module 16202: updateBackgroundColor ===
 
-// Module 16200 (updateBackgroundColor)
+// Module 16202 (updateBackgroundColor)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/updateBackgroundColor.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 18294: NotifyFriendsOnCustomStatusUpdateExperiment ===
+// === Module 18298: NotifyFriendsOnCustomStatusUpdateExperiment ===
 
-// Module 18294 (NotifyFriendsOnCustomStatusUpdateExperiment)
+// Module 18298 (NotifyFriendsOnCustomStatusUpdateExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

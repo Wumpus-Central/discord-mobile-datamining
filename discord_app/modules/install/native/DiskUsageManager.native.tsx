@@ -1,11 +1,11 @@
-// === Module 17862: DiskUsageManager ===
+// === Module 17865: DiskUsageManager ===
 
-// Module 17862 (DiskUsageManager)
+// Module 17865 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import NativeClientInfoModule from "NativeClientInfoModule" /* 1360 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11153 */;
-import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17863 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11155 */;
+import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17866 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1390 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;

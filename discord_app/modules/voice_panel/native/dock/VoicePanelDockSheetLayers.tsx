@@ -1,13 +1,13 @@
-// === Module 20268: VoicePanelDockSheetLayers ===
+// === Module 20273: VoicePanelDockSheetLayers ===
 
-// Module 20268 (VoicePanelDockSheetLayers)
+// Module 20273 (VoicePanelDockSheetLayers)
 import native from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import Portal from "Portal" /* 5903 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8998 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18928 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20269 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18933 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20274 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1660 = _mod1660;
@@ -15,7 +15,7 @@ const _modDef1660 = _mod1660;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const VoicePanelDockSlotStore = fn(13536);
+const VoicePanelDockSlotStore = fn(13538);
 ({ VoicePanelDockHiddenContext: hasOwnProperty, useShareVoicePanelDockState: closure_6 } = VoicePanelDockSlotStore);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);

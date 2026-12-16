@@ -1,13 +1,13 @@
-// === Module 19832: useAutoSearchMembersTab ===
+// === Module 19837: useAutoSearchMembersTab ===
 
-// Module 19832 (useAutoSearchMembersTab)
+// Module 19837 (useAutoSearchMembersTab)
 import apply from "apply" /* 12 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12028 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12030 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12043 */;
+import SearchQueryStore from "SearchQueryStore" /* 12045 */;
 
 require = fn;
-let closure_5 = fn(12045).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
+let closure_5 = fn(12047).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
 const SearchTypes = fn(1071).SearchTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoSearchMembersTab.tsx");
@@ -20,7 +20,7 @@ export function useAutoSearchMembersTab(searchContext, arg1) {
     if (!closure_1) {
       const debounceResult = apply.debounce((searchQueryString) => {
         if (!autocompleteVisible.isAutocompleteVisible(searchContext)) {
-          const guildIdFromSearchContext = closure_0(12036).getGuildIdFromSearchContext(searchContext);
+          const guildIdFromSearchContext = closure_0(12038).getGuildIdFromSearchContext(searchContext);
           if (null != guildIdFromSearchContext) {
             const channelIds = autocompleteVisible.getChannelIds(searchContext);
             let tmp8 = null;
@@ -38,10 +38,10 @@ export function useAutoSearchMembersTab(searchContext, arg1) {
               tmp12 = tmp8;
             }
             obj4.threadId = tmp12;
-            closure_1(12059).searchGuildMemberTab(obj4);
-            const obj3 = closure_1(12059);
+            closure_1(12061).searchGuildMemberTab(obj4);
+            const obj3 = closure_1(12061);
           }
-          const obj2 = closure_0(12036);
+          const obj2 = closure_0(12038);
         }
       }, closure_5);
       return SearchPlatformUtilsDefault.subscribeTextInputValue(closure_0, debounceResult);
@@ -49,6 +49,6 @@ export function useAutoSearchMembersTab(searchContext, arg1) {
   }, items);
   const items1 = [searchContext];
   const effect1 = noop.useEffect(() => () => {
-    const result = closure_1(12059).cleanupGuildMemberTab(searchContext);
+    const result = closure_1(12061).cleanupGuildMemberTab(searchContext);
   }, items1);
 }

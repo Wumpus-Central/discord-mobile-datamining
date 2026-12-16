@@ -1,6 +1,6 @@
-// === Module 15645: ChannelAnimationConstants ===
+// === Module 15647: ChannelAnimationConstants ===
 
-// Module 15645 (ChannelAnimationConstants)
+// Module 15647 (ChannelAnimationConstants)
 import spring_spring from "spring/spring" /* 5842 */;
 import size from "module_2" /* 2 */;
 

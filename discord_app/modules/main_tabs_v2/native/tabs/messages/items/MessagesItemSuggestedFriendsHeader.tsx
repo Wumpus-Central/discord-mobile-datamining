@@ -1,11 +1,11 @@
-// === Module 18501: MessagesItemSuggestedFriendsHeader ===
+// === Module 18505: MessagesItemSuggestedFriendsHeader ===
 
-// Module 18501 (MessagesItemSuggestedFriendsHeader)
+// Module 18505 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

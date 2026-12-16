@@ -1,13 +1,17 @@
 // === Module 8967: UserProfileBanner ===
 
 // Module 8967 (UserProfileBanner)
+import util from "util" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import Pressables from "Pressables" /* 6936 */;
+import GifTagDefault from "GifTag" /* 8661 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8968 */;
 import BannerDefault from "Banner" /* 8975 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const require = globalThis.__r;
-
-const require = fn;
+require = fn;
 const View = fn(17).View;
 const BANNER_HEIGHT = fn(1071).BANNER_HEIGHT;
 const jsxProd = fn(21);
@@ -17,41 +21,30 @@ let closure_9 = createStyles.createStyles({ bannerContainer: { position: "relati
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileBanner.tsx");
 
-export default function UserProfileBanner(displayProfile) {
-  displayProfile = displayProfile.displayProfile;
-  ({ style: importDefault, bannerSafeArea } = displayProfile);
+export default function UserProfileBanner(user) {
+  ({ displayProfile, style, bannerSafeArea } = user);
   if (bannerSafeArea === undefined) {
     bannerSafeArea = 0;
   }
-  let bannerHeight = displayProfile.bannerHeight;
+  let bannerHeight = user.bannerHeight;
   if (bannerHeight === undefined) {
-    bannerHeight = backgroundColor;
+    bannerHeight = BANNER_HEIGHT;
   }
-  ({ pendingBanner, pendingAccentColor: noop, pendingThemeColors: View, disableInteraction, pendingAvatarSrc } = displayProfile);
+  ({ pendingBanner, disableInteraction, pendingAvatarSrc, pendingAccentColor, pendingThemeColors } = user);
   if (disableInteraction === undefined) {
     disableInteraction = false;
   }
-  closure_8 = undefined;
-  let source;
-  const tmp = source();
-  const GifAutoPlay = displayProfile(bannerSafeArea[6]).GifAutoPlay;
+  first = undefined;
+  closure_1 = undefined;
+  const tmp = closure_9();
+  const GifAutoPlay = UserSettings.GifAutoPlay;
   const setting = GifAutoPlay.useSetting();
-  const tmp5 = bannerHeight(noop.useState(false), 2);
-  backgroundColor = tmp5[0];
-  closure_7 = tmp5[1];
+  [first, closure_1] = noop.useState(false);
   let tmp7 = setting;
   if (!setting) {
-    tmp7 = backgroundColor;
+    tmp7 = first;
   }
-  let obj = { user: displayProfile.user, guildId: null, pendingAvatarSrc: null, displayProfile: null };
-  let guildId;
-  if (displayProfile != null) {
-    guildId = displayProfile.guildId;
-  }
-  obj.guildId = guildId;
-  obj.pendingAvatarSrc = pendingAvatarSrc;
-  obj.displayProfile = displayProfile;
-  closure_8 = displayProfile(bannerSafeArea[7]).useUserProfileBannerBackgroundColor(obj);
+  const userProfileBannerColor = profile_customization_ProfileCustomizationUtils.useUserProfileBannerColor({ user: user.user, displayProfile, pendingAvatarSrc, pendingAccentColor, pendingThemeColors });
   if (undefined !== pendingBanner) {
     let previewBanner;
     if (displayProfile != null) {
@@ -59,71 +52,52 @@ export default function UserProfileBanner(displayProfile) {
     }
     let bannerURL = previewBanner;
   } else if (displayProfile != null) {
-    const obj2 = { canAnimate: tmp7, size: 600 };
-    bannerURL = displayProfile.getBannerURL(obj2);
+    const obj = { canAnimate: tmp7, size: 600 };
+    bannerURL = displayProfile.getBannerURL(obj);
   }
-  source = null;
+  let source = null;
   if (null != bannerURL) {
-    source = tmp2(tmp3[8]).makeSource(bannerURL);
-    const tmp2Result3 = tmp2(tmp3[8]);
+    source = AvatarUtils.makeSource(bannerURL);
+    const tmp2Result3 = AvatarUtils;
   }
-  function renderBanner() {
-    const obj = { style, bannerSource: source, backgroundColor: null, bannerSafeArea: null, bannerHeight: null };
-    backgroundColor = undefined;
-    if (View != null) {
-      backgroundColor = View[0];
-    }
-    if (backgroundColor == null) {
-      backgroundColor = noop;
-    }
-    if (backgroundColor == null) {
-      let primaryColor;
-      if (displayProfile != null) {
-        primaryColor = displayProfile.primaryColor;
-      }
-      backgroundColor = primaryColor;
-    }
-    if (backgroundColor == null) {
-      backgroundColor = closure_8;
-    }
-    obj.backgroundColor = backgroundColor;
-    obj.bannerSafeArea = bannerSafeArea;
-    obj.bannerHeight = bannerHeight;
-    let banner;
-    if (displayProfile != null) {
-      banner = displayProfile.banner;
-    }
-    return metroImportDefault(BannerDefault, obj, banner);
-  }
-  const tmp2Result = displayProfile(bannerSafeArea[7]);
-  const obj3 = { style: tmp.bannerContainer, children: null };
+  const tmp2Result = profile_customization_ProfileCustomizationUtils;
+  const obj2 = { style: tmp.bannerContainer, children: null };
   if (tmp2Result4.isAnimatedImageURL(bannerURL)) {
     if (!setting) {
       if (!disableInteraction) {
-        const obj4 = {
+        const obj3 = {
           onPress: function handleToggleAnimation() {
-                  closure_7(!first);
+                  closure_1(!first);
                 },
           accessibilityRole: "button",
           accessibilityLabel: null,
           children: null
         };
-        const intl = tmp2(tmp3[11]).intl;
-        obj4.accessibilityLabel = intl.string(tmp2(tmp3[11]).t["3fzj/l"]);
-        items = [renderBanner(), ];
-        let tmp12Result = null;
+        const intl = util.intl;
+        obj3.accessibilityLabel = intl.string(util.t["3fzj/l"]);
+        const obj4 = { style, bannerSource: source, backgroundColor: userProfileBannerColor, bannerSafeArea, bannerHeight };
+        let banner;
+        if (displayProfile != null) {
+          banner = displayProfile.banner;
+        }
+        items = [metroImportDefault(BannerDefault, obj4, banner), ];
+        let tmp14Result = null;
         if (!tmp7) {
           const obj5 = { style: tmp.gifTag };
-          tmp12Result = tmp12(require("GifTag"), obj5);
+          tmp14Result = metroImportDefault(GifTagDefault, obj5);
         }
-        items[1] = tmp12Result;
-        obj4.children = items;
-        let renderBannerResult = closure_8(tmp2(tmp3[10]).PressableOpacity, obj4);
+        items[1] = tmp14Result;
+        obj3.children = items;
+        let tmp14Result1 = React5(Pressables.PressableOpacity, obj3);
       }
-      obj3.children = renderBannerResult;
-      return tmp12(tmp13, obj3);
+      obj2.children = tmp14Result1;
+      return metroImportDefault(tmp15, obj2);
     }
   }
-  renderBannerResult = renderBanner();
-  tmp2Result4 = displayProfile(bannerSafeArea[8]);
+  let banner1;
+  tmp2Result4 = AvatarUtils;
+  if (displayProfile != null) {
+    banner1 = displayProfile.banner;
+  }
+  tmp14Result1 = metroImportDefault(BannerDefault, { style, bannerSource: source, backgroundColor: userProfileBannerColor, bannerSafeArea, bannerHeight }, banner1);
 };

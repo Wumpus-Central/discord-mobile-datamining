@@ -1,6 +1,6 @@
-// === Module 9237: EntityUtils ===
+// === Module 9239: EntityUtils ===
 
-// Module 9237 (EntityUtils)
+// Module 9239 (EntityUtils)
 import ChannelStore from "ChannelStore" /* 5162 */;
 
 const GuildScheduledEventsConstants = fn(5167);

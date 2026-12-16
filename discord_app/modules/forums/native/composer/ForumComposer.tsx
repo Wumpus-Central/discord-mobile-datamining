@@ -1,6 +1,6 @@
-// === Module 11144: ForumComposer ===
+// === Module 11146: ForumComposer ===
 
-// Module 11144 (ForumComposer)
+// Module 11146 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -17,13 +17,13 @@ import Tracking from "Tracking" /* 8353 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
 import MessageParser from "MessageParser" /* 8725 */;
 import TagIcon from "TagIcon" /* 8950 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
-import useFocusHandlers from "useFocusHandlers" /* 11165 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11173 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11177 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11558 */;
-import ImageCarouselDefault from "ImageCarousel" /* 11563 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11571 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9291 */;
+import useFocusHandlers from "useFocusHandlers" /* 11167 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11175 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11179 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11560 */;
+import ImageCarouselDefault from "ImageCarousel" /* 11565 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11573 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -33,7 +33,7 @@ import DraftStore from "DraftStore" /* 8354 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SlowmodeStore from "SlowmodeStore" /* 10063 */;
+import SlowmodeStore from "SlowmodeStore" /* 10065 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
 import UserStore from "UserStore" /* 1390 */;
 
@@ -148,18 +148,18 @@ function ActionBar(channel) {
           }
           tmp4 = closure_1_7 !== channel(1633).KeyboardTypes.SYSTEM && closure_1_7 !== channel(1633).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11612, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11614, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
       tmp10 = closure_29(tmp2(7991).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(11165).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(11167).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = { accessibilityLabel: null, style: null, IconComponent: null, onPress: null, foregroundRipple: true };
       const intl3 = tmp2(1114).intl;
       obj7.accessibilityLabel = intl3.string(tmp2(1114).t.iZ7Mz9);
       obj7.style = tmp.actionButton;
-      obj7.IconComponent = tmp2(9605).ReactionIcon;
+      obj7.IconComponent = tmp2(9607).ReactionIcon;
       obj7.onPress = onShowExpressionPicker;
       tmp18 = closure_29(tmp2(7991).HeaderActionButton, obj7);
     }
@@ -199,7 +199,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11610).KeyboardIcon;
+      let ImageIcon = tmp2(11612).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6882).ImageIcon;
     }
@@ -220,7 +220,7 @@ function ActionBar(channel) {
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_6, Pressable: metroImportDefault, StyleSheet, Text: closure_8, View: closure_9 } = get_ActivityIndicator);
 const DraftType = fn(8354).DraftType;
-const SlowmodeType = fn(10063).SlowmodeType;
+const SlowmodeType = fn(10065).SlowmodeType;
 let Constants = fn(1071);
 ({ AbortCodes: closure_21, MAX_CHANNEL_NAME_LENGTH: closure_22, Permissions: closure_23 } = Constants);
 const ChannelFlags = fn(5168).ChannelFlags;
@@ -679,7 +679,7 @@ export default function ForumComposer(parentChannel) {
             let content;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === tmp8) {

@@ -1,8 +1,8 @@
-// === Module 12014: ChatManager ===
+// === Module 12016: ChatManager ===
 
-// Module 12014 (ChatManager)
+// Module 12016 (ChatManager)
 import _modDef1347 from "module_1347" /* 1347 */;
-import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 12015 */;
+import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 12017 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8492 */;
 import size from "module_2" /* 2 */;
 

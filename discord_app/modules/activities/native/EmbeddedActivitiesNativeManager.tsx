@@ -1,6 +1,6 @@
-// === Module 16605: EmbeddedActivitiesNativeManager ===
+// === Module 16607: EmbeddedActivitiesNativeManager ===
 
-// Module 16605 (EmbeddedActivitiesNativeManager)
+// Module 16607 (EmbeddedActivitiesNativeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
@@ -10,13 +10,13 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5724 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import ChatInputUtils from "ChatInputUtils" /* 5896 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10047 */;
-import activityWebViewController from "activityWebViewController" /* 14430 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16606 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10049 */;
+import activityWebViewController from "activityWebViewController" /* 14432 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16608 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16607 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16609 */;
 
 require = fn;
 const Constants = fn(1071);

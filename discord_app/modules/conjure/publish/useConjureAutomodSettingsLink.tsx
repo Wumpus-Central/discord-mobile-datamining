@@ -1,9 +1,9 @@
-// === Module 19484: useConjureAutomodSettingsLink ===
+// === Module 19489: useConjureAutomodSettingsLink ===
 
-// Module 19484 (useConjureAutomodSettingsLink)
+// Module 19489 (useConjureAutomodSettingsLink)
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
-import openConjureDestination from "openConjureDestination" /* 10908 */;
+import openConjureDestination from "openConjureDestination" /* 10910 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

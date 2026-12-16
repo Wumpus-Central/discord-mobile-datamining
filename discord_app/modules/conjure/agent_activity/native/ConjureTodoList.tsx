@@ -1,13 +1,13 @@
-// === Module 19537: ConjureTodoList ===
+// === Module 19542: ConjureTodoList ===
 
-// Module 19537 (ConjureTodoList)
+// Module 19542 (ConjureTodoList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import ConjureTodoState from "ConjureTodoState" /* 19408 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 19427 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19450 */;
+import ConjureTodoState from "ConjureTodoState" /* 19413 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 19432 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19455 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -160,8 +160,8 @@ export default function ConjureTodoList(announceProgress) {
   noop = undefined;
   const tmp = closure_8();
   dependencyMap = tmp;
-  let obj = agents(19408);
-  ({ completed, total } = agents(19408).todoProgress(todos));
+  let obj = agents(19413);
+  ({ completed, total } = agents(19413).todoProgress(todos));
   items = [agents];
   noop = noop.useMemo(() => {
     items = agents;
@@ -174,7 +174,7 @@ export default function ConjureTodoList(announceProgress) {
     return null;
   }
   const intl = agents(1114).intl;
-  const todoProgressResult = agents(19408).todoProgress(todos);
+  const todoProgressResult = agents(19413).todoProgress(todos);
   const intl2 = agents(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(flag2(4451)["P/I+JW"], { completed, total });
   let obj2 = { title: null, meta: null, showHeader: null, superseded: null, expanded: null, onToggleExpanded: null, children: null };
@@ -188,7 +188,7 @@ export default function ConjureTodoList(announceProgress) {
       str = "polite";
     }
   }
-  obj2.meta = closure_6(agents(19538).ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult });
+  obj2.meta = closure_6(agents(19543).ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult });
   obj2.showHeader = total > 0;
   obj2.superseded = flag3;
   obj2.expanded = flag4;
@@ -239,5 +239,5 @@ export default function ConjureTodoList(announceProgress) {
   items1[1] = tmp10Result;
   obj3.children = items1;
   obj2.children = closure_7(closure_5, obj3);
-  return closure_6(flag2(19538), obj2);
+  return closure_6(flag2(19543), obj2);
 };

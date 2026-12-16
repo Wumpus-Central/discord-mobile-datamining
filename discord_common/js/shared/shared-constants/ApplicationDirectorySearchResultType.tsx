@@ -1,6 +1,6 @@
-// === Module 13236: ApplicationDirectorySearchResultType ===
+// === Module 13238: ApplicationDirectorySearchResultType ===
 
-// Module 13236 (ApplicationDirectorySearchResultType)
+// Module 13238 (ApplicationDirectorySearchResultType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationDirectorySearchResultType.tsx");

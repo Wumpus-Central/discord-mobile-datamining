@@ -1,16 +1,16 @@
-// === Module 14217: PremiumFeaturesCarouselSection ===
+// === Module 14219: PremiumFeaturesCarouselSection ===
 
-// Module 14217 (PremiumFeaturesCarouselSection)
+// Module 14219 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14218 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14221 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14224 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14227 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14220 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14223 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14226 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14229 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -137,7 +137,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp7
       };
-      let tmp19 = closure_10(currentIndex(10592), obj3);
+      let tmp19 = closure_10(currentIndex(10594), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };

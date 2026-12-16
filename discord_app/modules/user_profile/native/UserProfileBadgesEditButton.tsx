@@ -1,14 +1,14 @@
-// === Module 16733: UserProfileBadgesEditButton ===
+// === Module 16736: UserProfileBadgesEditButton ===
 
-// Module 16733 (UserProfileBadgesEditButton)
+// Module 16736 (UserProfileBadgesEditButton)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14095 */;
-import BadgeUtils from "BadgeUtils" /* 14097 */;
-import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16734 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14097 */;
+import BadgeUtils from "BadgeUtils" /* 14099 */;
+import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16737 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10524 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10526 */;
 
 const require = globalThis.__r;
 

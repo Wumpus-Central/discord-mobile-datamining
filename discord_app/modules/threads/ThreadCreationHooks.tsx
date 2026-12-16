@@ -1,14 +1,14 @@
-// === Module 10062: ThreadCreationHooks ===
+// === Module 10064: ThreadCreationHooks ===
 
-// Module 10062 (ThreadCreationHooks)
+// Module 10064 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import ThreadHooks from "ThreadHooks" /* 7845 */;
 import MessageParserDefault from "MessageParser" /* 8725 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9291 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9198 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9200 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import MessageStore from "MessageStore" /* 6238 */;
@@ -415,7 +415,7 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
   })();
 };
 const DraftType = fn(8354).DraftType;
-const SlowmodeType = fn(10063).SlowmodeType;
+const SlowmodeType = fn(10065).SlowmodeType;
 const ThreadConstants = fn(1113);
 ({ FORUM_POST_CREATION_AUTOMOD_ERRORS: closure_12, FORUM_POST_CREATION_UPLOAD_ERRORS: map1 } = ThreadConstants);
 const Constants = fn(1071);

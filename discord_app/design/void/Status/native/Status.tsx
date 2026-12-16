@@ -1,21 +1,21 @@
-// === Module 16221: Status ===
+// === Module 16223: Status ===
 
-// Module 16221 (Status)
+// Module 16223 (Status)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import EllipsisDefault from "Ellipsis" /* 16207 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 16219 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16220 */;
-import _modDef16222 from "module_16222" /* 16222 */;
-import _modDef16223 from "module_16223" /* 16223 */;
+import EllipsisDefault from "Ellipsis" /* 16209 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 16221 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16222 */;
 import _modDef16224 from "module_16224" /* 16224 */;
 import _modDef16225 from "module_16225" /* 16225 */;
 import _modDef16226 from "module_16226" /* 16226 */;
 import _modDef16227 from "module_16227" /* 16227 */;
 import _modDef16228 from "module_16228" /* 16228 */;
-import useFlashListAnimationDisabler from "useFlashListAnimationDisabler" /* 16229 */;
+import _modDef16229 from "module_16229" /* 16229 */;
+import _modDef16230 from "module_16230" /* 16230 */;
+import useFlashListAnimationDisabler from "useFlashListAnimationDisabler" /* 16231 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ require = fn;
 const View = fn(17).View;
 const STATUS_PADDING = fn(1190).STATUS_PADDING;
 const StatusTypes = fn(1071).StatusTypes;
-const ChannelAnimationConstants = fn(15645);
+const ChannelAnimationConstants = fn(15647);
 ({ TYPING_ENTERING: metroImportDefault, TYPING_EXITING: closure_8, CHANNEL_SPRING_CONFIG: closure_9 } = ChannelAnimationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -85,23 +85,23 @@ export default function Status(isMobileOnline) {
   const obj2 = { style: closure_12().statusIcon, source: null, resizeMode: "stretch" };
   const tmp = closure_12();
   if (streaming) {
-    let tmp4Result = _modDef16222;
+    let tmp4Result = _modDef16224;
   } else if (flag2) {
-    tmp4Result = _modDef16223;
-  } else if (flag) {
-    tmp4Result = _modDef16224;
-  } else if (StatusTypes.IDLE === status) {
     tmp4Result = _modDef16225;
-  } else if (StatusTypes.DND === status) {
+  } else if (flag) {
     tmp4Result = _modDef16226;
+  } else if (StatusTypes.IDLE === status) {
+    tmp4Result = _modDef16227;
+  } else if (StatusTypes.DND === status) {
+    tmp4Result = _modDef16228;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp4Result = _modDef16228;
+        tmp4Result = _modDef16230;
       }
     }
-    tmp4Result = _modDef16227;
+    tmp4Result = _modDef16229;
   }
   obj2.source = tmp4Result;
   obj.children = refs(FastImageDefault, obj2);
@@ -212,23 +212,23 @@ export function StatusWithTyping(status) {
   const obj6 = { style: tmp.statusIcon, source: null, resizeMode: "stretch" };
   const tmp5Result4 = _mod1660;
   if (streaming) {
-    let tmp3Result2 = _modDef16222;
+    let tmp3Result2 = _modDef16224;
   } else if (flag2) {
-    tmp3Result2 = _modDef16223;
-  } else if (flag) {
-    tmp3Result2 = _modDef16224;
-  } else if (StatusTypes.IDLE === status) {
     tmp3Result2 = _modDef16225;
-  } else if (StatusTypes.DND === status) {
+  } else if (flag) {
     tmp3Result2 = _modDef16226;
+  } else if (StatusTypes.IDLE === status) {
+    tmp3Result2 = _modDef16227;
+  } else if (StatusTypes.DND === status) {
+    tmp3Result2 = _modDef16228;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp3Result2 = _modDef16228;
+        tmp3Result2 = _modDef16230;
       }
     }
-    tmp3Result2 = _modDef16227;
+    tmp3Result2 = _modDef16229;
   }
   obj6.source = tmp3Result2;
   obj5.children = refs(FastImageDefault, obj6);

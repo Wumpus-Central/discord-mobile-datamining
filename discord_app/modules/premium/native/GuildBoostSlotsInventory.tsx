@@ -1,6 +1,6 @@
-// === Module 14259: GuildBoostSlotsInventory ===
+// === Module 14261: GuildBoostSlotsInventory ===
 
-// Module 14259 (GuildBoostSlotsInventory)
+// Module 14261 (GuildBoostSlotsInventory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
@@ -12,8 +12,8 @@ import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 
 import useCountdownDefault from "useCountdown" /* 6121 */;
 import BoostingActionCreators from "BoostingActionCreators" /* 6163 */;
 import GuildIcon from "GuildIcon" /* 6778 */;
-import _modDef14260 from "module_14260" /* 14260 */;
-import SubscriptionPlaceholderPattern from "SubscriptionPlaceholderPattern" /* 14261 */;
+import _modDef14262 from "module_14262" /* 14262 */;
+import SubscriptionPlaceholderPattern from "SubscriptionPlaceholderPattern" /* 14263 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import GuildStore from "GuildStore" /* 5174 */;
@@ -195,7 +195,7 @@ function BoostedGuildInfo(guild) {
     const items1 = [refs(Text_Text.Text, obj5), ];
     const obj6 = { style: tmp.guildInfoRowBottom, children: null };
     const obj7 = { source: null, style: null };
-    obj7.source = _modDef14260;
+    obj7.source = _modDef14262;
     obj7.style = tmp.guildInfoRowIcon;
     const items2 = [refs(FastImageDefault, obj7), ];
     const obj8 = { style: tmp.guildInfoSubscriptionCount, variant: "body-xs/semibold", color: "interactive-text-active", children: null };
@@ -250,7 +250,7 @@ function BoostedGuild(arg0) {
     tmp11Result = closure_10(View, obj8);
   }
   items3[1] = tmp11Result;
-  items3[2] = closure_10(guildBoostSlots(14265), { guild: stateFromStores, theme: stateFromStores1 });
+  items3[2] = closure_10(guildBoostSlots(14267), { guild: stateFromStores, theme: stateFromStores1 });
   obj6.children = items3;
   const items4 = [closure_11(View, obj6), closure_10(BoostedGuildInfo, { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length })];
   obj5.children = items4;

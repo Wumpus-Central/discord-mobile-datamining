@@ -1,6 +1,6 @@
-// === Module 12035: isSupportedSearchContext ===
+// === Module 12037: isSupportedSearchContext ===
 
-// Module 12035 (isSupportedSearchContext)
+// Module 12037 (isSupportedSearchContext)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5519 */;
 import size from "module_2" /* 2 */;

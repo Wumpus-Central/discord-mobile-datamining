@@ -1,6 +1,6 @@
-// === Module 14796: VoiceChannelHeader ===
+// === Module 14798: VoiceChannelHeader ===
 
-// Module 14796 (VoiceChannelHeader)
+// Module 14798 (VoiceChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,13 +8,13 @@ import Text_Text from "Text/Text" /* 5831 */;
 import useChannelNameDefault from "useChannelName" /* 5927 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6857 */;
 import Pressables from "Pressables" /* 6936 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
-import _modDef10975 from "module_10975" /* 10975 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12307 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14540 */;
-import CallStateHooks from "CallStateHooks" /* 14797 */;
-import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14798 */;
-import OngoingCallTimerDefault from "OngoingCallTimer" /* 14799 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
+import _modDef10977 from "module_10977" /* 10977 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12309 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14542 */;
+import CallStateHooks from "CallStateHooks" /* 14799 */;
+import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14800 */;
+import OngoingCallTimerDefault from "OngoingCallTimer" /* 14801 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import GuildStore from "GuildStore" /* 5174 */;
@@ -148,7 +148,7 @@ class VoiceChannelHeader {
   }
 }
 function AddMemberButton(onPress) {
-  const obj = { onPress: onPress.onPress, iconSource: _modDef10975, iconStyle: closure_12().icons, accessibilityLabel: null };
+  const obj = { onPress: onPress.onPress, iconSource: _modDef10977, iconStyle: closure_12().icons, accessibilityLabel: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t["6Qgrev"]);
   return refs(IconButton, obj);

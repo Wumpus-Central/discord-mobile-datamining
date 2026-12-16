@@ -1,18 +1,18 @@
-// === Module 13260: application_view/Header ===
+// === Module 13262: application_view/Header ===
 
-// Module 13260 (application_view/Header)
+// Module 13262 (application_view/Header)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef1660 from "module_1660" /* 1660 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import useAvatarColorDefault from "useAvatarColor" /* 8778 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12400 */;
-import AppLauncherBackButtonDefault from "AppLauncherBackButton" /* 13261 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13262 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12402 */;
+import AppLauncherBackButtonDefault from "AppLauncherBackButton" /* 13263 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13264 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
-import AppLauncherStore from "AppLauncherStore" /* 12401 */;
+import AppLauncherStore from "AppLauncherStore" /* 12403 */;
 
 const require = globalThis.__r;
 
@@ -56,8 +56,8 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    appLauncherIconSource = tmp(13170).getAppLauncherIconSource(application);
-    const tmpResult = tmp(13170);
+    appLauncherIconSource = tmp(13172).getAppLauncherIconSource(application);
+    const tmpResult = tmp(13172);
   }
   let obj = require("initialize");
   let str = require("useToken").useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
@@ -76,7 +76,7 @@ export default function Header(application) {
   const tmp6Result = useAvatarColorDefault(tmp7, str);
   if (null != appLauncherIconSource) {
     let obj2 = { iconSource: appLauncherIconSource, iconBorderRadius: xl, iconSize: 72 };
-    let tmp12 = closure_7(tmp5(13175), obj2);
+    let tmp12 = closure_7(tmp5(13177), obj2);
     let tmp13 = closure_7;
   } else {
     let obj3 = { style: tmp3.loadingIcon };
@@ -186,8 +186,8 @@ export default function Header(application) {
   let str2 = "";
   const animatedStyle3 = require("module_1660").useAnimatedStyle(HeaderTsx4);
   if (null != application) {
-    str2 = tmp(12400).getSectionName(application);
-    const tmpResult14 = tmp(12400);
+    str2 = tmp(12402).getSectionName(application);
+    const tmpResult14 = tmp(12402);
   }
   let result = null != application;
   if (result) {
@@ -258,11 +258,11 @@ export default function Header(application) {
       obj11.accessibilityLabel = intl.string(tmp(1114).t.XWDihq);
       const items15 = [tmp13(tmp(8178).IconButton, obj11), ];
       const obj12 = { application, onAddAppMenuClick };
-      items15[1] = tmp13(tmp5(13263), obj12);
+      items15[1] = tmp13(tmp5(13265), obj12);
       obj10.children = items15;
       tmp38Result = closure_8(tmp39, obj10);
     }
-    tmpResult16 = tmp(12400);
+    tmpResult16 = tmp(12402);
   }
   items11[2] = tmp38Result;
   obj4.children = items11;

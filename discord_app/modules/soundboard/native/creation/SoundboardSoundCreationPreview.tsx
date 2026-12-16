@@ -1,12 +1,12 @@
-// === Module 20842: SoundboardSoundCreationPreview ===
+// === Module 20847: SoundboardSoundCreationPreview ===
 
-// Module 20842 (SoundboardSoundCreationPreview)
+// Module 20847 (SoundboardSoundCreationPreview)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import useToken from "useToken" /* 5822 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import _modDef9035 from "module_9035" /* 9035 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20843 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20848 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -59,8 +59,8 @@ let size = { width: fn(5850).SMALL_BUTTON_HEIGHT, height: fn(5850).SMALL_BUTTON_
 obj2.playButton = size;
 obj2.playButtonDisabled = { opacity: 0.5 };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16 };
-obj2.waveformCard = { flex: 1, borderRadius: fn(20843).OUTER_RADIUS, paddingVertical: fn(20843).TOP_BORDER_WIDTH, paddingHorizontal: fn(20843).SIDE_BORDER_WIDTH };
-let obj4 = { flex: 1, borderRadius: fn(20843).OUTER_RADIUS, paddingVertical: fn(20843).TOP_BORDER_WIDTH, paddingHorizontal: fn(20843).SIDE_BORDER_WIDTH };
+obj2.waveformCard = { flex: 1, borderRadius: fn(20848).OUTER_RADIUS, paddingVertical: fn(20848).TOP_BORDER_WIDTH, paddingHorizontal: fn(20848).SIDE_BORDER_WIDTH };
+let obj4 = { flex: 1, borderRadius: fn(20848).OUTER_RADIUS, paddingVertical: fn(20848).TOP_BORDER_WIDTH, paddingHorizontal: fn(20848).SIDE_BORDER_WIDTH };
 obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
 const size1 = { position: "absolute", top: 0, width: 3, height: PX_48, borderRadius: nativeDefault.radii.sm };
@@ -186,7 +186,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20835).loadSoundboardAudioPreview(c4, closure_2_0(20835).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20840).loadSoundboardAudioPreview(c4, closure_2_0(20840).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {

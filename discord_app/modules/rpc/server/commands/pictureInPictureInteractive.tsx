@@ -1,14 +1,14 @@
-// === Module 16575: pictureInPictureInteractive ===
+// === Module 16577: pictureInPictureInteractive ===
 
-// Module 16575 (pictureInPictureInteractive)
+// Module 16577 (pictureInPictureInteractive)
 import Constants2 from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5501 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import Constants3 from "Constants" /* 12410 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16493 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16576 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9992 */;
+import Constants3 from "Constants" /* 12412 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16495 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16578 */;
 import Constants from "Constants" /* 5989 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16500 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
 import size from "module_2" /* 2 */;
 
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);

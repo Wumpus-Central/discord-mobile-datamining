@@ -1,9 +1,9 @@
-// === Module 18701: WaterwheelsDiscoverAnalytics ===
+// === Module 18723: WaterwheelsDiscoverAnalytics ===
 
-// Module 18701 (WaterwheelsDiscoverAnalytics)
+// Module 18723 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9077 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9078 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -19,28 +19,31 @@ export function getDiscoverActionParameters(type, arg1) {
     str = "item_header";
   }
   type = type.type;
-  if ("add_game" === type) {
-    const obj2 = { actionType: "add_game", gestureType: "press", targetElement: str, intentType: "configure", destinationType: "none", guildId: null, gameId: type.gameId };
+  if ("expand_announcement" === type) {
+    const obj2 = { actionType: "expand_announcement", gestureType: "press", targetElement: str, intentType: "open", destinationType: "none", guildId: type.guildId };
     return obj2;
-  } else if ("guild_profile" === type) {
-    const obj3 = { actionType: "press_guild_profile", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "guild_profile", guildId: type.guildId };
+  } else if ("add_game" === type) {
+    const obj3 = { actionType: "add_game", gestureType: "press", targetElement: str, intentType: "configure", destinationType: "none", guildId: null, gameId: type.gameId };
     return obj3;
-  } else if ("connection_settings" === type) {
-    const obj4 = { actionType: "press_connect_account", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "unknown", guildId: null, connectionProvider: type.provider };
+  } else if ("guild_profile" === type) {
+    const obj4 = { actionType: "press_guild_profile", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "guild_profile", guildId: type.guildId };
     return obj4;
-  } else if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
-    const obj5 = { actionType: "press_join_guild", gestureType: "press", targetElement: str, intentType: "join", destinationType: "guild", guildId: type.value.guild_id };
+  } else if ("connection_settings" === type) {
+    const obj5 = { actionType: "press_connect_account", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "unknown", guildId: null, connectionProvider: type.provider };
     return obj5;
+  } else if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
+    const obj6 = { actionType: "press_join_guild", gestureType: "press", targetElement: str, intentType: "join", destinationType: "guild", guildId: type.value.guild_id };
+    return obj6;
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD === type) {
     let str3 = "press";
     if (tmp) {
       str3 = "press_header";
     }
-    const obj6 = { actionType: str3, gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "guild", guildId: type.value.guild_id };
-    return obj6;
-  } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_NUDGE === type) {
-    const obj7 = { actionType: "press", gestureType: "press", targetElement: str, intentType: "configure", destinationType: "none", guildId: null };
+    const obj7 = { actionType: str3, gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "guild", guildId: type.value.guild_id };
     return obj7;
+  } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_NUDGE === type) {
+    const obj8 = { actionType: "press", gestureType: "press", targetElement: str, intentType: "configure", destinationType: "none", guildId: null };
+    return obj8;
   } else {
     let str2 = "press";
     if (type.type === WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME) {
@@ -90,7 +93,15 @@ export const discoverAnalyticsTracker = {
   interacted(arg0) {
     ({ item, parameters } = arg0);
     ({ sessionId, impressionId, sessionInteractionIndex } = arg0);
-    return AnalyticsUtilsDefault.track(AnalyticEvents.FEED_ITEM_INTERACTED, { load_id: item.loadId, feed_item_type: item.cardType, feed_item_id: item.itemId, home_session_id: gravity, action_type: parameters.actionType, feed_item_index: item.brokerPosition, icymi_session_id: sessionId, impression_id: impressionId, ux_variation: waterwheels_discover, session_interaction_index: sessionInteractionIndex, guild_id: parameters.guildId, game_id: parameters.gameId, connection_provider: parameters.connectionProvider });
+    if (null != item.messageId) {
+      const obj4 = { message_id: item.messageId };
+      let obj7 = obj4;
+    } else {
+      obj7 = {};
+    }
+    const merged = Object.assign(obj7);
+    ({ gameId: obj2.game_id, connectionProvider: obj2.connection_provider } = parameters);
+    return AnalyticsUtilsDefault.track(AnalyticEvents.FEED_ITEM_INTERACTED, { load_id: item.loadId, feed_item_type: item.cardType, feed_item_id: item.itemId, home_session_id: gravity, action_type: parameters.actionType, feed_item_index: item.brokerPosition, icymi_session_id: sessionId, impression_id: impressionId, ux_variation: waterwheels_discover, session_interaction_index: sessionInteractionIndex, guild_id: parameters.guildId });
   },
   actioned(arg0) {
     ({ item, parameters, outcome } = arg0);

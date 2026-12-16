@@ -1,6 +1,6 @@
-// === Module 19004: ForYouItems ===
+// === Module 19009: ForYouItems ===
 
-// Module 19004 (ForYouItems)
+// Module 19009 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -10,18 +10,18 @@ import Text_Text from "Text/Text" /* 5831 */;
 import CustomMarkupAll from "CustomMarkup" /* 5864 */;
 import parseURLDefault from "parseURL" /* 6055 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 6091 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9173 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13749 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19002 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19003 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19019 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19020 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19021 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19022 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19023 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 19029 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19030 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 19031 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9175 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13751 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19007 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19008 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19024 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19025 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19026 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19027 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19028 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 19034 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19035 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 19036 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18998 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 19003 */;
 
 require = fn;
 function ForYouFooter(loading) {
@@ -241,7 +241,7 @@ function ForYouMessagePreviewV2(item) {
   } else {
     let obj7 = { style: messagePreviewIconV2.messagePreviewIconV2Container, children: null };
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      let tmp30 = guild_id(11609);
+      let tmp30 = guild_id(11611);
       const obj8 = { children: null };
       const obj9 = { source: tmp30, size: null, style: null };
       SMALL = tmp2(1189).IconSizes.SMALL;
@@ -259,7 +259,7 @@ function ForYouMessagePreviewV2(item) {
         tmp30 = guild_id(8322);
       }
     }
-    tmp30 = guild_id(11337);
+    tmp30 = guild_id(11339);
   }
   const tmp2Result10 = item(8668);
 }
@@ -486,7 +486,7 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function*() {
-        yield tmp3(19000).deleteNotificationCenterItem(tmp3);
+        yield tmp3(19005).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };

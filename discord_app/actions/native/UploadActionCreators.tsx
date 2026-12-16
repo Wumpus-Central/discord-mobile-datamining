@@ -1,6 +1,6 @@
-// === Module 12384: UploadActionCreators ===
+// === Module 12386: UploadActionCreators ===
 
-// Module 12384 (UploadActionCreators)
+// Module 12386 (UploadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DraftStore from "DraftStore" /* 8354 */;
 import UploadStore from "UploadStore" /* 8518 */;

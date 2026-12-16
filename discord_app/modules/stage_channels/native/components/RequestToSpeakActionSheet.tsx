@@ -1,6 +1,6 @@
-// === Module 14514: RequestToSpeakActionSheet ===
+// === Module 14516: RequestToSpeakActionSheet ===
 
-// Module 14514 (RequestToSpeakActionSheet)
+// Module 14516 (RequestToSpeakActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import useAudienceRequestToSpeakStateDefault from "useAudienceRequestToSpeakState" /* 5920 */;
@@ -13,7 +13,7 @@ import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 
-const _modDef14519 = tmp4(14519);
+const _modDef14521 = tmp4(14521);
 require = fn;
 function ManageSelfSpeakerRow(channel) {
   channel = channel.channel;
@@ -36,9 +36,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    let MicrophoneArrowRightIcon = tmp(14515).GroupArrowDownIcon;
+    let MicrophoneArrowRightIcon = tmp(14517).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(14517).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(14519).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -58,7 +58,7 @@ function ManageSelfSpeakerRow(channel) {
     trailing: null
   };
   const tmp5Result = useAudienceRequestToSpeakStateDefault(stateFromStores, id);
-  obj2.trailing = closure_9(channel(1189).Icon, { source: _modDef14519 });
+  obj2.trailing = closure_9(channel(1189).Icon, { source: _modDef14521 });
   return closure_9(channel(6927).TableRow, obj2);
 }
 const View = fn(17).View;
@@ -129,7 +129,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     };
     const obj9 = { hasIcons: true, children: null };
     const obj10 = { channel: stateFromStores };
-    const items2 = [closure_9(tmp(14520).RequestToSpeakSwitchRow, obj10), ];
+    const items2 = [closure_9(tmp(14522).RequestToSpeakSwitchRow, obj10), ];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     obj9.children = items2;
@@ -150,13 +150,13 @@ export default function RequestToSpeakActionSheet(channelId) {
     const obj16 = { channel: stateFromStores, height: null };
     const _Math = Math;
     obj16.height = Math.max(first1 - first - 8, 0);
-    items4[1] = closure_9(tmp3(14525), obj16);
+    items4[1] = closure_9(tmp3(14527), obj16);
     obj7.children = items4;
     obj6.children = closure_10(tmp(5830).Stack, obj7);
     obj5.children = closure_9(tmp(7066).BottomSheetScrollView, obj6);
     obj4.children = closure_9(tmp(7723).BottomSheet, obj5);
     tmp14 = closure_9(tmp(7737).AnalyticsLocationProvider, obj4);
-    const tmp3Result = tmp3(14525);
+    const tmp3Result = tmp3(14527);
   }
   return tmp14;
 };

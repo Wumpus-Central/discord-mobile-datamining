@@ -1,6 +1,6 @@
-// === Module 9639: useOrderSigning ===
+// === Module 9641: useOrderSigning ===
 
-// Module 9639 (useOrderSigning)
+// Module 9641 (useOrderSigning)
 import BillingErrorDefault from "BillingError" /* 5986 */;
 import ClientBillingError2 from "ClientBillingError" /* 6064 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -106,7 +106,7 @@ export function useOrderSigning(order) {
             let orderSigningError;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {

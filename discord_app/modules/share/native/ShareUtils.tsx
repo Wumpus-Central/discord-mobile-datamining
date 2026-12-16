@@ -1,6 +1,6 @@
-// === Module 15466: ShareUtils ===
+// === Module 15468: ShareUtils ===
 
-// Module 15466 (ShareUtils)
+// Module 15468 (ShareUtils)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -43,7 +43,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
           closure_130_6 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {
@@ -80,8 +80,8 @@ let closure_6 = async function _sendShareMessage(arg0) {
                       const obj = { uploadError: { file, guildId: guildId.getGuildId(), code, reason } };
                       closure_1_6.reject(obj);
                       const obj2 = { file, guildId: guildId.getGuildId(), code, reason };
-                      guildId(10065).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
-                      const obj3 = guildId(10065);
+                      guildId(10067).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
+                      const obj3 = guildId(10067);
                       const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
                       guildId(8377).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
                     }

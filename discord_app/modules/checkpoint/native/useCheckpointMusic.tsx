@@ -1,9 +1,9 @@
-// === Module 12815: useCheckpointMusic ===
+// === Module 12817: useCheckpointMusic ===
 
-// Module 12815 (useCheckpointMusic)
+// Module 12817 (useCheckpointMusic)
 import _mod17 from "module_17" /* 17 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12770 */;
+import CheckpointStore from "CheckpointStore" /* 12772 */;
 import size from "module_2" /* 2 */;
 
 ({ useEffect: c3, useRef: closure_4 } = noop);
@@ -16,11 +16,11 @@ export default function useCheckpointMusic() {
   closure_4(null);
   closure_3(() => {
     let num = 1;
-    const obj = stateFromStores(11027);
+    const obj = stateFromStores(11029);
     if (CheckpointStore.isMuted) {
       num = 0;
     }
-    const sound = obj.createSound(ref(12816), "vibing_wumpus", num);
+    const sound = obj.createSound(ref(12818), "vibing_wumpus", num);
     ref.current = sound;
     sound.loop();
     ref = AppState.addEventListener("change", (event) => {

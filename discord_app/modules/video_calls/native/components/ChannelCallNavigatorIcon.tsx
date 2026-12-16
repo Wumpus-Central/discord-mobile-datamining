@@ -1,6 +1,6 @@
-// === Module 14527: ChannelCallNavigatorIcon ===
+// === Module 14529: ChannelCallNavigatorIcon ===
 
-// Module 14527 (ChannelCallNavigatorIcon)
+// Module 14529 (ChannelCallNavigatorIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet: closure_4 } = get_ActivityIndicator);
-const resetFocusTimer = fn(10002).resetFocusTimer;
+const resetFocusTimer = fn(10004).resetFocusTimer;
 const Constants = fn(1071);
 ({ ThemeTypes: closure_6, Fonts } = Constants);
 const jsxProd = fn(21);

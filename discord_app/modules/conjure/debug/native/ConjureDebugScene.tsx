@@ -1,6 +1,6 @@
-// === Module 19654: ConjureDebugScene ===
+// === Module 19659: ConjureDebugScene ===
 
-// Module 19654 (ConjureDebugScene)
+// Module 19659 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
@@ -8,9 +8,9 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import CopyIcon from "CopyIcon" /* 6040 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import conjureDebugConnection from "conjureDebugConnection" /* 7955 */;
-import conjureTraceRequests2 from "conjureTraceRequests" /* 19191 */;
-import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19655 */;
-import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19669 */;
+import conjureTraceRequests2 from "conjureTraceRequests" /* 19196 */;
+import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19660 */;
+import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19674 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 7935 */;

@@ -1,12 +1,12 @@
-// === Module 11735: NewChannelFollower ===
+// === Module 11737: NewChannelFollower ===
 
-// Module 11735 (NewChannelFollower)
+// Module 11737 (NewChannelFollower)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11738 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11739 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11740 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11741 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -92,9 +92,9 @@ export default function NewChannelFollower(targetChannelId) {
   });
   const tmp12 = require("useChannelName")(sourceChannel);
   if (tmp5Result.isThemeDark(tmp9)) {
-    let tmp8Result = require("module_11736");
+    let tmp8Result = require("module_11738");
   } else {
-    tmp8Result = require("module_11737");
+    tmp8Result = require("module_11739");
   }
   const obj4 = { handleDisabled: true, startExpanded: true, scrollable: true, ref: bottomSheetRef, children: null };
   const obj5 = { style: tmp.header, children: null };
@@ -180,8 +180,8 @@ export default function NewChannelFollower(targetChannelId) {
     obj2.onClose = function onClose() {
       closure_1_4(targetGuildId, targetChannelId);
     };
-    obj.openLazy(asyncRequireImpl(9255, dependencyMap.paths), "NewChannelFollowerGuildPicker", obj2);
-    const tmp = asyncRequireImpl(9255, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(9257, dependencyMap.paths), "NewChannelFollowerGuildPicker", obj2);
+    const tmp = asyncRequireImpl(9257, dependencyMap.paths);
   };
   obj16.children = closure_15(require("TableRow").TableRow, obj17);
   const items8 = [closure_15(require("TableRowGroup").TableRowGroup, obj16), ];

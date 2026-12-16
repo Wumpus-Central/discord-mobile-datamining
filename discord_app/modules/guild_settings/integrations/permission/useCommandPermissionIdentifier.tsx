@@ -1,6 +1,6 @@
-// === Module 20876: useCommandPermissionIdentifier ===
+// === Module 20881: useCommandPermissionIdentifier ===
 
-// Module 20876 (useCommandPermissionIdentifier)
+// Module 20881 (useCommandPermissionIdentifier)
 import useChannelName from "useChannelName" /* 5927 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
@@ -25,7 +25,7 @@ export function useCommandPermissionChannel(id, id, getChannelIconComponentWithG
   const items1 = [getChannelIconComponentWithGuild, id, id, tmp];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     if (closure_3) {
-      return { icon: "right", name: "unicodeVersion", categoryName: "guild_id" };
+      return { icon: "t", name: "unicodeVersion", categoryName: "LengthDelimited" };
     } else {
       const channel = ChannelStore.getChannel(closure_1);
       let parent_id;

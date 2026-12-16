@@ -1,6 +1,6 @@
-// === Module 13586: GuildProgressActionSheet ===
+// === Module 13588: GuildProgressActionSheet ===
 
-// Module 13586 (GuildProgressActionSheet)
+// Module 13588 (GuildProgressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import native from "native" /* 1189 */;
@@ -10,13 +10,13 @@ import Text_Text from "Text/Text" /* 5831 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13584 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13587 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13592 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13586 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13589 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13594 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import GuildChannelStore from "GuildChannelStore" /* 5241 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ class GuildProgressHeader {
   }
 }
 const View = fn(17).View;
-const GuildProgressConstants = fn(13578);
+const GuildProgressConstants = fn(13580);
 ({ AnalyticsSetupTypes: closure_8, AnalyticsActions: closure_9 } = GuildProgressConstants);
 const Constants = fn(1071);
 ({ UPLOAD_MEDIUM_SIZE: closure_10, AnalyticEvents: closure_11, ComponentActions: closure_12, InstantInviteSources: map1 } = Constants);
@@ -78,10 +78,10 @@ export default function GuildProgressActionSheet(guild) {
             return obj3;
           } else {
             let base64;
-            tmp5(9328).init(View);
-            const obj6 = tmp5(9328);
-            tmp2(13584).hideActionSheet(id.id);
-            const obj7 = tmp2(13584);
+            tmp5(9330).init(View);
+            const obj6 = tmp5(9330);
+            tmp2(13586).hideActionSheet(id.id);
+            const obj7 = tmp2(13586);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
@@ -98,8 +98,8 @@ export default function GuildProgressActionSheet(guild) {
         } else {
           base64 = value.base64;
           if (null != base64) {
-            tmp5(9328).updateIcon(closure_129_5, base64);
-            const obj = tmp5(9328);
+            tmp5(9330).updateIcon(closure_129_5, base64);
+            const obj = tmp5(9330);
           }
           c3 = 3;
           return { value: "IconComponent", done: "IconComponent" };
@@ -153,7 +153,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   let obj5 = { uri: null };
   let obj3 = guild(numFinished[10]);
-  obj5.uri = require("module_13589");
+  obj5.uri = require("module_13591");
   obj4.source = obj5;
   const intl = guild(numFinished[18]).intl;
   obj4.title = intl.string(guild(numFinished[18]).t.q9n0Ta);
@@ -180,7 +180,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   let obj7 = { uri: null };
   const tmp11 = closure_14(require("ProgressItem"), obj4);
-  obj7.uri = require("module_13590");
+  obj7.uri = require("module_13592");
   obj6.source = obj7;
   const intl2 = guild(numFinished[18]).intl;
   obj6.title = intl2.string(guild(numFinished[18]).t.DWB2YZ);
@@ -210,7 +210,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   let obj9 = { uri: null };
   const tmp13 = closure_14(require("ProgressItem"), obj6);
-  obj9.uri = require("module_13591");
+  obj9.uri = require("module_13593");
   obj8.source = obj9;
   const intl3 = guild(numFinished[18]).intl;
   obj8.title = intl3.string(guild(numFinished[18]).t.dNktpr);
@@ -233,7 +233,7 @@ export default function GuildProgressActionSheet(guild) {
   };
   const obj11 = { uri: null };
   const tmp15 = closure_14(require("ProgressItem"), obj8);
-  obj11.uri = require("module_13702");
+  obj11.uri = require("module_13704");
   obj10.source = obj11;
   const intl4 = guild(numFinished[18]).intl;
   obj10.title = intl4.string(guild(numFinished[18]).t["6Qbqxw"]);

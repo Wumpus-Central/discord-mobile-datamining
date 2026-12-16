@@ -1,12 +1,12 @@
-// === Module 19084: ICYMIMessageRowPreview ===
+// === Module 19089: ICYMIMessageRowPreview ===
 
-// Module 19084 (ICYMIMessageRowPreview)
+// Module 19089 (ICYMIMessageRowPreview)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import createStyles from "createStyles" /* 5310 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8773 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9191 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     obj.setOptions({ renderEmbeds: setting, inlineEmbedMedia: setting1, inlineAttachmentMedia: setting2, renderReactions: false, animateEmoji: false, gifAutoPlay: false, renderReplies: false, renderCodedLinks: false, renderGiftCode: false, renderActivityInviteEmbed: false, renderThreadEmbeds: false, renderForumPostActions: false, ignoreMentioned: true, enableSwipeActions: false, renderExecutedCommands: false, useAlternateEmbedColors: true });
     return obj;
   }, items);
-  return setting2(messageOptions(10137), {
+  return setting2(messageOptions(10139), {
     pointerEvents: str,
     horizontalOffset: 0,
     modifyRow(arg0) {

@@ -1,16 +1,16 @@
-// === Module 18006: DevToolsGuildPowerupsModal ===
+// === Module 18009: DevToolsGuildPowerupsModal ===
 
-// Module 18006 (DevToolsGuildPowerupsModal)
-import HeaderShared from "HeaderShared" /* 9166 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10781 */;
-import DevToolsGuildPowerupsScreenDefault from "DevToolsGuildPowerupsScreen" /* 18007 */;
+// Module 18009 (DevToolsGuildPowerupsModal)
+import HeaderShared from "HeaderShared" /* 9168 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10783 */;
+import DevToolsGuildPowerupsScreenDefault from "DevToolsGuildPowerupsScreen" /* 18010 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const NativeStackNavigator = fn(10771);
+const NativeStackNavigator = fn(10773);
 let closure_4 = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/devtools/native/components/screens/DevToolsGuildPowerupsModal.tsx");

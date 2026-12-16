@@ -1,6 +1,6 @@
-// === Module 10902: ConjureRemix ===
+// === Module 10904: ConjureRemix ===
 
-// Module 10902 (ConjureRemix)
+// Module 10904 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
@@ -39,7 +39,7 @@ function startRemix(id, guildId, arg2, onReserved) {
           return {
             value: (function acceptOnOlderServer(id) {
                     if (closure_8 == null) {
-                      const obj2 = c0(10903);
+                      const obj2 = c0(10905);
                       let tmp;
                       if (null != closure_1_3) {
                         const obj = { share_ticket: tmp7 };
@@ -285,7 +285,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

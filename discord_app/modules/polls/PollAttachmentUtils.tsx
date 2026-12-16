@@ -1,6 +1,6 @@
-// === Module 13341: PollAttachmentUtils ===
+// === Module 13343: PollAttachmentUtils ===
 
-// Module 13341 (PollAttachmentUtils)
+// Module 13343 (PollAttachmentUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_2 = async function _downloadPollGif() {

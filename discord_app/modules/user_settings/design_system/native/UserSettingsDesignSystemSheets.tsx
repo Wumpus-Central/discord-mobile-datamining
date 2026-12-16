@@ -1,6 +1,6 @@
-// === Module 18130: UserSettingsDesignSystemSheets ===
+// === Module 18133: UserSettingsDesignSystemSheets ===
 
-// Module 18130 (UserSettingsDesignSystemSheets)
+// Module 18133 (UserSettingsDesignSystemSheets)
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
@@ -11,8 +11,8 @@ import TextInput from "TextInput" /* 7040 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
 import ActionSheet from "ActionSheet" /* 7779 */;
 import ActionSheetRow from "ActionSheetRow" /* 7781 */;
-import PromoSheet from "PromoSheet" /* 10885 */;
-import _modDef18131 from "module_18131" /* 18131 */;
+import PromoSheet from "PromoSheet" /* 10887 */;
+import _modDef18134 from "module_18134" /* 18134 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ function DemoActionSheet() {
   let tmp14Result = first;
   if (first) {
     const obj2 = { onPress: NOOP, label: tmp12 };
-    tmp14Result = metroImportDefault(tmp15(9263).ActionSheetHeaderPressableText, obj2);
+    tmp14Result = metroImportDefault(tmp15(9265).ActionSheetHeaderPressableText, obj2);
   }
   obj.leading = tmp14Result;
   let tmp14Result2 = tmp2;
@@ -99,7 +99,7 @@ function DemoPromoSheet() {
   const obj2 = { graphic: null, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: null };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
   const tmp = metroImportDefault(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef18131 };
+  obj3.src = { uri: _modDef18134 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
   return metroImportDefault(PromoSheet.PromoSheet, obj2);

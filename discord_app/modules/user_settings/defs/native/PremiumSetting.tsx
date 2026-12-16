@@ -1,18 +1,18 @@
-// === Module 17150: PremiumSetting ===
+// === Module 17153: PremiumSetting ===
 
-// Module 17150 (PremiumSetting)
+// Module 17153 (PremiumSetting)
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2181 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10335 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10364 */;
-import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17151 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10337 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10366 */;
+import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17154 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const route = SettingBuilders.createRoute({
   useTitle: function getPremiumSettingTitle() {
     const currentUser = UserStore.getCurrentUser();

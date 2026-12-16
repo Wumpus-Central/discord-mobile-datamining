@@ -1,10 +1,10 @@
-// === Module 11629: openEmojiPickerActionSheet ===
+// === Module 11631: openEmojiPickerActionSheet ===
 
-// Module 11629 (openEmojiPickerActionSheet)
+// Module 11631 (openEmojiPickerActionSheet)
 import EmojiConstants from "EmojiConstants" /* 1393 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 11242 */;
+import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 11244 */;
 import size from "module_2" /* 2 */;
 
 const EmojiInteractionPoint = EmojiConstants.EmojiInteractionPoint;
@@ -14,5 +14,5 @@ let result = size.fileFinishedImporting("modules/emoji_picker/native/openEmojiPi
 export const EMOJI_PICKER_ACTION_SHEET_KEY = "EmojiPickerActionSheet";
 export function openEmojiPickerActionSheet(arg0, stack) {
   const result = emojis_EmojiActionCreators.initiateEmojiInteraction(EmojiInteractionPoint.EmojiPickerActionSheetOpened);
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11630, dependencyMap.paths), EmojiPickerActionSheet, arg0, stack);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11632, dependencyMap.paths), EmojiPickerActionSheet, arg0, stack);
 }

@@ -1,6 +1,6 @@
-// === Module 18147: useAnimatedAssetPadColor ===
+// === Module 18150: useAnimatedAssetPadColor ===
 
-// Module 18147 (useAnimatedAssetPadColor)
+// Module 18150 (useAnimatedAssetPadColor)
 import useToken from "useToken" /* 5822 */;
 import size from "module_2" /* 2 */;
 

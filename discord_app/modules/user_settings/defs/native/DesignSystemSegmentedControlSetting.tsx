@@ -1,9 +1,9 @@
-// === Module 18096: DesignSystemSegmentedControlSetting ===
+// === Module 18099: DesignSystemSegmentedControlSetting ===
 
-// Module 18096 (DesignSystemSegmentedControlSetting)
+// Module 18099 (DesignSystemSegmentedControlSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

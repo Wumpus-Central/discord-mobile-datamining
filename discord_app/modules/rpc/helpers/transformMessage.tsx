@@ -1,12 +1,12 @@
-// === Module 14448: transformMessage ===
+// === Module 14450: transformMessage ===
 
-// Module 14448 (transformMessage)
+// Module 14450 (transformMessage)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2124 */;
 import useMessageAuthor from "useMessageAuthor" /* 6616 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
 import transformUserDefault from "transformUser" /* 7859 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14449 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14451 */;
 import UserRecord from "UserRecord" /* 1409 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;

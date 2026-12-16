@@ -1,6 +1,6 @@
-// === Module 15387: applicationDirectoryAnalytics ===
+// === Module 15389: applicationDirectoryAnalytics ===
 
-// Module 15387 (applicationDirectoryAnalytics)
+// Module 15389 (applicationDirectoryAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;

@@ -1,6 +1,6 @@
-// === Module 9971: AppStoreOverlayMediaSize ===
+// === Module 9973: AppStoreOverlayMediaSize ===
 
-// Module 9971 (AppStoreOverlayMediaSize)
+// Module 9973 (AppStoreOverlayMediaSize)
 import AvatarUtils from "AvatarUtils" /* 1417 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2164 */;
 import _slicedToArray from "module_32" /* 32 */;

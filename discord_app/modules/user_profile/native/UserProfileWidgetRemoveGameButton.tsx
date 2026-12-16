@@ -1,13 +1,13 @@
-// === Module 15105: UserProfileWidgetRemoveGameButton ===
+// === Module 15107: UserProfileWidgetRemoveGameButton ===
 
-// Module 15105 (UserProfileWidgetRemoveGameButton)
+// Module 15107 (UserProfileWidgetRemoveGameButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
 import TrashIcon from "TrashIcon" /* 6047 */;
 import IconButton from "IconButton" /* 8178 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8981 */;
-import WidgetUtils from "WidgetUtils" /* 15088 */;
+import WidgetUtils from "WidgetUtils" /* 15090 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

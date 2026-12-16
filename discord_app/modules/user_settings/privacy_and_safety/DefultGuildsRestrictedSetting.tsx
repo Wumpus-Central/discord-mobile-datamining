@@ -1,6 +1,6 @@
-// === Module 18252: DefultGuildsRestrictedSetting ===
+// === Module 18256: DefultGuildsRestrictedSetting ===
 
-// Module 18252 (DefultGuildsRestrictedSetting)
+// Module 18256 (DefultGuildsRestrictedSetting)
 import UserSettings from "UserSettings" /* 5138 */;
 import size from "module_2" /* 2 */;
 

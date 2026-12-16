@@ -1,13 +1,13 @@
-// === Module 17789: UserSettingsCommunityNotifications ===
+// === Module 17792: UserSettingsCommunityNotifications ===
 
-// Module 17789 (UserSettingsCommunityNotifications)
+// Module 17792 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import TableRowGroup from "TableRowGroup" /* 7018 */;
 import TableSwitchRow from "TableSwitchRow" /* 7782 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11001 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11003 */;
 
 require = fn;
 const jsxProd = fn(21);

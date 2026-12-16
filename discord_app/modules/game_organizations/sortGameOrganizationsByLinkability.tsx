@@ -1,7 +1,7 @@
-// === Module 20953: sortGameOrganizationsByLinkability ===
+// === Module 20958: sortGameOrganizationsByLinkability ===
 
-// Module 20953 (sortGameOrganizationsByLinkability)
-import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 20952 */;
+// Module 20958 (sortGameOrganizationsByLinkability)
+import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 20957 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/sortGameOrganizationsByLinkability.tsx");

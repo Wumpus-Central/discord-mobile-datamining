@@ -1,10 +1,10 @@
-// === Module 20297: VoicePanelUserSheet ===
+// === Module 20302: VoicePanelUserSheet ===
 
-// Module 20297 (VoicePanelUserSheet)
+// Module 20302 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import UserProfileActivity from "UserProfileActivity" /* 15896 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20296 */;
+import UserProfileActivity from "UserProfileActivity" /* 15898 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20301 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -94,13 +94,13 @@ function OverflowMenu(userId) {
     obj11.label = intl.string(tmp7(tmp2[19]).t.oeb1vg);
     closure_7 = context(function*() {
       trackUserProfileAction({ action: "SEND_MESSAGE", analyticsLocations });
-      yield tmp3(tmp16[21]).openPrivateChannel({ recipientIds: stateFromStores.id });
+      yield tmp3(tmp22[21]).openPrivateChannel({ recipientIds: stateFromStores.id });
       if (1 === tmp7) {
         c3 = 0;
-        closure_128_0 = tmp16;
-        const result = userId(tmp16[22]).presentPrivateChannelOpenFailed(closure_128_0);
+        closure_128_0 = tmp22;
+        const result = userId(tmp22[22]).presentPrivateChannelOpenFailed(closure_128_0);
         c5 = 3;
-        userId(tmp16[22]);
+        userId(tmp22[22]);
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
@@ -176,7 +176,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj4 = channelId(504);
   const name = channelId(5926).useName(guildId, channelId, stateFromStores);
-  const live = userId(15941)(userId).live;
+  const live = userId(15943)(userId).live;
   closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -225,7 +225,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(tmp7(15944), obj12);
+        items6[2] = closure_11(tmp7(15946), obj12);
         obj2.children = items6;
         obj9.children = closure_12(closure_5, obj2);
         return closure_11(channelId(7723).BottomSheet, obj9);

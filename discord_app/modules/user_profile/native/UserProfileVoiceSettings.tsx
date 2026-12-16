@@ -1,13 +1,13 @@
-// === Module 15944: UserProfileVoiceSettings ===
+// === Module 15946: UserProfileVoiceSettings ===
 
-// Module 15944 (UserProfileVoiceSettings)
+// Module 15946 (UserProfileVoiceSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5671 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5681 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9430 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13740 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15947 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9432 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13742 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15949 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5514 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
@@ -280,9 +280,9 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(9403).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(9405).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(12795).MicrophoneIcon;
+      MicrophoneIcon = tmp2(12797).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;

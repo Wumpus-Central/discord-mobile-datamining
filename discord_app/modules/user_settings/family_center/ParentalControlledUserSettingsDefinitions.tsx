@@ -1,6 +1,6 @@
-// === Module 16981: ParentalControlledUserSettingsDefinitions ===
+// === Module 16984: ParentalControlledUserSettingsDefinitions ===
 
-// Module 16981 (ParentalControlledUserSettingsDefinitions)
+// Module 16984 (ParentalControlledUserSettingsDefinitions)
 import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8423 */;
 
 const require = fn;

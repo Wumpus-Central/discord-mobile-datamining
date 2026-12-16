@@ -1,6 +1,6 @@
-// === Module 10135: GroupDMAvatar ===
+// === Module 10137: GroupDMAvatar ===
 
-// Module 10135 (GroupDMAvatar)
+// Module 10137 (GroupDMAvatar)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ClipView from "ClipView" /* 8918 */;
 import noop from "module_19" /* 19 */;
@@ -70,7 +70,7 @@ class FacepileGroupDMAvatar {
     merged = Object.assign(obj11);
     items3 = [, ];
     items3[0] = tmp11(tmp2(tmp3[4]).Avatar, obj9);
-    obj12 = { status, statusSizeOverride: tmp2(tmp3[4]).StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate: 4 };
+    obj12 = { status, statusSizeOverride: tmp2(tmp3[4]).StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate: "TikTok" };
     obj12.animate = animate;
     if (null == users) {
       obj13 = { source: null };

@@ -1,6 +1,6 @@
-// === Module 10006: VoiceChatHooks ===
+// === Module 10008: VoiceChatHooks ===
 
-// Module 10006 (VoiceChatHooks)
+// Module 10008 (VoiceChatHooks)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 

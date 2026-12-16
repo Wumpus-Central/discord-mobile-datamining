@@ -1,6 +1,6 @@
-// === Module 19863: getFriendStatusCounts ===
+// === Module 19868: getFriendStatusCounts ===
 
-// Module 19863 (getFriendStatusCounts)
+// Module 19868 (getFriendStatusCounts)
 import PresenceStore from "PresenceStore" /* 5692 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 

@@ -1,26 +1,26 @@
-// === Module 18997: NotificationCenterForYou ===
+// === Module 19002: NotificationCenterForYou ===
 
-// Module 18997 (NotificationCenterForYou)
+// Module 19002 (NotificationCenterForYou)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import parseURLDefault from "parseURL" /* 6055 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9173 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9174 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19000 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19002 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9175 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9176 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19005 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19007 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import UserStore from "UserStore" /* 1390 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9172 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18998 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9174 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 19003 */;
 
 require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const MainTabsConstants = fn(10517);
+const MainTabsConstants = fn(10519);
 ({ RootNavigatorScreen, YouBarNavigatorScreens } = MainTabsConstants);
 const ReadStateTypes = fn(6171).ReadStateTypes;
 const jsx = fn(21).jsx;

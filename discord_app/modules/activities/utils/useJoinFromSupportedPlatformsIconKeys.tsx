@@ -1,6 +1,6 @@
-// === Module 15057: useJoinFromSupportedPlatformsIconKeys ===
+// === Module 15059: useJoinFromSupportedPlatformsIconKeys ===
 
-// Module 15057 (useJoinFromSupportedPlatformsIconKeys)
+// Module 15059 (useJoinFromSupportedPlatformsIconKeys)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8008 */;
 import noop from "module_19" /* 19 */;
 

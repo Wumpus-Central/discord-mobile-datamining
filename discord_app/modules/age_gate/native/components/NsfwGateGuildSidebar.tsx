@@ -1,6 +1,6 @@
-// === Module 18764: NsfwGateGuildSidebar ===
+// === Module 18769: NsfwGateGuildSidebar ===
 
-// Module 18764 (NsfwGateGuildSidebar)
+// Module 18769 (NsfwGateGuildSidebar)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7801 */;

@@ -1,7 +1,7 @@
-// === Module 12042: SearchTokenStreamerModeUtils ===
+// === Module 12044: SearchTokenStreamerModeUtils ===
 
-// Module 12042 (SearchTokenStreamerModeUtils)
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12040 */;
+// Module 12044 (SearchTokenStreamerModeUtils)
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12042 */;
 import StreamerModeStore from "StreamerModeStore" /* 5366 */;
 
 require = fn;

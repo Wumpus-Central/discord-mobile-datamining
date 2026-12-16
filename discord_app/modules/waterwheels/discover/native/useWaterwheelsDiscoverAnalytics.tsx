@@ -1,11 +1,11 @@
-// === Module 18699: useWaterwheelsDiscoverAnalytics ===
+// === Module 18721: useWaterwheelsDiscoverAnalytics ===
 
-// Module 18699 (useWaterwheelsDiscoverAnalytics)
+// Module 18721 (useWaterwheelsDiscoverAnalytics)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9077 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18688 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18697 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18701 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9078 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18713 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18719 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18723 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -188,8 +188,8 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
     return items;
   }, items3);
   const items4 = [first];
-  obj2.trackAction = noop.useCallback((itemId, type, arg2) => {
-    const result = WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem(itemId);
+  obj2.trackAction = noop.useCallback((announcement, type, arg2) => {
+    const result = WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem(announcement);
     const discoverActionParameters = WaterwheelsDiscoverAnalytics.getDiscoverActionParameters(type, arg2);
     const trackActionResult = first.trackAction(result, discoverActionParameters, type.type === WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD);
     if (null != trackActionResult) {

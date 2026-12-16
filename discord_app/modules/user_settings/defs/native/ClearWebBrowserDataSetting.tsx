@@ -1,6 +1,6 @@
-// === Module 17761: ClearWebBrowserDataSetting ===
+// === Module 17764: ClearWebBrowserDataSetting ===
 
-// Module 17761 (ClearWebBrowserDataSetting)
+// Module 17764 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -8,7 +8,7 @@ import BrowserManager from "BrowserManager" /* 6051 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

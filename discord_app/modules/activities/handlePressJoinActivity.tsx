@@ -1,10 +1,10 @@
-// === Module 14425: handlePressJoinActivity ===
+// === Module 14427: handlePressJoinActivity ===
 
-// Module 14425 (handlePressJoinActivity)
+// Module 14427 (handlePressJoinActivity)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14361 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14422 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14363 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14424 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2149 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

@@ -1,17 +1,17 @@
-// === Module 18833: GuildsBarWaterwheelsButton ===
+// === Module 18838: GuildsBarWaterwheelsButton ===
 
-// Module 18833 (GuildsBarWaterwheelsButton)
+// Module 18838 (GuildsBarWaterwheelsButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2697 from "module_2697" /* 2697 */;
 import useToken from "useToken" /* 5822 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import CompassIcon from "CompassIcon" /* 17886 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18726 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18778 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18790 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18826 */;
+import CompassIcon from "CompassIcon" /* 17889 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18731 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18783 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18795 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18831 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 

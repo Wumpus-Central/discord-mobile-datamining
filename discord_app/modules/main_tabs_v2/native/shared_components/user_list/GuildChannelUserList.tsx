@@ -1,6 +1,6 @@
-// === Module 12294: GuildChannelUserList ===
+// === Module 12296: GuildChannelUserList ===
 
-// Module 12294 (GuildChannelUserList)
+// Module 12296 (GuildChannelUserList)
 import throttleDefault from "throttle" /* 550 */;
 import util from "util" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
@@ -8,7 +8,7 @@ import UserUtilsDefault from "UserUtils" /* 5365 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
 import GuildUtilsDefault from "GuildUtils" /* 6704 */;
-import sortByMatchScore from "sortByMatchScore" /* 9107 */;
+import sortByMatchScore from "sortByMatchScore" /* 9109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelMemberStore_mod from "ChannelMemberStore" /* 7871 */;

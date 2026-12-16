@@ -1,6 +1,6 @@
-// === Module 12144: ChatPreview ===
+// === Module 12146: ChatPreview ===
 
-// Module 12144 (ChatPreview)
+// Module 12146 (ChatPreview)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -14,23 +14,23 @@ import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8532 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 8558 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11616 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11617 */;
-import computeScrollDataDefault from "computeScrollData" /* 11658 */;
-import NativeChatUtils from "NativeChatUtils" /* 11659 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11762 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11764 */;
-import ChatManagerDefault from "ChatManager" /* 12014 */;
-import handleMessagesTapImage from "handleMessagesTapImage" /* 12024 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12079 */;
-import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12080 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 12145 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12146 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12216 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12218 */;
-import handleMessagesLongPressChannel from "handleMessagesLongPressChannel" /* 12274 */;
-import contentHandlers2 from "contentHandlers" /* 12275 */;
-import ChatDefault from "Chat" /* 12356 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11618 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11619 */;
+import computeScrollDataDefault from "computeScrollData" /* 11660 */;
+import NativeChatUtils from "NativeChatUtils" /* 11661 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11764 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11766 */;
+import ChatManagerDefault from "ChatManager" /* 12016 */;
+import handleMessagesTapImage from "handleMessagesTapImage" /* 12026 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12081 */;
+import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12082 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 12147 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12148 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12218 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12220 */;
+import handleMessagesLongPressChannel from "handleMessagesLongPressChannel" /* 12276 */;
+import contentHandlers2 from "contentHandlers" /* 12277 */;
+import ChatDefault from "Chat" /* 12358 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import ActionSheetStore from "ActionSheetStore" /* 5741 */;
@@ -222,7 +222,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = applyArgumentsResult.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "formatToPlainString", shouldInitialScroll: "t", animated: "body-sm/medium", scrollPosition: "mobile-text-heading-primary", focusTargetId: 1 };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "formatToPlainString", shouldInitialScroll: "t", animated: 2003, scrollPosition: null, focusTargetId: null };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (applyArgumentsResult.didPositionInitialScroll) {
@@ -253,8 +253,8 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12121).setSelectedConversation(closure_1_0, roleStyle, { cacheType: "preview", shouldJump: false });
-          const obj = applyArgumentsResult(12121);
+          const result = applyArgumentsResult(12123).setSelectedConversation(closure_1_0, roleStyle, { cacheType: "preview", shouldJump: false });
+          const obj = applyArgumentsResult(12123);
           applyArgumentsResult(5871).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
@@ -291,7 +291,7 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "&Atilde;",
+        messageChannel: "&Aacute;",
         selectedChannelId: "absolute",
         tapLinkData: null
       };

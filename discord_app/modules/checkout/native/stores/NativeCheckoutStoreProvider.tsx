@@ -1,10 +1,10 @@
-// === Module 10640: NativeCheckoutStoreProvider ===
+// === Module 10642: NativeCheckoutStoreProvider ===
 
-// Module 10640 (NativeCheckoutStoreProvider)
+// Module 10642 (NativeCheckoutStoreProvider)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10384 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10386 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -80,8 +80,8 @@ function NativeCheckoutStoreProvider(children) {
       const obj2 = { checkoutSucceeded: tmp2, order: null };
       ({ id: obj3.id, status: obj3.status } = orderRecord);
       obj2.order = { id: null, status: null };
-      checkoutInitParameters(10641).discardDraftOrder(obj2);
-      const obj = checkoutInitParameters(10641);
+      checkoutInitParameters(10643).discardDraftOrder(obj2);
+      const obj = checkoutInitParameters(10643);
       const obj5 = { id: null, status: null };
     }
   }, items1);

@@ -1,6 +1,6 @@
-// === Module 14300: PremiumSubscriptionUpsell ===
+// === Module 14302: PremiumSubscriptionUpsell ===
 
-// Module 14300 (PremiumSubscriptionUpsell)
+// Module 14302 (PremiumSubscriptionUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -12,9 +12,9 @@ import components_Button_Button from "components/Button/Button" /* 5845 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6950 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10327 */;
-import _modDef14301 from "module_14301" /* 14301 */;
-import _modDef14302 from "module_14302" /* 14302 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10329 */;
+import _modDef14303 from "module_14303" /* 14303 */;
+import _modDef14304 from "module_14304" /* 14304 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -82,11 +82,11 @@ export default function PremiumSubscriptionUpsell(arg0) {
     const obj10 = { style: tmp.upsellFeatures, children: null };
     const obj11 = { style: tmp.upsellFeatureSubLogo, source: null };
     tmp5Result5 = PremiumUtilsDefault;
-    obj11.source = _modDef14301;
+    obj11.source = _modDef14303;
     const items4 = [React6(FastImageDefault, obj11), , ];
     const obj12 = { style: tmp.upsellFeatureLogoTier2, source: null };
     const tmp5Result6 = FastImageDefault;
-    obj12.source = _modDef14302;
+    obj12.source = _modDef14304;
     items4[1] = React6(FastImageDefault, obj12);
     const obj13 = { style: tmp.upsellFeatureList, features: null, labelStyle: null, rowStyle: null };
     const obj15 = { IconComponent: null, label: null, color: null };

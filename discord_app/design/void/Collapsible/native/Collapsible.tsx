@@ -1,6 +1,6 @@
-// === Module 16212: Collapsible ===
+// === Module 16214: Collapsible ===
 
-// Module 16212 (Collapsible)
+// Module 16214 (Collapsible)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;

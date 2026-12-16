@@ -1,6 +1,6 @@
-// === Module 16526: invites ===
+// === Module 16528: invites ===
 
-// Module 16526 (invites)
+// Module 16528 (invites)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -10,7 +10,7 @@ const InstantInviteSources = fn(1071).InstantInviteSources;
 const Constants = fn(1082);
 ({ RPCCommands, RPCErrors: closure_6 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16500);
+const CONTEXT_MENU_ICON_NAMES = fn(16502);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(5947).OAuth2Scopes.DM_CHANNELS_MESSAGES_WRITE, fn(5947).OAuth2Scopes.ACTIVITIES_INVITES_WRITE];
@@ -57,10 +57,10 @@ obj3.handler = function handler(arg0) {
                 throw rPCError1;
               } else {
                 const kind = connectedActivityLocation.kind;
-                if (tmp3(12421).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
-                  if (tmp3(12421).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
-                    if (tmp3(12421).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
-                      if (tmp3(12421).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
+                if (tmp3(12423).EmbeddedActivityLocationKind.GUILD_CHANNEL !== kind) {
+                  if (tmp3(12423).EmbeddedActivityLocationKind.GUILD_CHANNEL_MESSAGE !== kind) {
+                    if (tmp3(12423).EmbeddedActivityLocationKind.PRIVATE_CHANNEL !== kind) {
+                      if (tmp3(12423).EmbeddedActivityLocationKind.PRIVATE_CHANNEL_MESSAGE !== kind) {
                         const obj8 = { errorCode: constants2.NO_ELIGIBLE_ACTIVITY };
                         const rPCError2 = new tmp3(7862).RPCError(obj8, "Unsupported activity location");
                         throw rPCError2;
@@ -83,11 +83,11 @@ obj3.handler = function handler(arg0) {
                   obj11.inviteAnalyticsMetadata = obj12;
                   dependencyMap = 2;
                   connectedActivityLocation = 1;
-                  const obj13 = { value: tmp3(10047).sendEmbeddedActivityInviteUser(obj11), done: false };
+                  const obj13 = { value: tmp3(10049).sendEmbeddedActivityInviteUser(obj11), done: false };
                   return obj13;
                 }
-                channel = tmp3(16527).validateOpenInviteDialog(tmp68).channel;
-                const obj5 = tmp3(16527);
+                channel = tmp3(16529).validateOpenInviteDialog(tmp68).channel;
+                const obj5 = tmp3(16529);
               }
             }
           }

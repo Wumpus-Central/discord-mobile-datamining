@@ -1,16 +1,16 @@
-// === Module 12465: GuildIconUploader ===
+// === Module 12467: GuildIconUploader ===
 
-// Module 12465 (GuildIconUploader)
+// Module 12467 (GuildIconUploader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5317 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import Pressables from "Pressables" /* 6936 */;
-import _modDef12466 from "module_12466" /* 12466 */;
-import _modDef12467 from "module_12467" /* 12467 */;
 import _modDef12468 from "module_12468" /* 12468 */;
 import _modDef12469 from "module_12469" /* 12469 */;
+import _modDef12470 from "module_12470" /* 12470 */;
+import _modDef12471 from "module_12471" /* 12471 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -51,9 +51,9 @@ prototype["renderIcon"] = function renderIcon() {
     obj4.style = items1;
     const tmp12 = FastImageDefault;
     if (obj6.isThemeDark(ThemeStore.theme)) {
-      let tmp10Result = _modDef12466;
+      let tmp10Result = _modDef12468;
     } else {
-      tmp10Result = _modDef12467;
+      tmp10Result = _modDef12469;
     }
     const obj = { source: tmp10Result };
     const items2 = [hasOwnProperty(tmp12, obj), ];
@@ -84,13 +84,13 @@ prototype["renderUpload"] = function renderUpload() {
     const obj6 = { tintColor: iconBackgroundColor };
     items1[1] = obj6;
     obj5.style = items1;
-    obj5.source = _modDef12468;
+    obj5.source = _modDef12470;
     obj4.children = hasOwnProperty(FastImageDefault, obj5);
     obj2.children = hasOwnProperty(View, obj4);
     let obj = obj2;
   } else {
     obj = { style: tmp.emptyIconWrapper, children: null };
-    const obj7 = { source: _modDef12469 };
+    const obj7 = { source: _modDef12471 };
     obj.children = hasOwnProperty(FastImageDefault, obj7);
   }
   return hasOwnProperty(View, obj);

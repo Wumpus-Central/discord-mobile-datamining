@@ -1,6 +1,6 @@
-// === Module 10204: Carousel ===
+// === Module 10206: Carousel ===
 
-// Module 10204 (Carousel)
+// Module 10206 (Carousel)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;

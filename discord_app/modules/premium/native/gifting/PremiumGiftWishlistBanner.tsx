@@ -1,10 +1,10 @@
-// === Module 10626: PremiumGiftWishlistBanner ===
+// === Module 10628: PremiumGiftWishlistBanner ===
 
-// Module 10626 (PremiumGiftWishlistBanner)
+// Module 10628 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10631 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10633 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

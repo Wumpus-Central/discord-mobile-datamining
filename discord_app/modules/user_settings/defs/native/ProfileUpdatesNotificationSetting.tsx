@@ -1,11 +1,11 @@
-// === Module 17804: ProfileUpdatesNotificationSetting ===
+// === Module 17807: ProfileUpdatesNotificationSetting ===
 
-// Module 17804 (ProfileUpdatesNotificationSetting)
+// Module 17807 (ProfileUpdatesNotificationSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import ProfileUpdatesNotificationUtils from "ProfileUpdatesNotificationUtils" /* 17805 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import ProfileUpdatesNotificationUtils from "ProfileUpdatesNotificationUtils" /* 17808 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

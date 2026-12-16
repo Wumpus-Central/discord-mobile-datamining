@@ -1,11 +1,11 @@
-// === Module 18267: AllowGameFriendDMsSetting ===
+// === Module 18271: AllowGameFriendDMsSetting ===
 
-// Module 18267 (AllowGameFriendDMsSetting)
+// Module 18271 (AllowGameFriendDMsSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 18268 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 18272 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

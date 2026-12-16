@@ -1,9 +1,9 @@
-// === Module 15888: ShopThisLookMarketingCoachmark ===
+// === Module 15890: ShopThisLookMarketingCoachmark ===
 
-// Module 15888 (ShopThisLookMarketingCoachmark)
+// Module 15890 (ShopThisLookMarketingCoachmark)
 import util from "util" /* 1114 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15877 */;
-import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15889 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15879 */;
+import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15891 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

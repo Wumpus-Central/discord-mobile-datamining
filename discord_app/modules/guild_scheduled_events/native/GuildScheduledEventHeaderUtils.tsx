@@ -1,12 +1,12 @@
-// === Module 9352: GuildScheduledEventHeaderUtils ===
+// === Module 9354: GuildScheduledEventHeaderUtils ===
 
-// Module 9352 (GuildScheduledEventHeaderUtils)
+// Module 9354 (GuildScheduledEventHeaderUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
 import _modDef8344 from "module_8344" /* 8344 */;
-import _modDef9353 from "module_9353" /* 9353 */;
-import _modDef9354 from "module_9354" /* 9354 */;
+import _modDef9355 from "module_9355" /* 9355 */;
+import _modDef9356 from "module_9356" /* 9356 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
   }
   const tmp7 = React3(event);
   const ICON_SUBTLE = nativeDefault.colors.ICON_SUBTLE;
-  let tmp8Result = _modDef9353;
+  let tmp8Result = _modDef9355;
   if (tmp4) {
     const intl4 = util.intl;
     let stringResult = intl4.string(util.t["X2K3/4"]);
@@ -48,11 +48,11 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     let stringResult1 = stringResult;
     let tmp8Result3 = tmp8Result;
   } else if (tmp7) {
-    tmp8Result3 = _modDef9354;
+    tmp8Result3 = _modDef9356;
     stringResult1 = startDateTimeString;
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else if (currentOrPastEvent) {
-    tmp8Result3 = _modDef9354;
+    tmp8Result3 = _modDef9356;
     const intl3 = util.intl;
     stringResult1 = intl3.string(util.t.WINqKV);
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
@@ -70,9 +70,9 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
         formatToPlainStringResult = intl.string(util.t.WINqKV);
       }
       stringResult1 = formatToPlainStringResult;
-      tmp8Result3 = _modDef9354;
+      tmp8Result3 = _modDef9356;
       ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
-      const tmp8Result4 = _modDef9354;
+      const tmp8Result4 = _modDef9356;
     }
   }
   if (isCanceled) {

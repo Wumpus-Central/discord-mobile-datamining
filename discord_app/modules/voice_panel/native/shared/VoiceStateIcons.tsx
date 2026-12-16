@@ -1,17 +1,17 @@
-// === Module 9396: VoiceStateIcons ===
+// === Module 9398: VoiceStateIcons ===
 
-// Module 9396 (VoiceStateIcons)
+// Module 9398 (VoiceStateIcons)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import inlineStyles from "inlineStyles" /* 8181 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9394 */;
-import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9397 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9399 */;
-import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9401 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9403 */;
-import _modDef9405 from "module_9405" /* 9405 */;
-import _modDef9406 from "module_9406" /* 9406 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9396 */;
+import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9399 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9401 */;
+import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9403 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9405 */;
+import _modDef9407 from "module_9407" /* 9407 */;
+import _modDef9408 from "module_9408" /* 9408 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -102,7 +102,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   if (VoiceStateIconUtils.VideoIconState.VIDEO_DISABLED_LOCAL_AUTO === state) {
     const obj = {};
     const merged1 = Object.assign(merged);
-    obj.source = _modDef9405;
+    obj.source = _modDef9407;
     items = [merged.style, tmp2.noTint];
     obj.style = items;
     return React4(native.Icon, obj);
@@ -113,7 +113,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   } else if (VoiceStateIconUtils.VideoIconState.VIDEO_ACTIVE === state) {
     const obj3 = {};
     const merged3 = Object.assign(merged);
-    obj3.source = _modDef9406;
+    obj3.source = _modDef9408;
     return React4(native.Icon, obj3);
   } else {
     GlobalUtils.assertNever(state);

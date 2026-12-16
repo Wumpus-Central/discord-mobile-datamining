@@ -1,6 +1,6 @@
-// === Module 19229: ConjureNativeCardSurface ===
+// === Module 19297: ConjureNativeCardSurface ===
 
-// Module 19229 (ConjureNativeCardSurface)
+// Module 19297 (ConjureNativeCardSurface)
 import nativeDefault from "native" /* 575 */;
 import Card from "Card" /* 6929 */;
 import noop from "module_19" /* 19 */;

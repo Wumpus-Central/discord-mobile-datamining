@@ -1,6 +1,6 @@
-// === Module 15415: AddFriendById ===
+// === Module 15417: AddFriendById ===
 
-// Module 15415 (AddFriendById)
+// Module 15417 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,8 +8,8 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import TextField from "TextField" /* 7047 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8096 */;
-import FriendsUtils from "FriendsUtils" /* 8097 */;
+import FriendsUtils from "FriendsUtils" /* 8096 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8097 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -131,7 +131,7 @@ export default function _default(arg0) {
         substr = trimmed.substring(1);
         tmp2 = substr;
       }
-      const validateDiscordTagResult = sourcePage(8097).validateDiscordTag(tmp2);
+      const validateDiscordTagResult = sourcePage(8096).validateDiscordTag(tmp2);
       if (null != validateDiscordTagResult) {
         let obj3 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: validateDiscordTagResult };
         closure_6(obj3);
@@ -209,7 +209,7 @@ export default function _default(arg0) {
         });
         const sendRequestResult = ref(8092).sendRequest(obj6);
       }
-      let obj = sourcePage(8097);
+      let obj = sourcePage(8096);
     }
   }
   ({ style, onFocus, autoFocusInput, headerText, ref } = arg0);

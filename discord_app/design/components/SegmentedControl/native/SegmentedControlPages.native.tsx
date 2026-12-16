@@ -1,6 +1,6 @@
-// === Module 13734: SegmentedControlPages ===
+// === Module 13736: SegmentedControlPages ===
 
-// Module 13734 (SegmentedControlPages)
+// Module 13736 (SegmentedControlPages)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
 import _slicedToArray from "module_32" /* 32 */;

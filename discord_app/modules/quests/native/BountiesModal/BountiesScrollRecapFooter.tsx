@@ -1,6 +1,6 @@
-// === Module 17244: BountiesScrollRecapFooter ===
+// === Module 17247: BountiesScrollRecapFooter ===
 
-// Module 17244 (BountiesScrollRecapFooter)
+// Module 17247 (BountiesScrollRecapFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;

@@ -1,18 +1,18 @@
-// === Module 13781: GuildWelcomeActionSheet ===
+// === Module 13783: GuildWelcomeActionSheet ===
 
-// Module 13781 (GuildWelcomeActionSheet)
+// Module 13783 (GuildWelcomeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13780 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13782 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
-import WelcomeScreenStore from "WelcomeScreenStore" /* 13778 */;
+import WelcomeScreenStore from "WelcomeScreenStore" /* 13780 */;
 import TextStyles_mod from "TextStyles" /* 5915 */;
 
 require = fn;
@@ -122,8 +122,8 @@ class WelcomeChannelRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const NO_WELCOME_SCREEN = fn(13778).NO_WELCOME_SCREEN;
-const WELCOME_SCREEN_TYPE = fn(13782).WELCOME_SCREEN_TYPE;
+const NO_WELCOME_SCREEN = fn(13780).NO_WELCOME_SCREEN;
+const WELCOME_SCREEN_TYPE = fn(13784).WELCOME_SCREEN_TYPE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Fonts, Routes: closure_14 } = Constants);
 const EMOJI_URL_BASE_SIZE = fn(1393).EMOJI_URL_BASE_SIZE;
@@ -230,8 +230,8 @@ export default function GuildWelcomeActionSheet(guildId) {
     if (null != welcomeScreen) {
       const obj3 = { startExpanded: true, children: null };
       const obj4 = { contentContainerStyle: tmp.container, children: null };
-      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13783).Sizes.MEDIUM, textScale: 2 };
-      const items9 = [closure_17(onHide(13783), obj5), , , , ];
+      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13785).Sizes.MEDIUM, textScale: 2 };
+      const items9 = [closure_17(onHide(13785), obj5), , , , ];
       const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: null };
       const intl = tmp2(1114).intl;
       const obj7 = {
@@ -246,7 +246,7 @@ export default function GuildWelcomeActionSheet(guildId) {
       items9[2] = closure_17(tmp2(5831).Text, obj8);
       const obj9 = { style: tmp.channelsTitle, variant: "body-sm/medium", color: "text-default", children: null };
       const intl2 = tmp2(1114).intl;
-      const tmp17 = onHide(13783);
+      const tmp17 = onHide(13785);
       obj9.children = intl2.string(tmp2(1114).t["haj5+i"]).toUpperCase();
       items9[3] = closure_17(tmp2(5831).Text, obj9);
       let welcome_channels = welcomeScreen.welcome_channels;

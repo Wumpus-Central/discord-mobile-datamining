@@ -1,6 +1,6 @@
-// === Module 9614: useTrackShopCardImpression ===
+// === Module 9616: useTrackShopCardImpression ===
 
-// Module 9614 (useTrackShopCardImpression)
+// Module 9616 (useTrackShopCardImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useTrackImpression from "useTrackImpression" /* 5838 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;

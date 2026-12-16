@@ -1,9 +1,9 @@
-// === Module 14058: CollectiblesWishlistItemCard ===
+// === Module 14060: CollectiblesWishlistItemCard ===
 
-// Module 14058 (CollectiblesWishlistItemCard)
+// Module 14060 (CollectiblesWishlistItemCard)
 import SKUPreview from "SKUPreview" /* 8868 */;
 import noop from "module_19" /* 19 */;
-import SentGiftsStore from "SentGiftsStore" /* 14059 */;
+import SentGiftsStore from "SentGiftsStore" /* 14061 */;
 
 require = fn;
 let closure_4 = fn(8429).transformSKUToCollectiblesItem;

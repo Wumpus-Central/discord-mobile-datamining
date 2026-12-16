@@ -1,6 +1,6 @@
-// === Module 11587: Caption ===
+// === Module 11589: Caption ===
 
-// Module 11587 (Caption)
+// Module 11589 (Caption)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;

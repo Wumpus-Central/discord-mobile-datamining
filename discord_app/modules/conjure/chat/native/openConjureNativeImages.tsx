@@ -1,6 +1,6 @@
-// === Module 19252: openConjureNativeImages ===
+// === Module 19246: openConjureNativeImages ===
 
-// Module 19252 (openConjureNativeImages)
+// Module 19246 (openConjureNativeImages)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -90,7 +90,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
                                 closure_131_3 = undefined;
                                 c5 = 1;
                                 c6 = 1;
-                                return { value: "format", done: true };
+                                return { value: "format", done: 1 };
                               }
                             } else if (1 === tmp5) {
                               if (arg0 === 1) {

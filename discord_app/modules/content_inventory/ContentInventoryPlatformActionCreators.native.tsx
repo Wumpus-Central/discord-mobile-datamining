@@ -1,6 +1,6 @@
-// === Module 12766: ContentInventoryPlatformActionCreators ===
+// === Module 12768: ContentInventoryPlatformActionCreators ===
 
-// Module 12766 (ContentInventoryPlatformActionCreators)
+// Module 12768 (ContentInventoryPlatformActionCreators)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
 import size from "module_2" /* 2 */;
 

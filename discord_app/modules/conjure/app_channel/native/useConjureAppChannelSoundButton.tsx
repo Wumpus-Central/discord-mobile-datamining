@@ -1,12 +1,12 @@
-// === Module 14806: useConjureAppChannelSoundButton ===
+// === Module 14808: useConjureAppChannelSoundButton ===
 
-// Module 14806 (useConjureAppChannelSoundButton)
+// Module 14808 (useConjureAppChannelSoundButton)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import VoiceXIcon from "VoiceXIcon" /* 13068 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9992 */;
+import VoiceXIcon from "VoiceXIcon" /* 13070 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5500 */;
 

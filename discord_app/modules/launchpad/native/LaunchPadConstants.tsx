@@ -1,6 +1,6 @@
-// === Module 11956: LaunchPadConstants ===
+// === Module 11958: LaunchPadConstants ===
 
-// Module 11956 (LaunchPadConstants)
+// Module 11958 (LaunchPadConstants)
 import _mod17 from "module_17" /* 17 */;
 import DeviceUtils from "DeviceUtils" /* 5267 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;

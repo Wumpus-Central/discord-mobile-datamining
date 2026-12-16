@@ -1,6 +1,6 @@
-// === Module 13130: ? ===
+// === Module 13132: ? ===
 
-// Module 13130
+// Module 13132
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiWumpEyesExample-1x.png.js");

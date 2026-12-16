@@ -1,13 +1,13 @@
-// === Module 19606: ConjureQueuedSheet ===
+// === Module 19611: ConjureQueuedSheet ===
 
-// Module 19606 (ConjureQueuedSheet)
+// Module 19611 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19404 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19409 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -123,8 +123,8 @@ const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureQu
 export default function ConjureQueuedSheet(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_11();
-  const conjureQueuedMessages = projectId(19404).useConjureQueuedMessages(projectId);
-  let obj = projectId(19404);
+  const conjureQueuedMessages = projectId(19409).useConjureQueuedMessages(projectId);
+  let obj = projectId(19409);
   items = [UserStore];
   importDefault = projectId(504).useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
@@ -135,7 +135,7 @@ export default function ConjureQueuedSheet(projectId) {
     return id;
   });
   const obj2 = projectId(504);
-  dependencyMap = projectId(19404).useConjureQueuedSteerable(projectId);
+  dependencyMap = projectId(19409).useConjureQueuedSteerable(projectId);
   closure_3 = tmp4;
   const items1 = [0 === conjureQueuedMessages.length];
   const effect = noop.useEffect(() => {

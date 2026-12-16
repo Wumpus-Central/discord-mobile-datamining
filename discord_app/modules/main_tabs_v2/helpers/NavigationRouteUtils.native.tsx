@@ -6,7 +6,7 @@ import Link from "Link" /* 1508 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import Types from "Types" /* 5880 */;
 import ChatInputUtils from "ChatInputUtils" /* 5896 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9909 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9911 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = globalThis.__r;
@@ -198,7 +198,7 @@ function popModal(c3, onExited) {
 }
 
 export function navigateToChannel(openChannel) {
-  ({ channelId, guildId, messageId, subRouteId, replaceChannelAndFixRoot } = openChannel);
+  ({ channelId, guildId, messageId, subRouteId, conjureListFromChannels, replaceChannelAndFixRoot } = openChannel);
   if (replaceChannelAndFixRoot === undefined) {
     replaceChannelAndFixRoot = false;
   }
@@ -215,13 +215,13 @@ export function navigateToChannel(openChannel) {
         }
       }
       if (replaceChannelAndFixRoot) {
-        const tmp12 = coerceMainRoute(tmp3.routes[0]);
-        if (null != tmp12) {
-          if (null != tmp12.state) {
-            let tmp21 = coerceChannelRoute(tmp12.state.routes[tmp12.state.index]);
-            if (null != tmp21) {
+        const tmp16 = coerceMainRoute(tmp3.routes[0]);
+        if (null != tmp16) {
+          if (null != tmp16.state) {
+            let tmp25 = coerceChannelRoute(tmp16.state.routes[tmp16.state.index]);
+            if (null != tmp25) {
               const obj2 = {};
-              const merged = Object.assign(tmp21);
+              const merged = Object.assign(tmp25);
               const obj3 = { channelId, guildId, messageId, subRouteId };
               obj2.params = obj3;
             } else {
@@ -235,8 +235,8 @@ export function navigateToChannel(openChannel) {
               const obj5 = { channelId, guildId, messageId, subRouteId };
               obj4.params = obj5;
             }
-            subRouteId = tmp12.state.routes;
-            tmp21 = subRouteId[Symbol.iterator]();
+            subRouteId = tmp16.state.routes;
+            tmp25 = subRouteId[Symbol.iterator]();
           }
         }
         return false;
@@ -255,7 +255,13 @@ export function navigateToChannel(openChannel) {
             return true;
           }
         }
-        const obj8 = { channelId, guildId, messageId, subRouteId, screenKey: null };
+        const obj8 = { channelId, guildId, messageId, subRouteId };
+        let tmp6 = conjureListFromChannels;
+        if (conjureListFromChannels) {
+          const obj9 = { conjureListFromChannels };
+          tmp6 = obj9;
+        }
+        const merged2 = Object.assign(tmp6);
         const _HermesInternal = HermesInternal;
         obj8.screenKey = "channel-" + v1.v4();
         rootNavigationRef.navigate("channel", obj8);

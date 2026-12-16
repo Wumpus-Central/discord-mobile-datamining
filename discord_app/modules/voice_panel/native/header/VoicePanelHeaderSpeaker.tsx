@@ -1,27 +1,27 @@
-// === Module 20279: VoicePanelHeaderSpeaker ===
+// === Module 20284: VoicePanelHeaderSpeaker ===
 
-// Module 20279 (VoicePanelHeaderSpeaker)
+// Module 20284 (VoicePanelHeaderSpeaker)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import dismissible_content from "dismissible_content" /* 5146 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
 import NativeViewDefault from "NativeView" /* 6781 */;
-import showAudioOutputSelector from "showAudioOutputSelector" /* 9389 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14767 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20229 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20282 */;
+import showAudioOutputSelector from "showAudioOutputSelector" /* 9391 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14769 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20234 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20287 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5509 */;
 import AudioRouteStore from "AudioRouteStore" /* 5536 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20281 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20286 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import SessionsStore from "SessionsStore" /* 5510 */;
 
 require = fn;
 let closure_3 = ["ref"];
 const NativeModules = fn(17).NativeModules;
-const setVoiceUpsellDismissed = fn(20280).setVoiceUpsellDismissed;
+const setVoiceUpsellDismissed = fn(20285).setVoiceUpsellDismissed;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);

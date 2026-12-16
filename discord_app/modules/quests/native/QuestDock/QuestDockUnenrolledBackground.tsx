@@ -1,33 +1,33 @@
-// === Module 17454: QuestDockUnenrolledBackground ===
+// === Module 17457: QuestDockUnenrolledBackground ===
 
-// Module 17454 (QuestDockUnenrolledBackground)
+// Module 17457 (QuestDockUnenrolledBackground)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17455 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17458 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const QuestsExperimentLocations = fn(6176).QuestsExperimentLocations;
-const expandedHeight = fn(17329).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
+const expandedHeight = fn(17332).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBackground.tsx");
 
 export default noop.memo(function QuestDockUnenrolledBackground() {
-  const questDockQuest = handleAcceptQuest(17362).useQuestDockQuest();
-  const obj = handleAcceptQuest(17362);
+  const questDockQuest = handleAcceptQuest(17365).useQuestDockQuest();
+  const obj = handleAcceptQuest(17365);
   const tmp = handleAcceptQuest;
-  const questDockHeroAsset = handleAcceptQuest(17323).useQuestDockHeroAsset(questDockQuest);
+  const questDockHeroAsset = handleAcceptQuest(17326).useQuestDockHeroAsset(questDockQuest);
   ({ videoAsset, staticUrl } = questDockHeroAsset);
-  const obj2 = handleAcceptQuest(17323);
+  const obj2 = handleAcceptQuest(17326);
   const token = handleAcceptQuest(5822).useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
   const obj3 = handleAcceptQuest(5822);
-  const hasWatchVideoOnMobileTasks = handleAcceptQuest(17323).useHasWatchVideoOnMobileTasks(questDockQuest.config);
-  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17450).QuestBarStartQuestOnClickExperiment;
+  const hasWatchVideoOnMobileTasks = handleAcceptQuest(17326).useHasWatchVideoOnMobileTasks(questDockQuest.config);
+  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17453).QuestBarStartQuestOnClickExperiment;
   let isEnrolling = QuestBarStartQuestOnClickExperiment.useConfig({ location: QuestsExperimentLocations.QUESTS_BAR_MOBILE }, { autoTrackExposure: hasWatchVideoOnMobileTasks }).enabled && hasWatchVideoOnMobileTasks;
-  const obj4 = handleAcceptQuest(17323);
+  const obj4 = handleAcceptQuest(17326);
   const obj5 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const questDockAcceptQuest = tmp(17451).useQuestDockAcceptQuest();
+  const questDockAcceptQuest = tmp(17454).useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   items = [handleAcceptQuest];
   const callback = noop.useCallback(() => {
@@ -35,7 +35,7 @@ export default noop.memo(function QuestDockUnenrolledBackground() {
   }, items);
   const obj6 = { expandedHeight, imageUrl: staticUrl, videoUrl: null, videoMimetype: null, gradientBaseColor: null, onPress: null, disabled: null };
   let url;
-  const tmpResult = tmp(17451);
+  const tmpResult = tmp(17454);
   if (videoAsset != null) {
     url = videoAsset.url;
   }

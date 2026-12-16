@@ -1,6 +1,6 @@
-// === Module 10545: ProfileFrameUserPreview ===
+// === Module 10547: ProfileFrameUserPreview ===
 
-// Module 10545 (ProfileFrameUserPreview)
+// Module 10547 (ProfileFrameUserPreview)
 import util from "util" /* 1114 */;
 import UserProfilePreviewDefault from "UserProfilePreview" /* 8958 */;
 import noop from "module_19" /* 19 */;

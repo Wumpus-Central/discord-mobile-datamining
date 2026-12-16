@@ -1,16 +1,16 @@
-// === Module 17373: VideoQuestPlayer ===
+// === Module 17376: VideoQuestPlayer ===
 
-// Module 17373 (VideoQuestPlayer)
+// Module 17376 (VideoQuestPlayer)
 import ClientInfoUtils from "ClientInfoUtils" /* 1381 */;
-import QuestActionCreators from "QuestActionCreators" /* 9815 */;
-import AssetUtils from "AssetUtils" /* 9928 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9983 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17205 */;
-import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17376 */;
-import VideoQuestCaptions from "VideoQuestCaptions" /* 17384 */;
+import QuestActionCreators from "QuestActionCreators" /* 9817 */;
+import AssetUtils from "AssetUtils" /* 9930 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9985 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17208 */;
+import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17379 */;
+import VideoQuestCaptions from "VideoQuestCaptions" /* 17387 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9781 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9783 */;
 
 require = fn;
 const QuestsExperimentLocations = fn(6176).QuestsExperimentLocations;
@@ -18,7 +18,7 @@ const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/VideoQuestPlayer.tsx");
 
-export const PlayerState = fn(17205).PlayerState;
+export const PlayerState = fn(17208).PlayerState;
 export const VideoQuestPlayer = noop.memo(function VideoQuestPlayer(onLoad) {
   onLoad = onLoad.onLoad;
   const onEnd = onLoad.onEnd;

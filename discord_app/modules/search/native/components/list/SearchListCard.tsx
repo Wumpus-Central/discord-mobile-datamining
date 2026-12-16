@@ -1,6 +1,6 @@
-// === Module 19759: SearchListCard ===
+// === Module 19764: SearchListCard ===
 
-// Module 19759 (SearchListCard)
+// Module 19764 (SearchListCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,7 +10,7 @@ import useChannelNameDefault from "useChannelName" /* 5927 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
 import ForumIcon from "ForumIcon" /* 6883 */;
 import Card from "Card" /* 6929 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10135 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

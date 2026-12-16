@@ -1,13 +1,13 @@
-// === Module 19344: useConjurePublishReview ===
+// === Module 19349: useConjurePublishReview ===
 
-// Module 19344 (useConjurePublishReview)
+// Module 19349 (useConjurePublishReview)
 import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import conjureAppInServer from "conjureAppInServer" /* 7922 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19211 */;
-import conjurePublishReview from "conjurePublishReview" /* 19339 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19345 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19346 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9284 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19281 */;
+import conjurePublishReview from "conjurePublishReview" /* 19344 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19350 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19351 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -16,12 +16,12 @@ import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import UserStore from "UserStore" /* 1390 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19337 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19342 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19347);
+const useConjureViewPlacementDefault = tmp(19352);
 require = fn;
 const isProjectOwner = fn(5489).isProjectOwner;
 const Constants = fn(1071);
@@ -32,6 +32,22 @@ let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePubli
 export default function useConjurePublishReview(id, arg1) {
   _require = id;
   importDefault = arg1;
+  let obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  let flag = obj.placesViewsAsFirstPublish;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let saving;
+  c9 = undefined;
+  closure_10 = undefined;
+  let result1;
+  let stateFromStores2;
+  let result2;
+  closure_14 = undefined;
+  closure_15 = undefined;
   closure_16 = async function _save(arg0) {
     if (1 === tmp7) {
       if (arg0 === 1) {
@@ -138,7 +154,7 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp3 = useConjureAppIdentityDraftDefault(id.id);
   dependencyMap = tmp3;
   const isConjureManagedCopy = require("useConjureManagedCopy").useIsConjureManagedCopy(id.id);
-  let obj = require("useConjureManagedCopy");
+  let obj2 = require("useConjureManagedCopy");
   const tmp7 = useConjurePublishRemixDefault(id.id);
   closure_3 = tmp7;
   const tmp6 = useConjurePreviewDevicePermissionsDefault(id.id);
@@ -149,17 +165,17 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp10 = stateFromStores(saving.useState(false), 2);
   saving = tmp10[0];
   closure_6 = tmp10[1];
-  let obj2 = require("initialize");
+  const obj3 = require("initialize");
   [tmp13, tmp14] = stateFromStores(saving.useState(false), 2);
   const tmp15 = result1(id);
   closure_7 = tmp15;
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19214).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19214);
+    result = tmp4(19284).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19284);
   }
-  UserStore = result;
+  c9 = result;
   closure_10 = tmp18;
   const tmp12 = stateFromStores(saving.useState(false), 2);
   const items2 = [closure_10];
@@ -170,7 +186,7 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp4Result11 = require("conjureBotPermissions");
   const items4 = [closure_7, closure_6, trimmed];
   const items5 = ["guild" === id.install_scope, arg1, result1, id];
-  const stateFromStores2 = require("initialize").useStateFromStores(items4, () => {
+  stateFromStores2 = require("initialize").useStateFromStores(items4, () => {
     let guild = null;
     if (closure_10) {
       guild = null;
@@ -178,7 +194,7 @@ export default function useConjurePublishReview(id, arg1) {
         guild = GuildStore.getGuild(tmp2);
       }
     }
-    result = null;
+    let result = null;
     if (null != guild) {
       result = null;
       if (null != result1) {
@@ -191,7 +207,7 @@ export default function useConjurePublishReview(id, arg1) {
     return result;
   }, items5);
   const items6 = [stateFromStores2];
-  const memo = obj3.useMemo(() => {
+  const memo = obj4.useMemo(() => {
     if (null == stateFromStores2) {
       items = [];
     } else {
@@ -206,11 +222,11 @@ export default function useConjurePublishReview(id, arg1) {
   const items7 = [stateFromStores2];
   const items8 = [id.id];
   const stateFromStores3 = require("initialize").useStateFromStores(items7, () => ConjurePendingViewPlacementStore.getPending(user.id), items8);
-  const tmp27 = useConjureViewPlacementDefault(id, stateFromStores, stateFromStores3);
+  const tmp27 = useConjureViewPlacementDefault(id, stateFromStores, stateFromStores3, { asFirstPublish: flag });
   closure_14 = tmp28;
   const items9 = [id, stateFromStores, result2, null != tmp27];
-  const memo1 = obj3.useMemo(() => {
-    result = conjurePublishReview.conjurePublishIncludes(closure_0, stateFromStores, result2);
+  const memo1 = obj4.useMemo(() => {
+    const result = conjurePublishReview.conjurePublishIncludes(closure_0, stateFromStores, result2);
     result1 = result;
     if (closure_14) {
       result1 = conjurePublishReview.conjureIncludesBesideViews(result);
@@ -230,8 +246,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19340).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19340);
+    length = tmp4(19345).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19345);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;
@@ -242,6 +258,7 @@ export default function useConjurePublishReview(id, arg1) {
     }
   }
   closure_15 = tmp30;
+  const obj5 = { asFirstPublish: flag };
   const tmp4Result14 = require("initialize");
   const items10 = [closure_7, tmp22];
   const items11 = [tmp30];
@@ -275,56 +292,56 @@ export default function useConjurePublishReview(id, arg1) {
     return guild;
   }, items13);
   const tmp4Result17 = require("initialize");
-  const items14 = [UserStore];
-  const stateFromStores5 = require("initialize").useStateFromStores(items14, () => result.getCurrentUser());
-  const obj4 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp27, appChannelsPrivate: null, placedChannelsPrivate: null, canNameAppChannels: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
+  const items14 = [c9];
+  const stateFromStores5 = require("initialize").useStateFromStores(items14, () => _undefined.getCurrentUser());
+  const obj6 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp27, appChannelsPrivate: null, placedChannelsPrivate: null, canNameAppChannels: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
   let tmp34 = null;
   if (canCreatePrivate) {
     tmp34 = null;
     if (null == tmp27) {
-      const obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: length > 1 };
-      tmp34 = obj5;
+      const obj7 = { isPrivate: tmp13, setPrivate: tmp14, shared: length > 1 };
+      tmp34 = obj7;
     }
   }
-  obj4.appChannelsPrivate = tmp34;
+  obj6.appChannelsPrivate = tmp34;
   let tmp35 = null;
   if (canCreatePrivate) {
     tmp35 = null;
     if (null != tmp27) {
       tmp35 = null;
       if (tmp27.createdAppChannels.length > 0) {
-        ({ createdAppChannels: obj16.channels, setAppChannelPrivate: obj16.setPrivate } = tmp27);
+        ({ createdAppChannels: obj18.channels, setAppChannelPrivate: obj18.setPrivate } = tmp27);
         tmp35 = { channels: null, setPrivate: null };
-        const obj6 = { channels: null, setPrivate: null };
+        const obj8 = { channels: null, setPrivate: null };
       }
     }
   }
-  obj4.placedChannelsPrivate = tmp35;
-  obj4.canNameAppChannels = canNameAppChannels;
+  obj6.placedChannelsPrivate = tmp35;
+  obj6.canNameAppChannels = canNameAppChannels;
   if (tmp29) {
     tmp29 = !canCreatePrivate;
   }
-  obj4.appChannelsPrivateDenied = tmp29;
-  obj4.devicePermissions = tmp6;
-  obj4.botPermissions = memo;
-  obj4.remix = tmp7;
+  obj6.appChannelsPrivateDenied = tmp29;
+  obj6.devicePermissions = tmp6;
+  obj6.botPermissions = memo;
+  obj6.remix = tmp7;
   if ("user" === id.install_scope) {
     let tmp37 = null;
     if (null != stateFromStores5) {
-      const obj7 = { type: "account", user: stateFromStores5 };
-      tmp37 = obj7;
+      let obj9 = { type: "account", user: stateFromStores5 };
+      tmp37 = obj9;
     }
     let tmp36 = tmp37;
   } else {
     tmp36 = null;
     if (null != stateFromStores4) {
-      const obj8 = { type: "server", guild: stateFromStores4 };
-      tmp36 = obj8;
+      const obj10 = { type: "server", guild: stateFromStores4 };
+      tmp36 = obj10;
     }
   }
-  obj4.destination = tmp36;
-  obj4.saving = saving;
-  obj4.save = function save(arg0) {
+  obj6.destination = tmp36;
+  obj6.saving = saving;
+  obj6.save = function save(arg0) {
     const self = this;
     const apply = closure_16.apply;
     if (typeof apply === "unknown") {
@@ -334,7 +351,7 @@ export default function useConjurePublishReview(id, arg1) {
     }
     return applyArgumentsResult;
   };
-  return obj4;
+  return obj6;
 };
 export function conjurePublishReviewRequest(arg0) {
   ({ appChannelsPrivate, placement } = arg0);

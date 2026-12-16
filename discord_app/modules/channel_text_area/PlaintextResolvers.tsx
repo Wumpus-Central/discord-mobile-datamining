@@ -1,12 +1,12 @@
-// === Module 11347: PlaintextResolvers ===
+// === Module 11349: PlaintextResolvers ===
 
-// Module 11347 (PlaintextResolvers)
+// Module 11349 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8728 */;
-import SlateUtils from "SlateUtils" /* 11348 */;
+import SlateUtils from "SlateUtils" /* 11350 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6234 */;

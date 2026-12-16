@@ -13,28 +13,28 @@ import InviteTypeUtils from "InviteTypeUtils" /* 5940 */;
 import _mod6084 from "module_6084" /* 6084 */;
 import UploadUtils from "UploadUtils" /* 6641 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8748 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9450 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9849 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10578 */;
-import getInviteURLDefault from "getInviteURL" /* 10804 */;
-import createNonce from "createNonce" /* 10904 */;
-import createMessage from "createMessage" /* 11352 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15388 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15395 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9452 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9851 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10580 */;
+import getInviteURLDefault from "getInviteURL" /* 10806 */;
+import createNonce from "createNonce" /* 10906 */;
+import createMessage from "createMessage" /* 11354 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15390 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15397 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6135 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6136 */;
 import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6139 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15385 */;
-import PendingReplyStore from "PendingReplyStore" /* 11923 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15387 */;
+import PendingReplyStore from "PendingReplyStore" /* 11925 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
 import StickersStore from "StickersStore" /* 6229 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import EditMessageStore from "EditMessageStore" /* 11924 */;
+import EditMessageStore from "EditMessageStore" /* 11926 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import InviteStore from "InviteStore" /* 5929 */;
 import MessageStore from "MessageStore" /* 6238 */;
@@ -184,11 +184,11 @@ function trackInvite(channelId) {
 }
 const claimClipMessageNotice = fn(6134).claimClipMessageNotice;
 const ReferencedMessageState = fn(8514).ReferencedMessageState;
-const SlowmodeType = fn(10063).SlowmodeType;
+const SlowmodeType = fn(10065).SlowmodeType;
 const Constants = fn(1071);
 const AbortCodes = Constants.AbortCodes;
 ({ AnalyticEvents: closure_28, Endpoints: closure_29, Permissions, ChannelTypes: closure_30, LoggingInviteTypes: closure_31, SendTypes: closure_32, InviteStates: items, MessageFlags: closure_34, MAX_MESSAGES_FOR_JUMP: closure_35, MessageTypes: closure_36, AllowedMentionTypes: closure_37, HelpdeskArticles: closure_38, MarketingURLs: closure_39, MessageReferenceTypes: closure_40, LOCAL_BOT_ID: closure_41, NON_USER_BOT_DISCRIMINATOR: closure_42, MessageStates: closure_43, ActivityActionTypes: closure_44 } = Constants);
-const LinkType = fn(11669).LinkType;
+const LinkType = fn(11671).LinkType;
 const GuildTemplateStates = fn(6137).GuildTemplateStates;
 const MessageConstants = fn(5315);
 ({ FileUploadErrorTypes: closure_47, MessageSendLocation: closure_48 } = MessageConstants);
@@ -827,7 +827,7 @@ let obj17 = {
                 tmp30 = closure_128_2.connectionId === GatewayConnectionStore.lastTimeConnectedChanged();
               }
               closure_128_3 = tmp30;
-              const obj3 = tmp2(9849);
+              const obj3 = tmp2(9851);
               const result = obj3.recordChannelFetchedLocal(closure_129_0, closure_129_1, closure_129_2, closure_129_3, closure_129_4, closure_128_2.messages);
               const obj12 = { type: "LOCAL_MESSAGES_LOADED", guildId: closure_128_0.guild_id, channelId: closure_129_0, users: closure_128_2.users, members: closure_128_2.members, messages: closure_128_2.messages, stale: !closure_128_3 };
               tmp2(572).dispatch(obj12);
@@ -887,7 +887,7 @@ let obj17 = {
                   if (!orCreate.hasMoreAfter) {
                     c2 = 1;
                     dependencyMap = 1;
-                    const obj6 = { value: v0(5209).tryLoadAsync(async () => closure_1(9838).load(closure_1_1, c0, closure_1)), done: false };
+                    const obj6 = { value: v0(5209).tryLoadAsync(async () => closure_1(9840).load(closure_1_1, c0, closure_1)), done: false };
                     return obj6;
                   }
                   const obj2 = tmp2(6627);
@@ -1092,7 +1092,7 @@ let obj17 = {
               } else {
                 dependencyMap = 1;
                 c4 = 1;
-                const obj6 = { value: tmp2(15394)(closure_0), done: false };
+                const obj6 = { value: tmp2(15396)(closure_0), done: false };
                 return obj6;
               }
             }
@@ -1113,15 +1113,15 @@ let obj17 = {
               const nonce = closure_130_3.nonce;
               closure_0 = nonce;
               if (nonce == null) {
-                closure_0 = closure_0(10904).createNonce();
-                const obj = closure_0(10904);
+                closure_0 = closure_0(10906).createNonce();
+                const obj = closure_0(10906);
               }
               closure_129_1 = closure_0;
               const obj9 = {};
               const merged = Object.assign(closure_130_3);
               obj9.nonce = closure_129_1;
               closure_130_3 = obj9;
-              closure_129_2 = tmp2(11153).backgroundify(function _trySend() {
+              closure_129_2 = tmp2(11155).backgroundify(function _trySend() {
                 return closure_2_56._sendMessage(closure_1_0, closure_1_1, dependencyMap);
               }, undefined);
               if (null == closure_130_3.scheduledTimestamp) {
@@ -1147,7 +1147,7 @@ let obj17 = {
                 closure_129_2();
               }
               c4 = 3;
-              const obj3 = tmp2(11153);
+              const obj3 = tmp2(11155);
             }
           }
         } catch (tmp61) {
@@ -1739,13 +1739,13 @@ let obj17 = {
               logger.info("Queueing message to be sent LogId:" + rounded);
               emojiUsed(inviteAnalyticsMetadata[72]).enqueue(closure_17, (ok) => {
                 if (ok.ok) {
-                  id(15395).donateSentMessage(content, channelId);
+                  id(15397).donateSentMessage(content, channelId);
                   let obj4 = { sendAnalytics: null, poll: null };
                   let obj5 = { duration: tmp, queueSize: length };
                   obj4.sendAnalytics = obj5;
                   obj4.poll = poll;
                   closure_4_56.receiveMessage(channelId, ok.body, true, obj4);
-                  const obj15 = id(15395);
+                  const obj15 = id(15397);
                   request = request.getRequest(id(11).cast(channelId));
                   if (null != request) {
                     ({ guildId, userId, applicationStatus } = request);
@@ -2026,7 +2026,7 @@ let obj17 = {
                           let someResult = overrideProperties.state === constants.LOADED;
                           if (someResult) {
                             attachments = overrideProperties.message.attachments;
-                            someResult = attachments.some(/* F148140 */ function() { ... });
+                            someResult = attachments.some(/* F148214 */ function() { ... });
                           }
                           const obj5 = {};
                           const obj = id(length[38]);
@@ -2169,8 +2169,8 @@ let obj17 = {
                       message1 = ok.err.message;
                     }
                     obj42.errorMessage = message1;
-                    let result3 = closure_0(10069).logMessageSendFailure(obj42);
-                    let obj12 = closure_0(10069);
+                    let result3 = closure_0(10071).logMessageSendFailure(obj42);
+                    let obj12 = closure_0(10071);
                     let result4 = id(6635).cancelPendingSendRequests(channelId);
                     const item3 = result4.forEach((messageId) => {
                       logger.log("Cancelling pending message", messageId.nonce);

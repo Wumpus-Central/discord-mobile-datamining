@@ -1,6 +1,6 @@
-// === Module 19750: getLayoutStyles ===
+// === Module 19755: getLayoutStyles ===
 
-// Module 19750 (getLayoutStyles)
+// Module 19755 (getLayoutStyles)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import GuildIcon from "GuildIcon" /* 6778 */;

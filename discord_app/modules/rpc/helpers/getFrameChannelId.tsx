@@ -1,6 +1,6 @@
-// === Module 16536: getFrameChannelId ===
+// === Module 16538: getFrameChannelId ===
 
-// Module 16536 (getFrameChannelId)
+// Module 16538 (getFrameChannelId)
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5508 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 

@@ -253,7 +253,7 @@ let closure_19 = async function _submitElementsForPaymentElement(arg0) {
           closure_130_2 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -346,7 +346,7 @@ let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
           let error;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -444,7 +444,7 @@ let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
           closure_129_3 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -586,7 +586,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
               let billing_details;
               c10 = 3;
               c11 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           break;
           case 1:
@@ -876,7 +876,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -1068,7 +1068,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
           let adyen_redirect_url;
           c12 = 1;
           c13 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

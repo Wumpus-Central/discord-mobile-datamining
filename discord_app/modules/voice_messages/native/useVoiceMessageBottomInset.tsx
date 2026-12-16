@@ -1,10 +1,10 @@
-// === Module 13386: useVoiceMessageBottomInset ===
+// === Module 13388: useVoiceMessageBottomInset ===
 
-// Module 13386 (useVoiceMessageBottomInset)
+// Module 13388 (useVoiceMessageBottomInset)
 import spring_spring from "spring/spring" /* 5842 */;
 import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6775 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11803 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11805 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

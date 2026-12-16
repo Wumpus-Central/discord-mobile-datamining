@@ -1,15 +1,15 @@
-// === Module 14032: CollectiblesShopGiftModal ===
+// === Module 14034: CollectiblesShopGiftModal ===
 
-// Module 14032 (CollectiblesShopGiftModal)
+// Module 14034 (CollectiblesShopGiftModal)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import Navigator from "Navigator" /* 7439 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
-import generated_NoResults from "generated/NoResults" /* 11645 */;
-import openGiftModal from "openGiftModal" /* 14031 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14034 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14037 */;
+import generated_NoResults from "generated/NoResults" /* 11647 */;
+import openGiftModal from "openGiftModal" /* 14033 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14036 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14039 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 
@@ -122,7 +122,7 @@ export default function CollectiblesShopGiftModal(skuId) {
   const stateFromStores = skuId(504).useStateFromStores(items, () => CollectiblesCategoryStore.getProduct(skuId), items1);
   const obj = skuId(504);
   const items2 = [];
-  const obj2 = skuId(9655);
+  const obj2 = skuId(9657);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const tmp5 = skuId1;
   const tmp6 = skuId1(7737);
@@ -143,8 +143,8 @@ export default function CollectiblesShopGiftModal(skuId) {
       const obj6 = { onDismiss: onGiftModalDismiss, title: null };
       const intl = tmp2(1114).intl;
       obj6.title = intl.string(tmp2(1114).t["JCFN/y"]);
-      tmp15Result = jsx(tmp5(10653), { onDismiss: onGiftModalDismiss, title: null });
-      const tmp5Result = tmp5(10653);
+      tmp15Result = jsx(tmp5(10655), { onDismiss: onGiftModalDismiss, title: null });
+      const tmp5Result = tmp5(10655);
     }
     tmp2Result = tmp2(2194);
   }

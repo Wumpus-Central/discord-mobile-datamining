@@ -1,6 +1,6 @@
-// === Module 16800: shared/ThemeTypes ===
+// === Module 16803: shared/ThemeTypes ===
 
-// Module 16800 (shared/ThemeTypes)
+// Module 16803 (shared/ThemeTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { ASH: "dark", LIGHT: "light", ONYX: "midnight", DARK: "darker" };

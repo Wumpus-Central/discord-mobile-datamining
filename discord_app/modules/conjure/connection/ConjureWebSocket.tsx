@@ -1,8 +1,11 @@
-// === Module 10938: ConjureWebSocket ===
+// === Module 10940: ConjureWebSocket ===
 
-// Module 10938 (ConjureWebSocket)
-import size from "module_2" /* 2 */;
+// Module 10940 (ConjureWebSocket)
+import shared from "shared" /* 5317 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 
+require = fn;
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
 class ConjureWebSocket {
   constructor() {
@@ -16,7 +19,7 @@ prototype["open"] = function open(ticket) {
   if (builder === undefined) {
     builder = false;
   }
-  ({ onEvent: closure_1, onPong: closure_2, onClose: closure_3, onError: closure_4 } = ticket);
+  ({ onEvent: dependencyMap, onPong: ThemeStore, onClose: closure_3, onError: closure_4 } = ticket);
   let webSocket;
   self.close();
   const obj = { ticket: ticket.ticket, debug: "on_demand", builder: null };
@@ -38,12 +41,12 @@ prototype["open"] = function open(ticket) {
           if ("hello" === parsed.type) {
             tmp2.supportsPublishOptions = true === parsed.publish_options;
           }
-          closure_1_1(parsed);
+          dependencyMap(parsed);
         } catch (err) {
           return tmp;
         }
-      } else if (closure_1_2 != null) {
-        closure_1_2();
+      } else if (ThemeStore != null) {
+        ThemeStore();
       }
     }
   });
@@ -94,9 +97,14 @@ prototype["sendUserMessage"] = function sendUserMessage(content, nonce, attachme
     const _WebSocket = WebSocket;
     if (self.socket.readyState === WebSocket.OPEN) {
       const socket = self.socket;
-      const _JSON = JSON;
-      const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, clarification_answers: tmp3, link_embeds: tmp4 };
+      const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, clarification_answers: tmp3, link_embeds: tmp4, theme: null };
+      let str = "light";
+      if (obj3.isThemeDark(ThemeStore.theme)) {
+        str = "dark";
+      }
+      obj2.theme = str;
       socket.send(JSON.stringify(obj2));
+      obj3 = shared;
     }
   }
   const error = new Error("WebSocket not open");

@@ -1,21 +1,21 @@
-// === Module 13397: VoicePanelChatView ===
+// === Module 13399: VoicePanelChatView ===
 
-// Module 13397 (VoicePanelChatView)
+// Module 13399 (VoicePanelChatView)
 import util from "util" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
-import _modDef10731 from "module_10731" /* 10731 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13395 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
+import _modDef10733 from "module_10733" /* 10733 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13397 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1660 = _mod1660;
 
 require = fn;
 const Platform = fn(17).Platform;
-const CONTROLS_DRAWER_HEADER_SIZE = fn(11765).CONTROLS_DRAWER_HEADER_SIZE;
+const CONTROLS_DRAWER_HEADER_SIZE = fn(11767).CONTROLS_DRAWER_HEADER_SIZE;
 const Constants = fn(1071);
 ({ ComponentActions: closure_4, ME: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
@@ -52,7 +52,7 @@ const memoResult = noop.memo(function VoicePanelDismissChatButton() {
   const obj = { accessibilityLabel: null, icon: null, onPress: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t["5MstTl"]);
-  obj.icon = _modDef10731;
+  obj.icon = _modDef10733;
   obj.onPress = callback;
   return timestampProducer(ChatFloatingNavButtonDefault, obj);
 });

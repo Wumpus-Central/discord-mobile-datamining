@@ -1,11 +1,11 @@
-// === Module 9736: premium_tab_popover ===
+// === Module 9738: premium_tab_popover ===
 
-// Module 9736 (premium_tab_popover)
+// Module 9738 (premium_tab_popover)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9718 */;
-import help_article from "help_article" /* 9719 */;
-import cta_button from "cta_button" /* 9720 */;
-import theme_aware_asset from "theme_aware_asset" /* 9722 */;
+import localized_string from "localized_string" /* 9720 */;
+import help_article from "help_article" /* 9721 */;
+import cta_button from "cta_button" /* 9722 */;
+import theme_aware_asset from "theme_aware_asset" /* 9724 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

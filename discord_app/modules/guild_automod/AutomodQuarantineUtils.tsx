@@ -1,12 +1,12 @@
-// === Module 12698: AutomodQuarantineUtils ===
+// === Module 12700: AutomodQuarantineUtils ===
 
-// Module 12698 (AutomodQuarantineUtils)
+// Module 12700 (AutomodQuarantineUtils)
 import util from "util" /* 1114 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5248 */;
 import openUserSettings2 from "openUserSettings" /* 8346 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10525 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10527 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10524 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10526 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import GuildStore from "GuildStore" /* 5174 */;
@@ -45,7 +45,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (closure_0 == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "AnalyticEvents", bio: "String" };
+    const obj = { nick: "fileFinishedImporting", bio: "AnalyticEvents" };
     let guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

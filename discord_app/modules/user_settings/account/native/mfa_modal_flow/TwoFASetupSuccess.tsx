@@ -1,14 +1,14 @@
-// === Module 16921: TwoFASetupSuccess ===
+// === Module 16924: TwoFASetupSuccess ===
 
-// Module 16921 (TwoFASetupSuccess)
+// Module 16924 (TwoFASetupSuccess)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16911 */;
-import _mod16922 from "module_16922" /* 16922 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16914 */;
+import _mod16925 from "module_16925" /* 16925 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -67,7 +67,7 @@ export default function TwoFASetupSuccess() {
               ({ ticket: closure_129_0, credential: closure_129_1 } = closure_0);
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === tmp8) {
             if (arg0 === 1) {
@@ -94,9 +94,9 @@ export default function TwoFASetupSuccess() {
               c6 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              setError(16910).close();
+              setError(16913).close();
               c4 = 0;
-              const obj = setError(16910);
+              const obj = setError(16913);
             }
             c4 = 0;
             c6 = 3;
@@ -134,7 +134,7 @@ export default function TwoFASetupSuccess() {
   let obj3 = { source: null, style: null };
   let obj2 = { style: tmp.flex };
   const tmp4 = _slicedToArray(noop.useState(""), 2);
-  obj3.source = _mod16922;
+  obj3.source = _mod16925;
   obj3.style = tmp.image;
   items[1] = closure_7(FastImageDefault, obj3);
   let obj4 = { style: tmp.success, variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: null };

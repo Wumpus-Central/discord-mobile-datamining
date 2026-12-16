@@ -1,8 +1,8 @@
-// === Module 12710: AutomatedUnderageAppealModalActionCreators ===
+// === Module 12712: AutomatedUnderageAppealModalActionCreators ===
 
-// Module 12710 (AutomatedUnderageAppealModalActionCreators)
+// Module 12712 (AutomatedUnderageAppealModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubActionCreators from "SafetyHubActionCreators" /* 12708 */;
+import SafetyHubActionCreators from "SafetyHubActionCreators" /* 12710 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -75,12 +75,12 @@ export default {
                   },
                   onComplete() {
                     closure_0 = closure_1_1;
-                    closure_2_0(12708).resetAgeCheckStatus();
-                    const obj = closure_2_0(12708);
+                    closure_2_0(12710).resetAgeCheckStatus();
+                    const obj = closure_2_0(12710);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_EXPRESSIVE_MODAL_V2_VERIFICATION_SUBMITTED" });
                     const obj2 = closure_2_1(572);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_START_POLL" });
-                    const timerId = setTimeout(/* F148182 */ function() { ... }, closure_2_4);
+                    const timerId = setTimeout(/* F148256 */ function() { ... }, closure_2_4);
                   }
                 });
               }), obj8, closure_1_5);

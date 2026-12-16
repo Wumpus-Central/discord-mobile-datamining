@@ -5,7 +5,7 @@ import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import shared from "shared" /* 5317 */;
 import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8342 */;
-import StylesheetUtils from "StylesheetUtils" /* 16201 */;
+import StylesheetUtils from "StylesheetUtils" /* 16203 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

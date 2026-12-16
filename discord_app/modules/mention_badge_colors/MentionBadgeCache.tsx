@@ -1,6 +1,6 @@
-// === Module 15793: MentionBadgeCache ===
+// === Module 15795: MentionBadgeCache ===
 
-// Module 15793 (MentionBadgeCache)
+// Module 15795 (MentionBadgeCache)
 import _slicedToArray from "module_32" /* 32 */;
 
 const size = fn(2);

@@ -1,12 +1,12 @@
-// === Module 15195: useApplicationWidgetLayoutRendererProps ===
+// === Module 15197: useApplicationWidgetLayoutRendererProps ===
 
-// Module 15195 (useApplicationWidgetLayoutRendererProps)
+// Module 15197 (useApplicationWidgetLayoutRendererProps)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15143 */;
-import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 15198 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15145 */;
+import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 15200 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 15196 */;
+import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 15198 */;
 import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 7918 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 

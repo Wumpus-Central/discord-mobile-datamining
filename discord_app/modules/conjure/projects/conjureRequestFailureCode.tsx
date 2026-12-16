@@ -1,6 +1,6 @@
-// === Module 12003: conjureRequestFailureCode ===
+// === Module 12005: conjureRequestFailureCode ===
 
-// Module 12003 (conjureRequestFailureCode)
+// Module 12005 (conjureRequestFailureCode)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/conjureRequestFailureCode.tsx");

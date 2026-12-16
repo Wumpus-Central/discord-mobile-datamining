@@ -1,6 +1,6 @@
-// === Module 19642: ConjureHomeFeatureList ===
+// === Module 19647: ConjureHomeFeatureList ===
 
-// Module 19642 (ConjureHomeFeatureList)
+// Module 19647 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import _modDef4451 from "module_4451" /* 4451 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7753 */;
-import ShieldIcon from "ShieldIcon" /* 10972 */;
-import RobotIcon from "RobotIcon" /* 12272 */;
+import ShieldIcon from "ShieldIcon" /* 10974 */;
+import RobotIcon from "RobotIcon" /* 12274 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -206,7 +206,7 @@ let closure_14 = {
     items3[1] = { left: nativeDefault.space.PX_6 };
     obj5.style = items3;
     const obj6 = { left: nativeDefault.space.PX_6 };
-    const items4 = [closure_5(styles(9528).TrophyIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }), closure_5(styles(5831).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 })];
+    const items4 = [closure_5(styles(9530).TrophyIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }), closure_5(styles(5831).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 })];
     obj5.children = items4;
     items1[4] = closure_6(closure_4, obj5);
     const obj8 = { style: null, children: null };

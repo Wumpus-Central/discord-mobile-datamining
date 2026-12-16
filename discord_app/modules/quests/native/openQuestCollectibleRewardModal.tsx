@@ -1,14 +1,14 @@
-// === Module 14711: openQuestCollectibleRewardModal ===
+// === Module 14713: openQuestCollectibleRewardModal ===
 
-// Module 14711 (openQuestCollectibleRewardModal)
+// Module 14713 (openQuestCollectibleRewardModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import getQuestLogger from "getQuestLogger" /* 9787 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9812 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10507 */;
+import getQuestLogger from "getQuestLogger" /* 9789 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9814 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9935 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10509 */;
 import UserStore from "UserStore" /* 1390 */;
 
 require = fn;

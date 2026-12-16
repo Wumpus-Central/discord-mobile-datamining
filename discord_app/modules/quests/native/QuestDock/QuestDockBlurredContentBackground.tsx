@@ -1,6 +1,6 @@
-// === Module 17405: QuestDockBlurredContentBackground ===
+// === Module 17408: QuestDockBlurredContentBackground ===
 
-// Module 17405 (QuestDockBlurredContentBackground)
+// Module 17408 (QuestDockBlurredContentBackground)
 import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5816 */;
 import noop from "module_19" /* 19 */;
 

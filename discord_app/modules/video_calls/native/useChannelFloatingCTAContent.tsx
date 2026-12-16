@@ -1,6 +1,6 @@
-// === Module 20248: useChannelFloatingCTAContent ===
+// === Module 20253: useChannelFloatingCTAContent ===
 
-// Module 20248 (useChannelFloatingCTAContent)
+// Module 20253 (useChannelFloatingCTAContent)
 import dismissible_content from "dismissible_content" /* 5146 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;

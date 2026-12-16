@@ -1,6 +1,6 @@
-// === Module 12148: handleAcceptEventInstantInvite ===
+// === Module 12150: handleAcceptEventInstantInvite ===
 
-// Module 12148 (handleAcceptEventInstantInvite)
+// Module 12150 (handleAcceptEventInstantInvite)
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8060 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 
@@ -40,7 +40,7 @@ export default function handleAcceptEventInstantInvite(code) {
           guildScheduledEvent(8060).acceptInvite(obj3);
           const obj4 = guildScheduledEvent(8060);
         }
-        tmpResult = tmp(12149);
+        tmpResult = tmp(12151);
       }
     }
   }

@@ -1,12 +1,12 @@
-// === Module 12992: CheckpointCharacterRiveTraits ===
+// === Module 12994: CheckpointCharacterRiveTraits ===
 
-// Module 12992 (CheckpointCharacterRiveTraits)
+// Module 12994 (CheckpointCharacterRiveTraits)
 import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6291 */;
 import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6351 */;
 import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6523 */;
 import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6552 */;
 import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6581 */;
-import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12826 */;
+import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12828 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "tex_none", url: CheckpointCharacterTextureAssets.CHECKPOINT_CHARACTER_TEXTURE_NAME_TO_ASSET.tex_none.url };

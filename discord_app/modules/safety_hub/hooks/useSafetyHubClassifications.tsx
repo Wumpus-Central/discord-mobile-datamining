@@ -1,9 +1,9 @@
-// === Module 12707: useSafetyHubClassifications ===
+// === Module 12709: useSafetyHubClassifications ===
 
-// Module 12707 (useSafetyHubClassifications)
+// Module 12709 (useSafetyHubClassifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12708 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12710 */;
 import noop from "module_19" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8144 */;
 

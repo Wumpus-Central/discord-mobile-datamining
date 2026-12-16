@@ -1,12 +1,12 @@
-// === Module 12806: useIsChangingCustomizationRoute ===
+// === Module 12808: useIsChangingCustomizationRoute ===
 
-// Module 12806 (useIsChangingCustomizationRoute)
+// Module 12808 (useIsChangingCustomizationRoute)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 const require = fn;
-let closure_5 = fn(12781).CHECKPOINT_CHARACTER_STAGE_FADE;
+let closure_5 = fn(12783).CHECKPOINT_CHARACTER_STAGE_FADE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/hooks/useIsChangingCustomizationRoute.tsx");
 

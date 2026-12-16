@@ -1,15 +1,15 @@
-// === Module 13677: GuildPowerupsLevelCard ===
+// === Module 13679: GuildPowerupsLevelCard ===
 
-// Module 13677 (GuildPowerupsLevelCard)
+// Module 13679 (GuildPowerupsLevelCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import BoostGemIcon from "BoostGemIcon" /* 10221 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13626 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13628 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13633 */;
-import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13679 */;
-import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13680 */;
+import BoostGemIcon from "BoostGemIcon" /* 10223 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13628 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13630 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13635 */;
+import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13681 */;
+import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13682 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -120,7 +120,7 @@ const GuildPowerupsConstants = fn(8601);
 ({ LevelCardPosition: hasOwnProperty, PowerupActiveStatusType: closure_6 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ BoostedGuildTiers: metroImportDefault, HorizontalGradient: closure_8 } = Constants);
-const TIER_CARDS = fn(13678).TIER_CARDS;
+const TIER_CARDS = fn(13680).TIER_CARDS;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const createStyles = fn(5310);

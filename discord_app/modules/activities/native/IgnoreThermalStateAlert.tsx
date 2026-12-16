@@ -1,8 +1,8 @@
-// === Module 10046: IgnoreThermalStateAlert ===
+// === Module 10048: IgnoreThermalStateAlert ===
 
-// Module 10046 (IgnoreThermalStateAlert)
+// Module 10048 (IgnoreThermalStateAlert)
 import common_AlertDefault from "common/Alert" /* 5863 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10047 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10049 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

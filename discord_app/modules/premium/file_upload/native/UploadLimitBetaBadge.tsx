@@ -1,6 +1,6 @@
-// === Module 10328: UploadLimitBetaBadge ===
+// === Module 10330: UploadLimitBetaBadge ===
 
-// Module 10328 (UploadLimitBetaBadge)
+// Module 10330 (UploadLimitBetaBadge)
 import nativeDefault from "native" /* 575 */;
 import Badge from "Badge" /* 6943 */;
 import noop from "module_19" /* 19 */;

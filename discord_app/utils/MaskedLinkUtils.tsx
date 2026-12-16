@@ -223,9 +223,9 @@ export function handleClick(href, preventDefault, arg2) {
         if (preventDefault != null) {
           preventDefault.preventDefault();
         }
-        tmp3(15254).show(tmp8);
+        tmp3(15256).show(tmp8);
         onCancel();
-        const tmp3Result11 = tmp3(15254);
+        const tmp3Result11 = tmp3(15256);
       } else {
         let trustedResult = trusted;
         if (typeof trusted === "function") {
@@ -236,7 +236,7 @@ export function handleClick(href, preventDefault, arg2) {
           trustedResult = TRUSTED_URLS.has(tmp8);
         }
         if (!trustedResult) {
-          trustedResult = tmp3(15259)(tmp8);
+          trustedResult = tmp3(15261)(tmp8);
         }
         const protocol = require("MaskedLinkStoreMethodsAdditional").getProtocol(tmp8);
         let tmp55 = "http:" === protocol;
@@ -259,9 +259,9 @@ export function handleClick(href, preventDefault, arg2) {
             preventDefault.preventDefault();
           }
           if (tmp56) {
-            const obj8 = { url: tmp8, trustUrl: tmp53(15262).trustProtocol, onConfirm: handleConfirm, onCancel, isProtocol: true, contextKey };
-            tmp3(15260).show(obj8);
-            const tmp3Result12 = tmp3(15260);
+            const obj8 = { url: tmp8, trustUrl: tmp53(15264).trustProtocol, onConfirm: handleConfirm, onCancel, isProtocol: true, contextKey };
+            tmp3(15262).show(obj8);
+            const tmp3Result12 = tmp3(15262);
           } else {
             const punycodeLinkResult = tmp53(6802).punycodeLink(tmp8);
             let displayTarget = tmp8;
@@ -269,9 +269,9 @@ export function handleClick(href, preventDefault, arg2) {
               displayTarget = punycodeLinkResult.displayTarget;
             }
             const tmp53Result = tmp53(6802);
-            const obj9 = { url: displayTarget, trustUrl: tmp53(15262).trustDomain, onConfirm: handleConfirm, onCancel, isProtocol: false, contextKey };
-            tmp3(15260).show(obj9);
-            const tmp3Result13 = tmp3(15260);
+            const obj9 = { url: displayTarget, trustUrl: tmp53(15264).trustDomain, onConfirm: handleConfirm, onCancel, isProtocol: false, contextKey };
+            tmp3(15262).show(obj9);
+            const tmp3Result13 = tmp3(15262);
           }
         }
         if (null == preventDefault) {

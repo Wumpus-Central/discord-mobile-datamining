@@ -1,13 +1,13 @@
-// === Module 20644: ParentalConsentWarningManager ===
+// === Module 20649: ParentalConsentWarningManager ===
 
-// Module 20644 (ParentalConsentWarningManager)
+// Module 20649 (ParentalConsentWarningManager)
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 17031 */;
-import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20651 */;
+import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 17034 */;
+import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20656 */;
 import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
-import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 17030 */;
+import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 17033 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
@@ -46,7 +46,7 @@ function maybePresentModal(daysRemaining) {
   }
   if (tmp5) {
     const obj = { daysRemaining };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20645, dependencyMap.paths), "ParentalConsentWarningModal", obj);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20650, dependencyMap.paths), "ParentalConsentWarningModal", obj);
   }
 }
 const FamilyCenterConstants = fn(8420);

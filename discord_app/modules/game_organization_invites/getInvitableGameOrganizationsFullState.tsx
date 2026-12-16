@@ -1,13 +1,13 @@
-// === Module 12306: getInvitableGameOrganizationsFullState ===
+// === Module 12308: getInvitableGameOrganizationsFullState ===
 
-// Module 12306 (getInvitableGameOrganizationsFullState)
+// Module 12308 (getInvitableGameOrganizationsFullState)
 import util from "util" /* 1114 */;
 import _modDef2693 from "module_2693" /* 2693 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11673 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11675 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const constants = fn(11665).GameOrganizationDisplayNouns;
+const constants = fn(11667).GameOrganizationDisplayNouns;
 let closure_5 = { kind: "available" };
 let closure_6 = { kind: "all_full" };
 const size = fn(2);

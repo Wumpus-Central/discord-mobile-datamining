@@ -1,6 +1,6 @@
-// === Module 16681: useCollectiblesPurchasesLoadFailedToast ===
+// === Module 16683: useCollectiblesPurchasesLoadFailedToast ===
 
-// Module 16681 (useCollectiblesPurchasesLoadFailedToast)
+// Module 16683 (useCollectiblesPurchasesLoadFailedToast)
 import ToastUtils from "ToastUtils" /* 6021 */;
 import noop from "module_19" /* 19 */;
 

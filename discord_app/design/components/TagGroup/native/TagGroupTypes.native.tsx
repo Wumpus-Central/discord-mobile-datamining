@@ -1,8 +1,8 @@
-// === Module 15623: TagGroupTypes ===
+// === Module 15625: TagGroupTypes ===
 
-// Module 15623 (TagGroupTypes)
+// Module 15625 (TagGroupTypes)
 import nativeDefault from "native" /* 575 */;
-import TagGroupShared from "TagGroupShared" /* 15624 */;
+import TagGroupShared from "TagGroupShared" /* 15626 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/TagGroup/native/TagGroupTypes.native.tsx");

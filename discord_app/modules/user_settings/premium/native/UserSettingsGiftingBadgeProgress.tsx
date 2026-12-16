@@ -1,15 +1,15 @@
-// === Module 14354: UserSettingsGiftingBadgeProgress ===
+// === Module 14356: UserSettingsGiftingBadgeProgress ===
 
-// Module 14354 (UserSettingsGiftingBadgeProgress)
+// Module 14356 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2985 from "module_2985" /* 2985 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10555 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10582 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10583 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10557 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10584 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10585 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
@@ -168,11 +168,11 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
   } else {
     let tmp19 = closure_8(currentTier);
     const tmp25 = closure_8(nextTier);
-    const giftingBadgeProgressPercent = tmp7(10582).getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier);
-    const tmp7Result = tmp7(10582);
-    let giftingBadgeTierIconUrl = tmp7(10582).getGiftingBadgeTierIconUrl(currentTier);
-    const tmp7Result3 = tmp7(10582);
-    const giftingBadgeTierIconUrl1 = tmp7(10582).getGiftingBadgeTierIconUrl(nextTier);
+    const giftingBadgeProgressPercent = tmp7(10584).getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier);
+    const tmp7Result = tmp7(10584);
+    let giftingBadgeTierIconUrl = tmp7(10584).getGiftingBadgeTierIconUrl(currentTier);
+    const tmp7Result3 = tmp7(10584);
+    const giftingBadgeTierIconUrl1 = tmp7(10584).getGiftingBadgeTierIconUrl(nextTier);
     if (null != nextTier) {
       const intl2 = tmp7(1114).intl;
       let obj3 = { count: tmp9, nextTier: null };
@@ -203,7 +203,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     let tmp13 = null != giftingBadgeTierIconUrl;
     if (tmp13) {
       const obj8 = { icon: giftingBadgeTierIconUrl, size: 36, style: { margin: 4 } };
-      tmp13 = closure_9(tmp4(10583), obj8);
+      tmp13 = closure_9(tmp4(10585), obj8);
     }
     let items1 = [tmp13, , ];
     const obj9 = { style: tmp.progressTitleText, variant: "body-md/medium", color: "text-strong", children: formatToPlainStringResult };
@@ -211,7 +211,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     let tmp15Result = null != giftingBadgeTierIconUrl1;
     if (tmp15Result) {
       const obj10 = { icon: giftingBadgeTierIconUrl1, size: 36, style: { margin: 4 } };
-      tmp15Result = closure_9(tmp4(10583), obj10);
+      tmp15Result = closure_9(tmp4(10585), obj10);
     }
     items1[2] = tmp15Result;
     obj7.children = items1;
@@ -248,7 +248,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const items5 = [closure_10(closure_6, obj6), , , , ];
     const obj18 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
     const obj19 = { size: "sm", color: tmp4(575).unsafe_rawColors.WHITE };
-    obj18.icon = closure_9(tmp7(12747).GiftIcon, obj19);
+    obj18.icon = closure_9(tmp7(12749).GiftIcon, obj19);
     const intl4 = tmp7(1114).intl;
     obj18.text = intl4.string(tmp4(2985).DZnomS);
     obj18.onPress = function onPress() {
@@ -269,9 +269,9 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     obj22.children = intl5.string(tmp4(2985).WZ4cXA);
     const items6 = [closure_9(tmp7(5831).Text, obj22), ];
     if (tmp11Result) {
-      let ChevronSmallDownIcon = tmp7(14077).ChevronSmallUpIcon;
+      let ChevronSmallDownIcon = tmp7(14079).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(13086).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(13088).ChevronSmallDownIcon;
     }
     const obj23 = { color: tmp4(575).colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);

@@ -1,17 +1,17 @@
-// === Module 16857: AccountUsernameSetting ===
+// === Module 16860: AccountUsernameSetting ===
 
-// Module 16857 (AccountUsernameSetting)
+// Module 16860 (AccountUsernameSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 12698 */;
+import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 12700 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

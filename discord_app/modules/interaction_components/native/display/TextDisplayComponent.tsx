@@ -1,9 +1,9 @@
-// === Module 12580: TextDisplayComponent ===
+// === Module 12582: TextDisplayComponent ===
 
-// Module 12580 (TextDisplayComponent)
+// Module 12582 (TextDisplayComponent)
 import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
 import renderMessageMarkup from "renderMessageMarkup" /* 8668 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12146 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12148 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;

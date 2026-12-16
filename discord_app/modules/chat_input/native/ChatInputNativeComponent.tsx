@@ -1,15 +1,15 @@
-// === Module 13376: chat_input/ChatInputNativeComponent ===
+// === Module 13378: chat_input/ChatInputNativeComponent ===
 
-// Module 13376 (chat_input/ChatInputNativeComponent)
+// Module 13378 (chat_input/ChatInputNativeComponent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import ColorUtils from "ColorUtils" /* 5307 */;
 import shared from "shared" /* 5317 */;
 import useTheme from "useTheme" /* 6120 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 13144 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13377 */;
-import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13378 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 13146 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13379 */;
+import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13380 */;
 import noop from "module_19" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
 

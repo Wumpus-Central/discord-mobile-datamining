@@ -1,6 +1,6 @@
-// === Module 10707: AcceptRequestConfirmationModal ===
+// === Module 10709: AcceptRequestConfirmationModal ===
 
-// Module 10707 (AcceptRequestConfirmationModal)
+// Module 10709 (AcceptRequestConfirmationModal)
 import nativeDefault from "native" /* 575 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import common_AlertDefault from "common/Alert" /* 5863 */;

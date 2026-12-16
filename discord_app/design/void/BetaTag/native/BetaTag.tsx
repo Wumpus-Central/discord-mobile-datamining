@@ -1,6 +1,6 @@
-// === Module 10175: BetaTag ===
+// === Module 10177: BetaTag ===
 
-// Module 10175 (BetaTag)
+// Module 10177 (BetaTag)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;

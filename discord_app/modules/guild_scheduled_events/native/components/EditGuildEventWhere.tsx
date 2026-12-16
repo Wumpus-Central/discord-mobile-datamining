@@ -1,10 +1,10 @@
-// === Module 9272: EditGuildEventWhere ===
+// === Module 9274: EditGuildEventWhere ===
 
-// Module 9272 (EditGuildEventWhere)
+// Module 9274 (EditGuildEventWhere)
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2025 */;
 import _modDef2176 from "module_2176" /* 2176 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9236 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9238 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -113,7 +113,7 @@ export default function EditGuildEventWhere(guild) {
               const error1 = new Error(intl2.string(guild(1114).t.q91szp));
               throw error1;
             }
-            obj = guild(9237);
+            obj = guild(9239);
           }
           if (null == tmp) {
             if (entityType !== constants.EXTERNAL) {

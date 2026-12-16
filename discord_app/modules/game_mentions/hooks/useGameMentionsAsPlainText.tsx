@@ -1,6 +1,6 @@
-// === Module 10712: useGameMentionsAsPlainText ===
+// === Module 10714: useGameMentionsAsPlainText ===
 
-// Module 10712 (useGameMentionsAsPlainText)
+// Module 10714 (useGameMentionsAsPlainText)
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2147 */;
 import UserStore from "UserStore" /* 1390 */;

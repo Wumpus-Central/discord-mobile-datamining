@@ -1,6 +1,6 @@
-// === Module 13037: CheckpointMessagesStatsScreen ===
+// === Module 13039: CheckpointMessagesStatsScreen ===
 
-// Module 13037 (CheckpointMessagesStatsScreen)
+// Module 13039 (CheckpointMessagesStatsScreen)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -10,17 +10,17 @@ import _modDef3669 from "module_3669" /* 3669 */;
 import CheckpointConstants from "CheckpointConstants" /* 6243 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6614 */;
 import ChatIcon from "ChatIcon" /* 6866 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 13003 */;
-import CheckpointTextDefault from "CheckpointText" /* 13005 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13007 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13013 */;
-import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 13033 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13034 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13035 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13036 */;
-import _modDef13038 from "module_13038" /* 13038 */;
-import _modDef13039 from "module_13039" /* 13039 */;
-import CheckpointStore from "CheckpointStore" /* 12770 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 13005 */;
+import CheckpointTextDefault from "CheckpointText" /* 13007 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13009 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13015 */;
+import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 13035 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13036 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13037 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13038 */;
+import _modDef13040 from "module_13040" /* 13040 */;
+import _modDef13041 from "module_13041" /* 13041 */;
+import CheckpointStore from "CheckpointStore" /* 12772 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -107,8 +107,8 @@ export default function CheckpointMessagesStatsScreen() {
   const stringResult = intl.string(wWKySP);
   const obj7 = { animatedUri: null, staticUri: null, style: null };
   const tmp2Result = CheckpointScreenDefault;
-  obj7.animatedUri = _modDef13038;
-  obj7.staticUri = _modDef13039;
+  obj7.animatedUri = _modDef13040;
+  obj7.staticUri = _modDef13041;
   const items2 = [tmp.image, ];
   let wideImage = tmp4;
   if (tmp4) {

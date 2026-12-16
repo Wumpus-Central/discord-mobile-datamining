@@ -1,13 +1,13 @@
-// === Module 19746: GuildChannelRow ===
+// === Module 19751: GuildChannelRow ===
 
-// Module 19746 (GuildChannelRow)
+// Module 19751 (GuildChannelRow)
 import nativeDefault from "native" /* 575 */;
 import useChannelNameDefault from "useChannelName" /* 5927 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
-import SearchListRow from "SearchListRow" /* 19739 */;
-import ChannelContent from "ChannelContent" /* 19747 */;
-import renderChannelItem from "renderChannelItem" /* 19749 */;
+import SearchListRow from "SearchListRow" /* 19744 */;
+import ChannelContent from "ChannelContent" /* 19752 */;
+import renderChannelItem from "renderChannelItem" /* 19754 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function GuildChannelLabel(channel) {
   return <View style={closure_6().content}>{null}</View>;
 }
 const View = fn(17).View;
-const layout = fn(9188).CHANNEL_LIST_SEARCH_LAYOUT;
+const layout = fn(9190).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let obj = { container: { paddingVertical: 10 }, content: { flexDirection: "row", alignItems: "center" }, iconContainer: { marginRight: 0 }, simpleIcon: null };

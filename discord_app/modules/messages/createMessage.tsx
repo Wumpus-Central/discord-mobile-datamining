@@ -1,8 +1,8 @@
-// === Module 11352: createMessage ===
+// === Module 11354: createMessage ===
 
-// Module 11352 (createMessage)
+// Module 11354 (createMessage)
 import _modDef38 from "module_38" /* 38 */;
-import createNonce from "createNonce" /* 10904 */;
+import createNonce from "createNonce" /* 10906 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
 import UserRecord from "UserRecord" /* 1409 */;
 import UserStore from "UserStore" /* 1390 */;

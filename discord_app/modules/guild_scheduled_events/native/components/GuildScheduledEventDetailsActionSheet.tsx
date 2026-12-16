@@ -1,9 +1,9 @@
-// === Module 9361: GuildScheduledEventDetailsActionSheet ===
+// === Module 9363: GuildScheduledEventDetailsActionSheet ===
 
-// Module 9361 (GuildScheduledEventDetailsActionSheet)
+// Module 9363 (GuildScheduledEventDetailsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9351 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9353 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;

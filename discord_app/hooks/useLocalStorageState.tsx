@@ -1,6 +1,6 @@
-// === Module 14534: useLocalStorageState ===
+// === Module 14536: useLocalStorageState ===
 
-// Module 14534 (useLocalStorageState)
+// Module 14536 (useLocalStorageState)
 import Storage3 from "Storage" /* 510 */;
 import useMountEffectDefault from "useMountEffect" /* 5840 */;
 import _slicedToArray from "module_32" /* 32 */;

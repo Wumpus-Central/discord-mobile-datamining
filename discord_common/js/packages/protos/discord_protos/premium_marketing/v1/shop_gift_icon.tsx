@@ -1,6 +1,6 @@
-// === Module 9760: shop_gift_icon ===
+// === Module 9762: shop_gift_icon ===
 
-// Module 9760 (shop_gift_icon)
+// Module 9762 (shop_gift_icon)
 import _mod1199 from "module_1199" /* 1199 */;
 import _slicedToArray from "module_32" /* 32 */;
 

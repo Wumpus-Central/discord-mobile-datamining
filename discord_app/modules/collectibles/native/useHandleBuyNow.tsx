@@ -1,6 +1,6 @@
-// === Module 14972: useHandleBuyNow ===
+// === Module 14974: useHandleBuyNow ===
 
-// Module 14972 (useHandleBuyNow)
+// Module 14974 (useHandleBuyNow)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -57,7 +57,7 @@ function useHandleBuyNow(product) {
           v1(5740).hideAllActionSheets();
           const obj = v1(5740);
           const obj8 = { product: closure_128_0, useCategoryImage: true, stageCollectibleChangeForEditProfile: closure_128_2 };
-          v1(10507).open(obj8);
+          v1(10509).open(obj8);
           dependencyMap = 3;
           return { value: "IconComponent", done: "IconComponent" };
         }
@@ -69,7 +69,7 @@ function useHandleBuyNow(product) {
   };
   ({ analyticsLocations, orderId } = product);
   [isBuying, _slicedToArray] = noop.useState(false);
-  const tmp3 = onBuySettled(14038)({
+  const tmp3 = onBuySettled(14040)({
     product,
     analyticsLocations,
     onPurchaseComplete() {

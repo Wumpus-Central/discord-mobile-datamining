@@ -1,6 +1,6 @@
-// === Module 9329: GuildSettingsStore ===
+// === Module 9331: GuildSettingsStore ===
 
-// Module 9329 (GuildSettingsStore)
+// Module 9331 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
@@ -12,12 +12,12 @@ import ChannelRecord from "ChannelRecord" /* 5165 */;
 import PlainRecord from "PlainRecord" /* 5175 */;
 import GuildRecord from "GuildRecord" /* 5180 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9330 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9331 */;
-import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9332 */;
-import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9333 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9334 */;
-import GuildProfileStore from "GuildProfileStore" /* 9298 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9332 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9333 */;
+import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9334 */;
+import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9335 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9336 */;
+import GuildProfileStore from "GuildProfileStore" /* 9300 */;
 import InviteRecord from "InviteRecord" /* 8062 */;
 import UserRecord from "UserRecord" /* 1409 */;
 import GuildStore from "GuildStore" /* 5174 */;

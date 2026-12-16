@@ -1,6 +1,6 @@
-// === Module 11087: BugReportStore ===
+// === Module 11089: BugReportStore ===
 
-// Module 11087 (BugReportStore)
+// Module 11089 (BugReportStore)
 import ZustandStore from "ZustandStore" /* 5900 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 12096: GuildRoleConnectionsConnectAccountsActionSheet ===
+// === Module 12098: GuildRoleConnectionsConnectAccountsActionSheet ===
 
-// Module 12096 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 12098 (GuildRoleConnectionsConnectAccountsActionSheet)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -26,12 +26,12 @@ import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreat
 import ConnectionsUtils from "ConnectionsUtils" /* 7761 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7763 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import BotTagDefault from "BotTag" /* 9378 */;
-import _modDef12098 from "module_12098" /* 12098 */;
-import _modDef12099 from "module_12099" /* 12099 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12100 */;
-import _modDef12103 from "module_12103" /* 12103 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12109 */;
+import BotTagDefault from "BotTag" /* 9380 */;
+import _modDef12100 from "module_12100" /* 12100 */;
+import _modDef12101 from "module_12101" /* 12101 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12102 */;
+import _modDef12105 from "module_12105" /* 12105 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12111 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -453,7 +453,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp20 = tmp19 <= c8;
     }
     if (tmp3) {
-      const obj3 = { source: _modDef12098, style: closure_5.connectionsChecksGroupCheckmark };
+      const obj3 = { source: _modDef12100, style: closure_5.connectionsChecksGroupCheckmark };
       let tmp22Result = closure_1_29(tmp15(1189).Icon, obj3);
       let tmp24 = closure_1_29;
     } else if (tmp20) {
@@ -463,7 +463,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp22Result = closure_1_29(tmp15(5831).Text, obj4);
       tmp24 = closure_1_29;
     } else if (tmp8) {
-      const obj5 = { source: _modDef12099, style: closure_5.connectionsChecksGroupCaret };
+      const obj5 = { source: _modDef12101, style: closure_5.connectionsChecksGroupCaret };
       tmp22Result = closure_1_29(tmp15(1189).Icon, obj5);
       tmp24 = closure_1_29;
     } else {
@@ -586,7 +586,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
           },
         children: null
       };
-      const obj17 = { source: _modDef12103, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
+      const obj17 = { source: _modDef12105, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
       obj16.children = tmp24(tmp15(1189).Icon, obj17);
       tmp24Result8 = tmp24(c7, obj16);
     }
@@ -1072,7 +1072,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 const obj2 = { default: closure_1_40 };
                 const obj4 = { role, guildId, initialAttemptedPlatformType: platformType, initialAttemptedApplicationId: null, overrideUrl: null, onCloseModal: null };
                 let tmp7 = null;
-                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12104).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
+                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12106).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
                 if (null != platformType) {
                   tmp7 = id;
                 }
@@ -1080,7 +1080,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 obj4.overrideUrl = { overrideUrl: prop }.overrideUrl;
                 obj4.onCloseModal = onCloseModal;
                 obj.openLazy(resolved, guildRoleConnectionsConnectAccountsActionSheetKey, obj4);
-                const obj3 = platformType(12104);
+                const obj3 = platformType(12106);
               },
               overrideUrl: null
             };

@@ -1,13 +1,13 @@
-// === Module 18864: ManageAccountsModal ===
+// === Module 18869: ManageAccountsModal ===
 
-// Module 18864 (ManageAccountsModal)
+// Module 18869 (ManageAccountsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10781 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13513 */;
+import HeaderShared from "HeaderShared" /* 9168 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10783 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13515 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -71,8 +71,8 @@ function RemoveMultiAccountUserButton(user) {
           return obj8;
         } else {
           if (value) {
-            v3(13513).removeAccount(closure_128_0.id);
-            const obj = v3(13513);
+            v3(13515).removeAccount(closure_128_0.id);
+            const obj = v3(13515);
           }
           v3 = 3;
           return { value: "IconComponent", done: "IconComponent" };
@@ -118,7 +118,7 @@ function RemoveMultiAccountUserButton(user) {
       return applyArgumentsResult;
     };
     let obj4 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    obj3.children = closure_18(tmp(17590).CircleMinusIcon, obj4);
+    obj3.children = closure_18(tmp(17593).CircleMinusIcon, obj4);
     return closure_18(tmp(6936).PressableOpacity, obj3);
   }
   let obj2 = user(504);
@@ -271,15 +271,15 @@ function ManageAccounts(isEditing) {
   return closure_18(require("common/SafeAreaView").SafeAreaPaddingView, obj5);
 }
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13509).MultiAccountTokenStatus;
-let Constants = fn(13510);
+const MultiAccountTokenStatus = fn(13511).MultiAccountTokenStatus;
+let Constants = fn(13512);
 ({ MANAGE_EDIT_TRANSITION_DURATION: closure_12, MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
-const ManageAccountsScreens = fn(18865).ManageAccountsScreens;
+const ManageAccountsScreens = fn(18870).ManageAccountsScreens;
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AuthStates: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
-const NativeStackNavigator = fn(10771);
+const NativeStackNavigator = fn(10773);
 let closure_20 = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5310);
 let obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1, paddingTop: 16 }, sortableListView: null, addAccountLabel: null, trailingIconContainer: null, trailingIcon: null };
@@ -361,7 +361,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return obj;
       },
       children() {
-        return closure_1_18(isEditing(18364), {
+        return closure_1_18(isEditing(18368), {
           handleLogin(login, password, undelete) {
             isEditing(5979).login({ login, password, undelete });
           },
@@ -386,7 +386,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return { headerShown: false };
       },
       children() {
-        return closure_1_18(isEditing(18363), { isMultiAccount: true });
+        return closure_1_18(isEditing(18367), { isMultiAccount: true });
       }
     })
   ];

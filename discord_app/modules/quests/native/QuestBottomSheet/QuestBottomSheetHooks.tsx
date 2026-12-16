@@ -1,13 +1,13 @@
-// === Module 17364: QuestBottomSheetHooks ===
+// === Module 17367: QuestBottomSheetHooks ===
 
-// Module 17364 (QuestBottomSheetHooks)
+// Module 17367 (QuestBottomSheetHooks)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
 import AdCreativeType from "AdCreativeType" /* 6183 */;
-import captureAdUserAction from "captureAdUserAction" /* 9817 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17365 */;
+import captureAdUserAction from "captureAdUserAction" /* 9819 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17368 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -114,7 +114,7 @@ export function useMobileActivityPressHandler(questId) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          const obj7 = { type: tmp4(9919).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6183).AdCreativeType.QUEST, adCreativeId: closure_128_0, questContentCTA: tmp4(9829).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: tmp4(6179).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent: closure_128_1, impressionId: null, questContentPosition: null };
+          const obj7 = { type: tmp4(9921).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6183).AdCreativeType.QUEST, adCreativeId: closure_128_0, questContentCTA: tmp4(9831).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: tmp4(6179).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent: closure_128_1, impressionId: null, questContentPosition: null };
           let id;
           if (closure_128_4 != null) {
             id = closure_128_4.getId();
@@ -125,7 +125,7 @@ export function useMobileActivityPressHandler(questId) {
             questContentPosition = closure_128_4.getQuestContentPosition();
           }
           obj7.questContentPosition = questContentPosition;
-          tmp4(9817).captureAdUserAction(obj7);
+          tmp4(9819).captureAdUserAction(obj7);
           dependencyMap = 3;
           return { value: "IconComponent", done: "IconComponent" };
         }

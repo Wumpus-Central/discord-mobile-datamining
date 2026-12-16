@@ -1,9 +1,9 @@
-// === Module 9671: NintendoSwitchNeutralIcon ===
+// === Module 9673: NintendoSwitchNeutralIcon ===
 
-// Module 9671 (NintendoSwitchNeutralIcon)
+// Module 9673 (NintendoSwitchNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod9672 from "module_9672" /* 9672 */;
+import _mod9674 from "module_9674" /* 9674 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function NintendoSwitchNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9672, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9674, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

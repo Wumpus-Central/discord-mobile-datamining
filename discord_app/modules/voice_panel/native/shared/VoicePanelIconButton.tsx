@@ -1,6 +1,6 @@
-// === Module 20229: VoicePanelIconButton ===
+// === Module 20234: VoicePanelIconButton ===
 
-// Module 20229 (VoicePanelIconButton)
+// Module 20234 (VoicePanelIconButton)
 import _modDef1660 from "module_1660" /* 1660 */;
 import IconButton from "IconButton" /* 8178 */;
 import noop from "module_19" /* 19 */;

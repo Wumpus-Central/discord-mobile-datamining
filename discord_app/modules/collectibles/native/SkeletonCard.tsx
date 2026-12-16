@@ -1,6 +1,6 @@
-// === Module 9653: SkeletonCard ===
+// === Module 9655: SkeletonCard ===
 
-// Module 9653 (SkeletonCard)
+// Module 9655 (SkeletonCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import timing_timing from "timing/timing" /* 5857 */;

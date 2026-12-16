@@ -1,10 +1,10 @@
-// === Module 9367: GuildEventRecurrences ===
+// === Module 9369: GuildEventRecurrences ===
 
-// Module 9367 (GuildEventRecurrences)
+// Module 9369 (GuildEventRecurrences)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9368 */;
-import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9370 */;
+import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9370 */;
+import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9372 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

@@ -1,6 +1,6 @@
-// === Module 14958: OrbCheckoutModalComponents ===
+// === Module 14960: OrbCheckoutModalComponents ===
 
-// Module 14958 (OrbCheckoutModalComponents)
+// Module 14960 (OrbCheckoutModalComponents)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5317 */;
@@ -12,10 +12,10 @@ import CircleErrorIcon from "CircleErrorIcon" /* 7044 */;
 import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7830 */;
 import OrbsIcon from "OrbsIcon" /* 8844 */;
 import SKUPreviewDefault from "SKUPreview" /* 8868 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14034 */;
-import OrbCheckoutAmountTagDefault from "OrbCheckoutAmountTag" /* 14036 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14956 */;
-import useVirtualCurrencyBalance from "useVirtualCurrencyBalance" /* 14960 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14036 */;
+import OrbCheckoutAmountTagDefault from "OrbCheckoutAmountTag" /* 14038 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14958 */;
+import useVirtualCurrencyBalance from "useVirtualCurrencyBalance" /* 14962 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 import SKUStore from "SKUStore" /* 6699 */;
@@ -90,7 +90,7 @@ export function OrbCheckoutOrderSummary(skuId) {
     tmp7 = isFractionalPremiumSku(skuId);
   }
   const obj2 = skuId(563);
-  const mobileCheckoutFlow = skuId(14959).getMobileCheckoutFlow({ sku: stateFromStores, product: stateFromStores1, usesCollectiblesDetails: tmp7 });
+  const mobileCheckoutFlow = skuId(14961).getMobileCheckoutFlow({ sku: stateFromStores, product: stateFromStores1, usesCollectiblesDetails: tmp7 });
   const obj3 = { style: tmp.topRowWrapper, children: null };
   const obj4 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.sectionTitle, children: null };
   const intl = tmp2(1114).intl;
@@ -150,7 +150,7 @@ export function OrbCheckoutPaymentSourceDetails(orbBalance) {
   return closure_1_11(React4, obj2);
 }
 export function OrbCheckoutLegalFinePrint() {
-  skuId = skuId(14956).useOrbCheckoutModalContext().skuId;
+  skuId = skuId(14958).useOrbCheckoutModalContext().skuId;
   items = [skuId];
   const children = noop.useMemo(() => OrbCheckoutUtils.getOrbCheckoutDisclaimerMessage(skuId), items);
   return closure_10(skuId(5831).Text, { variant: "footnote/normal", color: "text-muted", children });

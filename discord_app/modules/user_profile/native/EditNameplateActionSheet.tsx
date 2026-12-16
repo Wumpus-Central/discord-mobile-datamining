@@ -1,10 +1,10 @@
-// === Module 16704: EditNameplateActionSheet ===
+// === Module 16706: EditNameplateActionSheet ===
 
-// Module 16704 (EditNameplateActionSheet)
+// Module 16706 (EditNameplateActionSheet)
 import nativeDefault from "native" /* 575 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8796 */;
 import useShopProductItems from "useShopProductItems" /* 8803 */;
-import EditNameplateSection from "EditNameplateSection" /* 16706 */;
+import EditNameplateSection from "EditNameplateSection" /* 16708 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;
@@ -145,7 +145,7 @@ function NameplateActionSheetPreview(arg0) {
   obj4.colors = items2;
   items1[2] = closure_10(purchase(5858), obj4);
   obj3.children = items1;
-  const items3 = [closure_11(View, obj3), closure_10(tmp10(10546).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
+  const items3 = [closure_11(View, obj3), closure_10(tmp10(10548).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
   const obj5 = { style: tmp.nameplateGradientContainer, children: null };
   const items4 = [closure_10(tmp10(8922).NameplateDummyUserPreview, { width: 140 }), closure_10(tmp10(8922).NameplateDummyUserPreview, { width: 100 }), ];
   const obj6 = { style: tmp.nameplatePreviewGradient, start: { x: 0, y: 0.2 }, end: { x: 0, y: 0.9 }, colors: null };

@@ -1,6 +1,6 @@
-// === Module 9868: isSpam ===
+// === Module 9870: isSpam ===
 
-// Module 9868 (isSpam)
+// Module 9870 (isSpam)
 import AutomodMessageUtils from "AutomodMessageUtils" /* 8499 */;
 import UserStore from "UserStore" /* 1390 */;
 

@@ -1,6 +1,6 @@
-// === Module 21119: GuildRoleSubscriptionTierBenefitsModal ===
+// === Module 21124: GuildRoleSubscriptionTierBenefitsModal ===
 
-// Module 21119 (GuildRoleSubscriptionTierBenefitsModal)
+// Module 21124 (GuildRoleSubscriptionTierBenefitsModal)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,17 +8,17 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import TableRow from "TableRow" /* 6927 */;
 import TableRowGroup from "TableRowGroup" /* 7018 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12069 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17496 */;
-import useRoleSubscriptionFormatDefault from "useRoleSubscriptionFormat" /* 21097 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21108 */;
-import EmojiAliasDefault from "EmojiAlias" /* 21120 */;
-import useRoleSubscriptionEmojisDefault from "useRoleSubscriptionEmojis" /* 21124 */;
-import GuildRoleSubscriptionsModalActionCreatorsAll from "GuildRoleSubscriptionsModalActionCreators" /* 21125 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12071 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17499 */;
+import useRoleSubscriptionFormatDefault from "useRoleSubscriptionFormat" /* 21102 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21113 */;
+import EmojiAliasDefault from "EmojiAlias" /* 21125 */;
+import useRoleSubscriptionEmojisDefault from "useRoleSubscriptionEmojis" /* 21129 */;
+import GuildRoleSubscriptionsModalActionCreatorsAll from "GuildRoleSubscriptionsModalActionCreators" /* 21130 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const AllChannelsSwitchDefault = tmp10(21134);
+const AllChannelsSwitchDefault = tmp10(21139);
 require = fn;
 function AddBenefitRow(disabled) {
   let flag = disabled.disabled;
@@ -54,7 +54,7 @@ function ListFooterSection(onChangeTrialInterval) {
   onChangeTrialInterval = onChangeTrialInterval.onChangeTrialInterval;
   let options;
   ({ interval, trialActiveUserLimit, onChangeTrialActiveUserLimit } = onChangeTrialInterval);
-  const tmp4 = options(17501)(interval);
+  const tmp4 = options(17504)(interval);
   options = tmp4.options;
   const selectedOption = tmp4.selectedOption;
   items = [onChangeTrialInterval, options];
@@ -68,7 +68,7 @@ function ListFooterSection(onChangeTrialInterval) {
     onChangeTrialInterval(value);
   }, items);
   const tmp = closure_14();
-  const roleSubscriptionSettingsDisabled = onChangeTrialInterval(21101).useRoleSubscriptionSettingsDisabled();
+  const roleSubscriptionSettingsDisabled = onChangeTrialInterval(21106).useRoleSubscriptionSettingsDisabled();
   let tmp9 = !tmp6;
   if (null != selectedOption) {
     tmp9 = roleSubscriptionSettingsDisabled;
@@ -85,7 +85,7 @@ function ListFooterSection(onChangeTrialInterval) {
   obj4.value = null != selectedOption;
   obj4.onValueChange = callback;
   obj4.disabled = roleSubscriptionSettingsDisabled;
-  const items1 = [closure_12(onChangeTrialInterval(7782).TableSwitchRow, obj4), closure_12(options(21121), { interval: selectedOption, onChange: onChangeTrialInterval, trialIntervalOptions: options, disabled: tmp9 }), closure_12(options(21122), { activeTrialUserlimit: trialActiveUserLimit, onChange: onChangeTrialActiveUserLimit, disabled: tmp9 })];
+  const items1 = [closure_12(onChangeTrialInterval(7782).TableSwitchRow, obj4), closure_12(options(21126), { interval: selectedOption, onChange: onChangeTrialInterval, trialIntervalOptions: options, disabled: tmp9 }), closure_12(options(21127), { activeTrialUserlimit: trialActiveUserLimit, onChange: onChangeTrialActiveUserLimit, disabled: tmp9 })];
   obj3.children = items1;
   obj2.children = closure_13(onChangeTrialInterval(7018).TableRowGroup, obj3);
   return closure_12(closure_7, obj2);
@@ -217,9 +217,9 @@ function Content(arg0) {
                 onDelete() {
                   ref_type = closure_1;
                   if (ref_type.ref_type === constants.CHANNEL) {
-                    closure_2_8((arr) => arr.filter(/* F147971 */ function() { ... }));
+                    closure_2_8((arr) => arr.filter(/* F148045 */ function() { ... }));
                   } else {
-                    closure_2_10((arr) => arr.filter(/* F147972 */ function() { ... }));
+                    closure_2_10((arr) => arr.filter(/* F148046 */ function() { ... }));
                   }
                 },
                 onSave(ref_type) {
@@ -241,7 +241,7 @@ function Content(arg0) {
             },
           disabled: roleSubscriptionSettingsDisabled
         };
-        tmp3Result = closure_12(closure_1(21133), obj);
+        tmp3Result = closure_12(closure_1(21138), obj);
       }
       return tmp3Result;
     },
@@ -322,9 +322,9 @@ class GuildRoleSubscriptionTierBenefitsTab {
 }
 get_ActivityIndicator = fn(17);
 ({ SectionList: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-let AllChannelAccessOptions = fn(17497).AllChannelAccessOptions;
-const useGroupIsFullGateState = fn(21105).useGroupIsFullGateState;
-const GuildRoleSubscriptionsConstants = fn(17475);
+let AllChannelAccessOptions = fn(17500).AllChannelAccessOptions;
+const useGroupIsFullGateState = fn(21110).useGroupIsFullGateState;
+const GuildRoleSubscriptionsConstants = fn(17478);
 ({ GuildRoleSubscriptionBenefitTypes: closure_10, GuildRoleSubscriptionsTierScenes: closure_11 } = GuildRoleSubscriptionsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);

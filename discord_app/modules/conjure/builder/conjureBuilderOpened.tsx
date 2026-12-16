@@ -1,6 +1,6 @@
-// === Module 19187: conjureBuilderOpened ===
+// === Module 19192: conjureBuilderOpened ===
 
-// Module 19187 (conjureBuilderOpened)
+// Module 19192 (conjureBuilderOpened)
 import ConjureAnalytics from "ConjureAnalytics" /* 7952 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;

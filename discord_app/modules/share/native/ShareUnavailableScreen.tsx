@@ -1,6 +1,6 @@
-// === Module 21306: ShareUnavailableScreen ===
+// === Module 21311: ShareUnavailableScreen ===
 
-// Module 21306 (ShareUnavailableScreen)
+// Module 21311 (ShareUnavailableScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;

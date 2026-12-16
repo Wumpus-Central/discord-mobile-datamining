@@ -1,6 +1,6 @@
-// === Module 12819: ? ===
+// === Module 12821: ? ===
 
-// Module 12819
+// Module 12821
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/sfx/mobile-appear.mp3.js");

@@ -1,13 +1,13 @@
-// === Module 20189: ExternalPipViewVideo ===
+// === Module 20194: ExternalPipViewVideo ===
 
-// Module 20189 (ExternalPipViewVideo)
+// Module 20194 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ExternalPipDefault from "ExternalPip" /* 5628 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import VideoActionCreators from "VideoActionCreators" /* 20191 */;
-import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 20192 */;
+import VideoActionCreators from "VideoActionCreators" /* 20196 */;
+import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 20197 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -44,17 +44,17 @@ function ExternalPipViewVideoUser(userId) {
     return guild_id;
   });
   const obj3 = userId(504);
-  const avatarDecoration = userId(10016).useAvatarDecoration(stateFromStores, stateFromStores1);
+  const avatarDecoration = userId(10018).useAvatarDecoration(stateFromStores, stateFromStores1);
   const obj2 = { userId, guildId: stateFromStores1, avatarURI: null, location: "ExternalPipViewVideo-native" };
   let avatarURL;
-  const obj4 = userId(10016);
+  const obj4 = userId(10018);
   const tmp6 = channelId;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
   }
   obj2.avatarURI = avatarURL;
-  const tmp7 = channelId(20190);
-  ({ gradientStops, backgroundColor } = channelId(20190)(obj2));
+  const tmp7 = channelId(20195);
+  ({ gradientStops, backgroundColor } = channelId(20195)(obj2));
   const items2 = [tmp.user, backgroundColor];
   const obj5 = {
     style: noop.useMemo(() => {
@@ -133,7 +133,7 @@ function ExternalPipViewVideoStream(streamId) {
       VideoActionCreators.updateVideoSize(tmp, size, 1);
     }
   }, items4);
-  const children = [closure_11(first(14384), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
+  const children = [closure_11(first(14386), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
   let tmp15Result = null;
   if (null == first) {
     tmp15Result = null;

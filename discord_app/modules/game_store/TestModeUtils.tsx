@@ -1,6 +1,6 @@
-// === Module 10387: TestModeUtils ===
+// === Module 10389: TestModeUtils ===
 
-// Module 10387 (TestModeUtils)
+// Module 10389 (TestModeUtils)
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5506 */;
 import TestModeStore from "TestModeStore" /* 5505 */;
 

@@ -1,8 +1,8 @@
-// === Module 19817: ThreadListTableRow ===
+// === Module 19822: ThreadListTableRow ===
 
-// Module 19817 (ThreadListTableRow)
+// Module 19822 (ThreadListTableRow)
 import TableRow from "TableRow" /* 6927 */;
-import ThreadBrowserRowSubtext from "ThreadBrowserRowSubtext" /* 19818 */;
+import ThreadBrowserRowSubtext from "ThreadBrowserRowSubtext" /* 19823 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 

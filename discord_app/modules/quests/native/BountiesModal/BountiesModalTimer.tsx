@@ -1,6 +1,6 @@
-// === Module 17239: BountiesModalTimer ===
+// === Module 17242: BountiesModalTimer ===
 
-// Module 17239 (BountiesModalTimer)
+// Module 17242 (BountiesModalTimer)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import timing_timing from "timing/timing" /* 5857 */;

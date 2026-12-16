@@ -1,6 +1,6 @@
-// === Module 9161: ForwardActionCreators ===
+// === Module 9163: ForwardActionCreators ===
 
-// Module 9161 (ForwardActionCreators)
+// Module 9163 (ForwardActionCreators)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -126,8 +126,8 @@ let obj = {
                   result = "" === closure_128_2;
                 }
                 if (!result) {
-                  result = tmp2(9122).isRatelimitedInChannel(closure_128_0, PermissionStore);
-                  const obj2 = tmp2(9122);
+                  result = tmp2(9124).isRatelimitedInChannel(closure_128_0, PermissionStore);
+                  const obj2 = tmp2(9124);
                 }
                 if (!result) {
                   const obj3 = item(6133);

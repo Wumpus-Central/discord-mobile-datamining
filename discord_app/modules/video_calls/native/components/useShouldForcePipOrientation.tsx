@@ -1,8 +1,8 @@
-// === Module 10025: useShouldForcePipOrientation ===
+// === Module 10027: useShouldForcePipOrientation ===
 
-// Module 10025 (useShouldForcePipOrientation)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10012 */;
-import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10026 */;
+// Module 10027 (useShouldForcePipOrientation)
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10014 */;
+import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10028 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

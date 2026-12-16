@@ -1,6 +1,6 @@
-// === Module 13928: ReportToModChannelStore ===
+// === Module 13930: ReportToModChannelStore ===
 
-// Module 13928 (ReportToModChannelStore)
+// Module 13930 (ReportToModChannelStore)
 import module_560 from "module_560" /* 560 */;
 import "module_5901";
 import module_5901 from "module_5901" /* 5901 */;

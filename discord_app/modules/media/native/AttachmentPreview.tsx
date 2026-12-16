@@ -1,6 +1,6 @@
-// === Module 11113: AttachmentPreview ===
+// === Module 11115: AttachmentPreview ===
 
-// Module 11113 (AttachmentPreview)
+// Module 11115 (AttachmentPreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -8,8 +8,6 @@ import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import FileUtils from "FileUtils" /* 6647 */;
 import common_Video from "common/Video" /* 9029 */;
-import _modDef11114 from "module_11114" /* 11114 */;
-import _modDef11115 from "module_11115" /* 11115 */;
 import _modDef11116 from "module_11116" /* 11116 */;
 import _modDef11117 from "module_11117" /* 11117 */;
 import _modDef11118 from "module_11118" /* 11118 */;
@@ -22,6 +20,8 @@ import _modDef11124 from "module_11124" /* 11124 */;
 import _modDef11125 from "module_11125" /* 11125 */;
 import _modDef11126 from "module_11126" /* 11126 */;
 import _modDef11127 from "module_11127" /* 11127 */;
+import _modDef11128 from "module_11128" /* 11128 */;
+import _modDef11129 from "module_11129" /* 11129 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ class AttachmentIcon {
       }
       let tmp2 = obj4[obj.classifyFileName(obj, str)];
       if (tmp2 == null) {
-        tmp2 = _modDef11125;
+        tmp2 = _modDef11127;
       }
       return tmp2;
     }, items);
@@ -94,7 +94,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5310);
 let obj = { fileInfoAttachmentPreviewFile: { flexDirection: "row", alignItems: "center", overflow: "hidden", borderRadius: nativeDefault.radii.sm, height: 75, padding: 12, flex: 1, gap: nativeDefault.space.PX_8 }, attachmentFileIcon: { height: 32, width: 24 }, attachmentFileName: { paddingRight: 4, paddingLeft: 4, maxWidth: 136 }, videoIcon: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, alignItems: "center", justifyContent: "center" } };
 const metroImportDefault = createStyles.createStyles(obj);
-let obj4 = { archive: _modDef11114, acrobat: _modDef11115, ae: _modDef11116, ai: _modDef11117, audio: _modDef11118, code: _modDef11119, document: _modDef11120, image: _modDef11121, photoshop: _modDef11122, sketch: _modDef11123, spreadsheet: _modDef11124, unknown: _modDef11125, video: _modDef11126, webcode: _modDef11127 };
+let obj4 = { archive: _modDef11116, acrobat: _modDef11117, ae: _modDef11118, ai: _modDef11119, audio: _modDef11120, code: _modDef11121, document: _modDef11122, image: _modDef11123, photoshop: _modDef11124, sketch: _modDef11125, spreadsheet: _modDef11126, unknown: _modDef11127, video: _modDef11128, webcode: _modDef11129 };
 let closure_12 = noop.memo(function ImageThumbnail(borderRadius) {
   ({ uri, width, height, style, fileName } = borderRadius);
   const size = { uri, width, height };
@@ -208,7 +208,7 @@ export default function AttachmentPreview(height) {
       const obj8 = { style: null, children: null };
       videoIcon = videoIcon.videoIcon;
       obj8.style = videoIcon;
-      CirclePlayIcon = CirclePlayIcon(9532).CirclePlayIcon;
+      CirclePlayIcon = CirclePlayIcon(9534).CirclePlayIcon;
       tmp6 = hasOwnProperty(CirclePlayIcon, { size: "md", color: "white", secondaryColor: "black" });
       obj8.children = tmp6;
       items[1] = hasOwnProperty(View, obj8);

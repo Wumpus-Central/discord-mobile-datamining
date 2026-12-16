@@ -1,6 +1,6 @@
-// === Module 13650: GuildBoostPurchasingUtils ===
+// === Module 13652: GuildBoostPurchasingUtils ===
 
-// Module 13650 (GuildBoostPurchasingUtils)
+// Module 13652 (GuildBoostPurchasingUtils)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
@@ -57,7 +57,7 @@ let closure_12 = async function _launchGuildBoostFlowOrAlert(arg0) {
           closure_130_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp6) {

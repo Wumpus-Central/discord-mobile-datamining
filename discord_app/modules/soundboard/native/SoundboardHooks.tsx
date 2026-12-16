@@ -1,6 +1,6 @@
-// === Module 18967: SoundboardHooks ===
+// === Module 18972: SoundboardHooks ===
 
-// Module 18967 (SoundboardHooks)
+// Module 18972 (SoundboardHooks)
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
-const SoundboardStyleConstants = fn(18958);
+const SoundboardStyleConstants = fn(18963);
 ({ SOUNDS_PER_ROW: closure_6, SOUND_ROW_PADDING: metroImportDefault } = SoundboardStyleConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardHooks.tsx");
@@ -55,7 +55,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
               const obj2 = shouldFetch(5429);
               c1 = 1;
               c0 = 1;
-              const obj6 = { value: shouldFetch(11939).maybeFetchSoundboardSounds(), done: false };
+              const obj6 = { value: shouldFetch(11941).maybeFetchSoundboardSounds(), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {

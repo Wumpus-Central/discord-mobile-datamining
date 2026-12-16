@@ -1,6 +1,6 @@
-// === Module 13873: AcceptInviteContainer ===
+// === Module 13875: AcceptInviteContainer ===
 
-// Module 13873 (AcceptInviteContainer)
+// Module 13875 (AcceptInviteContainer)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;

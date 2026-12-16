@@ -1,6 +1,6 @@
-// === Module 9239: guildEventEmbedFetchQueue ===
+// === Module 9241: guildEventEmbedFetchQueue ===
 
-// Module 9239 (guildEventEmbedFetchQueue)
+// Module 9241 (guildEventEmbedFetchQueue)
 import size from "module_2" /* 2 */;
 
 class GuildEventEmbedFetchQueueError extends Error {

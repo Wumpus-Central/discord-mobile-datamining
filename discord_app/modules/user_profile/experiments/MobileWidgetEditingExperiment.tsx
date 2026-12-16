@@ -1,6 +1,6 @@
-// === Module 15128: MobileWidgetEditingExperiment ===
+// === Module 15130: MobileWidgetEditingExperiment ===
 
-// Module 15128 (MobileWidgetEditingExperiment)
+// Module 15130 (MobileWidgetEditingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

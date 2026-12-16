@@ -1,6 +1,6 @@
-// === Module 11677: useFavoritesGuildChannelActions ===
+// === Module 11679: useFavoritesGuildChannelActions ===
 
-// Module 11677 (useFavoritesGuildChannelActions)
+// Module 11679 (useFavoritesGuildChannelActions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

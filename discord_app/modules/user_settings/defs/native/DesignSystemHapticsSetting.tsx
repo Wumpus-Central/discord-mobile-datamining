@@ -1,9 +1,9 @@
-// === Module 18134: DesignSystemHapticsSetting ===
+// === Module 18137: DesignSystemHapticsSetting ===
 
-// Module 18134 (DesignSystemHapticsSetting)
+// Module 18137 (DesignSystemHapticsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

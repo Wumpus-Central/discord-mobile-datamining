@@ -1,6 +1,6 @@
-// === Module 12400: AppLauncherUtils ===
+// === Module 12402: AppLauncherUtils ===
 
-// Module 12400 (AppLauncherUtils)
+// Module 12402 (AppLauncherUtils)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
@@ -9,14 +9,14 @@ import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2158 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7978 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12371 */;
-import getPlatformDefault from "getPlatform" /* 12402 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12404 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12373 */;
+import getPlatformDefault from "getPlatform" /* 12404 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12406 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10050 */;
 import ApplicationRecord from "ApplicationRecord" /* 2149 */;
-import AppLauncherStore from "AppLauncherStore" /* 12401 */;
+import AppLauncherStore from "AppLauncherStore" /* 12403 */;
 
 const require = globalThis.__r;
 

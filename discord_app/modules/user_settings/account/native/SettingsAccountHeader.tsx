@@ -1,6 +1,6 @@
-// === Module 16838: SettingsAccountHeader ===
+// === Module 16841: SettingsAccountHeader ===
 
-// Module 16838 (SettingsAccountHeader)
+// Module 16841 (SettingsAccountHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,7 +9,7 @@ import TableRow from "TableRow" /* 6927 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6952 */;
 import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7437 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16839 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16842 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;

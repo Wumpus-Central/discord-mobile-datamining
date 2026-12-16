@@ -1,6 +1,6 @@
-// === Module 9184: useActiveTheme ===
+// === Module 9186: useActiveTheme ===
 
-// Module 9184 (useActiveTheme)
+// Module 9186 (useActiveTheme)
 import initialize from "initialize" /* 504 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5480 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

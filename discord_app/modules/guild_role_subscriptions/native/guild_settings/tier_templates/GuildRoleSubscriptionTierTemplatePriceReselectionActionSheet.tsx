@@ -1,6 +1,6 @@
-// === Module 21160: GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet ===
+// === Module 21165: GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet ===
 
-// Module 21160 (GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet)
+// Module 21165 (GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

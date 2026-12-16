@@ -1,6 +1,6 @@
-// === Module 9312: ShieldUserIcon ===
+// === Module 9314: ShieldUserIcon ===
 
-// Module 9312 (ShieldUserIcon)
+// Module 9314 (ShieldUserIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
 import _mod8770 from "module_8770" /* 8770 */;

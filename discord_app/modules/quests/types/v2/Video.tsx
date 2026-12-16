@@ -1,6 +1,6 @@
-// === Module 9792: v2/Video ===
+// === Module 9794: v2/Video ===
 
-// Module 9792 (v2/Video)
+// Module 9794 (v2/Video)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/types/v2/Video.tsx");

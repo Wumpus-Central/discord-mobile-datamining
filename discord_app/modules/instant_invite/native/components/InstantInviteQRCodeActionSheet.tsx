@@ -1,10 +1,10 @@
-// === Module 10836: InstantInviteQRCodeActionSheet ===
+// === Module 10838: InstantInviteQRCodeActionSheet ===
 
-// Module 10836 (InstantInviteQRCodeActionSheet)
+// Module 10838 (InstantInviteQRCodeActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6778 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10837 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10839 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;

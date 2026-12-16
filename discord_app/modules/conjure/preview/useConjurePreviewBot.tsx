@@ -1,11 +1,11 @@
-// === Module 19193: useConjurePreviewBot ===
+// === Module 19198: useConjurePreviewBot ===
 
-// Module 19193 (useConjurePreviewBot)
+// Module 19198 (useConjurePreviewBot)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10946 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15297 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10948 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15299 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

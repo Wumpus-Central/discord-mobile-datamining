@@ -1,6 +1,6 @@
-// === Module 14282: ? ===
+// === Module 14284: ? ===
 
-// Module 14282
+// Module 14284
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/img_top_pattern_light-2x.png.js");

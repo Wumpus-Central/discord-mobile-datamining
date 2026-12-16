@@ -1,6 +1,6 @@
-// === Module 15767: GlobalDiscoveryServersSearchCountsStore ===
+// === Module 15769: GlobalDiscoveryServersSearchCountsStore ===
 
-// Module 15767 (GlobalDiscoveryServersSearchCountsStore)
+// Module 15769 (GlobalDiscoveryServersSearchCountsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5984 */;

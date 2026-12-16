@@ -1,6 +1,6 @@
-// === Module 10128: PencilIcon ===
+// === Module 10130: PencilIcon ===
 
-// Module 10128 (PencilIcon)
+// Module 10130 (PencilIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
 import _mod8553 from "module_8553" /* 8553 */;

@@ -1,6 +1,6 @@
-// === Module 10959: pickPrimaryRemixDestination ===
+// === Module 10961: pickPrimaryRemixDestination ===
 
-// Module 10959 (pickPrimaryRemixDestination)
+// Module 10961 (pickPrimaryRemixDestination)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import conjureAppInServer from "conjureAppInServer" /* 7922 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 16068: UserProfilePrivateBanner ===
+// === Module 16070: UserProfilePrivateBanner ===
 
-// Module 16068 (UserProfilePrivateBanner)
+// Module 16070 (UserProfilePrivateBanner)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1114 */;

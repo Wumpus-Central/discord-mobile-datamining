@@ -1,6 +1,6 @@
-// === Module 14953: ProductDetailsActionSheetPurchaseSection ===
+// === Module 14955: ProductDetailsActionSheetPurchaseSection ===
 
-// Module 14953 (ProductDetailsActionSheetPurchaseSection)
+// Module 14955 (ProductDetailsActionSheetPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
@@ -14,7 +14,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6068 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import OrbsIcon from "OrbsIcon" /* 8844 */;
-import openGiftModal from "openGiftModal" /* 14031 */;
+import openGiftModal from "openGiftModal" /* 14033 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -86,11 +86,11 @@ function VCButton(balance) {
   closure_8 = undefined;
   const tmp = closure_18();
   noop = tmp;
-  const virtualCurrencyData = balance(9632).useVirtualCurrencyData(product, flag);
+  const virtualCurrencyData = balance(9634).useVirtualCurrencyData(product, flag);
   ({ price, canAfford } = virtualCurrencyData);
-  let obj = balance(9632);
-  let isPartiallyOwnedBundle = balance(9650).useProductDisableState(product.skuId).isDisabled;
-  let obj2 = balance(9650);
+  let obj = balance(9634);
+  let isPartiallyOwnedBundle = balance(9652).useProductDisableState(product.skuId).isDisabled;
+  let obj2 = balance(9652);
   if (!isPartiallyOwnedBundle) {
     isPartiallyOwnedBundle = !canAfford;
   }
@@ -110,7 +110,7 @@ function VCButton(balance) {
   items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
   closure_8 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14955, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14957, dependencyMap.paths), {
       skuId: product.skuId,
       analyticsLocations,
       onCheckoutSuccess(arg0) {
@@ -125,7 +125,7 @@ function VCButton(balance) {
               },
             orbBalancePriorToPurchase
           };
-          product(5878).pushLazy(balance(2126)(14962, dependencyMap.paths), obj3, modalKey);
+          product(5878).pushLazy(balance(2126)(14964, dependencyMap.paths), obj3, modalKey);
           const tmp4Result = product(5878);
         } else {
           const ALL = balance(1074).FractionalPremiumSKUsSets.ALL;
@@ -149,12 +149,12 @@ function VCButton(balance) {
               navigation.navigate(constants2.PREMIUM_MANAGE_PLAN);
               product(5740).hideActionSheet();
             };
-            tmp4Result3.openLazy(balance(2126)(14963, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
-            const tmp10 = balance(2126)(14963, dependencyMap.paths);
+            tmp4Result3.openLazy(balance(2126)(14965, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
+            const tmp10 = balance(2126)(14965, dependencyMap.paths);
           } else {
             const obj5 = { product, useCategoryImage: true, showOrbBalancePill: true, orbBalancePriorToPurchase, stageCollectibleChangeForEditProfile };
-            product(10507).open(obj5);
-            const tmp4Result4 = product(10507);
+            product(10509).open(obj5);
+            const tmp4Result4 = product(10509);
           }
         }
         const obj2 = product(5878);
@@ -229,7 +229,7 @@ const CollectiblesShopConstants = fn(1073);
 ({ EXTERNAL_PRODUCT_SKU_IDS: closure_8, ShopCtaEnum: closure_9 } = CollectiblesShopConstants);
 const Constants = fn(1071);
 ({ MarketingURLs: closure_10, UserSettingsSections: closure_11 } = Constants);
-const RootNavigatorScreen = fn(10517).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10519).RootNavigatorScreen;
 const PremiumTypes = fn(1392).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
@@ -275,8 +275,8 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   const obj7 = require("CollectiblesUtils");
   const result2 = require("CollectiblesProductUtils").isOrbsExclusiveProduct(product);
   const obj8 = require("CollectiblesProductUtils");
-  const balance = require("module_9633").useFetchVirtualCurrencyBalance().balance;
-  const obj9 = require("module_9633");
+  const balance = require("module_9635").useFetchVirtualCurrencyBalance().balance;
+  const obj9 = require("module_9635");
   const nativePaymentsConnected = require("NativePaymentHooks").useNativeIAPPayments().nativePaymentsConnected;
   const obj10 = require("NativePaymentHooks");
   closure_4 = require("ShopStandalonePdpMobileExperiment").useIsShopStandalonePdpMobileEnabled("product_details_action_sheet");

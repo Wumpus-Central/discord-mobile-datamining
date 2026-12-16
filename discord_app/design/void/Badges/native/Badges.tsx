@@ -1,6 +1,6 @@
-// === Module 16243: Badges/Badges ===
+// === Module 16245: Badges/Badges ===
 
-// Module 16243 (Badges/Badges)
+// Module 16245 (Badges/Badges)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import noop from "module_19" /* 19 */;

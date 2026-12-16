@@ -1,15 +1,15 @@
-// === Module 18397: MainTabsNavigatorPanel ===
+// === Module 18401: MainTabsNavigatorPanel ===
 
-// Module 18397 (MainTabsNavigatorPanel)
+// Module 18401 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ChatInputUtils from "ChatInputUtils" /* 5896 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18398 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18399 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18404 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18402 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18403 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18408 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -86,7 +86,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(18399);
+        obj = obj(18403);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
         obj(5896).dismissKeyboard();

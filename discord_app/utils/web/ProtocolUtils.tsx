@@ -1,6 +1,6 @@
-// === Module 15247: ProtocolUtils ===
+// === Module 15249: ProtocolUtils ===
 
-// Module 15247 (ProtocolUtils)
+// Module 15249 (ProtocolUtils)
 import _modDef5626 from "module_5626" /* 5626 */;
 
 const os = _modDef5626.os;

@@ -1,6 +1,6 @@
-// === Module 20667: RTCLatencyTestActionCreators ===
+// === Module 20672: RTCLatencyTestActionCreators ===
 
-// Module 20667 (RTCLatencyTestActionCreators)
+// Module 20672 (RTCLatencyTestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;

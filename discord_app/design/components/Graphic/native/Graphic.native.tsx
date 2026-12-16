@@ -1,6 +1,6 @@
-// === Module 10886: Graphic ===
+// === Module 10888: Graphic ===
 
-// Module 10886 (Graphic)
+// Module 10888 (Graphic)
 import native from "native" /* 5370 */;
 import GraphicTypes from "GraphicTypes" /* 5468 */;
 import FastImageDefault from "FastImage" /* 6027 */;
@@ -48,8 +48,8 @@ export function Graphic(aspectRatio) {
   if (null == str) {
     const obj = merged(5370);
     if (obj.isAnimatedAsset(merged)) {
-      let animatedAssetAspectRatio = merged(10887).getAnimatedAssetAspectRatio(merged.animation);
-      const tmp4Result = merged(10887);
+      let animatedAssetAspectRatio = merged(10889).getAnimatedAssetAspectRatio(merged.animation);
+      const tmp4Result = merged(10889);
     }
     let obj2 = { style: null, children: null };
     items = [tmp2.container, , ];

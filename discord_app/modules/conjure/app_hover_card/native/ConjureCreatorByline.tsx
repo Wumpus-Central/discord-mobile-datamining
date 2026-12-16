@@ -1,11 +1,11 @@
-// === Module 15998: ConjureCreatorByline ===
+// === Module 16000: ConjureCreatorByline ===
 
-// Module 15998 (ConjureCreatorByline)
+// Module 16000 (ConjureCreatorByline)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import conjureCreatorByline from "conjureCreatorByline" /* 15999 */;
+import conjureCreatorByline from "conjureCreatorByline" /* 16001 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 17406: QuestBottomSheetTaskSelect ===
+// === Module 17409: QuestBottomSheetTaskSelect ===
 
-// Module 17406 (QuestBottomSheetTaskSelect)
+// Module 17409 (QuestBottomSheetTaskSelect)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestBottomShee
 export default function QuestBottomSheetTaskSelect(onTaskSelect) {
   onTaskSelect = onTaskSelect.onTaskSelect;
   const obj = { hasIcons: true, children: null };
-  const obj2 = { arrow: true, icon: closure_3(onTaskSelect(9667).ScreenIcon, {}), label: null, onPress: null };
+  const obj2 = { arrow: true, icon: closure_3(onTaskSelect(9669).ScreenIcon, {}), label: null, onPress: null };
   const intl = onTaskSelect(1114).intl;
   obj2.label = intl.string(onTaskSelect(1114).t["QXc01+"]);
   obj2.onPress = function onPress() {

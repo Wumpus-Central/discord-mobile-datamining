@@ -1,6 +1,6 @@
-// === Module 10064: ThreadAutoArchive ===
+// === Module 10066: ThreadAutoArchive ===
 
-// Module 10064 (ThreadAutoArchive)
+// Module 10066 (ThreadAutoArchive)
 import memoizeDefault from "memoize" /* 594 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;

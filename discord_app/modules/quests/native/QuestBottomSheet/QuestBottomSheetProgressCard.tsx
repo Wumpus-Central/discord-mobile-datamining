@@ -1,17 +1,17 @@
-// === Module 17404: QuestBottomSheetProgressCard ===
+// === Module 17407: QuestBottomSheetProgressCard ===
 
-// Module 17404 (QuestBottomSheetProgressCard)
+// Module 17407 (QuestBottomSheetProgressCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6184 */;
 import Card from "Card" /* 6929 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9812 */;
-import AssetUtils from "AssetUtils" /* 9928 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17357 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17372 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17405 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9814 */;
+import AssetUtils from "AssetUtils" /* 9930 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17360 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17375 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17408 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 
@@ -52,9 +52,9 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
   let defaultRewardName;
   c8 = undefined;
   const tmp = closure_9();
-  questTaskDetails = questTaskDetails(9812).useQuestTaskDetails(quest);
-  let obj = questTaskDetails(9812);
-  let isQuestProgressing = questTaskDetails(9812).useIsQuestProgressing(quest);
+  questTaskDetails = questTaskDetails(9814).useQuestTaskDetails(quest);
+  let obj = questTaskDetails(9814);
+  let isQuestProgressing = questTaskDetails(9814).useIsQuestProgressing(quest);
   const userStatus = quest.userStatus;
   let completedAt;
   if (userStatus != null) {
@@ -68,19 +68,19 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
     claimedAt = userStatus2.claimedAt;
   }
   noop = tmp9;
-  let obj2 = questTaskDetails(9812);
-  const result = questTaskDetails(9955).supportedTaskPlatforms(quest);
+  let obj2 = questTaskDetails(9814);
+  const result = questTaskDetails(9957).supportedTaskPlatforms(quest);
   c4 = result;
-  const tmp2Result = questTaskDetails(9955);
-  questFormattedDate = questTaskDetails(9812).useQuestFormattedDate(quest.config.rewardsConfig.rewardsExpireAt);
+  const tmp2Result = questTaskDetails(9957);
+  questFormattedDate = questTaskDetails(9814).useQuestFormattedDate(quest.config.rewardsConfig.rewardsExpireAt);
   gameTitle = quest.config.messages.gameTitle;
-  const tmp2Result5 = questTaskDetails(9812);
+  const tmp2Result5 = questTaskDetails(9814);
   items = [gameTitle];
   const stateFromStores = questTaskDetails(504).useStateFromStores(items, () => gameTitle.getCurrentUser());
   const tmp2Result6 = questTaskDetails(504);
-  defaultRewardName = questTaskDetails(9933).getDefaultRewardName(quest.config, stateFromStores);
-  const tmp2Result7 = questTaskDetails(9933);
-  const isSponsoredPlayQuestResult = questTaskDetails(9824).isSponsoredPlayQuest(quest);
+  defaultRewardName = questTaskDetails(9935).getDefaultRewardName(quest.config, stateFromStores);
+  const tmp2Result7 = questTaskDetails(9935);
+  const isSponsoredPlayQuestResult = questTaskDetails(9826).isSponsoredPlayQuest(quest);
   c8 = isSponsoredPlayQuestResult;
   const items1 = [questTaskDetails, tmp7, null != claimedAt, gameTitle, defaultRewardName, isQuestProgressing, result, questFormattedDate, isSponsoredPlayQuestResult];
   const memo = noop.useMemo(() => {
@@ -138,12 +138,12 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
   let obj3 = { style: tmp.card, border: "subtle", children: null };
   let obj4 = { style: tmp.content, children: null };
   let obj5 = { quest, size: "lg", progress: questTaskDetails.percentComplete, loading: null, hasConfetti: true };
-  const tmp2Result8 = questTaskDetails(9824);
+  const tmp2Result8 = questTaskDetails(9826);
   if (!tmp7) {
     tmp7 = isQuestProgressing;
   }
   obj5.loading = !tmp7;
-  const items2 = [defaultRewardName(isQuestProgressing(17372), obj5), ];
+  const items2 = [defaultRewardName(isQuestProgressing(17375), obj5), ];
   let tmp18Result = null != memo;
   if (tmp18Result) {
     let obj6 = { style: tmp.instructionsText, variant: "body-sm/semibold", color: "text-subtle", children: memo };
@@ -169,19 +169,19 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
   quest = quest.quest;
   const tmp = closure_9();
   items = [quest];
-  const questTaskDetails = quest(9812).useQuestTaskDetails(quest);
+  const questTaskDetails = quest(9814).useQuestTaskDetails(quest);
   const memo = noop.useMemo(() => AssetUtils.getQuestAsset(quest, AssetUtils.QuestAssetType.QUEST_BAR_HERO_VIDEO), items);
   const items1 = [quest];
   const memo1 = noop.useMemo(() => AssetUtils.getQuestAsset(quest, AssetUtils.QuestAssetType.VIDEO_PLAYER_THUMBNAIL, undefined, true), items1);
   const items2 = [quest];
   const memo2 = noop.useMemo(() => AssetUtils.getQuestAsset(quest, AssetUtils.QuestAssetType.QUEST_BAR_HERO_IMAGE), items2);
-  const obj = quest(9812);
+  const obj = quest(9814);
   let isHeroVideoSupportedResult = null != memo;
-  const obj2 = quest(17364);
+  const obj2 = quest(17367);
   const obj3 = { questId: quest.id, sourceQuestContent: quest.sourceQuestContent };
   if (isHeroVideoSupportedResult) {
-    isHeroVideoSupportedResult = tmp2(9809).isHeroVideoSupported(memo.mimetype);
-    const tmp2Result = tmp2(9809);
+    isHeroVideoSupportedResult = tmp2(9811).isHeroVideoSupported(memo.mimetype);
+    const tmp2Result = tmp2(9811);
   }
   const userStatus = quest.userStatus;
   let completedAt;
@@ -193,7 +193,7 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
   } else {
     YsCuyF = tmp2(1114).t["74KqrR"];
   }
-  const watchTaskPressHandler = quest(17364).useWatchTaskPressHandler({ questId: quest.id, sourceQuestContent: quest.sourceQuestContent });
+  const watchTaskPressHandler = quest(17367).useWatchTaskPressHandler({ questId: quest.id, sourceQuestContent: quest.sourceQuestContent });
   let tmp12 = watchTaskPressHandler;
   if (tmp2Result2.useIsQuestAccessSuspended()) {
     tmp12 = openQuestAccessSuspendedBottomSheetDefault;
@@ -241,7 +241,7 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
   items5[1] = tmp15Result2;
   const obj14 = { style: tmp.playVideoIconWrapper, children: null };
   const items7 = [closure_7(QuestDockBlurredContentBackgroundDefault, { blurTheme: "light" }), ];
-  tmp2Result2 = quest(9812);
+  tmp2Result2 = quest(9814);
   items7[1] = closure_7(quest(8038).PlayIcon, { color: nativeDefault.colors.WHITE });
   obj14.children = items7;
   items5[2] = closure_8(closure_4, obj14);

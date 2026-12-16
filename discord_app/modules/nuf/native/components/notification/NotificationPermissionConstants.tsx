@@ -1,6 +1,6 @@
-// === Module 13506: NotificationPermissionConstants ===
+// === Module 13508: NotificationPermissionConstants ===
 
-// Module 13506 (NotificationPermissionConstants)
+// Module 13508 (NotificationPermissionConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/native/components/notification/NotificationPermissionConstants.tsx");

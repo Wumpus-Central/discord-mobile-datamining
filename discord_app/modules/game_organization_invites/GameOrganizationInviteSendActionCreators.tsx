@@ -1,6 +1,6 @@
-// === Module 12353: GameOrganizationInviteSendActionCreators ===
+// === Module 12355: GameOrganizationInviteSendActionCreators ===
 
-// Module 12353 (GameOrganizationInviteSendActionCreators)
+// Module 12355 (GameOrganizationInviteSendActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -153,7 +153,7 @@ export default {
             } else {
               closure_128_0 = value;
               const obj8 = closure_1(6133);
-              const obj7 = { content: closure_1(12354)(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
+              const obj7 = { content: closure_1(12356)(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
               const obj9 = { location: constants.GAME_ORGANIZATION_INVITE };
               dependencyMap = 2;
               c3 = 1;

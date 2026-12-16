@@ -1,6 +1,6 @@
-// === Module 17509: getGuildRoleSubscriptionPreviewTime ===
+// === Module 17512: getGuildRoleSubscriptionPreviewTime ===
 
-// Module 17509 (getGuildRoleSubscriptionPreviewTime)
+// Module 17512 (getGuildRoleSubscriptionPreviewTime)
 import DateUtils from "DateUtils" /* 5135 */;
 import size from "module_2" /* 2 */;
 

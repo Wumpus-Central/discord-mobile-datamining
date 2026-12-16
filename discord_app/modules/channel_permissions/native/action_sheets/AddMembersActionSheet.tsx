@@ -1,13 +1,13 @@
-// === Module 9310: AddMembersActionSheet ===
+// === Module 9312: AddMembersActionSheet ===
 
-// Module 9310 (AddMembersActionSheet)
+// Module 9312 (AddMembersActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
 import RegexUtilsDefault from "RegexUtils" /* 5877 */;
 import GuildUtilsDefault from "GuildUtils" /* 6704 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9284 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -402,7 +402,7 @@ export default function AddMembersActionSheet(channel) {
         }
       }
     });
-    await closure_0(9283).savePermissionUpdates(channel.id, items);
+    await closure_0(9285).savePermissionUpdates(channel.id, items);
     if (1 === tmp7) {
       dependencyMap = 0;
       c5 = 3;

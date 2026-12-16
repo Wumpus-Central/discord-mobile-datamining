@@ -1,6 +1,6 @@
-// === Module 13625: GuildPowerupsBottomSheet ===
+// === Module 13627: GuildPowerupsBottomSheet ===
 
-// Module 13625 (GuildPowerupsBottomSheet)
+// Module 13627 (GuildPowerupsBottomSheet)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,23 +14,23 @@ import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7737 */;
 import Powerups from "Powerups" /* 8520 */;
 import GameServerConstants from "GameServerConstants" /* 8602 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9331 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13620 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13626 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13627 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13628 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13629 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13630 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13632 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13633 */;
-import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13635 */;
-import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13636 */;
-import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13644 */;
-import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13645 */;
-import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13646 */;
-import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13651 */;
-import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13655 */;
-import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13657 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9333 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13622 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13628 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13629 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13630 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13631 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13632 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13634 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13635 */;
+import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13637 */;
+import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13638 */;
+import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13646 */;
+import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13647 */;
+import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13648 */;
+import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13653 */;
+import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13657 */;
+import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13659 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
 import jsxProd from "jsxProd" /* 21 */;

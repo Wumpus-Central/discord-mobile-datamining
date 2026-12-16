@@ -1,10 +1,10 @@
-// === Module 20673: SelectedChannelManager ===
+// === Module 20678: SelectedChannelManager ===
 
-// Module 20673 (SelectedChannelManager)
+// Module 20678 (SelectedChannelManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
+import transitionToGuild from "transitionToGuild" /* 9090 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;

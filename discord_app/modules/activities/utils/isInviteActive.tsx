@@ -1,9 +1,9 @@
-// === Module 12389: isInviteActive ===
+// === Module 12391: isInviteActive ===
 
-// Module 12389 (isInviteActive)
+// Module 12391 (isInviteActive)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12390 */;
+import RequestToStreamNonGamesExperimentDefault from "RequestToStreamNonGamesExperiment" /* 12392 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 
 const result = 2 * DurationsDefault.Millis.HOUR;

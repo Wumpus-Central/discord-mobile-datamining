@@ -1,6 +1,6 @@
-// === Module 13091: createAppMessageEmbed ===
+// === Module 13093: createAppMessageEmbed ===
 
-// Module 13091 (createAppMessageEmbed)
+// Module 13093 (createAppMessageEmbed)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
@@ -14,15 +14,15 @@ import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7869 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8521 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12399 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12400 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12409 */;
-import ApplicationUtils from "ApplicationUtils" /* 12544 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13093 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13094 */;
-import getPlayInContext from "getPlayInContext" /* 13095 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13097 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13098 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12401 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12402 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12411 */;
+import ApplicationUtils from "ApplicationUtils" /* 12546 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13095 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13096 */;
+import getPlayInContext from "getPlayInContext" /* 13097 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13099 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13100 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1390 */;
 import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7870 */;
@@ -31,7 +31,7 @@ import ApplicationStore from "ApplicationStore" /* 2172 */;
 require = fn;
 const FetchState = fn(7870).FetchState;
 const AppLauncherRouteName = fn(1506).AppLauncherRouteName;
-const CodedLinkExtendedType = fn(13092).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13094).CodedLinkExtendedType;
 let closure_10 = ["embedded_cover"];
 let c11 = 512;
 const size = fn(2);

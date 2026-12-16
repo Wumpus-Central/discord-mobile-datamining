@@ -1,6 +1,6 @@
-// === Module 11214: EmojiPickerListRow ===
+// === Module 11216: EmojiPickerListRow ===
 
-// Module 11214 (EmojiPickerListRow)
+// Module 11216 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import native from "native" /* 1189 */;
@@ -10,8 +10,8 @@ import FastImageDefault from "FastImage" /* 6027 */;
 import LockIcon from "LockIcon" /* 6890 */;
 import Pressables from "Pressables" /* 6936 */;
 import _modDef7705 from "module_7705" /* 7705 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11215 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11216 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11217 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11218 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -92,7 +92,7 @@ class EmojiItem {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const EmojiPickerListConstants = fn(11196);
+const EmojiPickerListConstants = fn(11198);
 const IMAGE_SIZE = EmojiPickerListConstants.IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1230).PADDING_VERTICAL;
 const jsxProd = fn(21);

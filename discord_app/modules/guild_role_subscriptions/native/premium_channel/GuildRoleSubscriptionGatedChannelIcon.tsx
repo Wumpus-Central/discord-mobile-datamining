@@ -1,8 +1,8 @@
-// === Module 18521: GuildRoleSubscriptionGatedChannelIcon ===
+// === Module 18525: GuildRoleSubscriptionGatedChannelIcon ===
 
-// Module 18521 (GuildRoleSubscriptionGatedChannelIcon)
+// Module 18525 (GuildRoleSubscriptionGatedChannelIcon)
 import native from "native" /* 1189 */;
-import _modDef11205 from "module_11205" /* 11205 */;
+import _modDef11207 from "module_11207" /* 11207 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,9 +12,9 @@ const result = size.fileFinishedImporting("modules/guild_role_subscriptions/nati
 
 export default function SubscriptionGatedChannelIcon(arg0) {
   ({ locked, isInMainTabsExperiment } = arg0);
-  const obj = { source: _modDef11205, size: null, disableColor: null };
+  const obj = { source: _modDef11207, size: null, disableColor: null };
   const Sizes = native.Icon.Sizes;
   obj.size = isInMainTabsExperiment ? Sizes.EXTRA_SMALL_10 : Sizes.SMALL;
   obj.disableColor = false !== locked;
-  return jsx(native.Icon, { source: _modDef11205, size: null, disableColor: null });
+  return jsx(native.Icon, { source: _modDef11207, size: null, disableColor: null });
 };

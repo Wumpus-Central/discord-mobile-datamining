@@ -1,6 +1,6 @@
-// === Module 20002: MessageRequestList ===
+// === Module 20007: MessageRequestList ===
 
-// Module 20002 (MessageRequestList)
+// Module 20007 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
@@ -170,17 +170,17 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   let data;
   const tmp = closure_9();
   const bottom = data(1635)().bottom;
-  data = data(20008)();
-  dependencyMap = goToMessageRequestPreview(20010).useListHasSingleMessageRequest();
-  let obj = goToMessageRequestPreview(20010);
+  data = data(20013)();
+  dependencyMap = goToMessageRequestPreview(20015).useListHasSingleMessageRequest();
+  let obj = goToMessageRequestPreview(20015);
   const tmp2 = data;
-  const isRestricted = goToMessageRequestPreview(13550).useIsMessageRequestRestrictedViewer();
+  const isRestricted = goToMessageRequestPreview(13552).useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: null };
     const intl2 = tmp4(1114).intl;
     obj3.bodyText = intl2.string(tmp4(1114).t.SXrqTf);
-    let tmp9Result = closure_7(tmp2(20013), obj3);
-    const tmp2Result = tmp2(20013);
+    let tmp9Result = closure_7(tmp2(20018), obj3);
+    const tmp2Result = tmp2(20018);
   } else {
     items = [tmp.list, ];
     let num = 0;

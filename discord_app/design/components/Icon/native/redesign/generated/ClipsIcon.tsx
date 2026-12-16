@@ -1,9 +1,9 @@
-// === Module 17142: ClipsIcon ===
+// === Module 17145: ClipsIcon ===
 
-// Module 17142 (ClipsIcon)
+// Module 17145 (ClipsIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod17143 from "module_17143" /* 17143 */;
+import _mod17146 from "module_17146" /* 17146 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClipsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17143, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17146, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

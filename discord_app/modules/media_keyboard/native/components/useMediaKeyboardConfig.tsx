@@ -1,8 +1,8 @@
-// === Module 19373: useMediaKeyboardConfig ===
+// === Module 19378: useMediaKeyboardConfig ===
 
-// Module 19373 (useMediaKeyboardConfig)
+// Module 19378 (useMediaKeyboardConfig)
 import Server from "Server" /* 2124 */;
-import useUploadDisabledDefault from "useUploadDisabled" /* 13359 */;
+import useUploadDisabledDefault from "useUploadDisabled" /* 13361 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,10 +33,10 @@ export default function useMediaKeyboardConfig(arg0) {
     canStartThread = !tmp;
   }
   const tmp2Result = context(7845);
-  const tmp8 = context(12428).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp8 = context(12430).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result3 = context(12428);
-  mediaKeyboardDraftType = context(11571).getMediaKeyboardDraftType(context.target);
+  const tmp2Result3 = context(12430);
+  mediaKeyboardDraftType = context(11573).getMediaKeyboardDraftType(context.target);
   items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(() => {
     const target = context.target;

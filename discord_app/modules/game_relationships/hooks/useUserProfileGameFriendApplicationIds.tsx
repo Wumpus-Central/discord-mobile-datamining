@@ -1,6 +1,6 @@
-// === Module 16031: useUserProfileGameFriendApplicationIds ===
+// === Module 16033: useUserProfileGameFriendApplicationIds ===
 
-// Module 16031 (useUserProfileGameFriendApplicationIds)
+// Module 16033 (useUserProfileGameFriendApplicationIds)
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;

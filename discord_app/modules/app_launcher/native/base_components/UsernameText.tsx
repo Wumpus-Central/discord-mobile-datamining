@@ -1,6 +1,6 @@
-// === Module 13320: UsernameText ===
+// === Module 13322: UsernameText ===
 
-// Module 13320 (UsernameText)
+// Module 13322 (UsernameText)
 import Text_Text from "Text/Text" /* 5831 */;
 import NicknameUtils from "NicknameUtils" /* 5926 */;
 import noop from "module_19" /* 19 */;

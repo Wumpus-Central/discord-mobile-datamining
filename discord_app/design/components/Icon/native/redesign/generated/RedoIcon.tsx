@@ -1,9 +1,9 @@
-// === Module 17342: RedoIcon ===
+// === Module 17345: RedoIcon ===
 
-// Module 17342 (RedoIcon)
+// Module 17345 (RedoIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod17343 from "module_17343" /* 17343 */;
+import _mod17346 from "module_17346" /* 17346 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RedoIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17343, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17346, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 13358: ChatInputActions ===
+// === Module 13360: ChatInputActions ===
 
-// Module 13358 (ChatInputActions)
+// Module 13360 (ChatInputActions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,13 +8,13 @@ import mergeProps from "mergeProps" /* 5472 */;
 import ImagePickerUtils from "ImagePickerUtils" /* 6654 */;
 import ImageIcon from "ImageIcon" /* 6882 */;
 import AppsIcon from "AppsIcon" /* 6901 */;
-import AttachmentIcon from "AttachmentIcon" /* 10141 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10144 */;
-import PollsIcon from "PollsIcon" /* 11574 */;
-import CameraIcon from "CameraIcon" /* 11589 */;
-import ThreadPlusIcon from "ThreadPlusIcon" /* 13360 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13362 */;
-import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13363 */;
+import AttachmentIcon from "AttachmentIcon" /* 10143 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10146 */;
+import PollsIcon from "PollsIcon" /* 11576 */;
+import CameraIcon from "CameraIcon" /* 11591 */;
+import ThreadPlusIcon from "ThreadPlusIcon" /* 13362 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13364 */;
+import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13365 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -316,7 +316,7 @@ class ChatInputActions {
     return onAttachPress(photosButtonExternalRef, obj9);
   }
 }
-const ChatInputConstants = fn(13117);
+const ChatInputConstants = fn(13119);
 ({ ChatInputActionType: hasOwnProperty, ChatInputOmniButtonActionType: closure_6 } = ChatInputConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

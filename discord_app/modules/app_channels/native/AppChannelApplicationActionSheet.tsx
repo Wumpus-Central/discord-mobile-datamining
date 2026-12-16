@@ -1,9 +1,9 @@
-// === Module 9294: AppChannelApplicationActionSheet ===
+// === Module 9296: AppChannelApplicationActionSheet ===
 
-// Module 9294 (AppChannelApplicationActionSheet)
+// Module 9296 (AppChannelApplicationActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9293 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9295 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9295 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9297 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/app_channels/native/AppChanne
 export default function AppChannelApplicationActionSheet(arg0) {
   ({ selectedApplicationId, onChange } = arg0);
   ({ guildId, channelId } = arg0);
-  const options = onChange(9291).useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId).options;
+  const options = onChange(9293).useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId).options;
   items = [onChange];
   const callback = noop.useCallback((arg0) => {
     onChange(arg0);

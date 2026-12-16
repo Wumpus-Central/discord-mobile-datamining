@@ -1,6 +1,6 @@
-// === Module 9845: isReadableChannel ===
+// === Module 9847: isReadableChannel ===
 
-// Module 9845 (isReadableChannel)
+// Module 9847 (isReadableChannel)
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

@@ -1,6 +1,6 @@
-// === Module 10537: BalanceWidgetPillButton ===
+// === Module 10539: BalanceWidgetPillButton ===
 
-// Module 10537 (BalanceWidgetPillButton)
+// Module 10539 (BalanceWidgetPillButton)
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import _modDef8845 from "module_8845" /* 8845 */;

@@ -1,11 +1,11 @@
-// === Module 11613: AvailableForumTag ===
+// === Module 11615: AvailableForumTag ===
 
-// Module 11613 (AvailableForumTag)
+// Module 11615 (AvailableForumTag)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import EmojiDefault from "Emoji" /* 7703 */;
-import native from "native" /* 9245 */;
+import native from "native" /* 9247 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 

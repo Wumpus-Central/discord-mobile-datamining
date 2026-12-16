@@ -1,6 +1,6 @@
-// === Module 18218: DebugLogView ===
+// === Module 18222: DebugLogView ===
 
-// Module 18218 (DebugLogView)
+// Module 18222 (DebugLogView)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import noop from "module_19" /* 19 */;

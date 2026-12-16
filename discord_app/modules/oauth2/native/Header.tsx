@@ -1,13 +1,13 @@
-// === Module 15275: oauth2/Header ===
+// === Module 15277: oauth2/Header ===
 
-// Module 15275 (oauth2/Header)
+// Module 15277 (oauth2/Header)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import FlagUtils from "FlagUtils" /* 1408 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import BotTagDefault from "BotTag" /* 9378 */;
+import BotTagDefault from "BotTag" /* 9380 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,13 +1,13 @@
-// === Module 20983: IntroHeaderIllustration ===
+// === Module 20988: IntroHeaderIllustration ===
 
-// Module 20983 (IntroHeaderIllustration)
+// Module 20988 (IntroHeaderIllustration)
 import noop from "module_19" /* 19 */;
-import "module_20984";
-import "module_20985";
-import "module_20986";
-import "module_20987";
-import "module_20988";
-import metadata from "module_20989" /* 20989 */;
+import "module_20989";
+import "module_20990";
+import "module_20991";
+import "module_20992";
+import "module_20993";
+import metadata from "module_20994" /* 20994 */;
 
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
@@ -37,7 +37,7 @@ export function IntroHeaderIllustration(arg0) {
   const merged = Object.assign(arg0);
   const tmp3 = theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX;
   const tmp5 = metadata(6027);
-  obj2.source = metadata(9321).getIllustrationSource(theme, obj);
+  obj2.source = metadata(9323).getIllustrationSource(theme, obj);
   obj2.width = 375;
   let num = 212;
   if (tmp3) {

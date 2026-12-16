@@ -1,9 +1,9 @@
-// === Module 19190: useUserApplicationWidgetData ===
+// === Module 19195: useUserApplicationWidgetData ===
 
-// Module 19190 (useUserApplicationWidgetData)
+// Module 19195 (useUserApplicationWidgetData)
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7917 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
-import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15197 */;
+import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15199 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;

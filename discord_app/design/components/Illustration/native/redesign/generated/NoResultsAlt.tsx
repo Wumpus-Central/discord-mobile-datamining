@@ -1,9 +1,9 @@
-// === Module 9320: NoResultsAlt ===
+// === Module 9322: NoResultsAlt ===
 
-// Module 9320 (NoResultsAlt)
+// Module 9322 (NoResultsAlt)
 import shared from "shared" /* 5317 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import _mod9321 from "module_9321" /* 9321 */;
+import _mod9323 from "module_9323" /* 9323 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,12 +14,12 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/NoResultsAlt.tsx");
 
 export function getNoResultsAltSource(theme) {
-  return _mod9321.getIllustrationSource(theme, {
+  return _mod9323.getIllustrationSource(theme, {
     dark() {
-      return require("module_9322");
+      return require("module_9324");
     },
     darker() {
-      return require("module_9323");
+      return require("module_9325");
     },
     light() {
       return require("module_7495");
@@ -28,12 +28,12 @@ export function getNoResultsAltSource(theme) {
 }
 export function useNoResultsAltSource() {
   const obj = shared;
-  return _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9323.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_9322");
+      return require("module_9324");
     },
     darker() {
-      return require("module_9323");
+      return require("module_9325");
     },
     light() {
       return require("module_7495");
@@ -42,12 +42,12 @@ export function useNoResultsAltSource() {
 }
 export function NoResultsAlt(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9321.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9323.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_9322");
+      return require("module_9324");
     },
     darker() {
-      return require("module_9323");
+      return require("module_9325");
     },
     light() {
       return require("module_7495");
@@ -56,10 +56,10 @@ export function NoResultsAlt(arg0) {
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_9322");
+      return require("module_9324");
     },
     darker() {
-      return require("module_9323");
+      return require("module_9325");
     },
     light() {
       return require("module_7495");

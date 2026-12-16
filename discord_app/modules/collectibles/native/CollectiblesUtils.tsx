@@ -1,6 +1,6 @@
-// === Module 9629: collectibles/CollectiblesUtils ===
+// === Module 9631: collectibles/CollectiblesUtils ===
 
-// Module 9629 (collectibles/CollectiblesUtils)
+// Module 9631 (collectibles/CollectiblesUtils)
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2194 */;
@@ -9,7 +9,7 @@ import IAPStoreDefault from "IAPStore" /* 6110 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8437 */;
 import types from "types" /* 8986 */;
-import _modDef9630 from "module_9630" /* 9630 */;
+import _modDef9632 from "module_9632" /* 9632 */;
 import size from "module_2" /* 2 */;
 
 function hasAtLeastOneGPlaySynced(nextResult) {
@@ -26,7 +26,7 @@ function hasAtLeastOneGPlaySynced(nextResult) {
               let everyResult = variants.every((variants) => {
                 if (obj.getIsVariantProduct(variants)) {
                   variants = variants.variants;
-                  let everyResult = variants.every(/* F98546 */ function() { ... });
+                  let everyResult = variants.every(/* F98578 */ function() { ... });
                 } else {
                   const googleSkuIds = variants.googleSkuIds;
                   let tmp4;
@@ -239,7 +239,7 @@ export function isGPlaySynced(variants) {
                 let everyResult = variants.every((variants) => {
                   if (obj.getIsVariantProduct(variants)) {
                     variants = variants.variants;
-                    let everyResult = variants.every(/* F98546 */ function() { ... });
+                    let everyResult = variants.every(/* F98578 */ function() { ... });
                   } else {
                     const googleSkuIds = variants.googleSkuIds;
                     let tmp4;
@@ -362,5 +362,5 @@ export function filterHiddenCategories(result1) {
   });
 }
 export function createOrbProfileBadge() {
-  return { id: types.OrbBadges.ORB_PROFILE_BADGE, icon: types.OrbBadges.ORB_PROFILE_BADGE, iconSrc: _modDef9630, description: "", isPreviewMode: true };
+  return { id: types.OrbBadges.ORB_PROFILE_BADGE, icon: types.OrbBadges.ORB_PROFILE_BADGE, iconSrc: _modDef9632, description: "", isPreviewMode: true };
 }

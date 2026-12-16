@@ -1,12 +1,12 @@
-// === Module 20627: RedesignDiscoverabilityModal ===
+// === Module 20632: RedesignDiscoverabilityModal ===
 
-// Module 20627 (RedesignDiscoverabilityModal)
+// Module 20632 (RedesignDiscoverabilityModal)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13802 */;
-import SkipHeaderButtonDefault from "SkipHeaderButton" /* 13815 */;
-import NUFActionCreators from "NUFActionCreators" /* 13823 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13804 */;
+import SkipHeaderButtonDefault from "SkipHeaderButton" /* 13817 */;
+import NUFActionCreators from "NUFActionCreators" /* 13825 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 
@@ -76,7 +76,7 @@ function DiscoverabilityNameScene(onComplete) {
     name = "";
   }
   obj2.initialName = name;
-  obj.children = jsx(allowPhone(13816), { onNext: callback, loading: false, initialName: null });
+  obj.children = jsx(allowPhone(13818), { onNext: callback, loading: false, initialName: null });
   return <View style={tmp.container}>{null}</View>;
 }
 class RedesignDiscoverabilityModal {
@@ -156,7 +156,7 @@ class RedesignDiscoverabilityModal {
   }
 }
 const View = fn(17).View;
-const useContactSyncModalStore = fn(13795).useContactSyncModalStore;
+const useContactSyncModalStore = fn(13797).useContactSyncModalStore;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let obj2 = { header: { borderBottomWidth: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" }, container: null };

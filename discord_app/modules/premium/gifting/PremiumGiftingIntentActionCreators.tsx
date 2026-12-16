@@ -1,6 +1,6 @@
-// === Module 10578: PremiumGiftingIntentActionCreators ===
+// === Module 10580: PremiumGiftingIntentActionCreators ===
 
-// Module 10578 (PremiumGiftingIntentActionCreators)
+// Module 10580 (PremiumGiftingIntentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

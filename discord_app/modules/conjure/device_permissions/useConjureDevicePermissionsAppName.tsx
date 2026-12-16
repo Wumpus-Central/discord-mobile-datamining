@@ -1,7 +1,7 @@
-// === Module 14812: useConjureDevicePermissionsAppName ===
+// === Module 14814: useConjureDevicePermissionsAppName ===
 
-// Module 14812 (useConjureDevicePermissionsAppName)
-import isConjureApplicationDefault from "isConjureApplication" /* 12405 */;
+// Module 14814 (useConjureDevicePermissionsAppName)
+import isConjureApplicationDefault from "isConjureApplication" /* 12407 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 

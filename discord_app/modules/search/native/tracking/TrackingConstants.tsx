@@ -1,7 +1,7 @@
-// === Module 9187: TrackingConstants ===
+// === Module 9189: TrackingConstants ===
 
-// Module 9187 (TrackingConstants)
-import SearchConstants from "SearchConstants" /* 9188 */;
+// Module 9189 (TrackingConstants)
+import SearchConstants from "SearchConstants" /* 9190 */;
 import size from "module_2" /* 2 */;
 
 ({ SearchHistoryItemTypes, SearchTabs } = SearchConstants);

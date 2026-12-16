@@ -12,8 +12,8 @@ import AgeGateUtils from "AgeGateUtils" /* 5973 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6002 */;
 import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8108 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15234 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15311 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15236 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15313 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import BulkBanStore from "BulkBanStore" /* 6706 */;
@@ -86,7 +86,7 @@ let closure_26 = async function _joinGuild(arg0) {
           closure_131_11 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

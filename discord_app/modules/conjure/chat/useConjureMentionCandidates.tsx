@@ -1,9 +1,9 @@
-// === Module 19617: useConjureMentionCandidates ===
+// === Module 19622: useConjureMentionCandidates ===
 
-// Module 19617 (useConjureMentionCandidates)
+// Module 19622 (useConjureMentionCandidates)
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import GuildUtilsDefault from "GuildUtils" /* 6704 */;
-import conjureMentions from "conjureMentions" /* 19379 */;
+import conjureMentions from "conjureMentions" /* 19384 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;

@@ -1,20 +1,20 @@
-// === Module 20939: GuildSettingsModalVanityURL ===
+// === Module 20944: GuildSettingsModalVanityURL ===
 
-// Module 20939 (GuildSettingsModalVanityURL)
+// Module 20944 (GuildSettingsModalVanityURL)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import TextInput from "TextInput" /* 7040 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;
-import getInviteURLDefault from "getInviteURL" /* 10804 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20717 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20941 */;
-import _modDef20942 from "module_20942" /* 20942 */;
+import getInviteURLDefault from "getInviteURL" /* 10806 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20722 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20946 */;
+import _modDef20947 from "module_20947" /* 20947 */;
 import noop from "module_19" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20940 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20945 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 
 require = fn;
 const View = fn(17).View;
@@ -183,7 +183,7 @@ prototype["render"] = function render() {
     obj5.children = items1;
     const items3 = [React6(View, obj5), ];
     const obj12 = { style: styles.center, children: null };
-    const obj13 = { source: _modDef20942, style: styles.image, resizeMode: "contain" };
+    const obj13 = { source: _modDef20947, style: styles.image, resizeMode: "contain" };
     obj12.children = React5(FastImageDefault, obj13);
     items3[1] = React5(View, obj12);
     obj4.children = items3;

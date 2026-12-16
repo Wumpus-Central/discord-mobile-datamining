@@ -1,6 +1,6 @@
-// === Module 20492: ConjureBackgroundFramesManager ===
+// === Module 20497: ConjureBackgroundFramesManager ===
 
-// Module 20492 (ConjureBackgroundFramesManager)
+// Module 20497 (ConjureBackgroundFramesManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
@@ -48,7 +48,7 @@ let closure_4 = async function _handleFrameLaunchStart(arg0) {
           ({ applicationId: closure_129_0, frameId: closure_129_1, surface: closure_129_2 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

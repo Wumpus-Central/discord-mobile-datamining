@@ -1,13 +1,13 @@
-// === Module 14486: FocusedControls ===
+// === Module 14488: FocusedControls ===
 
-// Module 14486 (FocusedControls)
+// Module 14488 (FocusedControls)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
 import inlineStyles from "inlineStyles" /* 8181 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11725 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11727 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -114,7 +114,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   const globalStatusIndicatorHeightSharedValue = require("GlobalStatusIndicator").useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
   let obj2 = require("GlobalStatusIndicator");
   let reveal = noop.useContext(require("RevealProvider").RevealContext).reveal;
-  const tmp6 = analyticsLocations(11725)();
+  const tmp6 = analyticsLocations(11727)();
   const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   if (!reveal) {
     reveal = forceReveal;
@@ -180,7 +180,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   const animatedStyle = require("module_1660").useAnimatedStyle(FocusedControlsTsx5);
   const tmpResult4 = require("module_1660");
   analyticsLocations = analyticsLocations(7737)(tmp5(7764).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13180)();
+  dependencyMap = tmp5(13182)();
   if (containerStyle == null) {
     containerStyle = absoluteFill.absoluteFill;
   }
@@ -225,7 +225,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
         reveal,
         children
       };
-      tmp27Result = closure_7(tmp5(14495), obj5);
+      tmp27Result = closure_7(tmp5(14497), obj5);
     }
   }
   items7[2] = tmp27Result;

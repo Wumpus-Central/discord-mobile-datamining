@@ -1,7 +1,7 @@
-// === Module 21101: RoleSubscriptionSettingsDisabledContext ===
+// === Module 21106: RoleSubscriptionSettingsDisabledContext ===
 
-// Module 21101 (RoleSubscriptionSettingsDisabledContext)
-import CreatorMonetizationSettingsDisabledContext from "CreatorMonetizationSettingsDisabledContext" /* 21102 */;
+// Module 21106 (RoleSubscriptionSettingsDisabledContext)
+import CreatorMonetizationSettingsDisabledContext from "CreatorMonetizationSettingsDisabledContext" /* 21107 */;
 import size from "module_2" /* 2 */;
 
 const CreatorMonetizationSettingsDisabledContextDefault = CreatorMonetizationSettingsDisabledContext;

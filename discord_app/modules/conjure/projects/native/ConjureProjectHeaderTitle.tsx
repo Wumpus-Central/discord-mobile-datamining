@@ -1,40 +1,39 @@
-// === Module 19334: ConjureProjectHeaderTitle ===
+// === Module 19339: ConjureProjectHeaderTitle ===
 
-// Module 19334 (ConjureProjectHeaderTitle)
+// Module 19339 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import Pressables from "Pressables" /* 6936 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10965 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 19203 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const View = fn(17).View;
 const jsxProd = fn(21);
-({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const hitSlop = { top: 12, bottom: 12, left: 12, right: 12 };
+({ jsx: c3, jsxs: closure_4 } = jsxProd);
 const createStyles = fn(5310);
-let obj2 = { row: { maxWidth: "100%", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_8 }, titleText: { flexShrink: 1 } };
-let closure_7 = createStyles.createStyles(obj2);
+let obj2 = { row: { flex: 1, marginEnd: nativeDefault.space.PX_8, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_8 }, titleText: { flexShrink: 1 } };
+let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectHeaderTitle.tsx");
 
-export default function ConjureProjectHeaderTitle(project) {
-  project = project.project;
-  ({ title, onPressIcon } = project);
-  const tmp = closure_7();
-  const obj = { style: tmp.row, children: null };
-  let tmp4 = null;
-  if (null != project) {
-    const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: null, children: null };
-    const intl = util.intl;
-    obj2.accessibilityLabel = intl.string(_modDef4451.FzfmQ8);
-    const obj3 = { project, size: "title" };
-    obj2.children = React4(ConjureProjectIconDefault, obj3);
-    tmp4 = React4(Pressables.PressableOpacity, obj2);
+export default function ConjureProjectHeaderTitle(onPress) {
+  ({ project, title } = onPress);
+  const tmp = closure_5();
+  let str;
+  if (null == project) {
+    str = "header";
   }
-  items = [tmp4, React4(Text_Text.Text, { accessibilityRole: "header", "aria-level": "1", lineClamp: 1, maxFontSizeMultiplier: 2, variant: "body-md/medium", color: "text-default", style: tmp.titleText, children: title })];
-  obj.children = items;
-  return hasOwnProperty(View, obj);
+  const tmp2Result = React3(Text_Text.Text, { accessibilityRole: str, lineClamp: 1, maxFontSizeMultiplier: 2, variant: "body-md/medium", color: "text-default", style: tmp.titleText, children: title });
+  let tmp6 = tmp2Result;
+  if (null != project) {
+    const obj2 = { style: tmp.row, onPress: onPress.onPress, accessibilityRole: "button", accessibilityLabel: title, accessibilityHint: null, children: null };
+    const intl = util.intl;
+    obj2.accessibilityHint = intl.string(util.t.hd0b7t);
+    const obj3 = { project, size: "title" };
+    items = [React3(ConjureProjectIconDefault, obj3), tmp2Result];
+    obj2.children = items;
+    tmp6 = React4(AnimatedPressableOpacityDefault, obj2);
+  }
+  return tmp6;
 };

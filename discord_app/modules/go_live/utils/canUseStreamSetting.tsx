@@ -1,6 +1,6 @@
-// === Module 12449: canUseStreamSetting ===
+// === Module 12451: canUseStreamSetting ===
 
-// Module 12449 (canUseStreamSetting)
+// Module 12451 (canUseStreamSetting)
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8590 */;

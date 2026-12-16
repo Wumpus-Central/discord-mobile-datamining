@@ -1,19 +1,19 @@
-// === Module 17036: FamilyCenterActivityPage ===
+// === Module 17039: FamilyCenterActivityPage ===
 
-// Module 17036 (FamilyCenterActivityPage)
+// Module 17039 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
 import useUserLinks from "useUserLinks" /* 8418 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17037 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17040 */;
 import noop from "module_19" /* 19 */;
 
-const FamilyCenterDataConfirmationDefault = tmp2(12742);
-const FamilyCenterLockedParentDefault = tmp2(17038);
-const FamilyCenterParentalConsentNoticeDefault = tmp2(17040);
-const FamilyCenterParentVerificationNoticeDefault = tmp2(17042);
-const FamilyCenterActivityBannerDefault = tmp2(17043);
-const FamilyCenterFeatureRowDefault = tmp2(17055);
-const FamilyCenterActivityCardDefault = tmp2(17059);
+const FamilyCenterDataConfirmationDefault = tmp2(12744);
+const FamilyCenterLockedParentDefault = tmp2(17041);
+const FamilyCenterParentalConsentNoticeDefault = tmp2(17043);
+const FamilyCenterParentVerificationNoticeDefault = tmp2(17045);
+const FamilyCenterActivityBannerDefault = tmp2(17046);
+const FamilyCenterFeatureRowDefault = tmp2(17058);
+const FamilyCenterActivityCardDefault = tmp2(17062);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);

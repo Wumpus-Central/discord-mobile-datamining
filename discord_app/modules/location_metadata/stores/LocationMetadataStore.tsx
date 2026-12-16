@@ -1,6 +1,6 @@
-// === Module 9996: LocationMetadataStore ===
+// === Module 9998: LocationMetadataStore ===
 
-// Module 9996 (LocationMetadataStore)
+// Module 9998 (LocationMetadataStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CountryCodeUtils from "CountryCodeUtils" /* 5959 */;

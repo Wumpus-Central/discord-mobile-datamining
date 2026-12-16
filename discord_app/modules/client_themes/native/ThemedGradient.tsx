@@ -1,6 +1,6 @@
-// === Module 10698: ThemedGradient ===
+// === Module 10700: ThemedGradient ===
 
-// Module 10698 (ThemedGradient)
+// Module 10700 (ThemedGradient)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
@@ -14,7 +14,7 @@ import GuildThemePresets from "GuildThemePresets" /* 5478 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5480 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import useThemeDefault from "useTheme" /* 6120 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10699 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10701 */;
 import noop from "module_19" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
 

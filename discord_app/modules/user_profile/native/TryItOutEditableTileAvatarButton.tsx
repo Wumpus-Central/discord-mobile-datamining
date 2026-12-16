@@ -1,9 +1,9 @@
-// === Module 16780: TryItOutEditableTileAvatarButton ===
+// === Module 16783: TryItOutEditableTileAvatarButton ===
 
-// Module 16780 (TryItOutEditableTileAvatarButton)
+// Module 16783 (TryItOutEditableTileAvatarButton)
 import initialize from "initialize" /* 504 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16708 */;
-import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16712 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16710 */;
+import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16714 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
 

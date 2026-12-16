@@ -1,6 +1,6 @@
-// === Module 11094: NativePushNotificationMonitorModule ===
+// === Module 11096: NativePushNotificationMonitorModule ===
 
-// Module 11094 (NativePushNotificationMonitorModule)
+// Module 11096 (NativePushNotificationMonitorModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 19865: NewMessageScreen ===
+// === Module 19870: NewMessageScreen ===
 
-// Module 19865 (NewMessageScreen)
+// Module 19870 (NewMessageScreen)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -17,17 +17,17 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8535 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10974 */;
-import _modDef10975 from "module_10975" /* 10975 */;
-import ChatViewDefault from "ChatView" /* 11755 */;
-import NewMessageUserListDefault from "NewMessageUserList" /* 12064 */;
-import NoResultsDefault from "NoResults" /* 12065 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12309 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12313 */;
-import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 19800 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 19866 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19867 */;
+import HeaderShared from "HeaderShared" /* 9168 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10976 */;
+import _modDef10977 from "module_10977" /* 10977 */;
+import ChatViewDefault from "ChatView" /* 11757 */;
+import NewMessageUserListDefault from "NewMessageUserList" /* 12066 */;
+import NoResultsDefault from "NoResults" /* 12067 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12311 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12315 */;
+import GroupDMNitroUpsellBannerDefault from "GroupDMNitroUpsellBanner" /* 19805 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 19871 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19872 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -243,14 +243,14 @@ function ChatPreview(channelId) {
   const obj4 = { portal: null };
   const obj3 = { guildId, channelId, chatInputRef: noop.useRef(null), HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: channelId.tagListInputRef };
   obj4.portal = channelId(1382).isAndroid();
-  items2[1] = closure_17(channelId(19369).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(19374).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
 }
 const View = fn(17).View;
 const PrivateChannelRecord = fn(5165).PrivateChannelRecord;
-const UserRowModes = fn(9104).UserRowModes;
+const UserRowModes = fn(9106).UserRowModes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1, ChannelTypes: closure_14, ME: closure_15, Routes: closure_16 } = Constants);
 const jsxProd = fn(21);
@@ -463,7 +463,7 @@ export default function NewMessageScreen(navigation) {
         return () => {
           const obj2 = { type: "CHANNEL_DELETE", channel: null };
           const obj = source_page(572);
-          obj2.channel = { id: navigation(8535).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "unicodeVersion" };
+          obj2.channel = { id: navigation(8535).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "AnalyticEvents" };
           obj.dispatch(obj2);
         };
       }
@@ -491,8 +491,8 @@ export default function NewMessageScreen(navigation) {
   require("GroupDMNitroUpsellModel");
   enabled = config.enabled;
   if (enabled) {
-    enabled = tmp13(12308).isGroupDMNitroUpsellAudience(tmp23);
-    const tmp13Result = tmp13(12308);
+    enabled = tmp13(12310).isGroupDMNitroUpsellAudience(tmp23);
+    const tmp13Result = tmp13(12310);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -646,7 +646,7 @@ export default function NewMessageScreen(navigation) {
     items = [];
     if (constants) {
       if (stateFromStores1) {
-        const obj = { icon: _modDef10975, IconComponent: GroupPlusIcon.GroupPlusIcon, label: null, iconVariant: "default", onPress: null };
+        const obj = { icon: _modDef10977, IconComponent: GroupPlusIcon.GroupPlusIcon, label: null, iconVariant: "default", onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t["3hF1W4"]);
         obj.onPress = function onPress() {

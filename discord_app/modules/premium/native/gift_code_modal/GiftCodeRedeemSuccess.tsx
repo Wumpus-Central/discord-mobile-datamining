@@ -1,12 +1,12 @@
-// === Module 11950: GiftCodeRedeemSuccess ===
+// === Module 11952: GiftCodeRedeemSuccess ===
 
-// Module 11950 (GiftCodeRedeemSuccess)
+// Module 11952 (GiftCodeRedeemSuccess)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8957 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10545 */;
-import NameplatePreview from "NameplatePreview" /* 10546 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11946 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10547 */;
+import NameplatePreview from "NameplatePreview" /* 10548 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11948 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SKUStore from "SKUStore" /* 6699 */;
@@ -40,11 +40,11 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   items = [SKUStore];
   const stateFromStores = giftCode(504).useStateFromStores(items, () => SKUStore.get(giftCode.skuId));
   let obj = giftCode(504);
-  const getOrFetchSubscriptionPlan = giftCode(11933).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
-  const obj2 = giftCode(11933);
+  const getOrFetchSubscriptionPlan = giftCode(11935).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
+  const obj2 = giftCode(11935);
   const getOrFetchApplication = giftCode(7743).useGetOrFetchApplication(giftCode.applicationId);
   const obj3 = giftCode(7743);
-  const obj4 = giftCode(11937);
+  const obj4 = giftCode(11939);
   let skuId = null;
   if (obj5.isCollectiblesGiftCode(giftCode)) {
     skuId = giftCode.skuId;
@@ -72,10 +72,10 @@ export default function GiftCodeRedeemSuccess(giftCode) {
     const obj7 = { skuId: "", type: tmp2(2119).CollectiblesItemType.BUNDLE, items: [] };
     tmp12 = obj7;
   }
-  const handleUseNow1 = giftCode(10516).useHandleUseNow({ product: tmp12 });
+  const handleUseNow1 = giftCode(10518).useHandleUseNow({ product: tmp12 });
   const isApplying = handleUseNow1.isApplying;
   ({ handleUseNow, canUseNow } = handleUseNow1);
-  const tmp2Result7 = giftCode(10516);
+  const tmp2Result7 = giftCode(10518);
   [tmp15, c3] = noop.useState();
   const callback = noop.useCallback((nativeEvent) => {
     ({ width: giftCode, height: user } = nativeEvent.nativeEvent.layout);

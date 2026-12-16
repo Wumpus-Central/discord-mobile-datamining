@@ -1,6 +1,6 @@
-// === Module 16040: UserProfileConnections ===
+// === Module 16042: UserProfileConnections ===
 
-// Module 16040 (UserProfileConnections)
+// Module 16042 (UserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native2 from "native" /* 1189 */;
@@ -15,10 +15,10 @@ import TableRowGroup from "TableRowGroup" /* 7018 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7788 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
-import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12111 */;
-import _modDef12116 from "module_12116" /* 12116 */;
-import _modDef12117 from "module_12117" /* 12117 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16044 */;
+import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12113 */;
+import _modDef12118 from "module_12118" /* 12118 */;
+import _modDef12119 from "module_12119" /* 12119 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16046 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import StreamerModeStore from "StreamerModeStore" /* 5366 */;
@@ -40,10 +40,10 @@ function VerifiedIcon(arg0) {
       let WHITE = nativeDefault.unsafe_rawColors.BLACK;
     }
     const obj3 = { style: tmp.verifiedIconContainer, children: null };
-    const obj4 = { source: _modDef12116, color: PLATFORM_TWITTER };
+    const obj4 = { source: _modDef12118, color: PLATFORM_TWITTER };
     const merged = Object.assign(obj);
     items = [application_id(native2.Icon, obj4), ];
-    const obj5 = { source: _modDef12117, color: WHITE };
+    const obj5 = { source: _modDef12119, color: WHITE };
     const merged1 = Object.assign(obj);
     items[1] = application_id(native2.Icon, obj5);
     obj3.children = items;
@@ -402,7 +402,7 @@ export function UserProfileAccountConnectionsCard(userId) {
   const stateFromStores = userId(504).useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
   const obj3 = userId(504);
   const tmp5 = theme;
-  ({ connections, appIdentities } = theme(16041)(userId));
+  ({ connections, appIdentities } = theme(16043)(userId));
   if (!stateFromStores) {
     const items2 = [];
     HermesBuiltin.arraySpread(appIdentities.map((application) => {

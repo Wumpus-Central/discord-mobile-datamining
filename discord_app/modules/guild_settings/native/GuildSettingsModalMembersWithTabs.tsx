@@ -1,15 +1,15 @@
-// === Module 19166: GuildSettingsModalMembersWithTabs ===
+// === Module 19171: GuildSettingsModalMembersWithTabs ===
 
-// Module 19166 (GuildSettingsModalMembersWithTabs)
+// Module 19171 (GuildSettingsModalMembersWithTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7839 */;
-import ContextMenu from "ContextMenu" /* 10129 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19167 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19168 */;
-import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 19170 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19175 */;
+import ContextMenu from "ContextMenu" /* 10131 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19172 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19173 */;
+import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 19175 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19180 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -117,7 +117,7 @@ export default noop.memo(function GuildSettingsModalMembersWithTabs(guildId) {
       items: membersManagementActions,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-        const obj = { source: num2(9371), accessibilityLabel: null, ref: null };
+        const obj = { source: num2(9373), accessibilityLabel: null, ref: null };
         const intl = guildId(1114).intl;
         obj.accessibilityLabel = intl.string(guildId(1114).t.ogxXGq);
         obj.ref = ref.ref;

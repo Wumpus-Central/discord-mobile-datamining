@@ -1,6 +1,6 @@
-// === Module 10761: ChannelSafetyWarningsStore ===
+// === Module 10763: ChannelSafetyWarningsStore ===
 
-// Module 10761 (ChannelSafetyWarningsStore)
+// Module 10763 (ChannelSafetyWarningsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

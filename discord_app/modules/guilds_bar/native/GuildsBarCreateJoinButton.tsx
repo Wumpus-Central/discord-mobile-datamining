@@ -1,12 +1,12 @@
-// === Module 18834: GuildsBarCreateJoinButton ===
+// === Module 18839: GuildsBarCreateJoinButton ===
 
-// Module 18834 (GuildsBarCreateJoinButton)
+// Module 18839 (GuildsBarCreateJoinButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12069 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18778 */;
-import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 18835 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12071 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18783 */;
+import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 18840 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;

@@ -1,6 +1,6 @@
-// === Module 10498: passesTrialOfferGate ===
+// === Module 10500: passesTrialOfferGate ===
 
-// Module 10498 (passesTrialOfferGate)
+// Module 10500 (passesTrialOfferGate)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/promotions/utils/passesTrialOfferGate.tsx");

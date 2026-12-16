@@ -1,6 +1,6 @@
-// === Module 10903: conjureRemixConnection ===
+// === Module 10905: conjureRemixConnection ===
 
-// Module 10903 (conjureRemixConnection)
+// Module 10905 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
@@ -52,7 +52,7 @@ let closure_5 = async function _acceptRemix(arg0) {
           closure_131_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {

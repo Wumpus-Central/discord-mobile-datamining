@@ -1,15 +1,15 @@
-// === Module 20954: SelectChannelsStep ===
+// === Module 20959: SelectChannelsStep ===
 
-// Module 20954 (SelectChannelsStep)
+// Module 20959 (SelectChannelsStep)
 import _modDef2695 from "module_2695" /* 2695 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20949 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12489 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20954 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const LinkGameOrganizationModalConstants = fn(20947);
+const LinkGameOrganizationModalConstants = fn(20952);
 ({ LinkGameOrganizationScenes: c3, closeLinkGameOrganizationModal: closure_4 } = LinkGameOrganizationModalConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);

@@ -1,13 +1,13 @@
-// === Module 16782: FloatingNavBar ===
+// === Module 16785: FloatingNavBar ===
 
-// Module 16782 (FloatingNavBar)
+// Module 16785 (FloatingNavBar)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import native from "native" /* 5370 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import native2 from "native" /* 9245 */;
-import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9776 */;
+import native2 from "native" /* 9247 */;
+import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9778 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

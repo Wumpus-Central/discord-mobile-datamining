@@ -1,13 +1,13 @@
-// === Module 11173: ForumGuidelinesActionSheet ===
+// === Module 11175: ForumGuidelinesActionSheet ===
 
-// Module 11173 (ForumGuidelinesActionSheet)
+// Module 11175 (ForumGuidelinesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import LinkUtils from "LinkUtils" /* 5875 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8349 */;
-import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 11175 */;
+import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 11177 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -179,5 +179,5 @@ export function openForumGuidelinesActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = {};
   const merged = Object.assign(arg0);
-  obj.openLazy(asyncRequireImpl(11173, dependencyMap.paths), closure_6, obj2);
+  obj.openLazy(asyncRequireImpl(11175, dependencyMap.paths), closure_6, obj2);
 }

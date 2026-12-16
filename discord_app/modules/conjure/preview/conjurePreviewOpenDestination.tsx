@@ -1,7 +1,7 @@
-// === Module 19332: conjurePreviewOpenDestination ===
+// === Module 19337: conjurePreviewOpenDestination ===
 
-// Module 19332 (conjurePreviewOpenDestination)
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19333 */;
+// Module 19337 (conjurePreviewOpenDestination)
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19338 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -17,7 +17,7 @@ const Constants = fn(1071);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewOpenDestination.tsx");
 
-export function useConjurePreviewOpenDestination(stateFromStores, memo3) {
+export function useConjurePreviewOpenDestination(stateFromStores, memo2) {
   const tmp2 = require("useIsConjureProjectLive")(stateFromStores);
   _require = tmp2;
   const result = require("conjureServerProject").conjureServerProjectGuildId(stateFromStores);
@@ -37,14 +37,14 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo3) {
     id = null;
   }
   let mode;
-  if (memo3 != null) {
-    mode = memo3.mode;
+  if (memo2 != null) {
+    mode = memo2.mode;
   }
   let tmp8 = null;
   if ("frame" === mode) {
     tmp8 = null;
-    if (memo3.surface === tmp3(tmp[11]).EmbeddedSurfaceType.APP_CHANNEL) {
-      tmp8 = memo3;
+    if (memo2.surface === tmp3(tmp[11]).EmbeddedSurfaceType.APP_CHANNEL) {
+      tmp8 = memo2;
     }
   }
   closure_4 = tmp9;
@@ -105,7 +105,7 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo3) {
                   let tmp3 = item.id === id.id;
                   if (!tmp3) {
                     const channelName = item(5927).computeChannelName(tmp2, stateFromStores, appChannel);
-                    tmp3 = channelName === closure_1(19333)(tmp);
+                    tmp3 = channelName === closure_1(19338)(tmp);
                     const obj = item(5927);
                   }
                   return tmp3;
@@ -148,8 +148,8 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo3) {
     return null;
   }, items1);
   let mode1;
-  if (memo3 != null) {
-    mode1 = memo3.mode;
+  if (memo2 != null) {
+    mode1 = memo2.mode;
   }
   closure_8 = tmp14;
   const items2 = [tmp2, "widget" === mode1, result, stateFromStores];

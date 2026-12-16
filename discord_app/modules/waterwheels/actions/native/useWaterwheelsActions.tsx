@@ -1,25 +1,25 @@
-// === Module 18687: useWaterwheelsActions ===
+// === Module 18712: useWaterwheelsActions ===
 
-// Module 18687 (useWaterwheelsActions)
+// Module 18712 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import openPrivacySettingsDefault from "openPrivacySettings" /* 6667 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 7987 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9077 */;
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9078 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9087 */;
-import GameActionCreators from "GameActionCreators" /* 9457 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13514 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18688 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 18689 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9078 */;
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9079 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9089 */;
+import GameActionCreators from "GameActionCreators" /* 9459 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13516 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 18699 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18713 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2147 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5343 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13501 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13503 */;
 
 require = fn;
 function openErrorToast(text) {

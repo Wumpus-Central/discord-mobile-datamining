@@ -1,6 +1,6 @@
-// === Module 10551: useDisplayNameStylesEffectDefaultColors ===
+// === Module 10553: useDisplayNameStylesEffectDefaultColors ===
 
-// Module 10551 (useDisplayNameStylesEffectDefaultColors)
+// Module 10553 (useDisplayNameStylesEffectDefaultColors)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1401 */;

@@ -1,11 +1,11 @@
-// === Module 16708: UserProfileEditingAccessibilityUtils ===
+// === Module 16710: UserProfileEditingAccessibilityUtils ===
 
-// Module 16708 (UserProfileEditingAccessibilityUtils)
+// Module 16710 (UserProfileEditingAccessibilityUtils)
 import util from "util" /* 1114 */;
 import _modDef3445 from "module_3445" /* 3445 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7430 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10550 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16709 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10552 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16711 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");

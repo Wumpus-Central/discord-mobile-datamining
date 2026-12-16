@@ -1,8 +1,8 @@
-// === Module 19245: useConjurePatchNotesLink ===
+// === Module 19238: useConjurePatchNotesLink ===
 
-// Module 19245 (useConjurePatchNotesLink)
+// Module 19238 (useConjurePatchNotesLink)
 import router_utils from "router_utils" /* 1100 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10946 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10948 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;

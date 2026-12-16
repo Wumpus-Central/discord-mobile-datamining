@@ -1,8 +1,8 @@
-// === Module 20487: CommonTriggerPointManager ===
+// === Module 20492: CommonTriggerPointManager ===
 
-// Module 20487 (CommonTriggerPointManager)
-import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 20035 */;
-import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20488 */;
+// Module 20492 (CommonTriggerPointManager)
+import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 20040 */;
+import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20493 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;

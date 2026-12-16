@@ -1,6 +1,6 @@
-// === Module 11176: RoleLabel ===
+// === Module 11178: RoleLabel ===
 
-// Module 11176 (RoleLabel)
+// Module 11178 (RoleLabel)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5831 */;

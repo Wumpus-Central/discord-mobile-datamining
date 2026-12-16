@@ -1,13 +1,13 @@
-// === Module 13651: useGuildPowerupOnShowDeactivate ===
+// === Module 13653: useGuildPowerupOnShowDeactivate ===
 
-// Module 13651 (useGuildPowerupOnShowDeactivate)
+// Module 13653 (useGuildPowerupOnShowDeactivate)
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import useAlertStore from "useAlertStore" /* 5753 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let closure_4 = noop.lazy(() => asyncRequireImpl(13652, dependencyMap.paths));
+let closure_4 = noop.lazy(() => asyncRequireImpl(13654, dependencyMap.paths));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnShowDeactivate.tsx");
 

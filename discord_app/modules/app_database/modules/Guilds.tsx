@@ -1,6 +1,6 @@
-// === Module 9891: Guilds ===
+// === Module 9893: Guilds ===
 
-// Module 9891 (Guilds)
+// Module 9893 (Guilds)
 import LoggerDefault from "Logger" /* 3 */;
 import GuildRecordUtilsAll from "GuildRecordUtils" /* 5183 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;

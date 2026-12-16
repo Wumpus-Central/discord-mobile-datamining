@@ -1,6 +1,6 @@
-// === Module 14990: transformMessageAttachments ===
+// === Module 14992: transformMessageAttachments ===
 
-// Module 14990 (transformMessageAttachments)
+// Module 14992 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -14,8 +14,8 @@ import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8752 */;
 import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8772 */;
 import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8774 */;
 import getDisplayFilenameDefault from "getDisplayFilename" /* 8997 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11662 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12291 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11664 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12293 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

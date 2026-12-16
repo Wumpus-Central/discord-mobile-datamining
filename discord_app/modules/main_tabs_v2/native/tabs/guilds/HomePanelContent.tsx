@@ -1,17 +1,17 @@
-// === Module 18765: HomePanelContent ===
+// === Module 18770: HomePanelContent ===
 
-// Module 18765 (HomePanelContent)
+// Module 18770 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5824 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13212 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18425 */;
-import GuildsBarDefault from "GuildsBar" /* 18767 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13214 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18429 */;
+import GuildsBarDefault from "GuildsBar" /* 18772 */;
 import noop from "module_19" /* 19 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18419 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18423 */;
 
 const _modDef1660 = _mod1660;
 
@@ -177,7 +177,7 @@ function HomeDrawerPanelContent() {
   items7[1] = closure_9(_modDef1660.View, obj11);
   let tmp34Result2 = null;
   if (doesLandOnHomeDrawer) {
-    tmp34Result2 = closure_9(tmp11(18844), {});
+    tmp34Result2 = closure_9(tmp11(18849), {});
   }
   items7[2] = tmp34Result2;
   obj10.children = items7;
@@ -187,7 +187,7 @@ function HomeDrawerPanelContent() {
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const DM_WIDTH = fn(1071).DM_WIDTH;
-const GUILD_LIST_WIDTH = fn(18766).GUILD_LIST_WIDTH;
+const GUILD_LIST_WIDTH = fn(18771).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5310);

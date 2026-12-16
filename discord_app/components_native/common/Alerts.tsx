@@ -1,6 +1,6 @@
-// === Module 20061: Alerts ===
+// === Module 20066: Alerts ===
 
-// Module 20061 (Alerts)
+// Module 20066 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1660 from "module_1660" /* 1660 */;
@@ -9,12 +9,12 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import OverlayViewDefault from "OverlayView" /* 5758 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5825 */;
 import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6773 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20062 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20067 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15833 */;
-import PermissionVADStore from "PermissionVADStore" /* 16459 */;
-import AlertStore from "AlertStore" /* 12023 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15835 */;
+import PermissionVADStore from "PermissionVADStore" /* 16461 */;
+import AlertStore from "AlertStore" /* 12025 */;
 
 const require = globalThis.__r;
 
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "right", renderKey: "unicodeVersion", props: "guild_id" });
+let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "unicodeVersion", props: "LengthDelimited" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "right", renderKey: "unicodeVersion", props: "guild_id" };
+        return { renderAlert: "t", renderKey: "unicodeVersion", props: "LengthDelimited" };
       }
     }
   });

@@ -8,7 +8,7 @@ import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import wrappers from "wrappers" /* 1229 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5970 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8413 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9191 */;
 import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5139 */;
 
 require = fn;
@@ -1138,8 +1138,8 @@ const result4 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSetti
 fn(5142);
 let items = [ListDensityMode.AUTO, , ];
 const obj88 = { comparator: discord_common_shallowEqualDefault };
-items[1] = fn(9189).ChannelListLayoutTypes.COZY;
-items[2] = fn(9189).ChannelListLayoutTypes.COMPACT;
+items[1] = fn(9191).ChannelListLayoutTypes.COZY;
+items[2] = fn(9191).ChannelListLayoutTypes.COMPACT;
 const set1 = new Set(items);
 UserSettingDefinitions = fn(5142);
 const defineProtoSettingResult77 = UserSettingDefinitions.defineProtoSetting("localization", "timezoneOffset", (value) => {
@@ -1159,7 +1159,7 @@ const defineProtoSettingResult77 = UserSettingDefinitions.defineProtoSetting("lo
   }
   return Int32Value.create({ value });
 });
-const items1 = [fn(9189).MessagePreviewTypes.ALL, fn(9189).MessagePreviewTypes.UNREADS, fn(9189).MessagePreviewTypes.NONE];
+const items1 = [fn(9191).MessagePreviewTypes.ALL, fn(9191).MessagePreviewTypes.UNREADS, fn(9191).MessagePreviewTypes.NONE];
 const set2 = new Set(items1);
 UserSettingDefinitions = fn(5142);
 const defineProtoSettingResult78 = UserSettingDefinitions.defineProtoSetting("appearance", "channelListLayout", (value) => {

@@ -1,6 +1,6 @@
-// === Module 15748: ContentInventoryActivityStore ===
+// === Module 15750: ContentInventoryActivityStore ===
 
-// Module 15748 (ContentInventoryActivityStore)
+// Module 15750 (ContentInventoryActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,7 +8,7 @@ import ActivityTypes from "ActivityTypes" /* 5693 */;
 import utils from "utils" /* 8781 */;
 import matchUtils from "matchUtils" /* 8889 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8890 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9082 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9084 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import VoiceStateStore from "VoiceStateStore" /* 5511 */;
@@ -24,7 +24,7 @@ function getMatchingActivity(author_type) {
   if (!obj.isEntryExpired(author_type)) {
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(9082).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(9084).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           if (type.type === ActivityTypes.ActivityTypes.PLAYING) {

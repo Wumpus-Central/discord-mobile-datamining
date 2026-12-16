@@ -1,6 +1,6 @@
-// === Module 13616: useCanPurchaseBoosts ===
+// === Module 13618: useCanPurchaseBoosts ===
 
-// Module 13616 (useCanPurchaseBoosts)
+// Module 13618 (useCanPurchaseBoosts)
 import initialize from "initialize" /* 504 */;
 import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8472 */;
 import UserStore from "UserStore" /* 1390 */;

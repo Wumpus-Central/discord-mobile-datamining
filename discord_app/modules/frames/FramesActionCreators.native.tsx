@@ -1,7 +1,7 @@
-// === Module 9990: FramesActionCreators ===
+// === Module 9992: FramesActionCreators ===
 
-// Module 9990 (FramesActionCreators)
-import _launchFrameAll from "_launchFrame" /* 9992 */;
+// Module 9992 (FramesActionCreators)
+import _launchFrameAll from "_launchFrame" /* 9994 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 

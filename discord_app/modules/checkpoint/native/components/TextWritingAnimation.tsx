@@ -1,6 +1,6 @@
-// === Module 13025: TextWritingAnimation ===
+// === Module 13027: TextWritingAnimation ===
 
-// Module 13025 (TextWritingAnimation)
+// Module 13027 (TextWritingAnimation)
 import _slicedToArray from "module_32" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 

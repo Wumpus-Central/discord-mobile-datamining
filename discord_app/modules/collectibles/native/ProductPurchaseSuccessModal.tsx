@@ -1,6 +1,6 @@
-// === Module 10508: ProductPurchaseSuccessModal ===
+// === Module 10510: ProductPurchaseSuccessModal ===
 
-// Module 10508 (ProductPurchaseSuccessModal)
+// Module 10510 (ProductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;
@@ -11,8 +11,8 @@ import timing_timing from "timing/timing" /* 5857 */;
 import _mod6962 from "module_6962" /* 6962 */;
 import XSmallIcon from "XSmallIcon" /* 7011 */;
 import tinycolorDefault from "tinycolor" /* 8435 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10507 */;
-import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10509 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10509 */;
+import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10511 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
@@ -367,7 +367,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const obj8 = { style: tmp6.headerLeading, children: null };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance: tmp2Result22.useFetchVirtualCurrencyBalance().balance };
-      showOrbBalancePill = tmp40(tmp2(10526).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp40(tmp2(10528).BalanceWidgetPill, obj9);
     }
     obj8.children = showOrbBalancePill;
     const items11 = [tmp40(closure_7, obj8), ];
@@ -408,12 +408,12 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       tmp39Result2 = tmp39(tmp4(8957), obj16);
     } else if (tmp2(2119).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(10545), obj17);
+      tmp39Result2 = tmp39(tmp4(10547), obj17);
     } else {
       tmp39Result2 = null;
       if (tmp2(2119).CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp39Result2 = tmp39(tmp2(10546).NameplatePreview, obj18);
+        tmp39Result2 = tmp39(tmp2(10548).NameplatePreview, obj18);
       }
     }
     obj12.children = tmp39Result2;

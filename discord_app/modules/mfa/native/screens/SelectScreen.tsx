@@ -1,6 +1,6 @@
-// === Module 17965: SelectScreen ===
+// === Module 17968: SelectScreen ===
 
-// Module 17965 (SelectScreen)
+// Module 17968 (SelectScreen)
 import NavigatorConstants from "NavigatorConstants" /* 7013 */;
 import useWideAuthViewDefault from "useWideAuthView" /* 7395 */;
 import RowButton from "RowButton" /* 8327 */;
@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const SELECT_NAMES = fn(17962).SELECT_NAMES;
+const SELECT_NAMES = fn(17965).SELECT_NAMES;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5310);

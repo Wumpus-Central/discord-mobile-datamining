@@ -9,7 +9,7 @@ import BaseConnectionEvent from "BaseConnectionEvent" /* 5541 */;
 import StreamRTCConnection from "StreamRTCConnection" /* 5890 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
 import canSpectateDefault from "canSpectate" /* 6004 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9450 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9452 */;
 import RunningGameStore from "RunningGameStore" /* 2146 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;

@@ -1,6 +1,6 @@
-// === Module 18170: useOpenDeepLinkedProduct ===
+// === Module 18173: useOpenDeepLinkedProduct ===
 
-// Module 18170 (useOpenDeepLinkedProduct)
+// Module 18173 (useOpenDeepLinkedProduct)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
 import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8808 */;

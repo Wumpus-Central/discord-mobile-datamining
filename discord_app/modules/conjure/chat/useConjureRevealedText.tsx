@@ -1,8 +1,8 @@
-// === Module 19284: useConjureRevealedText ===
+// === Module 19247: useConjureRevealedText ===
 
-// Module 19284 (useConjureRevealedText)
-import ConjureStreamReveal from "ConjureStreamReveal" /* 19285 */;
-import conjurePageVisibility from "conjurePageVisibility" /* 19286 */;
+// Module 19247 (useConjureRevealedText)
+import ConjureStreamReveal from "ConjureStreamReveal" /* 19248 */;
+import conjurePageVisibility from "conjurePageVisibility" /* 19249 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -100,7 +100,7 @@ export function useConjureRevealedText(source, streaming) {
             const obj2 = { target, length: target.length };
             dependencyMap(obj2);
           }
-          obj = closure_0(19286);
+          obj = closure_0(19249);
         }
         obj = conjurePageVisibility;
         return conjurePageVisibility.subscribePageVisibility(flushIfHidden);
@@ -122,8 +122,8 @@ export function useConjureRevealedText(source, streaming) {
     obj5 = { target: source, length: null };
     if (streaming) {
       ({ target, length } = tmp2);
-      let length2 = target(19285).reconcileRevealedLength(target, source, length);
-      const targetResult = target(19285);
+      let length2 = target(19248).reconcileRevealedLength(target, source, length);
+      const targetResult = target(19248);
     } else {
       length2 = source.length;
     }

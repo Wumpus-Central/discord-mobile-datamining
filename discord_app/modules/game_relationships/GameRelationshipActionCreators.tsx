@@ -1,6 +1,6 @@
-// === Module 10704: GameRelationshipActionCreators ===
+// === Module 10706: GameRelationshipActionCreators ===
 
-// Module 10704 (GameRelationshipActionCreators)
+// Module 10706 (GameRelationshipActionCreators)
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5317 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
@@ -64,7 +64,7 @@ let closure_8 = async function _deleteGameRelationship(arg0) {
           ({ userId: closure_129_0, applicationId: closure_129_1, onSuccess: closure_129_2 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

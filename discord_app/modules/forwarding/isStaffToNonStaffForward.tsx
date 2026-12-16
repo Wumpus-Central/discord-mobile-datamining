@@ -1,6 +1,6 @@
-// === Module 9125: isStaffToNonStaffForward ===
+// === Module 9127: isStaffToNonStaffForward ===
 
-// Module 9125 (isStaffToNonStaffForward)
+// Module 9127 (isStaffToNonStaffForward)
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;

@@ -1,14 +1,14 @@
-// === Module 19988: PinsScreen ===
+// === Module 19993: PinsScreen ===
 
-// Module 19988 (PinsScreen)
+// Module 19993 (PinsScreen)
 import nativeDefault from "native" /* 575 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 19825 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 19830 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 
 const require = fn;
 const View = fn(17).View;
-const SearchTabs = fn(9188).SearchTabs;
+const SearchTabs = fn(9190).SearchTabs;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
@@ -30,7 +30,7 @@ export default noop.memo(function PinsScreen() {
     return guild_id;
   });
   const obj2 = channelId(504);
-  const channelDetailsSearchContext = channelId(12027).useChannelDetailsSearchContext(channelId, stateFromStores);
+  const channelDetailsSearchContext = channelId(12029).useChannelDetailsSearchContext(channelId, stateFromStores);
   const obj4 = { style: closure_7().container, children: jsx(messages_PinsScreenDefault, { searchContext: channelDetailsSearchContext, isFocused: true, tab: SearchTabs.PINS }) };
   return <View style={closure_7().container}>{jsx(messages_PinsScreenDefault, { searchContext: channelDetailsSearchContext, isFocused: true, tab: SearchTabs.PINS })}</View>;
 });

@@ -1,9 +1,9 @@
-// === Module 9112: queryGamesAutocomplete ===
+// === Module 9114: queryGamesAutocomplete ===
 
-// Module 9112 (queryGamesAutocomplete)
+// Module 9114 (queryGamesAutocomplete)
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6904 */;
-import useGameAutocomplete2 from "useGameAutocomplete" /* 9113 */;
-import GameSearchSession from "GameSearchSession" /* 9115 */;
+import useGameAutocomplete2 from "useGameAutocomplete" /* 9115 */;
+import GameSearchSession from "GameSearchSession" /* 9117 */;
 import GameAutocompleteStore from "GameAutocompleteStore" /* 6903 */;
 import debounce from "debounce" /* 551 */;
 
@@ -12,7 +12,7 @@ let closure_3 = debounce((arg0, arg1) => {
   const useGameAutocomplete = useGameAutocomplete2.useGameAutocomplete;
   items = [arg0, arg1];
   const many = useGameAutocomplete.fetchMany(items);
-}, fn(9113).GAME_AUTOCOMPLETE_DEBOUNCE_MS, { leading: true, maxWait: fn(9113).GAME_AUTOCOMPLETE_DEBOUNCE_MAX_WAIT_MS });
+}, fn(9115).GAME_AUTOCOMPLETE_DEBOUNCE_MS, { leading: true, maxWait: fn(9115).GAME_AUTOCOMPLETE_DEBOUNCE_MAX_WAIT_MS });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/games/autocomplete/queryGamesAutocomplete.tsx");
 

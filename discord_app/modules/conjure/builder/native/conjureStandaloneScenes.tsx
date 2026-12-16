@@ -1,10 +1,12 @@
-// === Module 19192: conjureStandaloneScenes ===
+// === Module 19197: conjureStandaloneScenes ===
 
-// Module 19192 (conjureStandaloneScenes)
+// Module 19197 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5168 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10941 */;
-import openConjureProject from "openConjureProject" /* 12534 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10943 */;
+import openConjureProject from "openConjureProject" /* 12536 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -20,7 +22,26 @@ export function pushServerProjectScreen(c0, id, project_list) {
   } else {
     map.delete(CHANNELResult);
   }
-  openConjureProject.openConjureProject(c0, id, { navigationReplace: false });
+  let tmp6 = "project_list" === project_list;
+  if (tmp6) {
+    const obj = NavigationRouteUtils;
+    const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
+    let currentRoute;
+    if (rootNavigationRef != null) {
+      currentRoute = rootNavigationRef.getCurrentRoute();
+    }
+    const coerceChannelRouteResult = obj.coerceChannelRoute(currentRoute);
+    let prop;
+    if (coerceChannelRouteResult != null) {
+      prop = coerceChannelRouteResult.params.conjureListFromChannels;
+    }
+    tmp6 = prop;
+  }
+  let obj3;
+  if (!tmp6) {
+    obj3 = { navigationReplace: false };
+  }
+  openConjureProject.openConjureProject(c0, id, obj3);
 }
 export function takeServerProjectEntryPoint(guildId, projectId) {
   const CHANNELResult = Routes.CHANNEL(guildId, StaticChannelRoute.CONJURE_PROJECT, projectId);

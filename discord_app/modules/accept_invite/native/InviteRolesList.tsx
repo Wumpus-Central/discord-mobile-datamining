@@ -1,8 +1,8 @@
-// === Module 13879: InviteRolesList ===
+// === Module 13881: InviteRolesList ===
 
-// Module 13879 (InviteRolesList)
+// Module 13881 (InviteRolesList)
 import GuildRoleUtils from "GuildRoleUtils" /* 5221 */;
-import RolePillDefault from "RolePill" /* 10872 */;
+import RolePillDefault from "RolePill" /* 10874 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,14 +1,14 @@
-// === Module 10137: ChatItem ===
+// === Module 10139: ChatItem ===
 
-// Module 10137 (ChatItem)
+// Module 10139 (ChatItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6697 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8773 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10138 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10139 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10140 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10140 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10141 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10142 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -195,6 +195,6 @@ export default function _default(rowGenerator) {
   }
   const tmp3 = onLayout(messageSizeCacheRef.useState(0), 2);
 };
-export const DCDMessageView = fn(10139).default;
-export const DCDSystemMessageView = fn(10140).default;
-export const DCDAutoModerationSystemMessageView = fn(10138).default;
+export const DCDMessageView = fn(10141).default;
+export const DCDSystemMessageView = fn(10142).default;
+export const DCDAutoModerationSystemMessageView = fn(10140).default;

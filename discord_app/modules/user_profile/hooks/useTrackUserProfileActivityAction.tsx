@@ -1,6 +1,6 @@
-// === Module 15922: useTrackUserProfileActivityAction ===
+// === Module 15924: useTrackUserProfileActivityAction ===
 
-// Module 15922 (useTrackUserProfileActivityAction)
+// Module 15924 (useTrackUserProfileActivityAction)
 import _mod19 from "module_19" /* 19 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8981 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8888 */;

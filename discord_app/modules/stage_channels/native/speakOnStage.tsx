@@ -1,6 +1,6 @@
-// === Module 11730: speakOnStage ===
+// === Module 11732: speakOnStage ===
 
-// Module 11730 (speakOnStage)
+// Module 11732 (speakOnStage)
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6153 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8081 */;

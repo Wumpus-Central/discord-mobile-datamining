@@ -1,6 +1,6 @@
-// === Module 15318: GuildBoostingMarketingPersistentCta ===
+// === Module 15320: GuildBoostingMarketingPersistentCta ===
 
-// Module 15318 (GuildBoostingMarketingPersistentCta)
+// Module 15320 (GuildBoostingMarketingPersistentCta)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5831 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import GuildIcon from "GuildIcon" /* 6778 */;
-import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13700 */;
+import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13702 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 

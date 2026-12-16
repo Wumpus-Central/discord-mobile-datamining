@@ -1,6 +1,6 @@
-// === Module 9878: NewChannelsStore ===
+// === Module 9880: NewChannelsStore ===
 
-// Module 9878 (NewChannelsStore)
+// Module 9880 (NewChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

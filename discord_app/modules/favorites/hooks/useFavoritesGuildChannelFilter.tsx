@@ -1,9 +1,9 @@
-// === Module 13959: useFavoritesGuildChannelFilter ===
+// === Module 13961: useFavoritesGuildChannelFilter ===
 
-// Module 13959 (useFavoritesGuildChannelFilter)
+// Module 13961 (useFavoritesGuildChannelFilter)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import FavoritesUtils from "FavoritesUtils" /* 5519 */;
-import sortByMatchScore from "sortByMatchScore" /* 9107 */;
+import sortByMatchScore from "sortByMatchScore" /* 9109 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

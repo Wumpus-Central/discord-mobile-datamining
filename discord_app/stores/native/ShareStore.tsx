@@ -1,12 +1,12 @@
-// === Module 16458: ShareStore ===
+// === Module 16460: ShareStore ===
 
-// Module 16458 (ShareStore)
+// Module 16460 (ShareStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9091 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 9093 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;

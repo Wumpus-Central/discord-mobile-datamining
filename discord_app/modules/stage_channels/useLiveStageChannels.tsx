@@ -1,6 +1,6 @@
-// === Module 18584: useLiveStageChannels ===
+// === Module 18588: useLiveStageChannels ===
 
-// Module 18584 (useLiveStageChannels)
+// Module 18588 (useLiveStageChannels)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

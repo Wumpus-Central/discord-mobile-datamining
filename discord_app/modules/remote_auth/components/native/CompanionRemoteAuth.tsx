@@ -1,6 +1,6 @@
-// === Module 18376: CompanionRemoteAuth ===
+// === Module 18380: CompanionRemoteAuth ===
 
-// Module 18376 (CompanionRemoteAuth)
+// Module 18380 (CompanionRemoteAuth)
 import util from "util" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import noop from "module_19" /* 19 */;

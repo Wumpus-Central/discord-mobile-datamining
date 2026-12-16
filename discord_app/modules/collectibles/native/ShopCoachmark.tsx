@@ -1,6 +1,6 @@
-// === Module 19901: ShopCoachmark ===
+// === Module 19906: ShopCoachmark ===
 
-// Module 19901 (ShopCoachmark)
+// Module 19906 (ShopCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;

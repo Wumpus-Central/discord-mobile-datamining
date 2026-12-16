@@ -1,6 +1,6 @@
-// === Module 9464: GuildProfileView ===
+// === Module 9466: GuildProfileView ===
 
-// Module 9464 (GuildProfileView)
+// Module 9466 (GuildProfileView)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
@@ -11,11 +11,11 @@ import useToken from "useToken" /* 5822 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import useThemeDefault from "useTheme" /* 6120 */;
-import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9465 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9466 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9467 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 9480 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14753 */;
+import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9467 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9468 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9469 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9482 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14755 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 

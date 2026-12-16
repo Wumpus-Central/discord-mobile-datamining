@@ -1,6 +1,6 @@
-// === Module 17123: UserSettingsAuthedApp ===
+// === Module 17126: UserSettingsAuthedApp ===
 
-// Module 17123 (UserSettingsAuthedApp)
+// Module 17126 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Link from "Link" /* 1508 */;
@@ -14,8 +14,8 @@ import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7745 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9994 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13714 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9996 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13716 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7679 */;
@@ -55,8 +55,8 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_12, AnalyticsSections: map1, AnalyticsPages: closure_14 } = Constants);
-let closure_15 = fn(10762).ChannelDetailsNavigatorScreens;
-let closure_16 = fn(11840).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_15 = fn(10764).ChannelDetailsNavigatorScreens;
+let closure_16 = fn(11842).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 const createStyles = fn(5310);

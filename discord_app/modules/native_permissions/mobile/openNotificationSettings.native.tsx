@@ -1,6 +1,6 @@
-// === Module 13505: openNotificationSettings ===
+// === Module 13507: openNotificationSettings ===
 
-// Module 13505 (openNotificationSettings)
+// Module 13507 (openNotificationSettings)
 import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6668 */;
 import size from "module_2" /* 2 */;
 

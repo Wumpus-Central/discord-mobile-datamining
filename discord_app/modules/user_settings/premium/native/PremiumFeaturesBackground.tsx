@@ -1,6 +1,6 @@
-// === Module 10228: PremiumFeaturesBackground ===
+// === Module 10230: PremiumFeaturesBackground ===
 
-// Module 10228 (PremiumFeaturesBackground)
+// Module 10230 (PremiumFeaturesBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;

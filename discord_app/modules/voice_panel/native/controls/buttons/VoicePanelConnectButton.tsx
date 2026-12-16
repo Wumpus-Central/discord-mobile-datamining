@@ -1,6 +1,6 @@
-// === Module 20370: VoicePanelConnectButton ===
+// === Module 20375: VoicePanelConnectButton ===
 
-// Module 20370 (VoicePanelConnectButton)
+// Module 20375 (VoicePanelConnectButton)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -24,7 +24,7 @@ export default function ConnectButton(props) {
   _slicedToArray = undefined;
   const tmp = closure_8();
   _require = tmp;
-  channelId = noop.useContext(channelId(11766)).channelId;
+  channelId = noop.useContext(channelId(11768)).channelId;
   items = [ChannelStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj2 = require("initialize");
@@ -36,12 +36,12 @@ export default function ConnectButton(props) {
   if (!isHeldElsewhere) {
     if (tmp7) {
       _slicedToArray = stringResult;
-      const tmp2Result = tmp2(18944);
-      const element = { onPress: tmp2(18944)(channelId, noop.useCallback(() => _undefined(true), [])), props: props.props, accessibilityLabel: stringResult, style: tmp.connectButton, children: null };
+      const tmp2Result = tmp2(18949);
+      const element = { onPress: tmp2(18949)(channelId, noop.useCallback(() => _undefined(true), [])), props: props.props, accessibilityLabel: stringResult, style: tmp.connectButton, children: null };
       const items2 = [stringResult, tmp.connectText];
-      const tmp2ResultResult = tmp2(18944)(channelId, noop.useCallback(() => _undefined(true), []));
+      const tmp2ResultResult = tmp2(18949)(channelId, noop.useCallback(() => _undefined(true), []));
       element.children = noop.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2);
-      return jsx(tmp2(20369), { onPress: tmp2(18944)(channelId, noop.useCallback(() => _undefined(true), [])), props: props.props, accessibilityLabel: stringResult, style: tmp.connectButton, children: null });
+      return jsx(tmp2(20374), { onPress: tmp2(18949)(channelId, noop.useCallback(() => _undefined(true), [])), props: props.props, accessibilityLabel: stringResult, style: tmp.connectButton, children: null });
     }
     const intl = tmp4(1114).intl;
     let isGuildStageVoiceResult;

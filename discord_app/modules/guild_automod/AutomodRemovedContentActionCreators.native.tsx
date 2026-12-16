@@ -1,6 +1,6 @@
-// === Module 20466: AutomodRemovedContentActionCreators ===
+// === Module 20471: AutomodRemovedContentActionCreators ===
 
-// Module 20466 (AutomodRemovedContentActionCreators)
+// Module 20471 (AutomodRemovedContentActionCreators)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
@@ -30,5 +30,5 @@ export function showRemovedMessageToast(arg0, channel_id) {
   }
 }
 export function openRemovedContentModal(action) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20467, dependencyMap.paths), "AutomodRemovedContentSheet", { action });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20472, dependencyMap.paths), "AutomodRemovedContentSheet", { action });
 }

@@ -1,6 +1,6 @@
-// === Module 9315: TagListInput ===
+// === Module 9317: TagListInput ===
 
-// Module 9315 (TagListInput)
+// Module 9317 (TagListInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1660 from "module_1660" /* 1660 */;
@@ -15,7 +15,7 @@ import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const TextInput_TextInputDefault = tmp18(9317);
+const TextInput_TextInputDefault = tmp18(9319);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet: metroImportDefault } = get_ActivityIndicator);
@@ -290,7 +290,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
     BottomSheetScrollView = onChangeText;
   }
   if (inActionSheet) {
-    let BottomSheetTextInput = tmp2(9316).BottomSheetTextInput;
+    let BottomSheetTextInput = tmp2(9318).BottomSheetTextInput;
   } else {
     BottomSheetTextInput = TextInput_TextInputDefault;
   }

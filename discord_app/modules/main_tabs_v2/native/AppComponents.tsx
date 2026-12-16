@@ -1,24 +1,24 @@
-// === Module 20176: AppComponents ===
+// === Module 20181: AppComponents ===
 
-// Module 20176 (AppComponents)
+// Module 20181 (AppComponents)
 import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5320 */;
 import AlertModal from "AlertModal" /* 5757 */;
 import PortalKeyboard from "PortalKeyboard" /* 5902 */;
-import common_NotificationsDefault from "common/Notifications" /* 10999 */;
-import ContextMenuContainer from "ContextMenuContainer" /* 15628 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19369 */;
-import MainShared from "MainShared" /* 20054 */;
-import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 20073 */;
-import FramePoolDefault from "FramePool" /* 20177 */;
-import ExternalPipViewDefault from "ExternalPipView" /* 20185 */;
-import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 20195 */;
-import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 20204 */;
-import FramePanelContainerDefault from "FramePanelContainer" /* 20231 */;
-import VoicePanelContainerDefault from "VoicePanelContainer" /* 20240 */;
-import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20409 */;
+import common_NotificationsDefault from "common/Notifications" /* 11001 */;
+import ContextMenuContainer from "ContextMenuContainer" /* 15630 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19374 */;
+import MainShared from "MainShared" /* 20059 */;
+import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 20078 */;
+import FramePoolDefault from "FramePool" /* 20182 */;
+import ExternalPipViewDefault from "ExternalPipView" /* 20190 */;
+import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 20200 */;
+import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 20209 */;
+import FramePanelContainerDefault from "FramePanelContainer" /* 20236 */;
+import VoicePanelContainerDefault from "VoicePanelContainer" /* 20245 */;
+import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20414 */;
 import jsxProd from "jsxProd" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
-import AppFreezer_mod from "AppFreezer" /* 19109 */;
+import AppFreezer_mod from "AppFreezer" /* 19114 */;
 import size from "module_2" /* 2 */;
 
 ({ jsx, jsxs, Fragment } = jsxProd);

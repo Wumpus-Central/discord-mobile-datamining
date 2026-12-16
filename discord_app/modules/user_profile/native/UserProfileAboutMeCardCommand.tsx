@@ -1,14 +1,14 @@
-// === Module 14936: UserProfileAboutMeCardCommand ===
+// === Module 14938: UserProfileAboutMeCardCommand ===
 
-// Module 14936 (UserProfileAboutMeCardCommand)
+// Module 14938 (UserProfileAboutMeCardCommand)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12367 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12373 */;
+import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12369 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12375 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

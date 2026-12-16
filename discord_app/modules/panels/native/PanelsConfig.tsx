@@ -1,6 +1,6 @@
-// === Module 18402: PanelsConfig ===
+// === Module 18406: PanelsConfig ===
 
-// Module 18402 (PanelsConfig)
+// Module 18406 (PanelsConfig)
 import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 15572: Shadows ===
+// === Module 15574: Shadows ===
 
-// Module 15572 (Shadows)
+// Module 15574 (Shadows)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/void/Shadows/native/Shadows.tsx");

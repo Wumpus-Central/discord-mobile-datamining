@@ -1,14 +1,14 @@
-// === Module 10571: GPlayManager ===
+// === Module 10573: GPlayManager ===
 
-// Module 10571 (GPlayManager)
+// Module 10573 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10210 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10212 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10338 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10340 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 import IAPStore from "IAPStore" /* 6110 */;
@@ -87,7 +87,7 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
               closure_130_11 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           break;
           case 1:
@@ -682,7 +682,7 @@ let closure_43 = async function _handleAppStateUpdated(arg0) {
             state2 = state.state;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === tmp8) {
@@ -741,7 +741,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
 const PremiumPlanPurchasedStore = fn(6092);
 ({ setPaymentSuccess: metroImportDefault, showOldPaymentFlowSuccess: closure_8 } = PremiumPlanPurchasedStore);
-const useGPlayAnalyticsStore = fn(10211).useGPlayAnalyticsStore;
+const useGPlayAnalyticsStore = fn(10213).useGPlayAnalyticsStore;
 let Constants = fn(6111);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);

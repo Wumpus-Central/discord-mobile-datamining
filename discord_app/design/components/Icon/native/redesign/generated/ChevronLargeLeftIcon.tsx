@@ -1,9 +1,9 @@
-// === Module 11289: ChevronLargeLeftIcon ===
+// === Module 11291: ChevronLargeLeftIcon ===
 
-// Module 11289 (ChevronLargeLeftIcon)
+// Module 11291 (ChevronLargeLeftIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod11290 from "module_11290" /* 11290 */;
+import _mod11292 from "module_11292" /* 11292 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChevronLargeLeftIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11290, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11292, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

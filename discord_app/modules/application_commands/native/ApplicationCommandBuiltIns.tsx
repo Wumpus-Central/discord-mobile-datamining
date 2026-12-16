@@ -1,6 +1,6 @@
-// === Module 10058: application_commands/ApplicationCommandBuiltIns ===
+// === Module 10060: application_commands/ApplicationCommandBuiltIns ===
 
-// Module 10058 (application_commands/ApplicationCommandBuiltIns)
+// Module 10060 (application_commands/ApplicationCommandBuiltIns)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -60,8 +60,8 @@ obj.execute = function execute(arg0, channel) {
         MessageActionCreatorsDefault.sendBotMessage(channel.id, intl.string(require("util").t["YOsuT/"]));
       }
     };
-    const result = channel(10059).openLeaveGroupDMConfirmationAlert(obj6);
-    const tmp4Result = channel(10059);
+    const result = channel(10061).openLeaveGroupDMConfirmationAlert(obj6);
+    const tmp4Result = channel(10061);
   }
 };
 const items = [obj];

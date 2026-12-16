@@ -1,17 +1,17 @@
-// === Module 9838: modules/Messages ===
+// === Module 9840: modules/Messages ===
 
-// Module 9838 (modules/Messages)
+// Module 9840 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
 import _mod5190 from "module_5190" /* 5190 */;
 import requireSortedDescending from "requireSortedDescending" /* 6630 */;
-import isReadableChannel from "isReadableChannel" /* 9845 */;
-import KvMessage2 from "KvMessage" /* 9848 */;
+import isReadableChannel from "isReadableChannel" /* 9847 */;
+import KvMessage2 from "KvMessage" /* 9850 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9839 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9841 */;
 
 require = fn;
 let closure_8 = new LoggerDefault("Messages");

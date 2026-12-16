@@ -1,6 +1,6 @@
-// === Module 9466: guild_profile/GuildProfileUtils ===
+// === Module 9468: guild_profile/GuildProfileUtils ===
 
-// Module 9466 (guild_profile/GuildProfileUtils)
+// Module 9468 (guild_profile/GuildProfileUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import tinycolorDefault from "tinycolor" /* 8435 */;
 import useAvatarColor from "useAvatarColor" /* 8778 */;

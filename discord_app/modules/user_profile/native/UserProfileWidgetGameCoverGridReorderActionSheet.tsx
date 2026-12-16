@@ -1,19 +1,19 @@
-// === Module 15129: UserProfileWidgetGameCoverGridReorderActionSheet ===
+// === Module 15131: UserProfileWidgetGameCoverGridReorderActionSheet ===
 
-// Module 15129 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 15131 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import DragHandle from "DragHandle" /* 6931 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15084 */;
-import WidgetUtils from "WidgetUtils" /* 15088 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15094 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15102 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15104 */;
-import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDragReorderActionSheet" /* 15118 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15086 */;
+import WidgetUtils from "WidgetUtils" /* 15090 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15096 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15104 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15106 */;
+import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDragReorderActionSheet" /* 15120 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
-const UserProfileWidgetGameReorderGridDefault = tmp4(15130);
+const UserProfileWidgetGameReorderGridDefault = tmp4(15132);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -77,7 +77,7 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
   obj3.scrollRef = animatedRef;
   const obj4 = { ref, onLayout, children: null };
   if (isMeasured) {
-    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / tmp(15076).GAME_COVER_ASPECT_RATIO, gap: tmp(15076).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
+    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / tmp(15078).GAME_COVER_ASPECT_RATIO, gap: tmp(15078).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
     isMeasured = closure_6(UserProfileWidgetGameReorderGridDefault, obj5);
     const tmp4Result = UserProfileWidgetGameReorderGridDefault;
   }

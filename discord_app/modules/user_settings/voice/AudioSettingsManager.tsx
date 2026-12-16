@@ -1,12 +1,12 @@
-// === Module 20472: AudioSettingsManager ===
+// === Module 20477: AudioSettingsManager ===
 
-// Module 20472 (AudioSettingsManager)
+// Module 20477 (AudioSettingsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Storage2 from "Storage" /* 510 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
 import AudioSettingsUtils from "AudioSettingsUtils" /* 5679 */;
 import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 5680 */;
-import AudioSettingsPending from "AudioSettingsPending" /* 16187 */;
+import AudioSettingsPending from "AudioSettingsPending" /* 16189 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GameConsoleStore from "GameConsoleStore" /* 5509 */;
 import SoundboardStore from "SoundboardStore" /* 5514 */;
@@ -40,7 +40,7 @@ function handleConnectionOpen() {
             let entries1 = Object.entries(tmp8.localMutes);
             for (const item10045 of entries1) {
               let tmp15 = _slicedToArray(item10045, 2);
-              let obj3 = { muted: tmp15[1], volume: null, modifiedAt: null, soundboardMuted: false };
+              let obj3 = { muted: tmp15[1], volume: null, modifiedAt: null, soundboardMuted: false, soundboardMutedUntilMs: "0" };
               obj3.volume = DEFAULT_VOLUME_FOR_CONTEXT(tmp7);
               obj3.modifiedAt = StringResult;
               obj2[tmp15[0]] = obj3;
@@ -120,7 +120,7 @@ function handleSetLocalMute(arg0) {
     const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
     PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", async (arg0) => {
       closure_0 = arg0;
-      let result = closure_0(16187).drainPendingAudioSettings((arg0, arg1, arg2) => {
+      let result = closure_0(16189).drainPendingAudioSettings((arg0, arg1, arg2) => {
         let diff;
         const result = AudioSettingsUtils.coerceAudioContextForProto(arg0);
         flag = false;
@@ -192,7 +192,7 @@ function handleSetLocalSoundboardMute(userId) {
     const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
     PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", async (arg0) => {
       closure_0 = arg0;
-      let result = closure_0(16187).drainPendingAudioSettings((arg0, arg1, arg2) => {
+      let result = closure_0(16189).drainPendingAudioSettings((arg0, arg1, arg2) => {
         let diff;
         const result = AudioSettingsUtils.coerceAudioContextForProto(arg0);
         flag = false;
@@ -282,7 +282,7 @@ let closure_12 = apply.debounce(() => {
   const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
   PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", async (arg0) => {
     closure_0 = arg0;
-    let result = closure_0(16187).drainPendingAudioSettings((arg0, arg1, arg2) => {
+    let result = closure_0(16189).drainPendingAudioSettings((arg0, arg1, arg2) => {
       let diff;
       const result = AudioSettingsUtils.coerceAudioContextForProto(arg0);
       flag = false;
@@ -344,7 +344,7 @@ let closure_12 = apply.debounce(() => {
   }, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
 }, 2000);
 let apply = apply_mod;
-let closure_13 = apply.debounce(fn(14599).remoteAudioSettingsUpdate, 500, { maxWait: 500 });
+let closure_13 = apply.debounce(fn(14601).remoteAudioSettingsUpdate, 500, { maxWait: 500 });
 const prototype = function AudioSettingsManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { POST_CONNECTION_OPEN: handleConnectionOpen, AUDIO_SET_LOCAL_VOLUME: handleSetLocalVolume, AUDIO_TOGGLE_LOCAL_MUTE: handleSetLocalMute, AUDIO_TOGGLE_LOCAL_SOUNDBOARD_MUTE: handleSetLocalSoundboardMute, MEDIA_ENGINE_RESET_SETTINGS: handleResetMediaEngineSettings };

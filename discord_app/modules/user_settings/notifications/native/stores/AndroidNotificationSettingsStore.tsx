@@ -1,8 +1,8 @@
-// === Module 17764: AndroidNotificationSettingsStore ===
+// === Module 17767: AndroidNotificationSettingsStore ===
 
-// Module 17764 (AndroidNotificationSettingsStore)
+// Module 17767 (AndroidNotificationSettingsStore)
 import _mod5226 from "module_5226" /* 5226 */;
-import PushNotificationDefault from "PushNotification" /* 13502 */;
+import PushNotificationDefault from "PushNotification" /* 13504 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -127,7 +127,7 @@ let closure_5 = async function _initializeAndroidNotificationSettingsStore() {
   }
 };
 const identity = fn(1261);
-let closure_4 = identity.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "String", isSoundsEnabled: "unicodeVersion", isNotifyEveryTime: "fork" }));
+let closure_4 = identity.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "String", isSoundsEnabled: "y", isNotifyEveryTime: "IconComponent" }));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx");
 

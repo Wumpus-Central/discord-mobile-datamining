@@ -1,13 +1,13 @@
-// === Module 12260: EmojiReactionRowButton ===
+// === Module 12262: EmojiReactionRowButton ===
 
-// Module 12260 (EmojiReactionRowButton)
+// Module 12262 (EmojiReactionRowButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import EmojiTypes from "EmojiTypes" /* 5259 */;
 import shared from "shared" /* 5317 */;
 import Pressables from "Pressables" /* 6936 */;
 import EmojiDefault from "Emoji" /* 7703 */;
-import ReactionIcon from "ReactionIcon" /* 9605 */;
+import ReactionIcon from "ReactionIcon" /* 9607 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

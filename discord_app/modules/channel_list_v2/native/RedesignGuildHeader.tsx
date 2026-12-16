@@ -1,6 +1,6 @@
-// === Module 18533: RedesignGuildHeader ===
+// === Module 18537: RedesignGuildHeader ===
 
-// Module 18533 (RedesignGuildHeader)
+// Module 18537 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
@@ -13,13 +13,13 @@ import springPresets from "springPresets" /* 5848 */;
 import ButtonConstants from "ButtonConstants" /* 5850 */;
 import useFontScale from "useFontScale" /* 5852 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5869 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9183 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13212 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15474 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18507 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18534 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18535 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9185 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13214 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15476 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18511 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18538 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18539 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import ActionSheetStore from "ActionSheetStore" /* 5741 */;
@@ -206,7 +206,7 @@ function ReanimatedGuildBanner(guild) {
     obj6.children = items9;
     const items11 = [closure_14(closure_6, obj6), ];
     if (tmp28Result) {
-      tmp28Result = closure_13(tmp(18575), {});
+      tmp28Result = closure_13(tmp(18579), {});
     }
     items11[1] = tmp28Result;
     obj5.children = items11;

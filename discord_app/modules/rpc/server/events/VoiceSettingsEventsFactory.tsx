@@ -1,6 +1,6 @@
-// === Module 16596: VoiceSettingsEventsFactory ===
+// === Module 16598: VoiceSettingsEventsFactory ===
 
-// Module 16596 (VoiceSettingsEventsFactory)
+// Module 16598 (VoiceSettingsEventsFactory)
 import Constants2 from "Constants" /* 1071 */;
 import Constants from "Constants" /* 5989 */;
 import size from "module_2" /* 2 */;

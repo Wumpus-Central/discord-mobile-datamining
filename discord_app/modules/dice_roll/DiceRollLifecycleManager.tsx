@@ -1,17 +1,17 @@
-// === Module 20502: DiceRollLifecycleManager ===
+// === Module 20507: DiceRollLifecycleManager ===
 
-// Module 20502 (DiceRollLifecycleManager)
+// Module 20507 (DiceRollLifecycleManager)
 import util from "util" /* 1114 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
 import MessageParserDefault from "MessageParser" /* 8725 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import DiceRollStore from "DiceRollStore" /* 13114 */;
+import DiceRollStore from "DiceRollStore" /* 13116 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 require = fn;
-const INITIAL_STATE = fn(13114).INITIAL_STATE;
-const DiceRollConstants = fn(10057);
+const INITIAL_STATE = fn(13116).INITIAL_STATE;
+const DiceRollConstants = fn(10059);
 ({ AFTER_ROLL_DELAY_MS: metroImportDefault, ALLOWED_DICE_SIDES_SET: closure_8, DEFAULT_DICE_SIDES: closure_9, DISMISS_DELAY_MS: closure_10, MAX_DICE_COUNT: closure_11, ROLL_DURATION_MS: closure_12 } = DiceRollConstants);
 const MessageSendLocation = fn(5315).MessageSendLocation;
 class DiceRollLifecycleManager extends tmp3 {

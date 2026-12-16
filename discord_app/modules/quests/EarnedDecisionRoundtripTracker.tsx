@@ -1,10 +1,10 @@
-// === Module 9945: EarnedDecisionRoundtripTracker ===
+// === Module 9947: EarnedDecisionRoundtripTracker ===
 
-// Module 9945 (EarnedDecisionRoundtripTracker)
+// Module 9947 (EarnedDecisionRoundtripTracker)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import NetStats from "NetStats" /* 6140 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9835 */;
-import SessionForegroundUtils from "SessionForegroundUtils" /* 9923 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9837 */;
+import SessionForegroundUtils from "SessionForegroundUtils" /* 9925 */;
 import NetworkStore from "NetworkStore" /* 5657 */;
 
 require = fn;

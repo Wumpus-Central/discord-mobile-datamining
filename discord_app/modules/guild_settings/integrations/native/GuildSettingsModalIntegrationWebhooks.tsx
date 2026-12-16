@@ -1,16 +1,16 @@
-// === Module 20891: GuildSettingsModalIntegrationWebhooks ===
+// === Module 20896: GuildSettingsModalIntegrationWebhooks ===
 
-// Module 20891 (GuildSettingsModalIntegrationWebhooks)
+// Module 20896 (GuildSettingsModalIntegrationWebhooks)
 import useChannelName from "useChannelName" /* 5927 */;
-import IntegrationsSettingsWebhooksOverview from "IntegrationsSettingsWebhooksOverview" /* 19964 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19966 */;
-import groupWebhooksByChannelDefault from "groupWebhooksByChannel" /* 20892 */;
+import IntegrationsSettingsWebhooksOverview from "IntegrationsSettingsWebhooksOverview" /* 19969 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19971 */;
+import groupWebhooksByChannelDefault from "groupWebhooksByChannel" /* 20897 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;
-import WebhooksStore from "WebhooksStore" /* 19965 */;
+import WebhooksStore from "WebhooksStore" /* 19970 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
@@ -23,7 +23,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
   guild = guild.guild;
   let stateFromStoresObject;
   const id = guild.id;
-  const tmp3 = id(20796)(id, guild.applicationId);
+  const tmp3 = id(20801)(id, guild.applicationId);
   dependencyMap = tmp3;
   items = [WebhooksStore];
   const items1 = [id];
@@ -87,17 +87,17 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
         stringResult = string(t.axqYMl);
       }
       const obj5 = { text: stringResult };
-      tmp10Result = closure_10(tmp(20801), obj5);
-      const tmpResult = tmp(20801);
+      tmp10Result = closure_10(tmp(20806), obj5);
+      const tmpResult = tmp(20806);
     }
   }
   const obj6 = { spacing: id(575).space.PX_8, children: null };
   const obj7 = { icon: null, title: null };
   const obj3 = guild(504);
-  obj7.icon = guild(19838).WebhookIcon;
+  obj7.icon = guild(19843).WebhookIcon;
   const intl2 = tmp4(1114).intl;
   obj7.title = intl2.string(guild(1114).t["t9ZX/I"]);
-  const items8 = [closure_10(id(20872), obj7), tmp10Result];
+  const items8 = [closure_10(id(20877), obj7), tmp10Result];
   obj6.children = items8;
   return closure_11(guild(5830).Stack, obj6);
 };

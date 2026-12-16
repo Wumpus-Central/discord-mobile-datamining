@@ -1,6 +1,6 @@
-// === Module 14101: BadgeDetailsSheet ===
+// === Module 14103: BadgeDetailsSheet ===
 
-// Module 14101 (BadgeDetailsSheet)
+// Module 14103 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
@@ -8,16 +8,16 @@ import Text_Text from "Text/Text" /* 5831 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
-import BadgeUtils from "BadgeUtils" /* 14097 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14098 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14100 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14116 */;
+import BadgeUtils from "BadgeUtils" /* 14099 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14100 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14102 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14118 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import UserStore from "UserStore" /* 1390 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14099 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14101 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
 
 const _modDef1660 = _mod1660;

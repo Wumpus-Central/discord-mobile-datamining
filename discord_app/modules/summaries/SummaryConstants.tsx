@@ -1,6 +1,6 @@
-// === Module 11783: SummaryConstants ===
+// === Module 11785: SummaryConstants ===
 
-// Module 11783 (SummaryConstants)
+// Module 11785 (SummaryConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 

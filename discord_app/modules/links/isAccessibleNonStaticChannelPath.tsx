@@ -1,6 +1,6 @@
-// === Module 15310: isAccessibleNonStaticChannelPath ===
+// === Module 15312: isAccessibleNonStaticChannelPath ===
 
-// Module 15310 (isAccessibleNonStaticChannelPath)
+// Module 15312 (isAccessibleNonStaticChannelPath)
 import LinkUtils from "LinkUtils" /* 5875 */;
 import GatedChannelStore from "GatedChannelStore" /* 5215 */;
 

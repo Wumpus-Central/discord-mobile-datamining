@@ -1,6 +1,6 @@
-// === Module 9907: callOnce ===
+// === Module 9909: callOnce ===
 
-// Module 9907 (callOnce)
+// Module 9909 (callOnce)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/callOnce.tsx");

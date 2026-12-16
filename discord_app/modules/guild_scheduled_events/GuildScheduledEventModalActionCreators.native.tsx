@@ -1,9 +1,9 @@
-// === Module 9360: guild_scheduled_events/GuildScheduledEventModalActionCreators ===
+// === Module 9362: guild_scheduled_events/GuildScheduledEventModalActionCreators ===
 
-// Module 9360 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
+// Module 9362 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ScheduleUtils from "ScheduleUtils" /* 9223 */;
+import ScheduleUtils from "ScheduleUtils" /* 9225 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -17,8 +17,8 @@ function openGuildEventDetails(arg0) {
     const tmp2Result = ScheduleUtils;
   }
   obj2.recurrenceId = recurrenceId;
-  obj.openLazy(asyncRequireImpl(9361, dependencyMap.paths), closure_5, obj2, "stack");
-  const tmp3 = asyncRequireImpl(9361, dependencyMap.paths);
+  obj.openLazy(asyncRequireImpl(9363, dependencyMap.paths), closure_5, obj2, "stack");
+  const tmp3 = asyncRequireImpl(9363, dependencyMap.paths);
 }
 let closure_7 = async function _transitionToEventDetailsFromInvite(arg0) {
   if (c5 === 2) {
@@ -79,7 +79,7 @@ let closure_7 = async function _transitionToEventDetailsFromInvite(arg0) {
   }
 };
 let closure_4 = fn(5167).EXPLICIT_END_EVENT_SHEET_KEY;
-let closure_5 = fn(9231).GUILD_EVENT_INFO_ACTION_SHEET_KEY;
+let closure_5 = fn(9233).GUILD_EVENT_INFO_ACTION_SHEET_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/GuildScheduledEventModalActionCreators.native.tsx");
 
@@ -95,5 +95,5 @@ export function transitionToEventDetailsFromInvite() {
   return applyArgumentsResult;
 }
 export function openEndEventModal(channel) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9381, dependencyMap.paths), closure_4, { channel });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9383, dependencyMap.paths), closure_4, { channel });
 }

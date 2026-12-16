@@ -1,6 +1,6 @@
-// === Module 15210: InAppReportsGuildPreviewElement ===
+// === Module 15212: InAppReportsGuildPreviewElement ===
 
-// Module 15210 (InAppReportsGuildPreviewElement)
+// Module 15212 (InAppReportsGuildPreviewElement)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ColorUtils from "ColorUtils" /* 5307 */;

@@ -1,14 +1,14 @@
-// === Module 18637: VoiceChannel ===
+// === Module 18641: VoiceChannel ===
 
-// Module 18637 (VoiceChannel)
+// Module 18641 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10759 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13179 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9341 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13181 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9875 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;

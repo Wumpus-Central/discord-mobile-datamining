@@ -1,6 +1,6 @@
-// === Module 18945: useCanConnect ===
+// === Module 18950: useCanConnect ===
 
-// Module 18945 (useCanConnect)
+// Module 18950 (useCanConnect)
 import ChannelUtils from "ChannelUtils" /* 5918 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;

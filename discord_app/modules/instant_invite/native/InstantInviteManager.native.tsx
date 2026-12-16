@@ -1,6 +1,6 @@
-// === Module 20568: InstantInviteManager ===
+// === Module 20573: InstantInviteManager ===
 
-// Module 20568 (InstantInviteManager)
+// Module 20573 (InstantInviteManager)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 

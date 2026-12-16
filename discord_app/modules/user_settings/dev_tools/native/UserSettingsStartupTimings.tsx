@@ -1,19 +1,19 @@
-// === Module 17858: UserSettingsStartupTimings ===
+// === Module 17861: UserSettingsStartupTimings ===
 
-// Module 17858 (UserSettingsStartupTimings)
+// Module 17861 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 6926 */;
 import TableRow from "TableRow" /* 6927 */;
 import TableRowGroup from "TableRowGroup" /* 7018 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11096 */;
-import ShareIcon from "ShareIcon" /* 13024 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11098 */;
+import ShareIcon from "ShareIcon" /* 13026 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
-import NativeTTIManagerModule from "NativeTTIManagerModule" /* 9909 */;
+import NativeTTIManagerModule from "NativeTTIManagerModule" /* 9911 */;
 
 const require = globalThis.__r;
 
@@ -93,7 +93,7 @@ export default function UserSettingsStartupTimings() {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(9909).getAppFirstVisibleTimestamp(), done: false };
+            const obj5 = { value: tmp5(9911).getAppFirstVisibleTimestamp(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -105,9 +105,9 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(11096)(closure_128_0);
+          closure_128_1 = tmp5(11098)(closure_128_0);
           const obj7 = { message: closure_128_1 };
-          tmp2(9090).showShareActionSheet(obj7, "Startup Timing");
+          tmp2(9092).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
           return { value: "IconComponent", done: "IconComponent" };
         }

@@ -15,7 +15,7 @@ function getOrCreateChannelState(id) {
     if (activeCommand != null) {
       id = activeCommand.id;
     }
-    const obj3 = { commandId: id, optionName: ApplicationCommandStore.getActiveOptionName(id), optionNameToAutocompleteQueries: null, optionNameToLastResults: null, optionNameToNonce: null, optionNameToLastQuery: null, optionNameToContextKey: null, optionNameToFailedQuery: null, lastErrored: false, lastResponseNonce: "code" };
+    const obj3 = { commandId: id, optionName: ApplicationCommandStore.getActiveOptionName(id), optionNameToAutocompleteQueries: null, optionNameToLastResults: null, optionNameToNonce: null, optionNameToLastQuery: null, optionNameToContextKey: null, optionNameToFailedQuery: null, lastErrored: false, lastResponseNonce: "Array" };
     const _Map = Map;
     map = new Map();
     obj3.optionNameToAutocompleteQueries = map;

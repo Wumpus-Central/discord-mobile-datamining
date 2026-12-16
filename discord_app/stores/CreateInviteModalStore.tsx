@@ -1,11 +1,11 @@
-// === Module 10806: CreateInviteModalStore ===
+// === Module 10808: CreateInviteModalStore ===
 
-// Module 10806 (CreateInviteModalStore)
+// Module 10808 (CreateInviteModalStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10807 */;
-import DefaultInviteExpirationExperiments from "DefaultInviteExpirationExperiments" /* 10809 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10809 */;
+import DefaultInviteExpirationExperiments from "DefaultInviteExpirationExperiments" /* 10811 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import InstantInviteStore from "InstantInviteStore" /* 8061 */;

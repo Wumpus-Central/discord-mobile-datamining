@@ -1,19 +1,19 @@
-// === Module 13565: ChatInputGuardGuildMemberVerification ===
+// === Module 13567: ChatInputGuardGuildMemberVerification ===
 
-// Module 13565 (ChatInputGuardGuildMemberVerification)
+// Module 13567 (ChatInputGuardGuildMemberVerification)
 import util from "util" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6711 */;
 import LottieAnimationViewDefault from "LottieAnimationView" /* 6713 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6755 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13557 */;
-import _modDef13566 from "module_13566" /* 13566 */;
-import _modDef13567 from "module_13567" /* 13567 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13559 */;
+import _modDef13568 from "module_13568" /* 13568 */;
+import _modDef13569 from "module_13569" /* 13569 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 require = fn;
-const TextAreaCta = fn(13117).TextAreaCta;
+const TextAreaCta = fn(13119).TextAreaCta;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
@@ -30,7 +30,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
   if (guildId(5345).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
-    let tmp8 = _modDef13566;
+    let tmp8 = _modDef13568;
     const intl2 = tmp2(1114).intl;
     let stringResult = intl2.string(tmp2(1114).t.lk30cY);
     class I {
@@ -45,7 +45,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
       }
     }
   } else if (tmp2(5345).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
-    tmp8 = _modDef13567;
+    tmp8 = _modDef13569;
     class I {
       constructor() {
         obj = closure_1(closure_2[10]);

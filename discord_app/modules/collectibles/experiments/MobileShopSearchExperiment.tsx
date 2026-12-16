@@ -1,6 +1,6 @@
-// === Module 18201: MobileShopSearchExperiment ===
+// === Module 18204: MobileShopSearchExperiment ===
 
-// Module 18201 (MobileShopSearchExperiment)
+// Module 18204 (MobileShopSearchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

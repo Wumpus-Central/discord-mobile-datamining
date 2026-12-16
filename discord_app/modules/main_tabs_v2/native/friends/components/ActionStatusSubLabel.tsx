@@ -1,6 +1,6 @@
-// === Module 19026: ActionStatusSubLabel ===
+// === Module 19031: ActionStatusSubLabel ===
 
-// Module 19026 (ActionStatusSubLabel)
+// Module 19031 (ActionStatusSubLabel)
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;

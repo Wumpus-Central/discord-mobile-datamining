@@ -1,6 +1,6 @@
-// === Module 13749: ApplicationIconAndName ===
+// === Module 13751: ApplicationIconAndName ===
 
-// Module 13749 (ApplicationIconAndName)
+// Module 13751 (ApplicationIconAndName)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5831 */;

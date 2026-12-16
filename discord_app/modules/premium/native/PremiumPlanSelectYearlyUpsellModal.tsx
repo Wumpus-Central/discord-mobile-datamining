@@ -1,10 +1,10 @@
-// === Module 14318: PremiumPlanSelectYearlyUpsellModal ===
+// === Module 14320: PremiumPlanSelectYearlyUpsellModal ===
 
-// Module 14318 (PremiumPlanSelectYearlyUpsellModal)
+// Module 14320 (PremiumPlanSelectYearlyUpsellModal)
 import common_AlertDefault from "common/Alert" /* 5863 */;
 import TextStylesDefault from "TextStyles" /* 5915 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import _modDef14319 from "module_14319" /* 14319 */;
+import _modDef14321 from "module_14321" /* 14321 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
@@ -12,7 +12,7 @@ import IAPStore from "IAPStore" /* 6110 */;
 
 const require = fn;
 const View = fn(17).View;
-const usePremiumPlanSelectStore = fn(14304).usePremiumPlanSelectStore;
+const usePremiumPlanSelectStore = fn(14306).usePremiumPlanSelectStore;
 let closure_9 = fn(1392).PREMIUM_YEARLY_DISCOUNT_PERCENT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -43,8 +43,8 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
   [tmp4, c3] = noop.useState(null);
   const obj = noop;
   const tmp3 = _slicedToArray(noop.useState(null), 2);
-  const premiumBundledItemsFromProductId = productId(10225).getPremiumBundledItemsFromProductId(productId);
-  const obj2 = productId(10225);
+  const premiumBundledItemsFromProductId = productId(10227).getPremiumBundledItemsFromProductId(productId);
+  const obj2 = productId(10227);
   items = [LocaleStore];
   const stateFromStores = productId(504).useStateFromStores(items, () => locale.locale);
   const obj3 = productId(504);
@@ -81,7 +81,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
     const tmp5Result = productId(2032);
     const obj7 = { style: tmp.image, source: null };
     const tmp19 = common_AlertDefault;
-    obj7.source = _modDef14319;
+    obj7.source = _modDef14321;
     const items2 = [closure_10(FastImageDefault, obj7), , , , , ];
     const obj8 = { style: tmp.header, accessibilityRole: "header", children: null };
     const intl = productId(1114).intl;

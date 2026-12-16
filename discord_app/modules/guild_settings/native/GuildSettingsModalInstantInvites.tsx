@@ -1,6 +1,6 @@
-// === Module 20966: GuildSettingsModalInstantInvites ===
+// === Module 20971: GuildSettingsModalInstantInvites ===
 
-// Module 20966 (GuildSettingsModalInstantInvites)
+// Module 20971 (GuildSettingsModalInstantInvites)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,15 +12,15 @@ import TableCheckboxRow from "TableCheckboxRow" /* 6926 */;
 import TableRowIcon from "TableRowIcon" /* 6939 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8614 */;
 import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8616 */;
-import InstantInvite from "InstantInvite" /* 10788 */;
-import _modDef15353 from "module_15353" /* 15353 */;
+import InstantInvite from "InstantInvite" /* 10790 */;
+import _modDef15355 from "module_15355" /* 15355 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11001 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11003 */;
 import InviteRecord from "InviteRecord" /* 8062 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 
 require = fn;
 function InviteSeparator() {
@@ -149,7 +149,7 @@ function GuildSettingsModalInstantInvites(invites) {
       try {
         const obj = { source: GuildAntiRaidTypes.GuildIncidentActionSources.MESSAGE, alertType: GuildAntiRaidUtils.getIncidentAlertType(stateFromStores) };
         const obj4 = { guild, analyticsData: obj };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12646, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12648, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp17) {
         tmp2(false);

@@ -1,6 +1,6 @@
-// === Module 9516: GameProfileStoreLinksActionSheet ===
+// === Module 9518: GameProfileStoreLinksActionSheet ===
 
-// Module 9516 (GameProfileStoreLinksActionSheet)
+// Module 9518 (GameProfileStoreLinksActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
@@ -10,7 +10,7 @@ import components_Button_Button from "components/Button/Button" /* 5845 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import BottomSheetModal from "BottomSheetModal" /* 7066 */;
 import ActionSheet from "ActionSheet" /* 7779 */;
-import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9488 */;
+import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9490 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 10742: GuildLeaderboardStatCopy ===
+// === Module 10744: GuildLeaderboardStatCopy ===
 
-// Module 10742 (GuildLeaderboardStatCopy)
+// Module 10744 (GuildLeaderboardStatCopy)
 import util from "util" /* 1114 */;
 import _modDef2761 from "module_2761" /* 2761 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5231 */;

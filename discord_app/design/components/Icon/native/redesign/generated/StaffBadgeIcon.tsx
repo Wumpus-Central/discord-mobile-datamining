@@ -1,9 +1,9 @@
-// === Module 17870: StaffBadgeIcon ===
+// === Module 17873: StaffBadgeIcon ===
 
-// Module 17870 (StaffBadgeIcon)
+// Module 17873 (StaffBadgeIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod17871 from "module_17871" /* 17871 */;
+import _mod17874 from "module_17874" /* 17874 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StaffBadgeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17871, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17874, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

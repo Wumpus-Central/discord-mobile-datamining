@@ -1,6 +1,6 @@
-// === Module 16012: ConjureCustomWidget ===
+// === Module 16014: ConjureCustomWidget ===
 
-// Module 16012 (ConjureCustomWidget)
+// Module 16014 (ConjureCustomWidget)
 import ConjureUtils from "ConjureUtils" /* 7807 */;
 import GuildStore from "GuildStore" /* 5174 */;
 

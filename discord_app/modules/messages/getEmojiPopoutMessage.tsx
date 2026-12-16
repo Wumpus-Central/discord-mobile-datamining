@@ -1,6 +1,6 @@
-// === Module 11248: getEmojiPopoutMessage ===
+// === Module 11250: getEmojiPopoutMessage ===
 
-// Module 11248 (getEmojiPopoutMessage)
+// Module 11250 (getEmojiPopoutMessage)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;

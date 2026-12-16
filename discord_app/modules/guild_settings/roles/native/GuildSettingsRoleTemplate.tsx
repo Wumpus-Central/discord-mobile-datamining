@@ -1,6 +1,6 @@
-// === Module 20908: GuildSettingsRoleTemplate ===
+// === Module 20913: GuildSettingsRoleTemplate ===
 
-// Module 20908 (GuildSettingsRoleTemplate)
+// Module 20913 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -9,8 +9,8 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
 import _modDef9008 from "module_9008" /* 9008 */;
-import PaginationDefault from "Pagination" /* 10592 */;
-import _modDef12098 from "module_12098" /* 12098 */;
+import PaginationDefault from "Pagination" /* 10594 */;
+import _modDef12100 from "module_12100" /* 12100 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Dimensions, ScrollView: closure_6 } = get_ActivityIndicator);
-const GuildSettingsRoleConstants = fn(20904);
+const GuildSettingsRoleConstants = fn(20909);
 ({ PermissionTemplateTypes: closure_9, PermissionTemplates: closure_10, DEFAULT_TEMPLATE_TYPE: closure_11 } = GuildSettingsRoleConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, GuildFeatures: map1 } = Constants);
@@ -207,7 +207,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
         const obj4 = { style: _undefined3.templateSubtitle, variant: "body-sm/medium", children: item.description() };
         obj8.children = item.contents().map((children, index) => {
           const obj = { style: c3.templateContent, children: null };
-          items = [gesture(native.Icon, { source: _modDef12098, size: native.IconSizes.MEDIUM, color: nativeDefault.unsafe_rawColors.GREEN_360 }), gesture(Text_Text.Text, { style: c3.templateContentText, variant: "body-sm/medium", children })];
+          items = [gesture(native.Icon, { source: _modDef12100, size: native.IconSizes.MEDIUM, color: nativeDefault.unsafe_rawColors.GREEN_360 }), gesture(Text_Text.Text, { style: c3.templateContentText, variant: "body-sm/medium", children })];
           obj.children = items;
           return colors(hasOwnProperty, obj, "" + item.key + "_content_" + index);
         });

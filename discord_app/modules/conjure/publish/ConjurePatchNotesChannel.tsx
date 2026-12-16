@@ -1,6 +1,6 @@
-// === Module 10915: ConjurePatchNotesChannel ===
+// === Module 10917: ConjurePatchNotesChannel ===
 
-// Module 10915 (ConjurePatchNotesChannel)
+// Module 10917 (ConjurePatchNotesChannel)
 import Storage3 from "Storage" /* 510 */;
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;

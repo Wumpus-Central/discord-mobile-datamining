@@ -1,6 +1,6 @@
-// === Module 18588: GameClaimCoachmark ===
+// === Module 18592: GameClaimCoachmark ===
 
-// Module 18588 (GameClaimCoachmark)
+// Module 18592 (GameClaimCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
@@ -10,10 +10,10 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5869 */;
 import Card from "Card" /* 6929 */;
 import Pressables from "Pressables" /* 6936 */;
 import XSmallIcon from "XSmallIcon" /* 7011 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12635 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15102 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18589 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18590 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12637 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15104 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18593 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18594 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -122,7 +122,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
               require(constants2.TAKE_ACTION);
               v1 = 1;
               v3 = 1;
-              const obj5 = { value: v1(9689).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9693).LoginHandoffSource.GAME_CLAIM), done: false };
+              const obj5 = { value: v1(9691).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9695).LoginHandoffSource.GAME_CLAIM), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {

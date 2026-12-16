@@ -1,12 +1,12 @@
-// === Module 19472: ConjureProjectEventLine ===
+// === Module 19477: ConjureProjectEventLine ===
 
-// Module 19472 (ConjureProjectEventLine)
+// Module 19477 (ConjureProjectEventLine)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19442 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19461 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19465 */;
-import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19473 */;
+import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19447 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19466 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19470 */;
+import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19478 */;
 import noop from "module_19" /* 19 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7943 */;
 
@@ -41,7 +41,7 @@ export default function ConjureProjectEventLine(projectId) {
   [][0] = projectId;
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    let tmp16Result2 = closure_5(tmp(19475), obj2);
+    let tmp16Result2 = closure_5(tmp(19480), obj2);
   } else {
     if ("remixed" === event.type) {
       const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
@@ -52,7 +52,7 @@ export default function ConjureProjectEventLine(projectId) {
       }
       const obj4 = { spacing: 8, children: null };
       const obj5 = { spacing: 4, children: null };
-      const remixedEventBullets = tmp5(19473).getRemixedEventBullets(tmp12);
+      const remixedEventBullets = tmp5(19478).getRemixedEventBullets(tmp12);
       obj5.children = remixedEventBullets.map((children, index) => {
         const obj = { style: closure_1.bulletRow, children: null };
         items = [hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-muted", children: "\u2022" }), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-default", style: closure_1.bulletText, children })];
@@ -63,7 +63,7 @@ export default function ConjureProjectEventLine(projectId) {
       obj4.children = items;
       let tmp16Result = closure_6(tmp5(5830).Stack, obj4);
       let tmp10 = closure_5;
-      const tmp5Result = tmp5(19473);
+      const tmp5Result = tmp5(19478);
     } else {
       let obj = { variant: "body-md/normal", color: "text-default", children: tmp3 };
       tmp16Result = closure_5(tmp5(5831).Text, obj);
@@ -73,7 +73,7 @@ export default function ConjureProjectEventLine(projectId) {
     let tmp10Result = null;
     if (null != tmp4) {
       const obj6 = { projectId, kind: "settings", request: tmp4.request, askId, onInputFocusChange: projectId.onInputFocusChange };
-      tmp10Result = tmp10(tmp(19477), obj6);
+      tmp10Result = tmp10(tmp(19482), obj6);
     }
     const obj7 = { children: null };
     items1[1] = tmp10Result;

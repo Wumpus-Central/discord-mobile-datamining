@@ -1,6 +1,6 @@
-// === Module 20862: GuildSettingsModalIntegrationPlatform ===
+// === Module 20867: GuildSettingsModalIntegrationPlatform ===
 
-// Module 20862 (GuildSettingsModalIntegrationPlatform)
+// Module 20867 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1417 */;
@@ -13,11 +13,11 @@ import TableRowGroup from "TableRowGroup" /* 7018 */;
 import PlatformsDefault from "Platforms" /* 7548 */;
 import TableSwitchRow from "TableSwitchRow" /* 7782 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import IntegrationTypes from "IntegrationTypes" /* 20763 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20791 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
+import IntegrationTypes from "IntegrationTypes" /* 20768 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20796 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);

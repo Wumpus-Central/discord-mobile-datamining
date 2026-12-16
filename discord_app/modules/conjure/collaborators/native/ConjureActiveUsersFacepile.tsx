@@ -1,8 +1,8 @@
-// === Module 19384: ConjureActiveUsersFacepile ===
+// === Module 19388: ConjureActiveUsersFacepile ===
 
-// Module 19384 (ConjureActiveUsersFacepile)
+// Module 19388 (ConjureActiveUsersFacepile)
 import native from "native" /* 1189 */;
-import useConjureOtherActiveUsersDefault from "useConjureOtherActiveUsers" /* 19385 */;
+import useConjureOtherActiveUsersDefault from "useConjureOtherActiveUsers" /* 19389 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,6 +21,6 @@ export default function ConjureActiveUsersFacepile(guildId) {
       substr = arr.slice(0, 2);
     }
     const obj = { size: guildId(1189).AvatarSizes.XSMALL, names: arr.map((item) => guildId(dependencyMap[5]).getName(item)), totalCount: arr.length, children: substr.map((user) => jsx(native.Avatar, { size: native.AvatarSizes.XSMALL, user, guildId, animate: false }, user.id)) };
-    return jsx(guildId(15643).AvatarPile, { size: guildId(1189).AvatarSizes.XSMALL, names: arr.map((item) => guildId(dependencyMap[5]).getName(item)), totalCount: arr.length, children: substr.map((user) => jsx(native.Avatar, { size: native.AvatarSizes.XSMALL, user, guildId, animate: false }, user.id)) });
+    return jsx(guildId(15645).AvatarPile, { size: guildId(1189).AvatarSizes.XSMALL, names: arr.map((item) => guildId(dependencyMap[5]).getName(item)), totalCount: arr.length, children: substr.map((user) => jsx(native.Avatar, { size: native.AvatarSizes.XSMALL, user, guildId, animate: false }, user.id)) });
   }
 };

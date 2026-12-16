@@ -1,7 +1,7 @@
-// === Module 20308: useActivityShelfItemData ===
+// === Module 20313: useActivityShelfItemData ===
 
-// Module 20308 (useActivityShelfItemData)
-import useActivityShelfItemsDefault from "useActivityShelfItems" /* 13158 */;
+// Module 20313 (useActivityShelfItemData)
+import useActivityShelfItemsDefault from "useActivityShelfItems" /* 13160 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

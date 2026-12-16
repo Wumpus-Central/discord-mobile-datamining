@@ -1,6 +1,6 @@
-// === Module 18019: DevToolsTogglesScreen ===
+// === Module 18022: DevToolsTogglesScreen ===
 
-// Module 18019 (DevToolsTogglesScreen)
+// Module 18022 (DevToolsTogglesScreen)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
@@ -85,8 +85,8 @@ export default function DevToolsTogglesScreen() {
   let tmp = closure_12();
   const tmp3 = _slicedToArray(noop.useState(""), 2);
   const query = tmp3[0];
-  const manaTextMigrationHighlightRestartNotice = query(15630).useManaTextMigrationHighlightRestartNotice();
-  let obj = query(15630);
+  const manaTextMigrationHighlightRestartNotice = query(15632).useManaTextMigrationHighlightRestartNotice();
+  let obj = query(15632);
   const tmp5 = query;
   items = [DesignTogglesStore];
   const items1 = [query];
@@ -116,9 +116,9 @@ export default function DevToolsTogglesScreen() {
       label: "Clear All",
       variant: "danger",
       onPress() {
-        first(18020).clearAll();
-        const obj = first(18020);
-        first(17995).clearAll();
+        first(18023).clearAll();
+        const obj = first(18023);
+        first(17998).clearAll();
       },
       arrow: true
     }),
@@ -129,9 +129,9 @@ export default function DevToolsTogglesScreen() {
     label: "Clear All",
     variant: "danger",
     onPress() {
-      first(18020).clearAll();
-      const obj = first(18020);
-      first(17995).clearAll();
+      first(18023).clearAll();
+      const obj = first(18023);
+      first(17998).clearAll();
     },
     arrow: true
   };
@@ -150,7 +150,7 @@ export default function DevToolsTogglesScreen() {
             description: tmp3,
             value: tmp2,
             onValueChange(arg0) {
-              return first(18020).toggle(query, arg0);
+              return first(18023).toggle(query, arg0);
             }
           }, tmp);
         })

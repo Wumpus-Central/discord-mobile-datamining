@@ -1,13 +1,13 @@
-// === Module 14455: BaseEmbeddedAppWebView ===
+// === Module 14457: BaseEmbeddedAppWebView ===
 
-// Module 14455 (BaseEmbeddedAppWebView)
+// Module 14457 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import WebView from "WebView" /* 8128 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14456 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14458 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -45,7 +45,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   ({ queryParams, onActivityCrash } = shellBridgeSecret);
   const onInvalidUrl = shellBridgeSecret.onInvalidUrl;
   const isPipOrGridMode = shellBridgeSecret.isPipOrGridMode;
-  ({ ignoreSilentHardwareSwitch, onLoadEnd, allowPopups, referrerPolicy } = shellBridgeSecret);
+  ({ ignoreSilentHardwareSwitch, onLoadEnd, waitForPreviewContent, allowPopups, referrerPolicy } = shellBridgeSecret);
   if (ignoreSilentHardwareSwitch === undefined) {
     ignoreSilentHardwareSwitch = true;
   }
@@ -264,7 +264,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     }
   }
   rect1.bottom = num14;
-  let obj5 = { applicationId, shellUrl: null, iframeUrl: null, framePolicy: null, frameInsets: null };
+  let obj5 = { applicationId, shellUrl: null, iframeUrl: null, framePolicy: null, frameInsets: null, waitForPreviewContent: null };
   let url;
   const tmp2Result2 = iframeId(onActivityCrash[21]);
   if (tmp19 != null) {
@@ -277,6 +277,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   obj5.iframeUrl = memo1;
   obj5.framePolicy = framePolicy;
   obj5.frameInsets = rect1;
+  obj5.waitForPreviewContent = waitForPreviewContent;
   const tmp8ResultResult = activityUrl(onActivityCrash[24])(obj5);
   closure_18 = tmp42;
   ref = obj2.useRef(null);

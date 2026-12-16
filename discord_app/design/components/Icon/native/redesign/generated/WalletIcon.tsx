@@ -1,9 +1,9 @@
-// === Module 20723: WalletIcon ===
+// === Module 20728: WalletIcon ===
 
-// Module 20723 (WalletIcon)
+// Module 20728 (WalletIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod20724 from "module_20724" /* 20724 */;
+import _mod20729 from "module_20729" /* 20729 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WalletIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20724, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20729, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

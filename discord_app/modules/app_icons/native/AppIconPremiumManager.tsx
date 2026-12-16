@@ -1,15 +1,15 @@
-// === Module 20464: AppIconPremiumManager ===
+// === Module 20469: AppIconPremiumManager ===
 
-// Module 20464 (AppIconPremiumManager)
+// Module 20469 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16457 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16459 */;
 import UserStore from "UserStore" /* 1390 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 
 let require = fn;
-const getIconById = fn(10177).getIconById;
+const getIconById = fn(10179).getIconById;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const HexagonCampaignPerk = fn(5335).HexagonCampaignPerk;
 let closure_9 = new LoggerDefault("AppIconPremiumManager");

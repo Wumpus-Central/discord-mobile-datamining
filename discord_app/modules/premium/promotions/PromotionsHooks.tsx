@@ -1,12 +1,12 @@
-// === Module 9710: PromotionsHooks ===
+// === Module 9712: PromotionsHooks ===
 
-// Module 9710 (PromotionsHooks)
+// Module 9712 (PromotionsHooks)
 import initialize from "initialize" /* 504 */;
-import PromotionUtils from "PromotionUtils" /* 9774 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9775 */;
+import PromotionUtils from "PromotionUtils" /* 9776 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9777 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
+import PromotionsStore from "PromotionsStore" /* 9713 */;
 
 const require = globalThis.__r;
 const PromotionsActionCreatorsDefault = PromotionsActionCreators;

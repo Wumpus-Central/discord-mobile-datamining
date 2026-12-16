@@ -1,14 +1,14 @@
-// === Module 17620: DisplayNameStylesEffectPickerSheet ===
+// === Module 17623: DisplayNameStylesEffectPickerSheet ===
 
-// Module 17620 (DisplayNameStylesEffectPickerSheet)
+// Module 17623 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3445 from "module_3445" /* 3445 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10547 */;
-import types from "types" /* 10548 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10550 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10549 */;
+import types from "types" /* 10550 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10552 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -74,7 +74,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   EFFECT_ORDER = undefined;
   const tmp = closure_10();
   let obj = userId(8802);
-  const displayNameStylesNewEffects = userId(17615).useDisplayNameStylesNewEffects(EFFECT_ORDER);
+  const displayNameStylesNewEffects = userId(17618).useDisplayNameStylesNewEffects(EFFECT_ORDER);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
   closure_6 = tmp7;
@@ -93,7 +93,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
     obj5.text = intl2.string(tmp2(1114).t.XqMe3N);
     obj5.onPress = tmp8;
     obj4.trailing = closure_8(tmp2(5845).Button, obj5);
-    obj3.header = closure_8(onSelectEffect(17618), obj4);
+    obj3.header = closure_8(onSelectEffect(17621), obj4);
     const obj6 = { style: tmp.container, children: null };
     const obj7 = { style: tmp.contentContainer, children: null };
     const obj8 = {
@@ -120,7 +120,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
     obj6.children = closure_8(closure_5, obj7);
     obj3.children = closure_8(closure_5, obj6);
     tmp9 = closure_8(tmp2(7723).BottomSheet, obj3);
-    const tmp12 = onSelectEffect(17618);
+    const tmp12 = onSelectEffect(17621);
   }
   return tmp9;
 };

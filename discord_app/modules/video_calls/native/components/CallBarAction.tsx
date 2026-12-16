@@ -1,11 +1,11 @@
-// === Module 10033: CallBarAction ===
+// === Module 10035: CallBarAction ===
 
-// Module 10033 (CallBarAction)
+// Module 10035 (CallBarAction)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import Pressables from "Pressables" /* 6936 */;
-import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10035 */;
+import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10037 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -121,7 +121,7 @@ class ActionButton {
   }
 }
 const View = fn(17).View;
-const resetFocusTimer = fn(10002).resetFocusTimer;
+const resetFocusTimer = fn(10004).resetFocusTimer;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const ColorUtils = fn(5307);

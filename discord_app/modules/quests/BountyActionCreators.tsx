@@ -1,18 +1,18 @@
-// === Module 14690: BountyActionCreators ===
+// === Module 14692: BountyActionCreators ===
 
-// Module 14690 (BountyActionCreators)
+// Module 14692 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6142 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9821 */;
-import QuestDataUtils from "QuestDataUtils" /* 9823 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9823 */;
+import QuestDataUtils from "QuestDataUtils" /* 9825 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9813 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9815 */;
 import NetworkStore from "NetworkStore" /* 5657 */;
-import BountyStore from "BountyStore" /* 9814 */;
-import QuestStore from "QuestStore" /* 9779 */;
+import BountyStore from "BountyStore" /* 9816 */;
+import QuestStore from "QuestStore" /* 9781 */;
 
 require = fn;
 function fetchBountiesAndDispatch() {
@@ -70,7 +70,7 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
           closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -198,7 +198,7 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
           value: closure_131_13({ placement: closure_130_0, sharedAdRefresh: closure_130_1 }, closure_131_3(async () => {
                   await tmp2(6142).getSession();
                   closure_128_0 = value;
-                  const orRefreshAdSession = tmp2(9821).getOrRefreshAdSession();
+                  const orRefreshAdSession = tmp2(9823).getOrRefreshAdSession();
                   const HTTP = tmp2(1288).HTTP;
                   const request = { url: constants.QUESTS_GET_DECISIONS, query: null, rejectWithError: false, context: null };
                   const obj7 = { placement: closure_129_0, client_ad_session_id: orRefreshAdSession.uuid, client_heartbeat_session_id: null, num_decisions_requested: 5 };

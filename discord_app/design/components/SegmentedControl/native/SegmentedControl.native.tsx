@@ -1,6 +1,6 @@
-// === Module 9364: SegmentedControl ===
+// === Module 9366: SegmentedControl ===
 
-// Module 9364 (SegmentedControl)
+// Module 9366 (SegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

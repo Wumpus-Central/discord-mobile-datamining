@@ -1,16 +1,16 @@
-// === Module 18036: DevToolsDisplayNameEffectsBenchmarkScreen ===
+// === Module 18039: DevToolsDisplayNameEffectsBenchmarkScreen ===
 
-// Module 18036 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 18039 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1401 */;
 import _modDef3445 from "module_3445" /* 3445 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10547 */;
-import types from "types" /* 10548 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10550 */;
-import _mod10554 from "module_10554" /* 10554 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10549 */;
+import types from "types" /* 10550 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10552 */;
+import _mod10556 from "module_10556" /* 10556 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -117,7 +117,7 @@ export default function DevToolsDisplayNameEffectsBenchmarkScreen() {
   }, items1);
   const memo = first1.useMemo(() => items.find((key) => key.key === first2).name, items2);
   const items3 = [memo];
-  const memo1 = first1.useMemo(() => _mod10554.splitGraphemes(memo).length, items3);
+  const memo1 = first1.useMemo(() => _mod10556.splitGraphemes(memo).length, items3);
   const items4 = [first];
   const memo2 = first1.useMemo(() => measure.filter((item) => set.has(item)), items4);
   const items5 = [memo2];
@@ -242,7 +242,7 @@ export default function DevToolsDisplayNameEffectsBenchmarkScreen() {
         const length = String(Math.max(run.params.rowCount - 1, 0)).length;
         const padStartResult = String(arg1).padStart(length, "0");
         const StringResult = String(arg1);
-        const splitGraphemesResult = _mod10554.splitGraphemes(run.params.name);
+        const splitGraphemesResult = _mod10556.splitGraphemes(run.params.name);
         let sum = padStartResult;
         if (splitGraphemesResult.length > length) {
           const substr = splitGraphemesResult.slice(0, splitGraphemesResult.length - length);

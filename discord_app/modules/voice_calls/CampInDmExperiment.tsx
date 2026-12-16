@@ -1,6 +1,6 @@
-// === Module 20477: CampInDmExperiment ===
+// === Module 20482: CampInDmExperiment ===
 
-// Module 20477 (CampInDmExperiment)
+// Module 20482 (CampInDmExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

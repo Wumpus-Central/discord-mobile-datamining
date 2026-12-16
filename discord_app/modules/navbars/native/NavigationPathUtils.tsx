@@ -1,6 +1,6 @@
-// === Module 13940: NavigationPathUtils ===
+// === Module 13942: NavigationPathUtils ===
 
-// Module 13940 (NavigationPathUtils)
+// Module 13942 (NavigationPathUtils)
 import Constants from "Constants" /* 1071 */;
 import _mod5353 from "module_5353" /* 5353 */;
 import size from "module_2" /* 2 */;

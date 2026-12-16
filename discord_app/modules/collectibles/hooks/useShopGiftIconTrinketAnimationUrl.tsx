@@ -1,8 +1,8 @@
-// === Module 14954: useShopGiftIconTrinketAnimationUrl ===
+// === Module 14956: useShopGiftIconTrinketAnimationUrl ===
 
-// Module 14954 (useShopGiftIconTrinketAnimationUrl)
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9715 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10497 */;
+// Module 14956 (useShopGiftIconTrinketAnimationUrl)
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9717 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10499 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useShopGiftIconTrinketAnimationUrl.tsx");

@@ -1,6 +1,6 @@
-// === Module 11616: messages/MessagesUtils ===
+// === Module 11618: messages/MessagesUtils ===
 
-// Module 11616 (messages/MessagesUtils)
+// Module 11618 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -36,12 +36,12 @@ import ReactionActionCreators from "ReactionActionCreators" /* 8532 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8537 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8747 */;
-import QuestActionCreators from "QuestActionCreators" /* 9815 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11617 */;
-import computeScrollData from "computeScrollData" /* 11658 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11659 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11662 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11663 */;
+import QuestActionCreators from "QuestActionCreators" /* 9817 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11619 */;
+import computeScrollData from "computeScrollData" /* 11660 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11661 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11664 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11665 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
@@ -211,7 +211,7 @@ function parseVoiceStateChannelIdSummary(prop) {
   }
   return map;
 }
-let closure_5 = fn(10021).updateShouldShowJumpToPresentButton;
+let closure_5 = fn(10023).updateShouldShowJumpToPresentButton;
 const RowGeneratorConstants = fn(8492);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);

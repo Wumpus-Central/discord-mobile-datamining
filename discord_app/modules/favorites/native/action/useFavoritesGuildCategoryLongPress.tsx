@@ -1,6 +1,6 @@
-// === Module 18511: useFavoritesGuildCategoryLongPress ===
+// === Module 18515: useFavoritesGuildCategoryLongPress ===
 
-// Module 18511 (useFavoritesGuildCategoryLongPress)
+// Module 18515 (useFavoritesGuildCategoryLongPress)
 import util from "util" /* 1114 */;
 import FavoritesUtils from "FavoritesUtils" /* 5519 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 20336: VoicePanelDockPIPWatchPrompt ===
+// === Module 20341: VoicePanelDockPIPWatchPrompt ===
 
-// Module 20336 (VoicePanelDockPIPWatchPrompt)
+// Module 20341 (VoicePanelDockPIPWatchPrompt)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1713 from "module_1713" /* 1713 */;
@@ -8,9 +8,9 @@ import native from "native" /* 5370 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import StreamActionCreators from "StreamActionCreators" /* 12154 */;
-import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20337 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import StreamActionCreators from "StreamActionCreators" /* 12156 */;
+import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20342 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -23,7 +23,7 @@ function WatchPrompt(ownerId) {
   let sharedValue;
   ({ hideContent, transitionState } = ownerId);
   const tmp = closure_10();
-  const context = sharedValue.useContext(cleanUp(11766));
+  const context = sharedValue.useContext(cleanUp(11768));
   ({ channelId, guildId } = context);
   items = [UserStore];
   let items1 = [ownerId];
@@ -33,7 +33,7 @@ function WatchPrompt(ownerId) {
   closure_129_1 = streamKey;
   closure_129_2 = isConnecting;
   const name = cleanUp(5926).useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11766));
+  const context1 = sharedValue.useContext(cleanUp(11768));
   const channelId2 = context1.channelId;
   closure_129_3 = channelId2;
   const guildId2 = context1.guildId;

@@ -1,6 +1,6 @@
-// === Module 15934: UserProfileActivityButtons ===
+// === Module 15936: UserProfileActivityButtons ===
 
-// Module 15934 (UserProfileActivityButtons)
+// Module 15936 (UserProfileActivityButtons)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,11 +15,11 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 7987 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8075 */;
 import isStreamingDefault from "isStreaming" /* 8979 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12409 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 15935 */;
-import getActivityJoinability from "getActivityJoinability" /* 15936 */;
-import getStreamURLDefault from "getStreamURL" /* 15937 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9208 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12411 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 15937 */;
+import getActivityJoinability from "getActivityJoinability" /* 15938 */;
+import getStreamURLDefault from "getStreamURL" /* 15939 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
@@ -158,7 +158,7 @@ export function PlayOnSpotifyButton(arg0) {
   ({ activity, onAction: require } = arg0);
   const sync_id = activity.sync_id;
   let tmp4 = null;
-  if (sync_id(10724)(activity)) {
+  if (sync_id(10726)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       let obj = { text: null, icon: null, variant: "secondary", onPress: null };
@@ -170,8 +170,8 @@ export function PlayOnSpotifyButton(arg0) {
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12385).attributeInstall();
-          const obj = v3(12385);
+          v3(12387).attributeInstall();
+          const obj = v3(12387);
           closure_1_1(6019).openURL(constants.APP_STORE);
         });
         await "IconComponent";

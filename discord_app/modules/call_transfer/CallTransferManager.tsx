@@ -1,12 +1,12 @@
-// === Module 20544: CallTransferManager ===
+// === Module 20549: CallTransferManager ===
 
-// Module 20544 (CallTransferManager)
+// Module 20549 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 11795 */;
-import CallTransferSession from "CallTransferSession" /* 11796 */;
-import StreamActionCreators from "StreamActionCreators" /* 12154 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18946 */;
+import CallTransferExperiment2 from "CallTransferExperiment" /* 11797 */;
+import CallTransferSession from "CallTransferSession" /* 11798 */;
+import StreamActionCreators from "StreamActionCreators" /* 12156 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 18951 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
@@ -241,7 +241,7 @@ class CallTransferManager extends tmp4 {
               let stream_key;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {

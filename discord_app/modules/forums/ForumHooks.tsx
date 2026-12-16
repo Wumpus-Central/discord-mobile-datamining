@@ -1,6 +1,6 @@
-// === Module 9197: ForumHooks ===
+// === Module 9199: ForumHooks ===
 
-// Module 9197 (ForumHooks)
+// Module 9199 (ForumHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -23,9 +23,9 @@ import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import UserStore from "UserStore" /* 1390 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9198 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9200 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8356 */;
-import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9199 */;
+import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9201 */;
 import ForumSearchStore from "ForumSearchStore" /* 8357 */;
 
 const require = globalThis.__r;

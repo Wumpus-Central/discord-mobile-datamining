@@ -1,14 +1,14 @@
-// === Module 19738: DMRow ===
+// === Module 19743: DMRow ===
 
-// Module 19738 (DMRow)
+// Module 19743 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5365 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import _modDef9313 from "module_9313" /* 9313 */;
-import BotTagDefault from "BotTag" /* 9378 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10708 */;
-import _modDef14260 from "module_14260" /* 14260 */;
+import _modDef9315 from "module_9315" /* 9315 */;
+import BotTagDefault from "BotTag" /* 9380 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10710 */;
+import _modDef14262 from "module_14262" /* 14262 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -163,7 +163,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result = isOwner;
       if (isOwner) {
         const obj4 = { style: title.tag, children: null };
-        const obj5 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9313, disableColor: true };
+        const obj5 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9315, disableColor: true };
         obj4.children = state(native.Icon, obj5);
         tmp4Result = state(timestampProducer, obj4);
       }
@@ -171,7 +171,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result3 = null != premiumSince;
       if (tmp4Result3) {
         const obj6 = { style: title.tag, children: null };
-        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14260, disableColor: true };
+        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14262, disableColor: true };
         obj6.children = state(native.Icon, obj7);
         tmp4Result3 = state(timestampProducer, obj6);
       }

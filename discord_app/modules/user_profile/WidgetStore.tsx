@@ -1,6 +1,6 @@
-// === Module 15083: WidgetStore ===
+// === Module 15085: WidgetStore ===
 
-// Module 15083 (WidgetStore)
+// Module 15085 (WidgetStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

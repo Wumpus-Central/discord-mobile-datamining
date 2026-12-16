@@ -1,11 +1,11 @@
-// === Module 14006: useConjureShareLink ===
+// === Module 14008: useConjureShareLink ===
 
-// Module 14006 (useConjureShareLink)
+// Module 14008 (useConjureShareLink)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureShareLinkMaxAgeStore from "ConjureShareLinkMaxAgeStore" /* 14007 */;
+import ConjureShareLinkMaxAgeStore from "ConjureShareLinkMaxAgeStore" /* 14009 */;
 
 const require = fn;
 const size = fn(2);
@@ -135,7 +135,7 @@ export default function useConjureShareLink(id, mode) {
           } else {
             closure_128_2 = value;
             if (closure_129_14.current === current) {
-              closure_128_0 = tmp3(14009)(closure_129_4, closure_129_5, closure_128_2);
+              closure_128_0 = tmp3(14011)(closure_129_4, closure_129_5, closure_128_2);
               closure_129_8(closure_128_0);
               dependencyMap = 0;
             }
@@ -148,7 +148,7 @@ export default function useConjureShareLink(id, mode) {
         dependencyMap = 1;
         c3 = 3;
         c4 = 1;
-        const obj8 = { value: tmp41(14010).mintConjureShareLink(closure_129_3, closure_129_6), done: false };
+        const obj8 = { value: tmp41(14012).mintConjureShareLink(closure_129_3, closure_129_6), done: false };
         return obj8;
       } catch (tmp40) {
         if (tmp4 === dependencyMap) {
@@ -194,7 +194,7 @@ export default function useConjureShareLink(id, mode) {
                 c2 = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj5 = { value: _true(14010).mintConjureShareLink(c3, closure_1_6), done: false };
+                const obj5 = { value: _true(14012).mintConjureShareLink(c3, closure_1_6), done: false };
                 return obj5;
               }
             } else {
@@ -220,7 +220,7 @@ export default function useConjureShareLink(id, mode) {
                 closure_128_0 = value;
                 if (!closure_129_0) {
                   if (ref.current === closure_129_1) {
-                    closure_1_8(current(14009)(c4, closure_1_5, closure_128_0));
+                    closure_1_8(current(14011)(c4, closure_1_5, closure_128_0));
                     c2 = 0;
                   }
                 }

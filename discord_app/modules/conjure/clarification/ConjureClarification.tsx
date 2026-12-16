@@ -1,6 +1,6 @@
-// === Module 19406: ConjureClarification ===
+// === Module 19411: ConjureClarification ===
 
-// Module 19406 (ConjureClarification)
+// Module 19411 (ConjureClarification)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import useChannelName from "useChannelName" /* 5927 */;

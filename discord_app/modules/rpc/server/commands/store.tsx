@@ -1,9 +1,9 @@
-// === Module 16543: merged17 ===
+// === Module 16545: merged17 ===
 
-// Module 16543 (merged17)
+// Module 16545 (merged17)
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8476 */;
-import validateTransportType from "validateTransportType" /* 16545 */;
+import validateTransportType from "validateTransportType" /* 16547 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -140,7 +140,7 @@ let closure_13 = async function _getSkusHandler(arg0) {
             closure_131_6 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -276,7 +276,7 @@ obj2.scope = { [RPC_SCOPE_CONFIG.ANY]: items };
 obj3 = { scope: null, handler: getEntitlementsHandler };
 let items1 = [RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
 obj3.scope = { [RPC_SCOPE_CONFIG.ANY]: items1 };
-let CONTEXT_MENU_ICON_NAMES = fn(16500);
+let CONTEXT_MENU_ICON_NAMES = fn(16502);
 let obj5 = {
   scope: null,
   handler(arg0) {
@@ -292,7 +292,7 @@ let obj5 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
 obj5.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.GET_SKUS_EMBEDDED] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_SKUS_EMBEDDED, obj5);
-CONTEXT_MENU_ICON_NAMES = fn(16500);
+CONTEXT_MENU_ICON_NAMES = fn(16502);
 let obj7 = {
   scope: null,
   handler(arg0) {

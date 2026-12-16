@@ -1,6 +1,6 @@
-// === Module 12390: RequestToStreamNonGamesExperiment ===
+// === Module 12392: RequestToStreamNonGamesExperiment ===
 
-// Module 12390 (RequestToStreamNonGamesExperiment)
+// Module 12392 (RequestToStreamNonGamesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

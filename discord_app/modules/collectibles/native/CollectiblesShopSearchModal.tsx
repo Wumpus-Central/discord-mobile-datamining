@@ -1,8 +1,8 @@
-// === Module 18203: CollectiblesShopSearchModal ===
+// === Module 18206: CollectiblesShopSearchModal ===
 
-// Module 18203 (CollectiblesShopSearchModal)
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18202 */;
-import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18204 */;
+// Module 18206 (CollectiblesShopSearchModal)
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18205 */;
+import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18207 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -10,8 +10,9 @@ const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopSearchModal.tsx");
 
-export default function _default() {
-  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18201).useIsMobileShopSearchEnabled("collectibles_shop_search_screen", { autoTrackExposure: false });
+export default function _default(shopSessionId) {
+  let isMobileShopSearchEnabled;
+  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18204).useIsMobileShopSearchEnabled("collectibles_shop_search_screen", { autoTrackExposure: false });
   items = [isMobileShopSearchEnabled];
   const effect = noop.useEffect(() => {
     if (!isMobileShopSearchEnabled) {
@@ -20,7 +21,8 @@ export default function _default() {
   }, items);
   let tmp4 = null;
   if (isMobileShopSearchEnabled) {
-    tmp4 = jsx(CollectiblesShopSearchDefault, {});
+    const obj2 = { shopSessionId: shopSessionId.shopSessionId };
+    tmp4 = jsx(CollectiblesShopSearchDefault, { shopSessionId: shopSessionId.shopSessionId });
   }
   return tmp4;
 };

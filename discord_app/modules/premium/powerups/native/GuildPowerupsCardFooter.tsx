@@ -1,6 +1,6 @@
-// === Module 13633: GuildPowerupsCardFooter ===
+// === Module 13635: GuildPowerupsCardFooter ===
 
-// Module 13633 (GuildPowerupsCardFooter)
+// Module 13635 (GuildPowerupsCardFooter)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,9 +8,9 @@ import _modDef2921 from "module_2921" /* 2921 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7044 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7753 */;
-import BoostGemIcon from "BoostGemIcon" /* 10221 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13610 */;
-import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13634 */;
+import BoostGemIcon from "BoostGemIcon" /* 10223 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13612 */;
+import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13636 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

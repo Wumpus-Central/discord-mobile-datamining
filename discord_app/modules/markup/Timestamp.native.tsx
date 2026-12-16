@@ -1,9 +1,9 @@
-// === Module 11055: Timestamp ===
+// === Module 11057: Timestamp ===
 
-// Module 11055 (Timestamp)
+// Module 11057 (Timestamp)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11056 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11058 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

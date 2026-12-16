@@ -1,6 +1,6 @@
-// === Module 14084: GiftingPostPurchasePromoSection ===
+// === Module 14086: GiftingPostPurchasePromoSection ===
 
-// Module 14084 (GiftingPostPurchasePromoSection)
+// Module 14086 (GiftingPostPurchasePromoSection)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,9 +9,9 @@ import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7706 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8437 */;
-import useHandleUseNow from "useHandleUseNow" /* 10516 */;
-import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10589 */;
-import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 14076 */;
+import useHandleUseNow from "useHandleUseNow" /* 10518 */;
+import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10591 */;
+import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 14078 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -96,12 +96,12 @@ export default function GiftingPostPurchasePromoSection(onUnlock) {
   importDefault = undefined;
   ({ claimedRewardSkuIds, currentUserId, isExpanded, onToggle } = onUnlock);
   const tmp = closure_6();
-  const giftingPromotionState = onUnlock(14085).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
+  const giftingPromotionState = onUnlock(14087).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
   ({ rewards, isPromotionActive: c1 } = giftingPromotionState);
   ({ earnedCount, totalCount, timeRemaining } = giftingPromotionState);
   const obj2 = { id: null, isExpanded: null, onToggle: null, title: null, timeRemaining: null, children: null };
-  let obj = onUnlock(14085);
-  obj2.id = onUnlock(14076).GiftingPostPurchaseSectionKey.PROMO;
+  let obj = onUnlock(14087);
+  obj2.id = onUnlock(14078).GiftingPostPurchaseSectionKey.PROMO;
   obj2.isExpanded = isExpanded;
   obj2.onToggle = onToggle;
   const intl = onUnlock(1114).intl;

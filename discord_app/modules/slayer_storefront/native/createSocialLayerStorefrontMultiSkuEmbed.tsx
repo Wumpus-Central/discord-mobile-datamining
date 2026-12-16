@@ -1,9 +1,9 @@
-// === Module 15035: createSocialLayerStorefrontMultiSkuEmbed ===
+// === Module 15037: createSocialLayerStorefrontMultiSkuEmbed ===
 
-// Module 15035 (createSocialLayerStorefrontMultiSkuEmbed)
+// Module 15037 (createSocialLayerStorefrontMultiSkuEmbed)
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8521 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13715 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15036 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13717 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15038 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import SKUStore from "SKUStore" /* 6699 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
@@ -11,15 +11,15 @@ import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
 require = fn;
 const ThemeTypes = fn(1071).ThemeTypes;
 const InviteTypes = fn(5942).InviteTypes;
-const CodedLinkExtendedType = fn(13092).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13094).CodedLinkExtendedType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/slayer_storefront/native/createSocialLayerStorefrontMultiSkuEmbed.tsx");
 
 export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
   let application;
   ({ skuIds, guildOrApplication } = arg0);
-  const isEligibleForSocialLayerStorefrontMobileEmbed = application(11995).getIsEligibleForSocialLayerStorefrontMobileEmbed({ location: "create_coded_link_embeds", autoTrackExposure: true });
-  let obj = application(11995);
+  const isEligibleForSocialLayerStorefrontMobileEmbed = application(11997).getIsEligibleForSocialLayerStorefrontMobileEmbed({ location: "create_coded_link_embeds", autoTrackExposure: true });
+  let obj = application(11997);
   if (isEligibleForSocialLayerStorefrontMobileEmbed) {
     if (obj2.getIsEligibleForSocialLayerStorefrontMobileMultiSkuEmbed({ location: "create_coded_link_embeds", autoTrackExposure: true })) {
       const storefrontFetchState = SocialLayerStorefrontStore.getStorefrontFetchState(guildOrApplication);
@@ -55,7 +55,7 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
               }
               const obj3 = {};
               let merged = Object.assign(getEmbedThemeColorsDefault(ThemeTypes.DARK).baseColors);
-              obj3.backgroundColor = tmp(15037).getSocialLayerStorefrontEmbedColors(ThemeTypes.DARK).backgroundColor;
+              obj3.backgroundColor = tmp(15039).getSocialLayerStorefrontEmbedColors(ThemeTypes.DARK).backgroundColor;
               obj3.extendedType = CodedLinkExtendedType.SOCIAL_LAYER_STOREFRONT_MULTI_SKU_EMBED;
               obj3.type = InviteTypes.GUILD;
               obj3.headerText = storefront.title;
@@ -65,7 +65,7 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
                 const tmpResult5 = tmp(6061);
               }
               obj3.headerLogoUrl = assetURL;
-              const tmpResult4 = tmp(15037);
+              const tmpResult4 = tmp(15039);
               const socialLayerStorefrontBackgroundImageURL = tmp(7821).getSocialLayerStorefrontBackgroundImageURL(storefront);
               obj3.headerBackgroundImageUrl = socialLayerStorefrontBackgroundImageURL;
               const _HermesInternal = HermesInternal;

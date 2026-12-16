@@ -1,7 +1,7 @@
-// === Module 11969: useUserProfileEmbedUsers ===
+// === Module 11971: useUserProfileEmbedUsers ===
 
-// Module 11969 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11970 */;
+// Module 11971 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11972 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;

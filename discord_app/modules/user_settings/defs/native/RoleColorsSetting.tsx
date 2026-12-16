@@ -1,9 +1,9 @@
-// === Module 17609: RoleColorsSetting ===
+// === Module 17612: RoleColorsSetting ===
 
-// Module 17609 (RoleColorsSetting)
+// Module 17612 (RoleColorsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16467 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16469 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
@@ -32,7 +32,7 @@ function useRoleColorSettingOptions() {
     return items;
   }, []);
 }
-const SettingBuilders = fn(11960);
+const SettingBuilders = fn(11962);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

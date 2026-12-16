@@ -1,10 +1,10 @@
-// === Module 11340: AutocompleteOptions ===
+// === Module 11342: AutocompleteOptions ===
 
-// Module 11340 (AutocompleteOptions)
+// Module 11342 (AutocompleteOptions)
 import util from "util" /* 1114 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6174 */;
-import StickersActionCreators from "StickersActionCreators" /* 11302 */;
-import executeCommandDefault from "executeCommand" /* 11342 */;
+import StickersActionCreators from "StickersActionCreators" /* 11304 */;
+import executeCommandDefault from "executeCommand" /* 11344 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8379 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8380 */;
 import GameAutocompleteStore from "GameAutocompleteStore" /* 6903 */;
@@ -19,7 +19,7 @@ const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_10, MAX_AUTOCOMPLETE_RESULTS: closure_11 } = Constants);
 const ChannelAutocompleteConstants = fn(6801);
 ({ MENTION_SENTINEL: closure_12, EMOJI_SENTINEL: map1, CHANNEL_SENTINEL: closure_14, COMMAND_SENTINEL: closure_15 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11341).AutocompleteTypes;
+const AutocompleteTypes = fn(11343).AutocompleteTypes;
 const EmojiConstants = fn(1393);
 ({ EmojiIntention: closure_17, EMOJI_MAX_LENGTH: closure_18, EMOJI_URL_BASE_SIZE: closure_19 } = EmojiConstants);
 let c20 = false;
@@ -282,7 +282,7 @@ export function getAutocompleteOptions(channel, arg1) {
                 const stickerPacks = StickersActionCreators.fetchStickerPacks();
               }
               const items2 = [query];
-              const items3 = [channel, (arg0, arg1) => arg1 === channel(11303).StickerSendability.SENDABLE];
+              const items3 = [channel, (arg0, arg1) => arg1 === channel(11305).StickerSendability.SENDABLE];
               items1 = AutocompleteUtilsDefault.queryStickers(items2, true, items3);
               const tmp2Result = AutocompleteUtilsDefault;
             }

@@ -1,6 +1,6 @@
-// === Module 11894: ChannelHeaderShared ===
+// === Module 11896: ChannelHeaderShared ===
 
-// Module 11894 (ChannelHeaderShared)
+// Module 11896 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,12 +12,12 @@ import useChannelName from "useChannelName" /* 5927 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
 import Pressables from "Pressables" /* 6936 */;
-import BotTagDefault from "BotTag" /* 9378 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10135 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10547 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10966 */;
-import _modDef11895 from "module_11895" /* 11895 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11896 */;
+import BotTagDefault from "BotTag" /* 9380 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10549 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10968 */;
+import _modDef11897 from "module_11897" /* 11897 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11898 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -75,7 +75,7 @@ function ChannelTitle(guildId) {
   items[1] = tmp8;
   let tmp5Result = !disableArrow;
   if (!disableArrow) {
-    const obj6 = { source: _modDef11895, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
+    const obj6 = { source: _modDef11897, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
     tmp5Result = tmp5(native.Icon, obj6);
   }
   items[2] = tmp5Result;

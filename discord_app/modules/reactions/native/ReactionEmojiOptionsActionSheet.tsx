@@ -1,15 +1,15 @@
-// === Module 11643: ReactionEmojiOptionsActionSheet ===
+// === Module 11645: ReactionEmojiOptionsActionSheet ===
 
-// Module 11643 (ReactionEmojiOptionsActionSheet)
+// Module 11645 (ReactionEmojiOptionsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8532 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9966 */;
-import StarIcon from "StarIcon" /* 9968 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11245 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9968 */;
+import StarIcon from "StarIcon" /* 9970 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11247 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import EmojiStore from "EmojiStore" /* 6188 */;

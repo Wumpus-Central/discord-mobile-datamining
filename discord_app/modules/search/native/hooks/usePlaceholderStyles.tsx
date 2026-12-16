@@ -1,6 +1,6 @@
-// === Module 19733: usePlaceholderStyles ===
+// === Module 19738: usePlaceholderStyles ===
 
-// Module 19733 (usePlaceholderStyles)
+// Module 19738 (usePlaceholderStyles)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
@@ -9,7 +9,7 @@ import timing_timing from "timing/timing" /* 5857 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
 require = fn;
-let closure_4 = fn(9188).FADE_LAYOUT_ANIMATION_DURATION;
+let closure_4 = fn(9190).FADE_LAYOUT_ANIMATION_DURATION;
 let closure_5 = { code: "(function usePlaceholderStylesTsx1(){let[useReducedMotion,visible,withRepeat,withSequence,withTiming,STANDARD_EASING,FADE_LAYOUT_ANIMATION_DURATION]=this.__closure;if(useReducedMotion){return{opacity:visible?1:0};}if(visible){return{opacity:withRepeat(withSequence(withTiming(0.5,{duration:0}),withTiming(1,{duration:1300,easing:STANDARD_EASING}),withTiming(0.5,{duration:1300,easing:STANDARD_EASING})),-1)};}return{opacity:withTiming(0,{duration:FADE_LAYOUT_ANIMATION_DURATION})};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/hooks/usePlaceholderStyles.tsx");

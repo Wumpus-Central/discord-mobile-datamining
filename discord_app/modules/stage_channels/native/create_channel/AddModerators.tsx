@@ -1,6 +1,6 @@
-// === Module 9324: AddModerators ===
+// === Module 9326: AddModerators ===
 
-// Module 9324 (AddModerators)
+// Module 9326 (AddModerators)
 import nativeDefault from "native" /* 575 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 13003: CheckpointScreen ===
+// === Module 13005: CheckpointScreen ===
 
-// Module 13003 (CheckpointScreen)
+// Module 13005 (CheckpointScreen)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;

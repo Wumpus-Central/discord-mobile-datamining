@@ -1,6 +1,6 @@
-// === Module 12292: Modal ===
+// === Module 12294: Modal ===
 
-// Module 12292 (Modal)
+// Module 12294 (Modal)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import Navigator from "Navigator" /* 7439 */;

@@ -1,6 +1,6 @@
-// === Module 10028: usePipDimensions ===
+// === Module 10030: usePipDimensions ===
 
-// Module 10028 (usePipDimensions)
+// Module 10030 (usePipDimensions)
 import DeviceOrientation from "DeviceOrientation" /* 9059 */;
 import noop from "module_19" /* 19 */;
 

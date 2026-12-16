@@ -1,9 +1,9 @@
-// === Module 19672: ConjureDebugLabels ===
+// === Module 19677: ConjureDebugLabels ===
 
-// Module 19672 (ConjureDebugLabels)
+// Module 19677 (ConjureDebugLabels)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19673 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19678 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = {

@@ -1,13 +1,13 @@
-// === Module 17788: CommunityActivityAlertsSetting ===
+// === Module 17791: CommunityActivityAlertsSetting ===
 
-// Module 17788 (CommunityActivityAlertsSetting)
+// Module 17791 (CommunityActivityAlertsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef3349 from "module_3349" /* 3349 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11001 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11003 */;
 
 require = fn;
-let SettingBuilders = fn(11960);
+let SettingBuilders = fn(11962);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
@@ -29,7 +29,7 @@ const route = SettingBuilders.createRoute({
     }
   }
 });
-SettingBuilders = fn(11960);
+SettingBuilders = fn(11962);
 const obj4 = {};
 const merged = Object.assign(route);
 obj4.useTitle = function useTitle() {
@@ -40,7 +40,7 @@ obj4.useDescription = function useDescription() {
   const intl = util.intl;
   return intl.string(_modDef3349["5g09KR"]);
 };
-obj4.parent = fn(17770).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
+obj4.parent = fn(17773).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/CommunityActivityAlertsSetting.tsx");

@@ -17,15 +17,15 @@ import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import NSFWContentGate from "NSFWContentGate" /* 6001 */;
 import isMessageMentioned from "isMessageMentioned" /* 6621 */;
 import isChangelogChannelDefault from "isChangelogChannel" /* 8056 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
-import isOptInEnabled from "isOptInEnabled" /* 9175 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11009 */;
-import isChannelFocused from "isChannelFocused" /* 11010 */;
-import OverlaySupported from "OverlaySupported" /* 16092 */;
-import OverlayVisibility from "OverlayVisibility" /* 16093 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16094 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16096 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
+import isOptInEnabled from "isOptInEnabled" /* 9177 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9946 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11011 */;
+import isChannelFocused from "isChannelFocused" /* 11012 */;
+import OverlaySupported from "OverlaySupported" /* 16094 */;
+import OverlayVisibility from "OverlayVisibility" /* 16095 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16096 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16098 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
@@ -35,7 +35,7 @@ import ExperimentStore from "ExperimentStore" /* 5729 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 import MessageRequestStore from "MessageRequestStore" /* 5496 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5497 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9172 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9174 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6235 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -1939,14 +1939,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(16095, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(16097, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(16095, dependencyMap.paths);
+          const promise = asyncRequireImpl(16097, dependencyMap.paths);
         }
       }
     });
@@ -3274,7 +3274,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "IconComponent", local: "IconComponent", immediate: "format", force: "stack", isExplicitUserAction: null, trackAnalytics: 0 });
+    return value.ack({ messageId: "IconComponent", local: "IconComponent", immediate: "format", force: "handled", isExplicitUserAction: false, trackAnalytics: null });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3661,7 +3661,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "IconComponent", force: "format", isExplicitUserAction: "meta", trackAnalytics: "pipe" });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "IconComponent", force: "format", isExplicitUserAction: 0.26, trackAnalytics: 0.05 });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

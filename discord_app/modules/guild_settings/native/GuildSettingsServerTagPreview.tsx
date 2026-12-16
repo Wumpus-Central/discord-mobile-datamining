@@ -1,6 +1,6 @@
-// === Module 15483: GuildSettingsServerTagPreview ===
+// === Module 15485: GuildSettingsServerTagPreview ===
 
-// Module 15483 (GuildSettingsServerTagPreview)
+// Module 15485 (GuildSettingsServerTagPreview)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -98,7 +98,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
             dependencyMap(true);
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(15484).adoptGuildIdentity(guildId, true), done: false };
+            const obj5 = { value: tmp2(15486).adoptGuildIdentity(guildId, true), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -143,7 +143,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   obj6.style = items3;
   const obj7 = { source: null, style: null, importantForAccessibility: "no" };
   const tmp10 = _slicedToArray(noop.useState(false), 2);
-  obj7.source = onAdopted(15485);
+  obj7.source = onAdopted(15487);
   obj7.style = tmp.avatar;
   const items4 = [closure_9(onAdopted(6027), obj7), ];
   const obj8 = { style: tmp.messageBody, children: null };
@@ -171,10 +171,10 @@ export default function GuildSettingsServerTagPreview(guildId) {
     if (null != badge) {
       const size = { badge, primaryTintColor: primaryColor, secondaryTintColor: secondaryColor, width: null, height: null };
       ({ SIZE_12: obj16.width, SIZE_12: obj16.height } = GuildTagBadgeSize);
-      tmp15Result = closure_9(tmp2(15486).GuildBadge, size);
+      tmp15Result = closure_9(tmp2(15488).GuildBadge, size);
     }
     obj14.guildBadge = tmp15Result;
-    tmp15Result3 = closure_9(tmp2(9459).BaseGuildTagChiplet, obj14);
+    tmp15Result3 = closure_9(tmp2(9461).BaseGuildTagChiplet, obj14);
   }
   items8[1] = tmp15Result3;
   obj13.children = items8;
@@ -194,7 +194,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const obj18 = { source: null, style: null, importantForAccessibility: "no" };
   const obj11 = { source, style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result = onAdopted(6027);
-  obj18.source = onAdopted(15530);
+  obj18.source = onAdopted(15532);
   obj18.style = tmp.avatar;
   const items11 = [closure_9(onAdopted(6027), obj18), ];
   const obj19 = { style: tmp.messageBody, children: null };

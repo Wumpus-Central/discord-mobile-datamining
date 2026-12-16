@@ -1,6 +1,6 @@
-// === Module 16075: UserProfileRemediatedNotice ===
+// === Module 16077: UserProfileRemediatedNotice ===
 
-// Module 16075 (UserProfileRemediatedNotice)
+// Module 16077 (UserProfileRemediatedNotice)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;

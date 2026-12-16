@@ -1,13 +1,13 @@
-// === Module 20548: GuildPowerupsManager ===
+// === Module 20553: GuildPowerupsManager ===
 
-// Module 20548 (GuildPowerupsManager)
+// Module 20553 (GuildPowerupsManager)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5722 */;
 import GameServerExperiment2 from "GameServerExperiment" /* 7842 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8593 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13601 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13620 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18565 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13603 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13622 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18569 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;

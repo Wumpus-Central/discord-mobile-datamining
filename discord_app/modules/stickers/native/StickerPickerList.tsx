@@ -1,25 +1,25 @@
-// === Module 11330: StickerPickerList ===
+// === Module 11332: StickerPickerList ===
 
-// Module 11330 (StickerPickerList)
+// Module 11332 (StickerPickerList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7503 */;
-import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11210 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11211 */;
-import StickerPickerListRowDefault from "StickerPickerListRow" /* 11317 */;
-import _modDef11331 from "module_11331" /* 11331 */;
-import useStickerPickerListData from "useStickerPickerListData" /* 11332 */;
-import StickerPickerPremiumSearchUpsellDefault from "StickerPickerPremiumSearchUpsell" /* 11333 */;
+import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11212 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11213 */;
+import StickerPickerListRowDefault from "StickerPickerListRow" /* 11319 */;
+import _modDef11333 from "module_11333" /* 11333 */;
+import useStickerPickerListData from "useStickerPickerListData" /* 11334 */;
+import StickerPickerPremiumSearchUpsellDefault from "StickerPickerPremiumSearchUpsell" /* 11335 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import StickersStore from "StickersStore" /* 6229 */;
 
 require = fn;
 const View = fn(17).View;
-const useStickerPickerStore = fn(11305).useStickerPickerStore;
-const StickerPickerConstants = fn(11179);
+const useStickerPickerStore = fn(11307).useStickerPickerStore;
+const StickerPickerConstants = fn(11181);
 ({ STICKER_SCROLL_LOAD_DELAY_MS: closure_8, STICKER_SCROLL_LOAD_DELAY_AFTER_HEIGHT_CHANGE_MS: closure_9, STICKER_SIZE: closure_10 } = StickerPickerConstants);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_11, AnalyticsSections: closure_12 } = Constants);
@@ -40,7 +40,7 @@ let closure_17 = noop.memo(function EmojiPickerListNSFWRow(height) {
   const obj = { style: null, children: null };
   items = [tmp.nsfwContainer, { height: height.height }];
   obj.style = items;
-  const items1 = [state(native.Icon, { source: _modDef11331, size: native.Icon.Sizes.SMALL }), ];
+  const items1 = [state(native.Icon, { source: _modDef11333, size: native.Icon.Sizes.SMALL }), ];
   const obj3 = { style: tmp.nsfwText, variant: "body-sm/normal", color: "interactive-text-active", children: null };
   const intl = util.intl;
   obj3.children = intl.string(util.t.uy25Qz);

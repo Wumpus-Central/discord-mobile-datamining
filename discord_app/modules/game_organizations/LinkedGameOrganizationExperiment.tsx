@@ -1,6 +1,6 @@
-// === Module 20714: LinkedGameOrganizationExperiment ===
+// === Module 20719: LinkedGameOrganizationExperiment ===
 
-// Module 20714 (LinkedGameOrganizationExperiment)
+// Module 20719 (LinkedGameOrganizationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

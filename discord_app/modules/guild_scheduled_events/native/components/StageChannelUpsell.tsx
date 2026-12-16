@@ -1,6 +1,6 @@
-// === Module 9274: StageChannelUpsell ===
+// === Module 9276: StageChannelUpsell ===
 
-// Module 9274 (StageChannelUpsell)
+// Module 9276 (StageChannelUpsell)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,15 +12,15 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import Pressables from "Pressables" /* 6936 */;
 import _modDef7992 from "module_7992" /* 7992 */;
-import _modDef9276 from "module_9276" /* 9276 */;
+import _modDef9278 from "module_9278" /* 9278 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const createChannelRecord = fn(5165).createChannelRecord;
-let closure_6 = fn(9275).useStageChannelUpsellCardStore;
-let closure_7 = fn(9231).CREATE_GUILD_EVENT_MODAL_KEY;
+let closure_6 = fn(9277).useStageChannelUpsellCardStore;
+let closure_7 = fn(9233).CREATE_GUILD_EVENT_MODAL_KEY;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -43,7 +43,7 @@ export default function StageChannelUpsell(arg0) {
     let obj3 = { source: _modDef7992 };
     obj2.children = closure_9(native.Icon, obj3);
     items = [closure_9(Pressables.PressableOpacity, obj2), , , , , ];
-    const obj4 = { source: _modDef9276, style: tmp.image };
+    const obj4 = { source: _modDef9278, style: tmp.image };
     items[1] = closure_9(FastImageDefault, obj4);
     const obj5 = { style: tmp.header, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = util.intl;
@@ -68,7 +68,7 @@ export default function StageChannelUpsell(arg0) {
     obj10.text = intl4.string(util.t["X/3SyA"]);
     obj10.onPress = function handleCreateChannel() {
       ModalActionCreatorsDefault.popWithKey(closure_7);
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9277, dependencyMap.paths), {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9279, dependencyMap.paths), {
         guildId,
         channelType: ChannelTypes.GUILD_STAGE_VOICE,
         onChannelCreated(id) {

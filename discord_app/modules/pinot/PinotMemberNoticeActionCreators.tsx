@@ -1,6 +1,6 @@
-// === Module 11886: PinotMemberNoticeActionCreators ===
+// === Module 11888: PinotMemberNoticeActionCreators ===
 
-// Module 11886 (PinotMemberNoticeActionCreators)
+// Module 11888 (PinotMemberNoticeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

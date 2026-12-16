@@ -1,14 +1,14 @@
-// === Module 15988: useConjureServerWidgetUpsell ===
+// === Module 15990: useConjureServerWidgetUpsell ===
 
-// Module 15988 (useConjureServerWidgetUpsell)
+// Module 15990 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7916 */;
-import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10933 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15084 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15989 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15994 */;
+import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10935 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15086 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15991 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15996 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -17,7 +17,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;
 import ConjureRemixStore from "ConjureRemixStore" /* 7947 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10911 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10913 */;
 
 const require = globalThis.__r;
 
@@ -499,8 +499,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(12004).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15195)(userId, applicationId);
+  const messageAuthorUser = tmp(12006).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15197)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

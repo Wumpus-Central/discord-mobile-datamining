@@ -1,6 +1,6 @@
-// === Module 12002: loadConjureSharedProject ===
+// === Module 12004: loadConjureSharedProject ===
 
-// Module 12002 (loadConjureSharedProject)
+// Module 12004 (loadConjureSharedProject)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5696 */;
 import conjureProjectLink from "conjureProjectLink" /* 5953 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
@@ -8,7 +8,7 @@ import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11999 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12001 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;

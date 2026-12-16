@@ -1,6 +1,6 @@
-// === Module 13771: VoiceMessageChat ===
+// === Module 13773: VoiceMessageChat ===
 
-// Module 13771 (VoiceMessageChat)
+// Module 13773 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;
@@ -223,8 +223,8 @@ function DurationLabel(durationMillis) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(13115).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(13116);
+const useVoiceMessagesUIStore = fn(13117).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(13118);
 ({ VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8, VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9, VOICE_RECORDING_REALLY_WARN_DURATION_MILLIS: closure_10, VOICE_RECORDING_WARN_DURATION_MILLIS: closure_11, WAVEFORM_WAVE_MAX_VALUE: closure_12 } = VoiceMessageConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);

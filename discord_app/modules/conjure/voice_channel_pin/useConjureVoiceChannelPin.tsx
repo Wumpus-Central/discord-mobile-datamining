@@ -1,8 +1,8 @@
-// === Module 19476: useConjureVoiceChannelPin ===
+// === Module 19481: useConjureVoiceChannelPin ===
 
-// Module 19476 (useConjureVoiceChannelPin)
+// Module 19481 (useConjureVoiceChannelPin)
 import useChannelName from "useChannelName" /* 5927 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10925 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10927 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

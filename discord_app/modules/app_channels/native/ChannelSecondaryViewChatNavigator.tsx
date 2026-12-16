@@ -1,12 +1,12 @@
-// === Module 19990: ChannelSecondaryViewChatNavigator ===
+// === Module 19995: ChannelSecondaryViewChatNavigator ===
 
-// Module 19990 (ChannelSecondaryViewChatNavigator)
+// Module 19995 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import ChannelContainer from "ChannelContainer" /* 10998 */;
-import ChatViewDefault from "ChatView" /* 11755 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19369 */;
+import HeaderShared from "HeaderShared" /* 9168 */;
+import ChannelContainer from "ChannelContainer" /* 11000 */;
+import ChatViewDefault from "ChatView" /* 11757 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19374 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,7 +28,7 @@ function ChannelSecondaryViewChatScreen(arg0) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const NativeStackNavigator = fn(10771);
+const NativeStackNavigator = fn(10773);
 let closure_6 = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5310);
 let obj3 = { actions: { marginRight: nativeDefault.space.PX_16 } };

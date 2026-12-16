@@ -1,9 +1,9 @@
-// === Module 9178: MaskedBadge ===
+// === Module 9180: MaskedBadge ===
 
-// Module 9178 (MaskedBadge)
+// Module 9180 (MaskedBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import shared_components_BadgeDefault from "shared_components/Badge" /* 9179 */;
+import shared_components_BadgeDefault from "shared_components/Badge" /* 9181 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

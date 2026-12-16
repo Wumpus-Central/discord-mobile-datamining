@@ -1,11 +1,11 @@
-// === Module 16609: FramesManager ===
+// === Module 16611: FramesManager ===
 
-// Module 16609 (FramesManager)
+// Module 16611 (FramesManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import leaveFrame from "leaveFrame" /* 7921 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 13953 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16610 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 13955 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16612 */;
 import FramesStore from "FramesStore" /* 5500 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
@@ -22,14 +22,14 @@ const prototype = function FramesManager() {
     },
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext } = arg0);
-      const result = applyArgumentsResult(16510).trackFrameSessionStart(applicationId, analyticsContext);
+      const result = applyArgumentsResult(16512).trackFrameSessionStart(applicationId, analyticsContext);
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext } = arg0);
-      const result = applyArgumentsResult(16510).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+      const result = applyArgumentsResult(16512).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
     },
     FRAME_STOP(applicationId) {
-      applyArgumentsResult(16510).trackFrameSessionEnd(applicationId.applicationId);
+      applyArgumentsResult(16512).trackFrameSessionEnd(applicationId.applicationId);
     },
     VOICE_CHANNEL_SELECT(arg0) {
       const result = applyArgumentsResult.handleVoiceChannelSelect(arg0);

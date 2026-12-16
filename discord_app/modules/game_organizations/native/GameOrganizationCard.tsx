@@ -1,6 +1,6 @@
-// === Module 20961: GameOrganizationCard ===
+// === Module 20966: GameOrganizationCard ===
 
-// Module 20961 (GameOrganizationCard)
+// Module 20966 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2693 from "module_2693" /* 2693 */;
@@ -10,8 +10,8 @@ import FastImageDefault from "FastImage" /* 6027 */;
 import GroupIcon from "GroupIcon" /* 6884 */;
 import Card from "Card" /* 6929 */;
 import _modDef7751 from "module_7751" /* 7751 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12338 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12341 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12340 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12343 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

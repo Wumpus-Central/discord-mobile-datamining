@@ -1,6 +1,6 @@
-// === Module 10517: MainTabsConstants ===
+// === Module 10519: MainTabsConstants ===
 
-// Module 10517 (MainTabsConstants)
+// Module 10519 (MainTabsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/MainTabsConstants.tsx");

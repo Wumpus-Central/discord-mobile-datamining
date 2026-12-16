@@ -1,22 +1,22 @@
-// === Module 13382: VoiceMessageButton ===
+// === Module 13384: VoiceMessageButton ===
 
-// Module 13382 (VoiceMessageButton)
+// Module 13384 (VoiceMessageButton)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 9319 */;
-import isChannelFocused from "isChannelFocused" /* 11010 */;
-import useChatWidthDefault from "useChatWidth" /* 11987 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13362 */;
-import VoiceMessageUtils from "VoiceMessageUtils" /* 13383 */;
-import useVoiceMessageTooltipDefault from "useVoiceMessageTooltip" /* 13385 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 9321 */;
+import isChannelFocused from "isChannelFocused" /* 11012 */;
+import useChatWidthDefault from "useChatWidth" /* 11989 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13364 */;
+import VoiceMessageUtils from "VoiceMessageUtils" /* 13385 */;
+import useVoiceMessageTooltipDefault from "useVoiceMessageTooltip" /* 13387 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5741 */;
-import PendingReplyStore from "PendingReplyStore" /* 11923 */;
+import PendingReplyStore from "PendingReplyStore" /* 11925 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import DraftStore from "DraftStore" /* 8354 */;
 
@@ -29,9 +29,9 @@ function triggerHapticGuarded() {
   }
 }
 let AppState = fn(17).AppState;
-const VoiceMessagesUIStore = fn(13115);
+const VoiceMessagesUIStore = fn(13117);
 ({ setIsVoiceMessageButtonMounted: closure_11, setIsUsingHoldGesture: closure_12, setVoiceMessageAnimationState: map1, showVoiceMessagesTooltip: closure_14, useVoiceMessagesUIStore: closure_15, setShowRecordingOverlay: closure_16, hideVoiceMessagesTooltip: closure_17 } = VoiceMessagesUIStore);
-const VoiceMessageConstants = fn(13116);
+const VoiceMessageConstants = fn(13118);
 ({ VoiceMessageAnimationState: closure_18, VOICE_RECORDING_MIN_DURATION_MILLIS: closure_19 } = VoiceMessageConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_20, ComponentActionsKeyed: closure_21, MessageFlags: closure_22 } = Constants);
@@ -80,20 +80,20 @@ export default noop.memo(function VoiceMessageButton(disabled) {
   closure_9 = noop.useRef(null);
   const tmp13 = useChatWidthDefault();
   _require = sharedValue(function*(arg0) {
-    yield c0(13383).endAudioRecording();
+    yield c0(13385).endAudioRecording();
     closure_129_2 = value;
     const data = closure_129_2.data;
     const startTimeMillis = closure_129_2.startTimeMillis;
     closure_1_6(false);
     if (closure_129_0) {
       closure_1_9.current = closure_129_1;
-      let result = c0(13383).emitVoiceMessageRecorded(closure_129_1, data.durationSecs, startTimeMillis);
+      let result = c0(13385).emitVoiceMessageRecorded(closure_129_1, data.durationSecs, startTimeMillis);
     }
     if (data.durationSecs < closure_2_19 / 1000) {
-      const result1 = c0(13383).emitVoiceMessageRecorded(c0(12699).VoiceMessageRecordingResult.CANCELLED_DURATION, data.durationSecs, startTimeMillis);
+      const result1 = c0(13385).emitVoiceMessageRecorded(c0(12701).VoiceMessageRecordingResult.CANCELLED_DURATION, data.durationSecs, startTimeMillis);
       _undefined();
     }
-    const result2 = c0(13383).emitVoiceMessageRecorded(c0(12699).VoiceMessageRecordingResult.SENT, data.durationSecs, startTimeMillis);
+    const result2 = c0(13385).emitVoiceMessageRecorded(c0(12701).VoiceMessageRecordingResult.SENT, data.durationSecs, startTimeMillis);
     const channel2 = channel.getChannel(closure_1);
     if (null != channel2) {
       const cloudUpload = new c0(6638).CloudUpload({ uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(6640).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform }, channel2.id);
@@ -117,15 +117,15 @@ export default noop.memo(function VoiceMessageButton(disabled) {
       const merged = Object.assign(sendMessageOptionsForReply);
       tmp2(6133).sendMessage(id, { content: "", tts: false, invalidEmojis: [], validNonShortcutEmojis: [] }, undefined, obj17);
       tmp2(6133);
-      c0(12228).deletePendingReply(closure_1);
-      c0(12228);
+      c0(12230).deletePendingReply(closure_1);
+      c0(12230);
       tmp2(6133);
     }
     yield "IconComponent";
     closure_1 = tmp2;
     ({ isCancelling: closure_129_0, cancelReason } = closure_0);
     if (cancelReason === undefined) {
-      cancelReason = c0(12699).VoiceMessageRecordingResult.CANCELLED_USER_REQUESTED;
+      cancelReason = c0(12701).VoiceMessageRecordingResult.CANCELLED_USER_REQUESTED;
     }
     closure_129_1 = cancelReason;
     return "format";
@@ -258,7 +258,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
               closure_1_6(false);
               c2 = 1;
               c3 = 1;
-              const obj5 = { value: cancel(13383).endAudioRecording(), done: false };
+              const obj5 = { value: cancel(13385).endAudioRecording(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -266,8 +266,8 @@ export default noop.memo(function VoiceMessageButton(disabled) {
             throw value;
           } else if (arg0 !== 2) {
             closure_128_0 = value;
-            const result = cancel(13383).emitVoiceMessageRecorded(cancel(12699).VoiceMessageRecordingResult.CANCELLED_GESTURE_CONFLICT, closure_128_0.data.durationSecs, closure_128_0.startTimeMillis);
-            const obj = cancel(13383);
+            const result = cancel(13385).emitVoiceMessageRecorded(cancel(12701).VoiceMessageRecordingResult.CANCELLED_GESTURE_CONFLICT, closure_128_0.data.durationSecs, closure_128_0.startTimeMillis);
+            const obj = cancel(13385);
           }
           c3 = 3;
           const obj6 = { value, done: true };
@@ -750,9 +750,9 @@ export default noop.memo(function VoiceMessageButton(disabled) {
     }
   }), intl.string(require("util").t.lwy6aX));
   if (isMobileRTCV2Enabled) {
-    let MicrophoneIcon = tmp(11059).WaveformIcon;
+    let MicrophoneIcon = tmp(11061).WaveformIcon;
   } else {
-    MicrophoneIcon = tmp(12795).MicrophoneIcon;
+    MicrophoneIcon = tmp(12797).MicrophoneIcon;
   }
   obj7.IconComponent = MicrophoneIcon;
   const intl2 = tmp(1114).intl;

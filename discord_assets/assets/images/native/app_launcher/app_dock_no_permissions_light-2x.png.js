@@ -1,6 +1,6 @@
-// === Module 13244: ? ===
+// === Module 13246: ? ===
 
-// Module 13244
+// Module 13246
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_light-2x.png.js");

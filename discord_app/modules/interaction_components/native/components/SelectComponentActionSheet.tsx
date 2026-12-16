@@ -1,13 +1,13 @@
-// === Module 12560: SelectComponentActionSheet ===
+// === Module 12562: SelectComponentActionSheet ===
 
-// Module 12560 (SelectComponentActionSheet)
+// Module 12562 (SelectComponentActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5371 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import TableRow from "TableRow" /* 6927 */;
 import FormCheckbox from "FormCheckbox" /* 6946 */;
-import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 9379 */;
+import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 9381 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
@@ -103,8 +103,8 @@ function SelectionHeader(renderIcon) {
         }
         onQueryChange(arg0);
       };
-      tmp5Result4 = closure_8(selectedOptions(9315), obj4);
-      const tmp13 = selectedOptions(9315);
+      tmp5Result4 = closure_8(selectedOptions(9317), obj4);
+      const tmp13 = selectedOptions(9317);
     }
   }
   children[1] = tmp5Result4;

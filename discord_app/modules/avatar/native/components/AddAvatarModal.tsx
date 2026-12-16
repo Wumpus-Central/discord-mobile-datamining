@@ -1,6 +1,6 @@
-// === Module 20599: AddAvatarModal ===
+// === Module 20604: AddAvatarModal ===
 
-// Module 20599 (AddAvatarModal)
+// Module 20604 (AddAvatarModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,9 +12,9 @@ import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import Navigator from "Navigator" /* 7439 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 8801 */;
 import VideoBackground from "VideoBackground" /* 8969 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16663 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20597 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 20600 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16665 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20602 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 20605 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -71,7 +71,7 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16663);
+              const obj = tmp2(16665);
               obj11.description = tmp2(8801).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
               const obj3 = tmp2(8801);
@@ -150,7 +150,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(20609), {
+    closure_9(selectedAvatar(20614), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -176,7 +176,7 @@ function AddAvatarScreen() {
   obj10.children = closure_9(native.LegacyText, obj11);
   items3[2] = closure_9(View, obj10);
   obj5.children = items3;
-  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(20600), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
+  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(20605), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };
   const intl4 = util.intl;

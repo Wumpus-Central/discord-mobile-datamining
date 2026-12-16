@@ -1,6 +1,6 @@
-// === Module 13966: TabsExperiment ===
+// === Module 13968: TabsExperiment ===
 
-// Module 13966 (TabsExperiment)
+// Module 13968 (TabsExperiment)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

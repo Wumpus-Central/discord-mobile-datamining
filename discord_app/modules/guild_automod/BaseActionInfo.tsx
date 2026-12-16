@@ -1,6 +1,6 @@
-// === Module 20747: BaseActionInfo ===
+// === Module 20752: BaseActionInfo ===
 
-// Module 20747 (BaseActionInfo)
+// Module 20752 (BaseActionInfo)
 import util from "util" /* 1114 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -8,7 +8,7 @@ import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;
 
 require = fn;
-const Constants = fn(12689);
+const Constants = fn(12691);
 ({ AutomodActionType: hasOwnProperty, AutomodTriggerType: closure_6 } = Constants);
 const getFriendlyDurationString = fn(5225).getFriendlyDurationString;
 const size = fn(2);

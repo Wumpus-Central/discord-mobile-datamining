@@ -1,6 +1,6 @@
-// === Module 16686: HexagonActionCreators ===
+// === Module 16688: HexagonActionCreators ===
 
-// Module 16686 (HexagonActionCreators)
+// Module 16688 (HexagonActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

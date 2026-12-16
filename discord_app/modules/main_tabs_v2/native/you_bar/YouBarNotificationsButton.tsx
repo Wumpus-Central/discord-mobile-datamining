@@ -1,15 +1,15 @@
-// === Module 18883: YouBarNotificationsButton ===
+// === Module 18888: YouBarNotificationsButton ===
 
-// Module 18883 (YouBarNotificationsButton)
+// Module 18888 (YouBarNotificationsButton)
 import nativeDefault from "native" /* 575 */;
-import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16697 */;
+import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16699 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11689 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11691 */;
 
 const _modDef1660 = tmp2(1660);
 const require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17332);
+const YouBarConstants = fn(17335);
 ({ YOU_BAR_SPRING_CONFIG: closure_6, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -113,9 +113,9 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   const obj5 = { children: null };
   obj4.variant = str4;
   const obj6 = { style: tmp.iconContainer, children: null };
-  const tmp16Result = closure_8(onLongPress(9346).BellIcon, obj2);
-  const items4 = [closure_8(onLongPress(18880).YouBarButtonIcon, { icon: closure_8(onLongPress(9346).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot }), ];
-  const obj7 = { icon: closure_8(onLongPress(9346).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
+  const tmp16Result = closure_8(onLongPress(9348).BellIcon, obj2);
+  const items4 = [closure_8(onLongPress(18885).YouBarButtonIcon, { icon: closure_8(onLongPress(9348).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot }), ];
+  const obj7 = { icon: closure_8(onLongPress(9348).BellIcon, obj2), hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
   items4[1] = closure_8(_modDef1660.View, { style: animatedStyle, children: closure_8(onLongPress(1189).Badge, { value }) });
   obj6.children = items4;
   obj4.icon = closure_9(View, obj6);
@@ -128,5 +128,5 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   obj4.onLongPress = onLongPress;
   obj4.hitSlop = hitSlop;
   obj5.children = closure_8(onLongPress(8178).IconButton, obj4);
-  return closure_8(onLongPress(18880).YouBarButtonContainer, obj5);
+  return closure_8(onLongPress(18885).YouBarButtonContainer, obj5);
 });

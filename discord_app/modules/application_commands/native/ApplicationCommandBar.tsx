@@ -1,14 +1,14 @@
-// === Module 13495: ApplicationCommandBar ===
+// === Module 13497: ApplicationCommandBar ===
 
-// Module 13495 (ApplicationCommandBar)
+// Module 13497 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import usePreviousDefault from "usePrevious" /* 5971 */;
 import Pressables from "Pressables" /* 6936 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13354 */;
-import DescriptionEllipsisDefault from "DescriptionEllipsis" /* 13496 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13356 */;
+import DescriptionEllipsisDefault from "DescriptionEllipsis" /* 13498 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;

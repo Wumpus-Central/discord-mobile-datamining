@@ -1,11 +1,11 @@
-// === Module 12385: UserActivitySpotify ===
+// === Module 12387: UserActivitySpotify ===
 
-// Module 12385 (UserActivitySpotify)
+// Module 12387 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1381 */;
 import _modDef8785 from "module_8785" /* 8785 */;
-import SpotifyUtils from "SpotifyUtils" /* 12386 */;
+import SpotifyUtils from "SpotifyUtils" /* 12388 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -84,7 +84,7 @@ let closure_14 = async function _openUrl(arg0) {
           closure_131_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

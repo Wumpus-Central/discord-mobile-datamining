@@ -1,6 +1,6 @@
-// === Module 14575: getSoundboardSectionKind ===
+// === Module 14577: getSoundboardSectionKind ===
 
-// Module 14575 (getSoundboardSectionKind)
+// Module 14577 (getSoundboardSectionKind)
 import SoundboardTypes from "SoundboardTypes" /* 6817 */;
 import size from "module_2" /* 2 */;
 

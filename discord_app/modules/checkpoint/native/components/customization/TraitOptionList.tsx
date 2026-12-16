@@ -1,11 +1,11 @@
-// === Module 13073: TraitOptionList ===
+// === Module 13075: TraitOptionList ===
 
-// Module 13073 (TraitOptionList)
+// Module 13075 (TraitOptionList)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6611 */;
 import inlineStyles from "inlineStyles" /* 8181 */;
-import TraitOptionItem from "TraitOptionItem" /* 13074 */;
+import TraitOptionItem from "TraitOptionItem" /* 13076 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -89,8 +89,8 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(12818)(options(13048));
-  const tmp4 = options(12818);
+  closure_7 = options(12820)(options(13050));
+  const tmp4 = options(12820);
   const isScreenReaderEnabled = size(5814).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
@@ -99,7 +99,7 @@ export default function TraitOptionList(size) {
   const tmp8 = options(6789)(bound);
   let obj2 = size(5814);
   [tmp10, c13] = disabled(noop.useState(options(1501)().width), 2);
-  const width = size(13074).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(13076).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -237,7 +237,7 @@ export default function TraitOptionList(size) {
     size = traitOption;
     closure_1 = index;
     const obj = { size, traitOption, accessibilityLabel: null, isSelected: null, showSelectedBorder: null, hideCornerFlag: null, disabled: null, onPress: null };
-    const tmp2 = options(13074);
+    const tmp2 = options(13076);
     obj.accessibilityLabel = size(6611).getAssetAccessibilityLabel(traitOption, { skipRarity: skipDescription, skipDescription });
     obj.isSelected = traitOption.optionId === closure_2;
     let tmp5 = isScreenReaderEnabled;

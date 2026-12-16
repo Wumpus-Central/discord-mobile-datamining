@@ -1,9 +1,9 @@
-// === Module 11589: CameraIcon ===
+// === Module 11591: CameraIcon ===
 
-// Module 11589 (CameraIcon)
+// Module 11591 (CameraIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6026 */;
-import _mod11590 from "module_11590" /* 11590 */;
+import _mod11592 from "module_11592" /* 11592 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CameraIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11590, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11592, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

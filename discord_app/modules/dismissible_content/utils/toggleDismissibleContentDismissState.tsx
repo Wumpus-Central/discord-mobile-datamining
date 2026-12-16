@@ -1,6 +1,6 @@
-// === Module 17909: toggleDismissibleContentDismissState ===
+// === Module 17912: toggleDismissibleContentDismissState ===
 
-// Module 17909 (toggleDismissibleContentDismissState)
+// Module 17912 (toggleDismissibleContentDismissState)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod19 from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
@@ -12,7 +12,7 @@ const UserSettingsProtoActionCreators = obj(5143);
 const DismissibleContentUtils = obj(5147);
 const DismissibleContentTypes = obj(5153);
 const VersionedDismissibleContentUtils = obj(5160);
-const DismissibleContentFrameworkActionCreators = obj(10896);
+const DismissibleContentFrameworkActionCreators = obj(10898);
 _mod19.useCallback;
 let result = size.fileFinishedImporting("modules/dismissible_content/utils/toggleDismissibleContentDismissState.tsx");
 

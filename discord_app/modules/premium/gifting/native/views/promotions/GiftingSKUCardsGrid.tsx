@@ -1,6 +1,6 @@
-// === Module 14065: GiftingSKUCardsGrid ===
+// === Module 14067: GiftingSKUCardsGrid ===
 
-// Module 14065 (GiftingSKUCardsGrid)
+// Module 14067 (GiftingSKUCardsGrid)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import Pressables from "Pressables" /* 6936 */;
 import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8899 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11937 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11939 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

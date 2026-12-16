@@ -1,9 +1,9 @@
-// === Module 13298: CommandOptionView ===
+// === Module 13300: CommandOptionView ===
 
-// Module 13298 (CommandOptionView)
+// Module 13300 (CommandOptionView)
 import nativeDefault from "native" /* 575 */;
 import _modDef1660 from "module_1660" /* 1660 */;
-import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13301 */;
+import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13303 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 
@@ -30,7 +30,7 @@ export default function CommandOptionView(option) {
   const ReduceMotion = option(1660).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
   const obj = option(504);
-  const optionEnteringAnimation = option(13299).useOptionEnteringAnimation();
+  const optionEnteringAnimation = option(13301).useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   if (set.has(option.type)) {
     if (option.required || isPreSelectedOption) {
@@ -60,8 +60,8 @@ export default function CommandOptionView(option) {
     const obj5 = {
       collapsable: false,
       entering: optionEnteringAnimation.EnteringAnimation,
-      exiting: tmp2(13299).ExitingAnimation,
-      layout: tmp2(13299).LayoutAnimation,
+      exiting: tmp2(13301).ExitingAnimation,
+      layout: tmp2(13301).LayoutAnimation,
       onLayout(arg0) {
           importDefault(arg0, option);
         },
@@ -109,10 +109,10 @@ export default function CommandOptionView(option) {
     obj6.children = items2;
     obj5.children = closure_6(View, obj6);
     obj4.children = closure_5(_modDef1660.View, obj5);
-    obj3.children = closure_5(tmp2(13300).AwaitAnimationContext, obj4);
+    obj3.children = closure_5(tmp2(13302).AwaitAnimationContext, obj4);
     return closure_5(tmp2(1660).LayoutAnimationConfig, obj3);
   } else {
     return null;
   }
-  const tmp2Result = option(13299);
+  const tmp2Result = option(13301);
 };

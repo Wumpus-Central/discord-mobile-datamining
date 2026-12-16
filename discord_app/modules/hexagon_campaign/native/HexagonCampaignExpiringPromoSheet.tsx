@@ -1,12 +1,12 @@
-// === Module 20129: HexagonCampaignExpiringPromoSheet ===
+// === Module 20134: HexagonCampaignExpiringPromoSheet ===
 
-// Module 20129 (HexagonCampaignExpiringPromoSheet)
+// Module 20134 (HexagonCampaignExpiringPromoSheet)
 import Text_Text from "Text/Text" /* 5831 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10206 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16687 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10331 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16689 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: hasOwnProperty, AnalyticsPages: closure_6 } = Constants);
 const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const EXPIRING_SOON_SHEET = fn(16687).HexagonCampaignContentSurface.EXPIRING_SOON_SHEET;
+const EXPIRING_SOON_SHEET = fn(16689).HexagonCampaignContentSurface.EXPIRING_SOON_SHEET;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignExpiringPromoSheet.tsx");
 

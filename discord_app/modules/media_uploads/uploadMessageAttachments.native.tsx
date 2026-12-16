@@ -1,6 +1,6 @@
-// === Module 15400: uploadMessageAttachments ===
+// === Module 15402: uploadMessageAttachments ===
 
-// Module 15400 (uploadMessageAttachments)
+// Module 15402 (uploadMessageAttachments)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UploadStore from "UploadStore" /* 8518 */;
 
@@ -43,7 +43,7 @@ let closure_6 = async function _uploadMessageAttachments(arg0) {
           closure_130_7 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

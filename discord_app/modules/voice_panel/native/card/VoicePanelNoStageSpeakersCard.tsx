@@ -1,6 +1,6 @@
-// === Module 20305: VoicePanelNoStageSpeakersCard ===
+// === Module 20310: VoicePanelNoStageSpeakersCard ===
 
-// Module 20305 (VoicePanelNoStageSpeakersCard)
+// Module 20310 (VoicePanelNoStageSpeakersCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4581 from "module_4581" /* 4581 */;

@@ -1,18 +1,18 @@
-// === Module 19314: ConjureProjectMoreSheet ===
+// === Module 19257: ConjureProjectMoreSheet ===
 
-// Module 19314 (ConjureProjectMoreSheet)
+// Module 19257 (ConjureProjectMoreSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import UserUtils from "UserUtils" /* 5365 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13999 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 14717 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 15253 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19206 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19325 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10965 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 14001 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 14719 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 15255 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19269 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19276 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -99,7 +99,7 @@ function MoreRow(row) {
   }
 }
 const View = fn(17).View;
-const conjureDesignFeedbackStore = fn(19315);
+const conjureDesignFeedbackStore = fn(19258);
 ({ enterConjureDesignFeedback: closure_4, exitConjureDesignFeedback: hasOwnProperty, useConjureDesignFeedback: closure_6 } = conjureDesignFeedbackStore);
 const ConjureProjectStore = fn(5489);
 ({ canPublishProject: metroImportDefault, canRemixProject: closure_8 } = ConjureProjectStore);

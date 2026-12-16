@@ -1,6 +1,6 @@
-// === Module 21170: useInviteAssignableRoles ===
+// === Module 21175: useInviteAssignableRoles ===
 
-// Module 21170 (useInviteAssignableRoles)
+// Module 21175 (useInviteAssignableRoles)
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5217 */;

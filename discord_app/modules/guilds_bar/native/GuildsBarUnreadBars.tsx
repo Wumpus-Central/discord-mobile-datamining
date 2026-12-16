@@ -1,12 +1,12 @@
-// === Module 18837: GuildsBarUnreadBars ===
+// === Module 18842: GuildsBarUnreadBars ===
 
-// Module 18837 (GuildsBarUnreadBars)
+// Module 18842 (GuildsBarUnreadBars)
 import initialize from "initialize" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
 import FastList from "FastList" /* 7513 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import SortedGuildStore from "SortedGuildStore" /* 6167 */;
 
@@ -217,14 +217,14 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, top
 }
 const View = fn(17).View;
 const GuildsNodeType = fn(6167).GuildsNodeType;
-const GuildsBarConstants = fn(18766);
+const GuildsBarConstants = fn(18771);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11, GUILD_LIST_WIDTH } = GuildsBarConstants);
-const YouBarConstants = fn(17332);
+const YouBarConstants = fn(17335);
 ({ YOU_BAR_HEIGHT: closure_12, YOU_BAR_MARGIN: map1 } = YouBarConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let closure_15 = createStyles.createStyles({ wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } });
-let closure_17 = { beforeItem: "AnalyticEvents", afterItem: "String" };
+let closure_17 = { beforeItem: "fileFinishedImporting", afterItem: "AnalyticEvents" };
 let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };

@@ -1,6 +1,6 @@
-// === Module 20898: GuildSettingsRoles ===
+// === Module 20903: GuildSettingsRoles ===
 
-// Module 20898 (GuildSettingsRoles)
+// Module 20903 (GuildSettingsRoles)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,16 +13,16 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import Pressables from "Pressables" /* 6936 */;
 import TableRowGroup from "TableRowGroup" /* 7018 */;
 import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7702 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13285 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18545 */;
-import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 20901 */;
-import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20902 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20909 */;
-import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20911 */;
-import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20912 */;
-import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20913 */;
-import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20917 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
+import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13287 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18549 */;
+import GuildSettingsRolesManager from "GuildSettingsRolesManager" /* 20906 */;
+import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20907 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20914 */;
+import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20916 */;
+import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20917 */;
+import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20918 */;
+import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20922 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -31,7 +31,7 @@ import GuildRoleStore from "GuildRoleStore" /* 5217 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7701 */;
-import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20899 */;
+import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20904 */;
 import TextStyles from "TextStyles" /* 5915 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
 const isEveryoneRole = fn(5218).isEveryoneRole;
-let closure_15 = fn(20900).GuildSettingsRoleEditSections;
+let closure_15 = fn(20905).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ GuildSettingsSections: closure_16, AnalyticEvents: closure_17, AnalyticsSections: closure_18, Permissions: closure_19, Fonts } = Constants);
 const jsxProd = fn(21);
@@ -579,7 +579,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
     let tmp44Result = null;
     if (!hasRoles) {
       let obj9 = { leading: null, label: null };
-      let obj10 = { style: tmp.emptyRolesIcon, size: tmp3(tmp4[44]).Icon.Sizes.LARGE, source: require("module_9314") };
+      let obj10 = { style: tmp.emptyRolesIcon, size: tmp3(tmp4[44]).Icon.Sizes.LARGE, source: require("module_9316") };
       obj9.leading = tmp44(tmp3(tmp4[44]).Icon, obj10);
       let obj11 = { variant: "body-md/semibold", color: "interactive-text-default", children: null };
       let intl = tmp3(tmp4[29]).intl;

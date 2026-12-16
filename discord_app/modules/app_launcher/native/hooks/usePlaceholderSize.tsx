@@ -1,6 +1,6 @@
-// === Module 13173: usePlaceholderSize ===
+// === Module 13175: usePlaceholderSize ===
 
-// Module 13173 (usePlaceholderSize)
+// Module 13175 (usePlaceholderSize)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

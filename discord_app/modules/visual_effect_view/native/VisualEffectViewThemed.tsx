@@ -1,6 +1,6 @@
-// === Module 10853: VisualEffectViewThemed ===
+// === Module 10855: VisualEffectViewThemed ===
 
-// Module 10853 (VisualEffectViewThemed)
+// Module 10855 (VisualEffectViewThemed)
 import shared from "shared" /* 5317 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
 import useThemeDefault from "useTheme" /* 6120 */;

@@ -1,9 +1,9 @@
-// === Module 18829: GuildsBarGeoRestrictedBadge ===
+// === Module 18834: GuildsBarGeoRestrictedBadge ===
 
-// Module 18829 (GuildsBarGeoRestrictedBadge)
+// Module 18834 (GuildsBarGeoRestrictedBadge)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import _modDef17137 from "module_17137" /* 17137 */;
+import _modDef17140 from "module_17140" /* 17140 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
@@ -23,7 +23,7 @@ export default noop.memo(function GuildsBarGeoRestrictedBadge(style) {
   const obj = { style: null, pointerEvents: "none", children: null };
   items = [tmp.badgeImageContainer, style.style];
   obj.style = items;
-  const obj2 = { source: _modDef17137, style: tmp.badgeImage };
-  obj.children = jsx(FastImageDefault, { source: _modDef17137, style: tmp.badgeImage });
+  const obj2 = { source: _modDef17140, style: tmp.badgeImage };
+  obj.children = jsx(FastImageDefault, { source: _modDef17140, style: tmp.badgeImage });
   return <View style={null} pointerEvents="none">{null}</View>;
 });

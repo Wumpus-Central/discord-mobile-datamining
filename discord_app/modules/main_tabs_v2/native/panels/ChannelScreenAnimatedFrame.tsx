@@ -1,10 +1,10 @@
-// === Module 18404: ChannelScreenAnimatedFrame ===
+// === Module 18408: ChannelScreenAnimatedFrame ===
 
-// Module 18404 (ChannelScreenAnimatedFrame)
+// Module 18408 (ChannelScreenAnimatedFrame)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import _mod1660 from "module_1660" /* 1660 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9184 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1660 = _mod1660;

@@ -1,8 +1,8 @@
-// === Module 15512: GuildBadgeFrog ===
+// === Module 15514: GuildBadgeFrog ===
 
-// Module 15512 (GuildBadgeFrog)
+// Module 15514 (GuildBadgeFrog)
 import inlineStyles from "inlineStyles" /* 8181 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15488 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15490 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

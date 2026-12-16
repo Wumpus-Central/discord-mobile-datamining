@@ -1,6 +1,6 @@
-// === Module 11563: ImageCarousel ===
+// === Module 11565: ImageCarousel ===
 
-// Module 11563 (ImageCarousel)
+// Module 11565 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -16,13 +16,13 @@ import Pressables from "Pressables" /* 6936 */;
 import EyeIcon from "EyeIcon" /* 7056 */;
 import _modDef7391 from "module_7391" /* 7391 */;
 import PlayIcon from "PlayIcon" /* 8038 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10853 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11113 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11565 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11570 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11571 */;
-import _modDef11609 from "module_11609" /* 11609 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10067 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10855 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11115 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11567 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11572 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11573 */;
+import _modDef11611 from "module_11611" /* 11611 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
 
@@ -388,7 +388,7 @@ class ImageCarouselRow {
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const DraftType = fn(8354).DraftType;
-const ImageCarouselConstants = fn(11564);
+const ImageCarouselConstants = fn(11566);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

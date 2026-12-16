@@ -1,18 +1,18 @@
-// === Module 20212: ActivityPanelPIPView ===
+// === Module 20217: ActivityPanelPIPView ===
 
-// Module 20212 (ActivityPanelPIPView)
+// Module 20217 (ActivityPanelPIPView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import _modDef1660 from "module_1660" /* 1660 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11771 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14426 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20210 */;
-import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20215 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11773 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14428 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20215 */;
+import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 20220 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14478 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14480 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 
@@ -332,10 +332,10 @@ const View = fn(17).View;
 const ActivityPanelConstants = fn(5503);
 const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
 ({ ActivityPanelModes: closure_10, ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_11, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_12, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: map1 } = ActivityPanelConstants);
-let closure_14 = fn(20051).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_14 = fn(20056).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 let ThemeTypes = fn(1071).ThemeTypes;
-const PIP_WINDOW_OFFSET = fn(11768).PIP_WINDOW_OFFSET;
-const ActivityLayoutMode = fn(12410).ActivityLayoutMode;
+const PIP_WINDOW_OFFSET = fn(11770).PIP_WINDOW_OFFSET;
+const ActivityLayoutMode = fn(12412).ActivityLayoutMode;
 let jsx = fn(21).jsx;
 let closure_19 = { duration: 300 };
 const native = fn(1189);

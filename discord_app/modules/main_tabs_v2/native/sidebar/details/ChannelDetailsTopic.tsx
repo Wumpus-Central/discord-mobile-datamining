@@ -1,6 +1,6 @@
-// === Module 19845: ChannelDetailsTopic ===
+// === Module 19850: ChannelDetailsTopic ===
 
-// Module 19845 (ChannelDetailsTopic)
+// Module 19850 (ChannelDetailsTopic)
 import _modDef1660 from "module_1660" /* 1660 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import ChannelUtils from "ChannelUtils" /* 5918 */;
@@ -274,7 +274,7 @@ function GroupDMChannelDetailsTopic(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const ChannelDetailsConstants = fn(10762);
+const ChannelDetailsConstants = fn(10764);
 ({ CHANNEL_TOPIC_LINE_CLAMP: closure_8, SPRING_CHANNEL_DETAILS: closure_9 } = ChannelDetailsConstants);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);

@@ -1,12 +1,12 @@
-// === Module 10880: FavoritesHooks ===
+// === Module 10882: FavoritesHooks ===
 
-// Module 10880 (FavoritesHooks)
+// Module 10882 (FavoritesHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2115 */;
 import FavoritesUtils from "FavoritesUtils" /* 5519 */;
-import FavoritesLimits from "FavoritesLimits" /* 10881 */;
+import FavoritesLimits from "FavoritesLimits" /* 10883 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import UserStore from "UserStore" /* 1390 */;
 import FavoriteStore from "FavoriteStore" /* 5517 */;

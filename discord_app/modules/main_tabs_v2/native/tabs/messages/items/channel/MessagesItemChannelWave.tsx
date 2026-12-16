@@ -1,6 +1,6 @@
-// === Module 18442: MessagesItemChannelWave ===
+// === Module 18446: MessagesItemChannelWave ===
 
-// Module 18442 (MessagesItemChannelWave)
+// Module 18446 (MessagesItemChannelWave)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;

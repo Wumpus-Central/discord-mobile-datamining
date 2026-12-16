@@ -1,6 +1,6 @@
-// === Module 17973: ClipboardCopyInput ===
+// === Module 17976: ClipboardCopyInput ===
 
-// Module 17973 (ClipboardCopyInput)
+// Module 17976 (ClipboardCopyInput)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2125 */;

@@ -1,9 +1,9 @@
-// === Module 15900: useEntryActivityAndApplication ===
+// === Module 15902: useEntryActivityAndApplication ===
 
-// Module 15900 (useEntryActivityAndApplication)
+// Module 15902 (useEntryActivityAndApplication)
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 15748 */;
+import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 15750 */;
 
 const require = globalThis.__r;
 

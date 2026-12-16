@@ -1,11 +1,11 @@
-// === Module 10917: requestConjureDevicePermissions ===
+// === Module 10919: requestConjureDevicePermissions ===
 
-// Module 10917 (requestConjureDevicePermissions)
+// Module 10919 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import FramesStore from "FramesStore" /* 5500 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10918 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10920 */;
 
 const require = fn;
 let closure_10 = async function _requestConjureDevicePermissions(arg0) {
@@ -134,7 +134,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
           };
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

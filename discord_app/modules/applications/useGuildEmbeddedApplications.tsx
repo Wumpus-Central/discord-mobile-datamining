@@ -1,6 +1,6 @@
-// === Module 9292: useGuildEmbeddedApplications ===
+// === Module 9294: useGuildEmbeddedApplications ===
 
-// Module 9292 (useGuildEmbeddedApplications)
+// Module 9294 (useGuildEmbeddedApplications)
 import DurationsDefault from "Durations" /* 1088 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

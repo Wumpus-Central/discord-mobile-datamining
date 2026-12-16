@@ -1,6 +1,6 @@
-// === Module 16741: UserProfileWidgetEditingHeader ===
+// === Module 16744: UserProfileWidgetEditingHeader ===
 
-// Module 16741 (UserProfileWidgetEditingHeader)
+// Module 16744 (UserProfileWidgetEditingHeader)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
@@ -31,24 +31,24 @@ export default function UserProfileWidgetEditingHeader() {
   obj4.children = intl.string(stateFromStores(1114).t.OYlggR);
   const items1 = [closure_7(stateFromStores(5831).Heading, obj4), , ];
   const obj5 = { size: "sm", variant: "secondary", icon: null, text: null, onPress: null };
-  let obj2 = stateFromStores(15207);
-  obj5.icon = closure_7(stateFromStores(9648).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
+  let obj2 = stateFromStores(15209);
+  obj5.icon = closure_7(stateFromStores(9650).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
   const intl2 = stateFromStores(1114).intl;
   obj5.text = intl2.string(stateFromStores(1114).t["lBG2s/"]);
   obj5.onPress = function onPress() {
     const result = UserProfileAnalyticsUtils.trackUserProfileEditAction({ userId: stateFromStores, action: constants.PRESS_ADD_WIDGET });
     const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16015, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16017, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
   };
   items1[1] = closure_7(stateFromStores(5845).Button, obj5);
   const obj7 = { ref, size: "sm", variant: "secondary", icon: null, accessibilityLabel: null, disabled: null, onPress: null };
   const obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
-  obj7.icon = closure_7(stateFromStores(13285).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
+  obj7.icon = closure_7(stateFromStores(13287).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
   const intl3 = stateFromStores(1114).intl;
   obj7.accessibilityLabel = intl3.string(stateFromStores(1114).t.tm1WHd);
   obj7.disabled = obj2.useBoardWidgets(stateFromStores).length < 2;
   obj7.onPress = function onPress() {
-    return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16742, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", { returnFocusRef: ref });
+    return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16745, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", { returnFocusRef: ref });
   };
   items1[2] = closure_7(stateFromStores(8178).IconButton, obj7);
   obj3.children = items1;

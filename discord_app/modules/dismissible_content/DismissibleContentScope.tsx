@@ -1,6 +1,6 @@
-// === Module 9800: DismissibleContentScope ===
+// === Module 9802: DismissibleContentScope ===
 
-// Module 9800 (DismissibleContentScope)
+// Module 9802 (DismissibleContentScope)
 import LoggerDefault from "Logger" /* 3 */;
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5153 */;
 

@@ -1,14 +1,14 @@
-// === Module 15131: UserProfileAddGameCoverButton ===
+// === Module 15133: UserProfileAddGameCoverButton ===
 
-// Module 15131 (UserProfileAddGameCoverButton)
+// Module 15133 (UserProfileAddGameCoverButton)
 import nativeDefault from "native" /* 575 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15081 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15083 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
-const obj2 = { button: { aspectRatio: fn(15076).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15076).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" } };
+const obj2 = { button: { aspectRatio: fn(15078).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15078).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileAddGameCoverButton.tsx");
@@ -31,7 +31,7 @@ export default function UserProfileAddGameCoverButton(ref) {
   items = [closure_4().button, { width: ref.coverWidth }];
   obj.style = items;
   const tmp = closure_4();
-  obj.children = jsx(ref(10151).PlusLargeIcon, { size: "md", color: widgetType(575).colors.ICON_MUTED });
+  obj.children = jsx(ref(10153).PlusLargeIcon, { size: "md", color: widgetType(575).colors.ICON_MUTED });
   return jsx(ref(6936).PressableOpacity, {
     ref,
     onPress() {

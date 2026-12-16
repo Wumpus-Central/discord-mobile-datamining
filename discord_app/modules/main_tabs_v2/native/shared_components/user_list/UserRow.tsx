@@ -1,6 +1,6 @@
-// === Module 10701: UserRow ===
+// === Module 10703: UserRow ===
 
-// Module 10701 (UserRow)
+// Module 10703 (UserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,20 +15,20 @@ import ChatIcon from "ChatIcon" /* 6866 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6950 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9192 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9902 */;
-import BoostGemIcon from "BoostGemIcon" /* 10221 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10703 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10704 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10708 */;
-import ActionButtonDefault from "ActionButton" /* 10729 */;
-import XLargeIcon from "XLargeIcon" /* 10730 */;
-import CrownIcon from "CrownIcon" /* 10733 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9194 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9904 */;
+import BoostGemIcon from "BoostGemIcon" /* 10223 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10705 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10706 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10710 */;
+import ActionButtonDefault from "ActionButton" /* 10731 */;
+import XLargeIcon from "XLargeIcon" /* 10732 */;
+import CrownIcon from "CrownIcon" /* 10735 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9901 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9903 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -197,7 +197,7 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(9104).UserRowModes;
+const UserRowModes = fn(9106).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);

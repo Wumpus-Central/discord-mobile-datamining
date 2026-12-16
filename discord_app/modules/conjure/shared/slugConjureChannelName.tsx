@@ -1,6 +1,6 @@
-// === Module 19196: slugConjureChannelName ===
+// === Module 19201: slugConjureChannelName ===
 
-// Module 19196 (slugConjureChannelName)
+// Module 19201 (slugConjureChannelName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/shared/slugConjureChannelName.tsx");

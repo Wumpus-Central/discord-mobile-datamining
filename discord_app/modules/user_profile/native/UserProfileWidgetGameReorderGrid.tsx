@@ -1,12 +1,12 @@
-// === Module 15130: UserProfileWidgetGameReorderGrid ===
+// === Module 15132: UserProfileWidgetGameReorderGrid ===
 
-// Module 15130 (UserProfileWidgetGameReorderGrid)
+// Module 15132 (UserProfileWidgetGameReorderGrid)
 import util from "util" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import timingPresets from "timingPresets" /* 6766 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15102 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15104 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1660 = _mod1660;
@@ -320,7 +320,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
     }
   }, items);
   const obj2 = gameIds(1660);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15121)(scrollRef));
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15123)(scrollRef));
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

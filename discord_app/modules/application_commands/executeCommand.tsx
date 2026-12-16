@@ -1,6 +1,6 @@
-// === Module 11342: executeCommand ===
+// === Module 11344: executeCommand ===
 
-// Module 11342 (executeCommand)
+// Module 11344 (executeCommand)
 import MessageQueue from "MessageQueue" /* 6635 */;
 import UploadUtils from "UploadUtils" /* 6641 */;
 import FileUtils from "FileUtils" /* 6647 */;
@@ -8,10 +8,10 @@ import UploadLimits from "UploadLimits" /* 6676 */;
 import UserActionCreatorsAll from "UserActionCreators" /* 7933 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
 import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8763 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11349 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11351 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11343 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11345 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
@@ -105,7 +105,7 @@ let closure_21 = async function _executeCommand(arg0) {
             closure_139_36 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === tmp4) {
@@ -769,8 +769,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce: null, attachments: null, maxSizeCallback: null, analytics_location: null, sectionName: null, source: null };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(10904).createNonce();
-      let obj2 = onMessageSuccess(10904);
+      nonce = onMessageSuccess(10906).createNonce();
+      let obj2 = onMessageSuccess(10906);
     }
     message.nonce = nonce;
     message.attachments = attachments;

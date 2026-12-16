@@ -1,20 +1,20 @@
-// === Module 13842: AppleIllocon ===
+// === Module 13844: AppleIllocon ===
 
-// Module 13842 (AppleIllocon)
+// Module 13844 (AppleIllocon)
 import FastImageDefault from "FastImage" /* 6027 */;
 import assetHelpers from "assetHelpers" /* 7027 */;
-import _modDef13843 from "module_13843" /* 13843 */;
-import _modDef13844 from "module_13844" /* 13844 */;
 import _modDef13845 from "module_13845" /* 13845 */;
+import _modDef13846 from "module_13846" /* 13846 */;
+import _modDef13847 from "module_13847" /* 13847 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13843 }, 3: null };
-const obj2 = { uri: _modDef13843 };
-obj[2] = { uri: _modDef13844 };
-const obj3 = { uri: _modDef13844 };
-obj[3] = { uri: _modDef13845 };
+let obj = { 1: null, 2: { uri: _modDef13845 }, 3: null };
+const obj2 = { uri: _modDef13845 };
+obj[2] = { uri: _modDef13846 };
+const obj3 = { uri: _modDef13846 };
+obj[3] = { uri: _modDef13847 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppleIllocon.native.tsx");
 

@@ -1,12 +1,12 @@
-// === Module 21140: GuildRoleSubscriptionBenefitPreview ===
+// === Module 21145: GuildRoleSubscriptionBenefitPreview ===
 
-// Module 21140 (GuildRoleSubscriptionBenefitPreview)
+// Module 21145 (GuildRoleSubscriptionBenefitPreview)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7790 */;
-import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17502 */;
-import EmojiIconDefault from "EmojiIcon" /* 17511 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17514 */;
+import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17505 */;
+import EmojiIconDefault from "EmojiIcon" /* 17514 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17517 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,7 +84,7 @@ function EmojiBenefitRow(benefit) {
   return timestampProducer(BaseBenefitRow, obj);
 }
 const View = fn(17).View;
-const constants = fn(17475).GuildRoleSubscriptionBenefitTypes;
+const constants = fn(17478).GuildRoleSubscriptionBenefitTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5310);

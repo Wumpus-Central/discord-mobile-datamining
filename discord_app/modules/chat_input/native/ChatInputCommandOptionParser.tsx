@@ -1,12 +1,12 @@
-// === Module 12590: ChatInputCommandOptionParser ===
+// === Module 12592: ChatInputCommandOptionParser ===
 
-// Module 12590 (ChatInputCommandOptionParser)
+// Module 12592 (ChatInputCommandOptionParser)
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2159 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import _modDef8296 from "module_8296" /* 8296 */;
-import ChatInputParser from "ChatInputParser" /* 12591 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12592 */;
+import ChatInputParser from "ChatInputParser" /* 12593 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12594 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import EmojiStore from "EmojiStore" /* 6188 */;

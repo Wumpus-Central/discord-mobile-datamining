@@ -1,6 +1,6 @@
-// === Module 13533: VoicePanelDockRim ===
+// === Module 13535: VoicePanelDockRim ===
 
-// Module 13533 (VoicePanelDockRim)
+// Module 13535 (VoicePanelDockRim)
 import nativeDefault from "native" /* 575 */;
 import _modDef1660 from "module_1660" /* 1660 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
@@ -47,6 +47,6 @@ export default noop.memo(function VoicePanelDockRim(style) {
   const items3 = [tmp.rim, style.style, animatedStyle];
   obj3.style = items3;
   const obj4 = { style: StyleSheet.absoluteFill, children: jsx(LinearGradientDefault, { style: StyleSheet.absoluteFill, colors: memo, locations: [0.08, 0.14, 0.27, 0.33, 0.67, 0.73, 0.86, 0.92], start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 } }) };
-  obj3.children = jsx(tmp2(13534).VoicePanelDockRimLevel, { style: StyleSheet.absoluteFill, children: jsx(LinearGradientDefault, { style: StyleSheet.absoluteFill, colors: memo, locations: [0.08, 0.14, 0.27, 0.33, 0.67, 0.73, 0.86, 0.92], start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 } }) });
+  obj3.children = jsx(tmp2(13536).VoicePanelDockRimLevel, { style: StyleSheet.absoluteFill, children: jsx(LinearGradientDefault, { style: StyleSheet.absoluteFill, colors: memo, locations: [0.08, 0.14, 0.27, 0.33, 0.67, 0.73, 0.86, 0.92], start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 } }) });
   return jsx(_modDef1660.View, { style: null, pointerEvents: "none", children: null });
 });

@@ -1,6 +1,6 @@
-// === Module 9995: activityLaunchErrorUtils ===
+// === Module 9997: activityLaunchErrorUtils ===
 
-// Module 9995 (activityLaunchErrorUtils)
+// Module 9997 (activityLaunchErrorUtils)
 import util from "util" /* 1114 */;
 import _modDef5059 from "module_5059" /* 5059 */;
 import UserSettings from "UserSettings" /* 5138 */;
@@ -8,10 +8,10 @@ import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6246 *
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6753 */;
 import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7911 */;
 import InteractionUtils from "InteractionUtils" /* 8762 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9997 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9999 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9996 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9998 */;
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5506 */;
 
 require = fn;

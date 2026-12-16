@@ -1,6 +1,6 @@
-// === Module 19859: FriendsScreen ===
+// === Module 19864: FriendsScreen ===
 
-// Module 19859 (FriendsScreen)
+// Module 19864 (FriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
@@ -8,11 +8,11 @@ import components_Button_Button from "components/Button/Button" /* 5845 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
 import SendMessageIcon from "SendMessageIcon" /* 6038 */;
 import TableRow from "TableRow" /* 6927 */;
-import NoResultsDefault from "NoResults" /* 12065 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17351 */;
-import _modDef19028 from "module_19028" /* 19028 */;
+import NoResultsDefault from "NoResults" /* 12067 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17354 */;
+import _modDef19033 from "module_19033" /* 19033 */;
 import noop from "module_19" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9901 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ export default function FriendsScreen() {
     }
     items = [];
     if (tmp2) {
-      const obj = { icon: _modDef19028, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
+      const obj = { icon: _modDef19033, IconComponent: SendMessageIcon.SendMessageIcon, iconVariant: "default", label: null, subLabel: null, onPress: null };
       const intl = util.intl;
       obj.label = intl.string(util.t.fyA115);
       const intl2 = util.intl;
@@ -123,7 +123,7 @@ export default function FriendsScreen() {
       let v1IEawz = require;
       let obj9 = dependencyMap;
       let obj7 = { start: true, end: true, icon: null, trailing: null, label: null, subLabel: null, onPress: null };
-      const obj8 = { source: _modDef19028 };
+      const obj8 = { source: _modDef19033 };
       obj7.icon = metroImportDefault(TableRow.TableRow.Icon, obj8);
       obj7.trailing = metroImportDefault(TableRow.TableRow.Arrow, {});
       const intl5 = util.intl;

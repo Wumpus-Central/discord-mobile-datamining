@@ -1,12 +1,12 @@
-// === Module 19110: useNotificationPermissionPrompt ===
+// === Module 19115: useNotificationPermissionPrompt ===
 
-// Module 19110 (useNotificationPermissionPrompt)
-import NotificationUtilsDefault from "NotificationUtils" /* 13514 */;
+// Module 19115 (useNotificationPermissionPrompt)
+import NotificationUtilsDefault from "NotificationUtils" /* 13516 */;
 import noop from "module_19" /* 19 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5155 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13501 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13503 */;
 
 const require = fn;
 const size = fn(2);
@@ -32,7 +32,7 @@ export default function useNotificationPermissionPrompt() {
     }
   }, items2);
   const obj2 = stateFromStores(504);
-  const guildOpenNudge = stateFromStores(19111).useGuildOpenNudge();
-  const obj3 = stateFromStores(19111);
-  const postCallDisconnectNudge = stateFromStores(19113).usePostCallDisconnectNudge();
+  const guildOpenNudge = stateFromStores(19116).useGuildOpenNudge();
+  const obj3 = stateFromStores(19116);
+  const postCallDisconnectNudge = stateFromStores(19118).usePostCallDisconnectNudge();
 };

@@ -1,6 +1,6 @@
-// === Module 10724: isListeningOnSpotify ===
+// === Module 10726: isListeningOnSpotify ===
 
-// Module 10724 (isListeningOnSpotify)
+// Module 10726 (isListeningOnSpotify)
 import Constants from "Constants" /* 1071 */;
 import ActivityTypes from "ActivityTypes" /* 5693 */;
 import PlatformsDefault from "Platforms" /* 7548 */;

@@ -5,7 +5,7 @@ import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import configure from "configure" /* 1485 */;
 import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5718 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9909 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9911 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6141 */;

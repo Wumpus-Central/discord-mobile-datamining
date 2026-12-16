@@ -1,13 +1,13 @@
-// === Module 17469: launchPlayable ===
+// === Module 17472: launchPlayable ===
 
-// Module 17469 (launchPlayable)
+// Module 17472 (launchPlayable)
 import LoggerDefault from "Logger" /* 3 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import FramesStore from "FramesStore" /* 5500 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PlayableStore from "PlayableStore" /* 17324 */;
+import PlayableStore from "PlayableStore" /* 17327 */;
 
 require = fn;
 let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
@@ -143,14 +143,14 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           closure_0(7921).leaveFrame(frame.id);
                           const obj5 = closure_0(7921);
                         }
-                        closure_129_5.id = closure_0(17470).recordPlayableLaunch(closure_129_0, closure_129_2);
-                        const obj6 = closure_0(17470);
+                        closure_129_5.id = closure_0(17473).recordPlayableLaunch(closure_129_0, closure_129_2);
+                        const obj6 = closure_0(17473);
                         const obj13 = { applicationId: closure_129_0.applicationId, surface, analyticsContext: null };
                         const obj14 = { isStart: true, analyticsLocations: closure_129_1 };
                         obj13.analyticsContext = obj14;
-                        closure_128_1 = tmp3(9990).launchFrame(obj13);
-                        const obj7 = tmp3(9990);
-                        tmp3(9990).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
+                        closure_128_1 = tmp3(9992).launchFrame(obj13);
+                        const obj7 = tmp3(9992);
+                        tmp3(9992).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
                         dependencyMap = 1;
                         c3 = 3;
                         c4 = 1;
@@ -161,7 +161,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                         const error = new Error("Application cannot launch a contextless frame");
                         throw error;
                       }
-                      obj4 = closure_0(13273);
+                      obj4 = closure_0(13275);
                     }
                   } catch (tmp69) {
                     if (tmp4 === dependencyMap) {
@@ -188,8 +188,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 isPendingLaunchResult = c7.isPendingLaunch(closure_1_5.id);
               }
               if (isPendingLaunchResult) {
-                const result = closure_0(17470).completePlayableLaunch(closure_1_5.id, { success: false });
-                const obj = closure_0(17470);
+                const result = closure_0(17473).completePlayableLaunch(closure_1_5.id, { success: false });
+                const obj = closure_0(17473);
               }
               closure_1_5.id = null;
               let tmp7 = null != c6;

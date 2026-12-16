@@ -1,9 +1,9 @@
-// === Module 19323: conjureArchiveRequests ===
+// === Module 19266: conjureArchiveRequests ===
 
-// Module 19323 (conjureArchiveRequests)
+// Module 19266 (conjureArchiveRequests)
 import util from "util" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15288 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15290 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

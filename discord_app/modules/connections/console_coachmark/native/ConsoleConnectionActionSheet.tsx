@@ -1,6 +1,6 @@
-// === Module 19896: ConsoleConnectionActionSheet ===
+// === Module 19901: ConsoleConnectionActionSheet ===
 
-// Module 19896 (ConsoleConnectionActionSheet)
+// Module 19901 (ConsoleConnectionActionSheet)
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import TableRow from "TableRow" /* 6927 */;
@@ -10,8 +10,8 @@ import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
 import ActionSheet from "ActionSheet" /* 7779 */;
 import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7988 */;
 import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8023 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9512 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9669 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9514 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9671 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,7 +26,7 @@ function connectXbox() {
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let items = [fn(19897).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
+let items = [fn(19902).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/native/ConsoleConnectionActionSheet.tsx");
 

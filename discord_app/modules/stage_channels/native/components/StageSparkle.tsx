@@ -1,17 +1,17 @@
-// === Module 9373: StageSparkle ===
+// === Module 9375: StageSparkle ===
 
-// Module 9373 (StageSparkle)
+// Module 9375 (StageSparkle)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5370 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import _modDef9374 from "module_9374" /* 9374 */;
+import _modDef9376 from "module_9376" /* 9376 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function StageSparkleInner(style) {
   ({ IconComponent, icon } = style);
   if (icon === undefined) {
-    icon = _modDef9374;
+    icon = _modDef9376;
   }
   const tmp3 = closure_6();
   const obj = { style: null, children: null };
@@ -29,7 +29,7 @@ function StageSparkleInner(style) {
   }
   obj2.children = tmp6Result;
   const items1 = [React4(View, obj2), ];
-  const obj5 = { style: tmp3.sparkles, source: tmp10(9375) };
+  const obj5 = { style: tmp3.sparkles, source: tmp10(9377) };
   items1[1] = React4(tmp10(6027), obj5);
   obj.children = items1;
   return hasOwnProperty(View, obj);

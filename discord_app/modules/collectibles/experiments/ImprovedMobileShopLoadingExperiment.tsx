@@ -1,6 +1,6 @@
-// === Module 9645: ImprovedMobileShopLoadingExperiment ===
+// === Module 9647: ImprovedMobileShopLoadingExperiment ===
 
-// Module 9645 (ImprovedMobileShopLoadingExperiment)
+// Module 9647 (ImprovedMobileShopLoadingExperiment)
 import noop from "module_19" /* 19 */;
 
 const ApexExperiment = fn(1454);

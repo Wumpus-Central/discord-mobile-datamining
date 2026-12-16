@@ -1,7 +1,7 @@
-// === Module 20554: HolidayEventsConfig ===
+// === Module 20559: HolidayEventsConfig ===
 
-// Module 20554 (HolidayEventsConfig)
-import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20555 */;
+// Module 20559 (HolidayEventsConfig)
+import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20560 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/holidays/HolidayEventsConfig.tsx");
@@ -17,7 +17,7 @@ export default {
   startTimeMs: 1797267600000,
   endTimeMs: 1799082000000,
   isDesktopOnly: true,
-  soundpack: fn(11029).Soundpacks.WINTER_HOLIDAY,
+  soundpack: fn(11031).Soundpacks.WINTER_HOLIDAY,
   soundpackLabel: fn(1114).t.Z5OQNp,
   coachmarkDismissibleContent: fn(5146).DismissibleContent.HOLIDAY_COACHMARK_WINTER_2026
 };

@@ -143,7 +143,7 @@ let closure_12 = async function _httpGetWithCountryCodeQuery(arg0) {
           closure_132_5 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

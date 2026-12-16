@@ -1,6 +1,6 @@
-// === Module 16053: WishlistCountdownExperiment ===
+// === Module 16055: WishlistCountdownExperiment ===
 
-// Module 16053 (WishlistCountdownExperiment)
+// Module 16055 (WishlistCountdownExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
