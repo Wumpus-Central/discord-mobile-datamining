@@ -9,7 +9,7 @@ import EmbeddedActivitiesStore from "../activities/EmbeddedActivitiesStore.tsx";
 import CollectiblesMarketingsStore from "../collectibles/CollectiblesMarketingsStore.tsx";
 
 require = fn;
-let closure_4 = fn(1391).HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
+let closure_4 = fn(1392).HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/dismissible_content/VersionedDismissibleContentUtils.tsx");
 

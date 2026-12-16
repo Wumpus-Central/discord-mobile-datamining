@@ -16,9 +16,9 @@ function ForLaterModalContent(type) {
   const tmp = closure_6();
   const intl = require("util").intl;
   if (type === require("SavedMessagesTypes").SavedMessageSortTypes.REMINDER) {
-    let aUXxzT = tmp4(1113).t.aUXxzT;
+    let aUXxzT = tmp4(1114).t.aUXxzT;
   } else {
-    aUXxzT = tmp4(1113).t["2pAkDA"];
+    aUXxzT = tmp4(1114).t["2pAkDA"];
   }
   const stringResult = intl.string(aUXxzT);
   _require = stringResult;
@@ -48,7 +48,7 @@ function ForLaterModalContent(type) {
     headerRightContainer: obj2.headerRightContainerStyle,
     header: obj2.headerStyle,
   } = tmp);
-  items = [closure_4(require("../../../../_runtime/metro/06956__.js").Header, obj3)];
+  items = [closure_4(require("../../../../_runtime/metro/06962__.js").Header, obj3)];
   const obj4 = { type, onClose: null };
   const tmp4Result2 = require("NavigatorHeader");
   obj4.onClose = ModalActionCreatorsDefault.pop;
@@ -59,7 +59,7 @@ function ForLaterModalContent(type) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: { flex: 1 },
   modal: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, height: "100%" },

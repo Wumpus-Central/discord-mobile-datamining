@@ -1,5 +1,5 @@
 // discord_app/modules/activities/panel/native/InviteActivityButton.tsx
-import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import getCurrentUserPresenceActivityDefault from "../../utils/getCurrentUserPresenceActivity.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -26,12 +26,12 @@ export default noop.memo(function InviteActivityButton(applicationId) {
       onPress() {
         const obj = ActionSheetActionCreatorsDefault;
         obj.openLazy(
-          asyncRequireImpl(20201, dependencyMap.paths),
+          asyncRequireImpl(20221, dependencyMap.paths),
           "ActivityInviteSheet-" + stateFromStores.session_id,
           { activity: stateFromStores },
         );
       },
-      icon: stateFromStores(10969),
+      icon: stateFromStores(10975),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",
@@ -39,20 +39,20 @@ export default noop.memo(function InviteActivityButton(applicationId) {
       shrink: true,
       maxFontSizeMultiplier: 1,
     };
-    const intl = tmp(1113).intl;
-    obj2.text = intl.string(tmp(1113).t["OzOM/q"]);
-    const intl2 = tmp(1113).intl;
-    obj2.accessibilityLabel = intl2.string(tmp(1113).t["OzOM/q"]);
-    tmp4 = jsx(tmp(5840).Button, {
+    const intl = tmp(1114).intl;
+    obj2.text = intl.string(tmp(1114).t["OzOM/q"]);
+    const intl2 = tmp(1114).intl;
+    obj2.accessibilityLabel = intl2.string(tmp(1114).t["OzOM/q"]);
+    tmp4 = jsx(tmp(5845).Button, {
       onPress() {
         const obj = ActionSheetActionCreatorsDefault;
         obj.openLazy(
-          asyncRequireImpl(20201, dependencyMap.paths),
+          asyncRequireImpl(20221, dependencyMap.paths),
           "ActivityInviteSheet-" + stateFromStores.session_id,
           { activity: stateFromStores },
         );
       },
-      icon: stateFromStores(10969),
+      icon: stateFromStores(10975),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",

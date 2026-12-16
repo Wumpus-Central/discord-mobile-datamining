@@ -1,10 +1,10 @@
 // discord_app/modules/video_calls/native/ChannelCallLifecycleStore.tsx
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
-import _modDef1346 from "../../../../_runtime/metro/01346__.js";
+import _modDef1347 from "../../../../_runtime/metro/01347__.js";
 import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";
 
-const VoiceCallOverlayType = fn(9997).VoiceCallOverlayType;
+const VoiceCallOverlayType = fn(10003).VoiceCallOverlayType;
 let c4 = false;
 let c5 = false;
 let c6 = false;
@@ -12,24 +12,24 @@ let visible = false;
 let obj = {};
 let size = {
   x: "t",
-  y: "Symbol",
-  width: "y",
-  height: "JSON",
-  screenOrientation: fn(9053).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: true,
-  isInitialized: null,
-  isVisible: null,
+  y: "String",
+  width: "unicodeVersion",
+  height: "fork",
+  screenOrientation: fn(9059).OrientationType.PORTRAIT,
+  hasUserInteractedSinceOrientationChange: "<string:171798692>",
+  isInitialized: "<string:1069589463>",
+  isVisible: "shouldFetchPreview",
 };
 obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
-  y: "Symbol",
-  width: "y",
-  height: "JSON",
-  screenOrientation: fn(9053).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: true,
-  isInitialized: null,
-  isVisible: null,
+  y: "String",
+  width: "unicodeVersion",
+  height: "fork",
+  screenOrientation: fn(9059).OrientationType.PORTRAIT,
+  hasUserInteractedSinceOrientationChange: "<string:171798692>",
+  isInitialized: "<string:1069589463>",
+  isVisible: "shouldFetchPreview",
 };
 obj[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;

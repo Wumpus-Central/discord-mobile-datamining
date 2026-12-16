@@ -2,7 +2,7 @@
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import discord_common_shallowEqualDefault from "../../../discord_common/js/packages/shallow-equal/shallowEqual.tsx";
 import ReactBatchUpdates from "../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import identity from "../../../_runtime/metro/01260__.js";
+import identity from "../../../_runtime/metro/01261__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;

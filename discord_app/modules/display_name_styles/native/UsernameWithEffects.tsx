@@ -13,15 +13,15 @@ get_ActivityIndicator = fn(17);
   PixelRatio: closure_6,
   StyleSheet: metroImportDefault,
 } = get_ActivityIndicator);
-const MIN_PRISM_GRADIENT_WIDTH = fn(1398).MIN_PRISM_GRADIENT_WIDTH;
+const MIN_PRISM_GRADIENT_WIDTH = fn(1399).MIN_PRISM_GRADIENT_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const dependencyMap = {
-  [fn(1400).DisplayNameEffect.NEON]: 1,
-  [fn(1400).DisplayNameEffect.TOON]: 1.6,
-  [fn(1400).DisplayNameEffect.POP]: 1.2,
+  [fn(1401).DisplayNameEffect.NEON]: 1,
+  [fn(1401).DisplayNameEffect.TOON]: 1.6,
+  [fn(1401).DisplayNameEffect.POP]: 1.2,
 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_12 = createStyles.createStyles((textShadowColor, arg1) => {
   const result = 0.04 * arg1;
   const sum = 4 + 0.12 * arg1;
@@ -121,7 +121,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10542).EffectDisplayType.STATIC;
+    STATIC = userName(10548).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -141,16 +141,16 @@ export default noop.memo(function UsernameWithEffects(userName) {
     }),
   );
   let num2;
-  const tmp6 = num2(6611)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
-  const displayNameStylesEnabled = userName(6612).useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
-  const obj = userName(6612);
-  const displayNameStylesFont = userName(9442).useDisplayNameStylesFont({
+  const tmp6 = num2(6617)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
+  const displayNameStylesEnabled = userName(6618).useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
+  const obj = userName(6618);
+  const displayNameStylesFont = userName(9448).useDisplayNameStylesFont({
     displayNameStyles: tmp6,
     ignoreDisabledStylesSetting,
   });
   let tmp10;
   if (null != displayNameStylesFont) {
-    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "t" };
+    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
     tmp10 = obj3;
   }
   let num = merged.lineClamp;
@@ -166,12 +166,12 @@ export default noop.memo(function UsernameWithEffects(userName) {
     }
     tmp11 = tmp12;
   }
-  const obj2 = userName(9442);
-  const token = userName(5817).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
-  const tmp7Result = userName(5817);
-  const token1 = userName(5817).useToken(tmp4(575).colors.WHITE);
-  const tmp7Result6 = userName(5817);
-  const displayNameStylesAccessibleColors = userName(10543).useDisplayNameStylesAccessibleColors({
+  const obj2 = userName(9448);
+  const token = userName(5822).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
+  const tmp7Result = userName(5822);
+  const token1 = userName(5822).useToken(tmp4(575).colors.WHITE);
+  const tmp7Result6 = userName(5822);
+  const displayNameStylesAccessibleColors = userName(10549).useDisplayNameStylesAccessibleColors({
     displayNameStyles: tmp6,
     backgroundColor: token,
   });
@@ -184,14 +184,14 @@ export default noop.memo(function UsernameWithEffects(userName) {
     effectId = tmp6.effectId;
   }
   if (effectId == null) {
-    effectId = tmp7(1400).DisplayNameEffect.SOLID;
+    effectId = tmp7(1401).DisplayNameEffect.SOLID;
   }
   let colorVariants = null;
   if (null != first) {
-    colorVariants = tmp7(1397).generateColorVariants(first);
-    const tmp7Result8 = tmp7(1397);
+    colorVariants = tmp7(1398).generateColorVariants(first);
+    const tmp7Result8 = tmp7(1398);
   }
-  const tmp18 = userName(5826).TextStyleSheet[merged.variant];
+  const tmp18 = userName(5831).TextStyleSheet[merged.variant];
   const flattenResult = closure_7.flatten(merged.style);
   num2 = undefined;
   if (flattenResult != null) {
@@ -246,15 +246,15 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp26Result = closure_12(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp6) {
-      if (STATIC !== tmp7(10542).EffectDisplayType.PLAIN) {
+      if (STATIC !== tmp7(10548).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           const items1 = [merged.style, tmp11];
           if (tmp7Result9.doesEffectImpactLayout(effectId)) {
             const layoutImpact = tmp26Result.layoutImpact;
           }
-          if (effectId === tmp7(1400).DisplayNameEffect.GUMMY) {
-            const tmp4Result = tmp4(10546);
-            let str3 = tmp7(5468).getNodeText(userName);
+          if (effectId === tmp7(1401).DisplayNameEffect.GUMMY) {
+            const tmp4Result = tmp4(10552);
+            let str3 = tmp7(5471).getNodeText(userName);
             if (str3 == null) {
               str3 = "";
             }
@@ -274,9 +274,9 @@ export default noop.memo(function UsernameWithEffects(userName) {
             obj5.colors = displayNameStylesAccessibleColors;
             return closure_9(tmp4Result, obj5);
           } else {
-            if (tmp7(1400).DisplayNameEffect.GRADIENT !== effectId) {
-              if (tmp7(1400).DisplayNameEffect.PRISM !== effectId) {
-                if (tmp7(1400).DisplayNameEffect.NEON === effectId) {
+            if (tmp7(1401).DisplayNameEffect.GRADIENT !== effectId) {
+              if (tmp7(1401).DisplayNameEffect.PRISM !== effectId) {
+                if (tmp7(1401).DisplayNameEffect.NEON === effectId) {
                   let neonStroke;
                   if (colorVariants != null) {
                     neonStroke = colorVariants.neonStroke;
@@ -291,7 +291,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
                   let bound = memo;
                   let items10 = items3;
                   let tmp30 = sum;
-                } else if (tmp7(1400).DisplayNameEffect.POP === effectId) {
+                } else if (tmp7(1401).DisplayNameEffect.POP === effectId) {
                   let dark2;
                   if (colorVariants != null) {
                     dark2 = colorVariants.dark2;
@@ -319,7 +319,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
                     const items5 = [items1, tmp26Result.popBackLayer];
                     obj8.style = items5;
                     obj8.children = userName;
-                    const items6 = [closure_9(tmp7(5826).Text, obj8)];
+                    const items6 = [closure_9(tmp7(5831).Text, obj8)];
                     const obj9 = {};
                     const merged3 = Object.assign(merged);
                     obj9.textStrokeWidth = sum;
@@ -331,11 +331,11 @@ export default noop.memo(function UsernameWithEffects(userName) {
                     const items7 = [items1, tmp26Result.popFrontLayer];
                     obj9.style = items7;
                     obj9.children = userName;
-                    items6[1] = closure_9(tmp7(5826).Text, obj9);
+                    items6[1] = closure_9(tmp7(5831).Text, obj9);
                     obj7.children = items6;
                     return closure_10(closure_4, obj7);
                   }
-                } else if (tmp7(1400).DisplayNameEffect.TOON === effectId) {
+                } else if (tmp7(1401).DisplayNameEffect.TOON === effectId) {
                   const items8 = [items1, tmp26Result.toon, layoutImpact];
                   const items9 = [
                     closure_5(token1),
@@ -355,7 +355,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
                   tmp30 = sum;
                   let tmp31 = items9;
                 } else {
-                  const SOLID = tmp7(1400).DisplayNameEffect.SOLID;
+                  const SOLID = tmp7(1401).DisplayNameEffect.SOLID;
                   items10 = [items1];
                   const obj10 = { color: first };
                   items10[1] = obj10;
@@ -372,19 +372,19 @@ export default noop.memo(function UsernameWithEffects(userName) {
               obj11.textStrokeWidth = tmp30;
               obj11.textStrokeColor = tmp29;
               obj11.children = userName;
-              return closure_9(tmp7(5826).Text, obj11);
+              return closure_9(tmp7(5831).Text, obj11);
             }
             const mapped = displayNameStylesAccessibleColors.map((item) => closure_1_5(item));
-            const found = mapped.filter(tmp7(1257).isNotNullish);
+            const found = mapped.filter(tmp7(1258).isNotNullish);
             let num6 = 45;
-            if (effectId === tmp7(1400).DisplayNameEffect.PRISM) {
+            if (effectId === tmp7(1401).DisplayNameEffect.PRISM) {
               num6 = 0;
             }
             bound = memo;
             items10 = items1;
             num5 = num6;
             tmp31 = found;
-            if (effectId === tmp7(1400).DisplayNameEffect.PRISM) {
+            if (effectId === tmp7(1401).DisplayNameEffect.PRISM) {
               let tmp55 = found;
               if (found.length > 0) {
                 const items11 = [];
@@ -398,7 +398,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
               num5 = num6;
             }
           }
-          tmp7Result9 = tmp7(1397);
+          tmp7Result9 = tmp7(1398);
         }
       }
       const obj12 = {};
@@ -407,14 +407,14 @@ export default noop.memo(function UsernameWithEffects(userName) {
       obj12.style = items12;
       obj12.color = defaultColor;
       obj12.children = userName;
-      return closure_9(tmp7(5826).Text, obj12);
+      return closure_9(tmp7(5831).Text, obj12);
     }
   }
   const obj13 = {};
   const merged6 = Object.assign(merged);
   obj13.color = defaultColor;
   obj13.children = userName;
-  return closure_9(userName(5826).Text, obj13);
+  return closure_9(userName(5831).Text, obj13);
 });
 export const AVERAGE_FONT_WIDTH_RATIO = 0.6;
 export function getMaxDisplayNameLineHeight(arg0) {

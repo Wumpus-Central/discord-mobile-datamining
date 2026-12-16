@@ -6,7 +6,7 @@ import GuildRecordUtils from "../../../../utils/GuildRecordUtils.tsx";
 import themes from "../../../../design/utils/shared/themes.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05853_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05858_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import utils_getDevicePixelRatioDefault from "../../../../utils/getDevicePixelRatio.web.tsx";
@@ -63,7 +63,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   colorBanner: { height: 140, width: "100%" },
@@ -135,7 +135,7 @@ export default function GuildProfileView(disableNameNavigation) {
   }
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = closure_7(guildProfile(5826).Text, obj4);
+    tmp7Result = closure_7(guildProfile(5831).Text, obj4);
   }
   const items2 = [
     tmp7Result,
@@ -147,13 +147,13 @@ export default function GuildProfileView(disableNameNavigation) {
   obj.children = items1;
   return closure_8(View, obj);
 }
-export function getBackgroundForProfile(theme, token) {
-  items = [token];
+export function getBackgroundForProfile(theme, profilePrimaryColor) {
+  items = [profilePrimaryColor];
   const obj2 = native;
   if (isThemeDarkResult) {
-    let brightenColorResult = obj2.brightenColor(token, 0.8);
+    let brightenColorResult = obj2.brightenColor(profilePrimaryColor, 0.8);
   } else {
-    brightenColorResult = obj2.darkenColor(token, 0.8);
+    brightenColorResult = obj2.darkenColor(profilePrimaryColor, 0.8);
   }
   items[1] = brightenColorResult;
   return items;

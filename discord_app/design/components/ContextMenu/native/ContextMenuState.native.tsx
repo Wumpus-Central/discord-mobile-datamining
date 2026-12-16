@@ -1,6 +1,6 @@
 // discord_app/design/components/ContextMenu/native/ContextMenuState.native.tsx
 import ReactBatchUpdates from "../../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -10,16 +10,16 @@ const module_560 = fn(560);
 const obj3 = module_560.create(() => ({ menu: null }));
 let items = [
   {
-    code: "(function updateContextMenuState_ContextMenuStateNativeTsx1(absoluteX,absoluteY,state){let[INDEX_BOUNDS_WIDTH_OFFSET,INDEX_BOUNDS_HEIGHT_OFFSET,INDEX_BOUNDS_PAGE_Y_OFFSET,INDEX_BOUNDS_PAGE_X_OFFSET,INDEX_BOUNDS_OFFSET,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;const{pan:pan,itemMeasurements:itemMeasurements,activeIndex:activeIndex}=state;pan.set(absoluteY);const bounds=itemMeasurements.get();let offset=0;while(offset<bounds.length){const width=bounds[offset+INDEX_BOUNDS_WIDTH_OFFSET];const height=bounds[offset+INDEX_BOUNDS_HEIGHT_OFFSET];const pageY=bounds[offset+INDEX_BOUNDS_PAGE_Y_OFFSET];const pageX=bounds[offset+INDEX_BOUNDS_PAGE_X_OFFSET];const lowerY=pageY;const upperY=pageY+height;const lowerX=pageX;const upperX=pageX+width;if(absoluteY>=lowerY&&absoluteY<=upperY&&absoluteX>=lowerX&&absoluteX<=upperX){const index=offset/INDEX_BOUNDS_OFFSET;if(activeIndex.get()!==index){activeIndex.set(index);scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_LIGHT);}return;}offset+=INDEX_BOUNDS_OFFSET;}activeIndex.set(-1);})",
+    code: "(function updateContextMenuState_ContextMenuStateNativeTsx1(absoluteX,absoluteY,state){let[INDEX_BOUNDS_WIDTH_OFFSET,INDEX_BOUNDS_HEIGHT_OFFSET,INDEX_BOUNDS_PAGE_Y_OFFSET,INDEX_BOUNDS_PAGE_X_OFFSET,INDEX_BOUNDS_OFFSET,scheduleOnRN,triggerHapticFeedback,HAPTIC_FEEDBACK_IMPACT_LIGHT]=this.__closure;const{pan:pan,itemMeasurements:itemMeasurements,activeIndex:activeIndex}=state;pan.set(absoluteY);const bounds=itemMeasurements.get();let offset=0;while(offset<bounds.length){const width=bounds[offset+INDEX_BOUNDS_WIDTH_OFFSET];const height=bounds[offset+INDEX_BOUNDS_HEIGHT_OFFSET];const pageY=bounds[offset+INDEX_BOUNDS_PAGE_Y_OFFSET];const pageX=bounds[offset+INDEX_BOUNDS_PAGE_X_OFFSET];const lowerY=pageY;const upperY=pageY+height;const lowerX=pageX;const upperX=pageX+width;if(absoluteY>=lowerY&&absoluteY<=upperY&&absoluteX>=lowerX&&absoluteX<=upperX){const index=offset/INDEX_BOUNDS_OFFSET;if(activeIndex.get()!==index){activeIndex.set(index);scheduleOnRN(triggerHapticFeedback,HAPTIC_FEEDBACK_IMPACT_LIGHT);}return;}offset+=INDEX_BOUNDS_OFFSET;}activeIndex.set(-1);})",
   },
   2,
   3,
   1,
   0,
   4,
-  fn(1712).scheduleOnRN,
-  fn(5737).triggerHapticFeedback,
-  fn(5737).HapticFeedbackTypes,
+  fn(1713).scheduleOnRN,
+  fn(5742).triggerHapticFeedback,
+  fn(5742).HapticFeedbackTypes.IMPACT_LIGHT,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -53,14 +53,14 @@ function updateContextMenuState(arg0, arg1, callback) {
     const result1 = num / React4;
     if (activeIndex.get() !== result1) {
       const result2 = activeIndex.set(result1);
-      hasOwnProperty(timestampProducer, constants.IMPACT_LIGHT);
+      hasOwnProperty(timestampProducer, metroImportDefault);
     }
   }
   const result3 = activeIndex.set(-1);
 }
 const items1 = [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11];
 updateContextMenuState.__closure = items1;
-updateContextMenuState.__workletHash = 7765355212136;
+updateContextMenuState.__workletHash = 6973092835685;
 updateContextMenuState.__initData = tmp3;
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/ContextMenu/native/ContextMenuState.native.tsx");
@@ -102,9 +102,9 @@ export function useIsContextMenuActive(contextMenuState) {
 }
 export { updateContextMenuState };
 export function useContextMenuState() {
-  const sharedValue = _mod1659.useSharedValue(-1);
-  const sharedValue1 = _mod1659.useSharedValue([]);
-  const sharedValue2 = _mod1659.useSharedValue(-1);
+  const sharedValue = _mod1660.useSharedValue(-1);
+  const sharedValue1 = _mod1660.useSharedValue([]);
+  const sharedValue2 = _mod1660.useSharedValue(-1);
   items = [sharedValue, sharedValue1, sharedValue2];
   return noop.useMemo(() => ({ pan: sharedValue, itemMeasurements: sharedValue1, activeIndex: sharedValue2 }), items);
 }

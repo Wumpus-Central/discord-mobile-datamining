@@ -6,13 +6,13 @@ import BrowserManager from "../../../links/native/BrowserManager.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.HNqvOh);
   },
-  parent: fn(8555).MobileUserSettings.WEB_BROWSER,
+  parent: fn(8561).MobileUserSettings.WEB_BROWSER,
   variant: "danger",
   onPress: function showClearWebBrowserDataAlert() {
     const obj2 = { key: "clear-web-browser-data", title: null, content: null, confirmText: null, onConfirm: null };
@@ -33,7 +33,7 @@ const pressable = SettingBuilders.createPressable({
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -49,7 +49,7 @@ const pressable = SettingBuilders.createPressable({
             } else {
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp4(6046).browserManagerClearWebsiteData(), done: false };
+              const obj5 = { value: tmp4(6051).browserManagerClearWebsiteData(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -61,11 +61,11 @@ const pressable = SettingBuilders.createPressable({
             return obj;
           } else {
             const obj7 = { text: null };
-            const intl = tmp4(1113).intl;
-            obj7.text = intl.string(tmp4(1113).t["zaEQz+"]);
-            v1(6017).open("web-browser-data-cleared", obj7);
+            const intl = tmp4(1114).intl;
+            obj7.text = intl.string(tmp4(1114).t["zaEQz+"]);
+            v1(6022).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp7) {
           dependencyMap = tmp;

@@ -11,8 +11,8 @@ require = fn;
 function DoubleTapEmojiEditNudgeInner(location) {
   let _location = location.location;
   const emoji = location.emoji;
-  dependencyMap = _location(1503).useAppEntryKey();
-  let obj = _location(1503);
+  dependencyMap = _location(1504).useAppEntryKey();
+  let obj = _location(1504);
   const tmp3 = DimensionsStore((arg0) => arg0.byAppEntry[closure_2].fontScale);
   items = [AccessibilityStore];
   const stateFromStores = _location(504).useStateFromStores(items, () => useReducedMotion.useReducedMotion);
@@ -50,7 +50,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -76,8 +76,8 @@ function DoubleTapEmojiEditNudgeInner(location) {
                 };
                 ({ id: obj8.emoji_id, name: obj8.emoji_name, animated: obj8.emoji_animated } = _location);
                 obj4.location = _location;
-                emoji(1258).track(constants.DOUBLE_TAP_REACT_EMOJI_UPDATED, obj4);
-                const DoubleTapReactionEmoji = _location(5130).DoubleTapReactionEmoji;
+                emoji(1259).track(constants.DOUBLE_TAP_REACT_EMOJI_UPDATED, obj4);
+                const DoubleTapReactionEmoji = _location(5138).DoubleTapReactionEmoji;
                 ({ id: obj9.emojiId, name: obj9.emojiName, animated: obj9.animated } = _location);
                 c3 = 1;
                 c4 = 1;
@@ -101,9 +101,9 @@ function DoubleTapEmojiEditNudgeInner(location) {
               return obj16;
             } else {
               const obj17 = { emoji: closure_129_0 };
-              const result = _location(11626).showDoubleTapEmojiUpdatedToast(obj17);
+              const result = _location(11632).showDoubleTapEmojiUpdatedToast(obj17);
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp12) {
             c4 = tmp;
@@ -122,12 +122,12 @@ function DoubleTapEmojiEditNudgeInner(location) {
       }
       return applyArgumentsResult;
     };
-    let result = _location(11623).openEmojiPickerActionSheet(obj2, "stack");
+    let result = _location(11629).openEmojiPickerActionSheet(obj2, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: null };
-  const intl = _location(1113).intl;
-  obj4.children = intl.string(_location(1113).t["1EUr/W"]);
-  const items3 = [closure_11(_location(5826).Text, obj4), ,];
+  const intl = _location(1114).intl;
+  obj4.children = intl.string(_location(1114).t["1EUr/W"]);
+  const items3 = [closure_11(_location(5831).Text, obj4), ,];
   const obj5 = {
     style: tmp5.doubleTapEmojiContainer,
     fastImageStyle: tmp5.doubleTapCustomEmoji,
@@ -141,24 +141,24 @@ function DoubleTapEmojiEditNudgeInner(location) {
     str = emoji.surrogates;
   }
   obj5.name = str;
-  items3[1] = closure_11(emoji(7697), obj5);
+  items3[1] = closure_11(emoji(7703), obj5);
   let obj6 = { accessibilityRole: "button", onPress: callback, hitSlop, style: tmp5.editButton, children: null };
   const obj7 = { color: "text-brand", variant: "body-sm/normal", children: null };
-  const intl2 = tmp(1113).intl;
-  obj7.children = intl2.string(_location(1113).t.bt75uw);
-  obj6.children = closure_11(_location(5826).Text, obj7);
-  items3[2] = closure_11(_location(6930).PressableOpacity, obj6);
+  const intl2 = tmp(1114).intl;
+  obj7.children = intl2.string(_location(1114).t.bt75uw);
+  obj6.children = closure_11(_location(5831).Text, obj7);
+  items3[2] = closure_11(_location(6936).PressableOpacity, obj6);
   obj3.children = items3;
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiConstants = fn(1392);
+const EmojiConstants = fn(1393);
 ({ EMOJI_URL_BASE_SIZE: closure_9, EmojiIntention: closure_10 } = EmojiConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const hitSlop = { left: 8, right: 8 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = {
     doubleTapEmojiContainer: { marginHorizontal: nativeDefault.space.PX_4 },
@@ -195,7 +195,7 @@ let result = size.fileFinishedImporting("modules/double_tap_to_react/native/Doub
 export function DoubleTapEmojiEditNudge(location) {
   const _location = location.location;
   let setting;
-  const DoubleTapReactionEmoji = setting(5130).DoubleTapReactionEmoji;
+  const DoubleTapReactionEmoji = setting(5138).DoubleTapReactionEmoji;
   setting = DoubleTapReactionEmoji.useSetting();
   items = [setting];
   const memo = noop.useMemo(() => DoubleTapToReactUtils.disambiguatedEmojiFromSettingsValue(setting), items);

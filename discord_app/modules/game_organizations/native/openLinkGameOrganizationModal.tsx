@@ -1,5 +1,5 @@
 // discord_app/modules/game_organizations/native/openLinkGameOrganizationModal.tsx
-import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import GameOrganizationsConstants from "../GameOrganizationsConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/game_organizations/native/ope
 export default function openLinkGameOrganizationModal(arg0) {
   ({ game, gameOrganizations, error } = arg0);
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(20926, dependencyMap.paths),
+    asyncRequireImpl(20946, dependencyMap.paths),
     { game, gameOrganizations, error },
     closure_3,
   );

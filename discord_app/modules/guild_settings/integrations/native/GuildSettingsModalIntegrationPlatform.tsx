@@ -29,7 +29,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   form: { paddingTop: nativeDefault.space.PX_16 },
   trailingWrapper: { flexDirection: "row", alignItems: "center" },
@@ -60,20 +60,20 @@ class IntegrationItem extends Component {
             confirmColor: null,
             isDismissable: false,
           };
-          const intl = applyArgumentsResult(1113).intl;
-          obj3.title = intl.string(applyArgumentsResult(1113).t.emx3lN);
+          const intl = applyArgumentsResult(1114).intl;
+          obj3.title = intl.string(applyArgumentsResult(1114).t.emx3lN);
           if ("youtube" === integration.type) {
-            const intl3 = applyArgumentsResult(1113).intl;
-            let stringResult = intl3.string(applyArgumentsResult(1113).t.anKQWU);
+            const intl3 = applyArgumentsResult(1114).intl;
+            let stringResult = intl3.string(applyArgumentsResult(1114).t.anKQWU);
           } else {
-            const intl2 = applyArgumentsResult(1113).intl;
-            stringResult = intl2.string(applyArgumentsResult(1113).t["BW/xtn"]);
+            const intl2 = applyArgumentsResult(1114).intl;
+            stringResult = intl2.string(applyArgumentsResult(1114).t["BW/xtn"]);
           }
           obj3.body = stringResult;
-          const intl4 = applyArgumentsResult(1113).intl;
-          obj3.confirmText = intl4.string(applyArgumentsResult(1113).t.R9GHya);
-          const intl5 = applyArgumentsResult(1113).intl;
-          obj3.cancelText = intl5.string(applyArgumentsResult(1113).t["ETE/oC"]);
+          const intl4 = applyArgumentsResult(1114).intl;
+          obj3.confirmText = intl4.string(applyArgumentsResult(1114).t.R9GHya);
+          const intl5 = applyArgumentsResult(1114).intl;
+          obj3.cancelText = intl5.string(applyArgumentsResult(1114).t["ETE/oC"]);
           obj3.onConfirm = function onConfirm() {
             return GuildSettingsActionCreatorsDefault.disableIntegration(guild.id, integration.id);
           };
@@ -199,15 +199,15 @@ const result = size.fileFinishedImporting(
 export default function GuildSettingsModalIntegrationPlatform(platformType) {
   platformType = platformType.platformType;
   const closeGuildSettings = platformType.closeGuildSettings;
-  const token = platformType(5817).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
+  const token = platformType(5822).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
   const tmp5 = closure_14();
   dependencyMap = tmp5;
-  let obj = platformType(5817);
-  const navigation = platformType(1506).useNavigation();
-  const obj2 = platformType(1506);
+  let obj = platformType(5822);
+  const navigation = platformType(1507).useNavigation();
+  const obj2 = platformType(1507);
   items = [GuildSettingsStore];
   const stateFromStores = platformType(504).useStateFromStores(items, () => GuildSettingsStore.getGuild(), []);
-  const theme = closeGuildSettings(6114)();
+  const theme = closeGuildSettings(6120)();
   const obj3 = platformType(504);
   const items1 = [GuildSettingsStore];
   const stateFromStores1 = platformType(504).useStateFromStores(
@@ -234,21 +234,21 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
       openUserSettings.openUserSettings({ screen: constants4.CONNECTIONS, isRootScreen: true });
     }
     if (constants3.YOUTUBE === platformType) {
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const obj5 = {
         connectAction: onConectTap,
-        helpdeskArticle: tmp3(2195).getArticleURL(constants2.YOUTUBE_INTEGRATION),
+        helpdeskArticle: tmp3(2196).getArticleURL(constants2.YOUTUBE_INTEGRATION),
       };
-      let formatResult = intl.format(tmp(1113).t["4OSAQ9"], obj5);
-      const tmp3Result = tmp3(2195);
+      let formatResult = intl.format(tmp(1114).t["4OSAQ9"], obj5);
+      const tmp3Result = tmp3(2196);
     } else if (tmp15.TWITCH === platformType) {
-      const intl2 = tmp(1113).intl;
+      const intl2 = tmp(1114).intl;
       const obj6 = {
         connectAction: onConectTap,
-        helpdeskArticle: tmp3(2195).getArticleURL(constants2.TWITCH_INTEGRATION),
+        helpdeskArticle: tmp3(2196).getArticleURL(constants2.TWITCH_INTEGRATION),
       };
-      formatResult = intl2.format(tmp(1113).t.ro1jEN, obj6);
-      const tmp3Result2 = tmp3(2195);
+      formatResult = intl2.format(tmp(1114).t.ro1jEN, obj6);
+      const tmp3Result2 = tmp3(2196);
     }
     const obj7 = { style: tmp5.form, contentContainerStyle: platformType.contentContainerStyle, children: null };
     const obj8 = { style: null, spacing: null, children: null };
@@ -276,10 +276,10 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     const obj10 = { children: null };
     const items3 = [mapped];
     const obj11 = { variant: "body-sm/medium", color: "text-muted", children: formatResult };
-    items3[1] = closure_11(tmp(5826).Text, obj11);
+    items3[1] = closure_11(tmp(5831).Text, obj11);
     obj8.children = items3;
-    obj7.children = closure_12(tmp(5825).Stack, obj8);
-    const items4 = [closure_11(tmp(8319).Form, obj7), closure_11(tmp(7474).NavScrim, {})];
+    obj7.children = closure_12(tmp(5830).Stack, obj8);
+    const items4 = [closure_11(tmp(8325).Form, obj7), closure_11(tmp(7480).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

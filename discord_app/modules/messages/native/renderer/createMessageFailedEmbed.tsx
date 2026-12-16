@@ -4,8 +4,8 @@ import util from "../../../../intl/index.native.tsx";
 import FileUtils from "../../../../utils/FileUtils.tsx";
 import RowGeneratorConstants from "RowGeneratorConstants.tsx";
 import renderer_EmbedUtils from "EmbedUtils.tsx";
-import _modDef8781 from "../../../../../_runtime/metro/08781__.js";
-import _modDef8782 from "../../../../../_runtime/metro/08782__.js";
+import _modDef8787 from "../../../../../_runtime/metro/08787__.js";
+import _modDef8788 from "../../../../../_runtime/metro/08788__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const MessageFailureState = RowGeneratorConstants.MessageFailureState;
@@ -29,7 +29,7 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
       obj2.failureState = MessageFailureState.UNSPECIFIED;
       obj2.bodyTextColor = colors.failedMessageBodyTextColor;
       colors = renderer_EmbedUtils.getAssetUriForEmbed;
-      obj2.iconURL = colors(_modDef8782);
+      obj2.iconURL = colors(_modDef8788);
       let obj3 = obj2;
     } else {
       obj3 = {
@@ -74,7 +74,7 @@ export function createAutomodBlockedMessageEmbed(errorMessage) {
     failureState: MessageFailureState.AUTO_MODERATION_BLOCKED_MESSAGE,
     disableBackgroundColor: true,
     bodyTextColor: errorMessage.colors.automodBlockedBodyTextColor,
-    iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8781),
+    iconURL: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8787),
   };
   return obj;
 }

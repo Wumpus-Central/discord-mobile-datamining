@@ -4,9 +4,9 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = fn;
 let _default = fn(17).View;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1381);
+const PlatformUtils = fn(1382);
 if (PlatformUtils.isIOS()) {
-  _default = fn(13751).default;
+  _default = fn(13758).default;
 }
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/a11y/native/PortalAccessibilityWorkaroundView.tsx");

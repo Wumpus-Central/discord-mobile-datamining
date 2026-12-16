@@ -1,10 +1,10 @@
 // discord_app/modules/channel_sorting/getChannelListRecord.tsx
-import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import GuildChannelStore_mod from "../../stores/GuildChannelStore.tsx";
 
 require = fn;
-let GuildChannelStore = fn(5238);
+let GuildChannelStore = fn(5241);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const ChannelTypes = fn(1071).ChannelTypes;
@@ -32,7 +32,7 @@ export default function getChannelListRecord(guildId, id) {
       } else {
         return ChannelStore.getChannel(id);
       }
-      obj = PseudoGuildRegistry;
+      obj = PseudoGuildLookup;
     }
   }
   return null;

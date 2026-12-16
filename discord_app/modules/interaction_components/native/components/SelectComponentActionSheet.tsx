@@ -45,16 +45,16 @@ function SelectionHeader(renderIcon) {
     label = selectionActionComponent.placeholder;
   }
   if (label == null) {
-    const intl = tmp6(1113).intl;
-    label = intl.string(tmp6(1113).t.Otr6W2);
+    const intl = tmp6(1114).intl;
+    label = intl.string(tmp6(1114).t.Otr6W2);
   }
   let obj = { title: label, subtitle: null, trailing: null };
   let formatToPlainStringResult;
   if (selectionActionComponent.maxValues > 1) {
     if (selectionActionComponent.minValues > 0) {
-      const intl2 = tmp6(1113).intl;
+      const intl2 = tmp6(1114).intl;
       let obj2 = { count: selectionActionComponent.minValues };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp6(1113).t.Jmwzdx, obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp6(1114).t.Jmwzdx, obj2);
     }
   }
   obj.subtitle = formatToPlainStringResult;
@@ -71,12 +71,12 @@ function SelectionHeader(renderIcon) {
       onPress: renderIcon.submitSelection,
       text: null,
     };
-    const intl3 = tmp6(1113).intl;
-    obj3.text = intl3.string(tmp6(1113).t.XqMe3N);
-    tmp5Result = closure_8(tmp6(5840).Button, obj3);
+    const intl3 = tmp6(1114).intl;
+    obj3.text = intl3.string(tmp6(1114).t.XqMe3N);
+    tmp5Result = closure_8(tmp6(5845).Button, obj3);
   }
   obj.trailing = tmp5Result;
-  const children = [closure_8(renderIcon(7716).BottomSheetTitleHeader, obj)];
+  const children = [closure_8(renderIcon(7722).BottomSheetTitleHeader, obj)];
   let tmp5Result4 = null;
   if (null != onQueryChange) {
     tmp5Result4 = null;
@@ -117,8 +117,8 @@ function SelectionHeader(renderIcon) {
         }
         onQueryChange(arg0);
       };
-      tmp5Result4 = closure_8(selectedOptions(9309), obj4);
-      const tmp13 = selectedOptions(9309);
+      tmp5Result4 = closure_8(selectedOptions(9315), obj4);
+      const tmp13 = selectedOptions(9315);
     }
   }
   children[1] = tmp5Result4;
@@ -212,10 +212,10 @@ function SelectionOptionItem(item) {
   return React5(TableRow.TableRow, obj2);
 }
 const View = fn(17).View;
-let closure_7 = fn(7718).ACTION_SHEET_START_HEIGHT_RATIO;
+let closure_7 = fn(7724).ACTION_SHEET_START_HEIGHT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   selectionOptionItemIconWrapper: { width: nativeDefault.space.PX_32, alignItems: "center" },
   tagListIconWrapper: null,

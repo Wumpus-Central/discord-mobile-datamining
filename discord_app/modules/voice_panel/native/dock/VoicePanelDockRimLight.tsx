@@ -5,8 +5,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-const module_1659 = fn(1659);
-const mutable = module_1659.makeMutable(0);
+const module_1660 = fn(1660);
+const mutable = module_1660.makeMutable(0);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockRimLight.tsx");
 

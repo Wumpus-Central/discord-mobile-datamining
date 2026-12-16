@@ -65,7 +65,7 @@ let items2 = [tmp7];
 canSeekForward.__closure = items2;
 canSeekForward.__workletHash = 4878964503596;
 canSeekForward.__initData = tmp6;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = {
   container: null,
   loadingContainer: null,
@@ -169,7 +169,7 @@ let obj9 = { color: nativeDefault.colors.TEXT_DEFAULT };
 obj.controlButton = { padding: nativeDefault.space.PX_8 };
 let closure_18 = createStyles.createStyles(obj);
 let closure_19 = {
-  code: "(function shouldShowControls_AdVideoPlayerTsx3(){let[hasLoaded,hideControls,showControls,playerState,PlayerState,isVideoEnded]=this.__closure;return hasLoaded&&!hideControls&&(showControls.get()||playerState===PlayerState.PAUSED||playerState===PlayerState.ENDED||playerState===PlayerState.ERRORED||isVideoEnded);})",
+  code: "(function shouldShowControls_AdVideoPlayerTsx3(){let[hasLoaded,hideControls,showControls,playerState,workletPlayerStatePaused,workletPlayerStateEnded,workletPlayerStateErrored,isVideoEnded]=this.__closure;return hasLoaded&&!hideControls&&(showControls.get()||playerState===workletPlayerStatePaused||playerState===workletPlayerStateEnded||playerState===workletPlayerStateErrored||isVideoEnded);})",
 };
 let closure_20 = {
   code: "(function AdVideoPlayerTsx4(){let[shouldShowControls,withSpring,SUBTLE_SPRING]=this.__closure;const show=shouldShowControls();return{opacity:withSpring(show?1:0,SUBTLE_SPRING),pointerEvents:show?'auto':'none'};})",
@@ -213,7 +213,9 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
   const onReadyForDisplay = initialProgress.onReadyForDisplay;
   c5 = onReadyForDisplay;
   const onProgress = initialProgress.onProgress;
+  c6 = onProgress;
   const onSeekStart = initialProgress.onSeekStart;
+  c7 = onSeekStart;
   const onSeek = initialProgress.onSeek;
   ({ onBuffer, onError } = initialProgress);
   const onEnd = initialProgress.onEnd;
@@ -295,7 +297,8 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
   [first, closure_17] = noop.useState(num);
   let merged = Object.assign(initialProgress);
   [first1, closure_19] = noop.useState({});
-  [first2, closure_21] = noop.useState(onBuffer(17190).PlayerState.LOADING);
+  const tmp8 = onBuffer;
+  [first2, closure_21] = noop.useState(onBuffer(17205).PlayerState.LOADING);
   [tmp13, c22] = noop.useState(false);
   noop.useRef(null);
   noop.useRef(0);
@@ -309,7 +312,7 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
   }, items);
   let tmp15 = tmp13;
   if (tmp13) {
-    tmp15 = first2 === tmp8(17190).PlayerState.ENDED;
+    tmp15 = first2 === tmp8(17205).PlayerState.ENDED;
   }
   if (tmp15) {
     if (typeof first === "function") {
@@ -321,13 +324,24 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
   closure_27 = tmp15;
   let obj2 = {};
   const tmp12 = _slicedToArray(noop.useState(false), 2);
-  sharedValue = onBuffer(1659).useSharedValue(false);
-  let items1 = [closure_19, tmp13, flag9, sharedValue, first2, onBuffer(17190).PlayerState, tmp15];
-  onBuffer = undefined;
+  sharedValue = tmp8(1660).useSharedValue(false);
+  let items1 = [
+    closure_19,
+    tmp13,
+    flag9,
+    sharedValue,
+    first2,
+    tmp8(17205).PlayerState.PAUSED,
+    tmp8(17205).PlayerState.ENDED,
+    tmp8(17205).PlayerState.ERRORED,
+    tmp15,
+  ];
   _slicedToArray = undefined;
   noop = undefined;
   c5 = undefined;
-  [tmp20, tmp21, tmp22, obj4, tmp23, tmp24, tmp25] = items1;
+  c6 = undefined;
+  c7 = undefined;
+  [tmp20, tmp21, tmp22, obj4, tmp23, tmp24, tmp25, tmp26, tmp27] = items1;
   function shouldShowControls() {
     let tmp = onBuffer;
     if (onBuffer) {
@@ -336,31 +350,31 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
     if (tmp) {
       value = _undefined.get();
       if (!value) {
-        value = c3 === _undefined3.PAUSED;
+        value = c3 === c4;
       }
       if (!value) {
-        value = c3 === _undefined3.ENDED;
+        value = c3 === c5;
       }
       if (!value) {
-        value = c3 === _undefined3.ERRORED;
+        value = c3 === c6;
       }
       if (!value) {
-        value = c5;
+        value = c7;
       }
       tmp = value;
     }
     return tmp;
   }
-  const items2 = [tmp21, tmp22, obj4, tmp23, tmp24, tmp25];
+  const items2 = [tmp21, tmp22, obj4, tmp23, tmp24, tmp25, tmp26, tmp27];
   shouldShowControls.__closure = items2;
-  shouldShowControls.__workletHash = 7564458846587;
+  shouldShowControls.__workletHash = 7968937324372;
   shouldShowControls.__initData = tmp20;
-  const tmp8Result = onBuffer(1659);
-  const items3 = [first2, shouldShowControls, onBuffer(5837).withSpring, onBuffer(5843).SUBTLE_SPRING];
+  const tmp8Result = tmp8(1660);
+  const items3 = [first2, shouldShowControls, tmp8(5842).withSpring, tmp8(5848).SUBTLE_SPRING];
   onBuffer = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp26, tmp27, tmp28, tmp29] = items3;
+  [tmp28, tmp29, tmp30, tmp31] = items3;
   class AdVideoPlayerTsx4 {
     constructor() {
       tmp = onBuffer();
@@ -378,37 +392,37 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
       return obj;
     }
   }
-  const items4 = [tmp27, tmp28, tmp29];
+  const items4 = [tmp29, tmp30, tmp31];
   AdVideoPlayerTsx4.__closure = items4;
   AdVideoPlayerTsx4.__workletHash = 15853617044197;
-  AdVideoPlayerTsx4.__initData = tmp26;
-  const animatedStyle = onBuffer(1659).useAnimatedStyle(AdVideoPlayerTsx4);
+  AdVideoPlayerTsx4.__initData = tmp28;
+  const animatedStyle = tmp8(1660).useAnimatedStyle(AdVideoPlayerTsx4);
   if (tmp21) {
     tmp21 = !tmp22;
   }
   if (tmp21) {
-    tmp21 = obj4.get() || tmp23 === tmp24.PAUSED || tmp23 === tmp24.ENDED || tmp23 === tmp24.ERRORED || tmp25;
-    const tmp31 = obj4.get() || tmp23 === tmp24.PAUSED || tmp23 === tmp24.ENDED || tmp23 === tmp24.ERRORED || tmp25;
+    tmp21 = obj4.get() || tmp23 === tmp24 || tmp23 === tmp25 || tmp23 === tmp26 || tmp27;
+    const tmp33 = obj4.get() || tmp23 === tmp24 || tmp23 === tmp25 || tmp23 === tmp26 || tmp27;
   }
-  const tmp8Result5 = onBuffer(1659);
-  sharedValue1 = onBuffer(1659).useSharedValue(0);
-  const tmp8Result6 = onBuffer(1659);
-  const items5 = [closure_21, onBuffer(5852).withTiming, sharedValue1, onBuffer(6760).timingFast];
+  const tmp8Result5 = tmp8(1660);
+  sharedValue1 = tmp8(1660).useSharedValue(0);
+  const tmp8Result6 = tmp8(1660);
+  const items5 = [closure_21, tmp8(5857).withTiming, sharedValue1, tmp8(6766).timingFast];
   onBuffer = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp33, tmp34, tmp35, tmp36] = items5;
+  [tmp35, tmp36, tmp37, tmp38] = items5;
   class AdVideoPlayerTsx5 {
     constructor() {
       obj = { width: onBuffer(`${100 * closure_1.get()}%`, closure_2, "animate-always") };
       return obj;
     }
   }
-  const items6 = [tmp34, tmp35, tmp36];
+  const items6 = [tmp36, tmp37, tmp38];
   AdVideoPlayerTsx5.__closure = items6;
   AdVideoPlayerTsx5.__workletHash = 12359561558571;
-  AdVideoPlayerTsx5.__initData = tmp33;
-  const animatedStyle1 = onBuffer(1659).useAnimatedStyle(AdVideoPlayerTsx5);
+  AdVideoPlayerTsx5.__initData = tmp35;
+  const animatedStyle1 = tmp8(1660).useAnimatedStyle(AdVideoPlayerTsx5);
   closure_30 = obj.useRef(-1);
   const items7 = [sharedValue];
   const callback1 = obj.useCallback((arg0) => {
@@ -434,8 +448,8 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
       duration,
     }));
   }, []);
-  const tmp8Result7 = onBuffer(1659);
-  [tmp41, c32] = noop.useState(false);
+  const tmp8Result7 = tmp8(1660);
+  [tmp43, c32] = noop.useState(false);
   const items8 = [onReadyForDisplay];
   const items9 = [flag, , , ,];
   ({ duration: arr10[1], maxTimestampSec: arr10[2] } = first1);
@@ -453,7 +467,7 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
       const _Math2 = Math;
       const bound = Math.max(0, Math.min(arg0, closure_1 ? first1.duration : first1.maxTimestampSec));
       ref3.current = (ref3.current + 1) % 100;
-      if (onSeekStart != null) {
+      if (c7 != null) {
         tmp6();
       }
       const current = tmp.current;
@@ -466,29 +480,29 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
     initialProgress.ref,
     () => ({
       seekToStart() {
-        if (first2 !== onBuffer(17190).PlayerState.ERRORED) {
+        if (first2 !== onBuffer(17205).PlayerState.ERRORED) {
           callback4(0);
-          if (first2 === onBuffer(17190).PlayerState.ENDED) {
-            callback(onBuffer(17190).PlayerState.PLAYING);
+          if (first2 === onBuffer(17205).PlayerState.ENDED) {
+            callback(onBuffer(17205).PlayerState.PLAYING);
             if (onResumePlayback != null) {
-              tmp8(onBuffer(17190).PlaybackTriggerSource.IMPERATIVE_API);
+              tmp8(onBuffer(17205).PlaybackTriggerSource.IMPERATIVE_API);
             }
           }
         }
       },
       play() {
-        if (first2 === onBuffer(17190).PlayerState.PAUSED) {
-          callback(onBuffer(17190).PlayerState.PLAYING);
+        if (first2 === onBuffer(17205).PlayerState.PAUSED) {
+          callback(onBuffer(17205).PlayerState.PLAYING);
           if (onResumePlayback != null) {
-            tmp5(onBuffer(17190).PlaybackTriggerSource.IMPERATIVE_API);
+            tmp5(onBuffer(17205).PlaybackTriggerSource.IMPERATIVE_API);
           }
         }
       },
       pause() {
-        if (first2 === onBuffer(17190).PlayerState.PLAYING) {
-          callback(onBuffer(17190).PlayerState.PAUSED);
+        if (first2 === onBuffer(17205).PlayerState.PLAYING) {
+          callback(onBuffer(17205).PlayerState.PAUSED);
           if (onPausePlayback != null) {
-            tmp5(onBuffer(17190).PlaybackTriggerSource.IMPERATIVE_API);
+            tmp5(onBuffer(17205).PlaybackTriggerSource.IMPERATIVE_API);
           }
         }
       },
@@ -583,9 +597,9 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
     let ComponentDispatch2 = ComponentDispatchUtils.ComponentDispatch;
     const subscription1 = ComponentDispatch2.subscribe(constants.QUEST_APP_STORE_OVERLAY_FINISHED, callback9);
     return () => {
-      const ComponentDispatch = onBuffer(1108).ComponentDispatch;
+      const ComponentDispatch = onBuffer(1109).ComponentDispatch;
       ComponentDispatch.unsubscribe(onEnd.QUEST_GAME_LINK_OPENED, callback8);
-      const ComponentDispatch2 = onBuffer(1108).ComponentDispatch;
+      const ComponentDispatch2 = onBuffer(1109).ComponentDispatch;
       ComponentDispatch2.unsubscribe(onEnd.QUEST_APP_STORE_OVERLAY_FINISHED, callback9);
     };
   }, items16);
@@ -617,25 +631,25 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
       }
     }
   }, items18);
-  let tmp53 = first2 === tmp8(17190).PlayerState.ERRORED;
-  if (!tmp53) {
+  let tmp55 = first2 === tmp8(17205).PlayerState.ERRORED;
+  if (!tmp55) {
     let timestampSec = first1.timestampSec;
     if (typeof closure_17 === "function") {
-      const tmp58 = closure_145_0(timestampSec, tmp56);
-      let tmp59 = !tmp58;
-      if (!tmp58) {
+      const tmp60 = closure_145_0(timestampSec, tmp58);
+      let tmp61 = !tmp60;
+      if (!tmp60) {
         if (!flag) {
-          flag = timestampSec <= tmp55 - 1;
+          flag = timestampSec <= tmp57 - 1;
         }
-        tmp59 = flag;
+        tmp61 = flag;
       }
-      tmp53 = !tmp59;
+      tmp55 = !tmp61;
     } else {
       throw new TypeError("Trying to call a non-function");
     }
   }
-  closure_38 = tmp53;
-  const items19 = [callback4, first, sharedValue1, tmp53];
+  closure_38 = tmp55;
+  const items19 = [callback4, first, sharedValue1, tmp55];
   const items20 = [callback4, first, sharedValue1, first2, callback];
   const callback12 = obj.useCallback(() => {
     if (!closure_38) {
@@ -672,7 +686,7 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
     }
     callback2(seekableDuration.currentTime, seekableDuration.seekableDuration);
     const result = sharedValue1.set(num);
-    if (onProgress != null) {
+    if (c6 != null) {
       const obj = { currentTime: null, seekableDuration: null, progress: null };
       ({ currentTime: obj.currentTime, seekableDuration: obj.seekableDuration } = seekableDuration);
       obj.progress = num;
@@ -703,7 +717,7 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
   }, items24);
   const callback1Result1 = callback1(callback12);
   const items25 = [onSeek];
-  const tmp67 = onBuffer(504).useStateFromStores(items25, () => onSeek.getState()) === onError.ACTIVE;
+  const tmp69 = tmp8(504).useStateFromStores(items25, () => onSeek.getState()) === onError.ACTIVE;
   const items26 = [videoRef];
   const layoutEffect = obj.useLayoutEffect(() => {
     if (obj.isAndroid()) {
@@ -725,19 +739,19 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
     }
     obj = PlatformUtils;
   }, items26);
-  let tmp69 = !tmp67;
-  if (tmp67) {
-    tmp69 = first2 === tmp8(17190).PlayerState.PAUSED;
+  let tmp71 = !tmp69;
+  if (tmp69) {
+    tmp71 = first2 === tmp8(17205).PlayerState.PAUSED;
   }
-  if (!tmp69) {
-    tmp69 = first2 === tmp8(17190).PlayerState.LOADING;
+  if (!tmp71) {
+    tmp71 = first2 === tmp8(17205).PlayerState.LOADING;
   }
-  if (!tmp69) {
-    tmp69 = externallyPaused;
+  if (!tmp71) {
+    tmp71 = externallyPaused;
   }
   importDefault = obj.useRef(false);
-  const tmp8Result8 = onBuffer(504);
-  [tmp71, c2] = noop.useState(false);
+  const tmp8Result8 = tmp8(504);
+  [tmp73, c2] = noop.useState(false);
   const items27 = [onBuffer];
   callback17 = obj.useCallback((current) => {
     _undefined(current);
@@ -777,17 +791,17 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
     obj = PlatformUtils;
   }, items30);
   rect = useSafeAreaInsetsDefault();
-  let tmp77 = isFullscreen;
+  let tmp79 = isFullscreen;
   if (isFullscreen) {
-    tmp77 = null != rect;
+    tmp79 = null != rect;
   }
-  if (tmp77) {
+  if (tmp79) {
     const obj3 = { paddingRight: null, paddingLeft: null };
     let _Math = Math;
     obj3.paddingRight = Math.max(rect.right, onResumePlayback.right);
     let _Math2 = Math;
     obj3.paddingLeft = Math.max(rect.left, onResumePlayback.left);
-    tmp77 = obj3;
+    tmp79 = obj3;
   }
   const obj5 = { style: null, accessible: false, children: null };
   const items31 = [tmp.container, style];
@@ -799,11 +813,11 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
     accessibilityLabel: null,
     children: null,
   };
-  const intl = tmp8(1113).intl;
-  const t = tmp8(1113).t;
-  obj6.accessibilityLabel = intl.string(tmp69 ? t.R3aFPe : t.fTMEUi);
-  let tmp80Result = first2 !== tmp8(17190).PlayerState.ERRORED;
-  if (tmp80Result) {
+  const intl = tmp8(1114).intl;
+  const t = tmp8(1114).t;
+  obj6.accessibilityLabel = intl.string(tmp71 ? t.R3aFPe : t.fTMEUi);
+  let tmp82Result = first2 !== tmp8(17205).PlayerState.ERRORED;
+  if (tmp82Result) {
     const obj7 = {
       mixWithOthers: "inherit",
       httpEngine,
@@ -816,7 +830,7 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
       importantForAccessibility: "no-hide-descendants",
       accessibilityRole: "none",
       style: tmp.video,
-      paused: tmp69,
+      paused: tmp71,
       repeat,
       source: initialProgress.source,
       onBuffer: callback18,
@@ -834,39 +848,39 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
       resizeMode: "contain",
       selectedTextTrack: null,
     };
-    let tmp86;
+    let tmp88;
     if (flag3) {
-      tmp86 = videoRef;
+      tmp88 = videoRef;
     }
-    obj7.selectedTextTrack = tmp86;
-    tmp80Result = tmp80(repeat, obj7);
+    obj7.selectedTextTrack = tmp88;
+    tmp82Result = tmp82(repeat, obj7);
   }
-  const items32 = [tmp80Result, , , , ,];
+  const items32 = [tmp82Result, , , , ,];
   let renderCaptionsResult;
   if (renderCaptions != null) {
     renderCaptionsResult = renderCaptions(first1.timestampSec);
   }
   items32[1] = renderCaptionsResult;
-  if (!tmp71) {
-    items32[2] = tmp71;
-    let tmp80Result6 = !tmp41;
-    if (!tmp41) {
-      const obj8 = { style: tmp.loadingContainer, children: tmp80(onSeekStart, { animating: true }) };
-      tmp80Result6 = tmp80(tmp81, obj8);
+  if (!tmp73) {
+    items32[2] = tmp73;
+    let tmp82Result6 = !tmp43;
+    if (!tmp43) {
+      const obj8 = { style: tmp.loadingContainer, children: tmp82(c7, { animating: true }) };
+      tmp82Result6 = tmp82(tmp83, obj8);
     }
-    items32[3] = tmp80Result6;
+    items32[3] = tmp82Result6;
     const obj9 = { style: null, accessible: false, children: null };
     const items33 = [tmp.controls, animatedStyle];
     obj9.style = items33;
-    let tmp82Result = flag4;
+    let tmp84Result = flag4;
     if (!flag4) {
-      tmp82Result = flag5;
+      tmp84Result = flag5;
     }
-    if (tmp82Result) {
+    if (tmp84Result) {
       const obj10 = { style: null, children: null };
       const items34 = [, ,];
       ({ controlsTopBottom: arr36[0], controlsTop: arr36[1] } = tmp);
-      items34[2] = tmp77;
+      items34[2] = tmp79;
       obj10.style = items34;
       if (!flag4) {
         const items35 = [flag4];
@@ -878,17 +892,17 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
             style: null,
             children: null,
           };
-          const intl3 = tmp8(1113).intl;
-          obj11.accessibilityLabel = intl3.string(tmp8(1113).t.KCzjTi);
+          const intl3 = tmp8(1114).intl;
+          obj11.accessibilityLabel = intl3.string(tmp8(1114).t.KCzjTi);
           obj11.onPress = onOpenTranscript;
           obj11.style = tmp.controlButton;
           const obj12 = { color: tmp.icon.color };
-          obj11.children = tmp80(tmp8(17211).TranscriptOutlineIcon, obj12);
-          flag5 = tmp80(tmp8(6930).PressableOpacity, obj11);
+          obj11.children = tmp82(tmp8(17226).TranscriptOutlineIcon, obj12);
+          flag5 = tmp82(tmp8(6936).PressableOpacity, obj11);
         }
         items35[1] = flag5;
         obj10.children = items35;
-        tmp82Result = tmp82(tmp81, obj10);
+        tmp84Result = tmp84(tmp83, obj10);
       } else {
         const obj13 = {
           accessibilityRole: "togglebutton",
@@ -900,84 +914,84 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
         };
         const obj14 = { checked: captionsEnabled };
         obj13.accessibilityState = obj14;
-        const intl2 = tmp8(1113).intl;
-        obj13.accessibilityLabel = intl2.string(tmp8(1113).t.bDSZO1);
+        const intl2 = tmp8(1114).intl;
+        obj13.accessibilityLabel = intl2.string(tmp8(1114).t.bDSZO1);
         obj13.onPress = onToggleCaptions;
         obj13.style = tmp.controlButton;
         if (captionsEnabled) {
-          let ClosedCaptionsOutlineIcon = tmp8(17207).ClosedCaptionsIcon;
+          let ClosedCaptionsOutlineIcon = tmp8(17222).ClosedCaptionsIcon;
         } else {
-          ClosedCaptionsOutlineIcon = tmp8(17209).ClosedCaptionsOutlineIcon;
+          ClosedCaptionsOutlineIcon = tmp8(17224).ClosedCaptionsOutlineIcon;
         }
         const obj15 = { color: tmp.icon.color };
-        obj13.children = tmp80(ClosedCaptionsOutlineIcon, obj15);
-        tmp80(tmp8(6930).PressableOpacity, obj13);
+        obj13.children = tmp82(ClosedCaptionsOutlineIcon, obj15);
+        tmp82(tmp8(6936).PressableOpacity, obj13);
       }
     }
-    const items36 = [tmp82Result, ,];
+    const items36 = [tmp84Result, ,];
     const obj16 = { style: tmp.controlsMiddle, children: null };
-    let tmp80Result8 = flag8;
+    let tmp82Result8 = flag8;
     if (flag8) {
       const obj17 = {
-        disabled: first2 === tmp8(17190).PlayerState.ERRORED,
+        disabled: first2 === tmp8(17205).PlayerState.ERRORED,
         accessibilityRole: "button",
         accessibilityLabel: null,
         onPress: null,
         children: null,
       };
-      const intl4 = tmp8(1113).intl;
-      obj17.accessibilityLabel = intl4.string(tmp8(1113).t.r9s3Uv);
+      const intl4 = tmp8(1114).intl;
+      obj17.accessibilityLabel = intl4.string(tmp8(1114).t.r9s3Uv);
       obj17.onPress = callback1Result;
       const size = { color: tmp.icon.color, width: 16, height: 16 };
-      obj17.children = tmp80(tmp8(17214).SkipBackwardIcon, size);
-      tmp80Result8 = tmp80(tmp8(17213).VideoQuestPlayerControlButton, obj17);
+      obj17.children = tmp82(tmp8(17229).SkipBackwardIcon, size);
+      tmp82Result8 = tmp82(tmp8(17228).VideoQuestPlayerControlButton, obj17);
     }
-    const items37 = [tmp80Result8, ,];
+    const items37 = [tmp82Result8, ,];
     if (!tmp15) {
-      if (first2 !== tmp8(17190).PlayerState.ERRORED) {
-        const t2 = tmp8(1113).t;
-        let K0e7M9 = tmp69 ? t2.R3aFPe : t2.fTMEUi;
+      if (first2 !== tmp8(17205).PlayerState.ERRORED) {
+        const t2 = tmp8(1114).t;
+        let K0e7M9 = tmp71 ? t2.R3aFPe : t2.fTMEUi;
       }
       const obj18 = {
         accessibilityRole: "button",
-        accessibilityLabel: tmp95(K0e7M9),
+        accessibilityLabel: tmp97(K0e7M9),
         onPress: callback7,
         children: null,
       };
       if (!tmp15) {
-        if (first2 !== tmp8(17190).PlayerState.ERRORED) {
-          if (tmp69) {
-            let PauseIcon = tmp8(8032).PlayIcon;
+        if (first2 !== tmp8(17205).PlayerState.ERRORED) {
+          if (tmp71) {
+            let PauseIcon = tmp8(8038).PlayIcon;
           } else {
-            PauseIcon = tmp8(9000).PauseIcon;
+            PauseIcon = tmp8(9006).PauseIcon;
           }
-          let tmp80Result9 = tmp80(PauseIcon, { size: "lg" });
+          let tmp82Result9 = tmp82(PauseIcon, { size: "lg" });
         }
-        obj18.children = tmp80Result9;
-        items37[1] = tmp80(tmp8(17213).VideoQuestPlayerControlButton, obj18);
+        obj18.children = tmp82Result9;
+        items37[1] = tmp82(tmp8(17228).VideoQuestPlayerControlButton, obj18);
         if (flag8) {
           const obj19 = {
-            disabled: tmp53,
+            disabled: tmp55,
             accessibilityRole: "button",
             accessibilityLabel: null,
             onPress: null,
             children: null,
           };
-          const intl5 = tmp8(1113).intl;
-          obj19.accessibilityLabel = intl5.string(tmp8(1113).t.zWDcNP);
+          const intl5 = tmp8(1114).intl;
+          obj19.accessibilityLabel = intl5.string(tmp8(1114).t.zWDcNP);
           obj19.onPress = callback1Result1;
           const size1 = { color: tmp.icon.color, width: 16, height: 16 };
-          obj19.children = tmp80(tmp8(17215).SkipForwardIcon, size1);
-          flag8 = tmp80(tmp8(17213).VideoQuestPlayerControlButton, obj19);
+          obj19.children = tmp82(tmp8(17230).SkipForwardIcon, size1);
+          flag8 = tmp82(tmp8(17228).VideoQuestPlayerControlButton, obj19);
         }
         items37[2] = flag8;
         obj16.children = items37;
-        items36[1] = tmp82(tmp81, obj16);
+        items36[1] = tmp84(tmp83, obj16);
         if (flag6) {
           const obj20 = { style: null, children: null };
           const items38 = [, ,];
           ({ controlsTopBottom: arr40[0], controlsBottom: arr40[1] } = tmp);
-          items38[2] = tmp77;
+          items38[2] = tmp79;
           obj20.style = items38;
           const obj21 = {
             accessibilityRole: "button",
@@ -986,33 +1000,33 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
             style: null,
             children: null,
           };
-          const intl6 = tmp8(1113).intl;
-          obj21.accessibilityLabel = intl6.string(tmp8(1113).t.vKZT5t);
+          const intl6 = tmp8(1114).intl;
+          obj21.accessibilityLabel = intl6.string(tmp8(1114).t.vKZT5t);
           obj21.onPress = onToggleFullscreen;
           obj21.style = tmp.controlButton;
-          obj21.children = tmp80(tmp8(17216).FullscreenEnterIcon, {});
-          obj20.children = tmp80(tmp8(6930).PressableOpacity, obj21);
-          flag6 = tmp80(tmp81, obj20);
+          obj21.children = tmp82(tmp8(17231).FullscreenEnterIcon, {});
+          obj20.children = tmp82(tmp8(6936).PressableOpacity, obj21);
+          flag6 = tmp82(tmp83, obj20);
         }
         items36[2] = flag6;
         obj9.children = items36;
-        items32[4] = tmp82(tmp76(1659).View, obj9);
+        items32[4] = tmp84(tmp78(1660).View, obj9);
         if (flag7) {
           const obj22 = { style: tmp.progressContainer, children: null };
           const obj23 = { style: null };
           const items39 = [tmp.progress, animatedStyle1];
           obj23.style = items39;
-          obj22.children = tmp80(tmp76(1659).View, obj23);
-          flag7 = tmp80(tmp81, obj22);
+          obj22.children = tmp82(tmp78(1660).View, obj23);
+          flag7 = tmp82(tmp83, obj22);
         }
         items32[5] = flag7;
         obj6.children = items32;
-        obj5.children = tmp82(tmp83, obj6);
-        return tmp80(tmp81, obj5);
+        obj5.children = tmp84(tmp85, obj6);
+        return tmp82(tmp83, obj5);
       }
-      tmp80Result9 = tmp80(tmp8(11077).RetryIcon, { size: "lg" });
+      tmp82Result9 = tmp82(tmp8(11083).RetryIcon, { size: "lg" });
     }
-    K0e7M9 = tmp8(1113).t.K0e7M9;
+    K0e7M9 = tmp8(1114).t.K0e7M9;
   } else {
     let items40 = [tmp.bufferingSpinner];
     if (!isFullscreen) {
@@ -1037,12 +1051,12 @@ export const AdVideoPlayer = noop.memo(function AdVideoPlayer(initialProgress) {
       const obj24 = { animating: true, style: null, color: null };
       items40[1] = rect1;
       obj24.style = items40;
-      items40 = tmp76(575).unsafe_rawColors.WHITE;
+      items40 = tmp78(575).unsafe_rawColors.WHITE;
       obj24.color = items40;
-      tmp80(tmp88, obj24);
+      tmp82(tmp90, obj24);
     }
     rect1 = tmp.bufferingSpinnerCentered;
   }
   const tmp2Result2 = _slicedToArray(noop.useState(false), 2);
-  tmp83 = onProgress;
+  tmp85 = c6;
 });

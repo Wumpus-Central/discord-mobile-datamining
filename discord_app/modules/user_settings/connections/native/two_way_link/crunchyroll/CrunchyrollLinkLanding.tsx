@@ -1,14 +1,14 @@
 // discord_app/modules/user_settings/connections/native/two_way_link/crunchyroll/CrunchyrollLinkLanding.tsx
 import HelpdeskUtilsDefault from "../../../../../../utils/HelpdeskUtils.tsx";
-import _modDef8034 from "../../../../../../../_runtime/metro/08034__.js";
+import _modDef8040 from "../../../../../../../_runtime/metro/08040__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-let closure_4 = fn(8030).CrunchyrollLinkModalScenes;
+let closure_4 = fn(8036).CrunchyrollLinkModalScenes;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, PlatformTypes: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({ image: { width: 234, height: 147 } });
 const size = fn(2);
 const result = size.fileFinishedImporting(
@@ -17,13 +17,13 @@ const result = size.fileFinishedImporting(
 
 export default function CrunchyrollLinkLanding() {
   const tmp = closure_8();
-  navigation = navigation(1506).useNavigation();
+  navigation = navigation(1507).useNavigation();
   items = [navigation];
   const memo = noop.useMemo(() => {
     const obj = { label: null, icon: null };
-    const intl = navigation(1113).intl;
-    obj.label = intl.string(navigation(1113).t["2TXHQd"]);
-    obj.icon = navigation(8032).PlayIcon;
+    const intl = navigation(1114).intl;
+    obj.label = intl.string(navigation(1114).t["2TXHQd"]);
+    obj.icon = navigation(8038).PlayIcon;
     items = [obj];
     return items;
   }, []);
@@ -32,7 +32,7 @@ export default function CrunchyrollLinkLanding() {
   }, items);
   const obj2 = {
     platformType: constants2.CRUNCHYROLL,
-    img: _modDef8034,
+    img: _modDef8040,
     imgStyle: tmp.image,
     headerConnect: null,
     body: null,
@@ -40,17 +40,17 @@ export default function CrunchyrollLinkLanding() {
     onNext: null,
     valueProps: null,
   };
-  let intl = navigation(1113).intl;
-  obj2.headerConnect = intl.string(navigation(1113).t["Da+3NJ"]);
-  const intl2 = navigation(1113).intl;
-  obj2.body = intl2.string(navigation(1113).t.MaPpPL);
-  let obj = navigation(1506);
+  let intl = navigation(1114).intl;
+  obj2.headerConnect = intl.string(navigation(1114).t["Da+3NJ"]);
+  const intl2 = navigation(1114).intl;
+  obj2.body = intl2.string(navigation(1114).t.MaPpPL);
+  let obj = navigation(1507);
   obj2.learnMoreLink = HelpdeskUtilsDefault.getArticleURL(constants.CRUNCHYROLL_CONNECTION);
   obj2.onNext = callback;
   obj2.valueProps = memo;
-  return jsx(navigation(7993).TwoWayLinkLanding, {
+  return jsx(navigation(7999).TwoWayLinkLanding, {
     platformType: constants2.CRUNCHYROLL,
-    img: _modDef8034,
+    img: _modDef8040,
     imgStyle: tmp.image,
     headerConnect: null,
     body: null,

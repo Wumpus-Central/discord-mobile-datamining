@@ -15,7 +15,7 @@ export default function useMessagesScrollToTop(listRef) {
       () => ({
         scrollToTopTimeout: -1,
         scrollToTop() {
-          if (null != obj.coerceGuildsRoute(listRefHappeningNow(12315)())) {
+          if (null != obj.coerceGuildsRoute(listRefHappeningNow(12374)())) {
             const self = this;
             if (-1 === this.scrollToTopTimeout) {
               const _setTimeout = setTimeout;
@@ -43,5 +43,5 @@ export default function useMessagesScrollToTop(listRef) {
       items,
     ),
   );
-  const scrollToTop = listRef(1507).useScrollToTop(ref);
+  const scrollToTop = listRef(1508).useScrollToTop(ref);
 }

@@ -1,6 +1,6 @@
 // discord_app/modules/auth/native/components/RegisterAccountInformation.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
 import KeyboardAwareViewDefault from "../../../keyboard/native/KeyboardAwareView.tsx";
 import FreeFormErrorLabelDefault from "../../../../design/void/Form/native/FreeFormErrorLabel.tsx";
 import useWideAuthViewDefault from "../useWideAuthView.tsx";
@@ -17,18 +17,18 @@ import DisplayedInviteStore from "../../../../stores/native/DisplayedInviteStore
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const RegistrationUIStore = fn(18318);
+const RegistrationUIStore = fn(18334);
 ({
   setRegistrationErrors: closure_11,
   updateRegistrationOptions: closure_12,
   useRegistrationUIStore: map1,
 } = RegistrationUIStore);
-const RegistrationConstants = fn(18319);
+const RegistrationConstants = fn(18335);
 ({ RegisterTransitionSteps: closure_14, RegistrationTransitionActionTypes: closure_15 } = RegistrationConstants);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_19 = createStyles.createStyles((arg0) => {
   const obj = {
     scrollView: { marginHorizontal: -2 },
@@ -49,9 +49,9 @@ let closure_19 = createStyles.createStyles((arg0) => {
   return obj;
 });
 let obj2 = { layout: null };
-const LinearTransition = fn(1659).LinearTransition;
-const Easing = fn(1659).Easing;
-obj2.layout = LinearTransition.easing(Easing.inOut(fn(1659).Easing.quad)).duration(300);
+const LinearTransition = fn(1660).LinearTransition;
+const Easing = fn(1660).Easing;
+obj2.layout = LinearTransition.easing(Easing.inOut(fn(1660).Easing.quad)).duration(300);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/auth/native/components/RegisterAccountInformation.tsx");
 
@@ -67,7 +67,7 @@ export default function RegisterAccountInformation() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -134,7 +134,7 @@ export default function RegisterAccountInformation() {
             closure_1_12(closure_129_7);
             closure_129_5(closure_129_8);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
       } catch (tmp44) {
@@ -150,7 +150,7 @@ export default function RegisterAccountInformation() {
   };
   const tmp3 = useWideAuthViewDefault();
   const tmp4 = closure_19(tmp3);
-  context = noop.useContext(context(18315).TrackRegistrationContext);
+  context = noop.useContext(context(18331).TrackRegistrationContext);
   let tmp8 = closure_13((submitting) => submitting.submitting);
   const tmp7 = closure_13((registrationOptions) => registrationOptions.registrationOptions);
   [tmp10, importDefault] = noop.useState(false);
@@ -169,7 +169,7 @@ export default function RegisterAccountInformation() {
   });
   let obj3 = context(504);
   const ref = noop.useRef(null);
-  const passwordRegistrationStep = context(18340).usePasswordRegistrationStep();
+  const passwordRegistrationStep = context(18356).usePasswordRegistrationStep();
   ({
     password,
     validatePassword: _slicedToArray,
@@ -177,8 +177,8 @@ export default function RegisterAccountInformation() {
     passwordScore,
     preventSubmitPassword,
   } = passwordRegistrationStep);
-  let obj4 = context(18340);
-  const usernameRegistrationStep = context(18342).useUsernameRegistrationStep(AuthStates.REGISTER_ACCOUNT_INFORMATION);
+  let obj4 = context(18356);
+  const usernameRegistrationStep = context(18358).useUsernameRegistrationStep(AuthStates.REGISTER_ACCOUNT_INFORMATION);
   ({
     transitionToNextStepOrSubmit: noop,
     username,
@@ -195,17 +195,17 @@ export default function RegisterAccountInformation() {
     code = stateFromStores.code;
   }
   obj6.invite = code;
-  let obj5 = context(18342);
+  let obj5 = context(18358);
   const items2 = [ConsentStore];
   const stateFromStores1 = context(504).useStateFromStores(items2, () => result.getAuthenticationConsentRequired());
   const tmp5Result = context(504);
-  const result = context(18325).hasAllRegistrationFieldsCompleted(obj6, {
+  const result = context(18341).hasAllRegistrationFieldsCompleted(obj6, {
     isConsentRequired: true === stateFromStores1,
   });
   ConsentStore = result;
-  const intl = tmp5(1113).intl;
+  const intl = tmp5(1114).intl;
   const string = intl.string;
-  const t = tmp5(1113).t;
+  const t = tmp5(1114).t;
   if (result) {
     let stringResult = string(t["825cFy"]);
   } else {
@@ -222,9 +222,9 @@ export default function RegisterAccountInformation() {
     return applyArgumentsResult;
   }
   let obj7 = { isConsentRequired: true === stateFromStores1 };
-  const tmp5Result3 = context(18325);
+  const tmp5Result3 = context(18341);
   const tmpResult = useAuthFlowBackHandlerDefault;
-  tmpResult(context(18317).getPreviousRegistrationTransitionStep(AuthStates.REGISTER_ACCOUNT_INFORMATION));
+  tmpResult(context(18333).getPreviousRegistrationTransitionStep(AuthStates.REGISTER_ACCOUNT_INFORMATION));
   useInitialRegistrationStepDefault(AuthStates.REGISTER_ACCOUNT_INFORMATION);
   const items3 = [context];
   const effect = noop.useEffect(() => {
@@ -237,9 +237,9 @@ export default function RegisterAccountInformation() {
     }
   }, []);
   let obj8 = { headerText: null, children: null };
-  const tmp5Result4 = context(18317);
-  const intl2 = tmp5(1113).intl;
-  obj8.headerText = intl2.string(context(1113).t.jec90v);
+  const tmp5Result4 = context(18333);
+  const intl2 = tmp5(1114).intl;
+  obj8.headerText = intl2.string(context(1114).t.jec90v);
   const obj9 = {
     style: tmp4.scrollView,
     contentContainerStyle: tmp4.scrollContent,
@@ -250,7 +250,7 @@ export default function RegisterAccountInformation() {
   const items4 = [
     closure_17(closure_6, {
       style: tmp4.container,
-      children: closure_17(context(18343).RegisterUsernameInput, {
+      children: closure_17(context(18359).RegisterUsernameInput, {
         username,
         setUsername,
         onSubmitEditing: callback,
@@ -276,8 +276,8 @@ export default function RegisterAccountInformation() {
     str = "done";
   }
   obj12.returnKeyType = str;
-  obj11.children = closure_17(context(18344).RegisterPasswordInput, obj12);
-  items4[1] = closure_17(_modDef1659.View, obj11);
+  obj11.children = closure_17(context(18360).RegisterPasswordInput, obj12);
+  items4[1] = closure_17(_modDef1660.View, obj11);
   const obj13 = { style: tmp4.button };
   const merged2 = Object.assign(obj2);
   if (!tmp8) {
@@ -288,7 +288,7 @@ export default function RegisterAccountInformation() {
     preventSubmitUsername = preventSubmitPassword;
   }
   obj14.disabled = preventSubmitUsername;
-  const items5 = [closure_17(context(5840).Button, obj14)];
+  const items5 = [closure_17(context(5845).Button, obj14)];
   let tmp27Result = null;
   if (null != tmp11.message) {
     tmp27Result = null;
@@ -299,7 +299,7 @@ export default function RegisterAccountInformation() {
   }
   items5[1] = tmp27Result;
   obj13.children = items5;
-  items4[2] = closure_18(_modDef1659.View, obj13);
+  items4[2] = closure_18(_modDef1660.View, obj13);
   obj9.children = items4;
   obj8.children = closure_18(obj6, obj9);
   const tmp27Result3 = closure_17(tmpResult2, obj8);

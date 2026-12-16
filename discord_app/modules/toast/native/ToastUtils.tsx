@@ -1,6 +1,6 @@
 // discord_app/modules/toast/native/ToastUtils.tsx
 import util from "../../../intl/index.native.tsx";
-import v1 from "../../../../_runtime/01271_v1.js";
+import v1 from "../../../../_runtime/01272_v1.js";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
 import ToastActionCreatorsDefault from "ToastActionCreators.tsx";
 import FriendsIcon from "../../../design/components/Icon/native/redesign/generated/FriendsIcon.tsx";
@@ -40,10 +40,10 @@ export function presentFriendRequestAcceptedToast(dependencyMap) {
   const obj = ToastActionCreatorsDefault;
   obj.open("TOAST_FRIEND_REQUEST_ACCEPTED", {
     text: stringResult,
-    icon: tmp2(6025).UserPlusIcon,
+    icon: tmp2(6030).UserPlusIcon,
     iconColor: "status-positive",
   });
-  const obj3 = { text: stringResult, icon: tmp2(6025).UserPlusIcon, iconColor: "status-positive" };
+  const obj3 = { text: stringResult, icon: tmp2(6030).UserPlusIcon, iconColor: "status-positive" };
 }
 export function presentGameFriendRequestAcceptedToast() {
   const obj2 = { text: null, icon: null, iconColor: "status-positive" };

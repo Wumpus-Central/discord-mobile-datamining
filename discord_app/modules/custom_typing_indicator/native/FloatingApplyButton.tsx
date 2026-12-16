@@ -1,7 +1,7 @@
 // discord_app/modules/custom_typing_indicator/native/FloatingApplyButton.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1659 from "../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../_runtime/metro/01660__.js";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -9,13 +9,14 @@ import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(1630).MEDIA_PICKER_SEND_BUTTON_SPRING;
+let closure_5 = fn(1631).MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsx = fn(21).jsx;
-let closure_7 = {
+const PX_16 = nativeDefault.space.PX_16;
+let closure_8 = {
   code: "(function FloatingApplyButtonTsx1(){let[visible]=this.__closure;return{pointerEvents:visible?'box-none':'none'};})",
 };
-let closure_8 = {
-  code: "(function FloatingApplyButtonTsx2(){let[visible,tokens,reducedMotion,withSpring,MEDIA_PICKER_SEND_BUTTON_SPRING]=this.__closure;const targetOpacity=visible?1:0;const targetTranslateY=visible?0:60;const targetScale=visible?1:0.9;return{position:'absolute',bottom:0,left:0,right:0,marginHorizontal:tokens.space.PX_16,flexDirection:'column',justifyContent:'flex-end',transform:[{translateY:reducedMotion?targetTranslateY:withSpring(targetTranslateY,MEDIA_PICKER_SEND_BUTTON_SPRING)},{scale:reducedMotion?targetScale:withSpring(targetScale,MEDIA_PICKER_SEND_BUTTON_SPRING)}],opacity:reducedMotion?targetOpacity:withSpring(targetOpacity,MEDIA_PICKER_SEND_BUTTON_SPRING)};})",
+let closure_9 = {
+  code: "(function FloatingApplyButtonTsx2(){let[visible,APPLY_BUTTON_MARGIN,reducedMotion,withSpring,MEDIA_PICKER_SEND_BUTTON_SPRING]=this.__closure;const targetOpacity=visible?1:0;const targetTranslateY=visible?0:60;const targetScale=visible?1:0.9;return{position:'absolute',bottom:0,left:0,right:0,marginHorizontal:APPLY_BUTTON_MARGIN,flexDirection:'column',justifyContent:'flex-end',transform:[{translateY:reducedMotion?targetTranslateY:withSpring(targetTranslateY,MEDIA_PICKER_SEND_BUTTON_SPRING)},{scale:reducedMotion?targetScale:withSpring(targetScale,MEDIA_PICKER_SEND_BUTTON_SPRING)}],opacity:reducedMotion?targetOpacity:withSpring(targetOpacity,MEDIA_PICKER_SEND_BUTTON_SPRING)};})",
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/custom_typing_indicator/native/FloatingApplyButton.tsx");
@@ -25,9 +26,9 @@ export default function FloatingApplyButton(renderButton) {
   _require = onPress;
   renderButton = renderButton.renderButton;
   items = [c4];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => _undefined4.useReducedMotion);
+  const stateFromStores = require("initialize").useStateFromStores(items, () => _undefined3.useReducedMotion);
   const obj = require("initialize");
-  const items1 = [closure_7, visible];
+  const items1 = [closure_8, visible];
   _require = undefined;
   [tmp5, tmp6] = items1;
   class FloatingApplyButtonTsx1 {
@@ -43,9 +44,9 @@ export default function FloatingApplyButton(renderButton) {
   FloatingApplyButtonTsx1.__closure = items2;
   FloatingApplyButtonTsx1.__workletHash = 4329148887087;
   FloatingApplyButtonTsx1.__initData = tmp5;
-  const animatedProps = require("../../../../_runtime/metro/01659__.js").useAnimatedProps(FloatingApplyButtonTsx1);
-  const obj2 = require("../../../../_runtime/metro/01659__.js");
-  const items3 = [closure_8, visible, nativeDefault, stateFromStores, require("spring/spring").withSpring, closure_5];
+  const animatedProps = require("../../../../_runtime/metro/01660__.js").useAnimatedProps(FloatingApplyButtonTsx1);
+  const obj2 = require("../../../../_runtime/metro/01660__.js");
+  const items3 = [closure_9, visible, PX_16, stateFromStores, require("spring/spring").withSpring, closure_5];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -72,7 +73,7 @@ export default function FloatingApplyButton(renderButton) {
         bottom: 0,
         left: 0,
         right: 0,
-        marginHorizontal: closure_1.space.PX_16,
+        marginHorizontal: closure_1,
         flexDirection: "column",
         justifyContent: "flex-end",
         transform: null,
@@ -107,10 +108,10 @@ export default function FloatingApplyButton(renderButton) {
   }
   const items4 = [tmp9, tmp10, tmp11, tmp12, tmp13];
   FloatingApplyButtonTsx2.__closure = items4;
-  FloatingApplyButtonTsx2.__workletHash = 13112691757829;
+  FloatingApplyButtonTsx2.__workletHash = 4703084261585;
   FloatingApplyButtonTsx2.__initData = tmp8;
   const items5 = [onPress];
-  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(FloatingApplyButtonTsx2);
+  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(FloatingApplyButtonTsx2);
   const callback = noop.useCallback(() => {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     _undefined();
@@ -124,7 +125,7 @@ export default function FloatingApplyButton(renderButton) {
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading };
-    renderButtonResult = jsx(tmp(5840).Button, {
+    renderButtonResult = jsx(tmp(5845).Button, {
       variant: "primary",
       size: "lg",
       disabled,
@@ -134,10 +135,10 @@ export default function FloatingApplyButton(renderButton) {
     });
   }
   obj4.children = renderButtonResult;
-  obj3.children = jsx(_modDef1659.View, {
+  obj3.children = jsx(_modDef1660.View, {
     style: { marginBottom: useSafeAreaInsetsDefault().bottom },
     animatedProps,
     children: null,
   });
-  return jsx(_modDef1659.View, { style: animatedStyle, children: null });
+  return jsx(_modDef1660.View, { style: animatedStyle, children: null });
 }

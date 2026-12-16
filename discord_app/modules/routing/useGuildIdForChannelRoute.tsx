@@ -1,6 +1,6 @@
 // discord_app/modules/routing/useGuildIdForChannelRoute.tsx
 import initialize from "../../../discord_common/js/packages/flux/index.tsx";
-import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import SelectedGuildStore from "../../stores/SelectedGuildStore.tsx";
 
 require = fn;
@@ -16,10 +16,11 @@ export default function useGuildIdForChannelRoute(getGuildId) {
   return stateFromStores;
 }
 export function getGuildIdForGenericRedirect(channel) {
-  const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(SelectedGuildStore.getGuildId());
+  const pseudoGuild = PseudoGuildLookup.getPseudoGuild(SelectedGuildStore.getGuildId());
   if (null != pseudoGuild) {
-    if (pseudoGuild.containsChannel(channel)) {
-      let id = pseudoGuild.id;
+    const channels = pseudoGuild.channels;
+    if (channels.containsChannel(channel)) {
+      let id = pseudoGuild.identity.id;
     }
     return id;
   }

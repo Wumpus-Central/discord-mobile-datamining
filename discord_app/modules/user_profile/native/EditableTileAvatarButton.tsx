@@ -12,7 +12,7 @@ import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
 require = fn;
 const jsx = fn(21).jsx;
-const XLARGE_72 = fn(1188).AvatarSizes.XLARGE_72;
+const XLARGE_72 = fn(1189).AvatarSizes.XLARGE_72;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileAvatarButton.tsx");
 

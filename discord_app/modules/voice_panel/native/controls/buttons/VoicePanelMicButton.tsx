@@ -1,8 +1,8 @@
 // discord_app/modules/voice_panel/native/controls/buttons/VoicePanelMicButton.tsx
 import LoggerDefault from "../../../../debug/Logger.tsx";
-import _mod1712 from "../../../../../../_runtime/metro/01712__.js";
+import _mod1713 from "../../../../../../_runtime/metro/01713__.js";
 import HapticUtils from "../../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/07094_LegacyBaseButton.js";
 import MicrophoneDenyIcon from "../../../../../design/components/Icon/native/redesign/generated/MicrophoneDenyIcon.tsx";
 import MediaEngineActionCreators from "../../../../media_engine/MediaEngineActionCreators.tsx";
 import VoiceActionUtils from "../../../../video_calls/native/VoiceActionUtils.tsx";
@@ -26,12 +26,12 @@ require = fn;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 let closure_16 = new LoggerDefault("VoicePanelMicButton");
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_17 = createStyles.createStyles({
   text: { position: "absolute", left: 0, right: 0, bottom: 4, textAlign: "center", opacity: 0.5 },
 });
 let closure_18 = {
-  code: "(function VoicePanelMicButtonTsx1(event,manager){let[State,scheduleOnRN,handleDragStart]=this.__closure;if(event.state!==State.BEGAN)return;manager.activate();scheduleOnRN(handleDragStart);})",
+  code: "(function VoicePanelMicButtonTsx1(event,manager){let[workletStateBegan,scheduleOnRN,handleDragStart]=this.__closure;if(event.state!==workletStateBegan)return;manager.activate();scheduleOnRN(handleDragStart);})",
 };
 let closure_19 = {
   code: "(function VoicePanelMicButtonTsx2(){let[scheduleOnRN,handleGestureEnd]=this.__closure;scheduleOnRN(handleGestureEnd);})",
@@ -140,7 +140,7 @@ export function PTTButton(arg0) {
     onPress2 = tmp9;
   }
   const obj3 = require("initialize");
-  sharedValue = require("../../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  sharedValue = require("../../../../../../_runtime/metro/01660__.js").useSharedValue(false);
   const tmp11 = onPress2(sharedValue[19])();
   _slicedToArray = tmp11;
   noop = obj.useRef({ active: false, dragging: false });
@@ -172,7 +172,7 @@ export function PTTButton(arg0) {
   const tmp14 = onPress2(sharedValue[22])(channelId, callback, callback1);
   isScreenReaderEnabled = tmp14.isScreenReaderEnabled;
   ({ accessibilityProps, isActive, setActiveFromScreenReader, startGesture, endGesture } = tmp14);
-  const tmp6Result = require("../../../../../../_runtime/metro/01659__.js");
+  const tmp6Result = require("../../../../../../_runtime/metro/01660__.js");
   ({ accessibilityActions, onAccessibilityAction } = onPress2(sharedValue[23])(isActive, setActiveFromScreenReader));
   const tmp16 = onPress2(sharedValue[24])(startGesture);
   closure_7 = tmp16;
@@ -197,14 +197,14 @@ export function PTTButton(arg0) {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = Gesture.Pan().enabled(!isScreenReaderEnabled);
-    items = [closure_18, LegacyBaseButton.State, _mod1712.scheduleOnRN, callback3];
+    items = [closure_18, LegacyBaseButton.State.BEGAN, _mod1713.scheduleOnRN, callback3];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     [tmp3, tmp4, tmp5, tmp6] = items;
     class VoicePanelMicButtonTsx1 {
       constructor(arg0, arg1) {
-        if (arg0.state === closure_0.BEGAN) {
+        if (arg0.state === closure_0) {
           tmp = arg1;
           activateResult = arg1.activate();
           tmp3 = closure_1;
@@ -216,10 +216,10 @@ export function PTTButton(arg0) {
     }
     const items1 = [tmp4, tmp5, tmp6];
     VoicePanelMicButtonTsx1.__closure = items1;
-    VoicePanelMicButtonTsx1.__workletHash = 6924573797989;
+    VoicePanelMicButtonTsx1.__workletHash = 10618134868196;
     VoicePanelMicButtonTsx1.__initData = tmp3;
     const manualActivationResult = Gesture.Pan().enabled(!isScreenReaderEnabled).manualActivation(true);
-    const items2 = [closure_19, _mod1712.scheduleOnRN, closure_8];
+    const items2 = [closure_19, _mod1713.scheduleOnRN, closure_8];
     c0 = undefined;
     c1 = undefined;
     [tmp7, tmp8, tmp9] = items2;

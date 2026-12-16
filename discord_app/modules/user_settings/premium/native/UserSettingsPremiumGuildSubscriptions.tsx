@@ -11,7 +11,7 @@ import actions_BoostingActionCreators from "../../../../actions/BoostingActionCr
 import GuildBoostSlotsInventoryDefault from "../../../premium/native/GuildBoostSlotsInventory.tsx";
 import BoostingUnavailablePillDefault from "../../../premium/premium_group/native/BoostingUnavailablePill.tsx";
 import BoostingCountDownPillDefault from "../../../premium/fractional/native/BoostingCountDownPill.tsx";
-import TopPattern from "../../../../design/components/Illustration/native/redesign/generated/TopPattern.tsx";
+import TopPatternIllustration from "TopPatternIllustration.tsx";
 import GuildBoostingUpsellDefault from "../../../guild_boosting/native/GuildBoostingUpsell.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../../stores/UserStore.tsx";
@@ -27,14 +27,14 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_11, UserSettingsSections: closure_12 } = Constants);
-const FractionalPremiumStates = fn(1391).FractionalPremiumStates;
+const FractionalPremiumStates = fn(1392).FractionalPremiumStates;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   upsellSection: { position: "relative" },
   background: { position: "absolute", width: "100%" },
-  scroller: { flex: 1, backgroundColor: fn(6167).DARK_TRANSPARENT_LIGHT_WHITE_500, marginTop: 16 },
+  scroller: { flex: 1, backgroundColor: fn(6173).DARK_TRANSPARENT_LIGHT_WHITE_500, marginTop: 16 },
   subscriptionHeader: { paddingHorizontal: 16, paddingBottom: 32 },
   blurb: { lineHeight: 18 },
   blurbNotLast: { marginBottom: 8 },
@@ -135,7 +135,7 @@ prototype["render"] = function render() {
   const obj3 = { style: tmp.scroller, children: null };
   items = [tmp5, self.renderPremiumGuildSubscriptions()];
   const obj4 = { style: tmp.upsellSection, children: null };
-  const items1 = [gesture(TopPattern.TopPattern, { style: tmp.background })];
+  const items1 = [gesture(TopPatternIllustration.TopPatternIllustration, { style: tmp.background })];
   let tmp13Result = null;
   if (hasFetchedSubscriptionPlans) {
     const obj6 = {
@@ -152,7 +152,7 @@ prototype["render"] = function render() {
   obj3.children = items;
   return colors(hasOwnProperty, obj3);
 };
-UserSettingsPremiumGuildSubscriptions.contextType = fn(5367).ThemeContext;
+UserSettingsPremiumGuildSubscriptions.contextType = fn(5370).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/user_settings/premium/native/UserSettingsPremiumGuildSubscriptions.tsx",
@@ -176,12 +176,12 @@ export default function ConnectedUserSettingsPremiumGuildSubscriptions(route) {
     flag = true;
   }
   let obj = require("useSubscriptionPlansLoaded");
-  ({ fractionalState: c2, endsAt } = flag(8466)({ forceFetch: true }));
-  const tmp3 = flag(8466)({ forceFetch: true });
+  ({ fractionalState: c2, endsAt } = flag(8472)({ forceFetch: true }));
+  const tmp3 = flag(8472)({ forceFetch: true });
   isInReverseTrial = require("ReverseTrialUtils").useIsInReverseTrial();
   const tmpResult = require("ReverseTrialUtils");
-  fpDurationText = flag(14194)(endsAt, tmp(14194).CountDownMessageTypes.LONG_TIME_LEFT);
-  const tmp4 = flag(14194);
+  fpDurationText = flag(14201)(endsAt, tmp(14201).CountDownMessageTypes.LONG_TIME_LEFT);
+  const tmp4 = flag(14201);
   items = [GuildBoostSlotStore, BillingInfoStore, SubscriptionPlanStore, UserStore];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     const obj = {

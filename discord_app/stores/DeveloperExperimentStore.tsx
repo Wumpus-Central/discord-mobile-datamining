@@ -6,8 +6,8 @@ import GuildStore from "GuildStore.tsx";
 import UserStore from "UserStore.tsx";
 
 require = fn;
-const ExperimentBuckets = fn(5725).ExperimentBuckets;
-const Environments = fn(1406).Environments;
+const ExperimentBuckets = fn(5730).ExperimentBuckets;
+const Environments = fn(1407).Environments;
 let tmp2 = "production" === Environments.DEVELOPMENT;
 if (!tmp2) {
   const _window = window;
@@ -33,7 +33,7 @@ prototype["initialize"] = function initialize() {
     },
   };
   Object.defineProperties(this, obj);
-  closure_5 = self(1405).isStaffEnv(UserStore.getCurrentUser());
+  closure_5 = self(1406).isStaffEnv(UserStore.getCurrentUser());
   const timerId = setTimeout(() => Object.freeze(self));
 };
 prototype["getExperimentDescriptor"] = function getExperimentDescriptor() {

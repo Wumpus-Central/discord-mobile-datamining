@@ -1,18 +1,18 @@
 // discord_app/modules/media_keyboard/native/MediaKeyboardButtonIcon.tsx
 import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
-import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../_runtime/metro/01660__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import useKeyboardTypeDefault from "../../keyboard/native/useKeyboardType.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
 import PlusLargeIcon from "../../../design/components/Icon/native/redesign/generated/PlusLargeIcon.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const jsx = fn(21).jsx;
 let closure_4 = {
-  code: "(function MediaKeyboardButtonIconTsx1(){let[keyboard,KeyboardTypes,withTiming,timingStandard]=this.__closure;const isActive=keyboard===KeyboardTypes.MEDIA||keyboard===KeyboardTypes.APP_LAUNCHER;return{transform:[{rotate:withTiming(isActive?'45deg':'0deg',timingStandard)}]};})",
+  code: "(function MediaKeyboardButtonIconTsx1(){let[keyboard,workletKeyboardTypesMedia,workletKeyboardTypesAppLauncher,withTiming,timingStandard]=this.__closure;const isActive=keyboard===workletKeyboardTypesMedia||keyboard===workletKeyboardTypesAppLauncher;return{transform:[{rotate:withTiming(isActive?'45deg':'0deg',timingStandard)}]};})",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/media_keyboard/native/MediaKeyboardButtonIcon.tsx");
@@ -22,38 +22,47 @@ export function MediaKeyboardButtonIcon(arg0) {
     throw new TypeError("Cannot destructure 'undefined' or 'null'.");
   } else {
     const merged = Object.assign(arg0, undefined);
-    const tmp15 = useKeyboardTypeDefault();
-    items = [closure_4, tmp15, KeyboardTypes.KeyboardTypes, timing_timing.withTiming, timingPresets.timingStandard];
+    const tmp16 = useKeyboardTypeDefault();
+    items = [
+      closure_4,
+      tmp16,
+      KeyboardTypes.KeyboardTypes.MEDIA,
+      KeyboardTypes.KeyboardTypes.APP_LAUNCHER,
+      timing_timing.withTiming,
+      timingPresets.timingStandard,
+    ];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     c3 = undefined;
-    [tmp, tmp2, tmp3, tmp4, tmp5] = items;
+    c4 = undefined;
+    [tmp, tmp2, tmp3, tmp4, tmp5, tmp6] = items;
     class MediaKeyboardButtonIconTsx1 {
       constructor() {
-        tmp2 = closure_0 === closure_1.MEDIA || tmp === closure_1.APP_LAUNCHER;
-        str = "0deg";
-        tmp3 = closure_2;
-        if (tmp2) {
+        tmp = closure_3;
+        if (closure_0 === closure_1) {
           str = "45deg";
+        } else {
+          tmp3 = closure_2;
+          str = "0deg";
         }
         obj = { transform: null };
-        obj1 = { rotate: tmp3(str, closure_3) };
+        obj1 = { rotate: tmp(str, closure_4) };
         items = [];
         items[0] = obj1;
         obj.transform = items;
         return obj;
       }
     }
-    const items1 = [tmp2, tmp3, tmp4, tmp5];
+    const items1 = [tmp2, tmp3, tmp4, tmp5, tmp6];
     MediaKeyboardButtonIconTsx1.__closure = items1;
-    MediaKeyboardButtonIconTsx1.__workletHash = 8539740243314;
+    MediaKeyboardButtonIconTsx1.__workletHash = 17109388469096;
     MediaKeyboardButtonIconTsx1.__initData = tmp;
-    const animatedStyle = _mod1659.useAnimatedStyle(MediaKeyboardButtonIconTsx1);
+    const animatedStyle = _mod1660.useAnimatedStyle(MediaKeyboardButtonIconTsx1);
     let obj = { style: animatedStyle, children: null };
     const obj2 = {};
     const merged1 = Object.assign(merged);
     obj.children = jsx(PlusLargeIcon.PlusLargeIcon, {});
-    return jsx(_modDef1659.View, { style: animatedStyle, children: null });
+    return jsx(_modDef1660.View, { style: animatedStyle, children: null });
   }
 }

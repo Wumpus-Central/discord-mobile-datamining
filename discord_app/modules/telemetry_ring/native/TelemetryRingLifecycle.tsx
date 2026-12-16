@@ -18,9 +18,9 @@ class TelemetryRingLifecycleImpl extends tmp2 {
       const result = applyArgumentsResult._updateZoomedInExport();
     };
     applyArgumentsResult._handleLogout = function _handleLogout() {
-      applyArgumentsResult(2132).clear();
-      const obj = applyArgumentsResult(2132);
-      applyArgumentsResult(2128).reset();
+      applyArgumentsResult(2133).clear();
+      const obj = applyArgumentsResult(2133);
+      applyArgumentsResult(2129).reset();
     };
     return applyArgumentsResult;
   }
@@ -53,9 +53,9 @@ prototype["_initialize"] = function _initialize() {
       ApexExperimentStore.removeChangeListener(self._handleEligibilityChange);
     };
     const obj = self(572);
-    self(2128).initialize();
+    self(2129).initialize();
     const result = self._updateZoomedInExport();
-    const obj2 = self(2128);
+    const obj2 = self(2129);
   }
 };
 prototype["_terminate"] = function _terminate() {

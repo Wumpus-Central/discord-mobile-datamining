@@ -39,7 +39,7 @@ let closure_11 = async function _performSuggestedSearchesFetch(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_11 = async function _performSuggestedSearchesFetch(arg0) {
           closure_132_8 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -199,7 +199,7 @@ let closure_12 = async function _fetchInitialSuggestedSearches(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -229,14 +229,14 @@ let closure_12 = async function _fetchInitialSuggestedSearches(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp10) {
       c2 = tmp;
       throw tmp10;
     }
   }
 };
-const SmartSearchConstants = fn(13402);
+const SmartSearchConstants = fn(12030);
 ({
   SUGGESTED_SEARCHES_REQUEST_LIMIT: hasOwnProperty,
   SUGGESTED_SEARCHES_RETRY_MIN_MS,

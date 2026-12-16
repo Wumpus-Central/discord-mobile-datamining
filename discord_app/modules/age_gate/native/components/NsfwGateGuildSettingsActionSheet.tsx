@@ -12,29 +12,29 @@ const result = size.fileFinishedImporting("modules/age_gate/native/components/Ns
 
 export default function NsfwGateGuildSettingsActionSheet(guild) {
   guild = guild.guild;
-  const messageRequestPrivacyOption = guild(15463).useMessageRequestPrivacyOption({ guild });
-  const obj2 = { header: closure_3(guild(7716).BottomSheetTitleHeader, { title: guild.name }), children: null };
+  const messageRequestPrivacyOption = guild(15476).useMessageRequestPrivacyOption({ guild });
+  const obj2 = { header: closure_3(guild(7722).BottomSheetTitleHeader, { title: guild.name }), children: null };
   const obj4 = { hasIcons: false, children: null };
   const obj5 = { label: null, onPress: null };
-  const intl = guild(1113).intl;
-  obj5.label = intl.string(guild(1113).t.h850Ss);
+  const intl = guild(1114).intl;
+  obj5.label = intl.string(guild(1114).t.h850Ss);
   obj5.onPress = function onPress() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     NotificationSettingsModalActionCreatorsDefault.open(guild.id);
   };
   items = [
-    closure_3(guild(7775).ActionSheetRow, obj5),
-    closure_3(guild(15464).RestrictedGuildPrivacyOption, { guild }),
+    closure_3(guild(7781).ActionSheetRow, obj5),
+    closure_3(guild(15477).RestrictedGuildPrivacyOption, { guild }),
     messageRequestPrivacyOption,
   ];
   const obj6 = { variant: "danger", label: null, onPress: null };
-  const intl2 = guild(1113).intl;
-  obj6.label = intl2.string(guild(1113).t.J2TBi3);
+  const intl2 = guild(1114).intl;
+  obj6.label = intl2.string(guild(1114).t.J2TBi3);
   obj6.onPress = function onPress() {
     return GuildActionSheetActions.handleLeaveServer(guild);
   };
-  items[3] = closure_3(guild(7775).ActionSheetRow, obj6);
+  items[3] = closure_3(guild(7781).ActionSheetRow, obj6);
   obj4.children = items;
-  obj2.children = closure_4(guild(7775).ActionSheetRow.Group, obj4);
-  return closure_3(guild(7773).ActionSheet, obj2);
+  obj2.children = closure_4(guild(7781).ActionSheetRow.Group, obj4);
+  return closure_3(guild(7779).ActionSheet, obj2);
 }

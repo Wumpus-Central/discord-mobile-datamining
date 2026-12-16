@@ -1,6 +1,6 @@
 // discord_app/modules/game_organizations/native/LinkGameOrganizationModal/steps/ReviewStep.tsx
 import util from "../../../../../intl/index.native.tsx";
-import _modDef2687 from "../../../GameOrganizations.messages.js";
+import _modDef2695 from "../../../GameOrganizations.messages.js";
 import components_Button_Button from "../../../../../design/components/Button/native/Button.native.tsx";
 import ModalScreen from "../../../../../design/components/Modal/native/ModalScreen.native.tsx";
 import ModalContent from "../../../../../design/components/Modal/native/ModalContent.native.tsx";
@@ -10,7 +10,7 @@ import LinkGameOrganizationStepHeaderDefault from "../LinkGameOrganizationStepHe
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const onPress = fn(20927).closeLinkGameOrganizationModal;
+const onPress = fn(20947).closeLinkGameOrganizationModal;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);
@@ -25,13 +25,13 @@ export function ReviewStep(game) {
   const obj3 = { title: null };
   const tmp = useGameOrganizationApplicationConfigDefault;
   const intl = util.intl;
-  obj3.title = intl.string(_modDef2687["5Y95WX"]);
+  obj3.title = intl.string(_modDef2695["5Y95WX"]);
   obj2.children = React4(LinkGameOrganizationStepHeaderDefault, obj3);
   items = [React4(ModalContent.ModalContent, obj2)];
   const obj4 = { children: null };
   const obj5 = { text: null, size: "lg", onPress: null };
   const intl2 = util.intl;
-  obj5.text = intl2.formatToPlainString(_modDef2687.PzMRNg, {
+  obj5.text = intl2.formatToPlainString(_modDef2695.PzMRNg, {
     displayNoun: tmp(game.getOfficialApplicationId()).displayNoun,
   });
   obj5.onPress = onPress;

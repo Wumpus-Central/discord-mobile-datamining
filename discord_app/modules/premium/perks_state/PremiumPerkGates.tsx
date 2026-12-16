@@ -85,8 +85,8 @@ export function canRedeemPremiumPerks(currentUser) {
 export function canUsePremiumProfileCustomization(currentUser) {
   return ProductCatalog.canUserUse(user2.Perk.PROFILE_PREMIUM_FEATURES, currentUser);
 }
-export function canUseCustomTypingIndicator(stateFromStores) {
-  return ProductCatalog.canUserUse(user2.Perk.CUSTOM_TYPING_INDICATOR, stateFromStores);
+export function canUseCustomTypingIndicator(currentUser) {
+  return ProductCatalog.canUserUse(user2.Perk.CUSTOM_TYPING_INDICATOR, currentUser);
 }
 export function canUsePremiumAppIcons(currentUser) {
   return ProductCatalog.canUserUse(user2.Perk.APP_ICONS, currentUser);

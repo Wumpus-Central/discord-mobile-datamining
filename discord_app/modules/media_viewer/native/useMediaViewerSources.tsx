@@ -24,15 +24,15 @@ export function setMediaViewerSources(sources) {
   }
   zustandStore.setState({ sources: sources.sources, firstIndex: 0, userRevealedIndexes: set });
 }
-export function prependMediaViewerSources(arg0) {
+export function prependMediaViewerSources(mediaViewerSources) {
   state = zustandStore.getState();
-  const obj = { sources: null, firstIndex: state.firstIndex - arg0.length };
+  const obj = { sources: null, firstIndex: state.firstIndex - mediaViewerSources.length };
   items = [...state.sources];
   obj.sources = items;
   zustandStore.setState(obj);
 }
-export function updateMediaViewerSources(mediaViewerSources) {
-  zustandStore.setState({ sources: mediaViewerSources });
+export function updateMediaViewerSources(items) {
+  zustandStore.setState({ sources: items });
 }
 export function removeSpoiler(arg0) {
   const field = zustandStore.getField("userRevealedIndexes");

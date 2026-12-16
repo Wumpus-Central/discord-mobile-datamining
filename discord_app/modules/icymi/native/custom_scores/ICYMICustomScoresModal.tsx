@@ -7,9 +7,9 @@ const require = globalThis.__r;
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const NativeStackNavigator = fn(10765);
+const NativeStackNavigator = fn(10771);
 let closure_5 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj3 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW } };
 let closure_6 = createStyles.createStyles(obj3);
 const size = fn(2);
@@ -39,24 +39,24 @@ export default function ICYMICustomScoresModal() {
       name: "default",
       options(navigation) {
         const obj = { title: null, headerLeft: null };
-        const intl = closure_0(1113).intl;
-        obj.title = intl.string(closure_0(1113).t.jVshKt);
-        obj.headerLeft = closure_0(9160).getRenderModalCloseImage(navigation.navigation);
-        const merged = Object.assign(closure_1(10775)());
+        const intl = closure_0(1114).intl;
+        obj.title = intl.string(closure_0(1114).t.jVshKt);
+        obj.headerLeft = closure_0(9166).getRenderModalCloseImage(navigation.navigation);
+        const merged = Object.assign(closure_1(10781)());
         return obj;
       },
       getComponent() {
-        return closure_0(19028).default;
+        return closure_0(19044).default;
       },
     }),
     closure_3(closure_5.Screen, {
       name: "guild",
       options(navigation) {
-        const obj = { headerLeft: closure_0(9160).getRenderModalBackImage(navigation.navigation) };
+        const obj = { headerLeft: closure_0(9166).getRenderModalBackImage(navigation.navigation) };
         return obj;
       },
       getComponent() {
-        return closure_0(19029).default;
+        return closure_0(19045).default;
       },
     }),
   ];

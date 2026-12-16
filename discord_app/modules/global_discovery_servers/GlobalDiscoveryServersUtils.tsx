@@ -1,7 +1,7 @@
 // discord_app/modules/global_discovery_servers/GlobalDiscoveryServersUtils.tsx
 import util from "../../intl/index.native.tsx";
 import GlobalUtils from "../../utils/GlobalUtils.tsx";
-import v1 from "../../../_runtime/01271_v1.js";
+import v1 from "../../../_runtime/01272_v1.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import LocaleStore from "../user_settings/LocaleStore.tsx";
 
@@ -19,7 +19,7 @@ let closure_13 = async function _navigateToGuild() {
     category_id: closure_129_3,
     location: closure_129_4,
   });
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({
     loadId: closure_129_0,
@@ -29,9 +29,9 @@ let closure_13 = async function _navigateToGuild() {
     analyticsLocation: closure_129_4,
     options: closure_129_5,
   } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
-const GlobalDiscoveryServersConstants = fn(9324);
+const GlobalDiscoveryServersConstants = fn(9330);
 ({
   GlobalDiscoveryServerTab: closure_6,
   FEATURED_GUILDS_CACHE_DURATION: metroImportDefault,
@@ -216,9 +216,9 @@ export function fromDiscoverableGuildSearchResult(id) {
     presenceCount: null,
     memberCount: null,
     premiumSubscriptionCount: "isArray",
-    preferredLocale: "color",
-    discoverySplash: 1376347936,
-    emojis: 157757156,
+    preferredLocale: "code",
+    discoverySplash: true,
+    emojis: true,
   };
   ({
     approximate_presence_count: obj.presenceCount,

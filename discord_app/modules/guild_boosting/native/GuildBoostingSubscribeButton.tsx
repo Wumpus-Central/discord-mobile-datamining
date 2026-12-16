@@ -19,7 +19,7 @@ let closure_14 = async function _handleBoostPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ let closure_14 = async function _handleBoostPress() {
         } else {
           closure_131_0(closure_131_2[10]).closeApplyBoostModal();
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp10) {
         c5 = tmp;
@@ -72,7 +72,7 @@ let closure_14 = async function _handleBoostPress() {
   })();
 };
 let View = fn(17).View;
-let closure_7 = fn(6159).PremiumGuildSubscribeModalScenes;
+let closure_7 = fn(6165).PremiumGuildSubscribeModalScenes;
 const Constants = fn(1071);
 ({
   AnalyticsObjects: closure_8,
@@ -80,7 +80,7 @@ const Constants = fn(1071);
   AnalyticsPages: closure_10,
   NOOP: closure_11,
 } = Constants);
-const FractionalPremiumStates = fn(1391).FractionalPremiumStates;
+const FractionalPremiumStates = fn(1392).FractionalPremiumStates;
 let jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_boosting/native/GuildBoostingSubscribeButton.tsx");

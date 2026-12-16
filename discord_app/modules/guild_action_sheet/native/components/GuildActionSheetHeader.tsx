@@ -20,7 +20,7 @@ function CommunityPill(guildVisibility) {
   _require = intl.string(tmp4 ? t.op2cJ6 : t.TME4LJ);
   let ExperimentalWebIcon;
   if (tmp4) {
-    ExperimentalWebIcon = tmp2(11884).ExperimentalWebIcon;
+    ExperimentalWebIcon = tmp2(11890).ExperimentalWebIcon;
   }
   const obj = {
     style: tmp.communityPill,
@@ -37,17 +37,17 @@ function CommunityPill(guildVisibility) {
       secondaryColor: ExperimentalWebIcon(575).colors.BADGE_INVERTED_TEXT,
       style: tmp.communityPillIcon,
     };
-    let tmp7Result = closure_9(tmp2(9466).ExperimentalWebBadgeIcon, obj2);
+    let tmp7Result = closure_9(tmp2(9472).ExperimentalWebBadgeIcon, obj2);
     let tmp10 = closure_9;
   } else {
-    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9470), disableColor: true };
-    tmp7Result = closure_9(tmp2(1188).Icon, obj3);
+    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9476), disableColor: true };
+    tmp7Result = closure_9(tmp2(1189).Icon, obj3);
     tmp10 = closure_9;
   }
   items = [tmp7Result];
   const obj4 = { variant: "body-xs/medium", color: "text-default", style: tmp.communityPillText, children: null };
-  const intl2 = tmp2(1113).intl;
-  const t2 = tmp2(1113).t;
+  const intl2 = tmp2(1114).intl;
+  const t2 = tmp2(1114).t;
   obj4.children = intl2.string(tmp4 ? t2.SiZQ0N : t2.K7iRig);
   items[1] = tmp10(require("Text/Text").Text, obj4);
   obj.children = items;
@@ -57,7 +57,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   content: { padding: 16 },
   avatar: { borderRadius: 14.117647058823529, height: 60, width: 60 },
@@ -98,7 +98,7 @@ obj2.communityPill = {
   borderRadius: nativeDefault.radii.round,
 };
 obj2.communityPillIcon = { width: 16, height: 16, marginRight: 6 };
-const PlatformUtils = fn(1361);
+const PlatformUtils = fn(1362);
 let num;
 if (PlatformUtils.isAndroid()) {
   num = 14;

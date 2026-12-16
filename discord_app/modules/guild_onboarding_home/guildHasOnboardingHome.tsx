@@ -1,5 +1,5 @@
 // discord_app/modules/guild_onboarding_home/guildHasOnboardingHome.tsx
-import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import Constants from "../../Constants.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -12,7 +12,7 @@ export default function guildHasOnboardingHome(id) {
     isPseudoGuildViewIdResult = id.id === React3;
   }
   if (!isPseudoGuildViewIdResult) {
-    isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id.id);
+    isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id.id);
   }
   if (!isPseudoGuildViewIdResult) {
     const features = id.features;

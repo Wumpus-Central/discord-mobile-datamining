@@ -1,9 +1,9 @@
 // discord_app/modules/user_profile/native/UserProfileActionSheet.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../_runtime/metro/01660__.js";
 import isChangelogUserDefault from "../../changelog/utils/isChangelogUser.tsx";
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet.tsx";
-import BottomSheetModal from "../../../../_runtime/07060_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/07066_BottomSheetModal.js";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import openUserSettings from "../../user_settings/core/native/openUserSettings.tsx";
@@ -20,7 +20,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 import UserProfileSettingsStore from "../UserProfileSettingsStore.tsx";
 
 const require = globalThis.__r;
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function UseAnimatedPosition(animatedPosition) {
@@ -49,12 +49,19 @@ function UseAnimatedPosition(animatedPosition) {
   UserProfileActionSheetTsx2.__closure = items3;
   UserProfileActionSheetTsx2.__workletHash = 15025652485949;
   UserProfileActionSheetTsx2.__initData = tmp3;
-  const animatedReaction = _mod1659.useAnimatedReaction(UserProfileActionSheetTsx1, UserProfileActionSheetTsx2);
+  const animatedReaction = _mod1660.useAnimatedReaction(UserProfileActionSheetTsx1, UserProfileActionSheetTsx2);
   return null;
 }
 function ActionSheetAlignedView(arg0) {
   ({ animatedPosition, animatedIndex, safeAreaTop, children } = arg0);
-  items = [closure_22, animatedPosition, safeAreaTop, _mod1659.interpolate, animatedIndex, _mod1659.Extrapolation];
+  items = [
+    closure_22,
+    animatedPosition,
+    safeAreaTop,
+    _mod1660.interpolate,
+    animatedIndex,
+    _mod1660.Extrapolation.CLAMP,
+  ];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -68,29 +75,29 @@ function ActionSheetAlignedView(arg0) {
       items = [];
       items[0] = obj1;
       obj.transform = items;
-      obj.opacity = closure_2(closure_3.get(), [-1, 0], [0, 1], closure_4.CLAMP);
+      obj.opacity = closure_2(closure_3.get(), [-1, 0], [0, 1], closure_4);
       return obj;
     }
   }
   const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7];
   UserProfileActionSheetTsx3.__closure = items1;
-  UserProfileActionSheetTsx3.__workletHash = 8011994194653;
+  UserProfileActionSheetTsx3.__workletHash = 12373581390592;
   UserProfileActionSheetTsx3.__initData = tmp2;
-  const animatedStyle = _mod1659.useAnimatedStyle(UserProfileActionSheetTsx3);
+  const animatedStyle = _mod1660.useAnimatedStyle(UserProfileActionSheetTsx3);
   const obj2 = { style: null, pointerEvents: "box-none", children };
   const items2 = [absoluteFill.absoluteFill, animatedStyle];
   obj2.style = items2;
-  return closure_1_16(_modDef1659.View, obj2);
+  return closure_1_16(_modDef1660.View, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7783).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7789).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, EMPTY_STRING_SNOWFLAKE_ID: map1, UserSettingsSections: closure_14 } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(7718).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7724).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_18 = createStyles.createStyles({
   container: { flex: 1 },
   profileContainer: { position: "relative" },
@@ -102,10 +109,10 @@ let closure_20 = {
   code: "(function UserProfileActionSheetTsx2(prepared){let[animatedPosition]=this.__closure;return animatedPosition.set(prepared);})",
 };
 let closure_22 = {
-  code: "(function UserProfileActionSheetTsx3(){let[animatedPosition,safeAreaTop,interpolate,animatedIndex,Extrapolation]=this.__closure;return{transform:[{translateY:animatedPosition.get()+safeAreaTop}],opacity:interpolate(animatedIndex.get(),[-1,0],[0,1],Extrapolation.CLAMP)};})",
+  code: "(function UserProfileActionSheetTsx3(){let[animatedPosition,safeAreaTop,interpolate,animatedIndex,workletExtrapolationClamp]=this.__closure;return{transform:[{translateY:animatedPosition.get()+safeAreaTop}],opacity:interpolate(animatedIndex.get(),[-1,0],[0,1],workletExtrapolationClamp)};})",
 };
 let closure_24 = {
-  code: "(function UserProfileActionSheetTsx4(payload,context){let[defaultHandleOnScroll,scrollPosition,animatedScrollableState,SCROLLABLE_STATE]=this.__closure;var _defaultHandleOnScrol;(_defaultHandleOnScrol=defaultHandleOnScroll)===null||_defaultHandleOnScrol===void 0||_defaultHandleOnScrol(payload,context);scrollPosition.set(animatedScrollableState.get()===SCROLLABLE_STATE.LOCKED?0:payload.contentOffset.y);})",
+  code: "(function UserProfileActionSheetTsx4(payload,context){let[defaultHandleOnScroll,scrollPosition,animatedScrollableState,workletScrollableStateLocked]=this.__closure;var _defaultHandleOnScrol;(_defaultHandleOnScrol=defaultHandleOnScroll)===null||_defaultHandleOnScrol===void 0||_defaultHandleOnScrol(payload,context);scrollPosition.set(animatedScrollableState.get()===workletScrollableStateLocked?0:payload.contentOffset.y);})",
 };
 let closure_25 = {
   code: "(function UserProfileActionSheetTsx5(){let[scrollPosition]=this.__closure;const transform=scrollPosition.get()<=0?[{translateY:scrollPosition.get()}]:[];return{transform:transform};})",
@@ -157,11 +164,11 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   }
   let tmp = closure_18();
   const tmp3 = localUser;
-  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue(-1);
+  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01660__.js").useSharedValue(-1);
   const top = channelId(localUser[14])().top;
-  let obj2 = require("../../../../_runtime/metro/01659__.js");
+  let obj2 = require("../../../../_runtime/metro/01660__.js");
   items = [top];
   const stateFromStores = require("initialize").useStateFromStores(items, () => UserStore.getUser(c0));
   let obj4 = stateFromStores;
@@ -221,7 +228,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   const bottomSheetClose = bottomSheetRef.bottomSheetClose;
   const ref = onClose.useRef(null);
   const tmp2Result12 = require("useBottomSheetRef");
-  sharedValue2 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  sharedValue2 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
   const items5 = [sharedValue2];
   const memo = onClose.useMemo(() => {
     closure_0 = sharedValue2;
@@ -234,18 +241,13 @@ export default noop.memo(function UserProfileActionSheet(userId) {
       const obj = c0(localUser[12]);
       const animatedScrollableState = c0(localUser[12]).useBottomSheetInternal().animatedScrollableState;
       const handleOnScroll = scrollEventsHandlersDefault.handleOnScroll;
-      items = [
-        createUserProfileAnalyticsContext,
-        handleOnScroll,
-        closure_0,
-        animatedScrollableState,
-        c0(localUser[12]).SCROLLABLE_STATE,
-      ];
+      const LOCKED = c0(localUser[12]).SCROLLABLE_STATE.LOCKED;
+      items = [createUserProfileAnalyticsContext, handleOnScroll, closure_0, animatedScrollableState, LOCKED];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
       c3 = undefined;
-      [tmp3, tmp4, tmp5, tmp6, tmp7] = items;
+      [tmp2, tmp3, tmp4, tmp5, tmp6] = items;
       class UserProfileActionSheetTsx4 {
         constructor(arg0, arg1) {
           if (closure_0 != null) {
@@ -254,18 +256,18 @@ export default noop.memo(function UserProfileActionSheet(userId) {
           }
           tmp4 = closure_1;
           num = 0;
-          if (closure_2.get() !== closure_3.LOCKED) {
+          if (closure_2.get() !== closure_3) {
             num = animatedRef.contentOffset.y;
           }
           result = closure_1.set(num);
           return;
         }
       }
-      const items1 = [tmp4, tmp5, tmp6, tmp7];
+      const items1 = [tmp3, tmp4, tmp5, tmp6];
       UserProfileActionSheetTsx4.__closure = items1;
-      UserProfileActionSheetTsx4.__workletHash = 16409642534780;
-      UserProfileActionSheetTsx4.__initData = tmp3;
-      const items2 = [handleOnScroll, animatedScrollableState];
+      UserProfileActionSheetTsx4.__workletHash = 16003464964760;
+      UserProfileActionSheetTsx4.__initData = tmp2;
+      const items2 = [handleOnScroll, animatedScrollableState, LOCKED];
       const obj3 = {};
       const callback = onClose.useCallback(UserProfileActionSheetTsx4, items2);
       const merged = Object.assign(scrollEventsHandlersDefault);
@@ -273,7 +275,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
       return obj3;
     };
   }, items5);
-  const tmp2Result13 = require("../../../../_runtime/metro/01659__.js");
+  const tmp2Result13 = require("../../../../_runtime/metro/01660__.js");
   const items6 = [closure_25, sharedValue2];
   _require = undefined;
   [tmp23, tmp24] = items6;
@@ -296,7 +298,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   UserProfileActionSheetTsx5.__closure = items7;
   UserProfileActionSheetTsx5.__workletHash = 4107598224583;
   UserProfileActionSheetTsx5.__initData = tmp23;
-  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(UserProfileActionSheetTsx5);
+  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(UserProfileActionSheetTsx5);
   const tmp26 = navigationReplace(onClose.useState(false), 2);
   first = tmp26[0];
   closure_18 = tmp26[1];
@@ -308,7 +310,7 @@ export default noop.memo(function UserProfileActionSheet(userId) {
   }, []);
   const ProfileVisibility = tmp2(tmp3[20]).ProfileVisibility;
   const setting = ProfileVisibility.useSetting();
-  const tmp2Result14 = require("../../../../_runtime/metro/01659__.js");
+  const tmp2Result14 = require("../../../../_runtime/metro/01660__.js");
   const items8 = [stateFromStores];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items8, () =>
     stateFromStores.getPendingChanges(),

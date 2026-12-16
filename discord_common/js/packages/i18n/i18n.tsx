@@ -1,11 +1,10 @@
 // discord_common/js/packages/i18n/i18n.tsx
 import getSystemLocale from "getSystemLocale.tsx";
-import _modDef2035 from "../../../../_runtime/metro/02035__.js";
+import _modDef2036 from "../../../../_runtime/metro/02036__.js";
 import parse from "parse.tsx";
 
 require = fn;
-global.IntlMessageFormat = _modDef2035;
-const module_2044 = fn(2044);
+global.IntlMessageFormat = _modDef2036;
 const module_2045 = fn(2045);
 const module_2046 = fn(2046);
 const module_2047 = fn(2047);
@@ -33,6 +32,7 @@ const module_2068 = fn(2068);
 const module_2069 = fn(2069);
 const module_2070 = fn(2070);
 const module_2071 = fn(2071);
+const module_2072 = fn(2072);
 delete tmp2[tmp];
 const React2 = "en-US";
 class Provider {
@@ -135,10 +135,10 @@ _instance_members_initializer_I18N_ = function () {
       return _createProxy(obj3);
     } else {
       try {
-        return self(2072).getMessage(tmp4, locale);
+        return self(2073).getMessage(tmp4, locale);
       } catch (err) {
         if (typeof tmp3[tmp2] === "string") {
-          return self(2072).getMessage(tmp7, tmp);
+          return self(2073).getMessage(tmp7, tmp);
         } else {
           return "";
         }
@@ -332,5 +332,5 @@ prototype["_fetchMessages"] = function _fetchMessages(c2) {
 const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/i18n/i18n.tsx");
 
-export const getSystemLocale = fn(1352).getSystemLocale;
+export const getSystemLocale = fn(1353).getSystemLocale;
 export { I18N };

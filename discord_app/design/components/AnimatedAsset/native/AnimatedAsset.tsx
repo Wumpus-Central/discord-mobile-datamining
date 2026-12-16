@@ -440,12 +440,12 @@ let PixelRatio = get_ActivityIndicator.PixelRatio;
 ({ StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const PlatformUtils = fn(1361);
+const PlatformUtils = fn(1362);
 let str = "android";
 if (PlatformUtils.isIOS()) {
   str = "ios";
 }
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_15 = createStyles.createStyles({ container: { overflow: "hidden" }, media: { position: "absolute" } });
 let closure_16 = { crop: "cover", pad: "contain" };
 let closure_17 = Math.min(PixelRatio.get(), 2);

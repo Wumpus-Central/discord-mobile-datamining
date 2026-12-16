@@ -1,29 +1,29 @@
 // discord_app/modules/voice_panel/native/pip/VoicePanelPIPPushToTalkOverlay.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1712 from "../../../../../_runtime/metro/01712__.js";
+import _mod1713 from "../../../../../_runtime/metro/01713__.js";
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
 import MediaEngineActionCreators from "../../../media_engine/MediaEngineActionCreators.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import usePushToTalkAccessibilityActionsDefault from "../usePushToTalkAccessibilityActions.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
-import module_1659_mod from "../../../../../_runtime/metro/01659__.js";
+import module_1660_mod from "../../../../../_runtime/metro/01660__.js";
 
 const require = globalThis.__r;
 
-const _modDef20333 = tmp4(20333);
+const _modDef20353 = tmp4(20353);
 require = fn;
-const PUSH_TO_TALK_PIP_PHYSICS = fn(11761).PUSH_TO_TALK_PIP_PHYSICS;
+const PUSH_TO_TALK_PIP_PHYSICS = fn(11767).PUSH_TO_TALK_PIP_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-let module_1659 = module_1659_mod;
-const NativeView = module_1659.createAnimatedComponent(NativeViewDefault);
-let module_1659 = module_1659_mod;
-let closure_11 = module_1659.createAnimatedComponent(fn(1188).Icon);
+let module_1660 = module_1660_mod;
+const NativeView = module_1660.createAnimatedComponent(NativeViewDefault);
+let module_1660 = module_1660_mod;
+let closure_11 = module_1660.createAnimatedComponent(fn(1189).Icon);
 const hitSlop = { top: 6, bottom: 6, left: 6, right: 6 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { iconContainer: null, overlay: null };
 let size = {
   position: "absolute",
@@ -46,7 +46,7 @@ let closure_15 = {
   code: "(function VoicePanelPIPPushToTalkOverlayTsx2(){let[withSpring,isPushingToTalk,black,white,PUSH_TO_TALK_PIP_PHYSICS]=this.__closure;return{tintColor:withSpring(isPushingToTalk.get()?black:white,PUSH_TO_TALK_PIP_PHYSICS)};})",
 };
 let closure_16 = {
-  code: "(function VoicePanelPIPPushToTalkOverlayTsx3(){let[withSpring,isPushingToTalk,PUSH_TO_TALK_PIP_PHYSICS,getVoicePanelPIPBorderRadius,pipState,isDockEnabled]=this.__closure;return{opacity:withSpring(isPushingToTalk.get()?0.5:0,PUSH_TO_TALK_PIP_PHYSICS),borderRadius:getVoicePanelPIPBorderRadius(pipState.width,pipState.height,isDockEnabled)};})",
+  code: "(function VoicePanelPIPPushToTalkOverlayTsx3(){let[withSpring,isPushingToTalk,PUSH_TO_TALK_PIP_PHYSICS,getVoicePanelPIPBorderRadius,workletPipStateWidth,workletPipStateHeight,isDockEnabled]=this.__closure;return{opacity:withSpring(isPushingToTalk.get()?0.5:0,PUSH_TO_TALK_PIP_PHYSICS),borderRadius:getVoicePanelPIPBorderRadius(workletPipStateWidth,workletPipStateHeight,isDockEnabled)};})",
 };
 let closure_17 = {
   code: "(function VoicePanelPIPPushToTalkOverlayTsx4(event,success){let[scheduleOnRN,handlePushToTalk]=this.__closure;if(!success){return;}scheduleOnRN(handlePushToTalk,false);})",
@@ -66,9 +66,9 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   closure_129_1 = undefined;
   let obj = require("VoicePanelPIPStateContext");
   const obj2 = noop;
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
   closure_129_0 = sharedValue;
-  const obj3 = require("../../../../../_runtime/metro/01659__.js");
+  const obj3 = require("../../../../../_runtime/metro/01660__.js");
   [tmp8, closure_129_1] = noop.useState(false);
   closure_129_2 = noop.useRef(false);
   items = [sharedValue];
@@ -114,7 +114,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   }, items5);
   const WHITE = nativeDefault.unsafe_rawColors.WHITE;
   const tmp7 = _slicedToArray(noop.useState(false), 2);
-  const items6 = [closure_14, tmp12, 48, 32, require("spring/spring").withSpring, PUSH_TO_TALK_PIP_PHYSICS, WHITE];
+  const items6 = [closure_14, tmp12, 48, 32, require("spring/spring").withSpring, c6, WHITE];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -161,17 +161,17 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   VoicePanelPIPPushToTalkOverlayTsx1.__closure = items7;
   VoicePanelPIPPushToTalkOverlayTsx1.__workletHash = 2861747547438;
   VoicePanelPIPPushToTalkOverlayTsx1.__initData = tmp20;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     VoicePanelPIPPushToTalkOverlayTsx1,
   );
-  const obj4 = require("../../../../../_runtime/metro/01659__.js");
+  const obj4 = require("../../../../../_runtime/metro/01660__.js");
   const items8 = [
     closure_15,
     require("spring/spring").withSpring,
     tmp12,
     nativeDefault.unsafe_rawColors.BLACK,
     WHITE,
-    PUSH_TO_TALK_PIP_PHYSICS,
+    c6,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -190,17 +190,19 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   VoicePanelPIPPushToTalkOverlayTsx2.__closure = items9;
   VoicePanelPIPPushToTalkOverlayTsx2.__workletHash = 7041857478120;
   VoicePanelPIPPushToTalkOverlayTsx2.__initData = tmp28;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     VoicePanelPIPPushToTalkOverlayTsx2,
   );
-  const tmpResult = require("../../../../../_runtime/metro/01659__.js");
+  ({ height, width } = pIPState);
+  const tmpResult = require("../../../../../_runtime/metro/01660__.js");
   const items10 = [
     closure_16,
     require("spring/spring").withSpring,
     tmp12,
-    PUSH_TO_TALK_PIP_PHYSICS,
+    c6,
     require("VoicePanelPIPUtils").getVoicePanelPIPBorderRadius,
-    pIPState,
+    width,
+    height,
     noop.useContext(VoicePanelStateContextDefault).isDockEnabled,
   ];
   _require = undefined;
@@ -209,7 +211,8 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   _slicedToArray = undefined;
   noop = undefined;
   c5 = undefined;
-  [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41] = items10;
+  c6 = undefined;
+  [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42] = items10;
   class VoicePanelPIPPushToTalkOverlayTsx3 {
     constructor() {
       tmp = closure_0;
@@ -217,16 +220,16 @@ export default function VoicePanelPIPPushToTalkOverlay() {
       if (closure_1.get()) {
         num = 0.5;
       }
-      obj = { opacity: tmp(num, closure_2), borderRadius: closure_3(closure_4.width, closure_4.height, closure_5) };
+      obj = { opacity: tmp(num, closure_2), borderRadius: closure_3(closure_4, closure_5, closure_6) };
       return obj;
     }
   }
-  const items11 = [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41];
+  const items11 = [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42];
   VoicePanelPIPPushToTalkOverlayTsx3.__closure = items11;
-  VoicePanelPIPPushToTalkOverlayTsx3.__workletHash = 566617135577;
+  VoicePanelPIPPushToTalkOverlayTsx3.__workletHash = 2448236130450;
   VoicePanelPIPPushToTalkOverlayTsx3.__initData = tmp35;
   const items12 = [tmp11[2]];
-  const animatedStyle2 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle2 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     VoicePanelPIPPushToTalkOverlayTsx3,
   );
   const obj5 = { children: null };
@@ -237,7 +240,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const Gesture = LegacyBaseButton.Gesture;
     const Gesture2 = LegacyBaseButton.Gesture;
     const TapResult = Gesture2.Tap();
-    items = [closure_17, _mod1712.scheduleOnRN, c1];
+    items = [closure_17, _mod1713.scheduleOnRN, c1];
     c0 = undefined;
     c1 = undefined;
     [tmp4, tmp5, tmp6] = items;
@@ -261,7 +264,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const onEndResult = Gesture2.Tap().maxDistance(30).onEnd(VoicePanelPIPPushToTalkOverlayTsx4);
     const PanResult = Gesture3.Pan();
     const result = Gesture3.Pan().maxPointers(1).shouldCancelWhenOutside(false);
-    const items2 = [closure_18, _mod1712.scheduleOnRN, c1];
+    const items2 = [closure_18, _mod1713.scheduleOnRN, c1];
     c0 = undefined;
     c1 = undefined;
     [tmp8, tmp9, tmp10] = items2;
@@ -276,7 +279,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     VoicePanelPIPPushToTalkOverlayTsx5.__workletHash = 1980257520389;
     VoicePanelPIPPushToTalkOverlayTsx5.__initData = tmp8;
     const maxPointersResult = Gesture3.Pan().maxPointers(1);
-    const items4 = [closure_19, _mod1712.scheduleOnRN, c1];
+    const items4 = [closure_19, _mod1713.scheduleOnRN, c1];
     c0 = undefined;
     c1 = undefined;
     [tmp11, tmp12, tmp13] = items4;
@@ -311,17 +314,17 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   };
   const items15 = [tmp5.iconContainer, animatedStyle];
   obj8.style = items15;
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   obj8.accessibilityLabel = intl.string(require("util").t.Q8gkVL);
   obj8.accessibilityState = { checked: tmp13 };
   obj8.accessibilityActions = memo;
   obj8.onAccessibilityAction = callback2;
   obj8.onAccessibilityTap = callback1;
-  const tmpResult2 = require("../../../../../_runtime/metro/01659__.js");
+  const tmpResult2 = require("../../../../../_runtime/metro/01660__.js");
   obj8.children = closure_7(closure_11, {
     style: animatedStyle1,
     size: require("native").Icon.Sizes.SMALL_20,
-    source: _modDef20333,
+    source: _modDef20353,
     disableColor: true,
   });
   obj7.children = closure_7(NativeView, obj8);

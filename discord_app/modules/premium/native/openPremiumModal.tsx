@@ -1,12 +1,12 @@
 // discord_app/modules/premium/native/openPremiumModal.tsx
-import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/premium/native/openPremiumModal.tsx");
 
 export default function openPremiumModal(merged) {
-  return ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10324, dependencyMap.paths), merged, "PREMIUM_KEY", {
+  return ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10330, dependencyMap.paths), merged, "PREMIUM_KEY", {
     presentation: "modal",
   });
 }

@@ -5,7 +5,7 @@ import EmbeddedActivityOrientationLockState from "../../../../discord_common/js/
 import FramesStore from "../../frames/FramesStore.tsx";
 
 require = fn;
-const isLaunched = fn(5498).isLaunched;
+const isLaunched = fn(5501).isLaunched;
 let c4 = null;
 let c5 = null;
 let c6 = false;

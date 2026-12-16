@@ -3,7 +3,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import GlobalUtils from "../../../utils/GlobalUtils.tsx";
 import GuildRoleUtils from "../../../utils/GuildRoleUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../_runtime/05853_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05858_LinearGradient.js";
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import useRoleGradient from "../../premium/powerups/hooks/useRoleGradient.tsx";
 import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
@@ -185,7 +185,7 @@ const Constants = fn(1071);
 ({ DEFAULT_ROLE_COLOR_HEX: metroImportDefault, MAX_VISUAL_ROLE_LENGTH: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   roleContainer: { flexDirection: "row", gap: 8, flexWrap: "wrap" },
   role: {
@@ -224,13 +224,13 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: null, style: null, children: null };
-    const intl = tmp(1113).intl;
-    obj2.title = intl.string(tmp(1113).t["LPJmL/"]);
+    const intl = tmp(1114).intl;
+    obj2.title = intl.string(tmp(1114).t["LPJmL/"]);
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7782), obj2);
-    const tmp7 = guildId(7782);
+    tmp4 = closure_9(guildId(7788), obj2);
+    const tmp7 = guildId(7788);
   }
   return tmp4;
 }

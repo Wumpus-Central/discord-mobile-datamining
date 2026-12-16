@@ -1,7 +1,7 @@
 // discord_app/experiments/ChannelSummariesExperiment.tsx
 import ChannelConstants from "../modules/channel/ChannelConstants.tsx";
 import GuildRecord from "../records/GuildRecord.tsx";
-import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../modules/pseudo_guilds/PseudoGuildLookup.tsx";
 import GuildStore from "../stores/GuildStore.tsx";
 import Constants from "../Constants.tsx";
 import size from "../../_runtime/metro/00002__.js";
@@ -60,7 +60,7 @@ function canSeeChannelSummaries(channel) {
           if (tmp15) {
             let isPseudoGuildViewIdResult = id === React4;
             if (!isPseudoGuildViewIdResult) {
-              isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
+              isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id);
             }
             tmp15 = isPseudoGuildViewIdResult;
           }
@@ -114,7 +114,7 @@ export function canGuildUseConversationSummaries(guild, arg1) {
     if (tmp2) {
       let isPseudoGuildViewIdResult = id === React4;
       if (!isPseudoGuildViewIdResult) {
-        isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
+        isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id);
       }
       tmp2 = isPseudoGuildViewIdResult;
     }
@@ -164,7 +164,7 @@ export function useGuildEligibleForSummaries(arg0) {
         if (tmp5) {
           let isPseudoGuildViewIdResult = id === React4;
           if (!isPseudoGuildViewIdResult) {
-            isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(id);
+            isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(id);
           }
           tmp5 = isPseudoGuildViewIdResult;
         }

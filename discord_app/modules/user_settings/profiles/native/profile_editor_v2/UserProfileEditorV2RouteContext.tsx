@@ -9,7 +9,7 @@ const require = globalThis.__r;
 
 require = fn;
 let closure_6 = fn(1081).ProfileCustomizationSubsection;
-const UserProfileSections = fn(8860).UserProfileSections;
+const UserProfileSections = fn(8866).UserProfileSections;
 const jsx = fn(21).jsx;
 [closure_9, tmp4] = ContextUtilsDefault();
 const size = fn(2);

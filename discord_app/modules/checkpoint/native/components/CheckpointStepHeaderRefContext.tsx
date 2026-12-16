@@ -27,7 +27,7 @@ export function CheckpointStepFocusProvider(arg0) {
         return tmp;
       });
   }, []);
-  isScreenReaderEnabled = first(5809).useIsScreenReaderEnabled();
+  isScreenReaderEnabled = first(5814).useIsScreenReaderEnabled();
   items = [route, first, isScreenReaderEnabled];
   const effect = noop.useEffect(() => {
     if (isScreenReaderEnabled) {

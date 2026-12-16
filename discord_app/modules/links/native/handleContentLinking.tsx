@@ -13,7 +13,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -52,7 +52,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
           closure_129_12 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -144,7 +144,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         if (safe) {
           const obj10 = {
@@ -183,7 +183,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
     }
   }
 };
-fn(5878).addPostConnectionCallback;
+fn(5883).addPostConnectionCallback;
 const Routes = fn(1071).Routes;
 let c6 = null;
 const size = fn(2);

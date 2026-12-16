@@ -1,5 +1,5 @@
 // discord_app/modules/launchpad/native/useLaunchPadState.native.tsx
-import _mod1712 from "../../../../_runtime/metro/01712__.js";
+import _mod1713 from "../../../../_runtime/metro/01713__.js";
 import updateSharedValueIfChangedDefault from "../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import useSafeAreaInsetsSharedValue from "../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import useWindowDimensionsSharedValue from "../../screen/useWindowDimensionsSharedValue.native.tsx";
@@ -7,7 +7,7 @@ import LaunchPadPullTabCache2 from "LaunchPadPullTabCache.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const LaunchPadConstants = fn(11950);
+const LaunchPadConstants = fn(11956);
 ({ LAUNCH_PAD_PULL_TAB_MAX_POSITION: closure_4, LAUNCH_PAD_PULL_TAB_SCALE_OFFSET: hasOwnProperty } =
   LaunchPadConstants);
 let closure_6 = {
@@ -23,7 +23,7 @@ let closure_6 = {
   startShown: false,
 };
 let obj = { position: null, scale: 1, offset: 0, minimized: false };
-const LaunchPadPullTabCache = fn(20127);
+const LaunchPadPullTabCache = fn(20147);
 obj.position = LaunchPadPullTabCache.getLaunchPadPullTabPositionCached();
 let closure_8 = {
   code: "(function setLaunchPadShown_useLaunchPadStateNativeTsx1(shown){let[launchPadShown]=this.__closure;launchPadShown.set(shown);})",
@@ -94,7 +94,7 @@ export default function useLaunchPadState() {
         useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet,
         hasOwnProperty,
         updateSharedValueIfChangedDefault,
-        _mod1712.scheduleOnRN,
+        _mod1713.scheduleOnRN,
         LaunchPadPullTabCache2.persistLaunchPadPullTabPosition,
       ];
       c2 = undefined;
@@ -115,7 +115,7 @@ export default function useLaunchPadState() {
       setLaunchPadPullTabBoundedPosition.__closure = items5;
       setLaunchPadPullTabBoundedPosition.__workletHash = 13803366335425;
       setLaunchPadPullTabBoundedPosition.__initData = tmp8;
-      const items6 = [scale, sharedValue, setLaunchPadPullTabBoundedPosition];
+      const items6 = [closure_11, sharedValue, setLaunchPadPullTabBoundedPosition];
       [tmp17, tmp18, tmp19] = items6;
       function setLaunchPadPullTabTranslation(translationY) {
         _undefined2(_undefined.get().initialPullTabPosition + translationY);
@@ -133,9 +133,9 @@ export default function useLaunchPadState() {
       setLaunchPadPullTabPosition.__closure = items9;
       setLaunchPadPullTabPosition.__workletHash = 12903570360774;
       setLaunchPadPullTabPosition.__initData = tmp20;
-      const items10 = [closure_13, updateSharedValueIfChangedDefault, sharedValue1];
+      const items10 = [scale, updateSharedValueIfChangedDefault, sharedValue1];
       [tmp23, tmp24, tmp25] = items10;
-      function setLaunchPadPullTabScale(c11) {
+      function setLaunchPadPullTabScale(c13) {
         _undefined(c1, { scale });
       }
       const items11 = [tmp24, tmp25];

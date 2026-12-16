@@ -26,7 +26,7 @@ export default function useCreateChannelSubmit(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ export default function useCreateChannelSubmit(arg0) {
             let guild_id;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -84,7 +84,7 @@ export default function useCreateChannelSubmit(arg0) {
             if (closure_131_3 === constants3.PREMIUM_CHANNEL) {
               const obj6 = {
                 id: closure_131_4,
-                type: closure_0(2123).PermissionOverwriteType.ROLE,
+                type: closure_0(2124).PermissionOverwriteType.ROLE,
                 deny: constants2.VIEW_CHANNEL,
                 allow: closure_2(1083).getFlag(0),
               };
@@ -124,9 +124,9 @@ export default function useCreateChannelSubmit(arg0) {
           if (3 === tmp8) {
             c6 = 1;
             closure_131_14 = closure_5;
-            const AccessibilityAnnouncer = closure_0(5314).AccessibilityAnnouncer;
-            const intl = closure_0(1113).intl;
-            AccessibilityAnnouncer.announce(intl.string(closure_0(1113).t["0SbUzm"]));
+            const AccessibilityAnnouncer = closure_0(5317).AccessibilityAnnouncer;
+            const intl = closure_0(1114).intl;
+            AccessibilityAnnouncer.announce(intl.string(closure_0(1114).t["0SbUzm"]));
             const body = closure_131_14.body;
             let errors;
             if (body != null) {
@@ -155,10 +155,10 @@ export default function useCreateChannelSubmit(arg0) {
               id = closure_131_11.id;
               guild_id = closure_131_11.guild_id;
               if (null != id) {
-                const AccessibilityAnnouncer2 = closure_0(5314).AccessibilityAnnouncer;
-                const intl2 = closure_0(1113).intl;
+                const AccessibilityAnnouncer2 = closure_0(5317).AccessibilityAnnouncer;
+                const intl2 = closure_0(1114).intl;
                 const obj9 = { name: closure_131_5 };
-                AccessibilityAnnouncer2.announce(intl2.formatToPlainString(closure_0(1113).t.Wke70b, obj9));
+                AccessibilityAnnouncer2.announce(intl2.formatToPlainString(closure_0(1114).t.Wke70b, obj9));
                 if (closure_0 != null) {
                   tmp87(id, guild_id);
                 }

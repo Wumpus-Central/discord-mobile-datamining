@@ -181,8 +181,8 @@ function trackOptionClicked(code, channel, COPY, _location) {
   obj2.track(constants.INSTANT_INVITE_OPTION_CLICKED, obj3);
   const tmpResult = InviteCodeUtils;
 }
-const ChannelRecordBase = fn(5158).ChannelRecordBase;
-const IOS_COPY_TO_PASTEBOARD = fn(10804).IOS_COPY_TO_PASTEBOARD;
+const ChannelRecordBase = fn(5165).ChannelRecordBase;
+const IOS_COPY_TO_PASTEBOARD = fn(10810).IOS_COPY_TO_PASTEBOARD;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, InviteOptionsType: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);

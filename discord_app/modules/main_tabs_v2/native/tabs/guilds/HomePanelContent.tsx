@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import utils_PlatformUtils from "../../../../../../discord_common/js/shared/utils/PlatformUtils.tsx";
 import useWindowDimensionsDefault from "../../../../screen/useWindowDimensions.native.tsx";
-import _mod1659 from "../../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../../_runtime/metro/01660__.js";
 import setAccessibilityFocus from "../../../../a11y/native/setAccessibilityFocus.android.tsx";
 import ThemedGradientDefault from "../../../../client_themes/native/ThemedGradient.tsx";
 import roundToNearestPixelDefault from "../../../../voice_panel/native/utils/roundToNearestPixel.tsx";
@@ -11,7 +11,7 @@ import GuildsBarDefault from "../../../../guilds_bar/native/GuildsBar.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import HomeDrawerStore from "../../../../home_drawer/native/HomeDrawerStore.tsx";
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function ContentMaskGradient(offsetX) {
@@ -37,7 +37,7 @@ function ContentMaskGradient(offsetX) {
   HomePanelContentTsx1.__closure = items1;
   HomePanelContentTsx1.__workletHash = 2135715759940;
   HomePanelContentTsx1.__initData = tmp3;
-  const animatedStyle = _mod1659.useAnimatedStyle(HomePanelContentTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(HomePanelContentTsx1);
   const obj3 = { pointerEvents: "none", style: null, children: null };
   const items2 = [absoluteFill.absoluteFill, animatedStyle];
   obj3.style = items2;
@@ -48,7 +48,7 @@ function ContentMaskGradient(offsetX) {
     mix: true,
     componentStyles: { height: useWindowDimensionsDefault({ ignoreKeyboard: true }).height },
   });
-  return React6(_modDef1659.View, obj3);
+  return React6(_modDef1660.View, obj3);
 }
 function HomeDrawerPanelContent() {
   const tmp2 = closure_11();
@@ -72,7 +72,7 @@ function HomeDrawerPanelContent() {
     closure_14,
     isClientThemeOrCustomThemeActive,
     tmp9,
-    require("../../../../../../_runtime/metro/01659__.js").interpolateColor,
+    require("../../../../../../_runtime/metro/01660__.js").interpolateColor,
     panelTranslateX,
     token,
     token1,
@@ -111,7 +111,7 @@ function HomeDrawerPanelContent() {
   HomePanelContentTsx2.__closure = items1;
   HomePanelContentTsx2.__workletHash = 7998740320749;
   HomePanelContentTsx2.__initData = tmp14;
-  const animatedStyle = require("../../../../../../_runtime/metro/01659__.js").useAnimatedStyle(HomePanelContentTsx2);
+  const animatedStyle = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(HomePanelContentTsx2);
   obj3.useRef(false);
   let items2 = [drawerOpen];
   const effect = obj3.useEffect(() => {
@@ -126,15 +126,15 @@ function HomeDrawerPanelContent() {
     }
     obj = utils_PlatformUtils;
   }, items2);
-  const obj8 = require("../../../../../../_runtime/metro/01659__.js");
+  const obj8 = require("../../../../../../_runtime/metro/01660__.js");
   const items3 = [
     closure_15,
-    require("../../../../../../_runtime/metro/01659__.js").interpolate,
+    require("../../../../../../_runtime/metro/01660__.js").interpolate,
     panelTranslateX,
     require("useHomeDrawerGesture").INITIAL_OPEN_WIDTH,
-    require("../../../../../../_runtime/metro/01659__.js").Extrapolation,
+    require("../../../../../../_runtime/metro/01660__.js").Extrapolation.CLAMP,
     isClientThemeOrCustomThemeActive,
-    require("../../../../../../_runtime/metro/01659__.js").interpolateColor,
+    require("../../../../../../_runtime/metro/01660__.js").interpolateColor,
     tmp9,
     token,
     token1,
@@ -154,7 +154,7 @@ function HomeDrawerPanelContent() {
       obj = closure_1;
       items = [0];
       items[1] = closure_2;
-      tmp = closure_0(closure_1.get(), items, [1, 0], closure_3.CLAMP);
+      tmp = closure_0(closure_1.get(), items, [1, 0], closure_3);
       if (closure_4) {
         obj1 = { backgroundColor: "transparent", opacity: null };
         obj1.opacity = tmp;
@@ -178,9 +178,9 @@ function HomeDrawerPanelContent() {
   }
   const items4 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32];
   HomePanelContentTsx3.__closure = items4;
-  HomePanelContentTsx3.__workletHash = 9398673657751;
+  HomePanelContentTsx3.__workletHash = 5653736509706;
   HomePanelContentTsx3.__initData = tmp23;
-  const animatedStyle1 = require("../../../../../../_runtime/metro/01659__.js").useAnimatedStyle(HomePanelContentTsx3);
+  const animatedStyle1 = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(HomePanelContentTsx3);
   const obj9 = { style: null, children: null };
   const items5 = [tmp2.container, animatedStyle];
   obj9.style = items5;
@@ -200,23 +200,23 @@ function HomeDrawerPanelContent() {
     tmp34Result = closure_9(ContentMaskGradient, obj12);
   }
   obj11.children = tmp34Result;
-  items7[1] = closure_9(_modDef1659.View, obj11);
+  items7[1] = closure_9(_modDef1660.View, obj11);
   let tmp34Result2 = null;
   if (doesLandOnHomeDrawer) {
-    tmp34Result2 = closure_9(tmp11(18828), {});
+    tmp34Result2 = closure_9(tmp11(18844), {});
   }
   items7[2] = tmp34Result2;
   obj10.children = items7;
-  obj9.children = closure_10(_modDef1659.View, obj10);
-  return closure_9(_modDef1659.View, obj9);
+  obj9.children = closure_10(_modDef1660.View, obj10);
+  return closure_9(_modDef1660.View, obj9);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const DM_WIDTH = fn(1071).DM_WIDTH;
-const GUILD_LIST_WIDTH = fn(18750).GUILD_LIST_WIDTH;
+const GUILD_LIST_WIDTH = fn(18766).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_11 = createStyles.createStyles((width) => {
   const obj = {
     container: { flex: 1 },
@@ -233,7 +233,7 @@ let closure_14 = {
   code: "(function HomePanelContentTsx2(){let[isGradientTheme,maxX,interpolateColor,panelTranslateX,baseLowest,panelBg]=this.__closure;if(isGradientTheme||maxX<=0){return{backgroundColor:'transparent'};}return{backgroundColor:interpolateColor(panelTranslateX.get(),[0,maxX],[baseLowest,panelBg])};})",
 };
 let closure_15 = {
-  code: "(function HomePanelContentTsx3(){let[interpolate,panelTranslateX,INITIAL_OPEN_WIDTH,Extrapolation,isGradientTheme,interpolateColor,maxX,baseLowest,panelBg]=this.__closure;const opacity=interpolate(panelTranslateX.get(),[0,INITIAL_OPEN_WIDTH],[1,0],Extrapolation.CLAMP);if(isGradientTheme){return{backgroundColor:'transparent',opacity:opacity};}return{backgroundColor:interpolateColor(panelTranslateX.get(),[0,maxX],[baseLowest,panelBg]),opacity:opacity};})",
+  code: "(function HomePanelContentTsx3(){let[interpolate,panelTranslateX,INITIAL_OPEN_WIDTH,workletExtrapolationClamp,isGradientTheme,interpolateColor,maxX,baseLowest,panelBg]=this.__closure;const opacity=interpolate(panelTranslateX.get(),[0,INITIAL_OPEN_WIDTH],[1,0],workletExtrapolationClamp);if(isGradientTheme){return{backgroundColor:'transparent',opacity:opacity};}return{backgroundColor:interpolateColor(panelTranslateX.get(),[0,maxX],[baseLowest,panelBg]),opacity:opacity};})",
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds/HomePanelContent.tsx");

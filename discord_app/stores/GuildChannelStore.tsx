@@ -2,7 +2,7 @@
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import BigFlagUtilsAll from "../../discord_common/js/shared/utils/BigFlagUtils.tsx";
-import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../modules/pseudo_guilds/PseudoGuildLookup.tsx";
 import PermissionUtilsAll from "../utils/PermissionUtils.tsx";
 import useChannelName from "../modules/channel/useChannelName.tsx";
 import GatedChannelStore from "../modules/channel/GatedChannelStore.tsx";
@@ -37,14 +37,15 @@ function rebuildGuildChannels(guildId) {
   closure_21[guildId] = obj;
   dependencyMap[guildId] = [];
   const id = obj.id;
-  const pseudoGuild = obj(5175).getPseudoGuild(id);
+  const pseudoGuild = obj(5182).getPseudoGuild(id);
   if (null != pseudoGuild) {
     let tmp8 = (function getChannelsForPseudoGuild(pseudoGuild) {
       obj = {};
-      const channelRecords = pseudoGuild.getChannelRecords((arg0) => channel.getChannel(arg0));
-      for (const item10009 of channelRecords) {
-        let obj2 = { channel: item10009, comparator: item10009.position };
-        obj[item10009.id] = obj2;
+      const channels = pseudoGuild.channels;
+      const channelRecords = channels.getChannelRecords((arg0) => channel.getChannel(arg0));
+      for (const item10010 of channelRecords) {
+        let obj2 = { channel: item10010, comparator: item10010.position };
+        obj[item10010.id] = obj2;
         continue;
       }
       return obj;
@@ -66,7 +67,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  let obj2 = obj(5175);
+  let obj2 = obj(5182);
   const item = id(12).forEach(tmp8, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -183,14 +184,14 @@ function hasElevatedPermissions(user, context) {
   return obj.hasAny(PermissionUtilsAll.computePermissions({ user, context, checkElevated: false }), closure_1_17);
 }
 function handlePseudoGuildsUpdate() {
-  const pseudoGuilds = PseudoGuildRegistry.getPseudoGuilds();
+  const pseudoGuilds = PseudoGuildLookup.getPseudoGuilds();
   while (tmp2 !== undefined) {
-    let tmp5 = rebuildGuildChannels(tmp3.id);
+    let tmp5 = rebuildGuildChannels(tmp3.identity.id);
     continue;
   }
   tmp2 = pseudoGuilds[Symbol.iterator]();
 }
-const ChannelRecord = fn(5158);
+const ChannelRecord = fn(5165);
 ({
   isGuildSelectableChannelType: hasOwnProperty,
   GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_6,
@@ -235,7 +236,7 @@ prototype["initialize"] = function initialize() {
     PermissionStore,
     UserStore,
   );
-  this.syncWith(PseudoGuildRegistry.getPseudoGuildStores(), handlePseudoGuildsUpdate);
+  this.syncWith(PseudoGuildLookup.getPseudoGuildStores(), handlePseudoGuildsUpdate);
 };
 prototype["getAllGuilds"] = function getAllGuilds() {
   return closure_21;
@@ -302,8 +303,8 @@ prototype["getSFWDefaultChannel"] = function getSFWDefaultChannel(id) {
 prototype["getSelectableChannelIds"] = function getSelectableChannelIds(guildId) {
   return this.getChannels(guildId)[SELECTABLE].map((channel) => channel.channel.id);
 };
-prototype["getSelectableChannels"] = function getSelectableChannels(arg0) {
-  return this.getChannels(arg0)[SELECTABLE];
+prototype["getSelectableChannels"] = function getSelectableChannels(id) {
+  return this.getChannels(id)[SELECTABLE];
 };
 prototype["getVocalChannelIds"] = function getVocalChannelIds(set) {
   return this.getChannels(set)[VOCAL].map((channel) => channel.channel.id);

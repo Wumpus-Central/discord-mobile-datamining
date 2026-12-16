@@ -48,7 +48,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -65,13 +65,13 @@ function ChannelPermissionSettingsBasicView(channel) {
             closure_1 = tmp5;
             closure_128_0 = undefined;
             accessPermissions = accessPermissions.accessPermissions;
-            const result = v2(9276).isPrivateGuildChannel(accessPermissions);
-            const obj9 = v2(9276);
+            const result = v2(9282).isPrivateGuildChannel(accessPermissions);
+            const obj9 = v2(9282);
             const tmp21 = v2;
-            closure_128_0 = v2(9276).flipEveryonePermission(accessPermissions, accessPermissions, result);
+            closure_128_0 = v2(9282).flipEveryonePermission(accessPermissions, accessPermissions, result);
             currentUser = currentUser.getCurrentUser();
             let tmp7 = ChannelSettingsPermissionsStore;
-            const obj10 = v2(9276);
+            const obj10 = v2(9282);
             if (!ChannelSettingsPermissionsStore) {
               tmp7 = null == currentUser;
             }
@@ -82,7 +82,7 @@ function ChannelPermissionSettingsBasicView(channel) {
               v2 = 1;
               dependencyMap = 1;
               const obj4 = {
-                value: tmp21(9276).grantUserChannelAccess(accessPermissions, accessPermissions),
+                value: tmp21(9282).grantUserChannelAccess(accessPermissions, accessPermissions),
                 done: false,
               };
               return obj4;
@@ -107,12 +107,12 @@ function ChannelPermissionSettingsBasicView(channel) {
           return obj;
         } else {
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         items = [closure_128_0];
         v2 = 2;
         dependencyMap = 1;
-        const obj7 = { value: tmp2(9277).savePermissionUpdates(closure_129_0.id, items), done: false };
+        const obj7 = { value: tmp2(9283).savePermissionUpdates(closure_129_0.id, items), done: false };
         return obj7;
       } catch (tmp16) {
         dependencyMap = tmp;
@@ -131,7 +131,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -153,7 +153,7 @@ function ChannelPermissionSettingsBasicView(channel) {
                 c2 = 1;
                 dependencyMap = 1;
                 const obj6 = {
-                  value: tmp5(9278).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
+                  value: tmp5(9284).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
                     guild_id,
                     constants.VIEW_CHANNEL,
                   ),
@@ -172,21 +172,21 @@ function ChannelPermissionSettingsBasicView(channel) {
           return obj;
         } else if (!value) {
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
-        const intl = tmp5(1113).intl;
+        const intl = tmp5(1114).intl;
         const string = intl.string;
-        const t = tmp5(1113).t;
+        const t = tmp5(1114).t;
         if (closure_129_1) {
           let stringResult = string(t.vw48TT);
         } else {
           stringResult = string(t["47gQYL"]);
         }
         closure_128_0 = stringResult;
-        closure_128_1 = tmp5(5922).computeChannelName(closure_129_0, UserStore, RelationshipStore);
-        let intl2 = tmp5(1113).intl;
+        closure_128_1 = tmp5(5927).computeChannelName(closure_129_0, UserStore, RelationshipStore);
+        let intl2 = tmp5(1114).intl;
         let onCancel = intl2.format;
-        let show = tmp5(1113).t;
+        let show = tmp5(1114).t;
         if (closure_129_1) {
           const obj7 = { channelName: closure_128_1 };
           let onCancelResult = onCancel(show.hGzPnx, obj7);
@@ -196,8 +196,8 @@ function ChannelPermissionSettingsBasicView(channel) {
         }
         closure_128_2 = onCancelResult;
         closure_129_2(!closure_129_1);
-        const obj4 = tmp5(5922);
-        show = tmp2(5733).show;
+        const obj4 = tmp5(5927);
+        show = tmp2(5738).show;
         const obj9 = {
           title: closure_128_0,
           body: closure_128_2,
@@ -208,10 +208,10 @@ function ChannelPermissionSettingsBasicView(channel) {
           onCancel: null,
           isDismissable: false,
         };
-        const intl3 = tmp5(1113).intl;
-        obj9.cancelText = intl3.string(tmp5(1113).t["ETE/oC"]);
-        const intl4 = tmp5(1113).intl;
-        obj9.confirmText = intl4.string(tmp5(1113).t.p89ACt);
+        const intl3 = tmp5(1114).intl;
+        obj9.cancelText = intl3.string(tmp5(1114).t["ETE/oC"]);
+        const intl4 = tmp5(1114).intl;
+        obj9.confirmText = intl4.string(tmp5(1114).t.p89ACt);
         intl2 = closure_129_6;
         obj9.onConfirm = closure_129_6;
         onCancel = function onCancel() {
@@ -220,7 +220,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         obj9.onCancel = onCancel;
         show(obj9);
         dependencyMap = 3;
-        const tmp42 = tmp2(5733);
+        const tmp42 = tmp2(5738);
       } catch (tmp54) {
         dependencyMap = tmp;
         throw tmp54;
@@ -247,7 +247,7 @@ function ChannelPermissionSettingsBasicView(channel) {
   const sortedGuildRoles = stateFromStoresObject.sortedGuildRoles;
   const items1 = [navigation];
   const layoutEffect = togglePrivateChannel.useLayoutEffect(() => {
-    navigation.setOptions({ headerRight: "fileFinishedImporting" });
+    navigation.setOptions({ headerRight: "fileBytes" });
   }, items1);
   const items2 = [guild, sortedGuildRoles, channel];
   const memo = togglePrivateChannel.useMemo(() => {
@@ -394,7 +394,7 @@ function onBack() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const SettingMode = fn(8078).SettingMode;
+const SettingMode = fn(8084).SettingMode;
 const Constants = fn(1071);
 ({
   ChannelTypes: closure_18,
@@ -406,7 +406,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_23, jsxs: closure_24 } = jsxProd);
 let closure_25 = { BASIC: 0, [0]: "BASIC", ADVANCED: 1, [1]: "ADVANCED", MODERATORS: 2, [2]: "MODERATORS" };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: { flex: 1, paddingTop: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER },
   content: { marginTop: 16, flex: 1 },

@@ -13,7 +13,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_9 = createStyles.createStyles((paddingTop) => {
   const obj = {
     header: {

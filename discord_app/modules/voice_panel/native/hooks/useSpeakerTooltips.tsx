@@ -8,16 +8,16 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const ConsoleVoiceUpsellStore = fn(20260);
+const ConsoleVoiceUpsellStore = fn(20280);
 ({ setVoiceUpsellDismissed: hasOwnProperty, useConsoleVoiceUpsellStore: closure_6 } = ConsoleVoiceUpsellStore);
-const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
 let closure_10 = {
   code: "(function useSpeakerTooltipsTsx1(){let[controlsSpecs]=this.__closure;return controlsSpecs.get().mode;})",
 };
 let closure_11 = {
-  code: "(function useSpeakerTooltipsTsx2(currentControlsMode,previous){let[scheduleOnRN,setIsShowingControls,VoicePanelControlsModes]=this.__closure;if(currentControlsMode===previous)return;scheduleOnRN(setIsShowingControls,currentControlsMode===VoicePanelControlsModes.FLOATING_DEFAULT);})",
+  code: "(function useSpeakerTooltipsTsx2(currentControlsMode,previous){let[scheduleOnRN,setIsShowingControls,workletVoicePanelControlsModesFloatingDefault]=this.__closure;if(currentControlsMode===previous)return;scheduleOnRN(setIsShowingControls,currentControlsMode===workletVoicePanelControlsModesFloatingDefault);})",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useSpeakerTooltips.tsx");
@@ -47,19 +47,19 @@ export default function useSpeakerTooltips(targetRef, memo) {
   useSpeakerTooltipsTsx1.__closure = items1;
   useSpeakerTooltipsTsx1.__workletHash = 14111641987858;
   useSpeakerTooltipsTsx1.__initData = tmp12;
-  const items2 = [closure_11, memo2(callback1[11]).scheduleOnRN, tmp11, memo1];
+  const items2 = [closure_11, memo2(callback1[11]).scheduleOnRN, tmp11, memo1.FLOATING_DEFAULT];
   memo2 = undefined;
   importDefault = undefined;
   callback1 = undefined;
   [tmp14, tmp15, tmp16, tmp17] = items2;
   function useSpeakerTooltipsTsx2(arg0, arg1) {
     if (arg0 !== arg1) {
-      memo2(c1, arg0 === callback1.FLOATING_DEFAULT);
+      memo2(c1, arg0 === callback1);
     }
   }
   const items3 = [tmp15, tmp16, tmp17];
   useSpeakerTooltipsTsx2.__closure = items3;
-  useSpeakerTooltipsTsx2.__workletHash = 11431330900869;
+  useSpeakerTooltipsTsx2.__workletHash = 7481704050863;
   useSpeakerTooltipsTsx2.__initData = tmp14;
   const animatedReaction = memo2(callback1[10]).useAnimatedReaction(useSpeakerTooltipsTsx1, useSpeakerTooltipsTsx2);
   if (tmp) {

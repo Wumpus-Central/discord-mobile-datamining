@@ -40,11 +40,11 @@ const NativeChatUtilsDefault = NativeChatUtils;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const RowGeneratorConstants = fn(8486);
+const RowGeneratorConstants = fn(8492);
 ({ Changeset: closure_10, RowType: closure_11, SeparatorType: closure_12 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   chat: { flex: 1, overflow: "hidden" },
   containerInner: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
@@ -283,11 +283,11 @@ class ChatPreviewBase extends PureComponent {
           rows: previousRows,
           scrollToMessageId: jumpTargetId,
           jumpTargetId,
-          jumpType: "String",
+          jumpType: "formatToPlainString",
           shouldInitialScroll: "t",
-          animated: "COLLECTIBLES_SEQUENCED_OFFER_REVEAL",
-          scrollPosition: null,
-          focusTargetId: null,
+          animated: "body-sm/medium",
+          scrollPosition: "mobile-text-heading-primary",
+          focusTargetId: 1,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
@@ -322,12 +322,12 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12061).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(12121).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(12061);
-          applyArgumentsResult(5866).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
+          const obj = applyArgumentsResult(12121);
+          applyArgumentsResult(5871).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
     };
@@ -360,13 +360,13 @@ class ChatPreviewBase extends PureComponent {
           channel = channel.getChannel(arg1);
           if (null != channel) {
             const obj2 = { source, navigationReplace: true };
-            applyArgumentsResult(5866).transitionToThread(channel, obj2);
-            const obj = applyArgumentsResult(5866);
+            applyArgumentsResult(5871).transitionToThread(channel, obj2);
+            const obj = applyArgumentsResult(5871);
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: null,
-        selectedChannelId: null,
+        messageChannel: "&Atilde;",
+        selectedChannelId: "absolute",
         tapLinkData: null,
       };
       channel = applyArgumentsResult.props.channel;
@@ -483,7 +483,7 @@ class ChatPreviewBase extends PureComponent {
             allowWithinModal: true,
             message,
             messageChannel: channel,
-            selectedChannelId: "JSON",
+            selectedChannelId: "IconComponent",
             showContextName: null,
           };
           const result = handleMessagesTapImage.handleMessagesTapImage(obj);
@@ -645,18 +645,18 @@ prototype["render"] = function render() {
   tmp14 = tmp6Result;
   tmp6Result2 = state(common_SafeAreaView.SafeAreaPaddingView, obj9);
 };
-ChatPreviewBase.contextType = fn(5367).ThemeContext;
+ChatPreviewBase.contextType = fn(5370).ThemeContext;
 ChatPreviewBase.defaultProps = { withSafeArea: true };
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/ChatPreview.tsx");
 
 export function ChatPreview(channelId) {
   channelId = channelId.channelId;
-  const InlineAttachmentMedia = channelId(5130).InlineAttachmentMedia;
+  const InlineAttachmentMedia = channelId(5138).InlineAttachmentMedia;
   const setting = InlineAttachmentMedia.useSetting();
-  const InlineEmbedMedia = channelId(5130).InlineEmbedMedia;
+  const InlineEmbedMedia = channelId(5138).InlineEmbedMedia;
   const setting1 = InlineEmbedMedia.useSetting();
-  const RenderEmbeds = channelId(5130).RenderEmbeds;
+  const RenderEmbeds = channelId(5138).RenderEmbeds;
   const setting2 = RenderEmbeds.useSetting();
   items = [AccessibilityStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => roleStyle.roleStyle);
@@ -664,10 +664,10 @@ export function ChatPreview(channelId) {
   const items1 = [ChannelStore];
   const stateFromStores1 = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(504);
-  const isChannelSpoilerGated = channelId(5997).useIsChannelSpoilerGated(stateFromStores1);
-  const obj3 = channelId(5997);
-  const isChannelContentGated = channelId(5968).useIsChannelContentGated(stateFromStores1);
-  const obj4 = channelId(5968);
+  const isChannelSpoilerGated = channelId(6002).useIsChannelSpoilerGated(stateFromStores1);
+  const obj3 = channelId(6002);
+  const isChannelContentGated = channelId(5973).useIsChannelContentGated(stateFromStores1);
+  const obj4 = channelId(5973);
   const items2 = [ActionSheetStore];
   const obj6 = {};
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => null != content.getContent());

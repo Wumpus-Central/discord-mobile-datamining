@@ -205,9 +205,9 @@ function rebuild() {
   }
   return tmp;
 }
-const shouldBadgeMessage = fn(5495).shouldBadgeMessage;
-const mentionBadgeIndex = new fn(15778).MentionBadgeIndex();
-const mentionBadgeCache = new fn(15780).MentionBadgeCache();
+const shouldBadgeMessage = fn(5498).shouldBadgeMessage;
+const mentionBadgeIndex = new fn(15791).MentionBadgeIndex();
+const mentionBadgeCache = new fn(15793).MentionBadgeCache();
 let c15 = false;
 let c16 = null;
 let c17 = null;

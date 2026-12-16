@@ -152,12 +152,12 @@ function computeLayoutForState(value) {
         }
         tmp15 = 0 === reduced[constants.MESSAGES] && found1.includes(constants.MESSAGES);
         contextualProperties = SearchMessageStore.getContextualProperties(
-          tmp6(13408).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery),
+          tmp6(12036).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery),
         );
         flag2 = false;
         visibleTabCounts = reduced;
         visibleTabs = found1;
-        const tmp6Result4 = tmp6(13408);
+        const tmp6Result4 = tmp6(12036);
       } else {
         ({ visibleTabs, visibleTabCounts } = value);
         flag2 = tmp12;
@@ -213,7 +213,7 @@ function computeLayoutForAll() {
   return flag;
 }
 SmartSearchResultsStoreDefault;
-const SearchConstants = fn(9182);
+const SearchConstants = fn(9188);
 ({
   SearchTabs: closure_10,
   SEARCH_TYPE_TO_SEARCH_INITIAL_TABS: closure_11,

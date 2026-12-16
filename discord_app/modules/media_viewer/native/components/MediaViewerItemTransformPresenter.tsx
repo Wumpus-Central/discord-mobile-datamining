@@ -1,5 +1,5 @@
 // discord_app/modules/media_viewer/native/components/MediaViewerItemTransformPresenter.tsx
-import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
 import getMediaViewerStateForScreenDefault from "../getMediaViewerStateForScreen.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -179,8 +179,8 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   let items2 = [
     c9,
     entranceAnimationDriver,
-    require("../../../../../_runtime/metro/01659__.js").interpolate,
-    require("../../../../../_runtime/metro/01659__.js").Extrapolation,
+    require("../../../../../_runtime/metro/01660__.js").interpolate,
+    require("../../../../../_runtime/metro/01660__.js").Extrapolation,
     width2,
     width,
     height2,
@@ -244,19 +244,19 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   MediaViewerItemTransformPresenterTsx2.__closure = items3;
   MediaViewerItemTransformPresenterTsx2.__workletHash = 7865873276369;
   MediaViewerItemTransformPresenterTsx2.__initData = tmp23;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     MediaViewerItemTransformPresenterTsx2,
   );
   const tmp22 = c8;
-  const tmpResult = require("../../../../../_runtime/metro/01659__.js");
+  const tmpResult = require("../../../../../_runtime/metro/01660__.js");
   let items4 = [
     c10,
     entranceAnimationDriver,
     tmp22,
-    require("../../../../../_runtime/metro/01659__.js").interpolate,
+    require("../../../../../_runtime/metro/01660__.js").interpolate,
     width2,
     width,
-    require("../../../../../_runtime/metro/01659__.js").Extrapolation,
+    require("../../../../../_runtime/metro/01660__.js").Extrapolation,
     height2,
     height,
   ];
@@ -295,7 +295,7 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   MediaViewerItemTransformPresenterTsx3.__workletHash = 10330717925602;
   MediaViewerItemTransformPresenterTsx3.__initData = tmp36;
   const items6 = [windowWidth, windowHeight, width, height];
-  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     MediaViewerItemTransformPresenterTsx3,
   );
   const memo = obj4.useMemo(() => {
@@ -314,8 +314,8 @@ export default function MediaViewerItemTransformPresenter(windowHeight) {
   const obj11 = { style: null, children: items1 };
   const items8 = [StyleSheet.absoluteFill, animatedStyle1];
   obj11.style = items8;
-  obj10.children = jsx(_modDef1659.View, { style: null, children: items1 });
-  obj9.children = jsx(_modDef1659.View, { style: null, children: null });
+  obj10.children = jsx(_modDef1660.View, { style: null, children: items1 });
+  obj9.children = jsx(_modDef1660.View, { style: null, children: null });
   obj8.children = <c4 style={memo.child}>{null}</c4>;
   return <c4 style={memo.container}>{null}</c4>;
 }

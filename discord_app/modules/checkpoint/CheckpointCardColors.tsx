@@ -1,23 +1,23 @@
 // discord_app/modules/checkpoint/CheckpointCardColors.tsx
 import CheckpointCardColorPalette from "../../../discord_common/js/shared/shared-constants/CheckpointCardColorPalette.tsx";
-import _modDef6263 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-purple.png.js";
-import _modDef6264 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_purple.png.js";
-import _modDef6265 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_purple_static.png.js";
-import _modDef6266 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-cyan.png.js";
-import _modDef6267 from "../../../discord_assets/assets/checkpoint/2026/clyde_small.png.js";
-import _modDef6268 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_static.png.js";
-import _modDef6269 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-pink.png.js";
-import _modDef6270 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_pink.png.js";
-import _modDef6271 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_pink_static.png.js";
-import _modDef6272 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-green.png.js";
-import _modDef6273 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_green.png.js";
-import _modDef6274 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_green_static.png.js";
-import _modDef6275 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-red.png.js";
-import _modDef6276 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_red.png.js";
-import _modDef6277 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_red_static.png.js";
-import _modDef6278 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-yellow.png.js";
-import _modDef6279 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_yellow.png.js";
-import _modDef6280 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_yellow_static.png.js";
+import _modDef6269 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-purple.png.js";
+import _modDef6270 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_purple.png.js";
+import _modDef6271 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_purple_static.png.js";
+import _modDef6272 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-cyan.png.js";
+import _modDef6273 from "../../../discord_assets/assets/checkpoint/2026/clyde_small.png.js";
+import _modDef6274 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_static.png.js";
+import _modDef6275 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-pink.png.js";
+import _modDef6276 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_pink.png.js";
+import _modDef6277 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_pink_static.png.js";
+import _modDef6278 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-green.png.js";
+import _modDef6279 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_green.png.js";
+import _modDef6280 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_green_static.png.js";
+import _modDef6281 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-red.png.js";
+import _modDef6282 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_red.png.js";
+import _modDef6283 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_red_static.png.js";
+import _modDef6284 from "../../../discord_assets/assets/checkpoint/2026/recap-card-background-yellow.png.js";
+import _modDef6285 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_yellow.png.js";
+import _modDef6286 from "../../../discord_assets/assets/checkpoint/2026/clyde_small_yellow_static.png.js";
 import CheckpointTraitConfig from "../../../discord_common/js/shared/shared-constants/CheckpointTraitConfig.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -27,9 +27,9 @@ const obj2 = {
   tertiaryBackgroundColor: "#A5E3E9",
   shadowColor: "#0C9BA7",
   backgroundGradientStartColor: "#12606D",
-  recapCardBackgroundImage: _modDef6266,
-  clydeLogoImage: _modDef6267,
-  clydeLogoStaticImage: _modDef6268,
+  recapCardBackgroundImage: _modDef6272,
+  clydeLogoImage: _modDef6273,
+  clydeLogoStaticImage: _modDef6274,
 };
 const obj = {
   primaryBackgroundColor: "#7D53DE",
@@ -37,9 +37,9 @@ const obj = {
   tertiaryBackgroundColor: "#CFC3EB",
   shadowColor: "#411D96",
   backgroundGradientStartColor: "#2F156B",
-  recapCardBackgroundImage: _modDef6263,
-  clydeLogoImage: _modDef6264,
-  clydeLogoStaticImage: _modDef6265,
+  recapCardBackgroundImage: _modDef6269,
+  clydeLogoImage: _modDef6270,
+  clydeLogoStaticImage: _modDef6271,
 };
 const obj3 = {
   primaryBackgroundColor: "#FF4CD2",
@@ -47,9 +47,9 @@ const obj3 = {
   tertiaryBackgroundColor: "#E9BBE9",
   shadowColor: "#B20086",
   backgroundGradientStartColor: "#80005F",
-  recapCardBackgroundImage: _modDef6269,
-  clydeLogoImage: _modDef6270,
-  clydeLogoStaticImage: _modDef6271,
+  recapCardBackgroundImage: _modDef6275,
+  clydeLogoImage: _modDef6276,
+  clydeLogoStaticImage: _modDef6277,
 };
 const obj4 = {
   primaryBackgroundColor: "#35ED7E",
@@ -57,9 +57,9 @@ const obj4 = {
   tertiaryBackgroundColor: "#B5DCB3",
   shadowColor: "#0FA44A",
   backgroundGradientStartColor: "#0A7535",
-  recapCardBackgroundImage: _modDef6272,
-  clydeLogoImage: _modDef6273,
-  clydeLogoStaticImage: _modDef6274,
+  recapCardBackgroundImage: _modDef6278,
+  clydeLogoImage: _modDef6279,
+  clydeLogoStaticImage: _modDef6280,
 };
 const obj5 = {
   primaryBackgroundColor: "#EF3054",
@@ -67,9 +67,9 @@ const obj5 = {
   tertiaryBackgroundColor: "#F6AFBC",
   shadowColor: "#A60D2A",
   backgroundGradientStartColor: "#76091E",
-  recapCardBackgroundImage: _modDef6275,
-  clydeLogoImage: _modDef6276,
-  clydeLogoStaticImage: _modDef6277,
+  recapCardBackgroundImage: _modDef6281,
+  clydeLogoImage: _modDef6282,
+  clydeLogoStaticImage: _modDef6283,
 };
 let closure_3 = {
   [CheckpointCardColorPalette.CheckpointCardColorPalette.NONE]: obj2,
@@ -84,9 +84,9 @@ let closure_3 = {
     tertiaryBackgroundColor: "#FFE0B8",
     shadowColor: "#B29400",
     backgroundGradientStartColor: "#806A00",
-    recapCardBackgroundImage: _modDef6278,
-    clydeLogoImage: _modDef6279,
-    clydeLogoStaticImage: _modDef6280,
+    recapCardBackgroundImage: _modDef6284,
+    clydeLogoImage: _modDef6285,
+    clydeLogoStaticImage: _modDef6286,
   },
 };
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointCardColors.tsx");

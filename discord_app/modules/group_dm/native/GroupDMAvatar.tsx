@@ -87,7 +87,7 @@ class FacepileGroupDMAvatar {
       style: tmp.secondFace,
       size: pileSizeOverride,
       guildId: "t",
-      animate: 284,
+      animate: 4,
     };
     obj12.animate = animate;
     if (null == users) {
@@ -108,15 +108,15 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {};
-obj[fn(1188).AvatarSizes.LARGE_48] = fn(1188).AvatarSizes.SMALL;
-obj[fn(1188).AvatarSizes.XLARGE] = fn(1188).AvatarSizes.NORMAL;
-obj[fn(1188).AvatarSizes.XXLARGE] = fn(1188).AvatarSizes.LARGE;
-obj[fn(1188).AvatarSizes.PROFILE] = fn(1188).AvatarSizes.XXLARGE;
-obj[fn(1188).AvatarSizes.REFRESH_MEDIUM_32] = fn(1188).AvatarSizes.XSMALL_20;
-obj[fn(1188).AvatarSizes.XSMALL] = fn(1188).AvatarSizes.SIZE_16;
-obj[fn(1188).AvatarSizes.SIZE_16] = fn(1188).AvatarSizes.XXSMALL_10;
-obj[fn(1188).AvatarSizes.NORMAL] = fn(1188).AvatarSizes.XSMALL;
-const createStyles = fn(5307);
+obj[fn(1189).AvatarSizes.LARGE_48] = fn(1189).AvatarSizes.SMALL;
+obj[fn(1189).AvatarSizes.XLARGE] = fn(1189).AvatarSizes.NORMAL;
+obj[fn(1189).AvatarSizes.XXLARGE] = fn(1189).AvatarSizes.LARGE;
+obj[fn(1189).AvatarSizes.PROFILE] = fn(1189).AvatarSizes.XXLARGE;
+obj[fn(1189).AvatarSizes.REFRESH_MEDIUM_32] = fn(1189).AvatarSizes.XSMALL_20;
+obj[fn(1189).AvatarSizes.XSMALL] = fn(1189).AvatarSizes.SIZE_16;
+obj[fn(1189).AvatarSizes.SIZE_16] = fn(1189).AvatarSizes.XXSMALL_10;
+obj[fn(1189).AvatarSizes.NORMAL] = fn(1189).AvatarSizes.XSMALL;
+const createStyles = fn(5310);
 const React5 = createStyles.createStyles({
   firstFace: { position: "absolute", top: 0, left: 0 },
   secondFace: { position: "absolute", bottom: 0, right: 0 },
@@ -149,7 +149,7 @@ export default function GroupDMAvatar(pileSizeOverride) {
     }
     return tmp5;
   }
-  tmp5 = closure_5(channel(1188).Avatar, {
+  tmp5 = closure_5(channel(1189).Avatar, {
     autoStatusCutout: true,
     status,
     style,

@@ -32,7 +32,7 @@ function AddAvatarScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -53,7 +53,7 @@ function AddAvatarScreen() {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6645).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6651).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (noop === 1) {
@@ -69,23 +69,23 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16650);
-              obj11.description = tmp2(8795).generateAvatarDescription();
+              const obj = tmp2(16663);
+              obj11.description = tmp2(8801).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8795);
+              const obj3 = tmp2(8801);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8790).setPendingChanges(obj12);
-            const obj4 = tmp2(8790);
+            tmp2(8796).setPendingChanges(obj12);
+            const obj4 = tmp2(8796);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8792).announcePendingAvatarChange(str);
+            const result = tmp2(8798).announcePendingAvatarChange(str);
             closure_129_2(undefined);
             c3 = 3;
-            const obj6 = tmp2(8792);
+            const obj6 = tmp2(8798);
           }
           closure_129_0(true);
         }
@@ -100,7 +100,7 @@ function AddAvatarScreen() {
   const tmp4 = _slicedToArray(noop.useState(), 2);
   const selectedAvatar = tmp4[0];
   dependencyMap = tmp6;
-  const bottom = selectedAvatar(1634)().bottom;
+  const bottom = selectedAvatar(1635)().bottom;
   const tmp2 = _slicedToArray(noop.useState(false), 2);
   items = [UserProfileSettingsStore];
   const stateFromStores = initialize.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
@@ -154,7 +154,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(20589), {
+    closure_9(selectedAvatar(20609), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -181,7 +181,7 @@ function AddAvatarScreen() {
   obj5.children = items3;
   const items4 = [
     closure_10(View, obj5),
-    closure_9(selectedAvatar(20580), { onAvatarSelect: tmp4[1], selectedAvatar }),
+    closure_9(selectedAvatar(20600), { onAvatarSelect: tmp4[1], selectedAvatar }),
   ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };
@@ -204,12 +204,12 @@ class AddAvatarModal {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.AVATAR_UPLOAD,
         headerRight() {
           const obj = { text: null, onPress: null };
-          const intl = closure_1_0(1113).intl;
-          obj.text = intl.string(closure_1_0(1113).t["5Wxrcd"]);
+          const intl = closure_1_0(1114).intl;
+          obj.text = intl.string(closure_1_0(1114).t["5Wxrcd"]);
           obj.onPress = function onPress() {
             return closure_1_0(dependencyMap[25]).showSkipAvatarModal();
           };
-          return closure_1_9(closure_1_0(7985).HeaderActionButton, obj);
+          return closure_1_9(closure_1_0(7991).HeaderActionButton, obj);
         },
         headerLeft() {
           return null;
@@ -232,13 +232,13 @@ const Constants = fn(1071);
 ({ UPLOAD_MEDIUM_SIZE: closure_8, Fonts, ModalAnimation } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: {
     flex: 1,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
     justifyContent: "center",
-    paddingTop: fn(7007).NAV_BAR_HEIGHT + 32,
+    paddingTop: fn(7013).NAV_BAR_HEIGHT + 32,
     alignItems: "center",
   },
   headerContainer: { display: "flex", alignItems: "center" },

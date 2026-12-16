@@ -25,7 +25,7 @@ let closure_7 = async function _loadLastBackup(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -48,7 +48,7 @@ let closure_7 = async function _loadLastBackup(arg0) {
             while (iter !== undefined) {
               let tmp3 = nextResult;
               if (!nextResult.expired) {
-                let obj = closure_1_0(19253);
+                let obj = closure_1_0(19269);
                 let parseTimestampMsResult = obj.parseTimestampMs(tmp3.createdAt);
                 let tmp9 = null != parseTimestampMsResult;
                 if (tmp9) {
@@ -64,7 +64,7 @@ let closure_7 = async function _loadLastBackup(arg0) {
             if (null == createdAt) {
               return null;
             } else {
-              const formatAuthoredAtResult = closure_1_0(19253).formatAuthoredAt(createdAt);
+              const formatAuthoredAtResult = closure_1_0(19269).formatAuthoredAt(createdAt);
               let tmp16 = null;
               if (null != formatAuthoredAtResult.relative) {
                 ({ relative: obj3.relative, absolute: obj3.absolute } = formatAuthoredAtResult);
@@ -132,7 +132,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -189,7 +189,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
               v3(obj);
             }
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp22) {
           v3 = tmp;

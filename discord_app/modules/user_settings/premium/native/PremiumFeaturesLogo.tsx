@@ -1,11 +1,11 @@
 // discord_app/modules/user_settings/premium/native/PremiumFeaturesLogo.tsx
 import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
-import _modDef6112 from "../../../../../_runtime/metro/06112__.js";
-import _modDef10225 from "../../../../../_runtime/metro/10225__.js";
+import _modDef6118 from "../../../../../_runtime/metro/06118__.js";
+import _modDef10231 from "../../../../../_runtime/metro/10231__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const PremiumTypes = fn(1391).PremiumTypes;
+const PremiumTypes = fn(1392).PremiumTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesLogo.tsx");
@@ -13,11 +13,11 @@ const result = size.fileFinishedImporting("modules/user_settings/premium/native/
 export default function PremiumFeaturesLogo(premiumType) {
   premiumType = premiumType.premiumType;
   if (premiumType === PremiumTypes.TIER_0) {
-    let tmp3 = _modDef10225;
+    let tmp3 = _modDef10231;
     let tmp = importDefault;
   } else {
     tmp = importDefault;
-    tmp3 = _modDef6112;
+    tmp3 = _modDef6118;
   }
   const obj = {
     accessible: true,
@@ -27,7 +27,7 @@ export default function PremiumFeaturesLogo(premiumType) {
     resizeMode: "contain",
     source: null,
   };
-  const tmpResult = tmp(6022);
+  const tmpResult = tmp(6027);
   obj.accessibilityLabel = PremiumUtils.getPremiumTypeDisplayName(premiumType);
   obj.style = premiumType.style;
   obj.source = tmp3;

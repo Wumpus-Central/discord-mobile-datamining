@@ -8,16 +8,16 @@ require = fn;
 function formatFontScale(arg0) {
   return 100 * FontScales[Math.round(Math, arg0)] + "%";
 }
-const useFontScaleStore = fn(17521).useFontScaleStore;
+const useFontScaleStore = fn(17537).useFontScaleStore;
 const FontScales = fn(1081).FontScales;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.i19n5L);
   },
-  parent: fn(8555).MobileUserSettings.APPEARANCE,
+  parent: fn(8561).MobileUserSettings.APPEARANCE,
   useProps: function useFontScaleSliderProps() {
     const tmp = useFontScaleStore();
     closure_0 = tmp;
@@ -46,7 +46,7 @@ const slider = SettingBuilders.createSlider({
       items,
     );
   },
-  usePredicate: fn(1381).isAndroid,
+  usePredicate: fn(1382).isAndroid,
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/AndroidFontScaleSetting.tsx");

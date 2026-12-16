@@ -67,11 +67,11 @@ export function useShouldAgeVerifyToSpeakForCurrentUser(id) {
     items1,
   );
   const obj = channelId(504);
-  const isVerifiedAdult = channelId(5952).useIsVerifiedAdult();
-  const obj2 = channelId(5952);
-  const obj3 = channelId(5965);
+  const isVerifiedAdult = channelId(5957).useIsVerifiedAdult();
+  const obj2 = channelId(5957);
+  const obj3 = channelId(5970);
   return (
-    channelId(5965).useIsFeatureAgeGated(channelId(5964).AgeGatedFeature.STAGE_SPEAKING) &&
+    channelId(5970).useIsFeatureAgeGated(channelId(5969).AgeGatedFeature.STAGE_SPEAKING) &&
     !isVerifiedAdult &&
     stateFromStores
   );
@@ -99,11 +99,11 @@ export function useShouldShowAgeVerificationPopover(id) {
     items1,
   );
   const obj = channelId(504);
-  const isAgeVerified = channelId(5952).useIsAgeVerified();
-  const obj2 = channelId(5952);
-  const obj3 = channelId(5965);
+  const isAgeVerified = channelId(5957).useIsAgeVerified();
+  const obj2 = channelId(5957);
+  const obj3 = channelId(5970);
   return (
-    channelId(5965).useIsFeatureAgeGated(channelId(5964).AgeGatedFeature.STAGE_SPEAKING) &&
+    channelId(5970).useIsFeatureAgeGated(channelId(5969).AgeGatedFeature.STAGE_SPEAKING) &&
     !isAgeVerified &&
     stateFromStores
   );

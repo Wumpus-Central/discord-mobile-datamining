@@ -1,8 +1,8 @@
 // discord_app/modules/safe_area/SafeAreaConstants.native.tsx
-import _mod1637 from "../../../_runtime/metro/01637__.js";
+import _mod1638 from "../../../_runtime/metro/01638__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
-const initialWindowMetrics = _mod1637.initialWindowMetrics;
+const initialWindowMetrics = _mod1638.initialWindowMetrics;
 let insets;
 if (initialWindowMetrics != null) {
   insets = initialWindowMetrics.insets;

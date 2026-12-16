@@ -177,7 +177,7 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(10042);
+let ApplicationCommandIndexStore = fn(10048);
 ({
   useContextIndexState: closure_6,
   useDiscoveryState: metroImportDefault,
@@ -185,17 +185,17 @@ let ApplicationCommandIndexStore = fn(10042);
   useUserIndexState: closure_9,
 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
-const BuiltInSectionId = fn(6794).BuiltInSectionId;
+const BuiltInSectionId = fn(6800).BuiltInSectionId;
 const NOOP = fn(1071).NOOP;
-let items = [fn(2123).ApplicationCommandType.CHAT];
-let section = { id: "placeholder-section", type: fn(8382).ApplicationCommandSectionType.APPLICATION, name: "" };
+let items = [fn(2124).ApplicationCommandType.CHAT];
+let section = { id: "placeholder-section", type: fn(8388).ApplicationCommandSectionType.APPLICATION, name: "" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryApi.tsx");
 
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "t", command: "code", section: "position" };
+    return { application: "right", command: "unicodeVersion", section: "guild_id" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -246,7 +246,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "t", command: "code", section: "position" };
+    return { application: "right", command: "unicodeVersion", section: "guild_id" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "t", application: "formatToPlainString" };
+    return { command: "AnalyticEvents", application: "String" };
   }, items);
 }
 export { useCommandsForApplication };

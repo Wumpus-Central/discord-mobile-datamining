@@ -5,13 +5,13 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(15556).BACKDROP_OPAQUE_MAX_OPACITY;
-const VoicePanelConstants = fn(11761);
+let closure_4 = fn(15569).BACKDROP_OPAQUE_MAX_OPACITY;
+const VoicePanelConstants = fn(11767);
 ({ PANEL_CONTROLS_HEIGHT_PHYSICS: hasOwnProperty, VoicePanelModes: closure_6 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
+let VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
 let jsx = fn(21).jsx;
 let closure_9 = {
-  code: "(function VoicePanelControlsDimOverlayTsx1(){let[windowDimensions,getDrawerSpec,safeArea,controlsSpecs,VoicePanelControlsModes,mode,VoicePanelModes,interpolate,wrapperSpecs,BACKDROP_OPAQUE_MAX_OPACITY]=this.__closure;const{height:height}=windowDimensions.get();const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(height,safeArea.get().top);if(controlsSpecs.get().mode!==VoicePanelControlsModes.DRAWER||mode.get()!==VoicePanelModes.PANEL){return 0;}return interpolate(wrapperSpecs.get().height,[minHeight,maxHeight],[0,BACKDROP_OPAQUE_MAX_OPACITY],'clamp');})",
+  code: "(function VoicePanelControlsDimOverlayTsx1(){let[windowDimensions,getDrawerSpec,safeArea,controlsSpecs,workletVoicePanelControlsModesDrawer,mode,workletVoicePanelModesPanel,interpolate,wrapperSpecs,BACKDROP_OPAQUE_MAX_OPACITY]=this.__closure;const{height:height}=windowDimensions.get();const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(height,safeArea.get().top);if(controlsSpecs.get().mode!==workletVoicePanelControlsModesDrawer||mode.get()!==workletVoicePanelModesPanel){return 0;}return interpolate(wrapperSpecs.get().height,[minHeight,maxHeight],[0,BACKDROP_OPAQUE_MAX_OPACITY],'clamp');})",
 };
 let closure_10 = {
   code: "(function VoicePanelControlsDimOverlayTsx2(){let[overlayOpacity]=this.__closure;return overlayOpacity.get()>=0.35;})",
@@ -36,10 +36,10 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
     require("VoicePanelControlUtils").getDrawerSpec,
     safeArea,
     controlsSpecs,
-    c7,
+    VoicePanelControlsModes.DRAWER,
     mode,
-    c6,
-    require("../../../../../_runtime/metro/01659__.js").interpolate,
+    constants.PANEL,
+    require("../../../../../_runtime/metro/01660__.js").interpolate,
     wrapperSpecs.wrapperSpecs,
     c4,
   ];
@@ -49,8 +49,8 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   noop = undefined;
   c4 = undefined;
   c5 = undefined;
-  c6 = undefined;
-  c7 = undefined;
+  constants = undefined;
+  VoicePanelControlsModes = undefined;
   jsx = undefined;
   c9 = undefined;
   [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items;
@@ -59,11 +59,11 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
       tmp = closure_1(closure_0.get().height, closure_2.get().top);
       ({ minHeight, maxHeight } = tmp);
       num = 0;
-      if (closure_3.get().mode === closure_4.DRAWER) {
+      if (closure_3.get().mode === closure_4) {
         tmp2 = closure_5;
         tmp3 = closure_6;
         num = 0;
-        if (closure_5.get() === closure_6.PANEL) {
+        if (closure_5.get() === closure_6) {
           tmp4 = closure_7;
           tmp5 = closure_8;
           items = [,];
@@ -83,13 +83,13 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   }
   let items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14];
   VoicePanelControlsDimOverlayTsx1.__closure = items1;
-  VoicePanelControlsDimOverlayTsx1.__workletHash = 15211606332422;
+  VoicePanelControlsDimOverlayTsx1.__workletHash = 4496784302759;
   VoicePanelControlsDimOverlayTsx1.__initData = tmp4;
-  const derivedValue = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(
+  const derivedValue = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(
     VoicePanelControlsDimOverlayTsx1,
   );
   let obj = noop;
-  const obj2 = require("../../../../../_runtime/metro/01659__.js");
+  const obj2 = require("../../../../../_runtime/metro/01660__.js");
   const items2 = [closure_10, derivedValue];
   _require = undefined;
   [tmp16, tmp17] = items2;
@@ -102,10 +102,10 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   VoicePanelControlsDimOverlayTsx2.__closure = items3;
   VoicePanelControlsDimOverlayTsx2.__workletHash = 14055617662103;
   VoicePanelControlsDimOverlayTsx2.__initData = tmp16;
-  const derivedValue1 = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(
+  const derivedValue1 = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(
     VoicePanelControlsDimOverlayTsx2,
   );
-  const tmp3Result = require("../../../../../_runtime/metro/01659__.js");
+  const tmp3Result = require("../../../../../_runtime/metro/01660__.js");
   const items4 = [
     closure_11,
     require("spring/spring").withSpring,
@@ -139,8 +139,8 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   VoicePanelControlsDimOverlayTsx3.__closure = items5;
   VoicePanelControlsDimOverlayTsx3.__workletHash = 6945037469681;
   VoicePanelControlsDimOverlayTsx3.__initData = tmp19;
-  const style = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoicePanelControlsDimOverlayTsx3);
-  const tmp3Result3 = require("../../../../../_runtime/metro/01659__.js");
+  const style = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoicePanelControlsDimOverlayTsx3);
+  const tmp3Result3 = require("../../../../../_runtime/metro/01660__.js");
   const items6 = [closure_12, derivedValue1];
   _require = undefined;
   [tmp26, tmp27] = items6;
@@ -158,7 +158,7 @@ export default noop.memo(function VoicePanelControlsDimOverlay(wrapperSpecs) {
   VoicePanelControlsDimOverlayTsx4.__workletHash = 10220341121843;
   VoicePanelControlsDimOverlayTsx4.__initData = tmp26;
   const items8 = [setControlsMode];
-  const animatedProps = require("../../../../../_runtime/metro/01659__.js").useAnimatedProps(
+  const animatedProps = require("../../../../../_runtime/metro/01660__.js").useAnimatedProps(
     VoicePanelControlsDimOverlayTsx4,
   );
   const onDismiss = obj.useCallback(() => {

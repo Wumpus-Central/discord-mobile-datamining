@@ -1,12 +1,12 @@
 // discord_app/modules/markup/MarkupHeadingRule.tsx
-import _mod2074 from "../../../_runtime/metro/02074__.js";
+import _mod2075 from "../../../_runtime/metro/02075__.js";
 
-const _modDef2074 = _mod2074;
+const _modDef2075 = _mod2075;
 
 require = fn;
 const re2 = /\n$/;
 let obj = {};
-const merged = Object.assign(_modDef2074.defaultRules.heading);
+const merged = Object.assign(_modDef2075.defaultRules.heading);
 obj.requiredFirstCharacters = [" ", "#"];
 obj.match = function match(arg0, allowHeading, str) {
   let tmp = null;
@@ -16,7 +16,7 @@ obj.match = function match(arg0, allowHeading, str) {
         tmp = null;
       }
     }
-    tmp = _mod2074.anyScopeRegex(/^ *(#{1,3})(?:\s+)((?!\s*#{1,3}\s)[^\n]+?)#*\s*(?:\n|$)/)(arg0, allowHeading, str);
+    tmp = _mod2075.anyScopeRegex(/^ *(#{1,3})(?:\s+)((?!\s*#{1,3}\s)[^\n]+?)#*\s*(?:\n|$)/)(arg0, allowHeading, str);
   }
   return tmp;
 };

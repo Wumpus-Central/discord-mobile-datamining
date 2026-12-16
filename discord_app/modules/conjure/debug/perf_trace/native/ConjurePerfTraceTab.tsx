@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/debug/perf_trace/native/ConjurePerfTraceTab.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import v1 from "../../../../../../_runtime/01271_v1.js";
-import asyncRequireImpl from "../../../../../../_runtime/02125_asyncRequireImpl.js";
+import v1 from "../../../../../../_runtime/01272_v1.js";
+import asyncRequireImpl from "../../../../../../_runtime/02126_asyncRequireImpl.js";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import ModalActionCreatorsDefault from "../../../../../actions/ModalActionCreators.tsx";
 import Card from "../../../../../design/components/Card/native/Card.native.tsx";
@@ -31,7 +31,7 @@ function PerfTraceRow(arg0) {
     variant: "primary",
     onPress() {
       ModalActionCreatorsDefault.pushLazy(
-        asyncRequireImpl(19639, dependencyMap.paths),
+        asyncRequireImpl(19656, dependencyMap.paths),
         { projectId, traceId: trace.id },
         "CONJURE_PERF_TRACE_MODAL",
       );
@@ -42,7 +42,7 @@ function PerfTraceRow(arg0) {
   const obj3 = { style: tmp.rowBody, children: null };
   const obj4 = { style: tmp.rowTop, children: null };
   const obj5 = { status: null };
-  const tmp9 = trace(19649);
+  const tmp9 = trace(19666);
   obj5.status = ConjurePerfTraceLayout.perfTraceStatus(trace);
   items = [
     closure_8(tmp9, obj5),
@@ -83,7 +83,7 @@ function PerfTraceRow(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   list: { paddingHorizontal: nativeDefault.space.PX_16 },
   placeholder: null,
@@ -210,7 +210,7 @@ export default function ConjurePerfTraceTab(projectId) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -227,7 +227,7 @@ export default function ConjurePerfTraceTab(projectId) {
                   combined = tmp4;
                   c1 = 1;
                   dependencyMap = 1;
-                  const obj6 = { value: combined(8926).clearFolder("cache", combined1), done: false };
+                  const obj6 = { value: combined(8932).clearFolder("cache", combined1), done: false };
                   return obj6;
                 }
               } else if (1 === tmp4) {
@@ -241,7 +241,7 @@ export default function ConjurePerfTraceTab(projectId) {
                 } else {
                   c1 = 2;
                   dependencyMap = 1;
-                  const obj8 = { value: combined(8926).removeFile("cache", closure_128_1), done: false };
+                  const obj8 = { value: combined(8932).removeFile("cache", closure_128_1), done: false };
                   return obj8;
                 }
               } else if (arg0 === 1) {
@@ -253,7 +253,7 @@ export default function ConjurePerfTraceTab(projectId) {
                 return obj;
               } else {
                 dependencyMap = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp12) {
               dependencyMap = tmp;
@@ -333,7 +333,7 @@ export default function ConjurePerfTraceTab(projectId) {
 }
 export function openPerfTrace(projectId, traceId) {
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(19639, dependencyMap.paths),
+    asyncRequireImpl(19656, dependencyMap.paths),
     { projectId, traceId },
     "CONJURE_PERF_TRACE_MODAL",
   );

@@ -40,11 +40,11 @@ function getInitialTraitOption(availableTraitOptions) {
   return found[0];
 }
 let items = [
-  fn(6238).CheckpointTraitRarity.ULTRA,
-  fn(6238).CheckpointTraitRarity.EPIC,
-  fn(6238).CheckpointTraitRarity.RARE,
-  fn(6238).CheckpointTraitRarity.COMMON,
-  fn(6238).CheckpointTraitRarity.DEFAULT,
+  fn(6244).CheckpointTraitRarity.ULTRA,
+  fn(6244).CheckpointTraitRarity.EPIC,
+  fn(6244).CheckpointTraitRarity.RARE,
+  fn(6244).CheckpointTraitRarity.COMMON,
+  fn(6244).CheckpointTraitRarity.DEFAULT,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/hooks/useAutoSelectTraitOption.tsx");

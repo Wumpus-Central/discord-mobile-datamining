@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockGestureDetector.tsx
-import _mod1712 from "../../../../../_runtime/metro/01712__.js";
+import _mod1713 from "../../../../../_runtime/metro/01713__.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
 import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import QuestDockUtils from "QuestDockUtils.tsx";
 import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext.tsx";
@@ -40,13 +40,13 @@ function useQuestDockSwipeGesture() {
     isDrawer: restingQuestDockMode.get() === windowDimensions.EXPANDED,
     active: false,
   };
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(point);
-  const obj4 = require("../../../../../_runtime/metro/01659__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(point);
+  const obj4 = require("../../../../../_runtime/metro/01660__.js");
   let tmp9 = windowDimensions;
-  const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  const obj6 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(isVisibleToUser);
-  let obj7 = require("../../../../../_runtime/metro/01659__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const obj6 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(isVisibleToUser);
+  let obj7 = require("../../../../../_runtime/metro/01660__.js");
   const youBarTotalHeight = require("useYouBarTotalHeight").useYouBarTotalHeight();
   let obj8 = require("useYouBarTotalHeight");
   const youBarHorizontalMargin = require("useYouBarMargins").useYouBarHorizontalMargin();
@@ -249,7 +249,7 @@ function useQuestDockSwipeGesture() {
       hasOwnProperty,
       gesture,
       questDockOffset,
-      _mod1712.scheduleOnRN,
+      _mod1713.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       metroImportDefault,
@@ -525,7 +525,7 @@ function useQuestDockSwipeGesture() {
       QuestDockMode,
       sharedValue,
       closure_2_11,
-      _mod1712.scheduleOnRN,
+      _mod1713.scheduleOnRN,
       c1,
       setRestingQuestDockMode,
       c0,
@@ -632,7 +632,7 @@ function useQuestDockSwipeGesture() {
   let items4 = [
     closure_23,
     tmp9,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     require("HapticUtils").triggerHapticFeedback,
     require("HapticUtils").HapticFeedbackTypes,
   ];
@@ -676,14 +676,14 @@ function useQuestDockSwipeGesture() {
   QuestDockGestureDetectorTsx6.__closure = items5;
   QuestDockGestureDetectorTsx6.__workletHash = 6602612210534;
   QuestDockGestureDetectorTsx6.__initData = tmp20;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     QuestDockGestureDetectorTsx5,
     QuestDockGestureDetectorTsx6,
   );
   return memo;
 }
-const QuestDockMode = fn(6170).QuestDockMode;
-const QuestDockConstants = fn(17315);
+const QuestDockMode = fn(6176).QuestDockMode;
+const QuestDockConstants = fn(17329);
 ({
   QUEST_DOCK_COLLAPSED_HEIGHT: hasOwnProperty,
   QUEST_DOCK_CLOSED_HEIGHT: closure_6,

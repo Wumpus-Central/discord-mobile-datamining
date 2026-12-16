@@ -40,17 +40,17 @@ const VideoProgressState = {
   IN_PROGRESS: "IN_PROGRESS",
   COMPLETED: "COMPLETED",
 };
-let identity = fn(1260);
+let identity = fn(1261);
 identity = identity.createWithEqualityFn();
-fn(5896);
+fn(5901);
 const obj4 = { name: "videoQuestUIState", storage: null, partialize: null, version: 0 };
-const module_5896 = fn(5896);
-obj4.storage = module_5896.createJSONStorage(() => require("LocalStorageWrapper"));
+const module_5901 = fn(5901);
+obj4.storage = module_5901.createJSONStorage(() => require("LocalStorageWrapper"));
 obj4.partialize = function partialize(volume) {
   return { volume: volume.volume, muted: volume.muted, videoProgress: volume.videoProgress };
 };
 const withEqualityFnResult = identity(
-  module_5896.persist((arg0, arg1) => {
+  module_5901.persist((arg0, arg1) => {
     _require = arg0;
     closure_1 = arg1;
     return {
@@ -59,10 +59,10 @@ const withEqualityFnResult = identity(
       videoProgress: {},
       transcript: null,
       setVolume(volume) {
-        volume(1265).batchUpdates(() => volume({ volume }));
+        volume(1266).batchUpdates(() => volume({ volume }));
       },
       setMuted(muted) {
-        muted(1265).batchUpdates(() => muted({ muted }));
+        muted(1266).batchUpdates(() => muted({ muted }));
       },
       setVideoProgress(arg0, timestampSec, duration) {
         closure_0 = arg0;
@@ -75,7 +75,7 @@ const withEqualityFnResult = identity(
           num = 0;
         }
         const maxTimestampSec = Math.max(num, timestampSec);
-        closure_0(1265).batchUpdates(() => {
+        closure_0(1266).batchUpdates(() => {
           const obj = { videoProgress: null };
           const obj2 = {};
           const merged = Object.assign(timestampSec().videoProgress);
@@ -101,7 +101,7 @@ const withEqualityFnResult = identity(
         return IN_PROGRESS;
       },
       resetQuest(questId) {
-        questId(1265).batchUpdates(() => {
+        questId(1266).batchUpdates(() => {
           items = [questId];
           questId({ videoProgress: _objectWithoutProperties(closure_1().videoProgress, items.map(_toPropertyKey)) });
         });
@@ -112,7 +112,7 @@ const withEqualityFnResult = identity(
         });
       },
       setTranscriptAsset(transcript) {
-        transcript(1265).batchUpdates(() => {
+        transcript(1266).batchUpdates(() => {
           transcript({ transcript });
         });
       },

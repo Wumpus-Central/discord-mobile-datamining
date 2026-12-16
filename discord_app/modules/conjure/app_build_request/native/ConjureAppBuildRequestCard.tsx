@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_12 },
   header: null,

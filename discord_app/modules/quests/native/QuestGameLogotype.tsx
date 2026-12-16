@@ -1,6 +1,6 @@
 // discord_app/modules/quests/native/QuestGameLogotype.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1659 from "../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../_runtime/metro/01660__.js";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -11,10 +11,10 @@ const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const obj = {};
-const merged = Object.assign(fn(5843).springSlow);
+let obj = {};
+const merged = Object.assign(fn(5848).springSlow);
 obj.overshootClamping = true;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { logo: { marginBottom: nativeDefault.space.PX_4 } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = {
@@ -36,10 +36,12 @@ export default noop.memo(function QuestGameLogotype(assetUrl) {
   const maxHeight = assetUrl.maxHeight;
   const onError = assetUrl.onError;
   let tmp = closure_9();
-  const tmp2 = maxWidth(maxHeight.useState(null), 2);
-  const first = tmp2[0];
-  closure_6 = tmp2[1];
-  items = [first, num, height, maxWidth, maxHeight];
+  obj = require("../../../../discord_common/js/packages/flash-list/index.js");
+  items = [assetUrl];
+  const tmp4 = maxWidth(obj.useRecyclingState(null, items), 2);
+  const first = tmp4[0];
+  let size = tmp6;
+  const items1 = [first, num, height, maxWidth, maxHeight];
   const memo = maxHeight.useMemo(() => {
     size = first;
     if (null != first) {
@@ -62,22 +64,32 @@ export default noop.memo(function QuestGameLogotype(assetUrl) {
       }
       return size2;
     }
-  }, items);
-  const items1 = [assetUrl];
+  }, items1);
+  const items2 = [assetUrl, tmp4[1]];
   const effect = maxHeight.useEffect(() => {
+    c0 = false;
     size = size.getSize(c0, (width, height) => {
+      let tmp = !c0;
+      if (!c0) {
+        tmp = width > 0;
+      }
+      if (tmp) {
+        tmp = height > 0;
+      }
       if (tmp) {
         size = { width, height };
-        closure_1_6(size);
+        closure_6(size, true);
       }
-      tmp = width > 0 && height > 0;
     });
-  }, items1);
-  const items2 = [closure_10, require("spring/spring").withSpring, memo, maxHeight];
+    return () => {
+      c0 = true;
+    };
+  }, items2);
+  const items3 = [closure_10, require("spring/spring").withSpring, memo, obj];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp8, tmp9, tmp10, tmp11] = items2;
+  [tmp9, tmp10, tmp11, tmp12] = items3;
   class QuestGameLogotypeTsx1 {
     constructor() {
       num = 1;
@@ -89,32 +101,32 @@ export default noop.memo(function QuestGameLogotype(assetUrl) {
       return obj;
     }
   }
-  const items3 = [tmp9, tmp10, tmp11];
-  QuestGameLogotypeTsx1.__closure = items3;
+  const items4 = [tmp10, tmp11, tmp12];
+  QuestGameLogotypeTsx1.__closure = items4;
   QuestGameLogotypeTsx1.__workletHash = 2309549072991;
-  QuestGameLogotypeTsx1.__initData = tmp8;
-  const items4 = [assetUrl];
-  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(QuestGameLogotypeTsx1);
-  const memo1 = obj.useMemo(() => _undefined.endsWith(".svg"), items4);
-  const obj3 = { style: null, children: null };
-  const items5 = [animatedStyle, assetUrl.style];
-  obj3.style = items5;
+  QuestGameLogotypeTsx1.__initData = tmp9;
+  const items5 = [assetUrl];
+  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(QuestGameLogotypeTsx1);
+  const memo1 = maxHeight.useMemo(() => _undefined.endsWith(".svg"), items5);
+  const obj4 = { style: null, children: null };
+  const items6 = [animatedStyle, assetUrl.style];
+  obj4.style = items6;
   if (memo1) {
-    const obj4 = { style: null, children: null };
-    const items6 = [memo, tmp.logo];
-    obj4.style = items6;
-    size = { height: "100%", width: "100%", uri: assetUrl, onError };
-    obj4.children = jsx(require("inlineStyles").SvgUri, { height: "100%", width: "100%", uri: assetUrl, onError });
-    let tmp14Result = <first style={null}>{null}</first>;
-  } else {
-    const obj5 = { source: null, style: null, onError: null };
-    const obj6 = { uri: assetUrl };
-    obj5.source = obj6;
+    const obj5 = { style: null, children: null };
     const items7 = [memo, tmp.logo];
     obj5.style = items7;
-    obj5.onError = onError;
-    tmp14Result = jsx(FastImageDefault, { source: null, style: null, onError: null });
+    size = { height: "100%", width: "100%", uri: assetUrl, onError };
+    obj5.children = jsx(require("inlineStyles").SvgUri, { height: "100%", width: "100%", uri: assetUrl, onError });
+    let tmp15Result = <first style={null}>{null}</first>;
+  } else {
+    const obj6 = { source: null, style: null, onError: null };
+    const obj7 = { uri: assetUrl };
+    obj6.source = obj7;
+    const items8 = [memo, tmp.logo];
+    obj6.style = items8;
+    obj6.onError = onError;
+    tmp15Result = jsx(FastImageDefault, { source: null, style: null, onError: null });
   }
-  obj3.children = tmp14Result;
-  return jsx(_modDef1659.View, { style: null, children: null });
+  obj4.children = tmp15Result;
+  return jsx(_modDef1660.View, { style: null, children: null });
 });

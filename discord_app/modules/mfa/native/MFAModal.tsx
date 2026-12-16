@@ -46,9 +46,9 @@ class MFAModal {
     closure_0 = handleOnClose(function* (arg0) {
       yield tmp2({ mfaType: closure_129_0, data: closure_129_1, ticket: ticket.ticket });
       finish(cancel[5]).popWithKey(callback1);
-      yield "JSON";
+      yield "IconComponent";
       ({ mfaType: closure_129_0, data: closure_129_1 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     });
     items1 = [,];
     items1[0] = finish;
@@ -122,7 +122,7 @@ class MFAModal {
       obj3.headerRight = headerRight;
       obj3.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(17949), {});
+        return closure_1_6(closure_1_1(17965), {});
       };
       obj2[MfaStepsTypes.MfaScreens.SELECT] = obj3;
       const obj5 = {};
@@ -152,7 +152,7 @@ class MFAModal {
       obj5.headerRight = tmp12;
       obj5.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(17950), {});
+        return closure_1_6(closure_1_1(17966), {});
       };
       obj2[MfaStepsTypes.MfaScreens.WEBAUTHN] = obj5;
       const obj6 = {};
@@ -182,7 +182,7 @@ class MFAModal {
       obj6.headerRight = tmp20;
       obj6.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(17955), {});
+        return closure_1_6(closure_1_1(17971), {});
       };
       obj2[MfaStepsTypes.MfaScreens.TOTP] = obj6;
       const obj7 = {};
@@ -212,7 +212,7 @@ class MFAModal {
       obj7.headerRight = tmp28;
       obj7.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(17958), {});
+        return closure_1_6(closure_1_1(17974), {});
       };
       obj2[MfaStepsTypes.MfaScreens.BACKUP] = obj7;
       const obj8 = {};
@@ -242,7 +242,7 @@ class MFAModal {
       obj8.headerRight = tmp36;
       obj8.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(17959), {});
+        return closure_1_6(closure_1_1(17975), {});
       };
       obj2[MfaStepsTypes.MfaScreens.SMS] = obj8;
       const obj9 = {};
@@ -272,7 +272,7 @@ class MFAModal {
       obj9.headerRight = tmp44;
       obj9.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(17960), {});
+        return closure_1_6(closure_1_1(17976), {});
       };
       obj2[MfaStepsTypes.MfaScreens.PASSWORD] = obj9;
       return obj2;

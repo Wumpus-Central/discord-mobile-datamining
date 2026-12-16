@@ -1090,6 +1090,7 @@ export const PremiumUpsellTypes = {
   CUSTOM_THEMES_UPSELL: "custom_themes_upsell",
   APP_ICON_INLINE_UPSELL: "app_icons_inline_upsell",
   STREAM_QUALITY_UPSELL: "stream_quality_upsell",
+  CUSTOM_TYPING_INDICATOR_VIEWER_POPOUT: "custom_typing_indicator_viewer_popout",
 };
 export const PurchasedFlags = obj40;
 export const SKU_ID_PURCHASED_FLAGS = frozen9;

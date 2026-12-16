@@ -1,5 +1,6 @@
 // discord_app/modules/app_startup/ManagerRegistry.native.tsx
 import PlatformUtils from "../../utils/PlatformUtils.tsx";
+import PseudoGuildRegistry_mod from "../pseudo_guilds/PseudoGuildRegistry.tsx";
 import ManagerRegistryShared from "ManagerRegistryShared.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -1528,6 +1529,8 @@ obj.AccountLinkingCampaignManager = {
   },
   neverLoadBeforeConnectionOpen: true,
 };
+let PseudoGuildRegistry = PseudoGuildRegistry_mod;
+PseudoGuildRegistry = PseudoGuildRegistry.initPseudoGuildLookup();
 ManagerRegistryShared.initialize(obj);
 const result = size.fileFinishedImporting("modules/app_startup/ManagerRegistry.native.tsx");
 

@@ -25,12 +25,12 @@ function areParticipantsEqual(arg0, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(9996);
+const ChannelCallStore = fn(10002);
 ({ togglePipFocus: map1, useIsVoiceChatFocused: closure_14 } = ChannelCallStore);
-const ParticipantTypes = fn(5510).ParticipantTypes;
+const ParticipantTypes = fn(5513).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_16, Fragment: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = {
   elevationShadow: null,
   background: null,
@@ -42,8 +42,8 @@ let obj = {
   thermalAlertIconContainer: null,
   thermalAlertIcon: null,
 };
-const native = fn(1188);
-obj.elevationShadow = native.generateBoxShadowStyle(fn(1188).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
+const native = fn(1189);
+obj.elevationShadow = native.generateBoxShadowStyle(fn(1189).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
 obj.background = {
   backgroundColor: nativeDefault.colors.BLACK,
   borderRadius: nativeDefault.radii.sm,

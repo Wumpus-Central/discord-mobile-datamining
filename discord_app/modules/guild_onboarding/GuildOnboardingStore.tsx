@@ -2,7 +2,7 @@
 import initializeDefault from "../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../Dispatcher.tsx";
 import Constants from "../../Constants.tsx";
-import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 const ME = Constants.ME;
@@ -20,7 +20,7 @@ const prototype = GuildOnboardingStore.prototype;
 prototype["shouldShowOnboarding"] = function shouldShowOnboarding(id) {
   let tmp = id !== ME;
   if (tmp) {
-    const obj = PseudoGuildRegistry;
+    const obj = PseudoGuildLookup;
     tmp = !obj.isPseudoGuildViewId(id);
   }
   if (tmp) {

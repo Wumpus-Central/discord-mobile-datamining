@@ -1,5 +1,5 @@
 // discord_app/modules/saved_messages/native/showForLaterModal.tsx
-import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import SavedMessagesTypes from "../SavedMessagesTypes.tsx";
 import MessageRemindersSeenStorage from "../message_reminders/native/MessageRemindersSeenStorage.tsx";
@@ -13,7 +13,7 @@ export function showForLaterModal(BOOKMARK) {
     const tmpResult = MessageRemindersSeenStorage;
   }
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(11681, dependencyMap.paths),
+    asyncRequireImpl(11687, dependencyMap.paths),
     { type: BOOKMARK },
     "for-later-modal",
     { presentation: "modal" },

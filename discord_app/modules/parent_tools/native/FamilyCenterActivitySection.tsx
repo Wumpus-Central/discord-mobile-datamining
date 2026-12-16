@@ -55,17 +55,17 @@ function FamilyCenterActivitySectionHeader(displayType) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const FamilyCenterConstants = fn(8414);
+const FamilyCenterConstants = fn(8420);
 ({ FAMILY_CENTER_ITEMS_SHOWN_INCREMENTS: metroImportDefault, TeenActionDisplayType: closure_8 } =
   FamilyCenterConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let obj2 = { header: { marginBottom: nativeDefault.space.PX_4 }, description: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_4 };
 obj2.description = { marginBottom: nativeDefault.space.PX_8 };
 let closure_11 = createStyles.createStyles(obj2);
-createStyles = fn(5307);
+createStyles = fn(5310);
 let obj6 = {
   container: { display: "flex" },
   loadMoreContainer: {
@@ -98,15 +98,15 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 export default function FamilyCenterActivitySection(displayType) {
   displayType = displayType.displayType;
   let loadMoreButton = closure_13();
-  const actionsForDisplayType = displayType(17049).useActionsForDisplayType(displayType);
-  const obj = displayType(17049);
-  const actionTotalsForDisplayType = displayType(17049).useActionTotalsForDisplayType(displayType);
+  const actionsForDisplayType = displayType(17064).useActionsForDisplayType(displayType);
+  const obj = displayType(17064);
+  const actionTotalsForDisplayType = displayType(17064).useActionTotalsForDisplayType(displayType);
   const callback = noop.useCallback(() => {
-    const intl = displayType(1113).intl;
-    displayType(6016).presentFailedToast(intl.string(loadMore(2881).Wu8BK2));
+    const intl = displayType(1114).intl;
+    displayType(6021).presentFailedToast(intl.string(loadMore(2889).Wu8BK2));
   }, []);
-  const obj2 = displayType(17049);
-  const familyCenterActions = displayType(12681).useFamilyCenterActions({ onError: callback });
+  const obj2 = displayType(17064);
+  const familyCenterActions = displayType(12740).useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const tmp7 = _slicedToArray(noop.useState(closure_7), 2);
   dependencyMap = tmp7[1];
@@ -115,16 +115,16 @@ export default function FamilyCenterActivitySection(displayType) {
   if (0 === actionsForDisplayType.length) {
     return null;
   } else {
-    let intl = tmp(1113).intl;
+    let intl = tmp(1114).intl;
     const obj4 = { pageSize: null };
     const _Math = Math;
     obj4.pageSize = Math.min(actionTotalsForDisplayType - substr.length, closure_7);
-    const formatToPlainStringResult = intl.formatToPlainString(loadMore(2881)["7dMmJY"], obj4);
+    const formatToPlainStringResult = intl.formatToPlainString(loadMore(2889)["7dMmJY"], obj4);
     const obj5 = { style: loadMoreButton.container, children: null };
     const obj6 = { displayType };
     const items1 = [
       closure_9(FamilyCenterActivitySectionHeader, obj6),
-      substr.map((action) => closure_1_9(loadMore(17055), { action }, action.event_id)),
+      substr.map((action) => closure_1_9(loadMore(17070), { action }, action.event_id)),
     ];
     if (substr.length >= actionTotalsForDisplayType) {
       items1[2] = null;
@@ -153,12 +153,12 @@ export default function FamilyCenterActivitySection(displayType) {
           color: "text-overlay-light",
           children: formatToPlainStringResult,
         };
-        obj10.children = closure_9(tmp(5826).Text, obj11);
-        tmp18Result = closure_9(tmp(6930).PressableOpacity, obj10);
+        obj10.children = closure_9(tmp(5831).Text, obj11);
+        tmp18Result = closure_9(tmp(6936).PressableOpacity, obj10);
       }
       obj7.children = tmp18Result;
       closure_9(closure_6, obj7);
     }
   }
-  const obj3 = displayType(12681);
+  const obj3 = displayType(12740);
 }

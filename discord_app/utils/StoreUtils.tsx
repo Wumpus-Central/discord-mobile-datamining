@@ -21,7 +21,7 @@ let closure_10 = async function _waitForSubscriptionsToBeFetched() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -114,7 +114,7 @@ let closure_12 = async function _httpGetWithCountryCodeQuery(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -143,7 +143,7 @@ let closure_12 = async function _httpGetWithCountryCodeQuery(arg0) {
           closure_132_5 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -240,14 +240,14 @@ let closure_12 = async function _httpGetWithCountryCodeQuery(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: metroImportDefault, OperatingSystems: closure_8 } = Constants);
-const isMobile = fn(5717).isMobile;
+const isMobile = fn(5722).isMobile;
 let tmp3 = !isMobile;
 if (!isMobile) {
-  tmp3 = !fn(5717).isTablet;
+  tmp3 = !fn(5722).isTablet;
 }
 if (tmp3) {
-  tmp3 = -1 !== fn(5620).getChromeVersion();
-  let obj = fn(5620);
+  tmp3 = -1 !== fn(5625).getChromeVersion();
+  let obj = fn(5625);
 }
 let closure_9 = tmp3;
 const size = fn(2);

@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/home/conjureHomeProjectState.tsx
-import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
 import getTimestampString from "../../notification_center/getTimestampString.tsx";
 import conjureUnread from "../chat/conjureUnread.tsx";
 import conjureProjectMute from "../projects/conjureProjectMute.tsx";
@@ -17,7 +17,7 @@ require = fn;
 function getFullFormatterWithWeeks() {
   const obj = {};
   const merged = Object.assign(getTimestampString.getFullFormatter());
-  obj.weeks = _modDef4443["ArVv/D"];
+  obj.weeks = _modDef4451["ArVv/D"];
   return obj;
 }
 function readConjureHomeProjectState(id) {
@@ -127,7 +127,7 @@ export function conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromS
   }
   return tmp;
 }
-export function conjureProjectActivityTimeLabel(project, abbreviated) {
+export function conjureProjectActivityTimeLabel(project, full) {
   if (null != project.updated_at) {
     const _Date = Date;
     let _NaN = Date.parse(project.updated_at);
@@ -139,7 +139,7 @@ export function conjureProjectActivityTimeLabel(project, abbreviated) {
     return null;
   } else {
     const obj = { since: _NaN, getFormatter: null, includeWeeks: true };
-    if ("full" === abbreviated) {
+    if ("full" === full) {
       let getAbbreviatedFormatter = getFullFormatterWithWeeks;
     } else {
       getAbbreviatedFormatter = getTimestampString.getAbbreviatedFormatter;
@@ -192,9 +192,9 @@ export function useConjureProjectItemState(project) {
     num = 0;
   }
   closure_1 = tmp;
-  let result = id(10923).conjureProjectHasBuild(project, null);
+  let result = id(10929).conjureProjectHasBuild(project, null);
   dependencyMap = result;
-  const obj = id(10923);
+  const obj = id(10929);
   items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(
     items,

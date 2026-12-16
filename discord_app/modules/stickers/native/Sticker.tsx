@@ -3,8 +3,8 @@ import util from "../../../intl/index.native.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import StickersTypes from "../StickersTypes.tsx";
 import StickersUtils from "../StickersUtils.tsx";
-import _modDef7698 from "../../../../_runtime/metro/07698__.js";
-import _modDef7699 from "../../../../_runtime/metro/07699__.js";
+import _modDef7704 from "../../../../_runtime/metro/07704__.js";
+import _modDef7705 from "../../../../_runtime/metro/07705__.js";
 import NativeLottieView from "NativeLottieView.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
@@ -90,9 +90,9 @@ export default function Sticker(opaque) {
     const size2 = { height: size, width: size, opacity: num };
     obj4.style = size2;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      let tmp11Result = _modDef7698;
+      let tmp11Result = _modDef7704;
     } else {
-      tmp11Result = _modDef7699;
+      tmp11Result = _modDef7705;
     }
     obj4.placeholder = tmp11Result;
     const obj5 = { uri: str };

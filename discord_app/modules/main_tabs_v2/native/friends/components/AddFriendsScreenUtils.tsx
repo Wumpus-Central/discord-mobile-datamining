@@ -16,7 +16,7 @@ let closure_7 = async function _sendWave(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -44,7 +44,7 @@ let closure_7 = async function _sendWave(arg0) {
           let dMFromUserId;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else {
         if (1 === tmp8) {
@@ -140,7 +140,7 @@ let closure_7 = async function _sendWave(arg0) {
   }
 };
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const MessageSendLocation = fn(5312).MessageSendLocation;
+const MessageSendLocation = fn(5315).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/components/AddFriendsScreenUtils.tsx");
 
@@ -174,7 +174,7 @@ export function addContactSuggestion(user) {
   const obj2 = {
     userId: user.id,
     context: { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL },
-    type: "JSON",
+    type: "IconComponent",
     fromFriendSuggestion: null,
   };
   RelationshipActionCreatorsDefault.addRelationship(obj2);

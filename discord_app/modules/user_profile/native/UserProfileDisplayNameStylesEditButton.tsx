@@ -3,8 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
+import _modDef3445 from "../../display_name_styles/intl/DisplayNameStyles.messages.js";
 import UsernameWithEffectsDefault from "../../display_name_styles/native/UsernameWithEffects.tsx";
-import _modDef14971 from "../../../../_runtime/metro/14971__.js";
+import _modDef14982 from "../../../../_runtime/metro/14982__.js";
 import getDisplayNameStylesFontNameDefault from "../../display_name_styles/getDisplayNameStylesFontName.tsx";
 import DisplayNameStylesColorSwatchDefault from "../../display_name_styles/native/DisplayNameStylesColorSwatch.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -15,9 +16,9 @@ const noop = fn(19);
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { ggContainer: null, noneIcon: null };
 let size = {
   height: 48,
@@ -80,7 +81,7 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   const items1 = [guildId, isTryItOut, nativeStackNavigation, tmp5[1]];
   const items2 = [displayNameStylesEffectConfig, tmp9Result];
   const tmp2Result2 = user(isTryItOut[15]);
-  const tmp15 = closure_5(() => {
+  let tmp15 = closure_5(() => {
     if (null == closure_6) {
       const intl2 = util.intl;
       let stringResult = intl2.string(util.t.PoWNfe);
@@ -101,29 +102,32 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   }, items1);
   const tmp16 = nativeStackNavigation(() => {
     if (null == closure_6) {
-      const obj2 = { source: _modDef14971, style: closure_3.noneIcon };
-      let tmp10 = jsx(native.Icon, { source: _modDef14971, style: closure_3.noneIcon });
+      const obj = { source: _modDef14982, style: closure_3.noneIcon };
+      let tmp8 = jsx(native.Icon, { source: _modDef14982, style: closure_3.noneIcon });
     } else {
-      const obj = { style: closure_3.ggContainer, children: null };
+      const obj2 = { style: closure_3.ggContainer, children: null };
       const obj3 = {
         userId: user.id,
         guildId,
-        userName: "Gg",
-        pendingDisplayNameStyles: tmp,
+        userName: null,
+        pendingDisplayNameStyles: null,
         ignoreDisabledStylesSetting: true,
         variant: "heading-xl/semibold",
       };
-      obj.children = jsx(UsernameWithEffectsDefault, {
+      const intl = util.intl;
+      obj3.userName = intl.string(_modDef3445["0VKwr0"]);
+      obj3.pendingDisplayNameStyles = tmp;
+      obj2.children = jsx(UsernameWithEffectsDefault, {
         userId: user.id,
         guildId,
-        userName: "Gg",
-        pendingDisplayNameStyles: tmp,
+        userName: null,
+        pendingDisplayNameStyles: null,
         ignoreDisabledStylesSetting: true,
         variant: "heading-xl/semibold",
       });
-      tmp10 = <View style={closure_3.ggContainer}>{null}</View>;
+      tmp8 = <View style={closure_3.ggContainer}>{null}</View>;
     }
-    return tmp10;
+    return tmp8;
   }, items3);
   const obj5 = {
     label: null,
@@ -136,12 +140,12 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
     footer: null,
   };
   let intl = tmp2(tmp3[17]).intl;
-  obj5.label = intl.string(guildId(isTryItOut[24])["86GtGH"]);
+  obj5.label = intl.string(guildId(isTryItOut[22])["86GtGH"]);
   if (!showCampaignNewBadge) {
     showCampaignNewBadge =
       tmp5[0] === tmp2(tmp3[10]).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_NEW_BADGE_PROFILE_PAGE;
   }
-  obj5.labelTrailing = jsx(user(isTryItOut[23]).UserProfileEditFormLabelBadges, {
+  obj5.labelTrailing = jsx(user(isTryItOut[24]).UserProfileEditFormLabelBadges, {
     showPremiumIcon: true,
     showNewBadge: showCampaignNewBadge,
   });
@@ -174,7 +178,7 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
     tmp18Result = jsx(tmp8(tmp3[25]), {});
   }
   obj5.footer = tmp18Result;
-  return jsx(user(isTryItOut[23]).UserProfileEditFormButton, {
+  return jsx(user(isTryItOut[24]).UserProfileEditFormButton, {
     label: null,
     labelTrailing: null,
     buttonText: null,

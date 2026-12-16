@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/native/UserProfileContent.tsx
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import UserProfileRolesCardDefault from "UserProfileRolesCard.tsx";
@@ -72,7 +72,7 @@ function CustomStatusBubble(guildId) {
   let tmp7 = null;
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(14910, dependencyMap.paths),
+      asyncRequireImpl(14920, dependencyMap.paths),
       "UserProfileCustomStatusActionSheet",
       { user, guildId, channelId },
       "stack",
@@ -155,7 +155,7 @@ function RemoveGameFriendIconButton(user) {
   items = [channelId, guildId, user];
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15950, dependencyMap.paths),
+      asyncRequireImpl(15964, dependencyMap.paths),
       "UserProfileGameFriendActionSheet",
       { user, guildId, channelId },
       "stack",
@@ -327,13 +327,13 @@ function EditSection(initialTab) {
   const guildId = initialTab.guildId;
   let trackUserProfileAction;
   const tmp = trackUserProfileAction;
-  const tmp3 = trackUserProfileAction(8955)();
-  trackUserProfileAction = guildId(8974).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = guildId(8974);
+  const tmp3 = trackUserProfileAction(8961)();
+  trackUserProfileAction = guildId(8980).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = guildId(8980);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  dependencyMap = trackUserProfileAction(10515)({ initialTab: initialTab.initialEditingTab });
-  closure_3 = trackUserProfileAction(10515)({ guild: stateFromStores });
+  dependencyMap = trackUserProfileAction(10521)({ initialTab: initialTab.initialEditingTab });
+  closure_3 = trackUserProfileAction(10521)({ guild: stateFromStores });
   const obj3 = {
     style: tmp3.primaryButtons,
     maxWidth: ACTION_SHEET_MAX_WIDTH,
@@ -342,14 +342,14 @@ function EditSection(initialTab) {
   };
   const obj2 = guildId(504);
   const obj4 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
-  const tmp7 = trackUserProfileAction(15880);
-  obj4.icon = closure_19(guildId(10122).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
+  const tmp7 = trackUserProfileAction(15894);
+  obj4.icon = closure_19(guildId(10128).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
   if (null != stateFromStores) {
-    const intl2 = tmp4(1113).intl;
-    let stringResult = intl2.string(tmp4(1113).t.HmFaFB);
+    const intl2 = tmp4(1114).intl;
+    let stringResult = intl2.string(tmp4(1114).t.HmFaFB);
   } else {
-    const intl = tmp4(1113).intl;
-    stringResult = intl.string(tmp4(1113).t.s5vZlQ);
+    const intl = tmp4(1114).intl;
+    stringResult = intl.string(tmp4(1114).t.s5vZlQ);
   }
   obj4.text = stringResult;
   obj4.onPress = function handleEditProfile() {
@@ -358,21 +358,21 @@ function EditSection(initialTab) {
     closeVoicePanelsDefault();
     closure_2();
   };
-  obj3.primaryButton = closure_19(guildId(5840).Button, obj4);
+  obj3.primaryButton = closure_19(guildId(5845).Button, obj4);
   let tmp6Result;
   if (null != stateFromStores) {
     const obj6 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
     const obj7 = { size: "sm", color: tmp(575).colors.WHITE };
-    obj6.icon = closure_19(tmp4(10122).PencilIcon, obj7);
-    const intl3 = tmp4(1113).intl;
-    obj6.text = intl3.string(tmp4(1113).t["PKQB/H"]);
+    obj6.icon = closure_19(tmp4(10128).PencilIcon, obj7);
+    const intl3 = tmp4(1114).intl;
+    obj6.text = intl3.string(tmp4(1114).t["PKQB/H"]);
     obj6.onPress = function handleEditGuildProfile() {
       trackUserProfileAction({ action: "EDIT_GUILD_PROFILE" });
       ActionSheetActionCreatorsDefault.hideAllActionSheets();
       closeVoicePanelsDefault();
       closure_3();
     };
-    tmp6Result = closure_19(tmp4(5840).Button, obj6);
+    tmp6Result = closure_19(tmp4(5845).Button, obj6);
   }
   obj3.secondaryButton = tmp6Result;
   return closure_19(tmp7, obj3);
@@ -396,12 +396,12 @@ function UserProfileActivityTabContainer(arg0) {
   return closure_1_19(View, obj);
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8860).UserProfileSections;
-const Constants = fn(7783);
+const UserProfileSections = fn(8866).UserProfileSections;
+const Constants = fn(7789);
 ({ PROFILE_CONTENT_BOTTOM_PADDING: closure_14, PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: closure_15 } = Constants);
 const RelationshipTypes = fn(1071).RelationshipTypes;
-const ACTION_SHEET_MAX_WIDTH = fn(7718).ACTION_SHEET_MAX_WIDTH;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ACTION_SHEET_MAX_WIDTH = fn(7724).ACTION_SHEET_MAX_WIDTH;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const size = fn(2);

@@ -30,7 +30,7 @@ let closure_13 = async function _updateEmoji(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -53,7 +53,7 @@ let closure_13 = async function _updateEmoji(arg0) {
           ({ guildId: closure_129_0, emojiId: closure_129_1, name: closure_129_2, roles: closure_129_3 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -167,7 +167,7 @@ export function uploadEmoji(guildId) {
   const analyticsLocation = guildId.analyticsLocation;
   ({ image, name, roles, originalMd5 } = guildId);
   DispatcherDefault.dispatch({ type: "EMOJI_UPLOAD_START", guildId });
-  const HTTP = guildId(1287).HTTP;
+  const HTTP = guildId(1288).HTTP;
   const request = {
     url: closure_10.GUILD_EMOJIS(guildId),
     body: { image, name, roles },
@@ -183,8 +183,8 @@ export function uploadEmoji(guildId) {
     page = analyticsLocation.page;
   }
   request.context = { client_event_source: page };
-  request.rejectWithError = tmp3(1287).rejectWithMigratedError();
-  const tmp3Result = tmp3(1287);
+  request.rejectWithError = tmp3(1288).rejectWithMigratedError();
+  const tmp3Result = tmp3(1288);
   return HTTP.post(request).then(
     (body) => {
       DispatcherDefault.dispatch({ type: "EMOJI_UPLOAD_STOP", guildId });
@@ -263,7 +263,7 @@ export function favoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(5135).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(5143).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {
@@ -321,13 +321,13 @@ export function reorderFavoriteEmoji(id, id2) {
   if (null != id) {
     let name = id.id;
     if (name == null) {
-      const result = name2(5253).convertSurrogateToBase(id.surrogates);
+      const result = name2(5256).convertSurrogateToBase(id.surrogates);
       let name1;
       if (result != null) {
         name1 = result.name;
       }
       name = name1;
-      let obj = name2(5253);
+      let obj = name2(5256);
     }
     if (name == null) {
       name = id.name;
@@ -339,13 +339,13 @@ export function reorderFavoriteEmoji(id, id2) {
   if (null != id2) {
     name2 = id2.id;
     if (name2 == null) {
-      const result1 = name2(5253).convertSurrogateToBase(id2.surrogates);
+      const result1 = name2(5256).convertSurrogateToBase(id2.surrogates);
       let name3;
       if (result1 != null) {
         name3 = result1.name;
       }
       name2 = name3;
-      const obj2 = name2(5253);
+      const obj2 = name2(5256);
     }
     if (name2 == null) {
       name2 = id2.name;
@@ -354,7 +354,7 @@ export function reorderFavoriteEmoji(id, id2) {
   }
   name2 = tmp6;
   if (tmp11) {
-    const FrecencyUserSettingsActionCreators = name(5135).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(5143).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {
@@ -422,7 +422,7 @@ export function unfavoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(5135).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(5143).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync(
       "favoriteEmojis",
       async (emojis) => {

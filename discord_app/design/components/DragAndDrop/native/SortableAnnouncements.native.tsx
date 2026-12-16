@@ -1,7 +1,7 @@
 // discord_app/design/components/DragAndDrop/native/SortableAnnouncements.native.tsx
 import debounceDefault from "../../../../../_runtime/00551_debounce.js";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2265 from "../../../intl/Mana.messages.js";
+import _modDef2266 from "../../../intl/Mana.messages.js";
 import shared from "../../../shared.tsx";
 
 require = fn;
@@ -21,7 +21,7 @@ export function announcePickUp(itemName) {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     const intl = util.intl;
     const obj = { itemName };
-    AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef2265["nZJq+A"], obj));
+    AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef2266["nZJq+A"], obj));
   }
 }
 export function announceMove(itemName, before) {
@@ -33,11 +33,11 @@ export function announceMove(itemName, before) {
     if ("before" === before) {
       const intl = util.intl;
       const obj = { itemName };
-      let formatToPlainStringResult = intl.formatToPlainString(_modDef2265.bZpyGN, obj);
+      let formatToPlainStringResult = intl.formatToPlainString(_modDef2266.bZpyGN, obj);
     } else if ("after" === before) {
       const intl2 = util.intl;
       const obj2 = { itemName };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2265.YZ6nme, obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2266.YZ6nme, obj2);
     }
     if (null != formatToPlainStringResult) {
       closure_3(formatToPlainStringResult);
@@ -53,11 +53,11 @@ export function announceMoved(accessibilityLabel, before) {
     if ("before" === before) {
       const intl = util.intl;
       const obj = { itemName: accessibilityLabel };
-      let formatToPlainStringResult = intl.formatToPlainString(_modDef2265.bZpyGN, obj);
+      let formatToPlainStringResult = intl.formatToPlainString(_modDef2266.bZpyGN, obj);
     } else if ("after" === before) {
       const intl2 = util.intl;
       const obj2 = { itemName: accessibilityLabel };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2265.YZ6nme, obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2266.YZ6nme, obj2);
     }
     if (null != formatToPlainStringResult) {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
@@ -69,5 +69,5 @@ export function announceDrop() {
   closure_3.flush();
   const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
   const intl = util.intl;
-  AccessibilityAnnouncer.announce(intl.string(_modDef2265.HfIHG1));
+  AccessibilityAnnouncer.announce(intl.string(_modDef2266.HfIHG1));
 }

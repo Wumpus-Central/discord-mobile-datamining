@@ -21,11 +21,11 @@ export default function _default(variant) {
     return null;
   } else {
     if (obj.EDIT === variant) {
-      const intl2 = tmp3(1113).intl;
-      let stringResult = intl2.string(tmp3(1113).t.YNkH4t);
+      const intl2 = tmp3(1114).intl;
+      let stringResult = intl2.string(tmp3(1114).t.YNkH4t);
     } else if (tmp4.REORDER === variant) {
-      const intl = tmp3(1113).intl;
-      stringResult = intl.string(tmp3(1113).t.kHGYj3);
+      const intl = tmp3(1114).intl;
+      stringResult = intl.string(tmp3(1114).t.kHGYj3);
     }
     obj = { type: "info", role: "none", message: stringResult };
     jsx(require("InlineNotice").InlineNotice, { type: "info", role: "none", message: stringResult });

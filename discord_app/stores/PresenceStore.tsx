@@ -3,7 +3,7 @@ import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../_runtime/00012_apply.js";
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
-import _modDef1346 from "../../_runtime/metro/01346__.js";
+import _modDef1347 from "../../_runtime/metro/01347__.js";
 import ActivityTypes from "../../discord_common/js/shared/shared-constants/ActivityTypes.tsx";
 import conjurePresenceActivity from "../modules/conjure/presence/conjurePresenceActivity.tsx";
 import hasRichActivityDefault from "../modules/activities/utils/hasRichActivity.tsx";
@@ -315,7 +315,7 @@ function updatePresence(arg0) {
       let activities2 = sorted;
       if (null != tmp7[guildId]) {
         activities2 = sorted;
-        if (_modDef1346(tmp25.activities, sorted)) {
+        if (_modDef1347(tmp25.activities, sorted)) {
           activities2 = tmp25.activities;
         }
       }

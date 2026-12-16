@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useTrackImpressionDefault from "../../../app_analytics/useTrackImpression.tsx";
 import StreamKeyUtils from "../../../go_live/utils/StreamKeyUtils.tsx";
@@ -131,7 +131,7 @@ function ActivityInfo(activity) {
   VoicePanelPreJoinContentTsx1.__closure = items2;
   VoicePanelPreJoinContentTsx1.__workletHash = 4150408530277;
   VoicePanelPreJoinContentTsx1.__initData = tmp9;
-  const items3 = [closure_32, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, tmp8, EDGE_GUTTER];
+  const items3 = [closure_32, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp8, EDGE_GUTTER];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -153,11 +153,11 @@ function ActivityInfo(activity) {
   VoicePanelPreJoinContentTsx2.__closure = items4;
   VoicePanelPreJoinContentTsx2.__workletHash = 12447763002016;
   VoicePanelPreJoinContentTsx2.__initData = tmp11;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoicePanelPreJoinContentTsx1,
     VoicePanelPreJoinContentTsx2,
   );
-  let obj4 = require("../../../../../_runtime/metro/01659__.js");
+  let obj4 = require("../../../../../_runtime/metro/01660__.js");
   const tmp4Result = require("getEmbeddedActivityJoinability");
   embeddedActivityJoinability = tmp4Result.useEmbeddedActivityJoinability({
     userId: AuthenticationStore.getId(),
@@ -181,7 +181,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -205,12 +205,12 @@ function ActivityInfo(activity) {
                   analyticsLocations: num3,
                 };
                 v3 = num3;
-                const obj7 = { value: v3(14415).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14425).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
-              const voiceChannel = _undefined2(6138).selectVoiceChannel(channelId);
-              const obj2 = _undefined2(6138);
+              const voiceChannel = _undefined2(6144).selectVoiceChannel(channelId);
+              const obj2 = _undefined2(6144);
             }
           } else {
             num3 = 1;
@@ -246,10 +246,10 @@ function ActivityInfo(activity) {
   if (null != first) {
     let obj5 = { style: tmp.activityInfoWrapper, children: null };
     let obj6 = { variant: "body-sm/semibold", style: tmp.activityInfoHeader, color: "text-default", children: null };
-    const intl = tmp4(1113).intl;
+    const intl = tmp4(1114).intl;
     let obj7 = { n: arr2.length };
-    obj6.children = intl.format(tmp4(1113).t["n/IJ6Y"], obj7);
-    const items6 = [closure_25(tmp4(5826).Text, obj6)];
+    obj6.children = intl.format(tmp4(1114).t["n/IJ6Y"], obj7);
+    const items6 = [closure_25(tmp4(5831).Text, obj6)];
     const obj8 = {
       activeOpacity: 0.7,
       onPress: callback,
@@ -258,12 +258,12 @@ function ActivityInfo(activity) {
       children: null,
     };
     const obj9 = { style: tmp.previewImage, children: null };
-    const tmp2Result = tmp2(6775);
+    const tmp2Result = tmp2(6781);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20292), obj10);
-    const items7 = [closure_25(tmp2(6775), obj9)];
+    obj9.children = closure_25(tmp2(20312), obj10);
+    const items7 = [closure_25(tmp2(6781), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
-    const tmp2Result3 = tmp2(6775);
+    const tmp2Result3 = tmp2(6781);
     const obj12 = {
       text: null,
       size: "sm",
@@ -272,9 +272,9 @@ function ActivityInfo(activity) {
       icon: null,
       onPress: null,
     };
-    const intl2 = tmp4(1113).intl;
+    const intl2 = tmp4(1114).intl;
     const obj13 = { name: first.name };
-    obj12.text = intl2.formatToPlainString(tmp4(1113).t["YV/hE8"], obj13);
+    obj12.text = intl2.formatToPlainString(tmp4(1114).t["YV/hE8"], obj13);
     const iconURL = first.getIconURL(20);
     const obj14 = { variant: "entity", source: null };
     class VoicePanelPreJoinContentTsx1 {
@@ -284,15 +284,15 @@ function ActivityInfo(activity) {
     }
     tmp27[0] = iconURL;
     obj14.source = tmp27;
-    obj12.icon = closure_25(tmp4(5840).Button.Icon, obj14);
+    obj12.icon = closure_25(tmp4(5845).Button.Icon, obj14);
     obj12.onPress = callback;
-    obj11.children = closure_25(tmp4(5840).Button, obj12);
-    items7[1] = closure_25(tmp2(6775), obj11);
+    obj11.children = closure_25(tmp4(5845).Button, obj12);
+    items7[1] = closure_25(tmp2(6781), obj11);
     obj8.children = items7;
-    items6[1] = closure_26(tmp4(6930).PressableOpacity, obj8);
+    items6[1] = closure_26(tmp4(6936).PressableOpacity, obj8);
     obj5.children = items6;
     tmp21Result = closure_26(tmp2Result, obj5);
-    const tmp2Result4 = tmp2(6775);
+    const tmp2Result4 = tmp2(6781);
   }
   return tmp21Result;
 }
@@ -445,13 +445,13 @@ function PreJoinTransitioner(arg0) {
     safeArea,
     require("spring/spring").withSpring,
     transitionState,
-    require("native").TransitionStates,
+    require("native").TransitionStates.YEETED,
     require("springPresets").Reanimated3DefaultSpringConfig,
-    require("../../../../../_runtime/metro/01659__.js").interpolate,
+    require("../../../../../_runtime/metro/01660__.js").interpolate,
     useReducedMotion,
     MODE_CHANGE_PHYSICS,
     closure_39,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     transitionCleanUp,
   ];
   _require = undefined;
@@ -481,7 +481,7 @@ function PreJoinTransitioner(arg0) {
       tmp5 = closure_6;
       num = 1;
       num2 = 1;
-      if (closure_5 === closure_6.YEETED) {
+      if (closure_5 === closure_6) {
         num2 = 0;
       }
       obj.opacity = tmp3(num2, closure_7);
@@ -512,7 +512,7 @@ function PreJoinTransitioner(arg0) {
           if (flag) {
             tmp = closure_0;
             tmp2 = closure_1;
-            flag = closure_0 === closure_1.YEETED;
+            flag = closure_0 === closure_1;
           }
           if (flag) {
             tmp3 = closure_2;
@@ -528,7 +528,7 @@ function PreJoinTransitioner(arg0) {
       items1[2] = tmp12;
       items1[3] = tmp13;
       VoicePanelPreJoinContentTsx3.__closure = items1;
-      VoicePanelPreJoinContentTsx3.__workletHash = 14656739936206;
+      VoicePanelPreJoinContentTsx3.__workletHash = 16090134478636;
       VoicePanelPreJoinContentTsx3.__initData = tmp9;
       obj1.translateY = tmp3(tmp6Result, tmp8, "respect-motion-settings", VoicePanelPreJoinContentTsx3);
       items2 = [];
@@ -539,10 +539,10 @@ function PreJoinTransitioner(arg0) {
   }
   let items1 = [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
   VoicePanelPreJoinContentTsx4.__closure = items1;
-  VoicePanelPreJoinContentTsx4.__workletHash = 13025653846611;
+  VoicePanelPreJoinContentTsx4.__workletHash = 16834140678724;
   VoicePanelPreJoinContentTsx4.__initData = tmp6;
   let items2 = [preJoinContentSize];
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     VoicePanelPreJoinContentTsx4,
   );
   const callback = obj.useCallback((nativeEvent) => {
@@ -550,30 +550,30 @@ function PreJoinTransitioner(arg0) {
   }, items2);
   const obj3 = { style: animatedStyle, collapsable: false, children: null };
   const obj4 = { onLayout: callback, collapsable: false, style: tmp2.contentWrapper, children: null };
-  let obj2 = require("../../../../../_runtime/metro/01659__.js");
+  let obj2 = require("../../../../../_runtime/metro/01660__.js");
   const obj5 = {};
   const merged1 = Object.assign(merged);
   obj4.children = closure_25(closure_38, obj5);
   obj3.children = closure_25(NativeViewDefault, obj4);
-  return closure_25(_modDef1659.View, obj3);
+  return closure_25(_modDef1660.View, obj3);
 }
 function renderItem(arg0, arg1, transitionState, transitionCleanUp) {
   const merged = Object.assign(arg1);
   return closure_1_25(PreJoinTransitioner, { transitionState, transitionCleanUp }, arg0);
 }
 const StyleSheet = fn(17).StyleSheet;
-const MODE_CHANGE_PHYSICS = fn(11761).MODE_CHANGE_PHYSICS;
-const EDGE_GUTTER = fn(11764).EDGE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(11767).MODE_CHANGE_PHYSICS;
+const EDGE_GUTTER = fn(11770).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(15800).VoiceChannelWarningSurfaces;
-const Features = fn(5515).Features;
+const constants4 = fn(15813).VoiceChannelWarningSurfaces;
+const Features = fn(5520).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = {
   contentWrapper: {
-    paddingTop: EDGE_GUTTER + fn(11767).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+    paddingTop: EDGE_GUTTER + fn(11773).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
     gap: 24,
     paddingBottom: 16,
   },
@@ -589,7 +589,7 @@ let obj = {
   consolePreJoinPadding: null,
 };
 let obj3 = {
-  paddingTop: EDGE_GUTTER + fn(11767).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
+  paddingTop: EDGE_GUTTER + fn(11773).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER,
   gap: 24,
   paddingBottom: 16,
 };
@@ -837,10 +837,10 @@ let closure_38 = noop.memo(function VoicePanelPreJoinContentInner(members) {
   return closure_26(closure_27, obj6);
 });
 let closure_39 = {
-  code: "(function VoicePanelPreJoinContentTsx3(finished=false){let[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]=this.__closure;finished&&transitionState===TransitionStates.YEETED&&scheduleOnRN(transitionCleanUp);})",
+  code: "(function VoicePanelPreJoinContentTsx3(finished=false){let[transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp]=this.__closure;finished&&transitionState===workletTransitionStatesYeeted&&scheduleOnRN(transitionCleanUp);})",
 };
 let closure_40 = {
-  code: "(function VoicePanelPreJoinContentTsx4(){let[windowDimensions,roundToNearestPixel,controlsSpecs,safeArea,withSpring,transitionState,TransitionStates,Reanimated3DefaultSpringConfig,interpolate,useReducedMotion,MODE_CHANGE_PHYSICS,_worklet_14656739936206_init_data,scheduleOnRN,transitionCleanUp]=this.__closure;const{height:windowHeight}=windowDimensions.get();return{paddingBottom:windowHeight-roundToNearestPixel(windowHeight*0.8)+controlsSpecs.get().height+safeArea.get().bottom,opacity:withSpring(transitionState===TransitionStates.YEETED?0:1,Reanimated3DefaultSpringConfig),transform:[{translateY:withSpring(interpolate(!useReducedMotion.get()&&transitionState===TransitionStates.YEETED?1:0,[0,1],[0,400]),MODE_CHANGE_PHYSICS,'respect-motion-settings',function VoicePanelPreJoinContentTsx3Factory([_worklet_14656739936206_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]){const VoicePanelPreJoinContentTsx3=function(finished=false){finished&&transitionState===TransitionStates.YEETED&&scheduleOnRN(transitionCleanUp);};VoicePanelPreJoinContentTsx3.__closure=[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp];VoicePanelPreJoinContentTsx3.__workletHash=14656739936206;VoicePanelPreJoinContentTsx3.__initData=_worklet_14656739936206_init_data;return VoicePanelPreJoinContentTsx3;}([_worklet_14656739936206_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]))}]};})",
+  code: "(function VoicePanelPreJoinContentTsx4(){let[windowDimensions,roundToNearestPixel,controlsSpecs,safeArea,withSpring,transitionState,workletTransitionStatesYeeted,Reanimated3DefaultSpringConfig,interpolate,useReducedMotion,MODE_CHANGE_PHYSICS,_worklet_16090134478636_init_data,scheduleOnRN,transitionCleanUp]=this.__closure;const{height:windowHeight}=windowDimensions.get();return{paddingBottom:windowHeight-roundToNearestPixel(windowHeight*0.8)+controlsSpecs.get().height+safeArea.get().bottom,opacity:withSpring(transitionState===workletTransitionStatesYeeted?0:1,Reanimated3DefaultSpringConfig),transform:[{translateY:withSpring(interpolate(!useReducedMotion.get()&&transitionState===workletTransitionStatesYeeted?1:0,[0,1],[0,400]),MODE_CHANGE_PHYSICS,'respect-motion-settings',function VoicePanelPreJoinContentTsx3Factory([_worklet_16090134478636_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp]){const VoicePanelPreJoinContentTsx3=function(finished=false){finished&&transitionState===workletTransitionStatesYeeted&&scheduleOnRN(transitionCleanUp);};VoicePanelPreJoinContentTsx3.__closure=[transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp];VoicePanelPreJoinContentTsx3.__workletHash=16090134478636;VoicePanelPreJoinContentTsx3.__initData=_worklet_16090134478636_init_data;return VoicePanelPreJoinContentTsx3;}([_worklet_16090134478636_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp]))}]};})",
 };
 let obj7 = {
   display: "flex",
@@ -858,10 +858,10 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/prejoin/VoicePanelPreJoinContent.tsx");
 
 export default noop.memo(function VoicePanelPreJoinWrapper() {
-  const context = noop.useContext(guildId(11760));
+  const context = noop.useContext(guildId(11766));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18969)(channelId);
+  const tmp2 = guildId(18985)(channelId);
   dependencyMap = tmp2;
   items = [
     SortedVoiceStateStore,
@@ -911,7 +911,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       }
     },
     items1,
-    channelId(20307).areVoicePanelPreJoinContentPropsEqual,
+    channelId(20327).areVoicePanelPreJoinContentPropsEqual,
   );
-  return closure_25(channelId(5367).TransitionItem, { item: stateFromStores, renderItem });
+  return closure_25(channelId(5370).TransitionItem, { item: stateFromStores, renderItem });
 });

@@ -1,5 +1,5 @@
 // discord_app/modules/calls/native/useRingingOpacity.tsx
-import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../_runtime/metro/01660__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -7,8 +7,8 @@ const require = globalThis.__r;
 
 require = fn;
 let obj = { duration: 1000, easing: null };
-const Easing = fn(1659).Easing;
-obj.easing = Easing.inOut(fn(1659).Easing.ease);
+const Easing = fn(1660).Easing;
+obj.easing = Easing.inOut(fn(1660).Easing.ease);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/calls/native/useRingingOpacity.tsx");
 
@@ -30,18 +30,18 @@ export default function useRingingOpacity(arg0) {
   if (num3 === undefined) {
     num3 = 1000;
   }
-  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(num);
+  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(num);
   items = [sharedValue, arg0, num, num2, num3];
   const effect = num2.useEffect(() => {
     if (closure_0) {
       const result = sharedValue.set(num);
       const withTimingResult = timing_timing.withTiming(num2, obj);
       const withTimingResult1 = timing_timing.withTiming(num, obj);
-      const obj5 = _mod1659;
-      const withRepeatResult = obj5.withRepeat(_mod1659.withSequence(withTimingResult, withTimingResult1), -1);
-      const result1 = sharedValue.set(_mod1659.withDelay(num3, withRepeatResult));
+      const obj5 = _mod1660;
+      const withRepeatResult = obj5.withRepeat(_mod1660.withSequence(withTimingResult, withTimingResult1), -1);
+      const result1 = sharedValue.set(_mod1660.withDelay(num3, withRepeatResult));
     } else {
-      obj = _mod1659;
+      obj = _mod1660;
       obj.cancelAnimation(sharedValue);
       if (0.1 !== 0.1) {
         const result2 = sharedValue.set(timing_timing.withTiming(tmp4, obj));

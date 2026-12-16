@@ -10,7 +10,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 import GatewayConnectionStore from "../../../../gateway/GatewayConnectionStore.tsx";
 
 require = fn;
-const YouBarNavigatorScreens = fn(10511).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10517).YouBarNavigatorScreens;
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -20,11 +20,11 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guil
 
 export default noop.memo(
   function GuildsOnly() {
-    const trackTabPerformance = enabled(18400).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-    let obj = enabled(18400);
-    const tmp5 = isChatBesideChannelList(5474)();
-    const isEligibleForQuests = enabled(9798).getIsEligibleForQuests();
-    const GuildsRenderExperiment = enabled(18401).GuildsRenderExperiment;
+    const trackTabPerformance = enabled(18416).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+    let obj = enabled(18416);
+    const tmp5 = isChatBesideChannelList(5477)();
+    const isEligibleForQuests = enabled(9804).getIsEligibleForQuests();
+    const GuildsRenderExperiment = enabled(18417).GuildsRenderExperiment;
     enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
     isChatBesideChannelList = undefined;
     dependencyMap = undefined;
@@ -79,10 +79,10 @@ export default noop.memo(
         const _setTimeout = setTimeout;
         timeout = setTimeout(allowRender, 4000);
         const subscription = isChatBesideChannelList(572).subscribe("CONNECTION_OPEN", allowRenderAfterReady);
-        let ComponentDispatch = enabled(1108).ComponentDispatch;
+        let ComponentDispatch = enabled(1109).ComponentDispatch;
         const subscription1 = ComponentDispatch.subscribe(constants.BOTTOM_CHANNEL_SCREEN_DRAG_START, allowRender);
         let obj = isChatBesideChannelList(572);
-        let rootNavigationRef = enabled(5479).getRootNavigationRef();
+        let rootNavigationRef = enabled(5482).getRootNavigationRef();
         if (rootNavigationRef != null) {
           rootNavigationRef.addListener("state", handleNavigationChange);
         }
@@ -100,27 +100,27 @@ export default noop.memo(
       }
     }, items);
     if (!isChatBesideChannelList) {
-      isChatBesideChannelList = isChatBesideChannelList(5481)().isChatBesideChannelList;
+      isChatBesideChannelList = isChatBesideChannelList(5484)().isChatBesideChannelList;
     }
     if (!enabled) {
       const obj3 = { gradient: tmp5, children: null };
       const items1 = [
-        closure_8(tmp4(18402), {}),
-        closure_8(tmp4(18830), {}),
-        closure_8(tmp4(18874), {}),
-        closure_8(tmp4(18882), { placement: "channel-list" }),
+        closure_8(tmp4(18418), {}),
+        closure_8(tmp4(18846), {}),
+        closure_8(tmp4(18890), {}),
+        closure_8(tmp4(18898), { placement: "channel-list" }),
         ,
       ];
       let tmp10Result = isEligibleForQuests;
       if (isEligibleForQuests) {
-        tmp10Result = closure_8(tmp4(17413), {});
+        tmp10Result = closure_8(tmp4(17429), {});
       }
       const obj4 = { children: null };
       items1[4] = tmp10Result;
-      items1[5] = closure_8(tmp(18384).BackgroundChatHost, {});
+      items1[5] = closure_8(tmp(18400).BackgroundChatHost, {});
       obj4.children = items1;
-      obj3.children = closure_9(tmp(17319).QuestDockExternalCoordinationContextProvider, obj4);
-      let tmp10Result2 = closure_8(tmp(5367).ThemeContextProvider, obj3);
+      obj3.children = closure_9(tmp(17333).QuestDockExternalCoordinationContextProvider, obj4);
+      let tmp10Result2 = closure_8(tmp(5370).ThemeContextProvider, obj3);
     } else {
       tmp10Result2 = null;
     }

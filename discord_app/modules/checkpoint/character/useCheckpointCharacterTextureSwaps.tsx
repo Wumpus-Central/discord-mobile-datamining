@@ -14,7 +14,7 @@ let closure_3 = async function _swapTextures(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -44,7 +44,7 @@ let closure_3 = async function _swapTextures(arg0) {
           closure_129_6 = undefined;
           c2 = 1;
           c3 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -92,7 +92,7 @@ let closure_3 = async function _swapTextures(arg0) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "IconComponent", done: "IconComponent" };
                           }
                         } else {
                           try {
@@ -128,7 +128,7 @@ let closure_3 = async function _swapTextures(arg0) {
                                 const result = closure_1_5.set(closure_129_0, closure_129_1);
                               }
                               c4 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "IconComponent", done: "IconComponent" };
                             }
                           } catch (tmp17) {
                             c4 = tmp;
@@ -232,7 +232,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -284,7 +284,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
                 closure_2_4(referencedAssets);
               }
               c2 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp13) {
             c2 = tmp;

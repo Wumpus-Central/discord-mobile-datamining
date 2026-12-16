@@ -14,7 +14,7 @@ import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
 import TableRowTrailingText from "../../../design/components/TableRow/native/TableRowTrailingText.native.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import Form from "../../../design/void/Form/native/index.tsx";
-import _modDef8765 from "../../../../_runtime/metro/08765__.js";
+import _modDef8771 from "../../../../_runtime/metro/08771__.js";
 import StickerDefault from "../../stickers/native/Sticker.tsx";
 import StickersHooks from "../../stickers/StickersHooks.tsx";
 import ChannelAutocompleteEmojiUpsellDefault from "../../channel_text_area/native/ChannelAutocompleteEmojiUpsell.tsx";
@@ -34,10 +34,10 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_8, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   row: {
-    height: fn(11163).AUTOCOMPLETE_ROW_HEIGHT,
+    height: fn(11169).AUTOCOMPLETE_ROW_HEIGHT,
     paddingVertical: 0,
     backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   },
@@ -56,7 +56,7 @@ let obj2 = {
   labelRow: null,
 };
 let obj3 = {
-  height: fn(11163).AUTOCOMPLETE_ROW_HEIGHT,
+  height: fn(11169).AUTOCOMPLETE_ROW_HEIGHT,
   paddingVertical: 0,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
@@ -133,15 +133,15 @@ export default {
       nick = stateFromStores;
     }
     if (nick == null) {
-      nick = guildId(5362).getName(user);
-      const obj3 = guildId(5362);
+      nick = guildId(5365).getName(user);
+      const obj3 = guildId(5365);
     }
     obj2.label = closure_9(AutocompleteLabel, { text: nick });
     const obj = user(504);
-    obj2.leading = closure_9(user(1188).Avatar, {
+    obj2.leading = closure_9(user(1189).Avatar, {
       status,
       user,
-      size: user(1188).AvatarSizes.SMALL,
+      size: user(1189).AvatarSizes.SMALL,
       guildId,
       autoStatusCutout: true,
     });
@@ -149,8 +149,8 @@ export default {
     const items1 = [,];
     ({ trailing: arr2[0], username: arr2[1] } = tmp);
     obj5.usernameStyle = items1;
-    obj2.trailing = closure_9(guildId(9371), obj5);
-    return closure_9(user(8319).FormRow, obj2);
+    obj2.trailing = closure_9(guildId(9377), obj5);
+    return closure_9(user(8325).FormRow, obj2);
   },
   Global(arg0) {
     ({ text, badge } = arg0);
@@ -195,7 +195,7 @@ export default {
     ({ channel, category } = onPress);
     const tmp = closure_11();
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8765;
+      let channelIconWithGuild = _modDef8771;
     } else {
       channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, tmp2);
     }

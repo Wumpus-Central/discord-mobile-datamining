@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const jsx = fn(21).jsx;
 const ConjureSharingModeSheet = "ConjureSharingModeSheet";
-let obj = { collaborators: fn(6884).LockIcon, link: fn(6031).LinkIcon, public: fn(9296).GlobeEarthIcon };
+let obj = { collaborators: fn(6890).LockIcon, link: fn(6036).LinkIcon, public: fn(9302).GlobeEarthIcon };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureSharingModeSheet.tsx");
 
@@ -25,8 +25,8 @@ export default function ConjureSharingModeSheet(onChange) {
     }
   }, items);
   if (title == null) {
-    const intl = tmp3(1113).intl;
-    title = intl.string(onChange(4443).SOmT0e);
+    const intl = tmp3(1114).intl;
+    title = intl.string(onChange(4451).SOmT0e);
   }
   obj = {
     header: jsx(BottomSheetTitleHeader.BottomSheetTitleHeader, { title }),
@@ -37,16 +37,16 @@ export default function ConjureSharingModeSheet(onChange) {
       children: options.map((value) => {
         obj = {
           value: value.value,
-          icon: jsx(value(6933).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
+          icon: jsx(value(6939).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
           label: null,
           subLabel: null,
         };
         ({ label: obj.label, description: obj.subLabel } = value);
         return jsx(
-          value(7013).TableRadioRow,
+          value(7019).TableRadioRow,
           {
             value: value.value,
-            icon: jsx(value(6933).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
+            icon: jsx(value(6939).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
             label: null,
             subLabel: null,
           },
@@ -64,16 +64,16 @@ export default function ConjureSharingModeSheet(onChange) {
       children: options.map((value) => {
         obj = {
           value: value.value,
-          icon: jsx(value(6933).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
+          icon: jsx(value(6939).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
           label: null,
           subLabel: null,
         };
         ({ label: obj.label, description: obj.subLabel } = value);
         return jsx(
-          value(7013).TableRadioRow,
+          value(7019).TableRadioRow,
           {
             value: value.value,
-            icon: jsx(value(6933).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
+            icon: jsx(value(6939).TableRowIcon, { IconComponent: dependencyMap[value.value] }),
             label: null,
             subLabel: null,
           },

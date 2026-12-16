@@ -1,5 +1,5 @@
 // discord_app/modules/guild_scheduled_events/native/hooks/useEventsButtonProps.tsx
-import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import MemberVerificationModalActionCreators from "../../../guild_member_verification/MemberVerificationModalActionCreators.tsx";
 import useGuildScheduledEventsDefault from "../../useGuildScheduledEvents.tsx";
@@ -11,7 +11,7 @@ import UserGuildSettingsStore from "../../../../stores/UserGuildSettingsStore.ts
 const require = globalThis.__r;
 
 require = fn;
-const ReadStateTypes = fn(6165).ReadStateTypes;
+const ReadStateTypes = fn(6171).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/hooks/useEventsButtonProps.tsx");
 
@@ -48,25 +48,25 @@ export default function useEventsButtonProps(id) {
   }, items3);
   const handleLongPress = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13452, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, {
+    obj.openLazy(asyncRequireImpl(13461, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, {
       guildId: user.id,
     });
   }, items4);
   if (arr4.length > 0) {
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     const obj3 = { number: arr4.length };
-    let name = intl2.formatToPlainString(tmp(1113).t.IBdqSu, obj3);
+    let name = intl2.formatToPlainString(tmp(1114).t.IBdqSu, obj3);
   } else {
-    const intl = tmp(1113).intl;
-    name = intl.string(tmp(1113).t.tlopTM);
+    const intl = tmp(1114).intl;
+    name = intl.string(tmp(1114).t.tlopTM);
   }
-  let mode = tmp(13456).ChannelModes.DEFAULT;
+  let mode = tmp(13465).ChannelModes.DEFAULT;
   let tmp8 = hasUnread;
   if (hasUnread) {
     tmp8 = !eventsMuted;
   }
   if (tmp8) {
-    mode = tmp(13456).ChannelModes.UNREAD_IMPORTANT;
+    mode = tmp(13465).ChannelModes.UNREAD_IMPORTANT;
   }
   return { hasUnread, mentionCount, mode, name, eventsMuted, handlePress, handleLongPress };
 }

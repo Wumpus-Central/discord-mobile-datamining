@@ -1,16 +1,16 @@
 // discord_app/modules/quests/native/QuestDock/QuestDockContentCollapsed.tsx
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import QuestDockGestureContext from "QuestDockGestureContext.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
-const QuestDockMode = fn(6170).QuestDockMode;
-let closure_5 = fn(17315).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+const QuestDockMode = fn(6176).QuestDockMode;
+let closure_5 = fn(17329).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { questDockContentCollapsed: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -61,7 +61,7 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   QuestDockContentCollapsedTsx1.__closure = items1;
   QuestDockContentCollapsedTsx1.__workletHash = 8739411300627;
   QuestDockContentCollapsedTsx1.__initData = tmp6;
-  const animatedStyle = _mod1659.useAnimatedStyle(QuestDockContentCollapsedTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(QuestDockContentCollapsedTsx1);
   const items2 = [closure_9, activeQuestDockMode, QuestDockMode, tmp];
   c0 = undefined;
   c1 = undefined;
@@ -84,9 +84,9 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   QuestDockContentCollapsedTsx2.__closure = items3;
   QuestDockContentCollapsedTsx2.__workletHash = 6789144201508;
   QuestDockContentCollapsedTsx2.__initData = tmp13;
-  const animatedProps = _mod1659.useAnimatedProps(QuestDockContentCollapsedTsx2);
+  const animatedProps = _mod1660.useAnimatedProps(QuestDockContentCollapsedTsx2);
   const obj2 = { style: null, animatedProps, children: children.children };
   const items4 = [tmp2.questDockContentCollapsed, animatedStyle];
   obj2.style = items4;
-  return jsx(_modDef1659.View, { style: null, animatedProps, children: children.children });
+  return jsx(_modDef1660.View, { style: null, animatedProps, children: children.children });
 });

@@ -23,13 +23,13 @@ function useObscuredContentNonFriendsDmSettingValue() {
 function onObscuredContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    const intl = selectedTeenId(1113).intl;
-    const obj = selectedTeenId(16968);
-    const stringResult = intl.string(selectedTeenId(1113).t.GYpoAq);
+    const intl = selectedTeenId(1114).intl;
+    const obj = selectedTeenId(16983);
+    const stringResult = intl.string(selectedTeenId(1114).t.GYpoAq);
     const obj3 = { title: stringResult, subtitle: null, excluded: null, handlePress: null, currentValue: null };
-    const intl2 = selectedTeenId(1113).intl;
-    obj3.subtitle = intl2.string(selectedTeenId(1113).t["Yh+HX1"]);
-    items = [selectedTeenId(1197).ExplicitContentRedaction.SHOW];
+    const intl2 = selectedTeenId(1114).intl;
+    obj3.subtitle = intl2.string(selectedTeenId(1114).t["Yh+HX1"]);
+    items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
     obj3.handlePress = function handlePress(explicitContentNonFriendDm) {
       const result = FamilyCenterControlledSettingsUtils.updateExplicitContentSetting(selectedTeenId, {
@@ -37,17 +37,17 @@ function onObscuredContentNonFriendsDmOnPress() {
       });
     };
     obj3.currentValue = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentNonFriendDm;
-    let result = selectedTeenId(16974).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(16974);
+    let result = selectedTeenId(16989).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(16989);
   }
 }
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;
     return intl.string(util.t["Yh+HX1"]);
   },
-  parent: fn(8555).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
+  parent: fn(8561).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
   useTrailing: useObscuredContentNonFriendsDmSettingValue,
   onPress: onObscuredContentNonFriendsDmOnPress,
   unsearchable: true,

@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/pip/VoicePanelPIPCardThaw.tsx
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
-import _mod1712 from "../../../../../_runtime/metro/01712__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
+import _mod1713 from "../../../../../_runtime/metro/01713__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -106,7 +106,7 @@ export function usePIPCardThaw(cardThaw, arg1) {
       tmp = !closure_1;
     }
     if (tmp) {
-      items = [closure_3, pipCardSize, scale, width, height, 10, _mod1712.scheduleOnRN, finish];
+      items = [closure_3, pipCardSize, scale, width, height, 10, _mod1713.scheduleOnRN, finish];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -127,7 +127,7 @@ export function usePIPCardThaw(cardThaw, arg1) {
       VoicePanelPIPCardThawTsx1.__closure = items1;
       VoicePanelPIPCardThawTsx1.__workletHash = 6411568076857;
       VoicePanelPIPCardThawTsx1.__initData = tmp12;
-      _mod1712.scheduleOnUI(VoicePanelPIPCardThawTsx1);
+      _mod1713.scheduleOnUI(VoicePanelPIPCardThawTsx1);
     }
   }, items2);
   const items3 = [finish];

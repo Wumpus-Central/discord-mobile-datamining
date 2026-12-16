@@ -1,7 +1,7 @@
 // discord_app/modules/guild_action_sheet/native/openGuildActionSheet.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
-import PseudoGuildRegistry from "../../pseudo_guilds/PseudoGuildRegistry.tsx";
+import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
+import PseudoGuildLookup from "../../pseudo_guilds/PseudoGuildLookup.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import age_gate_AgeGateUtils from "../../age_gate/native/AgeGateUtils.tsx";
 import Constants from "../../../Constants.tsx";
@@ -21,7 +21,7 @@ export default function openGuildActionSheet(id) {
     if (tmpResult.shouldNSFWGateGuild(id.id)) {
       const obj4 = { guild: id };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(15462, dependencyMap.paths),
+        asyncRequireImpl(15475, dependencyMap.paths),
         "NsfwGateGuildSettingsActionSheet",
         obj4,
       );
@@ -34,17 +34,17 @@ export default function openGuildActionSheet(id) {
       if (hasItem) {
         const _HermesInternal2 = HermesInternal;
         const obj5 = { guild: id, expanded: flag };
-        openLazy(tmpResult2(15534, dependencyMap.paths), "GuildActionSheet:" + id.id, obj5);
-        const tmpResult1Result = tmpResult2(15534, dependencyMap.paths);
+        openLazy(tmpResult2(15547, dependencyMap.paths), "GuildActionSheet:" + id.id, obj5);
+        const tmpResult1Result = tmpResult2(15547, dependencyMap.paths);
       } else {
         const _HermesInternal = HermesInternal;
         const obj6 = { guild: id, expanded: flag };
-        openLazy(tmpResult2(15540, dependencyMap.paths), "GuildActionSheet:" + id.id, obj6);
-        const tmpResult1Result1 = tmpResult2(15540, dependencyMap.paths);
+        openLazy(tmpResult2(15553, dependencyMap.paths), "GuildActionSheet:" + id.id, obj6);
+        const tmpResult1Result1 = tmpResult2(15553, dependencyMap.paths);
       }
       const tmp3Result2 = ActionSheetActionCreatorsDefault;
     }
     tmpResult = age_gate_AgeGateUtils;
   }
-  obj = PseudoGuildRegistry;
+  obj = PseudoGuildLookup;
 }

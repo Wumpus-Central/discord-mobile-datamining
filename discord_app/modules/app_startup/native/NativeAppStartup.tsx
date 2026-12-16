@@ -248,7 +248,7 @@ let closure_27 = async function _trackFirstLaunched() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -389,10 +389,10 @@ let closure_37 = async function _initializeIntl(arg0) {
     closure_129_1 = value.default;
     closure_129_1();
     closure_130_11(() => closure_1_1());
-    await "JSON";
+    await "IconComponent";
     closure_1 = tmp2;
     log2 = log.log;
-    return "formatToPlainString";
+    return "format";
   })();
   iter.next();
   return iter;
@@ -408,7 +408,7 @@ let closure_39 = async function _init(_payload) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -484,7 +484,7 @@ let closure_40 = async function _initializeApp() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -617,7 +617,7 @@ let closure_40 = async function _initializeApp() {
           closure_129_0(closure_129_3[72]);
           const sessionHeartbeatScheduler = closure_129_0(closure_129_3[73]).initSessionHeartbeatScheduler();
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         if (closure_128_0) {
           let resolved = Promise.resolve();
@@ -675,8 +675,8 @@ let closure_40 = async function _initializeApp() {
         (function initializeMobileLandscapeOrientation() {
           if (obj.isIOS()) {
             if (!tmpResult.isIpadOS()) {
-              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21251)).getIsMobileLandscapeEnabled;
-              const _default = closure_1(paths[16])("ApexExperimentStore", () => closure_0(1248)).default;
+              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21281)).getIsMobileLandscapeEnabled;
+              const _default = closure_1(paths[16])("ApexExperimentStore", () => closure_0(1249)).default;
               const result = tmp(paths[44]).setLandscapeEnabledGetter(() => closure_0("mobile_landscape_orientation"));
               _default.addChangeListener(tmp(paths[44]).synchronizeDefaultOrientation);
               const tmpResult2 = tmp(paths[44]);
@@ -712,11 +712,11 @@ let closure_40 = async function _initializeApp() {
         promise = new Promise((arg0) => {
           closure_0 = arg0;
           closure_0(paths[49])(paths[58], paths.paths).then((result) => result.default.loadCacheAsync(closure_2_4(closure_2_0(paths[59]).computeInitialNavigationState(), 1)[0], async () => {
-            closure_0(16455).updateSaturation(closure_0(5308).default.saturation);
-            obj = closure_0(16455);
-            closure_0(20121).updateVisualRefresh(true);
-            const obj2 = closure_0(20121);
-            closure_0(20122).updateTheme(closure_0(1193).default.theme);
+            closure_0(16468).updateSaturation(closure_0(5311).default.saturation);
+            obj = closure_0(16468);
+            closure_0(20141).updateVisualRefresh(true);
+            const obj2 = closure_0(20141);
+            closure_0(20142).updateTheme(closure_0(1194).default.theme);
             closure_1_0();
           }));
         });
@@ -761,7 +761,7 @@ let closure_41 = async function _initHeadlessTask() {
       obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -860,14 +860,14 @@ function initializeTokenStorage() {
   global();
   const obj5 = { storageHasToken: null != Storage3.get(closure_1_17), tokenManagerHasToken: null != TokenManagerAll.getToken() };
 }
-const module_20400 = fn(20400);
-const superagentPatch = fn(20402);
+const module_20420 = fn(20420);
+const superagentPatch = fn(20422);
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, NativeEventEmitter: metroImportDefault, Linking: closure_8, LogBox: closure_9, NativeModules: closure_10 } = get_ActivityIndicator);
-const logThirdPartyImportsDone = fn(20428);
-let closure_11 = fn(2197).subscribeToIntlLoadingSuccess;
-const AnalyticsTrackingStore = fn(6135);
-const ManagerRegistry = fn(20429);
+const logThirdPartyImportsDone = fn(20448);
+let closure_11 = fn(2198).subscribeToIntlLoadingSuccess;
+const AnalyticsTrackingStore = fn(6141);
+const ManagerRegistry = fn(20449);
 const Constants = fn(1071);
 ({ AppStates: closure_14, AnalyticEvents: closure_15, FIRST_RUN_DATE_KEY: closure_16, TOKEN_KEY: closure_17, STORAGE_SECURE_KEYS: closure_18, Platforms: closure_19 } = Constants);
 const loadImports = TTITrackerDefault.loadImports;
@@ -890,7 +890,7 @@ let closure_25 = new DeepLinkProcessorDefault(function handleLinkingEventURL(url
     const mapDeepLinkEventResult = DeepLinkEventMapping.mapDeepLinkEvent(url, closure_1, tmp8);
   });
 });
-const future = new fn(10045).Future();
+const future = new fn(10051).Future();
 let obj = { None: 0, [0]: "None", HeadlessRan: 1, [1]: "HeadlessRan", Full: 2, [2]: "Full" };
 const None = obj.None;
 let promise = new Promise((arg0) => {

@@ -4,8 +4,8 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 let result = size.fileFinishedImporting("modules/media_viewer/native/getMediaViewerStateForScreen.tsx");
 
-export default function getMediaViewerStateForScreen(width, height, result3) {
-  const size = MediaSourceUtil.flattenSource(result3, true);
+export default function getMediaViewerStateForScreen(width, height, found2) {
+  const size = MediaSourceUtil.flattenSource(found2, true);
   if (null == size) {
     const size1 = { maximumZoomScale: 1, width, height };
     return size1;
@@ -31,7 +31,7 @@ export default function getMediaViewerStateForScreen(width, height, result3) {
       }
     }
     if (result1 > result) {
-      result3 = width / size.width;
+      const result3 = width / size.width;
       const size3 = { maximumZoomScale: 1 / result3 + 1, width: null, height: null };
       const _Math3 = Math;
       size3.width = Math.floor(width);

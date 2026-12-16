@@ -1,7 +1,7 @@
 // discord_app/stores/GuildReadStateStore.tsx
 import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../_runtime/00012_apply.js";
-import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../modules/pseudo_guilds/PseudoGuildLookup.tsx";
 import ThreadActionUtils from "../modules/threads/ThreadActionUtils.tsx";
 import NSFWContentGate from "../modules/age_gate/NSFWContentGate.tsx";
 import isOptInEnabled from "../modules/opt_in_channels/isOptInEnabled.tsx";
@@ -904,7 +904,7 @@ function handleMessageCreate(channelId) {
 }
 function handleChannelSelect(arg0) {
   ({ channelId, guildId } = arg0);
-  const isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(guildId);
+  const isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(guildId);
   let tmp2 = !isPseudoGuildViewIdResult;
   if (!isPseudoGuildViewIdResult) {
     let tmp4 = null != channelId;
@@ -1064,11 +1064,11 @@ function handleRecentMentionsSuccess(messages) {
     }
   });
 }
-const ChannelRecord = fn(5158);
+const ChannelRecord = fn(5165);
 ({ getBasicAccessPermissions: closure_8, isGuildVocalChannelType: closure_9, isThread: closure_10 } = ChannelRecord);
-const isGuildNSFW = fn(5173).isGuildNSFW;
-const ChannelFlags = fn(5161).ChannelFlags;
-const ReadStateConstants = fn(6165);
+const isGuildNSFW = fn(5180).isGuildNSFW;
+const ChannelFlags = fn(5168).ChannelFlags;
+const ReadStateConstants = fn(6171);
 ({ ReadStateTypes: closure_21, UnreadSetting: closure_22 } = ReadStateConstants);
 const NULL_STRING_GUILD_ID = fn(1071).NULL_STRING_GUILD_ID;
 let guilds = {};

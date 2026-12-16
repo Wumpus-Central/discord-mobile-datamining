@@ -1,11 +1,11 @@
 // discord_app/modules/tabs/ChannelTabRoutes.tsx
 import RouteConstants from "../routing/RouteConstants.tsx";
-import _mod1100 from "../../../_runtime/metro/01100__.js";
+import _mod1101 from "../../../_runtime/metro/01101__.js";
 import util from "../../intl/index.native.tsx";
-import _modDef2881 from "../parent_tools/FamilyCenter.messages.js";
-import _modDef2913 from "../premium/powerups/GuildPowerups.messages.js";
-import _modDef3501 from "../game_server/GameServer.messages.js";
-import _modDef4443 from "../conjure/intl/ConjureUntranslated.messages.js";
+import _modDef2889 from "../parent_tools/FamilyCenter.messages.js";
+import _modDef2921 from "../premium/powerups/GuildPowerups.messages.js";
+import _modDef3509 from "../game_server/GameServer.messages.js";
+import _modDef4451 from "../conjure/intl/ConjureUntranslated.messages.js";
 import matchPathCompat from "../routing/matchPathCompat.tsx";
 import RouteUtils from "../routing/RouteUtils.tsx";
 import Constants from "../../Constants.tsx";
@@ -26,7 +26,7 @@ function getRouteTabForLocation(location) {
     if (!pathname.startsWith("" + tmp.APP + "/")) {
       const _HermesInternal = HermesInternal;
       const combined = "" + pathname + search + str;
-      const pathname2 = _mod1100.parsePath(combined).pathname;
+      const pathname2 = _mod1101.parsePath(combined).pathname;
       let str2 = "";
       if (undefined !== pathname2) {
         str2 = pathname2;
@@ -135,11 +135,11 @@ let obj3 = {
   },
   family_center() {
     const intl = util.intl;
-    return intl.string(_modDef2881.RZqaJn);
+    return intl.string(_modDef2889.RZqaJn);
   },
   my_projects() {
     const intl = util.intl;
-    return intl.string(_modDef4443.uk6jhJ);
+    return intl.string(_modDef4451.uk6jhJ);
   },
   notifications() {
     const intl = util.intl;
@@ -148,11 +148,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4443.uk6jhJ);
+  return intl.string(_modDef4451.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4443.uk6jhJ);
+  return intl.string(_modDef4451.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = util.intl;
@@ -188,11 +188,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef2913.yv3DJJ);
+  return intl.string(_modDef2921.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef3501.vCzwM7);
+  return intl.string(_modDef3509.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = util.intl;
@@ -205,7 +205,7 @@ obj3[StaticChannelRoute.GUILD_SPACE] = () => {
 const result = size.fileFinishedImporting("modules/tabs/ChannelTabRoutes.tsx");
 
 export function getChannelTabPage(routePath) {
-  const pathname = _mod1100.parsePath(routePath).pathname;
+  const pathname = _mod1101.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
     str = pathname;
@@ -241,7 +241,7 @@ export function getChannelTabPage(routePath) {
   return { page, guildId: null };
 }
 export function getChannelTabPageName(routePath) {
-  const pathname = _mod1100.parsePath(routePath).pathname;
+  const pathname = _mod1101.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
     str = pathname;
@@ -299,7 +299,7 @@ export function getFriendsTabLocation() {
 }
 export { getRouteTabForLocation };
 export function getTabLocationForPath(path) {
-  const parsePathResult = _mod1100.parsePath(path);
+  const parsePathResult = _mod1101.parsePath(path);
   const pathname = parsePathResult.pathname;
   const tmp4 = getRouteTabForLocation({ pathname, search: parsePathResult.search, hash: parsePathResult.hash });
   if (null != tmp4) {

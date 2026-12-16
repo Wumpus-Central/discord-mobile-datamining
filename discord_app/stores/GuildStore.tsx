@@ -2,7 +2,7 @@
 import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
 import SetUtils from "../../discord_common/js/shared/utils/SetUtils.tsx";
 import LibdiscoreStore2 from "../modules/libdiscore/stores/LibdiscoreStore.tsx";
-import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../modules/pseudo_guilds/PseudoGuildLookup.tsx";
 import GuildRecordUtilsAll from "../utils/GuildRecordUtils.tsx";
 import libdiscoreExperiments from "../modules/libdiscore/libdiscoreExperiments.tsx";
 import PlainRecord from "../lib/PlainRecord.tsx";
@@ -42,9 +42,10 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(guildId);
+        const pseudoGuild = PseudoGuildLookup.getPseudoGuild(guildId);
         if (null != pseudoGuild) {
-          let guildRecord = pseudoGuild.getGuildRecord();
+          const identity = pseudoGuild.identity;
+          let guildRecord = identity.getGuildRecord();
         } else {
           const database = applyArgumentsResult.database;
           guildRecord = database.get(guildId);

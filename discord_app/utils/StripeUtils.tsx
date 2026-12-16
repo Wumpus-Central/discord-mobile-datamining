@@ -25,17 +25,13 @@ function resolveStripePublishableKey(payment_gateway_merchant_account_id) {
           set.add(payment_gateway_merchant_account_id);
           try {
             const obj2 = { tags: null };
-            const obj3 = {
-              app_context: "billing",
-              billing_context: "stripe_publishable_key",
-              payment_gateway_merchant_account_id,
-              build_environment: null,
-            };
+            const obj3 = { app_context: "billing", billing_context: "stripe_publishable_key", payment_gateway_merchant_account_id, build_environment: null };
             const _window = window;
             obj3.build_environment = window.GLOBAL_ENV.PROJECT_ENV;
             obj2.tags = obj3;
             SentryUtilsDefault.captureMessage("Stripe publishable key missing for merchant account", obj2, "warning");
-          } catch (err) {}
+          } catch (err) {
+          }
         }
       }
     }
@@ -56,7 +52,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   if (null != value) {
     return value;
   } else {
-    closure_1 = require("../../_runtime/metro/06074__.js").loadStripe(tmp);
+    closure_1 = require("../../_runtime/metro/06079__.js").loadStripe(tmp);
     const tmp6 = (async () => {
       if (c5 === 2) {
         c5 = 3;
@@ -68,7 +64,7 @@ function getStripe(payment_gateway_merchant_account_id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -137,17 +133,9 @@ function fetchStripePaymentIntentInfo() {
 let closure_15 = async function _fetchStripePaymentIntentInfo() {
   closure_3 = tmp4;
   const HTTP = require("HTTPUtils").HTTP;
-  await HTTP.get({
-    url: closure_2_6.BILLING_STRIPE_PAYMENT_INTENTS(closure_0),
-    oldFormErrors: true,
-    rejectWithError: true,
-  });
+  await HTTP.get({ url: closure_2_6.BILLING_STRIPE_PAYMENT_INTENTS(closure_0), oldFormErrors: true, rejectWithError: true });
   const body = value.body;
-  const obj7 = {
-    clientSecret: body.stripe_payment_intent_client_secret,
-    paymentMethodId: null,
-    merchantAccountId: null,
-  };
+  const obj7 = { clientSecret: body.stripe_payment_intent_client_secret, paymentMethodId: null, merchantAccountId: null };
   const stripe_payment_intent_payment_method_id = body.stripe_payment_intent_payment_method_id;
   let paymentMethodId = stripe_payment_intent_payment_method_id;
   if (stripe_payment_intent_payment_method_id == null) {
@@ -173,7 +161,7 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -200,6 +188,7 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
           closure_129_8 = undefined;
           closure_129_9 = undefined;
           let error3;
+          let last_payment_error;
           c4 = 1;
           c5 = 2;
           c6 = 1;
@@ -228,10 +217,7 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
           if (closure_130_16.isStripeInstanceLockedByAnotherPayment(closure_129_0)) {
             c5 = 4;
             c6 = 1;
-            const obj8 = {
-              value: closure_130_0(closure_130_2[7]).loadStripe(closure_130_11(merchantAccountId)),
-              done: false,
-            };
+            const obj8 = { value: closure_130_0(closure_130_2[7]).loadStripe(closure_130_11(merchantAccountId)), done: false };
             return obj8;
           } else {
             c5 = 3;
@@ -303,14 +289,26 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
                   if (closure_130_12.REQUIRES_ACTION !== status) {
                     if (closure_130_12.SUCCEEDED !== status) {
                       if (closure_130_12.PROCESSING !== status) {
-                        const CANCELED = closure_130_12.CANCELED;
-                        const obj16 = { error: null };
-                        const _HermesInternal = HermesInternal;
-                        obj16.error = "Invalid Payment Intent status: " + paymentIntent.status;
-                        c4 = 0;
-                        c6 = 3;
-                        const obj17 = { value: obj16, done: true };
-                        return obj17;
+                        if (closure_130_12.CANCELED === status) {
+                          last_payment_error = paymentIntent.last_payment_error;
+                          if (null != last_payment_error) {
+                            let combined = last_payment_error;
+                          } else {
+                            const _HermesInternal2 = HermesInternal;
+                            combined = "Invalid Payment Intent status: " + paymentIntent.status;
+                          }
+                          { error: null }[0] = combined;
+                          c4 = 0;
+                          c6 = 3;
+                        } else {
+                          const obj16 = { error: null };
+                          const _HermesInternal = HermesInternal;
+                          obj16.error = "Invalid Payment Intent status: " + paymentIntent.status;
+                          c4 = 0;
+                          c6 = 3;
+                          const obj17 = { value: obj16, done: true };
+                          return obj17;
+                        }
                       }
                     }
                     c4 = 0;
@@ -382,12 +380,12 @@ let closure_17 = async function _authenticatePaymentIntentForPaymentId(arg0) {
           return obj26;
         }
       }
-    } catch (tmp82) {
-      error = tmp82;
+    } catch (tmp85) {
+      error = tmp85;
       if (tmp4 === c4) {
         c6 = tmp2;
-        throw tmp82;
-      } else if (tmp === tmp84) {
+        throw tmp85;
+      } else if (tmp === tmp87) {
         c5 = tmp;
       } else {
         c5 = tmp5;
@@ -400,14 +398,7 @@ const Constants = fn(1071);
 const logger = new LoggerDefault("StripeUtils");
 const map = new Map();
 const set = new Set();
-let closure_12 = {
-  REQUIRES_PAYMENT_METHOD: "requires_payment_method",
-  REQUIRES_CONFIRMATION: "requires_confirmation",
-  REQUIRES_ACTION: "requires_action",
-  PROCESSING: "processing",
-  CANCELED: "canceled",
-  SUCCEEDED: "succeeded",
-};
+let closure_12 = { REQUIRES_PAYMENT_METHOD: "requires_payment_method", REQUIRES_CONFIRMATION: "requires_confirmation", REQUIRES_ACTION: "requires_action", PROCESSING: "processing", CANCELED: "canceled", SUCCEEDED: "succeeded" };
 class StripeInstanceState {
   constructor() {
     return Object.assign({ pendingPaymentChallenge: null });
@@ -439,11 +430,7 @@ export function validateExpiry(arg0) {
       const parts = str.split(/[.\-/\s]+/g);
       if (2 !== parts.length) {
         let _HermesInternal = HermesInternal;
-        let combined =
-          "You passed an invalid expiration date " +
-          str +
-          "" +
-          "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
+        let combined = "You passed an invalid expiration date " + str + "" + "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
       }
       const mapped = parts.map((item) => {
         const parsed = parseInt(item);
@@ -454,11 +441,7 @@ export function validateExpiry(arg0) {
             str3 = "";
           }
           const _HermesInternal2 = HermesInternal;
-          const combined =
-            "You passed an invalid expiration date " +
-            closure_0 +
-            str3 +
-            "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
+          const combined = "You passed an invalid expiration date " + closure_0 + str3 + "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
         }
         if (parsed < 1) {
           const _HermesInternal3 = HermesInternal;
@@ -468,20 +451,16 @@ export function validateExpiry(arg0) {
             str8 = "";
           }
           const _HermesInternal4 = HermesInternal;
-          const combined2 =
-            "You passed an invalid expiration date " +
-            closure_0 +
-            str8 +
-            "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
+          const combined2 = "You passed an invalid expiration date " + closure_0 + str8 + "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
         }
         return parsed;
       });
       if (mapped[0] > 12) {
-        items = [,];
+        items = [, ];
         [arr3[1], arr3[0]] = mapped;
         let items1 = items;
       } else {
-        items1 = [,];
+        items1 = [, ];
         [arr2[0], arr2[1]] = mapped;
       }
       [tmp5, tmp6] = items1;
@@ -492,11 +471,7 @@ export function validateExpiry(arg0) {
           str6 = "";
         }
         let _HermesInternal3 = HermesInternal;
-        let combined1 =
-          "You passed an invalid expiration date " +
-          str +
-          str6 +
-          "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
+        let combined1 = "You passed an invalid expiration date " + str + str6 + "Please pass a string containing a numeric month and year such as `01-17` or `2015 / 05`";
       }
       let sum = tmp6;
       if (tmp6 < 100) {
@@ -581,17 +556,7 @@ export function parseStripePaymentMethod(billing_details) {
   return { token: billing_details.id, billingAddressInfo: obj };
 }
 export function parseBillingAddressInfoToStripeBillingDetails(name) {
-  return {
-    name: name.name,
-    address: {
-      line1: name.line1,
-      line2: name.line2,
-      city: name.city,
-      state: name.state,
-      postal_code: name.postalCode,
-      country: name.country,
-    },
-  };
+  return { name: name.name, address: { line1: name.line1, line2: name.line2, city: name.city, state: name.state, postal_code: name.postalCode, country: name.country } };
 }
 export const STRIPE_INSTANCE_STATE = merged;
 export function authenticatePaymentIntentForPaymentId() {

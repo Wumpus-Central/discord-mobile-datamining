@@ -1,13 +1,13 @@
 // discord_app/modules/timestamp_autocomplete/TimestampSuggestionUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef2175 from "../../../_runtime/metro/02175__.js";
+import _modDef2176 from "../../../_runtime/metro/02176__.js";
 import TimeParsingUtils from "TimeParsingUtils.tsx";
-import _mod11349 from "../../../_runtime/metro/11349__.js";
+import _mod11355 from "../../../_runtime/metro/11355__.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import LocaleStore from "../user_settings/LocaleStore.tsx";
 
 require = fn;
-let items = [_modDef2175.ISO_8601];
+let items = [_modDef2176.ISO_8601];
 let items1 = [
   "YYYYMMDD",
   "YYYY-MM-DD",
@@ -50,19 +50,19 @@ const items2 = [
     const TIME_FORMATS = TimeParsingUtils.TIME_FORMATS;
     return TIME_FORMATS.map((item) => "" + closure_0 + " " + item);
   }),
-  ...fn(11348).TIME_FORMATS,
+  ...fn(11354).TIME_FORMATS,
 ];
 HermesBuiltin.arraySpread(new Set(items2), 1);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/timestamp_autocomplete/TimestampSuggestionUtils.tsx");
 
 export function preloadTimestampParser() {
-  _mod11349;
+  _mod11355;
 }
 export function queryTimestampSuggestions(arg0) {
   let obj = cloneResult1;
   if (cloneResult1 === undefined) {
-    obj = _modDef2175();
+    obj = _modDef2176();
   }
   let chronoForLocale = null;
   if ("" !== arg0) {
@@ -92,7 +92,7 @@ export function queryTimestampSuggestions(arg0) {
   if (tmp11) {
     tmp11 = first.text === arg0;
   }
-  const obj3 = _modDef2175;
+  const obj3 = _modDef2176;
   if (tmp11) {
     const start = first.start;
     let invalidResult = obj3(start.date());
@@ -120,7 +120,7 @@ export function queryTimestampSuggestions(arg0) {
         if (!start2.isCertain("hour")) {
           const _Math = Math;
           const result = Math.round(cloneResult.valueOf() / 900000) * 900000;
-          obj6 = tmp17(2175)(result);
+          obj6 = tmp17(2176)(result);
         }
       }
       if (tmp11) {

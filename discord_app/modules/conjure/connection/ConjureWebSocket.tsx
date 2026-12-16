@@ -233,6 +233,7 @@ prototype["sendPublish"] = function sendPublish(destination_id, arg1) {
           let obj8 = obj5;
         }
         const merged2 = Object.assign(obj8);
+        obj2.app_channel_renames = obj.appChannelRenames;
         if (null != obj.externalAppName) {
           const obj6 = { external_app: obj.externalAppName };
           let obj7 = obj6;

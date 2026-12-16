@@ -22,10 +22,10 @@ export default function OrbsArcadeInfoSheet(gameId) {
       tmp5Result = jsx(OrbsArcadeGameGraphicDefault, { game: stateFromStores });
     }
     const obj3 = { gradientColor: "blue", illustration: tmp5Result, title: null, description: null, actions: null };
-    const intl = tmp(1113).intl;
-    obj3.title = intl.string(tmp(1113).t["3AT3DL"]);
-    const intl2 = tmp(1113).intl;
-    obj3.description = intl2.string(tmp(1113).t.GSj8gp);
+    const intl = tmp(1114).intl;
+    obj3.title = intl.string(tmp(1114).t["3AT3DL"]);
+    const intl2 = tmp(1114).intl;
+    obj3.description = intl2.string(tmp(1114).t.GSj8gp);
     const obj4 = {
       game: stateFromStores,
       sheetKey: "OrbsArcadeInfoSheet",
@@ -34,10 +34,10 @@ export default function OrbsArcadeInfoSheet(gameId) {
       secondaryAction: null,
       direction: "vertical",
     };
-    tmpResult = tmp(17294);
-    obj4.location = tmp(17274).OrbsArcadeCtaLocation.INFO_SHEET;
+    tmpResult = tmp(17309);
+    obj4.location = tmp(17289).OrbsArcadeCtaLocation.INFO_SHEET;
     obj4.surface = gameId.surface;
-    obj4.secondaryAction = tmp(17284).OrbsArcadeSheetSecondaryAction.CLOSE;
+    obj4.secondaryAction = tmp(17299).OrbsArcadeSheetSecondaryAction.CLOSE;
     obj3.actions = jsx(OrbsArcadeSheetActionsDefault, {
       game: stateFromStores,
       sheetKey: "OrbsArcadeInfoSheet",
@@ -46,7 +46,7 @@ export default function OrbsArcadeInfoSheet(gameId) {
       secondaryAction: null,
       direction: "vertical",
     });
-    tmp5Result2 = jsx(tmp(10879).PromoSheet, {
+    tmp5Result2 = jsx(tmp(10885).PromoSheet, {
       gradientColor: "blue",
       illustration: tmp5Result,
       title: null,

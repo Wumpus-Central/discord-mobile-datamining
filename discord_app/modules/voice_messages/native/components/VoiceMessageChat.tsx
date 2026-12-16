@@ -1,6 +1,6 @@
 // discord_app/modules/voice_messages/native/components/VoiceMessageChat.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../../design/animation/reanimated/spring/springPresets.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
@@ -10,19 +10,19 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
 const require = globalThis.__r;
-const module_1659 = _mod1659;
+const module_1660 = _mod1660;
 
 require = fn;
 function WaveformBar(value) {
   value = value.value;
   _require = value;
   const tmp = closure_17();
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj2 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj3 = require("../../../../../_runtime/metro/01659__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj2 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj3 = require("../../../../../_runtime/metro/01660__.js");
   items = [closure_18, sharedValue, sharedValue1, sharedValue2];
   _require = undefined;
   importDefault = undefined;
@@ -39,7 +39,7 @@ function WaveformBar(value) {
   VoiceMessageChatTsx1.__workletHash = 4154638191769;
   VoiceMessageChatTsx1.__initData = tmp6;
   const items2 = [sharedValue, value];
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoiceMessageChatTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoiceMessageChatTsx1);
   const effect = noop.useEffect(() => {
     const result = 20 * Math.min(1, (c0 / application_id) * 1.25);
     const bound = Math.max(2, result);
@@ -48,15 +48,15 @@ function WaveformBar(value) {
   const items3 = [sharedValue1, sharedValue2];
   const effect1 = noop.useEffect(() => {
     const obj = timing_timing;
-    const result = _undefined3.set(obj.withTiming(2, { duration: 300, easing: _mod1659.Easing.linear }));
-    const obj2 = { duration: 300, easing: _mod1659.Easing.linear };
+    const result = _undefined3.set(obj.withTiming(2, { duration: 300, easing: _mod1660.Easing.linear }));
+    const obj2 = { duration: 300, easing: _mod1660.Easing.linear };
     const obj3 = timing_timing;
-    const result1 = sharedValue2.set(obj3.withTiming(4, { duration: 300, easing: _mod1659.Easing.linear }));
+    const result1 = sharedValue2.set(obj3.withTiming(4, { duration: 300, easing: _mod1660.Easing.linear }));
   }, items3);
   const obj5 = { style: null };
   const items4 = [tmp.waveformBar, animatedStyle];
   obj5.style = items4;
-  return closure_13(module_1659.View, obj5);
+  return closure_13(module_1660.View, obj5);
 }
 function ScrollingWaveform(waveform) {
   waveform = waveform.waveform;
@@ -204,7 +204,7 @@ function DurationLabel(durationMillis) {
   VoiceMessageChatTsx2.__closure = items2;
   VoiceMessageChatTsx2.__workletHash = 7684903526084;
   VoiceMessageChatTsx2.__initData = tmp7;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoiceMessageChatTsx2);
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoiceMessageChatTsx2);
   const obj3 = { style: null, children: null };
   const items3 = [tmp.durationContainer, animatedStyle];
   obj3.style = items3;
@@ -222,14 +222,14 @@ function DurationLabel(durationMillis) {
   }
   obj4.color = str;
   obj4.children = memo;
-  items5[1] = closure_13(tmp2(5826).Text, obj4);
+  items5[1] = closure_13(tmp2(5831).Text, obj4);
   obj3.children = items5;
-  return closure_14(tmp4(1659).View, obj3);
+  return closure_14(tmp4(1660).View, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(13056).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(13057);
+const useVoiceMessagesUIStore = fn(13115).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(13116);
 ({
   VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8,
   VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9,
@@ -239,8 +239,8 @@ const VoiceMessageConstants = fn(13057);
 } = VoiceMessageConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-let closure_16 = module_1659.createAnimatedComponent(ActivityIndicator);
-const createStyles = fn(5307);
+let closure_16 = module_1660.createAnimatedComponent(ActivityIndicator);
+const createStyles = fn(5310);
 let obj = {
   container: {
     height: "100%",
@@ -304,7 +304,7 @@ obj.durationContainer = {
   gap: 4,
   marginLeft: nativeDefault.modules.mobile.VOICE_MESSAGE_DURATION_MARGIN_LEFT,
 };
-let PlatformUtils = fn(1381);
+let PlatformUtils = fn(1382);
 PlatformUtils = PlatformUtils.isAndroid();
 const mobile = nativeDefault.modules.mobile;
 let obj6 = {
@@ -313,7 +313,7 @@ let obj6 = {
     : mobile.VOICE_MESSAGE_DURATION_LINE_HEIGHT_IOS,
   textAlignVertical: null,
 };
-PlatformUtils = fn(1381);
+PlatformUtils = fn(1382);
 let str;
 if (PlatformUtils.isAndroid()) {
   str = "center";
@@ -332,7 +332,7 @@ let closure_26 = {
   code: "(function VoiceMessageChatTsx3(){let[initialAnimation,isRecording]=this.__closure;return initialAnimation.get()===1&&isRecording;})",
 };
 let closure_27 = {
-  code: "(function VoiceMessageChatTsx4(result,previous){let[animationValue,withTiming,Easing,loadingOpacity]=this.__closure;if(result&&result!==previous){animationValue.set(withTiming(1,{easing:Easing.quad,duration:200}));loadingOpacity.set(0);}})",
+  code: "(function VoiceMessageChatTsx4(result,previous){let[animationValue,withTiming,workletEasingQuad,loadingOpacity]=this.__closure;if(result&&result!==previous){animationValue.set(withTiming(1,{easing:workletEasingQuad,duration:200}));loadingOpacity.set(0);}})",
 };
 let closure_28 = {
   code: "(function VoiceMessageChatTsx5(){let[backgroundColor]=this.__closure;return{width:'100%',...(backgroundColor!=null?{backgroundColor:backgroundColor.get()}:{})};})",
@@ -358,23 +358,23 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   let tmp = closure_17();
   const token = require("useToken").useToken(nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_SPINNER_COLOR);
   let obj = require("useToken");
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
   items = [sharedValue, isRecording];
   const effect = noop.useEffect(() => {
     if (!timeout) {
       const _setTimeout = setTimeout;
       timeout = setTimeout(() => {
-        const obj = c0(5852);
-        const result = _undefined2.set(obj.withTiming(1, { easing: c0(1659).Easing.quad, duration: 200 }));
+        const obj = c0(5857);
+        const result = _undefined2.set(obj.withTiming(1, { easing: c0(1660).Easing.quad, duration: 200 }));
       }, 1000);
       return () => {
         clearTimeout(closure_0);
       };
     }
   }, items);
-  let obj2 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj3 = require("../../../../../_runtime/metro/01659__.js");
+  let obj2 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj3 = require("../../../../../_runtime/metro/01660__.js");
   const items1 = [closure_26, initialAnimation, isRecording];
   _require = undefined;
   importDefault = undefined;
@@ -393,7 +393,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
     closure_27,
     sharedValue1,
     require("timing/timing").withTiming,
-    require("../../../../../_runtime/metro/01659__.js").Easing,
+    require("../../../../../_runtime/metro/01660__.js").Easing.quad,
     sharedValue,
   ];
   _require = undefined;
@@ -413,7 +413,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
         tmp4 = closure_1;
         obj = { easing: null, duration: 200 };
         tmp5 = closure_2;
-        obj.easing = closure_2.quad;
+        obj.easing = closure_2;
         num = 1;
         result = closure_0.set(closure_1(1, obj));
         tmp7 = closure_3;
@@ -425,13 +425,13 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   }
   const items4 = [tmp13, tmp14, tmp15, tmp16];
   VoiceMessageChatTsx4.__closure = items4;
-  VoiceMessageChatTsx4.__workletHash = 6644508258045;
+  VoiceMessageChatTsx4.__workletHash = 488936655730;
   VoiceMessageChatTsx4.__initData = tmp12;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoiceMessageChatTsx3,
     VoiceMessageChatTsx4,
   );
-  const obj4 = require("../../../../../_runtime/metro/01659__.js");
+  const obj4 = require("../../../../../_runtime/metro/01660__.js");
   const items5 = [closure_28, backgroundColor];
   _require = undefined;
   [tmp18, tmp19] = items5;
@@ -454,8 +454,8 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx5.__closure = items6;
   VoiceMessageChatTsx5.__workletHash = 14070656036467;
   VoiceMessageChatTsx5.__initData = tmp18;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoiceMessageChatTsx5);
-  const tmp2Result = require("../../../../../_runtime/metro/01659__.js");
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoiceMessageChatTsx5);
+  const tmp2Result = require("../../../../../_runtime/metro/01660__.js");
   const items7 = [closure_29, sharedValue];
   _require = undefined;
   [tmp21, tmp22] = items7;
@@ -469,7 +469,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx6.__closure = items8;
   VoiceMessageChatTsx6.__workletHash = 5849307603008;
   VoiceMessageChatTsx6.__initData = tmp21;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoiceMessageChatTsx6);
+  const animatedStyle1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoiceMessageChatTsx6);
   const obj5 = { style: null, children: null };
   const items9 = [tmp.container, animatedStyle];
   obj5.style = items9;
@@ -507,7 +507,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
   items11[2] = closure_14(closure_15, obj10);
   items11[3] = rightAccessory;
   obj5.children = items11;
-  return closure_14(module_1659.View, obj5);
+  return closure_14(module_1660.View, obj5);
 });
 export const WAVE_WIDTH = 2;
 export const WAVE_PADDING = 4;

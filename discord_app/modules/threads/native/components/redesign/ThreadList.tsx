@@ -1,10 +1,10 @@
 // discord_app/modules/threads/native/components/redesign/ThreadList.tsx
 import util from "../../../../../intl/index.native.tsx";
-import _modDef1659 from "../../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../../_runtime/metro/01660__.js";
 import native from "../../../../../../discord_common/js/packages/design/native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import TableRow from "../../../../../design/components/TableRow/native/TableRow.native.tsx";
-import _mod7691 from "../../../../../../discord_common/js/packages/flash-list/index.js";
+import _mod7697 from "../../../../../../discord_common/js/packages/flash-list/index.js";
 import RowButton from "../../../../../design/components/TableRow/native/RowButton.native.tsx";
 import ThreadPlusIcon from "../../../../../design/components/Icon/native/redesign/generated/ThreadPlusIcon.tsx";
 import ThreadListTableRowDefault from "ThreadListTableRow.tsx";
@@ -52,8 +52,8 @@ function EnterExitCrossFadeContainer(state) {
   if (state === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("../../../../../../_runtime/metro/01659__.js").useSharedValue(num);
-  let obj = require("../../../../../../_runtime/metro/01659__.js");
+  const sharedValue = require("../../../../../../_runtime/metro/01660__.js").useSharedValue(num);
+  let obj = require("../../../../../../_runtime/metro/01660__.js");
   items = [
     closure_13,
     require("spring/spring").withSpring,
@@ -61,8 +61,8 @@ function EnterExitCrossFadeContainer(state) {
     require("springPresets").springStandard,
     closure_12,
     state,
-    require("native").TransitionStates,
-    require("../../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("native").TransitionStates.YEETED,
+    require("../../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     cleanUp,
   ];
   _require = undefined;
@@ -97,7 +97,7 @@ function EnterExitCrossFadeContainer(state) {
           if (state) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -113,7 +113,7 @@ function EnterExitCrossFadeContainer(state) {
       items1[2] = tmp7;
       items1[3] = tmp8;
       ThreadListTsx1.__closure = items1;
-      ThreadListTsx1.__workletHash = 18145764964;
+      ThreadListTsx1.__workletHash = 14130713642470;
       ThreadListTsx1.__initData = tmp4;
       obj.opacity = tmp(value, tmp3, "respect-motion-settings", ThreadListTsx1);
       return obj;
@@ -121,10 +121,10 @@ function EnterExitCrossFadeContainer(state) {
   }
   let items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
   ThreadListTsx2.__closure = items1;
-  ThreadListTsx2.__workletHash = 5121386856921;
+  ThreadListTsx2.__workletHash = 7097799447741;
   ThreadListTsx2.__initData = tmp4;
   const items2 = [sharedValue, state];
-  const animatedStyle = require("../../../../../../_runtime/metro/01659__.js").useAnimatedStyle(ThreadListTsx2);
+  const animatedStyle = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(ThreadListTsx2);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -135,7 +135,7 @@ function EnterExitCrossFadeContainer(state) {
   const obj2 = { style: null, children: <c5 style={contentContainerStyle}>{children}</c5> };
   const items3 = [absoluteFill.absoluteFill, animatedStyle];
   obj2.style = items3;
-  return jsx(_modDef1659.View, { style: null, children: <c5 style={contentContainerStyle}>{children}</c5> });
+  return jsx(_modDef1660.View, { style: null, children: <c5 style={contentContainerStyle}>{children}</c5> });
 }
 function getThreadListStateKey(arg0) {
   return arg0;
@@ -143,7 +143,7 @@ function getThreadListStateKey(arg0) {
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 let jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles({
   container: { flex: 1, flexGrow: 1 },
   center: { justifyContent: "center", alignItems: "center" },
@@ -153,10 +153,10 @@ let closure_7 = createStyles.createStyles({
 });
 const set = new Set();
 let closure_12 = {
-  code: "(function ThreadListTsx1(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})",
+  code: "(function ThreadListTsx1(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})",
 };
 let closure_13 = {
-  code: "(function ThreadListTsx2(){let[withSpring,opacity,springStandard,_worklet_18145764964_init_data,state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function ThreadListTsx1Factory([_worklet_18145764964_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const ThreadListTsx1=function(finished){if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};ThreadListTsx1.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];ThreadListTsx1.__workletHash=18145764964;ThreadListTsx1.__initData=_worklet_18145764964_init_data;return ThreadListTsx1;}([_worklet_18145764964_init_data,state,TransitionStates,scheduleOnRN,cleanUp]))};})",
+  code: "(function ThreadListTsx2(){let[withSpring,opacity,springStandard,_worklet_14130713642470_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function ThreadListTsx1Factory([_worklet_14130713642470_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const ThreadListTsx1=function(finished){if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};ThreadListTsx1.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];ThreadListTsx1.__workletHash=14130713642470;ThreadListTsx1.__initData=_worklet_14130713642470_init_data;return ThreadListTsx1;}([_worklet_14130713642470_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]))};})",
 };
 let closure_15 = { LIST: "list", EMPTY: "empty", LOADING: "loading" };
 const size = fn(2);
@@ -340,7 +340,7 @@ export default function ThreadList(onCreateThreadPress) {
       }
       obj5.ListFooterComponentStyle = footer;
       obj5.contentContainerStyle = contentContainerStyle;
-      obj.children = jsx(_mod7691.AnimatedFlashList, {
+      obj.children = jsx(_mod7697.AnimatedFlashList, {
         data: memo,
         ListHeaderComponent: memo2,
         ListHeaderComponentStyle: closure_3.header,

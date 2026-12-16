@@ -8,10 +8,11 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = {
   default: { height: 100 },
   bar: { height: 48 },
+  growingBar: { minHeight: 48 },
   tile: {
     alignItems: "center",
     justifyContent: "center",

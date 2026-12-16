@@ -1,14 +1,14 @@
 // discord_app/modules/game_profile/native/components/GameProfileSkeletonPulse.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
 require = fn;
 let c4 = 1300;
-const Easing = fn(1659).Easing;
-const module_1659 = fn(1659);
-let closure_5 = module_1659.makeMutable(0);
+const Easing = fn(1660).Easing;
+const module_1660 = fn(1660);
+let closure_5 = module_1660.makeMutable(0);
 let c6 = 0;
 let c7 = false;
 let items = [
@@ -17,7 +17,7 @@ let items = [
   },
   0.05,
   0.1,
-  Easing.inOut(fn(1659).Easing.quad),
+  Easing.inOut(fn(1660).Easing.quad),
 ];
 let closure_129_0;
 let closure_129_1;
@@ -135,5 +135,5 @@ export function useSkeletonPulseStyle(animationDelayMs) {
   GameProfileSkeletonPulseTsx2.__closure = items3;
   GameProfileSkeletonPulseTsx2.__workletHash = 9470986050093;
   GameProfileSkeletonPulseTsx2.__initData = tmp4;
-  return _mod1659.useAnimatedStyle(GameProfileSkeletonPulseTsx2);
+  return _mod1660.useAnimatedStyle(GameProfileSkeletonPulseTsx2);
 }

@@ -19,7 +19,7 @@ export default function PressableNavigatorModalIcon(onPress) {
   if (str === undefined) {
     str = "back";
   }
-  const obj = { source: importDefault("back" === str ? 9171 : 9175), onPress: goBack, accessibilityLabel: null };
+  const obj = { source: importDefault("back" === str ? 9177 : 9181), onPress: goBack, accessibilityLabel: null };
   const intl = util.intl;
   const string = intl.string;
   const t = util.t;
@@ -32,7 +32,7 @@ export default function PressableNavigatorModalIcon(onPress) {
   return (
     <tmp4 isModal>
       {jsx(HeaderShared.HeaderIconButton, {
-        source: importDefault("back" === str ? 9171 : 9175),
+        source: importDefault("back" === str ? 9177 : 9181),
         onPress: goBack,
         accessibilityLabel: null,
       })}

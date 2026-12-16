@@ -1,6 +1,6 @@
 // discord_app/modules/activities/ActivitySessionAnalytics.tsx
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import v1 from "../../../_runtime/01271_v1.js";
+import v1 from "../../../_runtime/01272_v1.js";
 import PlatformUtils from "../../utils/PlatformUtils.tsx";
 import ThermalUtilsDefault from "../device/ThermalUtils.native.tsx";
 import MonitoringAgentDefault from "../monitoring/MonitoringAgent.tsx";
@@ -108,7 +108,7 @@ let closure_18 = async function _trackFrameSessionStartFailed(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

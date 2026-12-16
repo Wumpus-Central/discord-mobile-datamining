@@ -1,7 +1,7 @@
 // discord_app/modules/billing/actions/BillingActionCreators.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef2175 from "../../../../_runtime/metro/02175__.js";
+import _modDef2176 from "../../../../_runtime/metro/02176__.js";
 import PremiumUtils from "../../../utils/PremiumUtils.tsx";
 import BillingSharedActionCreators from "BillingSharedActionCreators.tsx";
 import BillingPaymentGatewayActionCreators from "BillingPaymentGatewayActionCreators.tsx";
@@ -24,7 +24,7 @@ let closure_20 = async function _deletePaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -72,7 +72,7 @@ let closure_20 = async function _deletePaymentSource(arg0) {
         closure_130_1(closure_130_2[8]).dispatch(obj10);
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp30) {
       closure_3 = tmp30;
@@ -102,7 +102,7 @@ let closure_21 = async function _updatePaymentSource(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -168,7 +168,7 @@ let closure_21 = async function _updatePaymentSource(arg0, arg1) {
           closure_131_1(closure_131_2[8]).dispatch(obj13);
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp28) {
         closure_4 = tmp28;
@@ -193,7 +193,7 @@ let closure_22 = async function _fetchPaymentSources() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -212,7 +212,7 @@ let closure_22 = async function _fetchPaymentSources() {
           closure_128_0 = undefined;
           if (BillingInfoStore.isPaymentSourceFetching) {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             c3 = 1;
             const HTTP = HTTPUtils.HTTP;
@@ -270,7 +270,7 @@ let closure_23 = async function _fetchPaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -345,7 +345,7 @@ let closure_24 = async function _fetchWalletInformation() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -450,7 +450,7 @@ let closure_27 = async function _fetchSubscriptions() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -475,12 +475,12 @@ let closure_27 = async function _fetchSubscriptions() {
           closure_128_0 = lastLazyPerkSync;
           let tmp36 = null == lastLazyPerkSync;
           if (!tmp36) {
-            tmp36 = _modDef2175().diff(lastLazyPerkSync, "hours") >= 1;
-            const obj6 = _modDef2175();
+            tmp36 = _modDef2176().diff(lastLazyPerkSync, "hours") >= 1;
+            const obj6 = _modDef2176();
           }
           if (tmp36) {
             FULL_RESYNC = constants2.FULL_RESYNC;
-            closure_128_0 = _modDef2175();
+            closure_128_0 = _modDef2176();
           }
           const HTTP = HTTPUtils.HTTP;
           const request = {
@@ -554,7 +554,7 @@ let closure_28 = async function _fetchMostRecentSubscription() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -652,7 +652,7 @@ let closure_29 = async function _createSubscription(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -698,7 +698,7 @@ let closure_29 = async function _createSubscription(arg0) {
           closure_135_14 = undefined;
           c10 = 1;
           c11 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else {
         if (1 === tmp6) {
@@ -887,7 +887,7 @@ let closure_30 = async function _payInvoiceManually(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1108,7 +1108,7 @@ let closure_33 = async function _cancelSubscription(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1199,7 +1199,7 @@ let closure_35 = async function _updateSubscription(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1414,7 +1414,7 @@ let closure_36 = async function _voidPendingPayment(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1444,7 +1444,7 @@ let closure_36 = async function _voidPendingPayment(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -1463,7 +1463,7 @@ let closure_37 = async function _fetchIpCountryCode() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1490,7 +1490,7 @@ let closure_37 = async function _fetchIpCountryCode() {
           let country_code;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1566,7 +1566,7 @@ let closure_38 = async function _fetchIpLocation() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1594,7 +1594,7 @@ let closure_38 = async function _fetchIpLocation() {
           let subdivision_code;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1685,7 +1685,7 @@ let closure_39 = async function _redeemReactivationOffer(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1741,7 +1741,7 @@ let closure_39 = async function _redeemReactivationOffer(arg0, arg1) {
           closure_131_1(closure_131_2[8]).dispatch(obj11);
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp30) {
         closure_4 = tmp30;
@@ -1771,7 +1771,7 @@ let closure_40 = async function _redeemUserDiscountOffer(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1820,7 +1820,7 @@ let closure_40 = async function _redeemUserDiscountOffer(arg0) {
           closure_130_1(closure_130_2[8]).dispatch(obj7);
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp29) {
         closure_3 = tmp29;
@@ -1843,7 +1843,7 @@ let Constants = fn(1071);
   REDIRECTED_PAYMENT_SOURCES: closure_12,
   SubscriptionStatusTypes: map1,
 } = Constants);
-const UserLazyPerkSyncLevels = fn(2191).UserLazyPerkSyncLevels;
+const UserLazyPerkSyncLevels = fn(2192).UserLazyPerkSyncLevels;
 Constants = fn(1082);
 ({
   ADYEN_PAYMENT_SOURCES: closure_15,
@@ -2063,7 +2063,7 @@ export function popupBridgeCallback(paymentSourceType) {
   paymentSourceType = paymentSourceType.paymentSourceType;
   ({ state, path, query, insecure } = paymentSourceType);
   DispatcherDefault.dispatch({ type: "BILLING_POPUP_BRIDGE_CALLBACK_START", paymentSourceType });
-  const HTTP = paymentSourceType(1287).HTTP;
+  const HTTP = paymentSourceType(1288).HTTP;
   const request = {
     url: closure_10.BILLING_POPUP_BRIDGE_CALLBACK(paymentSourceType),
     body: { state, path, query, insecure },

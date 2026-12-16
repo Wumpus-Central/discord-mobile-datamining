@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const ConjurePublishNotesSheetDefault = ConjurePublishNotesSheet;
 const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 
-const _modDef4443 = items(4443);
+const _modDef4451 = items(4451);
 require = fn;
 function PatchNotesLink(projectId) {
   projectId = projectId.projectId;
@@ -26,7 +26,7 @@ function PatchNotesLink(projectId) {
     return null;
   } else {
     if ("sent" === tmp.state) {
-      const intl2 = projectId(1113).intl;
+      const intl2 = projectId(1114).intl;
       let obj2 = {
         sentHook(children, arg1) {
           return React3(
@@ -44,9 +44,9 @@ function PatchNotesLink(projectId) {
           );
         },
       };
-      let formatResult = intl2.format(_modDef4443["35VEu5"], obj2);
+      let formatResult = intl2.format(_modDef4451["35VEu5"], obj2);
     } else {
-      const intl = projectId(1113).intl;
+      const intl = projectId(1114).intl;
       let obj3 = {
         onSend() {
           const result = useConjurePatchNotesLink.conjurePatchNotesEditorProps(projectId, closure_1);
@@ -61,7 +61,7 @@ function PatchNotesLink(projectId) {
           }
         },
       };
-      formatResult = intl.format(_modDef4443["6/zJpD"], obj3);
+      formatResult = intl.format(_modDef4451["6/zJpD"], obj3);
     }
     obj = { children: null };
     items = [" ", formatResult];
@@ -108,7 +108,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [intl.format(require("conjurePublishCard").publishNoticeMessage(notice, name, tmp4.automod), obj2)];
   if (null != tmp4.guildId) {
     const obj3 = { guildId: tmp4.guildId, update: notice.update };
-    let tmp9 = closure_3(tmp6(19467).ConjureAutomodSettingsLink, obj3);
+    let tmp9 = closure_3(tmp6(19484).ConjureAutomodSettingsLink, obj3);
   } else {
     tmp9 = null;
     if (!tmp4.automod) {

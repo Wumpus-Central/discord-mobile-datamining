@@ -12,29 +12,29 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG = {};
-NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1188).AvatarSizes.XSMALL_20] = {
+NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1189).AvatarSizes.XSMALL_20] = {
   padding: nativeDefault.space.PX_4,
   avatarMarginRight: nativeDefault.space.PX_4,
   placeholderBarHeight: 6,
 };
-NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1188).AvatarSizes.XSMALL] = {
+NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1189).AvatarSizes.XSMALL] = {
   padding: 6,
   avatarMarginRight: 6,
   placeholderBarHeight: 8,
 };
 let obj2 = { padding: nativeDefault.space.PX_4, avatarMarginRight: nativeDefault.space.PX_4, placeholderBarHeight: 6 };
-NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1188).AvatarSizes.REFRESH_MEDIUM_32] = {
+NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1189).AvatarSizes.REFRESH_MEDIUM_32] = {
   padding: nativeDefault.space.PX_8,
   avatarMarginRight: nativeDefault.space.PX_8,
   placeholderBarHeight: 12,
 };
 let obj3 = { padding: nativeDefault.space.PX_8, avatarMarginRight: nativeDefault.space.PX_8, placeholderBarHeight: 12 };
-NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1188).AvatarSizes.NORMAL] = {
+NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1189).AvatarSizes.NORMAL] = {
   padding: nativeDefault.space.PX_8,
   avatarMarginRight: nativeDefault.space.PX_8,
   placeholderBarHeight: 14,
 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_8 = createStyles.createStyles((arg0, arg1) => {
   obj = {
     container: {
@@ -119,7 +119,7 @@ export function NameplateDummyUserPreview(hideAvatar) {
   const obj4 = { style: tmp3.avatarContainer, children: null };
   const obj3 = { nameplate, fullOpacity: true, style: tmp3.nameplate, animate };
   obj4.children = hasOwnProperty(native.Avatar, {
-    source: importDefault(stateFromStores ? 8919 : 8920),
+    source: importDefault(stateFromStores ? 8925 : 8926),
     size: NORMAL,
     "aria-hidden": true,
     style: tmp3.avatar,

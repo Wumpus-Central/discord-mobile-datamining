@@ -4,16 +4,16 @@ import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/CustomTypingIndicatorAnalytics.tsx");
 
-export function getTypingIndicatorStyleAnalytics(config) {
+export function getTypingIndicatorStyleAnalytics(emojis) {
   const obj = {
     emoji_names: null,
-    animation_name: user.TypingIndicatorAnimation[config.animation],
-    typing_suggestion: user.TypingSuggestion[config.typingSuggestion],
+    animation_name: user.TypingIndicatorAnimation[emojis.animation],
+    typing_suggestion: user.TypingSuggestion[emojis.typingSuggestion],
     custom_emoji_count: null,
   };
-  const emojis = config.emojis;
+  emojis = emojis.emojis;
   obj.emoji_names = emojis.map((name) => name.name);
-  const emojis1 = config.emojis;
+  const emojis1 = emojis.emojis;
   obj.custom_emoji_count = emojis1.filter((id) => null != id.id).length;
   return obj;
 }

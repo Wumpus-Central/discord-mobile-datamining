@@ -1,12 +1,12 @@
 // discord_app/modules/conjure/destinations/openConjureDestination.native.tsx
-import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import showUserProfileActionSheetDefault from "../../user_profile/native/showUserProfileActionSheet.tsx";
 import openConjureDestinationShared from "openConjureDestinationShared.tsx";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
-const UserProfileSections = fn(8860).UserProfileSections;
+const UserProfileSections = fn(8866).UserProfileSections;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 
@@ -32,7 +32,7 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10907, dependencyMap.paths),
+    asyncRequireImpl(10913, dependencyMap.paths),
     "ConjurePublishNotesSheet",
     editorProps,
   );

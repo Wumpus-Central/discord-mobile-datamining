@@ -13,111 +13,7 @@ import ConjureProjectStore from "ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-function readUnknownBotUserId(guild_id) {
-  guild_id = undefined;
-  if (guild_id != null) {
-    guild_id = guild_id.guild_id;
-  }
-  let guild = null;
-  if (null != guild_id) {
-    guild = GuildStore.getGuild(guild_id.guild_id);
-  }
-  if (null != guild_id) {
-    if (null != guild) {
-      if (!isProjectOwner(guild_id)) {
-        const supported_surfaces = guild_id.supported_surfaces;
-        let num;
-        if (supported_surfaces != null) {
-          num = supported_surfaces.length;
-        }
-        if (num == null) {
-          num = 0;
-        }
-        if (0 === num) {
-          return null;
-        } else {
-          if ("in_server" === obj.readConjureAppServerPresence(guild_id)) {
-            return null;
-          } else {
-            const result = conjureAppInServer.conjureProductionBotUserId(guild_id);
-            let tmp8 = null;
-            if (null == UserProfileStore.getMutualGuilds(result)) {
-              let tmp9 = null;
-              if (tmp4Result2.canRemoveConjureBot(guild, result)) {
-                tmp9 = result;
-              }
-              tmp8 = tmp9;
-              tmp4Result2 = conjureAppInServer;
-            }
-            return tmp8;
-          }
-          obj = conjureAppInServer;
-        }
-      }
-    }
-  }
-  return null;
-}
-let closure_13 = async function _loadConjureAdminUnpublishLookup(arg0) {
-  if (c1 === 2) {
-    c1 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp3 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
-    } else {
-      return { value: "JSON", done: "JSON" };
-    }
-  } else {
-    try {
-      c1 = 2;
-      if (0 === c2) {
-        if (arg0 === 1) {
-          c1 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c1 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          const tmp7 = readUnknownBotUserId(closure_0);
-          if (null != tmp7) {
-            c2 = 1;
-            c1 = 1;
-            const obj4 = { value: loadBotServers(tmp7), done: false };
-            return obj4;
-          }
-        }
-      } else if (arg0 === 1) {
-        c1 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c1 = 3;
-        const obj = { value, done: true };
-        return obj;
-      }
-      c1 = 3;
-      return { value: "JSON", done: "JSON" };
-    } catch (tmp10) {
-      c1 = tmp;
-      throw tmp10;
-    }
-  }
-};
-function loadBotServers() {
-  const self = this;
-  const apply = closure_15.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
-}
-let closure_15 = async function _loadBotServers(arg0) {
+let closure_12 = async function _loadBotServers(arg0) {
   await require("UserActionCreators").fetchProfile(closure_0, { withMutualGuilds: true });
   if (1 === tmp6) {
     c3 = 0;
@@ -130,7 +26,7 @@ let closure_15 = async function _loadBotServers(arg0) {
   }
   return value;
 };
-const isProjectOwner = fn(5486).isProjectOwner;
+const isProjectOwner = fn(5489).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAdminUnpublish.tsx");
 
@@ -147,8 +43,8 @@ export function conjureAdminUnpublishTarget(project, removeTarget) {
   }
   return tmp;
 }
-export function useConjureAdminUnpublishLookup(projectId) {
-  _require = projectId;
+export function useConjureAdminUnpublishLookup(id) {
+  _require = id;
   items = [
     ConjureProjectStore,
     UserStore,
@@ -158,34 +54,77 @@ export function useConjureAdminUnpublishLookup(projectId) {
     UserProfileStore,
     PermissionStore,
   ];
-  const items1 = [projectId];
+  const items1 = [id];
   stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
       let project = null;
       if (null != closure_0) {
-        project = ConjureProjectStore.getProject(tmp2);
+        project = ConjureProjectStore.getProject(tmp);
       }
-      return readUnknownBotUserId(project);
+      let guild_id;
+      if (project != null) {
+        guild_id = project.guild_id;
+      }
+      let guild = null;
+      if (null != guild_id) {
+        guild = GuildStore.getGuild(project.guild_id);
+      }
+      let tmp7 = null;
+      if (null != project) {
+        tmp7 = null;
+        if (null != guild) {
+          tmp7 = null;
+          if (!isProjectOwner(project)) {
+            const supported_surfaces = project.supported_surfaces;
+            let num;
+            if (supported_surfaces != null) {
+              num = supported_surfaces.length;
+            }
+            if (num == null) {
+              num = 0;
+            }
+            tmp7 = null;
+            if (0 !== num) {
+              tmp7 = null;
+              if ("in_server" !== obj.readConjureAppServerPresence(project)) {
+                const result = conjureAppInServer.conjureProductionBotUserId(project);
+                let tmp13 = null;
+                if (null == UserProfileStore.getMutualGuilds(result)) {
+                  let tmp14 = null;
+                  if (tmp9Result2.canRemoveConjureBot(guild, result)) {
+                    tmp14 = result;
+                  }
+                  tmp13 = tmp14;
+                  tmp9Result2 = conjureAppInServer;
+                }
+                tmp7 = tmp13;
+                const tmp9Result = conjureAppInServer;
+              }
+              obj = conjureAppInServer;
+            }
+          }
+        }
+      }
+      return tmp7;
     },
     items1,
   );
   const items2 = [stateFromStores];
   const effect = noop.useEffect(() => {
     if (null != conjureRemoveTarget) {
-      loadBotServers(tmp);
+      (function loadBotServers() {
+        const self = this;
+        const apply = closure_1_12.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      })(tmp);
     }
   }, items2);
-}
-export function loadConjureAdminUnpublishLookup() {
-  const self = this;
-  const apply = closure_13.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
 }
 export function useConjureAdminUnpublishTarget(id) {
   _require = id;
@@ -205,9 +144,53 @@ export function useConjureAdminUnpublishTarget(id) {
     () => {
       let project = null;
       if (null != closure_0) {
-        project = ConjureProjectStore.getProject(tmp2);
+        project = ConjureProjectStore.getProject(tmp);
       }
-      return readUnknownBotUserId(project);
+      let guild_id;
+      if (project != null) {
+        guild_id = project.guild_id;
+      }
+      let guild = null;
+      if (null != guild_id) {
+        guild = GuildStore.getGuild(project.guild_id);
+      }
+      let tmp7 = null;
+      if (null != project) {
+        tmp7 = null;
+        if (null != guild) {
+          tmp7 = null;
+          if (!isProjectOwner(project)) {
+            const supported_surfaces = project.supported_surfaces;
+            let num;
+            if (supported_surfaces != null) {
+              num = supported_surfaces.length;
+            }
+            if (num == null) {
+              num = 0;
+            }
+            tmp7 = null;
+            if (0 !== num) {
+              tmp7 = null;
+              if ("in_server" !== obj.readConjureAppServerPresence(project)) {
+                const result = conjureAppInServer.conjureProductionBotUserId(project);
+                let tmp13 = null;
+                if (null == UserProfileStore.getMutualGuilds(result)) {
+                  let tmp14 = null;
+                  if (tmp9Result2.canRemoveConjureBot(guild, result)) {
+                    tmp14 = result;
+                  }
+                  tmp13 = tmp14;
+                  tmp9Result2 = conjureAppInServer;
+                }
+                tmp7 = tmp13;
+                const tmp9Result = conjureAppInServer;
+              }
+              obj = conjureAppInServer;
+            }
+          }
+        }
+      }
+      return tmp7;
     },
     items1,
   );
@@ -215,10 +198,19 @@ export function useConjureAdminUnpublishTarget(id) {
   const items2 = [stateFromStores];
   const effect = noop.useEffect(() => {
     if (null != conjureRemoveTarget) {
-      loadBotServers(tmp);
+      (function loadBotServers() {
+        const self = this;
+        const apply = closure_1_12.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      })(tmp);
     }
   }, items2);
-  const obj = require("initialize");
+  let obj = require("initialize");
   conjureRemoveTarget = require("conjureRemoveApp").useConjureRemoveTarget(id);
   const obj2 = require("conjureRemoveApp");
   const items3 = [ConjureProjectStore];

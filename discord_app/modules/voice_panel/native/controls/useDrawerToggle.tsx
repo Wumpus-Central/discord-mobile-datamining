@@ -5,9 +5,9 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
 let closure_5 = {
-  code: "(function useDrawerToggleTsx1(){let[controlsSpecs,VoicePanelControlsModes]=this.__closure;return controlsSpecs.get().mode===VoicePanelControlsModes.DRAWER;})",
+  code: "(function useDrawerToggleTsx1(){let[controlsSpecs,workletVoicePanelControlsModesDrawer]=this.__closure;return controlsSpecs.get().mode===workletVoicePanelControlsModesDrawer;})",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/useDrawerToggle.tsx");
@@ -17,18 +17,18 @@ export default function useDrawerToggle(arg0) {
   const controlsSpecs = context.controlsSpecs;
   connected = context.connected;
   dismissPanel = context.dismissPanel;
-  items = [closure_5, controlsSpecs, VoicePanelControlsModes];
+  items = [closure_5, controlsSpecs, VoicePanelControlsModes.DRAWER];
   _require = undefined;
   importDefault = undefined;
   [tmp5, tmp6, tmp7] = items;
   function useDrawerToggleTsx1() {
-    return _undefined.get().mode === _undefined2.DRAWER;
+    return _undefined.get().mode === c1;
   }
   const items1 = [tmp6, tmp7];
   useDrawerToggleTsx1.__closure = items1;
-  useDrawerToggleTsx1.__workletHash = 13427978758146;
+  useDrawerToggleTsx1.__workletHash = 15533413110619;
   useDrawerToggleTsx1.__initData = tmp5;
-  const derivedValue = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(useDrawerToggleTsx1);
+  const derivedValue = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(useDrawerToggleTsx1);
   const tmp9 = require("useStateFromSharedValue")(derivedValue);
   const items2 = [arg0, dismissPanel, connected, controlsSpecs];
   const callback = dismissPanel.useCallback(() => {
@@ -45,7 +45,7 @@ export default function useDrawerToggle(arg0) {
     }
   }, items2);
   const obj3 = { isDrawerOpen: tmp9, handlePress: callback, accessibilityLabel: null, ariaHidden: null };
-  const obj2 = require("../../../../../_runtime/metro/01659__.js");
+  const obj2 = require("../../../../../_runtime/metro/01660__.js");
   const intl = tmp4(tmp2[6]).intl;
   const string = intl.string;
   const t = tmp4(tmp2[6]).t;

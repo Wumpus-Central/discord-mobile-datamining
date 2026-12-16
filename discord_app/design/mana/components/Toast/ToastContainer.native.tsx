@@ -1,6 +1,6 @@
 // discord_app/design/mana/components/Toast/ToastContainer.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
 import TransitionGroup_TransitionGroup from "../../../../../discord_common/js/packages/design/components/TransitionGroup/TransitionGroup.tsx";
 import OverlayViewDefault from "../../../void/OverlayView/native/OverlayView.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -12,34 +12,34 @@ function AnimatedToast(cleanUp) {
   _require = state;
   cleanUp = cleanUp.cleanUp;
   ({ entry, enterDelayMs } = cleanUp);
-  let tmp = c12();
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  obj = require("../../../../../_runtime/metro/01659__.js");
+  let tmp = c13();
+  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  obj = require("../../../../../_runtime/metro/01660__.js");
   const tmp2 = _require;
-  const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(c8.HIDDEN);
+  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(c8.HIDDEN);
   _slicedToArray = sharedValue1;
-  obj2 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  obj2 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
   noop = sharedValue2;
   [first, c6] = noop.useState(false);
-  const obj3 = require("../../../../../_runtime/metro/01659__.js");
+  const obj3 = require("../../../../../_runtime/metro/01660__.js");
   items = [
-    c14,
+    c15,
     position,
     sharedValue,
     sharedValue2,
     sharedValue1,
-    c8,
-    _slicedToArray(noop.useState(enterDelayMs), 1)[0],
-    require("../../../../../_runtime/metro/01659__.js").interpolate,
     c9,
-    require("../../../../../_runtime/metro/01659__.js").withDelay,
-    require("timing/timing").withTiming,
+    _slicedToArray(noop.useState(enterDelayMs), 1)[0],
+    require("../../../../../_runtime/metro/01660__.js").interpolate,
     c10,
-    c13,
+    require("../../../../../_runtime/metro/01660__.js").withDelay,
+    require("timing/timing").withTiming,
+    c11,
+    c14,
     state,
-    require("TransitionGroup/TransitionGroup").TransitionStates,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("TransitionGroup/TransitionGroup").TransitionStates.YEETED,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     cleanUp,
   ];
   _require = undefined;
@@ -91,7 +91,7 @@ function AnimatedToast(cleanUp) {
         tmp4 = closure_4;
         num = 0;
         num2 = 0;
-        if (closure_3.get() === closure_4.VISIBLE) {
+        if (closure_3.get() === closure_4) {
           num2 = closure_5;
         }
         tmp5 = closure_6;
@@ -129,7 +129,7 @@ function AnimatedToast(cleanUp) {
             if (tmp) {
               tmp2 = closure_0;
               tmp3 = closure_1;
-              tmp = closure_0 === closure_1.YEETED;
+              tmp = closure_0 === closure_1;
             }
             if (tmp) {
               tmp4 = closure_2;
@@ -145,8 +145,8 @@ function AnimatedToast(cleanUp) {
         items2[2] = tmp20;
         items2[3] = tmp21;
         ToastContainerNativeTsx1.__closure = items2;
-        num3 = 3943080115640;
-        ToastContainerNativeTsx1.__workletHash = 3943080115640;
+        num3 = 16868267036954;
+        ToastContainerNativeTsx1.__workletHash = 16868267036954;
         ToastContainerNativeTsx1.__initData = tmp17;
         str = "respect-motion-settings";
         tmp22 = tmp7;
@@ -187,10 +187,10 @@ function AnimatedToast(cleanUp) {
     tmp25,
   ];
   ToastContainerNativeTsx2.__closure = items1;
-  ToastContainerNativeTsx2.__workletHash = 2210438006804;
+  ToastContainerNativeTsx2.__workletHash = 16835657819611;
   ToastContainerNativeTsx2.__initData = tmp9;
   let items2 = [sharedValue1, cleanUp, sharedValue2, first, state];
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(ToastContainerNativeTsx2);
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(ToastContainerNativeTsx2);
   const effect = obj4.useEffect(() => {
     if (c0 === TransitionGroup_TransitionGroup.TransitionStates.YEETED) {
       if (_undefined4.get()) {
@@ -216,8 +216,8 @@ function AnimatedToast(cleanUp) {
   let items4 = [tmp.toast, "top" === position ? tmp.toastTop : tmp.toastBottom, animatedStyle];
   obj6.style = items4;
   const merged = Object.assign(entry.toast);
-  obj6.children = jsx(tmp2(15618).Toast, {});
-  return jsx(_modDef1659.View, obj6);
+  obj6.children = jsx(tmp2(15631).Toast, {});
+  return jsx(_modDef1660.View, obj6);
 }
 function getItemKey(key) {
   return String(key.key);
@@ -227,15 +227,16 @@ const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
 let jsx = fn(21).jsx;
 let obj = { HIDDEN: 0, [0]: "HIDDEN", VISIBLE: 1, [1]: "VISIBLE" };
+const VISIBLE = obj.VISIBLE;
 let items = [,];
 ({ HIDDEN: arr[0], VISIBLE: arr[1] } = obj);
 let obj2 = { duration: null, easing: null };
 const ANIMATION_DURATION_MS = nativeDefault.modules.toast.ANIMATION_DURATION_MS;
 obj2.duration = ANIMATION_DURATION_MS.resolve({});
-obj2.easing = fn(1659).Easing.linear;
+obj2.easing = fn(1660).Easing.linear;
 const QUEUE_ENTER_DELAY_MS = nativeDefault.modules.toast.QUEUE_ENTER_DELAY_MS;
-let closure_11 = QUEUE_ENTER_DELAY_MS.resolve({});
-const createStyles = fn(5307);
+let closure_12 = QUEUE_ENTER_DELAY_MS.resolve({});
+const createStyles = fn(5310);
 let obj4 = { container: null, bounds: null, toast: null, toastTop: null, toastBottom: null };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -245,12 +246,12 @@ obj4.bounds = { flex: 1, alignItems: "center" };
 obj4.toast = { position: "absolute", alignSelf: "center", maxWidth: "100%" };
 obj4.toastTop = { top: 0 };
 obj4.toastBottom = { bottom: 0 };
-let closure_12 = createStyles.createStyles(obj4);
-let closure_13 = {
-  code: "(function ToastContainerNativeTsx1(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished===true&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})",
-};
+let closure_13 = createStyles.createStyles(obj4);
 let closure_14 = {
-  code: "(function ToastContainerNativeTsx2(){let[position,toastHeight,hasEntered,animationState,AnimationState,enterDelayMs,interpolate,ANIMATION_STATE_INPUT,withDelay,withTiming,TIMING,_worklet_3943080115640_init_data,state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;const offscreenTranslateY=position==='top'?-toastHeight.get():toastHeight.get();if(!hasEntered.get()){return{opacity:0,transform:[{translateY:offscreenTranslateY}]};}const isEntering=animationState.get()===AnimationState.VISIBLE;const delayMs=isEntering?enterDelayMs:0;const translateY=interpolate(animationState.get(),ANIMATION_STATE_INPUT,[offscreenTranslateY,0]);return{opacity:withDelay(delayMs,withTiming(animationState.get(),TIMING)),transform:[{translateY:withDelay(delayMs,withTiming(translateY,TIMING,'respect-motion-settings',function ToastContainerNativeTsx1Factory([_worklet_3943080115640_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const ToastContainerNativeTsx1=function(finished){if(finished===true&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};ToastContainerNativeTsx1.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];ToastContainerNativeTsx1.__workletHash=3943080115640;ToastContainerNativeTsx1.__initData=_worklet_3943080115640_init_data;return ToastContainerNativeTsx1;}([_worklet_3943080115640_init_data,state,TransitionStates,scheduleOnRN,cleanUp])))}]};})",
+  code: "(function ToastContainerNativeTsx1(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished===true&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})",
+};
+let closure_15 = {
+  code: "(function ToastContainerNativeTsx2(){let[position,toastHeight,hasEntered,animationState,ANIMATION_STATE_VISIBLE,enterDelayMs,interpolate,ANIMATION_STATE_INPUT,withDelay,withTiming,TIMING,_worklet_16868267036954_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;const offscreenTranslateY=position==='top'?-toastHeight.get():toastHeight.get();if(!hasEntered.get()){return{opacity:0,transform:[{translateY:offscreenTranslateY}]};}const isEntering=animationState.get()===ANIMATION_STATE_VISIBLE;const delayMs=isEntering?enterDelayMs:0;const translateY=interpolate(animationState.get(),ANIMATION_STATE_INPUT,[offscreenTranslateY,0]);return{opacity:withDelay(delayMs,withTiming(animationState.get(),TIMING)),transform:[{translateY:withDelay(delayMs,withTiming(translateY,TIMING,'respect-motion-settings',function ToastContainerNativeTsx1Factory([_worklet_16868267036954_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const ToastContainerNativeTsx1=function(finished){if(finished===true&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};ToastContainerNativeTsx1.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];ToastContainerNativeTsx1.__workletHash=16868267036954;ToastContainerNativeTsx1.__initData=_worklet_16868267036954_init_data;return ToastContainerNativeTsx1;}([_worklet_16868267036954_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp])))}]};})",
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("design/mana/components/Toast/ToastContainer.native.tsx");
@@ -269,7 +270,7 @@ export function ToastContainer(surface) {
   let num2;
   let memo;
   let first;
-  const tmp = closure_12();
+  const tmp = closure_13();
   const container = tmp;
   const toastContainer = flag(entry[11]).useToastContainer(str);
   entry = toastContainer.entry;
@@ -338,7 +339,7 @@ export function ToastContainer(surface) {
     obj = { entry, position, state, enterDelayMs: null, cleanUp: null };
     num = 0;
     if (entry.key === first) {
-      num = closure_11;
+      num = closure_12;
     }
     obj.enterDelayMs = num;
     obj.cleanUp = cleanUp;
@@ -383,7 +384,7 @@ export function ToastContainer(surface) {
     }
     return tmpResult;
   }, items3);
-  return first(tmp2(tmp3[8]).TransitionGroup, {
+  return first(tmp2(tmp3[7]).TransitionGroup, {
     items: memo1,
     renderItem: callback,
     getItemKey,

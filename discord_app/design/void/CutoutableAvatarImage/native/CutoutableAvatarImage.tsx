@@ -1,9 +1,9 @@
 // discord_app/design/void/CutoutableAvatarImage/native/CutoutableAvatarImage.tsx
 import LoggerDefault from "../../../../modules/debug/Logger.tsx";
 import discord_common_shallowEqualDefault from "../../../../../discord_common/js/packages/shallow-equal/shallowEqual.tsx";
-import v1 from "../../../../../_runtime/01271_v1.js";
+import v1 from "../../../../../_runtime/01272_v1.js";
 import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import ClipView from "../../../components/Icon/native/ClipView.tsx";
@@ -13,8 +13,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const ClipViewDefault = ClipView;
 
-const inlineStyles = Circle(8175);
-const inlineStylesDefault = tmp9(8175);
+const inlineStyles = Circle(8181);
+const inlineStylesDefault = tmp9(8181);
 require = fn;
 function StaticNativeCutoutAvatarImage(cutout) {
   cutout = cutout.cutout;
@@ -32,37 +32,75 @@ function StaticNativeCutoutAvatarImage(cutout) {
   obj.children = metroImportDefault(FastImageDefault, obj2);
   return metroImportDefault(ClipViewDefault, obj);
 }
-function AnimatedNativeCutoutAvatarImage(arg0) {
-  ({ cutout, source, style, imageStyle } = arg0);
-  items = [closure_15, cutout, ClipView.CutoutShape, spring_spring.withSpring, CHANNEL_SPRING_CONFIG];
+function AnimatedNativeCutoutAvatarImage(cutout) {
+  cutout = cutout.cutout;
+  ({ source, style, imageStyle } = cutout);
+  ({ shape, x, y } = cutout);
+  if (cutout.shape === ClipView.CutoutShape.Circle) {
+    let num = cutout.size;
+    width = 0;
+    height = 0;
+    cornerRadius = 0;
+  } else {
+    ({ cornerRadius, height, width } = cutout);
+    num = 0;
+  }
+  items = [
+    closure_15,
+    shape,
+    ClipView.CutoutShape.RoundedRect,
+    spring_spring.withSpring,
+    x,
+    CHANNEL_SPRING_CONFIG,
+    y,
+    width,
+    height,
+    cornerRadius,
+    ClipView.CutoutShape.Circle,
+    num,
+  ];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp3, tmp4, tmp5, tmp6, tmp7] = items;
+  c4 = undefined;
+  c5 = undefined;
+  c6 = undefined;
+  c7 = undefined;
+  c8 = undefined;
+  c9 = undefined;
+  c10 = undefined;
+  [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items;
   class CutoutableAvatarImageTsx1 {
     constructor() {
-      size = closure_0;
-      tmp = closure_1;
-      if (closure_0.shape === closure_1.RoundedRect) {
-        size1 = { shape: null, x: null, y: null, width: null, height: null, cornerRadius: null };
-        size1.shape = tmp.RoundedRect;
-        tmp4 = closure_2;
-        tmp5 = closure_3;
-        size1.x = closure_2(size.x, closure_3);
-        size1.y = closure_2(size.y, closure_3);
-        size1.width = closure_2(size.width, closure_3);
-        size1.height = closure_2(size.height, closure_3);
-        size1.cornerRadius = closure_2(size.cornerRadius, closure_3);
-        point = size1;
+      if (closure_0 === closure_1) {
+        size = { shape: null, x: null, y: null, width: null, height: null, cornerRadius: null };
+        size.shape = tmp;
+        tmp8 = closure_2;
+        tmp9 = closure_3;
+        tmp10 = closure_4;
+        size.x = closure_2(closure_3, closure_4);
+        tmp11 = closure_5;
+        size.y = closure_2(closure_5, closure_4);
+        tmp12 = closure_6;
+        size.width = closure_2(closure_6, closure_4);
+        tmp13 = closure_7;
+        size.height = closure_2(closure_7, closure_4);
+        tmp14 = closure_8;
+        size.cornerRadius = closure_2(closure_8, closure_4);
+        point = size;
       } else {
         point = { shape: null, x: null, y: null, size: null };
-        point.shape = tmp.Circle;
-        tmp2 = closure_2;
-        tmp3 = closure_3;
-        point.x = closure_2(size.x, closure_3);
-        point.y = closure_2(size.y, closure_3);
-        point.size = closure_2(size.size, closure_3);
+        tmp2 = closure_9;
+        point.shape = closure_9;
+        tmp3 = closure_2;
+        tmp4 = closure_3;
+        tmp5 = closure_4;
+        point.x = closure_2(closure_3, closure_4);
+        tmp6 = closure_5;
+        point.y = closure_2(closure_5, closure_4);
+        tmp7 = closure_10;
+        point.size = closure_2(closure_10, closure_4);
       }
       obj1 = { cutouts: null };
       items = [];
@@ -71,17 +109,18 @@ function AnimatedNativeCutoutAvatarImage(arg0) {
       return obj1;
     }
   }
-  const items1 = [tmp4, tmp5, tmp6, tmp7];
+  const items1 = [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14];
   CutoutableAvatarImageTsx1.__closure = items1;
-  CutoutableAvatarImageTsx1.__workletHash = 1467452427852;
+  CutoutableAvatarImageTsx1.__workletHash = 3014506573987;
   CutoutableAvatarImageTsx1.__initData = tmp3;
-  const animatedProps = _mod1659.useAnimatedProps(CutoutableAvatarImageTsx1);
-  obj2 = { style, animatedProps, children: null };
-  const obj3 = { style: null, source: getReactNativeSVGImageSourceDefault(source), usesSmallCache: true };
+  const animatedProps = _mod1660.useAnimatedProps(CutoutableAvatarImageTsx1);
+  const tmpResult = _mod1660;
+  let obj = { style, animatedProps, children: null };
+  obj2 = { style: null, source: getReactNativeSVGImageSourceDefault(source), usesSmallCache: true };
   const items2 = [obj2.image, imageStyle];
-  obj3.style = items2;
-  obj2.children = metroImportDefault(FastImageDefault, obj3);
-  return metroImportDefault(ClipView.ClipViewAnimated, obj2);
+  obj2.style = items2;
+  obj.children = metroImportDefault(FastImageDefault, obj2);
+  return metroImportDefault(ClipView.ClipViewAnimated, obj);
 }
 function NativeCutoutAvatarImage(animate) {
   if (true === animate.animate) {
@@ -203,10 +242,10 @@ function CutoutAvatarImage(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHANNEL_SPRING_CONFIG = fn(15632).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15645).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const logger = new LoggerDefault("UIKit - AvatarImage");
+const shape = new LoggerDefault("UIKit - AvatarImage");
 let obj = {
   XXSMALL: "xxsmall",
   XSMALL: "xsmall",
@@ -297,7 +336,7 @@ obj2.borderRadii = obj3;
 let obj5 = { RIGHT: 0, [0]: "RIGHT", BOTTOM_RIGHT: 1, [1]: "BOTTOM_RIGHT", BOTTOM_LEFT: 2, [2]: "BOTTOM_LEFT" };
 let obj6 = { RECTANGULAR: 0, [0]: "RECTANGULAR", CIRCULAR: 1, [1]: "CIRCULAR" };
 let closure_15 = {
-  code: "(function CutoutableAvatarImageTsx1(){let[cutout,CutoutShape,withSpring,CHANNEL_SPRING_CONFIG]=this.__closure;const animatedCutout=cutout.shape===CutoutShape.RoundedRect?{shape:CutoutShape.RoundedRect,x:withSpring(cutout.x,CHANNEL_SPRING_CONFIG),y:withSpring(cutout.y,CHANNEL_SPRING_CONFIG),width:withSpring(cutout.width,CHANNEL_SPRING_CONFIG),height:withSpring(cutout.height,CHANNEL_SPRING_CONFIG),cornerRadius:withSpring(cutout.cornerRadius,CHANNEL_SPRING_CONFIG)}:{shape:CutoutShape.Circle,x:withSpring(cutout.x,CHANNEL_SPRING_CONFIG),y:withSpring(cutout.y,CHANNEL_SPRING_CONFIG),size:withSpring(cutout.size,CHANNEL_SPRING_CONFIG)};return{cutouts:[animatedCutout]};})",
+  code: "(function CutoutableAvatarImageTsx1(){let[workletCutoutShape,workletCutoutShapeRoundedRect,withSpring,workletCutoutX,CHANNEL_SPRING_CONFIG,workletCutoutY,workletCutoutWidth,workletCutoutHeight,workletCutoutCornerRadius,workletCutoutShapeCircle,workletCutoutSize]=this.__closure;const animatedCutout=workletCutoutShape===workletCutoutShapeRoundedRect?{shape:workletCutoutShapeRoundedRect,x:withSpring(workletCutoutX,CHANNEL_SPRING_CONFIG),y:withSpring(workletCutoutY,CHANNEL_SPRING_CONFIG),width:withSpring(workletCutoutWidth,CHANNEL_SPRING_CONFIG),height:withSpring(workletCutoutHeight,CHANNEL_SPRING_CONFIG),cornerRadius:withSpring(workletCutoutCornerRadius,CHANNEL_SPRING_CONFIG)}:{shape:workletCutoutShapeCircle,x:withSpring(workletCutoutX,CHANNEL_SPRING_CONFIG),y:withSpring(workletCutoutY,CHANNEL_SPRING_CONFIG),size:withSpring(workletCutoutSize,CHANNEL_SPRING_CONFIG)};return{cutouts:[animatedCutout]};})",
 };
 let obj4 = { borderRadius: frozen[obj.XXSMALL] / 2 };
 let tmp4 = new LoggerDefault("UIKit - AvatarImage");
@@ -338,7 +377,7 @@ export default noop.memo(
       }
       avatarSource = tmp13;
     } else {
-      logger.warn("No image found from provided data");
+      shape.warn("No image found from provided data");
     }
     if (null == avatarSource) {
       return null;

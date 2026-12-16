@@ -2,13 +2,13 @@
 import util from "../../../../../../intl/index.native.tsx";
 import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators.tsx";
 import HeaderActionButton from "../../../../../../design/components/Navigator/native/HeaderActionButton.native.tsx";
-import _modDef7986 from "../../../../../../../_runtime/metro/07986__.js";
+import _modDef7992 from "../../../../../../../_runtime/metro/07992__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 function CloseButton() {
   const obj = {
-    source: _modDef7986,
+    source: _modDef7992,
     onPress: function onClose() {
       return XboxLinkModalActionCreatorsDefault.hideModal();
     },
@@ -17,14 +17,14 @@ function CloseButton() {
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
   return jsx(HeaderActionButton.HeaderActionButton, {
-    source: _modDef7986,
+    source: _modDef7992,
     onPress: function onClose() {
       return XboxLinkModalActionCreatorsDefault.hideModal();
     },
     accessibilityLabel: null,
   });
 }
-const XboxLinkModalScenes = fn(7984).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(7990).XboxLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -37,13 +37,13 @@ export default function XboxLinkModal(startAtSignIn) {
   if (flag === undefined) {
     flag = false;
   }
-  const twoWayLinkStyles = flag(7994).useTwoWayLinkStyles();
+  const twoWayLinkStyles = flag(8000).useTwoWayLinkStyles();
   items = [twoWayLinkStyles, flag];
   const tmp6 = flag ? XboxLinkModalScenes.PRE_CONNECT : XboxLinkModalScenes.LANDING;
   const memo = noop.useMemo(() => {
     const autoStart = flag;
     function onClose() {
-      return onClose(7982).hideModal();
+      return onClose(7988).hideModal();
     }
     function blank() {
       return null;
@@ -55,7 +55,7 @@ export default function XboxLinkModal(startAtSignIn) {
         headerTitle: blank,
         headerStyle: twoWayLinkStyles.navHeader,
         render() {
-          return closure_1_6(onClose(7987), {});
+          return closure_1_6(onClose(7993), {});
         },
       },
       [closure_2_4.PRE_CONNECT]: {
@@ -63,10 +63,10 @@ export default function XboxLinkModal(startAtSignIn) {
         headerRight: CloseButton,
         headerStyle: twoWayLinkStyles.navHeader,
         headerTitle() {
-          return closure_1_6(autoStart(7995).TwoWayLinkStepHeader, { idx: 1, total: 2 });
+          return closure_1_6(autoStart(8001).TwoWayLinkStepHeader, { idx: 1, total: 2 });
         },
         render() {
-          return jsx(twoWayLinkStyles(7996), { autoStart });
+          return jsx(twoWayLinkStyles(8002), { autoStart });
         },
       },
       [closure_2_4.DISCORD_CONSENT]: {
@@ -74,11 +74,11 @@ export default function XboxLinkModal(startAtSignIn) {
         headerRight: CloseButton,
         headerStyle: twoWayLinkStyles.navHeader,
         headerTitle() {
-          return closure_1_6(autoStart(7995).TwoWayLinkStepHeader, { idx: 2, total: 2 });
+          return closure_1_6(autoStart(8001).TwoWayLinkStepHeader, { idx: 2, total: 2 });
         },
         render(arg0) {
           ({ callbackCode, callbackState } = arg0);
-          return closure_1_6(onClose(8000), { callbackCode, callbackState });
+          return closure_1_6(onClose(8006), { callbackCode, callbackState });
         },
       },
       [closure_2_4.SUCCESS]: {
@@ -87,7 +87,7 @@ export default function XboxLinkModal(startAtSignIn) {
         headerTitle: blank,
         headerStyle: twoWayLinkStyles.navHeader,
         render() {
-          return closure_1_6(onClose(8005), {});
+          return closure_1_6(onClose(8011), {});
         },
       },
       [closure_2_4.EDUCATION]: {
@@ -96,7 +96,7 @@ export default function XboxLinkModal(startAtSignIn) {
         headerTitle: blank,
         headerStyle: twoWayLinkStyles.navHeader,
         render() {
-          return jsx(twoWayLinkStyles(8010), { onClose });
+          return jsx(twoWayLinkStyles(8016), { onClose });
         },
       },
       [closure_2_4.ERROR]: {
@@ -105,21 +105,21 @@ export default function XboxLinkModal(startAtSignIn) {
         headerTitle: blank,
         headerStyle: twoWayLinkStyles.navHeader,
         render() {
-          return jsx(twoWayLinkStyles(8012), { onClose });
+          return jsx(twoWayLinkStyles(8018), { onClose });
         },
       },
     };
   }, items);
-  const obj = flag(7994);
-  const accountLinkStepTracking = flag(8016).useAccountLinkStepTracking(
+  const obj = flag(8000);
+  const accountLinkStepTracking = flag(8022).useAccountLinkStepTracking(
     PlatformTypes.XBOX,
     startAtSignIn.locationStack,
     tmp6,
   );
   const obj2 = { onStateChange: accountLinkStepTracking, screens: memo, initialRouteName: tmp6, headerBackTitle: null };
-  const intl = tmp(1113).intl;
-  obj2.headerBackTitle = intl.string(flag(1113).t["13/7kX"]);
-  return jsx(flag(7433).Navigator, {
+  const intl = tmp(1114).intl;
+  obj2.headerBackTitle = intl.string(flag(1114).t["13/7kX"]);
+  return jsx(flag(7439).Navigator, {
     onStateChange: accountLinkStepTracking,
     screens: memo,
     initialRouteName: tmp6,

@@ -1,6 +1,6 @@
 // discord_app/modules/media_viewer/native/components/MediaViewerPager.tsx
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
 import useMediaViewerSources from "../useMediaViewerSources.tsx";
 import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -82,12 +82,12 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   ref = obj2.useRef(null);
   ref1 = obj2.useRef(undefined);
   const tmp13 = require("getMediaViewerStateForScreen")(width, height, source);
-  sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
-  const tmpResult8 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(1);
+  sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const tmpResult8 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(1);
   overlayEnabled = panGestureConfig.overlayEnabled;
   ({ isInteracting, isClosing } = panGestureConfig);
-  const tmpResult9 = require("../../../../../_runtime/metro/01659__.js");
+  const tmpResult9 = require("../../../../../_runtime/metro/01660__.js");
   items = [zoomed, sharedValue1, isClosing];
   _require = undefined;
   importDefault = undefined;
@@ -106,8 +106,8 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   MediaViewerPagerTsx1.__closure = items1;
   MediaViewerPagerTsx1.__workletHash = 2156756597178;
   MediaViewerPagerTsx1.__initData = tmp18;
-  const derivedValue = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(MediaViewerPagerTsx1);
-  const tmpResult10 = require("../../../../../_runtime/metro/01659__.js");
+  const derivedValue = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(MediaViewerPagerTsx1);
+  const tmpResult10 = require("../../../../../_runtime/metro/01660__.js");
   mediaViewerPanGesture = require("useMediaViewerPanGesture").useMediaViewerPanGesture(panGestureConfig, derivedValue);
   const effect = obj2.useEffect(() => entranceAnimationDriver(originLayout[10]).dismissKeyboard(), []);
   const items2 = [first, width, height, mediaItemHasSpoiler];
@@ -263,7 +263,7 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
   MediaViewerPagerTsx4.__closure = items11;
   MediaViewerPagerTsx4.__workletHash = 3436017293841;
   MediaViewerPagerTsx4.__initData = tmp33;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     MediaViewerPagerTsx3,
     MediaViewerPagerTsx4,
   );
@@ -302,7 +302,7 @@ export default noop.memo(function MediaViewerPager(entranceAnimationDriver) {
     maximumZoomScale,
     children: null,
   };
-  const tmpResult12 = require("../../../../../_runtime/metro/01659__.js");
+  const tmpResult12 = require("../../../../../_runtime/metro/01660__.js");
   const obj4 = {};
   const tmp9Result = require("ZoomLayoutGesture");
   const merged = Object.assign(onScrollWorklets);

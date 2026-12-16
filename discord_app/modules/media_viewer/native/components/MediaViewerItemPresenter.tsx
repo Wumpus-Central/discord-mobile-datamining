@@ -4,7 +4,7 @@ import getMediaViewerStateForScreenDefault from "../getMediaViewerStateForScreen
 import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1659 = tmp5(1659);
+const _modDef1660 = tmp5(1660);
 require = fn;
 function MediaViewerItemPresenter(windowHeight) {
   ({ source, originLayout, renderMedia, windowWidth } = windowHeight);
@@ -31,7 +31,7 @@ function MediaViewerItemPresenter(windowHeight) {
   );
   items = [overlayEnabled];
   const callback = noop.useCallback(() => {
-    const result = _undefined2.set(!_undefined2.get());
+    const result = _undefined.set(!_undefined.get());
   }, items);
   let items1 = [];
   if (Array.isArray(source)) {
@@ -141,8 +141,8 @@ function MediaViewerItemPresenter(windowHeight) {
   let items2 = [
     c9,
     entranceAnimationDriver,
-    require("../../../../../_runtime/metro/01659__.js").interpolate,
-    require("../../../../../_runtime/metro/01659__.js").Extrapolation,
+    require("../../../../../_runtime/metro/01660__.js").interpolate,
+    require("../../../../../_runtime/metro/01660__.js").Extrapolation.CLAMP,
     height2,
     height,
     width2,
@@ -171,27 +171,27 @@ function MediaViewerItemPresenter(windowHeight) {
       items = [,];
       items[0] = closure_3;
       items[1] = closure_4;
-      size.height = closure_1(value, [0, 1], items, closure_2.CLAMP);
+      size.height = closure_1(value, [0, 1], items, closure_2);
       items1 = [,];
       items1[0] = closure_5;
       items1[1] = closure_6;
-      size.width = closure_1(value, [0, 1], items1, closure_2.CLAMP);
+      size.width = closure_1(value, [0, 1], items1, closure_2);
       items2 = [,];
       items2[0] = closure_7;
       items2[1] = 0;
-      size.top = closure_1(value, [0, 1], items2, closure_2.CLAMP);
+      size.top = closure_1(value, [0, 1], items2, closure_2);
       items3 = [,];
       items3[0] = closure_8;
       items3[1] = 0;
-      size.left = closure_1(value, [0, 1], items3, closure_2.CLAMP);
+      size.left = closure_1(value, [0, 1], items3, closure_2);
       items4 = [16];
       items4[1] = closure_9;
-      size.borderRadius = closure_1(value, [0, 0.25], items4, closure_2.CLAMP);
+      size.borderRadius = closure_1(value, [0, 0.25], items4, closure_2);
       obj1 = { scale: null };
       items5 = [,];
       items5[0] = closure_10;
       items5[1] = 1;
-      obj1.scale = closure_1(value, [0, 1], items5, closure_2.CLAMP);
+      obj1.scale = closure_1(value, [0, 1], items5, closure_2);
       items6 = [];
       items6[0] = obj1;
       size.transform = items6;
@@ -200,10 +200,10 @@ function MediaViewerItemPresenter(windowHeight) {
   }
   let items3 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33];
   MediaViewerItemPresenterTsx1.__closure = items3;
-  MediaViewerItemPresenterTsx1.__workletHash = 5465877012081;
+  MediaViewerItemPresenterTsx1.__workletHash = 9631865854156;
   MediaViewerItemPresenterTsx1.__initData = tmp22;
   let items4 = [windowWidth, windowHeight, width, height];
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     MediaViewerItemPresenterTsx1,
   );
   const memo = obj4.useMemo(() => {
@@ -219,7 +219,7 @@ function MediaViewerItemPresenter(windowHeight) {
   const obj10 = { style: null, children: items1 };
   let items5 = [memo.presenter, animatedStyle];
   obj10.style = items5;
-  obj9.children = jsx(_modDef1659.View, { style: null, children: items1 });
+  obj9.children = jsx(_modDef1660.View, { style: null, children: items1 });
   obj8.children = <c4 style={memo.child}>{null}</c4>;
   return <c4 style={memo.container}>{null}</c4>;
 }
@@ -227,13 +227,13 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 let jsx = fn(21).jsx;
 let closure_7 = { platformStyles: { position: "absolute", width: "100%", height: "100%" } };
-const PlatformUtils = fn(1381);
+const PlatformUtils = fn(1382);
 if (PlatformUtils.isAndroid()) {
   const _parseInt = parseInt;
-  obj2 = fn(5264);
+  obj2 = fn(5267);
 }
 let closure_9 = {
-  code: "(function MediaViewerItemPresenterTsx1(){let[entranceAnimationDriver,interpolate,Extrapolation,startHeight,sourceHeight,startWidth,sourceWidth,startTranslateY,startTranslateX,BORDER_RADIUS_END,startScale]=this.__closure;const entranceValue=entranceAnimationDriver.get();function interpolateProxy(from,to){return interpolate(entranceValue,from,to,Extrapolation.CLAMP);}return{height:interpolateProxy([0,1],[startHeight,sourceHeight]),width:interpolateProxy([0,1],[startWidth,sourceWidth]),top:interpolateProxy([0,1],[startTranslateY,0]),left:interpolateProxy([0,1],[startTranslateX,0]),borderRadius:interpolateProxy([0,0.25],[16,BORDER_RADIUS_END]),transform:[{scale:interpolateProxy([0,1],[startScale,1])}]};})",
+  code: "(function MediaViewerItemPresenterTsx1(){let[entranceAnimationDriver,interpolate,workletExtrapolationClamp,startHeight,sourceHeight,startWidth,sourceWidth,startTranslateY,startTranslateX,BORDER_RADIUS_END,startScale]=this.__closure;const entranceValue=entranceAnimationDriver.get();function interpolateProxy(from,to){return interpolate(entranceValue,from,to,workletExtrapolationClamp);}return{height:interpolateProxy([0,1],[startHeight,sourceHeight]),width:interpolateProxy([0,1],[startWidth,sourceWidth]),top:interpolateProxy([0,1],[startTranslateY,0]),left:interpolateProxy([0,1],[startTranslateX,0]),borderRadius:interpolateProxy([0,0.25],[16,BORDER_RADIUS_END]),transform:[{scale:interpolateProxy([0,1],[startScale,1])}]};})",
 };
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/MediaViewerItemPresenter.tsx");

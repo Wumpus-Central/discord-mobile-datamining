@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/app_build_request/conjureAppBuildProgress.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -48,7 +48,7 @@ let closure_12 = async function _runAutoPublish(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -149,13 +149,13 @@ let closure_12 = async function _runAutoPublish(arg0) {
           c8 = 0;
           if (closure_134_6.get(closure_133_0.callerProjectId) !== closure_133_0) {
             c10 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             closure_133_0.publishInFlight = false;
             closure_133_0.phase = "publish_failed";
             let tmp77 = closure_134_9();
             c10 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (2 === tmp4) {
           if (arg0 === 1) {
@@ -218,7 +218,7 @@ let closure_12 = async function _runAutoPublish(arg0) {
                 closure_133_0.phase = "publish_failed";
                 let tmp38 = closure_134_9();
                 c10 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               } else if (!closure_133_0.callerSettledAfterBuild) {
                 closure_133_0.phase = "connecting";
                 let tmp31 = closure_134_9();
@@ -386,18 +386,18 @@ export function formatConjureAppBuildProgress(conjureAppBuildProgress) {
   if ("updating" === phase) {
     const intl4 = util.intl;
     const obj2 = { names: joined };
-    return intl4.formatToPlainString(_modDef4443.OMUkXO, obj2);
+    return intl4.formatToPlainString(_modDef4451.OMUkXO, obj2);
   } else if ("publishing" === phase) {
     const intl3 = util.intl;
     const obj3 = { names: joined };
-    return intl3.formatToPlainString(_modDef4443.sKTdqC, obj3);
+    return intl3.formatToPlainString(_modDef4451.sKTdqC, obj3);
   } else if ("connecting" === phase) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4443.DP2PAp);
+    return intl2.string(_modDef4451.DP2PAp);
   } else if ("publish_failed" === phase) {
     const intl = util.intl;
     const obj = { names: joined };
-    return intl.formatToPlainString(_modDef4443.lIpyky, obj);
+    return intl.formatToPlainString(_modDef4451.lIpyky, obj);
   }
 }
 export function useConjureAppBuildProgress(projectId) {

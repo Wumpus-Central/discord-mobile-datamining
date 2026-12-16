@@ -7,9 +7,9 @@ const require = globalThis.__r;
 
 require = fn;
 let items = [
-  fn(19418).CONJURE_TIP_IDEAS_INTRO_IDLE_MS,
-  fn(19418).CONJURE_TIP_IDEAS_INTRO_UNPUBLISHED_IDLE_MS,
-  fn(19421).CONJURE_TIP_LIVE_BEHIND_IDLE_MS,
+  fn(19435).CONJURE_TIP_IDEAS_INTRO_IDLE_MS,
+  fn(19435).CONJURE_TIP_IDEAS_INTRO_UNPUBLISHED_IDLE_MS,
+  fn(19438).CONJURE_TIP_LIVE_BEHIND_IDLE_MS,
 ];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTips.tsx");

@@ -279,7 +279,7 @@ export function getBundleItemsPriceSum(bundledProducts, arg1) {
         return acc + num;
       }, 0);
     } else {
-      tmp(1381);
+      tmp(1382);
     }
     DEFAULT = constants2.DEFAULT;
     obj = require("PlatformUtils");
@@ -388,7 +388,7 @@ export function getProductDiscount(product, hasShopDiscount, DISCORD_ORB) {
           return acc + num;
         }, 0);
       } else {
-        tmp(1381);
+        tmp(1382);
       }
       DEFAULT = constants2.DEFAULT;
       obj = require("PlatformUtils");
@@ -645,18 +645,18 @@ export const LOGO_ASPECT_RATIO = 3.8;
 export function getLogoSize(arg0) {
   return 3.8 * arg0;
 }
-export function getDaysRemaining(date) {
+export function getDaysRemaining(getFullYear) {
   if (timestamp === undefined) {
     const _Date = Date;
     timestamp = Date.now();
   }
-  date = new Date(timestamp);
+  const date = new Date(timestamp);
   const fullYear = date.getFullYear();
   const month = date.getMonth();
-  const fullYear1 = date.getFullYear();
-  const month1 = date.getMonth();
+  const fullYear1 = getFullYear.getFullYear();
+  const month1 = getFullYear.getMonth();
   return Math.floor(
-    (Date.UTC(fullYear1, month1, date.getDate()) - Date.UTC(fullYear, month, date.getDate())) / 86400000,
+    (Date.UTC(fullYear1, month1, getFullYear.getDate()) - Date.UTC(fullYear, month, date.getDate())) / 86400000,
   );
 }
 export function shouldShowLimitedTimeBadge(categoryWillUnpublishAt) {

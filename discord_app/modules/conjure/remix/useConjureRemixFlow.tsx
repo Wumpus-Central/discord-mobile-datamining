@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/remix/useConjureRemixFlow.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -15,32 +15,32 @@ require = fn;
 function progressSubtitle(arg0, server) {
   if ("customize" === arg0) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4443.nPHAZU);
+    let stringResult = intl3.string(_modDef4451.nPHAZU);
   } else if (null != server) {
     const intl2 = util.intl;
     const obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4443["4PdfX/"], obj);
+    stringResult = intl2.formatToPlainString(_modDef4451["4PdfX/"], obj);
   } else {
     const intl = util.intl;
-    stringResult = intl.string(_modDef4443.JdEug0);
+    stringResult = intl.string(_modDef4451.JdEug0);
   }
   return stringResult;
 }
 function stepLabels(arg0, server, arg2) {
   if ("customize" === arg0) {
     const intl3 = util.intl;
-    let stringResult = intl3.string(_modDef4443.f18FQe);
+    let stringResult = intl3.string(_modDef4451.f18FQe);
     let tmp7 = importDefault;
     let tmp9 = require;
   } else if (null != server) {
     const intl2 = util.intl;
     const obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4443.kixDyu, obj);
+    stringResult = intl2.formatToPlainString(_modDef4451.kixDyu, obj);
     tmp7 = importDefault;
     tmp9 = require;
   } else {
     const intl = util.intl;
-    const tmp5 = _modDef4443;
+    const tmp5 = _modDef4451;
     if (arg2) {
       let FUZyEf = tmp5.FUZyEf;
       tmp7 = importDefault;
@@ -51,10 +51,10 @@ function stepLabels(arg0, server, arg2) {
     stringResult = intl.string(FUZyEf);
     tmp9 = require;
   }
-  const intl4 = tmp9(1113).intl;
-  items = [intl4.string(tmp7(4443).hnnqud), , ];
-  const intl5 = tmp9(1113).intl;
-  items[1] = intl5.string(tmp7(4443).b4zSWD);
+  const intl4 = tmp9(1114).intl;
+  items = [intl4.string(tmp7(4451).hnnqud), , ];
+  const intl5 = tmp9(1114).intl;
+  items[1] = intl5.string(tmp7(4451).b4zSWD);
   items[2] = stringResult;
   return items;
 }
@@ -271,7 +271,7 @@ let closure_15 = async function _preparePersonalCopyLive(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -426,7 +426,7 @@ export default function useConjureRemixFlow(remix) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -468,7 +468,7 @@ export default function useConjureRemixFlow(remix) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -550,7 +550,7 @@ export default function useConjureRemixFlow(remix) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -586,7 +586,7 @@ export default function useConjureRemixFlow(remix) {
                                             if (arg0 <= 0) {
                                               let resolved = Promise.resolve();
                                             } else {
-                                              resolved = new Promise(/* F148081 */ function() { ... });
+                                              resolved = new Promise(/* F148180 */ function() { ... });
                                             }
                                             return resolved;
                                           })(num7),

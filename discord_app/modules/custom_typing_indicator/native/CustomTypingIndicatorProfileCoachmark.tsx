@@ -2,10 +2,10 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import user from "../../../../discord_common/js/packages/protos/discord_protos/users/v1/user.tsx";
-import _modDef4445 from "../intl/CustomTypingIndicator.messages.js";
+import _modDef4453 from "../intl/CustomTypingIndicator.messages.js";
 import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset.tsx";
-import _modDef13068 from "../../../../discord_assets/assets/mana/asset-library/generated/EmojiDuckSweatExample-1x.png.js";
-import _modDef13069 from "../../../../discord_assets/assets/mana/asset-library/generated/EmojiEzExample-1x.png.js";
+import _modDef13128 from "../../../../discord_assets/assets/mana/asset-library/generated/EmojiDuckSweatExample-1x.png.js";
+import _modDef13129 from "../../../../discord_assets/assets/mana/asset-library/generated/EmojiEzExample-1x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -13,36 +13,40 @@ function CoachmarkPreview() {
   const tmp = closure_8();
   const obj = { style: tmp.coachmarkImageContainer, children: null };
   const obj2 = {
-    name: "Locke",
-    suggestion: user.TypingSuggestion.YAPPING,
+    name: null,
+    suggestion: null,
     emojiSize: 16,
     spacing: 8,
     emojiGap: 4,
     textVariant: "body-xs/medium",
     textColor: "text-subtle",
-    textStyle: tmp.typingText,
+    textStyle: null,
     emojiSource: null,
   };
-  items = [_modDef13068, _modDef13069, _modDef13068];
+  const intl = util.intl;
+  obj2.name = intl.string(_modDef4453.B2ps3O);
+  obj2.suggestion = user.TypingSuggestion.YAPPING;
+  obj2.textStyle = tmp.typingText;
+  items = [_modDef13128, _modDef13129, _modDef13128];
   obj2.emojiSource = items;
   obj.children = jsx(CustomTypingIndicatorDynamicAssetDefault, {
-    name: "Locke",
-    suggestion: user.TypingSuggestion.YAPPING,
+    name: null,
+    suggestion: null,
     emojiSize: 16,
     spacing: 8,
     emojiGap: 4,
     textVariant: "body-xs/medium",
     textColor: "text-subtle",
-    textStyle: tmp.typingText,
+    textStyle: null,
     emojiSource: null,
   });
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5152).ContentDismissActionType;
+const ContentDismissActionType = fn(5159).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   coachmarkImageContainer: { alignItems: "center", justifyContent: "center", paddingTop: nativeDefault.space.PX_10 },
   typingText: { maxWidth: 100 },
@@ -96,7 +100,7 @@ export default function CustomTypingIndicatorProfileCoachmark(visible) {
       return closure_1_7(closure_1_9, {});
     };
     const intl = util.intl;
-    obj.buttonLabel = intl.string(_modDef4445["6NP6ic"]);
+    obj.buttonLabel = intl.string(_modDef4453["6NP6ic"]);
     obj.onButtonPress = function onButtonPress() {
       const obj2 = { screen: analyticsLocations.TYPING_INDICATOR, params: { analyticsLocations } };
       visible(str[11]).openUserSettings(obj2, () => {

@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
-const _modDef1659 = tmp5(1659);
+const _modDef1660 = tmp5(1660);
 require = fn;
 class UnreadIndicator {
   constructor(arg0) {
@@ -142,13 +142,14 @@ class UnreadIndicator {
     items5[2] = id;
     items5[3] = token;
     tmp14 = closure_11;
+    callback = closure_3.useCallback(GuildsBarAnimatedItemWrapperTsx2, items5);
+    YEETED = tmp3(tmp4[7]).TransitionStates.YEETED;
     items6 = [, , , , , ,];
     items6[0] = closure_16;
-    callback = closure_3.useCallback(GuildsBarAnimatedItemWrapperTsx2, items5);
     items6[1] = tmp3(tmp4[9]).withSpring;
     items6[2] = tmp14;
     items6[3] = transitionState;
-    items6[4] = tmp3(tmp4[7]).TransitionStates;
+    items6[4] = YEETED;
     items6[5] = cleanUp;
     items6[6] = tmp3(tmp4[10]).scheduleOnRN;
     closure_0 = undefined;
@@ -173,7 +174,7 @@ class UnreadIndicator {
           originX: global.currentOriginX,
         };
         obj.callback = function callback(arg0) {
-          let tmp = closure_1_2 === constants.YEETED && arg0;
+          let tmp = closure_1_2 === height && arg0;
           if (tmp) {
             tmp = null != closure_1_4;
           }
@@ -192,11 +193,12 @@ class UnreadIndicator {
     items7[4] = tmp28;
     items7[5] = tmp29;
     GuildsBarAnimatedItemWrapperTsx3.__closure = items7;
-    GuildsBarAnimatedItemWrapperTsx3.__workletHash = 3173579933441;
+    GuildsBarAnimatedItemWrapperTsx3.__workletHash = 7974106796291;
     GuildsBarAnimatedItemWrapperTsx3.__initData = tmp23;
-    items8 = [,];
+    items8 = [, ,];
     items8[0] = transitionState;
     items8[1] = cleanUp;
+    items8[2] = YEETED;
     callback1 = obj4.useCallback(GuildsBarAnimatedItemWrapperTsx3, items8);
     return jsx(tmp5(tmp4[8]).View, {
       collapsable: false,
@@ -214,8 +216,8 @@ function renderUnreadIndicator(arg0, sharedId, transitionState, cleanUp) {
     arg0,
   );
 }
-const IOS_POINTER_STYLE = fn(5849).IOS_POINTER_STYLE;
-const GuildsBarConstants = fn(18750);
+const IOS_POINTER_STYLE = fn(5854).IOS_POINTER_STYLE;
+const GuildsBarConstants = fn(18766);
 ({
   GUILD_ITEM_HIT_SLOP: hasOwnProperty,
   GUILD_ITEM_INSET_LEFT: closure_6,
@@ -225,7 +227,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { mass: 0.8, damping: 100, stiffness: 150 };
 let closure_11 = { mass: 0.25, damping: 100, stiffness: 200 };
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 const application_id = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {
@@ -260,7 +262,7 @@ const application_id = createStyles.createStyles(() => {
   obj.expandedChildrenWrapper = rect;
   return obj;
 });
-createStyles = fn(5307);
+createStyles = fn(5310);
 let closure_13 = createStyles.createStyles((arg0, arg1, width, height) => {
   const obj = { pressableWrapper: null, itemShape: null, itemShapeSelected: null };
   const size = {
@@ -306,7 +308,7 @@ let closure_15 = {
   code: "(function GuildsBarAnimatedItemWrapperTsx2(values){let[disableEntering,sharedId,id,withSpring,BAR_SPRING_PHYSICS,guildItemSize]=this.__closure;if(disableEntering||sharedId!=null&&sharedId.get()!==id){return{animations:{},initialValues:{}};}return{animations:{originY:withSpring(values.targetOriginY,BAR_SPRING_PHYSICS,'animate-always'),originX:withSpring(values.targetOriginX,BAR_SPRING_PHYSICS,'animate-always'),height:withSpring(values.targetHeight,BAR_SPRING_PHYSICS,'animate-always')},initialValues:{height:8,originY:guildItemSize/2,originX:-12}};})",
 };
 let closure_16 = {
-  code: "(function GuildsBarAnimatedItemWrapperTsx3(values){let[withSpring,BAR_SPRING_PHYSICS,transitionState,TransitionStates,cleanUp,scheduleOnRN]=this.__closure;return{animations:{originY:withSpring(values.targetOriginY,BAR_SPRING_PHYSICS,'animate-always'),originX:withSpring(values.targetOriginX,BAR_SPRING_PHYSICS,'animate-always'),height:withSpring(values.targetHeight,BAR_SPRING_PHYSICS,'animate-always')},initialValues:{height:values.currentHeight,originY:values.currentOriginY,originX:values.currentOriginX},callback:function(finished){if(transitionState===TransitionStates.YEETED&&finished&&cleanUp!=null){scheduleOnRN(cleanUp);}}};})",
+  code: "(function GuildsBarAnimatedItemWrapperTsx3(values){let[withSpring,BAR_SPRING_PHYSICS,transitionState,workletTransitionStatesYeeted,cleanUp,scheduleOnRN]=this.__closure;return{animations:{originY:withSpring(values.targetOriginY,BAR_SPRING_PHYSICS,'animate-always'),originX:withSpring(values.targetOriginX,BAR_SPRING_PHYSICS,'animate-always'),height:withSpring(values.targetHeight,BAR_SPRING_PHYSICS,'animate-always')},initialValues:{height:values.currentHeight,originY:values.currentOriginY,originX:values.currentOriginX},callback:function(finished){if(transitionState===workletTransitionStatesYeeted&&finished&&cleanUp!=null){scheduleOnRN(cleanUp);}}};})",
 };
 let closure_19 = {
   code: "(function GuildsBarAnimatedItemWrapperTsx4(){let[withSpring,circle,guildItemSelectedBorderRadius,guildItemSize,CORNER_SPRING_PHYSICS]=this.__closure;return{borderRadius:withSpring(!circle?guildItemSelectedBorderRadius:guildItemSize/2,CORNER_SPRING_PHYSICS,'animate-always')};})",
@@ -392,11 +394,11 @@ export default function GuildsBarAnimatedItemWrapper(id) {
   GuildsBarAnimatedItemWrapperTsx4.__closure = items1;
   GuildsBarAnimatedItemWrapperTsx4.__workletHash = 1300086607522;
   GuildsBarAnimatedItemWrapperTsx4.__initData = tmp9;
-  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     GuildsBarAnimatedItemWrapperTsx4,
   );
-  const enableHome = noop.useContext(tmp2(18409).HomeDrawerStateContext).enableHome;
-  const obj3 = require("../../../../_runtime/metro/01659__.js");
+  const enableHome = noop.useContext(tmp2(18425).HomeDrawerStateContext).enableHome;
+  const obj3 = require("../../../../_runtime/metro/01660__.js");
   const drawerOpen = require("useDrawerState").useDrawerOpen(enableHome);
   const items2 = [isDragTarget, dragState, num, overState, zIndex, tmp];
   const memo = noop.useMemo(() => {
@@ -477,7 +479,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
         let AccessibilityAnnouncer = require;
         const intl = util.intl;
         const t = util.t;
-        AccessibilityAnnouncer = AccessibilityAnnouncer(5316).AccessibilityAnnouncer;
+        AccessibilityAnnouncer = AccessibilityAnnouncer(5319).AccessibilityAnnouncer;
         AccessibilityAnnouncer.announce(intl.string(expanded ? t.CUnsOR : t.jsudFd));
         ref.current = expanded;
         const stringResult = intl.string(expanded ? t.CUnsOR : t.jsudFd);
@@ -609,12 +611,12 @@ export default function GuildsBarAnimatedItemWrapper(id) {
       tmp41 = expandedChildren;
     }
     obj10.children = tmp41;
-    tmp29Result = tmp29(tmp4(6775), obj10);
-    const tmp4Result6 = tmp4(6775);
+    tmp29Result = tmp29(tmp4(6781), obj10);
+    const tmp4Result6 = tmp4(6781);
   }
   items14[1] = tmp29Result;
   obj9.children = items14;
-  return accessibilityActions(_modDef1659.View, obj9);
+  return accessibilityActions(_modDef1660.View, obj9);
 }
 export function useGuildsBarAnimatedWrapperStyles(arg0) {
   let obj = arg0;

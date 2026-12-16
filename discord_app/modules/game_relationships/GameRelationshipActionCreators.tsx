@@ -40,7 +40,7 @@ let closure_8 = async function _deleteGameRelationship(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -62,7 +62,7 @@ let closure_8 = async function _deleteGameRelationship(arg0) {
           ({ userId: closure_129_0, applicationId: closure_129_1, onSuccess: closure_129_2 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -118,30 +118,30 @@ let closure_9 = async function _removeGameFriend() {
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5314).AccessibilityAnnouncer;
-      const intl = closure_1_0(1113).intl;
-      AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.zRf8cO));
+      const AccessibilityAnnouncer = closure_1_0(5317).AccessibilityAnnouncer;
+      const intl = closure_1_0(1114).intl;
+      AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t.zRf8cO));
     },
   });
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({ userId: closure_129_0, applicationId: closure_129_1 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 let closure_10 = async function _cancelGameFriendRequest() {
   await closure_130_7({
     userId: closure_129_0,
     applicationId: closure_129_1,
     onSuccess() {
-      const AccessibilityAnnouncer = closure_1_0(5314).AccessibilityAnnouncer;
-      const intl = closure_1_0(1113).intl;
-      AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.XMf21q));
+      const AccessibilityAnnouncer = closure_1_0(5317).AccessibilityAnnouncer;
+      const intl = closure_1_0(1114).intl;
+      AccessibilityAnnouncer.announce(intl.string(closure_1_0(1114).t.XMf21q));
     },
   });
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   ({ userId: closure_129_0, applicationId: closure_129_1 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_4, RelationshipTypes: hasOwnProperty } = Constants);
@@ -162,7 +162,7 @@ export default {
   acceptGameFriendRequest(arg0) {
     function onSuccess() {}
     ({ userId, applicationId } = arg0);
-    const HTTP = onSuccess(1287).HTTP;
+    const HTTP = onSuccess(1288).HTTP;
     const request = {
       url: closure_4.USER_GAME_RELATIONSHIP(userId, applicationId),
       body: { type: constants.FRIEND },
@@ -177,14 +177,14 @@ export default {
         AccessibilityAnnouncer.announce(intl.string(util.t.taJiuc));
       })
       .catch((error) => {
-        const aPIError = new onSuccess(5979).APIError(error);
+        const aPIError = new onSuccess(5984).APIError(error);
         let anyErrorMessage = aPIError.getAnyErrorMessage();
         const obj = { title: null, body: null };
-        const intl = onSuccess(1113).intl;
-        obj.title = intl.string(onSuccess(1113).t["328j/I"]);
+        const intl = onSuccess(1114).intl;
+        obj.title = intl.string(onSuccess(1114).t["328j/I"]);
         if (null == anyErrorMessage) {
-          const intl2 = onSuccess(1113).intl;
-          anyErrorMessage = intl2.string(onSuccess(1113).t.fEptJP);
+          const intl2 = onSuccess(1114).intl;
+          anyErrorMessage = intl2.string(onSuccess(1114).t.fEptJP);
         }
         obj.body = anyErrorMessage;
         AlertActionCreatorsDefault.show(obj);

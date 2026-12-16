@@ -1,9 +1,9 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDnDStore.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod5223 from "../../../../_runtime/metro/05223__.js";
+import _mod5226 from "../../../../_runtime/metro/05226__.js";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
-import identity from "../../../../_runtime/metro/01260__.js";
+import identity from "../../../../_runtime/metro/01261__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
@@ -16,9 +16,9 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_1 = arg1;
   let obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileBytes",
+    overSpecs: "exports",
     dropSpecs: "AnalyticEvents",
-    dragRegion: require("../../../../_runtime/metro/01659__.js").makeMutable({ min: 0, max: 0 }),
+    dragRegion: require("../../../../_runtime/metro/01660__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
     listInsets: 120000,
@@ -28,14 +28,14 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     dropStart: 481,
     dropComplete: 900000,
   };
-  let obj2 = require("../../../../_runtime/metro/01659__.js");
-  obj.gestureState = require("../../../../_runtime/metro/01659__.js").makeMutable(obj);
-  let obj3 = require("../../../../_runtime/metro/01659__.js");
-  obj.dragDropInProgress = require("../../../../_runtime/metro/01659__.js").makeMutable(false);
-  let obj4 = require("../../../../_runtime/metro/01659__.js");
-  obj.listInsets = require("../../../../_runtime/metro/01659__.js").makeMutable({ start: 0, end: 0 });
-  let obj5 = require("../../../../_runtime/metro/01659__.js");
-  obj.scrollPosition = require("../../../../_runtime/metro/01659__.js").makeMutable(0);
+  let obj2 = require("../../../../_runtime/metro/01660__.js");
+  obj.gestureState = require("../../../../_runtime/metro/01660__.js").makeMutable(obj);
+  let obj3 = require("../../../../_runtime/metro/01660__.js");
+  obj.dragDropInProgress = require("../../../../_runtime/metro/01660__.js").makeMutable(false);
+  let obj4 = require("../../../../_runtime/metro/01660__.js");
+  obj.listInsets = require("../../../../_runtime/metro/01660__.js").makeMutable({ start: 0, end: 0 });
+  let obj5 = require("../../../../_runtime/metro/01660__.js");
+  obj.scrollPosition = require("../../../../_runtime/metro/01660__.js").makeMutable(0);
   obj.setStateShallow = function setStateShallow(obj) {
     closure_0 = obj;
     const tmp = closure_1();
@@ -44,7 +44,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       if (tmp[key10006] === arg0[key10006]) {
         continue;
       } else {
-        obj = closure_0(1265);
+        obj = closure_0(1266);
         let batchUpdatesResult = obj.batchUpdates(() => {
           const merged = Object.assign(closure_1);
           const merged1 = Object.assign(closure_0);
@@ -58,7 +58,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     ({ dropSpecs, gestureState } = gestureState());
     const tmp = gestureState();
     let obj2 = { category: "GuildsBarGesture", message: "dropStart started", data: null };
-    const obj = closure_1(1244);
+    const obj = closure_1(1245);
     obj2.data = { newDropSpec, dropSpecs, gestureState: gestureState.get() };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "isArray", overSpecs: "backgroundColor" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "unicodeVersion" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -81,7 +81,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
           const result = gestureState.set(obj2);
         }
       }, 0);
-      const obj4 = dropSpecs(1265);
+      const obj4 = dropSpecs(1266);
     }
     const obj3 = { newDropSpec, dropSpecs, gestureState: gestureState.get() };
   };
@@ -93,7 +93,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fileBytes" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -124,7 +124,7 @@ export function useItemDragState(guildId, flag) {
       if (null == dropSpecs) {
         const obj2 = {
           isDragTarget: false,
-          dragState: "fileBytes",
+          dragState: "exports",
           overState: "AnalyticEvents",
           itemSize: null,
           dragDropInProgress,
@@ -217,7 +217,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5223.shallow);
+  }, _mod5226.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

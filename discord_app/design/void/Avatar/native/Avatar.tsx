@@ -46,11 +46,11 @@ function getStatusSize(NORMAL) {
 }
 const View = fn(17).View;
 const StatusTypes = fn(1071).StatusTypes;
-const StatusConstants = fn(1189);
+const StatusConstants = fn(1190);
 ({ STATUS_PADDING: closure_6, StatusSizes: metroImportDefault } = StatusConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_10 = createStyles.createStyles((NORMAL) => {
   const obj = {
     status: { position: "absolute", right: -3, bottom: -3 },
@@ -381,5 +381,5 @@ export default noop.memo(function Avatar(isMobileOnline) {
     tmp10(cutout, obj14);
   }
 });
-export const AvatarSizes = fn(15631).AvatarSizes;
+export const AvatarSizes = fn(15644).AvatarSizes;
 export { getStatusSize };

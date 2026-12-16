@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
-import _modDef2689 from "../../Waterwheels.messages.js";
+import _modDef2697 from "../../Waterwheels.messages.js";
 import AccessibilityAnnouncer4 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: {
     flex: 1,
@@ -116,18 +116,18 @@ export default function WaterwheelsDiscoverStatus(status) {
       if ("loading" === retryAfterAt) {
         const AccessibilityAnnouncer3 = AccessibilityAnnouncer4.AccessibilityAnnouncer;
         const intl4 = util.intl;
-        AccessibilityAnnouncer3.announce(intl4.string(_modDef2689["71GnER"]), "polite");
+        AccessibilityAnnouncer3.announce(intl4.string(_modDef2697["71GnER"]), "polite");
       } else if ("error" === tmp4) {
         const AccessibilityAnnouncer2 = AccessibilityAnnouncer4.AccessibilityAnnouncer;
         const intl2 = util.intl;
-        items = [intl2.string(_modDef2689.vtx6nV)];
+        items = [intl2.string(_modDef2697.vtx6nV)];
         const intl3 = util.intl;
-        items[1] = intl3.string(_modDef2689["9KIqrW"]);
+        items[1] = intl3.string(_modDef2697["9KIqrW"]);
         AccessibilityAnnouncer2.announce(items.join(", "), "polite");
       } else {
         const AccessibilityAnnouncer = AccessibilityAnnouncer4.AccessibilityAnnouncer;
         const intl = util.intl;
-        AccessibilityAnnouncer.announce(intl.string(_modDef2689["9KIqrW"]), "polite");
+        AccessibilityAnnouncer.announce(intl.string(_modDef2697["9KIqrW"]), "polite");
       }
     }
   }, items3);
@@ -226,20 +226,20 @@ export function WaterwheelsDiscoverRefreshError(visible) {
     if (current) {
       const AccessibilityAnnouncer = AccessibilityAnnouncer4.AccessibilityAnnouncer;
       const intl = util.intl;
-      AccessibilityAnnouncer.announce(intl.string(_modDef2689["4O8kV0"]), "polite");
+      AccessibilityAnnouncer.announce(intl.string(_modDef2697["4O8kV0"]), "polite");
     }
   }, items3);
   let obj = { style: tmp.banner, accessibilityLiveRegion: "polite", children: null };
   const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: null };
-  let intl = retryAfterAt(1113).intl;
-  obj2.children = intl.string(visibilityInitialized(2689)["4O8kV0"]);
-  const items4 = [closure_5(retryAfterAt(5826).Text, obj2)];
+  let intl = retryAfterAt(1114).intl;
+  obj2.children = intl.string(visibilityInitialized(2697)["4O8kV0"]);
+  const items4 = [closure_5(retryAfterAt(5831).Text, obj2)];
   const obj3 = { size: "sm", variant: "secondary", text: null, onPress: null, disabled: null };
-  const intl2 = retryAfterAt(1113).intl;
-  obj3.text = intl2.string(retryAfterAt(1113).t["7NqTJn"]);
+  const intl2 = retryAfterAt(1114).intl;
+  obj3.text = intl2.string(retryAfterAt(1114).t["7NqTJn"]);
   obj3.onPress = visible.onRetry;
   obj3.disabled = syncExternalStore;
-  items4[1] = closure_5(retryAfterAt(5840).Button, obj3);
+  items4[1] = closure_5(retryAfterAt(5845).Button, obj3);
   obj.children = items4;
   return closure_6(View, obj);
 }

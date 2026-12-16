@@ -1,5 +1,5 @@
 // discord_app/modules/voice_panel/native/dock/VoicePanelDockStatusStore.tsx
-import _mod5223 from "../../../../../_runtime/metro/05223__.js";
+import _mod5226 from "../../../../../_runtime/metro/05226__.js";
 import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
@@ -29,7 +29,7 @@ let c4 = null;
 let c5 = null;
 let closure_6 = [];
 let c7 = null;
-const identity = fn(1260);
+const identity = fn(1261);
 let closure_8 = identity.createWithEqualityFn(() => {
   const obj = {
     channelId: null,
@@ -104,7 +104,7 @@ export function useDockSubject(arg0) {
         moment = obj;
       }
     }
-  }, _mod5223.shallow);
+  }, _mod5226.shallow);
 }
 export function useDockHasStreamers(arg0) {
   closure_0 = arg0;

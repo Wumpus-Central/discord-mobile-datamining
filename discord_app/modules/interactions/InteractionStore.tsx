@@ -263,7 +263,7 @@ obj = {
       interactionId: applicationId.id,
       customId: applicationId.customId,
       channelId: applicationId.channelId,
-      modalKey: "getGuild",
+      modalKey: "getCurrentUser",
     };
     if (null != nonce) {
       if (null != dependencyMap[nonce]) {

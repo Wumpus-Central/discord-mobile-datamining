@@ -3,7 +3,7 @@ import initialize from "../../../../../discord_common/js/packages/flux/index.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
 import useGetOrFetchApplicationsDefault from "../../../applications/useGetOrFetchApplications.tsx";
 import LeaveActivityButtonDefault from "LeaveActivityButton.tsx";
 import useMorphablePanelGestureDefault from "../../../panels/morphable/native/useMorphablePanelGesture.tsx";
@@ -34,6 +34,7 @@ function useBaseActivityPanelHeaderContent(landscape) {
     items = [StyleSheet.absoluteFill, { borderTopStartRadius: num, borderTopEndRadius: num }];
     return items;
   }, items);
+  const PIP = constants.PIP;
   const items2 = [closure_15, , ,];
   const memo1 = noop.useMemo(() => {
     let num = 8;
@@ -65,24 +66,24 @@ function useBaseActivityPanelHeaderContent(landscape) {
     items[2] = obj;
     return items;
   }, items1);
-  items2[1] = require("../../../../../_runtime/metro/01712__.js").scheduleOnRN;
+  items2[1] = require("../../../../../_runtime/metro/01713__.js").scheduleOnRN;
   items2[2] = setMode;
-  items2[3] = closure_10;
+  items2[3] = PIP;
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   [tmp9, tmp10, tmp11, tmp12] = items2;
   class ActivityPanelHeaderTsx1 {
     constructor() {
-      tmp = closure_0(closure_1, closure_2.PIP);
+      tmp = closure_0(closure_1, closure_2);
       return;
     }
   }
   const items3 = [tmp10, tmp11, tmp12];
   ActivityPanelHeaderTsx1.__closure = items3;
-  ActivityPanelHeaderTsx1.__workletHash = 10002444483740;
+  ActivityPanelHeaderTsx1.__workletHash = 7939864862171;
   ActivityPanelHeaderTsx1.__initData = tmp9;
-  const items4 = [setMode];
+  const items4 = [setMode, PIP];
   let obj = { gesture: null, headerWrapperStyles: null, headerStyles: null, styles: null };
   const callback = noop.useCallback(ActivityPanelHeaderTsx1, items4);
   const obj2 = {
@@ -142,7 +143,7 @@ class BaseActivityPanelContent {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const ActivityPanelConstants = fn(5500);
+const ActivityPanelConstants = fn(5503);
 ({
   ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: closure_8,
   LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: closure_9,
@@ -151,7 +152,7 @@ const ActivityPanelConstants = fn(5500);
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let obj = { panelHeader: null, panelLandscape: null, headerContainer: null, pullIndicator: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -174,9 +175,9 @@ let size = {
 obj.pullIndicator = size;
 let closure_14 = createStyles.createStyles(obj);
 let closure_15 = {
-  code: "(function ActivityPanelHeaderTsx1(){let[scheduleOnRN,setMode,ActivityPanelModes]=this.__closure;scheduleOnRN(setMode,ActivityPanelModes.PIP);})",
+  code: "(function ActivityPanelHeaderTsx1(){let[scheduleOnRN,setMode,workletActivityPanelModesPip]=this.__closure;scheduleOnRN(setMode,workletActivityPanelModesPip);})",
 };
-createStyles = fn(5307);
+createStyles = fn(5310);
 let obj4 = {
   buttonContainer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, flexShrink: 1 },
   buttonContainerLandscape: { flexDirection: "column-reverse" },
@@ -274,7 +275,7 @@ export default noop.memo(function ActivityPanelHeader() {
   let wrapperDimensions;
   const tmp2 = closure_14();
   const headerContainer = tmp2;
-  const context = noop.useContext(wrapperDimensions(20190));
+  const context = noop.useContext(wrapperDimensions(20210));
   wrapperDimensions = context.wrapperDimensions;
   items = [tmp2.headerContainer, wrapperDimensions.isWindowLandscape];
   ({ setMode, wrapperOffset, pipState } = context);

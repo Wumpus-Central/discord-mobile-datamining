@@ -5,7 +5,7 @@ import PermissionStore from "../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_3 = fn(5238).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_3 = fn(5241).GUILD_SELECTABLE_CHANNELS_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/lobbies/hooks/useChannelsAllowedToUnlink.tsx");
 
@@ -30,8 +30,8 @@ export function getChannelsAllowedToUnlink(arg0) {
   }
   return items;
 }
-export function useChannelsAllowedToUnlink(guildId) {
-  _require = guildId;
+export function useChannelsAllowedToUnlink(id) {
+  _require = id;
   items = [PermissionStore, GuildChannelStore];
   return require("initialize").useStateFromStoresArray(items, () => {
     if (GuildChannelStore !== undefined) {

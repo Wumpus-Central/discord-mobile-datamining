@@ -88,20 +88,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(18924).useTransferDevice(sessionId).name;
+  name = sessionId(18940).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(18924);
-  const canInviteMembers = sessionId(18887).useCanInviteMembers(id);
+  const tmp4Result = sessionId(18940);
+  const canInviteMembers = sessionId(18903).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(18887);
-  const inviteMembersCallback = sessionId(18888).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(18903);
+  const inviteMembersCallback = sessionId(18904).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {
@@ -194,7 +194,7 @@ function CallTransferRemoteMuteButton(arg0) {
     items2[2] = items3;
     return items2.filter((item) => item.length > 0);
   }, items2);
-  return jsx(sessionId(10123).ContextMenu, {
+  return jsx(sessionId(10129).ContextMenu, {
     items: memo,
     triggerOnLongPress: true,
     disableGesture: true,
@@ -234,19 +234,19 @@ function CallTransferRemoteMuteButton(arg0) {
       obj3.accessibilityActions = accessibilityActions;
       obj3.onAccessibilityAction = onAccessibilityAction;
       if (serverMute) {
-        const obj5 = { size: "sm", color: require("native").colors.ICON_FEEDBACK_CRITICAL };
+        const obj5 = { size: "sm", color: require("native").colors.ICON_VOICE_MUTED };
         let tmp7Result = jsx(sessionId(button[35]).MicrophoneDenyIcon, {
           size: "sm",
-          color: require("native").colors.ICON_FEEDBACK_CRITICAL,
+          color: require("native").colors.ICON_VOICE_MUTED,
         });
       } else if (selfMute) {
-        const obj6 = { size: "sm", color: require("native").colors.ICON_FEEDBACK_CRITICAL };
+        const obj6 = { size: "sm", color: require("native").colors.ICON_VOICE_MUTED };
         tmp7Result = jsx(sessionId(button[36]).MicrophoneSlashIcon, {
           size: "sm",
-          color: require("native").colors.ICON_FEEDBACK_CRITICAL,
+          color: require("native").colors.ICON_VOICE_MUTED,
         });
       } else {
-        tmp7Result = require("../../../../_runtime/metro/12737__.js");
+        tmp7Result = require("../../../../_runtime/metro/12796__.js");
       }
       obj3.icon = tmp7Result;
       obj3.onPress = handlePress;
@@ -281,7 +281,7 @@ function CallTransferRemoteMuteButton(arg0) {
 const View = fn(17).View;
 const ComponentActions = fn(1071).ComponentActions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -292,10 +292,10 @@ export function CallTransferRemoteControls(channelId) {
   const sessionId = channelId.sessionId;
   closure_129_0 = sessionId;
   ({ onExpand, onContextMenuOpen } = channelId);
-  const CallTransferExperiment = channelId(11789).CallTransferExperiment;
+  const CallTransferExperiment = channelId(11795).CallTransferExperiment;
   let remoteControls = CallTransferExperiment.useConfig(
     { location: "CallTransferRemoteControls" },
-    channelId(11789).NO_EXPOSURE,
+    channelId(11795).NO_EXPOSURE,
   ).remoteControls;
   items = [CallTransferStore];
   const items1 = [sessionId];

@@ -1,5 +1,5 @@
 // discord_app/modules/expression_picker/ExpressionPickerSession.tsx
-import v1 from "../../../_runtime/01271_v1.js";
+import v1 from "../../../_runtime/01272_v1.js";
 import AppAnalyticsUtilsDefault from "../app_analytics/AppAnalyticsUtils.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -44,7 +44,7 @@ function endExpressionPickerSession() {
     obj2.trackWithMetadata(constants.EXPRESSION_PICKER_CLOSED, obj4);
   }
 }
-const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
+const ExpressionPickerViewType = fn(1230).ExpressionPickerViewType;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections } = Constants);
 let obj2 = { section: AnalyticsSections.EMOJI_PICKER_POPOUT };

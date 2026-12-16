@@ -52,6 +52,7 @@ const obj = {
   CONNECTED_ACCOUNT_SDK_SCOPES: null,
   APPLICATION_IDENTITIES_SCOPES: null,
   PERSONAL: null,
+  ADMIN_ACL_GATED: null,
   SCOPES_CAN_READ_MESSAGES: null,
   ALL: null,
 };
@@ -342,7 +343,31 @@ obj.PERSONAL = new Set([
   "personal.mentions.read",
   "personal.relationships.read",
 ]);
+const obj3 = { can_manage_personal_scopes: null };
 const set22 = new Set([
+  "personal.activities.write",
+  "personal.dm_channels.messages.read",
+  "personal.dm_channels.messages.search",
+  "personal.dm_channels.read",
+  "personal.guilds.channels.messages.read",
+  "personal.guilds.channels.read",
+  "personal.guilds.messages.search",
+  "personal.mentions.read",
+  "personal.relationships.read",
+]);
+obj3.can_manage_personal_scopes = new Set([
+  "personal.activities.write",
+  "personal.dm_channels.messages.read",
+  "personal.dm_channels.messages.search",
+  "personal.dm_channels.read",
+  "personal.guilds.channels.messages.read",
+  "personal.guilds.channels.read",
+  "personal.guilds.messages.search",
+  "personal.mentions.read",
+  "personal.relationships.read",
+]);
+obj.ADMIN_ACL_GATED = obj3;
+const set23 = new Set([
   "personal.activities.write",
   "personal.dm_channels.messages.read",
   "personal.dm_channels.messages.search",
@@ -362,7 +387,7 @@ obj.SCOPES_CAN_READ_MESSAGES = new Set([
   "personal.guilds.messages.search",
   "personal.mentions.read",
 ]);
-const set23 = new Set([
+const set24 = new Set([
   "dm_channels.messages.read",
   "messages.read",
   "personal.dm_channels.messages.read",

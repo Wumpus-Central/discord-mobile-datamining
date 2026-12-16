@@ -84,7 +84,7 @@ let closure_6 = async function _trackVoiceFeedback() {
   obj7.audio_output_mode = closure_132_20;
   const merged = Object.assign(closure_132_21);
   closure_133_0(closure_133_1[4]).track(closure_132_0, obj7);
-  await "JSON";
+  await "IconComponent";
   closure_4 = tmp2;
   closure_132_0 = closure_0;
   ({
@@ -96,7 +96,7 @@ let closure_6 = async function _trackVoiceFeedback() {
     feedback: closure_132_6,
     analyticsData: closure_132_7,
   } = closure_1);
-  return "formatToPlainString";
+  return "format";
 };
 let closure_2 = ["output_audio_route_type"];
 const size = fn(2);

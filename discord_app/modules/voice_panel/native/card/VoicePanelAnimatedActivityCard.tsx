@@ -1,10 +1,10 @@
 // discord_app/modules/voice_panel/native/card/VoicePanelAnimatedActivityCard.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensions from "../../../screen/useWindowDimensions.native.tsx";
-import _mod1712 from "../../../../../_runtime/metro/01712__.js";
+import _mod1713 from "../../../../../_runtime/metro/01713__.js";
 import EmbeddedActivityOrientationLockState from "../../../../../discord_common/js/shared/shared-constants/EmbeddedActivityOrientationLockState.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
 import useAnalyticsLocationsDefault from "../../../app_analytics/useAnalyticsLocations.tsx";
 import isOrientationLockSupportedDefault from "../../../device/native/isOrientationLockSupported.tsx";
 import fetchShelf from "../../../activities/fetchShelf.tsx";
@@ -21,17 +21,17 @@ require = fn;
 function VoicePanelAnimatedActivityCardInner(applicationId) {
   applicationId = applicationId.applicationId;
   _require = applicationId;
-  let _slicedToArray;
+  _slicedToArray = undefined;
   noop = undefined;
   c7 = undefined;
   c8 = undefined;
-  let gridOrientationLockState;
+  backgroundColor = undefined;
   closure_10 = undefined;
   let first1;
   let callback1;
   closure_13 = undefined;
   ({ sharedVisible, layout } = applicationId);
-  let tmp3 = _slicedToArray(noop.useState(0), 2);
+  const tmp3 = _slicedToArray(noop.useState(0), 2);
   importDefault = tmp3[1];
   const context = noop.useContext(VoicePanelStateContextDefault);
   const channelId = context.channelId;
@@ -68,7 +68,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
     const shelf = fetchShelf.fetchShelf({ guildId });
   }, items2);
   const items3 = [applicationId];
-  const first = tmp2(tmp4(7737)(items3), 1)[0];
+  const first = tmp2(tmp4(7743)(items3), 1)[0];
   c8 = first;
   const tmp8Result = require("useActivityShelfItemData");
   const items4 = [c5];
@@ -81,7 +81,8 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
     }),
     items5,
   );
-  gridOrientationLockState = stateFromStoresObject.gridOrientationLockState;
+  const gridOrientationLockState = stateFromStoresObject.gridOrientationLockState;
+  backgroundColor = gridOrientationLockState;
   const tmp17 = useCurrentEmbeddedApplicationDefault();
   const tmp8Result10 = require("initialize");
   const items6 = [c5];
@@ -125,25 +126,26 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       _undefined2((arg0) => arg0 + 1);
     }
   }, items7);
+  const tmp25 = backgroundColor;
   const tmp8Result12 = require("analytics");
   const items8 = [closure_17, sharedVisible, mode];
   _require = undefined;
   importDefault = undefined;
-  [tmp25, tmp26, tmp27] = items8;
+  [tmp26, tmp27, tmp28] = items8;
   class VoicePanelAnimatedActivityCardTsx1 {
     constructor() {
       obj = { visible: closure_0.get(), mode: closure_1.get() };
       return obj;
     }
   }
-  const items9 = [tmp26, tmp27];
+  const items9 = [tmp27, tmp28];
   VoicePanelAnimatedActivityCardTsx1.__closure = items9;
   VoicePanelAnimatedActivityCardTsx1.__workletHash = 16491261226517;
-  VoicePanelAnimatedActivityCardTsx1.__initData = tmp25;
+  VoicePanelAnimatedActivityCardTsx1.__initData = tmp26;
   const items10 = [
     closure_18,
-    gridOrientationLockState,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    backgroundColor.PIP,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     callback,
   ];
   _require = undefined;
@@ -162,14 +164,14 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
         tmp = 0 === arg1.visible;
       }
       if (!tmp) {
-        tmp4 = applicationId.mode !== closure_0.PIP;
+        tmp4 = applicationId.mode !== closure_0;
         if (tmp4) {
           tmp5 = null;
           mode = undefined;
           if (arg1 != null) {
             mode = arg1.mode;
           }
-          tmp4 = mode === tmp3.PIP;
+          tmp4 = mode === tmp3;
         }
         tmp = tmp4;
       }
@@ -183,9 +185,9 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   }
   const items11 = [tmp30, tmp31, tmp32];
   VoicePanelAnimatedActivityCardTsx2.__closure = items11;
-  VoicePanelAnimatedActivityCardTsx2.__workletHash = 99201814605;
+  VoicePanelAnimatedActivityCardTsx2.__workletHash = 11063310973848;
   VoicePanelAnimatedActivityCardTsx2.__initData = tmp29;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoicePanelAnimatedActivityCardTsx1,
     VoicePanelAnimatedActivityCardTsx2,
   );
@@ -194,16 +196,15 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   let embeddedActivityParticipantId = null;
   if (null != stateFromStores1) {
     ({ applicationId: obj9.applicationId, compositeInstanceId: obj9.instanceId } = stateFromStores1);
-    embeddedActivityParticipantId = tmp8(10006).getEmbeddedActivityParticipantId({
+    embeddedActivityParticipantId = tmp8(10012).getEmbeddedActivityParticipantId({
       applicationId: null,
       instanceId: null,
     });
     const obj3 = { applicationId: null, instanceId: null };
-    const tmp8Result14 = tmp8(10006);
+    const tmp8Result14 = tmp8(10012);
   }
-  const tmp28 = gridOrientationLockState;
-  const tmp8Result13 = require("../../../../../_runtime/metro/01659__.js");
-  const items12 = [closure_19, embeddedActivityParticipantId, context.focused, mode, tmp28];
+  const tmp8Result13 = require("../../../../../_runtime/metro/01660__.js");
+  const items12 = [closure_19, embeddedActivityParticipantId, context.focused, mode, tmp25.PANEL];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -224,16 +225,16 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       if (tmp2) {
         tmp6 = closure_2;
         tmp7 = closure_3;
-        tmp2 = closure_2.get() === closure_3.PANEL;
+        tmp2 = closure_2.get() === closure_3;
       }
       return tmp2;
     }
   }
   const items13 = [tmp38, tmp39, tmp40, tmp41];
   VoicePanelAnimatedActivityCardTsx3.__closure = items13;
-  VoicePanelAnimatedActivityCardTsx3.__workletHash = 9763688087086;
+  VoicePanelAnimatedActivityCardTsx3.__workletHash = 5554739528342;
   VoicePanelAnimatedActivityCardTsx3.__initData = tmp37;
-  const items14 = [closure_20, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, tmp2Result[1]];
+  const items14 = [closure_20, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp2Result[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp42, tmp43, tmp44] = items14;
@@ -251,7 +252,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   VoicePanelAnimatedActivityCardTsx4.__closure = items15;
   VoicePanelAnimatedActivityCardTsx4.__workletHash = 15038072144431;
   VoicePanelAnimatedActivityCardTsx4.__initData = tmp42;
-  const animatedReaction1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoicePanelAnimatedActivityCardTsx3,
     VoicePanelAnimatedActivityCardTsx4,
   );
@@ -280,7 +281,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   const items17 = [callback1, windowDimensions, gridOrientationLockState, tmp21];
   const layoutEffect = obj.useLayoutEffect(() => {
     const size = useWindowDimensions.getWindowDimensions();
-    callback1(size.width > size.height, gridOrientationLockState, closure_10);
+    callback1(size.width > size.height, c9, closure_10);
   }, items17);
   const tmp2Result2 = _slicedToArray(noop.useState(layoutManager.getDefaultTargetDimensions()), 2);
   closure_13 = tmp50;
@@ -288,7 +289,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   const callback2 = obj.useCallback(() => {
     closure_13(_undefined4.getDefaultTargetDimensions());
   }, items18);
-  const tmp8Result15 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp8Result15 = require("../../../../../_runtime/metro/01660__.js");
   const items19 = [closure_21, windowDimensions];
   _require = undefined;
   [tmp52, tmp53] = items19;
@@ -303,7 +304,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   VoicePanelAnimatedActivityCardTsx5.__initData = tmp52;
   const items21 = [
     closure_22,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     callback1,
     gridOrientationLockState,
     tmp21,
@@ -336,11 +337,11 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   VoicePanelAnimatedActivityCardTsx6.__closure = items22;
   VoicePanelAnimatedActivityCardTsx6.__workletHash = 2894942813743;
   VoicePanelAnimatedActivityCardTsx6.__initData = tmp54;
-  const animatedReaction2 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction2 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoicePanelAnimatedActivityCardTsx5,
     VoicePanelAnimatedActivityCardTsx6,
   );
-  const tmp8Result16 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp8Result16 = require("../../../../../_runtime/metro/01660__.js");
   const tmp61 = !isOrientationLockSupportedDefault();
   const items23 = [
     closure_23,
@@ -349,7 +350,8 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
     windowDimensions,
     tmp61,
     stateFromStoresObject.focusedOrientationLockState,
-    require("EmbeddedActivityOrientationLockState").EmbeddedActivityOrientationLockState,
+    require("EmbeddedActivityOrientationLockState").EmbeddedActivityOrientationLockState.LANDSCAPE,
+    require("EmbeddedActivityOrientationLockState").EmbeddedActivityOrientationLockState.PORTRAIT,
     callback1,
     first1,
     tmp.activityContainerBackground.backgroundColor,
@@ -363,7 +365,8 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   c6 = undefined;
   c7 = undefined;
   c8 = undefined;
-  [tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71] = items23;
+  backgroundColor = undefined;
+  [tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72] = items23;
   class VoicePanelAnimatedActivityCardTsx7 {
     constructor() {
       num = 0;
@@ -375,74 +378,76 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       width = closure_2.get().width;
       height = closure_2.get().height;
       tmp2 = closure_3;
-      tmp3 = closure_3;
       if (closure_3) {
-        tmp4 = closure_4;
-        tmp5 = closure_5;
-        tmp3 = closure_4 === closure_5.LANDSCAPE;
-      }
-      if (tmp3) {
-        tmp3 = !landscape;
+        tmp3 = closure_4;
+        tmp4 = closure_5;
+        if (closure_4 === closure_5) {
+          if (!landscape) {
+            tmp5 = closure_7;
+            num2 = 2;
+            num3 = (height - width * closure_7) / 2;
+            num4 = 0;
+          }
+          tmp9 = closure_8;
+          num6 = 1;
+          if (closure_8) {
+            num6 = 0;
+          }
+          size = {
+            flex: null,
+            backgroundColor: null,
+            paddingVertical: null,
+            paddingHorizontal: null,
+            width: null,
+            height: null,
+            maxHeight: "100%",
+            maxWidth: "100%",
+          };
+          size.flex = num6;
+          tmp10 = closure_9;
+          size.backgroundColor = closure_9;
+          size.paddingVertical = num3;
+          size.paddingHorizontal = num4;
+          str = "auto";
+          str2 = "auto";
+          if (tmp9) {
+            str2 = width;
+          }
+          size.width = str2;
+          if (tmp9) {
+            str = height - num;
+          }
+          size.height = str;
+          return size;
+        }
       }
       if (tmp2) {
         tmp6 = closure_4;
-        tmp7 = closure_5;
-        tmp2 = closure_4 === closure_5.PORTRAIT;
+        tmp7 = closure_6;
+        tmp2 = closure_4 === closure_6;
       }
       if (tmp2) {
         tmp2 = landscape;
       }
-      if (tmp3) {
-        tmp9 = closure_6;
+      num4 = 0;
+      num3 = 0;
+      if (tmp2) {
+        tmp8 = closure_7;
         num5 = 2;
-        num3 = (height - width * closure_6) / 2;
-        num2 = 0;
-      } else {
-        num2 = 0;
+        num4 = (width - height * closure_7) / 2;
         num3 = 0;
-        if (tmp2) {
-          tmp8 = closure_6;
-          num4 = 2;
-          num2 = (width - height * closure_6) / 2;
-          num3 = 0;
-        }
       }
-      tmp10 = closure_7;
-      num6 = 1;
-      if (closure_7) {
-        num6 = 0;
-      }
-      size = {
-        flex: num6,
-        backgroundColor: closure_8,
-        paddingVertical: num3,
-        paddingHorizontal: num2,
-        width: null,
-        height: null,
-        maxHeight: "100%",
-        maxWidth: "100%",
-      };
-      str = "auto";
-      str2 = "auto";
-      if (tmp10) {
-        str2 = width;
-      }
-      size.width = str2;
-      if (tmp10) {
-        str = height - num;
-      }
-      size.height = str;
-      return size;
+      return;
     }
   }
-  const items24 = [tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71];
+  const items24 = [tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72];
   VoicePanelAnimatedActivityCardTsx7.__closure = items24;
-  VoicePanelAnimatedActivityCardTsx7.__workletHash = 7847728562905;
+  VoicePanelAnimatedActivityCardTsx7.__workletHash = 10863249719336;
   VoicePanelAnimatedActivityCardTsx7.__initData = tmp62;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     VoicePanelAnimatedActivityCardTsx7,
   );
-  const tmp8Result17 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp8Result17 = require("../../../../../_runtime/metro/01660__.js");
   const items25 = [c6];
   const items26 = [controlsSpecs, first1, hideControls];
   const stateFromStores2 = require("initialize").useStateFromStores(items25, () =>
@@ -452,7 +457,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
     return null;
   } else {
     if (tmp21) {
-      const obj4 = { gesture: tmp74, children: null };
+      const obj4 = { gesture: tmp75, children: null };
       const obj5 = { layout, pointerEvents: null, style: null, children: null };
       let str = "none";
       if (first1) {
@@ -467,25 +472,25 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       }
       obj6.activityName = name;
       obj6.isActivityFocused = first1;
-      const obj7 = { channel: stateFromStores, layoutMode: tmp75 };
-      obj6.children = closure_14(tmp4(14416), obj7, tmp3[0]);
-      const items27 = [closure_14(tmp4(20289), obj6)];
-      let tmp79Result = null;
+      const obj7 = { channel: stateFromStores, layoutMode: tmp76 };
+      obj6.children = closure_14(tmp4(14426), obj7, tmp3[0]);
+      const items27 = [closure_14(tmp4(20309), obj6)];
+      let tmp80Result = null;
       if (stateFromStores2) {
-        tmp79Result = closure_14(tmp4(20290), {});
+        tmp80Result = closure_14(tmp4(20310), {});
       }
-      items27[1] = tmp79Result;
+      items27[1] = tmp80Result;
       obj5.children = items27;
-      obj4.children = closure_15(tmp4(1659).View, obj5);
-      let tmp79Result2 = closure_14(tmp8(7088).GestureDetector, obj4);
-      let tmp76 = closure_14;
-      const tmp4Result2 = tmp4(20289);
+      obj4.children = closure_15(tmp4(1660).View, obj5);
+      let tmp80Result2 = closure_14(tmp8(7094).GestureDetector, obj4);
+      let tmp77 = closure_14;
+      const tmp4Result2 = tmp4(20309);
     } else if (null == activityShelfItemData) {
       const obj8 = { activity: stateFromStores1, application: first };
-      tmp79Result2 = closure_14(tmp4(20291), obj8);
-      tmp76 = closure_14;
+      tmp80Result2 = closure_14(tmp4(20311), obj8);
+      tmp77 = closure_14;
     } else {
-      tmp76 = closure_14;
+      tmp77 = closure_14;
       const obj10 = { gesture: memo1, children: null };
       const obj11 = {
         context: memo,
@@ -495,33 +500,33 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
         itemDimensions: tmp2Result2[0],
         disableBadges: true,
       };
-      obj10.children = closure_14(tmp4(20295), obj11);
-      tmp79Result2 = closure_14(tmp8(7088).GestureDetector, obj10);
+      obj10.children = closure_14(tmp4(20315), obj11);
+      tmp80Result2 = closure_14(tmp8(7094).GestureDetector, obj10);
     }
-    const obj12 = { value: tmp4Result(tmp4(7758).ACTIVITY_TILE).analyticsLocations, children: tmp79Result2 };
-    return tmp76(tmp8(7731).AnalyticsLocationProvider, obj12);
+    const obj12 = { value: tmp4Result(tmp4(7764).ACTIVITY_TILE).analyticsLocations, children: tmp80Result2 };
+    return tmp77(tmp8(7737).AnalyticsLocationProvider, obj12);
   }
   const tmp8Result18 = require("initialize");
 }
-const VoicePanelConstants = fn(11761);
+const VoicePanelConstants = fn(11767);
 ({ IS_IOS: closure_8, VoicePanelModes: closure_9 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
 const ThemeTypes = fn(1071).ThemeTypes;
-let closure_12 = fn(2150).ACTIVITY_LOCKED_ASPECT_RATIO;
-const ActivityLayoutMode = fn(12351).ActivityLayoutMode;
+let closure_12 = fn(2151).ACTIVITY_LOCKED_ASPECT_RATIO;
+const ActivityLayoutMode = fn(12410).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { activityContainerBackground: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_16 = createStyles.createStyles(obj);
 let closure_17 = {
   code: "(function VoicePanelAnimatedActivityCardTsx1(){let[sharedVisible,mode]=this.__closure;return{visible:sharedVisible.get(),mode:mode.get()};})",
 };
 let closure_18 = {
-  code: "(function VoicePanelAnimatedActivityCardTsx2({visible:visible,mode:mode},prev){let[VoicePanelModes,scheduleOnRN,incrementActivityKey]=this.__closure;if(visible===1&&prev!=null&&prev.visible===0||mode!==VoicePanelModes.PIP&&(prev===null||prev===void 0?void 0:prev.mode)===VoicePanelModes.PIP){scheduleOnRN(incrementActivityKey);}})",
+  code: "(function VoicePanelAnimatedActivityCardTsx2({visible:visible,mode:mode},prev){let[workletVoicePanelModesPip,scheduleOnRN,incrementActivityKey]=this.__closure;if(visible===1&&prev!=null&&prev.visible===0||mode!==workletVoicePanelModesPip&&(prev===null||prev===void 0?void 0:prev.mode)===workletVoicePanelModesPip){scheduleOnRN(incrementActivityKey);}})",
 };
 let closure_19 = {
-  code: "(function VoicePanelAnimatedActivityCardTsx3(){let[activityParticipantId,focused,mode,VoicePanelModes]=this.__closure;var _focused$get;return activityParticipantId!=null&&((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===activityParticipantId&&mode.get()===VoicePanelModes.PANEL;})",
+  code: "(function VoicePanelAnimatedActivityCardTsx3(){let[activityParticipantId,focused,mode,workletVoicePanelModesPanel]=this.__closure;var _focused$get;return activityParticipantId!=null&&((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===activityParticipantId&&mode.get()===workletVoicePanelModesPanel;})",
 };
 let closure_20 = {
   code: "(function VoicePanelAnimatedActivityCardTsx4(isActivityFocused,wasActivityFocused){let[scheduleOnRN,setIsActivityFocused]=this.__closure;if(isActivityFocused!==wasActivityFocused){scheduleOnRN(setIsActivityFocused,isActivityFocused);}})",
@@ -533,10 +538,10 @@ let closure_22 = {
   code: "(function VoicePanelAnimatedActivityCardTsx6(windowDimensionsValue,prevWindowDimensionsValue){let[scheduleOnRN,handleTargetAspectRatioParams,gridOrientationLockState,hasJoined,updateNotJoinedActivityDimensions]=this.__closure;if(windowDimensionsValue.landscape!==(prevWindowDimensionsValue===null||prevWindowDimensionsValue===void 0?void 0:prevWindowDimensionsValue.landscape)){scheduleOnRN(handleTargetAspectRatioParams,windowDimensionsValue.landscape,gridOrientationLockState,hasJoined);}scheduleOnRN(updateNotJoinedActivityDimensions);})",
 };
 let closure_23 = {
-  code: "(function VoicePanelAnimatedActivityCardTsx7(){let[IS_IOS,animatedKeyboardHeight,windowDimensions,shouldLetterboxOrientationLock,focusedOrientationLockState,EmbeddedActivityOrientationLockState,ACTIVITY_LOCKED_ASPECT_RATIO,isActivityFocused,backgroundColor]=this.__closure;const keyboardHeight=IS_IOS?animatedKeyboardHeight.get():0;const isScreenLandscape=windowDimensions.get().landscape;const screenWidth=windowDimensions.get().width;const screenHeight=windowDimensions.get().height;const shouldLetterBox=shouldLetterboxOrientationLock&&focusedOrientationLockState===EmbeddedActivityOrientationLockState.LANDSCAPE&&!isScreenLandscape;const shouldPillarBox=shouldLetterboxOrientationLock&&focusedOrientationLockState===EmbeddedActivityOrientationLockState.PORTRAIT&&isScreenLandscape;let containerPaddingVertical=0;let containerPaddingHorizontal=0;if(shouldLetterBox){containerPaddingVertical=(screenHeight-screenWidth*ACTIVITY_LOCKED_ASPECT_RATIO)/2;}else if(shouldPillarBox){containerPaddingHorizontal=(screenWidth-screenHeight*ACTIVITY_LOCKED_ASPECT_RATIO)/2;}return{flex:isActivityFocused?0:1,backgroundColor:backgroundColor,paddingVertical:containerPaddingVertical,paddingHorizontal:containerPaddingHorizontal,width:isActivityFocused?screenWidth:'auto',height:isActivityFocused?screenHeight-keyboardHeight:'auto',maxHeight:'100%',maxWidth:'100%'};})",
+  code: "(function VoicePanelAnimatedActivityCardTsx7(){let[IS_IOS,animatedKeyboardHeight,windowDimensions,shouldLetterboxOrientationLock,focusedOrientationLockState,workletOrientationLockStateLandscape,workletOrientationLockStatePortrait,ACTIVITY_LOCKED_ASPECT_RATIO,isActivityFocused,backgroundColor]=this.__closure;const keyboardHeight=IS_IOS?animatedKeyboardHeight.get():0;const isScreenLandscape=windowDimensions.get().landscape;const screenWidth=windowDimensions.get().width;const screenHeight=windowDimensions.get().height;const shouldLetterBox=shouldLetterboxOrientationLock&&focusedOrientationLockState===workletOrientationLockStateLandscape&&!isScreenLandscape;const shouldPillarBox=shouldLetterboxOrientationLock&&focusedOrientationLockState===workletOrientationLockStatePortrait&&isScreenLandscape;let containerPaddingVertical=0;let containerPaddingHorizontal=0;if(shouldLetterBox){containerPaddingVertical=(screenHeight-screenWidth*ACTIVITY_LOCKED_ASPECT_RATIO)/2;}else if(shouldPillarBox){containerPaddingHorizontal=(screenWidth-screenHeight*ACTIVITY_LOCKED_ASPECT_RATIO)/2;}return{flex:isActivityFocused?0:1,backgroundColor:backgroundColor,paddingVertical:containerPaddingVertical,paddingHorizontal:containerPaddingHorizontal,width:isActivityFocused?screenWidth:'auto',height:isActivityFocused?screenHeight-keyboardHeight:'auto',maxHeight:'100%',maxWidth:'100%'};})",
 };
 let closure_24 = {
-  code: "(function VoicePanelAnimatedActivityCardTsx8(event,manager){let[controlsSpecs,VoicePanelControlsModes,scheduleOnRN,hideControls]=this.__closure;manager.fail();if(controlsSpecs.get().mode!==VoicePanelControlsModes.HIDDEN){scheduleOnRN(hideControls,{debounce:true});}})",
+  code: "(function VoicePanelAnimatedActivityCardTsx8(event,manager){let[controlsSpecs,workletVoicePanelControlsModesHidden,scheduleOnRN,hideControls]=this.__closure;manager.fail();if(controlsSpecs.get().mode!==workletVoicePanelControlsModesHidden){scheduleOnRN(hideControls,{debounce:true});}})",
 };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 let size = fn(2);

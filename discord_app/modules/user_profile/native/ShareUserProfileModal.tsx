@@ -14,11 +14,11 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9097).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9098).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9104).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_11 = createStyles.createStyles(obj2);
 let closure_12 = [];
@@ -45,7 +45,7 @@ export default function ShareUserProfileModal(userId) {
   const callback = height.useCallback(
     first(function* () {
       dependencyMap(true);
-      yield tmp2(15869).resolveUserProfileShareDestinations(first);
+      yield tmp2(15883).resolveUserProfileShareDestinations(first);
       if (1 === tmp5) {
         if (arg0 === 1) {
           c3 = 3;
@@ -56,29 +56,29 @@ export default function ShareUserProfileModal(userId) {
         } else {
           closure_128_0 = value;
           const mapped = closure_128_0.map((channelId) => channelId.channelId);
-          closure_128_1 = mapped.filter(tmp2(1257).isNotNullish);
-          const result = tmp2(15866).closeShareUserProfileModal();
+          closure_128_1 = mapped.filter(tmp2(1258).isNotNullish);
+          const result = tmp2(15880).closeShareUserProfileModal();
           if (1 === closure_128_1.length) {
             dependencyMap = 2;
             c3 = 1;
-            return { value: memo(9121).fetchMessages({ channelId: closure_128_1[0] }), done: false };
+            return { value: memo(9127).fetchMessages({ channelId: closure_128_1[0] }), done: false };
           } else {
-            memo(15869)(closure_128_0, closure_129_1);
+            memo(15883)(closure_128_0, closure_129_1);
             dependencyMap = 3;
             c3 = 1;
           }
-          tmp2(15866);
+          tmp2(15880);
         }
       } else if (2 === tmp5) {
         if (arg0 === 1) {
           c3 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          tmp2(5866).transitionToChannel(closure_128_1[0], {
+          tmp2(5871).transitionToChannel(closure_128_1[0], {
             navigationReplace: true,
             openTextInVoiceIfVoiceChannel: true,
           });
-          tmp2(5866);
+          tmp2(5871);
         }
       } else if (arg0 === 1) {
         c3 = 3;
@@ -93,23 +93,23 @@ export default function ShareUserProfileModal(userId) {
             const initialSelectedDestinations = count;
             const lazyResult = React.lazy(() => userId(paths[10])(paths[9], paths.paths));
             const obj2 = { title: null, content: null, failedDestinations: null, onRetry: null };
-            const intl = userId(1113).intl;
-            obj2.title = intl.string(userId(1113).t.dA1gbw);
-            const intl2 = userId(1113).intl;
-            obj2.content = intl2.formatToPlainString(userId(1113).t.thm88D, { count: count.length });
+            const intl = userId(1114).intl;
+            obj2.title = intl.string(userId(1114).t.dA1gbw);
+            const intl2 = userId(1114).intl;
+            obj2.content = intl2.formatToPlainString(userId(1114).t.thm88D, { count: count.length });
             obj2.failedDestinations = count;
             obj2.onRetry = function onRetry() {
-              return closure_2_0(15866).openShareUserProfileModal({ userId, initialSelectedDestinations });
+              return closure_2_0(15880).openShareUserProfileModal({ userId, initialSelectedDestinations });
             };
-            userId(5748).openAlert("share-user-profile-failed-alert-modal", closure_9(lazyResult, obj2));
+            userId(5753).openAlert("share-user-profile-failed-alert-modal", closure_9(lazyResult, obj2));
           })(closure_129_0, failedDestinations);
         } else {
           const obj11 = { text: null, icon: null };
-          let intl = tmp2(1113).intl;
-          obj11.text = intl.string(tmp2(1113).t.kwmYkt);
-          obj11.icon = memo(9156);
-          memo(6017).open("SHARE_USER_PROFILE_SUCCESS", obj11);
-          memo(6017);
+          let intl = tmp2(1114).intl;
+          obj11.text = intl.string(tmp2(1114).t.kwmYkt);
+          obj11.icon = memo(9162);
+          memo(6022).open("SHARE_USER_PROFILE_SUCCESS", obj11);
+          memo(6022);
         }
         c3 = 3;
       }
@@ -122,7 +122,7 @@ export default function ShareUserProfileModal(userId) {
     ClipboardUtils.copy(memo);
     ToastUtils.presentLinkCopied();
   }, items2);
-  height = memo(1500)({ ignoreKeyboard: true }).height;
+  height = memo(1501)({ ignoreKeyboard: true }).height;
   const items3 = [height];
   let obj = {
     style: height.useMemo(() => {
@@ -133,13 +133,13 @@ export default function ShareUserProfileModal(userId) {
   };
   let obj2 = { title: null, subtitleColor: "text-feedback-warning", subtitle: null, headerRight: null, onClose: null };
   const tmp3 = _slicedToArray(height.useState(false), 2);
-  let intl = userId(1113).intl;
-  obj2.title = intl.string(userId(1113).t["sFN1/M"]);
+  let intl = userId(1114).intl;
+  obj2.title = intl.string(userId(1114).t["sFN1/M"]);
   let formatToPlainStringResult;
   if (first.length >= MAX_DESTINATION_COUNT) {
-    let intl2 = tmp15(1113).intl;
+    let intl2 = tmp15(1114).intl;
     const obj3 = { count: MAX_DESTINATION_COUNT };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp15(1113).t["3Fbkir"], obj3);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp15(1114).t["3Fbkir"], obj3);
   }
   obj2.subtitle = formatToPlainStringResult;
   obj2.headerRight = function headerRight(arg0) {
@@ -151,12 +151,12 @@ export default function ShareUserProfileModal(userId) {
     obj.IconComponent = LinkIcon.LinkIcon;
     return React6(HeaderActionButton.HeaderActionButton, obj);
   };
-  obj2.onClose = userId(15866).closeShareUserProfileModal;
-  const items4 = [closure_9(memo(9159), obj2)];
+  obj2.onClose = userId(15880).closeShareUserProfileModal;
+  const items4 = [closure_9(memo(9165), obj2)];
   const obj4 = { style: tmp.container, children: null };
   const items5 = [
-    closure_9(memo(10692), { absolute: true }),
-    closure_9(memo(13954), {
+    closure_9(memo(10698), { absolute: true }),
+    closure_9(memo(13961), {
       disableGradient: true,
       disableStickySections: true,
       initialSelectedDestinations,
@@ -180,15 +180,15 @@ export default function ShareUserProfileModal(userId) {
   }
   obj6.onPress = tmp17;
   if (1 === first.length) {
-    const intl4 = tmp15(1113).intl;
-    let stringResult = intl4.string(tmp15(1113).t.TXNS7S);
+    const intl4 = tmp15(1114).intl;
+    let stringResult = intl4.string(tmp15(1114).t.TXNS7S);
   } else {
-    const intl3 = tmp15(1113).intl;
+    const intl3 = tmp15(1114).intl;
     const obj7 = { count: length };
-    stringResult = intl3.formatToPlainString(tmp15(1113).t.jWtYUm, obj7);
+    stringResult = intl3.formatToPlainString(tmp15(1114).t.jWtYUm, obj7);
   }
   obj6.text = stringResult;
-  items5[2] = closure_9(userId(13964).ModalFloatingAction, obj6);
+  items5[2] = closure_9(userId(13971).ModalFloatingAction, obj6);
   obj4.children = items5;
   items4[1] = closure_10(View, obj4);
   obj.children = items4;

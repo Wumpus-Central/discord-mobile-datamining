@@ -8,15 +8,15 @@ import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingSt
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 
 require = fn;
-const VoicePanelConstants = fn(11761);
+const VoicePanelConstants = fn(11767);
 const SECONDARY_PIP_TOP_MARGIN = VoicePanelConstants.SECONDARY_PIP_TOP_MARGIN;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-const VoicePanelPIPConstants = fn(20174);
+const VoicePanelPIPConstants = fn(20194);
 ({ VoicePanelPIPModes: metroImportDefault, PIPReferenceDimensions } = VoicePanelPIPConstants);
 const SquarePIPReferenceDimensions = VoicePanelPIPConstants.SquarePIPReferenceDimensions;
 const SquareActivityPIPReferenceDimensions = VoicePanelPIPConstants.SquareActivityPIPReferenceDimensions;
-const ParticipantTypes = fn(5510).ParticipantTypes;
-const MorphablePanelConstants = fn(11762);
+const ParticipantTypes = fn(5513).ParticipantTypes;
+const MorphablePanelConstants = fn(11768);
 ({ MIN_PIP_TOSS_VELOCITY, PIP_WINDOW_OFFSET } = MorphablePanelConstants);
 let set = new Set();
 let items = [
@@ -261,27 +261,30 @@ calculatePIPPositionFromVelocity.__workletHash = 7286102854830;
 calculatePIPPositionFromVelocity.__initData = tmp20;
 const items13 = [
   {
-    code: "(function getVoicePanelPIPBorderRadius_VoicePanelPIPUtilsTsx8(width,height,isDockEnabled){let[lg,SquareActivityPIPReferenceDimensions,xl]=this.__closure;if(isDockEnabled){return lg;}if(width<=SquareActivityPIPReferenceDimensions.width&&height<=SquareActivityPIPReferenceDimensions.height){return lg;}return xl;})",
+    code: "(function getVoicePanelPIPBorderRadius_VoicePanelPIPUtilsTsx8(width,height,isDockEnabled){let[lg,SQUARE_ACTIVITY_PIP_REFERENCE_WIDTH,SQUARE_ACTIVITY_PIP_REFERENCE_HEIGHT,xl]=this.__closure;if(isDockEnabled){return lg;}if(width<=SQUARE_ACTIVITY_PIP_REFERENCE_WIDTH&&height<=SQUARE_ACTIVITY_PIP_REFERENCE_HEIGHT){return lg;}return xl;})",
   },
   nativeDefault.radii.lg,
-  SquareActivityPIPReferenceDimensions,
-  nativeDefault.radii.xl,
+  ,
+  ,
 ];
+({ width: arr14[2], height: arr14[3] } = SquareActivityPIPReferenceDimensions);
+items13[4] = nativeDefault.radii.xl;
 let closure_135_0;
 let closure_135_1;
 let closure_135_2;
-[tmp24, tmp25, tmp26, tmp27] = items13;
+let closure_135_3;
+[tmp24, tmp25, tmp26, tmp27, tmp28] = items13;
 function getVoicePanelPIPBorderRadius(width, height, isDockEnabled) {
   if (isDockEnabled) {
-    let tmp4 = require;
+    let tmp5 = require;
   } else {
-    tmp4 = ChannelRTCStore;
+    tmp5 = ApplicationStreamingStore;
   }
-  return tmp4;
+  return tmp5;
 }
-const items14 = [tmp25, tmp26, tmp27];
+const items14 = [tmp25, tmp26, tmp27, tmp28];
 getVoicePanelPIPBorderRadius.__closure = items14;
-getVoicePanelPIPBorderRadius.__workletHash = 6766928057092;
+getVoicePanelPIPBorderRadius.__workletHash = 14453884660508;
 getVoicePanelPIPBorderRadius.__initData = tmp24;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/pip/VoicePanelPIPUtils.tsx");

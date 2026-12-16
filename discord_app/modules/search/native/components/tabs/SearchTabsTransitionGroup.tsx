@@ -1,5 +1,5 @@
 // discord_app/modules/search/native/components/tabs/SearchTabsTransitionGroup.tsx
-import _modDef1659 from "../../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../../_runtime/metro/01660__.js";
 import native from "../../../../../../discord_common/js/packages/design/native.tsx";
 import Tabs_Tabs from "../../../../../design/components/Tabs/native/Tabs.native.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -18,8 +18,8 @@ function AnimatedTabs(cleanUp) {
   if (transitionState === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("../../../../../../_runtime/metro/01659__.js").useSharedValue(num);
-  let obj = require("../../../../../../_runtime/metro/01659__.js");
+  const sharedValue = require("../../../../../../_runtime/metro/01660__.js").useSharedValue(num);
+  let obj = require("../../../../../../_runtime/metro/01660__.js");
   items = [
     c7,
     require("spring/spring").withSpring,
@@ -27,8 +27,8 @@ function AnimatedTabs(cleanUp) {
     require("springPresets").springStandard,
     c6,
     transitionState,
-    require("native").TransitionStates,
-    require("../../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("native").TransitionStates.YEETED,
+    require("../../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     cleanUp.cleanUp,
   ];
   _require = undefined;
@@ -64,7 +64,7 @@ function AnimatedTabs(cleanUp) {
           if (cleanUp) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -80,7 +80,7 @@ function AnimatedTabs(cleanUp) {
       items1[2] = tmp7;
       items1[3] = tmp8;
       SearchTabsTransitionGroupTsx1.__closure = items1;
-      SearchTabsTransitionGroupTsx1.__workletHash = 537193228402;
+      SearchTabsTransitionGroupTsx1.__workletHash = 7047759090576;
       SearchTabsTransitionGroupTsx1.__initData = tmp4;
       obj1.opacity = tmp(value, tmp3, "respect-motion-settings", SearchTabsTransitionGroupTsx1);
       str = "absolute";
@@ -93,10 +93,10 @@ function AnimatedTabs(cleanUp) {
   }
   let items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
   SearchTabsTransitionGroupTsx2.__closure = items1;
-  SearchTabsTransitionGroupTsx2.__workletHash = 1226548959062;
+  SearchTabsTransitionGroupTsx2.__workletHash = 9536393874898;
   SearchTabsTransitionGroupTsx2.__initData = tmp4;
   const items2 = [sharedValue, transitionState];
-  const animatedStyle = require("../../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     SearchTabsTransitionGroupTsx2,
   );
   const effect = noop.useEffect(() => {
@@ -106,7 +106,8 @@ function AnimatedTabs(cleanUp) {
     }
     const result = _undefined2.set(num);
   }, items2);
-  const tmpResult = require("../../../../../../_runtime/metro/01659__.js");
+  const obj3 = noop;
+  const tmpResult = require("../../../../../../_runtime/metro/01660__.js");
   const setting = require("UserSettings").SearchResultExactCountEnabled.useSetting();
   closure_129_0 = setting;
   const items3 = [setting];
@@ -120,50 +121,53 @@ function AnimatedTabs(cleanUp) {
     }
     combined = "(" + Tabs_Tabs.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = noop.useContext(tmp(13522).SwipeForMemberListContext);
-  const items4 = [closure_8, context];
+  const context = noop.useContext(tmp(13531).SwipeForMemberListContext);
+  let disallowGesture;
+  if (context != null) {
+    disallowGesture = context.disallowGesture;
+  }
+  const items4 = [closure_8, disallowGesture];
   _require = undefined;
   [tmp19, tmp20] = items4;
   class SearchTabsTransitionGroupTsx3 {
     constructor() {
+      obj = closure_0;
       if (closure_0 != null) {
-        disallowGesture = closure_0.disallowGesture;
         flag = false;
-        result = disallowGesture.set(false);
+        result = obj.set(false);
       }
       return;
     }
   }
   const items5 = [tmp20];
   SearchTabsTransitionGroupTsx3.__closure = items5;
-  SearchTabsTransitionGroupTsx3.__workletHash = 14662172823401;
+  SearchTabsTransitionGroupTsx3.__workletHash = 2524743680967;
   SearchTabsTransitionGroupTsx3.__initData = tmp19;
-  const items6 = [context];
-  const callback1 = noop.useCallback(SearchTabsTransitionGroupTsx3, items6);
+  const items6 = [disallowGesture];
+  const callback1 = obj3.useCallback(SearchTabsTransitionGroupTsx3, items6);
   const SearchResultExactCountEnabled = require("UserSettings").SearchResultExactCountEnabled;
-  const items7 = [closure_9, state];
+  const items7 = [closure_9, state.scrollOffset];
   _require = undefined;
   [tmp22, tmp23] = items7;
   class SearchTabsTransitionGroupTsx4 {
     constructor() {
-      scrollOffset = closure_0.scrollOffset;
-      return scrollOffset.get() > 0;
+      return closure_0.get() > 0;
     }
   }
   const items8 = [tmp23];
   SearchTabsTransitionGroupTsx4.__closure = items8;
-  SearchTabsTransitionGroupTsx4.__workletHash = 470062012350;
+  SearchTabsTransitionGroupTsx4.__workletHash = 7977395265232;
   SearchTabsTransitionGroupTsx4.__initData = tmp22;
-  const items9 = [closure_10, context];
+  const items9 = [closure_10, disallowGesture];
   _require = undefined;
   [tmp24, tmp25] = items9;
   class SearchTabsTransitionGroupTsx5 {
     constructor(arg0, arg1) {
       if (cleanUp !== arg1) {
+        obj = closure_0;
         tmp = null;
         if (closure_0 != null) {
-          disallowGesture = closure_0.disallowGesture;
-          result = disallowGesture.set(cleanUp);
+          result = obj.set(cleanUp);
         }
       }
       return;
@@ -171,45 +175,45 @@ function AnimatedTabs(cleanUp) {
   }
   const items10 = [tmp25];
   SearchTabsTransitionGroupTsx5.__closure = items10;
-  SearchTabsTransitionGroupTsx5.__workletHash = 15943463641590;
+  SearchTabsTransitionGroupTsx5.__workletHash = 11363431494552;
   SearchTabsTransitionGroupTsx5.__initData = tmp24;
-  const animatedReaction = require("../../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     SearchTabsTransitionGroupTsx4,
     SearchTabsTransitionGroupTsx5,
   );
   let obj2 = { style: animatedStyle, children: null };
-  const obj3 = { state, grow: false, formatCount: callback, simultaneousHandlers: null, onEndDrag: null };
+  const obj4 = { state, grow: false, formatCount: callback, simultaneousHandlers: null, onEndDrag: null };
   gesture = undefined;
   if (context != null) {
     gesture = context.gesture;
   }
-  obj3.simultaneousHandlers = gesture;
+  obj4.simultaneousHandlers = gesture;
   let tmp29;
   if (null != context) {
     tmp29 = callback1;
   }
-  obj3.onEndDrag = tmp29;
-  obj2.children = jsx(require("Tabs/Tabs").Tabs, obj3);
-  return jsx(_modDef1659.View, obj2);
+  obj4.onEndDrag = tmp29;
+  obj2.children = jsx(require("Tabs/Tabs").Tabs, obj4);
+  return jsx(_modDef1660.View, obj2);
 }
 function renderItem(key, state, transitionState, cleanUp) {
   return <AnimatedTabs key={key} state={state} transitionState={transitionState} cleanUp={cleanUp} />;
 }
 let jsx = fn(21).jsx;
 let closure_6 = {
-  code: "(function SearchTabsTransitionGroupTsx1(finished){let[transitionState,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})",
+  code: "(function SearchTabsTransitionGroupTsx1(finished){let[transitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&transitionState===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})",
 };
 let closure_7 = {
-  code: "(function SearchTabsTransitionGroupTsx2(){let[withSpring,opacity,springStandard,_worklet_537193228402_init_data,transitionState,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchTabsTransitionGroupTsx1Factory([_worklet_537193228402_init_data,transitionState,TransitionStates,scheduleOnRN,cleanUp]){const SearchTabsTransitionGroupTsx1=function(finished){if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};SearchTabsTransitionGroupTsx1.__closure=[transitionState,TransitionStates,scheduleOnRN,cleanUp];SearchTabsTransitionGroupTsx1.__workletHash=537193228402;SearchTabsTransitionGroupTsx1.__initData=_worklet_537193228402_init_data;return SearchTabsTransitionGroupTsx1;}([_worklet_537193228402_init_data,transitionState,TransitionStates,scheduleOnRN,cleanUp])),position:opacity.get()===1?'relative':'absolute'};})",
+  code: "(function SearchTabsTransitionGroupTsx2(){let[withSpring,opacity,springStandard,_worklet_7047759090576_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchTabsTransitionGroupTsx1Factory([_worklet_7047759090576_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const SearchTabsTransitionGroupTsx1=function(finished){if(finished&&transitionState===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};SearchTabsTransitionGroupTsx1.__closure=[transitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];SearchTabsTransitionGroupTsx1.__workletHash=7047759090576;SearchTabsTransitionGroupTsx1.__initData=_worklet_7047759090576_init_data;return SearchTabsTransitionGroupTsx1;}([_worklet_7047759090576_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp])),position:opacity.get()===1?'relative':'absolute'};})",
 };
 let closure_8 = {
-  code: "(function SearchTabsTransitionGroupTsx3(){let[swipeForMemberListContext]=this.__closure;var _swipeForMemberListCo;(_swipeForMemberListCo=swipeForMemberListContext)===null||_swipeForMemberListCo===void 0||_swipeForMemberListCo.disallowGesture.set(false);})",
+  code: "(function SearchTabsTransitionGroupTsx3(){let[workletSwipeForMemberListContextDisallowGesture]=this.__closure;var _workletSwipeForMembe;(_workletSwipeForMembe=workletSwipeForMemberListContextDisallowGesture)===null||_workletSwipeForMembe===void 0||_workletSwipeForMembe.set(false);})",
 };
 let closure_9 = {
-  code: "(function SearchTabsTransitionGroupTsx4(){let[state]=this.__closure;return state.scrollOffset.get()>0;})",
+  code: "(function SearchTabsTransitionGroupTsx4(){let[workletStateScrollOffset]=this.__closure;return workletStateScrollOffset.get()>0;})",
 };
 let closure_10 = {
-  code: "(function SearchTabsTransitionGroupTsx5(isOffsetFromStart,prevIsOffsetFromStart){let[swipeForMemberListContext]=this.__closure;if(isOffsetFromStart!==prevIsOffsetFromStart){var _swipeForMemberListCo;(_swipeForMemberListCo=swipeForMemberListContext)===null||_swipeForMemberListCo===void 0||_swipeForMemberListCo.disallowGesture.set(isOffsetFromStart);}})",
+  code: "(function SearchTabsTransitionGroupTsx5(isOffsetFromStart,prevIsOffsetFromStart){let[workletSwipeForMemberListContextDisallowGesture]=this.__closure;if(isOffsetFromStart!==prevIsOffsetFromStart){var _workletSwipeForMembe;(_workletSwipeForMembe=workletSwipeForMemberListContextDisallowGesture)===null||_workletSwipeForMembe===void 0||_workletSwipeForMembe.set(isOffsetFromStart);}})",
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/SearchTabsTransitionGroup.tsx");

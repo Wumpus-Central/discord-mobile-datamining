@@ -2,7 +2,7 @@
 import initializeDefault from "../flux/index.tsx";
 import Storage2 from "../storage/Storage.tsx";
 import ApexTypes from "ApexTypes.tsx";
-import MurmurHashV3Default from "../../../../_runtime/01253_MurmurHashV3.js";
+import MurmurHashV3Default from "../../../../_runtime/01254_MurmurHashV3.js";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
@@ -51,9 +51,9 @@ if (typeof window !== "undefined") {
   tmp3 = tmp4;
 }
 if (!tmp3) {
-  fn(1250);
+  fn(1251);
 }
-let items = [fn(1251).UnitType.User, fn(1251).UnitType.Installation];
+let items = [fn(1252).UnitType.User, fn(1252).UnitType.Installation];
 let closure_10 = {};
 let clientOverrides = {};
 const dependencyMap2 = {};
@@ -772,8 +772,7 @@ prototype["handleFetchSuccess"] = function handleFetchSuccess(arg0, apexExperime
   closure_1 = id;
   const self = this;
   if (null != id) {
-    const fetchOwners = self.fetchOwners;
-    if (fetchOwners.get(arg0) !== id.id) {
+    if (!self.isCurrentFetch(arg0, id)) {
       return false;
     }
   }
@@ -822,15 +821,18 @@ prototype["handleFetchSuccess"] = function handleFetchSuccess(arg0, apexExperime
 prototype["handleFetchFailure"] = function handleFetchFailure(arg0, id) {
   const self = this;
   if (null != id) {
-    const fetchOwners = self.fetchOwners;
-    if (fetchOwners.get(arg0) !== id.id) {
+    if (!self.isCurrentFetch(arg0, id)) {
       return false;
     }
   }
-  const fetchOwners2 = self.fetchOwners;
-  fetchOwners2.delete(arg0);
+  const fetchOwners = self.fetchOwners;
+  fetchOwners.delete(arg0);
   set.delete(arg0);
   set1.add(arg0);
+};
+prototype["isCurrentFetch"] = function isCurrentFetch(arg0, id) {
+  const fetchOwners = this.fetchOwners;
+  return fetchOwners.get(arg0) === id.id;
 };
 prototype["isFetching"] = function isFetching(arg0) {
   return set.has(arg0);

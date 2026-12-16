@@ -3,7 +3,7 @@ import LoggerDefault from "../modules/debug/Logger.tsx";
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import Storage6 from "../../discord_common/js/packages/storage/Storage.tsx";
 import TokenManagerAll from "../../discord_common/js/shared/lib/TokenManager.tsx";
-import router_utils from "../modules/routing/router_utils.tsx";
+import TrackingConsentUtilsDefault from "../modules/tracking/TrackingConsentUtils.tsx";
 import SentryUtilsDefault from "../utils/SentryUtils.native.tsx";
 import FingerprintUtils from "../../discord_common/js/packages/fingerprint-utils/FingerprintUtils.tsx";
 import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
@@ -12,9 +12,7 @@ import APIErrorDefault from "../errors/APIError.tsx";
 import getAuthenticationErrorsFromAPIError from "../modules/auth/getAuthenticationErrorsFromAPIError.tsx";
 import AuthenticationUtils from "../utils/AuthenticationUtils.tsx";
 import isStaffFromRawUserDefault from "../modules/user/isStaffFromRawUser.tsx";
-import fetchExperiments from "../modules/experiments/fetchExperiments.tsx";
-import awaitExperiments from "../modules/app_startup/awaitExperiments.tsx";
-import TrackingConsentUtilsDefault from "../modules/tracking/TrackingConsentUtils.tsx";
+import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import BrowserHandoffStore from "BrowserHandoffStore.native.tsx";
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore.tsx";
 import Dispatcher from "../Dispatcher.tsx";
@@ -25,114 +23,257 @@ function fetchFingerprint(arg0) {
   if (arg0 === undefined) {
     flag = true;
   }
-  const Storage = Storage6.Storage;
+  const Storage = require("Storage").Storage;
   _null = Storage.get(fingerprint);
-  const Storage2 = Storage6.Storage;
+  let flag2 = {}.migrateLegacy;
+  if (flag2 === undefined) {
+    flag2 = true;
+  }
+  const Storage2 = tmp(tmp2[8]).Storage;
   value = Storage2.get(analytics_installation);
   if (null == value) {
-    const Storage3 = Storage6.Storage;
+    const Storage3 = tmp(tmp2[8]).Storage;
     const value2 = Storage3.get("analytics_installation");
     let tmp4 = null;
     if (null != value2) {
       tmp4 = null;
       if (value2.length > 0) {
-        const Storage4 = Storage6.Storage;
-        const result = Storage4.set(analytics_installation, value2);
         tmp4 = value2;
+        if (flag2) {
+          const Storage4 = tmp(tmp2[8]).Storage;
+          const result = Storage4.set(analytics_installation, value2);
+          tmp4 = value2;
+        }
       }
     }
     value = tmp4;
   }
   installation = value;
-  if (null != closure_34) {
-    return closure_34;
+  if (null != resolved) {
+    return resolved;
   } else {
     if (null != _null) {
       let token = _null;
     } else {
-      token = TokenManagerAll.getToken();
+      token = require("TokenManager").getToken();
+      const obj = require("TokenManager");
     }
     if (tmpResult.isValidFingerprintRoute()) {
       if (flag) {
         if (!BrowserHandoffStore.isHandoffAvailable()) {
+          _require = true;
+          _fetchAndDispatch = async function _fetchAndDispatch() {
+            if (c4 === 2) {
+              c4 = 3;
+              throw new TypeError("Generator functions may not be called on executing generators");
+            } else if (tmp6 === 3) {
+              if (arg0 === 1) {
+                throw value;
+              } else if (arg0 === 2) {
+                const obj2 = { value, done: true };
+                return obj2;
+              } else {
+                return { value: "IconComponent", done: "IconComponent" };
+              }
+            } else {
+              try {
+                c4 = 2;
+                if (0 === dependencyMap) {
+                  if (arg0 === 1) {
+                    c4 = 3;
+                    throw value;
+                  } else if (arg0 === 2) {
+                    c4 = 3;
+                    const obj3 = { value, done: true };
+                    return obj3;
+                  } else {
+                    withGuildExperiments = tmp7;
+                    closure_128_0 = undefined;
+                    let body;
+                    fingerprint = undefined;
+                    let assignments;
+                    let guild_experiments;
+                    installation = undefined;
+                    c2 = 1;
+                    const obj4 = { withGuildExperiments, headers, context: null };
+                    const obj6 = { location: null };
+                    const obj16 = withGuildExperiments(16252);
+                    obj6.location = withGuildExperiments(1100).getFingerprintLocation();
+                    obj4.context = obj6;
+                    dependencyMap = 2;
+                    c4 = 1;
+                    const obj8 = { value: obj16.fetchExperiments(obj4), done: false };
+                    return obj8;
+                  }
+                } else if (1 === tmp7) {
+                  c2 = 0;
+                  c35 = null;
+                  tmp3(572).dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
+                  c4 = 3;
+                  const obj10 = { value: undefined, done: true };
+                  return obj10;
+                } else if (arg0 === 1) {
+                  c4 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c2 = 0;
+                  c4 = 3;
+                  const obj12 = { value, done: true };
+                  return obj12;
+                } else {
+                  closure_128_0 = value;
+                  c2 = 0;
+                  body = closure_128_0.body;
+                  fingerprint = body.fingerprint;
+                  assignments = body.assignments;
+                  guild_experiments = body.guild_experiments;
+                  installation = body.installation;
+                  let tmp55 = typeof installation === "string";
+                  if (typeof installation === "string") {
+                    tmp55 = installation.length > 0;
+                  }
+                  if (!tmp55) {
+                    if (fingerprint) {
+                      const obj13 = { type: "FINGERPRINT", fingerprint };
+                      tmp3(572).dispatch(obj13);
+                      const obj5 = tmp3(572);
+                    }
+                    const obj14 = {
+                      type: "EXPERIMENTS_FETCH_SUCCESS",
+                      fingerprint,
+                      experiments: assignments,
+                      guildExperiments: guild_experiments,
+                    };
+                    tmp3(572).dispatch(obj14);
+                    c35 = null;
+                    const obj7 = tmp3(572);
+                    withGuildExperiments(16253).onExperimentsLoaded();
+                    c4 = 3;
+                    return { value: "IconComponent", done: "IconComponent" };
+                  } else {
+                    let obj15 = { type: "INSTALLATION_ID", installation };
+                    if (null != closure_129_2) {
+                      const obj17 = { previousInstallation: closure_129_2 };
+                      let obj18 = obj17;
+                    } else {
+                      obj18 = {};
+                    }
+                    const merged = Object.assign(obj18);
+                    obj15 = tmp3(572).dispatch(obj15);
+                    obj = tmp3(572);
+                  }
+                }
+              } catch (tmp41) {
+                if (tmp4 === c2) {
+                  c4 = tmp2;
+                  throw tmp41;
+                } else {
+                  dependencyMap = tmp;
+                }
+              }
+            }
+          };
           const obj2 = {};
-          const superPropertiesBase64 = AnalyticsUtilsDefault.getSuperPropertiesBase64();
+          const superPropertiesBase64 = obj2(tmp2[11]).getSuperPropertiesBase64();
           if (null != superPropertiesBase64) {
             obj2["X-Super-Properties"] = superPropertiesBase64;
           }
           if (null != _null) {
             obj2["X-Fingerprint"] = _null;
           }
-          if (null != installation) {
-            obj2["X-Installation-ID"] = installation;
+          const obj4 = obj2(tmp2[11]);
+          let tmp13 = null;
+          if (tmp9Result.canUseInstallationId()) {
+            tmp13 = installation;
           }
-          const obj3 = { withGuildExperiments: true, headers: obj2, context: null };
-          const obj5 = { location: null };
-          const tmpResult3 = fetchExperiments;
-          obj5.location = router_utils.getFingerprintLocation();
-          obj3.context = obj5;
-          const experiments = tmpResult3.fetchExperiments(obj3);
-          let nextPromise = experiments.then(
-            (body) => {
-              body = body.body;
-              ({ fingerprint, installation } = body);
-              let tmp = null != installation;
-              ({ assignments, guild_experiments } = body);
-              if (tmp) {
-                tmp = installation.length > 0;
-              }
-              if (tmp) {
-                const obj2 = { type: "INSTALLATION_ID", installation };
-                Dispatcher.dispatch(obj2);
-              }
-              if (fingerprint) {
-                const obj4 = { type: "FINGERPRINT", fingerprint };
-                Dispatcher.dispatch(obj4);
-              }
-              Dispatcher.dispatch({
-                type: "EXPERIMENTS_FETCH_SUCCESS",
-                fingerprint,
-                experiments: assignments,
-                guildExperiments: guild_experiments,
-              });
-              c34 = null;
-              awaitExperiments.onExperimentsLoaded();
-            },
-            () => {
-              c34 = null;
-              Dispatcher.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
-            },
-          );
-          closure_34 = nextPromise;
-          const tmpResult4 = router_utils;
+          importAll = tmp13;
+          if (null != tmp13) {
+            obj2["X-Installation-ID"] = tmp13;
+          }
+          resolved = (function fetchAndDispatch() {
+            const self = this;
+            const apply = closure_3.apply;
+            if (typeof apply === "unknown") {
+              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+            } else {
+              applyArgumentsResult = apply(self, arguments);
+            }
+            return applyArgumentsResult;
+          })();
+          tmp9Result = obj2(tmp2[9]);
         }
-        return nextPromise;
+        return resolved;
       }
     }
-    nextPromise = Promise.resolve();
-    tmpResult = router_utils;
+    resolved = Promise.resolve();
+    tmpResult = tmp(tmp2[10]);
   }
 }
+let closure_42 = async function _fetchInitialInstallationExperiments() {
+  c4 = 0;
+  c5 = 0;
+  c3 = 0;
+  return (async (arg0) => {
+    closure_2 = tmp3;
+    await value;
+    if (1 === tmp7) {
+      c3 = 0;
+      closure_130_0(closure_130_3[16])(closure_130_3[15], closure_130_3.paths);
+      c4 = 2;
+      c5 = 1;
+    } else if (2 === tmp7) {
+      if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        return { value, done: true };
+      } else {
+        closure_129_0 = value.fetchInstallationExperiments;
+        c4 = 4;
+        c5 = 1;
+        return { value: closure_129_0(null), done: false };
+      }
+    } else if (3 === tmp7) {
+      if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 !== 2) {
+        c3 = 0;
+      }
+    } else if (arg0 === 1) {
+      c5 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c5 = 3;
+      return { value, done: true };
+    } else {
+      c5 = 3;
+      return { value: "IconComponent", done: "IconComponent" };
+    }
+    return value;
+  })();
+};
 function handleLogout(isSwitchingAccount) {
   const Storage = Storage6.Storage;
   const tmp2 = null != TokenManagerAll.getToken();
-  closure_14.verbose("handleLogout called.", {
+  closure_15.verbose("handleLogout called.", {
     tokenManagerHasToken: null != TokenManagerAll.getToken(),
-    storageHasToken: null != Storage.get(application_id),
+    storageHasToken: null != Storage.get(state),
   });
   const obj2 = {
     tokenManagerHasToken: null != TokenManagerAll.getToken(),
-    storageHasToken: null != Storage.get(application_id),
+    storageHasToken: null != Storage.get(state),
   };
   const Storage2 = Storage6.Storage;
   const tmp5 = null != TokenManagerAll.getToken();
-  closure_14.verbose("removeAuthToken called.", {
+  closure_15.verbose("removeAuthToken called.", {
     tokenManagerHasToken: null != TokenManagerAll.getToken(),
-    storageHasToken: null != Storage2.get(application_id),
+    storageHasToken: null != Storage2.get(state),
   });
   const obj4 = {
     tokenManagerHasToken: null != TokenManagerAll.getToken(),
-    storageHasToken: null != Storage2.get(application_id),
+    storageHasToken: null != Storage2.get(state),
   };
   TokenManagerAll.removeAnalyticsToken();
   let flag;
@@ -144,14 +285,14 @@ function handleLogout(isSwitchingAccount) {
   }
   if (!flag) {
     if (removeTokenResult) {
-      closure_23 = c22;
-      c22 = null;
+      closure_24 = c23;
+      c23 = null;
       const Storage3 = Storage6.Storage;
       Storage3.remove(fingerprint);
     }
     fetchFingerprint();
     const Storage4 = Storage6.Storage;
-    Storage4.remove(closure_13);
+    Storage4.remove(closure_14);
   }
   const PersistedStore = initializeDefault.PersistedStore;
   const obj7 = {
@@ -197,30 +338,30 @@ function handleLogout(isSwitchingAccount) {
     isSwitchingAccount1 = isSwitchingAccount.isSwitchingAccount;
   }
   LOGGING_IN = isSwitchingAccount1 ? LoginStates.LOGGING_IN : LoginStates.NONE;
-  c29 = "";
-  c31 = null;
-  c30 = false;
-  c37 = false;
-  closure_38 = false;
+  c30 = "";
+  c32 = null;
+  c31 = false;
+  c38 = false;
+  closure_39 = false;
   items = [];
-  if (c32) {
+  if (c33) {
     items.push({ type: "totp" });
   }
-  if (c33) {
+  if (c34) {
     items.push({ type: "backup" });
   }
-  if (c30) {
+  if (c31) {
     items.push({ type: "sms" });
   }
   const tmp16Result = SentryUtilsDefault;
 }
 const Constants = fn(1071);
-({ AnalyticEvents: closure_8, LoginStates } = Constants);
-({ Platforms: closure_10, Routes: closure_11, TOKEN_KEY: closure_12 } = Constants);
+({ AnalyticEvents: closure_9, LoginStates } = Constants);
+({ Platforms: closure_11, Routes: closure_12, TOKEN_KEY: map1 } = Constants);
 const AgeGateConstants = fn(1096);
 ({ EXISTING_USER_AGE_GATE_MODAL_KEY, NEW_USER_AGE_GATE_MODAL_KEY } = AgeGateConstants);
-let closure_13 = fn(1097).COLLECTIBLES_SEQUENCED_OFFER_REVEAL_STORAGE_KEY;
-let closure_14 = new LoggerDefault("AuthenticationStore");
+let closure_14 = fn(1097).COLLECTIBLES_SEQUENCED_OFFER_REVEAL_STORAGE_KEY;
+let closure_15 = new LoggerDefault("AuthenticationStore");
 let fingerprint = "fingerprint";
 const analytics_installation = "analytics_installation";
 const user_id_cache = "user_id_cache";
@@ -228,23 +369,23 @@ let id = null;
 let sessionId = null;
 let authSessionIdHash = null;
 const staticAuthSessionId = null;
-let c22 = null;
-let closure_23 = null;
+let c23 = null;
+let closure_24 = null;
 let installation = null;
 let analyticsToken = null;
 let LOGGING_IN = LoginStates.NONE;
-let c27 = false;
+let c28 = false;
 let authenticator_types = [];
-let c29 = "";
-let c30 = false;
-let c31 = null;
-let c32 = false;
+let c30 = "";
+let c31 = false;
+let c32 = null;
 let c33 = false;
-let closure_34 = null;
+let c34 = false;
 let c35 = null;
-let c36 = false;
+let c36 = null;
 let c37 = false;
-let closure_38 = false;
+let c38 = false;
+let closure_39 = false;
 let items = [];
 let Store = initializeDefault.Store;
 class AuthenticationStore extends Store {}
@@ -252,6 +393,10 @@ const prototype = AuthenticationStore.prototype;
 prototype["initialize"] = function initialize() {
   const Storage = Storage6.Storage;
   id = Storage.get(user_id_cache);
+  let flag = {}.migrateLegacy;
+  if (flag === undefined) {
+    flag = true;
+  }
   const Storage2 = Storage6.Storage;
   value = Storage2.get(analytics_installation);
   if (null == value) {
@@ -261,9 +406,12 @@ prototype["initialize"] = function initialize() {
     if (null != value2) {
       tmp4 = null;
       if (value2.length > 0) {
-        const Storage4 = Storage6.Storage;
-        const result = Storage4.set(analytics_installation, value2);
         tmp4 = value2;
+        if (flag) {
+          const Storage4 = Storage6.Storage;
+          const result = Storage4.set(analytics_installation, value2);
+          tmp4 = value2;
+        }
       }
     }
     value = tmp4;
@@ -275,14 +423,17 @@ prototype["initialize"] = function initialize() {
       tmp7 = 0 === installation.length;
     }
     if (tmp7) {
-      function fireApex() {
-        require("asyncRequireImpl")(paths[20], paths.paths).then((fetchInstallationExperiments) =>
-          fetchInstallationExperiments.fetchInstallationExperiments(null),
-        );
-      }
-      promise.then(fireApex, fireApex);
+      (function fetchInitialInstallationExperiments(arg0) {
+        const self = this;
+        const apply = closure_1_42.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      })(tmp10);
     }
-    promise = fetchFingerprint();
   }
   this.addChangeListener(() => require("ClientStateStoreStorage").setClientState(id));
   obj = TokenManagerAll;
@@ -309,7 +460,7 @@ prototype["isAuthenticated"] = function isAuthenticated() {
   return AuthenticationUtils.isAuthenticated();
 };
 prototype["getFingerprint"] = function getFingerprint() {
-  return c22;
+  return c23;
 };
 prototype["getInstallationForTracking"] = function getInstallationForTracking() {
   let tmp = null;
@@ -325,7 +476,7 @@ prototype["getAnalyticsToken"] = function getAnalyticsToken() {
   return analyticsToken;
 };
 prototype["getMFATicket"] = function getMFATicket() {
-  return c29;
+  return c30;
 };
 prototype["getMFAMethods"] = function getMFAMethods() {
   return items;
@@ -346,36 +497,36 @@ prototype["getCredentials"] = function getCredentials() {
   }
 };
 prototype["allowLogoutRedirect"] = function allowLogoutRedirect() {
-  return !c27;
+  return !c28;
 };
 prototype["getSuspendedUserToken"] = function getSuspendedUserToken() {
-  return c35;
+  return c36;
 };
 prototype["isSuspendedUserTokenExpired"] = function isSuspendedUserTokenExpired() {
-  return null != c35 && c36;
+  return null != c36 && c37;
 };
 prototype["getIsPasswordlessActive"] = function getIsPasswordlessActive() {
-  return c37;
+  return c38;
 };
 prototype["attemptedPasswordLogin"] = function attemptedPasswordLogin() {
-  return closure_38;
+  return closure_39;
 };
 AuthenticationStore.displayName = "AuthenticationStore";
 const authenticationStore = new AuthenticationStore(
   Dispatcher,
   {
     CONNECTION_OPEN: function handleConnectionOpen(arg0) {
-      ({ user, analyticsToken, auth, apexExperiments } = arg0);
+      ({ user, analyticsToken, auth, apexExperiments, previousInstallation } = arg0);
       ({ sessionId, authSessionIdHash, staticAuthSessionId } = arg0);
       const Storage = Storage6.Storage;
       const tmp3 = null != TokenManagerAll.getToken();
-      closure_14.verbose("handleConnectionOpen called", {
+      closure_15.verbose("handleConnectionOpen called", {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       });
       const obj2 = {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       };
       ({ id, username, email } = user);
       SentryUtilsDefault.setUser(id, username, email, isStaffFromRawUserDefault(user));
@@ -392,12 +543,16 @@ const authenticationStore = new AuthenticationStore(
       }
       if (null != installation1) {
         installation = apexExperiments.installation;
-        if (null == installation) {
-          if (tmp6Result.canUseInstallationId()) {
-            const Storage3 = Storage6.Storage;
-            const result1 = Storage3.set(analytics_installation, installation);
+        if ("" !== installation) {
+          if (installation !== tmp12) {
+            TrackingConsentUtilsDefault;
+            if (null == tmp12) {
+              if (tmp14) {
+                const Storage3 = Storage6.Storage;
+                const result1 = Storage3.set(analytics_installation, installation);
+              }
+            }
           }
-          tmp6Result = TrackingConsentUtilsDefault;
         }
       }
       const Storage4 = Storage6.Storage;
@@ -410,6 +565,9 @@ const authenticationStore = new AuthenticationStore(
       }
       const tmpResult = TokenManagerAll;
     },
+    CONNECTION_OPEN_STATE_UPDATE(arg0) {
+      return false;
+    },
     OVERLAY_INITIALIZE: function handleOverlayInitialize(arg0) {
       ({ user, analyticsToken } = arg0);
       ({ sessionId, token } = arg0);
@@ -418,9 +576,9 @@ const authenticationStore = new AuthenticationStore(
       const id2 = user.id;
       const Storage = Storage6.Storage;
       const tmp5 = null != TokenManagerAll.getToken();
-      closure_14.verbose("setAuthToken called.", {
+      closure_15.verbose("setAuthToken called.", {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       });
       let tmp8 = null != id2;
       if (tmp8) {
@@ -432,15 +590,15 @@ const authenticationStore = new AuthenticationStore(
       }
       const obj3 = {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       };
       TokenManagerAll.setToken(token, id2);
       if (null != analyticsToken) {
         TokenManagerAll.setAnalyticsToken(analyticsToken);
         const tmp4Result4 = TokenManagerAll;
       }
-      closure_23 = c22;
-      c22 = null;
+      closure_24 = c23;
+      c23 = null;
       const Storage2 = Storage6.Storage;
       Storage2.remove(fingerprint);
       id = user.id;
@@ -453,16 +611,16 @@ const authenticationStore = new AuthenticationStore(
       const combined = "handleConnectionClosed called with code " + code + ".";
       const Storage = Storage6.Storage;
       const tmp3 = null != TokenManagerAll.getToken();
-      closure_14.verbose(combined, {
+      closure_15.verbose(combined, {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       });
       if (4004 === code) {
-        if (c27) {
-          c27 = true;
+        if (c28) {
+          c28 = true;
           handleLogout();
           Dispatcher.wait(() => {
-            router_utils.transitionTo(constants.REGISTER);
+            require("router_utils").transitionTo(constants.REGISTER);
           });
         } else {
           const obj4 = { user_id: null };
@@ -471,12 +629,12 @@ const authenticationStore = new AuthenticationStore(
           AnalyticsUtilsDefault.track(constants.APP_USER_DEAUTHENTICATED, obj4);
           handleLogout();
           const _setImmediate = setImmediate;
-          setImmediate(() => router_utils.transitionTo(constants.DEFAULT_LOGGED_OUT));
+          setImmediate(() => require("router_utils").transitionTo(constants.DEFAULT_LOGGED_OUT));
         }
       }
       const obj2 = {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       };
     },
     AUTH_SESSION_CHANGE: function handleAuthSessionChange(authSessionIdHash) {
@@ -484,60 +642,60 @@ const authenticationStore = new AuthenticationStore(
     },
     LOGIN: function handleLogin(arg0) {
       LOGGING_IN = LoginStates.LOGGING_IN;
-      let tmp2 = closure_38;
-      if (!closure_38) {
+      let tmp2 = closure_39;
+      if (!closure_39) {
         tmp2 = true === tmp;
       }
-      closure_38 = tmp2;
+      closure_39 = tmp2;
     },
     LOGIN_SUCCESS: function handleLoginSuccess(token) {
       LOGGING_IN = LoginStates.NONE;
       const Storage = Storage6.Storage;
       const tmp = null != TokenManagerAll.getToken();
-      closure_14.verbose("setAuthToken called.", {
+      closure_15.verbose("setAuthToken called.", {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       });
       const obj2 = {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       };
       TokenManagerAll.removeAnalyticsToken();
       TokenManagerAll.setToken(token.token, undefined);
-      closure_23 = c22;
-      c22 = null;
+      closure_24 = c23;
+      c23 = null;
       const Storage2 = Storage6.Storage;
       Storage2.remove(fingerprint);
-      c29 = "";
-      c30 = false;
-      c31 = null;
+      c30 = "";
+      c31 = false;
+      c32 = null;
       c5 = null;
       items = [];
-      if (c32) {
+      if (c33) {
         items.push({ type: "totp" });
       }
-      if (c33) {
+      if (c34) {
         items.push({ type: "backup" });
       }
-      if (c30) {
+      if (c31) {
         items.push({ type: "sms" });
       }
-      c37 = false;
-      c35 = null;
+      c38 = false;
+      c36 = null;
     },
     LOGIN_FAILURE: function handleLoginFailure(error) {
-      c29 = "";
-      c30 = false;
-      c31 = null;
+      c30 = "";
+      c31 = false;
+      c32 = null;
       c5 = null;
       items = [];
-      if (c32) {
+      if (c33) {
         items.push({ type: "totp" });
       }
-      if (c33) {
+      if (c34) {
         items.push({ type: "backup" });
       }
-      if (c30) {
+      if (c31) {
         items.push({ type: "sms" });
       }
       if (null != obj.getAuthenticationErrorsFromV6OrEarlierAPIError(error.error).date_of_birth) {
@@ -551,27 +709,27 @@ const authenticationStore = new AuthenticationStore(
     LOGIN_MFA_STEP: function handleLoginMFAStep(arg0) {
       ({ ticket, webauthn } = arg0);
       if (null != ticket) {
-        c29 = ticket;
-        c30 = tmp;
+        c30 = ticket;
+        c31 = tmp;
         if (webauthn == null) {
           webauthn = null;
         }
         challenge = webauthn;
-        c33 = tmp2;
-        c32 = tmp3;
+        c34 = tmp2;
+        c33 = tmp3;
         c5 = tmp4;
         items = [];
         if (null != webauthn) {
           const obj = { type: "webauthn", challenge };
           items.push(obj);
         }
-        if (c32) {
+        if (c33) {
           items.push({ type: "totp" });
         }
-        if (c33) {
+        if (c34) {
           items.push({ type: "backup" });
         }
-        if (c30) {
+        if (c31) {
           items.push({ type: "sms" });
         }
       }
@@ -598,28 +756,28 @@ const authenticationStore = new AuthenticationStore(
     },
     LOGIN_RESET: function handleLoginReset(isMultiAccount) {
       LOGGING_IN = LoginStates.NONE;
-      c29 = "";
-      c30 = false;
-      c31 = null;
+      c30 = "";
+      c31 = false;
+      c32 = null;
       c5 = null;
       c4 = null;
       if (!isMultiAccount.isMultiAccount) {
         items = [];
-        if (c32) {
+        if (c33) {
           items.push({ type: "totp" });
         }
-        if (c33) {
+        if (c34) {
           items.push({ type: "backup" });
         }
-        if (c30) {
+        if (c31) {
           items.push({ type: "sms" });
         }
         const Storage = Storage6.Storage;
         const obj2 = {
           tokenManagerHasToken: null != TokenManagerAll.getToken(),
-          storageHasToken: null != Storage.get(application_id),
+          storageHasToken: null != Storage.get(state),
         };
-        closure_14.verbose("removeAuthToken called.", obj2);
+        closure_15.verbose("removeAuthToken called.", obj2);
         const tmp9 = null != TokenManagerAll.getToken();
         TokenManagerAll.removeAnalyticsToken();
         TokenManagerAll.removeToken();
@@ -630,73 +788,75 @@ const authenticationStore = new AuthenticationStore(
       LOGGING_IN = LoginStates.NONE;
     },
     LOGIN_SUSPENDED_USER: function handleSuspendedUserLogin(suspendedUserToken) {
-      c37 = false;
+      c38 = false;
       suspendedUserToken = suspendedUserToken.suspendedUserToken;
-      c36 = false;
-      setImmediate(() => router_utils.transitionTo(constants.ACCOUNT_STANDING));
+      c37 = false;
+      setImmediate(() => require("router_utils").transitionTo(constants.ACCOUNT_STANDING));
     },
     LOGOUT: handleLogout,
     FINGERPRINT: function handleFingerprint(fingerprint) {
       fingerprint = fingerprint.fingerprint;
-      if (null == c22) {
+      if (null == c23) {
         if (null != fingerprint) {
           let extractIdResult = null;
-          if (null != closure_23) {
-            extractIdResult = FingerprintUtils.extractId(closure_23);
+          if (null != closure_24) {
+            extractIdResult = FingerprintUtils.extractId(closure_24);
           }
           const obj2 = { old_fingerprint: extractIdResult, new_fingerprint: null };
           const obj5 = AnalyticsUtilsDefault;
           obj2.new_fingerprint = FingerprintUtils.extractId(fingerprint);
           obj5.track(constants.USER_FINGERPRINT_CHANGED, obj2);
-          c22 = fingerprint;
-          closure_23 = fingerprint;
+          c23 = fingerprint;
+          closure_24 = fingerprint;
           const Storage = Storage6.Storage;
-          const result = Storage.set(fingerprint, c22);
+          const result = Storage.set(fingerprint, c23);
         } else {
           fetchFingerprint();
         }
       } else {
         let tmp2 = null != fingerprint;
         if (tmp2) {
-          tmp2 = c22 !== fingerprint;
+          tmp2 = c23 !== fingerprint;
         }
         if (tmp2) {
           const obj7 = { fingerprint: null, dropped_fingerprint: null };
           const obj = AnalyticsUtilsDefault;
-          obj7.fingerprint = FingerprintUtils.extractId(c22);
+          obj7.fingerprint = FingerprintUtils.extractId(c23);
           obj7.dropped_fingerprint = FingerprintUtils.extractId(fingerprint);
           obj.track(constants.EXTERNAL_FINGERPRINT_DROPPED, obj7);
         }
       }
     },
-    INSTALLATION_ID: function handleInstallationId(installation) {
-      installation = installation.installation;
-      if (null != installation) {
-        if (installation.length > 0) {
-          return false;
+    INSTALLATION_ID: function handleInstallationId(arg0) {
+      ({ installation, previousInstallation } = arg0);
+      if ("" !== installation) {
+        if (installation !== installation) {
+          TrackingConsentUtilsDefault;
+          if (null != installation) {
+            return false;
+          } else if (tmp7) {
+            const Storage = Storage6.Storage;
+            const result = Storage.set(analytics_installation, installation);
+          }
         }
       }
-      if (obj.canUseInstallationId()) {
-        const Storage = Storage6.Storage;
-        const result = Storage.set(analytics_installation, installation);
-      }
-      obj = TrackingConsentUtilsDefault;
+      return false;
     },
     REGISTER_SUCCESS: function handleRegisterSuccess(token) {
       const Storage = Storage6.Storage;
       const tmp = null != TokenManagerAll.getToken();
-      closure_14.verbose("setAuthToken called.", {
+      closure_15.verbose("setAuthToken called.", {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       });
       const obj2 = {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       };
       TokenManagerAll.removeAnalyticsToken();
       TokenManagerAll.setToken(token.token, undefined);
-      closure_23 = c22;
-      c22 = null;
+      closure_24 = c23;
+      c23 = null;
       const Storage2 = Storage6.Storage;
       Storage2.remove(fingerprint);
     },
@@ -710,19 +870,19 @@ const authenticationStore = new AuthenticationStore(
       userId = userId.userId;
       const Storage = Storage6.Storage;
       const tmp3 = null != TokenManagerAll.getToken();
-      closure_14.verbose("handleUpdateToken called", {
+      closure_15.verbose("handleUpdateToken called", {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       });
       const obj2 = {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage.get(application_id),
+        storageHasToken: null != Storage.get(state),
       };
       const Storage2 = Storage6.Storage;
       const tmp6 = null != TokenManagerAll.getToken();
-      closure_14.verbose("setAuthToken called.", {
+      closure_15.verbose("setAuthToken called.", {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage2.get(application_id),
+        storageHasToken: null != Storage2.get(state),
       });
       let tmp8 = null != userId;
       if (tmp8) {
@@ -734,64 +894,157 @@ const authenticationStore = new AuthenticationStore(
       }
       const obj4 = {
         tokenManagerHasToken: null != TokenManagerAll.getToken(),
-        storageHasToken: null != Storage2.get(application_id),
+        storageHasToken: null != Storage2.get(state),
       };
       TokenManagerAll.setToken(userId.token, userId);
-      closure_23 = c22;
-      c22 = null;
+      closure_24 = c23;
+      c23 = null;
       const Storage3 = Storage6.Storage;
       Storage3.remove(fingerprint);
       const tmpResult2 = TokenManagerAll;
     },
     EXPERIMENTS_FETCH(withGuildExperiments) {
+      withGuildExperiments = withGuildExperiments.withGuildExperiments;
+      closure_2 = undefined;
+      dependencyMap = async function _fetchAndDispatch() {
+        if (c4 === 2) {
+          c4 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp6 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            const obj2 = { value, done: true };
+            return obj2;
+          } else {
+            return { value: "IconComponent", done: "IconComponent" };
+          }
+        } else {
+          try {
+            c4 = 2;
+            if (0 === dependencyMap) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                const obj3 = { value, done: true };
+                return obj3;
+              } else {
+                withGuildExperiments = tmp7;
+                closure_128_0 = undefined;
+                let body;
+                fingerprint = undefined;
+                let assignments;
+                let guild_experiments;
+                installation = undefined;
+                c2 = 1;
+                const obj4 = { withGuildExperiments, headers, context: null };
+                const obj6 = { location: null };
+                const obj16 = withGuildExperiments(16252);
+                obj6.location = withGuildExperiments(1100).getFingerprintLocation();
+                obj4.context = obj6;
+                dependencyMap = 2;
+                c4 = 1;
+                const obj8 = { value: obj16.fetchExperiments(obj4), done: false };
+                return obj8;
+              }
+            } else if (1 === tmp7) {
+              c2 = 0;
+              c35 = null;
+              tmp3(572).dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
+              c4 = 3;
+              const obj10 = { value: undefined, done: true };
+              return obj10;
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c2 = 0;
+              c4 = 3;
+              const obj12 = { value, done: true };
+              return obj12;
+            } else {
+              closure_128_0 = value;
+              c2 = 0;
+              body = closure_128_0.body;
+              fingerprint = body.fingerprint;
+              assignments = body.assignments;
+              guild_experiments = body.guild_experiments;
+              installation = body.installation;
+              let tmp55 = typeof installation === "string";
+              if (typeof installation === "string") {
+                tmp55 = installation.length > 0;
+              }
+              if (!tmp55) {
+                if (fingerprint) {
+                  const obj13 = { type: "FINGERPRINT", fingerprint };
+                  tmp3(572).dispatch(obj13);
+                  const obj5 = tmp3(572);
+                }
+                const obj14 = {
+                  type: "EXPERIMENTS_FETCH_SUCCESS",
+                  fingerprint,
+                  experiments: assignments,
+                  guildExperiments: guild_experiments,
+                };
+                tmp3(572).dispatch(obj14);
+                c35 = null;
+                const obj7 = tmp3(572);
+                withGuildExperiments(16253).onExperimentsLoaded();
+                c4 = 3;
+                return { value: "IconComponent", done: "IconComponent" };
+              } else {
+                let obj15 = { type: "INSTALLATION_ID", installation };
+                if (null != closure_129_2) {
+                  const obj17 = { previousInstallation: closure_129_2 };
+                  let obj18 = obj17;
+                } else {
+                  obj18 = {};
+                }
+                const merged = Object.assign(obj18);
+                obj15 = tmp3(572).dispatch(obj15);
+                obj = tmp3(572);
+              }
+            }
+          } catch (tmp41) {
+            if (tmp4 === c2) {
+              c4 = tmp2;
+              throw tmp41;
+            } else {
+              dependencyMap = tmp;
+            }
+          }
+        }
+      };
       let obj = {};
-      const superPropertiesBase64 = AnalyticsUtilsDefault.getSuperPropertiesBase64();
+      const superPropertiesBase64 = obj(1259).getSuperPropertiesBase64();
       if (null != superPropertiesBase64) {
         obj["X-Super-Properties"] = superPropertiesBase64;
       }
       if (null != _null) {
         obj["X-Fingerprint"] = _null;
       }
-      if (null != installation) {
-        obj["X-Installation-ID"] = installation;
+      let obj2 = obj(1259);
+      let tmp5 = null;
+      if (tmpResult.canUseInstallationId()) {
+        tmp5 = installation;
       }
-      let obj4 = { withGuildExperiments: withGuildExperiments.withGuildExperiments, headers: obj, context: null };
-      let obj5 = { location: null };
-      let obj3 = fetchExperiments;
-      obj5.location = router_utils.getFingerprintLocation();
-      obj4.context = obj5;
-      const experiments = obj3.fetchExperiments(obj4);
-      closure_34 = experiments.then(
-        (body) => {
-          body = body.body;
-          ({ fingerprint, installation } = body);
-          let tmp = null != installation;
-          ({ assignments, guild_experiments } = body);
-          if (tmp) {
-            tmp = installation.length > 0;
-          }
-          if (tmp) {
-            const obj2 = { type: "INSTALLATION_ID", installation };
-            Dispatcher.dispatch(obj2);
-          }
-          if (fingerprint) {
-            const obj4 = { type: "FINGERPRINT", fingerprint };
-            Dispatcher.dispatch(obj4);
-          }
-          Dispatcher.dispatch({
-            type: "EXPERIMENTS_FETCH_SUCCESS",
-            fingerprint,
-            experiments: assignments,
-            guildExperiments: guild_experiments,
-          });
-          c34 = null;
-          awaitExperiments.onExperimentsLoaded();
-        },
-        () => {
-          c34 = null;
-          Dispatcher.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
-        },
-      );
+      closure_2 = tmp5;
+      if (null != tmp5) {
+        obj["X-Installation-ID"] = tmp5;
+      }
+      closure_35 = (function fetchAndDispatch() {
+        const self = this;
+        const apply = closure_3.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      })();
+      tmpResult = obj(1099);
     },
     CURRENT_USER_UPDATE: function handleUserUpdate(user) {
       user = user.user;
@@ -803,32 +1056,32 @@ const authenticationStore = new AuthenticationStore(
       const result = Storage.set(user_id_cache, user.id);
     },
     AGE_GATE_LOGOUT_UNDERAGE_NEW_USER: function handleAgeGateUnderage() {
-      c27 = true;
+      c28 = true;
       handleLogout();
       Dispatcher.wait(() => {
-        router_utils.transitionTo(constants.REGISTER);
+        require("router_utils").transitionTo(constants.REGISTER);
       });
     },
     CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
-      c35 = null;
+      c36 = null;
       LOGGING_IN = LoginStates.NONE;
       handleLogout();
-      setImmediate(() => router_utils.transitionTo(constants.DEFAULT_LOGGED_OUT));
+      setImmediate(() => require("router_utils").transitionTo(constants.DEFAULT_LOGGED_OUT));
     },
     SUSPENDED_USER_TOKEN_EXPIRED: function handleSuspendedUserTokenExpired() {
-      if (null != c35) {
-        if (!c36) {
-          c36 = true;
+      if (null != c36) {
+        if (!c37) {
+          c37 = true;
         }
       }
       return false;
     },
     PASSWORDLESS_FAILURE: function handlePasswordlessFailure(error) {
       error = error.error;
-      c29 = "";
-      c30 = false;
-      c31 = null;
-      c37 = false;
+      c30 = "";
+      c31 = false;
+      c32 = null;
+      c38 = false;
       c5 = null;
       if (error instanceof APIErrorDefault) {
         if (null != obj.getAuthenticationErrorsFromAPIError(error).date_of_birth) {
@@ -843,7 +1096,7 @@ const authenticationStore = new AuthenticationStore(
       }
     },
     PASSWORDLESS_START: function handlePasswordlessStart() {
-      c37 = true;
+      c38 = true;
       LOGGING_IN = LoginStates.LOGGING_IN;
     },
   },

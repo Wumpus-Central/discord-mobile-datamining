@@ -201,7 +201,7 @@ function handleRelationshipAddOrUpdate(relationship) {
   }
   tmp14 = type === RelationshipTypes.BLOCKED || userIgnored;
 }
-const isGuildEventEnded = fn(5936).isGuildEventEnded;
+const isGuildEventEnded = fn(5941).isGuildEventEnded;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 let obj = {
   loading: false,
@@ -213,9 +213,9 @@ let obj = {
   notifCenterIds: new Set(),
   notifCenterLocalItems: [],
   paginationHasMore: true,
-  paginationCursor: "String",
-  notifCenterActive: "crayon",
-  notifCenterTabFocused: "lower_left_crayon",
+  paginationCursor: "formatToPlainString",
+  notifCenterActive: "family_man_boy",
+  notifCenterTabFocused: "family_man_girl",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -397,9 +397,9 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "String",
-      notifCenterActive: "crayon",
-      notifCenterTabFocused: "lower_left_crayon",
+      paginationCursor: "formatToPlainString",
+      notifCenterActive: "family_man_boy",
+      notifCenterTabFocused: "family_man_girl",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -539,9 +539,9 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "String",
-      notifCenterActive: "crayon",
-      notifCenterTabFocused: "lower_left_crayon",
+      paginationCursor: "formatToPlainString",
+      notifCenterActive: "family_man_boy",
+      notifCenterTabFocused: "family_man_girl",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -599,7 +599,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9168);
+        obj = id(9174);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(
           user,
           since,
@@ -710,9 +710,9 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "String",
-      notifCenterActive: "crayon",
-      notifCenterTabFocused: "lower_left_crayon",
+      paginationCursor: "formatToPlainString",
+      notifCenterActive: "family_man_boy",
+      notifCenterTabFocused: "family_man_girl",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

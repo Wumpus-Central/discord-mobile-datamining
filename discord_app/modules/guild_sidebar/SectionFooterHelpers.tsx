@@ -1,11 +1,11 @@
 // discord_app/modules/guild_sidebar/SectionFooterHelpers.tsx
-import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import ChannelListState from "ChannelListState.tsx";
 import CategoryCollapseStore from "../../stores/CategoryCollapseStore.tsx";
 import PermissionStore from "../../stores/PermissionStore.tsx";
 
 require = fn;
-const ChannelListGuildActionRow = fn(9874).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9880).ChannelListGuildActionRow;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/SectionFooterHelpers.tsx");
@@ -53,7 +53,7 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
           tmp8 = tmp10;
         }
       }
-      tmpResult = PseudoGuildRegistry;
+      tmpResult = PseudoGuildLookup;
     }
   }
   const obj = {

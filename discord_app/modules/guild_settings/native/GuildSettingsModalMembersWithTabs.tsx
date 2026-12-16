@@ -17,7 +17,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER },
   content: { flex: 1 },
@@ -127,12 +127,12 @@ export default noop.memo(function GuildSettingsModalMembersWithTabs(guildId) {
       items: membersManagementActions,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-        const obj = { source: num2(9365), accessibilityLabel: null, ref: null };
-        const intl = guildId(1113).intl;
-        obj.accessibilityLabel = intl.string(guildId(1113).t.ogxXGq);
+        const obj = { source: num2(9371), accessibilityLabel: null, ref: null };
+        const intl = guildId(1114).intl;
+        obj.accessibilityLabel = intl.string(guildId(1114).t.ogxXGq);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(guildId(7985).HeaderActionButton, obj);
+        return closure_1_8(guildId(7991).HeaderActionButton, obj);
       },
     });
   }, items5);

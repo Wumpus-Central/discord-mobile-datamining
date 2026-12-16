@@ -2,7 +2,7 @@
 import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import util from "../../../intl/index.native.tsx";
 import PremiumTypeUtils from "../../../utils/PremiumTypeUtils.tsx";
-import _modDef3017 from "../../premium/file_upload/Heron.messages.js";
+import _modDef3025 from "../../premium/file_upload/Heron.messages.js";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
 import AlertActionCreatorsDefault from "../../../actions/AlertActionCreators.tsx";
 import FileSizeUtils from "../../../utils/FileSizeUtils.tsx";
@@ -21,8 +21,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5312).FileUploadErrorTypes;
-const PremiumConstants = fn(1391);
+const FileUploadErrorTypes = fn(5315).FileUploadErrorTypes;
+const PremiumConstants = fn(1392);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
 const constants = { NITRO_UPSELL: "Nitro Upsell", OVER_MAX_SIZE: "Over Max Size" };
 const size = fn(2);
@@ -139,7 +139,7 @@ export default function showUploadFileSizeError(arg0) {
       const intl4 = util.intl;
       const stringResult2 = intl4.string(util.t["/tGlcj"]);
       if (tmp2Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
-        let fxEKdS = _modDef3017["pWVgH/"];
+        let fxEKdS = _modDef3025["pWVgH/"];
       } else {
         fxEKdS = util.t.fxEKdS;
       }

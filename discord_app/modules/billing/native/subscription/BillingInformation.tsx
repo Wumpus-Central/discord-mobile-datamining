@@ -28,7 +28,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
   if (null == subscriptionPeriodStart) {
     return null;
   } else {
-    const tmp2Result = tmp2(2180);
+    const tmp2Result = tmp2(2181);
     const billingInformationString = tmp2Result.getBillingInformationString(
       subscription,
       subscriptionPeriodStart,
@@ -44,7 +44,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
         if (subscription.status === SubscriptionStatusTypes.ACTIVE) {
           formatResult = billingInformationString;
           if (!appleSubscriptionOwnership.isMismatch()) {
-            const intl = tmp2(1113).intl;
+            const intl = tmp2(1114).intl;
             let obj3 = {
               renewalDate: subscriptionPeriodStart.subscriptionPeriodStart,
               onSubscriptionManagementClick: null,
@@ -60,7 +60,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -88,7 +88,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
                     return obj;
                   } else {
                     v3 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } catch (tmp7) {
                   v3 = tmp;
@@ -106,7 +106,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
               }
               return applyArgumentsResult;
             };
-            formatResult = intl.format(tmp2(1113).t.gknRR3, obj3);
+            formatResult = intl.format(tmp2(1114).t.gknRR3, obj3);
           }
         }
       }

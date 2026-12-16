@@ -1,10 +1,10 @@
 // discord_app/modules/voice_panel/native/card/VoicePanelCardView.tsx
 import applyDefault from "../../../../../_runtime/00012_apply.js";
 import util from "../../../../intl/index.native.tsx";
-import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import Suspender from "../../../../../_runtime/05777_Suspender.js";
+import Suspender from "../../../../../_runtime/05782_Suspender.js";
 import VoicePanelCardDefault from "VoicePanelCard.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -80,7 +80,7 @@ function CardContentFreezer(children) {
   VoicePanelCardViewTsx4.__closure = items1;
   VoicePanelCardViewTsx4.__workletHash = 13976123982266;
   VoicePanelCardViewTsx4.__initData = tmp11;
-  const items2 = [closure_24, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, tmp9];
+  const items2 = [closure_24, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp9];
   _require = undefined;
   importDefault = undefined;
   [tmp19, tmp20, tmp21] = items2;
@@ -98,14 +98,14 @@ function CardContentFreezer(children) {
   VoicePanelCardViewTsx5.__closure = items3;
   VoicePanelCardViewTsx5.__workletHash = 5067780860290;
   VoicePanelCardViewTsx5.__initData = tmp19;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoicePanelCardViewTsx4,
     VoicePanelCardViewTsx5,
   );
   require("VoicePanelPIPCardThaw");
   if (!isDockEnabled) {
     tmp8 = obj.usePIPState().mode === VoicePanelPIPModes.IN_APP && !tmp24;
-    let tmp26 = obj.usePIPState().mode === VoicePanelPIPModes.IN_APP && !tmp24;
+    const tmp26 = obj.usePIPState().mode === VoicePanelPIPModes.IN_APP && !tmp24;
   }
   _require = tmp8;
   const ref = noop.useRef(tmp8);
@@ -129,7 +129,7 @@ function CardContentFreezer(children) {
     }
   }, items4);
   const tmp29 = tmp8 && require("useRefValue")(ref);
-  const obj3 = require("../../../../../_runtime/metro/01659__.js");
+  const obj3 = require("../../../../../_runtime/metro/01660__.js");
   const tmp10 = c10;
   let tmp30 = tmp29;
   if (tmp29) {
@@ -158,7 +158,7 @@ function CardContentFreezer(children) {
   const items6 = [
     closure_22,
     controlsSpecs,
-    c11,
+    VoicePanelControlsModes.HIDDEN,
     safeArea,
     c13,
     require("calculateVoicePanelHeaderSpecs"),
@@ -168,7 +168,7 @@ function CardContentFreezer(children) {
     windowDimensions,
     isDockEnabled2,
     mode2,
-    tmp10,
+    tmp10.PIP,
     focused,
     wrapperOffset2,
     c16,
@@ -190,7 +190,7 @@ function CardContentFreezer(children) {
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
-  c11 = undefined;
+  VoicePanelControlsModes = undefined;
   VoicePanelPIPModes = undefined;
   c13 = undefined;
   c14 = undefined;
@@ -227,36 +227,37 @@ function CardContentFreezer(children) {
   class VoicePanelCardViewTsx3 {
     constructor() {
       obj = closure_0;
-      tmp = closure_3;
+      tmp = closure_1;
+      tmp2 = closure_3;
       bound = Math.max(closure_2.get().bottom, closure_3);
-      tmp3 = closure_4(closure_2.get(), closure_5);
-      ({ height, paddingTop } = tmp3);
+      tmp4 = closure_4(closure_2.get(), closure_5);
+      ({ height, paddingTop } = tmp4);
       num = 1;
       num2 = 0;
       num3 = 1;
       num4 = 0;
       if (closure_6.get()) {
         obj2 = closure_7;
-        tmp4 = paddingTop;
-        height2 = tmp4 + closure_7.get().height + bound;
+        tmp5 = paddingTop;
+        height2 = tmp5 + closure_7.get().height + bound;
         obj3 = closure_8;
         num5 = 8;
         if (height2 - closure_8.get().height < 8) {
           height2 = obj3.get().height;
         }
-        tmp5 = closure_9;
+        tmp6 = closure_9;
         if (closure_9) {
           num2 = 0;
           num3 = num;
           num4 = height2;
-          if (closure_0.get().mode !== closure_1.HIDDEN) {
-            tmp29 = closure_12;
-            tmp30 = null;
+          if (closure_0.get().mode !== tmp) {
+            tmp30 = closure_12;
+            tmp31 = null;
             num2 = 0;
             num3 = num;
             num4 = height2;
             if (null == closure_12.get()) {
-              diff = height2 - height - tmp;
+              diff = height2 - height - tmp2;
               diff1 = diff - obj.get().height - bound;
               diff2 = obj3.get().height - paddingTop - bound;
               diff3 = obj3.get().height - height;
@@ -265,9 +266,9 @@ function CardContentFreezer(children) {
               if (obj2.get().height > diff1) {
                 result = diff1 / obj2.get().height;
               }
-              tmp14 = obj2.get().height < diff2 && obj2.get().height > diff4;
+              tmp15 = obj2.get().height < diff2 && obj2.get().height > diff4;
               diff5 = height;
-              if (tmp14) {
+              if (tmp15) {
                 num6 = 2;
                 result1 = (diff2 - obj2.get().height) / 2;
                 diff5 = height - (result1 - (diff4 - obj2.get().height * result) / 2) * result;
@@ -281,37 +282,37 @@ function CardContentFreezer(children) {
               }
               paddingTop = paddingTop * result;
               diff6 = sum - paddingTop;
-              tmp19 = result;
-              tmp20 = height2;
+              tmp20 = result;
+              tmp21 = height2;
             }
           }
         } else {
-          tmp6 = closure_10;
-          tmp7 = closure_11;
+          tmp7 = closure_10;
+          tmp8 = closure_11;
           num2 = 0;
           num3 = num;
           num4 = height2;
         }
       }
-      tmp21 = closure_9;
+      tmp22 = closure_9;
       num9 = 0;
       if (!closure_9) {
-        tmp22 = closure_13;
+        tmp23 = closure_13;
         num9 = closure_13.get().y;
       }
-      if (tmp21) {
-        tmp26 = closure_14;
+      if (tmp22) {
+        tmp27 = closure_14;
       } else {
-        tmp23 = closure_13;
+        tmp24 = closure_13;
         if (!closure_13.get().gestureActive) {
-          tmp24 = closure_10;
-          tmp25 = closure_11;
+          tmp25 = closure_10;
+          tmp26 = closure_11;
         }
-        tmp26 = closure_15;
+        tmp27 = closure_15;
       }
       str = "respect-motion-settings";
-      if (tmp21) {
-        tmp27 = closure_16;
+      if (tmp22) {
+        tmp28 = closure_16;
         str = "respect-motion-settings";
         if (!closure_16) {
           str = "animate-never";
@@ -324,7 +325,7 @@ function CardContentFreezer(children) {
         transform: null,
         opacity: null,
       };
-      obj1 = { translateY: closure_18(num2 + num9, tmp26, str) };
+      obj1 = { translateY: closure_18(num2 + num9, tmp27, str) };
       items = [,];
       items[0] = obj1;
       obj7 = { scale: closure_18(num3, closure_14, str) };
@@ -333,7 +334,7 @@ function CardContentFreezer(children) {
       if (closure_19) {
         num = 0;
       } else {
-        tmp28 = closure_20;
+        tmp29 = closure_20;
       }
       size.opacity = num;
       return size;
@@ -363,9 +364,9 @@ function CardContentFreezer(children) {
     tmp56,
   ];
   VoicePanelCardViewTsx3.__closure = items7;
-  VoicePanelCardViewTsx3.__workletHash = 14589964706813;
+  VoicePanelCardViewTsx3.__workletHash = 6649058918060;
   VoicePanelCardViewTsx3.__initData = tmp35;
-  animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoicePanelCardViewTsx3);
+  animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoicePanelCardViewTsx3);
   const items8 = [animatedStyle, tmp29, children];
   return noop.useMemo(() => {
     obj = { style: animatedStyle, children: null };
@@ -385,22 +386,22 @@ function CardContentFreezer(children) {
         </timestampProducer>
       ),
     });
-    return jsx(_modDef1659.View, { style: animatedStyle, children: null });
+    return jsx(_modDef1660.View, { style: animatedStyle, children: null });
   }, items8);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11761);
+const VoicePanelConstants = fn(11767);
 ({
   LAYOUT_PHYSICS: closure_9,
   VoicePanelModes: closure_10,
   UI_SHOW_HIDE_PHYSICS,
   VOICE_PANEL_CHUNK_DIVISOR,
 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20174).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11764).EDGE_GUTTER;
-const isUserParticipant = fn(5510).isUserParticipant;
+let VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20194).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(11770).EDGE_GUTTER;
+const isUserParticipant = fn(5513).isUserParticipant;
 const jsx = fn(21).jsx;
 let obj = {};
 const merged = Object.assign(UI_SHOW_HIDE_PHYSICS);
@@ -413,7 +414,7 @@ let closure_21 = {
   code: "(function VoicePanelCardViewTsx2(newChunks,previous){let[cheapWorkletShallowEqual,scheduleOnRN,updateValueIfChange]=this.__closure;if(cheapWorkletShallowEqual(newChunks,previous!==null&&previous!==void 0?previous:undefined))return;scheduleOnRN(updateValueIfChange,newChunks);})",
 };
 let closure_22 = {
-  code: "(function VoicePanelCardViewTsx3(){let[controlsSpecs,VoicePanelControlsModes,safeArea,EDGE_GUTTER,calculateVoicePanelHeaderSpecs,edgeGutter,connected,contentDimensions,windowDimensions,isDockEnabled,mode,VoicePanelModes,focused,wrapperOffset,SCALE_PHYSICS,LAYOUT_PHYSICS,isRTCConnected,roundToNearestPixel,withSpring,freeze,thawing]=this.__closure;const hidden=controlsSpecs.get().mode===VoicePanelControlsModes.HIDDEN;let height=0;let scale=1;let top=0;const safeAreaBottom=Math.max(safeArea.get().bottom,EDGE_GUTTER);const{height:headerBarHeight,paddingTop:safeAreaTop}=calculateVoicePanelHeaderSpecs(safeArea.get(),edgeGutter);if(connected.get()){height+=safeAreaTop;height+=contentDimensions.get().height;height+=safeAreaBottom;if(height-windowDimensions.get().height<8){height=windowDimensions.get().height;}if((isDockEnabled||mode.get()!==VoicePanelModes.PIP)&&!hidden&&focused.get()==null){const targetHeight=height-headerBarHeight-EDGE_GUTTER-controlsSpecs.get().height-safeAreaBottom;const fullView=windowDimensions.get().height-safeAreaTop-safeAreaBottom;const controlsView=windowDimensions.get().height-headerBarHeight-controlsSpecs.get().height-safeAreaBottom;top=headerBarHeight;scale=function(){if(contentDimensions.get().height>targetHeight){return targetHeight/contentDimensions.get().height;}return 1;}();if(contentDimensions.get().height<fullView&&contentDimensions.get().height>controlsView){const offsetOriginal=(fullView-contentDimensions.get().height)/2;const scaledContent=contentDimensions.get().height*scale;const scaledOffset=(controlsView-scaledContent)/2;top-=(offsetOriginal-scaledOffset)*scale;}if(contentDimensions.get().height>targetHeight){top+=(height*scale-height)/2;}else{top+=(targetHeight-(windowDimensions.get().height-safeAreaTop-safeAreaBottom))/2;}top-=safeAreaTop*scale;}}const offsetY=isDockEnabled?0:wrapperOffset.get().y;const translatePhysics=isDockEnabled||!wrapperOffset.get().gestureActive&&mode.get()!==VoicePanelModes.PIP?SCALE_PHYSICS:LAYOUT_PHYSICS;const motion=isDockEnabled&&!isRTCConnected?'animate-never':'respect-motion-settings';return{position:'relative',width:windowDimensions.get().width,height:roundToNearestPixel(height),transform:[{translateY:withSpring(top+offsetY,translatePhysics,motion)},{scale:withSpring(scale,SCALE_PHYSICS,motion)}],opacity:freeze||thawing.get()?0:1};})",
+  code: "(function VoicePanelCardViewTsx3(){let[controlsSpecs,workletVoicePanelControlsModesHidden,safeArea,EDGE_GUTTER,calculateVoicePanelHeaderSpecs,edgeGutter,connected,contentDimensions,windowDimensions,isDockEnabled,mode,workletVoicePanelModesPip,focused,wrapperOffset,SCALE_PHYSICS,LAYOUT_PHYSICS,isRTCConnected,roundToNearestPixel,withSpring,freeze,thawing]=this.__closure;const hidden=controlsSpecs.get().mode===workletVoicePanelControlsModesHidden;let height=0;let scale=1;let top=0;const safeAreaBottom=Math.max(safeArea.get().bottom,EDGE_GUTTER);const{height:headerBarHeight,paddingTop:safeAreaTop}=calculateVoicePanelHeaderSpecs(safeArea.get(),edgeGutter);if(connected.get()){height+=safeAreaTop;height+=contentDimensions.get().height;height+=safeAreaBottom;if(height-windowDimensions.get().height<8){height=windowDimensions.get().height;}if((isDockEnabled||mode.get()!==workletVoicePanelModesPip)&&!hidden&&focused.get()==null){const targetHeight=height-headerBarHeight-EDGE_GUTTER-controlsSpecs.get().height-safeAreaBottom;const fullView=windowDimensions.get().height-safeAreaTop-safeAreaBottom;const controlsView=windowDimensions.get().height-headerBarHeight-controlsSpecs.get().height-safeAreaBottom;top=headerBarHeight;scale=function(){if(contentDimensions.get().height>targetHeight){return targetHeight/contentDimensions.get().height;}return 1;}();if(contentDimensions.get().height<fullView&&contentDimensions.get().height>controlsView){const offsetOriginal=(fullView-contentDimensions.get().height)/2;const scaledContent=contentDimensions.get().height*scale;const scaledOffset=(controlsView-scaledContent)/2;top-=(offsetOriginal-scaledOffset)*scale;}if(contentDimensions.get().height>targetHeight){top+=(height*scale-height)/2;}else{top+=(targetHeight-(windowDimensions.get().height-safeAreaTop-safeAreaBottom))/2;}top-=safeAreaTop*scale;}}const offsetY=isDockEnabled?0:wrapperOffset.get().y;const translatePhysics=isDockEnabled||!wrapperOffset.get().gestureActive&&mode.get()!==workletVoicePanelModesPip?SCALE_PHYSICS:LAYOUT_PHYSICS;const motion=isDockEnabled&&!isRTCConnected?'animate-never':'respect-motion-settings';return{position:'relative',width:windowDimensions.get().width,height:roundToNearestPixel(height),transform:[{translateY:withSpring(top+offsetY,translatePhysics,motion)},{scale:withSpring(scale,SCALE_PHYSICS,motion)}],opacity:freeze||thawing.get()?0:1};})",
 };
 let closure_23 = {
   code: "(function VoicePanelCardViewTsx4(){let[isDockEnabled,mode,VoicePanelModes,dockMinimizeProgress,SHEET_MORPH_PHYSICS,dockPressed,wrapperOffset]=this.__closure;return isDockEnabled&&mode.get()===VoicePanelModes.PIP&&dockMinimizeProgress.get()>=1-SHEET_MORPH_PHYSICS.restDisplacementThreshold&&!dockPressed.get()&&!wrapperOffset.get().gestureActive;})",
@@ -459,7 +460,7 @@ export default noop.memo(function VoicePanelCardView(viewableChunks) {
   const items2 = [
     closure_21,
     require("cheapWorkletShallowEqual").cheapWorkletShallowEqual,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     callback,
   ];
   _require = undefined;
@@ -482,11 +483,11 @@ export default noop.memo(function VoicePanelCardView(viewableChunks) {
   VoicePanelCardViewTsx2.__closure = items3;
   VoicePanelCardViewTsx2.__workletHash = 9848593615087;
   VoicePanelCardViewTsx2.__initData = tmp8;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoicePanelCardViewTsx1,
     VoicePanelCardViewTsx2,
   );
-  let obj2 = require("../../../../../_runtime/metro/01659__.js");
+  let obj2 = require("../../../../../_runtime/metro/01660__.js");
   chunkedParticipants = require("useVoicePanelParticipants").useChunkedParticipants(channelId, tmp3);
   const tmp5Result = require("useVoicePanelParticipants");
   const items4 = [ChannelRTCStore];

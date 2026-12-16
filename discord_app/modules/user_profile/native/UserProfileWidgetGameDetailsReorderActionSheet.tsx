@@ -5,7 +5,7 @@ import useGameCoverLayoutDefault from "useGameCoverLayout.tsx";
 import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow.tsx";
 import useGameNameAndCoverImageDefault from "../../games/hooks/useGameNameAndCoverImage.tsx";
 import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard.tsx";
-import useReorderAutoScroll from "useReorderAutoScroll.tsx";
+import ReorderUtils from "ReorderUtils.tsx";
 import getSortableReorderIndices from "getSortableReorderIndices.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -55,7 +55,7 @@ function CustomDragAndDropGameDetailsReorderActionSheet(widgetType) {
   }, items1);
   const callback1 = memo.useCallback((index, clampResult) => {
     const obj = WidgetUtils;
-    return obj.setGameOrderInWidget(widgetType, useReorderAutoScroll.moveItem(gameIds, index, clampResult));
+    return obj.setGameOrderInWidget(widgetType, ReorderUtils.moveItem(gameIds, index, clampResult));
   }, items2);
   let obj2 = { dismissAccessibilityLabel: null, returnFocusRef: null, scrollRef: null, children: null };
   let obj = widgetType(games[10]);

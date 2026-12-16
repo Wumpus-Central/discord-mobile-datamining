@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/design_system/native/UserSettingsDesignSystemAnimatedAsset.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRadioGroup from "../../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(18132, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(18148, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -313,7 +313,7 @@ let closure_13 = {
   "300 × 300": { width: 300, height: 300 },
   "340 × 120": { width: 340, height: 120 },
 };
-let closure_14 = { "Asset's own": "color", "1/1": false, "16/9": false, "4/3": false, "9/16": null };
+let closure_14 = { "Asset's own": "code", "1/1": true, "16/9": null, "4/3": null, "9/16": null };
 let items = [
   "Asset default",
   "center",
@@ -327,14 +327,14 @@ let items = [
   "bottom-right",
 ];
 let obj = {
-  "Asset default": "color",
-  Transparent: null,
-  "Opaque #5865f2": null,
-  "Translucent #5865f280": null,
-  "Translucent red #ff000080": null,
+  "Asset default": "code",
+  Transparent: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002313999442970634,
+  "Opaque #5865f2": "t",
+  "Translucent #5865f280": "errorMaps",
+  "Translucent red #ff000080": "\u{1F486}\u{1F3FC}\u200D\u2642\uFE0F",
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj3 = {
   container: { padding: nativeDefault.space.PX_16 },
   stage: null,
@@ -357,7 +357,7 @@ const rect = {
 };
 obj3.boxEdge = rect;
 let closure_17 = createStyles.createStyles(obj3);
-const PlatformUtils = fn(1361);
+const PlatformUtils = fn(1362);
 let str = "android";
 if (PlatformUtils.isIOS()) {
   str = "ios";

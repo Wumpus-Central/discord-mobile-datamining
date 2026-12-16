@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/publish/useConjureAutomodSettingsLink.tsx
-import _modDef4443 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import openConjureDestination from "../destinations/openConjureDestination.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -62,8 +62,8 @@ export default function useConjureAutomodSettingsLink(arg0) {
 }
 export function ConjureAutomodSettingsLink(guildId) {
   guildId = guildId.guildId;
-  const intl = guildId(1113).intl;
-  const tmp3 = _modDef4443;
+  const intl = guildId(1114).intl;
+  const tmp3 = _modDef4451;
   const obj = { children: null };
   items = [
     " ",

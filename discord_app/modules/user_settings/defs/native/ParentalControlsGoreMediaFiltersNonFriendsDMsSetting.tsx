@@ -22,29 +22,29 @@ function useGoreContentNonFriendsDmSettingValue() {
 function onGoreContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    const obj = selectedTeenId(16968);
+    const obj = selectedTeenId(16983);
     const obj3 = { title: null, subtitle: null, handlePress: null, currentValue: null, excluded: null };
-    const intl = selectedTeenId(1113).intl;
-    obj3.title = intl.string(selectedTeenId(1113).t["16/3Bi"]);
-    const intl2 = selectedTeenId(1113).intl;
-    obj3.subtitle = intl2.string(selectedTeenId(1113).t["Yh+HX1"]);
+    const intl = selectedTeenId(1114).intl;
+    obj3.title = intl.string(selectedTeenId(1114).t["16/3Bi"]);
+    const intl2 = selectedTeenId(1114).intl;
+    obj3.subtitle = intl2.string(selectedTeenId(1114).t["Yh+HX1"]);
     obj3.handlePress = function handlePress(goreContentNonFriendDm) {
       return FamilyCenterControlledSettingsUtils.updateGoreContentSetting(selectedTeenId, { goreContentNonFriendDm });
     };
     obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
-    items = [selectedTeenId(1197).ExplicitContentRedaction.SHOW];
+    items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
-    const result = selectedTeenId(16974).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(16974);
+    const result = selectedTeenId(16989).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(16989);
   }
 }
-const SettingBuilders = fn(11954);
+const SettingBuilders = fn(11960);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;
     return intl.string(util.t["Yh+HX1"]);
   },
-  parent: fn(8555).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
+  parent: fn(8561).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
   useTrailing: useGoreContentNonFriendsDmSettingValue,
   onPress: onGoreContentNonFriendsDmOnPress,
   unsearchable: true,

@@ -25,7 +25,7 @@ function DeleteButton(onDelete) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const GuildRoleSubscriptionsConstants = fn(17459);
+const GuildRoleSubscriptionsConstants = fn(17475);
 ({
   GuildRoleSubscriptionBenefitTypes: closure_10,
   MAX_SUBSCRIPTION_BENEFIT_DESCRIPTION_LENGTH: closure_11,
@@ -33,7 +33,7 @@ const GuildRoleSubscriptionsConstants = fn(17459);
 } = GuildRoleSubscriptionsConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
@@ -70,7 +70,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -176,27 +176,27 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
   }
   if (!tmp14) {
     if (merged.benefitType === constants.CHANNEL) {
-      const intl2 = merged(1113).intl;
-      let stringResult = intl2.string(merged(1113).t.Odqwp9);
+      const intl2 = merged(1114).intl;
+      let stringResult = intl2.string(merged(1114).t.Odqwp9);
       let tmp21 = merged;
     } else {
-      const intl = merged(1113).intl;
-      stringResult = intl.string(merged(1113).t["0rVUnI"]);
+      const intl = merged(1114).intl;
+      stringResult = intl.string(merged(1114).t["0rVUnI"]);
       tmp21 = merged;
     }
     if (merged.benefitType === constants.CHANNEL) {
-      const intl4 = tmp21(1113).intl;
-      let stringResult1 = intl4.string(tmp21(1113).t.GK18KJ);
+      const intl4 = tmp21(1114).intl;
+      let stringResult1 = intl4.string(tmp21(1114).t.GK18KJ);
     } else {
-      const intl3 = tmp21(1113).intl;
-      stringResult1 = intl3.string(tmp21(1113).t["kV54/Y"]);
+      const intl3 = tmp21(1114).intl;
+      stringResult1 = intl3.string(tmp21(1114).t["kV54/Y"]);
     }
     if (merged.benefitType === constants.CHANNEL) {
-      const intl6 = tmp21(1113).intl;
-      let stringResult2 = intl6.string(tmp21(1113).t["DDUpp+"]);
+      const intl6 = tmp21(1114).intl;
+      let stringResult2 = intl6.string(tmp21(1114).t["DDUpp+"]);
     } else {
-      const intl5 = tmp21(1113).intl;
-      stringResult2 = intl5.string(tmp21(1113).t.NNqncc);
+      const intl5 = tmp21(1114).intl;
+      stringResult2 = intl5.string(tmp21(1114).t.NNqncc);
     }
     if (merged.benefitType === constants.CHANNEL) {
       let obj2 = { title: stringResult1, hasIcons: true, children: null };
@@ -208,8 +208,8 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
           closure_2(useChannelName.computeChannelName(id, UserStore, RelationshipStore));
         },
       };
-      obj2.children = closure_13(tmp3(21100), obj3);
-      let tmp27 = closure_13(tmp21(7012).TableRowGroup, obj2);
+      obj2.children = closure_13(tmp3(21128), obj3);
+      let tmp27 = closure_13(tmp21(7018).TableRowGroup, obj2);
       let tmp28 = closure_13;
     } else {
       let obj = {
@@ -222,10 +222,10 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
         autoFocus: true,
         clearable: true,
       };
-      const intl7 = tmp21(1113).intl;
-      obj.placeholder = intl7.string(tmp21(1113).t["kV54/Y"]);
+      const intl7 = tmp21(1114).intl;
+      obj.placeholder = intl7.string(tmp21(1114).t["kV54/Y"]);
       obj.onChange = tmp7;
-      tmp27 = closure_13(tmp21(7034).TextInput, obj);
+      tmp27 = closure_13(tmp21(7040).TextInput, obj);
       tmp28 = closure_13;
     }
     let obj4 = { style: tmp2.container, children: null };
@@ -245,7 +245,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
       },
       listingId: merged.listingId,
     };
-    items = [tmp28(tmp3(21102), obj5)];
+    items = [tmp28(tmp3(21130), obj5)];
     const obj6 = {
       keyboardShouldPersistTaps: "handled",
       showsVerticalScrollIndicator: false,
@@ -255,14 +255,14 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
     };
     const items1 = [tmp2.scrollContainer, tmp5.container];
     const obj7 = { paddingBottom: null };
-    const sum = value(1634)().bottom + tmp3(575).space.PX_32;
+    const sum = value(1635)().bottom + tmp3(575).space.PX_32;
     obj7.paddingBottom = sum + tmp3(575).space.PX_16;
     items1[2] = obj7;
     obj6.contentContainerStyle = items1;
     const items2 = [tmp27, , ,];
     const obj8 = { title: null, hasIcons: true, children: null };
-    const intl8 = tmp21(1113).intl;
-    obj8.title = intl8.string(tmp21(1113).t.sMOuuS);
+    const intl8 = tmp21(1114).intl;
+    obj8.title = intl8.string(tmp21(1114).t.sMOuuS);
     const obj9 = { emoji: null, guildId: null, onChange: null };
     const obj10 = { emojiId: first1, emojiName: first2 };
     obj9.emoji = obj10;
@@ -271,16 +271,16 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
       closure_4(emojiId.emojiId);
       closure_6(emojiId.emojiName);
     };
-    obj8.children = tmp28(tmp3(21103), obj9);
-    items2[1] = tmp28(tmp21(7012).TableRowGroup, obj8);
+    obj8.children = tmp28(tmp3(21131), obj9);
+    items2[1] = tmp28(tmp21(7018).TableRowGroup, obj8);
     const obj11 = { label: null, maxLength: null, value: null, onChange: null, placeholder: null };
-    const intl9 = tmp21(1113).intl;
-    obj11.label = intl9.string(tmp21(1113).t["74JctW"]);
+    const intl9 = tmp21(1114).intl;
+    obj11.label = intl9.string(tmp21(1114).t["74JctW"]);
     obj11.maxLength = maxLength;
     obj11.value = first3;
     obj11.onChange = tmp10[1];
     obj11.placeholder = stringResult2;
-    items2[2] = tmp28(tmp21(7519).TextArea, obj11);
+    items2[2] = tmp28(tmp21(7525).TextArea, obj11);
     let tmp28Result = null;
     if (null != merged.onDelete) {
       const obj12 = {
@@ -314,5 +314,5 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
     }
     tmp16 = num3 > 0;
   }
-  tmp5 = value(21078)();
+  tmp5 = value(21106)();
 }

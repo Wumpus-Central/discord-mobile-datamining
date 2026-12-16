@@ -61,11 +61,11 @@ function RuleActionRow(onPress) {
     return timestampProducer(TableRow.TableRow, obj2);
   }
 }
-let closure_4 = fn(5238).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(12630).AutomodActionType;
+let closure_4 = fn(5241).GUILD_SELECTABLE_CHANNELS_KEY;
+const AutomodActionType = fn(12689).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { subLabel: { marginTop: nativeDefault.space.PX_4 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -74,12 +74,12 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20720).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20740).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };
-    let intl = tmp(1113).intl;
-    obj2.title = intl.string(tmp(1113).t["18TOiQ"]);
+    let intl = tmp(1114).intl;
+    obj2.title = intl.string(tmp(1114).t["18TOiQ"]);
     obj2.children = availableActionTypes.map((actionType) => {
       rule = actionType;
       return closure_1_6(
@@ -207,7 +207,7 @@ export default function RuleActionRows(rule) {
         actionType,
       );
     });
-    tmp3 = closure_6(tmp(7012).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(7018).TableRowGroup, obj2);
   }
   return tmp3;
 }

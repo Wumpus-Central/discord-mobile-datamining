@@ -1,28 +1,28 @@
 // discord_app/modules/display_name_styles/hooks/useDisplayNameStylesEffectConfigs.tsx
 import util from "../../../intl/index.native.tsx";
 import DisplayNameFont from "../../../../discord_common/js/shared/shared-constants/DisplayNameFont.tsx";
-import _modDef3437 from "../intl/DisplayNameStyles.messages.js";
+import _modDef3445 from "../intl/DisplayNameStyles.messages.js";
 import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const DISPLAY_NAME_STYLES_EFFECT_NAMES = {};
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1400).DisplayNameEffect.SOLID] = _modDef3437.OpWJ3f;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1400).DisplayNameEffect.GRADIENT] = _modDef3437["i9e/u1"];
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1400).DisplayNameEffect.NEON] = _modDef3437.x68b1F;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1400).DisplayNameEffect.TOON] = _modDef3437.otpeeM;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1400).DisplayNameEffect.POP] = _modDef3437.cjQOKb;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1400).DisplayNameEffect.GUMMY] = _modDef3437.x9Gtie;
-DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1400).DisplayNameEffect.PRISM] = _modDef3437["/M7psm"];
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1401).DisplayNameEffect.SOLID] = _modDef3445.OpWJ3f;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1401).DisplayNameEffect.GRADIENT] = _modDef3445["i9e/u1"];
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1401).DisplayNameEffect.NEON] = _modDef3445.x68b1F;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1401).DisplayNameEffect.TOON] = _modDef3445.otpeeM;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1401).DisplayNameEffect.POP] = _modDef3445.cjQOKb;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1401).DisplayNameEffect.GUMMY] = _modDef3445.x9Gtie;
+DISPLAY_NAME_STYLES_EFFECT_NAMES[fn(1401).DisplayNameEffect.PRISM] = _modDef3445["/M7psm"];
 let closure_5 = {
-  [fn(1400).DisplayNameEffect.SOLID]: 3,
-  [fn(1400).DisplayNameEffect.GRADIENT]: 2.5,
-  [fn(1400).DisplayNameEffect.GLOW]: 2.5,
-  [fn(1400).DisplayNameEffect.PRISM]: 2.5,
-  [fn(1400).DisplayNameEffect.NEON]: 3,
-  [fn(1400).DisplayNameEffect.TOON]: 3,
-  [fn(1400).DisplayNameEffect.POP]: 3,
-  [fn(1400).DisplayNameEffect.GUMMY]: 3,
+  [fn(1401).DisplayNameEffect.SOLID]: 3,
+  [fn(1401).DisplayNameEffect.GRADIENT]: 2.5,
+  [fn(1401).DisplayNameEffect.GLOW]: 2.5,
+  [fn(1401).DisplayNameEffect.PRISM]: 2.5,
+  [fn(1401).DisplayNameEffect.NEON]: 3,
+  [fn(1401).DisplayNameEffect.TOON]: 3,
+  [fn(1401).DisplayNameEffect.POP]: 3,
+  [fn(1401).DisplayNameEffect.GUMMY]: 3,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesEffectConfigs.tsx");
@@ -36,7 +36,7 @@ export function useDisplayNameStylesEffectConfig(effectId) {
     const intl = util.intl;
     let OpWJ3f = obj[effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3437.OpWJ3f;
+      OpWJ3f = _modDef3445.OpWJ3f;
     }
     obj = {
       name: intl.string(OpWJ3f),

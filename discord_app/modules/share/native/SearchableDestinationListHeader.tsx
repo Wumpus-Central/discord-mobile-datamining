@@ -7,7 +7,7 @@ const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   headerLeftContainer: { paddingLeft: nativeDefault.space.PX_16 },
   headerRightContainer: null,
@@ -127,7 +127,7 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight = num + require("native").space.PX_8;
   }
   obj4.headerStatusBarHeight = headerStatusBarHeight;
-  return jsx(require("../../../../_runtime/metro/06956__.js").Header, {
+  return jsx(require("../../../../_runtime/metro/06962__.js").Header, {
     headerStyle: tmp7.header,
     title,
     headerTitle(children) {

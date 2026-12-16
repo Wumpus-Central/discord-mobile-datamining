@@ -1,6 +1,6 @@
 // discord_app/modules/collectibles/native/CollectiblesShopSearchResultTile.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import v1 from "../../../../_runtime/01271_v1.js";
+import v1 from "../../../../_runtime/01272_v1.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useInitialValueDefault from "../../../hooks/useInitialValue.tsx";
 import openProductDetailsActionSheet from "openProductDetailsActionSheet.tsx";
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const ShopCtaEnum = fn(1073).ShopCtaEnum;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_7 = createStyles.createStyles((width) => {
   const obj = { tile: null, preview: null };
   const size = {

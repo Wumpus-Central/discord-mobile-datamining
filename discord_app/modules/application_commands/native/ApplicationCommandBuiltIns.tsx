@@ -9,9 +9,9 @@ let obj = {
   id: "-15",
   untranslatedName: "leave",
   displayName: "leave",
-  type: fn(2123).ApplicationCommandType.CHAT,
-  inputType: fn(8382).ApplicationCommandInputType.BUILT_IN,
-  applicationId: fn(6794).BuiltInSectionId.BUILT_IN,
+  type: fn(2124).ApplicationCommandType.CHAT,
+  inputType: fn(8388).ApplicationCommandInputType.BUILT_IN,
+  applicationId: fn(6800).BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
@@ -34,24 +34,24 @@ obj.predicate = function predicate(channel) {
 obj.execute = function execute(arg0, channel) {
   channel = channel.channel;
   if (null != channel) {
-    const channelName = channel(5922).computeChannelName(channel, UserStore, RelationshipStore);
-    const intl5 = channel(1113).intl;
+    const channelName = channel(5927).computeChannelName(channel, UserStore, RelationshipStore);
+    const intl5 = channel(1114).intl;
     let obj2 = { name: channelName };
-    const obj5 = channel(5922);
-    const intl6 = channel(1113).intl;
+    const obj5 = channel(5927);
+    const intl6 = channel(1114).intl;
     const obj3 = { name: channelName };
-    const formatToPlainStringResult = intl5.formatToPlainString(channel(1113).t.hJ5Ap4, obj2);
-    let formatResult1 = intl6.format(channel(1113).t.SSIVOu, obj3);
+    const formatToPlainStringResult = intl5.formatToPlainString(channel(1114).t.hJ5Ap4, obj2);
+    let formatResult1 = intl6.format(channel(1114).t.SSIVOu, obj3);
     let formatToPlainStringResult1 = formatToPlainStringResult;
     if (channel.isManaged()) {
-      let intl = tmp4(1113).intl;
+      let intl = tmp4(1114).intl;
       let obj = { name: channelName };
-      formatToPlainStringResult1 = intl.formatToPlainString(tmp4(1113).t.hVGjEW, obj);
-      const intl2 = tmp4(1113).intl;
+      formatToPlainStringResult1 = intl.formatToPlainString(tmp4(1114).t.hVGjEW, obj);
+      const intl2 = tmp4(1114).intl;
       const obj4 = { name: channelName };
-      formatResult1 = intl2.format(tmp4(1113).t.IK1Qvs, obj4);
+      formatResult1 = intl2.format(tmp4(1114).t.IK1Qvs, obj4);
     }
-    const formatResult = intl6.format(channel(1113).t.SSIVOu, obj3);
+    const formatResult = intl6.format(channel(1114).t.SSIVOu, obj3);
     const obj6 = {
       title: formatToPlainStringResult1,
       body: formatResult1,
@@ -59,10 +59,10 @@ obj.execute = function execute(arg0, channel) {
       cancelText: null,
       onConfirm: null,
     };
-    const intl3 = tmp4(1113).intl;
-    obj6.confirmText = intl3.string(channel(1113).t["26C4oi"]);
-    const intl4 = tmp4(1113).intl;
-    obj6.cancelText = intl4.string(channel(1113).t["ETE/oC"]);
+    const intl3 = tmp4(1114).intl;
+    obj6.confirmText = intl3.string(channel(1114).t["26C4oi"]);
+    const intl4 = tmp4(1114).intl;
+    obj6.cancelText = intl4.string(channel(1114).t["ETE/oC"]);
     obj6.onConfirm = function onConfirm(arg0) {
       try {
         ChannelActionCreatorsDefault.closePrivateChannel(channel.id, undefined, arg0);
@@ -71,8 +71,8 @@ obj.execute = function execute(arg0, channel) {
         MessageActionCreatorsDefault.sendBotMessage(channel.id, intl.string(require("util").t["YOsuT/"]));
       }
     };
-    const result = channel(10053).openLeaveGroupDMConfirmationAlert(obj6);
-    const tmp4Result = channel(10053);
+    const result = channel(10059).openLeaveGroupDMConfirmationAlert(obj6);
+    const tmp4Result = channel(10059);
   }
 };
 const items = [obj];

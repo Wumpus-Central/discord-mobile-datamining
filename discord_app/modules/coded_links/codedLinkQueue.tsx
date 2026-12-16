@@ -1,5 +1,5 @@
 // discord_app/modules/coded_links/codedLinkQueue.tsx
-import _isNativeReflectConstruct from "../../../_runtime/metro/13138__.js";
+import _isNativeReflectConstruct from "../../../_runtime/metro/13198__.js";
 import Logger from "../debug/Logger.tsx";
 
 class RemovableQueue {

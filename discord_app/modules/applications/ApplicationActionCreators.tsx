@@ -27,7 +27,7 @@ let closure_11 = async function _fetchApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -55,7 +55,7 @@ let closure_11 = async function _fetchApplication(arg0) {
           closure_131_3 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "format", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -148,7 +148,7 @@ let closure_18 = async function _fetchApplicationOpportunistically(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -259,7 +259,7 @@ let closure_18 = async function _fetchApplicationOpportunistically(arg0) {
         return obj;
       } else {
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp14) {
       c4 = tmp;
@@ -346,7 +346,7 @@ class OpportunisticApplicationQueue {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         while (true) {
@@ -556,7 +556,7 @@ class OpportunisticApplicationQueue {
                     let scheduleBatchResult3 = closure_133_0.scheduleBatch();
                   }
                   c9 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   body = closure_132_3.body;
                   let _Set = Set;
@@ -608,7 +608,7 @@ class OpportunisticApplicationQueue {
             let scheduleBatchResult5 = closure_133_0.scheduleBatch();
           }
           c9 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       }
     });
@@ -768,11 +768,11 @@ let obj = {
   createApplication(arg0) {
     ({ name: obj4, guildId: importDefault, type: dependencyMap, teamId: asyncGeneratorStep } = arg0);
     return (async () => {
-      const HTTP = tmp5(1287).HTTP;
+      const HTTP = tmp5(1288).HTTP;
       const request = {
         url: constants.APPLICATIONS,
         body: { name, type, guild_id, team_id },
-        rejectWithError: tmp5(1287).rejectWithMigratedError(),
+        rejectWithError: tmp5(1288).rejectWithMigratedError(),
       };
       await HTTP.post(request);
       const body = value.body;
@@ -796,13 +796,13 @@ let obj = {
     const includeTeam = obj.includeTeam;
     closure_2 = Object.assign(obj, Object.assign({ includeTeam: 0 }));
     return (async () => {
-      const HTTP = tmp5(1287).HTTP;
+      const HTTP = tmp5(1288).HTTP;
       const request = { url: closure_1_7.GUILD_APPLICATIONS(tmp5), query: null, rejectWithError: null };
       obj4 = {};
       const merged = Object.assign(closure_2);
       obj4.include_team = includeTeam;
       request.query = obj4;
-      request.rejectWithError = tmp5(1287).rejectWithMigratedError();
+      request.rejectWithError = tmp5(1288).rejectWithMigratedError();
       await HTTP.get(request);
       const body = value.body;
       tmp2(572).dispatch({ type: "APPLICATIONS_FETCH_SUCCESS", applications: body });
@@ -835,11 +835,11 @@ let obj = {
   transferApplication(arg0) {
     ({ applicationId: obj4, teamId: importDefault } = arg0);
     return (async () => {
-      const HTTP = tmp5(1287).HTTP;
+      const HTTP = tmp5(1288).HTTP;
       const request = {
         url: closure_1_7.APPLICATION_OWNER_TRANSFER(resolve),
         body: { team_id },
-        rejectWithError: tmp5(1287).rejectWithMigratedError(),
+        rejectWithError: tmp5(1288).rejectWithMigratedError(),
       };
       await HTTP.post(request);
       const body = value.body;
@@ -864,7 +864,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1037,7 +1037,7 @@ obj4.sendBatch = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     while (true) {
@@ -1247,7 +1247,7 @@ obj4.sendBatch = asyncGeneratorStep(async () => {
                 let scheduleBatchResult3 = closure_133_0.scheduleBatch();
               }
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               body = closure_132_3.body;
               let _Set = Set;
@@ -1299,7 +1299,7 @@ obj4.sendBatch = asyncGeneratorStep(async () => {
         let scheduleBatchResult5 = closure_133_0.scheduleBatch();
       }
       c9 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   }
 });

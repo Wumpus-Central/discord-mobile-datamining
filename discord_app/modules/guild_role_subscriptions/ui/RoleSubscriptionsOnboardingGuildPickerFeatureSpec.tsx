@@ -4,7 +4,7 @@ import util from "../../../intl/index.native.tsx";
 import ExperimentStore from "../../experiments/ExperimentStore.tsx";
 
 require = fn;
-const isGuildOwner = fn(5173).isGuildOwner;
+const isGuildOwner = fn(5180).isGuildOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/guild_role_subscriptions/ui/RoleSubscriptionsOnboardingGuildPickerFeatureSpec.tsx",
@@ -34,15 +34,15 @@ export default {
             isUserInCreatorMonetizationEligibleCountry: null,
             shouldRestrictUpdatingRoleSubscriptionSettings: null,
           };
-          const obj = closure_1_0(7813);
+          const obj = closure_1_0(7819);
           obj2.isUserInCreatorMonetizationEligibleCountry =
-            closure_1_0(7814).isUserInCreatorMonetizationEligibleCountry();
-          const obj3 = closure_1_0(7814);
+            closure_1_0(7820).isUserInCreatorMonetizationEligibleCountry();
+          const obj3 = closure_1_0(7820);
           obj2.shouldRestrictUpdatingRoleSubscriptionSettings = closure_1_0(
-            5232,
+            5235,
           ).shouldRestrictUpdatingCreatorMonetizationSettings(guild.id);
           result = obj.canSeeGuildRoleSubscriptionSettings(obj2);
-          const obj4 = closure_1_0(5232);
+          const obj4 = closure_1_0(5235);
         }
         return result;
       },

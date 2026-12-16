@@ -26,22 +26,22 @@ function UpsellCardLayout(arg0) {
   });
 }
 function PreviewNitroCard() {
-  navigation = navigation(1506).useNavigation();
+  navigation = navigation(1507).useNavigation();
   items = [navigation];
   const obj2 = { ctaText: null, description: null, onPress: null };
   const callback = noop.useCallback(() => {
     UserSettingsModalActionCreatorsDefault.setSection(constants4.PROFILE_CUSTOMIZATION_TRY_IT_OUT);
     navigation.push(constants4.PROFILE_CUSTOMIZATION_TRY_IT_OUT);
   }, items);
-  const intl = navigation(1113).intl;
-  obj2.ctaText = intl.string(navigation(1113).t.PxUx8e);
-  const intl2 = navigation(1113).intl;
-  obj2.description = intl2.string(navigation(1113).t.Tii53U);
+  const intl = navigation(1114).intl;
+  obj2.ctaText = intl.string(navigation(1114).t.PxUx8e);
+  const intl2 = navigation(1114).intl;
+  obj2.description = intl2.string(navigation(1114).t.Tii53U);
   obj2.onPress = callback;
   return <UpsellCardLayout ctaText={null} description={null} onPress={null} />;
 }
 function GetNitroCard() {
-  const nitroTrialCtaOverride = analyticsLocations(6117).useNitroTrialCtaOverride();
+  const nitroTrialCtaOverride = analyticsLocations(6123).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   let stringResult = nitroTrialCtaOverride;
@@ -58,12 +58,12 @@ function GetNitroCard() {
     openPremiumModalDefault(obj);
   }, items);
   if (nitroTrialCtaOverride == null) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.pj0XBN);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.pj0XBN);
   }
   const obj2 = { ctaText: stringResult, description: null, onPress: null };
-  const intl2 = tmp(1113).intl;
-  obj2.description = intl2.string(analyticsLocations(1113).t.ZFR9LF);
+  const intl2 = tmp(1114).intl;
+  obj2.description = intl2.string(analyticsLocations(1114).t.ZFR9LF);
   obj2.onPress = callback;
   return <UpsellCardLayout ctaText={stringResult} description={null} onPress={null} />;
 }

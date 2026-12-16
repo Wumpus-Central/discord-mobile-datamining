@@ -1,16 +1,16 @@
 // discord_app/design/void/CarouselPagination/native/CarouselPagination.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import timing_timing from "../../../animation/reanimated/timing/timing.tsx";
 import Easing_Easing from "../../Easing/native/Easing.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = {
   container: {
     position: "relative",
@@ -61,12 +61,12 @@ let closure_8 = noop.memo(function Dot(active) {
   CarouselPaginationTsx1.__closure = items1;
   CarouselPaginationTsx1.__workletHash = 5504332160978;
   CarouselPaginationTsx1.__initData = tmp4;
-  const derivedValue = _mod1659.useDerivedValue(CarouselPaginationTsx1);
+  const derivedValue = _mod1660.useDerivedValue(CarouselPaginationTsx1);
   const items2 = [
     closure_7,
-    _mod1659.interpolate,
+    _mod1660.interpolate,
     derivedValue,
-    _mod1659.interpolateColor,
+    _mod1660.interpolateColor,
     tmp.dot.backgroundColor,
     nativeDefault.unsafe_rawColors.BRAND_500,
   ];
@@ -94,11 +94,11 @@ let closure_8 = noop.memo(function Dot(active) {
   CarouselPaginationTsx2.__closure = items3;
   CarouselPaginationTsx2.__workletHash = 9539116065290;
   CarouselPaginationTsx2.__initData = tmp10;
-  const animatedStyle = _mod1659.useAnimatedStyle(CarouselPaginationTsx2);
+  const animatedStyle = _mod1660.useAnimatedStyle(CarouselPaginationTsx2);
   const obj2 = { style: null };
   const items4 = [tmp.dot, animatedStyle];
   obj2.style = items4;
-  return jsx(_modDef1659.View, { style: null });
+  return jsx(_modDef1660.View, { style: null });
 });
 size = fn(2);
 const result = size.fileFinishedImporting("design/void/CarouselPagination/native/CarouselPagination.tsx");

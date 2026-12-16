@@ -1,7 +1,7 @@
 // discord_app/modules/voice_panel/native/card/VoicePanelVideoRenderer.tsx
-import _mod1712 from "../../../../../_runtime/metro/01712__.js";
+import _mod1713 from "../../../../../_runtime/metro/01713__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import updateSharedValueIfChangedDefault from "../../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import useVideoSpinnerTimerDefault from "../../../video_calls/useVideoSpinnerTimer.tsx";
@@ -9,21 +9,21 @@ import DCDVideoRendererDefault from "../../../video_calls/native/components/DCDV
 import VideoActionCreators from "../../../media/VideoActionCreators.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
-import 01659__ from "../../../../../_runtime/metro/01659__.js";
+import 01660__ from "../../../../../_runtime/metro/01660__.js";
 
 const require = globalThis.__r;
 
 require = fn;
 let PixelRatio = fn(17).PixelRatio;
-const VoicePanelConstants = fn(11761);
+const VoicePanelConstants = fn(11767);
 let VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
-const VoicePanelControlsModes = fn(11759).VoicePanelControlsModes;
-const VoicePanelPIPModes = fn(20174).VoicePanelPIPModes;
-const SCALE_PHYSICS = fn(11762).SCALE_PHYSICS;
+const VoicePanelControlsModes = fn(11765).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20194).VoicePanelPIPModes;
+const SCALE_PHYSICS = fn(11768).SCALE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const DCDVideoRenderer = module_1659.createAnimatedComponent(DCDVideoRendererDefault);
+const DCDVideoRenderer = module_1660.createAnimatedComponent(DCDVideoRendererDefault);
 let items = [{ code: "(function getScaleChangeWithOverscroll_VoicePanelVideoRendererTsx1(currentScale,scaleChange,fitScale){let[MIN_OVERSCROLL,OVERSCOLL_INTENSITY_FACTOR]=this.__closure;if(currentScale>=fitScale){return scaleChange;}const underScale=1-currentScale;const factor=Math.max(MIN_OVERSCROLL,1-underScale*underScale*OVERSCOLL_INTENSITY_FACTOR);return 1+(scaleChange-1)*factor;})" }, 0.1, 5];
 let closure_129_0;
 let closure_129_1;
@@ -42,7 +42,7 @@ let items1 = [tmp5, tmp6];
 getScaleChangeWithOverscroll.__closure = items1;
 getScaleChangeWithOverscroll.__workletHash = 15489655629569;
 getScaleChangeWithOverscroll.__initData = tmp4;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let closure_15 = createStyles.createStyles({ wrapper: { position: "absolute", top: 0, left: 0, width: "100%", height: "100%", alignItems: "center", justifyContent: "center" }, animatedWrapperStyles: { position: "absolute" }, video: { width: "100%", height: "100%" }, spinner: { position: "absolute", top: "50%", left: "50%", marginTop: -16, marginLeft: -16, height: 32, width: 32 } });
 let closure_16 = { code: "(function VoicePanelVideoRendererTsx2(){let[containerLayout,videoDimensions]=this.__closure;return Math.max(containerLayout.get().width/videoDimensions.get().width,containerLayout.get().height/videoDimensions.get().height);})" };
 let closure_17 = { code: "(function VoicePanelVideoRendererTsx3(){let[containerLayout,videoDimensions]=this.__closure;return Math.min(containerLayout.get().width/videoDimensions.get().width,containerLayout.get().height/videoDimensions.get().height);})" };
@@ -64,11 +64,11 @@ let closure_32 = { code: "(function VoicePanelVideoRendererTsx18(layout,previous
 let closure_33 = { code: "(function VoicePanelVideoRendererTsx19(){let[coverScale]=this.__closure;return coverScale.get();})" };
 let closure_34 = { code: "(function VoicePanelVideoRendererTsx20(current,previous){let[currentSizeThreshold,resetToDefaultSize]=this.__closure;const _currentSizeThreshold=currentSizeThreshold.get();if(_currentSizeThreshold!=='cover'){return;}if(current===previous){return;}resetToDefaultSize(_currentSizeThreshold);})" };
 let closure_35 = { code: "(function VoicePanelVideoRendererTsx21(){let[isInSnap]=this.__closure;return isInSnap.get();})" };
-let closure_36 = { code: "(function VoicePanelVideoRendererTsx22(current,previous){let[scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;if(current===previous){return;}if(!current){return;}scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_LIGHT);})" };
+let closure_36 = { code: "(function VoicePanelVideoRendererTsx22(current,previous){let[scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactLight]=this.__closure;if(current===previous){return;}if(!current){return;}scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactLight);})" };
 let closure_37 = { code: "(function VoicePanelVideoRendererTsx23(e,manager){return manager.fail();})" };
 let closure_38 = { code: "(function VoicePanelVideoRendererTsx24(){let[isInDefaultZoom,resetOnLayoutChange,focused,id,scheduleOnRN,setFocused]=this.__closure;var _focused$get;if(!isInDefaultZoom.get()){resetOnLayoutChange();return;}if(((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)!==id){scheduleOnRN(setFocused,id);}else{scheduleOnRN(setFocused,null);}})" };
 let closure_39 = { code: "(function VoicePanelVideoRendererTsx25(e,manager){return manager.fail();})" };
-let closure_40 = { code: "(function VoicePanelVideoRendererTsx26(){let[controlsSpecs,VoicePanelControlsModes,scheduleOnRN,showControls,hideControls]=this.__closure;if(controlsSpecs.get().mode===VoicePanelControlsModes.HIDDEN){scheduleOnRN(showControls,{debounce:true});}else{scheduleOnRN(hideControls,{debounce:true});}})" };
+let closure_40 = { code: "(function VoicePanelVideoRendererTsx26(){let[controlsSpecs,workletVoicePanelControlsModesHidden,scheduleOnRN,showControls,hideControls]=this.__closure;if(controlsSpecs.get().mode===workletVoicePanelControlsModesHidden){scheduleOnRN(showControls,{debounce:true});}else{scheduleOnRN(hideControls,{debounce:true});}})" };
 let closure_41 = { code: "(function VoicePanelVideoRendererTsx27(event,manager){let[focused,id]=this.__closure;var _focused$get;if(((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)!==id){manager.fail();}})" };
 let closure_42 = { code: "(function VoicePanelVideoRendererTsx28(){let[numGesturesActive,isInPanToZoom,currentSizeThreshold]=this.__closure;numGesturesActive.set(numGesturesActive.get()+1);isInPanToZoom.set(false);currentSizeThreshold.set(null);})" };
 let closure_43 = { code: "(function VoicePanelVideoRendererTsx29(event){let[scale,getScaleChangeWithOverscroll,fitScale,containerLayout,translateX,translateY,isInSnap,isInCoverSnap]=this.__closure;scale.set(scale.get()*getScaleChangeWithOverscroll(scale.get(),event.scaleChange,fitScale.get()));const startingFocalFromCenterX=event.focalX-containerLayout.get().width/2;const startingFocalFromCenterY=event.focalY-containerLayout.get().height/2;const zoomCenteringX=-1*startingFocalFromCenterX*(event.scaleChange-1)/scale.get();const zoomCenteringY=-1*startingFocalFromCenterY*(event.scaleChange-1)/scale.get();translateX.set(translateX.get()+zoomCenteringX);translateY.set(translateY.get()+zoomCenteringY);isInSnap.set(isInCoverSnap());})" };
@@ -79,32 +79,32 @@ let closure_47 = { code: "(function VoicePanelVideoRendererTsx33(){let[isInPanTo
 let closure_48 = { code: "(function VoicePanelVideoRendererTsx34(event){let[isInPanToZoom,PAN_TO_ZOOM_SCALE_FACTOR,scale,getScaleChangeWithOverscroll,fitScale,translateX,translateY,isInSnap,isInCoverSnap]=this.__closure;if(isInPanToZoom.get()){const scaleChange=1+event.changeY*PAN_TO_ZOOM_SCALE_FACTOR;scale.set(scale.get()*getScaleChangeWithOverscroll(scale.get(),scaleChange,fitScale.get()));}else{translateX.set(translateX.get()+event.changeX/scale.get());translateY.set(translateY.get()+event.changeY/scale.get());}isInSnap.set(isInCoverSnap());})" };
 let closure_49 = { code: "(function VoicePanelVideoRendererTsx35(event){let[numGesturesActive,translateX,withSpring,FLING_VELOCITY_SCALING,scale,SCALE_PHYSICS,translateY,handleMovementEnd]=this.__closure;numGesturesActive.set(numGesturesActive.get()-1);translateX.set(withSpring(translateX.get()+event.velocityX*FLING_VELOCITY_SCALING/scale.get(),SCALE_PHYSICS));translateY.set(withSpring(translateY.get()+event.velocityY*FLING_VELOCITY_SCALING/scale.get(),SCALE_PHYSICS));handleMovementEnd();})" };
 let closure_50 = { code: "(function VoicePanelVideoRendererTsx36(){let[isInPanToZoom]=this.__closure;isInPanToZoom.set(false);})" };
-let items2 = [{ code: "(function shouldMakeActive_VoicePanelVideoRendererTsx37({mode:mode,focusedId:focusedId,selfId:selfId,isScrollVisible:isScrollVisible}){let[VoicePanelModes]=this.__closure;const isPIP=mode===VoicePanelModes.PIP;if(!isScrollVisible||isPIP||focusedId!=null&&focusedId!==selfId){return false;}return true;})" }, VoicePanelModes];
+let items2 = [{ code: "(function shouldMakeActive_VoicePanelVideoRendererTsx37({mode:mode,focusedId:focusedId,selfId:selfId,isScrollVisible:isScrollVisible}){let[workletVoicePanelModesPip]=this.__closure;const isPIP=mode===workletVoicePanelModesPip;if(!isScrollVisible||isPIP||focusedId!=null&&focusedId!==selfId){return false;}return true;})" }, VoicePanelModes.PIP];
 let closure_130_0;
 [tmp7, tmp8] = items2;
-function shouldMakeActive(mode) {
-  ({ focusedId, isScrollVisible } = mode);
-  let tmp = !isScrollVisible;
+function shouldMakeActive(selfId) {
+  ({ focusedId, isScrollVisible } = selfId);
+  let tmp2 = !isScrollVisible;
   if (isScrollVisible) {
-    tmp = mode.mode === require.PIP;
+    tmp2 = tmp === require;
   }
-  if (!tmp) {
-    tmp = null != focusedId && focusedId !== mode.selfId;
-    const tmp3 = null != focusedId && focusedId !== mode.selfId;
+  if (!tmp2) {
+    tmp2 = null != focusedId && focusedId !== selfId.selfId;
+    const tmp5 = null != focusedId && focusedId !== selfId.selfId;
   }
-  return !tmp;
+  return !tmp2;
 }
 let items3 = [tmp8];
 shouldMakeActive.__closure = items3;
-shouldMakeActive.__workletHash = 2956853120276;
+shouldMakeActive.__workletHash = 13274488007603;
 shouldMakeActive.__initData = tmp7;
 let closure_52 = { code: "(function VoicePanelVideoRendererTsx38(){let[mode,focused,isScrollVisible,streamId]=this.__closure;var _focused$get;return[mode.get(),(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id,isScrollVisible.get(),streamId];})" };
 let closure_53 = { code: "(function VoicePanelVideoRendererTsx39(props,previous){let[cheapWorkletArrayShallowEqual,scheduleOnRN,setHasActiveVideoOutputSink,shouldMakeActive,id]=this.__closure;if(cheapWorkletArrayShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const[mode,focusedId,isScrollVisible,streamId]=props;if(streamId==null)return;scheduleOnRN(setHasActiveVideoOutputSink,streamId,shouldMakeActive({mode:mode,focusedId:focusedId,selfId:id,isScrollVisible:isScrollVisible}));})" };
 let closure_54 = { code: "(function VoicePanelVideoRendererTsx40(){let[focused,id,windowDimensions,sharedCoords]=this.__closure;var _focused$get;if(((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id){return{width:windowDimensions.get().width,height:windowDimensions.get().height};}return{width:sharedCoords.get().width,height:sharedCoords.get().height};})" };
 let closure_55 = { code: "(function VoicePanelVideoRendererTsx41(){let[scale,videoDimensions,mode]=this.__closure;return[scale.get(),videoDimensions.get(),mode.get()];})" };
 let closure_56 = { code: "(function VoicePanelVideoRendererTsx42(props,previous){let[streamId,cheapWorkletShallowEqual,scheduleOnRN,respondToVideoSizeUpdate]=this.__closure;if(streamId==null)return;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;scheduleOnRN(respondToVideoSizeUpdate);})" };
-let closure_57 = { code: "(function VoicePanelVideoRendererTsx43(){let[videoDimensions,isDockEnabled,dockJoinMorphOrigin,pipState,VoicePanelPIPModes,scale,disableAnimations,translateX,translateY,mirror]=this.__closure;let{width:width,height:height}=videoDimensions.get();const keepsPanelSize=isDockEnabled&&dockJoinMorphOrigin.get()==null;if(!keepsPanelSize&&pipState.mode===VoicePanelPIPModes.IN_APP){const pipScale=pipState.scale.get();if(width>height){width=width*(pipState.height*pipScale/height)/scale.get();height=pipState.height*pipScale/scale.get();}else{height=height*(pipState.width*pipScale/width)/scale.get();width=pipState.width*pipScale/scale.get();}}return{width:width,height:height,opacity:disableAnimations.get()?0:1,transform:[{scale:scale.get()},{translateX:translateX.get()},{translateY:translateY.get()},{scaleX:mirror?-1:1}]};})" };
-let closure_58 = { code: "(function VoicePanelVideoRendererTsx44(){let[mode,VoicePanelModes,focused,id]=this.__closure;var _focused$get;return{inPip:mode.get()===VoicePanelModes.PIP,isFocused:((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id};})" };
+let closure_57 = { code: "(function VoicePanelVideoRendererTsx43(){let[videoDimensions,isDockEnabled,dockJoinMorphOrigin,workletPipStateMode,workletVoicePanelPIPModesInApp,workletPipStateScale,workletPipStateHeight,scale,workletPipStateWidth,disableAnimations,translateX,translateY,mirror]=this.__closure;let{width:width,height:height}=videoDimensions.get();const keepsPanelSize=isDockEnabled&&dockJoinMorphOrigin.get()==null;if(!keepsPanelSize&&workletPipStateMode===workletVoicePanelPIPModesInApp){const pipScale=workletPipStateScale.get();if(width>height){width=width*(workletPipStateHeight*pipScale/height)/scale.get();height=workletPipStateHeight*pipScale/scale.get();}else{height=height*(workletPipStateWidth*pipScale/width)/scale.get();width=workletPipStateWidth*pipScale/scale.get();}}return{width:width,height:height,opacity:disableAnimations.get()?0:1,transform:[{scale:scale.get()},{translateX:translateX.get()},{translateY:translateY.get()},{scaleX:mirror?-1:1}]};})" };
+let closure_58 = { code: "(function VoicePanelVideoRendererTsx44(){let[mode,workletVoicePanelModesPip,focused,id]=this.__closure;var _focused$get;return{inPip:mode.get()===workletVoicePanelModesPip,isFocused:((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id};})" };
 let closure_59 = { code: "(function VoicePanelVideoRendererTsx45(curr,prev){let[cheapWorkletShallowEqual,strokeOpacity,withDelay,withTiming]=this.__closure;if(cheapWorkletShallowEqual(curr,prev!==null&&prev!==void 0?prev:undefined))return;if(curr.inPip||curr.isFocused){strokeOpacity.set(0);return;}const shouldDelay=(prev===null||prev===void 0?void 0:prev.isFocused)===true;strokeOpacity.set(shouldDelay?withDelay(300,withTiming(0.3,{duration:0},'animate-never')):0.3);})" };
 let closure_60 = { code: "(function VoicePanelVideoRendererTsx46(){let[isInSnap,SNAP_EDGE_INNER_THRESHOLD,borderRadius,strokeOpacity]=this.__closure;if(isInSnap.get()){return{position:'absolute',top:0,left:0,bottom:0,right:0,borderWidth:SNAP_EDGE_INNER_THRESHOLD,overflow:'hidden',borderColor:'white',opacity:0.5};}return{position:'absolute',top:-1,left:-1,bottom:-1,right:-1,borderWidth:2,borderRadius:borderRadius+2,overflow:'hidden',borderColor:'white',opacity:strokeOpacity.get()};})" };
 let closure_61 = { code: "(function VoicePanelVideoRendererTsx47(values){let[layout,disableAnimations]=this.__closure;return layout(values,disableAnimations.get());})" };
@@ -135,10 +135,10 @@ export default noop.memo(function VideoRenderer(id) {
   const layout = id.layout;
   selfId = undefined;
   PixelRatio = undefined;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   c10 = undefined;
-  let onReady;
-  let sharedValue2;
+  c11 = undefined;
+  c12 = undefined;
   c13 = undefined;
   let callback6;
   let tmp = closure_15();
@@ -150,13 +150,13 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelModes = layoutManager;
   ({ windowDimensions, streamOutputSinkStack, isDockEnabled, dockJoinMorphOrigin } = context);
   let obj = require("SurfaceDirectRendererExperiment");
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(true);
+  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(true);
   c7 = sharedValue;
-  const obj3 = require("../../../../../_runtime/metro/01659__.js");
+  const obj3 = require("../../../../../_runtime/metro/01660__.js");
   const merged = Object.assign(layoutManager.getTargetDimensions(id));
-  const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue({});
+  const sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue({});
   c8 = sharedValue1;
-  const obj4 = require("../../../../../_runtime/metro/01659__.js");
+  const obj4 = require("../../../../../_runtime/metro/01660__.js");
   const obj5 = {};
   const pIPState = require("VoicePanelPIPStateContext").usePIPState();
   let tmp11 = isCamera;
@@ -173,13 +173,14 @@ export default noop.memo(function VideoRenderer(id) {
       _undefined4(c0);
     }
   });
-  onReady = tmp5(14369)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
+  const onReady = tmp5(14379)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
+  c11 = onReady;
   useVideoSpinnerTimerDefault({ location: "VideoRenderer", videoSpinnerContext, userId, streamId, loading: tmp13 });
   items = [onReady];
   const callback = obj2.useCallback(() => {
     _undefined8(false);
     _undefined9.current();
-    onReady();
+    _undefined10();
   }, items);
   const tmp12 = c3(selfId.useState(true), 2);
   const setHasActiveVideoOutputSink = require("VoicePanelStreamOutputSinkStack").useSetHasActiveVideoOutputSink(streamOutputSinkStack);
@@ -209,7 +210,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx38.__closure = items2;
   VoicePanelVideoRendererTsx38.__workletHash = 9364170441646;
   VoicePanelVideoRendererTsx38.__initData = tmp17;
-  let items3 = [closure_53, require("cheapWorkletShallowEqual").cheapWorkletArrayShallowEqual, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, setHasActiveVideoOutputSink, shouldMakeActive, id];
+  let items3 = [closure_53, require("cheapWorkletShallowEqual").cheapWorkletArrayShallowEqual, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, setHasActiveVideoOutputSink, shouldMakeActive, id];
   closure_129_0 = undefined;
   closure_129_1 = undefined;
   closure_129_2 = undefined;
@@ -245,7 +246,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx39.__closure = items4;
   VoicePanelVideoRendererTsx39.__workletHash = 7217467762408;
   VoicePanelVideoRendererTsx39.__initData = tmp22;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx38, VoicePanelVideoRendererTsx39);
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx38, VoicePanelVideoRendererTsx39);
   let items5 = [sharedValue1, layoutManager, id, sharedValue];
   const callback1 = obj2.useCallback((nativeEvent) => {
     ({ width, height } = nativeEvent.nativeEvent);
@@ -258,7 +259,7 @@ export default noop.memo(function VideoRenderer(id) {
       }, 34);
     }
   }, items5);
-  const tmp2Result27 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp2Result27 = require("../../../../../_runtime/metro/01660__.js");
   let items6 = [closure_54, focused, id, windowDimensions, sharedCoords];
   _require = undefined;
   importDefault = undefined;
@@ -291,7 +292,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx40.__closure = items7;
   VoicePanelVideoRendererTsx40.__workletHash = 3842770949838;
   VoicePanelVideoRendererTsx40.__initData = tmp30;
-  const derivedValue = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(VoicePanelVideoRendererTsx40);
+  const derivedValue = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(VoicePanelVideoRendererTsx40);
   closure_130_0 = id;
   closure_130_1 = focused;
   closure_130_2 = tmp13;
@@ -301,7 +302,7 @@ export default noop.memo(function VideoRenderer(id) {
   closure_130_19 = undefined;
   closure_130_20 = undefined;
   closure_130_21 = undefined;
-  const context1 = obj2.useContext(tmp5(11760));
+  const context1 = obj2.useContext(tmp5(11766));
   ({ windowDimensions: windowDimensions2, dismissToPIPGestureRef } = context1);
   closure_130_4 = dismissToPIPGestureRef;
   const setFocused = context1.setFocused;
@@ -312,31 +313,31 @@ export default noop.memo(function VideoRenderer(id) {
   closure_130_7 = controlsSpecs;
   const showControls = context1.showControls;
   closure_130_8 = showControls;
-  const tmp2Result28 = require("../../../../../_runtime/metro/01659__.js");
-  sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(1);
+  const tmp2Result28 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(1);
   closure_130_9 = sharedValue2;
-  const tmp2Result29 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue3 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp2Result29 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue3 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
   closure_130_10 = sharedValue3;
-  const tmp2Result30 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue4 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp2Result30 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue4 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
   closure_130_11 = sharedValue4;
-  const tmp2Result31 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue5 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp2Result31 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue5 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
   closure_130_12 = sharedValue5;
-  const tmp2Result32 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue6 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const tmp2Result32 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue6 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
   closure_130_13 = sharedValue6;
-  const tmp2Result33 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue7 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp2Result33 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue7 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
   closure_130_14 = sharedValue7;
-  const tmp2Result34 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue8 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const tmp2Result34 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue8 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(false);
   closure_130_15 = sharedValue8;
-  const tmp2Result35 = require("../../../../../_runtime/metro/01659__.js");
-  const sharedValue9 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(null);
+  const tmp2Result35 = require("../../../../../_runtime/metro/01660__.js");
+  const sharedValue9 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(null);
   closure_130_16 = sharedValue9;
-  const tmp2Result36 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp2Result36 = require("../../../../../_runtime/metro/01660__.js");
   let items8 = [closure_16, derivedValue, sharedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -351,8 +352,8 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx2.__closure = items9;
   VoicePanelVideoRendererTsx2.__workletHash = 17251500139091;
   VoicePanelVideoRendererTsx2.__initData = tmp45;
-  const derivedValue1 = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(VoicePanelVideoRendererTsx2);
-  const tmp2Result37 = require("../../../../../_runtime/metro/01659__.js");
+  const derivedValue1 = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(VoicePanelVideoRendererTsx2);
+  const tmp2Result37 = require("../../../../../_runtime/metro/01660__.js");
   let items10 = [closure_17, derivedValue, sharedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -367,9 +368,9 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx3.__closure = items11;
   VoicePanelVideoRendererTsx3.__workletHash = 10881595323084;
   VoicePanelVideoRendererTsx3.__initData = tmp49;
-  const derivedValue2 = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(VoicePanelVideoRendererTsx3);
+  const derivedValue2 = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(VoicePanelVideoRendererTsx3);
   closure_130_17 = derivedValue2;
-  const tmp2Result38 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp2Result38 = require("../../../../../_runtime/metro/01660__.js");
   let items12 = [closure_18, sharedValue3, sharedValue4, sharedValue2, derivedValue2, derivedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -403,7 +404,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx4.__closure = items13;
   VoicePanelVideoRendererTsx4.__workletHash = 12363080110527;
   VoicePanelVideoRendererTsx4.__initData = tmp53;
-  const derivedValue3 = require("../../../../../_runtime/metro/01659__.js").useDerivedValue(VoicePanelVideoRendererTsx4);
+  const derivedValue3 = require("../../../../../_runtime/metro/01660__.js").useDerivedValue(VoicePanelVideoRendererTsx4);
   closure_130_18 = derivedValue3;
   let items14 = [closure_19, sharedValue2, require("spring/spring").withSpring, derivedValue2, c7, sharedValue, derivedValue1, sharedValue3, c10, sharedValue4, sharedValue9];
   _require = undefined;
@@ -415,7 +416,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelModes = undefined;
   c7 = undefined;
   c8 = undefined;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   [tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71] = items14;
   class VoicePanelVideoRendererTsx5 {
     constructor(arg0) {
@@ -501,7 +502,7 @@ export default noop.memo(function VideoRenderer(id) {
   let items19 = [focused, id, isCamera, sharedValue1, windowDimensions2, callback2];
   const callback3 = obj2.useCallback(VoicePanelVideoRendererTsx6, items19);
   closure_130_19 = callback3;
-  const tmp2Result39 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp2Result39 = require("../../../../../_runtime/metro/01660__.js");
   const tmp60 = c10;
   let items20 = [closure_21, derivedValue];
   _require = undefined;
@@ -546,7 +547,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx8.__closure = items23;
   VoicePanelVideoRendererTsx8.__workletHash = 16070340979086;
   VoicePanelVideoRendererTsx8.__initData = tmp83;
-  const animatedReaction1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx7, VoicePanelVideoRendererTsx8);
+  const animatedReaction1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx7, VoicePanelVideoRendererTsx8);
   let items24 = [closure_23, derivedValue1, derivedValue2, 0.05, sharedValue3, sharedValue2, sharedValue4, 50, derivedValue, sharedValue1, 50, 25];
   _require = undefined;
   importDefault = undefined;
@@ -557,7 +558,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelModes = undefined;
   c7 = undefined;
   c8 = undefined;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   c10 = undefined;
   [tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100] = items24;
   class VoicePanelVideoRendererTsx9 {
@@ -654,7 +655,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelModes = undefined;
   c7 = undefined;
   c8 = undefined;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   c10 = undefined;
   [tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113] = items27;
   class VoicePanelVideoRendererTsx10 {
@@ -710,7 +711,7 @@ export default noop.memo(function VideoRenderer(id) {
   const items29 = [derivedValue2, sharedValue5, sharedValue6, sharedValue2, sharedValue1, derivedValue, sharedValue3, sharedValue4, callback2];
   const callback5 = obj2.useCallback(VoicePanelVideoRendererTsx10, items29);
   closure_130_21 = callback5;
-  const tmp2Result40 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp2Result40 = require("../../../../../_runtime/metro/01660__.js");
   const items30 = [closure_25, focused, id, derivedValue3, sharedValue8];
   _require = undefined;
   importDefault = undefined;
@@ -758,8 +759,8 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx12.__closure = items33;
   VoicePanelVideoRendererTsx12.__workletHash = 8695485084164;
   VoicePanelVideoRendererTsx12.__initData = tmp120;
-  const animatedReaction2 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx11, VoicePanelVideoRendererTsx12);
-  const tmp2Result41 = require("../../../../../_runtime/metro/01659__.js");
+  const animatedReaction2 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx11, VoicePanelVideoRendererTsx12);
+  const tmp2Result41 = require("../../../../../_runtime/metro/01660__.js");
   const items34 = [closure_27, focused, id];
   _require = undefined;
   importDefault = undefined;
@@ -794,8 +795,8 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx14.__closure = items37;
   VoicePanelVideoRendererTsx14.__workletHash = 16431665409987;
   VoicePanelVideoRendererTsx14.__initData = tmp126;
-  const animatedReaction3 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx13, VoicePanelVideoRendererTsx14);
-  const tmp2Result42 = require("../../../../../_runtime/metro/01659__.js");
+  const animatedReaction3 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx13, VoicePanelVideoRendererTsx14);
+  const tmp2Result42 = require("../../../../../_runtime/metro/01660__.js");
   const items38 = [closure_29, mode];
   _require = undefined;
   [tmp129, tmp130] = items38;
@@ -824,8 +825,8 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx16.__closure = items41;
   VoicePanelVideoRendererTsx16.__workletHash = 1931345572065;
   VoicePanelVideoRendererTsx16.__initData = tmp131;
-  const animatedReaction4 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx15, VoicePanelVideoRendererTsx16);
-  const tmp2Result43 = require("../../../../../_runtime/metro/01659__.js");
+  const animatedReaction4 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx15, VoicePanelVideoRendererTsx16);
+  const tmp2Result43 = require("../../../../../_runtime/metro/01660__.js");
   const items42 = [closure_31, sharedValue1];
   _require = undefined;
   [tmp134, tmp135] = items42;
@@ -871,8 +872,8 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx18.__closure = items45;
   VoicePanelVideoRendererTsx18.__workletHash = 15050542710807;
   VoicePanelVideoRendererTsx18.__initData = tmp136;
-  const animatedReaction5 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx17, VoicePanelVideoRendererTsx18);
-  const tmp2Result44 = require("../../../../../_runtime/metro/01659__.js");
+  const animatedReaction5 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx17, VoicePanelVideoRendererTsx18);
+  const tmp2Result44 = require("../../../../../_runtime/metro/01660__.js");
   const items46 = [closure_33, derivedValue1];
   _require = undefined;
   [tmp140, tmp141] = items46;
@@ -909,8 +910,8 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx20.__closure = items49;
   VoicePanelVideoRendererTsx20.__workletHash = 16141218680131;
   VoicePanelVideoRendererTsx20.__initData = tmp142;
-  const animatedReaction6 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx19, VoicePanelVideoRendererTsx20);
-  const tmp2Result45 = require("../../../../../_runtime/metro/01659__.js");
+  const animatedReaction6 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx19, VoicePanelVideoRendererTsx20);
+  const tmp2Result45 = require("../../../../../_runtime/metro/01660__.js");
   const items50 = [closure_35, sharedValue6];
   _require = undefined;
   [tmp146, tmp147] = items50;
@@ -923,7 +924,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx21.__closure = items51;
   VoicePanelVideoRendererTsx21.__workletHash = 11608469134527;
   VoicePanelVideoRendererTsx21.__initData = tmp146;
-  const items52 = [closure_36, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes];
+  const items52 = [closure_36, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes.IMPACT_LIGHT];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -935,17 +936,18 @@ export default noop.memo(function VideoRenderer(id) {
         tmp2 = closure_0;
         tmp3 = closure_1;
         tmp4 = closure_2;
-        tmp5 = closure_0(closure_1, closure_2.IMPACT_LIGHT);
+        tmp5 = closure_0(closure_1, closure_2);
       }
       return;
     }
   }
   const items53 = [tmp149, tmp150, tmp151];
   VoicePanelVideoRendererTsx22.__closure = items53;
-  VoicePanelVideoRendererTsx22.__workletHash = 639996379350;
+  VoicePanelVideoRendererTsx22.__workletHash = 4048075618395;
   VoicePanelVideoRendererTsx22.__initData = tmp148;
-  const animatedReaction7 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx21, VoicePanelVideoRendererTsx22);
+  const animatedReaction7 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx21, VoicePanelVideoRendererTsx22);
   const items54 = [tmp13, dismissToPIPGestureRef, focused, id, sharedValue2, sharedValue3, sharedValue4, callback3, sharedValue5, sharedValue9, derivedValue, sharedValue6, callback4, callback5, sharedValue7, sharedValue8, derivedValue3, setFocused, hideControls, controlsSpecs, showControls, derivedValue2];
+  c12 = sharedValue2;
   const memo = obj2.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const Gesture2 = LegacyBaseButton.Gesture;
@@ -961,7 +963,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx23.__workletHash = 9045365241060;
     VoicePanelVideoRendererTsx23.__initData = tmp3;
     const numberOfTapsResult = Gesture3.Tap().numberOfTaps(2);
-    const items1 = [closure_38, closure_1_18, closure_1_19, c1, c0, _mod1712.scheduleOnRN, c5];
+    const items1 = [closure_38, closure_1_18, closure_1_19, c1, c0, _mod1713.scheduleOnRN, c5];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1012,7 +1014,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx25.__workletHash = 14567264793250;
     VoicePanelVideoRendererTsx25.__initData = tmp14;
     const TapResult1 = Gesture4.Tap();
-    const items4 = [closure_40, c7, VoicePanelControlsModes, _mod1712.scheduleOnRN, c8, c6];
+    const items4 = [closure_40, c7, VoicePanelControlsModes.HIDDEN, _mod1713.scheduleOnRN, c8, c6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1021,7 +1023,7 @@ export default noop.memo(function VideoRenderer(id) {
     [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items4;
     class VoicePanelVideoRendererTsx26 {
       constructor() {
-        if (closure_0.get().mode === closure_1.HIDDEN) {
+        if (closure_0.get().mode === closure_1) {
           tmp4 = closure_2;
           tmp5 = closure_3;
           tmp6 = closure_2(closure_3, { debounce: true });
@@ -1035,7 +1037,7 @@ export default noop.memo(function VideoRenderer(id) {
     }
     const items5 = [tmp17, tmp18, tmp19, tmp20, tmp21];
     VoicePanelVideoRendererTsx26.__closure = items5;
-    VoicePanelVideoRendererTsx26.__workletHash = 2888366736852;
+    VoicePanelVideoRendererTsx26.__workletHash = 16632556727152;
     VoicePanelVideoRendererTsx26.__initData = tmp16;
     const onTouchesMoveResult1 = Gesture4.Tap().onTouchesMove(VoicePanelVideoRendererTsx25);
     const tmp15 = c6;
@@ -1066,7 +1068,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx27.__workletHash = 3856811066661;
     VoicePanelVideoRendererTsx27.__initData = tmp24;
     const enabledResult = Gesture5.Pinch().enabled(!c2);
-    const items8 = [closure_42, sharedValue2, closure_1_15, closure_1_16];
+    const items8 = [closure_42, c12, closure_1_15, closure_1_16];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1084,7 +1086,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx28.__workletHash = 11030536612419;
     VoicePanelVideoRendererTsx28.__initData = tmp30;
     const onTouchesDownResult = Gesture5.Pinch().enabled(!c2).onTouchesDown(VoicePanelVideoRendererTsx27);
-    const items10 = [closure_43, c9, getScaleChangeWithOverscroll, closure_1_17, c3, c10, onReady, c13, closure_1_20];
+    const items10 = [closure_43, c9, getScaleChangeWithOverscroll, closure_1_17, c3, c10, c11, c13, closure_1_20];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1116,7 +1118,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx29.__workletHash = 2134737536500;
     VoicePanelVideoRendererTsx29.__initData = tmp41;
     const onStartResult1 = Gesture5.Pinch().enabled(!c2).onTouchesDown(VoicePanelVideoRendererTsx27).onStart(VoicePanelVideoRendererTsx28);
-    const items12 = [closure_44, sharedValue2, closure_1_21];
+    const items12 = [closure_44, c12, closure_1_21];
     c0 = undefined;
     c1 = undefined;
     [tmp51, tmp52, tmp53] = items12;
@@ -1178,7 +1180,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx32.__workletHash = 3741241664930;
     VoicePanelVideoRendererTsx32.__initData = tmp58;
     const onTouchesDownResult1 = result.averageTouches(true).onTouchesDown(VoicePanelVideoRendererTsx31);
-    const items18 = [closure_47, closure_1_15, _mod1712.scheduleOnRN, tmp15, sharedValue2, closure_1_16];
+    const items18 = [closure_47, closure_1_15, _mod1713.scheduleOnRN, tmp15, c12, closure_1_16];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1202,7 +1204,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx33.__workletHash = 9000494503209;
     VoicePanelVideoRendererTsx33.__initData = tmp62;
     const onBeginResult = result.averageTouches(true).onTouchesDown(VoicePanelVideoRendererTsx31).onBegin(VoicePanelVideoRendererTsx32);
-    const items20 = [closure_48, closure_1_15, 0.0075, c9, getScaleChangeWithOverscroll, closure_1_17, c10, onReady, c13, closure_1_20];
+    const items20 = [closure_48, closure_1_15, 0.0075, c9, getScaleChangeWithOverscroll, closure_1_17, c10, c11, c13, closure_1_20];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1243,7 +1245,7 @@ export default noop.memo(function VideoRenderer(id) {
     VoicePanelVideoRendererTsx34.__workletHash = 17349291779562;
     VoicePanelVideoRendererTsx34.__initData = tmp68;
     const onStartResult2 = result.averageTouches(true).onTouchesDown(VoicePanelVideoRendererTsx31).onBegin(VoicePanelVideoRendererTsx32).onStart(VoicePanelVideoRendererTsx33);
-    const items22 = [closure_49, sharedValue2, c10, spring_spring.withSpring, 0.05, c9, SCALE_PHYSICS, onReady, closure_1_21];
+    const items22 = [closure_49, c12, c10, spring_spring.withSpring, 0.05, c9, SCALE_PHYSICS, c11, closure_1_21];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -1299,10 +1301,10 @@ export default noop.memo(function VideoRenderer(id) {
     }
     if (!tmp2) {
       const size = { width: _undefined7.get().width * c13, height: _undefined7.get().height * c13 };
-      VideoActionCreators.updateVideoSize(c1, size, sharedValue2.get());
+      VideoActionCreators.updateVideoSize(c1, size, _undefined11.get());
     }
   }, items55);
-  const tmp2Result46 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp2Result46 = require("../../../../../_runtime/metro/01660__.js");
   const items56 = [closure_55, sharedValue2, sharedValue1, mode];
   _require = undefined;
   importDefault = undefined;
@@ -1321,7 +1323,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx41.__closure = items57;
   VoicePanelVideoRendererTsx41.__workletHash = 12062588170367;
   VoicePanelVideoRendererTsx41.__initData = tmp156;
-  const items58 = [closure_56, streamId, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, callback6];
+  const items58 = [closure_56, streamId, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, callback6];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -1346,7 +1348,7 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx42.__closure = items59;
   VoicePanelVideoRendererTsx42.__workletHash = 3995919158814;
   VoicePanelVideoRendererTsx42.__initData = tmp160;
-  const animatedReaction8 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx41, VoicePanelVideoRendererTsx42);
+  const animatedReaction8 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx41, VoicePanelVideoRendererTsx42);
   const items60 = [callback6];
   const effect = obj2.useEffect(() => {
     closure_0 = borderWidth(_undefined2[24]).addOnPipModeChangedListener((arg0) => {
@@ -1360,8 +1362,9 @@ export default noop.memo(function VideoRenderer(id) {
       }
     };
   }, items60);
-  const tmp2Result47 = require("../../../../../_runtime/metro/01659__.js");
-  const items61 = [closure_57, sharedValue1, isDockEnabled, dockJoinMorphOrigin, pIPState, c9, sharedValue2, sharedValue, sharedValue3, sharedValue4, flag];
+  ({ height, mode: mode2, scale, width } = pIPState);
+  const tmp2Result47 = require("../../../../../_runtime/metro/01660__.js");
+  const items61 = [closure_57, sharedValue1, isDockEnabled, dockJoinMorphOrigin, mode2, VoicePanelPIPModes.IN_APP, scale, height, sharedValue2, width, sharedValue, sharedValue3, sharedValue4, flag];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -1371,32 +1374,37 @@ export default noop.memo(function VideoRenderer(id) {
   VoicePanelModes = undefined;
   c7 = undefined;
   c8 = undefined;
-  c9 = undefined;
-  [tmp167, tmp168, tmp169, tmp170, tmp171, tmp172, tmp173, tmp174, tmp175, tmp176, tmp177] = items61;
+  VoicePanelPIPModes = undefined;
+  c10 = undefined;
+  c11 = undefined;
+  c12 = undefined;
+  [tmp167, tmp168, tmp169, tmp170, tmp171, tmp172, tmp173, tmp174, tmp175, tmp176, tmp177, tmp178, tmp179, tmp180] = items61;
   class VoicePanelVideoRendererTsx43 {
     constructor() {
       value = closure_0.get();
       ({ width, height } = value);
       if (!closure_1) {
-        size = closure_3;
-        tmp6 = closure_4;
+        tmp6 = closure_3;
+        tmp7 = closure_4;
         result3 = height;
         result1 = width;
-        if (closure_3.mode === closure_4.IN_APP) {
-          scale = size.scale;
-          value1 = scale.get();
+        if (closure_3 === closure_4) {
+          tmp8 = closure_5;
+          value1 = closure_5.get();
           if (width > height) {
-            tmp11 = closure_5;
-            result = width * (size.height * value1 / height);
-            result1 = result / closure_5.get();
-            result2 = size.height * value1;
-            result3 = result2 / closure_5.get();
+            tmp14 = closure_6;
+            tmp16 = closure_7;
+            result = width * (closure_6 * value1 / height);
+            result1 = result / closure_7.get();
+            result2 = closure_6 * value1;
+            result3 = result2 / closure_7.get();
           } else {
-            tmp8 = closure_5;
-            result4 = height * (size.width * value1 / width);
-            result3 = result4 / closure_5.get();
-            result5 = size.width * value1;
-            result1 = result5 / closure_5.get();
+            tmp10 = closure_8;
+            tmp12 = closure_7;
+            result4 = height * (closure_8 * value1 / width);
+            result3 = result4 / closure_7.get();
+            result5 = closure_8 * value1;
+            result1 = result5 / closure_7.get();
           }
         }
       } else {
@@ -1405,34 +1413,34 @@ export default noop.memo(function VideoRenderer(id) {
         result3 = height;
         result1 = width;
       }
-      size1 = { width: result1, height: result3, opacity: null, transform: null };
+      size = { width: result1, height: result3, opacity: null, transform: null };
       num = 1;
       num2 = 1;
-      if (closure_6.get()) {
+      if (closure_9.get()) {
         num2 = 0;
       }
-      size1.opacity = num2;
-      obj1 = { scale: closure_5.get() };
+      size.opacity = num2;
+      obj1 = { scale: closure_7.get() };
       items = [, , , ];
       items[0] = obj1;
-      obj5 = { translateX: closure_7.get() };
+      obj5 = { translateX: closure_10.get() };
       items[1] = obj5;
-      obj6 = { translateY: closure_8.get() };
+      obj6 = { translateY: closure_11.get() };
       items[2] = obj6;
-      if (closure_9) {
+      if (closure_12) {
         num = -1;
       }
       items[3] = { scaleX: num };
-      size1.transform = items;
-      return size1;
+      size.transform = items;
+      return size;
     }
   }
-  const items62 = [tmp168, tmp169, tmp170, tmp171, tmp172, tmp173, tmp174, tmp175, tmp176, tmp177];
+  const items62 = [tmp168, tmp169, tmp170, tmp171, tmp172, tmp173, tmp174, tmp175, tmp176, tmp177, tmp178, tmp179, tmp180];
   VoicePanelVideoRendererTsx43.__closure = items62;
-  VoicePanelVideoRendererTsx43.__workletHash = 13635575059100;
+  VoicePanelVideoRendererTsx43.__workletHash = 15408104508859;
   VoicePanelVideoRendererTsx43.__initData = tmp167;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoicePanelVideoRendererTsx43);
-  const tmp2Result48 = require("../../../../../_runtime/metro/01659__.js");
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoicePanelVideoRendererTsx43);
+  const tmp2Result48 = require("../../../../../_runtime/metro/01660__.js");
   const token = require("useToken").useToken(tmp5(575).modules.mobile.VOICE_TILE_BORDER_RADIUS);
   const tmp2Result49 = require("useToken");
   let num = 0;
@@ -1447,18 +1455,18 @@ export default noop.memo(function VideoRenderer(id) {
       num = 0.3;
     }
   }
-  const sharedValue10 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(num);
-  const tmp180 = VoicePanelModes;
-  const tmp2Result50 = require("../../../../../_runtime/metro/01659__.js");
-  const items63 = [closure_58, mode, tmp180, focused, id];
+  const sharedValue10 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(num);
+  const tmp183 = VoicePanelModes;
+  const tmp2Result50 = require("../../../../../_runtime/metro/01660__.js");
+  const items63 = [closure_58, mode, tmp183.PIP, focused, id];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   c3 = undefined;
-  [tmp184, tmp185, tmp186, tmp187, tmp188] = items63;
+  [tmp187, tmp188, tmp189, tmp190, tmp191] = items63;
   class VoicePanelVideoRendererTsx44 {
     constructor() {
-      obj = { inPip: closure_0.get() === closure_1.PIP, isFocused: null };
+      obj = { inPip: closure_0.get() === closure_1, isFocused: null };
       value = closure_2.get();
       id = undefined;
       if (value != null) {
@@ -1468,16 +1476,16 @@ export default noop.memo(function VideoRenderer(id) {
       return obj;
     }
   }
-  const items64 = [tmp185, tmp186, tmp187, tmp188];
+  const items64 = [tmp188, tmp189, tmp190, tmp191];
   VoicePanelVideoRendererTsx44.__closure = items64;
-  VoicePanelVideoRendererTsx44.__workletHash = 11803304067139;
-  VoicePanelVideoRendererTsx44.__initData = tmp184;
-  const items65 = [closure_59, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, sharedValue10, require("../../../../../_runtime/metro/01659__.js").withDelay, require("timing/timing").withTiming];
+  VoicePanelVideoRendererTsx44.__workletHash = 13873698331908;
+  VoicePanelVideoRendererTsx44.__initData = tmp187;
+  const items65 = [closure_59, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, sharedValue10, require("../../../../../_runtime/metro/01660__.js").withDelay, require("timing/timing").withTiming];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   c3 = undefined;
-  [tmp189, tmp190, tmp191, tmp192, tmp193] = items65;
+  [tmp192, tmp193, tmp194, tmp195, tmp196] = items65;
   class VoicePanelVideoRendererTsx45 {
     constructor(arg0, arg1) {
       tmp2 = arg1;
@@ -1510,18 +1518,18 @@ export default noop.memo(function VideoRenderer(id) {
       return;
     }
   }
-  const items66 = [tmp190, tmp191, tmp192, tmp193];
+  const items66 = [tmp193, tmp194, tmp195, tmp196];
   VoicePanelVideoRendererTsx45.__closure = items66;
   VoicePanelVideoRendererTsx45.__workletHash = 4081353667825;
-  VoicePanelVideoRendererTsx45.__initData = tmp189;
-  const animatedReaction9 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(VoicePanelVideoRendererTsx44, VoicePanelVideoRendererTsx45);
-  const tmp2Result51 = require("../../../../../_runtime/metro/01659__.js");
+  VoicePanelVideoRendererTsx45.__initData = tmp192;
+  const animatedReaction9 = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(VoicePanelVideoRendererTsx44, VoicePanelVideoRendererTsx45);
+  const tmp2Result51 = require("../../../../../_runtime/metro/01660__.js");
   const items67 = [closure_60, sharedValue6, 25, token, sharedValue10];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   c3 = undefined;
-  [tmp195, tmp196, tmp197, tmp198, tmp199] = items67;
+  [tmp198, tmp199, tmp200, tmp201, tmp202] = items67;
   class VoicePanelVideoRendererTsx46 {
     constructor() {
       if (closure_0.get()) {
@@ -1540,25 +1548,25 @@ export default noop.memo(function VideoRenderer(id) {
       return rect1;
     }
   }
-  const items68 = [tmp196, tmp197, tmp198, tmp199];
+  const items68 = [tmp199, tmp200, tmp201, tmp202];
   VoicePanelVideoRendererTsx46.__closure = items68;
   VoicePanelVideoRendererTsx46.__workletHash = 13057876235952;
-  VoicePanelVideoRendererTsx46.__initData = tmp195;
+  VoicePanelVideoRendererTsx46.__initData = tmp198;
   const items69 = [closure_61, layout, sharedValue];
   _require = undefined;
   importDefault = undefined;
-  [tmp201, tmp202, tmp203] = items69;
+  [tmp204, tmp205, tmp206] = items69;
   class VoicePanelVideoRendererTsx47 {
     constructor(arg0) {
       return closure_0(id, closure_1.get());
     }
   }
-  const items70 = [tmp202, tmp203];
+  const items70 = [tmp205, tmp206];
   VoicePanelVideoRendererTsx47.__closure = items70;
   VoicePanelVideoRendererTsx47.__workletHash = 1306418724990;
-  VoicePanelVideoRendererTsx47.__initData = tmp201;
+  VoicePanelVideoRendererTsx47.__initData = tmp204;
   const items71 = [layout, sharedValue];
-  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoicePanelVideoRendererTsx46);
+  const animatedStyle1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(VoicePanelVideoRendererTsx46);
   const callback7 = obj2.useCallback(VoicePanelVideoRendererTsx47, items71);
   const obj7 = { gesture: memo, children: null };
   const obj8 = { style: null, layout: callback7, children: null };
@@ -1568,26 +1576,26 @@ export default noop.memo(function VideoRenderer(id) {
   const items73 = [tmp.animatedWrapperStyles, animatedStyle];
   obj9.style = items73;
   const obj10 = { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, streamId: null, onReady: null, onSize: null, style: null, layout: null };
-  let tmp208 = null;
+  let tmp211 = null;
   if (!tmp11) {
-    tmp208 = streamId;
+    tmp211 = streamId;
   }
-  obj10.streamId = tmp208;
+  obj10.streamId = tmp211;
   obj10.onReady = callback;
   obj10.onSize = callback1;
   obj10.style = tmp.video;
   obj10.layout = callback7;
-  obj9.children = onReady(c13, obj10);
-  const items74 = [onReady(module_1659.View, obj9), ];
+  obj9.children = c11(c13, obj10);
+  const items74 = [c11(module_1660.View, obj9), ];
   if (tmp13) {
     const obj11 = { animate: true, style: tmp.spinner };
-    let tmp205Result = tmp205(tmp5(14371), obj11);
+    let tmp208Result = tmp208(tmp5(14381), obj11);
   } else {
     const obj12 = { style: animatedStyle1, layout: callback7, pointerEvents: "none" };
-    tmp205Result = tmp205(tmp5(1659).View, obj12);
+    tmp208Result = tmp208(tmp5(1660).View, obj12);
   }
-  items74[1] = tmp205Result;
+  items74[1] = tmp208Result;
   obj8.children = items74;
-  obj7.children = sharedValue2(module_1659.View, obj8);
-  return onReady(require("LegacyBaseButton").GestureDetector, obj7);
+  obj7.children = c12(module_1660.View, obj8);
+  return c11(require("LegacyBaseButton").GestureDetector, obj7);
 });

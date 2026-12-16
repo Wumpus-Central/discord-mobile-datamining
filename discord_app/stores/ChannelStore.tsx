@@ -4,7 +4,7 @@ import SnowflakeUtilsDefault from "../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../_runtime/00012_apply.js";
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
-import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../modules/pseudo_guilds/PseudoGuildLookup.tsx";
 import DatabaseDaosDefault from "../modules/app_database/DatabaseDaos.tsx";
 import ChannelReaderDefault from "../modules/app_database/modules/channels/ChannelReader.tsx";
 import deserializeChannels from "../modules/cache/deserializeChannels.tsx";
@@ -45,7 +45,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               );
             } else {
               [arr, tmp41] = result;
-              tmp4(5208)(arr);
+              tmp4(5211)(arr);
               if (Full !== tmp2.Basic) {
                 closure_34 = closure_34 + 1;
               }
@@ -490,11 +490,12 @@ function addThreadIfMissing(id) {
 }
 function handlePseudoGuildsUpdate() {
   closure_28 = {};
-  const pseudoGuilds = PseudoGuildRegistry.getPseudoGuilds();
+  const pseudoGuilds = PseudoGuildLookup.getPseudoGuilds();
   for (const item10011 of pseudoGuilds) {
-    let categoryRecords = item10011.getCategoryRecords();
-    for (const item10018 of categoryRecords) {
-      closure_28[item10018.id] = item10018;
+    let channels = item10011.channels;
+    let categoryRecords = channels.getCategoryRecords();
+    for (const item10019 of categoryRecords) {
+      closure_28[item10019.id] = item10019;
       continue;
     }
     continue;
@@ -508,7 +509,7 @@ function guildChannelCount(id) {
   }
   return length;
 }
-const ChannelRecord = fn(5158);
+const ChannelRecord = fn(5165);
 ({
   createChannelRecordFromServer: closure_6,
   isPrivate: metroImportDefault,
@@ -518,7 +519,7 @@ const ChannelRecord = fn(5158);
   castChannelRecord: closure_11,
 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5161).ChannelFlags;
+const ChannelFlags = fn(5168).ChannelFlags;
 let closure_17 = new LoggerDefault("ChannelStore");
 let closure_18 = {};
 let dependencyMap2 = {};
@@ -558,7 +559,7 @@ prototype["loadGuildFromChannelId"] = function loadGuildFromChannelId(channel_id
   return guildIds;
 };
 prototype["loadGuildIds"] = function loadGuildIds(items) {
-  found = items.filter(found(1257).isNotNullish);
+  found = items.filter(found(1258).isNotNullish);
   if (0 === found.length) {
     return null;
   } else {
@@ -568,7 +569,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
       dependencyMap = closure_31;
-      return tmp(5206).tryLoadOrResetCacheGatewayAsync(
+      return tmp(5209).tryLoadOrResetCacheGatewayAsync(
         "loadChannels",
         asyncGeneratorStep(async () => {
           if (c7 === 2) {
@@ -581,7 +582,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             while (true) {
@@ -619,7 +620,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
                       return obj2;
                     }
                   });
-                  found = mapped.filter(closure_0(1257).isNotNullish);
+                  found = mapped.filter(closure_0(1258).isNotNullish);
                   closure_130_0 = found;
                   c5 = 1;
                   let _Promise = Promise;
@@ -710,7 +711,7 @@ class ChannelStore extends Store {}
 const prototype2 = ChannelStore.prototype;
 prototype2["initialize"] = function initialize() {
   this.waitFor(AuthenticationStore, BasicChannelCacheStore, GuildStore, UserStore);
-  this.syncWith(PseudoGuildRegistry.getPseudoGuildStores(), handlePseudoGuildsUpdate);
+  this.syncWith(PseudoGuildLookup.getPseudoGuildStores(), handlePseudoGuildsUpdate);
 };
 prototype2["hasChannel"] = function hasChannel(arg0) {
   return null != getBasicChannel(arg0);

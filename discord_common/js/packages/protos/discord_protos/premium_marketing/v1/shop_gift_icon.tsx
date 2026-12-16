@@ -1,9 +1,9 @@
 // discord_common/js/packages/protos/discord_protos/premium_marketing/v1/shop_gift_icon.tsx
-import _mod1198 from "../../../../../../../_runtime/metro/01198__.js";
+import _mod1199 from "../../../../../../../_runtime/metro/01199__.js";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
 
 require = fn;
-const MessageType = fn(1198).MessageType;
+const MessageType = fn(1199).MessageType;
 class ShopGiftIcon$Type extends MessageType {
   constructor() {
     items = [];
@@ -16,10 +16,10 @@ const prototype = ShopGiftIcon$Type.prototype;
 prototype["create"] = function create(partialSettings) {
   const obj = { trinketAnimation: "" };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1198;
+    const result = _mod1199.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1199;
   }
   return obj;
 };
@@ -53,7 +53,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1198.UnknownFieldHandler.onRead;
+              onRead = _mod1199.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -65,13 +65,13 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(trinketAnimation, tag, writeUnknownFields) {
   if ("" !== trinketAnimation.trinketAnimation) {
-    tag.tag(1, _mod1198.WireType.LengthDelimited).string(trinketAnimation.trinketAnimation);
-    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+    tag.tag(1, _mod1199.WireType.LengthDelimited).string(trinketAnimation.trinketAnimation);
+    const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1198.UnknownFieldHandler.onWrite;
+      onWrite = _mod1199.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, trinketAnimation, tag);

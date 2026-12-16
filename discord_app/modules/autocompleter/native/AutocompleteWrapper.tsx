@@ -77,10 +77,10 @@ const Constants = fn(1071);
   AnalyticEvents: map1,
   UpsellTypes: closure_14,
 } = Constants);
-const BOOLEAN_CHOICES = fn(6794).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(11163);
+const BOOLEAN_CHOICES = fn(6800).BOOLEAN_CHOICES;
+const ApplicationCommandsConstants = fn(11169);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(6795);
+const ChannelAutocompleteConstants = fn(6801);
 ({
   MENTION_SENTINEL: closure_18,
   CHANNEL_SENTINEL: closure_19,
@@ -89,16 +89,16 @@ const ChannelAutocompleteConstants = fn(6795);
   GAME_MENTION_INPUT_PREFIX: closure_22,
   TIMESTAMP_MENTION_INPUT_PREFIX: closure_23,
 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11335).AutocompleteTypes;
-const EmojiInteractionPoint = fn(1392).EmojiInteractionPoint;
+const AutocompleteTypes = fn(11341).AutocompleteTypes;
+const EmojiInteractionPoint = fn(1393).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
 let c29 = "body-sm/semibold";
 const hairlineWidth = StyleSheet.hairlineWidth;
 let c31 = 200;
 let closure_32 = { allowSpaces: true, maxQueryLength: 64 };
-let obj = { allowSpaces: true, maxQueryLength: fn(6898).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
-const createStyles = fn(5307);
+let obj = { allowSpaces: true, maxQueryLength: fn(6904).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
+const createStyles = fn(5310);
 let closure_34 = createStyles.createStyles(
   (borderRadius, borderWidth, borderTopWidth, marginHorizontal, marginBottom) => {
     obj = {
@@ -985,9 +985,9 @@ class ACWrapper {
       () =>
         autocompleteType === AutocompleteTypes.GAME_MENTIONS
           ? () => {
-              const gameSearchSession = analyticsLocations(9109).getGameSearchSession(
-                analyticsLocations(9690).GameSearchSurface.CHAT_MENTION,
-                analyticsLocations(9110).GameSearchFilterGroup.DEFAULT,
+              const gameSearchSession = analyticsLocations(9115).getGameSearchSession(
+                analyticsLocations(9696).GameSearchSurface.CHAT_MENTION,
+                analyticsLocations(9116).GameSearchFilterGroup.DEFAULT,
               );
               return gameSearchSession.end();
             }

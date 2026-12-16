@@ -1,5 +1,5 @@
 // discord_app/modules/routing/getGuildTransitionRoute.tsx
-import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import ConjureUtils from "../conjure/shared/ConjureUtils.tsx";
 import SlayerStorefrontUtils from "../slayer_storefront/SlayerStorefrontUtils.tsx";
 import OnboardingHomeUtils from "../guild_onboarding_home/OnboardingHomeUtils.tsx";
@@ -14,7 +14,7 @@ import PrivateChannelSortStore from "../../stores/views/PrivateChannelSortStore.
 require = fn;
 const Constants = fn(1071);
 ({ ME: closure_9, WATERWHEELS: closure_10 } = Constants);
-const StaticChannelRoute = fn(5161).StaticChannelRoute;
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");
@@ -56,16 +56,16 @@ export function getGuildTransitionRoute(id) {
     }
     if (channelId === StaticChannelRoute.GUILD_SPACE) {
       const items2 = [,];
-      if (obj6.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
+      if (obj5.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
         items2[0] = channelId;
         items2[1] = null;
-        let tmp25 = items2;
+        let tmp26 = items2;
       } else {
         items2[0] = id;
         items2[1] = null;
-        tmp25 = items2;
+        tmp26 = items2;
       }
-      return tmp25;
+      return tmp26;
     } else {
       if (channelId === StaticChannelRoute.GAME_SHOP) {
         if (obj2.canSeeGameShop(id)) {
@@ -79,9 +79,10 @@ export function getGuildTransitionRoute(id) {
           const channel = ChannelStore.getChannel(channelId);
           if (null != channel) {
             if (!channel.isGuildVocal()) {
-              const pseudoGuild = PseudoGuildRegistry.getPseudoGuild(id);
+              const pseudoGuild = PseudoGuildLookup.getPseudoGuild(id);
               if (null != pseudoGuild) {
-                if (!pseudoGuild.containsChannel(channel)) {
+                const channels = pseudoGuild.channels;
+                if (!channels.containsChannel(channel)) {
                   let items4 = [id, null];
                 }
                 return items4;

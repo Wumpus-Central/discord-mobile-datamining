@@ -21,8 +21,8 @@ const View = fn(17).View;
 const jsx = fn(21).jsx;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-const data = apply.chunk(apply.range(fn(18202).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
-const createStyles = fn(5307);
+const data = apply.chunk(apply.range(fn(18205).COLLECTIBLES_SHOP_SEARCH_PAGE_SIZE), 3);
+const createStyles = fn(5310);
 let closure_10 = createStyles.createStyles((paddingBottom) => {
   const obj = {
     container: { flex: 1 },

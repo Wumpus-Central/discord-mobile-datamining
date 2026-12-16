@@ -29,7 +29,7 @@ let closure_8 = async function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ let closure_8 = async function _stopLurkingAll() {
                           _null = null;
                         }
                         closure_130_1 = _null;
-                        const HTTP = closure_0(1287).HTTP;
+                        const HTTP = closure_0(1288).HTTP;
                         const request = {
                           url: closure_2_6.GUILD_LEAVE(closure_0),
                           body: { lurking: true },
@@ -123,7 +123,7 @@ let closure_8 = async function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp13) {
         c1 = tmp;
         throw tmp13;
@@ -156,13 +156,13 @@ let closure_9 = async function _stopLurking() {
     c4 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "IconComponent";
   let tmp19 = closure_0;
   if (closure_0 === undefined) {
     tmp19 = null;
   }
   closure_129_0 = tmp19;
-  return "formatToPlainString";
+  return "format";
 };
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);

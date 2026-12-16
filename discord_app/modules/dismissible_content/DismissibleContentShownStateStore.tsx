@@ -64,7 +64,7 @@ let closure_15 = async function _arbitrateCandidates(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -343,7 +343,7 @@ const Constants = fn(1071);
 let closure_9 = new BackoffDefault(1000, 60000);
 let closure_10 = {};
 let c11 = null;
-const identity = fn(1260);
+const identity = fn(1261);
 let closure_12 = identity.createWithEqualityFn(function initState() {
   const obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: null, currentlyShownGroup: null, lastWinnerTime: 0, postConnectionOpen: false };
   const map = new Map();
@@ -364,7 +364,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -571,7 +571,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5149).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5157).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {
@@ -597,7 +597,7 @@ prototype["setHasRequiredAction"] = function setHasRequiredAction() {
 DismissibleContentShownStateStore.displayName = "DismissibleContentShownStateStore";
 const dismissibleContentShownStateStore = new DismissibleContentShownStateStore(DispatcherDefault, {
   CONNECTION_OPEN() {
-    closure_0(1265).batchUpdates(() => {
+    closure_0(1266).batchUpdates(() => {
       state.setState(() => {
         const obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: null, currentlyShownGroup: null, lastWinnerTime: 0, postConnectionOpen: false };
         const map = new Map();
@@ -614,7 +614,7 @@ const dismissibleContentShownStateStore = new DismissibleContentShownStateStore(
     batchInvocationManager.reset();
   },
   LOGOUT() {
-    closure_0(1265).batchUpdates(() => {
+    closure_0(1266).batchUpdates(() => {
       state.setState(() => {
         const obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: null, currentlyShownGroup: null, lastWinnerTime: 0, postConnectionOpen: false };
         const map = new Map();
@@ -652,10 +652,10 @@ export function isStateInCooldown(shownFatigableCandidate) {
 }
 export function addCandidateContent(content) {
   closure_0 = content;
-  closure_1 = closure_0(5142).bypassesFatigue(content.content);
+  closure_1 = closure_0(5150).bypassesFatigue(content.content);
   dependencyMap = null;
-  let obj = closure_0(5142);
-  closure_0(1265).batchUpdates(() => {
+  let obj = closure_0(5150);
+  closure_0(1266).batchUpdates(() => {
     state.setState((candidates) => {
       const obj = {};
       const merged = Object.assign(candidates);
@@ -682,7 +682,7 @@ export function addCandidateContent(content) {
   if (null != dependencyMap) {
     applyWinnerUpdateResult(dependencyMap);
   }
-  const obj2 = closure_0(1265);
+  const obj2 = closure_0(1266);
 }
 export function removeCandidateContent(arg0, arg1) {
   closure_0 = arg0;
@@ -690,7 +690,7 @@ export function removeCandidateContent(arg0, arg1) {
   dependencyMap = null;
   c3 = false;
   c4 = false;
-  closure_0(1265).batchUpdates(() => {
+  closure_0(1266).batchUpdates(() => {
     state.setState((candidates) => {
       const obj = {};
       const merged = Object.assign(candidates);
@@ -702,30 +702,27 @@ export function removeCandidateContent(arg0, arg1) {
       if (closure_1_1) {
         candidates = obj.candidates;
         if (!candidates.has(closure_1_0.content)) {
-          if (obj2.getConfig({ location: "dismissible_content_unchanged_pool_removal" }).enabled) {
-            const candidates2 = obj.candidates;
-            candidates2.delete(closure_1_0.content);
-            if (null != closure_1_0) {
-              if (null != closure_1_0.content) {
-                const currentlyShown = obj.currentlyShown;
-                currentlyShown.delete(closure_1_0.content);
-              }
-              if (null != closure_1_0.groupName) {
-                const currentlyShownGroup = obj.currentlyShownGroup;
-                currentlyShownGroup.delete(closure_1_0.groupName);
-              }
-              const shownFatigableCandidate = obj.shownFatigableCandidate;
-              let content;
-              if (shownFatigableCandidate != null) {
-                content = shownFatigableCandidate.content;
-              }
-              if (content === closure_1_0.content) {
-                obj.shownFatigableCandidate = null;
-              }
+          const candidates2 = obj.candidates;
+          candidates2.delete(closure_1_0.content);
+          if (null != closure_1_0) {
+            if (null != closure_1_0.content) {
+              const currentlyShown = obj.currentlyShown;
+              currentlyShown.delete(closure_1_0.content);
             }
-            return obj;
+            if (null != closure_1_0.groupName) {
+              const currentlyShownGroup = obj.currentlyShownGroup;
+              currentlyShownGroup.delete(closure_1_0.groupName);
+            }
+            const shownFatigableCandidate = obj.shownFatigableCandidate;
+            let content;
+            if (shownFatigableCandidate != null) {
+              content = shownFatigableCandidate.content;
+            }
+            if (content === closure_1_0.content) {
+              obj.shownFatigableCandidate = null;
+            }
           }
-          obj2 = closure_1(c2[11]);
+          return obj;
         }
       }
       const shownFatigableCandidate2 = obj.shownFatigableCandidate;
@@ -755,9 +752,9 @@ export function removeCandidateContent(arg0, arg1) {
             obj.shownFatigableCandidate = null;
           }
         }
-        const tmp21Result = withUpdateWinner(obj, null);
-        closure_2 = tmp21Result;
-        return tmp21Result.state;
+        const tmp19Result = withUpdateWinner(obj, null);
+        closure_2 = tmp19Result;
+        return tmp19Result.state;
       } else {
         const candidates3 = obj.candidates;
         candidates3.delete(closure_1_0.content);
@@ -779,11 +776,11 @@ export function removeCandidateContent(arg0, arg1) {
             obj.shownFatigableCandidate = null;
           }
         }
-        let tmp20 = closure_3;
+        let tmp18 = closure_3;
         if (!closure_3) {
-          tmp20 = 0 === obj.candidates.size;
+          tmp18 = 0 === obj.candidates.size;
         }
-        closure_4 = tmp20;
+        closure_4 = tmp18;
         return obj;
       }
       const set1 = new Set(candidates.currentlyShownGroup);
@@ -797,7 +794,7 @@ export function removeCandidateContent(arg0, arg1) {
     closure_9.succeed();
     batchInvocationManager.reset();
   }
-  let obj = closure_0(1265);
+  let obj = closure_0(1266);
 }
 export function getLastShownDismissibleContent() {
   let first = closure_12.getState().recentlyShown[0];
@@ -848,7 +845,7 @@ export function getCurrentlyShownCounts() {
   return items1;
 }
 export function reset() {
-  closure_0(1265).batchUpdates(() => {
+  closure_0(1266).batchUpdates(() => {
     state.setState(() => {
       const obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: null, currentlyShownGroup: null, lastWinnerTime: 0, postConnectionOpen: false };
       const map = new Map();
@@ -865,7 +862,7 @@ export function reset() {
   batchInvocationManager.reset();
 }
 export function resetFatigueCooldown() {
-  closure_0(1265).batchUpdates(() => {
+  closure_0(1266).batchUpdates(() => {
     state.setState((candidates) => {
       const obj = {};
       const merged = Object.assign(candidates);

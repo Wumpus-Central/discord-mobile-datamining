@@ -4,18 +4,18 @@ import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import KeyboardTypes from "KeyboardTypes.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import KeyboardChatScrollView from "../../../../_runtime/01648_KeyboardChatScrollView.js";
-import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import KeyboardChatScrollView from "../../../../_runtime/01649_KeyboardChatScrollView.js";
+import _mod1660 from "../../../../_runtime/metro/01660__.js";
 import useKeyboardType from "useKeyboardType.tsx";
-import Portal from "../../../../_runtime/05898_Portal.js";
+import Portal from "../../../../_runtime/05903_Portal.js";
 import Sheet_BottomSheet from "../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { keyboardStickyFooter: null };
 const rect = {
   position: "absolute",
@@ -27,9 +27,9 @@ const rect = {
   backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND,
 };
 obj2.keyboardStickyFooter = rect;
-const constants = createStyles.createStyles(obj2);
+let closure_5 = createStyles.createStyles(obj2);
 let closure_6 = {
-  code: "(function PortalKeyboardFooterIOSIosTsx1(){let[interpolate,progress,bottom,followSystemKeyboard,keyboardType,KeyboardTypes,animatedSheetIndex,height,EXPRESSION_FOOTER_HEIGHT]=this.__closure;const offset=interpolate(progress.get(),[0,1],[0,bottom]);const shouldFollowKeyboard=followSystemKeyboard||keyboardType.get()===KeyboardTypes.EXPRESSION;if(shouldFollowKeyboard&&animatedSheetIndex.get()>=0){return{transform:[{translateY:height.get()+offset}]};}return{transform:[{translateY:interpolate(animatedSheetIndex.get(),[-1,0],[EXPRESSION_FOOTER_HEIGHT+bottom,0],'clamp')}]};})",
+  code: "(function PortalKeyboardFooterIOSIosTsx1(){let[interpolate,progress,bottom,followSystemKeyboard,keyboardType,workletKeyboardTypesExpression,animatedSheetIndex,height,EXPRESSION_FOOTER_HEIGHT]=this.__closure;const offset=interpolate(progress.get(),[0,1],[0,bottom]);const shouldFollowKeyboard=followSystemKeyboard||keyboardType.get()===workletKeyboardTypesExpression;if(shouldFollowKeyboard&&animatedSheetIndex.get()>=0){return{transform:[{translateY:height.get()+offset}]};}return{transform:[{translateY:interpolate(animatedSheetIndex.get(),[-1,0],[EXPRESSION_FOOTER_HEIGHT+bottom,0],'clamp')}]};})",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/keyboard/native/PortalKeyboardFooterIOS.ios.tsx");
@@ -47,7 +47,7 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
   if (flag2 === undefined) {
     flag2 = false;
   }
-  let tmp = _undefined3();
+  let tmp = closure_5();
   const bottomSheetContainerStyle = Sheet_BottomSheet.useBottomSheetContainerStyle(
     useWindowDimensionsDefault({ ignoreKeyboard: true }),
   );
@@ -55,13 +55,13 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
   ({ height, progress } = reanimatedKeyboardAnimation);
   const keyboardTypeSharedValue = useKeyboardType.useKeyboardTypeSharedValue();
   items = [
-    _undefined4,
-    _mod1659.interpolate,
+    _undefined3,
+    _mod1660.interpolate,
     progress,
     useSafeAreaInsetsDefault().bottom,
     flag,
     keyboardTypeSharedValue,
-    KeyboardTypes.KeyboardTypes,
+    KeyboardTypes.KeyboardTypes.EXPRESSION,
     portalHostName.animatedSheetIndex,
     height,
     ConstantsIOS.EXPRESSION_FOOTER_HEIGHT,
@@ -113,9 +113,9 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
   }
   let items1 = [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17];
   PortalKeyboardFooterIOSIosTsx1.__closure = items1;
-  PortalKeyboardFooterIOSIosTsx1.__workletHash = 5822849225954;
+  PortalKeyboardFooterIOSIosTsx1.__workletHash = 15974656520190;
   PortalKeyboardFooterIOSIosTsx1.__initData = tmp8;
-  animatedStyle = _mod1659.useAnimatedStyle(PortalKeyboardFooterIOSIosTsx1);
+  animatedStyle = _mod1660.useAnimatedStyle(PortalKeyboardFooterIOSIosTsx1);
   let items2 = [animatedStyle, tmp, flag2, bottomSheetContainerStyle];
   const memo = noop.useMemo(() => {
     items = [_undefined.keyboardStickyFooter, animatedStyle];
@@ -126,5 +126,5 @@ export default function PortalKeyboardFooterIOS(portalHostName) {
     items[2] = tmp;
     return items;
   }, items2);
-  return jsx(_modDef1659.View, { style: memo, children: jsx(Portal.PortalHost, { name: str }) });
+  return jsx(_modDef1660.View, { style: memo, children: jsx(Portal.PortalHost, { name: str }) });
 }

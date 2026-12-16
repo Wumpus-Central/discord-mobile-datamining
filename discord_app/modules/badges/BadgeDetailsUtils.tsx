@@ -72,7 +72,7 @@ export function getBadgeTitle(badge, displayTier) {
     name2 = badge.name;
   }
   if (tmp3) {
-    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: "DE" };
+    const obj2 = { isNitro: tmp3, eyebrow: "t", displayName: -1 };
     let combined = name2;
     if (null != name) {
       const _HermesInternal = HermesInternal;
@@ -191,18 +191,22 @@ export function getBadgeCtaVariant(isViewerOnUpgradeableNitro) {
   }
   return str;
 }
-export function shouldShowLegacyUnavailableNotice(arg0) {
-  ({ badge, isViewingOtherUser, viewerOwnsBadge } = arg0);
-  if (isViewingOtherUser) {
-    isViewingOtherUser = !badge.is_earnable;
+export function shouldShowLegacyUnavailableNotice(viewerOwnsBadge) {
+  ({ badge, isViewingOtherUser } = viewerOwnsBadge);
+  let tmp3 = badge.badge_id !== BadgeId.BadgeId.STAFF;
+  if (tmp3) {
+    tmp3 = badge.badge_id !== BadgeId.BadgeId.ORB_VOID;
   }
-  if (isViewingOtherUser) {
-    isViewingOtherUser = !viewerOwnsBadge;
+  if (tmp3) {
+    if (isViewingOtherUser) {
+      isViewingOtherUser = !badge.is_earnable;
+    }
+    if (isViewingOtherUser) {
+      isViewingOtherUser = !viewerOwnsBadge.viewerOwnsBadge;
+    }
+    tmp3 = isViewingOtherUser;
   }
-  if (isViewingOtherUser) {
-    isViewingOtherUser = badge.badge_id !== BadgeId.BadgeId.STAFF;
-  }
-  return isViewingOtherUser;
+  return tmp3;
 }
 export function getBadgeProgressDisplay(badge, viewerBadge) {
   let tmp = viewerBadge;

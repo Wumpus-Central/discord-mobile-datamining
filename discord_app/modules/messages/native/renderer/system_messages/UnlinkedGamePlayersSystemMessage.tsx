@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting(
 
 export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePlayerPlaceholders) {
   roleStyle = roleStyle.roleStyle;
-  const firstMessagePerAuthor = roleStyle(8540).getFirstMessagePerAuthor(unlinkedGamePlayerPlaceholders);
+  const firstMessagePerAuthor = roleStyle(8546).getFirstMessagePerAuthor(unlinkedGamePlayerPlaceholders);
   const mapped = firstMessagePerAuthor.map((message) => {
     const messageAuthorWithProcessedColor = useAuthorWithProcessedColor.getMessageAuthorWithProcessedColor(message);
     const obj2 = {
@@ -22,10 +22,10 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
     };
     return obj2;
   });
-  const obj = roleStyle(8540);
+  const obj = roleStyle(8546);
   [tmp4, tmp5] = mapped;
   if (mapped.length <= 1) {
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     let name;
     if (tmp4 != null) {
       name = tmp4.name;
@@ -37,20 +37,20 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
     }
     obj3.aOnClick = onClick;
     obj3.count = unlinkedGamePlayerPlaceholders.length;
-    let formatToPartsResult = intl2.formatToParts(tmp(1113).t.DbQxMP, obj3);
-  } else if (mapped.length <= tmp(8540).MAX_NAMED_PLAYERS) {
-    const intl = tmp(1113).intl;
+    let formatToPartsResult = intl2.formatToParts(tmp(1114).t.DbQxMP, obj3);
+  } else if (mapped.length <= tmp(8546).MAX_NAMED_PLAYERS) {
+    const intl = tmp(1114).intl;
     ({ name: obj2.a, onClick: obj2.aOnClick } = tmp4);
     ({ name: obj2.b, onClick: obj2.bOnClick } = tmp5);
-    formatToPartsResult = intl.formatToParts(tmp(1113).t.Me666b, { a: null, aOnClick: null, b: null, bOnClick: null });
+    formatToPartsResult = intl.formatToParts(tmp(1114).t.Me666b, { a: null, aOnClick: null, b: null, bOnClick: null });
     const obj4 = { a: null, aOnClick: null, b: null, bOnClick: null };
   } else {
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     const obj9 = { a: null, aOnClick: null, b: null, bOnClick: null, count: null };
     ({ name: obj5.a, onClick: obj5.aOnClick } = tmp4);
     ({ name: obj5.b, onClick: obj5.bOnClick } = tmp5);
-    obj9.count = mapped.length - tmp(8540).MAX_NAMED_PLAYERS;
-    formatToPartsResult = intl3.formatToParts(tmp(1113).t.Mb0AX6, obj9);
+    obj9.count = mapped.length - tmp(8546).MAX_NAMED_PLAYERS;
+    formatToPartsResult = intl3.formatToParts(tmp(1114).t.Mb0AX6, obj9);
   }
   const obj10 = { content: formatToPartsResult };
   const merged = Object.assign(createCommonMessageDefault(roleStyle));

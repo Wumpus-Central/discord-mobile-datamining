@@ -118,9 +118,9 @@ function handleLongPressCommandMention(arg0, arg1) {
   const DeveloperMode = require("UserSettings").DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const obj2 = { label: null, IconComponent: null, onPress: null };
-    const intl2 = tmp(1113).intl;
-    obj2.label = intl2.string(tmp(1113).t.oJ1Muw);
-    obj2.IconComponent = tmp(11555).IdIcon;
+    const intl2 = tmp(1114).intl;
+    obj2.label = intl2.string(tmp(1114).t.oJ1Muw);
+    obj2.IconComponent = tmp(11561).IdIcon;
     obj2.onPress = function onPress() {
       ToastUtils.presentIdCopied();
       ClipboardUtils.copy(closure_1);
@@ -134,10 +134,10 @@ function handleLongPressCommandMention(arg0, arg1) {
   });
   const tmpResult = require("showSimpleActionSheet");
 }
-const AppLauncherNativeConstants = fn(1505);
+const AppLauncherNativeConstants = fn(1506);
 ({ AppLauncherRouteName: hasOwnProperty, useAppLauncherNavigation: closure_6 } = AppLauncherNativeConstants);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6794).SUB_COMMAND_KEY_SEPARATOR;
-const COMMAND_SENTINEL = fn(6795).COMMAND_SENTINEL;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6800).SUB_COMMAND_KEY_SEPARATOR;
+const COMMAND_SENTINEL = fn(6801).COMMAND_SENTINEL;
 const jsxs = fn(21).jsxs;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/markup/native/MarkupReactCommandRule.tsx");
@@ -145,7 +145,7 @@ let result = size.fileFinishedImporting("modules/markup/native/MarkupReactComman
 export default function MarkupReactCommandRule(node) {
   node = node.node;
   ({ output, state, style } = node);
-  closure_1 = null != noop.useContext(node(12311).AppLauncherContext);
+  closure_1 = null != noop.useContext(node(12370).AppLauncherContext);
   dependencyMap = closure_6();
   let obj = {
     style,
@@ -206,9 +206,9 @@ export default function MarkupReactCommandRule(node) {
     },
     children: null,
   };
-  items = ["/", node(6914).smartOutput(node, output, state)];
+  items = ["/", node(6920).smartOutput(node, output, state)];
   obj.children = items;
-  return jsxs(node(5826).Text, {
+  return jsxs(node(5831).Text, {
     style,
     variant: "body-md/semibold",
     onPress() {

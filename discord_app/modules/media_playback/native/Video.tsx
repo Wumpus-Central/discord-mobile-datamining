@@ -1,7 +1,7 @@
 // discord_app/modules/media_playback/native/Video.tsx
 import MediaPlaybackExperiment from "MediaPlaybackExperiment.tsx";
 import NativeVideo from "NativeVideo.tsx";
-import _mod9029 from "../../../../_runtime/metro/09029__.js";
+import _mod9035 from "../../../../_runtime/metro/09035__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -20,7 +20,7 @@ export default noop.memo(function Video(ref) {
     const obj3 = {};
     const merged2 = Object.assign(merged);
     obj3.ref = ref;
-    return jsx(_mod9029.default, {});
+    return jsx(_mod9035.default, {});
   }
   obj = MediaPlaybackExperiment;
 });

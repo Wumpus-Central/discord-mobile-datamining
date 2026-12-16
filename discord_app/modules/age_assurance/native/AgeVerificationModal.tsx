@@ -127,7 +127,7 @@ function AgeVerifyScreen(onComplete) {
 let jsx = fn(21).jsx;
 const originWhitelist = ["http://*", "https://*", "about:blank", "about:srcdoc"];
 const constants = { VERIFY_AGE: "VERIFY_AGE" };
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

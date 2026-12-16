@@ -110,7 +110,6 @@ const items4 = [
 ];
 const items5 = [
   dismissible_content.DismissibleContent.BOOST_TO_UNLOCK_COACHMARK,
-  dismissible_content.DismissibleContent.EXPIRING_POWERUP_COACHMARK,
   dismissible_content.DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD,
 ];
 const keys = Object.keys(dismissible_content.DismissibleContent);

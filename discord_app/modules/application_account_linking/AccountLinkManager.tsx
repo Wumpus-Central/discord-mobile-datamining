@@ -43,10 +43,10 @@ let closure_9 = async function _claimIncentivizedAccountLinkingReward(arg0) {
       c4 = 0;
     }
   }
-  await "JSON";
+  await "IconComponent";
   closure_2 = tmp3;
   ({ applicationId: closure_129_0, onSuccess: closure_129_1, onError: closure_129_2 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 const Constants = fn(1071);
 ({ AppStates: closure_6, Endpoints: metroImportDefault } = Constants);

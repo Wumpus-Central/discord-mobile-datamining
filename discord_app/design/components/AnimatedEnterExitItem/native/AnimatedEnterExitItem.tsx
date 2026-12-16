@@ -13,7 +13,7 @@ function AnimatedRenderItem(arg0) {
   if (state === require("native").TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(num);
+  const sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(num);
   items = [state, sharedValue];
   const effect = noop.useEffect(() => {
     if (c0 === native.TransitionStates.YEETED) {
@@ -22,16 +22,16 @@ function AnimatedRenderItem(arg0) {
       const result1 = _undefined2.set(1);
     }
   }, items);
-  const obj = require("../../../../../_runtime/metro/01659__.js");
+  const obj = require("../../../../../_runtime/metro/01660__.js");
   const items1 = [
     c6,
     useReducedMotion,
     shouldAnimate,
     state,
-    require("native").TransitionStates,
+    require("native").TransitionStates.YEETED,
     exiting,
     sharedValue,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     cleanUp,
     entering,
   ];
@@ -58,7 +58,7 @@ function AnimatedRenderItem(arg0) {
         if (false !== value) {
           tmp3 = closure_2;
           tmp4 = closure_3;
-          if (closure_2 === closure_3.YEETED) {
+          if (closure_2 === closure_3) {
             if (null != closure_4) {
               tmp8 = closure_5;
               tmp5Result = tmp5(closure_5.get(), (arg0) => {
@@ -82,11 +82,11 @@ function AnimatedRenderItem(arg0) {
   }
   const items2 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14];
   AnimatedEnterExitItemTsx1.__closure = items2;
-  AnimatedEnterExitItemTsx1.__workletHash = 3749359338106;
+  AnimatedEnterExitItemTsx1.__workletHash = 14571247100504;
   AnimatedEnterExitItemTsx1.__initData = tmp5;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(AnimatedEnterExitItemTsx1);
-  const tmpResult = require("../../../../../_runtime/metro/01659__.js");
-  const items3 = [c7, state, require("native").TransitionStates, sharedValue, null != exiting, useReducedMotion];
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(AnimatedEnterExitItemTsx1);
+  const tmpResult = require("../../../../../_runtime/metro/01660__.js");
+  const items3 = [c7, state, require("native").TransitionStates.YEETED, sharedValue, null != exiting, useReducedMotion];
   _require = undefined;
   dependencyMap = undefined;
   noop = undefined;
@@ -95,7 +95,7 @@ function AnimatedRenderItem(arg0) {
   [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items3;
   class AnimatedEnterExitItemTsx2 {
     constructor() {
-      tmp = closure_0 === closure_1.YEETED;
+      tmp = closure_0 === closure_1;
       if (tmp) {
         tmp2 = closure_2;
         num = 0;
@@ -114,9 +114,9 @@ function AnimatedRenderItem(arg0) {
   }
   const items4 = [tmp17, tmp18, tmp19, tmp20, tmp21];
   AnimatedEnterExitItemTsx2.__closure = items4;
-  AnimatedEnterExitItemTsx2.__workletHash = 11178617332498;
+  AnimatedEnterExitItemTsx2.__workletHash = 16979503193968;
   AnimatedEnterExitItemTsx2.__initData = tmp16;
-  const items5 = [c8, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, cleanUp];
+  const items5 = [c8, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, cleanUp];
   _require = undefined;
   dependencyMap = undefined;
   [tmp22, tmp23, tmp24] = items5;
@@ -139,11 +139,11 @@ function AnimatedRenderItem(arg0) {
   AnimatedEnterExitItemTsx3.__closure = items6;
   AnimatedEnterExitItemTsx3.__workletHash = 2831055465835;
   AnimatedEnterExitItemTsx3.__initData = tmp22;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     AnimatedEnterExitItemTsx2,
     AnimatedEnterExitItemTsx3,
   );
-  const tmpResult2 = require("../../../../../_runtime/metro/01659__.js");
+  const tmpResult2 = require("../../../../../_runtime/metro/01660__.js");
   return c4(c3, { children: renderItem(item, animatedStyle) });
 }
 function renderAnimatedItem(key, arg1, state, cleanUp) {
@@ -158,10 +158,10 @@ const jsxProd = fn(21);
 ({ Fragment: c3, jsx: closure_4 } = jsxProd);
 const createElement = fn(19).createElement;
 let closure_6 = {
-  code: "(function AnimatedEnterExitItemTsx1(){let[useReducedMotion,shouldAnimate,state,TransitionStates,exiting,visible,scheduleOnRN,cleanUp,entering]=this.__closure;var _shouldAnimate;if(useReducedMotion)return{};if(((_shouldAnimate=shouldAnimate)===null||_shouldAnimate===void 0?void 0:_shouldAnimate.get())===false)return{};if(state===TransitionStates.YEETED&&exiting!=null){return exiting(visible.get(),function(finished){if(finished){scheduleOnRN(cleanUp);}});}if(entering!=null){return entering(visible.get());}return{};})",
+  code: "(function AnimatedEnterExitItemTsx1(){let[useReducedMotion,shouldAnimate,state,workletTransitionStatesYeeted,exiting,visible,scheduleOnRN,cleanUp,entering]=this.__closure;var _shouldAnimate;if(useReducedMotion)return{};if(((_shouldAnimate=shouldAnimate)===null||_shouldAnimate===void 0?void 0:_shouldAnimate.get())===false)return{};if(state===workletTransitionStatesYeeted&&exiting!=null){return exiting(visible.get(),function(finished){if(finished){scheduleOnRN(cleanUp);}});}if(entering!=null){return entering(visible.get());}return{};})",
 };
 let closure_7 = {
-  code: "(function AnimatedEnterExitItemTsx2(){let[state,TransitionStates,visible,hasExiting,useReducedMotion]=this.__closure;return state===TransitionStates.YEETED&&visible.get()===0&&(!hasExiting||useReducedMotion);})",
+  code: "(function AnimatedEnterExitItemTsx2(){let[state,workletTransitionStatesYeeted2,visible,hasExiting,useReducedMotion]=this.__closure;return state===workletTransitionStatesYeeted2&&visible.get()===0&&(!hasExiting||useReducedMotion);})",
 };
 let closure_8 = {
   code: "(function AnimatedEnterExitItemTsx3(hasExited,previous){let[scheduleOnRN,cleanUp]=this.__closure;if(!hasExited||hasExited===previous)return;scheduleOnRN(cleanUp);})",

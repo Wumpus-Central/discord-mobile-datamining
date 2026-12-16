@@ -45,19 +45,19 @@ function FriendRequestButton(user) {
   let stateFromStores;
   let userDisplayName;
   ({ hasCustomProfileTheme, ButtonComponent } = user);
-  const trackUserProfileAction = user(8974).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const trackUserProfileAction = user(8980).useUserProfileAnalyticsContext().trackUserProfileAction;
   if (newestAnalyticsLocation == null) {
-    newestAnalyticsLocation = trackUserProfileAction(7731)().newestAnalyticsLocation;
+    newestAnalyticsLocation = trackUserProfileAction(7737)().newestAnalyticsLocation;
   }
   dependencyMap = { location: newestAnalyticsLocation };
-  let obj = user(8974);
+  let obj = user(8980);
   const tmp = trackUserProfileAction;
-  const gameFriendsForUser = user(15951).useGameFriendsForUser(user.id);
-  const tmp3Result = user(15951);
+  const gameFriendsForUser = user(15965).useGameFriendsForUser(user.id);
+  const tmp3Result = user(15965);
   items = [RelationshipStore];
   stateFromStores = user(504).useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
   const tmp3Result2 = user(504);
-  userDisplayName = tmp(5362).useName(user);
+  userDisplayName = tmp(5365).useName(user);
   if (stateFromStores !== RelationshipTypes.FRIEND) {
     if (stateFromStores !== RelationshipTypes.BLOCKED) {
       if (gameFriendsForUser.length > 0) {
@@ -66,21 +66,21 @@ function FriendRequestButton(user) {
         return null;
       } else {
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          let UserPlusIcon = tmp3(16063).UserClockIcon;
+          let UserPlusIcon = tmp3(16077).UserClockIcon;
         } else {
-          UserPlusIcon = tmp3(6025).UserPlusIcon;
+          UserPlusIcon = tmp3(6030).UserPlusIcon;
         }
-        const intl = tmp3(1113).intl;
+        const intl = tmp3(1114).intl;
         const string = intl.string;
-        const t = tmp3(1113).t;
+        const t = tmp3(1114).t;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
           let stringResult = string(t["fMm5q/"]);
         } else {
           stringResult = string(t["7815ae"]);
         }
-        const intl2 = tmp3(1113).intl;
+        const intl2 = tmp3(1114).intl;
         const string2 = intl2.string;
-        const t2 = tmp3(1113).t;
+        const t2 = tmp3(1114).t;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
           let string2Result = string2(t2.H0Ql7N);
         } else {
@@ -119,7 +119,7 @@ const View = fn(17).View;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   threeButtonLayout: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 },
   flexGrow: { flex: 1 },

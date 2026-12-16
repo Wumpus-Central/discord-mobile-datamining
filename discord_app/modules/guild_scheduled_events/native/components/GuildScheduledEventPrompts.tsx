@@ -7,7 +7,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   actionBarCTAContainer: { marginVertical: 4 },
   iconStyle: null,
@@ -46,7 +46,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
         const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
       },
-      iconSource: channel(9350),
+      iconSource: channel(9356),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -61,7 +61,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
         const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
       },
-      iconSource: channel(9350),
+      iconSource: channel(9356),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -83,7 +83,7 @@ export function StartEventPrompt(event) {
       onPress: function handleStartEvent() {
         const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
       },
-      iconSource: recurrenceId(9347),
+      iconSource: recurrenceId(9353),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,
@@ -94,25 +94,25 @@ export function StartEventPrompt(event) {
     ({ iconContainerStyle: arr[0], greenIcon: arr[1] } = tmp);
     obj2.iconContainerStyle = items;
     obj2.completed = isLive;
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const obj3 = { eventName: name };
-    obj2.title = intl.formatToPlainString(tmp2(1113).t["1vGXqM"], obj3);
-    const intl2 = tmp2(1113).intl;
-    const obj4 = { startTime: tmp2(5127).calendarFormat(recurrenceId(2175)(scheduled_start_time)) };
-    obj2.subtitle = intl2.formatToPlainString(tmp2(1113).t.PTebCR, obj4);
-    tmp4 = jsx(tmp2(8319).FormCTA, {
+    obj2.title = intl.formatToPlainString(tmp2(1114).t["1vGXqM"], obj3);
+    const intl2 = tmp2(1114).intl;
+    const obj4 = { startTime: tmp2(5135).calendarFormat(recurrenceId(2176)(scheduled_start_time)) };
+    obj2.subtitle = intl2.formatToPlainString(tmp2(1114).t.PTebCR, obj4);
+    tmp4 = jsx(tmp2(8325).FormCTA, {
       style: tmp.actionBarCTAContainer,
       onPress: function handleStartEvent() {
         const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
       },
-      iconSource: recurrenceId(9347),
+      iconSource: recurrenceId(9353),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,
       title: null,
       subtitle: null,
     });
-    const tmp2Result = tmp2(5127);
+    const tmp2Result = tmp2(5135);
   }
   return tmp4;
 }

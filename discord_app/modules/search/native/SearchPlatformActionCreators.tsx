@@ -71,8 +71,8 @@ export default {
     const searchContextId = SearchUtils.getSearchContextId(searchContext);
     DispatcherDefault.dispatch({ type: "SEARCH_QUERY_NATIVE_UPDATE", id: searchContextId, searchContext, updater });
   },
-  deleteSearchQuery(c0) {
-    const searchContextId = SearchUtils.getSearchContextId(c0);
+  deleteSearchQuery(searchContext) {
+    const searchContextId = SearchUtils.getSearchContextId(searchContext);
     DispatcherDefault.dispatch({ type: "SEARCH_QUERY_NATIVE_DELETE", id: searchContextId });
   },
   initializeSearchQuery(c5) {

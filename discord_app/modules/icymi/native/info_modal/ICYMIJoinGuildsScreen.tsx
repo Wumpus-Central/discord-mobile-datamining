@@ -1,7 +1,7 @@
 // discord_app/modules/icymi/native/info_modal/ICYMIJoinGuildsScreen.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
-import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import FastestListDefault from "../../../fastest_list/FastestList.android.tsx";
@@ -60,18 +60,24 @@ function SelectedServersRow(selectedGuilds) {
   const items1 = [first, selectedGuilds.length];
   const effect = noop.useEffect(() => {
     if (c1 < _undefined.length) {
-      const current = _undefined4.current;
+      const current = _undefined3.current;
       if (current != null) {
         const obj = { animated: true, section: 0, item: _undefined.length };
         current.scrollToLocation(obj);
       }
-      _undefined3(_undefined.length);
+      _undefined2(_undefined.length);
     } else if (tmp !== _undefined.length) {
-      _undefined3(_undefined.length);
+      _undefined2(_undefined.length);
     }
   }, items1);
   const tmp = closure_15();
-  const items2 = [closure_17, require("timing/timing").withTiming, selectedGuilds, 50, nativeDefault];
+  const items2 = [
+    closure_17,
+    require("timing/timing").withTiming,
+    selectedGuilds.length,
+    50,
+    nativeDefault.space.PX_24,
+  ];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -80,21 +86,20 @@ function SelectedServersRow(selectedGuilds) {
   class ICYMIJoinGuildsScreenTsx1 {
     constructor() {
       tmp = closure_0;
-      arr = closure_1;
+      tmp2 = closure_1;
       num = 0;
-      if (closure_1.length > 0) {
+      if (closure_1 > 0) {
         num = 1;
       }
       obj = { opacity: tmp(num), height: null, marginTop: null };
       num2 = 0;
-      if (arr.length > 0) {
+      if (tmp2 > 0) {
         num2 = closure_2;
       }
       obj.height = tmp(num2);
       num3 = 0;
-      if (arr.length > 0) {
-        tmp2 = closure_3;
-        num3 = closure_3.space.PX_24;
+      if (tmp2 > 0) {
+        num3 = closure_3;
       }
       obj.marginTop = tmp(num3);
       return obj;
@@ -102,9 +107,9 @@ function SelectedServersRow(selectedGuilds) {
   }
   const items3 = [tmp10, tmp11, tmp12, tmp13];
   ICYMIJoinGuildsScreenTsx1.__closure = items3;
-  ICYMIJoinGuildsScreenTsx1.__workletHash = 3416613751694;
+  ICYMIJoinGuildsScreenTsx1.__workletHash = 12011698191145;
   ICYMIJoinGuildsScreenTsx1.__initData = tmp9;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(ICYMIJoinGuildsScreenTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(ICYMIJoinGuildsScreenTsx1);
   const obj2 = { style: null, children: null };
   const items4 = [tmp.selectedServersRowContainer, animatedStyle];
   obj2.style = items4;
@@ -121,7 +126,7 @@ function SelectedServersRow(selectedGuilds) {
     showsHorizontalScrollIndicator: false,
   };
   let num = 3;
-  let obj = require("../../../../../_runtime/metro/01659__.js");
+  let obj = require("../../../../../_runtime/metro/01660__.js");
   if (selectedGuilds.length >= 3) {
     num = selectedGuilds.length + 1;
   }
@@ -132,7 +137,7 @@ function SelectedServersRow(selectedGuilds) {
   obj3.renderItem = callback;
   obj3.itemSize = 50 + nativeDefault.space.PX_12;
   obj2.children = closure_12(FastestListDefault, obj3);
-  return closure_12(_modDef1659.View, obj2);
+  return closure_12(_modDef1660.View, obj2);
 }
 function CutoutGuildBanner(guild) {
   guild = guild.guild;
@@ -153,7 +158,7 @@ function CutoutGuildBanner(guild) {
   const obj4 = { cutouts: null, children: null };
   const size = { shape: null, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   const obj = guild(504);
-  size.shape = guild(8912).CutoutShape.RoundedRect;
+  size.shape = guild(8918).CutoutShape.RoundedRect;
   const items1 = [size];
   obj4.cutouts = items1;
   if (null != guild.banner) {
@@ -172,7 +177,7 @@ function CutoutGuildBanner(guild) {
   const items4 = [,];
   ({ guildIcon: arr5[0], guildIconBorder: arr5[1] } = tmp);
   obj7.style = items4;
-  obj7.size = guild(6772).GuildIconSizes.LARGE;
+  obj7.size = guild(6778).GuildIconSizes.LARGE;
   obj7.animate = !stateFromStores;
   items3[1] = closure_12(GuildIconDefault, obj7);
   obj3.children = items3;
@@ -198,14 +203,14 @@ function FeaturedServer(guild) {
   const items2 = [closure_12(CutoutGuildBanner, { guild })];
   const obj3 = { style: tmp.featuredServerInnerContainer, children: null };
   const items3 = [
-    closure_12(guild(5826).Text, {
+    closure_12(guild(5831).Text, {
       maxFontSizeMultiplier: 1,
       style: tmp.featuredServerTitle,
       variant: "body-md/semibold",
       color: "mobile-text-heading-primary",
       children: guild.name,
     }),
-    closure_12(guild(5826).Text, {
+    closure_12(guild(5831).Text, {
       maxFontSizeMultiplier: 1,
       lineClamp: 2,
       variant: "body-xs/normal",
@@ -228,13 +233,13 @@ function FeaturedServer(guild) {
   let tmp7Result;
   if (selected) {
     const obj8 = { size: "sm", color: handlePress(575).colors.CONTROL_CONNECTED_TEXT_DEFAULT };
-    tmp7Result = closure_12(tmp2(7747).CircleCheckIcon, obj8);
+    tmp7Result = closure_12(tmp2(7753).CircleCheckIcon, obj8);
   }
   obj7.icon = tmp7Result;
   if (stateFromStores) {
     if (!guild.loading) {
-      const intl = tmp2(1113).intl;
-      obj7.text = intl.string(tmp2(1113).t.cEnaWx);
+      const intl = tmp2(1114).intl;
+      obj7.text = intl.string(tmp2(1114).t.cEnaWx);
       obj7.onPress = callback;
       if (stateFromStores) {
         let str = "secondary";
@@ -242,17 +247,17 @@ function FeaturedServer(guild) {
         str = "active";
       }
       obj7.variant = str;
-      obj6.children = closure_12(guild(5840).Button, obj7);
+      obj6.children = closure_12(guild(5845).Button, obj7);
       items3[2] = closure_12(closure_6, obj6);
       obj3.children = items3;
       items2[1] = closure_13(closure_6, obj3);
       obj2.children = items2;
-      return closure_13(guild(6930).PressableHighlight, obj2);
+      return closure_13(guild(6936).PressableHighlight, obj2);
     }
   }
-  const intl2 = tmp2(1113).intl;
+  const intl2 = tmp2(1114).intl;
   const string = intl2.string;
-  let t = tmp2(1113).t;
+  let t = tmp2(1114).t;
   if (selected) {
     t = t["TwueC+"];
     string(t);
@@ -280,7 +285,7 @@ get_ActivityIndicator = fn(17);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createICYMIStyles = fn(19024);
+const createICYMIStyles = fn(19040);
 let closure_15 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = {
     container: {
@@ -394,7 +399,7 @@ let closure_15 = createICYMIStyles.createICYMIStyles((margin) => {
   return obj;
 });
 let closure_17 = {
-  code: "(function ICYMIJoinGuildsScreenTsx1(){let[withTiming,selectedGuilds,SELECTED_SERVER_SIZE_WITH_BORDER,tokens]=this.__closure;return{opacity:withTiming(selectedGuilds.length>0?1:0),height:withTiming(selectedGuilds.length>0?SELECTED_SERVER_SIZE_WITH_BORDER:0),marginTop:withTiming(selectedGuilds.length>0?tokens.space.PX_24:0)};})",
+  code: "(function ICYMIJoinGuildsScreenTsx1(){let[withTiming,workletSelectedGuildsLength,SELECTED_SERVER_SIZE_WITH_BORDER,workletTokensSpacePx24]=this.__closure;return{opacity:withTiming(workletSelectedGuildsLength>0?1:0),height:withTiming(workletSelectedGuildsLength>0?SELECTED_SERVER_SIZE_WITH_BORDER:0),marginTop:withTiming(workletSelectedGuildsLength>0?workletTokensSpacePx24:0)};})",
 };
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/icymi/native/info_modal/ICYMIJoinGuildsScreen.tsx");
@@ -462,7 +467,7 @@ export default function ICYMIJoinGuildsScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -481,7 +486,7 @@ export default function ICYMIJoinGuildsScreen() {
               const _Array = Array;
               v3 = 1;
               dependencyMap = 1;
-              const obj5 = { value: v3(9068).gravityJoinGuild(Array.from(first), "icymi_info_modal"), done: false };
+              const obj5 = { value: v3(9074).gravityJoinGuild(Array.from(first), "icymi_info_modal"), done: false };
               return obj5;
             }
           } else if (1 === tmp4) {
@@ -496,23 +501,23 @@ export default function ICYMIJoinGuildsScreen() {
               v3 = 2;
               dependencyMap = 1;
               const obj11 = {
-                value: tmp51(9068).fetchDehydrated({ isReloading: true, forceRefresh: true }),
+                value: tmp51(9074).fetchDehydrated({ isReloading: true, forceRefresh: true }),
                 done: false,
               };
               return obj11;
             } else {
               const obj12 = { text: null };
-              const intl = stateFromStoresArray(1113).intl;
-              obj12.text = intl.string(stateFromStoresArray(1113).t.CG4Hks);
-              tmp51(6017).open("ICYMIInfoModal", obj12);
-              const tmp51Result2 = tmp51(6017);
-              const dehydrated = v3(9068).fetchDehydrated();
-              const obj7 = v3(9068);
-              const guildChannelScores = v3(9068).getGuildChannelScores();
-              const obj8 = v3(9068);
-              const recommendedGuilds = v3(9068).getRecommendedGuilds();
-              const obj9 = v3(9068);
-              v3(5873).popWithKey(stateFromStoresArray(19039).ICYMI_INFO_MODAL_KEY);
+              const intl = stateFromStoresArray(1114).intl;
+              obj12.text = intl.string(stateFromStoresArray(1114).t.CG4Hks);
+              tmp51(6022).open("ICYMIInfoModal", obj12);
+              const tmp51Result2 = tmp51(6022);
+              const dehydrated = v3(9074).fetchDehydrated();
+              const obj7 = v3(9074);
+              const guildChannelScores = v3(9074).getGuildChannelScores();
+              const obj8 = v3(9074);
+              const recommendedGuilds = v3(9074).getRecommendedGuilds();
+              const obj9 = v3(9074);
+              v3(5878).popWithKey(stateFromStoresArray(19055).ICYMI_INFO_MODAL_KEY);
               dependencyMap = 3;
               const obj13 = { value: undefined, done: true };
               return obj13;
@@ -528,7 +533,7 @@ export default function ICYMIJoinGuildsScreen() {
             } else {
               v3 = 3;
               dependencyMap = 1;
-              const obj16 = { value: v3(9068).reloadICYMITab(), done: false };
+              const obj16 = { value: v3(9074).reloadICYMITab(), done: false };
               return obj16;
             }
           } else if (arg0 === 1) {
@@ -539,13 +544,13 @@ export default function ICYMIJoinGuildsScreen() {
             const obj = { value, done: true };
             return obj;
           } else {
-            const guildChannelScores1 = v3(9068).getGuildChannelScores();
-            const obj19 = v3(9068);
-            const recommendedGuilds1 = v3(9068).getRecommendedGuilds();
-            const obj20 = v3(9068);
-            v3(5873).popWithKey(stateFromStoresArray(19039).ICYMI_INFO_MODAL_KEY);
+            const guildChannelScores1 = v3(9074).getGuildChannelScores();
+            const obj19 = v3(9074);
+            const recommendedGuilds1 = v3(9074).getRecommendedGuilds();
+            const obj20 = v3(9074);
+            v3(5878).popWithKey(stateFromStoresArray(19055).ICYMI_INFO_MODAL_KEY);
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp33) {
           dependencyMap = tmp;

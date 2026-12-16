@@ -1,7 +1,7 @@
 // discord_app/modules/voice_panel/native/controls/VoicePanelControlsDrawer.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
-import Suspender from "../../../../../_runtime/05777_Suspender.js";
+import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
+import Suspender from "../../../../../_runtime/05782_Suspender.js";
 import useRefValueDefault from "../../../../hooks/useRefValue.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoicePanelChatViewDefault from "VoicePanelChatView.tsx";
@@ -23,11 +23,11 @@ function renderChat(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11761);
+const VoicePanelConstants = fn(11767);
 ({ MODE_CHANGE_PHYSICS: metroImportDefault, VoicePanelModes: closure_8 } = VoicePanelConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { drawer: { flex: 1, zIndex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_11 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function LazyContentFreezer(shown) {
@@ -74,7 +74,7 @@ let closure_15 = {
   code: "(function VoicePanelControlsDrawerTsx2(){let[wrapperSpecs,mode]=this.__closure;return[wrapperSpecs.get().drawerMode,mode.get()];})",
 };
 let closure_16 = {
-  code: "(function VoicePanelControlsDrawerTsx3(props,previous){let[cheapWorkletArrayShallowEqual,VoicePanelModes,scheduleOnRN,setFreeze]=this.__closure;if(cheapWorkletArrayShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const[isDrawer,mode]=props;if(previous!=null&&isDrawer===previous[0]&&mode===previous[1]){return;}if(mode!==VoicePanelModes.PANEL||!isDrawer){scheduleOnRN(setFreeze,true);}else{scheduleOnRN(setFreeze,false);}})",
+  code: "(function VoicePanelControlsDrawerTsx3(props,previous){let[cheapWorkletArrayShallowEqual,workletVoicePanelModesPanel,scheduleOnRN,setFreeze]=this.__closure;if(cheapWorkletArrayShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const[isDrawer,mode]=props;if(previous!=null&&isDrawer===previous[0]&&mode===previous[1]){return;}if(mode!==workletVoicePanelModesPanel||!isDrawer){scheduleOnRN(setFreeze,true);}else{scheduleOnRN(setFreeze,false);}})",
 };
 let obj3 = { flex: 1, zIndex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 const size = fn(2);
@@ -129,10 +129,10 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx1.__closure = items1;
   VoicePanelControlsDrawerTsx1.__workletHash = 12678028952961;
   VoicePanelControlsDrawerTsx1.__initData = tmp11;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     VoicePanelControlsDrawerTsx1,
   );
-  const obj2 = require("../../../../../_runtime/metro/01659__.js");
+  const obj2 = require("../../../../../_runtime/metro/01660__.js");
   const items2 = [closure_15, wrapperSpecs, mode];
   _require = undefined;
   importDefault = undefined;
@@ -152,8 +152,8 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   const items4 = [
     closure_16,
     require("cheapWorkletShallowEqual").cheapWorkletArrayShallowEqual,
-    closure_8,
-    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    constants.PANEL,
+    require("../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     tmp7,
   ];
   closure_129_0 = undefined;
@@ -172,19 +172,14 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
         [tmp5, tmp6] = tmp4;
         tmp7 = null != arg1 && tmp5 === arg1[0] && tmp6 === arg1[1];
         if (!tmp7) {
-          tmp8 = closure_1;
-          if (tmp6 === closure_1.PANEL) {
-            if (tmp5) {
-              tmp12 = closure_2;
-              tmp13 = closure_3;
-              flag2 = false;
-              tmp14 = closure_2(closure_3, false);
-            }
+          tmp10 = closure_1;
+          tmp11 = tmp6 !== closure_1;
+          tmp8 = closure_2;
+          tmp9 = closure_3;
+          if (!tmp11) {
+            tmp11 = !tmp5;
           }
-          tmp9 = closure_2;
-          tmp10 = closure_3;
-          flag = true;
-          tmp11 = closure_2(closure_3, true);
+          tmp8Result = tmp8(tmp9, tmp11);
         }
       }
       return;
@@ -192,9 +187,9 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   }
   const items5 = [tmp24, tmp25, tmp26, tmp27];
   VoicePanelControlsDrawerTsx3.__closure = items5;
-  VoicePanelControlsDrawerTsx3.__workletHash = 8293489565998;
+  VoicePanelControlsDrawerTsx3.__workletHash = 11815398056982;
   VoicePanelControlsDrawerTsx3.__initData = tmp23;
-  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     VoicePanelControlsDrawerTsx2,
     VoicePanelControlsDrawerTsx3,
   );
@@ -208,11 +203,11 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   const obj3 = { style: null, children: null };
   const items8 = [tmp4.drawer, animatedStyle];
   obj3.style = items8;
-  const tmp10Result = require("../../../../../_runtime/metro/01659__.js");
+  const tmp10Result = require("../../../../../_runtime/metro/01660__.js");
   let tmp32 = null;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj4 = { channelId, tab, wrapperSpecs, mode };
-    tmp32 = closure_9(tmp(20372), obj4);
+    tmp32 = closure_9(tmp(20392), obj4);
   }
   const items9 = [tmp32, , ,];
   let tmp36 = !tmp6;
@@ -231,6 +226,6 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   }
   items9[3] = closure_9(closure_12, { shown: tmp38, renderContent: callback1 });
   obj3.children = items9;
-  return closure_10(_modDef1659.View, obj3);
+  return closure_10(_modDef1660.View, obj3);
 });
 export const LazyContentFreezer = memoResult;

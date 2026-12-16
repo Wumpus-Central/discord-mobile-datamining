@@ -1,5 +1,5 @@
 // discord_app/modules/game_organizations/native/LinkGameOrganizationModal/steps/SelectChannelsStep.tsx
-import _modDef2687 from "../../../GameOrganizations.messages.js";
+import _modDef2695 from "../../../GameOrganizations.messages.js";
 import useGameOrganizationApplicationConfigDefault from "../../../useGameOrganizationApplicationConfig.tsx";
 import LinkGameOrganizationStepHeaderDefault from "../LinkGameOrganizationStepHeader.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -7,7 +7,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 const require = fn;
-const LinkGameOrganizationModalConstants = fn(20927);
+const LinkGameOrganizationModalConstants = fn(20947);
 ({ LinkGameOrganizationScenes: c3, closeLinkGameOrganizationModal: closure_4 } = LinkGameOrganizationModalConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
@@ -26,11 +26,11 @@ export function SelectChannelsStep(game) {
   const obj4 = { title: null, subtitle: null };
   const tmp = useGameOrganizationApplicationConfigDefault;
   const intl = require("util").intl;
-  obj4.title = intl.formatToPlainString(_modDef2687["z/blIz"], {
+  obj4.title = intl.formatToPlainString(_modDef2695["z/blIz"], {
     displayNoun: tmp(game.getOfficialApplicationId()).displayNoun,
   });
   const intl2 = require("util").intl;
-  obj4.subtitle = intl2.string(_modDef2687.KHLp70);
+  obj4.subtitle = intl2.string(_modDef2695.KHLp70);
   obj3.children = closure_5(LinkGameOrganizationStepHeaderDefault, obj4);
   items = [closure_5(require("ModalContent").ModalContent, obj3)];
   const obj5 = { children: null };

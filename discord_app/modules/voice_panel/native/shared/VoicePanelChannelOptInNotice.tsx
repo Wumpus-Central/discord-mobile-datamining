@@ -16,14 +16,14 @@ export default noop.memo(function VoicePanelChannelOptInNotice(channel) {
   }, items);
   const obj = { style: channel.style, children: null };
   const obj2 = { label: null, subLabel: null, icon: null, onPress: null, start: true, end: true, arrow: true };
-  const intl = channel(1113).intl;
-  obj2.label = intl.string(channel(1113).t["9mysCh"]);
-  const intl2 = channel(1113).intl;
-  obj2.subLabel = intl2.string(channel(1113).t.PDUCIN);
-  const tmp2 = analyticsSection(6775);
-  obj2.icon = jsx(channel(6933).TableRowIcon, { IconComponent: channel(16071).ChannelListMagnifyingGlassIcon });
+  const intl = channel(1114).intl;
+  obj2.label = intl.string(channel(1114).t["9mysCh"]);
+  const intl2 = channel(1114).intl;
+  obj2.subLabel = intl2.string(channel(1114).t.PDUCIN);
+  const tmp2 = analyticsSection(6781);
+  obj2.icon = jsx(channel(6939).TableRowIcon, { IconComponent: channel(16085).ChannelListMagnifyingGlassIcon });
   obj2.onPress = callback;
-  obj.children = jsx(channel(6921).TableRow, {
+  obj.children = jsx(channel(6927).TableRow, {
     label: null,
     subLabel: null,
     icon: null,

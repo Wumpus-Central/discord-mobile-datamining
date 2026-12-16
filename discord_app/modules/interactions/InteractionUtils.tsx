@@ -32,7 +32,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
   } else if (2 === tmp7) {
     c3 = 0;
     c5 = 3;
-    return { value: "JSON", done: "JSON" };
+    return { value: "IconComponent", done: "IconComponent" };
   } else if (3 === tmp7) {
     if (arg0 === 1) {
       c5 = 3;
@@ -85,10 +85,10 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
     c5 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "IconComponent";
   closure_2 = tmp3;
   ({ componentType: closure_129_0, messageId: closure_129_1, messageFlags: closure_129_2, customId: closure_129_3, componentId: closure_129_4, applicationId: closure_129_5, channelId: closure_129_6, guildId: closure_129_7, localState: closure_129_8 } = closure_0);
-  return "formatToPlainString";
+  return "format";
 };
 function mapMessageComponentLocalStateForAPI(type) {
   if (null == type) {
@@ -350,4 +350,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6239).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6245).interactionCallbackErrorReason;

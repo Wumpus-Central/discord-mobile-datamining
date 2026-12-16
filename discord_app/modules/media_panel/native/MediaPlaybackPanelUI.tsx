@@ -2,11 +2,10 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../_runtime/metro/01660__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/07088_LegacyBaseButton.js";
 import LayerScope from "../../../design/components/Layers/native/LayerScope.native.tsx";
 import cheapWorkletShallowEqual from "../../reanimated/native/cheapWorkletShallowEqual.tsx";
 import updateSharedValueIfChangedDefault from "../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
@@ -18,18 +17,18 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import SafeAreaDisabledStore from "../../panels/morphable/native/SafeAreaDisabledStore.tsx";
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 const useMorphablePanelGestureDefault = useMorphablePanelGesture;
 
 require = fn;
 const useContext = fn(19).useContext;
-const MediaPlaybackPanelConstants = fn(16599);
+const MediaPlaybackPanelConstants = fn(16612);
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: closure_8 } =
   MediaPlaybackPanelConstants);
-const IS_IOS = fn(11762).IS_IOS;
-const BORDER_RADIUS_PHYSICS = fn(11761).BORDER_RADIUS_PHYSICS;
+const IS_IOS = fn(11768).IS_IOS;
+const BORDER_RADIUS_PHYSICS = fn(11767).BORDER_RADIUS_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 const obj2 = {
   wrapperAnimationPresets: { opacity: 0 },
   wrapper: { position: "absolute", top: 0, left: 0, zIndex: 1 },
@@ -67,13 +66,13 @@ let closure_13 = {
   code: "(function MediaPlaybackPanelUITsx1(){let[mode,windowDimensions,canShowPIP]=this.__closure;return{mode:mode.get(),windowDimensions:windowDimensions,canShowPIP:canShowPIP.get()};})",
 };
 let closure_14 = {
-  code: "(function MediaPlaybackPanelUITsx2(props,previous){let[cheapWorkletShallowEqual,MediaPlaybackPanelModes,updateSharedValueIfChanged,wrapperDimensions,wrapperOffset]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:modeToSet,windowDimensions:windowDimensions,canShowPIP:canShowPIP}=props;switch(modeToSet){case MediaPlaybackPanelModes.PIP:{const{width:width,height:height}=canShowPIP?{width:120,height:120}:{width:0,height:0};updateSharedValueIfChanged(wrapperDimensions,{width:width,height:height});break;}case MediaPlaybackPanelModes.DISMISSED:updateSharedValueIfChanged(wrapperOffset,{y:windowDimensions.height});break;default:modeToSet;}})",
+  code: "(function MediaPlaybackPanelUITsx2(props,previous){let[cheapWorkletShallowEqual,workletMediaPlaybackPanelModesPip,updateSharedValueIfChanged,wrapperDimensions,workletMediaPlaybackPanelModesDismissed,wrapperOffset]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:modeToSet,windowDimensions:windowDimensions,canShowPIP:canShowPIP}=props;switch(modeToSet){case workletMediaPlaybackPanelModesPip:{const{width:width,height:height}=canShowPIP?{width:120,height:120}:{width:0,height:0};updateSharedValueIfChanged(wrapperDimensions,{width:width,height:height});break;}case workletMediaPlaybackPanelModesDismissed:updateSharedValueIfChanged(wrapperOffset,{y:windowDimensions.height});break;default:modeToSet;}})",
 };
 let closure_15 = {
   code: "(function MediaPlaybackPanelUITsx3(){let[mode,wrapperDimensions,pipAvoidanceSpecs,wrapperOffset,windowDimensions,safeArea,pipState]=this.__closure;return{mode:mode.get(),wrapperDimensions:wrapperDimensions.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),wrapperOffset:wrapperOffset.get(),windowDimensions:windowDimensions,safeArea:safeArea,pipState:pipState.get()};})",
 };
 let closure_16 = {
-  code: "(function MediaPlaybackPanelUITsx4(props,previous){let[cheapWorkletShallowEqual,MediaPlaybackPanelModes,getClampedPIPPosition,safeArea,disableHorizontalSafeAreas,wrapperOpacity,animateWrapperTranslation,wrapperTranslationX,wrapperTranslationY]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:mode,wrapperDimensions:wrapperDimensions,pipAvoidanceSpecs:pipAvoidanceSpecs,wrapperOffset:wrapperOffset,windowDimensions:windowDimensions,pipState:pipState}=props;let x=0;let y=0;const{gestureActive:gestureActive}=wrapperOffset;const{x:pipX,y:pipY}=pipState;switch(mode){case MediaPlaybackPanelModes.PIP:{const clampedPosition=getClampedPIPPosition({pipX:pipX,pipY:pipY,width:120,height:120,windowDimensions:windowDimensions,safeArea:safeArea,bottomAvoidanceRegion:pipAvoidanceSpecs.bottom,topAvoidanceRegion:pipAvoidanceSpecs.top,positionOffset:gestureActive?wrapperOffset:undefined,disableHorizontalSafeAreas:disableHorizontalSafeAreas});x=clampedPosition.x;y=clampedPosition.y;wrapperOpacity.set(1);break;}case MediaPlaybackPanelModes.DISMISSED:{y=wrapperDimensions.height;wrapperOpacity.set(0);break;}}const previousPIPState=previous===null||previous===void 0?void 0:previous.pipState;const pipPositionChanged=pipX!==(previousPIPState===null||previousPIPState===void 0?void 0:previousPIPState.x)||pipY!==(previousPIPState===null||previousPIPState===void 0?void 0:previousPIPState.y);const shouldAnimateForPIP=mode===MediaPlaybackPanelModes.PIP&&pipPositionChanged&&!wrapperOffset.gestureActive;animateWrapperTranslation.set(shouldAnimateForPIP||mode!==MediaPlaybackPanelModes.PIP);wrapperTranslationX.set(x);wrapperTranslationY.set(y);})",
+  code: "(function MediaPlaybackPanelUITsx4(props,previous){let[cheapWorkletShallowEqual,workletMediaPlaybackPanelModesPip,getClampedPIPPosition,safeArea,disableHorizontalSafeAreas,wrapperOpacity,workletMediaPlaybackPanelModesDismissed,animateWrapperTranslation,wrapperTranslationX,wrapperTranslationY]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:mode,wrapperDimensions:wrapperDimensions,pipAvoidanceSpecs:pipAvoidanceSpecs,wrapperOffset:wrapperOffset,windowDimensions:windowDimensions,pipState:pipState}=props;let x=0;let y=0;const{gestureActive:gestureActive}=wrapperOffset;const{x:pipX,y:pipY}=pipState;switch(mode){case workletMediaPlaybackPanelModesPip:{const clampedPosition=getClampedPIPPosition({pipX:pipX,pipY:pipY,width:120,height:120,windowDimensions:windowDimensions,safeArea:safeArea,bottomAvoidanceRegion:pipAvoidanceSpecs.bottom,topAvoidanceRegion:pipAvoidanceSpecs.top,positionOffset:gestureActive?wrapperOffset:undefined,disableHorizontalSafeAreas:disableHorizontalSafeAreas});x=clampedPosition.x;y=clampedPosition.y;wrapperOpacity.set(1);break;}case workletMediaPlaybackPanelModesDismissed:{y=wrapperDimensions.height;wrapperOpacity.set(0);break;}}const previousPIPState=previous===null||previous===void 0?void 0:previous.pipState;const pipPositionChanged=pipX!==(previousPIPState===null||previousPIPState===void 0?void 0:previousPIPState.x)||pipY!==(previousPIPState===null||previousPIPState===void 0?void 0:previousPIPState.y);const shouldAnimateForPIP=mode===workletMediaPlaybackPanelModesPip&&pipPositionChanged&&!wrapperOffset.gestureActive;animateWrapperTranslation.set(shouldAnimateForPIP||mode!==workletMediaPlaybackPanelModesPip);wrapperTranslationX.set(x);wrapperTranslationY.set(y);})",
 };
 let closure_17 = {
   code: "(function MediaPlaybackPanelUITsx5(){let[withTiming,wrapperOpacity,timingFast,animateWrapperTranslation,withSpring,wrapperTranslationX,MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS,wrapperTranslationY,wrapperDimensions,wrapperElevationStyles]=this.__closure;const opacity=withTiming(wrapperOpacity.get(),timingFast,'respect-motion-settings');return{transform:[{translateX:animateWrapperTranslation.get()?withSpring(wrapperTranslationX.get(),MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS,'animate-always'):wrapperTranslationX.get()},{translateY:animateWrapperTranslation.get()?withSpring(wrapperTranslationY.get(),MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS,animateWrapperTranslation.get()?'respect-motion-settings':'animate-never'):wrapperTranslationY.get()}],opacity:opacity,width:wrapperDimensions.get().width,height:wrapperDimensions.get().height,...wrapperElevationStyles};})",
@@ -82,10 +81,10 @@ let closure_18 = {
   code: "(function MediaPlaybackPanelUITsx6(){let[withSpring,borderRadius,BORDER_RADIUS_PHYSICS,maskElevationStyles]=this.__closure;return{borderRadius:withSpring(borderRadius,BORDER_RADIUS_PHYSICS,'animate-always'),...maskElevationStyles};})",
 };
 let closure_19 = {
-  code: "(function MediaPlaybackPanelUITsx7(){let[windowDimensions]=this.__closure;const{height:height,width:width}=windowDimensions;return{position:'absolute',top:0,left:0,width:width,height:height,overflow:'hidden'};})",
+  code: "(function MediaPlaybackPanelUITsx7(){let[workletWindowDimensionsWidth,workletWindowDimensionsHeight]=this.__closure;return{position:'absolute',top:0,left:0,width:workletWindowDimensionsWidth,height:workletWindowDimensionsHeight,overflow:'hidden'};})",
 };
 let closure_20 = {
-  code: "(function MediaPlaybackPanelUITsx8(){let[styles]=this.__closure;const topBorderRadius=0;const top=0;return{flexDirection:'column',backgroundColor:styles.content.backgroundColor,borderTopStartRadius:topBorderRadius,borderTopEndRadius:topBorderRadius,top:top,overflow:'hidden'};})",
+  code: "(function MediaPlaybackPanelUITsx8(){let[workletStylesContentBackgroundColor]=this.__closure;const topBorderRadius=0;const top=0;return{flexDirection:'column',backgroundColor:workletStylesContentBackgroundColor,borderTopStartRadius:topBorderRadius,borderTopEndRadius:topBorderRadius,top:top,overflow:'hidden'};})",
 };
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/media_panel/native/MediaPlaybackPanelUI.tsx");
@@ -94,110 +93,113 @@ export default function MediaPlaybackPanelUI() {
   let tmp2 = closure_12();
   const tmp5 = useWindowDimensionsDefault();
   ({ wrapperDimensions, wrapperOffset } = useContext(MediaPlaybackPanelStateContextDefault));
+  ({ height, width } = tmp5);
   const tmp6 = useContext(MediaPlaybackPanelStateContextDefault);
-  items = [closure_19, tmp5];
+  items = [closure_19, width, height];
   c0 = undefined;
-  [tmp8, tmp9] = items;
+  c1 = undefined;
+  [tmp8, tmp9, tmp10] = items;
   class MediaPlaybackPanelUITsx7 {
     constructor() {
-      size = {
-        position: "absolute",
-        top: 0,
-        left: 0,
-        width: closure_0.width,
-        height: closure_0.height,
-        overflow: "hidden",
-      };
+      size = { position: "absolute", top: 0, left: 0, width: closure_0, height: closure_1, overflow: "hidden" };
       return size;
     }
   }
-  const items1 = [tmp9];
+  const items1 = [tmp9, tmp10];
   MediaPlaybackPanelUITsx7.__closure = items1;
-  MediaPlaybackPanelUITsx7.__workletHash = 14613297430420;
+  MediaPlaybackPanelUITsx7.__workletHash = 13954428877576;
   MediaPlaybackPanelUITsx7.__initData = tmp8;
-  const animatedStyle = _mod1659.useAnimatedStyle(MediaPlaybackPanelUITsx7);
+  const animatedStyle = _mod1660.useAnimatedStyle(MediaPlaybackPanelUITsx7);
   const tmpResult = closure_12();
-  const tmp12 = useSafeAreaInsetsDefault();
-  const tmp13 = useWindowDimensionsDefault();
+  const tmp13 = useSafeAreaInsetsDefault();
+  const tmp14 = useWindowDimensionsDefault();
   const context = noop.useContext(MediaPlaybackPanelStateContextDefault);
-  ({ mode, pipState, pipAvoidanceSpecs, canShowPIP } = context);
-  const items2 = [closure_13, mode, tmp13, canShowPIP];
+  let mode = context.mode;
+  ({ DISMISSED, PIP } = React5);
+  ({ pipState, pipAvoidanceSpecs, canShowPIP } = context);
+  const items2 = [closure_13, mode, tmp14, canShowPIP];
   c0 = undefined;
   c1 = undefined;
-  dependencyMap = undefined;
-  [tmp15, tmp16, tmp17, tmp18] = items2;
+  let animatedStyle2;
+  [tmp17, tmp18, tmp19, tmp20] = items2;
   class MediaPlaybackPanelUITsx1 {
     constructor() {
       obj = { mode: closure_0.get(), windowDimensions: closure_1, canShowPIP: closure_2.get() };
       return obj;
     }
   }
-  const items3 = [tmp16, tmp17, tmp18];
+  const items3 = [tmp18, tmp19, tmp20];
   MediaPlaybackPanelUITsx1.__closure = items3;
   MediaPlaybackPanelUITsx1.__workletHash = 15013094532527;
-  MediaPlaybackPanelUITsx1.__initData = tmp15;
+  MediaPlaybackPanelUITsx1.__initData = tmp17;
   const items4 = [
     closure_14,
     cheapWorkletShallowEqual.cheapWorkletShallowEqual,
-    React5,
+    PIP,
     updateSharedValueIfChangedDefault,
     wrapperDimensions,
+    DISMISSED,
     wrapperOffset,
   ];
   c0 = undefined;
   c1 = undefined;
-  dependencyMap = undefined;
+  animatedStyle2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items4;
+  c5 = undefined;
+  [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27] = items4;
   class MediaPlaybackPanelUITsx2 {
     constructor(arg0, arg1) {
       tmp = arg1;
       tmp2 = closure_0;
       if (!tmp2(arg0, tmp)) {
         mode = arg0.mode;
-        if (closure_1.PIP === mode) {
-          tmp8 = arg0.canShowPIP ? { width: 120, height: 120 } : { width: 0, height: 0 };
-          tmp9 = closure_2;
-          tmp10 = closure_3;
+        tmp4 = closure_1;
+        if (closure_1 === mode) {
+          tmp9 = arg0.canShowPIP ? { width: 120, height: 120 } : { width: 0, height: 0 };
+          tmp10 = closure_2;
+          tmp11 = closure_3;
           size = { width: null, height: null };
-          ({ width: obj2.width, height: obj2.height } = tmp8);
-          tmp11 = closure_2(closure_3, size);
-        } else if (tmp4.DISMISSED === mode) {
-          tmp5 = closure_2;
-          tmp6 = closure_4;
-          obj = { y: null };
-          obj.y = tmp3.height;
-          tmp7 = closure_2(closure_4, obj);
+          ({ width: obj2.width, height: obj2.height } = tmp9);
+          tmp12 = closure_2(closure_3, size);
+        } else {
+          tmp5 = closure_4;
+          if (closure_4 === mode) {
+            tmp6 = closure_2;
+            tmp7 = closure_5;
+            obj = { y: null };
+            obj.y = tmp3.height;
+            tmp8 = closure_2(closure_5, obj);
+          }
         }
       }
       return;
     }
   }
-  const items5 = [tmp21, tmp22, tmp23, tmp24, tmp25];
+  const items5 = [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27];
   MediaPlaybackPanelUITsx2.__closure = items5;
-  MediaPlaybackPanelUITsx2.__workletHash = 13340145341918;
-  MediaPlaybackPanelUITsx2.__initData = tmp20;
-  const animatedReaction = _mod1659.useAnimatedReaction(MediaPlaybackPanelUITsx1, MediaPlaybackPanelUITsx2);
-  let tmp7Result = _mod1659;
-  const sharedValue = _mod1659.useSharedValue(0);
-  const tmp7Result9 = _mod1659;
-  const sharedValue1 = _mod1659.useSharedValue(0);
-  const tmp7Result10 = _mod1659;
-  const sharedValue2 = _mod1659.useSharedValue(0);
-  const tmp7Result11 = _mod1659;
-  const sharedValue3 = _mod1659.useSharedValue(false);
-  const tmp7Result12 = _mod1659;
-  const tmp31 = SafeAreaDisabledStore((shouldDisableSafeAreas) => shouldDisableSafeAreas.shouldDisableSafeAreas());
-  const items6 = [closure_15, mode, wrapperDimensions, pipAvoidanceSpecs, wrapperOffset, tmp13, tmp12, pipState];
+  MediaPlaybackPanelUITsx2.__workletHash = 11211713405293;
+  MediaPlaybackPanelUITsx2.__initData = tmp21;
+  const animatedReaction = _mod1660.useAnimatedReaction(MediaPlaybackPanelUITsx1, MediaPlaybackPanelUITsx2);
+  const tmp7Result = _mod1660;
+  const sharedValue = _mod1660.useSharedValue(0);
+  const tmp7Result9 = _mod1660;
+  const sharedValue1 = _mod1660.useSharedValue(0);
+  const tmp7Result10 = _mod1660;
+  const sharedValue2 = _mod1660.useSharedValue(0);
+  const tmp7Result11 = _mod1660;
+  const sharedValue3 = _mod1660.useSharedValue(false);
+  const tmp7Result12 = _mod1660;
+  const tmp33 = SafeAreaDisabledStore((shouldDisableSafeAreas) => shouldDisableSafeAreas.shouldDisableSafeAreas());
+  const items6 = [closure_15, mode, wrapperDimensions, pipAvoidanceSpecs, wrapperOffset, tmp14, tmp13, pipState];
   c0 = undefined;
   c1 = undefined;
-  dependencyMap = undefined;
+  animatedStyle2 = undefined;
   c3 = undefined;
   c4 = undefined;
   c5 = undefined;
   c6 = undefined;
-  [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39] = items6;
+  [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41] = items6;
   class MediaPlaybackPanelUITsx3 {
     constructor() {
       obj = {
@@ -212,32 +214,34 @@ export default function MediaPlaybackPanelUI() {
       return obj;
     }
   }
-  const items7 = [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39];
+  const items7 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41];
   MediaPlaybackPanelUITsx3.__closure = items7;
   MediaPlaybackPanelUITsx3.__workletHash = 7830339562823;
-  MediaPlaybackPanelUITsx3.__initData = tmp32;
+  MediaPlaybackPanelUITsx3.__initData = tmp34;
   const items8 = [
     closure_16,
     cheapWorkletShallowEqual.cheapWorkletShallowEqual,
-    React5,
+    PIP,
     MorphablePanelUtils.getClampedPIPPosition,
-    tmp12,
-    tmp31,
+    tmp13,
+    tmp33,
     sharedValue2,
+    DISMISSED,
     sharedValue3,
     sharedValue,
     sharedValue1,
   ];
   c0 = undefined;
   c1 = undefined;
-  dependencyMap = undefined;
+  animatedStyle2 = undefined;
   c3 = undefined;
   c4 = undefined;
   c5 = undefined;
   c6 = undefined;
   c7 = undefined;
   c8 = undefined;
-  [tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49] = items8;
+  c9 = undefined;
+  [tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52] = items8;
   class MediaPlaybackPanelUITsx4 {
     constructor(arg0, arg1) {
       tmp2 = arg1;
@@ -246,7 +250,7 @@ export default function MediaPlaybackPanelUI() {
         ({ mode, pipAvoidanceSpecs, wrapperOffset, pipState } = arg0);
         ({ x, y } = pipState);
         tmp6 = closure_1;
-        if (closure_1.PIP === mode) {
+        if (closure_1 === mode) {
           size = {
             pipX: null,
             pipY: null,
@@ -262,68 +266,74 @@ export default function MediaPlaybackPanelUI() {
           size.pipX = x;
           size.pipY = y;
           size.windowDimensions = tmp4;
-          tmp8 = closure_3;
+          tmp9 = closure_3;
           size.safeArea = closure_3;
           ({ bottom: obj.bottomAvoidanceRegion, top: obj.topAvoidanceRegion } = pipAvoidanceSpecs);
-          tmp9 = undefined;
-          tmp7 = closure_2;
+          tmp10 = undefined;
+          tmp8 = closure_2;
           if (tmp5) {
-            tmp9 = wrapperOffset;
+            tmp10 = wrapperOffset;
           }
-          size.positionOffset = tmp9;
-          tmp10 = closure_4;
+          size.positionOffset = tmp10;
+          tmp11 = closure_4;
           size.disableHorizontalSafeAreas = closure_4;
-          tmp7Result = tmp7(size);
-          ({ x: x2, y: y2 } = tmp7Result);
-          tmp12 = closure_5;
+          tmp8Result = tmp8(size);
+          ({ x: x2, y: y2 } = tmp8Result);
+          tmp13 = closure_5;
           num2 = 1;
           result = closure_5.set(1);
         } else {
+          tmp7 = closure_6;
           num = 0;
           y2 = 0;
           x2 = 0;
-          if (tmp6.DISMISSED === mode) {
+          if (closure_6 === mode) {
             y2 = tmp3.height;
             tmp25 = closure_5;
             result1 = closure_5.set(0);
             x2 = 0;
           }
         }
-        pipState1 = undefined;
         if (arg1 != null) {
-          pipState1 = arg1.pipState;
+          pipState2 = arg1.pipState;
         }
-        x1 = undefined;
-        if (pipState1 != null) {
-          x1 = pipState1.x;
-        }
-        tmp16 = x !== x1;
-        if (!tmp16) {
-          y1 = undefined;
-          if (pipState1 != null) {
-            y1 = pipState1.y;
+        tmp15 = mode === tmp6;
+        if (tmp15) {
+          x1 = undefined;
+          if (pipState2 != null) {
+            x1 = pipState2.x;
           }
-          tmp16 = y !== y1;
+          tmp17 = x !== x1;
+          if (!tmp17) {
+            y1 = undefined;
+            if (pipState2 != null) {
+              y1 = pipState2.y;
+            }
+            tmp17 = y !== y1;
+          }
+          tmp15 = tmp17;
         }
-        tmp18 = mode === tmp6.PIP && tmp16 && !wrapperOffset.gestureActive;
-        tmp19 = closure_6;
-        if (!tmp18) {
-          tmp18 = mode !== tmp6.PIP;
+        if (tmp15) {
+          tmp15 = !wrapperOffset.gestureActive;
         }
-        result2 = closure_6.set(tmp18);
-        tmp21 = closure_7;
-        result3 = closure_7.set(x2);
-        tmp23 = closure_8;
-        result4 = closure_8.set(y2);
+        tmp19 = closure_7;
+        if (!tmp15) {
+          tmp15 = mode !== tmp6;
+        }
+        result2 = closure_7.set(tmp15);
+        tmp21 = closure_8;
+        result3 = closure_8.set(x2);
+        tmp23 = closure_9;
+        result4 = closure_9.set(y2);
       }
       return;
     }
   }
-  const items9 = [tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49];
+  const items9 = [tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52];
   MediaPlaybackPanelUITsx4.__closure = items9;
-  MediaPlaybackPanelUITsx4.__workletHash = 13851512553920;
-  MediaPlaybackPanelUITsx4.__initData = tmp40;
-  const animatedReaction1 = _mod1659.useAnimatedReaction(MediaPlaybackPanelUITsx3, MediaPlaybackPanelUITsx4);
+  MediaPlaybackPanelUITsx4.__workletHash = 4128197271475;
+  MediaPlaybackPanelUITsx4.__initData = tmp42;
+  const animatedReaction1 = _mod1660.useAnimatedReaction(MediaPlaybackPanelUITsx3, MediaPlaybackPanelUITsx4);
   if (mode.get() === React5.PIP) {
     if (IS_IOS) {
       let maskEmptyElevation = tmpResult.maskElevation;
@@ -346,28 +356,21 @@ export default function MediaPlaybackPanelUI() {
         maskEmptyElevation,
       ];
       c0 = undefined;
+      c1 = undefined;
+      animatedStyle2 = undefined;
+      c3 = undefined;
+      c4 = undefined;
       class MediaPlaybackPanelUITsx7 {
         constructor() {
-          size = {
-            position: "absolute",
-            top: 0,
-            left: 0,
-            width: closure_0.width,
-            height: closure_0.height,
-            overflow: "hidden",
-          };
+          size = { position: "absolute", top: 0, left: 0, width: closure_0, height: closure_1, overflow: "hidden" };
           return size;
         }
       }
-      dependencyMap = undefined;
-      c3 = undefined;
-      c4 = undefined;
-      c5 = undefined;
       c6 = undefined;
       c7 = undefined;
       c8 = undefined;
       c9 = undefined;
-      [tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66] = items10;
+      [tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69] = items10;
       class MediaPlaybackPanelUITsx5 {
         constructor() {
           obj = closure_3;
@@ -404,29 +407,29 @@ export default function MediaPlaybackPanelUI() {
           return size;
         }
       }
-      const items11 = [tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66];
+      const items11 = [tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69];
       MediaPlaybackPanelUITsx5.__closure = items11;
       MediaPlaybackPanelUITsx5.__workletHash = 9950483941301;
-      MediaPlaybackPanelUITsx5.__initData = tmp56;
-      const animatedStyle1 = _mod1659.useAnimatedStyle(MediaPlaybackPanelUITsx5);
-      c1 = animatedStyle1;
-      _mod1659;
-      const items12 = [closure_18, , , ,];
+      MediaPlaybackPanelUITsx5.__initData = tmp59;
+      const animatedStyle1 = _mod1660.useAnimatedStyle(MediaPlaybackPanelUITsx5);
+      const tmp7Result14 = _mod1660;
+      const items12 = [
+        closure_18,
+        spring_spring.withSpring,
+        nativeDefault.radii.xl,
+        BORDER_RADIUS_PHYSICS,
+        maskEmptyElevation2,
+      ];
+      c0 = undefined;
+      c1 = undefined;
       class MediaPlaybackPanelUITsx1 {
         constructor() {
           obj = { mode: closure_0.get(), windowDimensions: closure_1, canShowPIP: closure_2.get() };
           return obj;
         }
       }
-      items12[1] = spring_spring.withSpring;
-      items12[2] = nativeDefault.radii.xl;
-      items12[3] = BORDER_RADIUS_PHYSICS;
-      items12[4] = maskEmptyElevation2;
-      c0 = undefined;
-      c1 = undefined;
-      dependencyMap = undefined;
       c3 = undefined;
-      [tmp73, tmp74, tmp75, tmp76, tmp77] = items12;
+      [tmp74, tmp75, tmp76, tmp77, tmp78] = items12;
       class MediaPlaybackPanelUITsx6 {
         constructor() {
           obj = { borderRadius: closure_0(closure_1, closure_2, "animate-always") };
@@ -434,38 +437,13 @@ export default function MediaPlaybackPanelUI() {
           return obj;
         }
       }
-      const items13 = [tmp74, tmp75, tmp76, tmp77];
+      const items13 = [tmp75, tmp76, tmp77, tmp78];
       MediaPlaybackPanelUITsx6.__closure = items13;
       MediaPlaybackPanelUITsx6.__workletHash = 12576524992190;
-      MediaPlaybackPanelUITsx6.__initData = tmp73;
-      const tmp69Result = tmp69(MediaPlaybackPanelUITsx6);
-      dependencyMap = tmp69Result;
+      MediaPlaybackPanelUITsx6.__initData = tmp74;
+      animatedStyle2 = _mod1660.useAnimatedStyle(MediaPlaybackPanelUITsx6);
       const items14 = [animatedStyle1, ,];
-      class MediaPlaybackPanelUITsx2 {
-        constructor(arg0, arg1) {
-          tmp = arg1;
-          tmp2 = closure_0;
-          if (!tmp2(arg0, tmp)) {
-            mode = arg0.mode;
-            if (closure_1.PIP === mode) {
-              tmp8 = arg0.canShowPIP ? { width: 120, height: 120 } : { width: 0, height: 0 };
-              tmp9 = closure_2;
-              tmp10 = closure_3;
-              size = { width: null, height: null };
-              ({ width: obj2.width, height: obj2.height } = tmp8);
-              tmp11 = closure_2(closure_3, size);
-            } else if (tmp4.DISMISSED === mode) {
-              tmp5 = closure_2;
-              tmp6 = closure_4;
-              obj = { y: null };
-              obj.y = tmp3.height;
-              tmp7 = closure_2(closure_4, obj);
-            }
-          }
-          return;
-        }
-      }
-      items14[2] = tmpResult.wrapperAnimationPresets;
+      ({ wrapper: arr15[1], wrapperAnimationPresets: arr15[2] } = tmpResult);
       const items15 = [
         noop.useMemo(() => {
           items = [c1, ,];
@@ -473,22 +451,50 @@ export default function MediaPlaybackPanelUI() {
           return items;
         }, items14),
       ];
-      const items16 = [tmp69Result, tmpResult.mask];
+      const items16 = [animatedStyle2, tmpResult.mask];
       items15[1] = noop.useMemo(() => {
-        items = [closure_2, _undefined.mask];
+        items = [animatedStyle2, _undefined.mask];
         return items;
       }, items16);
-      const tmp7Result14 = _mod1659;
-      [tmp81, tmp82] = items15;
-      const tmp80 = _slicedToArray(items15, 2);
-      const items17 = [closure_20, tmp2];
+      class MediaPlaybackPanelUITsx2 {
+        constructor(arg0, arg1) {
+          tmp = arg1;
+          tmp2 = closure_0;
+          if (!tmp2(arg0, tmp)) {
+            mode = arg0.mode;
+            tmp4 = closure_1;
+            if (closure_1 === mode) {
+              tmp9 = arg0.canShowPIP ? { width: 120, height: 120 } : { width: 0, height: 0 };
+              tmp10 = closure_2;
+              tmp11 = closure_3;
+              size = { width: null, height: null };
+              ({ width: obj2.width, height: obj2.height } = tmp9);
+              tmp12 = closure_2(closure_3, size);
+            } else {
+              tmp5 = closure_4;
+              if (closure_4 === mode) {
+                tmp6 = closure_2;
+                tmp7 = closure_5;
+                obj = { y: null };
+                obj.y = tmp3.height;
+                tmp8 = closure_2(closure_5, obj);
+              }
+            }
+          }
+          return;
+        }
+      }
+      const tmp7Result15 = _mod1660;
+      [tmp82, tmp83] = items15;
+      const tmp81 = _slicedToArray(items15, 2);
+      const items17 = [closure_20, tmp2.content.backgroundColor];
       c0 = undefined;
-      [tmp85, tmp86] = items17;
+      [tmp86, tmp87] = items17;
       class MediaPlaybackPanelUITsx8 {
         constructor() {
           obj = {
             flexDirection: "column",
-            backgroundColor: closure_0.content.backgroundColor,
+            backgroundColor: closure_0,
             borderTopStartRadius: 0,
             borderTopEndRadius: 0,
             top: 0,
@@ -497,21 +503,24 @@ export default function MediaPlaybackPanelUI() {
           return obj;
         }
       }
-      const items18 = [tmp86];
+      const items18 = [tmp87];
       MediaPlaybackPanelUITsx8.__closure = items18;
-      MediaPlaybackPanelUITsx8.__workletHash = 3864933015194;
-      MediaPlaybackPanelUITsx8.__initData = tmp85;
-      const animatedStyle2 = _mod1659.useAnimatedStyle(MediaPlaybackPanelUITsx8);
+      MediaPlaybackPanelUITsx8.__workletHash = 10244388432864;
+      MediaPlaybackPanelUITsx8.__initData = tmp86;
+      const animatedStyle3 = _mod1660.useAnimatedStyle(MediaPlaybackPanelUITsx8);
       const context1 = noop.useContext(MediaPlaybackPanelStateContextDefault);
       ({ wrapperOffset: wrapperOffset2, pipState: pipState2 } = context1);
       const obj3 = { panGestureEnabled: true, mode: null, pipState: null, wrapperOffset: null };
-      const tmp7Result16 = _mod1659;
+      const tmp7Result16 = _mod1660;
       obj3.mode = useMorphablePanelGesture.MorphablePanelModes.PIP;
       obj3.pipState = pipState2;
       obj3.wrapperOffset = wrapperOffset2;
       const tmp3Result = useMorphablePanelGestureDefault;
       const obj4 = { children: null };
       const obj5 = { style: animatedStyle, pointerEvents: "box-none", children: null };
+      const obj6 = { style: tmp82, children: null };
+      const obj7 = { style: tmp83, children: null };
+      const obj8 = { gesture: useMorphablePanelGestureDefault(obj3), children: null };
       class MediaPlaybackPanelUITsx3 {
         constructor() {
           obj = {
@@ -526,29 +535,19 @@ export default function MediaPlaybackPanelUI() {
           return obj;
         }
       }
-      const obj6 = { style: tmp81, children: null };
-      const obj7 = { style: tmp82, children: null };
-      const obj8 = { gesture: useMorphablePanelGestureDefault(obj3), children: null };
       const obj9 = { style: null, children: null };
-      const items19 = [tmp2.content, animatedStyle2];
+      const items19 = [tmp2.content, animatedStyle3];
       obj9.style = items19;
       obj9.children = jsx(MediaPlaybackPipDefault, {});
-      obj8.children = jsx(_modDef1659.View, { style: null, children: null });
-      obj7.children = jsx(LegacyBaseButton.GestureDetector, {
-        gesture: useMorphablePanelGestureDefault(obj3),
-        children: null,
-      });
-      obj6.children = jsx(_modDef1659.View, { style: tmp82, children: null });
-      obj5.children = jsx(_modDef1659.View, { style: tmp81, children: null });
-      obj4.children = (
-        <tmp92 style={animatedStyle} pointerEvents="box-none">
-          {null}
-        </tmp92>
-      );
+      obj8.children = jsx(_modDef1660.View, { style: null, children: null });
+      obj7.children = <tmp93 gesture={useMorphablePanelGestureDefault(obj3)}>{null}</tmp93>;
+      obj6.children = jsx(_modDef1660.View, { style: tmp83, children: null });
+      obj5.children = jsx(_modDef1660.View, { style: tmp82, children: null });
+      obj4.children = jsx(_modDef1660.View, { style: animatedStyle, pointerEvents: "box-none", children: null });
       return jsx(LayerScope.LayerScope, { children: null });
     }
     maskEmptyElevation2 = tmpResult.maskEmptyElevation;
   }
   maskEmptyElevation = tmpResult.maskEmptyElevation;
-  const tmp7Result13 = _mod1659;
+  const tmp7Result13 = _mod1660;
 }

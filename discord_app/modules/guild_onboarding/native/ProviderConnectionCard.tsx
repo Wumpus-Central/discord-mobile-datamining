@@ -55,7 +55,7 @@ export default function ProviderConnectionCard(connection) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -70,8 +70,8 @@ export default function ProviderConnectionCard(connection) {
                 return obj3;
               } else {
                 const obj4 = {};
-                const obj5 = v3(1258);
-                const merged = Object.assign(provider_id(5685).collectGuildAnalyticsMetadata(guildId));
+                const obj5 = v3(1259);
+                const merged = Object.assign(provider_id(5690).collectGuildAnalyticsMetadata(guildId));
                 obj4.connection_type = "provider";
                 provider_id = connection.provider_id;
                 if (provider_id == null) {
@@ -94,7 +94,7 @@ export default function ProviderConnectionCard(connection) {
               return obj;
             } else {
               v3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp9) {
             v3 = tmp;

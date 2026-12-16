@@ -14,7 +14,7 @@ import GuildSettingsRolesStore from "../../GuildSettingsRolesStore.tsx";
 
 require = fn;
 const UPLOAD_SMALL_SIZE = fn(1071).UPLOAD_SMALL_SIZE;
-const EmojiIntention = fn(1392).EmojiIntention;
+const EmojiIntention = fn(1393).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = ["image/png", "image/jpeg"];
@@ -34,7 +34,7 @@ export default function RoleIconActionSheet(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -158,7 +158,7 @@ export default function RoleIconActionSheet(arg0) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -180,27 +180,27 @@ export default function RoleIconActionSheet(arg0) {
                   surrogates = closure_0.surrogates;
                 }
                 if (null != surrogates) {
-                  closure_0(20899).updateRoleIcon(surrogates, null, tmp26);
-                  const obj5 = closure_0(20899);
+                  closure_0(20919).updateRoleIcon(surrogates, null, tmp26);
+                  const obj5 = closure_0(20919);
                 }
               } else {
                 c6 = 1;
-                const tmp22 = closure_0(20899);
+                const tmp22 = closure_0(20919);
                 closure_4 = tmp22;
                 const updateRoleIcon = tmp22.updateRoleIcon;
                 closure_2 = surrogates;
                 c7 = 2;
                 c8 = 1;
-                const obj7 = { value: closure_0(20903).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
+                const obj7 = { value: closure_0(20923).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
                 return obj7;
               }
             }
           } else {
             if (1 === tmp7) {
               c6 = 0;
-              const intl = closure_0(1113).intl;
-              closure_0(6016).presentError(intl.string(closure_0(1113).t.R0RpRX));
-              const obj2 = closure_0(6016);
+              const intl = closure_0(1114).intl;
+              closure_0(6021).presentError(intl.string(closure_0(1114).t.R0RpRX));
+              const obj2 = closure_0(6021);
             } else if (arg0 === 1) {
               c8 = 3;
               throw value;
@@ -234,7 +234,7 @@ export default function RoleIconActionSheet(arg0) {
       }
       return applyArgumentsResult;
     };
-    const result = guildId(11623).openEmojiPickerActionSheet(obj2, "stack");
+    const result = guildId(11629).openEmojiPickerActionSheet(obj2, "stack");
   };
   items3[1] = closure_7(TableRow.TableRow, obj5);
   let tmp5Result = null;

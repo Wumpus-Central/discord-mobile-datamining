@@ -18,7 +18,7 @@ function addConjureViewAppChannelForView(appChannels, views1, id) {
       let found1 = items1.find((item) => {
         let tmp2 = "" !== conjureAppChannelNameDefault(item);
         if (tmp2) {
-          tmp2 = item.length <= id(7893).CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH;
+          tmp2 = item.length <= id(7899).CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH;
         }
         return tmp2;
       });
@@ -122,6 +122,24 @@ function placedViewIds(appChannels) {
   }
   return set;
 }
+function conjureAppChannelNameError(arg0, set1) {
+  if ("" === arg0) {
+    return "empty";
+  } else if (arg0.length > ConjureViewsTypes.CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH) {
+    return "too_long";
+  } else {
+    const tmp4 = conjureAppChannelNameDefault(arg0);
+    let str = "unusable";
+    if ("" !== tmp4) {
+      let str2 = null;
+      if (set1.has(tmp4)) {
+        str2 = "duplicate";
+      }
+      str = str2;
+    }
+    return str;
+  }
+}
 function sentName(nextResult) {
   ({ name, existing } = nextResult);
   let recordedName;
@@ -206,7 +224,7 @@ let result = size.fileFinishedImporting("modules/conjure/views/conjureViewPlacem
 export function initialConjureViewPlacement(views, buildAppChannels) {
   ({ personal, live, channelName } = buildAppChannels);
   if (channelName === undefined) {
-    channelName = function s() {
+    channelName = function u() {
 
     };
   }
@@ -267,7 +285,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               items1 = [obj];
             }
             return items1;
-          }).slice(0, id2(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
+          }).slice(0, id2(7899).CONJURE_MAX_VIEW_APP_CHANNELS);
           const flatMapResult = obj2.flatMap((name) => {
             items = [name.name.trim(), name.id];
             const found = items.find((item) => {
@@ -403,7 +421,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               const merged1 = Object.assign(obj6);
               let items1 = [];
               HermesBuiltin.arraySpread(flatMapResult1, HermesBuiltin.arraySpread(obj6.appChannels, 0));
-              obj7.appChannels = items1.slice(0, id2(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
+              obj7.appChannels = items1.slice(0, id2(7899).CONJURE_MAX_VIEW_APP_CHANNELS);
               tmp20 = obj7;
             }
             tmp18 = tmp20;
@@ -417,7 +435,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
   closure_129_0 = channelName;
   const obj8 = { activity: mounts.activity, voiceChannel: mounts.voiceChannel, appChannels: null };
   const appChannels1 = mounts.appChannels;
-  const substr = appChannels1.slice(0, id2(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
+  const substr = appChannels1.slice(0, id2(7899).CONJURE_MAX_VIEW_APP_CHANNELS);
   obj8.appChannels = substr.map((name) => {
     name = name.name;
     let tmp = id2(name.id);
@@ -455,7 +473,7 @@ export function withConjureNewViewChannels(appChannels, views) {
       obj.key = "channel-" + sum;
       return obj;
     }), HermesBuiltin.arraySpread(appChannels.appChannels, 0));
-    obj.appChannels = items.slice(0, set(7893).CONJURE_MAX_VIEW_APP_CHANNELS);
+    obj.appChannels = items.slice(0, set(7899).CONJURE_MAX_VIEW_APP_CHANNELS);
     tmp2 = obj;
     const arraySpreadResult = HermesBuiltin.arraySpread(appChannels.appChannels, 0);
   }
@@ -609,6 +627,7 @@ export function conjureViewForSurface(activity, activity, views1) {
   }
   return tmp;
 }
+export { conjureAppChannelNameError };
 export function checkConjureViewPlacement(appChannels, arr) {
   new Set(arr.map((id) => id.id));
   const tmp2 = placedViewIds(appChannels);
@@ -621,18 +640,12 @@ export function checkConjureViewPlacement(appChannels, arr) {
   while (iter !== undefined) {
     let tmp4 = nextResult;
     let tmp6 = sentName(nextResult);
-    let arr3 = tmp6;
-    let tmp9 = conjureAppChannelNameDefault(tmp6);
-    if ("" === tmp6) {
-      let result = map.set(tmp4.key, "empty");
-    } else if (arr3.length > ConjureViewsTypes.CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH) {
-      let result1 = map.set(tmp4.key, "too_long");
-    } else if ("" === tmp9) {
-      let result2 = map.set(tmp4.key, "unusable");
-    } else if (set1.has(tmp9)) {
-      let result3 = map.set(tmp4.key, "duplicate");
+    let tmp7 = tmp6;
+    let tmp9 = conjureAppChannelNameError(tmp6, set1);
+    if (null != tmp9) {
+      let result = map.set(tmp4.key, tmp10);
     } else {
-      let addResult = set1.add(tmp9);
+      let addResult = set1.add(conjureAppChannelNameDefault(tmp7));
     }
     continue;
   }
@@ -655,28 +668,41 @@ export function conjureViewPlacementWire(activity) {
     if (recordedName == null) {
       recordedName = name.trim();
     }
-    if (null != mounted) {
-      if (view.private) {
-        closure_0 = view;
-        const someResult = mounted.some((name) => {
-          ({ name, existing } = closure_0);
-          let recordedName;
-          if (existing != null) {
-            recordedName = existing.recordedName;
-          }
-          if (recordedName == null) {
-            recordedName = name.trim();
-          }
-          return name.name === items3(set[2])(recordedName);
-        });
-        if (!someResult) {
-          let obj2 = { name: recordedName, view: view.view, private: true };
+    let obj3 = null != mounted;
+    if (obj3) {
+      closure_0 = view;
+      obj3 = !mounted.some((name) => {
+        ({ name, existing } = closure_0);
+        let recordedName;
+        if (existing != null) {
+          recordedName = existing.recordedName;
         }
-        return obj2;
-      }
+        if (recordedName == null) {
+          recordedName = name.trim();
+        }
+        return name.name === items3(set[2])(recordedName);
+      });
     }
-    obj2 = { name: recordedName, view: view.view };
-    const obj3 = { name: recordedName, view: view.view };
+    let _private = obj3;
+    if (obj3) {
+      _private = view.private;
+    }
+    if (_private) {
+      _private = { private: true };
+    }
+    const merged = Object.assign(_private);
+    if (obj3) {
+      obj3 = null != view.originalName;
+    }
+    if (obj3) {
+      obj3 = conjureAppChannelNameDefault(view.originalName) !== conjureAppChannelNameDefault(recordedName);
+      const tmp5 = conjureAppChannelNameDefault(view.originalName);
+    }
+    if (obj3) {
+      obj3 = { custom_name: true };
+    }
+    const merged1 = Object.assign(obj3);
+    return { name: recordedName, view: view.view };
   });
   return obj;
 }
@@ -697,28 +723,41 @@ export function conjureViewPlacementToSend(first1, arg1, mounted) {
     if (recordedName == null) {
       recordedName = name.trim();
     }
-    if (null != mounted) {
-      if (view.private) {
-        closure_0 = view;
-        const someResult = mounted.some((name) => {
-          ({ name, existing } = closure_0);
-          let recordedName;
-          if (existing != null) {
-            recordedName = existing.recordedName;
-          }
-          if (recordedName == null) {
-            recordedName = name.trim();
-          }
-          return name.name === items3(set[2])(recordedName);
-        });
-        if (!someResult) {
-          let obj2 = { name: recordedName, view: view.view, private: true };
+    let obj3 = null != mounted;
+    if (obj3) {
+      closure_0 = view;
+      obj3 = !mounted.some((name) => {
+        ({ name, existing } = closure_0);
+        let recordedName;
+        if (existing != null) {
+          recordedName = existing.recordedName;
         }
-        return obj2;
-      }
+        if (recordedName == null) {
+          recordedName = name.trim();
+        }
+        return name.name === items3(set[2])(recordedName);
+      });
     }
-    obj2 = { name: recordedName, view: view.view };
-    const obj3 = { name: recordedName, view: view.view };
+    let _private = obj3;
+    if (obj3) {
+      _private = view.private;
+    }
+    if (_private) {
+      _private = { private: true };
+    }
+    const merged = Object.assign(_private);
+    if (obj3) {
+      obj3 = null != view.originalName;
+    }
+    if (obj3) {
+      obj3 = conjureAppChannelNameDefault(view.originalName) !== conjureAppChannelNameDefault(recordedName);
+      const tmp5 = conjureAppChannelNameDefault(view.originalName);
+    }
+    if (obj3) {
+      obj3 = { custom_name: true };
+    }
+    const merged1 = Object.assign(obj3);
+    return { name: recordedName, view: view.view };
   });
   const app_channels = obj.app_channels;
   if (live) {
@@ -737,28 +776,41 @@ export function conjureViewPlacementToSend(first1, arg1, mounted) {
           if (recordedName == null) {
             recordedName = name.trim();
           }
-          if (null != mounted) {
-            if (view.private) {
-              closure_0 = view;
-              const someResult = mounted.some((name) => {
-                ({ name, existing } = closure_0);
-                let recordedName;
-                if (existing != null) {
-                  recordedName = existing.recordedName;
-                }
-                if (recordedName == null) {
-                  recordedName = name.trim();
-                }
-                return name.name === items3(set[2])(recordedName);
-              });
-              if (!someResult) {
-                let obj2 = { name: recordedName, view: view.view, private: true };
+          let obj3 = null != mounted;
+          if (obj3) {
+            closure_0 = view;
+            obj3 = !mounted.some((name) => {
+              ({ name, existing } = closure_0);
+              let recordedName;
+              if (existing != null) {
+                recordedName = existing.recordedName;
               }
-              return obj2;
-            }
+              if (recordedName == null) {
+                recordedName = name.trim();
+              }
+              return name.name === items3(set[2])(recordedName);
+            });
           }
-          obj2 = { name: recordedName, view: view.view };
-          const obj3 = { name: recordedName, view: view.view };
+          let _private = obj3;
+          if (obj3) {
+            _private = view.private;
+          }
+          if (_private) {
+            _private = { private: true };
+          }
+          const merged = Object.assign(_private);
+          if (obj3) {
+            obj3 = null != view.originalName;
+          }
+          if (obj3) {
+            obj3 = conjureAppChannelNameDefault(view.originalName) !== conjureAppChannelNameDefault(recordedName);
+            const tmp5 = conjureAppChannelNameDefault(view.originalName);
+          }
+          if (obj3) {
+            obj3 = { custom_name: true };
+          }
+          const merged1 = Object.assign(obj3);
+          return { name: recordedName, view: view.view };
         });
         const obj4 = { activity: null, voice_channel: null, app_channels: null };
       }

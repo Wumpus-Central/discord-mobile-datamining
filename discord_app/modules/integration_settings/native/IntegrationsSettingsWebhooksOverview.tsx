@@ -123,7 +123,7 @@ function CreateWebhookButton(guild) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -196,7 +196,7 @@ function CreateWebhookButton(guild) {
   obj3.onPress = callback;
   return closure_18(guild(navigation[21]).RowButton, obj3);
 }
-let GuildChannelStore = fn(5238);
+let GuildChannelStore = fn(5241);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: closure_6, GUILD_VOCAL_CHANNELS_KEY: metroImportDefault } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
@@ -209,7 +209,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { form: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, content: null, hint: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.content = {
@@ -244,7 +244,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   let dkHRkE = dependencyMap;
   const helpText = self.getHelpText();
   items = [
-    closure_18(webhookType(5826).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }),
+    closure_18(webhookType(5831).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }),
     ,
   ];
   let tmp4Result = webhookType === constants3.INCOMING;
@@ -254,17 +254,17 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   }
   items[1] = tmp4Result;
   if (0 === found.length) {
-    const obj2 = { Illustration: webhookType(19952).WebhookEmpty, title: null };
+    const obj2 = { Illustration: webhookType(19969).WebhookEmptyIllustration, title: null };
     if (webhookType === constants3.CHANNEL_FOLLOWER) {
-      const intl2 = webhookType(1113).intl;
-      dkHRkE = webhookType(1113).t.dkHRkE;
+      const intl2 = webhookType(1114).intl;
+      dkHRkE = webhookType(1114).t.dkHRkE;
       let stringResult = intl2.string(dkHRkE);
     } else {
-      const intl = webhookType(1113).intl;
-      stringResult = intl.string(webhookType(1113).t["4JAVI+"]);
+      const intl = webhookType(1114).intl;
+      stringResult = intl.string(webhookType(1114).t["4JAVI+"]);
     }
     obj2.title = stringResult;
-    closure_18(webhookType(1188).EmptyState, obj2);
+    closure_18(webhookType(1189).EmptyState, obj2);
   } else {
     const obj3 = {
       hasIcons: true,
@@ -285,7 +285,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
       }),
     };
     const obj4 = { children: null };
-    items[2] = closure_18(webhookType(7012).TableRowGroup, obj3);
+    items[2] = closure_18(webhookType(7018).TableRowGroup, obj3);
     obj4.children = items;
     return closure_20(closure_19, obj4);
   }
@@ -306,7 +306,7 @@ prototype["render"] = function render() {
   obj.children = items;
   return nativeID(closure_1_19, obj);
 };
-WebhooksOverview.contextType = fn(5367).ThemeContext;
+WebhooksOverview.contextType = fn(5370).ThemeContext;
 let closure_26 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting(

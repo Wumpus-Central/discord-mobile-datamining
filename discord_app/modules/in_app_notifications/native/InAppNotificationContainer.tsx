@@ -1,6 +1,6 @@
 // discord_app/modules/in_app_notifications/native/InAppNotificationContainer.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _mod1712 from "../../../../_runtime/metro/01712__.js";
+import _mod1713 from "../../../../_runtime/metro/01713__.js";
 import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import InAppNotificationUtils from "InAppNotificationUtils.tsx";
@@ -20,39 +20,39 @@ import NativeMenuStore from "../../native_menu/native/NativeMenuStore.tsx";
 
 const require = globalThis.__r;
 
-const _modDef1659 = tmp17(1659);
+const _modDef1660 = tmp17(1660);
 require = fn;
 function NotificationWrapper(notification) {
   notification = notification.notification;
   const type = notification.type;
-  if (constants.MESSAGE === type) {
+  if (application_id.MESSAGE === type) {
     const obj2 = { notification };
     return jsx(MessageNotificationDefault, { notification });
-  } else if (constants.MESSAGE_FAILED_TO_SEND === type) {
+  } else if (application_id.MESSAGE_FAILED_TO_SEND === type) {
     const obj3 = { notification };
     return jsx(MessageFailedToSendNotificationDefault, { notification });
-  } else if (constants.FORUM_THREAD_CREATED === type) {
+  } else if (application_id.FORUM_THREAD_CREATED === type) {
     const obj4 = { notification };
     return jsx(ForumThreadCreatedNotificationDefault, { notification });
-  } else if (constants.BUG_REPORTER === type) {
+  } else if (application_id.BUG_REPORTER === type) {
     const obj5 = { notification };
     return jsx(BugReporterNotification.BugReporterNotification, { notification });
-  } else if (constants.ALERT === type) {
+  } else if (application_id.ALERT === type) {
     const obj6 = { notification };
     return jsx(AlertNotificationDefault, { notification });
-  } else if (constants.REACTION === type) {
+  } else if (application_id.REACTION === type) {
     const obj7 = { notification };
     return jsx(ReactionNotificationDefault, { notification });
-  } else if (constants.MESSAGE_REMINDER === type) {
+  } else if (application_id.MESSAGE_REMINDER === type) {
     const obj8 = { notification };
     return jsx(ReminderNotificationDefault, { notification });
   } else {
-    if (constants.RESTRICTED_HOURS_WARNING !== type) {
-      if (constants.RESTRICTED_SCHEDULE_UPDATED !== type) {
-        if (constants.MESSAGE_REQUEST === type) {
+    if (application_id.RESTRICTED_HOURS_WARNING !== type) {
+      if (application_id.RESTRICTED_SCHEDULE_UPDATED !== type) {
+        if (application_id.MESSAGE_REQUEST === type) {
           const obj9 = { notification };
           return jsx(MessageRequestNotificationDefault, { notification });
-        } else if (constants.STAGE_SPEAK_INVITE === type) {
+        } else if (application_id.STAGE_SPEAK_INVITE === type) {
           obj = { notification };
           return jsx(StageSpeakInviteNotificationDefault, { notification });
         } else {
@@ -65,7 +65,7 @@ function NotificationWrapper(notification) {
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(11014);
+const InAppNotificationConstants = fn(11020);
 ({
   DEFAULT_ANIMATION_TIMING: metroImportDefault,
   extrapolateConfig: closure_8,
@@ -78,9 +78,9 @@ const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
 const jsx = fn(21).jsx;
 let obj = { duration: 200, easing: null };
-const Easing = fn(1659).Easing;
-obj.easing = Easing.in(fn(1659).Easing.ease);
-const createStyles = fn(5307);
+const Easing = fn(1660).Easing;
+obj.easing = Easing.in(fn(1660).Easing.ease);
+const createStyles = fn(5310);
 let closure_16 = createStyles.createStyles({
   safeAreaContainer: {
     position: "absolute",
@@ -106,7 +106,7 @@ let closure_21 = {
   code: "(function InAppNotificationContainerTsx4(finished){let[scheduleOnRN,handleDismissNotification]=this.__closure;if(finished){scheduleOnRN(handleDismissNotification,'swipe');}})",
 };
 let closure_22 = {
-  code: "(function InAppNotificationContainerTsx5(event){let[velocityY,MIN_SWIPE_VELOCITY,MIN_SWIPE_DISTANCE,notificationGestureY,withTiming,PAN_INPUT_RANGE,DEFAULT_ANIMATION_TIMING,_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification,setPanning,withSpring]=this.__closure;const shouldDismiss=Math.abs(velocityY.get())>=MIN_SWIPE_VELOCITY||Math.abs(event.translationY)>=MIN_SWIPE_DISTANCE;if(shouldDismiss&&event.translationY<=0){notificationGestureY.set(withTiming(event.translationY>0?PAN_INPUT_RANGE[2]:PAN_INPUT_RANGE[0],DEFAULT_ANIMATION_TIMING,'animate-always',function InAppNotificationContainerTsx4Factory([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification]){const InAppNotificationContainerTsx4=function(finished){if(finished){scheduleOnRN(handleDismissNotification,'swipe');}};InAppNotificationContainerTsx4.__closure=[scheduleOnRN,handleDismissNotification];InAppNotificationContainerTsx4.__workletHash=14549346579562;InAppNotificationContainerTsx4.__initData=_worklet_14549346579562_init_data;return InAppNotificationContainerTsx4;}([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification])));}else{scheduleOnRN(setPanning,false);notificationGestureY.set(withSpring(0,{damping:10,mass:1,stiffness:100,velocity:velocityY.get()},'animate-always'));}})",
+  code: "(function InAppNotificationContainerTsx5(event){let[velocityY,MIN_SWIPE_VELOCITY,MIN_SWIPE_DISTANCE,notificationGestureY,withTiming,workletPanInputRangeIndex2,workletPanInputRangeIndex0,DEFAULT_ANIMATION_TIMING,_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification,setPanning,withSpring]=this.__closure;const shouldDismiss=Math.abs(velocityY.get())>=MIN_SWIPE_VELOCITY||Math.abs(event.translationY)>=MIN_SWIPE_DISTANCE;if(shouldDismiss&&event.translationY<=0){notificationGestureY.set(withTiming(event.translationY>0?workletPanInputRangeIndex2:workletPanInputRangeIndex0,DEFAULT_ANIMATION_TIMING,'animate-always',function InAppNotificationContainerTsx4Factory([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification]){const InAppNotificationContainerTsx4=function(finished){if(finished){scheduleOnRN(handleDismissNotification,'swipe');}};InAppNotificationContainerTsx4.__closure=[scheduleOnRN,handleDismissNotification];InAppNotificationContainerTsx4.__workletHash=14549346579562;InAppNotificationContainerTsx4.__initData=_worklet_14549346579562_init_data;return InAppNotificationContainerTsx4;}([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification])));}else{scheduleOnRN(setPanning,false);notificationGestureY.set(withSpring(0,{damping:10,mass:1,stiffness:100,velocity:velocityY.get()},'animate-always'));}})",
 };
 let closure_23 = {
   code: "(function InAppNotificationContainerTsx6(){let[scheduleOnRN,setPanning]=this.__closure;scheduleOnRN(setPanning,false);})",
@@ -130,12 +130,12 @@ export default function InAppNotificationContainer(notification) {
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
-  c11 = undefined;
+  dependencyMap2 = undefined;
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(11725).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(11725);
+    isIOSResult = tmp2(11731).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(11731);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);
@@ -148,24 +148,24 @@ export default function InAppNotificationContainer(notification) {
   noop = channelType;
   obj = require("utils/PlatformUtils");
   const obj3 = noop;
-  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
   StyleSheet = sharedValue;
-  const tmp2Result7 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp2Result7 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
   c6 = sharedValue1;
-  const tmp2Result8 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  const tmp2Result9 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue3 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp2Result8 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const tmp2Result9 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue3 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
   c7 = sharedValue3;
   const tmp10 = c3(noop.useState(false), 2);
-  let first = tmp10[0];
+  const first = tmp10[0];
   c8 = first;
   c9 = tmp10[1];
   const tmp12 = c3(noop.useState(false), 2);
   const first1 = tmp12[0];
   c10 = first1;
-  const tmp2Result10 = require("../../../../_runtime/metro/01659__.js");
+  const tmp2Result10 = require("../../../../_runtime/metro/01660__.js");
   let items1 = [c6];
   const items2 = [notification, guildId, channelId, messageId];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => velocityY.isOpen());
@@ -186,10 +186,10 @@ export default function InAppNotificationContainer(notification) {
       onDismiss();
     }
   }, items2);
-  c11 = callback;
+  dependencyMap2 = callback;
   useMountEffectDefault(() => {
     obj = timing_timing;
-    items = [closure_18, _mod1712.scheduleOnRN, c9];
+    items = [closure_18, _mod1713.scheduleOnRN, c9];
     c0 = undefined;
     c1 = undefined;
     [tmp3, tmp4, tmp5] = items;
@@ -224,17 +224,18 @@ export default function InAppNotificationContainer(notification) {
         message_id: _undefined4,
         channel_type,
       };
-      AnalyticsUtilsDefault.track(constants2.IN_APP_NOTIFICATION_SHOWN, obj2);
+      AnalyticsUtilsDefault.track(constants.IN_APP_NOTIFICATION_SHOWN, obj2);
     }
   }, items3);
-  const Gesture = tmp2(7088).Gesture;
+  const Gesture = tmp2(7094).Gesture;
+  const tmp20 = dependencyMap2;
   const tmp2Result11 = require("initialize");
   const items4 = [
     closure_19,
     sharedValue2,
     sharedValue,
     sharedValue1,
-    require("../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
     tmp12[1],
   ];
   _require = undefined;
@@ -242,7 +243,7 @@ export default function InAppNotificationContainer(notification) {
   dependencyMap = undefined;
   c3 = undefined;
   noop = undefined;
-  [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items4;
+  [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26] = items4;
   class InAppNotificationContainerTsx2 {
     constructor() {
       result = closure_0.set(closure_1.get());
@@ -251,16 +252,16 @@ export default function InAppNotificationContainer(notification) {
       return;
     }
   }
-  const items5 = [tmp21, tmp22, tmp23, tmp24, tmp25];
+  const items5 = [tmp22, tmp23, tmp24, tmp25, tmp26];
   InAppNotificationContainerTsx2.__closure = items5;
   InAppNotificationContainerTsx2.__workletHash = 9958676486255;
-  InAppNotificationContainerTsx2.__initData = tmp20;
+  InAppNotificationContainerTsx2.__initData = tmp21;
   const PanResult = Gesture.Pan();
   const items6 = [closure_20, sharedValue2, sharedValue, sharedValue1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp26, tmp27, tmp28, tmp29] = items6;
+  [tmp27, tmp28, tmp29, tmp30] = items6;
   class InAppNotificationContainerTsx3 {
     constructor(arg0) {
       sum = closure_0.get() + notification.translationY;
@@ -269,10 +270,10 @@ export default function InAppNotificationContainer(notification) {
       return;
     }
   }
-  const items7 = [tmp27, tmp28, tmp29];
+  const items7 = [tmp28, tmp29, tmp30];
   InAppNotificationContainerTsx3.__closure = items7;
   InAppNotificationContainerTsx3.__workletHash = 8301292753596;
-  InAppNotificationContainerTsx3.__initData = tmp26;
+  InAppNotificationContainerTsx3.__initData = tmp27;
   const onBeginResult = Gesture.Pan().onBegin(InAppNotificationContainerTsx2);
   const items8 = [
     closure_22,
@@ -281,10 +282,11 @@ export default function InAppNotificationContainer(notification) {
     c9,
     sharedValue,
     require("timing/timing").withTiming,
-    c11,
+    17,
+    32,
     c7,
     closure_21,
-    require("../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
     callback,
     tmp12[1],
     require("spring/spring").withSpring,
@@ -300,33 +302,26 @@ export default function InAppNotificationContainer(notification) {
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
-  c11 = undefined;
-  [tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43] = items8;
+  dependencyMap2 = undefined;
+  c12 = undefined;
+  [tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44] = items8;
   class InAppNotificationContainerTsx5 {
     constructor(arg0) {
       obj = closure_0;
       if (Math.abs(closure_0.get()) >= closure_1) {
         num = 0;
         if (notification.translationY <= 0) {
-          tmp5 = closure_3;
-          tmp6 = closure_4;
-          if (notification.translationY > 0) {
-            tmp9 = closure_5;
-            first = closure_5[2];
-          } else {
-            tmp7 = closure_5;
-            first = closure_5[0];
-          }
-          tmp10 = closure_6;
-          tmp11 = closure_7;
+          tmp4 = notification.translationY > 0 ? closure_5 : closure_6;
+          tmp5 = closure_7;
+          tmp6 = closure_8;
           items = [, ,];
-          items[0] = closure_7;
-          tmp12 = closure_8;
-          items[1] = closure_8;
-          tmp13 = closure_9;
-          items[2] = closure_9;
-          tmp14 = items;
-          [tmp15, tmp16, tmp17] = items;
+          items[0] = closure_8;
+          tmp7 = closure_9;
+          items[1] = closure_9;
+          tmp8 = closure_10;
+          items[2] = closure_10;
+          tmp9 = items;
+          [tmp10, tmp11, tmp12] = items;
           class InAppNotificationContainerTsx4 {
             constructor(arg0) {
               if (notification) {
@@ -339,49 +334,48 @@ export default function InAppNotificationContainer(notification) {
             }
           }
           items1 = [,];
-          items1[0] = tmp16;
-          items1[1] = tmp17;
+          items1[0] = tmp11;
+          items1[1] = tmp12;
           InAppNotificationContainerTsx4.__closure = items1;
           num2 = 14549346579562;
           InAppNotificationContainerTsx4.__workletHash = 14549346579562;
-          InAppNotificationContainerTsx4.__initData = tmp15;
+          InAppNotificationContainerTsx4.__initData = tmp10;
           str = "animate-always";
-          tmp18 = first;
-          tmp19 = tmp10;
-          tmp20 = InAppNotificationContainerTsx4;
-          result = closure_3.set(tmp6(first, tmp10, "animate-always", InAppNotificationContainerTsx4));
+          tmp13 = tmp4;
+          tmp14 = tmp5;
+          tmp15 = InAppNotificationContainerTsx4;
+          tmp3 = closure_3;
+          result = closure_3.set(closure_4(tmp4, tmp5, "animate-always", InAppNotificationContainerTsx4));
         }
         return;
       } else {
         _Math = Math;
         tmp = closure_2;
       }
-      tmp2 = closure_8(closure_10, false);
-      tmp3[3] = obj.get();
-      result1 = closure_3.set(closure_11(0, tmp3, "animate-always"));
+      obj1 = { damping: 10, mass: 1, stiffness: 100, velocity: obj.get() };
+      result1 = closure_3.set(closure_12(0, obj1, "animate-always"));
       return;
     }
   }
-  const items9 = [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43];
+  const items9 = [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44];
   InAppNotificationContainerTsx5.__closure = items9;
-  InAppNotificationContainerTsx5.__workletHash = 3427472707207;
+  InAppNotificationContainerTsx5.__workletHash = 2367609266943;
   InAppNotificationContainerTsx5.__initData = tmp31;
   const onUpdateResult = Gesture.Pan().onBegin(InAppNotificationContainerTsx2).onUpdate(InAppNotificationContainerTsx3);
-  const tmp30 = c11;
-  const items10 = [closure_23, require("../../../../_runtime/metro/01712__.js").scheduleOnRN, tmp12[1]];
+  const items10 = [closure_23, require("../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp12[1]];
   _require = undefined;
   importDefault = undefined;
-  [tmp44, tmp45, tmp46] = items10;
+  [tmp45, tmp46, tmp47] = items10;
   class InAppNotificationContainerTsx6 {
     constructor() {
       tmp = closure_0(closure_1, false);
       return;
     }
   }
-  const items11 = [tmp45, tmp46];
+  const items11 = [tmp46, tmp47];
   InAppNotificationContainerTsx6.__closure = items11;
   InAppNotificationContainerTsx6.__workletHash = 1825489770853;
-  InAppNotificationContainerTsx6.__initData = tmp44;
+  InAppNotificationContainerTsx6.__initData = tmp45;
   const onEndResult = Gesture.Pan()
     .onBegin(InAppNotificationContainerTsx2)
     .onUpdate(InAppNotificationContainerTsx3)
@@ -396,8 +390,8 @@ export default function InAppNotificationContainer(notification) {
     sharedValue,
     sharedValue3,
     first,
-    require("../../../../_runtime/metro/01659__.js").interpolate,
-    tmp30,
+    require("../../../../_runtime/metro/01660__.js").interpolate,
+    tmp20,
     c8,
     isIOSResult,
   ];
@@ -408,7 +402,7 @@ export default function InAppNotificationContainer(notification) {
   noop = undefined;
   StyleSheet = undefined;
   c6 = undefined;
-  [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55] = items12;
+  [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56] = items12;
   class InAppNotificationContainerTsx7 {
     constructor() {
       value = closure_0.get();
@@ -442,12 +436,12 @@ export default function InAppNotificationContainer(notification) {
       return obj;
     }
   }
-  const items13 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55];
+  const items13 = [tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56];
   InAppNotificationContainerTsx7.__closure = items13;
   InAppNotificationContainerTsx7.__workletHash = 9732012167849;
-  InAppNotificationContainerTsx7.__initData = tmp48;
+  InAppNotificationContainerTsx7.__initData = tmp49;
   const items14 = [callback, first, sharedValue, sharedValue1, first1];
-  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     InAppNotificationContainerTsx7,
   );
   const memo1 = obj3.useMemo(
@@ -479,7 +473,7 @@ export default function InAppNotificationContainer(notification) {
   };
   const items15 = [tmp.animatedContainer, animatedStyle];
   obj6.style = items15;
-  obj5.children = jsx(_modDef1659.View, {
+  obj5.children = jsx(_modDef1660.View, {
     style: null,
     pointerEvents: "box-none",
     children: <NotificationWrapper notification={notification} />,

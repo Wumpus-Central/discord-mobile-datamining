@@ -2,7 +2,7 @@
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import util from "../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import _modDef2175 from "../../../_runtime/metro/02175__.js";
+import _modDef2176 from "../../../_runtime/metro/02176__.js";
 import AppAnalyticsUtils from "../app_analytics/AppAnalyticsUtils.tsx";
 import NotificationSettingsUtils from "../../utils/NotificationSettingsUtils.tsx";
 import ThreadAnalyticsUtils from "../app_analytics/ThreadAnalyticsUtils.tsx";
@@ -22,7 +22,7 @@ function getAccessibilityLabelFormatter() {
   return time;
 }
 let closure_3 = ["can_send_message", "parent_channel_type"];
-const ThreadMemberFlags = fn(1112).ThreadMemberFlags;
+const ThreadMemberFlags = fn(1113).ThreadMemberFlags;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, UserNotificationSettings: closure_10 } = Constants);
 const size = fn(2);
@@ -127,8 +127,8 @@ export function useLastMessageTimestamp(thread) {
   }
   let valueOfResult = null;
   if (null != createTimestamp) {
-    valueOfResult = _modDef2175(createTimestamp).valueOf();
-    const obj3 = _modDef2175(createTimestamp);
+    valueOfResult = _modDef2176(createTimestamp).valueOf();
+    const obj3 = _modDef2176(createTimestamp);
   }
   if (extractTimestampResult == null) {
     extractTimestampResult = valueOfResult;

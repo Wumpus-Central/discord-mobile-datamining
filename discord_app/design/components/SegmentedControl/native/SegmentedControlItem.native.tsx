@@ -1,7 +1,7 @@
 // discord_app/design/components/SegmentedControl/native/SegmentedControlItem.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import Text_Text from "../../Text/native/Text.tsx";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import useStateFromSharedValue from "../../../../modules/reanimated/native/useStateFromSharedValue.tsx";
@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = { mass: 0.3, damping: 13, stiffness: 250, overshootClamping: true };
-let createStyles = fn(5307);
+let createStyles = fn(5310);
 let closure_8 = createStyles.createStyles((arg0) => {
   const item = {
     borderRadius: nativeDefault.radii.lg,
@@ -28,14 +28,14 @@ let closure_8 = createStyles.createStyles((arg0) => {
   item.paddingVertical = num;
   return { item, label: { flexDirection: "column", alignItems: "center", gap: 8 } };
 });
-createStyles = fn(5307);
+createStyles = fn(5310);
 let closure_9 = createStyles.createStyleProperties({
   inactive: nativeDefault.colors.TEXT_MUTED,
   active: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE,
   pressed: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE,
 });
 let closure_10 = {
-  code: "(function SegmentedControlItemNativeTsx1(){let[colors,pressed,index,activeIndex,withSpring,SPRING_CONFIG]=this.__closure;let color=colors.inactive;const isPressActive=pressed.get()>=0;const isPressed=pressed.get()===index;const isActive=Math.round(activeIndex.get())===index;if(isPressed){color=colors.pressed;}else if(isPressActive){color=colors.inactive;}else if(isActive){color=colors.active;}return{color:withSpring(color,SPRING_CONFIG,'animate-always')};})",
+  code: "(function SegmentedControlItemNativeTsx1(){let[workletColorsInactive,pressed,index,activeIndex,workletColorsPressed,workletColorsActive,withSpring,SPRING_CONFIG]=this.__closure;let color=workletColorsInactive;const isPressActive=pressed.get()>=0;const isPressed=pressed.get()===index;const isActive=Math.round(activeIndex.get())===index;if(isPressed){color=workletColorsPressed;}else if(isPressActive){color=workletColorsInactive;}else if(isActive){color=workletColorsActive;}return{color:withSpring(color,SPRING_CONFIG,'animate-always')};})",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/SegmentedControl/native/SegmentedControlItem.native.tsx");
@@ -50,35 +50,41 @@ export function SegmentedControlItem(index) {
   const derivedStateFromSharedValue = useStateFromSharedValue.useDerivedStateFromSharedValue(activeIndex, (arg0) => ({
     selected: arg0 === c0,
   }));
-  items = [closure_10, tmp2, pressed, index, activeIndex, spring_spring.withSpring, closure_7];
+  ({ active, inactive, pressed: pressed2 } = tmp2);
+  items = [closure_10, inactive, pressed, index, activeIndex, pressed2, active, spring_spring.withSpring, closure_7];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
   c5 = undefined;
-  [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12] = items;
+  c6 = undefined;
+  c7 = undefined;
+  [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items;
   class SegmentedControlItemNativeTsx1 {
     constructor() {
       tmp = closure_0;
-      active = closure_0.inactive;
       tmp2 = closure_1.get() >= 0;
       value = closure_1.get();
       tmp4 = closure_2;
       if (value === closure_2) {
-        active = tmp.pressed;
-      } else if (tmp2) {
-        active = tmp.inactive;
-      } else if (tmp5 === tmp4) {
-        active = tmp.active;
+        tmp6 = closure_4;
+      } else {
+        tmp6 = tmp;
+        if (!tmp2) {
+          tmp6 = tmp;
+          if (tmp5 === tmp4) {
+            tmp6 = closure_5;
+          }
+        }
       }
-      obj = { color: closure_4(active, closure_5, "animate-always") };
+      obj = { color: closure_6(tmp6, closure_7, "animate-always") };
       return obj;
     }
   }
-  const items1 = [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
+  const items1 = [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14];
   SegmentedControlItemNativeTsx1.__closure = items1;
-  SegmentedControlItemNativeTsx1.__workletHash = 3234787560194;
+  SegmentedControlItemNativeTsx1.__workletHash = 10435556735999;
   SegmentedControlItemNativeTsx1.__initData = tmp6;
   const obj3 = {
     style: null,
@@ -92,7 +98,7 @@ export function SegmentedControlItem(index) {
   };
   const items2 = [tmp.item, style];
   obj3.style = items2;
-  const animatedStyle = _mod1659.useAnimatedStyle(SegmentedControlItemNativeTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(SegmentedControlItemNativeTsx1);
   let formatToPlainStringResult;
   if (tmp3Result.isAndroid()) {
     const intl = util.intl;

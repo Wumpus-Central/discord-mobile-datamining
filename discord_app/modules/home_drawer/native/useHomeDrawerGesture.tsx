@@ -1,13 +1,13 @@
 // discord_app/modules/home_drawer/native/useHomeDrawerGesture.tsx
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod1659 from "../../../../_runtime/metro/01659__.js";
-import _mod1712 from "../../../../_runtime/metro/01712__.js";
+import _mod1660 from "../../../../_runtime/metro/01660__.js";
+import _mod1713 from "../../../../_runtime/metro/01713__.js";
 import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import useChatLayoutDefault from "../../chat/native/useChatLayout.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07094_LegacyBaseButton.js";
 import useLaunchPadTypeDefault from "../../launchpad/native/useLaunchPadType.tsx";
 import HomeDrawerAnimations from "HomeDrawerAnimations.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -18,9 +18,9 @@ import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let computeMaxX = fn(18403).computeMaxX;
+let computeMaxX = fn(18419).computeMaxX;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const GestureConstants = fn(11786);
+const GestureConstants = fn(11792);
 ({
   FLING_MIN_DISTANCE: closure_9,
   FLING_MIN_VELOCITY: closure_10,
@@ -28,7 +28,7 @@ const GestureConstants = fn(11786);
   PULL_GESTURE_RESISTANCE,
 } = GestureConstants);
 ({ PULL_GESTURE_SNAP_TIMING: map1, PULL_GESTURE_UNSNAP_TIMING: closure_14 } = GestureConstants);
-const LaunchPadTypes = fn(11950).LaunchPadTypes;
+const LaunchPadTypes = fn(11956).LaunchPadTypes;
 let c16 = 144;
 let result = 144 * (1 - 1 / PULL_GESTURE_RESISTANCE);
 let closure_18 = 48 + result;
@@ -40,7 +40,7 @@ let closure_21 = {
   code: "(function useHomeDrawerGestureTsx2(){let[isSnappedOpen]=this.__closure;return isSnappedOpen.get();})",
 };
 let closure_22 = {
-  code: "(function useHomeDrawerGestureTsx3(isSnapped,wasSnapped){let[gestureState,didSnapThisGesture,snapX,withTiming,SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,flingThrow,PULL_GESTURE_UNSNAP_TIMING,hasThrown,snappedByDrag]=this.__closure;if(!gestureState.get().active||wasSnapped===null){return;}if(isSnapped===wasSnapped){return;}if(isSnapped){didSnapThisGesture.set(true);snapX.set(withTiming(SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);return;}if(!didSnapThisGesture.get()){return;}flingThrow.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING));hasThrown.set(false);snappedByDrag.set(false);snapX.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);})",
+  code: "(function useHomeDrawerGestureTsx3(isSnapped,wasSnapped){let[gestureState,didSnapThisGesture,snapX,withTiming,SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,flingThrow,PULL_GESTURE_UNSNAP_TIMING,hasThrown,snappedByDrag,workletHapticFeedbackTypesSoft]=this.__closure;if(!gestureState.get().active||wasSnapped===null){return;}if(isSnapped===wasSnapped){return;}if(isSnapped){didSnapThisGesture.set(true);snapX.set(withTiming(SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);return;}if(!didSnapThisGesture.get()){return;}flingThrow.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING));hasThrown.set(false);snappedByDrag.set(false);snapX.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesSoft);})",
 };
 let closure_23 = {
   code: "(function useHomeDrawerGestureTsx4(){let[panelX,snapX,peekX]=this.__closure;return panelX.get()+snapX.get()+peekX.get();})",
@@ -88,7 +88,7 @@ let closure_37 = {
   code: "(function useHomeDrawerGestureTsx18(event){let[gestureState,dragOffsetX,panelX,snapX,INITIAL_OPEN_WIDTH,PULL_GESTURE_RESISTANCE,SNAP_OPEN_DISTANCE,MAX_HOME_DRAWER_ANIMATING_WIDTH,FLING_THROW_MIN_VELOCITY,snappedByDrag,fireThrow]=this.__closure;if(!gestureState.get().active)return;const newXOffset=event.absoluteX-gestureState.get().initialX;dragOffsetX.set(newXOffset);const previousReveal=panelX.get()+snapX.get();if(gestureState.get().panelX===0&&newXOffset>=0){panelX.set(newXOffset<INITIAL_OPEN_WIDTH?newXOffset/PULL_GESTURE_RESISTANCE:newXOffset-SNAP_OPEN_DISTANCE);}else{panelX.set(Math.max(newXOffset+gestureState.get().panelX,0));}if(previousReveal<MAX_HOME_DRAWER_ANIMATING_WIDTH&&panelX.get()+snapX.get()>=MAX_HOME_DRAWER_ANIMATING_WIDTH){if(event.velocityX<=FLING_THROW_MIN_VELOCITY){snappedByDrag.set(true);}else if(!snappedByDrag.get()){fireThrow();}}})",
 };
 let closure_38 = {
-  code: "(function useHomeDrawerGestureTsx19(event){let[activationOffsetX,dragOffsetX,FLING_MIN_VELOCITY,FLING_MIN_DISTANCE,snappedByDrag,fireThrow,INITIAL_OPEN_WIDTH,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,shouldOpenFromPosition,settleDrawer,didSettle,gestureState,trackServerDrawerInteract,ServerDrawerInteractAction]=this.__closure;const flingDistanceX=activationOffsetX.get()+dragOffsetX.get();const passesOpeningVelocity=event.velocityX>FLING_MIN_VELOCITY;const passesMinDistance=flingDistanceX>FLING_MIN_DISTANCE;const isBlockedByDragSnap=snappedByDrag.get();const isOpeningFling=passesOpeningVelocity&&passesMinDistance;const shouldAttemptThrow=isOpeningFling&&!isBlockedByDragSnap;if(shouldAttemptThrow){fireThrow();}let shouldOpen;if(isOpeningFling){shouldOpen=true;if(flingDistanceX<INITIAL_OPEN_WIDTH){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}}else if(event.velocityX<-FLING_MIN_VELOCITY&&flingDistanceX<-FLING_MIN_DISTANCE){shouldOpen=false;scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);}else{shouldOpen=shouldOpenFromPosition();}settleDrawer(shouldOpen);didSettle.set(true);const wasOpenAtStart=gestureState.get().panelX>0;if(shouldOpen&&!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,ServerDrawerInteractAction.OPEN);}else if(!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,ServerDrawerInteractAction.PEEK);}})",
+  code: "(function useHomeDrawerGestureTsx19(event){let[activationOffsetX,dragOffsetX,FLING_MIN_VELOCITY,FLING_MIN_DISTANCE,snappedByDrag,fireThrow,INITIAL_OPEN_WIDTH,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,workletHapticFeedbackTypesSoft,shouldOpenFromPosition,settleDrawer,didSettle,gestureState,trackServerDrawerInteract,workletServerDrawerInteractActionOpen,workletServerDrawerInteractActionPeek]=this.__closure;const flingDistanceX=activationOffsetX.get()+dragOffsetX.get();const passesOpeningVelocity=event.velocityX>FLING_MIN_VELOCITY;const passesMinDistance=flingDistanceX>FLING_MIN_DISTANCE;const isBlockedByDragSnap=snappedByDrag.get();const isOpeningFling=passesOpeningVelocity&&passesMinDistance;const shouldAttemptThrow=isOpeningFling&&!isBlockedByDragSnap;if(shouldAttemptThrow){fireThrow();}let shouldOpen;if(isOpeningFling){shouldOpen=true;if(flingDistanceX<INITIAL_OPEN_WIDTH){scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);}}else if(event.velocityX<-FLING_MIN_VELOCITY&&flingDistanceX<-FLING_MIN_DISTANCE){shouldOpen=false;scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesSoft);}else{shouldOpen=shouldOpenFromPosition();}settleDrawer(shouldOpen);didSettle.set(true);const wasOpenAtStart=gestureState.get().panelX>0;if(shouldOpen&&!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,workletServerDrawerInteractActionOpen);}else if(!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,workletServerDrawerInteractActionPeek);}})",
 };
 let closure_39 = {
   code: "(function useHomeDrawerGestureTsx20(){let[gestureState,didSettle,settleDrawer,shouldOpenFromPosition,isPanelTouchActive,scheduleOnRN,noteInteraction,dragOffsetX,activationOffsetX]=this.__closure;if(gestureState.get().active&&!didSettle.get()){settleDrawer(shouldOpenFromPosition());}isPanelTouchActive.set(false);scheduleOnRN(noteInteraction);gestureState.set({active:false,initialX:0,initialY:0,panelX:0});dragOffsetX.set(0);activationOffsetX.set(0);})",
@@ -102,17 +102,17 @@ let obj = {
   guildsBarDrawerStyle: null,
   guildsBarPullX: null,
 };
-let Gesture = fn(7088).Gesture;
+let Gesture = fn(7094).Gesture;
 obj.gesture = Gesture.Pan();
 obj.panelStyles = {};
-let ReanimatedHelperTypes = fn(7508);
+let ReanimatedHelperTypes = fn(7514);
 obj.gestureState = ReanimatedHelperTypes.createFakeSharedValue({ active: false, initialX: 0, initialY: 0, panelX: 0 });
-ReanimatedHelperTypes = fn(7508);
+ReanimatedHelperTypes = fn(7514);
 obj.panelX = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7508);
+ReanimatedHelperTypes = fn(7514);
 obj.panelTranslateX = ReanimatedHelperTypes.createFakeSharedValue(0);
 obj.guildsBarDrawerStyle = {};
-ReanimatedHelperTypes = fn(7508);
+ReanimatedHelperTypes = fn(7514);
 obj.guildsBarPullX = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext({ homeDrawerState: obj, enableHome: false, landOnHome: false });
 const size = fn(2);
@@ -136,22 +136,23 @@ export function useHomeGesture() {
   const setPanelX = tmp4.setPanelX;
   const isPanelTouchActive = tmp4.isPanelTouchActive;
   const noteInteraction = tmp4.noteInteraction;
-  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  const obj2 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
-  const obj3 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue3 = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
-  const obj4 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue4 = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
-  const obj5 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue5 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  const obj6 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue6 = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
-  const obj7 = require("../../../../_runtime/metro/01659__.js");
-  const sharedValue7 = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
-  const obj8 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const obj2 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const obj3 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue3 = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  c13 = sharedValue3;
+  const obj4 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue4 = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const obj5 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue5 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const obj6 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue6 = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const obj7 = require("../../../../_runtime/metro/01660__.js");
+  const sharedValue7 = require("../../../../_runtime/metro/01660__.js").useSharedValue(false);
+  const obj8 = require("../../../../_runtime/metro/01660__.js");
   const navigation = require("Link").useNavigation();
   const callback = noop.useCallback((action) => {
     panelX(_undefined2[10]).track(_undefined5.SERVER_DRAWER_INTERACT, { action });
@@ -171,9 +172,11 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx1.__closure = items1;
   useHomeDrawerGestureTsx1.__workletHash = 3177392550602;
   useHomeDrawerGestureTsx1.__initData = tmp14;
-  derivedValue = require("../../../../_runtime/metro/01659__.js").useDerivedValue(useHomeDrawerGestureTsx1);
-  const obj12 = require("../../../../_runtime/metro/01659__.js");
-  let items2 = [closure_21, derivedValue];
+  derivedValue = require("../../../../_runtime/metro/01660__.js").useDerivedValue(useHomeDrawerGestureTsx1);
+  const IMPACT_MEDIUM = tmp(5742).HapticFeedbackTypes.IMPACT_MEDIUM;
+  const SOFT = tmp(5742).HapticFeedbackTypes.SOFT;
+  const obj12 = require("../../../../_runtime/metro/01660__.js");
+  let items2 = [IMPACT_MEDIUM, derivedValue];
   _require = undefined;
   [tmp19, tmp20] = items2;
   function useHomeDrawerGestureTsx2() {
@@ -184,20 +187,21 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx2.__workletHash = 2182322128830;
   useHomeDrawerGestureTsx2.__initData = tmp19;
   let items4 = [
-    closure_22,
+    SOFT,
     gestureState,
     sharedValue3,
     snapX,
     require("timing/timing").withTiming,
     sharedValue7,
-    sharedValue3,
-    require("../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    c13,
+    require("../../../../_runtime/metro/01713__.js").scheduleOnRN,
     require("HapticUtils").triggerHapticFeedback,
-    require("HapticUtils").HapticFeedbackTypes,
+    IMPACT_MEDIUM,
     sharedValue5,
     sharedValue4,
     sharedValue7,
     sharedValue6,
+    SOFT,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -212,7 +216,8 @@ export function useHomeGesture() {
   c10 = undefined;
   c11 = undefined;
   c12 = undefined;
-  [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35] = items4;
+  c13 = undefined;
+  [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36] = items4;
   function useHomeDrawerGestureTsx3(arg0, arg1) {
     if (_undefined.get().active) {
       if (null !== arg1) {
@@ -220,48 +225,48 @@ export function useHomeGesture() {
           if (arg0) {
             result = panelX.set(true);
             const result1 = _undefined2.set(_undefined3(c4, c5, "animate-always"));
-            _undefined4(c7, _undefined5.IMPACT_MEDIUM);
+            _undefined4(c7, c8);
           } else if (panelX.get()) {
             const result2 = _undefined6.set(_undefined3(0, c10));
             const result3 = _undefined7.set(false);
             const result4 = _undefined8.set(false);
             const result5 = _undefined2.set(_undefined3(0, c10, "animate-always"));
-            _undefined4(c7, _undefined5.SOFT);
+            _undefined4(c7, c13);
           }
           return tmp18;
         }
       }
     }
   }
-  let items5 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35];
+  let items5 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36];
   useHomeDrawerGestureTsx3.__closure = items5;
-  useHomeDrawerGestureTsx3.__workletHash = 16083884898345;
+  useHomeDrawerGestureTsx3.__workletHash = 10374003197166;
   useHomeDrawerGestureTsx3.__initData = tmp22;
-  const animatedReaction = require("../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     useHomeDrawerGestureTsx2,
     useHomeDrawerGestureTsx3,
   );
-  const tmp37 = useWindowDimensionsDefault();
-  closure_21 = tmp37;
-  const tmp38 = useSafeAreaInsetsDefault();
-  closure_22 = tmp38;
-  const tmp39 = useLaunchPadTypeDefault();
+  const tmp38 = useWindowDimensionsDefault();
+  closure_23 = tmp38;
+  const tmp39 = useSafeAreaInsetsDefault();
+  closure_24 = tmp39;
+  const tmp40 = useLaunchPadTypeDefault();
   if (enableHome) {
-    enableHome = !tmp40;
+    enableHome = !tmp41;
   }
   if (enableHome) {
     enableHome = !useChatLayoutDefault().isChatBesideChannelList;
   }
   const tmp21 = sharedValue7;
-  tmp40 = tmp39 === sharedValue5.GESTURE_FULL || tmp39 === sharedValue5.GESTURE_EDGE;
-  const tmpResult = require("../../../../_runtime/metro/01659__.js");
+  tmp41 = tmp40 === sharedValue5.GESTURE_FULL || tmp40 === sharedValue5.GESTURE_EDGE;
+  const tmpResult = require("../../../../_runtime/metro/01660__.js");
   let isFocused = enableHome;
   if (enableHome) {
     isFocused = tmpResult11.useIsFocused();
   }
   tmpResult11 = require("Link");
-  const sharedValue8 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  const tmpResult12 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue8 = require("../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const tmpResult12 = require("../../../../_runtime/metro/01660__.js");
   let enablePeekHint = enableHome;
   if (enableHome) {
     enablePeekHint = config.enablePeekHint;
@@ -269,7 +274,7 @@ export function useHomeGesture() {
   const homeDrawerPeekHint = require("useHomeDrawerPeekHint").useHomeDrawerPeekHint(enablePeekHint, sharedValue8);
   state = navigation.getState();
   const tmpResult13 = require("useHomeDrawerPeekHint");
-  let tmp45;
+  let tmp46;
   if (state != null) {
     let routes = state.routes;
     if (routes != null) {
@@ -280,11 +285,11 @@ export function useHomeGesture() {
       if (num == null) {
         num = 0;
       }
-      tmp45 = routes[num];
+      tmp46 = routes[num];
     }
   }
-  let coerceGuildsRouteResult = require("NavigationRouteUtils").coerceGuildsRoute(tmp45);
-  let tmp47 = enableHome;
+  let coerceGuildsRouteResult = require("NavigationRouteUtils").coerceGuildsRoute(tmp46);
+  let tmp48 = enableHome;
   if (enableHome) {
     let drawerOpen;
     if (coerceGuildsRouteResult != null) {
@@ -296,17 +301,17 @@ export function useHomeGesture() {
     if (drawerOpen == null) {
       drawerOpen = landOnHome;
     }
-    tmp47 = drawerOpen;
+    tmp48 = drawerOpen;
   }
-  drawerOpen = tmp47;
+  drawerOpen = tmp48;
   let num2 = 0;
-  if (tmp47) {
-    num2 = computeMaxX(tmp37, tmp38);
+  if (tmp48) {
+    num2 = computeMaxX(tmp38, tmp39);
   }
-  let items6 = [tmp37, tmp38, updateMaxX, enableHome];
+  let items6 = [tmp38, tmp39, updateMaxX, enableHome];
   const effect = obj11.useEffect(() => {
     if (enableHome) {
-      _undefined(closure_21, closure_22);
+      _undefined(closure_23, closure_24);
     } else {
       _undefined({ width: 0, height: 0 }, { top: 0, bottom: 0, left: 0, right: 0 });
     }
@@ -369,7 +374,7 @@ export function useHomeGesture() {
     };
   }, items8);
   const tmpResult14 = require("NavigationRouteUtils");
-  let items9 = [enableHome, tmp47, num2, panelX, isOpenTarget];
+  let items9 = [enableHome, tmp48, num2, panelX, isOpenTarget];
   const layoutEffect = obj11.useLayoutEffect(() => {
     let tmp = enableHome;
     if (enableHome) {
@@ -386,37 +391,37 @@ export function useHomeGesture() {
     }
   }, items9);
   const ref = noop.useRef(false);
-  let items10 = [enableHome, panelX, snapX, sharedValue8];
+  let items10 = [closure_23, panelX, snapX, sharedValue8];
   _require = undefined;
-  [tmp54, tmp55, tmp56, tmp57] = items10;
+  [tmp55, tmp56, tmp57, tmp58] = items10;
   function useHomeDrawerGestureTsx4() {
     value = _undefined.get();
     const sum = value + panelX.get();
     return sum + _undefined2.get();
   }
-  let items11 = [tmp55, tmp56, tmp57];
+  let items11 = [tmp56, tmp57, tmp58];
   useHomeDrawerGestureTsx4.__closure = items11;
   useHomeDrawerGestureTsx4.__workletHash = 13135043941592;
-  useHomeDrawerGestureTsx4.__initData = tmp54;
-  const derivedValue1 = require("../../../../_runtime/metro/01659__.js").useDerivedValue(useHomeDrawerGestureTsx4);
-  const tmpResult15 = require("../../../../_runtime/metro/01659__.js");
-  let items12 = [isFocused, derivedValue1];
+  useHomeDrawerGestureTsx4.__initData = tmp55;
+  const derivedValue1 = require("../../../../_runtime/metro/01660__.js").useDerivedValue(useHomeDrawerGestureTsx4);
+  const tmpResult15 = require("../../../../_runtime/metro/01660__.js");
+  let items12 = [closure_24, derivedValue1];
   _require = undefined;
-  [tmp59, tmp60] = items12;
+  [tmp60, tmp61] = items12;
   function useHomeDrawerGestureTsx5() {
     const obj = { transform: null };
     items = [{ translateX: _undefined.get() }];
     obj.transform = items;
     return obj;
   }
-  let items13 = [tmp60];
+  let items13 = [tmp61];
   useHomeDrawerGestureTsx5.__closure = items13;
   useHomeDrawerGestureTsx5.__workletHash = 3831081045453;
-  useHomeDrawerGestureTsx5.__initData = tmp59;
-  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(useHomeDrawerGestureTsx5);
-  const tmpResult16 = require("../../../../_runtime/metro/01659__.js");
-  let items14 = [drawerOpen, isOpenTarget, isPanelTouchActive, derivedValue1];
-  [tmp62, tmp63, tmp64, tmp65] = items14;
+  useHomeDrawerGestureTsx5.__initData = tmp60;
+  const animatedStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(useHomeDrawerGestureTsx5);
+  const tmpResult16 = require("../../../../_runtime/metro/01660__.js");
+  let items14 = [enableHome, isOpenTarget, isPanelTouchActive, derivedValue1];
+  [tmp63, tmp64, tmp65, tmp66] = items14;
   function useHomeDrawerGestureTsx6() {
     value = _undefined.get();
     if (!value) {
@@ -429,13 +434,13 @@ export function useHomeGesture() {
     }
     return value;
   }
-  let items15 = [tmp63, tmp64, tmp65];
+  let items15 = [tmp64, tmp65, tmp66];
   useHomeDrawerGestureTsx6.__closure = items15;
   useHomeDrawerGestureTsx6.__workletHash = 10136721116202;
-  useHomeDrawerGestureTsx6.__initData = tmp62;
-  let items16 = [num2, sharedValue4];
+  useHomeDrawerGestureTsx6.__initData = tmp63;
+  let items16 = [isFocused, sharedValue4];
   _require = undefined;
-  [tmp66, tmp67] = items16;
+  [tmp67, tmp68] = items16;
   function useHomeDrawerGestureTsx7(arg0) {
     value = arg0;
     if (arg0) {
@@ -445,18 +450,18 @@ export function useHomeGesture() {
       result = _undefined.set(false);
     }
   }
-  let items17 = [tmp67];
+  let items17 = [tmp68];
   useHomeDrawerGestureTsx7.__closure = items17;
   useHomeDrawerGestureTsx7.__workletHash = 818068477594;
-  useHomeDrawerGestureTsx7.__initData = tmp66;
-  const animatedReaction1 = require("../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  useHomeDrawerGestureTsx7.__initData = tmp67;
+  const animatedReaction1 = require("../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     useHomeDrawerGestureTsx6,
     useHomeDrawerGestureTsx7,
   );
-  const tmpResult17 = require("../../../../_runtime/metro/01659__.js");
-  let items18 = [ref, derivedValue1, sharedValue4, navigation, 48, tmp21];
+  const tmpResult17 = require("../../../../_runtime/metro/01660__.js");
+  let items18 = [drawerOpen, derivedValue1, sharedValue4, navigation, 48, tmp21];
   _require = undefined;
-  [tmp69, tmp70, tmp71, tmp72, tmp73, tmp74] = items18;
+  [tmp70, tmp71, tmp72, tmp73, tmp74, tmp75] = items18;
   function useHomeDrawerGestureTsx8() {
     value = _undefined.get();
     let num = 0;
@@ -475,14 +480,14 @@ export function useHomeGesture() {
     }
     return num;
   }
-  let items19 = [tmp70, tmp71, tmp72, tmp73, tmp74];
+  let items19 = [tmp71, tmp72, tmp73, tmp74, tmp75];
   useHomeDrawerGestureTsx8.__closure = items19;
   useHomeDrawerGestureTsx8.__workletHash = 4744333108989;
-  useHomeDrawerGestureTsx8.__initData = tmp69;
-  const derivedValue2 = require("../../../../_runtime/metro/01659__.js").useDerivedValue(useHomeDrawerGestureTsx8);
-  const tmpResult18 = require("../../../../_runtime/metro/01659__.js");
+  useHomeDrawerGestureTsx8.__initData = tmp70;
+  const derivedValue2 = require("../../../../_runtime/metro/01660__.js").useDerivedValue(useHomeDrawerGestureTsx8);
+  const tmpResult18 = require("../../../../_runtime/metro/01660__.js");
   const items20 = [
-    derivedValue1,
+    num2,
     require("reanimated/AccessibilityPreferencesSharedValue").accessibilityPreferencesSharedValue,
     derivedValue2,
     12,
@@ -494,7 +499,7 @@ export function useHomeGesture() {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   noop = undefined;
-  [tmp76, tmp77, tmp78, tmp79, tmp80, tmp81] = items20;
+  [tmp77, tmp78, tmp79, tmp80, tmp81, tmp82] = items20;
   function useHomeDrawerGestureTsx9() {
     let num = 0;
     if (!_undefined.get().reduceMotion) {
@@ -504,26 +509,26 @@ export function useHomeGesture() {
     }
     return num;
   }
-  const items21 = [tmp77, tmp78, tmp79, tmp80, tmp81];
+  const items21 = [tmp78, tmp79, tmp80, tmp81, tmp82];
   useHomeDrawerGestureTsx9.__closure = items21;
   useHomeDrawerGestureTsx9.__workletHash = 7013202740043;
-  useHomeDrawerGestureTsx9.__initData = tmp76;
-  const derivedValue3 = require("../../../../_runtime/metro/01659__.js").useDerivedValue(useHomeDrawerGestureTsx9);
-  const tmpResult19 = require("../../../../_runtime/metro/01659__.js");
-  const items22 = [animatedStyle, derivedValue3];
+  useHomeDrawerGestureTsx9.__initData = tmp77;
+  const derivedValue3 = require("../../../../_runtime/metro/01660__.js").useDerivedValue(useHomeDrawerGestureTsx9);
+  const tmpResult19 = require("../../../../_runtime/metro/01660__.js");
+  const items22 = [ref, derivedValue3];
   _require = undefined;
-  [tmp83, tmp84] = items22;
+  [tmp84, tmp85] = items22;
   function useHomeDrawerGestureTsx10() {
     const obj = { transform: null };
     items = [{ translateX: _undefined.get() }];
     obj.transform = items;
     return obj;
   }
-  const items23 = [tmp84];
+  const items23 = [tmp85];
   useHomeDrawerGestureTsx10.__closure = items23;
   useHomeDrawerGestureTsx10.__workletHash = 3575476532345;
-  useHomeDrawerGestureTsx10.__initData = tmp83;
-  const guildsBarDrawerStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
+  useHomeDrawerGestureTsx10.__initData = tmp84;
+  const guildsBarDrawerStyle = require("../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     useHomeDrawerGestureTsx10,
   );
   const items24 = [
@@ -546,6 +551,8 @@ export function useHomeGesture() {
     isPanelTouchActive,
     noteInteraction,
     callback,
+    IMPACT_MEDIUM,
+    SOFT,
   ];
   const memo = obj11.useMemo(() => {
     items = [closure_30, c1, derivedValue, result];
@@ -570,7 +577,7 @@ export function useHomeGesture() {
       c6,
       HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING,
       c2,
-      _mod1712.scheduleOnRN,
+      _mod1713.scheduleOnRN,
       NavigationRouteUtils.setHomeDrawerState,
     ];
     [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items2;
@@ -593,11 +600,11 @@ export function useHomeGesture() {
       sharedValue7,
       sharedValue4,
       sharedValue5,
-      _mod1659.clamp,
+      _mod1660.clamp,
       derivedValue2,
       12,
       16,
-      _mod1659.withSequence,
+      _mod1660.withSequence,
       timing_timing.withTiming,
       HomeDrawerAnimations.HOME_DRAWER_FLING_THROW_TIMING,
       HomeDrawerAnimations.HOME_DRAWER_FLING_RETURN_TIMING,
@@ -672,6 +679,7 @@ export function useHomeGesture() {
     shouldOpenFromPosition.__closure = items9;
     shouldOpenFromPosition.__workletHash = 345325928396;
     shouldOpenFromPosition.__initData = tmp47;
+    ({ OPEN, PEEK } = closure_19);
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     let tmp2 = result;
@@ -685,7 +693,7 @@ export function useHomeGesture() {
       c10,
       c11,
       c12,
-      sharedValue3,
+      c13,
       sharedValue6,
       sharedValue7,
       sharedValue5,
@@ -802,15 +810,17 @@ export function useHomeGesture() {
       sharedValue6,
       fireThrow,
       c16,
-      _mod1712.scheduleOnRN,
+      _mod1713.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
-      HapticUtils.HapticFeedbackTypes,
+      IMPACT_MEDIUM,
+      SOFT,
       shouldOpenFromPosition,
       settleDrawer,
       c12,
       c4,
       callback,
-      closure_19,
+      OPEN,
+      PEEK,
     ];
     c4 = undefined;
     c9 = undefined;
@@ -820,6 +830,8 @@ export function useHomeGesture() {
     c13 = undefined;
     c14 = undefined;
     c15 = undefined;
+    c16 = undefined;
+    c17 = undefined;
     [
       tmp87,
       tmp88,
@@ -838,6 +850,8 @@ export function useHomeGesture() {
       tmp101,
       tmp102,
       tmp103,
+      tmp104,
+      tmp105,
     ] = items16;
     function useHomeDrawerGestureTsx19(velocityX) {
       value = _undefined.get();
@@ -857,28 +871,28 @@ export function useHomeGesture() {
       if (tmp4) {
         let flag = true;
         if (sum < c6) {
-          _undefined8(c8, _undefined10.IMPACT_MEDIUM);
+          _undefined8(c8, c9);
           flag = true;
         }
       } else {
         if (velocityX.velocityX < -c2) {
           if (sum < -c3) {
-            _undefined8(c8, _undefined10.SOFT);
+            _undefined8(c8, c10);
             flag = false;
           }
         }
-        flag = _undefined11();
+        flag = _undefined12();
       }
-      _undefined12(flag);
-      result = _undefined13.set(true);
-      const tmp23 = _undefined14.get().panelX > 0;
+      _undefined13(flag);
+      result = _undefined14.set(true);
+      const tmp23 = _undefined15.get().panelX > 0;
       if (flag) {
         if (!tmp23) {
-          _undefined8(c14, _undefined15.OPEN);
+          _undefined8(c15, c16);
         }
       }
       if (!tmp23) {
-        _undefined8(c14, _undefined15.PEEK);
+        _undefined8(c15, c17);
       }
     }
     const items17 = [
@@ -898,9 +912,11 @@ export function useHomeGesture() {
       tmp101,
       tmp102,
       tmp103,
+      tmp104,
+      tmp105,
     ];
     useHomeDrawerGestureTsx19.__closure = items17;
-    useHomeDrawerGestureTsx19.__workletHash = 14013089644907;
+    useHomeDrawerGestureTsx19.__workletHash = 4257361677009;
     useHomeDrawerGestureTsx19.__initData = tmp87;
     const onChangeResult = result
       .maxPointers(1)
@@ -914,7 +930,7 @@ export function useHomeGesture() {
       settleDrawer,
       shouldOpenFromPosition,
       tmp53,
-      _mod1712.scheduleOnRN,
+      _mod1713.scheduleOnRN,
       c9,
       c10,
       c11,
@@ -928,7 +944,7 @@ export function useHomeGesture() {
     c6 = undefined;
     c7 = undefined;
     c8 = undefined;
-    [tmp104, tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113] = items18;
+    [tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115] = items18;
     function useHomeDrawerGestureTsx20() {
       let active = _undefined.get().active;
       if (active) {
@@ -943,10 +959,10 @@ export function useHomeGesture() {
       const result2 = _undefined8.set(0);
       const result3 = _undefined9.set(0);
     }
-    const items19 = [tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113];
+    const items19 = [tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115];
     useHomeDrawerGestureTsx20.__closure = items19;
     useHomeDrawerGestureTsx20.__workletHash = 4642709264773;
-    useHomeDrawerGestureTsx20.__initData = tmp104;
+    useHomeDrawerGestureTsx20.__initData = tmp106;
     return result
       .maxPointers(1)
       .onBegin(useHomeDrawerGestureTsx16)
@@ -975,7 +991,7 @@ export function useHomeGesture() {
     return obj;
   }, items25);
   const items26 = [memo1, enableHome, landOnHome];
-  const tmpResult20 = require("../../../../_runtime/metro/01659__.js");
+  const tmpResult20 = require("../../../../_runtime/metro/01660__.js");
   return {
     gesture: memo,
     panelStyles: animatedStyle,

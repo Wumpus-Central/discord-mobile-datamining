@@ -14,8 +14,8 @@ import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
 import UserProfileCardDefault from "UserProfileCard.tsx";
 import MaskedLinkUtils from "../../../utils/MaskedLinkUtils.tsx";
 import ConnectionMetadataVanityItems from "../../connections/native/ConnectionMetadataVanityItems.tsx";
-import _modDef12056 from "../../../../_runtime/metro/12056__.js";
-import _modDef12057 from "../../../../_runtime/metro/12057__.js";
+import _modDef12116 from "../../../../_runtime/metro/12116__.js";
+import _modDef12117 from "../../../../_runtime/metro/12117__.js";
 import useUserProfileApplicationRoleConnectionsDefault from "../hooks/useUserProfileApplicationRoleConnections.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import LocaleStore from "../../user_settings/LocaleStore.tsx";
@@ -38,10 +38,10 @@ function VerifiedIcon(arg0) {
       let WHITE = nativeDefault.unsafe_rawColors.BLACK;
     }
     const obj3 = { style: tmp.verifiedIconContainer, children: null };
-    const obj4 = { source: _modDef12056, color: PLATFORM_TWITTER };
+    const obj4 = { source: _modDef12116, color: PLATFORM_TWITTER };
     const merged = Object.assign(obj);
     items = [application_id(native2.Icon, obj4)];
-    const obj5 = { source: _modDef12057, color: WHITE };
+    const obj5 = { source: _modDef12117, color: WHITE };
     const merged1 = Object.assign(obj);
     items[1] = application_id(native2.Icon, obj5);
     obj3.children = items;
@@ -51,17 +51,17 @@ function VerifiedIcon(arg0) {
   tmp2Result = shared;
 }
 const View = fn(17).View;
-let Constants = fn(7783);
+let Constants = fn(7789);
 ({ CARD_ROWS_ICON_SIZE: metroImportDefault, CARD_ROWS_ICON_SIZE_VARIANT: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, PlatformTypes: closure_10 } = Constants);
-const MetadataFields = fn(7756).MetadataFields;
+const MetadataFields = fn(7762).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const REFRESH_SMALL_16 = fn(1188).Icon.Sizes.REFRESH_SMALL_16;
-let native = fn(1188);
+const REFRESH_SMALL_16 = fn(1189).Icon.Sizes.REFRESH_SMALL_16;
+let native = fn(1189);
 const iconSize = native.getIconSize(REFRESH_SMALL_16);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = {
   refreshCardTitle: { marginBottom: nativeDefault.space.PX_8 },
   connectedAccountName: { flexDirection: "row", alignItems: "center", columnGap: 4 },
@@ -78,8 +78,8 @@ let obj4 = { marginBottom: nativeDefault.space.PX_8 };
 obj.metadataItem = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
 obj.poweredByContainer = { flexDirection: "row", alignItems: "center", marginTop: 6 };
 let obj6 = { borderRadius: null };
-native = fn(1188);
-obj6.borderRadius = native.getIconSize(fn(1188).Icon.Sizes.MEDIUM);
+native = fn(1189);
+obj6.borderRadius = native.getIconSize(fn(1189).Icon.Sizes.MEDIUM);
 obj.applicationIcon = obj6;
 let closure_16 = createStyles.createStyles(obj);
 let closure_18 = noop.memo(function UserAccountConnection(userId) {
@@ -445,8 +445,8 @@ export const ApplicationRoleConnection = memoResult;
 export function UserProfileAccountConnectionsCard(userId) {
   userId = userId.userId;
   const tmp = closure_16();
-  const theme = userId(5367).useThemeContext().theme;
-  const obj = userId(5367);
+  const theme = userId(5370).useThemeContext().theme;
+  const obj = userId(5370);
   items = [LocaleStore];
   dependencyMap = userId(504).useStateFromStores(items, () => locale2.locale);
   const obj2 = userId(504);
@@ -454,7 +454,7 @@ export function UserProfileAccountConnectionsCard(userId) {
   const stateFromStores = userId(504).useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
   const obj3 = userId(504);
   const tmp5 = theme;
-  ({ connections, appIdentities } = theme(16027)(userId));
+  ({ connections, appIdentities } = theme(16041)(userId));
   if (!stateFromStores) {
     const items2 = [];
     HermesBuiltin.arraySpread(
@@ -476,13 +476,13 @@ export function UserProfileAccountConnectionsCard(userId) {
       connections.map((account) => application_id(closure_18, { account, theme, locale, userId }, account.id)),
       0,
     );
-    const intl = tmp2(1113).intl;
-    obj4.title = intl.string(tmp2(1113).t["3fe7U5"]);
+    const intl = tmp2(1114).intl;
+    obj4.title = intl.string(tmp2(1114).t["3fe7U5"]);
     obj4.style = userId.style;
     obj4.titleStyle = tmp.refreshCardTitle;
     const obj5 = { hasIcons: true, children: items2 };
-    obj4.children = closure_12(tmp2(7012).TableRowGroup, obj5);
-    return closure_12(tmp5(7782), obj4);
+    obj4.children = closure_12(tmp2(7018).TableRowGroup, obj5);
+    return closure_12(tmp5(7788), obj4);
   }
   return null;
 }

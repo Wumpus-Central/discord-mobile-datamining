@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/share/native/handleTapConjureProjectEmbed.tsx
-import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02126_asyncRequireImpl.js";
 import ConjureMobileExperiment from "../../experiments/ConjureMobileExperiment.tsx";
 import conjureProjectLinkExpansion from "conjureProjectLinkExpansion.tsx";
 import openConjureMakeYourOwnDefault from "../../create/native/openConjureMakeYourOwn.tsx";
@@ -19,7 +19,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -57,7 +57,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
                   }
                   c6 = 1;
                   c7 = 1;
-                  const obj6 = { value: asyncRequireImpl(12476, dependencyMap.paths), done: false };
+                  const obj6 = { value: asyncRequireImpl(12535, dependencyMap.paths), done: false };
                   return obj6;
                 } else {
                   openConjureMakeYourOwnDefault(tmp32);
@@ -85,7 +85,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
     }
   }
 };
-const canRemixProject = fn(5486).canRemixProject;
+const canRemixProject = fn(5489).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

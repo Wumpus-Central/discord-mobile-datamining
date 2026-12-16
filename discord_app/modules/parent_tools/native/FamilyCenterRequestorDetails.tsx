@@ -10,17 +10,17 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: { display: "flex", flexDirection: "row", flexGrow: 1, flexShrink: 1 },
   avatar: {
-    borderRadius: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.NORMAL] / 2,
+    borderRadius: fn(1189).AVATAR_SIZE_MAP[fn(undefined, 1189).AvatarSizes.NORMAL] / 2,
     backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   },
   detailsContainer: null,
 };
 let obj3 = {
-  borderRadius: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.NORMAL] / 2,
+  borderRadius: fn(1189).AVATAR_SIZE_MAP[fn(undefined, 1189).AvatarSizes.NORMAL] / 2,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
 obj2.detailsContainer = {
@@ -41,7 +41,7 @@ export default function FamilyCenterRequestorDetails(otherUser) {
   const obj3 = {
     avatarStyle: tmp.avatar,
     user: otherUser,
-    guildId: "JSON",
+    guildId: "IconComponent",
     disablePlaceholder: null,
     avatarDecoration: otherUser.avatarDecoration,
   };

@@ -139,11 +139,11 @@ class QuestThemePicker {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, TouchableOpacity: hasOwnProperty } = get_ActivityIndicator);
-let closure_8 = fn(1242).LEGACY_STANDARD_BACKGROUND_THEMES;
+let closure_8 = fn(1243).LEGACY_STANDARD_BACKGROUND_THEMES;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   themeSection: { marginBottom: nativeDefault.space.PX_8 },
   themeSelector: null,

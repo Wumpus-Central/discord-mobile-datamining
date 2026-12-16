@@ -6,7 +6,7 @@ import SessionHeartbeatScheduler from "../modules/analytics_sessions/SessionHear
 import AuthenticationStore from "AuthenticationStore.tsx";
 
 require = fn;
-const AnalyticsUtils = fn(1266);
+const AnalyticsUtils = fn(1267);
 const obj2 = {
   dispatcher: DispatcherDefault,
   actionHandler: {
@@ -48,8 +48,8 @@ const obj2 = {
   getLaunchSignature() {
     return AnalyticsUtils2.launchSignature;
   },
-  scheduleWhenIdle: fn(11150).requestSafeIdleCallback,
-  sendUnloadRequest: fn(15371).sendUnloadRequest,
+  scheduleWhenIdle: fn(11156).requestSafeIdleCallback,
+  sendUnloadRequest: fn(15384).sendUnloadRequest,
 };
 const items = [AuthenticationStore];
 obj2.waitFor = items;

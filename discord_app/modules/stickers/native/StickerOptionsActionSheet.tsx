@@ -19,15 +19,15 @@ export default function StickerOptionsActionSheet(stickerUrl) {
   }, items);
   let obj = { children: null };
   let obj2 = { hasIcons: true, children: null };
-  const obj3 = { icon: jsx(stickerUrl(6031).LinkIcon, {}), label: null, onPress: null };
-  const intl = stickerUrl(1113).intl;
-  obj3.label = intl.string(stickerUrl(1113).t.B1ubHx);
+  const obj3 = { icon: jsx(stickerUrl(6036).LinkIcon, {}), label: null, onPress: null };
+  const intl = stickerUrl(1114).intl;
+  obj3.label = intl.string(stickerUrl(1114).t.B1ubHx);
   obj3.onPress = callback;
-  obj2.children = jsx(stickerUrl(6921).TableRow, {
-    icon: jsx(stickerUrl(6031).LinkIcon, {}),
+  obj2.children = jsx(stickerUrl(6927).TableRow, {
+    icon: jsx(stickerUrl(6036).LinkIcon, {}),
     label: null,
     onPress: null,
   });
-  obj.children = jsx(stickerUrl(7012).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(stickerUrl(7773).ActionSheet, { children: null });
+  obj.children = jsx(stickerUrl(7018).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(stickerUrl(7779).ActionSheet, { children: null });
 }

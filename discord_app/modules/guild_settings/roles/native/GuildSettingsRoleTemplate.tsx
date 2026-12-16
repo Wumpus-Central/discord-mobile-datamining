@@ -6,9 +6,9 @@ import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.nati
 import AppAnalyticsUtils from "../../../app_analytics/AppAnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useIsWindowLargeDefault from "../../../screen/native/useIsWindowLarge.tsx";
-import _modDef9002 from "../../../../../_runtime/metro/09002__.js";
-import PaginationDefault from "../../../../../_runtime/10586_Pagination.js";
-import _modDef12038 from "../../../../../_runtime/metro/12038__.js";
+import _modDef9008 from "../../../../../_runtime/metro/09008__.js";
+import PaginationDefault from "../../../../../_runtime/10592_Pagination.js";
+import _modDef12098 from "../../../../../_runtime/metro/12098__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -19,7 +19,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Dimensions, ScrollView: closure_6 } = get_ActivityIndicator);
-const GuildSettingsRoleConstants = fn(20884);
+const GuildSettingsRoleConstants = fn(20904);
 ({
   PermissionTemplateTypes: closure_9,
   PermissionTemplates: closure_10,
@@ -30,7 +30,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 let width = Dimensions.get("window").width;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 },
   carousel: { flex: 1 },
@@ -80,7 +80,7 @@ obj2.sliderLabels = {
 obj2.sliderLabel = { marginHorizontal: 0, width: "25%", textAlign: "center", alignItems: "center" };
 let closure_17 = createStyles.createStyles(obj2);
 let closure_18 = {
-  code: "(function GuildSettingsRoleTemplateTsx1(value){let[interpolate,sheetWidth,parallaxScrollingOffset,Extrapolation,inactiveOpacity]=this.__closure;const translate=interpolate(value,[-1,0,1],[-sheetWidth+parallaxScrollingOffset,0,sheetWidth-parallaxScrollingOffset]);const zIndex=Math.round(interpolate(value,[-1,0,1],[0,sheetWidth,0],Extrapolation.CLAMP));return{transform:[{translateX:translate}],opacity:interpolate(value,[-1,0,1],[inactiveOpacity,1,inactiveOpacity],Extrapolation.CLAMP),zIndex:zIndex};})",
+  code: "(function GuildSettingsRoleTemplateTsx1(value){let[interpolate,sheetWidth,parallaxScrollingOffset,workletExtrapolationClamp,inactiveOpacity]=this.__closure;const translate=interpolate(value,[-1,0,1],[-sheetWidth+parallaxScrollingOffset,0,sheetWidth-parallaxScrollingOffset]);const zIndex=Math.round(interpolate(value,[-1,0,1],[0,sheetWidth,0],workletExtrapolationClamp));return{transform:[{translateX:translate}],opacity:interpolate(value,[-1,0,1],[inactiveOpacity,1,inactiveOpacity],workletExtrapolationClamp),zIndex:zIndex};})",
 };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/roles/native/GuildSettingsRoleTemplate.tsx");
@@ -92,7 +92,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
   closure_7 = undefined;
   c8 = undefined;
   let tmp = closure_17();
-  let _slicedToArray = tmp;
+  _slicedToArray = tmp;
   const size = useWindowDimensionsDefault();
   const height = size.height;
   const ref = noop.useRef(null);
@@ -130,14 +130,8 @@ export default function GuildSettingsRoleTemplate(arg0) {
       });
     }
   }, items);
-  let items1 = [
-    closure_18,
-    require("../../../../../_runtime/metro/01659__.js").interpolate,
-    tmp10,
-    bound,
-    require("../../../../../_runtime/metro/01659__.js").Extrapolation,
-    num,
-  ];
+  const CLAMP = tmp11(1660).Extrapolation.CLAMP;
+  let items1 = [closure_18, require("../../../../../_runtime/metro/01660__.js").interpolate, tmp10, bound, CLAMP, num];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -162,17 +156,17 @@ export default function GuildSettingsRoleTemplate(arg0) {
       items3[0] = closure_4;
       items3[1] = 1;
       items3[2] = closure_4;
-      rounded = Math.round(closure_0(arg0, [-1, 0, 1], items1, closure_3.CLAMP));
-      obj.opacity = closure_0(arg0, [-1, 0, 1], items3, closure_3.CLAMP);
+      rounded = Math.round(closure_0(arg0, [-1, 0, 1], items1, closure_3));
+      obj.opacity = closure_0(arg0, [-1, 0, 1], items3, closure_3);
       obj.zIndex = rounded;
       return obj;
     }
   }
   let items2 = [tmp17, tmp18, tmp19, tmp20, tmp21];
   GuildSettingsRoleTemplateTsx1.__closure = items2;
-  GuildSettingsRoleTemplateTsx1.__workletHash = 3460011847829;
+  GuildSettingsRoleTemplateTsx1.__workletHash = 12280086769978;
   GuildSettingsRoleTemplateTsx1.__initData = tmp16;
-  let items3 = [tmp10, bound, num];
+  let items3 = [tmp10, bound, num, CLAMP];
   function updateLevel(arg0) {
     const rounded = Math.round(arg0);
     closure_7(rounded);
@@ -190,7 +184,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
     accessible: false,
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
-    children: closure_14(_modDef9002, {
+    children: closure_14(_modDef9008, {
       maximumValue: values.length - 1,
       minimumTrackTintColor: values[value].color,
       minimumValue: constants.COSMETIC,
@@ -301,7 +295,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
           const obj = { style: c3.templateContent, children: null };
           items = [
             gesture(native.Icon, {
-              source: _modDef12038,
+              source: _modDef12098,
               size: native.IconSizes.MEDIUM,
               color: nativeDefault.unsafe_rawColors.GREEN_360,
             }),

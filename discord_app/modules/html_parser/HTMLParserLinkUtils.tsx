@@ -3,7 +3,7 @@ import UnicodeSanitizationUtils from "../markup/UnicodeSanitizationUtils.tsx";
 import MarkupLinkRule2 from "../markup/MarkupLinkRule.tsx";
 import HTMLParserRunUtils from "HTMLParserRunUtils.tsx";
 import _objectWithoutProperties from "../../../_runtime/metro/00109__objectWithoutProperties.js";
-import t from "../../../_runtime/metro/02074__.js";
+import t from "../../../_runtime/metro/02075__.js";
 
 const require = globalThis.__r;
 const MarkupLinkRuleDefault = MarkupLinkRule2;
@@ -398,7 +398,7 @@ function validateSplitURLs(items) {
   }
 }
 let closure_3 = ["rawURL"];
-const HTMLParserConstants = fn(9549);
+const HTMLParserConstants = fn(9555);
 ({
   ALLOWED_MAILTO_HEADERS: hasOwnProperty,
   BIDI_CONTROL_CHARACTERS: closure_6,

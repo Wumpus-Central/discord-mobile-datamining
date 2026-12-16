@@ -8,13 +8,13 @@ import ApplicationRecord from "../../records/ApplicationRecord.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 
 const require = fn;
-const useQueryState = fn(10042).useQueryState;
+const useQueryState = fn(10048).useQueryState;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 let items = [
-  fn(2123).ApplicationCommandType.PRIMARY_ENTRY_POINT,
-  fn(2123).ApplicationCommandType.CHAT,
-  fn(2123).ApplicationCommandType.MESSAGE,
-  fn(2123).ApplicationCommandType.USER,
+  fn(2124).ApplicationCommandType.PRIMARY_ENTRY_POINT,
+  fn(2124).ApplicationCommandType.CHAT,
+  fn(2124).ApplicationCommandType.MESSAGE,
+  fn(2124).ApplicationCommandType.USER,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_dms/useAppDMChatInputState.tsx");

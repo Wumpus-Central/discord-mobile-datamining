@@ -15,34 +15,34 @@ function createNativePlaceholderConfig(listFooter) {
   }
   const size = {
     borderRadius: "t",
-    borderTopLeftRadius: "description",
-    borderTopRightRadius: "flags",
-    borderBottomLeftRadius: "JSON",
+    borderTopLeftRadius: "delete",
+    borderTopRightRadius: "find",
+    borderBottomLeftRadius: "IconComponent",
     borderBottomRightRadius: "Date",
     divider: "AnalyticEvents",
     dividerColor: "AnalyticEvents",
-    dividerPaddingLeft: "LengthDelimited",
+    dividerPaddingLeft: "JSON",
     dividerPaddingRight: "Date",
     placeholderShape: "AnalyticEvents",
     placeholderShapeColor: "AnalyticEvents",
-    placeholderShapeCount: "d",
+    placeholderShapeCount: "LengthDelimited",
     placeholderShapeGap: "Date",
     placeholderShapePaddingHorizontal: "AnalyticEvents",
     placeholderShapePaddingVertical: "AnalyticEvents",
-    placeholderFeedBackgroundColor: "Map",
+    placeholderFeedBackgroundColor: "d",
     placeholderFeedColor: "Date",
     placeholderFeedLabelPadding: "AnalyticEvents",
     placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents",
-    placeholderFeedLabelSize: "Math",
+    placeholderFeedLabelSize: "Map",
     placeholderFeedLabelSecondarySize: "Date",
     placeholderFeedPadding: "AnalyticEvents",
     placeholderFeedShape: "AnalyticEvents",
-    placeholderFeedShapeSize: "code",
+    placeholderFeedShapeSize: "unicodeVersion",
     placeholderType: NONE,
-    width: true,
-    height: true,
-    verticalAlignment: true,
-    horizontalAlignment: true,
+    width: "Date",
+    height: "E2EE_CALL_VERIFICATION_SHARE_CLICKED",
+    verticalAlignment: "Date",
+    horizontalAlignment: "OVERLAY",
   };
   if (null == listFooter) {
     return size;
@@ -161,7 +161,7 @@ function createNativePlaceholderConfig(listFooter) {
   }
 }
 const processColor = fn(17).processColor;
-const obj = { sectionItem: { type: fn(7497).FastestListPropsPlaceholderType.NONE } };
+const obj = { sectionItem: { type: fn(7503).FastestListPropsPlaceholderType.NONE } };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx");
 

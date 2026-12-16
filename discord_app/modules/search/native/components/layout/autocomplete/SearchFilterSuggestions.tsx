@@ -1,6 +1,6 @@
 // discord_app/modules/search/native/components/layout/autocomplete/SearchFilterSuggestions.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1659 from "../../../../../../../_runtime/metro/01659__.js";
+import _modDef1660 from "../../../../../../../_runtime/metro/01660__.js";
 import native from "../../../../../../../discord_common/js/packages/design/native.tsx";
 import SearchPlatformUtilsDefault from "../../../SearchPlatformUtils.tsx";
 import SearchFilterUtils from "SearchFilterUtils.tsx";
@@ -52,8 +52,8 @@ function AnimatedEnterExitContainer(state) {
   state = state.state;
   _require = state;
   ({ children, cleanUp } = state);
-  const sharedValue = require("../../../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  const obj = require("../../../../../../../_runtime/metro/01659__.js");
+  const sharedValue = require("../../../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  const obj = require("../../../../../../../_runtime/metro/01660__.js");
   items = [
     closure_12,
     require("spring/spring").withSpring,
@@ -61,8 +61,8 @@ function AnimatedEnterExitContainer(state) {
     require("springPresets").springStandard,
     closure_11,
     state,
-    require("native").TransitionStates,
-    require("../../../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("native").TransitionStates.YEETED,
+    require("../../../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     cleanUp,
   ];
   _require = undefined;
@@ -98,7 +98,7 @@ function AnimatedEnterExitContainer(state) {
           if (state) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -114,7 +114,7 @@ function AnimatedEnterExitContainer(state) {
       items1[2] = tmp7;
       items1[3] = tmp8;
       SearchFilterSuggestionsTsx1.__closure = items1;
-      SearchFilterSuggestionsTsx1.__workletHash = 9856383139449;
+      SearchFilterSuggestionsTsx1.__workletHash = 16086481943739;
       SearchFilterSuggestionsTsx1.__initData = tmp4;
       obj1.opacity = tmp(value, tmp3, "respect-motion-settings", SearchFilterSuggestionsTsx1);
       num = -15;
@@ -130,10 +130,10 @@ function AnimatedEnterExitContainer(state) {
   }
   let items1 = [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11];
   SearchFilterSuggestionsTsx2.__closure = items1;
-  SearchFilterSuggestionsTsx2.__workletHash = 16725655687152;
+  SearchFilterSuggestionsTsx2.__workletHash = 3224614330269;
   SearchFilterSuggestionsTsx2.__initData = tmp3;
   let items2 = [sharedValue, state];
-  const style = require("../../../../../../../_runtime/metro/01659__.js").useAnimatedStyle(SearchFilterSuggestionsTsx2);
+  const style = require("../../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(SearchFilterSuggestionsTsx2);
   const effect = noop.useEffect(() => {
     let num = 1;
     if (c0 === native.TransitionStates.YEETED) {
@@ -141,12 +141,12 @@ function AnimatedEnterExitContainer(state) {
     }
     const result = _undefined.set(num);
   }, items2);
-  return jsx(_modDef1659.View, { style, children });
+  return jsx(_modDef1660.View, { style, children });
 }
 const View = fn(17).View;
-const SearchFilterAddLocations = fn(9181).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9187).SearchFilterAddLocations;
 let jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj = { card: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.card = {
@@ -157,10 +157,10 @@ obj.card = {
 };
 let closure_8 = createStyles.createStyles(obj);
 let closure_11 = {
-  code: "(function SearchFilterSuggestionsTsx1(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})",
+  code: "(function SearchFilterSuggestionsTsx1(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})",
 };
 let closure_12 = {
-  code: "(function SearchFilterSuggestionsTsx2(){let[withSpring,opacity,springStandard,_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchFilterSuggestionsTsx1Factory([_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const SearchFilterSuggestionsTsx1=function(finished){if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};SearchFilterSuggestionsTsx1.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];SearchFilterSuggestionsTsx1.__workletHash=9856383139449;SearchFilterSuggestionsTsx1.__initData=_worklet_9856383139449_init_data;return SearchFilterSuggestionsTsx1;}([_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(opacity.get()===1?0:-15,springStandard)}]};})",
+  code: "(function SearchFilterSuggestionsTsx2(){let[withSpring,opacity,springStandard,_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchFilterSuggestionsTsx1Factory([_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const SearchFilterSuggestionsTsx1=function(finished){if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};SearchFilterSuggestionsTsx1.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];SearchFilterSuggestionsTsx1.__workletHash=16086481943739;SearchFilterSuggestionsTsx1.__initData=_worklet_16086481943739_init_data;return SearchFilterSuggestionsTsx1;}([_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(opacity.get()===1?0:-15,springStandard)}]};})",
 };
 let closure_14 = [];
 let closure_15 = {
@@ -266,7 +266,7 @@ export default noop.memo(function SearchFilterSuggestions(searchContext) {
   SearchFilterSuggestionsTsx3.__initData = tmp10;
   const items3 = [
     closure_16,
-    require("../../../../../../../_runtime/metro/01712__.js").scheduleOnRN,
+    require("../../../../../../../_runtime/metro/01713__.js").scheduleOnRN,
     tmp6[1],
     closure_14,
   ];
@@ -289,7 +289,7 @@ export default noop.memo(function SearchFilterSuggestions(searchContext) {
   SearchFilterSuggestionsTsx4.__closure = items4;
   SearchFilterSuggestionsTsx4.__workletHash = 4953846866307;
   SearchFilterSuggestionsTsx4.__initData = tmp12;
-  const animatedReaction = require("../../../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     SearchFilterSuggestionsTsx3,
     SearchFilterSuggestionsTsx4,
   );

@@ -3,7 +3,7 @@ import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import preloaded_user_settings from "../../discord_common/js/packages/protos/discord_protos/discord_users/v1/preloaded_user_settings.tsx";
 import GlobalUtils from "../utils/GlobalUtils.tsx";
-import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../modules/pseudo_guilds/PseudoGuildLookup.tsx";
 import UserSettingsProtoStore from "../modules/user_settings/UserSettingsProtoStore.tsx";
 import ChannelStore from "ChannelStore.tsx";
 import GuildAvailabilityStore from "GuildAvailabilityStore.tsx";
@@ -221,7 +221,7 @@ const categoryCollapseStore = new CategoryCollapseStore(DispatcherDefault, {
       });
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];
     }
-    obj = PseudoGuildRegistry;
+    obj = PseudoGuildLookup;
   },
   CATEGORY_EXPAND_ALL: function handleCategoryExpandAll(guildId) {
     guildId = guildId.guildId;
@@ -233,7 +233,7 @@ const categoryCollapseStore = new CategoryCollapseStore(DispatcherDefault, {
       });
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];
     }
-    obj = PseudoGuildRegistry;
+    obj = PseudoGuildLookup;
   },
   CHANNEL_DELETE: function handleChannelDelete(arg0) {
     if (null != dependencyMap[arg0.channel.id]) {

@@ -1,17 +1,17 @@
 // discord_app/design/animation/reanimated/timing/timing.tsx
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import ReanimatedConstants from "../ReanimatedConstants.tsx";
 import reanimated_AccessibilityPreferencesSharedValue from "../AccessibilityPreferencesSharedValue.native.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const items = [
   {
-    code: "(function withTiming_timingTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE_TIMING,ReduceMotion,REAwithTiming]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE_TIMING:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:ReduceMotion.Never}:config;return REAwithTiming(toValue,configForRea,callback);})",
+    code: "(function withTiming_timingTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE_TIMING,REDUCE_MOTION_NEVER,REAwithTiming]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE_TIMING:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:REDUCE_MOTION_NEVER}:config;return REAwithTiming(toValue,configForRea,callback);})",
   },
   reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue,
   ReanimatedConstants.CONFIG_NEVER_ANIMATE_TIMING,
-  _mod1659.ReduceMotion,
-  _mod1659.withTiming,
+  _mod1660.ReduceMotion.Never,
+  _mod1660.withTiming,
 ];
 let c0;
 let c1;
@@ -32,18 +32,18 @@ function withTiming(c0, timingSlow, arg2) {
       }
       const obj2 = {};
       const merged = Object.assign(obj);
-      obj2.reduceMotion = _undefined.Never;
+      obj2.reduceMotion = reduceMotion;
       tmp5 = obj2;
     }
     let tmp3 = tmp5;
   } else {
     tmp3 = c1;
   }
-  return _undefined2(c0, tmp3, BadgeUnlockAnimationTsx5);
+  return _undefined(c0, tmp3, BadgeUnlockAnimationTsx5);
 }
 const items1 = [tmp3, tmp4, tmp5, tmp6];
 withTiming.__closure = items1;
-withTiming.__workletHash = 8505479360605;
+withTiming.__workletHash = 1978339490809;
 withTiming.__initData = tmp2;
 const result = size.fileFinishedImporting("design/animation/reanimated/timing/timing.tsx");
 

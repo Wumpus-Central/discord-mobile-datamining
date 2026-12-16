@@ -1,18 +1,18 @@
 // discord_app/design/components/Forms/native/FormCheckbox.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import AccessibilityPreferencesContext from "../../../../../discord_common/js/packages/design/components/AccessibilityPreferencesContext/AccessibilityPreferencesContext.tsx";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import IconDefault from "../../../void/Icon/native/Icon.tsx";
 import springPresets from "../../../animation/reanimated/spring/springPresets.tsx";
-import _modDef6941 from "../../../../../_runtime/metro/06941__.js";
+import _modDef6947 from "../../../../../_runtime/metro/06947__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const module_1659 = _mod1659;
+const module_1660 = _mod1660;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { checkbox: null, unselected: null, selected: null, checkmark: null };
 let size = {
   width: nativeDefault.modules.mobile.CONTROL_CHECKBOX_SIZE_DEFAULT,
@@ -44,9 +44,9 @@ const obj4 = {
 };
 obj2.checkmark = { tintColor: nativeDefault.colors.CHECKBOX_ICON_ACTIVE };
 let closure_5 = createStyles.createStyles(obj2);
-const Icon = module_1659.createAnimatedComponent(IconDefault);
+const Icon = module_1660.createAnimatedComponent(IconDefault);
 let closure_7 = {
-  code: "(function FormCheckboxNativeTsx1(){let[withSpring,checked,selected,unselected,SUBTLE_SPRING]=this.__closure;const defaultAnimation={borderColor:withSpring(checked?selected.borderColor:unselected.borderColor,SUBTLE_SPRING,'animate-always'),backgroundColor:withSpring(checked?selected.backgroundColor:unselected.backgroundColor,SUBTLE_SPRING,'animate-always')};return defaultAnimation;})",
+  code: "(function FormCheckboxNativeTsx1(){let[withSpring,checked,workletSelectedBorderColor,workletUnselectedBorderColor,SUBTLE_SPRING,workletSelectedBackgroundColor,workletUnselectedBackgroundColor]=this.__closure;const defaultAnimation={borderColor:withSpring(checked?workletSelectedBorderColor:workletUnselectedBorderColor,SUBTLE_SPRING,'animate-always'),backgroundColor:withSpring(checked?workletSelectedBackgroundColor:workletUnselectedBackgroundColor,SUBTLE_SPRING,'animate-always')};return defaultAnimation;})",
 };
 let closure_8 = {
   code: "(function FormCheckboxNativeTsx2(){let[useReducedMotion,withSpring,checked,SUBTLE_SPRING]=this.__closure;const uncheckedScale=useReducedMotion?1:0.5;return{opacity:withSpring(checked?1:0,SUBTLE_SPRING,'animate-always'),transform:[{scale:withSpring(checked?1:uncheckedScale,SUBTLE_SPRING)}]};})",
@@ -58,43 +58,42 @@ export function FormCheckbox(checked) {
   checked = checked.checked;
   const tmp = closure_5();
   ({ selected, unselected } = closure_5());
+  ({ backgroundColor, borderColor } = selected);
+  ({ backgroundColor: backgroundColor2, borderColor: borderColor2 } = unselected);
   const tmp4 = closure_5();
-  items = [closure_7, spring_spring.withSpring, checked, selected, unselected, springPresets.SUBTLE_SPRING];
+  items = [
+    closure_7,
+    spring_spring.withSpring,
+    checked,
+    borderColor,
+    borderColor2,
+    springPresets.SUBTLE_SPRING,
+    backgroundColor,
+    backgroundColor2,
+  ];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10] = items;
+  c5 = undefined;
+  c6 = undefined;
+  [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12] = items;
   class FormCheckboxNativeTsx1 {
     constructor() {
       tmp = closure_0;
+      obj = { borderColor: tmp(closure_1 ? closure_2 : closure_3, closure_4, "animate-always"), backgroundColor: null };
       tmp2 = closure_1;
-      if (closure_1) {
-        tmp4 = closure_2;
-        borderColor = closure_2.borderColor;
-      } else {
-        tmp3 = closure_3;
-        borderColor = closure_3.borderColor;
-      }
-      obj = { borderColor: tmp(borderColor, closure_4, "animate-always"), backgroundColor: null };
-      tmp5 = closure_4;
-      if (tmp2) {
-        tmp7 = closure_2;
-        backgroundColor = closure_2.backgroundColor;
-      } else {
-        tmp6 = closure_3;
-        backgroundColor = closure_3.backgroundColor;
-      }
-      obj.backgroundColor = tmp(backgroundColor, tmp5, "animate-always");
+      tmp3 = closure_4;
+      obj.backgroundColor = tmp(tmp2 ? closure_5 : closure_6, tmp3, "animate-always");
       return obj;
     }
   }
-  const items1 = [tmp6, tmp7, tmp8, tmp9, tmp10];
+  const items1 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
   FormCheckboxNativeTsx1.__closure = items1;
-  FormCheckboxNativeTsx1.__workletHash = 16653690425039;
+  FormCheckboxNativeTsx1.__workletHash = 7775920428244;
   FormCheckboxNativeTsx1.__initData = tmp5;
-  const animatedStyle = _mod1659.useAnimatedStyle(FormCheckboxNativeTsx1);
+  const animatedStyle = _mod1660.useAnimatedStyle(FormCheckboxNativeTsx1);
   const items2 = [
     closure_8,
     noop.useContext(AccessibilityPreferencesContext.AccessibilityPreferencesContext).reducedMotion.enabled,
@@ -106,7 +105,7 @@ export function FormCheckbox(checked) {
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp12, tmp13, tmp14, tmp15, tmp16] = items2;
+  [tmp14, tmp15, tmp16, tmp17, tmp18] = items2;
   class FormCheckboxNativeTsx2 {
     constructor() {
       num = 0.5;
@@ -132,17 +131,17 @@ export function FormCheckbox(checked) {
       return obj;
     }
   }
-  const items3 = [tmp13, tmp14, tmp15, tmp16];
+  const items3 = [tmp15, tmp16, tmp17, tmp18];
   FormCheckboxNativeTsx2.__closure = items3;
   FormCheckboxNativeTsx2.__workletHash = 5917557474474;
-  FormCheckboxNativeTsx2.__initData = tmp12;
-  const animatedStyle1 = _mod1659.useAnimatedStyle(FormCheckboxNativeTsx2);
+  FormCheckboxNativeTsx2.__initData = tmp14;
+  const animatedStyle1 = _mod1660.useAnimatedStyle(FormCheckboxNativeTsx2);
   const obj2 = { style: null, children: null };
   const items4 = [tmp.checkbox, animatedStyle];
   obj2.style = items4;
-  const obj3 = { source: _modDef6941, size: IconDefault.Sizes.SMALL_20, style: null };
+  const obj3 = { source: _modDef6947, size: IconDefault.Sizes.SMALL_20, style: null };
   const items5 = [tmp.checkmark, animatedStyle1];
   obj3.style = items5;
-  obj2.children = <Icon source={_modDef6941} size={IconDefault.Sizes.SMALL_20} style={null} />;
-  return jsx(module_1659.View, { style: null, children: null });
+  obj2.children = <Icon source={_modDef6947} size={IconDefault.Sizes.SMALL_20} style={null} />;
+  return jsx(module_1660.View, { style: null, children: null });
 }

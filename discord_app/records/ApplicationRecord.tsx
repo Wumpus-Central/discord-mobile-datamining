@@ -8,9 +8,9 @@ import CompanyRecord from "CompanyRecord.tsx";
 import UserRecord from "UserRecord.tsx";
 
 require = fn;
-const Constants = fn(2150);
+const Constants = fn(2151);
 ({ END_GAME_APPLICATION_ID, POKER_NIGHT_APPLICATION_ID } = Constants);
-const ApplicationTypes = fn(1366).ApplicationTypes;
+const ApplicationTypes = fn(1367).ApplicationTypes;
 let closure_7 = { [POKER_NIGHT_APPLICATION_ID]: 7, [END_GAME_APPLICATION_ID]: 12 };
 let BasicApplicationRecord;
 class BasicApplicationRecord extends tmp2 {

@@ -2,7 +2,7 @@
 import _mod17 from "../../../../_runtime/metro/00017__.js";
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
 import util from "../../../intl/index.native.tsx";
-import _modDef7980 from "../../../../_runtime/metro/07980__.js";
+import _modDef7986 from "../../../../_runtime/metro/07986__.js";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
 import ScheduledMessagesUtils from "ScheduledMessagesUtils.native.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -17,7 +17,7 @@ export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
   isPendingRemoval = isPendingRemoval.isPendingRemoval;
   let obj = {};
   let merged = Object.assign(Object.assign(isPendingRemoval, Object.assign({ menuItems: 0, isPendingRemoval: 0 })));
-  obj.children = jsx(isPendingRemoval(10123).ContextMenu, {
+  obj.children = jsx(isPendingRemoval(10129).ContextMenu, {
     items: isPendingRemoval.menuItems,
     keyboardShouldPersistTaps: "handled",
     triggerOnTap: true,
@@ -30,7 +30,7 @@ export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
       obj.accessibilityLabel = intl.string(util.t.sHmiIC);
       obj.size = "sm";
       obj.disabled = isPendingRemoval;
-      obj.icon = _modDef7980;
+      obj.icon = _modDef7986;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     },
   });

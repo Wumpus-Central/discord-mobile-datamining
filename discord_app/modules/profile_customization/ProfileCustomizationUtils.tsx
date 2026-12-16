@@ -72,11 +72,11 @@ export function useGuildMemberAndUserPendingNameplate(user, guildId) {
   obj3.pendingErrors = pendingErrors;
   return obj3;
 }
-export function useGuildMemberOrUserPendingDisplayNameStyles(stateFromStores, guildId) {
-  _require = stateFromStores;
+export function useGuildMemberOrUserPendingDisplayNameStyles(user, guildId) {
+  _require = user;
   dependencyMap = guildId;
   items = [GuildMemberStore];
-  stateFromStores = require("initialize").useStateFromStores(items, () => {
+  const stateFromStores = require("initialize").useStateFromStores(items, () => {
     let member = null;
     if (undefined !== closure_1) {
       member = null;
@@ -95,8 +95,8 @@ export function useGuildMemberOrUserPendingDisplayNameStyles(stateFromStores, gu
   }));
   let displayNameStyles;
   ({ pendingDisplayNameStyles, tryItOutDisplayNameStyles, pendingErrors } = stateFromStoresObject);
-  if (stateFromStores != null) {
-    displayNameStyles = stateFromStores.displayNameStyles;
+  if (user != null) {
+    displayNameStyles = user.displayNameStyles;
   }
   const obj3 = {
     userDisplayNameStyles: displayNameStyles,

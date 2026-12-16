@@ -2,13 +2,12 @@
 import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02126_asyncRequireImpl.js";
 import UserUtilsDefault from "../../../utils/UserUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ToastUtils from "../../toast/native/ToastUtils.tsx";
 import ClipboardUtils from "../../../utils/ClipboardUtils.native.tsx";
 import Sheet_showSimpleActionSheet from "../../../design/components/Sheet/native/showSimpleActionSheet.native.tsx";
-import SafetyToastsActionCreatorsDefault from "../../safety_common/SafetyToastsActionCreators.native.tsx";
 import RelationshipActionCreatorsDefault from "../../../actions/RelationshipActionCreators.tsx";
 import ReportModals from "../../in_app_reports/ReportModals.tsx";
 import UserProfileAlertUtils from "UserProfileAlertUtils.tsx";
@@ -50,7 +49,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.label = string(t.ytCpKs);
       obj.action = function action() {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp = asyncRequireImpl(11838, dependencyMap.paths);
+        const tmp = asyncRequireImpl(11844, dependencyMap.paths);
         obj.openLazy(
           tmp,
           metroImportDefault,
@@ -82,16 +81,20 @@ export function getBlockMenuItem(arg0, isBlocked) {
     showUserProfile: closure_5,
   } = arg0);
   if (isBlocked.isBlocked) {
-    let obj2 = { label: null, action: null };
+    const obj2 = { label: null, action: null };
     const intl2 = util.intl;
     obj2.label = intl2.string(util.t.XyHpKH);
     obj2.action = function action() {
       closure_1_4({ action: "UNBLOCK", analyticsLocations });
-      RelationshipActionCreatorsDefault.unblockUser(user.id, { location: _location }, channelId);
+      RelationshipActionCreatorsDefault.unblockUser(user.id, { location: _location }, channelId, {
+        onSuccess() {
+          return channelId(_location[8]).showUnblockSuccessToast(id.id, closure_1_1);
+        },
+        onError() {
+          return channelId(_location[8]).showFailedToast();
+        },
+      });
       onSuccess();
-      const obj = { action: "UNBLOCK", analyticsLocations };
-      const obj3 = { location: _location };
-      const result = SafetyToastsActionCreatorsDefault.showUnblockSuccessToast(user.id, channelId);
     };
     let obj = obj2;
   } else {
@@ -100,7 +103,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
     obj.label = intl.string(util.t.l4Emac);
     obj.action = function action() {
       const obj = ActionSheetActionCreatorsDefault;
-      const tmp = asyncRequireImpl(11835, dependencyMap.paths);
+      const tmp = asyncRequireImpl(11841, dependencyMap.paths);
       obj.openLazy(
         tmp,
         timestampProducer,
@@ -127,15 +130,15 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
   ({ channelId: importDefault, analyticsLocations: dependencyMap, trackUserProfileAction: closure_3 } = user);
   ({ guildId: closure_4, reportEntrypoint: closure_5 } = isInIarUserReportingExperiment);
   if (isInIarUserReportingExperiment.isInIarUserReportingExperiment) {
-    const intl2 = tmp(1113).intl;
-    tmp(1113).t;
+    const intl2 = tmp(1114).intl;
+    tmp(1114).t;
     const t = { label: null, variant: "destructive", action: null };
     t.label = intl2.string(user.bot ? t.jhJzez : t.A1MM3D);
     t.action = function action() {
       constants({ action: "REPORT", analyticsLocations });
       if (user.bot) {
         const obj4 = ActionSheetActionCreatorsDefault;
-        const tmp18 = asyncRequireImpl(15872, dependencyMap.paths);
+        const tmp18 = asyncRequireImpl(15886, dependencyMap.paths);
         const obj5 = { user, entrypoint, contextualGuildId, contextualChannelId };
         obj4.openLazy(tmp18, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj5, "replaceAll");
       } else {
@@ -149,8 +152,8 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
     let tmp3 = null;
     if (tmpResult.isAndroid()) {
       let obj = { label: null, variant: "destructive", action: null };
-      const intl = tmp(1113).intl;
-      obj.label = intl.string(tmp(1113).t.TbHyMG);
+      const intl = tmp(1114).intl;
+      obj.label = intl.string(tmp(1114).t.TbHyMG);
       obj.action = function action() {
         closure_1_3({ action: "REPORT", analyticsLocations });
         UserProfileAlertUtils.alertUserReported();

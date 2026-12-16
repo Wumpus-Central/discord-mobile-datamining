@@ -64,7 +64,3 @@ export function useBoostToUnlockCoachmarkDCF(arg0, id, GUILD_HEADER_TOOLTIPS) {
     GUILD_HEADER_TOOLTIPS,
   );
 }
-export function useExpiringPowerupCoachmarkDCF() {
-  items = [null, () => {}];
-  return items;
-}

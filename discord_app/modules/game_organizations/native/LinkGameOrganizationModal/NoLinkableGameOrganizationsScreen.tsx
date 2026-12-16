@@ -1,6 +1,6 @@
 // discord_app/modules/game_organizations/native/LinkGameOrganizationModal/NoLinkableGameOrganizationsScreen.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef2687 from "../../GameOrganizations.messages.js";
+import _modDef2695 from "../../GameOrganizations.messages.js";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import ModalScreen from "../../../../design/components/Modal/native/ModalScreen.native.tsx";
 import ModalContent from "../../../../design/components/Modal/native/ModalContent.native.tsx";
@@ -10,7 +10,7 @@ import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeade
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const onPress = fn(20927).closeLinkGameOrganizationModal;
+const onPress = fn(20947).closeLinkGameOrganizationModal;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const size = fn(2);
@@ -25,9 +25,9 @@ export default function NoLinkableGameOrganizationsScreen(game) {
   const obj2 = { children: null };
   const obj3 = { title: null, subtitle: null };
   const intl = util.intl;
-  obj3.title = intl.formatToPlainString(_modDef2687.Jua0d6, { displayNoun });
+  obj3.title = intl.formatToPlainString(_modDef2695.Jua0d6, { displayNoun });
   const intl2 = util.intl;
-  obj3.subtitle = intl2.formatToPlainString(_modDef2687["uJQ/fg"], { displayNoun, gameName: game.name });
+  obj3.subtitle = intl2.formatToPlainString(_modDef2695["uJQ/fg"], { displayNoun, gameName: game.name });
   obj2.children = React4(LinkGameOrganizationStepHeaderDefault, obj3);
   items = [React4(ModalContent.ModalContent, obj2)];
   const obj5 = { children: null };

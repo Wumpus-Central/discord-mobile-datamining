@@ -1,17 +1,17 @@
 // discord_app/modules/waterwheels/interest/native/InterestGameTray.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
-import _mod1659 from "../../../../../_runtime/metro/01659__.js";
-import _mod1712 from "../../../../../_runtime/metro/01712__.js";
-import _modDef2689 from "../../Waterwheels.messages.js";
+import _mod1660 from "../../../../../_runtime/metro/01660__.js";
+import _mod1713 from "../../../../../_runtime/metro/01713__.js";
+import _modDef2697 from "../../Waterwheels.messages.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07088_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07094_LegacyBaseButton.js";
 import GameCoverDefault from "../../native/GameCover.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 require = fn;
 function playfulPileFrame(arg0, count, c8) {
@@ -128,25 +128,25 @@ function TrayCover(game) {
   }
   const first = _slicedToArray(noop.useState(firstRun), 1)[0];
   height = first;
-  sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(diff);
-  let obj2 = require("../../../../../_runtime/metro/01659__.js");
-  sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(sum);
-  let obj3 = require("../../../../../_runtime/metro/01659__.js");
-  sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(rotation);
-  let obj4 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(diff);
+  let obj2 = require("../../../../../_runtime/metro/01660__.js");
+  sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(sum);
+  let obj3 = require("../../../../../_runtime/metro/01660__.js");
+  sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(rotation);
+  let obj4 = require("../../../../../_runtime/metro/01660__.js");
   if (reduceMotion) {
     let num2 = 0;
   } else {
     num2 = 30;
   }
-  sharedValue3 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(num2);
-  let obj5 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue3 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(num2);
+  let obj5 = require("../../../../../_runtime/metro/01660__.js");
   if (reduceMotion) {
     let num3 = 1;
   } else {
     num3 = 0;
   }
-  sharedValue4 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(num3);
+  sharedValue4 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(num3);
   closure_13 = tmp13;
   num4 = 45;
   if (count <= 1) {
@@ -235,7 +235,7 @@ function TrayCover(game) {
       const result8 = sharedValue4.set(1);
     }
   }, items);
-  const tmp6Result = require("../../../../../_runtime/metro/01659__.js");
+  const tmp6Result = require("../../../../../_runtime/metro/01660__.js");
   const items1 = [closure_24, sharedValue2, , , , , , ,];
   let tmp15 = c17;
   items1[2] = c17;
@@ -281,7 +281,7 @@ function TrayCover(game) {
   InterestGameTrayTsx1.__closure = items2;
   InterestGameTrayTsx1.__workletHash = 992438485925;
   InterestGameTrayTsx1.__initData = tmp17;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(InterestGameTrayTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(InterestGameTrayTsx1);
   let obj6 = {
     style: null,
     pointerEvents: null,
@@ -300,17 +300,17 @@ function TrayCover(game) {
   let obj7 = { style: tmp.art, children: null };
   let obj8 = { game, width: tmp15, imageWidth: null, compact: true };
   const tmp29 = c5;
-  const tmp6Result2 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp6Result2 = require("../../../../../_runtime/metro/01660__.js");
   if (coverImageWidth > 0) {
     tmp15 = coverImageWidth;
   }
   obj8.imageWidth = tmp15;
   obj7.children = ref(GameCoverDefault, obj8);
   obj6.children = ref(tmp29, obj7);
-  return ref(_modDef1659.View, obj6);
+  return ref(_modDef1660.View, obj6);
 }
 const View = fn(17).View;
-const InterestGamePickerConstants = fn(18700);
+const InterestGamePickerConstants = fn(18715);
 ({
   MAX_SELECTIONS: closure_6,
   INTEREST_GAME_TRAY_CARD_HEIGHT: metroImportDefault,
@@ -332,7 +332,7 @@ let obj = { 1: null, 3: [24], 5: null, 10: [8, 33, 64] };
 obj[5] = [8, 35, 56, 76, 101];
 obj[10] = [8, 30, 49, 65, 79, 92, 106, 123, 142, 164];
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj3 = {
   tray: { flex: 1, minWidth: 66 + 2 * PX_8 },
   viewportContainer: { flex: 1 },
@@ -437,7 +437,7 @@ export default function InterestGameTray(games) {
   }
   c8 = sum;
   let num = 111;
-  const sum1 = c8 + Math.max(tmp5(1634)().bottom, tmp5(575).space.PX_16);
+  const sum1 = c8 + Math.max(tmp5(1635)().bottom, tmp5(575).space.PX_16);
   if (flag) {
     num = 113;
   }
@@ -496,17 +496,17 @@ export default function InterestGameTray(games) {
     tmp12 = selectionCount >= 7;
   }
   closure_12 = tmp12;
-  sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj2 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj2 = require("../../../../../_runtime/metro/01660__.js");
   const tmp2 = _slicedToArray;
-  sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  let obj3 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue1 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
+  let obj3 = require("../../../../../_runtime/metro/01660__.js");
   if (firstRun) {
     let num3 = tmp9;
   } else {
     num3 = 0;
   }
-  sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(num3);
+  sharedValue2 = require("../../../../../_runtime/metro/01660__.js").useSharedValue(num3);
   closure_16 = tmp17;
   let str = "none";
   if (games.length > 0) {
@@ -516,17 +516,17 @@ export default function InterestGameTray(games) {
     }
     str = str2;
   }
-  const intl = tmp13(1113).intl;
-  const stringResult = intl.string(_modDef2689.OiGO6k);
-  const intl2 = tmp13(1113).intl;
+  const intl = tmp13(1114).intl;
+  const stringResult = intl.string(_modDef2697.OiGO6k);
+  const intl2 = tmp13(1114).intl;
   let obj5 = { games: null };
-  const listFormat = new Intl.ListFormat(tmp13(1113).intl.currentLocale, { type: "conjunction" });
+  const listFormat = new Intl.ListFormat(tmp13(1114).intl.currentLocale, { type: "conjunction" });
   const items2 = [...games];
   const reversed = items2.reverse();
   obj5.games = listFormat.format(reversed.map((name) => name.name));
-  const obj4 = require("../../../../../_runtime/metro/01659__.js");
-  const intl3 = tmp13(1113).intl;
-  const formatToPlainStringResult = intl2.formatToPlainString(_modDef2689["V/fzLc"], obj5);
+  const obj4 = require("../../../../../_runtime/metro/01660__.js");
+  const intl3 = tmp13(1114).intl;
+  const formatToPlainStringResult = intl2.formatToPlainString(_modDef2697["V/fzLc"], obj5);
   const obj6 = { count: selectionCount, max };
   const items3 = [games.length > 0, onOpenSheet];
   const items4 = [firstRun, games.length > 0, reduceMotion, sharedValue2];
@@ -534,7 +534,7 @@ export default function InterestGameTray(games) {
     const Gesture = LegacyBaseButton.Gesture;
     const TapResult = Gesture.Tap();
     const enabledResult = Gesture.Tap().enabled(closure_16);
-    items = [closure_26, _mod1712.scheduleOnRN, onOpenSheet];
+    items = [closure_26, _mod1713.scheduleOnRN, onOpenSheet];
     c0 = undefined;
     c1 = undefined;
     [tmp, tmp2, tmp3] = items;
@@ -571,7 +571,7 @@ export default function InterestGameTray(games) {
     }
     const result = sharedValue2.set(withTimingResult);
   }, items4);
-  const formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2689.v9v0uY, { count: selectionCount, max });
+  const formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2697.v9v0uY, { count: selectionCount, max });
   const items5 = [closure_27, sharedValue2];
   _require = undefined;
   [tmp24, tmp25] = items5;
@@ -585,8 +585,8 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx3.__closure = items6;
   InterestGameTrayTsx3.__workletHash = 11524508386358;
   InterestGameTrayTsx3.__initData = tmp24;
-  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(InterestGameTrayTsx3);
-  const tmp13Result = require("../../../../../_runtime/metro/01659__.js");
+  const animatedStyle = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(InterestGameTrayTsx3);
+  const tmp13Result = require("../../../../../_runtime/metro/01660__.js");
   const items7 = [closure_28, games.length > 0, sharedValue2, c8];
   _require = undefined;
   importDefault = undefined;
@@ -611,10 +611,10 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx4.__workletHash = 17026634623886;
   InterestGameTrayTsx4.__initData = tmp27;
   const items9 = [sharedValue1, sharedValue, reduceMotion, tmp12];
-  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(InterestGameTrayTsx4);
+  const animatedStyle1 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(InterestGameTrayTsx4);
   const effect1 = obj.useEffect(() => {
-    _mod1659.cancelAnimation(sharedValue);
-    _mod1659.cancelAnimation(sharedValue1);
+    _mod1660.cancelAnimation(sharedValue);
+    _mod1660.cancelAnimation(sharedValue1);
     if (c2) {
       const _Number = Number;
       let result = sharedValue.set(Number(closure_12));
@@ -623,10 +623,10 @@ export default function InterestGameTray(games) {
     } else if (closure_12) {
       const result2 = set(0);
       const result3 = sharedValue1.set(0);
-      const tmpResult = _mod1659;
+      const tmpResult = _mod1660;
       const result4 = sharedValue.set(tmpResult.withDelay(application_id, timing_timing.withTiming(1, closure_2_11)));
       const tmpResult5 = timing_timing;
-      const tmpResult6 = _mod1659;
+      const tmpResult6 = _mod1660;
       const result5 = sharedValue1.set(tmpResult6.withDelay(application_id, timing_timing.withTiming(1, closure_2_11)));
       const tmpResult7 = timing_timing;
     } else {
@@ -652,7 +652,7 @@ export default function InterestGameTray(games) {
       const result6 = set(tmpResult8.withTiming(0, obj5, "respect-motion-settings", InterestGameTrayTsx5));
     }
   }, items9);
-  const tmp13Result3 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp13Result3 = require("../../../../../_runtime/metro/01660__.js");
   const items10 = [closure_30, sharedValue, sharedValue1, nativeDefault, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -677,8 +677,8 @@ export default function InterestGameTray(games) {
   InterestGameTrayTsx6.__closure = items11;
   InterestGameTrayTsx6.__workletHash = 12627776754807;
   InterestGameTrayTsx6.__initData = tmp33;
-  const animatedStyle2 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(InterestGameTrayTsx6);
-  const tmp13Result4 = require("../../../../../_runtime/metro/01659__.js");
+  const animatedStyle2 = require("../../../../../_runtime/metro/01660__.js").useAnimatedStyle(InterestGameTrayTsx6);
+  const tmp13Result4 = require("../../../../../_runtime/metro/01660__.js");
   [tmp40, tmp41] = tmp2(flag.useState({ games, selectionEmpty, displayed: games }), 2);
   c17 = tmp41;
   if (tmp40.games !== games) {
@@ -812,7 +812,7 @@ export default function InterestGameTray(games) {
   }
   obj11.children = mapped;
   obj10.children = sharedValue2(onOpenSheet, obj11);
-  const items17 = [sharedValue2(_modDef1659.View, obj10)];
+  const items17 = [sharedValue2(_modDef1660.View, obj10)];
   const obj12 = {
     pointerEvents: "none",
     style: null,
@@ -828,13 +828,13 @@ export default function InterestGameTray(games) {
   }
   obj12.importantForAccessibility = str4;
   const obj13 = { variant: "body-xs/medium", color: "text-default", accessibilityLabel: null, children: null };
-  const intl4 = tmp13(1113).intl;
-  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef2689.v9v0uY, { count: selectionCount, max });
-  const intl5 = tmp13(1113).intl;
-  obj13.children = intl5.format(_modDef2689["8g6QdR"], { count: selectionCount, max });
+  const intl4 = tmp13(1114).intl;
+  obj13.accessibilityLabel = intl4.formatToPlainString(_modDef2697.v9v0uY, { count: selectionCount, max });
+  const intl5 = tmp13(1114).intl;
+  obj13.children = intl5.format(_modDef2697["8g6QdR"], { count: selectionCount, max });
   obj12.children = sharedValue2(require("Text/Text").Text, obj13);
-  items17[1] = sharedValue2(_modDef1659.View, obj12);
+  items17[1] = sharedValue2(_modDef1660.View, obj12);
   obj9.children = items17;
-  obj8.children = closure_16(_modDef1659.View, obj9);
+  obj8.children = closure_16(_modDef1660.View, obj9);
   return sharedValue2(require("LegacyBaseButton").GestureDetector, obj8);
 }

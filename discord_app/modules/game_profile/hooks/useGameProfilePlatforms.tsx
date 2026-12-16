@@ -5,12 +5,12 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 let items = [
-  fn(8885).PlatformType.DESKTOP,
+  fn(8891).PlatformType.DESKTOP,
   "mobile",
-  fn(8885).PlatformType.XBOX,
-  fn(8885).PlatformType.PLAYSTATION,
-  fn(8885).PlatformType.NINTENDO,
-  fn(8885).PlatformType.ROBLOX,
+  fn(8891).PlatformType.XBOX,
+  fn(8891).PlatformType.PLAYSTATION,
+  fn(8891).PlatformType.NINTENDO,
+  fn(8891).PlatformType.ROBLOX,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfilePlatforms.tsx");

@@ -7,11 +7,11 @@ import HelpdeskUtilsDefault from "../../../../../../utils/HelpdeskUtils.tsx";
 import createStyles from "../../../../../../design/components/Styles/native/createStyles.tsx";
 import UserUtilsDefault from "../../../../../../utils/UserUtils.tsx";
 import renderer_EmbedUtils from "../../EmbedUtils.tsx";
-import _modDef8687 from "../../../../../../../_runtime/metro/08687__.js";
+import _modDef8693 from "../../../../../../../_runtime/metro/08693__.js";
 import ProductIds from "../../../../../premium/native/ProductIds.android.tsx";
 import ReferralProgramUtils from "../../../../../premium/referral_program/ReferralProgramUtils.tsx";
-import _modDef8703 from "../../../../../../../_runtime/metro/08703__.js";
-import _modDef8704 from "../../../../../../../_runtime/metro/08704__.js";
+import _modDef8709 from "../../../../../../../_runtime/metro/08709__.js";
+import _modDef8710 from "../../../../../../../_runtime/metro/08710__.js";
 import ChannelStore from "../../../../../../stores/ChannelStore.tsx";
 import UserStore from "../../../../../../stores/UserStore.tsx";
 import SubscriptionStore from "../../../../../../stores/billing/SubscriptionStore.tsx";
@@ -22,7 +22,7 @@ const PremiumUtilsDefault = PremiumUtils;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-let closure_9 = fn(1391).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_9 = fn(1392).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/ReferralTrialEmbed.tsx");
 
@@ -47,7 +47,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
           backgroundColor,
           borderColor: backgroundColor,
           thumbnailCornerRadius: 3,
-          headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8703),
+          headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8709),
           headerText: null,
           headerColor: null,
           thumbnailUrl: null,
@@ -57,7 +57,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
         obj.headerText = intl.string(util.t.gtNqJQ).toLocaleLowerCase();
         obj.headerColor = headerTextColor;
         const stringResult = intl.string(util.t.gtNqJQ);
-        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8704);
+        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8710);
         let userId;
         if (relevantUserTrialOffer != null) {
           userId = relevantUserTrialOffer.userId;
@@ -175,7 +175,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
                     const intl8 = util.intl;
                     obj11.acceptLabelText = intl8.string(util.t.bXTClc);
                     obj11.acceptLabelColor = acceptLabelColor;
-                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8687);
+                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8693);
                     tmp32 = obj11;
                     const tmp43Result9 = renderer_EmbedUtils;
                   }

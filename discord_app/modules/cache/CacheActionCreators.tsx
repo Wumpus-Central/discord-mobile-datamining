@@ -37,16 +37,16 @@ let closure_5 = async function _writeCaches() {
     c4 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "IconComponent";
   closure_1 = tmp2;
   let flag = closure_0;
   if (closure_0 === undefined) {
     flag = false;
   }
   closure_129_0 = flag;
-  return "formatToPlainString";
+  return "format";
 };
-const ChannelLoader = fn(5155).ChannelLoader;
+const ChannelLoader = fn(5162).ChannelLoader;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/cache/CacheActionCreators.tsx");
 

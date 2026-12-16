@@ -1,10 +1,8 @@
 // discord_app/modules/quests/managers/QuestFetchManager.tsx
 import DurationsDefault from "../../../utils/Durations.tsx";
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
-import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import QuestsEligibility from "../lib/QuestsEligibility.tsx";
 import QuestActionCreators from "../QuestActionCreators.tsx";
-import DiscordAppStateDefault from "../../app_state/DiscordAppState.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import QuestStore from "../QuestStore.tsx";
 import AutomaticLifecycleManager from "../../../lib/AutomaticLifecycleManager.tsx";
@@ -51,7 +49,7 @@ class QuestFetchManager extends tmp2 {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -69,7 +67,7 @@ class QuestFetchManager extends tmp2 {
                   lastFetchAttemptedAt._fetch("post_connect_recurring");
                 }
                 c0 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp7) {
               c0 = tmp;
@@ -83,9 +81,9 @@ class QuestFetchManager extends tmp2 {
       if (applyArgumentsResult.hasHandledConnectionOpen) {
         if (obj.getIsEligibleForQuests()) {
           let DEFAULT_QUEST_FETCH_JITTER_CONFIG = applyArgumentsResult(
-            dependencyMap[9],
+            dependencyMap[7],
           ).getQuestFetchReconnectJitterConfig({ location: "QuestFetchManager" });
-          const tmp5Result = applyArgumentsResult(dependencyMap[9]);
+          const tmp5Result = applyArgumentsResult(dependencyMap[7]);
         }
         const questHomeHeroJitterMs = DEFAULT_QUEST_FETCH_JITTER_CONFIG.questHomeHeroJitterMs;
         const _Math = Math;
@@ -100,7 +98,7 @@ class QuestFetchManager extends tmp2 {
           Math.floor(Math.random() * DEFAULT_QUEST_FETCH_JITTER_CONFIG.questFetchJitterMs),
         );
       }
-      DEFAULT_QUEST_FETCH_JITTER_CONFIG = applyArgumentsResult(dependencyMap[9]).DEFAULT_QUEST_FETCH_JITTER_CONFIG;
+      DEFAULT_QUEST_FETCH_JITTER_CONFIG = applyArgumentsResult(dependencyMap[7]).DEFAULT_QUEST_FETCH_JITTER_CONFIG;
       obj = applyArgumentsResult(dependencyMap[4]);
     };
     applyArgumentsResult.handleRunningGamesChange = function handleRunningGamesChange() {};
@@ -168,11 +166,6 @@ QuestFetchManager.prototype["_fetch"] = function _fetch(callerSource) {
     SentryUtilsDefault.addBreadcrumb(obj3);
     const currentQuests = QuestActionCreators.fetchCurrentQuests();
     const tmpResult = QuestActionCreators;
-    if (tmpResult2.isMac()) {
-      state = DiscordAppStateDefault.getState();
-      const tmp6Result = DiscordAppStateDefault;
-    }
-    tmpResult2 = PlatformUtils;
   }
 };
 const questFetchManager = new QuestFetchManager();

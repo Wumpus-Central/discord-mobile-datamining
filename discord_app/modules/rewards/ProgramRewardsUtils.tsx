@@ -12,10 +12,10 @@ function canFetchNitroProgramReward() {
 function canFetchXboxProgramReward() {
   return useHasXboxMonthlyOrbsPerk.hasCrepeMonthlyOrbsPerk(UserStore.getCurrentUser());
 }
-const PremiumTypes = fn(1391).PremiumTypes;
+const PremiumTypes = fn(1392).PremiumTypes;
 const dependencyMap = {
-  [fn(15793).RewardProgram.NITRO]: canFetchNitroProgramReward,
-  [fn(15793).RewardProgram.XBOX]: canFetchXboxProgramReward,
+  [fn(15806).RewardProgram.NITRO]: canFetchNitroProgramReward,
+  [fn(15806).RewardProgram.XBOX]: canFetchXboxProgramReward,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rewards/ProgramRewardsUtils.tsx");

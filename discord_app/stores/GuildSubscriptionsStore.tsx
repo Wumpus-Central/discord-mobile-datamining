@@ -1,7 +1,7 @@
 // discord_app/stores/GuildSubscriptionsStore.tsx
 import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
-import PseudoGuildRegistry from "../modules/pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../modules/pseudo_guilds/PseudoGuildLookup.tsx";
 import GuildSubscriptionsDefault from "../lib/guild/GuildSubscriptions.tsx";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
 import ExperimentStore from "../modules/experiments/ExperimentStore.tsx";
@@ -82,7 +82,7 @@ function handleConnectionOpenOrResumed(type) {
       }
     }
     closure_20.subscribeToGuild(tmp11);
-    obj5 = obj4(5175);
+    obj5 = obj4(5182);
   }
   obj4 = {};
   set = new Set(LurkingStore.lurkingGuildIds());
@@ -130,7 +130,7 @@ function handleChannelSelect(arg0) {
     }
     closure_20.subscribeToGuild(tmp4);
     flag = false;
-    obj = PseudoGuildRegistry;
+    obj = PseudoGuildLookup;
   }
   return flag;
 }
@@ -184,7 +184,7 @@ function handleSpotifyUpdate() {
   }
   return false;
 }
-const EVERYONE_CHANNEL_ID = fn(7865).EVERYONE_CHANNEL_ID;
+const EVERYONE_CHANNEL_ID = fn(7871).EVERYONE_CHANNEL_ID;
 const Constants = fn(1071);
 ({ ChannelSections, ChannelTypes: closure_19 } = Constants);
 let closure_20 = new GuildSubscriptionsDefault((subscriptions) => {
@@ -359,7 +359,7 @@ let subscriptions = {
         }
       }
       closure_20.subscribeToGuild(tmp2);
-      obj3 = PseudoGuildRegistry;
+      obj3 = PseudoGuildLookup;
     }
   },
   GUILD_DELETE: function handleGuildDelete(guild) {
@@ -398,7 +398,7 @@ let subscriptions = {
         const guildId1 = channel.getGuildId();
         let isPseudoGuildViewIdResult = guildId1 !== guildId;
         if (isPseudoGuildViewIdResult) {
-          isPseudoGuildViewIdResult = PseudoGuildRegistry.isPseudoGuildViewId(guildId);
+          isPseudoGuildViewIdResult = PseudoGuildLookup.isPseudoGuildViewId(guildId);
         }
         if (isPseudoGuildViewIdResult) {
           closure_20.subscribeToGuild(guildId1);

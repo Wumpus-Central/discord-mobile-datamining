@@ -1,5 +1,5 @@
 // discord_app/modules/call_transfer/CallTransferDevices.tsx
-import _modDef3597 from "CallTransfer.messages.js";
+import _modDef3605 from "CallTransfer.messages.js";
 import DeviceType from "../../../discord_common/js/packages/discord-native-types/DeviceType.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import SessionsStore from "../../stores/SessionsStore.tsx";
@@ -82,19 +82,19 @@ let closure_8 = async function _getLocalTransferDeviceInfo() {
 const re5 = /^(DESKTOP|LAPTOP)-[A-Z0-9]{7}$/i;
 let closure_6 = { ios: "ios", android: "android", macos: "mac", windows: "windows", linux: "linux" };
 let obj = {
-  iphone: _modDef3597.IOfV3x,
-  ipad: _modDef3597.iDW5G5,
-  android_phone: _modDef3597.zKgXUd,
-  android_tablet: _modDef3597.SdgFJP,
-  mac: _modDef3597.PLgAGy,
-  macbook: _modDef3597.bhO39t,
-  windows_desktop: _modDef3597.lkFZEk,
-  windows_laptop: _modDef3597.BqYryl,
-  linux_desktop: _modDef3597.RwbjOr,
-  linux_laptop: _modDef3597["Vg/Uvb"],
-  laptop: _modDef3597.Wm4OMS,
-  desktop: _modDef3597.oRVh5u,
-  browser: _modDef3597["s4p+ge"],
+  iphone: _modDef3605.IOfV3x,
+  ipad: _modDef3605.iDW5G5,
+  android_phone: _modDef3605.zKgXUd,
+  android_tablet: _modDef3605.SdgFJP,
+  mac: _modDef3605.PLgAGy,
+  macbook: _modDef3605.bhO39t,
+  windows_desktop: _modDef3605.lkFZEk,
+  windows_laptop: _modDef3605.BqYryl,
+  linux_desktop: _modDef3605.RwbjOr,
+  linux_laptop: _modDef3605["Vg/Uvb"],
+  laptop: _modDef3605.Wm4OMS,
+  desktop: _modDef3605.oRVh5u,
+  browser: _modDef3605["s4p+ge"],
 };
 let items = [SessionsStore, CallTransferStore];
 const size = fn(2);

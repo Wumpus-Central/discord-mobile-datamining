@@ -23,7 +23,7 @@ function getOrCreateChannelState(id) {
       optionNameToContextKey: null,
       optionNameToFailedQuery: null,
       lastErrored: false,
-      lastResponseNonce: "Array",
+      lastResponseNonce: "code",
     };
     const _Map = Map;
     map = new Map();
@@ -89,7 +89,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 let map = new Map();
 let map1 = new Map();
 let map2 = new Map();
-const PlatformUtils = fn(1381);
+const PlatformUtils = fn(1382);
 let closure_8 = PlatformUtils.isDesktop();
 const Store = initializeDefault.Store;
 class ApplicationCommandAutocompleteStore extends Store {}

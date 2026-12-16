@@ -1,5 +1,5 @@
 // discord_app/modules/guild_onboarding_home/OnboardingHomeUtils.tsx
-import PseudoGuildRegistry from "../pseudo_guilds/PseudoGuildRegistry.tsx";
+import PseudoGuildLookup from "../pseudo_guilds/PseudoGuildLookup.tsx";
 import GuildOnboardingUtils from "../guild_onboarding/GuildOnboardingUtils.tsx";
 import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes.tsx";
 import useIsNewMemberDefault from "useIsNewMember.tsx";
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 require = fn;
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, ME: closure_8 } = Constants);
-const ChannelFlags = fn(5161).ChannelFlags;
+const ChannelFlags = fn(5168).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_onboarding_home/OnboardingHomeUtils.tsx");
 
@@ -41,7 +41,7 @@ export function useCanSeeOnboardingHome(guild_id) {
             return tmp7;
           } else if (ImpersonateStore.isFullServerPreview(closure_0)) {
             const id = has.id;
-            const isSettingsEmptyResult = enabled(7830).isSettingsEmpty(
+            const isSettingsEmptyResult = enabled(7836).isSettingsEmpty(
               GuildOnboardingHomeSettingsStore.getSettings(id),
             );
             hasItem1 = !isSettingsEmptyResult;
@@ -57,7 +57,7 @@ export function useCanSeeOnboardingHome(guild_id) {
               const tmp23 = has(constants.GUILD_ONBOARDING) && !enabled;
             }
             let tmp10 = hasItem1;
-            const enabledResult = enabled(7830);
+            const enabledResult = enabled(7836);
           } else {
             tmp10 = guildHasOnboardingHomeDefault(has);
             if (tmp10) {
@@ -82,7 +82,7 @@ export function useCanSeeOnboardingHome(guild_id) {
             }
           }
         }
-        obj2 = PseudoGuildRegistry;
+        obj2 = PseudoGuildLookup;
       }
       return false;
     },
@@ -139,7 +139,7 @@ export function canSeeOnboardingHome(id) {
           return hasItem1;
         }
       }
-      obj3 = PseudoGuildRegistry;
+      obj3 = PseudoGuildLookup;
     }
     return false;
   }

@@ -2,8 +2,8 @@
 import Storage2 from "../../../discord_common/js/packages/storage/Storage.tsx";
 import ReactBatchUpdates from "../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants.tsx";
-import _mod5223 from "../../../_runtime/metro/05223__.js";
-import identity from "../../../_runtime/metro/01260__.js";
+import _mod5226 from "../../../_runtime/metro/05226__.js";
+import identity from "../../../_runtime/metro/01261__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
@@ -28,5 +28,5 @@ export function useStageChannelUpsellCardStore() {
     items = [,];
     ({ hasSeenUpsellCard: arr[0], markAsSeen: arr[1] } = arg0);
     return items;
-  }, _mod5223.shallow);
+  }, _mod5226.shallow);
 }

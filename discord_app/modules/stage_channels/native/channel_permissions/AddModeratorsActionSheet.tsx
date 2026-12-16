@@ -7,9 +7,9 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const RowType = fn(8078).RowType;
+const RowType = fn(8084).RowType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5307);
+const createStyles = fn(5310);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -31,20 +31,20 @@ export default function AddModeratorsActionSheet(channel) {
         row = row.row;
         if (row.rowType === constants.ROLE) {
           closure_1 = closure_1 + 1;
-          let moderatorOverwrite = channel(6142).createModeratorOverwrite(
+          let moderatorOverwrite = channel(6148).createModeratorOverwrite(
             row.id,
-            channel(2123).PermissionOverwriteType.ROLE,
+            channel(2124).PermissionOverwriteType.ROLE,
             closure_0,
           );
-          const obj2 = channel(6142);
+          const obj2 = channel(6148);
         } else {
           closure_0 = closure_0 + 1;
-          moderatorOverwrite = channel(6142).createModeratorOverwrite(
+          moderatorOverwrite = channel(6148).createModeratorOverwrite(
             row.id,
-            channel(2123).PermissionOverwriteType.MEMBER,
+            channel(2124).PermissionOverwriteType.MEMBER,
             closure_0,
           );
-          const obj = channel(6142);
+          const obj = channel(6148);
         }
         return moderatorOverwrite;
       });
@@ -84,7 +84,7 @@ export default function AddModeratorsActionSheet(channel) {
     }
     return GuildStore.getGuild(guildId);
   });
-  let str = pendingAdditions(5922)(channel, true);
+  let str = pendingAdditions(5927)(channel, true);
   if (str == null) {
     str = "";
   }
@@ -94,14 +94,14 @@ export default function AddModeratorsActionSheet(channel) {
     let _Object = Object;
     const tmp11 = 0 === Object.keys(pendingAdditions).length;
     let obj2 = { title: null, subtitle: null, trailing: null };
-    const intl3 = tmp4(1113).intl;
-    obj2.title = intl3.string(tmp4(1113).t.n3bcy8);
+    const intl3 = tmp4(1114).intl;
+    obj2.title = intl3.string(tmp4(1114).t.n3bcy8);
     obj2.subtitle = str;
     if (channel.canSkip) {
       if (tmp11) {
         const obj3 = { size: "sm", text: null, onPress: null };
-        const intl2 = tmp4(1113).intl;
-        obj3.text = intl2.string(tmp4(1113).t["5Wxrcd"]);
+        const intl2 = tmp4(1114).intl;
+        obj3.text = intl2.string(tmp4(1114).t["5Wxrcd"]);
         obj3.onPress = function handleSkip() {
           first(closure_2[15]).hideActionSheet();
         };
@@ -109,30 +109,30 @@ export default function AddModeratorsActionSheet(channel) {
       }
       const obj4 = { scrollable: true, header: null, startExpanded: true, children: null };
       obj2.trailing = <tmp13 {...obj7} />;
-      obj4.header = jsx(tmp4(7716).BottomSheetTitleHeader, obj2);
+      obj4.header = jsx(tmp4(7722).BottomSheetTitleHeader, obj2);
       const obj5 = { style: tmp.container, children: null };
       const obj6 = {
         inActionSheet: true,
         channel,
         guild: stateFromStores,
-        permission: tmp4(5162).MODERATE_STAGE_CHANNEL_PERMISSIONS,
+        permission: tmp4(5169).MODERATE_STAGE_CHANNEL_PERMISSIONS,
         pendingAdditions,
         setPendingAdditions: tmp2[1],
       };
-      obj5.children = jsx(tmp7(9319), {
+      obj5.children = jsx(tmp7(9325), {
         inActionSheet: true,
         channel,
         guild: stateFromStores,
-        permission: tmp4(5162).MODERATE_STAGE_CHANNEL_PERMISSIONS,
+        permission: tmp4(5169).MODERATE_STAGE_CHANNEL_PERMISSIONS,
         pendingAdditions,
         setPendingAdditions: tmp2[1],
       });
       obj4.children = <View style={tmp.container}>{null}</View>;
-      return jsx(tmp4(7717).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
+      return jsx(tmp4(7723).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
     }
     obj7 = { size: "sm", disabled: tmp11, text: null, onPress: null };
-    const intl = tmp4(1113).intl;
-    obj7.text = intl.string(tmp4(1113).t.OYkgVk);
+    const intl = tmp4(1114).intl;
+    obj7.text = intl.string(tmp4(1114).t.OYkgVk);
     obj7.onPress = function handleAddModeratorsPressed() {
       const self = this;
       const apply = closure_2.apply;

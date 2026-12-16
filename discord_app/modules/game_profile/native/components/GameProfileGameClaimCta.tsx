@@ -26,7 +26,7 @@ export default function GameProfileGameClaimCta(trackAction) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -40,13 +40,13 @@ export default function GameProfileGameClaimCta(trackAction) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              trackAction(v3(9484).GameProfileTrackActionActions.ClaimGame);
+              trackAction(v3(9490).GameProfileTrackActionActions.ClaimGame);
               v1 = 1;
               v3 = 1;
               const obj4 = {
-                value: v1(9683).redirectDeveloperPortalWithHandoffToken(
+                value: v1(9689).redirectDeveloperPortalWithHandoffToken(
                   constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY,
-                  v3(9687).LoginHandoffSource.GAME_CLAIM,
+                  v3(9693).LoginHandoffSource.GAME_CLAIM,
                 ),
                 done: false,
               };
@@ -61,7 +61,7 @@ export default function GameProfileGameClaimCta(trackAction) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp5) {
           v3 = tmp;
@@ -82,10 +82,10 @@ export default function GameProfileGameClaimCta(trackAction) {
     tmp2 = null;
     if (!flag) {
       let obj = { variant: "secondary", size: "md", text: null, onPress: null };
-      const intl = trackAction(1113).intl;
-      obj.text = intl.string(trackAction(1113).t["mqg+to"]);
+      const intl = trackAction(1114).intl;
+      obj.text = intl.string(trackAction(1114).t["mqg+to"]);
       obj.onPress = callback;
-      tmp2 = jsx(trackAction(5840).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+      tmp2 = jsx(trackAction(5845).Button, { variant: "secondary", size: "md", text: null, onPress: null });
     }
   }
   return tmp2;

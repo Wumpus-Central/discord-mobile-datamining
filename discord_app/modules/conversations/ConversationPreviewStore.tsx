@@ -1,6 +1,6 @@
 // discord_app/modules/conversations/ConversationPreviewStore.tsx
 import DispatcherDefault from "../../Dispatcher.tsx";
-import privDefault from "../../../_runtime/01457_priv.js";
+import privDefault from "../../../_runtime/01458_priv.js";
 import ConversationConsumerStore from "ConversationConsumerStore.tsx";
 import ConversationStore from "ConversationStore.tsx";
 
@@ -23,8 +23,8 @@ function removeMissingConversations() {
   }
   return flag;
 }
-const obj = { max: fn(5871).MAX_PREVIEW_CONVERSATIONS };
-const navigation = new privDefault({ max: fn(5871).MAX_PREVIEW_CONVERSATIONS });
+const obj = { max: fn(5876).MAX_PREVIEW_CONVERSATIONS };
+const navigation = new privDefault({ max: fn(5876).MAX_PREVIEW_CONVERSATIONS });
 class ConversationPreviewStore extends tmp2 {}
 const prototype = ConversationPreviewStore.prototype;
 prototype["initialize"] = function initialize() {

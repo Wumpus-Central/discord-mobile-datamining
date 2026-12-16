@@ -5,7 +5,7 @@ import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import FlagUtils from "../../discord_common/js/shared/utils/FlagUtils.tsx";
 import errors_V6OrEarlierAPIErrorDefault from "../errors/V6OrEarlierAPIError.tsx";
-import _modDef5621 from "../../_runtime/metro/05621__.js";
+import _modDef5626 from "../../_runtime/metro/05626__.js";
 import InviteCodeUtils from "../modules/instant_invite/InviteCodeUtils.tsx";
 import InviteTargetTypes from "../../discord_common/js/shared/shared-constants/InviteTargetTypes.tsx";
 import AgeGateModalActionCreators from "../modules/age_gate/AgeGateModalActionCreators.tsx";
@@ -448,7 +448,7 @@ let closure_46 = async function _transitionToGuildFromEventInvite(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -482,7 +482,7 @@ let closure_46 = async function _transitionToGuildFromEventInvite(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp12) {
       c1 = tmp;
       throw tmp12;
@@ -499,16 +499,16 @@ function trackInviteServerClicked(id3, accept, items1) {
   AnalyticsUtilsDefault.track(constants4.INVITE_SERVER_CLICKED, obj2);
 }
 let closure_4 = ["invite_instance_id"];
-fn(5878).addPostConnectionCallback;
-const inviteCode = fn(5936).isGuildScheduledEventActive;
-const ChannelRecord = fn(5158);
+fn(5883).addPostConnectionCallback;
+const inviteCode = fn(5941).isGuildScheduledEventActive;
+const ChannelRecord = fn(5165);
 ({ isGuildTextChannelType: closure_10, isGuildVocalChannelOrVocalThreadType: closure_11, createChannelRecord: closure_12, ChannelRecordBase: map1, getAccessPermissions: closure_14 } = ChannelRecord);
 const Constants = fn(1071);
 ({ Endpoints: closure_26, InviteStates: closure_27, ChannelTypes: closure_28, Routes: closure_29, ME: closure_30, RPCCommands: closure_31, GuildFeatures: closure_32, AnalyticEvents: items, UserFlags: closure_34, Permissions: closure_35, AbortCodes: closure_36 } = Constants);
 const AgeGateSource = fn(1096).AgeGateSource;
-const StaticChannelRoute = fn(5161).StaticChannelRoute;
-const StreamTypes = fn(5883).StreamTypes;
-const STAGE_INVITE_STATE_KEY = fn(6141).STAGE_INVITE_STATE_KEY;
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
+const StreamTypes = fn(5888).StreamTypes;
+const STAGE_INVITE_STATE_KEY = fn(6147).STAGE_INVITE_STATE_KEY;
 let invite = "invite";
 let c42 = null;
 const prototype = function InviteAcceptQuarantinedError() {
@@ -550,13 +550,13 @@ export default {
                     closure_2 = closure_1_2;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F95047 */ function() { ... });
+                      let nextPromise = resolved.then(/* F95120 */ function() { ... });
                     } else {
                       let obj2 = { type: "INVITE_RESOLVE", code: closure_1_0 };
                       closure_2_1(closure_2_3[40]).dispatch(obj2);
                       let invite = closure_2_21.getInvite(closure_1_0);
                       let tmp4Result = closure_2_1(closure_2_3[40]);
-                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F95048 */ function() { ... });
+                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F95121 */ function() { ... });
                       let promise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2);
                     }
                     return nextPromise;
@@ -650,7 +650,7 @@ export default {
       tmp(572).dispatch(obj2);
       dependencyMap = InviteStore.getInvite(code);
       const tmpResult = tmp(572);
-      return tmp(15225)(code, arg1, arg2).then((result) => {
+      return tmp(15238)(code, arg1, arg2).then((result) => {
         ({ invite, code, cancelled, status, rateLimitedLocally } = result);
         if (cancelled) {
           if (closure_2_21.getInvite(code) === closure_3) {
@@ -720,7 +720,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -747,7 +747,7 @@ export default {
               if (0 === length) {
                 delete tmp6[tmp4];
               }
-              const HTTP = closure_0(1287).HTTP;
+              const HTTP = closure_0(1288).HTTP;
               const request = { url: closure_1_26.INSTANT_INVITES(closure_0), body: obj4, context: null, rejectWithError: true };
               const obj6 = { location: _location };
               request.context = obj6;
@@ -761,7 +761,7 @@ export default {
             closure_128_1 = _location;
             const obj8 = { type: "INSTANT_INVITE_CREATE_FAILURE", channelId: closure_129_0 };
             tmp3(572).dispatch(obj8);
-            const tmp30 = new tmp3(5980)(closure_128_1);
+            const tmp30 = new tmp3(5985)(closure_128_1);
             throw tmp30;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -827,7 +827,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -853,13 +853,13 @@ export default {
                 }
                 dependencyMap = 3;
               } else {
-                const HTTP = _location(1287).HTTP;
+                const HTTP = _location(1288).HTTP;
                 const obj4 = { url: constants.FRIEND_INVITES, context: null, rejectWithError: null };
                 const obj7 = { location: _location };
                 obj4.context = obj7;
-                obj4.rejectWithError = _location(1287).rejectWithMigratedError();
+                obj4.rejectWithError = _location(1288).rejectWithMigratedError();
                 value = HTTP.get(obj4);
-                const obj5 = _location(1287);
+                const obj5 = _location(1288);
                 const obj8 = { type: "FRIEND_INVITES_FETCH_REQUEST", requestedAt: null };
                 const _Date = Date;
                 const date = new Date();
@@ -937,10 +937,10 @@ export default {
   fetchFriendMembers(arg0) {
     closure_0 = arg0;
     return (async () => {
-      await tmp3(5978).get({
+      await tmp3(5983).get({
         url: closure_1_26.INVITE_FRIEND_MEMBERS(code),
         trackedActionData: {
-          event: code(1266).NetworkActionNames.INVITE_FRIEND_MEMBERS_FETCH,
+          event: code(1267).NetworkActionNames.INVITE_FRIEND_MEMBERS_FETCH,
           properties(body) {
             const obj2 = { code, friend_count: null };
             let num;
@@ -986,11 +986,11 @@ export default {
     const code = invite.code;
     const channel = invite.channel;
     const obj2 = { url: closure_26.INVITE(code), oldFormErrors: true, trackedActionData: null, rejectWithError: null };
-    const obj = channel(5978);
-    obj2.trackedActionData = { event: code(1266).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
-    const obj3 = { event: code(1266).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
-    obj2.rejectWithError = code(1287).rejectWithMigratedError();
-    const obj4 = code(1287);
+    const obj = channel(5983);
+    obj2.trackedActionData = { event: code(1267).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
+    const obj3 = { event: code(1267).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
+    obj2.rejectWithError = code(1288).rejectWithMigratedError();
+    const obj4 = code(1288);
     return obj.delete(obj2).then(() => {
       DispatcherDefault.dispatch({ type: "INSTANT_INVITE_REVOKE_SUCCESS", code, channelId: channel.id });
     });
@@ -1020,10 +1020,10 @@ export default {
       target_message_id = invite.target_message_id;
       const tmp8 = id;
     } else {
-      let result1 = tmp(5925).parseExtraDataFromInviteKey(inviteKey);
+      let result1 = tmp(5930).parseExtraDataFromInviteKey(inviteKey);
       guildScheduledEventId = result1.guildScheduledEventId;
       ({ targetChannelId: target_channel_id, targetMessageId: target_message_id } = result1);
-      const tmpResult = tmp(5925);
+      const tmpResult = tmp(5930);
     }
     let obj2 = {};
     let merged = Object.assign(target_channel_id(context, guild_scheduled_event));
@@ -1039,13 +1039,13 @@ export default {
     } else {
       let obj3 = { type: "INVITE_ACCEPT", code: inviteKey };
       DispatcherDefault.dispatch(obj3);
-      const HTTP = tmp(1287).HTTP;
+      const HTTP = tmp(1288).HTTP;
       const request = { url: closure_26.INVITE(result), context: obj2, oldFormErrors: true, body: null, rejectWithError: null };
       let obj4 = { session_id: sessionId, invite_instance_id: context.invite_instance_id, received_installation_id: receivedInstallationIdForInviteCode };
       request.body = obj4;
       const tmp13Result = DispatcherDefault;
-      request.rejectWithError = tmp(1287).rejectWithMigratedError();
-      const tmpResult2 = tmp(1287);
+      request.rejectWithError = tmp(1288).rejectWithMigratedError();
+      const tmpResult2 = tmp(1288);
       _require = target_message_id((code) => {
         c8 = 0;
         c9 = 0;
@@ -1060,7 +1060,7 @@ export default {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -1914,27 +1914,27 @@ export default {
         hasItem = features.includes(constants3.HUB);
       }
       if (hasItem) {
-        obj(15229).onOpenHubInvite(flags);
-        const obj6 = obj(15229);
+        obj(15242).onOpenHubInvite(flags);
+        const obj6 = obj(15242);
       }
     }
     let num = flags.flags;
     if (num == null) {
       num = 0;
     }
-    let hasFlagResult = dMFromUserId(1407).hasFlag(num, dMFromUserId(8068).GuildInviteFlags.IS_GUEST_INVITE);
+    let hasFlagResult = dMFromUserId(1408).hasFlag(num, dMFromUserId(8074).GuildInviteFlags.IS_GUEST_INVITE);
     if (!hasFlagResult) {
-      hasFlagResult = tmp6(1407).hasFlag(num, tmp6(8068).GuildInviteFlags.IS_APPLICATION_BYPASS);
-      const tmp6Result = tmp6(1407);
+      hasFlagResult = tmp6(1408).hasFlag(num, tmp6(8074).GuildInviteFlags.IS_APPLICATION_BYPASS);
+      const tmp6Result = tmp6(1408);
     }
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const result1 = tmp6(15230).openVerificationModalOrTransitionToApplication(guild.id);
-            const tmp6Result4 = tmp6(15230);
+            const result1 = tmp6(15243).openVerificationModalOrTransitionToApplication(guild.id);
+            const tmp6Result4 = tmp6(15243);
           }
-          tmp6Result3 = tmp6(15230);
+          tmp6Result3 = tmp6(15243);
         }
       }
     }
@@ -2286,7 +2286,7 @@ export default {
         return true;
       });
     }
-    const obj2 = dMFromUserId(1407);
+    const obj2 = dMFromUserId(1408);
   },
   openNativeAppModal(inviteKey) {
     const result = InviteCodeUtils.parseExtraDataFromInviteKey(inviteKey);
@@ -2340,21 +2340,21 @@ export default {
       targetChannelId = result.targetChannelId;
     }
     DispatcherDefault.dispatch({ type: "INVITE_APP_OPENING", code });
-    if (null != _modDef5621.ua) {
-      const formatted = _modDef5621.ua.toLowerCase();
+    if (null != _modDef5626.ua) {
+      const formatted = _modDef5626.ua.toLowerCase();
       if (formatted.indexOf("googlebot") > -1) {
         const obj6 = { type: "INVITE_APP_NOT_OPENED", code };
         DispatcherDefault.dispatch(obj6);
         const tmp7Result = DispatcherDefault;
       }
     }
-    const os = _modDef5621.os;
+    const os = _modDef5626.os;
     let family;
     if (os != null) {
       family = os.family;
     }
     if ("Android" !== family) {
-      const os2 = _modDef5621.os;
+      const os2 = _modDef5626.os;
       let family1;
       if (os2 != null) {
         family1 = os2.family;
@@ -2398,9 +2398,9 @@ export default {
       const obj4 = require("DynamicLinkTemplates");
     }
     let obj3 = { type: "INVITE_APP_OPENING", code };
-    const attemptId = tmp18(15232).generateAttemptId();
+    const attemptId = tmp18(15245).generateAttemptId();
     inviteType = undefined;
-    const tmp18Result = tmp18(15232);
+    const tmp18Result = tmp18(15245);
     if (inviteType != null) {
       inviteType = inviteType.inviteType;
     }
@@ -2430,12 +2430,12 @@ export default {
     const tmp7Result5 = generateDynamicLinkDefault;
     const obj8 = { fingerprint: null, attempt_id: null, source: null, invite_code: null };
     const tmp7Result6 = AnalyticsUtilsDefault;
-    obj8.fingerprint = tmp18(1256).maybeExtractId(fingerprint);
+    obj8.fingerprint = tmp18(1257).maybeExtractId(fingerprint);
     obj8.attempt_id = attemptId;
     obj8.source = invite;
     obj8.invite_code = baseCode;
     tmp7Result6.track(constants4.DEEP_LINK_CLICKED, obj8);
-    const tmp18Result2 = tmp18(1256);
+    const tmp18Result2 = tmp18(1257);
   },
   setReceivedInstallationIdForInviteCode(inviteCode, receivedInstallationId) {
     DispatcherDefault.dispatch({ type: "INSTANT_INVITE_RECEIVED_INSTALLATION_ID_SET", inviteCode, receivedInstallationId });

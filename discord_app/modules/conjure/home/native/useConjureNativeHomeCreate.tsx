@@ -59,7 +59,7 @@ export default function useConjureNativeHomeCreate(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -156,7 +156,7 @@ export default function useConjureNativeHomeCreate(guildId) {
                             const timerId = setTimeout(function finish() { ... }, 10000);
                             closure_1_6.addChangeListener(check);
                             let messages = closure_1_6.getMessages(closure_0);
-                            if (messages.some(/* F148070 */ function() { ... })) {
+                            if (messages.some(/* F148169 */ function() { ... })) {
                               closure_1_6.removeChangeListener(check);
                               let _clearTimeout = clearTimeout;
                               clearTimeout(timerId);
