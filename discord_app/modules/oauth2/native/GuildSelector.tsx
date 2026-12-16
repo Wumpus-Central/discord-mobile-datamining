@@ -46,8 +46,8 @@ export default function GuildSelector(disabled) {
       onGuildChange(dependencyMap[6]).hideActionSheet(GuildSelector);
     };
     obj2.selectedItem = selectedGuildId;
-    obj.openLazy(asyncRequireImpl(9255, dependencyMap.paths), GuildSelector, obj2);
-    const tmp = asyncRequireImpl(9255, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(9257, dependencyMap.paths), GuildSelector, obj2);
+    const tmp = asyncRequireImpl(9257, dependencyMap.paths);
   }, items);
   let found = guilds.find((id) => id.id === selectedGuildId);
   let obj = { style: tmp.selectorGroup, children: null };

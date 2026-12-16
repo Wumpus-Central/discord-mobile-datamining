@@ -165,7 +165,7 @@ export default noop.memo(function MediaModalYoutube(visible) {
     if (playerState === tmp(9027).PlayerState.ERRORED) {
       if ("embed_not_allowed" === tmp5[0]) {
         let obj2 = { videoId: youtubeVideoIdFromURI.videoId };
-        return jsx(tmp6(14886), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp6(14888), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const isAndroidResult = tmp(1382).isAndroid();

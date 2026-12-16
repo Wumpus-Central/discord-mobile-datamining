@@ -9,7 +9,7 @@ import SelfPresenceStore from "../../stores/SelfPresenceStore.tsx";
 import SlowmodeStore from "../../stores/SlowmodeStore.tsx";
 
 require = fn;
-const SlowmodeType = fn(10063).SlowmodeType;
+const SlowmodeType = fn(10065).SlowmodeType;
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
 const ChannelFlags = fn(5168).ChannelFlags;
 const size = fn(2);

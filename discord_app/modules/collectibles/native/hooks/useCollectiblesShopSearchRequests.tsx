@@ -27,7 +27,7 @@ export function useCollectiblesShopSearchRequests() {
   const filterStateSubscription = useFilterState2.useFilterStateSubscription(false);
   const effect1 = noop.useEffect(() => {
     let resultsRequestId = null;
-    let usePageState = resultsRequestId(18207).usePageState;
+    let usePageState = resultsRequestId(18210).usePageState;
     return usePageState.subscribe((resultsRequestId) => {
       if (null != resultsRequestId.resultsRequestId) {
         if (resultsRequestId.resultsRequestId !== resultsRequestId.latestRequestId) {

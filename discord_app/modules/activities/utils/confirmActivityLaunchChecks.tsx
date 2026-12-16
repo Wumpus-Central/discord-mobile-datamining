@@ -48,7 +48,7 @@ let closure_8 = async function _getOrFetchApplicationForLaunch(arg0) {
           closure_131_3 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -160,7 +160,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
           } = closure_0);
           c2 = 1;
           c3 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {
@@ -187,7 +187,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
                   if (dependencyMap != null) {
                     dependencyMap();
                   }
-                  shouldClosePopout(12422)(
+                  shouldClosePopout(12424)(
                     tmp,
                     channel,
                     () => {
@@ -272,7 +272,7 @@ let closure_10 = async function _confirmActivityAgeGate(arg0) {
           closure_131_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {
@@ -417,7 +417,7 @@ let closure_11 = async function _confirmExternalAppLaunch(arg0) {
           closure_131_4 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {

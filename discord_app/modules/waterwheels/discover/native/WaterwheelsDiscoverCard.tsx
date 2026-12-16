@@ -34,10 +34,6 @@ class ServerActionButton {
     if (flag === undefined) {
       flag = false;
     }
-    flag2 = global.grow;
-    if (flag2 === undefined) {
-      flag2 = false;
-    }
     onAction = global.onAction;
     closure_2 = undefined;
     closure_3 = undefined;
@@ -84,7 +80,6 @@ class ServerActionButton {
     obj5 = {
       size: str,
       variant: null,
-      grow: null,
       text: null,
       accessibilityLabel: null,
       loading: null,
@@ -96,7 +91,6 @@ class ServerActionButton {
       str2 = "secondary";
     }
     obj5.variant = str2;
-    obj5.grow = flag2;
     obj5.text = stringResult;
     obj5.accessibilityLabel = formatToPlainStringResult;
     obj5.loading = discoverGuildJoining;
@@ -432,14 +426,14 @@ function WaterwheelsDiscoverCardContent(entry) {
         return dependencyMap(entry, arg0);
       },
     };
-    return closure_12(onAction(18712), obj2);
+    return closure_12(onAction(18702), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_12(ServerRowCard, obj3);
   } else if ("post" === type) {
     if ("connection" === card.type) {
       const actions = card.actions;
-      value = actions.find((type) => type.type === entry(9077).WaterwheelsActionType.OPEN_CONNECTION);
+      value = actions.find((type) => type.type === entry(9078).WaterwheelsActionType.OPEN_CONNECTION);
       const obj4 = { style: null, children: null };
       const items2 = [,];
       ({ row: arr4[0], connectionRow: arr4[1] } = tmp);
@@ -453,7 +447,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return onConnectionOpen(entry, provider);
         },
       };
-      obj4.children = closure_12(onAction(18718), obj5);
+      obj4.children = closure_12(onAction(18708), obj5);
       return closure_12(closure_7, obj4);
     } else {
       const obj = { style: tmp.row, children: null };
@@ -465,7 +459,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return callback(arg0, "button");
         },
       };
-      obj.children = closure_12(onAction(18695), obj6);
+      obj.children = closure_12(onAction(18711), obj6);
       return closure_12(closure_7, obj);
     }
   } else if ("carousel" === type) {
@@ -475,7 +469,7 @@ function WaterwheelsDiscoverCardContent(entry) {
 get_ActivityIndicator = fn(17);
 const PixelRatio = get_ActivityIndicator.PixelRatio;
 ({ Platform, Pressable: closure_6, StyleSheet, View: metroImportDefault } = get_ActivityIndicator);
-const MAX_ART_REQUEST_WIDTH = fn(18708).MAX_ART_REQUEST_WIDTH;
+const MAX_ART_REQUEST_WIDTH = fn(18697).MAX_ART_REQUEST_WIDTH;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -600,6 +594,6 @@ export default function WaterwheelsDiscoverCard(entry) {
   obj.resetKeys = items;
   const merged = Object.assign(entry);
   obj.children = closure_12(WaterwheelsDiscoverCardContent, {});
-  return closure_12(require("../../../../../_runtime/metro/12282__.js").ErrorBoundary, obj);
+  return closure_12(require("../../../../../_runtime/metro/12284__.js").ErrorBoundary, obj);
 }
 export { ServerActionButton };

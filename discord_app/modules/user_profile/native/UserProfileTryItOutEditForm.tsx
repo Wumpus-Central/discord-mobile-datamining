@@ -70,15 +70,17 @@ export default function UserProfileTryItOutEditForm(initialTarget) {
   ({ height, onLayout } = floatingUpsellHeight);
   items = [UserProfileSettingsStore];
   const stateFromStoresObject = initialize.useStateFromStoresObject(items, () => {
-    tryItOutChanges = tryItOutChanges.getTryItOutChanges();
+    const tryItOutChanges = UserProfileSettingsStore.getTryItOutChanges();
     return {
       tryItOutAvatar: tryItOutChanges.tryItOutAvatar,
       tryItOutBanner: tryItOutChanges.tryItOutBanner,
       tryItOutThemeColors: tryItOutChanges.tryItOutThemeColors,
       tryItOutDisplayNameStyles: tryItOutChanges.tryItOutDisplayNameStyles,
+      pendingAccentColor: UserProfileSettingsStore.getPendingChanges().pendingAccentColor,
     };
   });
-  ({ tryItOutThemeColors, tryItOutAvatar, tryItOutBanner, tryItOutDisplayNameStyles } = stateFromStoresObject);
+  ({ tryItOutThemeColors, tryItOutAvatar, tryItOutBanner, tryItOutDisplayNameStyles, pendingAccentColor } =
+    stateFromStoresObject);
   let str = currentUser.id;
   if (str == null) {
     str = "";
@@ -141,6 +143,7 @@ export default function UserProfileTryItOutEditForm(initialTarget) {
       user: currentUser,
       displayProfile: tmp10Result,
       pendingAvatarSrc,
+      pendingAccentColor,
       pendingBanner: tryItOutBanner,
       pendingThemeColors: tryItOutThemeColors,
     }),

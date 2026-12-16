@@ -2,11 +2,11 @@
 import Constants from "../../../Constants.tsx";
 import CallConstants from "../../calls/CallConstants.tsx";
 import _modDef8013 from "../../../../_runtime/metro/08013__.js";
-import _modDef14664 from "../../../../_runtime/metro/14664__.js";
+import _modDef14666 from "../../../../_runtime/metro/14666__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const VoicePlatforms = CallConstants.VoicePlatforms;
-const obj = { [XBOX]: _modDef8013, [PLAYSTATION]: _modDef14664, [PLAYSTATION_STAGING]: _modDef14664 };
+const obj = { [XBOX]: _modDef8013, [PLAYSTATION]: _modDef14666, [PLAYSTATION_STAGING]: _modDef14666 };
 ({ XBOX, PLAYSTATION, PLAYSTATION_STAGING } = Constants.PlatformTypes);
 const result = size.fileFinishedImporting("modules/game_console/native/getConsoleIcon.tsx");
 
@@ -19,7 +19,7 @@ export function getConsoleIconForVoicePlatform(voicePlatform) {
   } else {
     tmp2 = null;
     if (voicePlatform === tmp.PLAYSTATION) {
-      tmp2 = _modDef14664;
+      tmp2 = _modDef14666;
     }
   }
   return tmp2;

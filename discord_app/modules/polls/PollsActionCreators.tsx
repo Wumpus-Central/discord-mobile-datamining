@@ -263,7 +263,7 @@ let closure_25 = async function _handlePollSubmitVote(arg0) {
           closure_132_5 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp7) {
@@ -450,7 +450,7 @@ let closure_26 = async function _handleClearPollVote(arg0) {
           let channel;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {
@@ -550,7 +550,7 @@ let closure_27 = async function _handlePollActionTapped(arg0) {
           ({ channelId: closure_129_0, messageId: closure_129_1, type: closure_129_2 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {
@@ -729,7 +729,7 @@ let closure_28 = async function _createPoll(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -754,7 +754,7 @@ let closure_28 = async function _createPoll(arg0) {
               tmp2 = items;
             }
             const obj2 = { attachment_ids: tmp2 };
-            if (closure_1_5 === guildId(12249).PollLayoutTypes.DEFAULT) {
+            if (closure_1_5 === guildId(12251).PollLayoutTypes.DEFAULT) {
               let trimmed;
               if (text.text != null) {
                 trimmed = str2.trim();
@@ -790,7 +790,7 @@ let closure_28 = async function _createPoll(arg0) {
             attachmentsToUpload: uploads,
             scheduledTimestamp: closure_129_7,
             onAttachmentUploadError(file, code, reason) {
-              const obj = guildId(10067);
+              const obj = guildId(10069);
               const result = obj.handleUploadMessageAttachmentsErrors({
                 file,
                 guildId: guildId.getGuildId(),
@@ -891,7 +891,7 @@ let closure_29 = async function _endPollEarly(arg0) {
   return "format";
 };
 const DraftType = fn(8354).DraftType;
-const PollsInteractionStore = fn(11921);
+const PollsInteractionStore = fn(11923);
 ({ getPollState: map1, updatePollState: closure_14 } = PollsInteractionStore);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, JoinGuildSources: closure_16 } = Constants);

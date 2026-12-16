@@ -36,8 +36,8 @@ export default function VideoButton(arg0) {
   let isVideoEnabled;
   let color;
   ({ props, wrapperSpecs } = arg0);
-  const voicePanelButtonStyles = isVideoEnabled(20368).useVoicePanelButtonStyles(wrapperSpecs);
-  const tmp5 = color(18906)(noop.useContext(color(11766)).channelId, "VoicePanelVideoButton");
+  const voicePanelButtonStyles = isVideoEnabled(20373).useVoicePanelButtonStyles(wrapperSpecs);
+  const tmp5 = color(18911)(noop.useContext(color(11768)).channelId, "VoicePanelVideoButton");
   isVideoEnabled = tmp5.isVideoEnabled;
   ({ videoSupported, videoBlocked } = tmp5);
   if (videoSupported) {
@@ -76,10 +76,10 @@ export default function VideoButton(arg0) {
     element.style = isVideoEnabled ? voicePanelButtonStyles.iconBgSelected : voicePanelButtonStyles.iconBg;
     if (videoBlocked) {
       const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-      memo = jsx(tmp3(14848).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
+      memo = jsx(tmp3(14850).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
     }
     element.children = memo;
-    return jsx(tmp(20369), {
+    return jsx(tmp(20374), {
       onPress: tmp6,
       disabled: null,
       props: null,
@@ -88,6 +88,6 @@ export default function VideoButton(arg0) {
       children: null,
     });
   }
-  const obj2 = isVideoEnabled(20368);
+  const obj2 = isVideoEnabled(20373);
   tmp = color;
 }

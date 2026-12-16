@@ -85,7 +85,7 @@ let closure_35 = async function _handlePurchaseUpdated(arg0) {
               closure_130_11 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           break;
           case 1:
@@ -680,7 +680,7 @@ let closure_43 = async function _handleAppStateUpdated(arg0) {
             state2 = state.state;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === tmp8) {
@@ -739,7 +739,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
 const PremiumPlanPurchasedStore = fn(6092);
 ({ setPaymentSuccess: metroImportDefault, showOldPaymentFlowSuccess: closure_8 } = PremiumPlanPurchasedStore);
-const useGPlayAnalyticsStore = fn(10211).useGPlayAnalyticsStore;
+const useGPlayAnalyticsStore = fn(10213).useGPlayAnalyticsStore;
 let Constants = fn(6111);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);

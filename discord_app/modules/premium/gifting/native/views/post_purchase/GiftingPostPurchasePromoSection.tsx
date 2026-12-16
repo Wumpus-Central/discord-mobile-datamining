@@ -116,12 +116,12 @@ export default function GiftingPostPurchasePromoSection(onUnlock) {
   importDefault = undefined;
   ({ claimedRewardSkuIds, currentUserId, isExpanded, onToggle } = onUnlock);
   const tmp = closure_6();
-  const giftingPromotionState = onUnlock(14085).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
+  const giftingPromotionState = onUnlock(14087).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
   ({ rewards, isPromotionActive: c1 } = giftingPromotionState);
   ({ earnedCount, totalCount, timeRemaining } = giftingPromotionState);
   const obj2 = { id: null, isExpanded: null, onToggle: null, title: null, timeRemaining: null, children: null };
-  let obj = onUnlock(14085);
-  obj2.id = onUnlock(14076).GiftingPostPurchaseSectionKey.PROMO;
+  let obj = onUnlock(14087);
+  obj2.id = onUnlock(14078).GiftingPostPurchaseSectionKey.PROMO;
   obj2.isExpanded = isExpanded;
   obj2.onToggle = onToggle;
   const intl = onUnlock(1114).intl;

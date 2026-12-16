@@ -100,8 +100,8 @@ function NativeCheckoutStoreProvider(children) {
         const obj2 = { checkoutSucceeded: tmp2, order: null };
         ({ id: obj3.id, status: obj3.status } = orderRecord);
         obj2.order = { id: null, status: null };
-        checkoutInitParameters(10641).discardDraftOrder(obj2);
-        const obj = checkoutInitParameters(10641);
+        checkoutInitParameters(10643).discardDraftOrder(obj2);
+        const obj = checkoutInitParameters(10643);
         const obj5 = { id: null, status: null };
       }
     },

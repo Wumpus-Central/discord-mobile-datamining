@@ -30,12 +30,12 @@ const VoicePanelVideoGuardErrorAlertDefault = VoicePanelVideoGuardErrorAlert;
 require = fn;
 const View = fn(17).View;
 const NO_PARTICIPANTS = fn(5499).NO_PARTICIPANTS;
-let closure_12 = fn(9186).setIsChannelDetailsSearchActive;
+let closure_12 = fn(9188).setIsChannelDetailsSearchActive;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsSections: closure_14, ChannelTypes: closure_15, ME: closure_16 } = Constants);
 const ParticipantTypes = fn(5513).ParticipantTypes;
 const CHANGELOG_URL = fn(5213).CHANGELOG_URL;
-let closure_19 = fn(9187).SearchEntrypointAnalyticsLocations;
+let closure_19 = fn(9189).SearchEntrypointAnalyticsLocations;
 const Features = fn(5520).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
@@ -111,9 +111,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   );
   const tmp2Result = channelId(504);
   inappropriateConversationSafetyToolsWarningForChannel =
-    channelId(11856).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
+    channelId(11858).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
   closure_6 = tmp7;
-  const tmp2Result8 = channelId(11856);
+  const tmp2Result8 = channelId(11858);
   const items3 = [visibleParticipants, totalParticipantCount];
   let stateFromStores2 = channelId(504).useStateFromStores(items3, () => {
     let type;
@@ -141,7 +141,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   const tmp2Result9 = channelId(504);
   const items4 = [callParticipants];
   const stateFromStores3 = channelId(504).useStateFromStores(items4, () => callParticipants.supports(constants2.VIDEO));
-  const VideoGuardExperiment = tmp2(14824).VideoGuardExperiment;
+  const VideoGuardExperiment = tmp2(14826).VideoGuardExperiment;
   const videoEnabled = VideoGuardExperiment.useConfig({ location: "PrivateChannelButtons" }).videoEnabled;
   closure_7 = tmp10;
   const tmp2Result10 = channelId(504);
@@ -190,20 +190,20 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     tmp15 = callParticipants.length > 0;
   }
   closure_11 = tmp15;
-  const tmp17 = screenIndex(14825)({ context: { type: "channel", channel: stateFromStores } });
+  const tmp17 = screenIndex(14827)({ context: { type: "channel", channel: stateFromStores } });
   application = tmp17.application;
   let obj2 = { context: { type: "channel", channel: stateFromStores } };
   const tmp2Result12 = channelId(504);
-  let tmp18 = null != channelId(11014).useDMAppChannelApplicationId(stateFromStores);
+  let tmp18 = null != channelId(11016).useDMAppChannelApplicationId(stateFromStores);
   if (tmp18) {
     tmp18 = "channel-secondary-view-chat" !== screenIndex;
   }
-  const tmp2Result13 = channelId(11014);
+  const tmp2Result13 = channelId(11016);
   let tmp19 = null;
   if (tmp18) {
     tmp19 = channelId;
   }
-  const channelChatUnread = channelId(9190).useChannelChatUnread(tmp19);
+  const channelChatUnread = channelId(9192).useChannelChatUnread(tmp19);
   const items7 = [stateFromStores];
   ({ hasUnread, mentionCount } = channelChatUnread);
   callback = obj9.useCallback(() => {
@@ -286,7 +286,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       AppAnalyticsUtilsDefault.trackWithMetadata(constants.SETTINGS_PANE_VIEWED, obj2);
       const obj4 = { userId: recipientId, channel: stateFromStores, application };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(14844, dependencyMap.paths),
+        asyncRequireImpl(14846, dependencyMap.paths),
         "AppDMOptionsBottomSheet",
         obj4,
       );
@@ -334,7 +334,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     };
     const intl6 = tmp2(1114).intl;
     obj3.accessibilityLabel = intl6.string(tmp2(1114).t["+KSnWX"]);
-    obj3.children = closure_21(tmp2(14846).WindowLaunchIcon, { size: "sm" });
+    obj3.children = closure_21(tmp2(14848).WindowLaunchIcon, { size: "sm" });
     let tmp28Result = closure_21(tmp2(6936).PressableOpacity, obj3);
   } else if (tmp17.isAppDM) {
     let tmp47Result2 = null;
@@ -355,7 +355,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
         obj5.accessibilityLabel = intl3.string(tmp2(1114).t.kkKapG);
         const items13 = [closure_21(tmp2(6866).ChatIcon, { size: "sm" })];
         if (hasUnread) {
-          let tmp50Result = closure_21(tmp2(14810).ButtonBadge, { badgePosition: "right" });
+          let tmp50Result = closure_21(tmp2(14812).ButtonBadge, { badgePosition: "right" });
         } else {
           tmp50Result = null;
         }
@@ -384,7 +384,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       };
       const intl5 = tmp2(1114).intl;
       obj7.accessibilityLabel = intl5.string(tmp2(1114).t["+1H47t"]);
-      obj7.children = closure_21(tmp2(10827).SettingsIcon, { size: "sm" });
+      obj7.children = closure_21(tmp2(10829).SettingsIcon, { size: "sm" });
       items14[2] = closure_21(tmp2(6936).PressableOpacity, obj7);
       obj4.children = items14;
       tmp47Result2 = closure_22(recipientId, obj4);
@@ -443,7 +443,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       } else {
         if (stateFromStores1) {
           const obj12 = { size: "sm", color: tmp16(575).unsafe_rawColors.RED_400 };
-          let tmp33Result2 = closure_21(tmp2(9194).PhoneHangUpIcon, obj12);
+          let tmp33Result2 = closure_21(tmp2(9196).PhoneHangUpIcon, obj12);
           let tmp36 = closure_21;
         } else {
           let GREEN_360;
@@ -451,7 +451,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             GREEN_360 = tmp16(575).unsafe_rawColors.GREEN_360;
           }
           const obj13 = { size: "sm", color: GREEN_360 };
-          tmp33Result2 = closure_21(tmp2(9192).PhoneCallIcon, obj13);
+          tmp33Result2 = closure_21(tmp2(9194).PhoneCallIcon, obj13);
           tmp36 = closure_21;
         }
         const items16 = [
@@ -523,9 +523,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             const intl2 = tmp2(1114).intl;
             obj16.accessibilityLabel = intl2.string(tmp2(1114).t.oCqlGG);
             if (videoEnabled) {
-              let VideoDenyIcon = tmp2(11040).VideoIcon;
+              let VideoDenyIcon = tmp2(11042).VideoIcon;
             } else {
-              VideoDenyIcon = tmp2(14848).VideoDenyIcon;
+              VideoDenyIcon = tmp2(14850).VideoDenyIcon;
             }
             obj16.children = tmp36(VideoDenyIcon, { size: "sm" });
             tmp36(tmp2(6936).PressableOpacity, obj16);

@@ -221,14 +221,14 @@ function EmojiOptionsButton(channelId) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const tmp3 = messageId(11642)(stateFromStores);
+  const tmp3 = messageId(11644)(stateFromStores);
   const canRemoveReactions = tmp3;
   dependencyMap = tmp4;
   const items2 = [channelId, messageId, reactions[reactionSelectedIndex], tmp3];
   const obj2 = {
     onPress: noop.useCallback(() => {
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(11643, dependencyMap.paths),
+        asyncRequireImpl(11645, dependencyMap.paths),
         "ReactionEmojiOptionsActionSheet",
         { channelId, messageId, reaction, canRemoveReactions },
         "replaceTopSheet",
@@ -281,12 +281,12 @@ function ReactionTabs(setReactionSelectedIndex) {
   };
   ({ tab: obj2.tabStyle, tabActive: obj2.tabStyleActive, tabSelected: obj2.tabStyleSelected } = tmp);
   items = [
-    closure_17(setReactionSelectedIndex(11644), obj3),
+    closure_17(setReactionSelectedIndex(11646), obj3),
     closure_17(setReactionSelectedIndex(8331), { outer: true }),
   ];
   const obj4 = { style: tmp.removeButtonContainer, children: null };
   const obj6 = { style: tmp.emojiTextIdentifier, variant: "body-sm/medium", color: "text-default", children: null };
-  const tmp2 = setReactionSelectedIndex(11644);
+  const tmp2 = setReactionSelectedIndex(11646);
   obj6.children = reactionSelectedIndex(5254).getReactionEmojiName(reactions[reactionSelectedIndex].emoji);
   const items1 = [closure_17(reactionSelectedIndex(5831).Text, obj6)];
   const merged = Object.assign(setReactionSelectedIndex);

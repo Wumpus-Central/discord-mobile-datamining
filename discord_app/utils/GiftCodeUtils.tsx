@@ -68,7 +68,7 @@ let closure_18 = async function _resolveGiftCode(arg0) {
           let body;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -141,50 +141,55 @@ let closure_18 = async function _resolveGiftCode(arg0) {
   }
 };
 function getGiftCodeRedeemError(error, currentUser) {
-  const code = error.code;
-  if (constants2.INVALID_GIFT_SELF_REDEMPTION !== code) {
-    if (constants2.INVALID_GIFT_SUBSCRIPTION_SELF_REDEMPTION !== code) {
-      if (constants2.INVALID_GIFT_REDEMPTION_EXHAUSTED === code) {
-        const intl10 = util.intl;
-        return intl10.string(util.t.Iw2TUW);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_OWNED === code) {
-        const intl9 = util.intl;
-        return intl9.string(util.t.mdLtb5);
-      } else if (constants2.UNKNOWN_GIFT_CODE === code) {
-        const intl8 = util.intl;
-        return intl8.string(util.t.roztIr);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_INCOMPATIBLE === code) {
-        const intl6 = util.intl;
-        const intl7 = util.intl;
-        const string = intl7.string;
-        const t = util.t;
-        if (isPremiumExactlyResult) {
-          let stringResult = string(t.lG6a5x);
+  if (429 === error.status) {
+    const intl12 = util.intl;
+    return intl12.string(util.t.GX91jv);
+  } else {
+    const code = error.code;
+    if (constants2.INVALID_GIFT_SELF_REDEMPTION !== code) {
+      if (constants2.INVALID_GIFT_SUBSCRIPTION_SELF_REDEMPTION !== code) {
+        if (constants2.INVALID_GIFT_REDEMPTION_EXHAUSTED === code) {
+          const intl10 = util.intl;
+          return intl10.string(util.t.Iw2TUW);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_OWNED === code) {
+          const intl9 = util.intl;
+          return intl9.string(util.t.mdLtb5);
+        } else if (constants2.UNKNOWN_GIFT_CODE === code) {
+          const intl8 = util.intl;
+          return intl8.string(util.t.roztIr);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_INCOMPATIBLE === code) {
+          const intl6 = util.intl;
+          const intl7 = util.intl;
+          const string = intl7.string;
+          const t = util.t;
+          if (isPremiumExactlyResult) {
+            let stringResult = string(t.lG6a5x);
+          } else {
+            stringResult = string(t.FSOz78);
+          }
+          const obj2 = { planName: stringResult };
+          return intl6.formatToPlainString(util.t["4YTHKw"], obj2);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_MANAGED === code) {
+          const intl5 = util.intl;
+          return intl5.string(util.t["9i1J30"]);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_INVOICE_OPEN === code) {
+          const intl4 = util.intl;
+          return intl4.string(util.t["U26WX+"]);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_FRAUD_REJECTED === code) {
+          const intl3 = util.intl;
+          return intl3.string(util.t.ypuSd8);
+        } else if (constants2.BILLING_NON_REFUNDABLE_PAYMENT_SOURCE === code) {
+          const intl2 = util.intl;
+          return intl2.string(util.t.mXMmWE);
         } else {
-          stringResult = string(t.FSOz78);
+          const intl = util.intl;
+          return intl.string(util.t["s9+XlB"]);
         }
-        const obj2 = { planName: stringResult };
-        return intl6.formatToPlainString(util.t["4YTHKw"], obj2);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_MANAGED === code) {
-        const intl5 = util.intl;
-        return intl5.string(util.t["9i1J30"]);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_INVOICE_OPEN === code) {
-        const intl4 = util.intl;
-        return intl4.string(util.t["U26WX+"]);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_FRAUD_REJECTED === code) {
-        const intl3 = util.intl;
-        return intl3.string(util.t.ypuSd8);
-      } else if (constants2.BILLING_NON_REFUNDABLE_PAYMENT_SOURCE === code) {
-        const intl2 = util.intl;
-        return intl2.string(util.t.mXMmWE);
-      } else {
-        const intl = util.intl;
-        return intl.string(util.t["s9+XlB"]);
       }
     }
+    const intl11 = util.intl;
+    return intl11.string(util.t.wa9h7F);
   }
-  const intl11 = util.intl;
-  return intl11.string(util.t.wa9h7F);
 }
 const Constants = fn(1071);
 ({

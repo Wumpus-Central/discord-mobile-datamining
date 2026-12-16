@@ -38,11 +38,11 @@ const localPushNotificationStore = new LocalPushNotificationStore(DispatcherDefa
               set.add(userInfo);
             }
           }
-          const result = closure_1_1(13502).cancelLocalNotifications(userInfo);
-          const obj = closure_1_1(13502);
-          const result1 = closure_1_1(13502).cancelLocalNotifications(userInfo);
+          const result = closure_1_1(13504).cancelLocalNotifications(userInfo);
+          const obj = closure_1_1(13504);
+          const result1 = closure_1_1(13504).cancelLocalNotifications(userInfo);
           set.delete(userInfo);
-          const obj2 = closure_1_1(13502);
+          const obj2 = closure_1_1(13504);
         }
       });
     });

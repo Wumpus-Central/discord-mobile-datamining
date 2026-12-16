@@ -8,8 +8,8 @@ import DiceRollStore from "DiceRollStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-const INITIAL_STATE = fn(13114).INITIAL_STATE;
-const DiceRollConstants = fn(10057);
+const INITIAL_STATE = fn(13116).INITIAL_STATE;
+const DiceRollConstants = fn(10059);
 ({
   AFTER_ROLL_DELAY_MS: metroImportDefault,
   ALLOWED_DICE_SIDES_SET: closure_8,

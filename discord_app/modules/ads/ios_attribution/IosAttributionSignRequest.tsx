@@ -41,7 +41,7 @@ let closure_5 = async function _fetchIosAttributionSignedPayloads(arg0) {
           } = closure_0);
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

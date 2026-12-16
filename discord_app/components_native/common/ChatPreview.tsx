@@ -285,9 +285,9 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "formatToPlainString",
           shouldInitialScroll: "t",
-          animated: "body-sm/medium",
-          scrollPosition: "mobile-text-heading-primary",
-          focusTargetId: 1,
+          animated: 2003,
+          scrollPosition: null,
+          focusTargetId: null,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
@@ -322,11 +322,11 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12121).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(12123).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(12121);
+          const obj = applyArgumentsResult(12123);
           applyArgumentsResult(5871).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
@@ -365,7 +365,7 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "&Atilde;",
+        messageChannel: "&Aacute;",
         selectedChannelId: "absolute",
         tapLinkData: null,
       };

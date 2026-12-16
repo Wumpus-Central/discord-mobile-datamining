@@ -92,11 +92,11 @@ function VCButton(balance) {
   closure_8 = undefined;
   const tmp = closure_18();
   noop = tmp;
-  const virtualCurrencyData = balance(9632).useVirtualCurrencyData(product, flag);
+  const virtualCurrencyData = balance(9634).useVirtualCurrencyData(product, flag);
   ({ price, canAfford } = virtualCurrencyData);
-  let obj = balance(9632);
-  let isPartiallyOwnedBundle = balance(9650).useProductDisableState(product.skuId).isDisabled;
-  let obj2 = balance(9650);
+  let obj = balance(9634);
+  let isPartiallyOwnedBundle = balance(9652).useProductDisableState(product.skuId).isDisabled;
+  let obj2 = balance(9652);
   if (!isPartiallyOwnedBundle) {
     isPartiallyOwnedBundle = !canAfford;
   }
@@ -117,7 +117,7 @@ function VCButton(balance) {
   closure_8 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(14955, dependencyMap.paths),
+      asyncRequireImpl(14957, dependencyMap.paths),
       {
         skuId: product.skuId,
         analyticsLocations,
@@ -133,7 +133,7 @@ function VCButton(balance) {
               },
               orbBalancePriorToPurchase,
             };
-            product(5878).pushLazy(balance(2126)(14962, dependencyMap.paths), obj3, modalKey);
+            product(5878).pushLazy(balance(2126)(14964, dependencyMap.paths), obj3, modalKey);
             const tmp4Result = product(5878);
           } else {
             const ALL = balance(1074).FractionalPremiumSKUsSets.ALL;
@@ -163,11 +163,11 @@ function VCButton(balance) {
                 product(5740).hideActionSheet();
               };
               tmp4Result3.openLazy(
-                balance(2126)(14963, dependencyMap.paths),
+                balance(2126)(14965, dependencyMap.paths),
                 "FractionalNitroCollectedActionSheet",
                 obj4,
               );
-              const tmp10 = balance(2126)(14963, dependencyMap.paths);
+              const tmp10 = balance(2126)(14965, dependencyMap.paths);
             } else {
               const obj5 = {
                 product,
@@ -176,8 +176,8 @@ function VCButton(balance) {
                 orbBalancePriorToPurchase,
                 stageCollectibleChangeForEditProfile,
               };
-              product(10507).open(obj5);
-              const tmp4Result4 = product(10507);
+              product(10509).open(obj5);
+              const tmp4Result4 = product(10509);
             }
           }
           const obj2 = product(5878);
@@ -254,7 +254,7 @@ const CollectiblesShopConstants = fn(1073);
 ({ EXTERNAL_PRODUCT_SKU_IDS: closure_8, ShopCtaEnum: closure_9 } = CollectiblesShopConstants);
 const Constants = fn(1071);
 ({ MarketingURLs: closure_10, UserSettingsSections: closure_11 } = Constants);
-const RootNavigatorScreen = fn(10517).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10519).RootNavigatorScreen;
 const PremiumTypes = fn(1392).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);

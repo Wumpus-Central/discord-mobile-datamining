@@ -60,7 +60,7 @@ function OrbsArcadePaidPlayLabel(count) {
   );
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9810).QuestHomeSection;
+const QuestHomeSection = fn(9812).QuestHomeSection;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let closure_9 = createStyles.createStyles({

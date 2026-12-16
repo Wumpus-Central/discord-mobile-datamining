@@ -121,7 +121,7 @@ function AnimatedTabs(cleanUp) {
     }
     combined = "(" + Tabs_Tabs.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = noop.useContext(tmp(13531).SwipeForMemberListContext);
+  const context = noop.useContext(tmp(13533).SwipeForMemberListContext);
   let disallowGesture;
   if (context != null) {
     disallowGesture = context.disallowGesture;

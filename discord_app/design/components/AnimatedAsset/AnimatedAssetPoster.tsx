@@ -22,7 +22,7 @@ export function getAnimatedAssetPoster(usePlainPoster) {
   } else {
     if (null == measured) {
       if (tmp) {
-        return { url: "format", isProxy: true };
+        return { url: "format", isProxy: 1 };
       }
     }
     let ratio;

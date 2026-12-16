@@ -55,9 +55,9 @@ export default function BuildOverrideModal(overrideUrl) {
   const tmp = closure_8();
   const tmp4 = stateFromStores(6120)();
   if (obj.isThemeDark(tmp4)) {
-    let tmp2Result = tmp2(15434);
+    let tmp2Result = tmp2(15436);
   } else {
-    tmp2Result = tmp2(15435);
+    tmp2Result = tmp2(15437);
   }
   obj = str(5317);
   items = [BuildOverrideStore];
@@ -68,7 +68,7 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[tmp5(undefined, 12473).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[tmp5(undefined, 12475).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }

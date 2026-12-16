@@ -9,8 +9,8 @@ import DiscoverRequestDeadline from "../../../icymi/DiscoverRequestDeadline.tsx"
 import GuildDiscoveryUtils from "../../../../utils/GuildDiscoveryUtils.tsx";
 import GameActionCreators from "../../../games/GameActionCreators.tsx";
 import NotificationUtilsDefault from "../../../../utils/native/NotificationUtils.tsx";
-import WaterwheelsDiscoverJoinAttribution from "../../discover/WaterwheelsDiscoverJoinAttribution.tsx";
 import DiscoverJoiningState from "../../discover/native/DiscoverJoiningState.tsx";
+import WaterwheelsDiscoverJoinAttribution from "../../discover/WaterwheelsDiscoverJoinAttribution.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GameStore from "../../../games/GameStore.tsx";

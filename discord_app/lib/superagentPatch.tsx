@@ -23,7 +23,7 @@ let closure_6 = [
   "https://cdn.discordapp.com/bad-domains/hashes.json",
 ];
 _createForOfIteratorHelperDefault.parse[""] = JSON.parse;
-const idGenerator = new fn(20423).IdGenerator();
+const idGenerator = new fn(20428).IdGenerator();
 const re8 = /\/api(\/v\d+)?\/science/;
 const ApexExperiment = fn(1454);
 let obj2 = {
@@ -72,7 +72,7 @@ HTTPUtils.setRequestPatch({
         const result = promise.set("Authorization", _default.getToken());
       }
       const tmpResult = tmp(1288);
-      const result1 = tmp(20424).updateDynamicSuperProperties();
+      const result1 = tmp(20429).updateDynamicSuperProperties();
       const superPropertiesBase64 = _default4.getSuperPropertiesBase64();
       if (null != superPropertiesBase64) {
         const result2 = promise.set("X-Super-Properties", superPropertiesBase64);
@@ -143,13 +143,13 @@ HTTPUtils.setRequestPatch({
         if (tmp26) {
           const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
         }
-        const trafficContextHeaderValue = tmp(20426).getTrafficContextHeaderValue();
+        const trafficContextHeaderValue = tmp(20431).getTrafficContextHeaderValue();
         let tmp29 = null != trafficContextHeaderValue;
         if (tmp29) {
           tmp29 = "" !== trafficContextHeaderValue;
         }
         if (tmp29) {
-          const result10 = promise.set(tmp(20426).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+          const result10 = promise.set(tmp(20431).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
         }
         if (_default2.isTracingRequests) {
           const currentUser = _default3.getCurrentUser();
@@ -183,10 +183,10 @@ HTTPUtils.setRequestPatch({
             }
           } catch (err) {}
         }
-        const tmpResult4 = tmp(20426);
+        const tmpResult4 = tmp(20431);
       }
       promise.unset("X-Installation-ID");
-      const tmpResult3 = tmp(20424);
+      const tmpResult3 = tmp(20429);
     }
     importAll = (function shouldTrackHttpRequest(url) {
       return !isAnalyticsEndpoint(url);
@@ -291,7 +291,7 @@ HTTPUtils.setRequestPatch({
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        items = [statusCode(2126)(20431, dependencyMap.paths), statusCode(2126)(6065, dependencyMap.paths)];
+        items = [statusCode(2126)(20436, dependencyMap.paths), statusCode(2126)(6065, dependencyMap.paths)];
         const allPromises = Promise.all(items);
         const nextPromise = Promise.all(items).then((result) => {
           const iter = result[Symbol.iterator]();
@@ -395,14 +395,14 @@ HTTPUtils.setRequestPatch({
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = statusCode(2126)(17961, dependencyMap.paths);
-          statusCode(2126)(17961, dependencyMap.paths)
+          const promise4 = statusCode(2126)(17964, dependencyMap.paths);
+          statusCode(2126)(17964, dependencyMap.paths)
             .then((openMFAModal) => {
               openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
             })
             .catch(interceptCancel);
           flag = true;
-          const nextPromise2 = statusCode(2126)(17961, dependencyMap.paths).then((openMFAModal) => {
+          const nextPromise2 = statusCode(2126)(17964, dependencyMap.paths).then((openMFAModal) => {
             openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
           });
         }
@@ -444,11 +444,11 @@ HTTPUtils.setRequestPatch({
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            tmp7(2126)(20443, dependencyMap.paths).then((openRestrictedHoursModal) => {
+            tmp7(2126)(20448, dependencyMap.paths).then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
             flag = false;
-            const promise = tmp7(2126)(20443, dependencyMap.paths);
+            const promise = tmp7(2126)(20448, dependencyMap.paths);
           }
         }
         flag = 400 === statusCode.statusCode;
@@ -465,7 +465,7 @@ HTTPUtils.setRequestPatch({
           flag = false;
         }
       }
-      tmp7Result = tmp7(20442);
+      tmp7Result = tmp7(20447);
     }
     obj = statusCode(8095);
   },

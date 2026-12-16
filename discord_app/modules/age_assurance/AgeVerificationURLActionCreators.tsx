@@ -49,7 +49,7 @@ let closure_8 = async function _requestAgeVerification(arg0) {
           ({ method: closure_129_0, classificationId: closure_129_1, vendor: closure_129_2 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -319,7 +319,7 @@ let closure_18 = async function _initiateSuspendedUserAgeVerification(arg0) {
           let suspendedUserToken;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -453,7 +453,7 @@ let closure_20 = async function _requestIncodeSessionBootstrap() {
           closure_129_0 = obj4;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

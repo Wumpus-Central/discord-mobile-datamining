@@ -3,8 +3,8 @@ import VoicePanelCardLayoutManagerDefault from "card/VoicePanelCardLayoutManager
 import VoicePanelPIPHandoffDefault from "pip/VoicePanelPIPHandoff.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const VoicePanelModes = fn(11767).VoicePanelModes;
-const VoicePanelControlsConstants = fn(11765);
+const VoicePanelModes = fn(11769).VoicePanelModes;
+const VoicePanelControlsConstants = fn(11767);
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
@@ -63,12 +63,12 @@ const obj = {
   sheetExitProgress: null,
   showControls: "https://support.discord.com/hc/en-us/articles/208866998-Invites-101",
   showFloatingCTA: null,
-  streamOutputSinkStack: "\u{1F98E}",
-  windowDimensions: 9,
-  wrapperDimensions: 303,
-  useReducedMotion: "/_discord/join?secret=",
-  wrapperOffset: "url(https://cdn.discordapp.com/assets/stripe/ggsans-vf.woff2)",
-  pipHandoff: "gg sans",
+  streamOutputSinkStack: "\u{1F578}\uFE0F",
+  windowDimensions: 7,
+  wrapperDimensions: 299,
+  useReducedMotion: "Closes the keyboard",
+  wrapperOffset: "Done",
+  pipHandoff: null,
 };
 let ReanimatedHelperTypes = fn(7514);
 obj.connected = ReanimatedHelperTypes.createFakeSharedValue(false);
@@ -151,7 +151,7 @@ obj.layoutManager = new VoicePanelCardLayoutManagerDefault("invalid");
 ReanimatedHelperTypes = fn(7514);
 obj.mode = ReanimatedHelperTypes.createFakeSharedValue(VoicePanelModes.PANEL);
 ReanimatedHelperTypes = fn(7514);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11768).MorphablePanelModes.PANEL);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11770).MorphablePanelModes.PANEL);
 const obj2 = {
   mode: VoicePanelControlsModes.FLOATING_DEFAULT,
   locked: false,

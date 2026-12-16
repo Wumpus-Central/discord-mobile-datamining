@@ -8,7 +8,7 @@ import VoicePanelStore from "../../VoicePanelStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11767).VoicePanelModes;
+const VoicePanelModes = fn(11769).VoicePanelModes;
 const Constants = fn(1071);
 ({ ComponentActions: metroImportDefault, Routes: closure_8 } = Constants);
 let closure_9 = {
@@ -84,7 +84,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
           state = state.getState();
           state.closeChannel(componentActionOpen);
         }
-        obj = componentActionOpen(11793);
+        obj = componentActionOpen(11795);
       }
       if (componentActionClose.get() !== constants.PIP) {
         dependencyMap(tmp7.PIP);
@@ -101,10 +101,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       ComponentDispatch2.unsubscribe(constants.VOICE_PANEL_CLOSE, componentActionClose);
     };
   }, items4);
-  [first, closure_5] = first.useState(() => _undefined2(14682).getHistory().location.pathname);
+  [first, closure_5] = first.useState(() => _undefined2(14684).getHistory().location.pathname);
   const items5 = [arg0, first];
   const effect1 = first.useEffect(() => {
-    closure_0 = _undefined2(14682).addRouteChangeListener((pathname) => {
+    closure_0 = _undefined2(14684).addRouteChangeListener((pathname) => {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj2 = { path: null };
@@ -120,10 +120,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
             tmp2 = matchPathResult.params.channelId === closure_0;
           }
           if (!tmp2) {
-            c1(9991)();
+            c1(9993)();
           }
         }
-        obj3 = c0(14675);
+        obj3 = c0(14677);
       }
     });
     return () => {

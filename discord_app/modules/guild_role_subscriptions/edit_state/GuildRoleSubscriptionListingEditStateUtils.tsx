@@ -90,7 +90,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
           closure_129_16 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {
@@ -181,7 +181,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   items = [];
                   items[HermesBuiltin.arraySpread(customEmojiById.roles, 0)] = dependencyMap;
                   obj2.roles = items;
-                  return guildId(11245).updateEmoji(obj2);
+                  return guildId(11247).updateEmoji(obj2);
                 }
               });
               closure_129_16 = closure_129_14.map((item) => {
@@ -191,11 +191,11 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   const found = roles.filter((item) => item !== dependencyMap);
                   if (found.length > 0) {
                     const obj3 = { guildId, emojiId: customEmojiById.id, roles: found };
-                    let updateEmojiResult = guildId(11245).updateEmoji(obj3);
-                    const obj2 = guildId(11245);
+                    let updateEmojiResult = guildId(11247).updateEmoji(obj3);
+                    const obj2 = guildId(11247);
                   } else {
-                    updateEmojiResult = guildId(11245).deleteEmoji(guildId, customEmojiById.id);
-                    const obj = guildId(11245);
+                    updateEmojiResult = guildId(11247).deleteEmoji(guildId, customEmojiById.id);
+                    const obj = guildId(11247);
                   }
                   return updateEmojiResult;
                 }
@@ -295,7 +295,7 @@ let closure_21 = async function _createListingFromEditState(arg0) {
           let templateTierCreationAnalyticsContext;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp4) {
@@ -414,9 +414,9 @@ let closure_21 = async function _createListingFromEditState(arg0) {
     }
   }
 };
-const GuildRoleSubscriptionEditStore = fn(17497);
+const GuildRoleSubscriptionEditStore = fn(17500);
 ({ AllChannelAccessOptions: closure_9, useEditStateStore: closure_10 } = GuildRoleSubscriptionEditStore);
-let closure_11 = fn(17475).GuildRoleSubscriptionBenefitTypes;
+let closure_11 = fn(17478).GuildRoleSubscriptionBenefitTypes;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_12, DEFAULT_ROLE_COLOR: map1 } = Constants);
 const SubscriptionIntervalTypes = fn(1392).SubscriptionIntervalTypes;
@@ -716,7 +716,7 @@ export function useImage(editStateId, arg1) {
 }
 export function useApplicationId(listingId) {
   _require = listingId;
-  const f115039 = (application_id) => {
+  const f115071 = (application_id) => {
     application_id = undefined;
     if (application_id != null) {
       application_id = application_id.application_id;
@@ -727,7 +727,7 @@ export function useApplicationId(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = f115039(6789)(() => first);
+  const tmp2 = f115071(6789)(() => first);
   dependencyMap = tmp2;
   const items1 = [stateFromStores, tmp2];
   return noop.useMemo(() => closure_3(c2), items1);
@@ -833,7 +833,7 @@ export function useRole(listingId, guildId) {
   }, items);
 }
 export function useRoleColor(editStateId, guildId) {
-  const tmp = roleColor(17498)(guildId, editStateId);
+  const tmp = roleColor(17501)(guildId, editStateId);
   editStateId = tmp;
   items = [tmp];
   let memo = noop.useMemo(() => {
@@ -883,7 +883,7 @@ export function useRoleColor(editStateId, guildId) {
   return items2;
 }
 export function useChannelAccessFormat(editStateId, guildId) {
-  const tmp = channelAccessFormat(17498)(guildId, editStateId);
+  const tmp = channelAccessFormat(17501)(guildId, editStateId);
   items = [tmp];
   let memo = noop.useMemo(() => {
     if (null == closure_0) {
@@ -1044,7 +1044,7 @@ export function useIntangibleBenefits(listingId) {
 }
 export function useTierEmojiIds(listingId, guildId) {
   _require = guildId;
-  const tmp = tierEmojiIds(17498)(guildId, listingId);
+  const tmp = tierEmojiIds(17501)(guildId, listingId);
   items = [EmojiStore];
   const items1 = [guildId];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(
@@ -1374,7 +1374,7 @@ export function useCreateOrUpdateListingFromEditState() {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -1429,8 +1429,8 @@ export function useCreateOrUpdateListingFromEditState() {
                   if (null != channelBenefits) {
                     const benefits = subscriptionListing.role_benefits.benefits;
                     const benefits1 = subscriptionListing.role_benefits.benefits;
-                    const found = benefits.filter(closure_1_0(17500).isChannelBenefit);
-                    const found1 = benefits1.filter(closure_1_0(17500).isIntangibleBenefit);
+                    const found = benefits.filter(closure_1_0(17503).isChannelBenefit);
+                    const found1 = benefits1.filter(closure_1_0(17503).isIntangibleBenefit);
                     if (channelBenefits == null) {
                       channelBenefits = found;
                     }

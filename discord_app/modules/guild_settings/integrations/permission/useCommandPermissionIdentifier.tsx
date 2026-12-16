@@ -27,7 +27,7 @@ export function useCommandPermissionChannel(id, id, getChannelIconComponentWithG
     items,
     () => {
       if (closure_3) {
-        return { icon: "right", name: "unicodeVersion", categoryName: "guild_id" };
+        return { icon: "t", name: "unicodeVersion", categoryName: "LengthDelimited" };
       } else {
         const channel = ChannelStore.getChannel(closure_1);
         let parent_id;

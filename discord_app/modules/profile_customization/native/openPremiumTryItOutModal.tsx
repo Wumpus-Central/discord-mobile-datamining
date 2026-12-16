@@ -21,7 +21,7 @@ export function openPremiumTryItOutModal(avatar) {
   });
   const obj2 = { userId: id, action: constants.ENTER_TRY_OUT_PREMIUM_PREVIEW };
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(16748, dependencyMap.paths),
+    asyncRequireImpl(16751, dependencyMap.paths),
     { initialTarget: avatar },
     undefined,
     { presentation: "fullScreenModal", fullScreenGestureEnabled: true },

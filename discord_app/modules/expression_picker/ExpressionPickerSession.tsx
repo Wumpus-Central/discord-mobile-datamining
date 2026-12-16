@@ -66,6 +66,7 @@ export function beginExpressionPickerSession(EMOJI, arg1) {
     tab: EMOJI,
     tabsVisited: null,
     didSearch: false,
+    searchOriginTab: null,
     numSelections: 0,
     lastSelectionAt: null,
     closeReason: null,
@@ -97,6 +98,21 @@ export function getSearchSessionPayload() {
   }
   return obj;
 }
+export function getSearchResultSelectedPayload() {
+  if (null == obj2) {
+    let obj = {};
+  } else {
+    obj = { search_session_id: obj2.id };
+    let tmp3 = null != obj2.searchOriginTab;
+    if (tmp3) {
+      obj2 = { search_origin_tab: null };
+      obj2.search_origin_tab = obj2.searchOriginTab;
+      tmp3 = obj2;
+    }
+    const merged = Object.assign(tmp3);
+  }
+  return obj;
+}
 export function recordExpressionPickerTab(tab) {
   if (null != obj2) {
     obj2.tab = tab;
@@ -107,6 +123,9 @@ export function recordExpressionPickerTab(tab) {
 export function recordExpressionPickerSearch() {
   if (null != obj2) {
     obj2.didSearch = true;
+    if (obj2.searchOriginTab == null) {
+      tmp2.searchOriginTab = obj2.tab;
+    }
   }
 }
 export function recordExpressionPickerSelection() {
@@ -144,6 +163,7 @@ export function useExpressionPickerSession(tab) {
       tab: EMOJI,
       tabsVisited: null,
       didSearch: false,
+      searchOriginTab: null,
       numSelections: 0,
       lastSelectionAt: null,
       closeReason: null,
@@ -175,7 +195,12 @@ export function useExpressionPickerSession(tab) {
       if (hasSearchQuery) {
         if (null != obj2) {
           obj2.didSearch = true;
+          if (obj2.searchOriginTab == null) {
+            tmp7.searchOriginTab = obj2.tab;
+          }
         }
+      } else if (null != obj2) {
+        obj2.searchOriginTab = null;
       }
     } else {
       tmp.current = true;

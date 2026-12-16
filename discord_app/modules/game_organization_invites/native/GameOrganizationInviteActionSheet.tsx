@@ -23,7 +23,7 @@ function Loading() {
   return timestampProducer(View, { children });
 }
 const View = fn(17).View;
-const days = fn(11665).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11667).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5310);
@@ -72,7 +72,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15533).useLinkedGameOrganization(guildId).data;
+  const data = guildId(15535).useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1114).intl;

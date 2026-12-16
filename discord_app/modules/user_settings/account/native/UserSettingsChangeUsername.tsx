@@ -11,11 +11,11 @@ require = fn;
 function UsernameStatusMessage(showHint) {
   showHint = showHint.showHint;
   const match = showHint(6084).match(showHint.usernameStatus);
-  let obj = { type: showHint(16859).NameValidationState.ERROR, message: null };
+  let obj = { type: showHint(16862).NameValidationState.ERROR, message: null };
   const P = showHint(6084).P;
   obj.message = P.select();
   const str = showHint(6084);
-  const obj2 = { type: showHint(16859).NameValidationState.AVAILABLE, message: null };
+  const obj2 = { type: showHint(16862).NameValidationState.AVAILABLE, message: null };
   const P2 = showHint(6084).P;
   obj2.message = P2.select();
   const withResult = match.with(obj, (children) =>

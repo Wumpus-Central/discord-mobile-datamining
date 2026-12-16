@@ -1,6 +1,7 @@
 // discord_app/modules/conjure/publish/conjurePublishReview.tsx
 import _modDef4451 from "../intl/ConjureUntranslated.messages.js";
 import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
+import ConjurePublishTypes from "ConjurePublishTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
@@ -117,10 +118,29 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
         str = "adds_surfaces";
       }
       tmp = str2;
-      obj = set(10929);
+      obj = set(10931);
     }
   }
   return tmp;
+}
+export function conjurePlacesViewsAsFirstPublish(arg0, publishState, arg2) {
+  let isConjureLiveResult = "guild" === arg0;
+  if (isConjureLiveResult) {
+    isConjureLiveResult = null != publishState;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = ConjurePublishTypes.isConjureLive(publishState.publishState);
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = false === arg2;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = null != publishState.views;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = !publishState.views.placed;
+  }
+  return isConjureLiveResult;
 }
 export function conjurePublishIncludes(preview_supported_surfaces, stateFromStores, result2) {
   _require = result2;

@@ -413,7 +413,7 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
   })();
 };
 const DraftType = fn(8354).DraftType;
-const SlowmodeType = fn(10063).SlowmodeType;
+const SlowmodeType = fn(10065).SlowmodeType;
 const ThreadConstants = fn(1113);
 ({ FORUM_POST_CREATION_AUTOMOD_ERRORS: closure_12, FORUM_POST_CREATION_UPLOAD_ERRORS: map1 } = ThreadConstants);
 const Constants = fn(1071);

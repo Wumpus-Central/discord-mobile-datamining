@@ -3,9 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import PremiumUtilsDefault from "../../../utils/PremiumUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef10155 from "../../../../_runtime/metro/10155__.js";
+import _modDef10157 from "../../../../_runtime/metro/10157__.js";
 import AppIconUtils from "AppIconUtils.tsx";
-import _modDef20075 from "../../../../_runtime/metro/20075__.js";
+import _modDef20080 from "../../../../_runtime/metro/20080__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
@@ -53,13 +53,13 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const obj4 = { style: tmp.info, children: null };
   const obj5 = { source: null, style: null };
   const isPremiumResult = PremiumUtilsDefault.isPremium(stateFromStores);
-  obj5.source = _modDef20075;
+  obj5.source = _modDef20080;
   obj5.style = tmp.image;
   const items2 = [closure_7(FastImageDefault, obj5), ,];
   const obj6 = { style: tmp.titleContainer, children: null };
   const items3 = [
     closure_7(markAsDismissed(1189).Icon, {
-      source: _modDef10155,
+      source: _modDef10157,
       size: markAsDismissed(1189).IconSizes.MEDIUM,
       style: tmp.nitroWheel,
       disableColor: true,

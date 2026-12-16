@@ -15,7 +15,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 function createFastConnectSocket() {
   if (null != window.WebSocket) {
-    let obj = obj3(15687);
+    let obj = obj3(15689);
     constants = obj.getConstants();
     let flag;
     if (constants != null) {
@@ -41,14 +41,14 @@ function createFastConnectSocket() {
     obj.log(`[FAST CONNECT] ${tmp7}`);
     const _Date = Date;
     closure_0 = Date.now();
-    const tmp9 = obj3(15675)(combined);
+    const tmp9 = obj3(15677)(combined);
     const _parseFloat = parseFloat;
     const parsed = parseFloat(tmp9._socketId);
     const _isNaN = isNaN;
     if (isNaN(parsed)) {
       obj2.log("[FAST CONNECT] Unable to create socketId from NaN value ", tmp9._socketId);
     } else {
-      const tmp3Result = tmp3(15687);
+      const tmp3Result = tmp3(15689);
       if (flag) {
         const result = tmp3Result.enableZstdStreamSupport(parsed);
       } else {
@@ -133,9 +133,12 @@ export function identifyWebSocket() {
             derivedQosData = NativeFastConnectModuleDefault.getDerivedQosData(str4);
             const tmpResult = NativeFastConnectModuleDefault;
           }
-          let prop = measureResult.analyticsInstallation;
-          if (prop == null) {
-            prop = null;
+          const analyticsInstallation = measureResult.analyticsInstallation;
+          let tmp8;
+          if (null != analyticsInstallation) {
+            if ("" !== analyticsInstallation) {
+              tmp8 = analyticsInstallation;
+            }
           }
           const qosTokenFromDerivedData = QosToken.buildQosTokenFromDerivedData(derivedQosData, true);
           logger.info(
@@ -150,8 +153,8 @@ export function identifyWebSocket() {
           obj3.client_app_state = AppState.currentState;
           obj3.is_fast_connect = true;
           obj3.gateway_connect_reasons = RequestGatewaySocketAll.describeConnectionReasons();
-          if (null != prop) {
-            const obj4 = { installation_id: prop };
+          if (null != tmp8) {
+            const obj4 = { installation_id: tmp8 };
             let obj7 = obj4;
           } else {
             obj7 = {};
@@ -183,6 +186,7 @@ export function identifyWebSocket() {
           tmpResult2.prepareIdentify(str1, json, parsed, tmp23);
           state.identify = true;
           state.clientState = d.client_state;
+          state.installationToken = tmp8;
           tmp9Result2 = isCacheEnabled;
         }
       }

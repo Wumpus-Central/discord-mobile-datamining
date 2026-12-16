@@ -3,6 +3,7 @@ import DispatcherDefault from "../../../../Dispatcher.tsx";
 import _mod1660 from "../../../../../_runtime/metro/01660__.js";
 import _mod1713 from "../../../../../_runtime/metro/01713__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
+import useColorThemeBackgroundDefault from "../../../client_themes/native/useColorThemeBackground.tsx";
 import useChatLayout from "../../../chat/native/useChatLayout.tsx";
 import useBaseAppContainerDimensionsDefault from "../../../screen/native/useBaseAppContainerDimensions.tsx";
 import Suspender from "../../../../../_runtime/05782_Suspender.js";
@@ -23,6 +24,7 @@ const require = globalThis.__r;
 const _modDef1660 = _mod1660;
 const useChatLayoutDefault = useChatLayout;
 
+const useBackgroundConjureAppChannelIdsDefault = tmp(19852);
 require = fn;
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   ({ translateX, maxWidth, highestFullyRenderedScreenIndex, index, isStackVisible, alwaysVisible } = children);
@@ -69,7 +71,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
     }),
     2,
   );
-  items = [closure_16, isStackVisible, highestFullyRenderedScreenIndex, index, alwaysVisible, translateX, maxWidth];
+  items = [closure_17, isStackVisible, highestFullyRenderedScreenIndex, index, alwaysVisible, translateX, maxWidth];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -101,7 +103,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   MainTabsChannelScreenStackTsx1.__closure = items1;
   MainTabsChannelScreenStackTsx1.__workletHash = 1997617240646;
   MainTabsChannelScreenStackTsx1.__initData = tmp6;
-  const items2 = [closure_17, _mod1713.scheduleOnRN, tmp3];
+  const items2 = [closure_18, _mod1713.scheduleOnRN, tmp3];
   c0 = undefined;
   c1 = undefined;
   [tmp13, tmp14, tmp15] = items2;
@@ -126,7 +128,7 @@ function ChannelScreenNavigationTTIVisibility(children) {
   if (obj.isNavigationTTIEnabled()) {
     const obj2 = {};
     const merged = Object.assign(children);
-    let childrenResult = state(EnabledChannelScreenNavigationTTIVisibility, obj2);
+    let childrenResult = gesture(EnabledChannelScreenNavigationTTIVisibility, obj2);
   } else {
     childrenResult = children.children(false);
   }
@@ -135,7 +137,7 @@ function ChannelScreenNavigationTTIVisibility(children) {
 function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX) {
   importDefault = highestFullyRenderedScreenIndex;
   const obj = HideCoveredChannelsExperimentDefault;
-  items = [closure_20, translateX];
+  items = [closure_21, translateX];
   _require = undefined;
   [tmp3, tmp4] = items;
   class MainTabsChannelScreenStackTsx3 {
@@ -147,7 +149,7 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx3.__closure = items1;
   MainTabsChannelScreenStackTsx3.__workletHash = 14030664707715;
   MainTabsChannelScreenStackTsx3.__initData = tmp3;
-  const items2 = [closure_21, highestFullyRenderedScreenIndex, index];
+  const items2 = [closure_22, highestFullyRenderedScreenIndex, index];
   _require = undefined;
   importDefault = undefined;
   [tmp5, tmp6, tmp7] = items2;
@@ -179,7 +181,7 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   );
   const obj2 = require("../../../../../_runtime/metro/01660__.js");
   const unmountEffect = require("useMountEffect").useUnmountEffect(() => {
-    items = [closure_22, c1, c0];
+    items = [closure_23, c1, c0];
     c0 = undefined;
     c1 = undefined;
     [tmp, tmp2, tmp3] = items;
@@ -201,7 +203,7 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   });
   const tmp2Result = require("useMountEffect");
   const items4 = [
-    closure_23,
+    closure_24,
     obj.useConfig({ location: "MainTabsChannelScreenStack" }).enabled,
     highestFullyRenderedScreenIndex,
     index,
@@ -232,36 +234,37 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19117).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9167).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(19122).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9169).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
-({ jsx: map1, jsxs: closure_14 } = jsxProd);
+({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5310);
-let closure_15 = createStyles.createStyles({
+let closure_16 = createStyles.createStyles({
   onyxContainerStyles: { marginTop: -ONYX_BORDER_WIDTH, marginLeft: -ONYX_BORDER_WIDTH },
 });
-let closure_16 = {
+let closure_17 = {
   code: "(function MainTabsChannelScreenStackTsx1(){let[isStackVisible,highestFullyRenderedScreenIndex,index,alwaysVisible,translateX,maxWidth]=this.__closure;return isStackVisible&&highestFullyRenderedScreenIndex.get()<=index&&(alwaysVisible||translateX.get()<maxWidth);})",
 };
-let closure_17 = {
+let closure_18 = {
   code: "(function MainTabsChannelScreenStackTsx2(visible,wasVisible){let[scheduleOnRN,setIsVisible]=this.__closure;if(visible===wasVisible)return;scheduleOnRN(setIsVisible,visible);})",
 };
-let closure_20 = {
+let closure_21 = {
   code: "(function MainTabsChannelScreenStackTsx3(){let[translateX]=this.__closure;return translateX.get()>0;})",
 };
-let closure_21 = {
+let closure_22 = {
   code: "(function MainTabsChannelScreenStackTsx4(isVisibleBeneath,wasVisibleBeneath){let[highestFullyRenderedScreenIndex,index]=this.__closure;if(isVisibleBeneath===wasVisibleBeneath)return;if(isVisibleBeneath){if(highestFullyRenderedScreenIndex.get()>=index){highestFullyRenderedScreenIndex.set(index-1);}return;}if(highestFullyRenderedScreenIndex.get()<index){highestFullyRenderedScreenIndex.set(index);}})",
 };
-let closure_22 = {
+let closure_23 = {
   code: "(function MainTabsChannelScreenStackTsx5(){let[highestFullyRenderedScreenIndex,index]=this.__closure;if(highestFullyRenderedScreenIndex.get()>=index){highestFullyRenderedScreenIndex.set(index-1);}})",
 };
-let closure_23 = {
+let closure_24 = {
   code: "(function MainTabsChannelScreenStackTsx6(){let[enabled,highestFullyRenderedScreenIndex,index]=this.__closure;return enabled&&highestFullyRenderedScreenIndex.get()>index;})",
 };
-let closure_25 = noop.memo(function FirstChannelScreen(index) {
+let closure_26 = noop.memo(function FirstChannelScreen(index) {
   ({
     guildId: require,
     channelId: importDefault,
@@ -278,7 +281,7 @@ let closure_25 = noop.memo(function FirstChannelScreen(index) {
   ({ freeze, isNavigationTTIStackVisible, focusChatPressableComponent, parentFreezeValue } = index);
   const tmp3 = useThemeDefault();
   const width = useBaseAppContainerDimensionsDefault().width;
-  const tmp4 = closure_15();
+  const tmp4 = closure_16();
   let tmp5 = useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX);
   items = [cleanup, transitionState];
   const mainTabsChannelScreenStyles = useMainTabsChannelScreenStyles.useMainTabsChannelScreenStyles(
@@ -325,7 +328,7 @@ let closure_25 = noop.memo(function FirstChannelScreen(index) {
   obj5.pointerEvents = str;
   obj5.accessibilityElementsHidden = !isActive;
   obj5.importantForAccessibility = "no-hide-descendants";
-  obj5.children = closure_13(ChannelScreenNavigationTTIVisibility, {
+  obj5.children = closure_14(ChannelScreenNavigationTTIVisibility, {
     translateX,
     maxWidth,
     highestFullyRenderedScreenIndex,
@@ -339,7 +342,7 @@ let closure_25 = noop.memo(function FirstChannelScreen(index) {
       }
       const obj = {
         value: tmp5,
-        children: state(StandaloneChannelScreenDefault, {
+        children: gesture(StandaloneChannelScreenDefault, {
           guildId,
           channelId,
           subRouteId,
@@ -351,21 +354,21 @@ let closure_25 = noop.memo(function FirstChannelScreen(index) {
           screenIndex: index,
         }),
       };
-      return state(ChatViewWidthContextDefault.Provider, obj);
+      return gesture(ChatViewWidthContextDefault.Provider, obj);
     },
   });
-  obj4.children = closure_13(ChannelScreenFrameContainerDefault, obj5);
-  const items2 = [closure_13(Suspender.Freeze, obj4), focusChatPressableComponent];
+  obj4.children = closure_14(ChannelScreenFrameContainerDefault, obj5);
+  const items2 = [closure_14(Suspender.Freeze, obj4), focusChatPressableComponent];
   obj3.children = items2;
-  return closure_14(_modDef1660.View, obj3);
+  return closure_15(_modDef1660.View, obj3);
 });
-let closure_26 = {
+let closure_27 = {
   code: "(function MainTabsChannelScreenStackTsx7(){let[translateX]=this.__closure;return translateX.get()===0;})",
 };
-let closure_27 = {
+let closure_28 = {
   code: "(function MainTabsChannelScreenStackTsx8(isFullyOpen,prev){let[index,mainTabsDisallowGesture]=this.__closure;if(isFullyOpen===prev)return;if(index!==1)return;mainTabsDisallowGesture.set(isFullyOpen);})",
 };
-let closure_28 = noop.memo(function ChannelScreen(cleanup) {
+let closure_29 = noop.memo(function ChannelScreen(cleanup) {
   ({
     guildId: c0,
     channelId: c1,
@@ -380,7 +383,7 @@ let closure_28 = noop.memo(function ChannelScreen(cleanup) {
   let obj5;
   ({ isNavigationTTIStackVisible, freeze } = cleanup);
   const tmp3 = useThemeDefault();
-  const tmp4 = closure_15();
+  const tmp4 = closure_16();
   const navigation = require("Link").useNavigation();
   transitionState.useRef(false);
   items = [cleanup, navigation];
@@ -403,7 +406,7 @@ let closure_28 = noop.memo(function ChannelScreen(cleanup) {
   ({ isDragging, translateX, maxWidth } = tmp8Result);
   ({ gesture, panelGestureContext, movePanel } = tmp8Result);
   const tmp10 = useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX);
-  const items1 = [closure_26, translateX];
+  const items1 = [closure_27, translateX];
   _require = undefined;
   [tmp11, tmp12] = items1;
   class MainTabsChannelScreenStackTsx7 {
@@ -415,7 +418,7 @@ let closure_28 = noop.memo(function ChannelScreen(cleanup) {
   MainTabsChannelScreenStackTsx7.__closure = items2;
   MainTabsChannelScreenStackTsx7.__workletHash = 4688173684036;
   MainTabsChannelScreenStackTsx7.__initData = tmp11;
-  const items3 = [closure_27, index, transitionState.useContext(MainTabsNavigatorPanelContextDefault).disallowGesture];
+  const items3 = [closure_28, index, transitionState.useContext(MainTabsNavigatorPanelContextDefault).disallowGesture];
   _require = undefined;
   importDefault = undefined;
   [tmp13, tmp14, tmp15] = items3;
@@ -489,14 +492,14 @@ let closure_28 = noop.memo(function ChannelScreen(cleanup) {
   items6[1] = onyxContainerStyles;
   const obj9 = {
     freeze,
-    children: closure_13(ChannelScreenNavigationTTIVisibility, {
+    children: closure_14(ChannelScreenNavigationTTIVisibility, {
       translateX,
       maxWidth,
       highestFullyRenderedScreenIndex,
       index,
       isStackVisible: isNavigationTTIStackVisible,
       children(isNavigationTTIVisible) {
-        return state(StandaloneChannelScreenDefault, {
+        return gesture(StandaloneChannelScreenDefault, {
           guildId,
           channelId,
           subRouteId,
@@ -511,29 +514,32 @@ let closure_28 = noop.memo(function ChannelScreen(cleanup) {
     }),
   };
   const items7 = [
-    closure_13(require("Suspender").Freeze, obj9),
-    closure_13(require("ChannelScreenFrameContainer").ChannelScreenFrameTopBorder, {}),
+    closure_14(require("Suspender").Freeze, obj9),
+    closure_14(require("ChannelScreenFrameContainer").ChannelScreenFrameTopBorder, {}),
   ];
   obj8.children = items7;
-  obj7.children = closure_14(_modDef1660.View, obj8);
-  obj6.children = closure_13(require("MainTabsNavigatorPanelContext").MainTabsChannelScreenStackContext.Provider, obj7);
-  return closure_13(require("LegacyBaseButton").GestureDetector, obj6);
+  obj7.children = closure_15(_modDef1660.View, obj8);
+  obj6.children = closure_14(require("MainTabsNavigatorPanelContext").MainTabsChannelScreenStackContext.Provider, obj7);
+  return closure_14(require("LegacyBaseButton").GestureDetector, obj6);
 });
-let closure_30 = {
-  code: "(function MainTabsChannelScreenStackTsx9(){let[translateX,maxWidth]=this.__closure;return translateX.get()===maxWidth;})",
-};
 let closure_31 = {
-  code: "(function MainTabsChannelScreenStackTsx10(value,prev){let[scheduleOnRN,setIsHidden]=this.__closure;if(value===prev)return;scheduleOnRN(setIsHidden,value);})",
+  code: "(function MainTabsChannelScreenStackTsx9(){let[translateX,maxWidth,savingProjectList,isDragging]=this.__closure;if(translateX.get()===maxWidth)return'hidden';return savingProjectList&&isDragging.get()?'dragging':'visible';})",
+};
+let closure_32 = {
+  code: "(function MainTabsChannelScreenStackTsx10(value,prev){let[scheduleOnRN,setPanelState]=this.__closure;if(value===prev)return;scheduleOnRN(setPanelState,value);})",
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/MainTabsChannelScreenStack.tsx");
 
 export default noop.memo(function MainTabsChannelScreenStack(screens) {
   screens = screens.screens;
+  _require = screens;
   const screenStackActive = screens.screenStackActive;
   importDefault = screenStackActive;
   const screenStackVisible = screens.screenStackVisible;
+  dependencyMap = screenStackVisible;
   const navigationTTIStackVisible = screens.navigationTTIStackVisible;
+  _slicedToArray = navigationTTIStackVisible;
   const translateX = screens.translateX;
   const isDragging = screens.isDragging;
   const maxWidth = screens.maxWidth;
@@ -542,30 +548,68 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   const firstScreenWidth = screens.firstScreenWidth;
   const firstScreenFrame = screens.firstScreenFrame;
   let memo;
-  closure_12 = undefined;
-  let first;
+  closure_13 = undefined;
   let sharedValue;
-  const tmp = importDefault;
-  let tmp3 = require("useColorThemeBackground")();
-  [tmp5, tmp6] = navigationTTIStackVisible(translateX.useState(translateX.get() === maxWidth), 2);
-  const tmp4 = navigationTTIStackVisible(translateX.useState(translateX.get() === maxWidth), 2);
-  items = [closure_30, translateX, maxWidth];
+  value = screens[0];
+  let type;
+  if (value != null) {
+    type = value.type;
+  }
+  let tmp7 = type === require("useChannelScreensFromNavigation").ChannelScreenType.BACKGROUND_SAVED;
+  if (tmp7) {
+    tmp7 = value.channelId === memo.CONJURE_PROJECT;
+  }
+  let tmp3 = useColorThemeBackgroundDefault();
+  [tmp10, tmp11] = translateX.useState(() => {
+    let str = "visible";
+    if (translateX.get() === maxWidth) {
+      str = "hidden";
+    }
+    return str;
+  });
+  const tmp9 = _slicedToArray(
+    translateX.useState(() => {
+      let str = "visible";
+      if (translateX.get() === maxWidth) {
+        str = "hidden";
+      }
+      return str;
+    }),
+    2,
+  );
+  items = [closure_31, translateX, maxWidth, tmp7, isDragging];
   _require = undefined;
   importDefault = undefined;
-  [tmp8, tmp9, tmp10] = items;
+  dependencyMap = undefined;
+  _slicedToArray = undefined;
+  [tmp12, tmp13, tmp14, tmp15, tmp16] = items;
   class MainTabsChannelScreenStackTsx9 {
     constructor() {
-      return closure_0.get() === closure_1;
+      str = "hidden";
+      if (closure_0.get() !== closure_1) {
+        tmp = closure_2;
+        str2 = "visible";
+        str3 = "visible";
+        if (closure_2) {
+          tmp2 = closure_3;
+          str3 = "visible";
+          if (closure_3.get()) {
+            str3 = "dragging";
+          }
+        }
+        str = str3;
+      }
+      return str;
     }
   }
-  const items1 = [tmp9, tmp10];
+  const items1 = [tmp13, tmp14, tmp15, tmp16];
   MainTabsChannelScreenStackTsx9.__closure = items1;
-  MainTabsChannelScreenStackTsx9.__workletHash = 2670211334166;
-  MainTabsChannelScreenStackTsx9.__initData = tmp8;
-  const items2 = [closure_31, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp6];
+  MainTabsChannelScreenStackTsx9.__workletHash = 584252512390;
+  MainTabsChannelScreenStackTsx9.__initData = tmp12;
+  const items2 = [closure_32, require("../../../../../_runtime/metro/01713__.js").scheduleOnRN, tmp11];
   _require = undefined;
   importDefault = undefined;
-  [tmp11, tmp12, tmp13] = items2;
+  [tmp17, tmp18, tmp19] = items2;
   class MainTabsChannelScreenStackTsx10 {
     constructor(arg0, arg1) {
       if (screens !== arg1) {
@@ -576,10 +620,10 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
       return;
     }
   }
-  const items3 = [tmp12, tmp13];
+  const items3 = [tmp18, tmp19];
   MainTabsChannelScreenStackTsx10.__closure = items3;
-  MainTabsChannelScreenStackTsx10.__workletHash = 1097722346952;
-  MainTabsChannelScreenStackTsx10.__initData = tmp11;
+  MainTabsChannelScreenStackTsx10.__workletHash = 12465090429960;
+  MainTabsChannelScreenStackTsx10.__initData = tmp17;
   const animatedReaction = require("../../../../../_runtime/metro/01660__.js").useAnimatedReaction(
     MainTabsChannelScreenStackTsx9,
     MainTabsChannelScreenStackTsx10,
@@ -600,7 +644,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   const items5 = [screenStackVisible, memo];
   const effect = obj.useEffect(() => {
     let tmp2 = null;
-    if (screenStackVisible) {
+    if (c2) {
       tmp2 = memo;
     }
     setVisibleChannelScreen(tmp2);
@@ -616,23 +660,43 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
       }
     }
   }, items6);
-  const tmp19 = tmp(screenStackVisible[30])();
-  closure_12 = tmp19;
-  first = screens[0];
-  if (shouldFreeze) {
-    shouldFreeze = tmp5;
+  const tmp25 = useBackgroundConjureAppChannelIdsDefault();
+  closure_13 = tmp25;
+  const tmp6Result = require("../../../../../_runtime/metro/01660__.js");
+  let obj2 = { value, shouldUpdate: null };
+  let tmp26 = !tmp7;
+  if (tmp7) {
+    tmp26 = "visible" !== tmp10;
   }
-  if (shouldFreeze) {
-    let tmp22 = null == first;
-    if (!tmp22) {
-      tmp22 = first.type !== tmp7(tmp2[29]).ChannelScreenType.DEFAULT;
+  obj2.shouldUpdate = tmp26;
+  const previousWhen = require("usePrevious").usePreviousWhen(obj2);
+  if (tmp7) {
+    let subRouteId;
+    if (previousWhen != null) {
+      subRouteId = previousWhen.subRouteId;
     }
-    shouldFreeze = tmp22;
+    tmp7 = null != subRouteId;
+  }
+  if (tmp7) {
+    tmp7 = previousWhen.guildId === value.guildId;
+  }
+  if (tmp7) {
+    tmp7 = previousWhen.channelId === value.channelId;
   }
   if (shouldFreeze) {
-    shouldFreeze = !screens.some((channelId) => closure_12.includes(channelId.channelId));
+    shouldFreeze = "hidden" === tmp10;
   }
-  let obj2 = require("../../../../../_runtime/metro/01660__.js");
+  if (shouldFreeze) {
+    let tmp29 = null == value;
+    if (!tmp29) {
+      tmp29 = value.type !== tmp6(18402).ChannelScreenType.DEFAULT;
+    }
+    shouldFreeze = tmp29;
+  }
+  if (shouldFreeze) {
+    shouldFreeze = !screens.some((channelId) => closure_13.includes(channelId.channelId));
+  }
+  const tmp6Result4 = require("usePrevious");
   sharedValue = require("../../../../../_runtime/metro/01660__.js").useSharedValue(0);
   const items7 = [shouldFreeze, sharedValue];
   const effect3 = obj.useEffect(() => {
@@ -643,7 +707,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   }, items7);
   const items8 = [
     screens.length,
-    tmp19,
+    tmp25,
     focusChatPressableComponent,
     isDragging,
     translateX,
@@ -700,10 +764,10 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
         tmp14 = NumberResult === _undefined.length - 1;
       }
       obj.isActive = tmp14;
-      obj.isNavigationTTIStackVisible = navigationTTIStackVisible;
+      obj.isNavigationTTIStackVisible = isNavigationTTIStackVisible;
       let tmp18 = NumberResult < _undefined.length - 2;
       if (tmp18) {
-        tmp18 = !closure_12.includes(channelId.channelId);
+        tmp18 = !closure_13.includes(channelId.channelId);
       }
       obj.freeze = tmp18;
       obj.containerWidth = firstScreenWidth;
@@ -711,8 +775,8 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
       obj.parentFreezeValue = sharedValue;
       obj.maxWidth = maxWidth;
       obj.highestFullyRenderedScreenIndex = highestFullyRenderedScreenIndex;
-      const obj2 = { screen: channelId, children: state(closure_25, obj, arg0) };
-      return state(MainTabsBackgroundChat.BackgroundChatPortal, obj2, arg0);
+      const obj2 = { screen: channelId, children: gesture(closure_26, obj, arg0) };
+      return gesture(MainTabsBackgroundChat.BackgroundChatPortal, obj2, arg0);
     } else {
       const obj5 = {
         guildId: null,
@@ -738,32 +802,32 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
       obj5.parentFreezeValue = sharedValue;
       obj5.cleanup = cleanup;
       obj5.isActive = NumberResult === _undefined.length - 1;
-      obj5.isNavigationTTIStackVisible = navigationTTIStackVisible;
+      obj5.isNavigationTTIStackVisible = isNavigationTTIStackVisible;
       let tmp5 = NumberResult < _undefined.length - 2;
       if (tmp5) {
-        tmp5 = !closure_12.includes(channelId.channelId);
+        tmp5 = !closure_13.includes(channelId.channelId);
       }
       obj5.freeze = tmp5;
       obj5.highestFullyRenderedScreenIndex = highestFullyRenderedScreenIndex;
-      return state(closure_28, obj5, arg0);
+      return gesture(closure_29, obj5, arg0);
     }
   }, items8);
-  if (first != null) {
-    channelId = first.channelId;
+  if (value != null) {
+    channelId = value.channelId;
   }
   if (channelId == null) {
     channelId = null;
   }
   translateX.useRef(channelId);
   translateX.useRef(null);
-  let type;
-  if (first != null) {
-    type = first.type;
+  let type1;
+  if (value != null) {
+    type1 = value.type;
   }
-  const items9 = [type];
+  const items9 = [type1];
   let channelId1;
-  if (first != null) {
-    channelId1 = first.channelId;
+  if (value != null) {
+    channelId1 = value.channelId;
   }
   items9[1] = channelId1;
   const effect4 = obj.useEffect(() => {
@@ -799,31 +863,41 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
       }
     }
   }, items9);
-  let tmp7Result = require("../../../../../_runtime/metro/01660__.js");
+  const tmp6Result5 = require("../../../../../_runtime/metro/01660__.js");
   require("ScreenIndexFrozen").freezeScreenIndex(shouldFreeze, 0);
-  if (!shouldFreeze) {
-    let obj3 = { freeze: shouldFreeze, children: null };
-    const obj4 = {
-      collapsable: false,
-      style: maxWidth.absoluteFill,
-      pointerEvents: "box-none",
-      accessibilityElementsHidden: !screenStackActive,
-      importantForAccessibility: "no-hide-descendants",
-      children: null,
-    };
-    let obj5 = { gradient: tmp3, children: null };
-    const obj6 = { items: screens, renderItem: callback, getItemKey: getKey };
-    obj5.children = first(tmp7(tmp2[18]).TransitionGroup, obj6);
-    obj4.children = first(tmp7(tmp2[18]).ThemeContextProvider, obj5);
-    obj3.children = first(highestFullyRenderedScreenIndex, obj4);
-    let tmp33Result = tmp33(tmp7(tmp2[19]).Freeze, obj3);
-    const tmp36 = !screenStackActive;
-  } else {
+  if (shouldFreeze) {
     let showCreateThread;
-    if (first != null) {
-      showCreateThread = first.showCreateThread;
+    if (value != null) {
+      showCreateThread = value.showCreateThread;
     }
-    tmp33Result = null;
+    return null;
   }
-  return tmp33Result;
+  let tmp39 = screens;
+  if (tmp7) {
+    tmp39 = screens;
+    if ("visible" === tmp10) {
+      const items10 = [previousWhen];
+      tmp39 = items10;
+    }
+  }
+  let obj3 = { freeze: shouldFreeze, children: null };
+  const obj4 = {
+    collapsable: false,
+    style: maxWidth.absoluteFill,
+    pointerEvents: "box-none",
+    accessibilityElementsHidden: !screenStackActive,
+    importantForAccessibility: "no-hide-descendants",
+    children: null,
+  };
+  let obj5 = {
+    gradient: tmp3,
+    children: sharedValue(require("native").TransitionGroup, {
+      items: tmp39,
+      renderItem: callback,
+      getItemKey: getKey,
+    }),
+  };
+  obj4.children = sharedValue(require("native").ThemeContextProvider, obj5);
+  obj3.children = sharedValue(highestFullyRenderedScreenIndex, obj4);
+  return sharedValue(require("Suspender").Freeze, obj3);
 });

@@ -8,8 +8,9 @@ const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopSearchModal.tsx");
 
-export default function _default() {
-  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18201).useIsMobileShopSearchEnabled(
+export default function _default(shopSessionId) {
+  let isMobileShopSearchEnabled;
+  isMobileShopSearchEnabled = isMobileShopSearchEnabled(18204).useIsMobileShopSearchEnabled(
     "collectibles_shop_search_screen",
     { autoTrackExposure: false },
   );
@@ -21,7 +22,8 @@ export default function _default() {
   }, items);
   let tmp4 = null;
   if (isMobileShopSearchEnabled) {
-    tmp4 = jsx(CollectiblesShopSearchDefault, {});
+    const obj2 = { shopSessionId: shopSessionId.shopSessionId };
+    tmp4 = jsx(CollectiblesShopSearchDefault, { shopSessionId: shopSessionId.shopSessionId });
   }
   return tmp4;
 }

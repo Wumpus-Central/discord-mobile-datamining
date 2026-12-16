@@ -22,20 +22,16 @@ function conjureSetupAskState(ask, settings) {
     }
     const found = secrets.filter((set) => set.set);
     const fields = request.fields;
-    let length = fields.filter((name) => !set.has(name.name)).length;
     let str3 = "saved";
     if ("received" !== status) {
       str3 = status;
     }
     const obj2 = { status: str3, presentation: "button", needed: null, form: null };
-    let num2 = 0;
+    let num = 0;
     if ("open" === status) {
-      if (length <= 0) {
-        length = request.fields.length;
-      }
-      num2 = length;
+      num = fields.filter((name) => !set.has(name.name)).length;
     }
-    obj2.needed = num2;
+    obj2.needed = num;
     const obj3 = { kind: "keys", request };
     obj2.form = obj3;
     return obj2;

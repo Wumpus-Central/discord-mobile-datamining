@@ -8,7 +8,7 @@ import SystemNotifPermissionLayoutDefault from "../SystemNotifPermissionLayout.t
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-let closure_4 = fn(17764).initializeAndroidNotificationSettingsStore;
+let closure_4 = fn(17767).initializeAndroidNotificationSettingsStore;
 const MobileUserSettings = fn(8561).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);

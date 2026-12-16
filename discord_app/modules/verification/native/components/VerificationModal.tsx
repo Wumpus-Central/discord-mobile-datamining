@@ -10,7 +10,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 function PhoneThenEmailInterstitial(navigation) {
   navigation = navigation.navigation;
-  const obj = { Illustration: navigation(20705).VerifyPhone, title: null, body: null, children: null };
+  const obj = { Illustration: navigation(20710).VerifyPhone, title: null, body: null, children: null };
   const intl = navigation(1114).intl;
   obj.title = intl.string(navigation(1114).t.KLnLIP);
   const intl2 = navigation(1114).intl;
@@ -35,7 +35,7 @@ function PhoneThenEmailInterstitial(navigation) {
   };
   obj2.children = jsx(navigation(5845).Button, { text: null, onPress: null });
   obj.children = <View style={closure_12().button}>{null}</View>;
-  return jsx(navigation(1189).EmptyState, { Illustration: navigation(20705).VerifyPhone, title: null, body: null, children: null });
+  return jsx(navigation(1189).EmptyState, { Illustration: navigation(20710).VerifyPhone, title: null, body: null, children: null });
 }
 const View = fn(17).View;
 const Constants = fn(1071);
@@ -90,7 +90,7 @@ export default function VerificationModal() {
       let obj9 = { impression_group: stateFromStores(1267).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.OVERVIEW };
       obj8.headerTitle = stateFromStores(6955).getHeaderNoTitle();
       obj8.headerRight = function headerRight() {
-        const obj = { source: closure_1_1(9371), accessibilityLabel: null, onPress: null };
+        const obj = { source: closure_1_1(9373), accessibilityLabel: null, onPress: null };
         let intl = stateFromStores(1114).intl;
         obj.accessibilityLabel = intl.string(stateFromStores(1114).t.PdRCRg);
         obj.onPress = function onPress() {
@@ -108,7 +108,7 @@ export default function VerificationModal() {
         return closure_1_11(stateFromStores(7991).HeaderActionButton, obj);
       };
       obj8.render = function render() {
-        return closure_1_11(closure_1_1(20709), {});
+        return closure_1_11(closure_1_1(20714), {});
       };
       obj[constants.OVERVIEW] = obj8;
       const obj11 = { impressionName: stateFromStores(1267).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
@@ -172,9 +172,9 @@ export default function VerificationModal() {
             onVerified(arg0) {
               closure_0 = arg0;
               let obj = { hideUnverifiedBanner: true, onSubmit: null, onSuccess: null };
-              closure_2 = closure_1_3(/* F148118 */ function() { ... });
+              closure_2 = closure_1_3(/* F148192 */ function() { ... });
               obj.onSubmit = function onSubmit() { ... };
-              closure_1 = closure_1_3(/* F148120 */ function() { ... });
+              closure_1 = closure_1_3(/* F148194 */ function() { ... });
               obj.onSuccess = function onSuccess() { ... };
               closure_0.push(constants.VERIFY_PASSWORD, obj);
             }
@@ -247,7 +247,7 @@ export default function VerificationModal() {
       let obj9 = { impression_group: stateFromStores(1267).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.OVERVIEW };
       obj8.headerTitle = stateFromStores(6955).getHeaderNoTitle();
       obj8.headerRight = function headerRight() {
-        const obj = { source: closure_1_1(9371), accessibilityLabel: null, onPress: null };
+        const obj = { source: closure_1_1(9373), accessibilityLabel: null, onPress: null };
         let intl = stateFromStores(1114).intl;
         obj.accessibilityLabel = intl.string(stateFromStores(1114).t.PdRCRg);
         obj.onPress = function onPress() {
@@ -265,7 +265,7 @@ export default function VerificationModal() {
         return closure_1_11(stateFromStores(7991).HeaderActionButton, obj);
       };
       obj8.render = function render() {
-        return closure_1_11(closure_1_1(20709), {});
+        return closure_1_11(closure_1_1(20714), {});
       };
       obj[constants.OVERVIEW] = obj8;
       const obj11 = { impressionName: stateFromStores(1267).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
@@ -329,9 +329,9 @@ export default function VerificationModal() {
             onVerified(arg0) {
               closure_0 = arg0;
               let obj = { hideUnverifiedBanner: true, onSubmit: null, onSuccess: null };
-              closure_2 = closure_1_3(/* F148118 */ function() { ... });
+              closure_2 = closure_1_3(/* F148192 */ function() { ... });
               obj.onSubmit = function onSubmit() { ... };
-              closure_1 = closure_1_3(/* F148120 */ function() { ... });
+              closure_1 = closure_1_3(/* F148194 */ function() { ... });
               obj.onSuccess = function onSuccess() { ... };
               closure_0.push(constants.VERIFY_PASSWORD, obj);
             }

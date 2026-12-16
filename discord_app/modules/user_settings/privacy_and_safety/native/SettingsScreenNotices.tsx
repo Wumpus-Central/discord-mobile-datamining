@@ -29,13 +29,13 @@ let items = [
 const obj6 = { order: 100, predicate: fn(8486).isParentallyControlled, Component: FamilyCenterSettingsNoticeDefault };
 items[1] = {
   order: 150,
-  predicate: fn(16976).shouldShowAgeNoticeUnconfirmedNotice,
-  Component: fn(16976).ContentFiltersUnconfirmedNotice,
+  predicate: fn(16979).shouldShowAgeNoticeUnconfirmedNotice,
+  Component: fn(16979).ContentFiltersUnconfirmedNotice,
 };
 const obj7 = {
   order: 150,
-  predicate: fn(16976).shouldShowAgeNoticeUnconfirmedNotice,
-  Component: fn(16976).ContentFiltersUnconfirmedNotice,
+  predicate: fn(16979).shouldShowAgeNoticeUnconfirmedNotice,
+  Component: fn(16979).ContentFiltersUnconfirmedNotice,
 };
 items[2] = {
   order: 200,
@@ -75,7 +75,7 @@ items[3] = {
     }
     return false === nsfwAllowed;
   },
-  Component: fn(16986).SensitiveContentFiltersTeenNotice,
+  Component: fn(16989).SensitiveContentFiltersTeenNotice,
 };
 obj5.SENSITIVE_CONTENT_FILTERS = items;
 const obj9 = {
@@ -88,7 +88,7 @@ const obj9 = {
     }
     return false === nsfwAllowed;
   },
-  Component: fn(16986).SensitiveContentFiltersTeenNotice,
+  Component: fn(16989).SensitiveContentFiltersTeenNotice,
 };
 const items1 = [
   { order: 100, predicate: fn(8486).isParentallyControlled, Component: FamilyCenterSettingsNoticeDefault },

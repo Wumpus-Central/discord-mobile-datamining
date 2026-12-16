@@ -32,7 +32,7 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10913, dependencyMap.paths),
+    asyncRequireImpl(10915, dependencyMap.paths),
     "ConjurePublishNotesSheet",
     editorProps,
   );

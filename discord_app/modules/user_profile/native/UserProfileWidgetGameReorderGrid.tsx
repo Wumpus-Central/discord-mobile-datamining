@@ -396,7 +396,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
     }
   }, items);
   const obj2 = gameIds(1660);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15121)(scrollRef));
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15123)(scrollRef));
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

@@ -62,7 +62,7 @@ let closure_8 = async function _deleteGameRelationship(arg0) {
           ({ userId: closure_129_0, applicationId: closure_129_1, onSuccess: closure_129_2 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

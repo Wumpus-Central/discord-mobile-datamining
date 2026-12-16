@@ -29,18 +29,28 @@ let result = size.fileFinishedImporting("modules/waterwheels/discover/native/use
 
 export default function useWaterwheelsDiscoverFeed(arg0) {
   items = [ICYMIStore, ApexExperimentStore, AuthenticationStore, UserStore];
-  EMPTY_DISCOVER_SNAPSHOT = EMPTY_DISCOVER_SNAPSHOT(504).useStateFromStores(items, () =>
-    discoverSnapshot.getDiscoverSnapshot(),
-  );
+  const stateFromStoresObject = storeSnapshot(504).useStateFromStoresObject(items, () => {
+    const obj = {
+      storeSnapshot: ICYMIStore.getDiscoverSnapshot(),
+      storeSlot: ICYMIStore.getDiscoverAnnouncementSlot(),
+      announcementEnabled: storeSnapshot(dependencyMap[9]).getDiscoverAnnouncementEnabled("WaterwheelsDiscoverFeed"),
+    };
+    return obj;
+  });
+  ({ storeSnapshot, storeSlot, announcementEnabled } = stateFromStoresObject);
   if (!arg0) {
-    EMPTY_DISCOVER_SNAPSHOT = tmp(9071).EMPTY_DISCOVER_SNAPSHOT;
+    storeSnapshot = tmp(9071).EMPTY_DISCOVER_SNAPSHOT;
   }
-  const tmp3 = useWaterwheelsCardEligibilityDefault();
-  importDefault = tmp3;
-  const items1 = [EMPTY_DISCOVER_SNAPSHOT, tmp3];
+  let tmp4 = null;
+  if (arg0) {
+    tmp4 = storeSlot;
+  }
+  const tmp5 = useWaterwheelsCardEligibilityDefault();
+  importDefault = tmp5;
+  const items1 = [storeSnapshot, tmp5];
   const memo = noop.useMemo(
     () =>
-      WaterwheelsDiscoverFeedState.selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, (layout) => {
+      WaterwheelsDiscoverFeedState.selectWaterwheelsDiscoverEntries(storeSnapshot, (layout) => {
         let tmp = "carousel" !== layout.layout.type;
         if (tmp) {
           tmp = closure_1_1(layout);
@@ -49,38 +59,38 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
       }),
     items1,
   );
-  const tmp5 = useWaterwheelsDiscoverGameMetadataDefault(EMPTY_DISCOVER_SNAPSHOT.loadId, memo);
-  const tmp6 = _slicedToArray(noop.useState(null), 2);
-  const first = tmp6[0];
-  let tmp8 = tmp5;
-  if (!tmp5) {
-    tmp8 = !EMPTY_DISCOVER_SNAPSHOT.hasSnapshot;
+  const tmp7 = useWaterwheelsDiscoverGameMetadataDefault(storeSnapshot.loadId, memo);
+  const tmp8 = _slicedToArray(noop.useState(null), 2);
+  const first = tmp8[0];
+  let tmp10 = tmp7;
+  if (!tmp7) {
+    tmp10 = !storeSnapshot.hasSnapshot;
   }
-  if (!tmp8) {
-    tmp8 = !arg0;
+  if (!tmp10) {
+    tmp10 = !arg0;
   }
-  let tmp9 = !tmp8;
-  if (tmp8) {
-    tmp9 = null != first && first.snapshot === EMPTY_DISCOVER_SNAPSHOT && first.entries === memo;
-    const tmp10 = null != first && first.snapshot === EMPTY_DISCOVER_SNAPSHOT && first.entries === memo;
+  let tmp11 = !tmp10;
+  if (tmp10) {
+    tmp11 = null != first && first.snapshot === storeSnapshot && first.entries === memo && first.slot === tmp4;
+    const tmp12 = null != first && first.snapshot === storeSnapshot && first.entries === memo && first.slot === tmp4;
   }
-  if (!tmp9) {
-    const obj2 = { snapshot: EMPTY_DISCOVER_SNAPSHOT, entries: memo };
-    tmp6[1](obj2);
+  if (!tmp11) {
+    const obj2 = { snapshot: storeSnapshot, entries: memo, slot: tmp4 };
+    tmp8[1](obj2);
   }
-  let tmp12 = EMPTY_DISCOVER_SNAPSHOT;
-  if (!tmp8) {
+  let tmp14 = storeSnapshot;
+  if (!tmp10) {
     let snapshot;
     if (first != null) {
       snapshot = first.snapshot;
     }
     if (snapshot == null) {
-      snapshot = EMPTY_DISCOVER_SNAPSHOT;
+      snapshot = storeSnapshot;
     }
-    tmp12 = snapshot;
+    tmp14 = snapshot;
   }
   let arr3 = memo;
-  if (!tmp8) {
+  if (!tmp10) {
     let entries;
     if (first != null) {
       entries = first.entries;
@@ -90,10 +100,26 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
     }
     arr3 = entries;
   }
-  const obj3 = { snapshot: tmp12, entries: arr3, status: null, retry: null };
-  if (tmp5) {
-    let str2 = tmp(18697).getWaterwheelsDiscoverFeedStatus(tmp12, arr3.length);
-    const tmpResult = tmp(18697);
+  if (!tmp10) {
+    let slot;
+    if (first != null) {
+      slot = first.slot;
+    }
+    tmp4 = slot;
+  }
+  const obj3 = { snapshot: tmp14, announcementSlot: null, entries: null, status: null, retry: null };
+  let tmp18 = null;
+  if (null != tmp4) {
+    tmp18 = null;
+    if ((null != tmp4.announcement) === announcementEnabled) {
+      tmp18 = tmp4;
+    }
+  }
+  obj3.announcementSlot = tmp18;
+  obj3.entries = arr3;
+  if (tmp7) {
+    let str2 = tmp(18719).getWaterwheelsDiscoverFeedStatus(tmp14, arr3.length);
+    const tmpResult = tmp(18719);
   } else {
     str2 = "loading";
     if (null != first) {
@@ -176,7 +202,7 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
                 hasRequestInFlight: null,
                 isPickerOpen: null,
               };
-              const obj = enabled(18697);
+              const obj = enabled(18719);
               obj2.hasRequestInFlight = visible(9074).hasDiscoverRequestInFlight();
               obj2.isPickerOpen = InterestPickerSessionStore.isPickerOpen();
               if (obj.shouldRequestWaterwheelsDiscover(obj2)) {

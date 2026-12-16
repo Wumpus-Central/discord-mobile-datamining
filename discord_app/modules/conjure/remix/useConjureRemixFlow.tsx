@@ -468,7 +468,7 @@ export default function useConjureRemixFlow(remix) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -586,7 +586,7 @@ export default function useConjureRemixFlow(remix) {
                                             if (arg0 <= 0) {
                                               let resolved = Promise.resolve();
                                             } else {
-                                              resolved = new Promise(/* F148180 */ function() { ... });
+                                              resolved = new Promise(/* F148254 */ function() { ... });
                                             }
                                             return resolved;
                                           })(num7),

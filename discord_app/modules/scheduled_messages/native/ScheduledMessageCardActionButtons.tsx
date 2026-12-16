@@ -17,7 +17,7 @@ export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
   isPendingRemoval = isPendingRemoval.isPendingRemoval;
   let obj = {};
   let merged = Object.assign(Object.assign(isPendingRemoval, Object.assign({ menuItems: 0, isPendingRemoval: 0 })));
-  obj.children = jsx(isPendingRemoval(10129).ContextMenu, {
+  obj.children = jsx(isPendingRemoval(10131).ContextMenu, {
     items: isPendingRemoval.menuItems,
     keyboardShouldPersistTaps: "handled",
     triggerOnTap: true,

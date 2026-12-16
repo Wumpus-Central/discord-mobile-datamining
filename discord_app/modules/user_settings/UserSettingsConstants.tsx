@@ -65,8 +65,8 @@ export function createEmptyEditInfo() {
     errorCallbacks: [],
     loaded: false,
     loading: "unicodeVersion",
-    triggeredMigrations: false,
-    offlineEditDataVersion: false,
+    triggeredMigrations: -816774792,
+    offlineEditDataVersion: 192025084,
   };
   return obj;
 }

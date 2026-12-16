@@ -13,8 +13,8 @@ const _modDef1660 = _mod1660;
 
 require = fn;
 const View = fn(17).View;
-const useChannelCallStore = fn(10002).useChannelCallStore;
-const Constants = fn(10009);
+const useChannelCallStore = fn(10004).useChannelCallStore;
+const Constants = fn(10011);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_6 } = Constants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);

@@ -184,9 +184,9 @@ function PreviewItem(overState) {
           id: -1,
           parentId: "format",
           name: "t",
-          color: "unicodeVersion",
-          expanded: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002208012063318406,
-          children: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010152375822492019,
+          color: "assign",
+          expanded: "hideActionSheet",
+          children: null,
         };
         items = [tmp2];
         element.children = items;
@@ -398,7 +398,7 @@ function AnimatedItemPreview(cleanUp) {
     };
     ({ id: obj7.id, expanded: obj7.expanded, color: obj7.color, name: obj7.name, children: obj7.childNodes } = node);
     obj5.hideExpandedChildren = !isHomeDrawerEnabled;
-    let tmp22Result = tmp22(tmp4(18777), obj5);
+    let tmp22Result = tmp22(tmp4(18782), obj5);
   } else {
     let obj6 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: null };
     let tmp25 = !isHomeDrawerEnabled;
@@ -406,14 +406,14 @@ function AnimatedItemPreview(cleanUp) {
       tmp25 = transitionState === tmp2(5370).TransitionStates.YEETED;
     }
     obj6.hideExpandedChildren = tmp25;
-    tmp22Result = tmp22(tmp4(18797), obj6);
-    const tmp4Result = tmp4(18797);
+    tmp22Result = tmp22(tmp4(18802), obj6);
+    const tmp4Result = tmp4(18802);
   }
   obj4.children = tmp22Result;
   return jsx(_modDef1660.View, obj4);
 }
 let GuildsNodeType = fn(6167).GuildsNodeType;
-const GUILD_ITEM_INSET_LEFT = fn(18766).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(18771).GUILD_ITEM_INSET_LEFT;
 let jsx = fn(21).jsx;
 let createStyles = fn(5310);
 let closure_8 = createStyles.createStyles({
@@ -507,10 +507,10 @@ export default noop.memo(function GuildsBarDragPreview() {
             dropPosition: "Button",
             gestureState: true,
             scrollPosition: "/assets/images/platforms",
-            dragRegion: 24,
-            windowSize: 24,
+            dragRegion: 255,
+            windowSize: 255,
             dropComplete: null,
-            listInsets: "eee65ba7b1514e4ac5eb13df20b9cde9",
+            listInsets: "58031e8cd71ba255d9d80c351eb0d4d4",
           };
           ({ node: obj.draggedNode, itemSize: obj.draggedHeight } = dragSpecs);
           obj.overState = state;

@@ -669,7 +669,7 @@ export default function useReorderableItem(id) {
         let clampResult = _mod1660.clamp(index + num2, 0, value.length - 1);
         if (index >= 0) {
           if (index !== clampResult) {
-            const result = AccessibilityAnnouncer(15117);
+            const result = AccessibilityAnnouncer(15119);
             const moveItemResult = result.moveItem(value, index, clampResult);
             const result1 = _undefined4.set(moveItemResult);
             let tmp7 = onCommitOrder;

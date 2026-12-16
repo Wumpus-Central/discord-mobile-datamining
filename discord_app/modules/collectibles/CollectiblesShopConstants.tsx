@@ -139,6 +139,7 @@ export const CollectiblesSearchBarCTAName = {
   SEARCH_ICON: "search icon",
   SEARCH_BAR: "search bar",
   SEARCH_BAR_CLEAR: "search bar clear",
+  SEARCH_BACK: "search back",
 };
 export const CollectiblesSearchBarTileType = { SEARCH: "SEARCH" };
 export const CollectiblesSearchInputMethod = { ENTER: "enter", SUGGESTION: "suggestion" };

@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const jsx = fn(21).jsx;
 const ConjureSharingModeSheet = "ConjureSharingModeSheet";
-let obj = { collaborators: fn(6890).LockIcon, link: fn(6036).LinkIcon, public: fn(9302).GlobeEarthIcon };
+let obj = { collaborators: fn(6890).LockIcon, link: fn(6036).LinkIcon, public: fn(9304).GlobeEarthIcon };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureSharingModeSheet.tsx");
 

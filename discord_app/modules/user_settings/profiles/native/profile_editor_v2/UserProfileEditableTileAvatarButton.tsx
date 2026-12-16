@@ -39,12 +39,12 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
   );
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
   let obj = user(504);
-  const accessibilityValue = user(16708).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(16711)({
+  const accessibilityValue = user(16710).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
+  const onPress = guildId(16713)({
     user,
     guildId,
     analyticsLocations: tmp(guildId(7764).EDIT_AVATAR).analyticsLocations,
     isTryItOut: false,
   });
-  return jsx(guildId(16712), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
+  return jsx(guildId(16714), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
 }

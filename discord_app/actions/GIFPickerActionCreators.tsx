@@ -314,7 +314,7 @@ export function trackSelectGIF(arg0) {
   });
   const obj4 = {};
   const obj3 = AppAnalyticsUtilsDefault;
-  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
+  const merged = Object.assign(ExpressionPickerSession.getSearchResultSelectedPayload());
   const merged1 = Object.assign(result1);
   if (null == _location) {
     let obj6 = {};

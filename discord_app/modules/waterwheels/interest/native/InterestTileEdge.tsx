@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _modDef1660 from "../../../../../_runtime/metro/01660__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const GRID_COVER_HAIRLINE_WIDTH = fn(18715).GRID_COVER_HAIRLINE_WIDTH;
+const GRID_COVER_HAIRLINE_WIDTH = fn(18705).GRID_COVER_HAIRLINE_WIDTH;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let closure_4 = createStyles.createStyles((borderRadius) => {

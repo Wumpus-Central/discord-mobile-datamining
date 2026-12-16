@@ -50,8 +50,8 @@ export default function useStableParticipant(id, channelId, guildId) {
               userAvatarDecoration: null,
               streamId: "formatToPlainString",
               ringing: null,
-              hasVideo: "retry_remix",
-              isSelf: "interrupt",
+              hasVideo: 320,
+              isSelf: 240,
             };
             id = AuthenticationStore.getId();
             obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);

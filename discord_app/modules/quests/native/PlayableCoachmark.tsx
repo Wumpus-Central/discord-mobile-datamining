@@ -6,7 +6,7 @@ import util from "../../../intl/index.native.tsx";
 import _modDef4899 from "PlayableReward.messages.js";
 import PlayableTypes from "../../ads/PlayableTypes.tsx";
 import FramePoolManagerDefault from "../../frames/native/FramePoolManager.tsx";
-import _modDef20049 from "../../../../discord_assets/assets/mana/asset-library/generated/GameplayAbstractUI-3x.png.js";
+import _modDef20054 from "../../../../discord_assets/assets/mana/asset-library/generated/GameplayAbstractUI-3x.png.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AppStateStore from "../../../stores/native/AppStateStore.tsx";
@@ -63,7 +63,7 @@ function SelectedCoachmark(frameId) {
     obj.buttonLabel = intl3.string(_modDef4899.sf26RQ);
     obj.onButtonPress = onDismiss;
     obj.onDismiss = onDismiss;
-    const obj2 = { type: "image", src: { uri: _modDef20049 }, aspectRatio: "16/9" };
+    const obj2 = { type: "image", src: { uri: _modDef20054 }, aspectRatio: "16/9" };
     obj.graphic = obj2;
     return obj;
   }, items2);

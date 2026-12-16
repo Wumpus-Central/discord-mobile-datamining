@@ -684,7 +684,7 @@ export function isTimeRecurringDismissibleContentDismissed(id, cooldownConfig) {
       }
     }
     if (undefined === tmp5) {
-      return { isDismissed: false, lastDismissedAtMs: "isArray" };
+      return { isDismissed: false, lastDismissedAtMs: "t" };
     } else {
       let flag = true;
       if (null != cooldownConfig) {

@@ -15,7 +15,7 @@ import IconButton from "../../../../design/components/Button/native/IconButton.n
 import useConjureEntryPointPlacementDefault from "../../title_bar/native/useConjureEntryPointPlacement.tsx";
 import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import ConjureProjectIcon from "ConjureProjectIcon.tsx";
-import _modDef10977 from "../../../../../_runtime/metro/10977__.js";
+import _modDef10979 from "../../../../../_runtime/metro/10979__.js";
 import confirmConjureYouBarPinDefault from "../../title_bar/native/confirmConjureYouBarPin.tsx";
 import ConjureProjectGroupListDefault from "ConjureProjectGroupList.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -52,7 +52,7 @@ export default function ConjureProjectsSheet() {
   obj.title = intl.string(_modDef4451.uk6jhJ);
   let tmp10Result;
   if ("you_screen" === placement) {
-    const obj2 = { icon: _modDef10977, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj2 = { icon: _modDef10979, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
     const intl2 = util.intl;
     obj2.accessibilityLabel = intl2.string(_modDef4451.qCBh6V);
     obj2.onPress = confirmPin;

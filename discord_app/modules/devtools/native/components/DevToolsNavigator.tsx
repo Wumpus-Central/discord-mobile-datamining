@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const NativeStackNavigator = fn(10771);
+const NativeStackNavigator = fn(10773);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
   let str = screenKey.screenKey;
@@ -48,7 +48,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
         return {
           headerTitle() {
             const obj = { style: { flexDirection: "row" }, children: null };
-            items = [closure_1_4(closure_1_0(12682).HammerIcon, { size: "sm" })];
+            items = [closure_1_4(closure_1_0(12684).HammerIcon, { size: "sm" })];
             const obj2 = {
               style: { marginLeft: closure_1_1(575).space.PX_8 },
               variant: "heading-sm/semibold",
@@ -65,8 +65,8 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
     }),
     ,
   ];
-  let merged = Object.assign(tmp(17873).DevToolsScreens);
-  let merged1 = Object.assign(tmp(17873).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(17876).DevToolsScreens);
+  let merged1 = Object.assign(tmp(17876).PerformanceTestingScreens);
   const entries = Object.entries({});
   items1[1] = entries.map((item) => {
     [tmp] = item;
@@ -90,7 +90,7 @@ let closure_8 = noop.memo(function DevToolsNavigator(screenKey) {
       return {
         headerTitle() {
           const obj = { style: { flexDirection: "row" }, children: null };
-          items = [closure_1_4(closure_1_0(12682).HammerIcon, { size: "sm" })];
+          items = [closure_1_4(closure_1_0(12684).HammerIcon, { size: "sm" })];
           const obj2 = {
             style: { marginLeft: closure_1_1(575).space.PX_8 },
             variant: "heading-sm/semibold",

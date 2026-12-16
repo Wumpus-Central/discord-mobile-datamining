@@ -79,7 +79,7 @@ const QuestConstants = fn(6176);
 const isLaunched = fn(5501).isLaunched;
 const MINUTE = DurationsDefault.Millis.MINUTE;
 const SECOND = DurationsDefault.Millis.SECOND;
-const getQuestLogger = fn(9787);
+const getQuestLogger = fn(9789);
 const logger = getQuestLogger.getQuestLogger({ location: QuestsExperimentLocations.QUESTS_MANAGER });
 class QuestProgressManager extends tmp4 {
   constructor() {
@@ -99,7 +99,7 @@ class QuestProgressManager extends tmp4 {
       if (null != value) {
         if (null != value.config) {
           if (null != value.userStatus) {
-            const questTaskDetails = applyArgumentsResult(9826).getQuestTaskDetails(
+            const questTaskDetails = applyArgumentsResult(9828).getQuestTaskDetails(
               value,
               applyArgumentsResult(6184).FirstPartyQuestTaskTypesSets.DESKTOP,
             );
@@ -175,15 +175,15 @@ class QuestProgressManager extends tmp4 {
                   executablePath,
                   executableFingerprint: prop,
                 };
-                timerId(9815).sendHeartbeat(obj2);
-                const timerIdResult1 = timerId(9815);
+                timerId(9817).sendHeartbeat(obj2);
+                const timerIdResult1 = timerId(9817);
               }
             } else {
               const _HermesInternal2 = HermesInternal;
               logger.log("~ initiateHeartbeat -> Sending heartbeat for questId: " + questId);
               const obj3 = { questId, applicationId, executablePath, executableFingerprint: prop };
-              timerId(9815).sendHeartbeat(obj3);
-              const timerIdResult2 = timerId(9815);
+              timerId(9817).sendHeartbeat(obj3);
+              const timerIdResult2 = timerId(9817);
             }
             prop = applyArgumentsResult.calculateHeartbeatDurationMs(questId);
             const _window = window;

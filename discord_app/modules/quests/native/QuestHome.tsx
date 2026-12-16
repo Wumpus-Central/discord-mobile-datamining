@@ -88,7 +88,7 @@ function QuestsSectionHeader(onLayout) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6, StyleSheet } = get_ActivityIndicator);
-const QuestHomeSection = fn(9810).QuestHomeSection;
+const QuestHomeSection = fn(9812).QuestHomeSection;
 const QuestsExperimentLocations = fn(6176).QuestsExperimentLocations;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, UserSettingsSections: closure_14 } = Constants);

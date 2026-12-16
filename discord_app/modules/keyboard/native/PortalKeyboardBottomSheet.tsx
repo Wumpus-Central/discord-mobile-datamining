@@ -60,8 +60,8 @@ let size = {
   borderTopLeftRadius: nativeDefault.radii.none,
   borderTopRightRadius: nativeDefault.radii.none,
   width: "100%",
-  height: fn(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
-  marginBottom: -fn(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
+  height: fn(9247).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
+  marginBottom: -fn(9247).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
 };
 obj3.headerContainer = size;
 let obj4 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" };
@@ -452,7 +452,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   obj7.activeOffsetY = [-10, 10];
   let num = 0;
   if (rendersHandle) {
-    num = tmp6(9245).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
+    num = tmp6(9247).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
   }
   obj7.handleHeight = num;
   let merged = Object.assign(tmp5);
@@ -482,7 +482,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp50Result = tmp50(tmp3(11181), obj9);
+    tmp50Result = tmp50(tmp3(11183), obj9);
   }
   items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});

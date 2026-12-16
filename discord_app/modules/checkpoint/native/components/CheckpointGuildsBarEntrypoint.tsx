@@ -6,7 +6,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05858_LinearGradient.js";
 import GuildsBarAnimatedItemWrapperDefault from "../../../guilds_bar/native/GuildsBarAnimatedItemWrapper.tsx";
 import HomeDrawerShared from "../../../home_drawer/native/HomeDrawerShared.tsx";
-import _modDef18825 from "../../../../../_runtime/metro/18825__.js";
+import _modDef18830 from "../../../../../_runtime/metro/18830__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildsBarDnDStore from "../../../guilds_bar/native/GuildsBarDnDStore.tsx";
 
@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const CHECKPOINT_PRIMARY = fn(6243).CHECKPOINT_PRIMARY;
 const ContentDismissActionType = fn(5159).ContentDismissActionType;
-const GUILD_ITEM_INSET_LEFT = fn(18766).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(18771).GUILD_ITEM_INSET_LEFT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const colors = ["#000000", "rgba(0, 0, 0, 0.5)", "#000000"];
@@ -172,7 +172,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     const intl2 = util.intl;
     obj.description = intl2.string(_modDef3669.BFc4lY);
     obj.visible = !isModalOpen;
-    obj.graphic = { type: "image", src: _modDef18825, aspectRatio: "16/9" };
+    obj.graphic = { type: "image", src: _modDef18830, aspectRatio: "16/9" };
     obj.onDismiss = function onDismiss() {
       return _undefined(constants.USER_DISMISS);
     };
@@ -196,9 +196,9 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     styles: memo,
     overState: "y",
     config: memo1,
-    label: "people_with_bunny_ears_light_skin_tone_medium_dark_skin_tone",
-    expandedChildren: null,
-    children: null,
+    label: null,
+    expandedChildren: 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008079639159299565,
+    children: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004778309734594079,
   };
   const tmpResult2 = require("useCoachmark");
   let intl = tmp(1114).intl;

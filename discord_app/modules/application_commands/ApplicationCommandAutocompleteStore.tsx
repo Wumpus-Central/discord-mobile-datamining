@@ -23,7 +23,7 @@ function getOrCreateChannelState(id) {
       optionNameToContextKey: null,
       optionNameToFailedQuery: null,
       lastErrored: false,
-      lastResponseNonce: "code",
+      lastResponseNonce: "Array",
     };
     const _Map = Map;
     map = new Map();

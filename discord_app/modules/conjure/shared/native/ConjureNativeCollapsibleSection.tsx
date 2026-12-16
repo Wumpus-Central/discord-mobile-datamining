@@ -304,7 +304,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
     obj.accessibilityState = obj10;
     obj.onPress = callback1;
     obj.children = tmp27Result;
-    let tmp29Result4 = tmp29(obj10(9245).PressableScale, obj);
+    let tmp29Result4 = tmp29(obj10(9247).PressableScale, obj);
   } else {
     const obj11 = { style: obj.header, children: tmp27Result };
     tmp29Result4 = tmp29(tmp30, obj11);

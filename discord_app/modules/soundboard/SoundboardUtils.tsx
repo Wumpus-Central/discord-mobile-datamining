@@ -194,9 +194,9 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
               tmp26 = null;
               if (closure_130_16(closure_129_1)) {
                 (function playCustomJoinSound(sound, id) {
-                  closure_1_0(11939).playSoundLocally(id, sound);
-                  const obj = closure_1_0(11939);
-                  const result = closure_1_0(14568).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                  closure_1_0(11941).playSoundLocally(id, sound);
+                  const obj = closure_1_0(11941);
+                  const result = closure_1_0(14570).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                 })(closure_129_4, closure_129_1.id);
               }
             }

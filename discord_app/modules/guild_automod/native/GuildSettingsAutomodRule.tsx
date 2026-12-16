@@ -9,11 +9,11 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const useAutomodRulesList = fn(20736).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20738);
+const useAutomodRulesList = fn(20741).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20743);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } =
   GuildSettingsAutomodRuleStore);
-const MAX_RULE_NAME_LENGTH = fn(12689).MAX_RULE_NAME_LENGTH;
+const MAX_RULE_NAME_LENGTH = fn(12691).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = "automod-delete-rule";
@@ -338,7 +338,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                         let v0 = 1;
                         c5 = 2;
                         c6 = 1;
-                        const obj6 = { value: closure_0(12694).deleteAutomodRule(id, closure_0), done: false };
+                        const obj6 = { value: closure_0(12696).deleteAutomodRule(id, closure_0), done: false };
                         return obj6;
                       }
                     } else if (1 === tmp7) {

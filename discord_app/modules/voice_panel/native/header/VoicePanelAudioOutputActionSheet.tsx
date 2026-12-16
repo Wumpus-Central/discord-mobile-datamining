@@ -24,8 +24,8 @@ function VoicePanelAudioPhoneOutputSection() {
   }));
   availableDevices = stateFromStoresObject.availableDevices;
   closure_1 = noop.useCallback((arg0) => {
-    availableDevices(9392).setAudioOutputDevice(arg0);
-    const obj = availableDevices(9392);
+    availableDevices(9394).setAudioOutputDevice(arg0);
+    const obj = availableDevices(9394);
     closure_1(5740).hideActionSheet(closure_1_9);
   }, []);
   let tmp5 = null;
@@ -47,13 +47,13 @@ function VoicePanelAudioPhoneOutputSection() {
         const obj = {
           value: deviceId.deviceId,
           icon: closure_1_11(availableDevices(6939).TableRowIcon, {
-            source: availableDevices(9382).audioDeviceToIconMap[deviceId.simpleDeviceType],
+            source: availableDevices(9384).audioDeviceToIconMap[deviceId.simpleDeviceType],
           }),
           label: null,
           subLabel: null,
         };
-        const obj2 = { source: availableDevices(9382).audioDeviceToIconMap[deviceId.simpleDeviceType] };
-        obj.label = availableDevices(9382).getAudioDeviceToDisplayText(deviceId);
+        const obj2 = { source: availableDevices(9384).audioDeviceToIconMap[deviceId.simpleDeviceType] };
+        obj.label = availableDevices(9384).getAudioDeviceToDisplayText(deviceId);
         const deviceName = deviceId.deviceName;
         let length;
         if (deviceName != null) {
@@ -68,7 +68,7 @@ function VoicePanelAudioPhoneOutputSection() {
       }),
     };
     obj2.children = closure_11(tmp2(7016).TableRadioGroup, obj3);
-    tmp5 = closure_11(tmp2(9393).VoicePanelFormSection, obj2);
+    tmp5 = closure_11(tmp2(9395).VoicePanelFormSection, obj2);
   }
   return tmp5;
 }
@@ -76,8 +76,8 @@ function VoicePanelAudioConsoleSection(channel) {
   channel = channel.channel;
   let arr;
   let awaitingRemoteSessionInfo;
-  arr = arr(14596)();
-  dependencyMap = arr(14489)();
+  arr = arr(14598)();
+  dependencyMap = arr(14491)();
   let tmp = closure_13();
   items = [awaitingRemoteSessionInfo];
   const stateFromStores = channel(563).useStateFromStores(items, () =>
@@ -180,12 +180,12 @@ function VoicePanelAudioConsoleSection(channel) {
     });
     obj5.children = mapped.filter((item) => Boolean(item));
     obj4.children = closure_11(tmp3(7016).TableRadioGroup, obj5);
-    tmp10 = closure_11(tmp3(9393).VoicePanelFormSection, obj4);
+    tmp10 = closure_11(tmp3(9395).VoicePanelFormSection, obj4);
   }
   return tmp10;
 }
 const ScrollView = fn(17).ScrollView;
-let closure_9 = fn(9390).VOICE_PANEL_AUDIO_OUTPUT_ACTION_SHEET_KEY;
+let closure_9 = fn(9392).VOICE_PANEL_AUDIO_OUTPUT_ACTION_SHEET_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

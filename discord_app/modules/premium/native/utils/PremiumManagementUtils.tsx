@@ -58,29 +58,35 @@ export function getExternalManagementMessage(subscription, arg1) {
   if (null == subscription) {
     if (null != null) {
       if (null !== obj.IN_APP) {
-        let str2 = "iOS";
-        if (!obj7.isIOS()) {
-          let str = "Android";
-          if (tmp13Result.isMetaQuest()) {
-            str = "Meta Quest";
+        if (obj8.isIOS()) {
+          const intl2 = tmp15(1114).intl;
+          let stringResult = intl2.string(tmp15(1114).t.ccGCTu);
+        } else {
+          const tmp15Result = tmp15(1632);
+          const intl = tmp15(1114).intl;
+          const string = intl.string;
+          const t = tmp15(1114).t;
+          if (isMetaQuestResult) {
+            stringResult = string(t.OPUqI3);
+          } else {
+            stringResult = string(t.wuQpJD);
           }
-          str2 = str;
-          tmp13Result = tmp13(1632);
+          isMetaQuestResult = tmp15(1632).isMetaQuest();
         }
-        if (null === tmp12.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
+        if (null === tmp14.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
           if (null != subscription) {
             if (null != subscription.paymentGateway) {
-              const intl4 = tmp13(1114).intl;
-              obj = { mobilePlatform: str2, externalPaymentGateway: closure_4[subscription.paymentGateway] };
-              return intl4.formatToPlainString(tmp13(1114).t.cFZnqX, obj);
+              const intl6 = tmp15(1114).intl;
+              obj = { mobilePlatform: stringResult, externalPaymentGateway: closure_4[subscription.paymentGateway] };
+              return intl6.formatToPlainString(tmp15(1114).t.cFZnqX, obj);
             }
           }
         }
-        if (null === tmp12.IN_WEB) {
+        if (null === tmp14.IN_WEB) {
           if (null != tmp) {
             if (tmp.shouldAllowExternalManagement) {
-              if ("iOS" !== str2) {
-                tmp13(1632);
+              if (!tmp15Result3.isIOS()) {
+                tmp15(1632);
               }
               let status;
               if (subscription != null) {
@@ -112,10 +118,10 @@ export function getExternalManagementMessage(subscription, arg1) {
                   text: null,
                   variant: "body-sm/semibold",
                 };
-                const intl3 = tmp13(1114).intl;
-                const t = tmp13(1114).t;
-                obj2.text = intl3.string(tmp8 ? t.tqSSSA : t["olSp/D"]);
-                jsx(tmp13(10435).LinkButton, {
+                const intl5 = tmp15(1114).intl;
+                const t2 = tmp15(1114).t;
+                obj2.text = intl5.string(tmp10 ? t2.tqSSSA : t2["olSp/D"]);
+                jsx(tmp15(10437).LinkButton, {
                   containerStyle: { justifyContent: "flex-start" },
                   onPress() {
                     if (null != _null) {
@@ -161,23 +167,24 @@ export function getExternalManagementMessage(subscription, arg1) {
                     );
                   }
                 }
-                const intl2 = tmp13(1114).intl;
+                const intl4 = tmp15(1114).intl;
                 const obj3 = { manageExternalNitroSubscription };
-                return intl2.format(tmp13(1114).t.IERwUb, obj3);
+                return intl4.format(tmp15(1114).t.IERwUb, obj3);
               }
-              tmp8 =
+              tmp10 =
                 status === SubscriptionStatusTypes.CANCELED ||
                 status === SubscriptionStatusTypes.PAUSE_PENDING ||
                 status === SubscriptionStatusTypes.PAST_DUE;
+              tmp15Result3 = tmp15(1382);
             }
           }
-          const intl = tmp13(1114).intl;
-          const obj4 = { mobilePlatform: str2 };
-          return intl.formatToPlainString(tmp13(1114).t.CnoyAN, obj4);
+          const intl3 = tmp15(1114).intl;
+          const obj4 = { mobilePlatform: stringResult };
+          return intl3.formatToPlainString(tmp15(1114).t.CnoyAN, obj4);
         } else {
           return null;
         }
-        obj7 = require("PlatformUtils");
+        obj8 = require("PlatformUtils");
       }
     }
     return null;

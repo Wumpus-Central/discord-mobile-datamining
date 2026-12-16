@@ -21,7 +21,7 @@ export default function openVideoQuestModal(questId) {
       }
     }
     if (null == completedAt) {
-      sourceQuestContent(17357)();
+      sourceQuestContent(17360)();
     }
   }
   const v4Result = v1All.v4();
@@ -37,6 +37,6 @@ export default function openVideoQuestModal(questId) {
     },
     sourceQuestContent,
   };
-  const tmp8 = questId(2126)(17366, dependencyMap.paths);
-  return obj3.pushLazy(tmp8, obj4, questId(9983).getVideoQuestModalKey(questId));
+  const tmp8 = questId(2126)(17369, dependencyMap.paths);
+  return obj3.pushLazy(tmp8, obj4, questId(9985).getVideoQuestModalKey(questId));
 }

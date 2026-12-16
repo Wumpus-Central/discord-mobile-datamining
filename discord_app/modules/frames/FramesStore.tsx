@@ -597,18 +597,28 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
       let tmp4 = React5(value);
       if (tmp4) {
         const data = value.data;
-        let flag2 = data.iframeId === tmp && !data.pageLoaded;
-        if (flag2) {
-          const obj2 = {};
+        if (!(data.iframeId === tmp && !data.pageLoaded)) {
+          tmp4 = tmp6;
+        } else {
+          let obj2 = {};
           const merged = Object.assign(value);
+          const data2 = value.data;
           const obj3 = {};
-          const merged1 = Object.assign(value.data);
+          const merged1 = Object.assign(data2);
           obj3.pageLoaded = true;
+          let launch = data2.launch;
+          if (data2.launch.waitForPreviewContent) {
+            const obj4 = {};
+            launch = Object.assign(launch);
+            obj4.waitForPreviewContent = false;
+            let tmp13 = obj4;
+          } else {
+            tmp13 = launch;
+          }
+          obj3.launch = tmp13;
           obj2.data = obj3;
-          const result = map.set(frameId, obj2);
-          flag2 = true;
+          obj2 = map.set(frameId, obj2);
         }
-        tmp4 = flag2;
         const tmp5 = data.iframeId === tmp && !data.pageLoaded;
       }
       flag = tmp4;

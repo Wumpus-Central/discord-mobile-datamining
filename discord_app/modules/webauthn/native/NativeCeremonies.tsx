@@ -43,7 +43,7 @@ let closure_5 = async function _promptForRegisterCredential() {
           let challenge;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -151,7 +151,7 @@ obj.getPasskeyAuthenticator = function getPasskeyAuthenticator() {
               closure_129_0 = closure_0;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === tmp8) {
             if (arg0 === 1) {

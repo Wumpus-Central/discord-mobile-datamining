@@ -321,8 +321,8 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   let obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "assign",
-    localeData: "unsafe_rawColors",
+    error: "unicodeVersion",
+    localeData: "user",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },

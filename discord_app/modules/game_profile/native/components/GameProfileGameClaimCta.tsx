@@ -40,13 +40,13 @@ export default function GameProfileGameClaimCta(trackAction) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              trackAction(v3(9490).GameProfileTrackActionActions.ClaimGame);
+              trackAction(v3(9492).GameProfileTrackActionActions.ClaimGame);
               v1 = 1;
               v3 = 1;
               const obj4 = {
-                value: v1(9689).redirectDeveloperPortalWithHandoffToken(
+                value: v1(9691).redirectDeveloperPortalWithHandoffToken(
                   constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY,
-                  v3(9693).LoginHandoffSource.GAME_CLAIM,
+                  v3(9695).LoginHandoffSource.GAME_CLAIM,
                 ),
                 done: false,
               };

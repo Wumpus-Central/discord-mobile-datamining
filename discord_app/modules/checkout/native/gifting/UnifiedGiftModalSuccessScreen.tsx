@@ -48,14 +48,14 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   dependencyMap = undefined;
   const tmp = closure_9();
   [tmp3, c2] = noop.useState(false);
-  const tmp6 = giftBadgeProgress(14040).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
+  const tmp6 = giftBadgeProgress(14042).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
   items = [giftBadgeProgress, onClose];
   const callback = noop.useCallback(() => {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
       ModalActionCreatorsDefault.pushLazy(
-        asyncRequireImpl(14051, dependencyMap.paths),
+        asyncRequireImpl(14053, dependencyMap.paths),
         obj2,
         "collectibles_shop_gift_badge_modal",
       );

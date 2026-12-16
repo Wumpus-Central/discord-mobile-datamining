@@ -94,7 +94,7 @@ let closure_9 = async function _authorize(arg0) {
           } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -231,7 +231,7 @@ let closure_10 = async function _fetchAuthorization(arg0) {
           } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

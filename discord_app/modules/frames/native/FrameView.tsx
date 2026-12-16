@@ -13,12 +13,13 @@ require = fn;
 const FrameLayoutModes = fn(5501).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
+let result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
 
 export default function FrameView(frame) {
   frame = frame.frame;
   const iframeId = frame.iframeId;
   const presentation = frame.presentation;
+  _slicedToArray = undefined;
   const layoutMode = presentation.layoutMode;
   let landscapeSafeAreasConfig = presentation.portraitSafeAreasConfig;
   const data = frame(layoutMode[5]).useApplication(frame.applicationId).data;
@@ -36,10 +37,17 @@ export default function FrameView(frame) {
     stateFromStores = null != conjureProjectId;
   }
   const tmpResult = frame(layoutMode[6]);
-  [tmp6, tmp7] = noop.useState(true);
-  const tmp5 = _slicedToArray(noop.useState(true), 2);
+  const result = frame(layoutMode[7]).isConjurePreviewSurface(frame.surface);
+  _slicedToArray = result;
+  let tmp6 = result;
+  if (result) {
+    tmp6 = true === frame.data.launch.waitForPreviewContent;
+  }
+  const tmpResult5 = frame(layoutMode[7]);
+  [tmp8, tmp9] = noop.useState(true);
+  const tmp7 = _slicedToArray(noop.useState(true), 2);
   const items1 = [frame.data.proxyTicket];
-  const memoOne = frame(layoutMode[7]).useMemoOne(() => frame(layoutMode[8]).getLaunchTraceGrant(), items1);
+  const memoOne = frame(layoutMode[8]).useMemoOne(() => frame(layoutMode[9]).getLaunchTraceGrant(), items1);
   const items2 = [layoutMode, ,];
   ({ applicationId: arr3[1], id: arr3[2] } = frame);
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -59,16 +67,16 @@ export default function FrameView(frame) {
     (application, arg1) => frames_getDefaultOrientationLockState.setOrientationLockState(frame.id, application, arg1),
     items4,
   );
-  const tmpResult4 = frame(layoutMode[7]);
-  const baseActivityView = frame(layoutMode[12]).useBaseActivityView({
+  const tmpResult6 = frame(layoutMode[8]);
+  const baseActivityView = frame(layoutMode[13]).useBaseActivityView({
     orientationLockState: orientationLock,
-    showLoadingIndicator: tmp6,
-    setShowLoadingStateForLockingOrientation: tmp7,
+    showLoadingIndicator: tmp8,
+    setShowLoadingStateForLockingOrientation: tmp9,
     application: data,
     setOrientationLockState: callback1,
   });
   ({ isResetting, isLandscape } = baseActivityView);
-  const obj2 = { showLoadingIndicator: tmp6, isResetting, children: null };
+  let obj2 = { showLoadingIndicator: tmp8, isResetting, children: null };
   let obj3 = {
     onActivityCrash: frame.onActivityCrash,
     applicationId: frame.applicationId,
@@ -88,6 +96,7 @@ export default function FrameView(frame) {
     activityUrl: frame.data.url,
     contextSource: null,
     queryParams: null,
+    waitForPreviewContent: null,
     onPageLoaded: null,
     onLoadError: null,
     onLoadEnd: null,
@@ -98,21 +107,28 @@ export default function FrameView(frame) {
     ignoreSilentHardwareSwitch: null,
   };
   const obj4 = { type: null, frameId: null };
-  const tmpResult5 = frame(layoutMode[12]);
-  obj4.type = frame(layoutMode[16]).EmbeddedContextSourceType.FRAME;
+  const tmpResult7 = frame(layoutMode[13]);
+  obj4.type = frame(layoutMode[17]).EmbeddedContextSourceType.FRAME;
   obj4.frameId = frame.id;
   obj3.contextSource = obj4;
-  const tmp14 = iframeId(layoutMode[13]);
-  obj3.queryParams = iframeId(layoutMode[17])(frame, frame(layoutMode[18]).ActivityPlatform.MOBILE, undefined, memoOne);
+  const tmp16 = iframeId(layoutMode[14]);
+  obj3.queryParams = iframeId(layoutMode[18])(frame, frame(layoutMode[19]).ActivityPlatform.MOBILE, undefined, memoOne);
+  obj3.waitForPreviewContent = tmp6;
   obj3.onPageLoaded = function onPageLoaded() {
-    return DispatcherDefault.dispatch({ type: "FRAME_PAGE_LOADED", frameId: frame.id, iframeId });
+    if (c3) {
+      FramePoolManagerDefault.setWebViewLoaded(frame.id, iframeId);
+    }
+    DispatcherDefault.dispatch({ type: "FRAME_PAGE_LOADED", frameId: frame.id, iframeId });
+    const obj3 = { type: "FRAME_PAGE_LOADED", frameId: frame.id, iframeId };
   };
   obj3.onLoadError = callback;
-  obj3.onLoadEnd = function onLoadEnd() {
-    return FramePoolManagerDefault.setWebViewLoaded(frame.id, iframeId);
-  };
-  const tmp15 = iframeId(layoutMode[17]);
-  obj3.allowPopups = frame(layoutMode[20]).allowPopups(data);
+  let fn;
+  if (!tmp6) {
+    fn = () => FramePoolManagerDefault.setWebViewLoaded(frame.id, iframeId);
+  }
+  obj3.onLoadEnd = fn;
+  const tmp17 = iframeId(layoutMode[18]);
+  obj3.allowPopups = frame(layoutMode[21]).allowPopups(data);
   obj3.isPipOrGridMode = layoutMode === FrameLayoutModes.PIP;
   if (isLandscape) {
     landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
@@ -120,7 +136,7 @@ export default function FrameView(frame) {
   obj3.safeAreasConfig = landscapeSafeAreasConfig;
   obj3.ignoreSilentHardwareSwitch = !stateFromStores;
   obj2.children = (
-    <tmp14
+    <tmp16
       onActivityCrash={frame.onActivityCrash}
       applicationId={frame.applicationId}
       iframeId={iframeId}
@@ -139,6 +155,7 @@ export default function FrameView(frame) {
       activityUrl={frame.data.url}
       contextSource={null}
       queryParams={null}
+      waitForPreviewContent={null}
       onPageLoaded={null}
       onLoadError={null}
       onLoadEnd={null}
@@ -149,5 +166,5 @@ export default function FrameView(frame) {
       ignoreSilentHardwareSwitch={null}
     />
   );
-  return jsx(frame(layoutMode[12]).BaseActivityView, { showLoadingIndicator: tmp6, isResetting, children: null });
+  return jsx(frame(layoutMode[13]).BaseActivityView, { showLoadingIndicator: tmp8, isResetting, children: null });
 }

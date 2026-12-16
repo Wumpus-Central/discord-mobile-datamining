@@ -31,7 +31,7 @@ const Constants = fn(1071);
   DISPLAY_NAME_MAX_LENGTH,
   MAX_CHANNEL_NAME_LENGTH,
 } = Constants);
-const DiceRollConstants = fn(10057);
+const DiceRollConstants = fn(10059);
 ({ ALLOWED_DICE_SIDES, MAX_DICE_COUNT } = DiceRollConstants);
 let closure_11 = fn(5225).getDisableCommunicationDurationOptions;
 const MessageSendLocation = fn(5315).MessageSendLocation;
@@ -54,7 +54,7 @@ Object.defineProperty(obj3, "name", {
   set: undefined,
 });
 obj[BuiltInSectionId.FRECENCY] = obj3;
-let items = [...fn(10058).default];
+let items = [...fn(10060).default];
 let obj4 = {
   id: "-1",
   untranslatedName: "shrug",
@@ -1525,7 +1525,7 @@ const found = items.filter((untranslatedName) => {
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandBuiltIns.tsx");
 
-export const PLATFORM_COMMANDS = fn(10058).default;
+export const PLATFORM_COMMANDS = fn(10060).default;
 export const BUILT_IN_SECTIONS = obj;
 export const BUILT_IN_COMMANDS = items;
 export const BUILT_IN_COMMANDS_ORIGINAL = found;

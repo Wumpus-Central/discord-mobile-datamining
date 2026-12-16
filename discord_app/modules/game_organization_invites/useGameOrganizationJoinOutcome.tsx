@@ -7,7 +7,7 @@ import GuildStore from "../../stores/GuildStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const GameOrganizationInviteConstants = fn(11665);
+const GameOrganizationInviteConstants = fn(11667);
 ({
   GameOrganizationInviteAcceptFailureReason: closure_6,
   GameOrganizationInviteAcceptStatus: metroImportDefault,

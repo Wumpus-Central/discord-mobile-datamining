@@ -110,7 +110,7 @@ let closure_18 = async function _authorizeWithPrompt(arg0) {
           closure_135_32 = undefined;
           c11 = 1;
           c12 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp10) {
@@ -910,7 +910,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             const tmp36 = new closure_1(7861)(obj3, "Already authing");
             throw tmp36;
           } else {
-            let result = socket(16518).validateSocketFrameVisible(socket);
+            let result = socket(16520).validateSocketFrameVisible(socket);
             socket.authorization.authing = true;
             if ("token" === args.response_type) {
               socket.authorization.authing = false;
@@ -1007,7 +1007,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               }
               scope = args.scope;
             }
-            let obj = socket(16518);
+            let obj = socket(16520);
           }
         }
       }

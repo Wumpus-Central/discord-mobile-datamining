@@ -31,10 +31,10 @@ export default function useMediaKeyboardConfig(arg0) {
     canStartThread = !tmp;
   }
   const tmp2Result = context(7845);
-  const tmp8 = context(12428).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp8 = context(12430).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result3 = context(12428);
-  mediaKeyboardDraftType = context(11571).getMediaKeyboardDraftType(context.target);
+  const tmp2Result3 = context(12430);
+  mediaKeyboardDraftType = context(11573).getMediaKeyboardDraftType(context.target);
   items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(() => {
     const target = context.target;

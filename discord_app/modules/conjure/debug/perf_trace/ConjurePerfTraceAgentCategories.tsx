@@ -92,16 +92,16 @@ let obj = {
   },
   summary: function modelSummary(arr) {
     const mapped = arr.map(traceModelUsage);
-    let f138674 = (calls) => calls.calls;
-    const reduced = mapped.reduce((acc, item) => acc + f138674(item), 0);
-    f138674 = (output) => output.output;
-    const reduced1 = mapped.reduce((acc, item) => acc + f138674(item), 0);
-    f138674 = (cacheRead) => cacheRead.cacheRead;
-    const reduced2 = mapped.reduce((acc, item) => acc + f138674(item), 0);
-    f138674 = (cacheWrite) => cacheWrite.cacheWrite;
-    const reduced3 = mapped.reduce((acc, item) => acc + f138674(item), 0);
-    f138674 = (costUsd) => costUsd.costUsd;
-    const reduced4 = mapped.reduce((acc, item) => acc + f138674(item), 0);
+    let f138740 = (calls) => calls.calls;
+    const reduced = mapped.reduce((acc, item) => acc + f138740(item), 0);
+    f138740 = (output) => output.output;
+    const reduced1 = mapped.reduce((acc, item) => acc + f138740(item), 0);
+    f138740 = (cacheRead) => cacheRead.cacheRead;
+    const reduced2 = mapped.reduce((acc, item) => acc + f138740(item), 0);
+    f138740 = (cacheWrite) => cacheWrite.cacheWrite;
+    const reduced3 = mapped.reduce((acc, item) => acc + f138740(item), 0);
+    f138740 = (costUsd) => costUsd.costUsd;
+    const reduced4 = mapped.reduce((acc, item) => acc + f138740(item), 0);
     let joined = null;
     if (0 !== reduced) {
       items = [ConjurePerfTraceFormat.formatSpanCount(reduced, "model call"), , , , ,];

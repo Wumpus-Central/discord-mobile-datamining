@@ -32,7 +32,7 @@ function PostPurchaseFooter(onSendGift) {
   }, []);
   const obj2 = { grow: true, variant: "primary", icon: null, text: null, onPress: null };
   const tmp = closure_12(useSafeAreaInsetsDefault().bottom);
-  obj2.icon = closure_10(onSendGift(12747).GiftIcon, {
+  obj2.icon = closure_10(onSendGift(12749).GiftIcon, {
     size: "sm",
     color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT,
   });
@@ -88,8 +88,8 @@ function LevelUpScreen(newTier) {
   let isBadgeUnreadStateEnabled;
   ({ simulatedProgress, currentTier, onSendGift } = newTier);
   let tmp3 = closure_12(isBadgeUnreadStateEnabled(1635)().bottom);
-  const giftingBadgeTierIconUrl = newTier(10582).getGiftingBadgeTierIconUrl(newTier);
-  let obj = newTier(10582);
+  const giftingBadgeTierIconUrl = newTier(10584).getGiftingBadgeTierIconUrl(newTier);
+  let obj = newTier(10584);
   items = [BadgeDirectoryStore];
   const items1 = [newTier.key];
   const stateFromStores = newTier(504).useStateFromStores(
@@ -131,13 +131,13 @@ function LevelUpScreen(newTier) {
   let tmp12Result = null != giftingBadgeTierIconUrl;
   if (tmp12Result) {
     const obj7 = { icon: giftingBadgeTierIconUrl, size: 140 };
-    tmp12Result = closure_10(tmp(10583), obj7);
+    tmp12Result = closure_10(tmp(10585), obj7);
   }
   obj6.children = tmp12Result;
   const items3 = [closure_10(View, obj6)];
   const obj8 = { style: tmp3.levelUpBody, children: null };
   const items4 = [
-    closure_10(isBadgeUnreadStateEnabled(14056), {
+    closure_10(isBadgeUnreadStateEnabled(14058), {
       progress: simulatedProgress,
       currentTier,
       newTier,
@@ -180,7 +180,7 @@ function LevelUpScreen(newTier) {
   return closure_11(View, obj4);
 }
 const View = fn(17).View;
-const GiftingBadgeConstants = fn(14053);
+const GiftingBadgeConstants = fn(14055);
 ({
   getRemainingGiftsToNextTier: closure_6,
   getTierForProgress: metroImportDefault,

@@ -10,7 +10,7 @@ function CoachmarkVariant(shopButtonRef) {
   ({ marketing, navigateToShop } = shopButtonRef);
   shopButtonRef = shopButtonRef.shopButtonRef;
   const tmp = _slicedToArray(
-    navigateToShop(9797).useSelectedVersionedDismissibleContent(
+    navigateToShop(9799).useSelectedVersionedDismissibleContent(
       navigateToShop(5146).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING,
       marketing.version,
       undefined,
@@ -23,8 +23,8 @@ function CoachmarkVariant(shopButtonRef) {
   dependencyMap = tmp3;
   const obj2 = { children: null };
   const obj3 = { ref: shopButtonRef, IconComponent: null, accessibilityLabel: null, onPress: null, showRedDot: null };
-  const obj = navigateToShop(9797);
-  obj3.IconComponent = navigateToShop(13269).ShopIcon;
+  const obj = navigateToShop(9799);
+  obj3.IconComponent = navigateToShop(13271).ShopIcon;
   const intl = navigateToShop(1114).intl;
   obj3.accessibilityLabel = intl.string(navigateToShop(1114).t.pWG4ze);
   obj3.onPress = function onPress() {
@@ -58,7 +58,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
   const shopButtonRef = navigateToShop.shopButtonRef;
   items = [CollectiblesMarketingsStore];
   const stateFromStores = navigateToShop(563).useStateFromStores(items, () =>
-    marketingBySurface.getMarketingBySurface(navigateToShop(14745).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON),
+    marketingBySurface.getMarketingBySurface(navigateToShop(14747).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON),
   );
   let tmp4 = null != stateFromStores;
   if (tmp4) {
@@ -80,7 +80,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
       const markAsDismissed = openReplyActionSheet.markAsDismissed;
       const obj = {
         ref: markAsDismissed,
-        IconComponent: navigateToShop(13269).ShopIcon,
+        IconComponent: navigateToShop(13271).ShopIcon,
         accessibilityLabel: null,
         onPress: null,
         showRedDot: null,
@@ -94,7 +94,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
         }
       };
       obj.showRedDot = null != visibleContent;
-      return closure_1_6(shopButtonRef(14721), obj);
+      return closure_1_6(shopButtonRef(14723), obj);
     }
     if (tmp4) {
       let type1;
@@ -115,7 +115,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
       }
       obj3.latestVersion = num;
       obj3.children = content;
-      let tmp15Result = closure_6(tmp(11557).SelectedVersionedDismissibleContent, obj3);
+      let tmp15Result = closure_6(tmp(11559).SelectedVersionedDismissibleContent, obj3);
     } else {
       let type2;
       if (stateFromStores != null) {
@@ -134,7 +134,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
         tmp15Result = closure_6(tmp7, obj4);
       }
       items2 = [];
-      tmp7 = shopButtonRef(11557);
+      tmp7 = shopButtonRef(11559);
     }
     return tmp15Result;
   }

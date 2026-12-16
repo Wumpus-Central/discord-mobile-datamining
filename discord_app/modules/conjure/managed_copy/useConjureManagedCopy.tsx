@@ -46,7 +46,24 @@ export function useConjureCopyLastSync(projectId) {
   _require = projectId;
   items = [ConjureManagedCopyStore];
   const items1 = [projectId];
-  return require("initialize").useStateFromStores(items, () => ConjureManagedCopyStore.getLastSync(closure_0), items1);
+  const stateFromStores = require("initialize").useStateFromStores(
+    items,
+    () => ConjureManagedCopyStore.getLastSync(closure_0),
+    items1,
+  );
+  const obj2 = { lastSync: stateFromStores, manualPublish: null };
+  let status;
+  if (stateFromStores != null) {
+    status = stateFromStores.status;
+  }
+  let tmp3 = "failed" === status;
+  if (tmp3) {
+    tmp3 =
+      "Publish this app from the builder. This destination requires owner approval for each publish." ===
+      stateFromStores.message;
+  }
+  obj2.manualPublish = tmp3;
+  return obj2;
 }
 export function useConjureDownstreamUpdates(projectId) {
   _require = projectId;

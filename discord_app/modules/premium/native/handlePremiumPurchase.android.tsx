@@ -62,7 +62,7 @@ let closure_15 = async function _validatePurchase(arg0) {
           } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -128,7 +128,7 @@ let closure_15 = async function _validatePurchase(arg0) {
   }
 };
 let closure_3 = ["succeededOnlyFields"];
-const setGPlayAnalytics = fn(10211).setGPlayAnalytics;
+const setGPlayAnalytics = fn(10213).setGPlayAnalytics;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12 } = Constants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -382,8 +382,8 @@ export function useHandlePremiumPurchase() {
           billingError = new premiumSubscription(5984).BillingError(message);
         }
         if (tmpResult.isSpendingLimitError(billingError)) {
-          const result = premiumSubscription(10377).showSpendingLimitReachedAlert();
-          const tmpResult2 = premiumSubscription(10377);
+          const result = premiumSubscription(10379).showSpendingLimitReachedAlert();
+          const tmpResult2 = premiumSubscription(10379);
         } else {
           const intl = premiumSubscription(1114).intl;
           let tmp8 = billingError.code !== premiumSubscription(5986).ErrorCodes.UNKNOWN;
@@ -405,7 +405,7 @@ export function useHandlePremiumPurchase() {
           price1(5738).show(obj);
           const obj2 = price1(5738);
         }
-        tmpResult = premiumSubscription(10377);
+        tmpResult = premiumSubscription(10379);
       })(closure_132_26);
       if (closure_132_26 instanceof premiumTrialOffer(premiumDiscountOffer[10])) {
         throw closure_132_26;

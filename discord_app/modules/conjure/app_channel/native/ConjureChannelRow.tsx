@@ -41,10 +41,10 @@ export default function ConjureChannelRow(selected) {
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   if (true === selected) {
-    let DEFAULT = id(13465).ChannelModes.SELECTED;
+    let DEFAULT = id(13467).ChannelModes.SELECTED;
     let tmp7 = id;
   } else {
-    const ChannelModes = id(13465).ChannelModes;
+    const ChannelModes = id(13467).ChannelModes;
     if (hasUnread) {
       DEFAULT = ChannelModes.UNREAD_IMPORTANT;
       tmp7 = tmp6;
@@ -75,9 +75,9 @@ export default function ConjureChannelRow(selected) {
   const intl2 = tmp7(1114).intl;
   obj2.name = intl2.string(_modDef4451.uk6jhJ);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp7(13465).BaseChannelName, { name: null, mode: null });
+  obj.name = jsx(tmp7(13467).BaseChannelName, { name: null, mode: null });
   const tmp3Result = BaseChannelItemDefault;
-  obj.icon = jsx(tmp7(13465).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(10969).MagicWandIcon });
+  obj.icon = jsx(tmp7(13467).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(10971).MagicWandIcon });
   let tmp9Result = null;
   if (badgeCount > 0) {
     const obj4 = { style: tmp.badge, children: null };

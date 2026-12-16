@@ -26,7 +26,7 @@ export default function ConjureActiveUsersFacepile(guildId) {
         jsx(native.Avatar, { size: native.AvatarSizes.XSMALL, user, guildId, animate: false }, user.id),
       ),
     };
-    return jsx(guildId(15643).AvatarPile, {
+    return jsx(guildId(15645).AvatarPile, {
       size: guildId(1189).AvatarSizes.XSMALL,
       names: arr.map((item) => guildId(dependencyMap[5]).getName(item)),
       totalCount: arr.length,

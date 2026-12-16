@@ -154,5 +154,5 @@ export default function StringSelectComponentActionSheet(selectionActionComponen
   };
   obj2.channelId = channelId;
   obj2.allowEmpty = allowEmpty;
-  return tmp9(onSubmit(12560), obj2);
+  return tmp9(onSubmit(12562), obj2);
 }

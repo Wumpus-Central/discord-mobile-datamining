@@ -1486,8 +1486,8 @@ function createMessageContent(message) {
     }
     parseMessageMarkupResult = {
       content: "formatToPlainString",
-      hasSpoilerEmbeds: "family_man_boy",
-      hasBailedAst: "family_man_girl",
+      hasSpoilerEmbeds: "third_place",
+      hasBailedAst: "third_place_medal",
     };
     const tmp14Result70 = tmp14(tmp5[45]);
   }

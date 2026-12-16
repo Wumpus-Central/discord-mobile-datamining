@@ -8,8 +8,8 @@ import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import _modDef8709 from "../../../../../_runtime/metro/08709__.js";
 import PremiumImages from "../PremiumImages.tsx";
 import PremiumImage from "../PremiumImage.tsx";
-import _modDef14349 from "../../../../../_runtime/metro/14349__.js";
-import _modDef14350 from "../../../../../_runtime/metro/14350__.js";
+import _modDef14351 from "../../../../../_runtime/metro/14351__.js";
+import _modDef14352 from "../../../../../_runtime/metro/14352__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -62,9 +62,9 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14349;
+    let tmp5Result = _modDef14351;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14350;
+    tmp5Result = _modDef14352;
   } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result = _modDef8709;
   }

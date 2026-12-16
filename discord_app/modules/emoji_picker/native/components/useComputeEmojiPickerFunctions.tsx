@@ -224,7 +224,7 @@ function pushNativeCategory(emojiSections) {
 }
 const EmojiPickerConstants = fn(6191);
 ({ EmojiCategories: hasOwnProperty, EmojiCategoryTypes: closure_6 } = EmojiPickerConstants);
-const constants3 = fn(11196).EmojiPickerRenderingDataType;
+const constants3 = fn(11198).EmojiPickerRenderingDataType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/useComputeEmojiPickerFunctions.tsx");
 

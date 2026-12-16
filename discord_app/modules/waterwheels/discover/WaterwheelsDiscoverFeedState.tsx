@@ -3,19 +3,35 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/WaterwheelsDiscoverFeedState.tsx");
 
-export function toDiscoverAnalyticsItem(itemId) {
-  return {
-    itemId: itemId.itemId,
-    index: itemId.displayIndex,
-    brokerPosition: itemId.brokerPosition,
-    loadId: itemId.loadId,
-    score: itemId.score,
-    cardType: itemId.card.type,
-  };
+export function toDiscoverAnalyticsItem(announcement) {
+  if ("announcement" in announcement) {
+    announcement = announcement.announcement;
+    const obj2 = {
+      itemId: announcement.itemId,
+      index: 0,
+      brokerPosition: -1,
+      loadId: announcement.loadId,
+      score: null,
+      cardType: "announcement",
+      messageId: announcement.messageId,
+    };
+    return obj2;
+  } else {
+    const obj = { itemId: null, index: null, brokerPosition: null, loadId: null, score: null, cardType: null };
+    ({
+      itemId: obj.itemId,
+      displayIndex: obj.index,
+      brokerPosition: obj.brokerPosition,
+      loadId: obj.loadId,
+      score: obj.score,
+    } = announcement);
+    obj.cardType = announcement.card.type;
+    return obj;
+  }
 }
-export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
-  const loadId = EMPTY_DISCOVER_SNAPSHOT.loadId;
-  if (EMPTY_DISCOVER_SNAPSHOT.hasSnapshot) {
+export function selectWaterwheelsDiscoverEntries(storeSnapshot, fn) {
+  const loadId = storeSnapshot.loadId;
+  if (storeSnapshot.hasSnapshot) {
     if (null != loadId) {
       const items1 = [];
       const _Set = Set;
@@ -23,7 +39,7 @@ export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
       const _Set2 = Set;
       const set1 = new Set();
       let flag = false;
-      items = EMPTY_DISCOVER_SNAPSHOT.items;
+      items = storeSnapshot.items;
       const iter = items[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {

@@ -22,12 +22,12 @@ function canTrackProfile(arg0, arg1) {
     let obj = require;
     let profileReadStateConfigPeek = dependencyMap;
     if (ProfileReadStateSection.ProfileReadStateSection.WISHLIST === arg1) {
-      obj = obj(16027);
+      obj = obj(16029);
       profileReadStateConfigPeek = obj.getProfileReadStateConfigPeek();
       let tmp6 = null != profileReadStateConfigPeek;
     } else if (obj(7932).ProfileReadStateSection.WIDGETS === arg1) {
-      tmp6 = null != obj(16057).getProfileWidgetReadStateConfigPeek();
-      const objResult = obj(16057);
+      tmp6 = null != obj(16059).getProfileWidgetReadStateConfigPeek();
+      const objResult = obj(16059);
     }
   }
 }

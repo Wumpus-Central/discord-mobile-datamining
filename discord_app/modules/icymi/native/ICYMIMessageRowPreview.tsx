@@ -48,7 +48,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     });
     return obj;
   }, items);
-  return setting2(messageOptions(10137), {
+  return setting2(messageOptions(10139), {
     pointerEvents: str,
     horizontalOffset: 0,
     modifyRow(arg0) {

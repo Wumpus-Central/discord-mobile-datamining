@@ -15,8 +15,8 @@ import CheckpointGlobalStatNumberDefault from "../../CheckpointGlobalStatNumber.
 import CheckpointCountUpStatNumberDefault from "../../CheckpointCountUpStatNumber.tsx";
 import CheckpointNumberUtils from "../../../CheckpointNumberUtils.tsx";
 import CheckpointEmphasisDefault from "../../CheckpointEmphasis.tsx";
-import _modDef13055 from "../../../../../../../discord_assets/assets/checkpoint/2026/gaming_loop_400w.png.js";
-import _modDef13056 from "../../../../../../../discord_assets/assets/checkpoint/2026/gaming_loop_static.png.js";
+import _modDef13057 from "../../../../../../../discord_assets/assets/checkpoint/2026/gaming_loop_400w.png.js";
+import _modDef13058 from "../../../../../../../discord_assets/assets/checkpoint/2026/gaming_loop_static.png.js";
 import CheckpointStore from "../../../../CheckpointStore.tsx";
 import jsxProd from "../../../../../../../_runtime/react/00021_jsxProd.js";
 import createStyles from "../../../../../../design/components/Styles/native/createStyles.tsx";
@@ -147,8 +147,8 @@ export default function CheckpointGameTimeStatsScreen() {
   const tmp5Result = CheckpointStatsUtils;
   const obj7 = { animatedUri: null, staticUri: null, style: null };
   const tmp2Result5 = CheckpointScreenDefault;
-  obj7.animatedUri = _modDef13055;
-  obj7.staticUri = _modDef13056;
+  obj7.animatedUri = _modDef13057;
+  obj7.staticUri = _modDef13058;
   const items2 = [tmp.image];
   let wideImage = tmp4;
   if (tmp4) {

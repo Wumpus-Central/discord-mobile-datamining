@@ -20,8 +20,8 @@ export default function UserProfileMutualGuilds(user) {
   user = user.user;
   const tmp = closure_7();
   const trackUserProfileAction = user(8980).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const mutualGuilds = trackUserProfileAction(11974)(user).mutualGuilds;
-  if (trackUserProfileAction(11973)(user)) {
+  const mutualGuilds = trackUserProfileAction(11976)(user).mutualGuilds;
+  if (trackUserProfileAction(11975)(user)) {
     if (null != mutualGuilds) {
       if (0 !== mutualGuilds.length) {
         const substr = mutualGuilds.slice(0, 3);
@@ -33,14 +33,14 @@ export default function UserProfileMutualGuilds(user) {
           onPress() {
             trackUserProfileAction({ action: "PRESS_SECTION", section: UserProfileSections.MUTUAL_GUILDS });
             ActionSheetActionCreatorsDefault.openLazy(
-              asyncRequireImpl(13720, dependencyMap.paths),
+              asyncRequireImpl(13722, dependencyMap.paths),
               "UserProfileMutualGuildsActionSheet",
               {
                 user,
                 onPressMutualGuild(arg0) {
                   closure_1_1({ action: "PRESS_MUTUAL_GUILD" });
-                  user(9088).transitionToGuild(arg0);
-                  const obj = user(9088);
+                  user(9090).transitionToGuild(arg0);
+                  const obj = user(9090);
                   trackUserProfileAction(5740).hideAllActionSheets();
                 },
               },
@@ -58,11 +58,11 @@ export default function UserProfileMutualGuilds(user) {
             return closure_1_5(trackUserProfileAction(6778), obj, guild.id);
           }),
         };
-        items = [closure_5(tmp2(13736).GuildIconPile, obj4)];
+        items = [closure_5(tmp2(13738).GuildIconPile, obj4)];
         const obj5 = {
           variant: "body-sm/medium",
           color: "text-default",
-          children: trackUserProfileAction(11976)(mutualGuilds.length),
+          children: trackUserProfileAction(11978)(mutualGuilds.length),
         };
         items[1] = closure_5(tmp2(5831).Text, obj5);
         obj3.children = items;

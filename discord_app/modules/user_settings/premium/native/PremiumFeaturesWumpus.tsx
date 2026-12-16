@@ -2,7 +2,7 @@
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useIsWindowLargeDefault from "../../../screen/native/useIsWindowLarge.tsx";
 import PremiumImages from "../../../premium/native/PremiumImages.tsx";
-import _modDef10326 from "../../../../../_runtime/metro/10326__.js";
+import _modDef10328 from "../../../../../_runtime/metro/10328__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -33,15 +33,15 @@ export default function PremiumFeaturesWumpus(premiumType) {
     if (premiumType === PremiumTypes.TIER_0) {
       const obj2 = {
         wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus,
-        cloudsImageSource: importDefault(closure_1 ? 10322 : 10323),
+        cloudsImageSource: importDefault(closure_1 ? 10324 : 10325),
       };
     } else {
       if (closure_1) {
-        let tmp4 = 10324;
+        let tmp4 = 10326;
       } else {
-        tmp4 = 10325;
+        tmp4 = 10327;
       }
-      const obj = { wumpusImageSource: _modDef10326, cloudsImageSource: importDefault(tmp4) };
+      const obj = { wumpusImageSource: _modDef10328, cloudsImageSource: importDefault(tmp4) };
       return obj;
     }
   }, items);
@@ -54,7 +54,7 @@ export default function PremiumFeaturesWumpus(premiumType) {
   }
   let obj2 = { children: null };
   items2[1] = wumpusLeft;
-  items1[1] = closure_5(premiumType(10234).PremiumImage, {
+  items1[1] = closure_5(premiumType(10236).PremiumImage, {
     style: items2,
     resizeMode: "contain",
     image: wumpusImageSource,

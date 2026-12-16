@@ -369,7 +369,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = { accessibilityHint: "right", accessibilityActions: "unicodeVersion", onAccessibilityAction: "guild_id" };
+    obj = { accessibilityHint: "t", accessibilityActions: "unicodeVersion", onAccessibilityAction: "LengthDelimited" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

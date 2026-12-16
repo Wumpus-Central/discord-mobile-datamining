@@ -147,9 +147,9 @@ const prototype = function CustomStatusManager() {
             true,
           );
         } else {
-          applyArgumentsResult(11015).setFocusMode(false);
+          applyArgumentsResult(11017).setFocusMode(false);
           timeout1.stop();
-          const tmpResult = applyArgumentsResult(11015);
+          const tmpResult = applyArgumentsResult(11017);
         }
       }
     }

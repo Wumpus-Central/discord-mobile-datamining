@@ -15,7 +15,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSendStateKey;
 
 require = fn;
-let closure_4 = fn(10868).useInstantInviteSendStates;
+let closure_4 = fn(10870).useInstantInviteSendStates;
 const InviteSendStates = fn(5942).InviteSendStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);

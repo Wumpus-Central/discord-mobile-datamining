@@ -205,7 +205,7 @@ let closure_10 = async function _saveGuildMetadata(arg0) {
           let about;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

@@ -68,7 +68,7 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
           closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -225,7 +225,7 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
             closure_131_3(async () => {
               await tmp2(6142).getSession();
               closure_128_0 = value;
-              const orRefreshAdSession = tmp2(9821).getOrRefreshAdSession();
+              const orRefreshAdSession = tmp2(9823).getOrRefreshAdSession();
               const HTTP = tmp2(1288).HTTP;
               const request = {
                 url: constants.QUESTS_GET_DECISIONS,

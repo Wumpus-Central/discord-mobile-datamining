@@ -73,7 +73,7 @@ export default function AppealIngestionModal(classificationId) {
           return closure_1_11(isDsaEligible(5831).Text, { variant: "body-md/normal", children: "assign" });
         },
         render() {
-          return closure_2_11(flag(12713), { isDsaEligible, isCoppa, isDeveloperClassification });
+          return closure_2_11(flag(12715), { isDsaEligible, isCoppa, isDeveloperClassification });
         },
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_SPEED_BUMP,
         impressionProperties,
@@ -91,7 +91,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5831).Text, { variant: "body-md/normal", children: "assign" });
       };
       obj4.render = function render() {
-        return closure_2_11(flag(12722), { isDsaEligible });
+        return closure_2_11(flag(12724), { isDsaEligible });
       };
       obj4.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_COLLECT_SIGNAL;
       obj4.impressionProperties = impressionProperties;
@@ -108,7 +108,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5831).Text, { variant: "body-md/normal", children: "assign" });
       };
       obj6.render = function render() {
-        return closure_2_11(flag(12724), { isDsaEligible });
+        return closure_2_11(flag(12726), { isDsaEligible });
       };
       obj6.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_CONFIRM_SUBMISSION;
       obj6.impressionProperties = impressionProperties;
@@ -125,7 +125,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5831).Text, { variant: "body-md/normal", children: "assign" });
       };
       obj8.render = function render() {
-        return closure_1_11(isCoppa(12726), {});
+        return closure_1_11(isCoppa(12728), {});
       };
       obj8.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_REQUEST_SENT;
       obj8.impressionProperties = impressionProperties;
@@ -142,7 +142,7 @@ export default function AppealIngestionModal(classificationId) {
         return closure_1_11(isDsaEligible(5831).Text, { variant: "body-md/normal", children: "assign" });
       };
       obj10.render = function render() {
-        return closure_1_11(isCoppa(12728), {});
+        return closure_1_11(isCoppa(12730), {});
       };
       obj10.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_THANKS;
       obj10.impressionProperties = impressionProperties;
@@ -292,7 +292,7 @@ export function AppealIngestionModalScreen(children) {
                 v2 = 2;
                 c5 = 1;
                 const obj6 = {
-                  value: tmp27(12708).requestReview(tmp35, safetyHubAppealSignal, stateFromStores1),
+                  value: tmp27(12710).requestReview(tmp35, safetyHubAppealSignal, stateFromStores1),
                   done: false,
                 };
                 return obj6;

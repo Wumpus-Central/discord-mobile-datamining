@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/conjure/preview/useConjurePro
 
 export default function useConjureProfileWidgetAction(install_scope, arg1) {
   _require = install_scope;
-  let tmp2 = stateFromStores(13990)(install_scope);
+  let tmp2 = stateFromStores(13992)(install_scope);
   items = [AuthenticationStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => id.getId());
   let tmp5 = arg1;

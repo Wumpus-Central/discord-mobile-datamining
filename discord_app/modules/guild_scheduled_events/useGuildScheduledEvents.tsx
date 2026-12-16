@@ -387,11 +387,11 @@ export function useImminentUpcomingGuildEvents(id) {
   return noop.useMemo(
     () =>
       stateFromStores.filter((status) => {
-        const eventSchedule = id(9226).getEventSchedule(status);
+        const eventSchedule = id(9228).getEventSchedule(status);
         ({ startTime, endTime } = eventSchedule);
-        const obj = id(9226);
+        const obj = id(9228);
         let toISOStringResult1;
-        const obj2 = id(9223);
+        const obj2 = id(9225);
         if (endTime != null) {
           toISOStringResult1 = endTime.toISOString();
         }

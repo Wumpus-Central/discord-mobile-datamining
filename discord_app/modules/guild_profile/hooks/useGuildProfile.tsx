@@ -57,7 +57,7 @@ export function useGuildProfile(guildId) {
               closure_129_0 = flag;
               c3 = 1;
               c4 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {

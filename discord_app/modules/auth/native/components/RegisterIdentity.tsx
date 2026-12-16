@@ -128,7 +128,7 @@ function RegisterIdentityBase(inputMode) {
   const tmp5 = closure_11((errors) => errors.errors);
   let message = tmp5;
   let obj2 = inputMode(1507);
-  const identityRegistrationStep = inputMode(18343).useIdentityRegistrationStep(
+  const identityRegistrationStep = inputMode(18347).useIdentityRegistrationStep(
     inputMode(1091).AuthStates.REGISTER_IDENTITY,
     inputMode,
   );
@@ -136,9 +136,9 @@ function RegisterIdentityBase(inputMode) {
   const identityErrorMessage = identityRegistrationStep.identityErrorMessage;
   ({ registerAndVerifyPhone: c6, validateEmail: c7 } = identityRegistrationStep);
   ({ setLoginEmail, loginPhone, updateLoginPhone, preventSubmitIdentity, identityError } = identityRegistrationStep);
-  let obj3 = inputMode(18343);
+  let obj3 = inputMode(18347);
   [tmp8, c8] = loginEmail(identityErrorMessage.useState(false), 2);
-  closure_9 = identityErrorMessage.useContext(inputMode(18331).TrackRegistrationContext);
+  closure_9 = identityErrorMessage.useContext(inputMode(18335).TrackRegistrationContext);
   items = [tmp5.message, identityErrorMessage];
   const memo = identityErrorMessage.useMemo(() => {
     message = identityErrorMessage;
@@ -148,10 +148,10 @@ function RegisterIdentityBase(inputMode) {
     return message;
   }, items);
   const tmp7 = loginEmail(identityErrorMessage.useState(false), 2);
-  setInputMode(18349)(inputMode(1091).AuthStates.REGISTER_IDENTITY);
-  const tmp10 = setInputMode(18349);
-  const tmp12 = setInputMode(18350);
-  tmp12(inputMode(18333).getPreviousRegistrationTransitionStep(inputMode(1091).AuthStates.REGISTER_IDENTITY));
+  setInputMode(18353)(inputMode(1091).AuthStates.REGISTER_IDENTITY);
+  const tmp10 = setInputMode(18353);
+  const tmp12 = setInputMode(18354);
+  tmp12(inputMode(18337).getPreviousRegistrationTransitionStep(inputMode(1091).AuthStates.REGISTER_IDENTITY));
   setInputMode(5840)(() => {
     closure_9({ step: constants.ACCOUNT_IDENTITY, actionType: constants2.VIEWED });
   });
@@ -163,8 +163,8 @@ function RegisterIdentityBase(inputMode) {
     children: null,
   };
   const items1 = [controlComponent, , ,];
-  let obj4 = inputMode(18333);
-  items1[1] = closure_14(inputMode(18351).RegisterPhoneOrEmailInput, {
+  let obj4 = inputMode(18337);
+  items1[1] = closure_14(inputMode(18355).RegisterPhoneOrEmailInput, {
     loginPhone,
     loginEmail,
     setLoginPhone: updateLoginPhone,
@@ -203,14 +203,14 @@ function RegisterIdentityBase(inputMode) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const RegistrationUIStore = fn(18334);
+const RegistrationUIStore = fn(18338);
 ({
   clearRegistrationErrorMessage: closure_8,
   setRegistrationErrors: closure_9,
   updateRegistrationOptions: closure_10,
   useRegistrationUIStore: closure_11,
 } = RegistrationUIStore);
-const RegistrationConstants = fn(18335);
+const RegistrationConstants = fn(18339);
 ({ RegisterTransitionSteps: closure_12, RegistrationTransitionActionTypes: map1 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
@@ -232,10 +232,10 @@ let result = size.fileFinishedImporting("modules/auth/native/components/Register
 export function RegisterIdentity() {
   let obj = hasItem(5852);
   const tmp3 = closure_16(45 * Math.min(2, hasItem(5852).useFontScale()));
-  const deviceCountry = hasItem(18352).getDeviceCountry();
+  const deviceCountry = hasItem(18356).getDeviceCountry();
   hasItem = null != deviceCountry;
   if (hasItem) {
-    const EMAIL_FIRST_COUNTRIES = tmp(18353).EMAIL_FIRST_COUNTRIES;
+    const EMAIL_FIRST_COUNTRIES = tmp(18357).EMAIL_FIRST_COUNTRIES;
     hasItem = EMAIL_FIRST_COUNTRIES.has(deviceCountry);
   }
   items = [hasItem];
@@ -265,8 +265,8 @@ export function RegisterIdentity() {
     React5();
     dependencyMap(memo[arg0].mode);
   }, items1);
-  let obj2 = hasItem(18352);
-  const tmpResult = hasItem(9363);
+  let obj2 = hasItem(18356);
+  const tmpResult = hasItem(9365);
   const segmentedControlState = tmpResult.useSegmentedControlState({
     pageWidth: 0,
     defaultIndex: 0,
@@ -310,7 +310,7 @@ export function RegisterIdentity() {
   };
   obj4.controlComponent = closure_14(closure_6, {
     style: tmp3.segmentedControl,
-    children: closure_14(hasItem(9364).SegmentedControl, {
+    children: closure_14(hasItem(9366).SegmentedControl, {
       state: segmentedControlState,
       keyboardShouldPersistTaps: "handled",
     }),

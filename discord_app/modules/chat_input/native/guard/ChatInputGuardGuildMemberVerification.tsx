@@ -5,13 +5,13 @@ import MemberVerificationAlertActionCreators from "../../../guild_member_verific
 import LottieAnimationViewDefault from "../../../../components_native/common/LottieAnimationView.tsx";
 import MemberVerificationModalActionCreators from "../../../guild_member_verification/MemberVerificationModalActionCreators.tsx";
 import ChatInputGuardDefault from "ChatInputGuard.tsx";
-import _modDef13566 from "../../../../../_runtime/metro/13566__.js";
-import _modDef13567 from "../../../../../_runtime/metro/13567__.js";
+import _modDef13568 from "../../../../../_runtime/metro/13568__.js";
+import _modDef13569 from "../../../../../_runtime/metro/13569__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
 require = fn;
-const TextAreaCta = fn(13117).TextAreaCta;
+const TextAreaCta = fn(13119).TextAreaCta;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
@@ -31,7 +31,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
   if (guildId(5345).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
-    let tmp8 = _modDef13566;
+    let tmp8 = _modDef13568;
     const intl2 = tmp2(1114).intl;
     let stringResult = intl2.string(tmp2(1114).t.lk30cY);
     class I {
@@ -46,7 +46,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
       }
     }
   } else if (tmp2(5345).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
-    tmp8 = _modDef13567;
+    tmp8 = _modDef13569;
     class I {
       constructor() {
         obj = closure_1(closure_2[10]);

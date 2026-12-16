@@ -177,7 +177,7 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(10048);
+let ApplicationCommandIndexStore = fn(10050);
 ({
   useContextIndexState: closure_6,
   useDiscoveryState: metroImportDefault,
@@ -195,7 +195,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "right", command: "unicodeVersion", section: "guild_id" };
+    return { application: "t", command: "unicodeVersion", section: "LengthDelimited" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -246,7 +246,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "right", command: "unicodeVersion", section: "guild_id" };
+    return { application: "t", command: "unicodeVersion", section: "LengthDelimited" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "AnalyticEvents", application: "String" };
+    return { command: "fileFinishedImporting", application: "AnalyticEvents" };
   }, items);
 }
 export { useCommandsForApplication };

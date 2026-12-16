@@ -3,8 +3,8 @@ import util from "../../../../../intl/index.native.tsx";
 import GlobalUtils from "../../../../../utils/GlobalUtils.tsx";
 import _modDef2921 from "../../GuildPowerups.messages.js";
 import GuildTagUtils from "../../../../guild_tag/GuildTagUtils.tsx";
-import _modDef13662 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-static.png.js";
-import _modDef13663 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-animated.png.js";
+import _modDef13664 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-static.png.js";
+import _modDef13665 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-animated.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../../../stores/GuildStore.tsx";
 
@@ -41,7 +41,7 @@ export default function usePowerupGroupConfig(arg0, arg1) {
       obj2.title = intl.string(_modDef2921.KC9HRW);
       const intl2 = util.intl;
       obj2.description = intl2.string(_modDef2921.GJiSmP);
-      const obj3 = { staticUrl: _modDef13662, animatedUrl: _modDef13663 };
+      const obj3 = { staticUrl: _modDef13664, animatedUrl: _modDef13665 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {

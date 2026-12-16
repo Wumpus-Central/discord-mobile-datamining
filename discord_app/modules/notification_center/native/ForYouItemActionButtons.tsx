@@ -304,41 +304,41 @@ class IncomingFriendRequestActions {
     items14[0] = tmp.actionButtonsContainer;
     items14[1] = animatedStyle;
     obj1.style = items14;
-    obj21 = {
+    obj22 = {
       onLayout: function handleAcceptButtonLayout(nativeEvent) {
         const result = _undefined2.set(nativeEvent.nativeEvent.layout.width);
       },
       children: null,
     };
-    obj22 = { text: null, variant: "primary", size: null, onPress: null };
+    obj23 = { text: null, variant: "primary", size: null, onPress: null };
     intl = tmp4(tmp5[15]).intl;
-    obj22.text = intl.string(tmp4(tmp5[15]).t.zf5jU5);
+    obj23.text = intl.string(tmp4(tmp5[15]).t.zf5jU5);
     str = "md";
     str2 = "md";
     if (compactMode) {
       str2 = "sm";
     }
-    obj22.size = str2;
-    obj22.onPress = onAccept;
-    obj21.children = tmp44(tmp4(tmp5[14]).Button, obj22, "accept_friend_request");
+    obj23.size = str2;
+    obj23.onPress = onAccept;
+    obj22.children = tmp44(tmp4(tmp5[14]).Button, obj23, "accept_friend_request");
     items15 = [,];
-    items15[0] = tmp44(tmp43, obj21);
-    obj23 = { text: null, variant: "secondary", size: null, onPress: null };
+    items15[0] = tmp44(tmp43, obj22);
+    obj24 = { text: null, variant: "secondary", size: null, onPress: null };
     intl2 = tmp4(tmp5[15]).intl;
-    obj23.text = intl2.string(tmp4(tmp5[15]).t.EBN847);
+    obj24.text = intl2.string(tmp4(tmp5[15]).t.EBN847);
     str3 = str;
     if (compactMode) {
       str3 = "sm";
     }
-    obj24 = { direction: "horizontal", spacing: 8, children: null };
-    obj23.size = str3;
-    obj23.onPress = onIgnore;
-    items15[1] = tmp44(tmp4(tmp5[14]).Button, obj23, "ignore_friend_request");
-    obj24.children = items15;
-    obj1.children = tmp42(tmp4(tmp5[13]).Stack, obj24);
+    obj25 = { direction: "horizontal", spacing: 8, children: null };
+    obj24.size = str3;
+    obj24.onPress = onIgnore;
+    items15[1] = tmp44(tmp4(tmp5[14]).Button, obj24, "ignore_friend_request");
+    obj25.children = items15;
+    obj1.children = tmp42(tmp4(tmp5[13]).Stack, obj25);
     items16 = [,];
     items16[0] = tmp44(closure_1(tmp5[10]).View, obj1);
-    obj25 = {
+    obj26 = {
       style: animatedStyle1,
       onLayout: function handleButtonsLayout(nativeEvent) {
         const result = _undefined3.set(nativeEvent.nativeEvent.layout.width);
@@ -346,39 +346,46 @@ class IncomingFriendRequestActions {
       "aria-hidden": !first,
     };
     merged = Object.assign(animatedProps);
-    obj26 = { variant: "secondary", text: null, icon: null, size: null, onPress: null };
+    obj27 = { variant: "secondary", text: null, icon: null, size: null, onPress: null };
     intl3 = tmp4(tmp5[15]).intl;
-    obj26.text = intl3.string(tmp4(tmp5[15]).t.n8nU4W);
-    obj27 = {
+    obj27.text = intl3.string(tmp4(tmp5[15]).t.n8nU4W);
+    obj28 = {
       style: animatedStyle2,
       accessibilityElementsHidden: true,
       importantForAccessibility: "no-hide-descendants",
       children: null,
     };
-    obj28 = {
+    obj29 = {
       style: animatedStyle3,
       onLayout: function handleWaveLayout(nativeEvent) {
         const result = _undefined4.set(nativeEvent.nativeEvent.layout.width);
         const result1 = _undefined5.set(nativeEvent.nativeEvent.layout.height);
       },
-      children: tmp44(tmp4(tmp5[16]).Text, {
+      children: null,
+    };
+    tmp4Result9 = tmp4(tmp5[16]);
+    if (tmp4Result9.isIOS()) {
+      tmp44Result = tmp44(tmp4(tmp5[14]).Button.TextIcon, { glyph: "\u{1F44B}" });
+    } else {
+      tmp44Result = tmp44(tmp4(tmp5[17]).Text, {
         maxFontSizeMultiplier: 2,
         variant: "body-sm/normal",
         children: "\u{1F44B}",
-      }),
-    };
-    obj27.children = tmp44(tmp45(tmp5[10]).View, obj28);
-    obj26.icon = tmp44(tmp45(tmp5[10]).View, obj27);
+      });
+    }
+    obj29.children = tmp44Result;
+    obj28.children = tmp44(tmp45(tmp5[10]).View, obj29);
+    obj27.icon = tmp44(tmp45(tmp5[10]).View, obj28);
     if (compactMode) {
       str = "sm";
     }
-    obj29 = { children: null };
-    obj26.size = str;
-    obj26.onPress = onWavePress;
-    obj25.children = tmp44(tmp4(tmp5[14]).Button, obj26);
-    items16[1] = tmp44(tmp45(tmp5[10]).View, obj25);
-    obj29.children = items16;
-    return tmp42(tmp43, obj29);
+    obj30 = { children: null };
+    obj27.size = str;
+    obj27.onPress = onWavePress;
+    obj26.children = tmp44(tmp4(tmp5[14]).Button, obj27);
+    items16[1] = tmp44(tmp45(tmp5[10]).View, obj26);
+    obj30.children = items16;
+    return tmp42(tmp43, obj30);
   }
 }
 const View = fn(17).View;
@@ -604,7 +611,7 @@ export function useItemActionButtonPropsV2(
                 };
                 c1 = 1;
                 navigation = 1;
-                const obj6 = { value: tmp2(navigation[27]).createShallowPendingReply(obj5), done: false };
+                const obj6 = { value: tmp2(navigation[28]).createShallowPendingReply(obj5), done: false };
                 return obj6;
               }
             }
@@ -648,10 +655,10 @@ export function useItemActionButtonPropsV2(
     let obj3 = { actionButtons: [] };
     return obj3;
   } else {
-    if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
-      if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-        if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
-          if (other_user.type === tmp2(9173).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
+    if (other_user.type !== tmp2(9175).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
+      if (other_user.type !== tmp2(9175).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+        if (other_user.type !== tmp2(9175).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
+          if (other_user.type === tmp2(9175).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
             let obj4 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
             let obj5 = { id: "view_friend_requests", text: null, variant: "secondary", size: "md", onPress: null };
             const intl15 = tmp2(1114).intl;
@@ -666,7 +673,7 @@ export function useItemActionButtonPropsV2(
             obj4.accessibilityActions = items10;
             obj4.onAccessibilityAction = callback3;
             return obj4;
-          } else if (other_user.type === tmp2(9173).NotificationCenterItems.GO_LIVE_PUSH) {
+          } else if (other_user.type === tmp2(9175).NotificationCenterItems.GO_LIVE_PUSH) {
             const obj7 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
             const obj8 = { id: "join_stream", text: null, variant: "secondary", size: "md", onPress: null };
             const intl13 = tmp2(1114).intl;
@@ -682,11 +689,11 @@ export function useItemActionButtonPropsV2(
             obj7.onAccessibilityAction = callback;
             return obj7;
           } else {
-            if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-              if (other_user.type !== tmp2(9173).NotificationCenterItems.DM_FRIEND_NUDGE) {
-                if (other_user.type !== tmp2(9173).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
-                  if (other_user.type !== tmp2(9173).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
-                    if (other_user.type === tmp2(9173).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
+            if (other_user.type !== tmp2(9175).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+              if (other_user.type !== tmp2(9175).NotificationCenterItems.DM_FRIEND_NUDGE) {
+                if (other_user.type !== tmp2(9175).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
+                  if (other_user.type !== tmp2(9175).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
+                    if (other_user.type === tmp2(9175).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
                       const obj10 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
                       const obj11 = { id: "add_friend", text: null, variant: "secondary", size: "md", onPress: null };
                       const intl9 = tmp2(1114).intl;
@@ -701,7 +708,7 @@ export function useItemActionButtonPropsV2(
                       obj10.accessibilityActions = items14;
                       obj10.onAccessibilityAction = callback5;
                       return obj10;
-                    } else if (other_user.type === tmp2(9173).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
+                    } else if (other_user.type === tmp2(9175).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
                       const obj13 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
                       const obj14 = { id: "join_event", text: null, variant: "secondary", size: "md", onPress: null };
                       const intl7 = tmp2(1114).intl;
@@ -716,24 +723,24 @@ export function useItemActionButtonPropsV2(
                       obj13.accessibilityActions = items16;
                       obj13.onAccessibilityAction = callback;
                       return obj13;
-                    } else if (other_user.type === tmp2(9173).NotificationCenterItems.LIFECYCLE_ITEM) {
+                    } else if (other_user.type === tmp2(9175).NotificationCenterItems.LIFECYCLE_ITEM) {
                       const item_enum = other_user.item_enum;
-                      if (tmp2(9173).ItemEnum.UPDATE_PROFILE === item_enum) {
+                      if (tmp2(9175).ItemEnum.UPDATE_PROFILE === item_enum) {
                         const intl6 = tmp2(1114).intl;
                         let stringResult = intl6.string(tmp2(1114).t.zMRcWL);
                         let str2 = "update_profile";
-                      } else if (tmp2(9173).ItemEnum.FIND_FRIENDS === item_enum) {
+                      } else if (tmp2(9175).ItemEnum.FIND_FRIENDS === item_enum) {
                         const intl5 = tmp2(1114).intl;
                         stringResult = intl5.string(tmp2(1114).t["vwL/4s"]);
                         str2 = "find_friends";
-                      } else if (tmp2(9173).ItemEnum.ADD_FRIEND === item_enum) {
+                      } else if (tmp2(9175).ItemEnum.ADD_FRIEND === item_enum) {
                         const intl4 = tmp2(1114).intl;
                         stringResult = intl4.string(tmp2(1114).t["boL/YX"]);
                         str2 = "add_friend";
                       } else {
                         str2 = null;
                         stringResult = null;
-                        if (tmp2(9173).ItemEnum.FIRST_MESSAGE === item_enum) {
+                        if (tmp2(9175).ItemEnum.FIRST_MESSAGE === item_enum) {
                           const intl19 = tmp2(1114).intl;
                           stringResult = intl19.string(tmp2(1114).t["GuUH7/"]);
                           str2 = "send_message";
@@ -761,10 +768,10 @@ export function useItemActionButtonPropsV2(
                       const obj19 = { actionButtons: [] };
                       obj16 = obj19;
                     } else {
-                      if (other_user.type !== tmp2(9173).NotificationCenterItems.RECENT_MENTION) {
-                        if (other_user.type !== tmp2(9173).NotificationCenterItems.REPLY_MENTION) {
+                      if (other_user.type !== tmp2(9175).NotificationCenterItems.RECENT_MENTION) {
+                        if (other_user.type !== tmp2(9175).NotificationCenterItems.REPLY_MENTION) {
                           if (
-                            other_user.type === tmp2(9173).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER
+                            other_user.type === tmp2(9175).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER
                           ) {
                             const intl3 = tmp2(1114).intl;
                             const stringResult1 = intl3.string(tmp2(1114).t.TI8qgg);
@@ -794,7 +801,7 @@ export function useItemActionButtonPropsV2(
                             obj21.onAccessibilityAction = callback;
                             return obj21;
                           } else {
-                            if (other_user.type === tmp2(9173).NotificationCenterItems.TRENDING_CONTENT) {
+                            if (other_user.type === tmp2(9175).NotificationCenterItems.TRENDING_CONTENT) {
                               const obj23 = {
                                 actionButtons: null,
                                 accessibilityActions: null,

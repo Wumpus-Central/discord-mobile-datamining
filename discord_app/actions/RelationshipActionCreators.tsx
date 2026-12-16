@@ -11,8 +11,8 @@ import SafetyToastsActionCreatorsDefault from "../modules/safety_common/SafetyTo
 import SafetyToastsUtils from "../modules/safety_common/SafetyToastsUtils.tsx";
 import ClaimAccountModalActionCreatorsAll from "../modules/claim_account/ClaimAccountModalActionCreators.native.tsx";
 import UserLimitedAccessUtils from "../modules/user_limited_access/UserLimitedAccessUtils.tsx";
-import getRequestFailureMessageDefault from "../modules/network/getRequestFailureMessage.tsx";
 import FriendsUtils from "../utils/FriendsUtils.tsx";
+import getRequestFailureMessageDefault from "../modules/network/getRequestFailureMessage.tsx";
 import QualtricsActionCreatorsDefault from "../modules/qualtrics/QualtricsActionCreators.tsx";
 import SurveyActionTypes from "../../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx";
 import _slicedToArray from "../../_runtime/metro/00032__.js";
@@ -21,34 +21,51 @@ import RelationshipStore from "../stores/RelationshipStore.tsx";
 import UserStore from "../stores/UserStore.tsx";
 
 require = fn;
-function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
+function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
   ({ status, body } = error);
-  let num = body;
+  let code = body;
   if (body) {
-    num = body.code;
+    code = body.code;
   }
   if (429 === status) {
     if (SHOW_ALWAYS === obj.SHOW_ALWAYS) {
       obj = { title: null, body: null, confirmText: null };
-      const intl7 = util.intl;
-      obj.title = intl7.string(util.t["3D5eox"]);
-      const intl8 = util.intl;
-      obj.body = intl8.string(util.t.TuJriJ);
-      const intl9 = util.intl;
-      obj.confirmText = intl9.string(util.t.DppXIx);
-      ContextMenuActionCreators.closeContextMenu();
-      AlertActionCreatorsDefault.show(obj);
+      let intl12 = util.intl;
+      let string2 = intl12.string;
+      let t2 = util.t;
+      if (tmp) {
+        obj.title = string2(t2.Whhv4w);
+        const intl11 = util.intl;
+        obj.body = intl11.string(util.t.GX91jv);
+        intl12 = util.intl;
+        string2 = intl12.string;
+        t2 = string2(util.t.BddRzS);
+        obj.confirmText = t2;
+        let tmp23 = require;
+        let tmp24 = obj;
+      } else {
+        obj.title = string2(t2["3D5eox"]);
+        const intl9 = util.intl;
+        obj.body = intl9.string(util.t.TuJriJ);
+        const intl10 = util.intl;
+        obj.confirmText = intl10.string(util.t.DppXIx);
+        tmp23 = require;
+        tmp24 = obj;
+      }
+      obj = tmp23(6736).closeContextMenu();
+      const tmp23Result = tmp23(6736);
+      AlertActionCreatorsDefault.show(tmp24);
     }
   } else {
     if (403 === status) {
-      if (num === constants.EMAIL_VERIFICATION_REQUIRED) {
+      if (code === constants.EMAIL_VERIFICATION_REQUIRED) {
         obj2 = { title: null, body: null, confirmText: null, onConfirm: null };
-        const intl4 = util.intl;
-        obj2.title = intl4.string(util.t.Gqf33E);
-        const intl5 = util.intl;
-        obj2.body = intl5.string(util.t.GHOBdx);
         const intl6 = util.intl;
-        obj2.confirmText = intl6.string(util.t.HbTSE6);
+        obj2.title = intl6.string(util.t.Gqf33E);
+        const intl7 = util.intl;
+        obj2.body = intl7.string(util.t.GHOBdx);
+        const intl8 = util.intl;
+        obj2.confirmText = intl8.string(util.t.HbTSE6);
         obj2.onConfirm = function onConfirm() {
           const result = ClaimAccountModalActionCreatorsAll.openClaimAccountModal();
         };
@@ -56,39 +73,57 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
         AlertActionCreatorsDefault.show(obj2);
       }
     }
-    if (num === constants.USER_QUARANTINED) {
+    if (code === constants.USER_QUARANTINED) {
       ContextMenuActionCreators.closeContextMenu();
       openQuarantineModeInfoModalDefault();
     } else {
-      if (!obj9.isLimitedAccessErrorCode(status, num)) {
-        if (num !== tmp2.RELATIONSHIP_INVALID_NO_CONFIRMATION) {
+      if (!obj12.isLimitedAccessErrorCode(status, code)) {
+        if (code !== constants.RELATIONSHIP_INVALID_NO_CONFIRMATION) {
           if (SHOW_ALWAYS === obj.SHOW_ALWAYS) {
-            const tmp23 = getRequestFailureMessageDefault(error);
-            if (tmp23 != null) {
-              const obj3 = { title: null, body: null, confirmText: null };
-              const intl2 = util.intl;
-              obj3.title = intl2.string(util.t["6moJ8s"]);
-              obj3.body = tmp23;
-              const intl3 = util.intl;
-              obj3.confirmText = intl3.string(util.t.BddRzS);
-              ContextMenuActionCreators.closeContextMenu();
-              const tmp19Result = ContextMenuActionCreators;
-              AlertActionCreatorsDefault.show(obj3);
-              const tmp22Result = AlertActionCreatorsDefault;
-            } else if (null != userTag) {
-              if (!num) {
+            if (null != userTag) {
+              let num = code;
+              if (!code) {
                 num = 0;
               }
               let humanizeAbortCodeResult = FriendsUtils.humanizeAbortCode(num, userTag);
-              const tmp19Result2 = FriendsUtils;
+              const tmp27Result = FriendsUtils;
             } else {
               const intl = util.intl;
               humanizeAbortCodeResult = intl.string(util.t.paDJBM);
             }
+            if (code === constants.TOO_MANY_BLOCKED_USERS) {
+              const intl3 = util.intl;
+              let stringResult = intl3.string(util.t.sIGo1i);
+            } else {
+              const intl2 = util.intl;
+              stringResult = intl2.string(util.t.fEptJP);
+            }
+            let tmp7 = getRequestFailureMessageDefault(error);
+            if (tmp7 == null) {
+              if (tmp) {
+                humanizeAbortCodeResult = stringResult;
+              }
+              tmp7 = humanizeAbortCodeResult;
+            }
+            const intl4 = util.intl;
+            const string = intl4.string;
+            const t = util.t;
+            if (tmp) {
+              let stringResult1 = string(t.R0RpRX);
+            } else {
+              stringResult1 = string(t["6moJ8s"]);
+            }
+            const obj3 = { title: stringResult1, body: tmp7, confirmText: null };
+            const intl5 = util.intl;
+            obj3.confirmText = intl5.string(util.t.BddRzS);
+            ContextMenuActionCreators.closeContextMenu();
+            const tmp27Result2 = ContextMenuActionCreators;
+            AlertActionCreatorsDefault.show(obj3);
+            const tmp6Result = AlertActionCreatorsDefault;
           }
         }
       }
-      obj9 = UserLimitedAccessUtils;
+      obj12 = UserLimitedAccessUtils;
     }
   }
   throw error;
@@ -262,7 +297,7 @@ let obj2 = {
         tmp4 = null != type && type !== constants2.FRIEND;
       })
       .catch((error) => {
-        handleRelationshipAddError(error, SHOW_ALWAYS, UserUtilsDefault.getUserTag(closure_3));
+        handleRelationshipAddError(error, SHOW_ALWAYS, UserUtilsDefault.getUserTag(closure_3), type);
       });
   },
   acceptFriendRequest(captchaPayload) {

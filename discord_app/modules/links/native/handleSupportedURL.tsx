@@ -52,10 +52,10 @@ const Constants = fn(1071);
 const StaticChannelRoute = fn(5168).StaticChannelRoute;
 const StreamTypes = fn(5888).StreamTypes;
 const NativePermissionTypes = fn(6652).NativePermissionTypes;
-let closure_21 = fn(12545).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_21 = fn(12547).OAUTH2_AUTHORIZE_MODAL_KEY;
 let closure_22 = fn(8420).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_23 = fn(6057).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15411).SHARE_SCREEN_MODAL_KEY;
+const SHARE_SCREEN_MODAL_KEY = fn(15413).SHARE_SCREEN_MODAL_KEY;
 const MobileUserSettings = fn(8561).MobileUserSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
@@ -222,7 +222,13 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       payload(inviteCode[30]).startDiceRoll(channelId2, diceCount, diceSides);
-      const obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
+      const obj25 = {
+        guildId: guildId2,
+        channelId: channelId2,
+        messageId: "t",
+        navigationSettings:
+          "(function BottomSheetRotationResyncNativeTsx3(){let[animatedContainerHeight]=this.__closure;return animatedContainerHeight.get();})",
+      };
       const obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[31])(obj25);
@@ -261,7 +267,7 @@ export default function handleSupportedURL(payload) {
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
                 tmp2(5878).popAll();
-                const tmp42 = tmp3(10632);
+                const tmp42 = tmp3(10634);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
@@ -272,7 +278,7 @@ export default function handleSupportedURL(payload) {
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(10504).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10505).default()),
+                    value: tmp3(10506).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10507).default()),
                     done: false,
                   };
                   return obj4;
@@ -392,7 +398,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15422, dependencyMap.paths),
+                    asyncRequireImpl(15424, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -985,8 +991,8 @@ export default function handleSupportedURL(payload) {
                       sourceQuestContent: QuestContent.QuestContent.QUEST_EMBED_MOBILE,
                       properties: null,
                     };
-                    const obj4 = { referrer_id: payload.referrerId };
-                    obj2.properties = obj4;
+                    const obj3 = { referrer_id: payload.referrerId };
+                    obj2.properties = obj3;
                     AnalyticsActions.trackQuestEvent(obj2);
                   }
                   let sort;
@@ -998,22 +1004,22 @@ export default function handleSupportedURL(payload) {
                     filter = payload.filter;
                   }
                   const obj5 = { scrollToQuestId: payload.questId, sort: null, filter: null, fromContent: null };
-                  let tmp3 = null;
+                  let tmp9 = null;
                   if (null != sort) {
-                    tmp3 = null;
+                    tmp9 = null;
                     if ("" !== sort) {
-                      tmp3 = sort;
+                      tmp9 = sort;
                     }
                   }
-                  obj5.sort = tmp3;
-                  let tmp4 = null;
+                  obj5.sort = tmp9;
+                  let tmp10 = null;
                   if (null != filter) {
-                    tmp4 = null;
+                    tmp10 = null;
                     if ("" !== filter) {
-                      tmp4 = filter;
+                      tmp10 = filter;
                     }
                   }
-                  obj5.filter = tmp4;
+                  obj5.filter = tmp10;
                   obj5.fromContent = QuestContent.QuestContent.QUEST_SHARE_LINK;
                   QuestUtils.openQuestHome(obj5);
                 });

@@ -8,7 +8,7 @@ import collectibles_CollectiblesUtils from "CollectiblesUtils.tsx";
 import ImprovedMobileShopLoadingExperiment from "../experiments/ImprovedMobileShopLoadingExperiment.tsx";
 import CollectiblesShopManager2 from "../CollectiblesShopManager.tsx";
 import NativePaymentHooksDefault from "../../payments/native/hooks/NativePaymentHooks.android.tsx";
-import takeWhileDefault from "../../../../_runtime/18167_takeWhile.js";
+import takeWhileDefault from "../../../../_runtime/18170_takeWhile.js";
 import ShopCategory from "ShopCategory.tsx";
 import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -639,7 +639,7 @@ function CollectiblesShopInternal(analyticsSource) {
     }
   }, items22);
   const callback6 = obj5.useCallback((type) => type.type, []);
-  onNavigateAway(screen[43])({ currentScreen: screen });
+  onNavigateAway(screen[43])({ currentScreen: screen, sessionId });
   if (null == currentUserIfAvailable) {
     return null;
   } else {

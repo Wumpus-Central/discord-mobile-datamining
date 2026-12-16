@@ -29,8 +29,8 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const useIsSurveyInviteVisible = fn(18847).useIsSurveyInviteVisible;
-const YouBarConstants = fn(17332);
+const useIsSurveyInviteVisible = fn(18852).useIsSurveyInviteVisible;
+const YouBarConstants = fn(17335);
 ({
   YOU_BAR_HEIGHT: closure_11,
   YOU_BAR_PADDING: closure_12,
@@ -107,7 +107,7 @@ let closure_27 = noop.memo(function YouBar() {
     str = str2;
   }
   if (isMobileRTCV2Enabled) {
-    let DOCK_SPACE_SPRING_CONFIG = tmp2(11803).DOCK_SPACE_SPRING_CONFIG;
+    let DOCK_SPACE_SPRING_CONFIG = tmp2(11805).DOCK_SPACE_SPRING_CONFIG;
   } else {
     DOCK_SPACE_SPRING_CONFIG = closure_13;
   }
@@ -472,7 +472,7 @@ let closure_27 = noop.memo(function YouBar() {
   let tmp53Result = tmp35;
   if (null != nameplate) {
     const obj6 = { nameplate, barWidth: diff, isQuestRendered: isMobileQuestDockRenderedBase, avatarSize: tmp49 };
-    tmp53Result = closure_19(tmp28(18873), obj6);
+    tmp53Result = closure_19(tmp28(18878), obj6);
   }
   items12[1] = tmp53Result;
   const obj7 = { gesture: memo3, children: null };
@@ -515,12 +515,12 @@ let closure_27 = noop.memo(function YouBar() {
   }
   if ("you_bar" === placement) {
     const obj11 = { hasNameplate: tmp35, canUnpin: tmp29.canPin };
-    let tmp53Result4 = closure_19(tmp28(18879), obj11);
+    let tmp53Result4 = closure_19(tmp28(18884), obj11);
   } else {
     tmp53Result4 = null;
     if (tmp27) {
       const obj12 = { hasNameplate: tmp35 };
-      tmp53Result4 = closure_19(tmp28(18881), obj12);
+      tmp53Result4 = closure_19(tmp28(18886), obj12);
     }
   }
   const items13 = [tmp53Result4, closure_19(YouBarNotificationsButtonDefault, { hasNameplate: null != nameplate })];
@@ -535,7 +535,7 @@ let closure_27 = noop.memo(function YouBar() {
     obj13.style = items15;
     if (tmp53Result5) {
       const obj14 = { style: tmp.dockRim };
-      tmp53Result5 = closure_19(tmp28(13533), obj14);
+      tmp53Result5 = closure_19(tmp28(13535), obj14);
     }
     obj13.children = tmp53Result5;
     tmp53Result6 = closure_19(tmp28(1660).View, obj13);

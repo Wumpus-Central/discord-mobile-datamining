@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/chat/native/ConjureNativeMarkdown.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import conjureMarkup from "conjureMarkup.tsx";
 import ConjureMarkdownBlocks from "../ConjureMarkdownBlocks.tsx";
+import conjureMarkup from "conjureMarkup.tsx";
 import useConjureRevealedText from "../useConjureRevealedText.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 

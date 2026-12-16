@@ -74,16 +74,16 @@ export default function ForumComposerModal(parentChannelId) {
               });
               const obj = parentChannelId(8353);
               const obj2 = { guildId: stateFromStores.guild_id, channelId: stateFromStores.id };
-              const result1 = parentChannelId(11140).closeCreateForumPostModal();
+              const result1 = parentChannelId(11142).closeCreateForumPostModal();
             },
             onCancel() {
-              const result = parentChannelId(11140).closeCreateForumPostModal();
-              const obj = parentChannelId(11140);
+              const result = parentChannelId(11142).closeCreateForumPostModal();
+              const obj = parentChannelId(11142);
               threadId(8377).clearDraft(closure_1_0, DraftType.ThreadSettings);
               const obj2 = threadId(8377);
               threadId(8377).clearDraft(closure_1_0, DraftType.ChannelMessage);
               const obj3 = threadId(8377);
-              threadId(10065).clearAll(closure_1_0, DraftType.ChannelMessage);
+              threadId(10067).clearAll(closure_1_0, DraftType.ChannelMessage);
             },
           };
           showForumComposerCloseAlertDefault(obj2);
@@ -111,7 +111,7 @@ export default function ForumComposerModal(parentChannelId) {
     items3,
   );
   let obj3 = parentChannelId(504);
-  const tmp6 = threadId(11142)(parentChannelId);
+  const tmp6 = threadId(11144)(parentChannelId);
   const items4 = [ForumPostMessagesStore];
   const stateFromStores2 = parentChannelId(504).useStateFromStores(items4, () => {
     let firstMessage = null;
@@ -152,7 +152,7 @@ export default function ForumComposerModal(parentChannelId) {
             onClose: handleClose,
             isEdit,
           };
-          obj7.children = jsx(tmp2(11144), {
+          obj7.children = jsx(tmp2(11146), {
             parentChannel: stateFromStores,
             thread: stateFromStores1,
             message: stateFromStores2,

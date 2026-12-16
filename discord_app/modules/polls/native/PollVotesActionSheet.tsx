@@ -13,8 +13,8 @@ import EmojiDefault from "../../emojis/native/Emoji.tsx";
 import PollsUtils from "../PollsUtils.tsx";
 import PollTextUtils from "../PollTextUtils.tsx";
 import chat_formatPollMessageChatData from "../chat/formatPollMessageChatData.tsx";
-import _modDef12253 from "../../../../_runtime/metro/12253__.js";
-import _modDef12254 from "../../../../_runtime/metro/12254__.js";
+import _modDef12255 from "../../../../_runtime/metro/12255__.js";
+import _modDef12256 from "../../../../_runtime/metro/12256__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -484,9 +484,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef12253;
+    let tmp2Result = _modDef12255;
   } else {
-    tmp2Result = _modDef12254;
+    tmp2Result = _modDef12256;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), ,];

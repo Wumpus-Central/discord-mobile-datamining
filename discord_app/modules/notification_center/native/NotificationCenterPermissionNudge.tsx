@@ -19,7 +19,7 @@ function NotificationCenterBannerImpl(onDismiss) {
   let obj = { style: tmp.container, children: null };
   const obj2 = {
     style: tmp.iconContainer,
-    children: closure_14(onDismiss(10989).BellSlashIcon, { size: "md", color: nativeDefault.colors.ICON_STRONG }),
+    children: closure_14(onDismiss(10991).BellSlashIcon, { size: "md", color: nativeDefault.colors.ICON_STRONG }),
   };
   items = [closure_14(View, obj2), ,];
   const obj4 = { style: tmp.contentContainer, children: null };
@@ -38,12 +38,12 @@ function NotificationCenterBannerImpl(onDismiss) {
   const intl3 = onDismiss(1114).intl;
   obj9.text = intl3.string(onDismiss(1114).t.a4bgO0);
   obj9.onPress = function handlePress() {
-    const pushNotificationPermission = onDismiss(13507).requestPushNotificationPermission(
+    const pushNotificationPermission = onDismiss(13509).requestPushNotificationPermission(
       constants2.ALLOW_TO_REQUEST,
       constants3.NOTIFICATION_CENTER,
       closure_1_8,
     );
-    const obj = onDismiss(13507);
+    const obj = onDismiss(13509);
     AnalyticsUtilsDefault.track(constants.CONTEXTUAL_REMINDER_ACTION, {
       action: constants4.ACCEPT,
       prompt_type: constants5.NOTIFICATION_CENTER_BANNER,
@@ -79,7 +79,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, NOOP: closure_8 } = Constants);
 const ContentDismissActionType = fn(5159).ContentDismissActionType;
-const NotificationPermissionConstants = fn(13506);
+const NotificationPermissionConstants = fn(13508);
 ({
   EventActionType: closure_10,
   EventActionLocation: closure_11,

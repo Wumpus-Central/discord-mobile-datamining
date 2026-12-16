@@ -61,7 +61,7 @@ export function useRecentOrbShopProducts(enabled) {
                   colors: [],
                   themes: [],
                   orbs_eligible: true,
-                  currency: _true(17266).CollectibleSearchCurrencyFilter.ORBS,
+                  currency: _true(17269).CollectibleSearchCurrencyFilter.ORBS,
                   offset: 0,
                   limit: 10,
                   sort_type: _true(1076).CollectibleSearchSortType.RECENCY,
@@ -70,7 +70,7 @@ export function useRecentOrbShopProducts(enabled) {
                 const obj6 = { timeout };
                 c5 = 3;
                 c6 = 1;
-                const obj7 = { value: _true(17265).search(obj4, obj6), done: false };
+                const obj7 = { value: _true(17268).search(obj4, obj6), done: false };
                 return obj7;
               }
             } else if (1 === tmp8) {

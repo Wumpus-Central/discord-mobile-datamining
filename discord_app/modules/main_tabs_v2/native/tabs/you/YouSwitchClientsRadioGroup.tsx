@@ -11,13 +11,13 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/YouSwitchClientsRadioGroup.tsx");
 
 export default function YouSwitchClientsRadioGroup() {
-  const memo = noop.useMemo(() => memo(18870).getCurrentVariant(), []);
+  const memo = noop.useMemo(() => memo(18875).getCurrentVariant(), []);
   [arr, importDefault] = noop.useState(null);
   items = [memo];
   const effect = noop.useEffect(() => {
     if (null != c0) {
       c0 = false;
-      let DISCORD_VARIANT_LIST = memo(18871).DISCORD_VARIANT_LIST;
+      let DISCORD_VARIANT_LIST = memo(18876).DISCORD_VARIANT_LIST;
       const allPromises = Promise.all(
         DISCORD_VARIANT_LIST.map((item) => _true(dependencyMap[3]).isVariantInstalled(item)),
       );
@@ -54,15 +54,15 @@ export default function YouSwitchClientsRadioGroup() {
           children: arr.map((value) => {
             const obj = {
               value,
-              label: memo(18871).DISCORD_VARIANTS[value].label,
-              icon: jsx(memo(10646).ClydeIcon, { color: memo(18871).DISCORD_VARIANTS[value].color }),
+              label: memo(18876).DISCORD_VARIANTS[value].label,
+              icon: jsx(memo(10648).ClydeIcon, { color: memo(18876).DISCORD_VARIANTS[value].color }),
             };
             return jsx(
               memo(7019).TableRadioRow,
               {
                 value,
-                label: memo(18871).DISCORD_VARIANTS[value].label,
-                icon: jsx(memo(10646).ClydeIcon, { color: memo(18871).DISCORD_VARIANTS[value].color }),
+                label: memo(18876).DISCORD_VARIANTS[value].label,
+                icon: jsx(memo(10648).ClydeIcon, { color: memo(18876).DISCORD_VARIANTS[value].color }),
               },
               value,
             );
@@ -76,15 +76,15 @@ export default function YouSwitchClientsRadioGroup() {
           children: arr.map((value) => {
             const obj = {
               value,
-              label: memo(18871).DISCORD_VARIANTS[value].label,
-              icon: jsx(memo(10646).ClydeIcon, { color: memo(18871).DISCORD_VARIANTS[value].color }),
+              label: memo(18876).DISCORD_VARIANTS[value].label,
+              icon: jsx(memo(10648).ClydeIcon, { color: memo(18876).DISCORD_VARIANTS[value].color }),
             };
             return jsx(
               memo(7019).TableRadioRow,
               {
                 value,
-                label: memo(18871).DISCORD_VARIANTS[value].label,
-                icon: jsx(memo(10646).ClydeIcon, { color: memo(18871).DISCORD_VARIANTS[value].color }),
+                label: memo(18876).DISCORD_VARIANTS[value].label,
+                icon: jsx(memo(10648).ClydeIcon, { color: memo(18876).DISCORD_VARIANTS[value].color }),
               },
               value,
             );

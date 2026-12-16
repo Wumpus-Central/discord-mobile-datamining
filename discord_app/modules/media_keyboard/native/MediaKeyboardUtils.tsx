@@ -88,7 +88,7 @@ let closure_23 = async function _handleAttachFile(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -402,8 +402,8 @@ function handleViewAllDialog(arg0) {
                         tmp2 = someResult;
                       }
                       if (!tmp2) {
-                        c1(10065).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                        const obj = c1(10065);
+                        c1(10067).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                        const obj = c1(10067);
                       }
                     });
                   }
@@ -758,13 +758,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F146877 */ function() { ... });
+                              someResult = assets.some(/* F146951 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10065).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10065);
+                            c1(10067).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10067);
                           }
                         });
                       }
@@ -1132,13 +1132,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F146877 */ function() { ... });
+                              someResult = assets.some(/* F146951 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10065).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10065);
+                            c1(10067).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10067);
                           }
                         });
                       }

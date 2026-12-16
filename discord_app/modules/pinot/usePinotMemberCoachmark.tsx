@@ -10,16 +10,16 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotMemberCoachmark.tsx");
 
 export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
-  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(11883).useIsPinotMemberCoachmarkEligible(
+  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(11885).useIsPinotMemberCoachmarkEligible(
     channel,
     mobile_member_coachmark,
   );
-  let obj = pinotPromotableChannelId(11883);
-  pinotPromotableChannelId = pinotPromotableChannelId(11878).usePinotPromotableChannelId(
+  let obj = pinotPromotableChannelId(11885);
+  pinotPromotableChannelId = pinotPromotableChannelId(11880).usePinotPromotableChannelId(
     channel,
     mobile_member_coachmark,
   );
-  const obj2 = pinotPromotableChannelId(11878);
+  const obj2 = pinotPromotableChannelId(11880);
   if (isPinotMemberCoachmarkEligible) {
     items = [tmp(5146).DismissibleContent.PINOT_MEMBER_COACHMARK];
     let items1 = items;
@@ -27,7 +27,7 @@ export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
     items1 = [];
   }
   const tmp5 = _slicedToArray(
-    pinotPromotableChannelId(9797).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }),
+    pinotPromotableChannelId(9799).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }),
     2,
   );
   dependencyMap = tmp6;

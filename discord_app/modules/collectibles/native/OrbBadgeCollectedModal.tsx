@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _mod9633 from "../../virtual_currency/hooks/index.tsx";
+import _mod9635 from "../../virtual_currency/hooks/index.tsx";
 import BalanceWidgetPill from "../../virtual_currency/native/index.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -25,7 +25,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   }, items2);
   if (stateFromStores) {
     const obj3 = { source: null, style: null };
-    const obj4 = { uri: onPressViewBadge(14709) };
+    const obj4 = { uri: onPressViewBadge(14711) };
     obj3.source = obj4;
     obj3.style = tmp.background;
     let tmp9Result = closure_6(onPressViewBadge(6027), obj3);
@@ -42,9 +42,9 @@ function OrbBadgeCollectedRootScreen(modalKey) {
       pauseWhileAppInactive: true,
       paused: false,
     };
-    const obj6 = { uri: onPressViewBadge(14710) };
+    const obj6 = { uri: onPressViewBadge(14712) };
     obj5.source = obj6;
-    obj5.poster = onPressViewBadge(14709);
+    obj5.poster = onPressViewBadge(14711);
     obj5.style = tmp.background;
     tmp9Result = closure_6(tmp2(9029).VideoComponent, obj5);
     tmp12 = onPressViewBadge;
@@ -56,7 +56,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   const obj8 = { source: null, style: null };
   const obj9 = { uri: null };
   const obj = modalKey(504);
-  obj9.uri = tmp12(9618);
+  obj9.uri = tmp12(9620);
   obj8.source = obj9;
   obj8.style = tmp.orbBadge;
   const items4 = [tmp13(tmp12(6027), obj8)];
@@ -164,7 +164,7 @@ export default function OrbBadgeCollectedModal(arg0) {
         headerRight() {
           return timestampProducer(BalanceWidgetPill.BalanceWidgetPill, {
             initialRenderedBalance: orbBalancePriorToPurchase,
-            balance: _mod9633.useFetchVirtualCurrencyBalance().balance,
+            balance: _mod9635.useFetchVirtualCurrencyBalance().balance,
           });
         },
         title: "",

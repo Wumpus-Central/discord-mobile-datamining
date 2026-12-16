@@ -1,7 +1,7 @@
 // discord_app/modules/main_tabs_v2/native/friends/components/IncomingRequestRowActions.tsx
 import _modDef1660 from "../../../../../../_runtime/metro/01660__.js";
-import _modDef15025 from "../../../../../../_runtime/metro/15025__.js";
-import _modDef17098 from "../../../../../../_runtime/metro/17098__.js";
+import _modDef15027 from "../../../../../../_runtime/metro/15027__.js";
+import _modDef17101 from "../../../../../../_runtime/metro/17101__.js";
 import AddFriendsScreenUtils from "AddFriendsScreenUtils.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -182,7 +182,7 @@ export function IncomingRequestRowActions(user) {
   const animatedStyle2 = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     IncomingRequestRowActionsTsx3,
   );
-  const tmp2Result4 = require("../../../../../../_runtime/metro/01660__.js");
+  const tmp2Result5 = require("../../../../../../_runtime/metro/01660__.js");
   const items6 = [
     closure_11,
     require("../../../../../../_runtime/metro/01660__.js").withDelay,
@@ -231,7 +231,7 @@ export function IncomingRequestRowActions(user) {
   const animatedStyle3 = require("../../../../../../_runtime/metro/01660__.js").useAnimatedStyle(
     IncomingRequestRowActionsTsx4,
   );
-  const tmp2Result5 = require("../../../../../../_runtime/metro/01660__.js");
+  const tmp2Result6 = require("../../../../../../_runtime/metro/01660__.js");
   const items8 = [closure_12, pressed];
   _require = undefined;
   [tmp33, tmp34] = items8;
@@ -272,14 +272,14 @@ export function IncomingRequestRowActions(user) {
     children: null,
   };
   const obj8 = { direction: "horizontal", spacing: 8, children: null };
-  const tmp2Result6 = require("../../../../../../_runtime/metro/01660__.js");
+  const tmp2Result7 = require("../../../../../../_runtime/metro/01660__.js");
   const tmp39 = c6;
   const tmp40 = c4;
   const items13 = [
     c5(require("IconButton").IconButton, {
       size: "sm",
       variant: "tertiary",
-      icon: _modDef17098,
+      icon: _modDef17101,
       onPress: callback1,
       accessibilityLabel: ignoreRequestAccessibilityLabel,
       maxFontSizeMultiplier: 2,
@@ -288,7 +288,7 @@ export function IncomingRequestRowActions(user) {
   const obj9 = {
     size: "sm",
     variant: "tertiary",
-    icon: _modDef17098,
+    icon: _modDef17101,
     onPress: callback1,
     accessibilityLabel: ignoreRequestAccessibilityLabel,
     maxFontSizeMultiplier: 2,
@@ -296,7 +296,7 @@ export function IncomingRequestRowActions(user) {
   items13[1] = c5(require("IconButton").IconButton, {
     size: "sm",
     variant: "active",
-    icon: _modDef15025,
+    icon: _modDef15027,
     onPress: callback,
     accessibilityLabel: acceptRequestAccessibilityLabel,
     maxFontSizeMultiplier: 2,
@@ -328,26 +328,33 @@ export function IncomingRequestRowActions(user) {
   if (animate) {
     tmp45 = animatedStyle3;
   }
-  const obj10 = {
-    size: "sm",
-    variant: "active",
-    icon: _modDef15025,
-    onPress: callback,
-    accessibilityLabel: acceptRequestAccessibilityLabel,
-    maxFontSizeMultiplier: 2,
-  };
-  obj13.children = c5(_modDef1660.View, {
+  const obj14 = {
     style: tmp45,
     onLayout: function handleWaveLayout(nativeEvent) {
       const result = sharedValue2.set(nativeEvent.nativeEvent.layout.width);
       const result1 = sharedValue3.set(nativeEvent.nativeEvent.layout.height);
     },
-    children: c5(require("Text/Text").Text, {
+    children: null,
+  };
+  const obj10 = {
+    size: "sm",
+    variant: "active",
+    icon: _modDef15027,
+    onPress: callback,
+    accessibilityLabel: acceptRequestAccessibilityLabel,
+    maxFontSizeMultiplier: 2,
+  };
+  if (tmp2Result8.isIOS()) {
+    let tmp41Result = tmp41(tmp2(5845).Button.TextIcon, { glyph: "\u{1F44B}" });
+  } else {
+    tmp41Result = tmp41(tmp2(5831).Text, {
       maxFontSizeMultiplier: 2,
       variant: "body-sm/normal",
       children: "\u{1F44B}",
-    }),
-  });
+    });
+  }
+  obj14.children = tmp41Result;
+  obj13.children = c5(_modDef1660.View, obj14);
   obj12.icon = c5(_modDef1660.View, obj13);
   obj12.onPress = callback2;
   obj11.children = c5(require("components/Button/Button").Button, obj12);

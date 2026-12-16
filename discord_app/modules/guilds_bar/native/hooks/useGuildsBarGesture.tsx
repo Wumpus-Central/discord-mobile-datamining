@@ -275,7 +275,7 @@ function getItemAndNodeFromTouchEvent(absoluteY, arg1, c4, map) {
 }
 const Dimensions = fn(17).Dimensions;
 const GuildsNodeType = fn(6167).GuildsNodeType;
-const GuildsBarConstants = fn(18766);
+const GuildsBarConstants = fn(18771);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11 } = GuildsBarConstants);
 let c12 = 160;
 let obj = { pan: null, itemMeasurements: null, activeIndex: null };
@@ -644,7 +644,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    state1.setStateShallow({ dragSpecs: "AnalyticEvents", overSpecs: "String" });
+    state1.setStateShallow({ dragSpecs: "fileFinishedImporting", overSpecs: "AnalyticEvents" });
     value = gestureState.get();
     if (null != value.mode) {
       const obj11 = {};
@@ -843,10 +843,10 @@ export default function useGuildsBarGesture() {
         id1 = node.id;
       }
       if (id !== id1) {
-        const ContextMenuStore = tmp66(10131).ContextMenuStore;
+        const ContextMenuStore = tmp66(10133).ContextMenuStore;
         if (null != ContextMenuStore.getState().menu) {
-          tmp66(10131).hideContextMenu();
-          const tmp66Result = tmp66(10131);
+          tmp66(10133).hideContextMenu();
+          const tmp66Result = tmp66(10133);
         }
         node2 = node;
         overPercentage2 = overPercentage;
@@ -1065,7 +1065,7 @@ export default function useGuildsBarGesture() {
   }, items4);
   let obj7 = require("../../../../../_runtime/metro/01660__.js");
   let items5 = [callback4];
-  const onFastListScrollWorklet = tmp(17333).useExternalScrollEventHandler({ id: "guilds" });
+  const onFastListScrollWorklet = tmp(17336).useExternalScrollEventHandler({ id: "guilds" });
   let items6 = [
     dragDropInProgress,
     dragRegion,

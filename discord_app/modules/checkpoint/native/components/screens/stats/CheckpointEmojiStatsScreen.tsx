@@ -8,7 +8,7 @@ import EmojiDefault from "../../../../../emojis/native/Emoji.tsx";
 import CheckpointTextDefault from "../../CheckpointText.tsx";
 import useCheckpointPressSoundDefault from "../../../useCheckpointPressSound.tsx";
 import CheckpointPressableDefault from "../../CheckpointPressable.tsx";
-import _modDef13048 from "../../../../../../../discord_assets/assets/checkpoint/2026/sfx/selected.mp3.js";
+import _modDef13050 from "../../../../../../../discord_assets/assets/checkpoint/2026/sfx/selected.mp3.js";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../../../a11y/AccessibilityStore.tsx";
@@ -22,7 +22,7 @@ function EmojiChip(emoji) {
   ({ rank, isActive, isReducedMotion, onSelect: importDefault } = emoji);
   const tmp = closure_12();
   const obj = {
-    source: _modDef13048,
+    source: _modDef13050,
     onPress() {
       return importDefault(emoji);
     },
@@ -169,7 +169,7 @@ obj2.wideContainer = {
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(13013).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(13015).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 let obj12 = {
   flexGrow: 1,
@@ -177,7 +177,7 @@ let obj12 = {
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(13013).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(13015).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 obj2.wideCubeContainer = {
   width: "50%",
@@ -202,7 +202,7 @@ let result = size.fileFinishedImporting(
 
 export default function CheckpointEmojiStatsScreen() {
   const tmp = closure_12();
-  const tmp4 = emoji(13013)();
+  const tmp4 = emoji(13015)();
   const checkpointScreenContentHeight = require("CheckpointScreen").useCheckpointScreenContentHeight(true);
   const result =
     Math.min(
@@ -285,9 +285,9 @@ export default function CheckpointEmojiStatsScreen() {
     }
   }
   if (tmp15) {
-    let EmojiSlightlySmilingFaceIcon = tmp5(13049).EmojiFrowningFaceIcon;
+    let EmojiSlightlySmilingFaceIcon = tmp5(13051).EmojiFrowningFaceIcon;
   } else {
-    EmojiSlightlySmilingFaceIcon = tmp5(12787).EmojiSlightlySmilingFaceIcon;
+    EmojiSlightlySmilingFaceIcon = tmp5(12789).EmojiSlightlySmilingFaceIcon;
   }
   const obj7 = { centered: tmp4, children: null };
   const obj8 = { style: tmp4 ? tmp.wideContainer : tmp.container, children: null };
@@ -295,12 +295,12 @@ export default function CheckpointEmojiStatsScreen() {
   const tmp5Result = require("CheckpointStatsUtils");
   const obj10 = { emoji, scale: null };
   let tmp24;
-  const tmp2Result = emoji(13003);
+  const tmp2Result = emoji(13005);
   if (tmp4) {
     tmp24 = result;
   }
   obj10.scale = tmp24;
-  obj9.children = closure_9(emoji(13051), obj10);
+  obj9.children = closure_9(emoji(13053), obj10);
   const items4 = [closure_9(View, obj9)];
   const obj11 = { style: tmp4 ? tmp.wideCopy : tmp.copy, children: null };
   const items5 = [tmp.title];
@@ -313,32 +313,32 @@ export default function CheckpointEmojiStatsScreen() {
   const items6 = [closure_9(EmojiSlightlySmilingFaceIcon, { size: "xs", color })];
   const obj14 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
   const obj13 = { size: "xs", color };
-  const tmp2Result4 = emoji(13051);
+  const tmp2Result4 = emoji(13053);
   obj14.children = stringResult.toLocaleUpperCase();
-  items6[1] = closure_9(emoji(13005), obj14);
+  items6[1] = closure_9(emoji(13007), obj14);
   obj12.children = items6;
   const items7 = [closure_10(View, obj12), , , ,];
   let tmp19Result = tmp14;
   if (tmp14) {
     const obj15 = { value: stateFromStores1.numEmojisSent };
-    tmp19Result = closure_9(tmp2(13033), obj15);
+    tmp19Result = closure_9(tmp2(13035), obj15);
   }
   items7[1] = tmp19Result;
   if (stateFromStores2) {
     const obj16 = {
       accessible: true,
-      accessibilityLabel: tmp5(13035).formatCheckpointStatAccessibilityLabel("emoji", rounded),
+      accessibilityLabel: tmp5(13037).formatCheckpointStatAccessibilityLabel("emoji", rounded),
       style: tmp.number,
       children: null,
     };
     const obj17 = { end: rounded };
-    obj16.children = closure_9(tmp2(13034), obj17);
+    obj16.children = closure_9(tmp2(13036), obj17);
     stateFromStores2 = closure_9(View, obj16);
-    const tmp5Result3 = tmp5(13035);
+    const tmp5Result3 = tmp5(13037);
   }
   items7[2] = stateFromStores2;
   const obj18 = { variant: "heading-lg/medium", accessibilityLabel: formatToPlainStringResult, children: null };
-  const tmp2Result5 = emoji(13005);
+  const tmp2Result5 = emoji(13007);
   if (tmp14) {
     const intl6 = tmp5(1114).intl;
     const obj19 = { numEmojis: tmp5(6614).formatCheckpointCompactNumber(stateFromStores1.numEmojisSent) };
@@ -362,7 +362,7 @@ export default function CheckpointEmojiStatsScreen() {
     formatToPlainStringResult1 = intl3.format(tmp2(3669).NFptic, obj21);
   }
   obj18.children = formatToPlainStringResult1;
-  items7[3] = closure_9(emoji(13005), obj18);
+  items7[3] = closure_9(emoji(13007), obj18);
   let tmp19Result2 = !tmp15;
   if (!tmp15) {
     const obj22 = {

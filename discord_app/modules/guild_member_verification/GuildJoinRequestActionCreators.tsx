@@ -66,7 +66,7 @@ let closure_9 = async function _fetchGuildJoinRequests(arg0) {
             closure_130_9 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -575,7 +575,7 @@ let closure_17 = async function _createOrEnterJoinRequestInterview(arg0) {
           closure_130_3 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

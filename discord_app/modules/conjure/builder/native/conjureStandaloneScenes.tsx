@@ -1,6 +1,8 @@
 // discord_app/modules/conjure/builder/native/conjureStandaloneScenes.tsx
 import Constants from "../../../../Constants.tsx";
 import ChannelConstants from "../../../channel/ChannelConstants.tsx";
+import NavigationRouteUtils from "../../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
+import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
 import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import openConjureProject from "../../projects/openConjureProject.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
@@ -18,7 +20,26 @@ export function pushServerProjectScreen(c0, id, project_list) {
   } else {
     map.delete(CHANNELResult);
   }
-  openConjureProject.openConjureProject(c0, id, { navigationReplace: false });
+  let tmp6 = "project_list" === project_list;
+  if (tmp6) {
+    const obj = NavigationRouteUtils;
+    const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
+    let currentRoute;
+    if (rootNavigationRef != null) {
+      currentRoute = rootNavigationRef.getCurrentRoute();
+    }
+    const coerceChannelRouteResult = obj.coerceChannelRoute(currentRoute);
+    let prop;
+    if (coerceChannelRouteResult != null) {
+      prop = coerceChannelRouteResult.params.conjureListFromChannels;
+    }
+    tmp6 = prop;
+  }
+  let obj3;
+  if (!tmp6) {
+    obj3 = { navigationReplace: false };
+  }
+  openConjureProject.openConjureProject(c0, id, obj3);
 }
 export function takeServerProjectEntryPoint(guildId, projectId) {
   const CHANNELResult = Routes.CHANNEL(guildId, StaticChannelRoute.CONJURE_PROJECT, projectId);

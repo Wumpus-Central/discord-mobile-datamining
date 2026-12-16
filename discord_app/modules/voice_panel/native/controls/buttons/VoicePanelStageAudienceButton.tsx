@@ -34,8 +34,8 @@ export default function StageAudienceButton(props) {
   props = props.props;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const voicePanelButtonStyles = channelId(20368).useVoicePanelButtonStyles(props.wrapperSpecs);
-  const obj = channelId(20368);
+  const voicePanelButtonStyles = channelId(20373).useVoicePanelButtonStyles(props.wrapperSpecs);
+  const obj = channelId(20373);
   const canModerateRequestToSpeak = channelId(6148).useCanModerateRequestToSpeak(channelId);
   const obj2 = channelId(6148);
   let num = 0;

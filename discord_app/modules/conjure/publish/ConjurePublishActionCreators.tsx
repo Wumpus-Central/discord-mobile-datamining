@@ -56,7 +56,7 @@ let closure_11 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -265,7 +265,7 @@ let closure_13 = async function _refreshPublishedProject(arg0, arg1) {
             closure_130_7 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

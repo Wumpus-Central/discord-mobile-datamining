@@ -656,7 +656,7 @@ export default function MemberModalEdit(onClose) {
           const merged = Object.assign(arg0);
           obj.guildId = guildId;
           obj.onKick = onKick;
-          return closure_2_18(onRemove(12669), obj);
+          return closure_2_18(onRemove(12671), obj);
         },
       },
       [closure_2_17.MEMBER_BAN]: {
@@ -668,7 +668,7 @@ export default function MemberModalEdit(onClose) {
           const merged = Object.assign(arg0);
           obj.guildId = guildId;
           obj.onBan = onBan;
-          return closure_2_18(onRemove(12676), obj);
+          return closure_2_18(onRemove(12678), obj);
         },
       },
     };

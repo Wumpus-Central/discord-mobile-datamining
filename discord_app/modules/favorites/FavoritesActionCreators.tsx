@@ -305,7 +305,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
           closure_132_5 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {
@@ -395,7 +395,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                       let tmp43 = closure_2_26(favoriteChannels.favoriteChannels);
                       let tmp46 = closure_2_27(favoriteChannels.favoriteChannels, tmp7);
                       flag = true;
-                      let obj3 = closure_0(10892);
+                      let obj3 = closure_0(10894);
                       let type;
                       if (tmp31 != null) {
                         type = tmp31.type;
@@ -419,7 +419,7 @@ let closure_36 = async function _addFavoriteChannelsToParent(arg0) {
                     if (flag) {
                       let BoolValue = closure_0(1229).BoolValue;
                       favoriteChannels.guildVisible = BoolValue.create({ value: true });
-                      let obj4 = closure_0(10892);
+                      let obj4 = closure_0(10894);
                       let str = "auto";
                       let result1 = obj4.trackFavoritesGuildVisibilitySettingToggled("auto", true);
                     }
@@ -582,7 +582,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
           const obj4 = {
             update(favoriteChannels) {
               const favoritesCleanupCandidates =
-                favoriteChannels(10894).getFavoritesCleanupCandidates(favoriteChannels);
+                favoriteChannels(10896).getFavoritesCleanupCandidates(favoriteChannels);
               const found = favoritesCleanupCandidates.filter((id) => {
                 let hasItem = set.has(id.id);
                 if (hasItem) {
@@ -600,7 +600,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
                   favoriteChannels = arg0.favoriteChannels;
                   let id = item10015.id;
                   delete tmp2[tmp];
-                  let obj2 = favoriteChannels(10892);
+                  let obj2 = favoriteChannels(10894);
                   let result = obj2.trackFavoritesGuildRemoveFromFavorites(
                     item10015.type,
                     closure_1_28(arg0.favoriteChannels),
@@ -608,7 +608,7 @@ let closure_40 = async function _removeInactiveFavoriteThreads(arg0) {
                   continue;
                 }
               }
-              const obj = favoriteChannels(10894);
+              const obj = favoriteChannels(10896);
             },
           };
           c3 = 1;
@@ -778,7 +778,7 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
                   const obj2 = { limit: tmp5, canUpsell: false };
                   let tmp6 = obj2;
                 } else {
-                  const favoritesLimits = closure_0(10880).getFavoritesLimits();
+                  const favoritesLimits = closure_0(10882).getFavoritesLimits();
                   ({ favoriteLimit, canUpsellFavoriteLimit } = favoritesLimits);
                   tmp6 = null;
                   if (closure_0(1198).FavoriteChannelType.CATEGORY !== closure_0(1198).FavoriteChannelType.CATEGORY) {
@@ -794,12 +794,12 @@ let closure_45 = async function _addFavoriteCategory(arg0) {
                     }
                     tmp4Result = closure_1(12);
                   }
-                  const tmpResult = closure_0(10880);
+                  const tmpResult = closure_0(10882);
                 }
                 if (null != tmp6) {
                   const limit = tmp6.limit;
                   if (tmp6.canUpsell) {
-                    closure_1(10882)(limit);
+                    closure_1(10884)(limit);
                   } else {
                     const obj4 = { title: null, body: null };
                     const intl = closure_0(1114).intl;
@@ -1125,7 +1125,7 @@ export function setFavoritesAutoAddJoinedThreads(autoAdd) {
               tmp10(5738).show(obj);
               const tmp10Result2 = tmp10(5738);
             }
-            str = tmp10(10882)(CATEGORY);
+            str = tmp10(10884)(CATEGORY);
             obj5 = applyDefault;
           }
         }

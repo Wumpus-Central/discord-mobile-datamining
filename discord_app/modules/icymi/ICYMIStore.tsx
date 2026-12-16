@@ -9,6 +9,7 @@ import isItemUnreadInChannel from "isItemUnreadInChannel.tsx";
 import DiscoverRequestState from "DiscoverRequestState.tsx";
 import WaterwheelsDiscoverExperiment from "../waterwheels/WaterwheelsDiscoverExperiment.tsx";
 import ICYMIUtils from "ICYMIUtils.tsx";
+import WaterwheelsDiscoverContentTypesExperiment from "../waterwheels/discover/WaterwheelsDiscoverContentTypesExperiment.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import ContentInventoryStore from "../content_inventory/ContentInventoryStore.tsx";
 import ExperimentStore from "../experiments/ExperimentStore.tsx";
@@ -29,10 +30,12 @@ import ICYMIUnreadStateStore from "ICYMIUnreadStateStore.tsx";
 
 require = fn;
 function handleDiscoverSessionReset() {
+  set1.clear();
   const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
   discoverRequestGuard.resetSession();
   closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
   identity = null;
+  c62 = null;
 }
 function handleDiscoverGateChange() {
   const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
@@ -45,7 +48,7 @@ function handleDiscoverGateChange() {
       isAuthenticatedResult = AuthenticationStore.isAuthenticated();
     }
     if (isAuthenticatedResult) {
-      isAuthenticatedResult = AuthenticationStore.getId() === tmp17.userId;
+      isAuthenticatedResult = AuthenticationStore.getId() === tmp19.userId;
     }
     if (isAuthenticatedResult) {
       const currentUser = UserStore.getCurrentUser();
@@ -53,37 +56,40 @@ function handleDiscoverGateChange() {
       if (currentUser != null) {
         id = currentUser.id;
       }
-      isAuthenticatedResult = id === tmp17.userId;
+      isAuthenticatedResult = id === tmp19.userId;
     }
     if (isAuthenticatedResult) {
       let authSessionIdHash = AuthenticationStore.getAuthSessionIdHash();
       if (authSessionIdHash == null) {
         authSessionIdHash = null;
       }
-      isAuthenticatedResult = authSessionIdHash === tmp17.authSessionIdHash;
+      isAuthenticatedResult = authSessionIdHash === tmp19.authSessionIdHash;
     }
     if (!isAuthenticatedResult) {
+      set1.clear();
       const discoverRequestGuard2 = DiscoverRequestState.discoverRequestGuard;
       discoverRequestGuard2.resetSession();
       closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
       identity = null;
+      c62 = null;
       let flag = true;
     }
     return flag;
   }
-  let tmp13 = !observeGateResult;
+  let tmp15 = !observeGateResult;
   if (!observeGateResult) {
     let matchesResult = null == identity;
     if (!matchesResult) {
       const discoverRequestGuard3 = DiscoverRequestState.discoverRequestGuard;
       matchesResult = discoverRequestGuard3.matches(identity);
     }
-    tmp13 = matchesResult;
+    tmp15 = matchesResult;
   }
-  let flag2 = !tmp13;
-  if (!tmp13) {
+  let flag2 = !tmp15;
+  if (!tmp15) {
     closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
     identity = null;
+    c62 = null;
     flag2 = true;
   }
   flag = flag2;
@@ -350,8 +356,8 @@ function reload(arg0) {
         items1.push(id);
       }
     });
-    closure_48 = closure_65(closure_48, items1, items1(found1[23]).ICYMIItemTypes.GUILD_EVENT, 7);
-    closure_49 = closure_65(closure_49, items2, items1(found1[23]).ICYMIItemTypes.GUILD_EVENT, 7);
+    closure_48 = closure_67(closure_48, items1, items1(found1[23]).ICYMIItemTypes.GUILD_EVENT, 7);
+    closure_49 = closure_67(closure_49, items2, items1(found1[23]).ICYMIItemTypes.GUILD_EVENT, 7);
   })();
   closure_129_0 = new Set();
   closure_129_1 = {};
@@ -435,13 +441,13 @@ function reload(arg0) {
   }
   if (tmp14) {
     obj = { newTrackingProps, hasNewContent, unreadFeedItems: found, readFeedItems: found1, homeSessionId: "gravity" };
-    tmp7(tmp8[29]).trackFeedLoaded(obj);
+    tmp7(tmp8[30]).trackFeedLoaded(obj);
     load_id = newTrackingProps.load_id;
     if (load_id == null) {
       load_id = null;
     }
     newTrackingProps = {};
-    const tmp7Result = tmp7(tmp8[29]);
+    const tmp7Result = tmp7(tmp8[30]);
   }
   c50 = 0;
   if (found.length + found1.length === 0) {
@@ -734,6 +740,8 @@ let timestamp = 0;
 let takenAt = 0;
 let closure_60 = fn(9071).EMPTY_DISCOVER_SNAPSHOT;
 let identity = null;
+let c62 = null;
+let set1 = new Set();
 const PersistedStore = initializeDefault.PersistedStore;
 class ICYMIStore extends PersistedStore {}
 const prototype = ICYMIStore.prototype;
@@ -805,6 +813,45 @@ prototype["getDiscoverSnapshot"] = function getDiscoverSnapshot() {
     return EMPTY_DISCOVER_SNAPSHOT;
   }
   EMPTY_DISCOVER_SNAPSHOT = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
+};
+prototype["getDiscoverAnnouncementSlot"] = function getDiscoverAnnouncementSlot() {
+  let tmp2 = null;
+  if (null != _null) {
+    tmp2 = null;
+    if (null != identity) {
+      tmp2 = null;
+      if (canApplyDiscover(identity)) {
+        tmp2 = null;
+        if (tmp6 === obj.getDiscoverAnnouncementEnabled(icymi_store)) {
+          tmp2 = _null;
+        }
+        obj = WaterwheelsDiscoverContentTypesExperiment;
+        tmp6 = null != _null.announcement;
+      }
+    }
+  }
+  return tmp2;
+};
+prototype["claimDiscoverAnnouncementExposure"] = function claimDiscoverAnnouncementExposure(arg0) {
+  const discoverAnnouncementSlot = this.getDiscoverAnnouncementSlot();
+  let loadId;
+  if (discoverAnnouncementSlot != null) {
+    loadId = discoverAnnouncementSlot.loadId;
+  }
+  let hasItem = loadId !== arg0;
+  if (!hasItem) {
+    const _Date = Date;
+    hasItem = Date.now() >= discoverAnnouncementSlot.expiresAt;
+  }
+  if (!hasItem) {
+    hasItem = set1.has(arg0);
+  }
+  let flag = !hasItem;
+  if (!hasItem) {
+    set1.add(arg0);
+    flag = true;
+  }
+  return flag;
 };
 prototype["getVersion"] = function getVersion() {
   return c41;
@@ -960,10 +1007,12 @@ ICYMIStore.displayName = "ICYMIStore";
 ICYMIStore.persistKey = "ICYMIStore";
 obj = {
   LOGOUT: function handleLogout() {
+    set1.clear();
     const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
     discoverRequestGuard.resetSession();
     closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
     identity = null;
+    c62 = null;
     closure_30 = [];
     closure_33 = [];
     closure_34 = [];
@@ -995,10 +1044,12 @@ obj = {
     if (isMultiAccount.isMultiAccount) {
       return false;
     } else {
+      set1.clear();
       const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
       discoverRequestGuard.resetSession();
       closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
       identity = null;
+      c62 = null;
     }
   },
   AGE_GATE_LOGOUT_UNDERAGE_NEW_USER: handleDiscoverSessionReset,
@@ -1007,10 +1058,12 @@ obj = {
     if (4004 !== code.code) {
       return false;
     } else {
+      set1.clear();
       const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
       discoverRequestGuard.resetSession();
       closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
       identity = null;
+      c62 = null;
     }
   },
   CONNECTION_OPEN: handleDiscoverGateChange,
@@ -1061,6 +1114,7 @@ obj = {
         if (identity.clearSnapshot) {
           closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
           identity = null;
+          c62 = null;
         }
         const obj2 = { type: "commit", enabled: waterwheelsDiscoverEnabled };
         closure_60 = DiscoverRequestState.reduceDiscoverSnapshot(closure_60, obj2);
@@ -1080,6 +1134,7 @@ obj = {
       if (!matchesResult) {
         closure_60 = DiscoverRequestState.EMPTY_DISCOVER_SNAPSHOT;
         identity = null;
+        c62 = null;
       }
       closure_60 = DiscoverRequestState.reduceDiscoverSnapshot(closure_60, { type: "start" });
     } else {
@@ -1123,7 +1178,7 @@ obj = {
       closure_36[messageItem.message.id] = obj;
       const obj3 = {};
       const merged = Object.assign(obj);
-      obj3.message = items2(items4[33]).createMessageRecord(messageItem.message);
+      obj3.message = items2(items4[34]).createMessageRecord(messageItem.message);
       closure_37[messageItem.message.id] = obj3;
       if (null == c31) {
         if (null == closure_35) {
@@ -1177,14 +1232,21 @@ obj = {
       items7 = [obj];
       HermesBuiltin.arraySpread(items7, 1);
       reload();
-      const obj4 = items2(items4[33]);
+      const obj4 = items2(items4[34]);
     } else {
       return false;
     }
   },
-  LOAD_ICYMI_DEHYDRATED: function handleLoadDehydrated(arg0) {
-    ({ items, loadId, discoverRequest } = arg0);
-    ({ startTime, isInitialLoad, isReloading } = arg0);
+  LOAD_ICYMI_DEHYDRATED: function handleLoadDehydrated(announcement_eligible) {
+    ({ items, loadId, discoverRequest, announcement } = announcement_eligible);
+    ({ startTime, isInitialLoad, isReloading } = announcement_eligible);
+    if (announcement === undefined) {
+      announcement = null;
+    }
+    let flag = announcement_eligible.announcement_eligible;
+    if (flag === undefined) {
+      flag = false;
+    }
     if (null != discoverRequest) {
       if (!canApplyDiscover(discoverRequest)) {
         return false;
@@ -1194,8 +1256,8 @@ obj = {
     const map = new Map();
     set = new Set(set1(9067).SUPPORTED_ITEM_TYPES);
     if (obj.getWaterwheelsDiscoverEnabled(icymi_store)) {
-      let discoverSnapshot = tmp2(9084).selectDiscoverSnapshot(items, (arg0, arg1) => map.set(arg0, arg1));
-      let tmp2Result = tmp2(9084);
+      let discoverSnapshot = tmp2(9086).selectDiscoverSnapshot(items, (arg0, arg1) => map.set(arg0, arg1));
+      let tmp2Result = tmp2(9086);
     } else {
       discoverSnapshot = [];
     }
@@ -1281,20 +1343,36 @@ obj = {
       }
     }
     if (null != discoverRequest) {
-      const obj3 = { type: "success", items: discoverSnapshot, loadId };
-      closure_60 = tmp2(9071).reduceDiscoverSnapshot(closure_60, obj3);
+      let obj3 = null;
+      if (tmp11) {
+        obj3 = { announcement, expiresAt: null, loadId: null };
+        const _Date2 = Date;
+        let expiresInMs;
+        timestamp = Date.now();
+        if (announcement != null) {
+          expiresInMs = announcement.expiresInMs;
+        }
+        if (expiresInMs == null) {
+          expiresInMs = tmp2(9076).DISCOVER_ANNOUNCEMENT_TTL_MS;
+        }
+        obj3.expiresAt = timestamp + expiresInMs;
+        obj3.loadId = loadId;
+      }
+      const obj4 = { type: "success", items: discoverSnapshot, loadId };
+      closure_60 = tmp2(9071).reduceDiscoverSnapshot(closure_60, obj4);
+      tmp11 = discoverSnapshot.length > 0 && flag;
       const tmp2Result4 = tmp2(9071);
     }
     finalizeNewDehydratedItemsContent();
     if (null != discoverRequest) {
       if ("none" === loadId) {
-        let tmp13 = null;
+        let tmp16 = null;
       }
-      const obj4 = { load_id: tmp13, load_time_millis: null, feed_item_ids: null };
-      const _Date2 = Date;
-      obj4.load_time_millis = Date.now() - startTime;
-      obj4.feed_item_ids = mapped.flatMap((item) => {
-        const dehydratedAnalyticsItemId = set1(dependencyMap[28]).getDehydratedAnalyticsItemId(item);
+      const obj5 = { load_id: tmp16, load_time_millis: null, feed_item_ids: null };
+      const _Date3 = Date;
+      obj5.load_time_millis = Date.now() - startTime;
+      obj5.feed_item_ids = mapped.flatMap((item) => {
+        const dehydratedAnalyticsItemId = set1(dependencyMap[29]).getDehydratedAnalyticsItemId(item);
         if (null == dehydratedAnalyticsItemId) {
           items = [];
         } else {
@@ -1343,18 +1421,18 @@ obj = {
       HermesBuiltin.arraySpread(items2, HermesBuiltin.arraySpread(items3, 0));
       const items5 = [items4, items1.sort((id, id2) => set1(dependencyMap[22]).compareGravityUnreadIds(id.id, id2.id))];
       [arr10, arr11] = items5;
-      const tmp23 = _slicedToArray(items5, 2);
+      const tmp26 = _slicedToArray(items5, 2);
       if (c44) {
         if (0 !== c41) {
           if (!isInitialLoad) {
             if (c41 > 0) {
               c46 = null;
             }
-            const tmp26 = arr12.length > tmp2(9067).MIN_ITEMS_FOR_NEW_PILL;
+            const tmp29 = arr12.length > tmp2(9067).MIN_ITEMS_FOR_NEW_PILL;
             if (!isReloading) {
-              hasNewContent = tmp26;
+              hasNewContent = tmp29;
             }
-            if (tmp26) {
+            if (tmp29) {
               const tmp2Result5 = tmp2(9073);
               const items6 = [];
               HermesBuiltin.arraySpread(arr11, HermesBuiltin.arraySpread(arr10, 0));
@@ -1363,8 +1441,8 @@ obj = {
                 c57 = true;
               }
             }
-            const obj5 = {
-              newTrackingProps: obj4,
+            const obj6 = {
+              newTrackingProps: obj5,
               hasNewContent,
               unreadFeedItems: arr10,
               readFeedItems: arr11,
@@ -1374,35 +1452,35 @@ obj = {
             if (focused) {
               str2 = "foreground_load";
             }
-            obj5.homeSessionId = str2;
-            tmp2(9086).trackFeedLoaded(obj5);
-            const tmp2Result6 = tmp2(9086);
+            obj6.homeSessionId = str2;
+            tmp2(9088).trackFeedLoaded(obj6);
+            const tmp2Result6 = tmp2(9088);
           }
         }
       }
       c41 = 0;
       if (!focused) {
-        const _Date3 = Date;
+        const _Date4 = Date;
         const diff1 = Date.now() - closure_32;
-        let flag2 = false;
+        let flag3 = false;
         if (diff1 > 6 * map(1088).Millis.HOUR) {
           const _Set = Set;
           set1 = new Set(arr10.map((id) => id.id));
           const substr = arr14.slice(0, 20);
-          flag2 = substr.filter((id) => set1.has(id.id)).length >= 3;
+          flag3 = substr.filter((id) => set1.has(id.id)).length >= 3;
         }
-        if (flag2) {
+        if (flag3) {
           hasNewContent = true;
           c42 = true;
         }
-        const obj6 = { newUnread: arr10, newRead: arr11 };
-        reload(obj6);
+        const obj7 = { newUnread: arr10, newRead: arr11 };
+        reload(obj7);
         arr14 = mapped;
       }
       hasNewContent = false;
       arr12 = getNewUnreadItems(arr10);
     }
-    tmp13 = loadId;
+    tmp16 = loadId;
     obj = set1(9072);
   },
   LOAD_ICYMI_HYDRATED: function handleLoadHydratedItems(arg0) {

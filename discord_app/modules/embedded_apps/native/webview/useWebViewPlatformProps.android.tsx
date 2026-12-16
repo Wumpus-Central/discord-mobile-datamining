@@ -6,16 +6,16 @@ const result = size.fileFinishedImporting("modules/embedded_apps/native/webview/
 
 export default function useWebViewPlatformProps(iframeUrl) {
   iframeUrl = iframeUrl.iframeUrl;
-  let tmp2 = null;
+  let tmp3 = null;
   if (null != iframeUrl) {
     const obj = { androidInjectedJavaScriptForOrigins: null };
     const obj2 = { script: null, allowedOriginRules: null };
-    const obj4 = { embeddedAppOrigin: iframeUrl.origin, insets: tmp };
+    const obj4 = { embeddedAppOrigin: iframeUrl.origin, insets: tmp, waitForPreviewContent: tmp2 };
     obj2.script = createEmbeddedAppFrameScript.createEmbeddedAppFrameScript(obj4);
     items = [iframeUrl.origin];
     obj2.allowedOriginRules = items;
     obj.androidInjectedJavaScriptForOrigins = obj2;
-    tmp2 = obj;
+    tmp3 = obj;
   }
-  return tmp2;
+  return tmp3;
 }

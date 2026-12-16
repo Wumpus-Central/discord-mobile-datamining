@@ -110,7 +110,7 @@ let closure_21 = async function _executeCommand(arg0) {
             closure_139_36 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === tmp4) {
@@ -892,8 +892,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(10904).createNonce();
-      let obj2 = onMessageSuccess(10904);
+      nonce = onMessageSuccess(10906).createNonce();
+      let obj2 = onMessageSuccess(10906);
     }
     message.nonce = nonce;
     message.attachments = attachments;

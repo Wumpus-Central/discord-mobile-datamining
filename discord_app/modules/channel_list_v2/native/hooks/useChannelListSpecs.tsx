@@ -10,11 +10,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/hooks/useChannelListSpecs.tsx");
 
 export default function useChannelListSpecs(banner) {
-  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18533).useRedesignGuildHeaderHeight(banner);
+  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18537).useRedesignGuildHeaderHeight(banner);
   height = height(1501)({ ignoreKeyboard: true }).height;
-  const tmp2 = height(18422)();
+  const tmp2 = height(18426)();
   dependencyMap = tmp2;
-  const obj = redesignGuildHeaderHeight(18533);
+  const obj = redesignGuildHeaderHeight(18537);
   const fontScale = redesignGuildHeaderHeight(5852).useFontScale();
   closure_4 = tmp4;
   const top = height(1635)().top;

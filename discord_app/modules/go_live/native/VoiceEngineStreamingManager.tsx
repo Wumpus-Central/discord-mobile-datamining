@@ -168,7 +168,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12154).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12156).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5874);
@@ -194,7 +194,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp9Result = tmp9(5892);
       }
-      obj2 = currentUserActiveStream(12154);
+      obj2 = currentUserActiveStream(12156);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1114).intl;

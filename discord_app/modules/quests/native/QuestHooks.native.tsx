@@ -35,8 +35,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    isDismissedResult = tmp(9823).isDismissed(questDockQuest.userStatus, tmp(6179).QuestContent.QUEST_BAR_MOBILE);
-    const tmpResult = tmp(9823);
+    isDismissedResult = tmp(9825).isDismissed(questDockQuest.userStatus, tmp(6179).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9825);
   }
   let claimedAt;
   if (questDockQuest != null) {

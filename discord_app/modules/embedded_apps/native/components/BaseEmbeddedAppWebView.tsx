@@ -43,7 +43,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   ({ queryParams, onActivityCrash } = shellBridgeSecret);
   const onInvalidUrl = shellBridgeSecret.onInvalidUrl;
   const isPipOrGridMode = shellBridgeSecret.isPipOrGridMode;
-  ({ ignoreSilentHardwareSwitch, onLoadEnd, allowPopups, referrerPolicy } = shellBridgeSecret);
+  ({ ignoreSilentHardwareSwitch, onLoadEnd, waitForPreviewContent, allowPopups, referrerPolicy } = shellBridgeSecret);
   if (ignoreSilentHardwareSwitch === undefined) {
     ignoreSilentHardwareSwitch = true;
   }
@@ -284,7 +284,14 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
     }
   }
   rect1.bottom = num14;
-  let obj5 = { applicationId, shellUrl: null, iframeUrl: null, framePolicy: null, frameInsets: null };
+  let obj5 = {
+    applicationId,
+    shellUrl: null,
+    iframeUrl: null,
+    framePolicy: null,
+    frameInsets: null,
+    waitForPreviewContent: null,
+  };
   let url;
   const tmp2Result2 = iframeId(onActivityCrash[21]);
   if (tmp19 != null) {
@@ -297,6 +304,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   obj5.iframeUrl = memo1;
   obj5.framePolicy = framePolicy;
   obj5.frameInsets = rect1;
+  obj5.waitForPreviewContent = waitForPreviewContent;
   const tmp8ResultResult = activityUrl(onActivityCrash[24])(obj5);
   closure_18 = tmp42;
   ref = obj2.useRef(null);

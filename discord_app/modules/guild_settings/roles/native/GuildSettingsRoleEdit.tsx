@@ -38,11 +38,11 @@ require = fn;
 let closure_4 = ["guild"];
 const View = fn(17).View;
 const isEveryoneRole = fn(5218).isEveryoneRole;
-const RoleColorsStyle = fn(20905).RoleColorsStyle;
-const constants = fn(20900).GuildSettingsRoleEditSections;
+const RoleColorsStyle = fn(20910).RoleColorsStyle;
+const constants = fn(20905).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, DEFAULT_ROLE_COLOR: closure_19, GuildSettingsSections: closure_20 } = Constants);
-const HOLOGRAPHIC_ROLE_COLORS = fn(20907).HOLOGRAPHIC_ROLE_COLORS;
+const HOLOGRAPHIC_ROLE_COLORS = fn(20912).HOLOGRAPHIC_ROLE_COLORS;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
 const createStyles = fn(5310);
@@ -194,10 +194,10 @@ class GuildSettingsRoleEdit extends PureComponent {
           closure_2 = editedRoleConnectionConfigurationsMap.get(id);
         }
         function success() {
-          applyArgumentsResult(20919).commitSectionChanges(id, effectiveSection);
+          applyArgumentsResult(20924).commitSectionChanges(id, effectiveSection);
           navigation.pop();
           closure_2_0.setState({ submitting: false, formErrors: {} });
-          const obj = applyArgumentsResult(20919);
+          const obj = applyArgumentsResult(20924);
           const obj3 = { text: null, variant: "success" };
           const intl = applyArgumentsResult(1114).intl;
           obj3.text = intl.string(applyArgumentsResult(1114).t.ulZn1j);
@@ -228,15 +228,15 @@ class GuildSettingsRoleEdit extends PureComponent {
           updateRoleResult.then(
             () => {
               if (null != closure_1_2) {
-                const result = closure_3_0(12109).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
+                const result = closure_3_0(12111).putRoleConnectionsConfigurations(closure_1_4, closure_1_5, tmp);
                 result.then(success, failure);
-                const obj5 = closure_3_0(12109);
+                const obj5 = closure_3_0(12111);
               } else if (typeof success === "function") {
-                closure_3_0(20919).commitSectionChanges(closure_1_5, effectiveSection);
+                closure_3_0(20924).commitSectionChanges(closure_1_5, effectiveSection);
                 navigation.pop();
                 const obj2 = { submitting: false, formErrors: {} };
                 closure_0.setState(obj2);
-                const obj = closure_3_0(20919);
+                const obj = closure_3_0(20924);
                 obj4 = { text: null, variant: "success" };
                 const intl = closure_3_0(1114).intl;
                 obj4.text = intl.string(closure_3_0(1114).t.ulZn1j);
@@ -326,7 +326,7 @@ class GuildSettingsRoleEdit extends PureComponent {
                 if (null === guild_connections) {
                   v1 = 1;
                   c2 = 1;
-                  const obj6 = { value: tmp4(12109).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
+                  const obj6 = { value: tmp4(12111).putRoleConnectionsConfigurations(id.id, role.id, []), done: false };
                   return obj6;
                 }
               }
@@ -396,11 +396,11 @@ class GuildSettingsRoleEdit extends PureComponent {
             const id = closure_2_0.props.role.id;
             const effectiveSection = closure_2_0.getEffectiveSection();
             if (effectiveSection === constants.VERIFICATIONS) {
-              const result = applyArgumentsResult(20919).discardConnectionsChanges(id);
-              const obj2 = applyArgumentsResult(20919);
+              const result = applyArgumentsResult(20924).discardConnectionsChanges(id);
+              const obj2 = applyArgumentsResult(20924);
             } else {
-              const result1 = applyArgumentsResult(20919).discardSectionChanges(id, effectiveSection);
-              const obj = applyArgumentsResult(20919);
+              const result1 = applyArgumentsResult(20924).discardSectionChanges(id, effectiveSection);
+              const obj = applyArgumentsResult(20924);
             }
             closure_0(true);
           };

@@ -467,7 +467,7 @@ export function trackEmojiSearchSelect(tmp2Result2) {
   }
   const obj4 = {};
   const obj2 = AppAnalyticsUtilsDefault;
-  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
+  const merged = Object.assign(ExpressionPickerSession.getSearchResultSelectedPayload());
   obj4.search_type = EMOJI;
   obj4.location = _location;
   ({ guildId: obj3.expression_guild_id, id: obj3.emoji_id } = emoji);

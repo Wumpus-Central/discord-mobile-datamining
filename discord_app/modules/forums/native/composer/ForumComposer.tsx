@@ -161,12 +161,12 @@ function ActionBar(channel) {
             closure_1_7 !== channel(1633).KeyboardTypes.SYSTEM &&
             closure_1_7 !== channel(1633).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11612, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(11614, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
       tmp10 = closure_29(tmp2(7991).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(11165).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(11167).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = {
         accessibilityLabel: null,
@@ -178,7 +178,7 @@ function ActionBar(channel) {
       const intl3 = tmp2(1114).intl;
       obj7.accessibilityLabel = intl3.string(tmp2(1114).t.iZ7Mz9);
       obj7.style = tmp.actionButton;
-      obj7.IconComponent = tmp2(9605).ReactionIcon;
+      obj7.IconComponent = tmp2(9607).ReactionIcon;
       obj7.onPress = onShowExpressionPicker;
       tmp18 = closure_29(tmp2(7991).HeaderActionButton, obj7);
     }
@@ -218,7 +218,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11610).KeyboardIcon;
+      let ImageIcon = tmp2(11612).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6882).ImageIcon;
     }
@@ -245,7 +245,7 @@ get_ActivityIndicator = fn(17);
   View: closure_9,
 } = get_ActivityIndicator);
 const DraftType = fn(8354).DraftType;
-const SlowmodeType = fn(10063).SlowmodeType;
+const SlowmodeType = fn(10065).SlowmodeType;
 let Constants = fn(1071);
 ({ AbortCodes: closure_21, MAX_CHANNEL_NAME_LENGTH: closure_22, Permissions: closure_23 } = Constants);
 const ChannelFlags = fn(5168).ChannelFlags;
@@ -791,7 +791,7 @@ export default function ForumComposer(parentChannel) {
             let content;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === tmp8) {

@@ -163,7 +163,7 @@ let closure_8 = async function _submitAgeSignal(arg0) {
           closure_134_4 = closure_4;
           c8 = 1;
           c9 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

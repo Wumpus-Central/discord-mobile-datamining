@@ -36,7 +36,7 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         render() {
-          return jsx(userCode(15438).ActivateDevice, { onClose, prefilledUserCode });
+          return jsx(userCode(15440).ActivateDevice, { onClose, prefilledUserCode });
         },
       },
     };

@@ -121,7 +121,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10548).EffectDisplayType.STATIC;
+    STATIC = userName(10550).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -144,7 +144,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp6 = num2(6617)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
   const displayNameStylesEnabled = userName(6618).useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
   const obj = userName(6618);
-  const displayNameStylesFont = userName(9448).useDisplayNameStylesFont({
+  const displayNameStylesFont = userName(9450).useDisplayNameStylesFont({
     displayNameStyles: tmp6,
     ignoreDisabledStylesSetting,
   });
@@ -166,12 +166,12 @@ export default noop.memo(function UsernameWithEffects(userName) {
     }
     tmp11 = tmp12;
   }
-  const obj2 = userName(9448);
+  const obj2 = userName(9450);
   const token = userName(5822).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
   const tmp7Result = userName(5822);
   const token1 = userName(5822).useToken(tmp4(575).colors.WHITE);
   const tmp7Result6 = userName(5822);
-  const displayNameStylesAccessibleColors = userName(10549).useDisplayNameStylesAccessibleColors({
+  const displayNameStylesAccessibleColors = userName(10551).useDisplayNameStylesAccessibleColors({
     displayNameStyles: tmp6,
     backgroundColor: token,
   });
@@ -246,14 +246,14 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp26Result = closure_12(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp6) {
-      if (STATIC !== tmp7(10548).EffectDisplayType.PLAIN) {
+      if (STATIC !== tmp7(10550).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           const items1 = [merged.style, tmp11];
           if (tmp7Result9.doesEffectImpactLayout(effectId)) {
             const layoutImpact = tmp26Result.layoutImpact;
           }
           if (effectId === tmp7(1401).DisplayNameEffect.GUMMY) {
-            const tmp4Result = tmp4(10552);
+            const tmp4Result = tmp4(10554);
             let str3 = tmp7(5471).getNodeText(userName);
             if (str3 == null) {
               str3 = "";

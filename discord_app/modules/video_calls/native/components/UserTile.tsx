@@ -3,11 +3,11 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import _modDef12648 from "../../../../../_runtime/metro/12648__.js";
-import _modDef14415 from "../../../../../_runtime/metro/14415__.js";
-import _modDef14416 from "../../../../../_runtime/metro/14416__.js";
+import _modDef12650 from "../../../../../_runtime/metro/12650__.js";
 import _modDef14417 from "../../../../../_runtime/metro/14417__.js";
 import _modDef14418 from "../../../../../_runtime/metro/14418__.js";
+import _modDef14419 from "../../../../../_runtime/metro/14419__.js";
+import _modDef14420 from "../../../../../_runtime/metro/14420__.js";
 import mediaEngineContextFromParticipantTypeDefault from "../../../calls/mediaEngineContextFromParticipantType.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -19,7 +19,7 @@ import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(14390).clearVoiceChannelEffectForUser;
+let closure_8 = fn(14392).clearVoiceChannelEffectForUser;
 const VideoToggleState = fn(1071).VideoToggleState;
 const ParticipantTypes = fn(5513).ParticipantTypes;
 const MediaEngineContextTypes = fn(5520).MediaEngineContextTypes;
@@ -168,7 +168,7 @@ let closure_19 = noop.memo(function VideoContent(guildId) {
       items = [,];
       ({ autoDisabledVideo: arr[0], autoDisabledVideoTextWrapper: arr[1] } = closure_1);
       obj2.style = items;
-      const obj3 = { source: _modDef12648, size: native.Icon.Sizes.SMALL, disableColor: true };
+      const obj3 = { source: _modDef12650, size: native.Icon.Sizes.SMALL, disableColor: true };
       const items1 = [colors(native.Icon, obj3)];
       const obj4 = { variant: "body-sm/normal", color: "text-default", style: closure_1.labelText, children: null };
       const intl = util.intl;
@@ -209,11 +209,11 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
   );
   let tmp5 = tmp4[1];
   if (tmp4[0]) {
-    let tmp6 = _modDef14415;
+    let tmp6 = _modDef14417;
   } else if (deafened) {
-    tmp6 = _modDef14416;
+    tmp6 = _modDef14418;
   } else if (muted) {
-    tmp6 = _modDef14417;
+    tmp6 = _modDef14419;
   }
   if (tmp5) {
     tmp5 = !tmp4[2];
@@ -224,7 +224,7 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       const obj2 = { style: null, children: null };
       const items2 = [tmp.statusWrapper, style];
       obj2.style = items2;
-      const obj3 = { source: _modDef14418, size: tmp2(1189).Icon.Sizes.SMALL, disableColor: true };
+      const obj3 = { source: _modDef14420, size: tmp2(1189).Icon.Sizes.SMALL, disableColor: true };
       obj2.children = closure_15(tmp2(1189).Icon, obj3);
       tmp14 = closure_15(View, obj2);
     }
@@ -243,7 +243,7 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
         source: tmp6,
         size: tmp2(1189).Icon.Sizes.SMALL,
         color: nativeDefault.unsafe_rawColors.WHITE,
-        disableColor: tmp6 === _modDef14415,
+        disableColor: tmp6 === _modDef14417,
       };
       obj5.children = closure_15(tmp2(1189).Icon, obj6);
       tmp19Result = closure_15(View, obj5);

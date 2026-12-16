@@ -81,13 +81,13 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
   [USER_INTERACTION]: fn(6866).ChatIcon,
-  [USER_CALLED]: fn(12745).PhoneIcon,
+  [USER_CALLED]: fn(12747).PhoneIcon,
   [USER_ADD]: fn(6025).FriendsIcon,
-  [GUILD_ADD]: fn(15332).ServerGridIcon,
+  [GUILD_ADD]: fn(15334).ServerGridIcon,
   [GUILD_INTERACTION]: fn(6868).ThreadIcon,
   [PURCHASES]: fn(8163).CreditCardIcon,
   [TOTAL_VOICE_MINUTES]: fn(6049).ClockIcon,
-  [GIFTS]: fn(12747).GiftIcon,
+  [GIFTS]: fn(12749).GiftIcon,
 };
 ({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } =
   fn(8420).TeenActionDisplayType);

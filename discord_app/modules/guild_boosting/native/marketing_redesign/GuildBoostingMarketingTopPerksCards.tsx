@@ -4,9 +4,9 @@ import util from "../../../../intl/index.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import LottieAnimationViewDefault from "../../../../components_native/common/LottieAnimationView.tsx";
-import _modDef15347 from "../../../../../_runtime/metro/15347__.js";
-import _mod15348 from "../../../../../_runtime/metro/15348__.js";
 import _modDef15349 from "../../../../../_runtime/metro/15349__.js";
+import _mod15350 from "../../../../../_runtime/metro/15350__.js";
+import _modDef15351 from "../../../../../_runtime/metro/15351__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
@@ -62,7 +62,7 @@ let items = [
       return intl.string(util.t.HTvLGu);
     },
     getGraphic(style) {
-      const obj = { style, source: _modDef15347 };
+      const obj = { style, source: _modDef15349 };
       return hasOwnProperty(FastImageDefault, obj);
     },
   },
@@ -76,7 +76,7 @@ let items = [
       return intl.string(util.t.wOYbTv);
     },
     getGraphic(style) {
-      const obj = { source: _mod15348, autoPlay: !AccessibilityStore.useReducedMotion, style };
+      const obj = { source: _mod15350, autoPlay: !AccessibilityStore.useReducedMotion, style };
       return hasOwnProperty(LottieAnimationViewDefault, obj);
     },
   },
@@ -90,7 +90,7 @@ let items = [
       return intl.string(util.t.yCjoUC);
     },
     getGraphic(style) {
-      const obj = { style, source: _modDef15349 };
+      const obj = { style, source: _modDef15351 };
       return hasOwnProperty(FastImageDefault, obj);
     },
   },

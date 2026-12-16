@@ -14,9 +14,9 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/Subscript
 
 export default function SubscriptionPurchasesRow(teenId) {
   teenId = teenId.teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16980).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16983).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  importDefault = teenId(17063).useSelectedTeenUser();
+  importDefault = teenId(17066).useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {
     let obj2 = { label: null, subLabel: null, value: null, onValueChange: null };
@@ -54,8 +54,8 @@ export default function SubscriptionPurchasesRow(teenId) {
         obj.cancelText = intl4.string(_modDef2889["DEz1/V"]);
         obj.onConfirm = function onConfirm() {
           const ParentalControlledSubscriptionPurchasesAllowed =
-            teenId(16980).ParentalControlledSubscriptionPurchasesAllowed;
-          teenId(16984).showToastIfSaveFails(
+            teenId(16983).ParentalControlledSubscriptionPurchasesAllowed;
+          teenId(16987).showToastIfSaveFails(
             ParentalControlledSubscriptionPurchasesAllowed.updateControlledSetting(closure_1_0, true),
           );
         };

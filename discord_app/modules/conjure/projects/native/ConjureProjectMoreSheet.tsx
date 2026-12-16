@@ -9,8 +9,8 @@ import ConjureProjectIconDefault from "ConjureProjectIcon.tsx";
 import openConjureShareSheetDefault from "../../share/native/openConjureShareSheet.tsx";
 import conjureHomeProjectState from "../../home/conjureHomeProjectState.tsx";
 import useConjureProjectPeople from "../useConjureProjectPeople.tsx";
-import ConjureSettingsSheet from "../../settings/native/ConjureSettingsSheet.tsx";
 import showConjureMoveProjectSheetDefault from "../../server_share/native/showConjureMoveProjectSheet.tsx";
+import ConjureSettingsSheet from "../../settings/native/ConjureSettingsSheet.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -105,7 +105,7 @@ function MoreRow(row) {
   }
 }
 const View = fn(17).View;
-const conjureDesignFeedbackStore = fn(19315);
+const conjureDesignFeedbackStore = fn(19258);
 ({
   enterConjureDesignFeedback: closure_4,
   exitConjureDesignFeedback: hasOwnProperty,

@@ -324,7 +324,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const obj = channelId(504);
   const navigation = channelId(1507).useNavigation();
   const obj2 = channelId(1507);
-  const appChannelBotUserId = channelId(12331).useAppChannelBotUserId(channel);
+  const appChannelBotUserId = channelId(12333).useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });
 }

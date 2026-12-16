@@ -146,7 +146,7 @@ let closure_7 = async function _saveRoleSettings(arg0) {
               closure_145_14 = undefined;
               c20 = 1;
               c21 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
             break;
           case 1:

@@ -129,8 +129,8 @@ let obj = {
                   result = "" === closure_128_2;
                 }
                 if (!result) {
-                  result = tmp2(9122).isRatelimitedInChannel(closure_128_0, PermissionStore);
-                  const obj2 = tmp2(9122);
+                  result = tmp2(9124).isRatelimitedInChannel(closure_128_0, PermissionStore);
+                  const obj2 = tmp2(9124);
                 }
                 if (!result) {
                   const obj3 = item(6133);

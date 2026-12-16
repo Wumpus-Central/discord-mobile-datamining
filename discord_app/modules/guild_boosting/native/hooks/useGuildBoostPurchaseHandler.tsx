@@ -41,8 +41,8 @@ export default function useGuildBoostPurchaseHandler(arg0) {
           } else {
             let newAnalyticsLoadId = tmp2;
             newAnalyticsLoadId = undefined;
-            newAnalyticsLoadId = args(10369).getNewAnalyticsLoadId();
-            const obj7 = args(10433);
+            newAnalyticsLoadId = args(10371).getNewAnalyticsLoadId();
+            const obj7 = args(10435);
             c3 = 1;
             c4 = 1;
             const obj4 = {

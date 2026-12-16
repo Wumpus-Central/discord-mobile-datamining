@@ -246,7 +246,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(13133), obj6);
+    let tmp32Result = closure_12(tmp4(13135), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -273,7 +273,7 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: analyticsLocations.SendMessage };
-    tmp31Result4 = closure_12(tmp4(13137), obj9);
+    tmp31Result4 = closure_12(tmp4(13139), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;
@@ -288,8 +288,8 @@ function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   return application_id(TypingIndicatorInner, obj, arg0);
 }
 const View = fn(17).View;
-let closure_5 = fn(10021).useChatShowingAutoComplete;
-const SlowmodeType = fn(10063).SlowmodeType;
+let closure_5 = fn(10023).useChatShowingAutoComplete;
+const SlowmodeType = fn(10065).SlowmodeType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);

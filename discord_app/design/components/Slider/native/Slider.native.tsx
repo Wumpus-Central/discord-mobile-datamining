@@ -159,9 +159,9 @@ export function Slider(maxValue) {
   };
   const tmp21 = _modDef9008;
   if (tmp2Result.isThemeDark(obj.useThemeContext().theme)) {
-    let tmp2Result3 = tmp2(14564);
+    let tmp2Result3 = tmp2(14566);
   } else {
-    tmp2Result3 = tmp2(14565);
+    tmp2Result3 = tmp2(14567);
   }
   obj5.thumbImage = tmp2Result3;
   obj5.thumbSize = 1.625 * num2;

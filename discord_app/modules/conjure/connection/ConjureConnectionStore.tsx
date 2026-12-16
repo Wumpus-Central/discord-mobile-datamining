@@ -615,7 +615,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp28(15299).ConjureSocketHeartbeat(
+    const conjureSocketHeartbeat = new tmp28(15301).ConjureSocketHeartbeat(
       () => conjureWebSocket.sendPing(),
       () => {
         value = map.get(closure_0);
@@ -864,19 +864,19 @@ const merged5 = Object.assign(fn(7960).liveReloadFrameHandlers);
 const merged6 = Object.assign(fn(7961).managedCopyFrameHandlers);
 const merged7 = Object.assign(fn(7962).modelSettingsFrameHandlers);
 const merged8 = Object.assign(fn(7963).previewFrameHandlers);
-const merged9 = Object.assign(fn(10916).publishFrameHandlers);
-const merged10 = Object.assign(fn(10955).publishEvalFrameHandlers);
-const merged11 = Object.assign(fn(15290).publishScheduleFrameHandlers);
-const merged12 = Object.assign(fn(10903).remixFrameHandlers);
-const merged13 = Object.assign(fn(15292).settingsFrameHandlers);
+const merged9 = Object.assign(fn(10918).publishFrameHandlers);
+const merged10 = Object.assign(fn(10957).publishEvalFrameHandlers);
+const merged11 = Object.assign(fn(15292).publishScheduleFrameHandlers);
+const merged12 = Object.assign(fn(10905).remixFrameHandlers);
+const merged13 = Object.assign(fn(15294).settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(fn(15294).appBuildRequestStepHandlers);
+const merged14 = Object.assign(fn(15296).appBuildRequestStepHandlers);
 const merged15 = Object.assign(fn(7951).chatStepHandlers);
 const merged16 = Object.assign(fn(7955).debugStepHandlers);
 const merged17 = Object.assign(fn(7963).previewStepHandlers);
-const merged18 = Object.assign(fn(15295).projectStepHandlers);
-const merged19 = Object.assign(fn(10916).publishStepHandlers);
-const merged20 = Object.assign(fn(15296).usageStepHandlers);
+const merged18 = Object.assign(fn(15297).projectStepHandlers);
+const merged19 = Object.assign(fn(10918).publishStepHandlers);
+const merged20 = Object.assign(fn(15298).usageStepHandlers);
 const set2 = new Set([
   "hello",
   "preview_bot_ready",

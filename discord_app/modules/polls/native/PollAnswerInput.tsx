@@ -180,7 +180,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13349, dependencyMap.paths), closure_2_11, {
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13351, dependencyMap.paths), closure_2_11, {
           channelId,
           index,
           answer,
@@ -208,14 +208,14 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: null,
     selectionColor: "unicodeVersion",
-    textContentType: 11489539,
-    accessibilityLabel: 2001862930,
-    accessibilityHint: 1095668480,
-    maxLength: 92452,
-    returnKeyType: 822743889,
-    required: 477218588,
-    autoCorrect: 1073508807,
-    "aria-invalid": -274927790,
+    textContentType: null,
+    accessibilityLabel: "TextInputProps",
+    accessibilityHint: "next",
+    maxLength: "NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER",
+    returnKeyType: "waxing_gibbous_moon",
+    required: "serializeTTITracker",
+    autoCorrect: "ven",
+    "aria-invalid": "\u017A",
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

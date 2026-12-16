@@ -38,29 +38,31 @@ function getInitialGuildState(guildId, channelId, flag) {
     if (null != channelId) {
       if (!isChatLockedOpen) {
         if (!flag) {
+          const obj2 = { guildId, channelId };
+          if (channelId === StaticChannelRoute.CONJURE_PROJECT) {
+            obj2.conjureListFromChannels = true;
+          }
           items = [true];
-          const obj2 = { index: 0, routes: null };
-          const obj3 = { name: "tabs", state: null };
-          const obj4 = { routes: null, index: 0 };
-          const obj5 = { name: "guilds", params: null };
-          const obj6 = { guildId, channelId };
-          obj5.params = obj6;
-          const items1 = [obj5];
-          obj4.routes = items1;
-          obj3.state = obj4;
-          const items2 = [obj3];
-          const obj7 = { name: "channel", params: null };
-          const obj8 = { guildId, channelId };
-          obj7.params = obj8;
-          items2[1] = obj7;
+          const obj3 = { index: 0, routes: null };
+          const obj4 = { name: "tabs", state: null };
+          const obj5 = { routes: null, index: 0 };
+          const obj6 = { name: "guilds", params: null };
+          const obj7 = { guildId, channelId };
+          obj6.params = obj7;
+          const items1 = [obj6];
+          obj5.routes = items1;
+          obj4.state = obj5;
+          const items2 = [obj4];
+          const obj8 = { name: "channel", params: obj2 };
+          items2[1] = obj8;
           const obj9 = { name: "main", state: null };
           const obj10 = { routes: items2, index: items2.length - 1 };
           obj9.state = obj10;
           const items3 = [obj9];
-          obj2.routes = items3;
-          items[1] = obj2;
+          obj3.routes = items3;
+          items[1] = obj3;
+          return items;
         }
-        return items;
       }
     }
   }
@@ -76,10 +78,7 @@ function getInitialGuildState(guildId, channelId, flag) {
   const items7 = [obj15];
   obj11.routes = items7;
   items4[1] = obj11;
-  items = items4;
-  const obj14 = { name: "guilds", params: { guildId, channelId, drawerOpen: flag } };
-  const obj16 = { routes: items6, index: items6.length - 1 };
-  const tmp10 = isChatLockedOpen && null != channelId;
+  return items4;
 }
 function computeInitialNavigationStateWithoutLogging() {
   if (null != AuthenticationStore.getToken()) {
@@ -159,6 +158,7 @@ function computeInitialNavigationStateWithoutLogging() {
 }
 const Constants = fn(1071);
 ({ ME: metroImportDefault, Routes: closure_8 } = Constants);
+const StaticChannelRoute = fn(5168).StaticChannelRoute;
 const logger = new LoggerDefault("getInitialNavigationState");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/getInitialNavigationState.tsx");

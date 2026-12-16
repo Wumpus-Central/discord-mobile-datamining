@@ -1,6 +1,6 @@
 // discord_app/modules/network/NitroFetchExperiment.tsx
 import ApexExperiment2 from "../experiments/apex/index.tsx";
-import _mod9130 from "../../../_runtime/metro/09130__.js";
+import _mod9132 from "../../../_runtime/metro/09132__.js";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 
 require = fn;
@@ -9,7 +9,7 @@ function synchronizeNetworkLayer() {
   if (tmp !== closure_7) {
     if (tmp) {
       if (null == closure_8) {
-        closure_8 = _mod9130;
+        closure_8 = _mod9132;
       }
       global.XMLHttpRequest = closure_8.XMLHttpRequest;
     } else {
@@ -48,7 +48,7 @@ export function initializeNitroFetchExperiment() {
     if (tmp5 !== closure_7) {
       if (tmp5) {
         if (null == closure_8) {
-          closure_8 = tmp(9130);
+          closure_8 = tmp(9132);
         }
         tmp = global;
         _XMLHttpRequest = closure_8.XMLHttpRequest;

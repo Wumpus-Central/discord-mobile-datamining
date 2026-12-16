@@ -21,7 +21,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj[LinkGameOrganizationScenes.NO_ORGANIZATIONS] = obj2;
     return obj;
   }, items);
-  return jsx(game(12292).Modal, {
+  return jsx(game(12294).Modal, {
     screens: navigatorScreens,
     initialRouteName: LinkGameOrganizationScenes.NO_ORGANIZATIONS,
   });
@@ -69,7 +69,7 @@ function LinkGameOrganizationStepModal(game) {
     headerBackTitle: null,
   });
 }
-const LinkGameOrganizationModalConstants = fn(20947);
+const LinkGameOrganizationModalConstants = fn(20952);
 const LinkGameOrganizationScenes = LinkGameOrganizationModalConstants.LinkGameOrganizationScenes;
 let closure_4 = LinkGameOrganizationModalConstants.closeLinkGameOrganizationModal;
 const jsx = fn(21).jsx;

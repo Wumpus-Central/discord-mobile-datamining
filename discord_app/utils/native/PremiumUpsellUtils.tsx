@@ -10,11 +10,11 @@ import ChatInputUtils from "ChatInputUtils.tsx";
 import FileSizeUtils from "../FileSizeUtils.tsx";
 import UploadLimits from "../../modules/media_uploads/UploadLimits.tsx";
 import PremiumFeatureUtils from "../PremiumFeatureUtils.tsx";
-import _modDef10075 from "../../../_runtime/metro/10075__.js";
+import _modDef10077 from "../../../_runtime/metro/10077__.js";
 import PremiumUpsellAlertImages from "../../modules/premium/roadblocks/native/views/PremiumUpsellAlertImages.tsx";
-import _modDef10104 from "../../../_runtime/metro/10104__.js";
-import _modDef10105 from "../../../_runtime/metro/10105__.js";
 import _modDef10106 from "../../../_runtime/metro/10106__.js";
+import _modDef10107 from "../../../_runtime/metro/10107__.js";
+import _modDef10108 from "../../../_runtime/metro/10108__.js";
 import PremiumFeaturesCards from "../../modules/user_settings/premium/native/PremiumFeaturesCards.tsx";
 import openPremiumModalDefault from "../../modules/premium/native/openPremiumModal.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
@@ -231,7 +231,7 @@ export default {
       if (!analyticsLocation(analyticsLocations[18])(initialUpsellKey)) {
         let obj = {
           importer() {
-            return asyncRequireImpl(10176, dependencyMap.paths).then((result) => {
+            return asyncRequireImpl(10178, dependencyMap.paths).then((result) => {
               closure_0 = result.default;
               return (arg0) => {
                 const obj = {};
@@ -262,7 +262,7 @@ export { getUploadUpsellDescription };
 export function getUpsellItems(stateFromStores) {
   const obj = {
     key: constants3.GLOBAL_EMOJI,
-    image: _modDef10075,
+    image: _modDef10077,
     activeTitle: null,
     passiveTitle: null,
     description: null,
@@ -290,7 +290,7 @@ export function getUpsellItems(stateFromStores) {
   items[1] = obj2;
   const obj3 = {
     key: constants3.ANIMATED_AVATAR,
-    image: _modDef10104,
+    image: _modDef10106,
     activeTitle: null,
     passiveTitle: null,
     description: null,
@@ -315,7 +315,7 @@ export function getUpsellItems(stateFromStores) {
   obj4.passiveTitle = intl11.string(util.t.tB51W4);
   obj4.description = getUploadUpsellDescription(stateFromStores);
   items[3] = obj4;
-  const obj5 = { key: constants3.BADGE, image: _modDef10105, activeTitle: null, passiveTitle: null, description: null };
+  const obj5 = { key: constants3.BADGE, image: _modDef10107, activeTitle: null, passiveTitle: null, description: null };
   const intl12 = util.intl;
   obj5.activeTitle = intl12.string(util.t["602BK4"]);
   const intl13 = util.intl;
@@ -325,7 +325,7 @@ export function getUpsellItems(stateFromStores) {
   items[4] = obj5;
   const obj6 = {
     key: constants3.APP_ICONS,
-    image: _modDef10106,
+    image: _modDef10108,
     activeTitle: null,
     passiveTitle: null,
     description: null,

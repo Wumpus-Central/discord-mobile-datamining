@@ -5,8 +5,8 @@ import native from "../../../design/void/native.tsx";
 import HelpdeskUtilsDefault from "../../../utils/HelpdeskUtils.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
-import _modDef10367 from "../../../../_runtime/metro/10367__.js";
-import _modDef10368 from "../../../../_runtime/metro/10368__.js";
+import _modDef10369 from "../../../../_runtime/metro/10369__.js";
+import _modDef10370 from "../../../../_runtime/metro/10370__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -41,9 +41,9 @@ export default function BlockedPaymentsCountryDisplay() {
   const obj6 = { style: tmp.image, source: null };
   const tmp8 = FastImageDefault;
   if (obj7.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef10367;
+    let tmp2Result = _modDef10369;
   } else {
-    tmp2Result = _modDef10368;
+    tmp2Result = _modDef10370;
   }
   obj6.source = tmp2Result;
   items[2] = hasOwnProperty(tmp8, obj6);

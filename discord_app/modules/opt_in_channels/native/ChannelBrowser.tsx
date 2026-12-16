@@ -49,7 +49,7 @@ if (PlatformUtils) {
   obj.channelMention = obj3;
   let obj4 = { react: fn(6920).smartOutput };
   obj.guild = obj4;
-  let obj5 = { react: fn(11054).inlineChannelReact };
+  let obj5 = { react: fn(11056).inlineChannelReact };
   obj.channel = obj5;
   let parseTopic = MarkupUtils.reactParserFor(obj);
 } else {

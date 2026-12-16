@@ -267,9 +267,9 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   if (first) {
     let ArrowSmallUpIcon = tmp7(6885).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(18069).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(18072).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(18067).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(18070).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

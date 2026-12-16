@@ -71,6 +71,6 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
     items2,
   );
   const obj2 = markAsDismissed(2181);
-  const coachmark = visible(11635).useCoachmark(visible.targetRef, memo);
+  const coachmark = visible(11637).useCoachmark(visible.targetRef, memo);
   return null;
 }

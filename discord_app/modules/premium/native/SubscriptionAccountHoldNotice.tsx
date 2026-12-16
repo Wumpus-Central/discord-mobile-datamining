@@ -1,7 +1,7 @@
 // discord_app/modules/premium/native/SubscriptionAccountHoldNotice.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import PremiumUtils from "../../../utils/PremiumUtils.tsx";
-import _modDef10429 from "../../../../_runtime/metro/10429__.js";
+import _modDef10431 from "../../../../_runtime/metro/10431__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -28,7 +28,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
   if (subscription.status === SubscriptionStatusTypes.ACCOUNT_HOLD) {
     const obj = { style: tmp.container, children: null };
     const obj2 = { style: tmp.textContainer, children: null };
-    const obj3 = { size: subscription(1189).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10429 };
+    const obj3 = { size: subscription(1189).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10431 };
     items = [closure_6(subscription(1189).Icon, obj3)];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: null };
     const intl = subscription(1114).intl;

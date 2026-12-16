@@ -40,7 +40,13 @@ function handleConnectionOpen() {
               let entries1 = Object.entries(tmp8.localMutes);
               for (const item10045 of entries1) {
                 let tmp15 = _slicedToArray(item10045, 2);
-                let obj3 = { muted: tmp15[1], volume: null, modifiedAt: null, soundboardMuted: false };
+                let obj3 = {
+                  muted: tmp15[1],
+                  volume: null,
+                  modifiedAt: null,
+                  soundboardMuted: false,
+                  soundboardMutedUntilMs: "0",
+                };
                 obj3.volume = DEFAULT_VOLUME_FOR_CONTEXT(tmp7);
                 obj3.modifiedAt = StringResult;
                 obj2[tmp15[0]] = obj3;
@@ -124,7 +130,7 @@ function handleSetLocalMute(arg0) {
       "audioContextSettings",
       async (arg0) => {
         closure_0 = arg0;
-        let result = closure_0(16187).drainPendingAudioSettings((arg0, arg1, arg2) => {
+        let result = closure_0(16189).drainPendingAudioSettings((arg0, arg1, arg2) => {
           let diff;
           const result = AudioSettingsUtils.coerceAudioContextForProto(arg0);
           flag = false;
@@ -200,7 +206,7 @@ function handleSetLocalSoundboardMute(userId) {
       "audioContextSettings",
       async (arg0) => {
         closure_0 = arg0;
-        let result = closure_0(16187).drainPendingAudioSettings((arg0, arg1, arg2) => {
+        let result = closure_0(16189).drainPendingAudioSettings((arg0, arg1, arg2) => {
           let diff;
           const result = AudioSettingsUtils.coerceAudioContextForProto(arg0);
           flag = false;
@@ -298,7 +304,7 @@ let closure_12 = apply.debounce(() => {
     "audioContextSettings",
     async (arg0) => {
       closure_0 = arg0;
-      let result = closure_0(16187).drainPendingAudioSettings((arg0, arg1, arg2) => {
+      let result = closure_0(16189).drainPendingAudioSettings((arg0, arg1, arg2) => {
         let diff;
         const result = AudioSettingsUtils.coerceAudioContextForProto(arg0);
         flag = false;
@@ -362,7 +368,7 @@ let closure_12 = apply.debounce(() => {
   );
 }, 2000);
 let apply = apply_mod;
-let closure_13 = apply.debounce(fn(14599).remoteAudioSettingsUpdate, 500, { maxWait: 500 });
+let closure_13 = apply.debounce(fn(14601).remoteAudioSettingsUpdate, 500, { maxWait: 500 });
 const prototype = function AudioSettingsManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = {

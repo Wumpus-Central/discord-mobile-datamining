@@ -7,8 +7,8 @@ import size from "../../../../../_runtime/metro/00002__.js";
 let closure_2 = Object.freeze({
   name: "",
   emojiId: "round",
-  emojiName: "join",
-  description: "displayName",
+  emojiName: "Object",
+  description: "diversity",
   refId: "t",
 });
 let closure_3 = identity.createWithEqualityFn((arg0) => {

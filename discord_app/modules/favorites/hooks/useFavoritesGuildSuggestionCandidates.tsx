@@ -15,8 +15,8 @@ function getAffineChannelId(channelId) {
 function getAffineUserDMId(otherUserId) {
   return ChannelStore.getDMFromUserId(otherUserId.otherUserId);
 }
-const NO_SUGGESTIONS = fn(18600).NO_SUGGESTIONS;
-const isAllowedType = fn(9121).isAllowedType;
+const NO_SUGGESTIONS = fn(18604).NO_SUGGESTIONS;
+const isAllowedType = fn(9123).isAllowedType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/favorites/hooks/useFavoritesGuildSuggestionCandidates.tsx");
 

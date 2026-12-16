@@ -168,7 +168,7 @@ export default {
               closure_128_0 = value;
               const obj8 = closure_1(6133);
               const obj7 = {
-                content: closure_1(12354)(closure_129_1),
+                content: closure_1(12356)(closure_129_1),
                 tts: false,
                 invalidEmojis: [],
                 validNonShortcutEmojis: [],

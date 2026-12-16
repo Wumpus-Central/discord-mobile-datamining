@@ -120,14 +120,14 @@ function GroupDMInviteManagement(channelId) {
   if (tmp3[0]) {
     let tmp12 = jsx(channelId(7479).SceneLoadingIndicator, {});
   } else if (0 === first.length) {
-    let obj2 = { lightSource: tmp4(10874), darkSource: tmp4(10875), title: null, body: null };
+    let obj2 = { lightSource: tmp4(10876), darkSource: tmp4(10877), title: null, body: null };
     const intl = channelId(1114).intl;
     obj2.title = intl.string(channelId(1114).t["+nLJkZ"]);
     const intl2 = channelId(1114).intl;
     obj2.body = intl2.string(channelId(1114).t.F53CAc);
     tmp12 = jsx(channelId(1189).EmptyState, {
-      lightSource: tmp4(10874),
-      darkSource: tmp4(10875),
+      lightSource: tmp4(10876),
+      darkSource: tmp4(10877),
       title: null,
       body: null,
     });

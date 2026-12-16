@@ -88,8 +88,8 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    relativeTimestamp = tmp6(9174).getRelativeTimestamp(extractTimestampResult);
-    const tmp6Result = tmp6(9174);
+    relativeTimestamp = tmp6(9176).getRelativeTimestamp(extractTimestampResult);
+    const tmp6Result = tmp6(9176);
   }
   let str = "text-muted";
   if (unread) {
@@ -115,8 +115,8 @@ function UserResult(user) {
     isMobileOnline,
     isVROnline,
     status: null,
-    streaming: "3fad789a338713fb970375c7873677eb",
-    style: "sv-SE.messages.3fad789a338713fb970375c7873677eb.compiled.messages",
+    streaming: "530ff612d9cc42a79daa0ad5dbc345b1",
+    style: "pl.messages.530ff612d9cc42a79daa0ad5dbc345b1.compiled.messages",
     size: "jsona",
     animate: "ConjureAppPictureInPicture",
     typing: null,
@@ -168,9 +168,9 @@ function UserResult(user) {
         message: lastMessage,
         color: str,
         muted: flag,
-        layout: tmp6(9189).ChannelListLayoutTypes.COMPACT,
+        layout: tmp6(9191).ChannelListLayoutTypes.COMPACT,
       };
-      tmp14Result = closure_13(tmp6(11039).ChannelRowPreview, obj9);
+      tmp14Result = closure_13(tmp6(11041).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -202,7 +202,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17595)(channel, { unread });
+  obj4.lastMessage = channel(17598)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;

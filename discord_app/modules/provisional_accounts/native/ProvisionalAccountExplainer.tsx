@@ -32,7 +32,7 @@ export function ChatProvisionalAccountExplainerCard(iconSize) {
       hasOwnProperty(ApplicationIconAndNameDefault, { application, textVariant, iconSize }, application.id),
     items,
   );
-  const provisionalAccountExplanationText = iconSize(13750).useProvisionalAccountExplanationText({
+  const provisionalAccountExplanationText = iconSize(13752).useProvisionalAccountExplanationText({
     userId,
     renderApplicationName: callback,
   });
@@ -69,12 +69,12 @@ export function UserProfileProvisionalAccountExplainerCard(iconSize) {
       hasOwnProperty(ApplicationIconAndNameDefault, { application, textVariant, iconSize }, application.id),
     items,
   );
-  const provisionalAccountExplanationText = iconSize(13750).useProvisionalAccountExplanationText({
+  const provisionalAccountExplanationText = iconSize(13752).useProvisionalAccountExplanationText({
     userId,
     renderApplicationName: callback,
   });
   const obj2 = { style, title: null, titleIcon: null, children: null };
-  const obj = iconSize(13750);
+  const obj = iconSize(13752);
   const intl = iconSize(1114).intl;
   obj2.title = intl.string(iconSize(1114).t.Iyka0U);
   obj2.titleIcon = closure_5(iconSize(7044).CircleErrorIcon, { size: "xs", color: "text-default" });

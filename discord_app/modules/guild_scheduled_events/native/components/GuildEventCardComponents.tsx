@@ -487,7 +487,7 @@ export function GuildEventShareAction(event) {
   event = event.event;
   const tmp3 = useCanInviteForGuildEventDefault(event);
   importDefault = tmp3;
-  dependencyMap = event(9344).SHARE_EVENT_DETAILS_LINK({ guildId: event.guild_id, guildEventId: event.id });
+  dependencyMap = event(9346).SHARE_EVENT_DETAILS_LINK({ guildId: event.guild_id, guildEventId: event.id });
   const obj3 = { accessibilityLabel: null, onPress: null, icon: null, variant: "secondary" };
   const intl = event(1114).intl;
   obj3.accessibilityLabel = "" + intl.string(event(1114).t.RDE0Sc) + ", " + event.name;
@@ -501,7 +501,7 @@ export function GuildEventShareAction(event) {
       ToastUtils.presentLinkCopied();
     }
   };
-  obj3.icon = importDefault(tmp3 ? 9345 : 6037);
+  obj3.icon = importDefault(tmp3 ? 9347 : 6037);
   return closure_21(event(8178).IconButton, obj3);
 }
 export function GuildEventModeratorAction(event) {
@@ -573,7 +573,7 @@ export function GuildEventIndicateInterestAction(event) {
   if (first) {
     let BellIcon = tmp(6950).CheckmarkLargeIcon;
   } else {
-    BellIcon = tmp(9346).BellIcon;
+    BellIcon = tmp(9348).BellIcon;
   }
   const obj2 = {
     accessibilityRole: "togglebutton",
@@ -998,14 +998,14 @@ export function GuildEventSimpleLocation(event) {
   let tmp7 = stateFromStores(5927)(stateFromStores);
   const obj2 = channel_id(504);
   const tmp6 = stateFromStores;
-  const locationFromEvent = channel_id(9237).getLocationFromEvent(event);
+  const locationFromEvent = channel_id(9239).getLocationFromEvent(event);
   if (null == stateFromStores) {
     if (null == locationFromEvent) {
       return null;
     }
   }
-  const obj3 = channel_id(9237);
-  const eventLocationIconComponent = channel_id(9338).getEventLocationIconComponent(
+  const obj3 = channel_id(9239);
+  const eventLocationIconComponent = channel_id(9340).getEventLocationIconComponent(
     event,
     stateFromStores,
     stateFromStores1,
@@ -1026,7 +1026,7 @@ export function GuildEventSimpleLocation(event) {
   };
   if (null != stateFromStores) {
     const obj7 = { channel: stateFromStores };
-    let combined = tmp6(9339)(obj7);
+    let combined = tmp6(9341)(obj7);
   } else if (null != locationFromEvent) {
     const intl = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;
@@ -1037,8 +1037,8 @@ export function GuildEventSimpleLocation(event) {
     let result = null;
     if (null != locationFromEvent) {
       const obj8 = { guildId: event.guild_id };
-      result = tmp2(9340).guildEventLocationParser(locationFromEvent, true, obj8);
-      const tmp2Result2 = tmp2(9340);
+      result = tmp2(9342).guildEventLocationParser(locationFromEvent, true, obj8);
+      const tmp2Result2 = tmp2(9342);
     }
     tmp7 = result;
   }

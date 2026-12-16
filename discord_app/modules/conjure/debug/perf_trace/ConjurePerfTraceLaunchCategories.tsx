@@ -13,7 +13,7 @@ const LaunchCategory = {
   CONJURE_MARK: "conjure_mark",
   UNATTRIBUTED: "unattributed",
 };
-const obj2 = { categories: null, colorSlots: null, categorize: null, summary: null };
+const obj2 = { categories: null, colorSlots: null, categorize: null, sharedTime: null, summary: null };
 const items = [
   { id: LaunchCategory.CLIENT, label: "Discord client" },
   { id: LaunchCategory.API, label: "Discord API" },
@@ -34,6 +34,18 @@ obj2.categorize = function categorize(category) {
     UNATTRIBUTED = obj.UNATTRIBUTED;
   }
   return UNATTRIBUTED;
+};
+obj2.sharedTime = {
+  within(name) {
+    return "request.wait" === name.name;
+  },
+  rank(category) {
+    let num = 0;
+    if (category.category === obj.APP) {
+      num = 1;
+    }
+    return num;
+  },
 };
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceLaunchCategories.tsx");
 

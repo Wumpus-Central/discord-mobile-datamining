@@ -9,10 +9,10 @@ import showUserProfileActionSheetDefault from "../../../user_profile/native/show
 import _modDef8013 from "../../../../../_runtime/metro/08013__.js";
 import RevealProvider from "RevealProvider.tsx";
 import TouchableStreamPreviewDefault from "../../../../components_native/TouchableStreamPreview.tsx";
-import _modDef14662 from "../../../../../_runtime/metro/14662__.js";
-import _modDef14663 from "../../../../../_runtime/metro/14663__.js";
 import _modDef14664 from "../../../../../_runtime/metro/14664__.js";
 import _modDef14665 from "../../../../../_runtime/metro/14665__.js";
+import _modDef14666 from "../../../../../_runtime/metro/14666__.js";
+import _modDef14667 from "../../../../../_runtime/metro/14667__.js";
 import ParticipantTitleDefault from "ParticipantTitle.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
@@ -43,17 +43,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14662;
+    let tmp3 = _modDef14664;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14663;
+      tmp3 = _modDef14665;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef8013;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14664;
+      tmp3 = _modDef14666;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14665;
+      tmp3 = _modDef14667;
     }
   }
   let tmp14 = null;
@@ -160,7 +160,7 @@ class TileOverlay {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(10002);
+const ChannelCallStore = fn(10004);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
 const CallConstants = fn(5513);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);

@@ -86,7 +86,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
           closure_131_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else {
         if (1 === tmp5) {
@@ -198,14 +198,14 @@ let closure_22 = async function _handleInviteUsers(arg0) {
                               } else {
                                 call(tmp9, false, true);
                               }
-                              v3(12433)(closure_128_3);
+                              v3(12435)(closure_128_3);
                               dependencyMap = 3;
                               tmp9 = closure_128_3;
                             }
                             closure_128_3 = value;
                             v3 = 3;
                             dependencyMap = 1;
-                            const obj10 = { value: id(9206).monkeyPatchCall(), done: false };
+                            const obj10 = { value: id(9208).monkeyPatchCall(), done: false };
                             return obj10;
                           }
                         } catch (tmp26) {
@@ -291,7 +291,7 @@ let closure_22 = async function _handleInviteUsers(arg0) {
 };
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const UserRowModes = fn(9104).UserRowModes;
+const UserRowModes = fn(9106).UserRowModes;
 const Constants = fn(1071);
 ({
   InstantInviteSources: map1,

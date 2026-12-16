@@ -42,7 +42,7 @@ export default function DeleteEventAlert(eventException) {
             return obj4;
           } else {
             closure_0 = tmp4;
-            const obj8 = v1(9235);
+            const obj8 = v1(9237);
             if (GuildScheduledEventStore) {
               v1 = 2;
               dependencyMap = 1;

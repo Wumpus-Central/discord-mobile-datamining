@@ -120,18 +120,27 @@ export function convertRouteToNavigation(pathname) {
                   NavigationRouteUtils.navigateToRootTab(obj10);
                   const tmpResult26 = NavigationRouteUtils;
                 }
-                if (tmp18) {
+                if (tmp19) {
                   const obj11 = {
                     channelId,
                     guildId,
                     messageId,
                     subRouteId: tmp15,
-                    replaceChannelAndFixRoot: "getCurrentUser",
+                    conjureListFromChannels: null,
+                    replaceChannelAndFixRoot: "assign",
                   };
+                  let tmp20 = channelId === StaticChannelRoute.CONJURE_PROJECT;
+                  if (tmp20) {
+                    tmp20 = null == tmp15;
+                  }
+                  if (tmp20) {
+                    tmp20 = tmp17;
+                  }
+                  obj11.conjureListFromChannels = tmp20;
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;
                 }
-                tmp18 = null != channelId && true !== navigationReplace;
+                tmp19 = null != channelId && true !== navigationReplace;
               } else {
                 const obj12 = { screen: "guilds", guildId, channelId, resetRoot: navigationReplace };
                 NavigationRouteUtils.navigateToRootTab(obj12);

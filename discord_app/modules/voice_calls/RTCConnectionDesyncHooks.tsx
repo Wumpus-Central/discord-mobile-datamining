@@ -101,24 +101,37 @@ export function useEnsureSyncedChannelParticipants(arg0, arg1) {
     return tmp2;
   }, items1);
 }
-export function useIsSelfDisconnectedUIVisible(arg0) {
+export function useIsSelfDisconnectedUIVisible(arg0, arg1) {
   _require = arg0;
+  importDefault = arg1;
   items = [AuthenticationStore];
   let showSelfConnectingUI = require("initialize").useStateFromStores(
     items,
-    () => AuthenticationStore.getId() === closure_0,
+    () => AuthenticationStore.getId() === closure_1,
   );
   const obj = require("initialize");
   const obj2 = VoiceConnectFeedbackExperimentDefault;
   const items1 = [RTCConnectionStore];
-  const stateFromStores = require("initialize").useStateFromStores(items1, () => RTCConnectionStore.getState());
+  const stateFromStores = require("initialize").useStateFromStores(
+    items1,
+    () => RTCConnectionStore.getChannelId() === closure_0,
+  );
   const obj3 = require("initialize");
   const items2 = [RTCConnectionStore];
+  const stateFromStores1 = require("initialize").useStateFromStores(items2, () => RTCConnectionStore.getState());
+  const obj4 = require("initialize");
+  const items3 = [RTCConnectionStore];
+  const stateFromStores2 = require("initialize").useStateFromStores(items3, () =>
+    RTCConnectionStore.getWasEverRtcConnected(),
+  );
   if (showSelfConnectingUI) {
-    showSelfConnectingUI = obj4.useStateFromStores(items2, () => RTCConnectionStore.getWasEverRtcConnected());
+    showSelfConnectingUI = stateFromStores;
   }
   if (showSelfConnectingUI) {
-    showSelfConnectingUI = stateFromStores !== RTCConnectionStates.RTC_CONNECTED;
+    showSelfConnectingUI = stateFromStores2;
+  }
+  if (showSelfConnectingUI) {
+    showSelfConnectingUI = stateFromStores1 !== RTCConnectionStates.RTC_CONNECTED;
   }
   if (showSelfConnectingUI) {
     showSelfConnectingUI = obj2.useConfig({ location: "useIsSelfDisconnectedUIVisible" }).showSelfConnectingUI;

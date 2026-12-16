@@ -173,26 +173,30 @@ function fetchDiscoverDehydrated(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c11 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj8 = { value, done: true };
+            return obj8;
           } else {
             constants = tmp4;
             closure_6 = tmp12;
             closure_134_0 = undefined;
             closure_134_1 = undefined;
-            closure_134_2 = undefined;
+            let discoverAnnouncementEnabled2;
             closure_134_3 = undefined;
             closure_134_4 = undefined;
             closure_134_5 = undefined;
             closure_134_6 = undefined;
             closure_134_7 = undefined;
             closure_134_8 = undefined;
+            closure_134_9 = undefined;
             let signal;
-            closure_134_10 = undefined;
+            closure_134_11 = undefined;
+            let discoverAnnouncementEnabled;
+            closure_134_13 = undefined;
+            closure_134_14 = undefined;
             c10 = 1;
             c11 = 1;
-            const obj7 = { value, done: false };
-            return obj7;
+            const obj9 = { value, done: false };
+            return obj9;
           }
         } else {
           if (1 === tmp12) {
@@ -201,8 +205,8 @@ function fetchDiscoverDehydrated(arg0) {
               throw value;
             } else if (arg0 === 2) {
               c11 = 3;
-              const obj9 = { value, done: true };
-              return obj9;
+              const obj11 = { value, done: true };
+              return obj11;
             } else {
               if (closure_135_16()) {
                 if (closure_135_2) {
@@ -214,11 +218,11 @@ function fetchDiscoverDehydrated(arg0) {
                     closure_134_0 = closure_0;
                     closure_134_1 = closure_1_13;
                     if (closure_135_17()) {
-                      const obj12 = { type: "DISCOVER_REQUEST_STARTED", identity: closure_135_10 };
+                      const obj14 = { type: "DISCOVER_REQUEST_STARTED", identity: closure_135_10 };
                       c10 = 2;
                       c11 = 1;
-                      const obj15 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj12), done: false };
-                      return obj15;
+                      const obj17 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj14), done: false };
+                      return obj17;
                     }
                   }
                 }
@@ -237,8 +241,8 @@ function fetchDiscoverDehydrated(arg0) {
                 const obj2 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
               }
               c11 = 3;
-              const obj17 = { value, done: true };
-              return obj17;
+              const obj19 = { value, done: true };
+              return obj19;
             }
           } else if (2 === tmp12) {
             if (arg0 === 1) {
@@ -246,8 +250,8 @@ function fetchDiscoverDehydrated(arg0) {
               throw value;
             } else if (arg0 === 2) {
               c11 = 3;
-              const obj18 = { value, done: true };
-              return obj18;
+              const obj20 = { value, done: true };
+              return obj20;
             } else {
               closure_135_11 = true;
             }
@@ -256,13 +260,13 @@ function fetchDiscoverDehydrated(arg0) {
             if (c9 === closure_135_13) {
               c9 = null;
             }
-            let tmp128 = closure_135_1;
+            let tmp155 = closure_135_1;
             if (closure_135_1) {
-              tmp128 = closure_135_15();
+              tmp155 = closure_135_15();
             }
-            if (tmp128) {
+            if (tmp155) {
               closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
-              const obj11 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
+              const obj13 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
             }
             throw closure_8;
           } else if (4 === tmp12) {
@@ -275,9 +279,9 @@ function fetchDiscoverDehydrated(arg0) {
             throw closure_8;
           } else if (6 === tmp12) {
             c9 = 1;
-            closure_134_11 = closure_8;
-            closure_135_9 = closure_134_11;
-            closure_135_14 = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[13]).classifyDiscoverHttpFailure(closure_134_11, closure_134_10);
+            closure_134_15 = closure_8;
+            closure_135_9 = closure_134_15;
+            closure_135_14 = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[14]).classifyDiscoverHttpFailure(closure_134_15, closure_134_11);
             let aborted = signal.aborted;
             if (aborted) {
               aborted = "deadline" !== closure_135_14;
@@ -285,7 +289,7 @@ function fetchDiscoverDehydrated(arg0) {
             if (aborted) {
               closure_135_14 = null;
             }
-            throw closure_134_11;
+            throw closure_134_15;
           } else if (7 === tmp12) {
             if (arg0 === 1) {
               c11 = 3;
@@ -295,52 +299,76 @@ function fetchDiscoverDehydrated(arg0) {
               if (c9 === closure_135_13) {
                 c9 = null;
               }
-              let tmp96 = closure_135_1;
+              let tmp123 = closure_135_1;
               if (closure_135_1) {
-                tmp96 = closure_135_15();
+                tmp123 = closure_135_15();
               }
-              if (tmp96) {
+              if (tmp123) {
                 closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
-                const obj8 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
+                const obj10 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
               }
               c11 = 3;
-              const obj19 = { value, done: true };
-              return obj19;
+              const obj21 = { value, done: true };
+              return obj21;
             } else {
-              closure_134_7 = value;
+              closure_134_8 = value;
               c9 = 1;
               if (closure_135_17()) {
                 c9 = 5;
-                let tmp68 = "broker_error" === closure_134_7.body.error_code;
+                let tmp68 = "broker_error" === closure_134_8.body.error_code;
                 if (!tmp68) {
-                  tmp68 = "broker_timeout" === closure_134_7.body.error_code;
+                  tmp68 = "broker_timeout" === closure_134_8.body.error_code;
                 }
                 if (!tmp68) {
-                  tmp68 = "persist_error" === closure_134_7.body.error_code;
+                  tmp68 = "persist_error" === closure_134_8.body.error_code;
                 }
                 if (tmp68) {
-                  tmp68 = 0 === closure_134_7.body.items.length;
+                  tmp68 = 0 === closure_134_8.body.items.length;
                 }
-                closure_134_8 = tmp68;
+                closure_134_9 = tmp68;
                 c9 = 1;
-                if (closure_134_8) {
+                if (closure_134_9) {
                   closure_135_14 = "empty";
                   const _Error = Error;
                   const error = new Error("Discover feed failed");
                   closure_135_9 = error;
                   throw error;
                 } else {
-                  const obj20 = { type: "LOAD_ICYMI_DEHYDRATED", items: closure_134_7.body.items, loadId: closure_134_7.body.load_id, startTime: closure_134_6, isReloading: closure_135_1, isInitialLoad: null, discoverRequest: null };
-                  let tmp85 = null != closure_134_0;
-                  if (!tmp85) {
-                    tmp85 = closure_135_0;
+                  discoverAnnouncementEnabled = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[10]).getDiscoverAnnouncementEnabled("fetchDehydrated");
+                  let result = null;
+                  if (discoverAnnouncementEnabled2) {
+                    result = null;
+                    if (discoverAnnouncementEnabled) {
+                      result = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[15]).parseDiscoverAnnouncement(closure_134_8.body.announcement);
+                      const obj6 = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[15]);
+                    }
                   }
-                  obj20.isInitialLoad = tmp85;
-                  obj20.discoverRequest = closure_135_10;
-                  c10 = 9;
-                  c11 = 1;
-                  const obj21 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj20), done: false };
-                  return obj21;
+                  closure_134_13 = result;
+                  let tmp90 = true === closure_134_8.body.announcement_eligible;
+                  if (tmp90) {
+                    tmp90 = discoverAnnouncementEnabled2 === discoverAnnouncementEnabled;
+                  }
+                  if (!tmp90) {
+                    closure_134_14 = tmp90;
+                    const obj22 = { type: "LOAD_ICYMI_DEHYDRATED", items: closure_134_8.body.items, loadId: closure_134_8.body.load_id, startTime: closure_134_7, isReloading: closure_135_1, isInitialLoad: null, discoverRequest: null, announcement: null, announcement_eligible: null };
+                    let tmp109 = null != closure_134_0;
+                    if (!tmp109) {
+                      tmp109 = closure_135_0;
+                    }
+                    obj22.isInitialLoad = tmp109;
+                    obj22.discoverRequest = closure_135_10;
+                    obj22.announcement = closure_134_13;
+                    obj22.announcement_eligible = closure_134_14;
+                    c10 = 9;
+                    c11 = 1;
+                    const obj23 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj22), done: false };
+                    return obj23;
+                  } else if (discoverAnnouncementEnabled) {
+                    let tmp97 = null != closure_134_13;
+                  } else {
+                    tmp97 = null == closure_134_8.body.announcement;
+                  }
+                  const obj5 = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[10]);
                 }
               } else {
                 c9 = 0;
@@ -377,14 +405,14 @@ function fetchDiscoverDehydrated(arg0) {
             }
             let tmp20 = closure_135_17();
             if (tmp20) {
-              let tmp23 = null == closure_134_7.body.error_code;
+              let tmp23 = null == closure_134_8.body.error_code;
               if (!tmp23) {
-                tmp23 = "empty_feed" === closure_134_7.body.error_code;
+                tmp23 = "empty_feed" === closure_134_8.body.error_code;
               }
               if (!tmp23) {
-                let tmp28 = "persist_error" === closure_134_7.body.error_code;
+                let tmp28 = "persist_error" === closure_134_8.body.error_code;
                 if (tmp28) {
-                  tmp28 = closure_134_7.body.items.length > 0;
+                  tmp28 = closure_134_8.body.items.length > 0;
                 }
                 tmp23 = tmp28;
               }
@@ -412,7 +440,7 @@ function fetchDiscoverDehydrated(arg0) {
           if (closure_135_16()) {
             if (closure_135_1) {
               closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: true });
-              const obj13 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
+              const obj15 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
             }
             c9 = 1;
             const _Date2 = Date;
@@ -424,18 +452,20 @@ function fetchDiscoverDehydrated(arg0) {
               closure_135_9 = error1;
               throw error1;
             } else {
+              discoverAnnouncementEnabled2 = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[10]).getDiscoverAnnouncementEnabled("fetchDehydrated");
               const _URLSearchParams = URLSearchParams;
               const uRLSearchParams = new URLSearchParams();
-              closure_134_2 = uRLSearchParams;
-              DISCOVER_SUPPORTED_ITEM_TYPES = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[10]).DISCOVER_SUPPORTED_ITEM_TYPES;
+              closure_134_3 = uRLSearchParams;
+              DISCOVER_SUPPORTED_ITEM_TYPES = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[11]).DISCOVER_SUPPORTED_ITEM_TYPES;
               closure_1 = DISCOVER_SUPPORTED_ITEM_TYPES[Symbol.iterator]();
               while (closure_1 !== undefined) {
                 c9 = 2;
-                closure_134_3 = tmp164;
-                let appendResult = closure_134_2.append("supported_item_types", closure_134_3);
+                closure_134_4 = tmp191;
+                let appendResult = closure_134_3.append("supported_item_types", closure_134_4);
                 c9 = 1;
                 continue;
               }
+              closure_134_3.append("supported_overlays", closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[10]).ANNOUNCEMENT_CONTENT_TYPE);
               let picks;
               if (closure_134_0 != null) {
                 picks = closure_134_0.picks;
@@ -444,74 +474,75 @@ function fetchDiscoverDehydrated(arg0) {
               if (picks == null) {
                 picks2 = closure_4.getPicks();
               }
-              closure_134_4 = picks2;
-              closure_5 = closure_134_4;
-              closure_5 = closure_134_4;
-              closure_4 = closure_134_4[Symbol.iterator]();
+              closure_134_5 = picks2;
+              closure_5 = closure_134_5;
+              closure_5 = closure_134_5;
+              closure_4 = closure_134_5[Symbol.iterator]();
               while (closure_4 !== undefined) {
                 c9 = 3;
-                closure_134_5 = tmp179;
-                let appendResult1 = closure_134_2.append("game_ids", closure_134_5);
+                closure_134_6 = tmp211;
+                let appendResult2 = closure_134_3.append("game_ids", closure_134_6);
                 c9 = 1;
                 continue;
               }
-              let tmp185 = closure_135_3;
+              let tmp217 = closure_135_3;
               if (!closure_135_3) {
-                let tmp186 = closure_135_4;
+                let tmp218 = closure_135_4;
                 if (closure_135_4) {
-                  tmp186 = closure_134_1 !== closure_14;
+                  tmp218 = closure_134_1 !== closure_14;
                 }
-                tmp185 = tmp186;
+                tmp217 = tmp218;
               }
-              if (tmp185) {
-                closure_134_2.append("refresh", "true");
+              if (tmp217) {
+                closure_134_3.append("refresh", "true");
               }
               const _Date3 = Date;
-              closure_134_6 = Date.now();
-              c11 = closure_134_6;
+              closure_134_7 = Date.now();
+              c11 = closure_134_7;
               const _AbortController = AbortController;
               const abortController = new AbortController();
               closure_135_13 = abortController;
               c9 = closure_135_13;
               signal = closure_135_13.signal;
-              closure_134_10 = false;
+              closure_134_11 = false;
               c9 = 4;
+              const obj25 = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[10]);
               c10 = 7;
               c11 = 1;
-              const obj22 = {
-                value: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[11]).withDiscoverRequestDeadline(closure_135_13, () => {
-                            const HTTP = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[12]).HTTP;
+              const obj24 = {
+                value: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[12]).withDiscoverRequestDeadline(closure_135_13, () => {
+                            const HTTP = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[13]).HTTP;
                             const request = {
                               url: constants.GRAVITY_ITEMS_DEHYDRATED,
-                              query: closure_1_2.toString(),
+                              query: closure_1_3.toString(),
                               rejectWithError: false,
                               failImmediatelyWhenRateLimited: true,
                               onRequestCreated() {
-                                c10 = true;
+                                c11 = true;
                               },
                               signal,
-                              timeout: { deadline: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[11]).DISCOVER_REQUEST_DEADLINE_MS }
+                              timeout: { deadline: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[12]).DISCOVER_REQUEST_DEADLINE_MS }
                             };
                             return HTTP.get(request);
                           }),
                 done: false
               };
-              return obj22;
+              return obj24;
             }
           }
         }
-      } catch (tmp217) {
-        closure_8 = tmp217;
+      } catch (tmp249) {
+        closure_8 = tmp249;
         if (tmp5 === c9) {
           c11 = tmp3;
-          throw tmp217;
-        } else if (tmp2 === tmp219) {
+          throw tmp249;
+        } else if (tmp2 === tmp251) {
           c10 = tmp3;
-        } else if (tmp === tmp219) {
+        } else if (tmp === tmp251) {
           c10 = tmp9;
-        } else if (tmp3 === tmp219) {
+        } else if (tmp3 === tmp251) {
           c10 = tmp8;
-        } else if (tmp9 === tmp219) {
+        } else if (tmp9 === tmp251) {
           c10 = tmp7;
         } else {
           c10 = tmp6;
@@ -581,13 +612,13 @@ function fetchDiscoverDehydrated(arg0) {
                 if (null != closure_130_14) {
                   if (closure_129_4 === closure_130_9) {
                     c4 = 3;
-                    const obj8 = { name: retry_after(tmp4[15]).MetricEvents.DISCOVER_FETCH_FAILED, tags: null };
+                    const obj8 = { name: retry_after(tmp4[17]).MetricEvents.DISCOVER_FETCH_FAILED, tags: null };
                     const _HermesInternal = HermesInternal;
                     items = ["reason:" + closure_130_14];
                     obj8.tags = items;
-                    closure_1(tmp4[14]).increment(obj8);
+                    closure_1(tmp4[16]).increment(obj8);
                     c4 = 1;
-                    const obj4 = closure_1(tmp4[14]);
+                    const obj4 = closure_1(tmp4[16]);
                   }
                 }
               }
@@ -667,7 +698,7 @@ function fetchDiscoverDehydrated(arg0) {
                     const _Math2 = Math;
                     DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = Math.max(1, closure_129_2);
                   }
-                  DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = retry_after(tmp4[12]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
+                  DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = retry_after(tmp4[13]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
                 }
               }
             }
@@ -917,7 +948,7 @@ const subscription7 = Dispatcher.subscribe("AUTH_SESSION_CHANGE", (authSessionId
   }
 });
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/icymi/ICYMIActionCreators.tsx");
+let result = size.fileFinishedImporting("modules/icymi/ICYMIActionCreators.tsx");
 
 export default {
   fetchPopularGuildsFromCategories(stateFromStoresArray1, sum) {
@@ -952,7 +983,7 @@ export default {
               const category_ids = tmp7;
               let guilds;
               c3 = 1;
-              const HTTP = category_ids(tmp24[12]).HTTP;
+              const HTTP = category_ids(tmp24[13]).HTTP;
               const request = { url: constants.GRAVITY_TOPIC_GUILDS, body: null, rejectWithError: false };
               const obj5 = { category_ids, offset };
               request.body = obj5;
@@ -1138,7 +1169,7 @@ export default {
                 }
                 tmp38Result = tmp38(9072);
               }
-              obj9 = _null(9080);
+              obj9 = _null(9082);
             }
           } else {
             if (1 === tmp8) {
@@ -1218,7 +1249,7 @@ export default {
               if (obj8.icymiEnabled("gravityJoinGuild")) {
                 if (0 !== items.length) {
                   c3 = 1;
-                  const HTTP = items(tmp20[12]).HTTP;
+                  const HTTP = items(tmp20[13]).HTTP;
                   const request = { url: constants.GRAVITY_JOIN_GUILD, body: null, rejectWithError: false };
                   const obj5 = { guild_ids: tmp16, location: _location };
                   request.body = obj5;
@@ -1294,7 +1325,7 @@ export default {
               closure_128_0 = undefined;
               if (obj11.icymiEnabled("fetchInitial")) {
                 c3 = 1;
-                const HTTP = tmp35(tmp26[12]).HTTP;
+                const HTTP = tmp35(tmp26[13]).HTTP;
                 const request = { url: constants.GRAVITY_ITEMS_HYDRATE, body: null, rejectWithError: false };
                 const obj5 = { message_items: null, activity_items: null };
                 const obj6 = { channel_id, message_id };
@@ -1307,7 +1338,7 @@ export default {
                 const obj7 = { value: HTTP.post(request), done: false };
                 return obj7;
               }
-              obj11 = channel_id(tmp26[16]);
+              obj11 = channel_id(tmp26[18]);
               tmp35 = channel_id;
             }
           } else {
@@ -1404,7 +1435,7 @@ export default {
                   }
                 }
                 c3 = 1;
-                const HTTP = startingIndex(tmp33[12]).HTTP;
+                const HTTP = startingIndex(tmp33[13]).HTTP;
                 const request = { url: constants.GRAVITY_ITEMS_HYDRATE, body: null, rejectWithError: false };
                 const obj9 = { message_items: messageItems, activity_items: activityItems };
                 request.body = obj9;
@@ -1413,7 +1444,7 @@ export default {
                 const obj10 = { value: HTTP.post(request), done: false };
                 return obj10;
               }
-              obj15 = startingIndex(tmp33[16]);
+              obj15 = startingIndex(tmp33[18]);
             }
           } else {
             if (1 === tmp7) {
@@ -1421,8 +1452,8 @@ export default {
               closure_128_4 = tmp33;
               endingIndex(tmp33[8]).captureException(closure_128_4);
               const obj2 = endingIndex(tmp33[8]);
-              closure_128_3 = startingIndex(tmp33[17]).generateHydrationId(closure_129_0, closure_129_1);
-              const obj3 = startingIndex(tmp33[17]);
+              closure_128_3 = startingIndex(tmp33[19]).generateHydrationId(closure_129_0, closure_129_1);
+              const obj3 = startingIndex(tmp33[19]);
               const obj11 = { type: "LOAD_ICYMI_HYDRATED_FAILED", hydrationId: closure_128_3 };
               endingIndex(tmp33[7]).dispatch(obj11);
               const obj4 = endingIndex(tmp33[7]);

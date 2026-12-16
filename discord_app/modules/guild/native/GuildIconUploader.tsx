@@ -5,10 +5,10 @@ import shared from "../../../design/shared.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
-import _modDef12466 from "../../../../_runtime/metro/12466__.js";
-import _modDef12467 from "../../../../_runtime/metro/12467__.js";
 import _modDef12468 from "../../../../_runtime/metro/12468__.js";
 import _modDef12469 from "../../../../_runtime/metro/12469__.js";
+import _modDef12470 from "../../../../_runtime/metro/12470__.js";
+import _modDef12471 from "../../../../_runtime/metro/12471__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
 
@@ -90,9 +90,9 @@ prototype["renderIcon"] = function renderIcon() {
     obj4.style = items1;
     const tmp12 = FastImageDefault;
     if (obj6.isThemeDark(ThemeStore.theme)) {
-      let tmp10Result = _modDef12466;
+      let tmp10Result = _modDef12468;
     } else {
-      tmp10Result = _modDef12467;
+      tmp10Result = _modDef12469;
     }
     const obj = { source: tmp10Result };
     const items2 = [hasOwnProperty(tmp12, obj)];
@@ -123,13 +123,13 @@ prototype["renderUpload"] = function renderUpload() {
     const obj6 = { tintColor: iconBackgroundColor };
     items1[1] = obj6;
     obj5.style = items1;
-    obj5.source = _modDef12468;
+    obj5.source = _modDef12470;
     obj4.children = hasOwnProperty(FastImageDefault, obj5);
     obj2.children = hasOwnProperty(View, obj4);
     let obj = obj2;
   } else {
     obj = { style: tmp.emptyIconWrapper, children: null };
-    const obj7 = { source: _modDef12469 };
+    const obj7 = { source: _modDef12471 };
     obj.children = hasOwnProperty(FastImageDefault, obj7);
   }
   return hasOwnProperty(View, obj);

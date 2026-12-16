@@ -58,20 +58,20 @@ const memoResult = noop.memo((arg0) => {
   ({ product, hasShopDiscount } = arg0);
   ({ styles, collectibleProductState } = arg0);
   ({ discountSource, isFetchingGoogleSkus, preferVCPrice, isDisabled } = arg0);
-  const defaultVariantIndex = hasShopDiscount(9613).useDefaultVariantIndex(product);
-  const obj = hasShopDiscount(9613);
+  const defaultVariantIndex = hasShopDiscount(9615).useDefaultVariantIndex(product);
+  const obj = hasShopDiscount(9615);
   const selectedProduct = hasShopDiscount(8436).getSelectedProduct(product, defaultVariantIndex);
   const obj2 = hasShopDiscount(8436);
-  const formattedPriceForCollectiblesProduct = hasShopDiscount(9629).getFormattedPriceForCollectiblesProduct(
+  const formattedPriceForCollectiblesProduct = hasShopDiscount(9631).getFormattedPriceForCollectiblesProduct(
     selectedProduct,
     hasShopDiscount,
     true,
   );
-  const obj3 = hasShopDiscount(9629);
+  const obj3 = hasShopDiscount(9631);
   const isFiatExclusiveTargetedOfferPromotion =
-    hasShopDiscount(9631).useIsFiatExclusiveTargetedOfferPromotion(selectedProduct);
-  const obj4 = hasShopDiscount(9631);
-  const virtualCurrencyData = hasShopDiscount(9632).useVirtualCurrencyData(selectedProduct, hasShopDiscount);
+    hasShopDiscount(9633).useIsFiatExclusiveTargetedOfferPromotion(selectedProduct);
+  const obj4 = hasShopDiscount(9633);
+  const virtualCurrencyData = hasShopDiscount(9634).useVirtualCurrencyData(selectedProduct, hasShopDiscount);
   ({ price, canAfford } = virtualCurrencyData);
   items = [selectedProduct, hasShopDiscount];
   const memo = noop.useMemo(
@@ -86,7 +86,7 @@ const memoResult = noop.memo((arg0) => {
   );
   if (isFetchingGoogleSkus) {
     if (null == formattedPriceForCollectiblesProduct) {
-      return closure_8(hasShopDiscount(9643).CollectiblesShopPricePlaceholder, {});
+      return closure_8(hasShopDiscount(9645).CollectiblesShopPricePlaceholder, {});
     }
   }
   if ("partiallyOwnedBundle" === collectibleProductState) {
@@ -270,7 +270,7 @@ const memoResult = noop.memo((arg0) => {
     }
     return tmp11Result;
   }
-  const obj5 = hasShopDiscount(9632);
+  const obj5 = hasShopDiscount(9634);
 });
 memoResult.displayName = "PriceDescription";
 let obj3 = {
@@ -302,10 +302,10 @@ export default noop.memo(function CardDetailsV2(arg0) {
   const obj7 = isInImprovedMobileShopLoading(5307);
   const obj8 = isInImprovedMobileShopLoading(5307);
   const hexToRgbaStringResult1 = obj7.hexToRgbaString(isInImprovedMobileShopLoading(5307).hexWithOpacity(token, 0));
-  const cardProductName = isInImprovedMobileShopLoading(9644).getCardProductName(product);
-  const obj9 = isInImprovedMobileShopLoading(9644);
-  isInImprovedMobileShopLoading = isInImprovedMobileShopLoading(9645).useIsInImprovedMobileShopLoading();
-  const obj10 = isInImprovedMobileShopLoading(9645);
+  const cardProductName = isInImprovedMobileShopLoading(9646).getCardProductName(product);
+  const obj9 = isInImprovedMobileShopLoading(9646);
+  isInImprovedMobileShopLoading = isInImprovedMobileShopLoading(9647).useIsInImprovedMobileShopLoading();
+  const obj10 = isInImprovedMobileShopLoading(9647);
   items = [IAPStore];
   const items1 = [isInImprovedMobileShopLoading];
   const stateFromStores = isInImprovedMobileShopLoading(504).useStateFromStores(

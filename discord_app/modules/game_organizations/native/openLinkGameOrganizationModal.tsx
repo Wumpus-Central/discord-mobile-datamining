@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/game_organizations/native/ope
 export default function openLinkGameOrganizationModal(arg0) {
   ({ game, gameOrganizations, error } = arg0);
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(20946, dependencyMap.paths),
+    asyncRequireImpl(20951, dependencyMap.paths),
     { game, gameOrganizations, error },
     closure_3,
   );

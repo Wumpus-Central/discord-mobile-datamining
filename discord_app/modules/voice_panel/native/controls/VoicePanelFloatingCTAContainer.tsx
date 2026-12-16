@@ -187,8 +187,8 @@ class VoicePanelFloatingCTAContainer {
     return tmp27(tmp2(tmp3[19]).View, obj1);
   }
 }
-const UI_SHOW_HIDE_PHYSICS = fn(11767).UI_SHOW_HIDE_PHYSICS;
-const CALL_TILE_GUTTER = fn(11770).CALL_TILE_GUTTER;
+const UI_SHOW_HIDE_PHYSICS = fn(11769).UI_SHOW_HIDE_PHYSICS;
+const CALL_TILE_GUTTER = fn(11772).CALL_TILE_GUTTER;
 const ThemeTypes = fn(1082).ThemeTypes;
 let jsx = fn(21).jsx;
 const createStyles = fn(5310);

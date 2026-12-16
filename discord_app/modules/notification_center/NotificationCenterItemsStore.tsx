@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "formatToPlainString",
-  notifCenterActive: "family_man_boy",
-  notifCenterTabFocused: "family_man_girl",
+  notifCenterActive: "third_place",
+  notifCenterTabFocused: "third_place_medal",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "formatToPlainString",
-      notifCenterActive: "family_man_boy",
-      notifCenterTabFocused: "family_man_girl",
+      notifCenterActive: "third_place",
+      notifCenterTabFocused: "third_place_medal",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "formatToPlainString",
-      notifCenterActive: "family_man_boy",
-      notifCenterTabFocused: "family_man_girl",
+      notifCenterActive: "third_place",
+      notifCenterTabFocused: "third_place_medal",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -599,7 +599,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9174);
+        obj = id(9176);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(
           user,
           since,
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "formatToPlainString",
-      notifCenterActive: "family_man_boy",
-      notifCenterTabFocused: "family_man_girl",
+      notifCenterActive: "third_place",
+      notifCenterTabFocused: "third_place_medal",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

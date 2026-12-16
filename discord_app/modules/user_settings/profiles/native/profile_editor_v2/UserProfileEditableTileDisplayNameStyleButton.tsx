@@ -23,8 +23,8 @@ export default function _default(disabled) {
   const tmp = closure_8();
   const nativeStackNavigation = guildId(1507).useNativeStackNavigation();
   const obj = guildId(1507);
-  const displayNameAfterSave = guildId(16715).useDisplayNameAfterSave(user, guildId);
-  const obj2 = guildId(16715);
+  const displayNameAfterSave = guildId(16717).useDisplayNameAfterSave(user, guildId);
+  const obj2 = guildId(16717);
   const guildMemberOrUserPendingDisplayNameStyles = guildId(8798).useGuildMemberOrUserPendingDisplayNameStyles(
     user,
     guildId,
@@ -54,8 +54,8 @@ export default function _default(disabled) {
   const obj4 = guildId(8798);
   const intl = guildId(1114).intl;
   obj5.accessibilityLabel = intl.string(guildId(1114).t.vKBV4A);
-  const tmp10 = nativeStackNavigation(16707);
-  obj5.accessibilityValue = guildId(16708).getDisplayNameStyleAccessibleValue(profilePreviewValue);
+  const tmp10 = nativeStackNavigation(16709);
+  obj5.accessibilityValue = guildId(16710).getDisplayNameStyleAccessibleValue(profilePreviewValue);
   const obj7 = {
     style: tmp.preview,
     accessibilityElementsHidden: true,
@@ -72,13 +72,13 @@ export default function _default(disabled) {
     defaultColor: "text-muted",
     lineClamp: 1,
   };
-  const obj6 = guildId(16708);
+  const obj6 = guildId(16710);
   if (profilePreviewValue == null) {
     profilePreviewValue = null;
   }
   obj8.pendingDisplayNameStyles = profilePreviewValue;
-  obj8.effectDisplayType = guildId(10548).EffectDisplayType.STATIC;
-  obj7.children = jsx(nativeStackNavigation(10547), {
+  obj8.effectDisplayType = guildId(10550).EffectDisplayType.STATIC;
+  obj7.children = jsx(nativeStackNavigation(10549), {
     userId: user.id,
     userName: displayNameAfterSave,
     pendingDisplayNameStyles: null,

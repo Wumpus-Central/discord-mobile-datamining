@@ -11,15 +11,15 @@ const createStyles = fn(5310);
 let obj = { cover: null, coverArt: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.cover = {
-  aspectRatio: fn(15076).GAME_COVER_ASPECT_RATIO,
-  borderRadius: fn(15076).GAME_COVER_BORDER_RADIUS,
+  aspectRatio: fn(15078).GAME_COVER_ASPECT_RATIO,
+  borderRadius: fn(15078).GAME_COVER_BORDER_RADIUS,
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED,
 };
 obj.coverArt = { width: "100%", height: "100%" };
 let closure_4 = createStyles.createStyles(obj);
 const obj3 = {
-  aspectRatio: fn(15076).GAME_COVER_ASPECT_RATIO,
-  borderRadius: fn(15076).GAME_COVER_BORDER_RADIUS,
+  aspectRatio: fn(15078).GAME_COVER_ASPECT_RATIO,
+  borderRadius: fn(15078).GAME_COVER_BORDER_RADIUS,
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED,
 };
 const size = fn(2);

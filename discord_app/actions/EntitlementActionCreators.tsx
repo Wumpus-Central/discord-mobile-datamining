@@ -60,7 +60,7 @@ let closure_5 = async function _fetchUserEntitlements(arg0) {
             closure_129_4 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

@@ -206,8 +206,8 @@ let items = [
   {
     code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})",
   },
-  fn(16736).BADGE_GRID_COLUMNS,
-  fn(16736).BADGE_GRID_GAP,
+  fn(16739).BADGE_GRID_COLUMNS,
+  fn(16739).BADGE_GRID_GAP,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -477,13 +477,13 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
       items15,
       orderShared,
       tileSize,
-      tmp2(16736).BADGE_GRID_GAP,
+      tmp2(16739).BADGE_GRID_GAP,
       tmp2(1660).clamp,
       sharedValue2,
-      tmp2(16736).BADGE_GRID_COLUMNS,
+      tmp2(16739).BADGE_GRID_COLUMNS,
       sharedValue3,
       slotOffset,
-      tmp2(16032).moveBadgeInDisplayOrder,
+      tmp2(16034).moveBadgeInDisplayOrder,
       badge_id,
       tmp2(1713).scheduleOnRN,
       tmp2(5742).triggerHapticFeedback,

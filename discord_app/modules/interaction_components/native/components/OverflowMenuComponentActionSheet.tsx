@@ -30,7 +30,7 @@ function OverflowMenuSheetContent(component) {
     return items;
   }, items1);
   const obj2 = component(8759);
-  const isComponentTreeLoading = component(12570).useIsComponentTreeLoading(memo, callback);
+  const isComponentTreeLoading = component(12572).useIsComponentTreeLoading(memo, callback);
   const obj4 = { children: null };
   const groups1 = component.groups;
   obj4.children = groups1.map((label, index) => {

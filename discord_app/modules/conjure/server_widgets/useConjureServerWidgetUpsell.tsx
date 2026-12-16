@@ -527,8 +527,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(12004).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15195)(userId, applicationId);
+  const messageAuthorUser = tmp(12006).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15197)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

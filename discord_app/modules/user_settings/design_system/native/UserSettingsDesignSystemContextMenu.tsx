@@ -7,11 +7,11 @@ import _modDef6050 from "../../../../../_runtime/metro/06050__.js";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import _modDef7534 from "../../../../../_runtime/metro/07534__.js";
 import _modDef8553 from "../../../../../_runtime/metro/08553__.js";
-import _modDef12098 from "../../../../../_runtime/metro/12098__.js";
-import _modDef12103 from "../../../../../_runtime/metro/12103__.js";
-import _modDef13938 from "../../../../../_runtime/metro/13938__.js";
-import _modDef18102 from "../../../../../_runtime/metro/18102__.js";
-import _modDef18103 from "../../../../../_runtime/metro/18103__.js";
+import _modDef12100 from "../../../../../_runtime/metro/12100__.js";
+import _modDef12105 from "../../../../../_runtime/metro/12105__.js";
+import _modDef13940 from "../../../../../_runtime/metro/13940__.js";
+import _modDef18105 from "../../../../../_runtime/metro/18105__.js";
+import _modDef18106 from "../../../../../_runtime/metro/18106__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -51,7 +51,7 @@ function DemoContextMenu(align) {
             IconComponent: "Array",
             iconSource: length2[index % length2.length],
             variant: true,
-            action: "min",
+            action: "__getInternalY",
           };
           let str = "default";
           if (index === closure_0 - 1) {
@@ -75,7 +75,7 @@ function DemoContextMenu(align) {
           IconComponent: "Array",
           iconSource: length2[index % length2.length],
           variant: true,
-          action: "min",
+          action: "__getInternalY",
         };
         let str = "default";
         if (index === closure_0 - 1) {
@@ -110,14 +110,14 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  _modDef13938,
+  _modDef13940,
   _modDef7534,
   _modDef8553,
-  _modDef12103,
+  _modDef12105,
   _modDef6050,
-  _modDef18102,
-  _modDef18103,
-  _modDef12098,
+  _modDef18105,
+  _modDef18106,
+  _modDef12100,
 ];
 let closure_8 = [
   "Launch Probe!",

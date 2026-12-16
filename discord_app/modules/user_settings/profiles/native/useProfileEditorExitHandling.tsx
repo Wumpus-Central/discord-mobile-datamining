@@ -12,7 +12,7 @@ function discardPendingChanges() {
   UserSettingsAccountActionCreators.resetAllPending();
   WidgetActionCreatorsDefault.clearPendingWidgets();
 }
-const RootNavigatorScreen = fn(10517).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10519).RootNavigatorScreen;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx");
 
@@ -31,7 +31,7 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
       const result = hasUnsavedChanges(7426).resetAndCloseUserProfileForm();
       closure_1_6.resetState();
       const obj = hasUnsavedChanges(7426);
-      shouldBlockExit(15091).clearPendingWidgets();
+      shouldBlockExit(15093).clearPendingWidgets();
     },
     [],
   );

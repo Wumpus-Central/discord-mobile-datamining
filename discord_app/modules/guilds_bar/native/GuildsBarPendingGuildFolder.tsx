@@ -14,9 +14,9 @@ let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPend
 export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18778);
+  let obj = id(18783);
   importDefault = usePendingFolderGuildIdsDefault();
-  const guildsBarAnimatedWrapperStyles = id(18778).useGuildsBarAnimatedWrapperStyles({
+  const guildsBarAnimatedWrapperStyles = id(18783).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
     disableBGColor: false,
   });
@@ -71,10 +71,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "IconComponent",
     overState: "Array",
-    preventClipping: "Take Screenshot",
-    config: "",
-    externalChildren: "CIColorInvert",
-    children: "CIColorMonochrome",
+    preventClipping: "string",
+    config: "datetime",
+    externalChildren: "string_format",
+    children: false,
   };
   const obj3 = id(1660);
   obj4.id = "" + id;
@@ -89,10 +89,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   let tmp8Result = null;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = jsx(tmp(18777).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
+    tmp8Result = jsx(tmp(18782).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
   }
   obj4.externalChildren = tmp8Result;
-  obj4.children = jsx(id(15204).HourglassIcon, {});
+  obj4.children = jsx(id(15206).HourglassIcon, {});
   return jsx(GuildsBarAnimatedItemWrapperDefault, {
     id: null,
     accessibilityActions: null,
@@ -105,9 +105,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "IconComponent",
     overState: "Array",
-    preventClipping: "Take Screenshot",
-    config: "",
-    externalChildren: "CIColorInvert",
-    children: "CIColorMonochrome",
+    preventClipping: "string",
+    config: "datetime",
+    externalChildren: "string_format",
+    children: false,
   });
 });

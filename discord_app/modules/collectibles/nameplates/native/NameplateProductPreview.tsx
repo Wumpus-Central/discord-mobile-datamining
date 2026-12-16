@@ -53,7 +53,7 @@ function NameplateUser(arg0) {
       avatarDecoration,
       animate: !stateFromStores,
       autoStatusCutout: null,
-      "aria-hidden": false,
+      "aria-hidden": "cs",
     };
     return timestampProducer(native.Avatar, obj);
   }, items1);

@@ -77,7 +77,7 @@ let closure_19 = async function _openInviteModal() {
               type: "DISPLAYED_INVITE_SHOW",
               code,
               username: "t",
-              deeplinkAttemptId: "unicodeVersion",
+              deeplinkAttemptId: "assign",
               invite_instance_id,
             };
             c3 = 1;
@@ -318,7 +318,7 @@ export default function getOnClick(assetURL) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "AnalyticEvents", skuId: "String" };
+            result = { applicationId: "fileFinishedImporting", skuId: "AnalyticEvents" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -439,7 +439,7 @@ export default function getOnClick(assetURL) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15248, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15250, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(assetURL, analyticsLocations);
         });
         return true;
@@ -528,7 +528,7 @@ export default function getOnClick(assetURL) {
           return true;
         };
       }
-      tmp2Result = tmp2(9804);
+      tmp2Result = tmp2(9806);
     }
   }
   if (null != findCodedLinkResult) {

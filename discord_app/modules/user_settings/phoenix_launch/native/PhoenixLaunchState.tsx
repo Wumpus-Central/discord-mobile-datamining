@@ -195,7 +195,7 @@ let closure_18 = async function _storePhoenixRollout(arg0) {
           closure_133_5 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: true };
+          return { value: "format", done: 1 };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

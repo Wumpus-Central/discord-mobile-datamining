@@ -197,8 +197,8 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
     return items;
   }, items3);
   const items4 = [first];
-  obj2.trackAction = noop.useCallback((itemId, type, arg2) => {
-    const result = WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem(itemId);
+  obj2.trackAction = noop.useCallback((announcement, type, arg2) => {
+    const result = WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem(announcement);
     const discoverActionParameters = WaterwheelsDiscoverAnalytics.getDiscoverActionParameters(type, arg2);
     const trackActionResult = first.trackAction(
       result,

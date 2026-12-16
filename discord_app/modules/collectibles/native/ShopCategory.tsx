@@ -24,7 +24,7 @@ let closure_5 = fn(1073).CollectiblesMobileShopScreen;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const sum = 100 + fn(9612).COLLECTIBLES_SHOP_CARD_HEIGHT;
+const sum = 100 + fn(9614).COLLECTIBLES_SHOP_CARD_HEIGHT;
 const createStyles = fn(5310);
 let obj2 = {
   categoryContainer: { marginTop: nativeDefault.space.PX_16, marginBottom: 24, height: sum },
@@ -77,8 +77,8 @@ obj2.categoryHeaderSkeleton = {
   backgroundColor: nativeDefault.colors.BORDER_SUBTLE,
 };
 let size = {
-  width: fn(9612).COLLECTIBLES_SHOP_CARD_WIDTH,
-  height: fn(9612).COLLECTIBLES_SHOP_CARD_HEIGHT,
+  width: fn(9614).COLLECTIBLES_SHOP_CARD_WIDTH,
+  height: fn(9614).COLLECTIBLES_SHOP_CARD_HEIGHT,
   borderRadius: nativeDefault.radii.sm,
   backgroundColor: nativeDefault.colors.BORDER_SUBTLE,
 };
@@ -156,20 +156,20 @@ export function ShopCategory(category) {
   dependencyMap = category(1507).useNavigation();
   const unpublishedAt = category.unpublishedAt;
   let obj = category(1507);
-  const filteredAndSortedProducts = category(17267).useFilteredAndSortedProducts({
+  const filteredAndSortedProducts = category(17270).useFilteredAndSortedProducts({
     products: category.products,
     bypassAndroidUnsyncedFilter: category.isOrbsExclusive,
   });
   const mobileBannerUrl = category.mobileBannerUrl;
-  let obj2 = category(17267);
+  let obj2 = category(17270);
   let obj3 = { products: category.products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive };
-  const collectiblesShopDeepLinkProps = category(18169).useCollectiblesShopDeepLinkProps({
+  const collectiblesShopDeepLinkProps = category(18172).useCollectiblesShopDeepLinkProps({
     products: filteredAndSortedProducts,
   });
   ({ productIndex, initialProductSkuId } = collectiblesShopDeepLinkProps);
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
   const ref = unpublishedAt.useRef(null);
-  const obj4 = category(18169);
+  const obj4 = category(18172);
   items = [category.storeListingId];
   const recyclingState = category(7697).useRecyclingState(null, items, () => {
     const current = ref.current;
@@ -182,24 +182,24 @@ export function ShopCategory(category) {
   if (tmp9) {
     tmp9 = productIndex > 0;
   }
-  const obj7 = category(18172);
+  const obj7 = category(18175);
   const scrollToInitialIndexOnce = obj7.useScrollToInitialIndexOnce({
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18172).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18175).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   });
   const obj8 = {
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18172).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18175).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   };
   collectiblesAnalyticsContext = category(8826).useCollectiblesAnalyticsContext();
   const tmp4Result = category(8826);
-  isInImprovedMobileShopLoading = category(9645).useIsInImprovedMobileShopLoading();
+  isInImprovedMobileShopLoading = category(9647).useIsInImprovedMobileShopLoading();
   const items1 = [
     isInImprovedMobileShopLoading,
     initialProductSkuId,
@@ -255,7 +255,7 @@ export function ShopCategory(category) {
   const intl2 = tmp4(1114).intl;
   obj11.accessibilityHint = intl2.string(category(1114).t.F8ma9x);
   const obj12 = { category: category.name };
-  const tmp4Result2 = category(9645);
+  const tmp4Result2 = category(9647);
   obj11.androidRippleConfig = { radius: analyticsLocations(575).radii.lg };
   obj11.onPress = function onPress() {
     if (category.isOrbsExclusive) {
@@ -306,7 +306,7 @@ export function ShopCategory(category) {
   obj17.accessibilityLabel = intl3.formatToPlainString(category(1114).t.FNtLb3, { category: category.name });
   obj17.data = filteredAndSortedProducts;
   obj17.renderItem = callback;
-  obj17.snapToInterval = category(9612).COLLECTIBLES_SHOP_CARD_WIDTH + 12;
+  obj17.snapToInterval = category(9614).COLLECTIBLES_SHOP_CARD_WIDTH + 12;
   obj17.ListHeaderComponent = HeaderAndFooterSpacing;
   obj17.ListFooterComponent = HeaderAndFooterSpacing;
   obj17.ItemSeparatorComponent = Spacing;

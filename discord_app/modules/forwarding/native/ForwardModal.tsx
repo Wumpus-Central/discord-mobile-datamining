@@ -25,8 +25,8 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9103).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(9104).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9105).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(9106).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5310);
@@ -258,7 +258,7 @@ export default function ForwardModal(message) {
                     closure_0 = arg0;
                     closure_1_0(5753).openAlert(
                       "staff-to-non-staff-forward",
-                      ref2(forwardOptions(9126), {
+                      ref2(forwardOptions(9128), {
                         onConfirm() {
                           return closure_0(true);
                         },

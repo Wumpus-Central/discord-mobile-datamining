@@ -6,7 +6,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const MAX_PRESENTED_CITATIONS = fn(12030).MAX_PRESENTED_CITATIONS;
+const MAX_PRESENTED_CITATIONS = fn(12032).MAX_PRESENTED_CITATIONS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -46,7 +46,7 @@ export function SmartSearchResults(smartSearchQuery) {
       SearchSessionAnalyticsManagerDefault,
     );
     return () => {
-      hasKeywordResults(12058).setAnswer(null, hasKeywordResults(12051));
+      hasKeywordResults(12060).setAnswer(null, hasKeywordResults(12053));
     };
   }, items2);
   let obj = { children: null };

@@ -4,7 +4,7 @@ import native from "../../../../../discord_common/js/packages/design/native.tsx"
 import setAccessibilityFocus from "../../../../modules/a11y/native/setAccessibilityFocus.android.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Graphic from "../../Graphic/native/Graphic.native.tsx";
-import _mod10887 from "../../../../../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx";
+import _mod10889 from "../../../../../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx";
 import _objectWithoutProperties from "../../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -74,7 +74,7 @@ class Coachmark {
       if (null != graphic) {
         if (null == graphic.aspectRatio) {
           if (obj3.isAnimatedAsset(graphic)) {
-            const animatedAssetAspectRatio = _mod10887.getAnimatedAssetAspectRatio(graphic.animation);
+            const animatedAssetAspectRatio = _mod10889.getAnimatedAssetAspectRatio(graphic.animation);
             const _Object = Object;
             const keys = Object.keys(closure_15);
             let str = keys.reduce((acc, item) => {

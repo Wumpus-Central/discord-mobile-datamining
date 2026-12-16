@@ -8,8 +8,8 @@ import HeadphonesDenyIcon from "../../../../design/components/Icon/native/redesi
 import HeadphonesSlashIcon from "../../../../design/components/Icon/native/redesign/generated/HeadphonesSlashIcon.tsx";
 import MicrophoneDenyIcon from "../../../../design/components/Icon/native/redesign/generated/MicrophoneDenyIcon.tsx";
 import MicrophoneSlashIcon from "../../../../design/components/Icon/native/redesign/generated/MicrophoneSlashIcon.tsx";
-import _modDef9405 from "../../../../../_runtime/metro/09405__.js";
-import _modDef9406 from "../../../../../_runtime/metro/09406__.js";
+import _modDef9407 from "../../../../../_runtime/metro/09407__.js";
+import _modDef9408 from "../../../../../_runtime/metro/09408__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const inlineStylesDefault = inlineStyles;
@@ -113,7 +113,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   if (VoiceStateIconUtils.VideoIconState.VIDEO_DISABLED_LOCAL_AUTO === state) {
     const obj = {};
     const merged1 = Object.assign(merged);
-    obj.source = _modDef9405;
+    obj.source = _modDef9407;
     items = [merged.style, tmp2.noTint];
     obj.style = items;
     return React4(native.Icon, obj);
@@ -124,7 +124,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   } else if (VoiceStateIconUtils.VideoIconState.VIDEO_ACTIVE === state) {
     const obj3 = {};
     const merged3 = Object.assign(merged);
-    obj3.source = _modDef9406;
+    obj3.source = _modDef9408;
     return React4(native.Icon, obj3);
   } else {
     GlobalUtils.assertNever(state);

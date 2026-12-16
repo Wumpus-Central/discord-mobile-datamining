@@ -4,7 +4,7 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 import _modDef1347 from "../../../../_runtime/metro/01347__.js";
 import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";
 
-const VoiceCallOverlayType = fn(10003).VoiceCallOverlayType;
+const VoiceCallOverlayType = fn(10005).VoiceCallOverlayType;
 let c4 = false;
 let c5 = false;
 let c6 = false;
@@ -13,23 +13,23 @@ let obj = {};
 let size = {
   x: "t",
   y: "String",
-  width: "unicodeVersion",
-  height: "fork",
+  width: "y",
+  height: "IconComponent",
   screenOrientation: fn(9059).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: "<string:171798692>",
-  isInitialized: "<string:1069589463>",
-  isVisible: "shouldFetchPreview",
+  hasUserInteractedSinceOrientationChange: true,
+  isInitialized: null,
+  isVisible: null,
 };
 obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
   y: "String",
-  width: "unicodeVersion",
-  height: "fork",
+  width: "y",
+  height: "IconComponent",
   screenOrientation: fn(9059).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: "<string:171798692>",
-  isInitialized: "<string:1069589463>",
-  isVisible: "shouldFetchPreview",
+  hasUserInteractedSinceOrientationChange: true,
+  isInitialized: null,
+  isVisible: null,
 };
 obj[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;

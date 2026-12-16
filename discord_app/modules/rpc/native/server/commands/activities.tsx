@@ -11,7 +11,7 @@ Constants = fn(1071);
 ({ InstantInviteSources: closure_4, RPCCommands, RPCErrors: hasOwnProperty } = Constants);
 const NativePermissionTypes = fn(6652).NativePermissionTypes;
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16500);
+let CONTEXT_MENU_ICON_NAMES = fn(16502);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(5947).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
@@ -33,7 +33,7 @@ obj3.handler = function handler(socket) {
   }
 };
 obj[RPCCommands.OPEN_INVITE_DIALOG] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_INVITE_DIALOG, obj3);
-CONTEXT_MENU_ICON_NAMES = fn(16500);
+CONTEXT_MENU_ICON_NAMES = fn(16502);
 let obj6 = { scope: null, handler: null };
 let obj7 = {};
 const items1 = [fn(5947).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
@@ -80,7 +80,7 @@ obj6.handler = function handler(socket) {
               const tmp90 = new tmp3(7861)(obj4, "No application.");
               throw tmp90;
             } else {
-              const result = socket(16518).validateSocketFrameVisible(socket);
+              const result = socket(16520).validateSocketFrameVisible(socket);
               let tmp61;
               if (tmp3(7855)(socket)) {
                 tmp61 = tmp3(5508)(socket.context.surface);
@@ -102,7 +102,7 @@ obj6.handler = function handler(socket) {
                 }
                 obj24 = tmp3(6653);
               }
-              const obj22 = socket(16518);
+              const obj22 = socket(16520);
             }
           }
         } else if (1 === tmp7) {
@@ -129,7 +129,7 @@ obj6.handler = function handler(socket) {
               c3 = 4;
               c4 = 1;
               const obj15 = {
-                value: socket(10047).uploadImageAttachment(closure_128_0, closure_128_1, obj12),
+                value: socket(10049).uploadImageAttachment(closure_128_0, closure_128_1, obj12),
                 done: false,
               };
               return obj15;
@@ -177,8 +177,8 @@ obj6.handler = function handler(socket) {
           const tmp212 = new tmp3(7861)(obj21, JSON.stringify(closure_128_5));
           throw tmp212;
         }
-        const result1 = socket(16518).validateSocketFrameVisible(closure_129_0);
-        const obj13 = socket(16518);
+        const result1 = socket(16520).validateSocketFrameVisible(closure_129_0);
+        const obj13 = socket(16520);
         c3 = 2;
         c4 = 1;
         const obj23 = { value: tmp3(6653).launchImageLibraryAsync(closure_128_2), done: false };

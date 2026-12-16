@@ -24,7 +24,13 @@ export function createDefaultReaction(arg0) {
         if (str2 == null) {
           str2 = "";
         }
-        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: true, displayName: "min" };
+        const obj4 = {
+          id: emojiId,
+          name: "Array",
+          animated: customGuildEmoji.animated,
+          src: true,
+          displayName: "__getInternalY",
+        };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
         const obj6 = emojiId(str2[10]);

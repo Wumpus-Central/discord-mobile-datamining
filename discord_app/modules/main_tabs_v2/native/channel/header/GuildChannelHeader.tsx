@@ -67,7 +67,7 @@ function GuildChannelMemberCount(channel) {
     const count = ChannelMemberCountStore.requestCount(channel.guild_id, channel.id);
   }, items1);
   if (null == total) {
-    const tmpResult = tmp(11894);
+    const tmpResult = tmp(11896);
     return tmpResult.renderMemberCountText(online, total, flag, tmp(7059).ICON_SIZE[token]);
   }
   const obj2 = channel(504);
@@ -102,7 +102,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
   const channel = guild.channel;
   _slicedToArray = undefined;
   items = [guild(5146).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
-  const tmp = _slicedToArray(guild(9797).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
+  const tmp = _slicedToArray(guild(9799).useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   dependencyMap = tmp2;
   const tmp3 = tmp[0] === guild(5146).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP;
   _slicedToArray = tmp3;
@@ -138,8 +138,8 @@ function ChannelLinkedLobbyCoachmark(guild) {
     obj.imgSource = channelIconWithGuild;
     return obj;
   }, items1);
-  let obj = guild(9797);
-  const coachmark = guild(11635).useCoachmark(guild.iconRef, memo);
+  let obj = guild(9799);
+  const coachmark = guild(11637).useCoachmark(guild.iconRef, memo);
   return null;
 }
 const View = fn(17).View;

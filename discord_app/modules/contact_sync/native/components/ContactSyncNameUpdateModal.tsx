@@ -23,7 +23,7 @@ function ContactSyncNameInputScreen() {
   }
   dependencyMap = async function _onNext(arg0) {
     _require(true);
-    await tmp3(13802).updateName(closure_0);
+    await tmp3(13804).updateName(closure_0);
     if (1 === tmp7) {
       c3 = 0;
       const obj7 = { text: null, variant: "critical" };
@@ -65,7 +65,7 @@ function ContactSyncNameInputScreen() {
     str = "";
   }
   obj3.initialName = str;
-  obj2.children = jsx(onNext(13816), {
+  obj2.children = jsx(onNext(13818), {
     onNext,
     onRemoveName() {
       return onNext(null);
@@ -76,7 +76,7 @@ function ContactSyncNameInputScreen() {
   return <View style={tmp.container}>{null}</View>;
 }
 const View = fn(17).View;
-const ContactSyncScenes = fn(13796).ContactSyncScenes;
+const ContactSyncScenes = fn(13798).ContactSyncScenes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5310);
 let obj2 = {

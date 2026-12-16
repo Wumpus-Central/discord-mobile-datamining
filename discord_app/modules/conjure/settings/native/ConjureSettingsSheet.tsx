@@ -5,8 +5,8 @@ import _modDef4451 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import openConjureHomeScreenDefault from "../../home/native/openConjureHomeScreen.tsx";
 import openConjureProject from "../../projects/openConjureProject.tsx";
-import askConjureToConnectAppDefault from "../../linked_apps/askConjureToConnectApp.tsx";
 import ConjureHistorySheet from "../../history/native/ConjureHistorySheet.tsx";
+import askConjureToConnectAppDefault from "../../linked_apps/askConjureToConnectApp.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -214,7 +214,7 @@ class ConjureSettingsSheet {
     callback1 = obj.useCallback(() => {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureSettingsSheet);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequireImpl(19268, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
+      obj2.openLazy(asyncRequireImpl(19220, dependencyMap.paths), ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, {
         projectId,
         initialTab: "database",
       });
@@ -730,15 +730,10 @@ const result = size.fileFinishedImporting("modules/conjure/settings/native/Conju
 
 export default ConjureSettingsSheet;
 export const CONJURE_SETTINGS_SHEET_KEY = "ConjureSettingsSheet";
-export function openConjureProjectSettings(c1, guildId, callback5) {
+export function openConjureProjectSettings(id, guildId, openChat) {
   const obj2 = {
     key: ConjureSettingsSheet,
-    content: application_id(ConjureSettingsSheet, {
-      projectId: importDefault,
-      guildId,
-      isPreview: true,
-      onOpenChat: callback5,
-    }),
+    content: application_id(ConjureSettingsSheet, { projectId: id, guildId, isPreview: true, onOpenChat: openChat }),
   };
   ActionSheetActionCreators.showActionSheet(obj2);
 }

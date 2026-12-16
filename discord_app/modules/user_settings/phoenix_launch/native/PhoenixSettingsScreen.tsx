@@ -48,11 +48,11 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(18047).useConfig(
+  const requiresNitro = bottom(18050).useConfig(
     { location: "PhoenixSettingsScreen" },
     { autoTrackExposure: false },
   ).requiresNitro;
-  let obj2 = bottom(18047);
+  let obj2 = bottom(18050);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () =>
     closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2),
@@ -164,7 +164,7 @@ export default function PhoenixSettingsScreen() {
     } else {
       obj8 = { variant: "primary", icon: null, text: null, loading: null, onPress: null };
       const obj9 = { size: "sm", color: tmp2(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      obj8.icon = closure_10(tmp5(14749).FireIcon, obj9);
+      obj8.icon = closure_10(tmp5(14751).FireIcon, obj9);
       const intl5 = tmp5(1114).intl;
       obj8.text = intl5.string(tmp2(4931).vVxb4Y);
       obj8.loading = tmp10;

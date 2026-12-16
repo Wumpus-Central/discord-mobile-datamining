@@ -29,7 +29,7 @@ export default function ConnectButton(props) {
   _slicedToArray = undefined;
   const tmp = closure_8();
   _require = tmp;
-  channelId = noop.useContext(channelId(11766)).channelId;
+  channelId = noop.useContext(channelId(11768)).channelId;
   items = [ChannelStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj2 = require("initialize");
@@ -41,9 +41,9 @@ export default function ConnectButton(props) {
   if (!isHeldElsewhere) {
     if (tmp7) {
       _slicedToArray = stringResult;
-      const tmp2Result = tmp2(18944);
+      const tmp2Result = tmp2(18949);
       const element = {
-        onPress: tmp2(18944)(
+        onPress: tmp2(18949)(
           channelId,
           noop.useCallback(() => _undefined(true), []),
         ),
@@ -53,7 +53,7 @@ export default function ConnectButton(props) {
         children: null,
       };
       const items2 = [stringResult, tmp.connectText];
-      const tmp2ResultResult = tmp2(18944)(
+      const tmp2ResultResult = tmp2(18949)(
         channelId,
         noop.useCallback(() => _undefined(true), []),
       );
@@ -67,8 +67,8 @@ export default function ConnectButton(props) {
           }),
         items2,
       );
-      return jsx(tmp2(20369), {
-        onPress: tmp2(18944)(
+      return jsx(tmp2(20374), {
+        onPress: tmp2(18949)(
           channelId,
           noop.useCallback(() => _undefined(true), []),
         ),

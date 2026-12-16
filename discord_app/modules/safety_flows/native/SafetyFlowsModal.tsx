@@ -23,11 +23,11 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(21246), {});
+        return closure_1_5(setTask(21251), {});
       },
     };
-    obj[first(21237).SafetyFlowScreens.VERIFY_EMAIL] = obj4;
-    obj[first(21237).SafetyFlowScreens.UPDATE_APP] = {
+    obj[first(21242).SafetyFlowScreens.VERIFY_EMAIL] = obj4;
+    obj[first(21242).SafetyFlowScreens.UPDATE_APP] = {
       headerLeft() {
         return null;
       },
@@ -35,25 +35,25 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(21248), {});
+        return closure_1_5(setTask(21253), {});
       },
     };
-    obj[first(21237).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION] = {
+    obj[first(21242).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION] = {
       headerShown: false,
       customNavbar() {
-        return closure_1_5(task(21249).ParentalConsentConnectionNavbar, {});
+        return closure_1_5(task(21254).ParentalConsentConnectionNavbar, {});
       },
       render() {
-        return closure_1_5(setTask(21250), {});
+        return closure_1_5(setTask(21255), {});
       },
     };
-    obj[first(21237).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION] = {
+    obj[first(21242).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION] = {
       headerShown: false,
       render() {
-        return closure_1_5(setTask(21258), {});
+        return closure_1_5(setTask(21263), {});
       },
     };
-    obj[first(21237).SafetyFlowScreens.ERROR] = {
+    obj[first(21242).SafetyFlowScreens.ERROR] = {
       headerLeft() {
         return null;
       },
@@ -61,7 +61,7 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(21259), {});
+        return closure_1_5(setTask(21264), {});
       },
     };
     return obj;
@@ -89,9 +89,9 @@ export default function SafetyFlowsModal(initialRouteName) {
   }, items);
   const memo1 = noop.useMemo(() => ({ task, setTask }), items1);
   let obj = task(7439);
-  return jsx(task(21241).SafetyFlowTaskContext.Provider, {
+  return jsx(task(21246).SafetyFlowTaskContext.Provider, {
     value: memo1,
-    children: jsx(task(12523).StepModal, {
+    children: jsx(task(12525).StepModal, {
       initialRouteName: initialRouteName.initialScreen,
       screens: navigatorScreens,
       steps: memo,

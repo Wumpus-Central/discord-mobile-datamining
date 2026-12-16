@@ -63,14 +63,14 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items3);
   const tmp5 = usePremiumFeatureUpsellGetNitroDefault(true, callback1, constants.PREMIUM_UPSELL_FILE_UPLOAD);
-  const eclairAnnouncementCopy = markAsDismissed(20104).getEclairAnnouncementCopy(
-    markAsDismissed(20105).EclairAnnouncementVariant.UPSELL,
+  const eclairAnnouncementCopy = markAsDismissed(20109).getEclairAnnouncementCopy(
+    markAsDismissed(20110).EclairAnnouncementVariant.UPSELL,
   );
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
   const items4 = [
-    closure_8(markAsDismissed(20098).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
+    closure_8(markAsDismissed(20103).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
     closure_8(markAsDismissed(6943).Badge, { type: "beta", variant: "primary" }),
   ];
   obj4.children = items4;
@@ -87,5 +87,5 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   }
   obj5.onPress = tmp10;
   obj3.actions = closure_8(markAsDismissed(5845).Button, obj5);
-  return closure_8(markAsDismissed(10885).PromoSheet, obj3);
+  return closure_8(markAsDismissed(10887).PromoSheet, obj3);
 }

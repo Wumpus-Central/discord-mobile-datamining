@@ -90,9 +90,9 @@ function foldKey(attrs) {
   }
   return "" + attrs.name + " " + str;
 }
-function childrenByParent(ended_at) {
+function childrenByParent(arg0) {
   const map = new Map();
-  const iter = ended_at.spans[Symbol.iterator]();
+  const iter = arg0.spans[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
     let tmp2 = nextResult;
@@ -489,7 +489,7 @@ export function visiblePerfTraceRows(key, arg1) {
 }
 export function overviewView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f94917 = (depth) => {
+  const f94946 = (depth) => {
     let tmp = depth.depth > 0;
     if (tmp) {
       const children = depth.children;
@@ -501,7 +501,7 @@ export function overviewView(children) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f94934(children);
+      tmp = f94963(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -530,7 +530,7 @@ export function extendView(collapsed, memo, current) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f94934(children);
+      tmp = f94963(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -565,12 +565,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   const obj = { collapsed: new Set(), revealed: null };
-  const f94933 = () => true;
+  const f94962 = () => true;
   const set1 = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f94934(children);
+      tmp = f94963(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -586,12 +586,12 @@ export function expandedView(children) {
 }
 export function collapsedView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f94934 = (depth) => depth.depth > 0;
+  const f94963 = (depth) => depth.depth > 0;
   set = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f94934(children);
+      tmp = f94963(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -651,31 +651,140 @@ export function findPerfTraceNode(findPerfTraceNodeResult, arg1) {
   });
   return closure_1;
 }
-export function perfSpanSelfTimes(ended_at) {
-  closure_1 = childrenByParent(ended_at);
+export function perfSpanSelfTimes(ended_at, sharedTime) {
+  function clipped(start) {
+    items = [Math.min(start.start, num)];
+    let as_of = start.end;
+    if (as_of == null) {
+      as_of = ended_at.as_of;
+    }
+    items[1] = Math.min(as_of, num);
+    return items;
+  }
+  function subtree(id) {
+    items = [id];
+    let items1 = obj.get(id.id);
+    if (items1 == null) {
+      items1 = [];
+    }
+    HermesBuiltin.arraySpread(items1.flatMap(subtree), 1);
+    return items;
+  }
+  function walk(item10026) {
+    let withinResult;
+    if (sharedTime != null) {
+      withinResult = sharedTime.within(item10026);
+    }
+    if (true !== withinResult) {
+      items = sharedTime.get(item10026.id);
+      if (items == null) {
+        items = [];
+      }
+      const tmp5 = items[Symbol.iterator]();
+      while (tmp5 !== undefined) {
+        let tmp10 = walk(tmp7);
+        continue;
+      }
+    } else {
+      let fn = sharedTime.rank;
+      if (fn == null) {
+        fn = () => 0;
+      }
+      (function share(item10026, fn) {
+        let length;
+        let sum1;
+        closure_0 = fn;
+        obj = closure_5(item10026);
+        while (tmp !== undefined) {
+          let result = closure_6.set(tmp2.id, 0);
+          continue;
+        }
+        tmp = obj[Symbol.iterator]();
+        items = [...new Set(obj.flatMap(closure_4))];
+        const sorted = items.sort((arg0, arg1) => arg0 - arg1);
+        num = 0;
+        if (1 < sorted.length) {
+          do {
+            let tmp6 = (function _loop2(arg0) {
+              closure_0 = arg0;
+              const found = set.filter((start) => {
+                items = [Math.min(start.start, num)];
+                as_of = start.end;
+                if (as_of == null) {
+                  as_of = as_of.as_of;
+                }
+                items[1] = Math.min(as_of, num);
+                let tmp6 = obj(items, 2)[0] <= sorted[closure_0];
+                if (tmp6) {
+                  tmp6 = tmp3 >= tmp4[tmp5 + 1];
+                }
+                return tmp6;
+              });
+              const found1 = found.filter((id) => !set.has(id.id));
+              const reduced = found1.reduce((acc, item) => {
+                let tmp = acc;
+                if (null == acc) {
+                  tmp = item;
+                } else {
+                  closure_0(item);
+                }
+                return tmp;
+              }, null);
+              if (null != reduced) {
+                num = closure_1_6.get(reduced.id);
+                if (num == null) {
+                  num = 0;
+                }
+                const result = closure_1_6.set(reduced.id, num + sorted[arg0 + 1] - sorted[arg0]);
+              }
+              set = new Set(found.map((parent) => parent.parent));
+            })(num);
+            let sum = num + 1;
+            num = sum;
+            length = sorted.length;
+            sum1 = sum + 1;
+          } while (sum1 < length);
+        }
+        set = new Set(obj.flatMap(closure_4));
+      })(item10026, fn);
+    }
+  }
+  let obj = map(ended_at);
   let num = ended_at.ended_at;
   if (num == null) {
     num = Infinity;
   }
   const spans = ended_at.spans;
-  return new Map(
+  map = new Map(
     spans.map((start) => {
-      const bound = Math.min(start.start, num);
+      items = [Math.min(start.start, num)];
       let as_of = start.end;
       if (as_of == null) {
         as_of = ended_at.as_of;
       }
-      const bound1 = Math.min(as_of, num);
-      items = [start.id];
-      const diff = bound1 - bound;
-      let items1 = closure_1.get(start.id);
-      if (items1 == null) {
-        items1 = [];
+      items[1] = Math.min(as_of, num);
+      [tmp4, tmp5] = items;
+      const items1 = [start.id];
+      const diff = tmp5 - tmp4;
+      let items2 = obj.get(start.id);
+      if (items2 == null) {
+        items2 = [];
       }
-      items[1] = diff - coveredMs(ended_at, items1, bound, bound1);
-      return items;
+      items1[1] = diff - coveredMs(ended_at, items2, tmp4, tmp5);
+      return items1;
     }),
   );
+  if (null != sharedTime) {
+    items = obj.get(null);
+    if (items == null) {
+      items = [];
+    }
+    for (const item10026 of items) {
+      let walkResult = walk(item10026);
+      continue;
+    }
+  }
+  return map;
 }
 export function perfTimelineTicks(arg0) {
   const result = arg0 / 6;

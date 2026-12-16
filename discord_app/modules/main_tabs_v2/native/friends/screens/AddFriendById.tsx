@@ -6,8 +6,8 @@ import AccessibilityAnnouncer2 from "../../../../../../discord_common/js/package
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import ToastUtils from "../../../../toast/native/ToastUtils.tsx";
 import TextField from "../../../../../design/components/TextField/native/TextField.native.tsx";
-import getRequestFailureMessageDefault from "../../../../network/getRequestFailureMessage.tsx";
 import FriendsUtils from "../../../../../utils/FriendsUtils.tsx";
+import getRequestFailureMessageDefault from "../../../../network/getRequestFailureMessage.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -185,7 +185,7 @@ export default function _default(arg0) {
         substr = trimmed.substring(1);
         tmp2 = substr;
       }
-      const validateDiscordTagResult = sourcePage(8097).validateDiscordTag(tmp2);
+      const validateDiscordTagResult = sourcePage(8096).validateDiscordTag(tmp2);
       if (null != validateDiscordTagResult) {
         let obj3 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: validateDiscordTagResult };
         closure_6(obj3);
@@ -278,7 +278,7 @@ export default function _default(arg0) {
           );
         const sendRequestResult = ref(8092).sendRequest(obj6);
       }
-      let obj = sourcePage(8097);
+      let obj = sourcePage(8096);
     }
   }
   ({ style, onFocus, autoFocusInput, headerText, ref } = arg0);

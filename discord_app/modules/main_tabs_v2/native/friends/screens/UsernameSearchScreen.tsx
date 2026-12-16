@@ -66,8 +66,8 @@ export default function UsernameSearchScreen(navigation) {
       }),
     items,
   );
-  const clientThemesOverride = navigation(9182).useClientThemesOverride();
-  let obj = navigation(9182);
+  const clientThemesOverride = navigation(9184).useClientThemesOverride();
+  let obj = navigation(9184);
   let prop = null;
   if (obj2.isIOS()) {
     prop = null;
@@ -83,7 +83,7 @@ export default function UsernameSearchScreen(navigation) {
   const items1 = [tmp.content, clientThemesOverride];
   obj4.style = items1;
   obj2 = navigation(1382);
-  const items2 = [closure_8(ref(10698), { absolute: true })];
+  const items2 = [closure_8(ref(10700), { absolute: true })];
   const obj5 = {
     alwaysBounceVertical: false,
     keyboardShouldPersistTaps: "handled",
@@ -100,7 +100,7 @@ export default function UsernameSearchScreen(navigation) {
   obj7.headerText = intl.string(navigation(1114).t.YEOwDM);
   obj7.headerTextStyle = tmp.headerText;
   obj7.ref = ref;
-  obj5.children = closure_8(ref(15415), obj7);
+  obj5.children = closure_8(ref(15417), obj7);
   items2[1] = closure_8(closure_4, obj5);
   obj4.children = items2;
   obj3.children = closure_9(tmp3Result, obj4);

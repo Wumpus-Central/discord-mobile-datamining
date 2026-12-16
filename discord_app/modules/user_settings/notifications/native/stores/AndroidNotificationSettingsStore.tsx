@@ -128,8 +128,8 @@ const identity = fn(1261);
 let closure_4 = identity.createWithEqualityFn(() => ({
   isLightsEnabled: "t",
   isVibrationsEnabled: "String",
-  isSoundsEnabled: "unicodeVersion",
-  isNotifyEveryTime: "fork",
+  isSoundsEnabled: "y",
+  isNotifyEveryTime: "IconComponent",
 }));
 const size = fn(2);
 let result = size.fileFinishedImporting(

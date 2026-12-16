@@ -33,7 +33,7 @@ export default function LeaveVoiceCallElement(channel) {
   const intl2 = tmp5(1114).intl;
   obj3.children = intl2.formatToPlainString(channel(1114).t["TUtm8/"], { channelName: tmp2 });
   obj2.subLabel = jsx(channel(5831).Text, { variant: "body-xs/medium", color: "text-subtle", children: null });
-  obj2.icon = jsx(channel(9194).PhoneHangUpIcon, { color: "text-feedback-critical" });
+  obj2.icon = jsx(channel(9196).PhoneHangUpIcon, { color: "text-feedback-critical" });
   obj2.disabled = tmp4;
   obj2.onPress = function leaveCall() {
     let tmp = closure_3;

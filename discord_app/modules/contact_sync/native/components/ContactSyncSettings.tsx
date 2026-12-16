@@ -208,7 +208,7 @@ let closure_16 = async function _updateFriendSync(arg0) {
     }
   }
 };
-const ContactSyncPersistedStore = fn(13797);
+const ContactSyncPersistedStore = fn(13799);
 ({ deleteStoredContacts: hasOwnProperty, setStoredContacts: closure_6 } = ContactSyncPersistedStore);
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, FriendDiscoveryFlags: closure_8, AnalyticsSections: closure_9 } = Constants);
@@ -218,8 +218,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/contact_sync/native/components/ContactSyncSettings.tsx");
 
 export default function ContactSyncSettings() {
-  contactSyncAccount = contactSyncAccount(13798).useContactSyncAccount();
-  let obj = contactSyncAccount(13798);
+  contactSyncAccount = contactSyncAccount(13800).useContactSyncAccount();
+  let obj = contactSyncAccount(13800);
   items = [UserStore];
   const stateFromStores = contactSyncAccount(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let phone;
@@ -231,10 +231,10 @@ export default function ContactSyncSettings() {
     isStaffResult = stateFromStores.isStaff();
   }
   let obj2 = contactSyncAccount(504);
-  const tmpResult = contactSyncAccount(13798);
+  const tmpResult = contactSyncAccount(13800);
   const FriendDiscoverySettings = tmp(5138).FriendDiscoverySettings;
   const setting = FriendDiscoverySettings.useSetting();
-  const isContactSyncEnabledResult = contactSyncAccount(13798).isContactSyncEnabled(contactSyncAccount);
+  const isContactSyncEnabledResult = contactSyncAccount(13800).isContactSyncEnabled(contactSyncAccount);
   const hasFlagResult = contactSyncAccount(1408).hasFlag(setting, constants2.FIND_BY_PHONE);
   dependencyMap = hasFlagResult;
   const tmpResult3 = contactSyncAccount(1408);
@@ -248,7 +248,7 @@ export default function ContactSyncSettings() {
     const obj5 = {
       label: "STAFF ONLY - Find your friends deletion",
       value: true,
-      onValueChange: tmp(13798).adminDeleteContactSync,
+      onValueChange: tmp(13800).adminDeleteContactSync,
     };
     const items1 = [closure_10(tmp(8325).FormSwitchRow, obj5), closure_10(tmp(8325).FormDivider, {})];
     obj4.children = items1;
@@ -301,7 +301,7 @@ export default function ContactSyncSettings() {
   const intl4 = tmp(1114).intl;
   const hasFlagResult1 = contactSyncAccount(1408).hasFlag(setting, constants2.FIND_BY_EMAIL);
   obj11.children = intl4.format(contactSyncAccount(1114).t.BoR0dO, {
-    onClick: contactSyncAccount(13798).handleOpenLearnMoreLink,
+    onClick: contactSyncAccount(13800).handleOpenLearnMoreLink,
   });
   items4[1] = closure_10(contactSyncAccount(8325).FormHint, obj11);
   const obj13 = { children: null };

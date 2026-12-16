@@ -28,13 +28,13 @@ let result = size.fileFinishedImporting("modules/guild_action_sheet/native/compo
 
 export default function GuildActionSheetTabItems(guild) {
   guild = guild.guild;
-  let canAccessSettings = guild(15532).useGuildActionSheetPermissions(guild).canAccessSettings;
+  let canAccessSettings = guild(15534).useGuildActionSheetPermissions(guild).canAccessSettings;
   const total = canAccessSettings(8596)(guild.id).total;
-  let obj = guild(15532);
+  let obj = guild(15534);
   items = [GuildChannelStore];
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
   let obj2 = guild(504);
-  let shouldRenderInviteResult = guild(10808).shouldRenderInvite(stateFromStores, guild);
+  let shouldRenderInviteResult = guild(10810).shouldRenderInvite(stateFromStores, guild);
   const items1 = [stateFromStores, guild];
   dependencyMap = noop.useCallback(() => {
     const channelId = SelectedChannelStore.getChannelId(guild.id);
@@ -62,8 +62,8 @@ export default function GuildActionSheetTabItems(guild) {
     formatToPlainStringResult = intl.string(tmp(1114).t.Uj0md3);
   }
   let obj6 = { variant: "secondary", label: formatToPlainStringResult, icon: null, grow: true, onPress: null };
-  let obj3 = guild(10808);
-  obj6.icon = closure_12(guild(10221).BoostGemIcon, {
+  let obj3 = guild(10810);
+  obj6.icon = closure_12(guild(10223).BoostGemIcon, {
     color: canAccessSettings(575).unsafe_rawColors.GUILD_BOOSTING_PINK,
   });
   obj6.onPress = function onPress() {
@@ -85,7 +85,7 @@ export default function GuildActionSheetTabItems(guild) {
     const obj8 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl3 = tmp(1114).intl;
     obj8.label = intl3.string(tmp(1114).t.VINpSK);
-    obj8.icon = tmp3(10975);
+    obj8.icon = tmp3(10977);
     obj8.onPress = function onPress() {
       const obj = GuildActionSheetAnalyticsUtils;
       const result = obj.trackGuildActionSheetOptionPressed({
@@ -128,7 +128,7 @@ export default function GuildActionSheetTabItems(guild) {
     const obj10 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl5 = tmp(1114).intl;
     obj10.label = intl5.string(tmp(1114).t["3D5yo/"]);
-    obj10.icon = tmp3(10828);
+    obj10.icon = tmp3(10830);
     obj10.onPress = function onPress() {
       const obj = GuildActionSheetAnalyticsUtils;
       const result = obj.trackGuildActionSheetOptionPressed({
@@ -147,7 +147,7 @@ export default function GuildActionSheetTabItems(guild) {
     canAccessSettings = closure_12(tmp(8178).IconButton, obj10);
   }
   items2[3] = canAccessSettings;
-  items2[4] = closure_12(canAccessSettings(15557), { guild });
+  items2[4] = closure_12(canAccessSettings(15559), { guild });
   obj4.children = items2;
   return closure_13(guild(6162).ButtonGroup, obj4);
 }
