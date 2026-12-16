@@ -1,5 +1,5 @@
 // _runtime/metro/17885__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "fa8fba4f08666ddc130e1c29719257b7",
-  name: "PawPrintIcon",
+  hash: "84a1e2a3b13ea7ae45e68f1bb8755810",
+  name: "TreehouseIcon",
   type: "png",
 });

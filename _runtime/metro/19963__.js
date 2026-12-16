@@ -1,13 +1,13 @@
 // _runtime/metro/19963__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/forum_channels",
-  width: 343,
-  height: 180,
-  scales: [1],
-  hash: "4344770a7977c211fcddc04a38055e0c",
-  name: "channel_settings_grid_view_example_post",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "c8f47b968e51eb4d5f2964cb9e696a2a",
+  name: "ChannelsFollowedIcon",
   type: "png",
 });

@@ -1,13 +1,11 @@
 // _runtime/metro/17942__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "d6f2100bc35d4631ec4aaba26d151036",
-  name: "LettersIcon",
-  type: "png",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs",
+  scales: [1],
+  hash: "f404f612098b02658fa33a60af8c49b1",
+  name: "tr.messages.f404f612098b02658fa33a60af8c49b1.compiled.messages",
+  type: "jsona",
 });

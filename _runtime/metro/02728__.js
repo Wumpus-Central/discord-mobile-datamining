@@ -1,11 +1,11 @@
 // _runtime/metro/02728__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9yb29tcw==",
+  httpServerLocation: "/assets/modules/waterwheels",
   scales: [1],
-  hash: "e149c95fafb986f185501e7a4a759f1c",
-  name: "es-419.messages.e149c95fafb986f185501e7a4a759f1c.compiled.messages",
+  hash: "28da847b85c04f50510e3e43a3b99910",
+  name: "Waterwheels.compiled.messages",
   type: "jsona",
 });

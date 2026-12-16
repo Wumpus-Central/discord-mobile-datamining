@@ -1,13 +1,13 @@
 // _runtime/metro/11590__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/media_keyboard/native/images",
-  width: 200,
-  height: 80,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "e341a934511095337dabafab8c60034b",
-  name: "empty_photos",
+  hash: "f8d879d772069d05fdb56edf802c6c07",
+  name: "CameraIcon",
   type: "png",
 });

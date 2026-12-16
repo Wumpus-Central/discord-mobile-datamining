@@ -1,5 +1,5 @@
 // _runtime/metro/06941__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "5967259ca8cb17c5090eb349838b5289",
-  name: "CheckmarkSmallBoldIcon",
+  hash: "7726a7882d06e6e78ae64010f2194cb2",
+  name: "ChevronSmallRightIcon",
   type: "png",
 });

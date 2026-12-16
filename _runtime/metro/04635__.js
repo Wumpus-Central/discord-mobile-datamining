@@ -1,11 +1,11 @@
 // _runtime/metro/04635__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/game_mode",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nYW1lX21vZGU=",
   scales: [1],
-  hash: "c4e3dfd7f0b80ac2817ce46a69d17e96",
-  name: "GameMode.compiled.messages",
+  hash: "d27bb2220937e2d5e823c16cf0dadbad",
+  name: "ro.messages.d27bb2220937e2d5e823c16cf0dadbad.compiled.messages",
   type: "jsona",
 });

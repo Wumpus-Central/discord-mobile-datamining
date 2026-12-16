@@ -1,13 +1,13 @@
 // _runtime/metro/10307__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 138,
-  height: 45,
+  width: 85,
+  height: 13,
   scales: [1],
-  hash: "078cc255ad08218d0683f30268beb1ac",
-  name: "img_nitro_subheader_mobile",
+  hash: "0d2fe581acbeca1d223a2aba9228b130",
+  name: "img_nitro_tier_2_activated_dark",
   type: "png",
 });

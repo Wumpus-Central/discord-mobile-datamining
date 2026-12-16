@@ -1,11 +1,11 @@
 // _runtime/metro/04088__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/call_of_duty_3pp",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2NhbGxfb2ZfZHV0eV8zcHA=",
   scales: [1],
-  hash: "11d34bfaf58dae63618b0f9e7cb2f98a",
-  name: "CallOfDuty3PP.compiled.messages",
+  hash: "bb31b4c97ba76ed7ecc9c8cd3a435c45",
+  name: "ru.messages.bb31b4c97ba76ed7ecc9c8cd3a435c45.compiled.messages",
   type: "jsona",
 });

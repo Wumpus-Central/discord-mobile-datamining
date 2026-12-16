@@ -1,11 +1,11 @@
 // _runtime/metro/04152__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/youtube_3pp",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3lvdXR1YmVfM3Bw",
   scales: [1],
-  hash: "1f62af048d93f8d83a87d5248194e567",
-  name: "Youtube3PP.compiled.messages",
+  hash: "03648e174472d7b1bb3a1a6be5a2bf39",
+  name: "ru.messages.03648e174472d7b1bb3a1a6be5a2bf39.compiled.messages",
   type: "jsona",
 });

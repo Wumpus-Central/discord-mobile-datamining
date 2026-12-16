@@ -1,11 +1,11 @@
 // _runtime/metro/02784__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_space",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zcGFjZQ==",
   scales: [1],
-  hash: "7be43f18b9aa4ef381874e75afaa2d6b",
-  name: "GuildSpace.compiled.messages",
+  hash: "c39341a3359c55fd6cf67422e1cfb500",
+  name: "ru.messages.c39341a3359c55fd6cf67422e1cfb500.compiled.messages",
   type: "jsona",
 });

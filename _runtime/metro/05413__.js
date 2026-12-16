@@ -1,16 +1,16 @@
 // _runtime/metro/05413__.js
-import c from "../05398_c.js";
-import _mod5411 from "05411__.js";
+import c from "../05401_c.js";
+import _mod5414 from "05414__.js";
 import _slicedToArray from "00032__.js";
 
 require = arg1;
-function getStringProperty(stringProperty, arg1) {
-  return stringProperty.stringProperty(arg1);
+function getNumberProperty(numberProperty, arg1) {
+  return numberProperty.numberProperty(arg1);
 }
 
-export function useRiveString(LVL, instance) {
+export function useRiveNumber(chapterID, instance) {
   const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5411.useRiveProperty(instance, LVL, getStringProperty);
+  [tmp3, tmp4, tmp5] = _mod5414.useRiveProperty(instance, chapterID, getNumberProperty);
   if (cResult[0] === tmp5) {
     if (cResult[1] === tmp4) {
       if (cResult[2] === tmp3) {

@@ -1,5 +1,5 @@
 // _runtime/metro/10077__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 39,
   height: 26,
   scales: [1],
-  hash: "f9e30b8abab92c376664c5bf26cd4785",
-  name: "img_nitro_file_upload_placeholder",
+  hash: "ce490cf736b28b2b70639ec756b1bd68",
+  name: "img_nitro_animated_emoji_placeholder",
   type: "png",
 });

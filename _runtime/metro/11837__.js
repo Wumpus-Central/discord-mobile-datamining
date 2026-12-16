@@ -1,13 +1,13 @@
 // _runtime/metro/11837__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/self_mod/stranger_danger/images",
+  width: 20.5,
+  height: 20,
   scales: [2, 3],
-  hash: "be0ebbe0444cf9ea073becdc22f65ec9",
-  name: "DenyIcon",
+  hash: "e3083fb2ed23a700e1bcd9fb20880909",
+  name: "ic_thumbsdown",
   type: "png",
 });

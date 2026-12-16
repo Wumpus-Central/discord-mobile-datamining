@@ -1,13 +1,13 @@
 // _runtime/metro/12208__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/stream_feedback",
+  width: 72,
+  height: 72,
   scales: [2, 3],
-  hash: "4ca3f49624db00fa92c0d848adcbd326",
-  name: "StampIcon",
+  hash: "381415c36ceece56b352cafcc4e1c625",
+  name: "feedback-modal-happy",
   type: "png",
 });

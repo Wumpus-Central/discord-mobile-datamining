@@ -1,13 +1,13 @@
 // _runtime/metro/10083__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/roadblocks/native/images",
-  width: 90,
-  height: 57,
+  width: 39,
+  height: 26,
   scales: [1],
-  hash: "cd556c0a1705559daea1905c7f864949",
-  name: "img_guild_cap_upsell_light_placeholder",
+  hash: "f9e30b8abab92c376664c5bf26cd4785",
+  name: "img_nitro_file_upload_placeholder",
   type: "png",
 });

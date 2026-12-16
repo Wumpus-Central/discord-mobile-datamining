@@ -1,13 +1,13 @@
 // _runtime/metro/12210__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/stream_feedback/dark-theme-desaturated",
+  width: 64,
+  height: 64,
   scales: [2, 3],
-  hash: "77e220fd6c1c82f2ff76cc9449534740",
-  name: "StampXIcon",
+  hash: "3bf80d0ee51953e3bee2dbf2f586efb1",
+  name: "feedback-modal-happy-desaturated",
   type: "png",
 });

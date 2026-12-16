@@ -1,13 +1,13 @@
 // _runtime/metro/16907__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 288,
-  height: 128,
+  httpServerLocation: "/assets/modules/user_settings/account/native/images",
+  width: 121,
+  height: 90,
   scales: [2, 3],
-  hash: "eadd5a45fc81983d8eab2051527e663f",
-  name: "img_security",
+  hash: "091e4fb930f3d257c3c3b7687c422334",
+  name: "lock",
   type: "png",
 });

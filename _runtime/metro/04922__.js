@@ -1,11 +1,11 @@
 // _runtime/metro/04922__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/quests/native",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9xdWVzdHMvbmF0aXZl",
   scales: [1],
-  hash: "30965a280a4cc3acd107cb58aea12d92",
-  name: "PlayableReward.compiled.messages",
+  hash: "63e5d11c56768594f6db8c06472f2fa7",
+  name: "ru.messages.63e5d11c56768594f6db8c06472f2fa7.compiled.messages",
   type: "jsona",
 });

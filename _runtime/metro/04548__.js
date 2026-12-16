@@ -1,11 +1,11 @@
 // _runtime/metro/04548__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
+  httpServerLocation: "/assets/modules/friends",
   scales: [1],
-  hash: "61f93d3595e49d597c734a50dc2dd372",
-  name: "es-419.messages.61f93d3595e49d597c734a50dc2dd372.compiled.messages",
+  hash: "5f21e108a3d9801673c368eded39e38f",
+  name: "Friends.compiled.messages",
   type: "jsona",
 });

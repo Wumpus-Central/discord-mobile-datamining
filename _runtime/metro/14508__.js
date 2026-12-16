@@ -1,13 +1,13 @@
 // _runtime/metro/14508__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "c00f2cf86b7ac758e128c274c6adc688",
-  name: "MicrophoneArrowRightIcon",
+  hash: "0da055915e0ea2576a36bbbb9b75aee9",
+  name: "ic_stage_music",
   type: "png",
 });

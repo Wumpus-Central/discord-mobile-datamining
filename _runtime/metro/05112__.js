@@ -1,353 +1,209 @@
 // _runtime/metro/05112__.js
-import _mod2175 from "02175__.js";
+import _mod2176 from "02176__.js";
 
+const fn = function n(moment) {
+  function translate(arg0, arg1, arg2) {
+    const text = `${arg0} `;
+    if ("ss" === arg2) {
+      const result = arg0 % 10;
+      let tmp13 = result < 5;
+      if (result < 5) {
+        tmp13 = arg0 % 10 > 1;
+      }
+      if (tmp13) {
+        tmp13 = (~~arg0 / 10) % 10 !== 1;
+      }
+      let str9 = "sekund";
+      if (tmp13) {
+        str9 = "sekundy";
+      }
+      return text + str9;
+    } else if ("m" === arg2) {
+      let str8 = "minut\u0119";
+      if (arg1) {
+        str8 = "minuta";
+      }
+      return str8;
+    } else if ("mm" === arg2) {
+      const result1 = arg0 % 10;
+      let tmp11 = result1 < 5;
+      if (result1 < 5) {
+        tmp11 = arg0 % 10 > 1;
+      }
+      if (tmp11) {
+        tmp11 = (~~arg0 / 10) % 10 !== 1;
+      }
+      let str7 = "minut";
+      if (tmp11) {
+        str7 = "minuty";
+      }
+      return text + str7;
+    } else if ("h" === arg2) {
+      let str6 = "godzin\u0119";
+      if (arg1) {
+        str6 = "godzina";
+      }
+      return str6;
+    } else if ("hh" === arg2) {
+      const result2 = arg0 % 10;
+      let tmp9 = result2 < 5;
+      if (result2 < 5) {
+        tmp9 = arg0 % 10 > 1;
+      }
+      if (tmp9) {
+        tmp9 = (~~arg0 / 10) % 10 !== 1;
+      }
+      let str5 = "godzin";
+      if (tmp9) {
+        str5 = "godziny";
+      }
+      return text + str5;
+    } else if ("ww" === arg2) {
+      const result3 = arg0 % 10;
+      let tmp7 = result3 < 5;
+      if (result3 < 5) {
+        tmp7 = arg0 % 10 > 1;
+      }
+      if (tmp7) {
+        tmp7 = (~~arg0 / 10) % 10 !== 1;
+      }
+      let str4 = "tygodni";
+      if (tmp7) {
+        str4 = "tygodnie";
+      }
+      return text + str4;
+    } else if ("MM" === arg2) {
+      const result4 = arg0 % 10;
+      let tmp5 = result4 < 5;
+      if (result4 < 5) {
+        tmp5 = arg0 % 10 > 1;
+      }
+      if (tmp5) {
+        tmp5 = (~~arg0 / 10) % 10 !== 1;
+      }
+      let str3 = "miesi\u0119cy";
+      if (tmp5) {
+        str3 = "miesi\u0105ce";
+      }
+      return text + str3;
+    } else if ("yy" === arg2) {
+      const result5 = arg0 % 10;
+      let tmp3 = result5 < 5;
+      if (result5 < 5) {
+        tmp3 = arg0 % 10 > 1;
+      }
+      if (tmp3) {
+        tmp3 = (~~arg0 / 10) % 10 !== 1;
+      }
+      let str2 = "lat";
+      if (tmp3) {
+        str2 = "lata";
+      }
+      return text + str2;
+    }
+  }
+  closure_0 =
+    "stycze\u0144_luty_marzec_kwiecie\u0144_maj_czerwiec_lipiec_sierpie\u0144_wrzesie\u0144_pa\u017Adziernik_listopad_grudzie\u0144".split(
+      "_",
+    );
+  closure_1 =
+    "stycznia_lutego_marca_kwietnia_maja_czerwca_lipca_sierpnia_wrze\u015Bnia_pa\u017Adziernika_listopada_grudnia".split(
+      "_",
+    );
+  items = [/^sty/i, /^lut/i, /^mar/i, /^kwi/i, /^maj/i, /^cze/i, /^lip/i, /^sie/i, /^wrz/i, /^paź/i, /^lis/i, /^gru/i];
+  return moment.defineLocale("pl", {
+    months(arg0, arg1) {
+      if (arg0) {
+        if (obj.test(arg1)) {
+          let tmp3 = closure_1[arg0.month(arg0)];
+        } else {
+          tmp3 = closure_0[arg0.month(arg0)];
+        }
+        obj = /D MMMM/;
+      } else {
+        return closure_0;
+      }
+    },
+    monthsShort: "sty_lut_mar_kwi_maj_cze_lip_sie_wrz_pa\u017A_lis_gru".split("_"),
+    monthsParse: items,
+    longMonthsParse: items,
+    shortMonthsParse: items,
+    weekdays: "niedziela_poniedzia\u0142ek_wtorek_\u015Broda_czwartek_pi\u0105tek_sobota".split("_"),
+    weekdaysShort: "ndz_pon_wt_\u015Br_czw_pt_sob".split("_"),
+    weekdaysMin: "Nd_Pn_Wt_\u015Ar_Cz_Pt_So".split("_"),
+    longDateFormat: {
+      LT: "HH:mm",
+      LTS: "HH:mm:ss",
+      L: "DD.MM.YYYY",
+      LL: "D MMMM YYYY",
+      LLL: "D MMMM YYYY HH:mm",
+      LLLL: "dddd, D MMMM YYYY HH:mm",
+    },
+    calendar: {
+      sameDay: "[Dzi\u015B o] LT",
+      nextDay: "[Jutro o] LT",
+      nextWeek() {
+        const dayResult = this.day();
+        if (0 === dayResult) {
+          return "[W niedziel\u0119 o] LT";
+        } else if (2 === dayResult) {
+          return "[We wtorek o] LT";
+        } else if (3 === dayResult) {
+          return "[W \u015Brod\u0119 o] LT";
+        } else if (6 === dayResult) {
+          return "[W sobot\u0119 o] LT";
+        } else {
+          return "[W] dddd [o] LT";
+        }
+      },
+      lastDay: "[Wczoraj o] LT",
+      lastWeek() {
+        const dayResult = this.day();
+        if (0 === dayResult) {
+          return "[W zesz\u0142\u0105 niedziel\u0119 o] LT";
+        } else if (3 === dayResult) {
+          return "[W zesz\u0142\u0105 \u015Brod\u0119 o] LT";
+        } else if (6 === dayResult) {
+          return "[W zesz\u0142\u0105 sobot\u0119 o] LT";
+        } else {
+          return "[W zesz\u0142y] dddd [o] LT";
+        }
+      },
+      sameElse: "L",
+    },
+    relativeTime: {
+      future: "za %s",
+      past: "%s temu",
+      s: "kilka sekund",
+      ss: translate,
+      m: translate,
+      mm: translate,
+      h: translate,
+      hh: translate,
+      d: "1 dzie\u0144",
+      dd: "%d dni",
+      w: "tydzie\u0144",
+      ww: translate,
+      M: "miesi\u0105c",
+      MM: translate,
+      y: "rok",
+      yy: translate,
+    },
+    dayOfMonthOrdinalParse: /\d{1,2}\./,
+    ordinal: "%d.",
+    week: { dow: 1, doy: 4 },
+  });
+};
 if (typeof exports === "object") {
   if (undefined !== module) {
     if (typeof require === "function") {
-      const _module = _mod2175;
-      const obj2 = {
-        months: null,
-        monthsShort: null,
-        monthsParseExact: true,
-        weekdays: null,
-        weekdaysShort: null,
-        weekdaysMin: null,
-        weekdaysParseExact: true,
-        meridiemParse: null,
-        isPM: null,
-        meridiem: null,
-        longDateFormat: null,
-        calendar: null,
-        relativeTime: null,
-        dayOfMonthOrdinalParse: null,
-        ordinal: null,
-        week: null,
-      };
-      const split3 =
-        "th\u00E1ng 1_th\u00E1ng 2_th\u00E1ng 3_th\u00E1ng 4_th\u00E1ng 5_th\u00E1ng 6_th\u00E1ng 7_th\u00E1ng 8_th\u00E1ng 9_th\u00E1ng 10_th\u00E1ng 11_th\u00E1ng 12"
-          .split;
-      obj2.months =
-        "th\u00E1ng 1_th\u00E1ng 2_th\u00E1ng 3_th\u00E1ng 4_th\u00E1ng 5_th\u00E1ng 6_th\u00E1ng 7_th\u00E1ng 8_th\u00E1ng 9_th\u00E1ng 10_th\u00E1ng 11_th\u00E1ng 12".split(
-          "_",
-        );
-      const split4 = "Thg 01_Thg 02_Thg 03_Thg 04_Thg 05_Thg 06_Thg 07_Thg 08_Thg 09_Thg 10_Thg 11_Thg 12".split;
-      obj2.monthsShort = "Thg 01_Thg 02_Thg 03_Thg 04_Thg 05_Thg 06_Thg 07_Thg 08_Thg 09_Thg 10_Thg 11_Thg 12".split(
-        "_",
-      );
-      const split5 =
-        "ch\u1EE7 nh\u1EADt_th\u1EE9 hai_th\u1EE9 ba_th\u1EE9 t\u01B0_th\u1EE9 n\u0103m_th\u1EE9 s\u00E1u_th\u1EE9 b\u1EA3y"
-          .split;
-      obj2.weekdays =
-        "ch\u1EE7 nh\u1EADt_th\u1EE9 hai_th\u1EE9 ba_th\u1EE9 t\u01B0_th\u1EE9 n\u0103m_th\u1EE9 s\u00E1u_th\u1EE9 b\u1EA3y".split(
-          "_",
-        );
-      const split6 = "CN_T2_T3_T4_T5_T6_T7".split;
-      obj2.weekdaysShort = "CN_T2_T3_T4_T5_T6_T7".split("_");
-      const split7 = "CN_T2_T3_T4_T5_T6_T7".split;
-      obj2.weekdaysMin = "CN_T2_T3_T4_T5_T6_T7".split("_");
-      obj2.meridiemParse = /sa|ch/i;
-      obj2.isPM = function isPM(arg0) {
-        return /^ch$/i.test(arg0);
-      };
-      obj2.meridiem = function meridiem(arg0, arg1, arg2) {
-        if (arg0 < 12) {
-          let str2 = "SA";
-          if (arg2) {
-            str2 = "sa";
-          }
-          let str = str2;
-        } else {
-          str = "CH";
-          if (arg2) {
-            str = "ch";
-          }
-        }
-        return str;
-      };
-      obj2.longDateFormat = {
-        LT: "HH:mm",
-        LTS: "HH:mm:ss",
-        L: "DD/MM/YYYY",
-        LL: "D MMMM [n\u0103m] YYYY",
-        LLL: "D MMMM [n\u0103m] YYYY HH:mm",
-        LLLL: "dddd, D MMMM [n\u0103m] YYYY HH:mm",
-        l: "DD/M/YYYY",
-        ll: "D MMM YYYY",
-        lll: "D MMM YYYY HH:mm",
-        llll: "ddd, D MMM YYYY HH:mm",
-      };
-      obj2.calendar = {
-        sameDay: "[H\u00F4m nay l\u00FAc] LT",
-        nextDay: "[Ng\u00E0y mai l\u00FAc] LT",
-        nextWeek: "dddd [tu\u1EA7n t\u1EDBi l\u00FAc] LT",
-        lastDay: "[H\u00F4m qua l\u00FAc] LT",
-        lastWeek: "dddd [tu\u1EA7n tr\u01B0\u1EDBc l\u00FAc] LT",
-        sameElse: "L",
-      };
-      obj2.relativeTime = {
-        future: "%s t\u1EDBi",
-        past: "%s tr\u01B0\u1EDBc",
-        s: "v\u00E0i gi\u00E2y",
-        ss: "%d gi\u00E2y",
-        m: "m\u1ED9t ph\u00FAt",
-        mm: "%d ph\u00FAt",
-        h: "m\u1ED9t gi\u1EDD",
-        hh: "%d gi\u1EDD",
-        d: "m\u1ED9t ng\u00E0y",
-        dd: "%d ng\u00E0y",
-        w: "m\u1ED9t tu\u1EA7n",
-        ww: "%d tu\u1EA7n",
-        M: "m\u1ED9t th\u00E1ng",
-        MM: "%d th\u00E1ng",
-        y: "m\u1ED9t n\u0103m",
-        yy: "%d n\u0103m",
-      };
-      obj2.dayOfMonthOrdinalParse = /\d{1,2}/;
-      obj2.ordinal = function ordinal(arg0) {
-        return arg0;
-      };
-      obj2.week = { dow: 1, doy: 4 };
-      _module.defineLocale("vi", obj2);
+      fn(_mod2176);
     }
   }
 }
 if (typeof globalThis.define === "function") {
   if (globalThis.define.amd) {
-    globalThis.define(["../moment"], function n(defineLocale) {
-      ({ split, split: split2 } = "CN_T2_T3_T4_T5_T6_T7");
-      return defineLocale.defineLocale("vi", {
-        months:
-          "th\u00E1ng 1_th\u00E1ng 2_th\u00E1ng 3_th\u00E1ng 4_th\u00E1ng 5_th\u00E1ng 6_th\u00E1ng 7_th\u00E1ng 8_th\u00E1ng 9_th\u00E1ng 10_th\u00E1ng 11_th\u00E1ng 12".split(
-            "_",
-          ),
-        monthsShort: "Thg 01_Thg 02_Thg 03_Thg 04_Thg 05_Thg 06_Thg 07_Thg 08_Thg 09_Thg 10_Thg 11_Thg 12".split("_"),
-        monthsParseExact: true,
-        weekdays:
-          "ch\u1EE7 nh\u1EADt_th\u1EE9 hai_th\u1EE9 ba_th\u1EE9 t\u01B0_th\u1EE9 n\u0103m_th\u1EE9 s\u00E1u_th\u1EE9 b\u1EA3y".split(
-            "_",
-          ),
-        weekdaysShort: "CN_T2_T3_T4_T5_T6_T7".split("_"),
-        weekdaysMin: "CN_T2_T3_T4_T5_T6_T7".split("_"),
-        weekdaysParseExact: true,
-        meridiemParse: /sa|ch/i,
-        isPM(arg0) {
-          return /^ch$/i.test(arg0);
-        },
-        meridiem(arg0, arg1, arg2) {
-          if (arg0 < 12) {
-            let str2 = "SA";
-            if (arg2) {
-              str2 = "sa";
-            }
-            let str = str2;
-          } else {
-            str = "CH";
-            if (arg2) {
-              str = "ch";
-            }
-          }
-          return str;
-        },
-        longDateFormat: {
-          LT: "HH:mm",
-          LTS: "HH:mm:ss",
-          L: "DD/MM/YYYY",
-          LL: "D MMMM [n\u0103m] YYYY",
-          LLL: "D MMMM [n\u0103m] YYYY HH:mm",
-          LLLL: "dddd, D MMMM [n\u0103m] YYYY HH:mm",
-          l: "DD/M/YYYY",
-          ll: "D MMM YYYY",
-          lll: "D MMM YYYY HH:mm",
-          llll: "ddd, D MMM YYYY HH:mm",
-        },
-        calendar: {
-          sameDay: "[H\u00F4m nay l\u00FAc] LT",
-          nextDay: "[Ng\u00E0y mai l\u00FAc] LT",
-          nextWeek: "dddd [tu\u1EA7n t\u1EDBi l\u00FAc] LT",
-          lastDay: "[H\u00F4m qua l\u00FAc] LT",
-          lastWeek: "dddd [tu\u1EA7n tr\u01B0\u1EDBc l\u00FAc] LT",
-          sameElse: "L",
-        },
-        relativeTime: {
-          future: "%s t\u1EDBi",
-          past: "%s tr\u01B0\u1EDBc",
-          s: "v\u00E0i gi\u00E2y",
-          ss: "%d gi\u00E2y",
-          m: "m\u1ED9t ph\u00FAt",
-          mm: "%d ph\u00FAt",
-          h: "m\u1ED9t gi\u1EDD",
-          hh: "%d gi\u1EDD",
-          d: "m\u1ED9t ng\u00E0y",
-          dd: "%d ng\u00E0y",
-          w: "m\u1ED9t tu\u1EA7n",
-          ww: "%d tu\u1EA7n",
-          M: "m\u1ED9t th\u00E1ng",
-          MM: "%d th\u00E1ng",
-          y: "m\u1ED9t n\u0103m",
-          yy: "%d n\u0103m",
-        },
-        dayOfMonthOrdinalParse: /\d{1,2}/,
-        ordinal(arg0) {
-          return arg0;
-        },
-        week: { dow: 1, doy: 4 },
-      });
-    });
+    globalThis.define(["../moment"], fn);
   }
 }
-const moment = this.moment;
-({ split, split: split2 } = "CN_T2_T3_T4_T5_T6_T7");
-moment.defineLocale("vi", {
-  months:
-    "th\u00E1ng 1_th\u00E1ng 2_th\u00E1ng 3_th\u00E1ng 4_th\u00E1ng 5_th\u00E1ng 6_th\u00E1ng 7_th\u00E1ng 8_th\u00E1ng 9_th\u00E1ng 10_th\u00E1ng 11_th\u00E1ng 12".split(
-      "_",
-    ),
-  monthsShort: "Thg 01_Thg 02_Thg 03_Thg 04_Thg 05_Thg 06_Thg 07_Thg 08_Thg 09_Thg 10_Thg 11_Thg 12".split("_"),
-  monthsParseExact: true,
-  weekdays:
-    "ch\u1EE7 nh\u1EADt_th\u1EE9 hai_th\u1EE9 ba_th\u1EE9 t\u01B0_th\u1EE9 n\u0103m_th\u1EE9 s\u00E1u_th\u1EE9 b\u1EA3y".split(
-      "_",
-    ),
-  weekdaysShort: "CN_T2_T3_T4_T5_T6_T7".split("_"),
-  weekdaysMin: "CN_T2_T3_T4_T5_T6_T7".split("_"),
-  weekdaysParseExact: true,
-  meridiemParse: /sa|ch/i,
-  isPM(arg0) {
-    return /^ch$/i.test(arg0);
-  },
-  meridiem(arg0, arg1, arg2) {
-    if (arg0 < 12) {
-      let str2 = "SA";
-      if (arg2) {
-        str2 = "sa";
-      }
-      let str = str2;
-    } else {
-      str = "CH";
-      if (arg2) {
-        str = "ch";
-      }
-    }
-    return str;
-  },
-  longDateFormat: {
-    LT: "HH:mm",
-    LTS: "HH:mm:ss",
-    L: "DD/MM/YYYY",
-    LL: "D MMMM [n\u0103m] YYYY",
-    LLL: "D MMMM [n\u0103m] YYYY HH:mm",
-    LLLL: "dddd, D MMMM [n\u0103m] YYYY HH:mm",
-    l: "DD/M/YYYY",
-    ll: "D MMM YYYY",
-    lll: "D MMM YYYY HH:mm",
-    llll: "ddd, D MMM YYYY HH:mm",
-  },
-  calendar: {
-    sameDay: "[H\u00F4m nay l\u00FAc] LT",
-    nextDay: "[Ng\u00E0y mai l\u00FAc] LT",
-    nextWeek: "dddd [tu\u1EA7n t\u1EDBi l\u00FAc] LT",
-    lastDay: "[H\u00F4m qua l\u00FAc] LT",
-    lastWeek: "dddd [tu\u1EA7n tr\u01B0\u1EDBc l\u00FAc] LT",
-    sameElse: "L",
-  },
-  relativeTime: {
-    future: "%s t\u1EDBi",
-    past: "%s tr\u01B0\u1EDBc",
-    s: "v\u00E0i gi\u00E2y",
-    ss: "%d gi\u00E2y",
-    m: "m\u1ED9t ph\u00FAt",
-    mm: "%d ph\u00FAt",
-    h: "m\u1ED9t gi\u1EDD",
-    hh: "%d gi\u1EDD",
-    d: "m\u1ED9t ng\u00E0y",
-    dd: "%d ng\u00E0y",
-    w: "m\u1ED9t tu\u1EA7n",
-    ww: "%d tu\u1EA7n",
-    M: "m\u1ED9t th\u00E1ng",
-    MM: "%d th\u00E1ng",
-    y: "m\u1ED9t n\u0103m",
-    yy: "%d n\u0103m",
-  },
-  dayOfMonthOrdinalParse: /\d{1,2}/,
-  ordinal(arg0) {
-    return arg0;
-  },
-  week: { dow: 1, doy: 4 },
-});
-const obj = {
-  months:
-    "th\u00E1ng 1_th\u00E1ng 2_th\u00E1ng 3_th\u00E1ng 4_th\u00E1ng 5_th\u00E1ng 6_th\u00E1ng 7_th\u00E1ng 8_th\u00E1ng 9_th\u00E1ng 10_th\u00E1ng 11_th\u00E1ng 12".split(
-      "_",
-    ),
-  monthsShort: "Thg 01_Thg 02_Thg 03_Thg 04_Thg 05_Thg 06_Thg 07_Thg 08_Thg 09_Thg 10_Thg 11_Thg 12".split("_"),
-  monthsParseExact: true,
-  weekdays:
-    "ch\u1EE7 nh\u1EADt_th\u1EE9 hai_th\u1EE9 ba_th\u1EE9 t\u01B0_th\u1EE9 n\u0103m_th\u1EE9 s\u00E1u_th\u1EE9 b\u1EA3y".split(
-      "_",
-    ),
-  weekdaysShort: "CN_T2_T3_T4_T5_T6_T7".split("_"),
-  weekdaysMin: "CN_T2_T3_T4_T5_T6_T7".split("_"),
-  weekdaysParseExact: true,
-  meridiemParse: /sa|ch/i,
-  isPM(arg0) {
-    return /^ch$/i.test(arg0);
-  },
-  meridiem(arg0, arg1, arg2) {
-    if (arg0 < 12) {
-      let str2 = "SA";
-      if (arg2) {
-        str2 = "sa";
-      }
-      let str = str2;
-    } else {
-      str = "CH";
-      if (arg2) {
-        str = "ch";
-      }
-    }
-    return str;
-  },
-  longDateFormat: {
-    LT: "HH:mm",
-    LTS: "HH:mm:ss",
-    L: "DD/MM/YYYY",
-    LL: "D MMMM [n\u0103m] YYYY",
-    LLL: "D MMMM [n\u0103m] YYYY HH:mm",
-    LLLL: "dddd, D MMMM [n\u0103m] YYYY HH:mm",
-    l: "DD/M/YYYY",
-    ll: "D MMM YYYY",
-    lll: "D MMM YYYY HH:mm",
-    llll: "ddd, D MMM YYYY HH:mm",
-  },
-  calendar: {
-    sameDay: "[H\u00F4m nay l\u00FAc] LT",
-    nextDay: "[Ng\u00E0y mai l\u00FAc] LT",
-    nextWeek: "dddd [tu\u1EA7n t\u1EDBi l\u00FAc] LT",
-    lastDay: "[H\u00F4m qua l\u00FAc] LT",
-    lastWeek: "dddd [tu\u1EA7n tr\u01B0\u1EDBc l\u00FAc] LT",
-    sameElse: "L",
-  },
-  relativeTime: {
-    future: "%s t\u1EDBi",
-    past: "%s tr\u01B0\u1EDBc",
-    s: "v\u00E0i gi\u00E2y",
-    ss: "%d gi\u00E2y",
-    m: "m\u1ED9t ph\u00FAt",
-    mm: "%d ph\u00FAt",
-    h: "m\u1ED9t gi\u1EDD",
-    hh: "%d gi\u1EDD",
-    d: "m\u1ED9t ng\u00E0y",
-    dd: "%d ng\u00E0y",
-    w: "m\u1ED9t tu\u1EA7n",
-    ww: "%d tu\u1EA7n",
-    M: "m\u1ED9t th\u00E1ng",
-    MM: "%d th\u00E1ng",
-    y: "m\u1ED9t n\u0103m",
-    yy: "%d n\u0103m",
-  },
-  dayOfMonthOrdinalParse: /\d{1,2}/,
-  ordinal(arg0) {
-    return arg0;
-  },
-  week: { dow: 1, doy: 4 },
-};
+fn(this.moment);

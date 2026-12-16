@@ -1,11 +1,11 @@
 // _runtime/metro/05295__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/burst_reactions/mobile",
   scales: [1],
-  hash: "610c40f7de6233f6fa49bec4cbef467c",
-  name: "SuperReactions_Mobile_Slime_v2",
+  hash: "156a84930e211bb8839f1c384d247ccc",
+  name: "SuperReactions_Mobile_PowerUp_v1",
   type: "lottiejson",
 });

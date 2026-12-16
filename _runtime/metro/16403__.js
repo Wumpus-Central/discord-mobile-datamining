@@ -1,45 +1,38 @@
 // _runtime/metro/16403__.js
-import _mod16347 from "16347__.js";
-import _mod16372 from "16372__.js";
-import _mod16400 from "16400__.js";
+import _mod16364 from "16364__.js";
+import _mod16366 from "16366__.js";
+import _mod16382 from "16382__.js";
 import _mod16404 from "16404__.js";
+import _mod16405 from "16405__.js";
 
-export default (arg0, arg1, value, arg3) => {
-  let obj = arg3;
-  if (!arg3) {
-    obj = {};
-  }
-  let flag = obj.enumerable;
-  let name = arg1;
-  if (undefined !== obj.name) {
-    name = obj.name;
-  }
-  if (_mod16372(value)) {
-    _mod16404(value, name, obj);
-  }
-  if (obj.global) {
-    if (flag) {
-      arg0[arg1] = value;
-    } else {
-      _mod16347(arg1, value);
+let closure_2 = _mod16366([].push);
+
+export default (arg0, arg1) => {
+  const tmp = _mod16364(arg0);
+  items = [];
+  for (const key10010 in tmp) {
+    let tmp14 = _mod16382;
+    let tmp14Result = tmp14(_mod16404, key10010);
+    let tmp2 = !tmp14Result;
+    if (!tmp14Result) {
+      tmp2 = _mod16382(tmp, key10010);
     }
-  } else {
-    try {
-      if (obj.unsafe) {
-        if (arg0[arg1]) {
-          flag = true;
-        }
-      } else {
-        delete tmp[tmp2];
-      }
-      if (flag) {
-        arg0[arg1] = value;
-      } else {
-        const obj2 = { value, enumerable: false, configurable: !obj.nonConfigurable, writable: !obj.nonWritable };
-        _mod16400.f(arg0, arg1, obj2);
-        const tmp3Result = _mod16400;
-      }
-    } catch (err) {}
+    if (!tmp2) {
+      continue;
+    } else {
+      let tmp4 = closure_2(items, key10010);
+      continue;
+    }
+    continue;
   }
-  return arg0;
+  for (let num = 0; arg1.length > num; num = num + 1) {
+    let tmp7 = arg1[num];
+    if (_mod16382(tmp, tmp7)) {
+      let tmp5Result = _mod16405;
+      if (!~tmp5Result.indexOf(items, tmp7)) {
+        let tmp10 = closure_2(items, tmp7);
+      }
+    }
+  }
+  return items;
 };

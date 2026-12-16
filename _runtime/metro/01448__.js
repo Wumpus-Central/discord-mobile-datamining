@@ -1,13 +1,13 @@
 // _runtime/metro/01448__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/auto_moderation",
-  width: 256,
-  height: 256,
+  httpServerLocation: "/assets/images",
+  width: 400,
+  height: 400,
   scales: [1],
-  hash: "424407a78216a455f8fc1ac2080855a1",
-  name: "auto_moderation_avatar",
+  hash: "7614aa337918064c198fc8b166e4d0af",
+  name: "nitro_wumpus_avatar",
   type: "png",
 });

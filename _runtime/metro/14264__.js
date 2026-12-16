@@ -1,13 +1,13 @@
 // _runtime/metro/14264__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/colored",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/premium/guild_boosting",
+  width: 420,
+  height: 112,
   scales: [2, 3],
-  hash: "8f9077e5b37bff7706de677d0f3debbe",
-  name: "tier_2_32px",
+  hash: "6ec93cf66479cf125196683f1a810cdc",
+  name: "subscription_placeholder_pattern_light",
   type: "png",
 });

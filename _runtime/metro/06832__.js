@@ -1,5 +1,5 @@
 // _runtime/metro/06832__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "55dfae0c7ba72f2b92f72dd1258be0b7",
-  name: "VoiceWarningIcon",
+  hash: "3cca2566d6ada925d540d64d7940bca5",
+  name: "AtIcon",
   type: "png",
 });

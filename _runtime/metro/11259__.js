@@ -1,5 +1,5 @@
 // _runtime/metro/11259__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "24c4788690396bae9cc4c1af395a6a87",
-  name: "BicycleIcon",
+  hash: "137c8d60debe14e8345280ef0c17818d",
+  name: "LightbulbIcon",
   type: "png",
 });

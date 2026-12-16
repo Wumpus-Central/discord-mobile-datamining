@@ -1,13 +1,13 @@
 // _runtime/metro/14519__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels/native/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "c92d320fd21bb0101a6666a8b816e255",
-  name: "ic_raised_hand_list",
+  hash: "da62561340ac0cea2169f7776825bdc0",
+  name: "ic_channel_arrow_collapsed_24px",
   type: "png",
 });

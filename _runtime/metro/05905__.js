@@ -1,39 +1,38 @@
 // _runtime/metro/05905__.js
-import _mod5901 from "05901__.js";
-import ACTIONS from "../05902_ACTIONS.js";
-import PortalHost from "../05903_PortalHost.js";
-import registerHost from "../05906_registerHost.js";
-import _slicedToArray from "00032__.js";
-import noop_mod from "00019__.js";
+import ACTIONS from "../05907_ACTIONS.js";
+import noop from "00019__.js";
 
-require = fn;
-let noop = fn(19);
-({ useReducer: c3, memo } = noop);
-let noop = noop_mod;
-const jsxProd = fn(21);
-({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const memoResult = memo((rootHostName) => {
-  let str = rootHostName.rootHostName;
-  if (str === undefined) {
+({ useCallback: c2, useContext: c3 } = noop);
+
+export () => {
+  let str = hostName;
+  if (hostName === undefined) {
     str = "root";
   }
-  let flag = rootHostName.shouldAddRootHost;
-  if (flag === undefined) {
-    flag = true;
+  const tmp = closure_3(str(5906).PortalDispatchContext);
+  dependencyMap = tmp;
+  if (null === tmp) {
+    const _Error = Error;
+    const error = new Error("'PortalDispatchContext' cannot be null, please add 'PortalProvider' to the root component.");
+    throw error;
+  } else {
+    const tmp3 = closure_2(() => {
+      closure_1({ type: ACTIONS.ACTIONS.REGISTER_HOST, hostName: str });
+    }, []);
+    const tmp5 = closure_2((portalName, node) => {
+      closure_1({ type: ACTIONS.ACTIONS.ADD_UPDATE_PORTAL, hostName: str, portalName, node });
+    }, []);
+    const obj = {
+      registerHost: tmp3,
+      deregisterHost: closure_2(() => {
+          closure_1({ type: ACTIONS.ACTIONS.DEREGISTER_HOST, hostName: str });
+        }, []),
+      addPortal: tmp5,
+      updatePortal: tmp5,
+      removePortal: closure_2((portalName) => {
+          closure_1({ type: ACTIONS.ACTIONS.REMOVE_PORTAL, hostName: str, portalName });
+        }, [])
+    };
+    return obj;
   }
-  [tmp4, tmp5] = React3(registerHost.reducer, ACTIONS.INITIAL_STATE);
-  const obj = { value: tmp5, children: null };
-  const obj2 = { value: tmp4, children: null };
-  items = [rootHostName.children];
-  if (flag) {
-    const obj3 = { name: str };
-    flag = React4(PortalHost.PortalHost, obj3);
-  }
-  items[1] = flag;
-  obj2.children = items;
-  obj.children = hasOwnProperty(_mod5901.PortalStateContext.Provider, obj2);
-  return React4(_mod5901.PortalDispatchContext.Provider, obj);
-});
-memoResult.displayName = "PortalProvider";
-
-export const PortalProvider = memoResult;
+}

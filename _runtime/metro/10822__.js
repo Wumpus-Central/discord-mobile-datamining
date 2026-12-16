@@ -1,13 +1,13 @@
 // _runtime/metro/10822__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/empties",
+  width: 251,
+  height: 147,
   scales: [2, 3],
-  hash: "37c0d54449905a6c09826b9fd26f5470",
-  name: "SettingsIcon",
+  hash: "7e87039ca280115f9b6a52cb6bc7dc5e",
+  name: "img_app_crash_dark",
   type: "png",
 });

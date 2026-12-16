@@ -1,11 +1,11 @@
 // _runtime/metro/03736__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
+  httpServerLocation: "/assets/modules/age_assurance/age_notice/intl",
   scales: [1],
-  hash: "a9d91a0eaa6a2c86e07977e7704fe16e",
-  name: "es-419.messages.a9d91a0eaa6a2c86e07977e7704fe16e.compiled.messages",
+  hash: "137d791340560be7b4b0c9b1b311aa43",
+  name: "AgeNotice.compiled.messages",
   type: "jsona",
 });

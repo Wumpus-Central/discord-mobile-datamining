@@ -1,13 +1,13 @@
 // _runtime/metro/18933__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "e802780a37f1d589fcb487c245c8323d",
-  name: "ic_lock",
+  hash: "2a4ccee273ee41c11404c86435470f59",
+  name: "ExperimentalBrowserTransferIcon",
   type: "png",
 });

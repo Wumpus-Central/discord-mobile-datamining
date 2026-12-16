@@ -1,11 +1,11 @@
 // _runtime/metro/10672__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/chest",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box",
   scales: [1],
-  hash: "cc18546fe018790a9fd09362f758b845",
-  name: "chest-idle",
+  hash: "5c8dd2e6769444a5128a893206221dae",
+  name: "box-idle",
   type: "lottiejson",
 });

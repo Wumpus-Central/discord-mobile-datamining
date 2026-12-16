@@ -1,11 +1,11 @@
 // _runtime/metro/05054__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_settings/native",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2Fubm91bmNlbWVudA==",
   scales: [1],
-  hash: "8a8aa97e2b0a4ed939bd5b20d425f15b",
-  name: "ChannelReorder.compiled.messages",
+  hash: "5ab8fc5e4357f3d14d9a482c334a6bc7",
+  name: "uk.messages.5ab8fc5e4357f3d14d9a482c334a6bc7.compiled.messages",
   type: "jsona",
 });

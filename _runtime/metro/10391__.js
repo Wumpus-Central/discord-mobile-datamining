@@ -1,13 +1,13 @@
 // _runtime/metro/10391__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/premium/illustrations",
   width: 51,
-  height: 36,
+  height: 33,
   scales: [2, 3],
-  hash: "d8a20104f4217083a13e0ca284c4bad2",
-  name: "img_premium_resubscribe_mobile",
+  hash: "68d0a7491ea9de9245e6ac89adfb6384",
+  name: "img_tier_0_error_mobile",
   type: "png",
 });

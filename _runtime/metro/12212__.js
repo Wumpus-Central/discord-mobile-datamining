@@ -1,13 +1,13 @@
 // _runtime/metro/12212__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/stream_feedback/light-theme-desaturated",
+  width: 64,
+  height: 64,
   scales: [2, 3],
-  hash: "59c1068002b82917b518f48d03d4151e",
-  name: "BookmarkOutlineIcon",
+  hash: "9b2f923b8e946c7e2b9908f52890f136",
+  name: "feedback-modal-happy-desaturated",
   type: "png",
 });

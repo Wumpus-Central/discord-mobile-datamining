@@ -1,11 +1,11 @@
 // _runtime/metro/04320__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb252ZXJzYXRpb25z",
+  httpServerLocation: "/assets/modules/slayer_storefront/intl",
   scales: [1],
-  hash: "f9bd87694c87c43df1a104e8854e3c9e",
-  name: "el.messages.f9bd87694c87c43df1a104e8854e3c9e.compiled.messages",
+  hash: "9d794fff4ca119969357530d349bdaf5",
+  name: "BlackFridayGameExitPromo.compiled.messages",
   type: "jsona",
 });

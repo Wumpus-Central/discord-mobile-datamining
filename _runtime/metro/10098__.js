@@ -1,13 +1,13 @@
 // _runtime/metro/10098__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/upsell",
-  width: 120,
-  height: 80,
-  scales: [2, 3],
-  hash: "0e96bcd2b2f1118c31b249938bd6d191",
-  name: "img_nitro_animated_avatar",
+  httpServerLocation: "/assets/modules/premium/roadblocks/native/images",
+  width: 98,
+  height: 57,
+  scales: [1],
+  hash: "6fe94b216c59d68fb1cfe80d88056d8a",
+  name: "img_nitro_longer_message_upsell_dark_placeholder",
   type: "png",
 });

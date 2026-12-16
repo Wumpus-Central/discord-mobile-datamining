@@ -1,3 +1,3 @@
 // _runtime/metro/01320__.js
 
-export default URIError;
+export default SyntaxError;

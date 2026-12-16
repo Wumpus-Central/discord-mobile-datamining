@@ -1,11 +1,11 @@
 // _runtime/metro/10671__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/cake",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/coffee",
   scales: [1],
-  hash: "7869977b057153a3de2238e428ab47e0",
-  name: "cake-action",
+  hash: "8075c6facb9c9198780cce9738397495",
+  name: "coffee-action",
   type: "lottiejson",
 });

@@ -1,5 +1,5 @@
 // _runtime/metro/11862__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "d36bc1b1c0c4b7686eb847b7455190cc",
-  name: "EducationIcon",
+  hash: "88df5c832b935fed96e52c66883efce1",
+  name: "CircleXIcon",
   type: "png",
 });

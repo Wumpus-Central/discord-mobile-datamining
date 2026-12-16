@@ -1,13 +1,13 @@
 // _runtime/metro/14584__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls/light_theme",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native",
+  width: 65.5,
+  height: 29.5,
   scales: [2, 3],
-  hash: "a9eb64c7670ac900f200e86de988df53",
-  name: "voice_bar_mute_on",
+  hash: "51756b74b0b3dcb31f8ea83114627168",
+  name: "krisp_logo_light",
   type: "png",
 });

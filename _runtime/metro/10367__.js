@@ -1,13 +1,13 @@
 // _runtime/metro/10367__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/activated",
-  width: 279,
-  height: 48,
+  httpServerLocation: "/assets/modules/billing/native/images",
+  width: 223,
+  height: 128.5,
   scales: [2, 3],
-  hash: "03a20a682965583c41d600bd770a621d",
-  name: "img_nitro_tier_1_activated_dark",
+  hash: "f5aa8d22ffc464d3c9704d96fbbd1afa",
+  name: "blocked-purchases-dark",
   type: "png",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/07659__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 500,
-  height: 500,
+  width: 255,
+  height: 255,
   scales: [1],
-  hash: "537a5a5a0fd47a14c531a6a53114ce50",
-  name: "img_account_sync_crunchyroll_white",
-  type: "svg",
+  hash: "1ddf442417ed1160d13af8ba539d68f6",
+  name: "img_account_sync_mastodon_light_and_dark",
+  type: "png",
 });

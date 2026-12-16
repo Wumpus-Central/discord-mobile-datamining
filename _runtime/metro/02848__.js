@@ -1,11 +1,11 @@
 // _runtime/metro/02848__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_settings/discovery/web",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zZXR0aW5ncy9kaXNjb3Zlcnkvd2Vi",
   scales: [1],
-  hash: "a26ceacfc2245261972e6150da72ce7b",
-  name: "GuildSettingsDiscoveryLandingPage.compiled.messages",
+  hash: "c61f94f7603252caec8ff4d57c8c1ea1",
+  name: "ru.messages.c61f94f7603252caec8ff4d57c8c1ea1.compiled.messages",
   type: "jsona",
 });

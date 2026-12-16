@@ -1,5 +1,5 @@
 // _runtime/metro/19942__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "c7e2eadc5cd55417a6c70f428f65fac7",
-  name: "SlashIcon",
+  hash: "d596d6fe17dcf89145bacf83df3826b6",
+  name: "PuzzlePieceIcon",
   type: "png",
 });

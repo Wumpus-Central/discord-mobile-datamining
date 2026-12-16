@@ -1,10 +1,15 @@
 // _runtime/metro/07081__.js
-function print() {
+import _mod19 from "00019__.js";
+import BottomSheetContext from "../07077_BottomSheetContext.js";
 
-}
-const frozen = Object.freeze(print);
+const useContext = _mod19.useContext;
 
-export { print };
-export (arg0) => {
-  console.warn("[BottomSheet] could not enable logging on production!");
+export function useBottomSheetModalInternal(arg0) {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalInternalContext);
+  if (true !== arg0) {
+    if (null === tmp) {
+      throw "'BottomSheetModalInternalContext' cannot be null!";
+    }
+  }
+  return tmp;
 }

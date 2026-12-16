@@ -1,74 +1,19 @@
 // _runtime/metro/16400__.js
-import _mod16349 from "16349__.js";
-import text from "../16358_text.js";
-import _mod16381 from "16381__.js";
-import _mod16398 from "16398__.js";
-import _mod16401 from "16401__.js";
+import _mod16366 from "16366__.js";
+import _mod16387 from "16387__.js";
+import f2 from "../16401_f.js";
+import _mod16411 from "16411__.js";
+import _mod16412 from "16412__.js";
 
-const enumerable = "enumerable";
-const configurable = "configurable";
-const writable = "writable";
-if (_mod16349) {
-  if (_mod16401) {
-    defineProperty = function defineProperty(fn, arg1, value) {
-      _mod16398(fn);
-      const tmp2 = text(arg1);
-      _mod16398(value);
-      let tmp4 = value;
-      if (typeof fn === "function") {
-        tmp4 = value;
-        if ("prototype" === tmp2) {
-          tmp4 = value;
-          if ("value" in value) {
-            tmp4 = value;
-            if (writable in value) {
-              tmp4 = value;
-              if (!value[writable]) {
-                const tmp7 = getOwnPropertyDescriptor(fn, tmp2);
-                let tmp8 = tmp7;
-                if (tmp7) {
-                  tmp8 = tmp7[writable];
-                }
-                tmp4 = value;
-                if (tmp8) {
-                  fn[tmp2] = value.value;
-                  const obj = {
-                    configurable: configurable in value ? value[configurable] : tmp7[configurable],
-                    enumerable: enumerable in value ? value[enumerable] : tmp7[enumerable],
-                    writable: false,
-                  };
-                }
-              }
-            }
-          }
-        }
-      }
-      return defineProperty(fn, tmp2, tmp4);
-    };
-  }
-  let defineProperty2 = defineProperty;
-} else {
-  defineProperty2 = function defineProperty(arg0, arg1, value) {
-    _mod16398(arg0);
-    const tmp2 = text(arg1);
-    _mod16398(value);
-    if (!_mod16381) {
-      if (!("get" in value)) {
-        if (!("set" in value)) {
-          if ("value" in value) {
-            arg0[tmp2] = value.value;
-          }
-          return arg0;
-        }
-      }
-      const tmp8 = new TypeError("Accessors not supported");
-      throw tmp8;
-    } else {
-      try {
-        return defineProperty(arg0, tmp2, value);
-      } catch (err) {}
+let closure_2 = _mod16366([].concat);
+
+export default _mod16387("Reflect", "ownKeys") ||
+  function ownKeys(arg0) {
+    const fResult = f2.f(_mod16411(arg0));
+    const f = _mod16412.f;
+    let tmp2 = fResult;
+    if (f) {
+      tmp2 = closure_2(fResult, f(arg0));
     }
+    return tmp2;
   };
-}
-
-export const f = defineProperty2;

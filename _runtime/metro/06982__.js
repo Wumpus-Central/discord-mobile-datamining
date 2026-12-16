@@ -1,4 +1,10 @@
 // _runtime/metro/06982__.js
-import _mod6983 from "06983__.js";
 
-export default _mod6983;
+export (width) => {
+  width = width.width;
+  let num = 360;
+  if (width - 56 <= 360) {
+    num = width - 56;
+  }
+  return num;
+}

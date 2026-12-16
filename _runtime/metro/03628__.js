@@ -1,11 +1,11 @@
 // _runtime/metro/03628__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/call_transfer",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jYWxsX3RyYW5zZmVy",
   scales: [1],
-  hash: "f34e53b07205640d42e5a68fdfad89d9",
-  name: "CallTransfer.compiled.messages",
+  hash: "56f5b1caaa1406a4e2067c9969c47aa6",
+  name: "ru.messages.56f5b1caaa1406a4e2067c9969c47aa6.compiled.messages",
   type: "jsona",
 });

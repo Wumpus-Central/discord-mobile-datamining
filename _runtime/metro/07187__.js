@@ -1,17 +1,23 @@
 // _runtime/metro/07187__.js
-import ComposedGestureName from "../07150_ComposedGestureName.js";
-import resolveInternalConfigProps from "../07159_resolveInternalConfigProps.js";
-import _mod7176 from "07176__.js";
+import reanimatedWrapper from "../07138_reanimatedWrapper.js";
 
 require = arg1;
 const dependencyMap = arg6;
-let closure_2 = {};
 
-export function useManualGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export function createLastUpdateEventMap() {
+  const Worklets = reanimatedWrapper.Worklets;
+  let createShareable;
+  if (Worklets != null) {
+    createShareable = Worklets.createShareable;
   }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod7176.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+  if (undefined !== createShareable) {
+    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
+      if (undefined !== reanimatedWrapper.Reanimated) {
+        const Worklets2 = reanimatedWrapper.Worklets;
+        const _Map = Map;
+        const map = new Map();
+        return Worklets2.createShareable(reanimatedWrapper.Worklets.UIRuntimeId, map);
+      }
+    }
+  }
 }

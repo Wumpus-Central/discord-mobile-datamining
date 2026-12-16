@@ -1,5 +1,5 @@
 // _runtime/metro/13050__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "60fba9c9fcd0898552f16b04c6dc8ed1",
-  name: "MaximizeIcon",
+  hash: "a542756744177a7dd9604c93f229915b",
+  name: "EmojiFrowningFaceIcon",
   type: "png",
 });

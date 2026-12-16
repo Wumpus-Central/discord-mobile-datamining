@@ -1,3 +1,3 @@
 // _runtime/metro/01327__.js
 
-export default Math.round;
+export default Math.pow;

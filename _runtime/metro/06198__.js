@@ -1,11 +1,11 @@
 // _runtime/metro/06198__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/emoji_terms",
   scales: [1],
-  hash: "357d73fbea687261c2f87a579a2d2320",
-  name: "emoji-terms-es-419",
+  hash: "bfdf6e8198a7e9f5ac1b3190e51895b0",
+  name: "emoji-terms-cs",
   type: "jsona",
 });

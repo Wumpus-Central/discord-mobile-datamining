@@ -1,13 +1,11 @@
 // _runtime/metro/07385__.js
-import registerAsset from "01119__.js";
+import _mod17 from "00017__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "2f67acde4c60441cfd2d6684d11b6d76",
-  name: "ic_close_circle_24px",
-  type: "png",
-});
+const StyleSheet = _mod17.StyleSheet;
+const obj = { backdrop: null };
+const obj2 = {};
+const merged = Object.assign(StyleSheet.absoluteFillObject);
+obj2.backgroundColor = "black";
+obj.backdrop = obj2;
+
+export const styles = StyleSheet.create(obj);

@@ -1,11 +1,11 @@
 // _runtime/metro/02912__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/parent_tools",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wYXJlbnRfdG9vbHM=",
   scales: [1],
-  hash: "216fa4a71e9d1a6c10a76a5b331e852e",
-  name: "FamilyCenter.compiled.messages",
+  hash: "ddc2e112798f4f6833c7c7567bce53e1",
+  name: "ru.messages.ddc2e112798f4f6833c7c7567bce53e1.compiled.messages",
   type: "jsona",
 });

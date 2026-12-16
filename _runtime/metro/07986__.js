@@ -1,13 +1,13 @@
 // _runtime/metro/07986__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "133f082cc6a7642a4a6e08e490a58839",
-  name: "ic_close_24px",
+  hash: "3badf2b48a53beb45ce4acb0a2b90dbd",
+  name: "MoreHorizontalIcon",
   type: "png",
 });

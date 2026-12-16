@@ -1,11 +1,11 @@
 // _runtime/metro/02990__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk",
+  httpServerLocation: "/assets/modules/premium/gifting",
   scales: [1],
-  hash: "e3731c6146bb29785e43e067861a80f5",
-  name: "el.messages.e3731c6146bb29785e43e067861a80f5.compiled.messages",
+  hash: "9828da678219fed549e6986d671ca2e3",
+  name: "DiscordAnniversary.compiled.messages",
   type: "jsona",
 });

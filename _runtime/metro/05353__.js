@@ -1,10 +1,4 @@
 // _runtime/metro/05353__.js
-let fn = Array.isArray;
-if (!fn) {
-  fn = (arg0) => {
-    const call = toString.call;
-    return "[object Array]" == (typeof call === "unknown" ? toString() : call(arg0));
-  };
-}
+import _mod5354 from "05354__.js";
 
-export default fn;
+export default _mod5354;

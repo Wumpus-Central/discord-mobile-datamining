@@ -1,13 +1,13 @@
 // _runtime/metro/11836__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/self_mod/stranger_danger/images",
+  width: 20.5,
+  height: 20,
   scales: [2, 3],
-  hash: "dc61f45d0cc4d873f94fb631a2db066a",
-  name: "CircleCheckIcon",
+  hash: "299af2ed269e4c4a219cf298ab102ec4",
+  name: "ic_thumbsup",
   type: "png",
 });

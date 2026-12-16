@@ -1,11 +1,11 @@
 // _runtime/metro/14404__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/vc_effects/min/premium",
   scales: [1],
-  hash: "647ce92089b70ffe0a6b8f25773a256b",
-  name: "FrameEffect09_5",
+  hash: "d296bb47ded3d98f0f0fde4924bccee1",
+  name: "FrameEffect07_1",
   type: "lottiejson",
 });

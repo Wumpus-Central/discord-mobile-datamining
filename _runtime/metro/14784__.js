@@ -1,13 +1,13 @@
 // _runtime/metro/14784__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
-  width: 16,
-  height: 16,
+  httpServerLocation: "/assets/images/native/empties",
+  width: 230,
+  height: 110,
   scales: [2, 3],
-  hash: "e75d6cb3291053e29f69fac93519aa0b",
-  name: "spectator",
+  hash: "13bbd5c08cf3fa23ae993ffb532d6b29",
+  name: "empty_voice_channel",
   type: "png",
 });

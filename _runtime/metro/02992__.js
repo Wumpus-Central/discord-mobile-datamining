@@ -1,11 +1,11 @@
 // _runtime/metro/02992__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk",
+  httpServerLocation: "/assets/modules/premium/gifting",
   scales: [1],
-  hash: "7cadc174653d703fddc73efee950f851",
-  name: "es-419.messages.7cadc174653d703fddc73efee950f851.compiled.messages",
+  hash: "befebfaae7d30a496edb57f3f3b802ba",
+  name: "GiftingPostPurchase.compiled.messages",
   type: "jsona",
 });

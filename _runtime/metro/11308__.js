@@ -1,13 +1,13 @@
 // _runtime/metro/11308__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 12,
-  height: 12,
+  httpServerLocation: "/assets/modules/stickers/native/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "91cf7e45c8979413a0ad2486eb772598",
-  name: "ic_nitro_wheel",
+  hash: "14e9f26f2a47abbd4dc478a8a748d9e9",
+  name: "history",
   type: "png",
 });

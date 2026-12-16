@@ -1,5 +1,5 @@
 // _runtime/metro/18937__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "04c46d63a9ed0af066e3c9c84ab9d498",
-  name: "ArrowLargeRightIcon",
+  hash: "e3fb3af36398218081215857b83820e1",
+  name: "ExperimentalLaptopTransferIcon",
   type: "png",
 });

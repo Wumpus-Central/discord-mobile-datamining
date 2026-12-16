@@ -1,13 +1,13 @@
 // _runtime/metro/13884__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/hub/native/images",
+  httpServerLocation: "/assets/images/native",
   width: 48,
   height: 48,
   scales: [2, 3],
-  hash: "86784427552781db486093aa5270f6fc",
-  name: "conversation",
+  hash: "0406d1cf6b9925d8481e48401f2fcd5a",
+  name: "ic_invites_disabled",
   type: "png",
 });

@@ -1,5 +1,5 @@
 // _runtime/metro/11116__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 32,
   scales: [2, 3],
-  hash: "8a8353e482328d9aa21e8e471c23bbea",
-  name: "ic_file_small_ps",
+  hash: "583e025da6cc9fff6f9509a1b27a9fc6",
+  name: "ic_file_small_ae",
   type: "png",
 });

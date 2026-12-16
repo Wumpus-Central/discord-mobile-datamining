@@ -1,13 +1,13 @@
 // _runtime/metro/10455__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks",
-  width: 108,
-  height: 59,
+  width: 103,
+  height: 60,
   scales: [1],
-  hash: "77b221eb1d7a4c1235887bcd96bc0e24",
-  name: "early_access",
+  hash: "69be3fe1823ea0fa4043dfca7e253013",
+  name: "custom_profile",
   type: "png",
 });

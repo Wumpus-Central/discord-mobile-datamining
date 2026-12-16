@@ -1,13 +1,13 @@
 // _runtime/metro/10298__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 27,
-  height: 31,
+  width: 58,
+  height: 6,
   scales: [1],
-  hash: "3bbd2db2e49ffdf03c65c4465a84539c",
-  name: "img_wumpus_lightro",
+  hash: "2850c99b6232cd1cff030fb99eb6192a",
+  name: "img_logo_nitro_classic_horizontal",
   type: "png",
 });

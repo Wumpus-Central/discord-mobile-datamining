@@ -1,13 +1,13 @@
 // _runtime/metro/17576__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "0071b2f7df228b871ee979869dc2eb38",
-  name: "CircleMinusIcon-primary",
+  hash: "714bfdcefc91a8c05361da54def8f212",
+  name: "ic_voice_channel_24px",
   type: "png",
 });

@@ -1,11 +1,11 @@
 // _runtime/metro/02484__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/orb_void",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vcmJfdm9pZA==",
   scales: [1],
-  hash: "e46a82b8db51ab2a5f7188089eaa6e6e",
-  name: "OrbVoid.compiled.messages",
+  hash: "0f6a83e8bc489bee274cb6164ff2ed60",
+  name: "ru.messages.0f6a83e8bc489bee274cb6164ff2ed60.compiled.messages",
   type: "jsona",
 });

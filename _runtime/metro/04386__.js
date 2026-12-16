@@ -1,11 +1,11 @@
 // _runtime/metro/04386__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nYW1lX2ludml0ZV9jaGFubmVscw==",
+  httpServerLocation: "/assets/modules/spatial_audio",
   scales: [1],
-  hash: "ba8bf255787b05c0782e2eee09bcc608",
-  name: "es-419.messages.ba8bf255787b05c0782e2eee09bcc608.compiled.messages",
+  hash: "057adeaab4e1e98798e5b230b2a1d439",
+  name: "SpatialAudio.compiled.messages",
   type: "jsona",
 });

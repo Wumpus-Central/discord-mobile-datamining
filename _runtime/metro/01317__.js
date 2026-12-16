@@ -1,3 +1,3 @@
 // _runtime/metro/01317__.js
 
-export default RangeError;
+export default EvalError;

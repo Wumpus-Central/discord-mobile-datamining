@@ -1,13 +1,13 @@
 // _runtime/metro/14339__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/logos",
-  width: 157.5,
-  height: 32,
-  scales: [2, 3],
-  hash: "36d9703e2de5395d486bc2216f1d5930",
-  name: "img_logo_premium_tier_0_full",
+  httpServerLocation: "/assets/images/native/gifting/standard",
+  width: 144,
+  height: 150,
+  scales: [1],
+  hash: "8ea6c899915dc4dfb91fde69307aaf42",
+  name: "chest_idle",
   type: "png",
 });

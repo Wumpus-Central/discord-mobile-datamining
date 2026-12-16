@@ -1,3 +1,3 @@
 // _runtime/metro/01326__.js
 
-export default Math.pow;
+export default Math.min;

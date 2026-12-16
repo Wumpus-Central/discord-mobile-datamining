@@ -1,13 +1,13 @@
 // _runtime/metro/13915__.js
-import registerAsset from "01119__.js";
+import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/directory_channels/native/images",
-  width: 32,
-  height: 32,
+  httpServerLocation: "/assets/modules/nuf/native/images",
+  width: 220,
+  height: 195,
   scales: [2, 3],
-  hash: "cf9fbd33b5f8251873e494b446828ceb",
-  name: "invite",
+  hash: "28cf5aaea8f55e841b8cddb982845546",
+  name: "discoverability-header",
   type: "png",
 });

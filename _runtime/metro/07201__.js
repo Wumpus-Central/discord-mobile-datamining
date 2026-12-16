@@ -1,11 +1,18 @@
 // _runtime/metro/07201__.js
-const require = globalThis.__r;
+import noop from "00019__.js";
 
-for (const key10013 in require("07202__.js")) {
-  arg5[key10013] = require("07202__.js")[key10013];
-  continue;
-}
-for (const key10017 in require("transformTapProps")) {
-  arg5[key10017] = require("transformTapProps")[key10017];
-  continue;
+const jsx = fn(21).jsx;
+
+export default function _default(simultaneousWith) {
+  const merged = Object.assign(simultaneousWith);
+  return jsx(
+    importDefault(
+      null != simultaneousWith.simultaneousWith ||
+        null != simultaneousWith.requireToFail ||
+        null != simultaneousWith.block
+        ? 7202
+        : 7213,
+    ),
+    {},
+  );
 }
